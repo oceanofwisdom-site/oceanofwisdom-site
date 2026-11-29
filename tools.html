@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#0a3339">
 <meta name="color-scheme" content="dark">
 <title>Working Tools of the Ancient World | Ocean of Wisdom</title>
-<meta name="description" content="Interactive, offline tools — a land &amp; area unit converter (square feet, gaj, cent, bigha, acre, hectare), a carbon-footprint estimator, rooftop-solar sizing, a water-footprint and passive-cooling calculator, a working soroban abacus, a Kuttaka solver, Babylonian base-60, the Maya Long Count and more. All compute in your browser, no internet needed.">
+<meta name="description" content="Interactive, offline tools — a land &amp; area unit converter, a construction material estimator (bricks, concrete, plaster, paint, tiles), an electricity-bill &amp; appliance-cost calculator, amount-in-words for cheques, a trip distance &amp; fuel-cost planner, a carbon-footprint estimator, rooftop-solar sizing, a soroban abacus, a Kuttaka solver and more. All compute in your browser, no internet needed.">
 <link rel="canonical" href="https://www.oceanofwisdom.site/tools.html">
 <link rel="icon" href="/favicon.png">
 <link rel="stylesheet" href="/ocean-global.css">
@@ -51,6 +51,13 @@
 .ab-bead{width:40px;height:26px;border-radius:50%;background:radial-gradient(ellipse at 35% 28%,#f6de93,#caa23f 58%,#9c7a26);border:1px solid #6e5316;cursor:pointer;z-index:1;box-shadow:0 1px 2px #0007;flex:0 0 auto}
 .ab-bead:hover{filter:brightness(1.09)}
 .ab-sp{flex:1 1 auto}
+.con-grp{margin-top:2px}
+.el-head,.el-row{display:grid;grid-template-columns:1.5fr .7fr .9fr .8fr;gap:8px;align-items:center}
+.el-head{color:#6fe0d4;font:700 11px/1.2 'Noto Sans',sans-serif;letter-spacing:.05em;text-transform:uppercase;margin:10px 0 6px}
+.el-row{margin-bottom:8px}
+.el-row label{color:#cdd9e8;font-size:13.5px}
+.el-row input{background:#082e34;border:1px solid #1f5560;border-radius:8px;color:#eef3fa;padding:8px;font:500 14px/1 'Noto Sans',sans-serif;min-height:40px;width:100%;box-sizing:border-box}
+.el-row input:focus{outline:none;border-color:#5fd3c8}
 @media(max-width:620px){
  .tool-grid{grid-template-columns:1fr}
  .tc-fields{grid-template-columns:1fr}
@@ -86,6 +93,107 @@
     <button class="tc-btn" id="lbtn" type="button">Convert</button>
     <div class="tc-out" id="lout">Enter a value and unit, then Convert.</div>
     <p class="tc-note" id="lnote">Fixed units (cent = 1⁄100 acre, gaj = 1 yd², guntha = 1⁄40 acre) are exact. Bigha and katha vary by region — pick the state above.</p>
+  </div>
+
+  <div class="tool-card full-card">
+    <span class="tc-tag">Building &amp; construction</span>
+    <h2>Construction Material Estimator</h2>
+    <p class="tc-desc">Quantities for a building job — bricks, concrete (cement, sand, aggregate), plaster, paint, or floor tiles. Standard Indian practice; an estimate, so add wastage and confirm with your contractor.</p>
+    <div class="tc-fields" style="grid-template-columns:1fr">
+      <div class="tc-field full"><label for="con_mode">What are you estimating?</label><select id="con_mode">
+        <option value="brick">Brick wall</option>
+        <option value="concrete">Concrete (slab / column / footing)</option>
+        <option value="plaster">Plaster</option>
+        <option value="paint">Paint</option>
+        <option value="tile">Floor tiles</option>
+      </select></div>
+    </div>
+    <div class="con-grp" id="g_brick">
+      <div class="tc-fields">
+        <div class="tc-field"><label for="bk_l">Wall length (m)</label><input id="bk_l" type="text" inputmode="decimal" value="10"></div>
+        <div class="tc-field"><label for="bk_h">Wall height (m)</label><input id="bk_h" type="text" inputmode="decimal" value="3"></div>
+        <div class="tc-field"><label for="bk_t">Thickness</label><select id="bk_t"><option value="0.115">Half brick (115 mm)</option><option value="0.23" selected>Full brick (230 mm)</option></select></div>
+      </div>
+    </div>
+    <div class="con-grp" id="g_concrete" style="display:none">
+      <div class="tc-fields">
+        <div class="tc-field"><label for="cc_l">Length (m)</label><input id="cc_l" type="text" inputmode="decimal" value="4"></div>
+        <div class="tc-field"><label for="cc_w">Width (m)</label><input id="cc_w" type="text" inputmode="decimal" value="4"></div>
+        <div class="tc-field"><label for="cc_d">Thickness / depth (m)</label><input id="cc_d" type="text" inputmode="decimal" value="0.15"></div>
+        <div class="tc-field"><label for="cc_mix">Mix</label><select id="cc_mix">
+          <option value="1:1.5:3" selected>M20 (1:1.5:3)</option>
+          <option value="1:2:4">M15 (1:2:4)</option>
+          <option value="1:3:6">M10 (1:3:6)</option>
+        </select></div>
+      </div>
+    </div>
+    <div class="con-grp" id="g_plaster" style="display:none">
+      <div class="tc-fields">
+        <div class="tc-field"><label for="pl_a">Area (m²)</label><input id="pl_a" type="text" inputmode="decimal" value="30"></div>
+        <div class="tc-field"><label for="pl_t">Thickness (mm)</label><input id="pl_t" type="text" inputmode="decimal" value="12"></div>
+        <div class="tc-field"><label for="pl_mix">Mix</label><select id="pl_mix"><option value="5" selected>1:4</option><option value="7">1:6</option></select></div>
+      </div>
+    </div>
+    <div class="con-grp" id="g_paint" style="display:none">
+      <div class="tc-fields">
+        <div class="tc-field"><label for="pt_a">Wall area (m²)</label><input id="pt_a" type="text" inputmode="decimal" value="60"></div>
+        <div class="tc-field"><label for="pt_c">Coats</label><input id="pt_c" type="text" inputmode="numeric" value="2"></div>
+        <div class="tc-field"><label for="pt_cov">Coverage (m²/L/coat)</label><input id="pt_cov" type="text" inputmode="decimal" value="10"></div>
+      </div>
+    </div>
+    <div class="con-grp" id="g_tile" style="display:none">
+      <div class="tc-fields">
+        <div class="tc-field"><label for="ti_a">Floor area (m²)</label><input id="ti_a" type="text" inputmode="decimal" value="20"></div>
+        <div class="tc-field"><label for="ti_s">Tile size</label><select id="ti_s"><option value="0.36">600×600 mm</option><option value="0.16">400×400 mm</option><option value="0.1024">320×320 mm</option><option value="0.09">300×300 mm</option></select></div>
+        <div class="tc-field"><label for="ti_w">Wastage (%)</label><input id="ti_w" type="text" inputmode="decimal" value="10"></div>
+      </div>
+    </div>
+    <button class="tc-btn" id="con_btn" type="button">Calculate</button>
+    <div class="tc-out" id="con_out">Pick what you're estimating and enter the sizes.</div>
+    <p class="tc-note">Indian standard practice: ~500 modular bricks/m³; concrete dry-volume factor 1.54; cement bag = 50 kg (0.0347 m³). Estimates — add wastage and confirm with your engineer.</p>
+  </div>
+
+  <div class="tool-card full-card">
+    <span class="tc-tag">Home energy</span>
+    <h2>Electricity Bill &amp; Appliance Cost</h2>
+    <p class="tc-desc">See what each appliance costs and estimate your monthly bill. Set how many you have and the hours a day each runs; edit the wattage if you know it.</p>
+    <div class="tc-fields" style="grid-template-columns:1fr 1fr">
+      <div class="tc-field"><label for="el_tariff">Tariff (₹ per unit / kWh)</label><input id="el_tariff" type="text" inputmode="decimal" value="7"></div>
+      <div class="tc-field"><label for="el_days">Days in month</label><input id="el_days" type="text" inputmode="numeric" value="30"></div>
+    </div>
+    <div id="el_table"></div>
+    <button class="tc-btn" id="el_btn" type="button" style="margin-top:12px">Calculate bill</button>
+    <div class="tc-out" id="el_out">Set your appliances, then Calculate.</div>
+    <p class="tc-note">Bill ≈ Σ (qty × watts × hours × days ÷ 1000) × tariff. Fridges and ACs cycle on and off, so enter their <em>effective</em> running hours. Ignores fixed charges, slab rates and taxes on your actual bill.</p>
+  </div>
+
+  <div class="tool-card">
+    <span class="tc-tag">Everyday</span>
+    <h2>Amount in Words (Indian)</h2>
+    <p class="tc-desc">Turn a number into words in the Indian lakh–crore system — for cheques, invoices and legal documents.</p>
+    <div class="tc-fields">
+      <div class="tc-field full"><label for="aw_n">Amount (₹)</label><input id="aw_n" type="text" inputmode="decimal" value="123456.75"></div>
+    </div>
+    <button class="tc-btn" id="aw_btn" type="button">In words</button>
+    <div class="tc-out" id="aw_out">Enter an amount.</div>
+    <p class="tc-note">Indian numbering: thousand, lakh (1,00,000), crore (1,00,00,000). Paise shown when present.</p>
+  </div>
+
+  <div class="tool-card">
+    <span class="tc-tag">Travel &amp; pilgrimage</span>
+    <h2>Trip Distance &amp; Fuel Cost</h2>
+    <p class="tc-desc">Distance between two places and an estimated fuel cost for the drive, split among travellers.</p>
+    <div class="tc-fields">
+      <div class="tc-field"><label for="tp_a">From</label><select id="tp_a"></select></div>
+      <div class="tc-field"><label for="tp_b">To</label><select id="tp_b"></select></div>
+      <div class="tc-field"><label for="tp_mil">Mileage (km/L)</label><input id="tp_mil" type="text" inputmode="decimal" value="15"></div>
+      <div class="tc-field"><label for="tp_fuel">Fuel price (₹/L)</label><input id="tp_fuel" type="text" inputmode="decimal" value="100"></div>
+      <div class="tc-field"><label for="tp_ppl">Travellers</label><input id="tp_ppl" type="text" inputmode="numeric" value="4"></div>
+      <div class="tc-field"><label for="tp_road">Road factor</label><input id="tp_road" type="text" inputmode="decimal" value="1.3"></div>
+    </div>
+    <button class="tc-btn" id="tp_btn" type="button">Estimate</button>
+    <div class="tc-out" id="tp_out">Pick two places.</div>
+    <p class="tc-note">Great-circle (straight-line) distance via the haversine formula; real road distance is longer, so a road factor (~1.3, more in the mountains) is applied. Fuel only — excludes tolls, stops and terrain.</p>
   </div>
 
 </div>
@@ -644,6 +752,141 @@
       o.innerHTML="<strong>Practical cooling ≈ "+drop.toFixed(1)+" °C drop → about "+supply.toFixed(1)+" °C air</strong>"
         +"<br>Wet-bulb "+Tw.toFixed(1)+" °C · theoretical maximum drop "+maxDrop.toFixed(1)+" °C"
         +"<br><span style='color:#9fb2c8'>"+v+".</span>";
+    };
+  }
+
+  // ---- Construction material estimator ----
+  if($("con_btn")){
+    var CON=$("con_mode");
+    function conShow(){ ['brick','concrete','plaster','paint','tile'].forEach(function(m){ var el=$("g_"+m); if(el) el.style.display=(m===CON.value)?'':'none'; }); }
+    CON.onchange=conShow; conShow();
+    function bags(v){ return v/0.0347; } // 50-kg cement bags from a volume in m³
+    $("con_btn").onclick=function(){
+      var o=$("con_out"), m=CON.value;
+      if(m==='brick'){
+        var l=num($("bk_l").value),h=num($("bk_h").value),t=num($("bk_t").value);
+        if(!(l>0&&h>0&&t>0)) return err(o,"Enter wall length, height and thickness.");
+        var vol=l*h*t, bricks=Math.ceil(vol*500), mortar=vol*0.25, dry=mortar*1.33, cem=dry/7, sand=dry*6/7;
+        o.innerHTML="<strong>"+bricks.toLocaleString('en-US')+" bricks</strong> (wall ≈ "+vol.toFixed(2)+" m³)"
+          +"<br>Mortar (1:6) ≈ "+Math.ceil(bags(cem))+" cement bags + "+sand.toFixed(2)+" m³ sand";
+      } else if(m==='concrete'){
+        var cl=num($("cc_l").value),cw=num($("cc_w").value),cd=num($("cc_d").value),
+            parts=$("cc_mix").value.split(':').map(Number), sum=parts[0]+parts[1]+parts[2];
+        if(!(cl>0&&cw>0&&cd>0)) return err(o,"Enter length, width and depth.");
+        var wet=cl*cw*cd, dry=wet*1.54, cemV=dry*parts[0]/sum, sandV=dry*parts[1]/sum, aggV=dry*parts[2]/sum, nb=Math.ceil(bags(cemV));
+        o.innerHTML="<strong>Concrete "+wet.toFixed(2)+" m³ ("+$("cc_mix").value+")</strong>"
+          +"<br>Cement ≈ "+nb+" bags ("+Math.round(nb*50).toLocaleString('en-US')+" kg) · Sand ≈ "+sandV.toFixed(2)+" m³ · Aggregate ≈ "+aggV.toFixed(2)+" m³";
+      } else if(m==='plaster'){
+        var pa=num($("pl_a").value),pt=num($("pl_t").value),ps=num($("pl_mix").value);
+        if(!(pa>0&&pt>0)) return err(o,"Enter area and thickness.");
+        var wet=pa*(pt/1000), dryp=wet*1.33, cemP=dryp/ps, sandP=dryp*(ps-1)/ps;
+        o.innerHTML="<strong>Plaster "+pa+" m² @ "+pt+" mm</strong><br>Cement ≈ "+Math.ceil(bags(cemP))+" bags · Sand ≈ "+sandP.toFixed(2)+" m³";
+      } else if(m==='paint'){
+        var paa=num($("pt_a").value),pc=num($("pt_c").value),pcov=num($("pt_cov").value);
+        if(!(paa>0&&pc>0&&pcov>0)) return err(o,"Enter area, coats and coverage.");
+        o.innerHTML="<strong>≈ "+(paa*pc/pcov).toFixed(1)+" litres</strong> for "+paa+" m² × "+pc+" coat"+(pc==1?"":"s")+".";
+      } else {
+        var ta=num($("ti_a").value),ts=num($("ti_s").value),tw=num($("ti_w").value); if(isNaN(tw)) tw=0;
+        if(!(ta>0&&ts>0)) return err(o,"Enter floor area and tile size.");
+        o.innerHTML="<strong>"+Math.ceil((ta/ts)*(1+tw/100)).toLocaleString('en-US')+" tiles</strong> for "+ta+" m² (incl. "+tw+"% wastage).";
+      }
+    };
+  }
+
+  // ---- Electricity bill & appliance cost ----
+  if($("el_table")){
+    var APP=[
+      {n:'Ceiling fan',c:3,w:75,h:8},{n:'LED lights',c:8,w:10,h:6},
+      {n:'Refrigerator',c:1,w:150,h:8},{n:'Air conditioner',c:1,w:1500,h:5},
+      {n:'Water heater (geyser)',c:1,w:2000,h:1},{n:'Television',c:1,w:100,h:5},
+      {n:'Washing machine',c:1,w:500,h:1},{n:'Water pump',c:1,w:750,h:1}
+    ];
+    var ht='<div class="el-head"><span>Appliance</span><span>Qty</span><span>Watts</span><span>Hrs/day</span></div>';
+    APP.forEach(function(a,i){
+      ht+='<div class="el-row"><label>'+a.n+'</label>'
+        +'<input id="el_c'+i+'" inputmode="numeric" value="'+a.c+'">'
+        +'<input id="el_w'+i+'" inputmode="numeric" value="'+a.w+'">'
+        +'<input id="el_h'+i+'" inputmode="decimal" value="'+a.h+'"></div>';
+    });
+    $("el_table").innerHTML=ht;
+    $("el_btn").onclick=function(){
+      var o=$("el_out"), tariff=num($("el_tariff").value), days=num($("el_days").value);
+      if(isNaN(tariff)||tariff<0||isNaN(days)||days<=0) return err(o,"Enter a valid tariff and number of days.");
+      var rows=[], tot=0;
+      APP.forEach(function(a,i){
+        var c=num($("el_c"+i).value),w=num($("el_w"+i).value),h=num($("el_h"+i).value);
+        if(isNaN(c)||isNaN(w)||isNaN(h)||c<0||w<0||h<0) return;
+        var kwh=c*w*h*days/1000; if(kwh<=0) return; tot+=kwh;
+        rows.push({n:a.n,kwh:kwh,cost:kwh*tariff});
+      });
+      rows.sort(function(a,b){return b.cost-a.cost;});
+      var body=rows.map(function(r){ return r.n+": ₹"+Math.round(r.cost).toLocaleString('en-US')+" ("+r.kwh.toFixed(0)+" kWh)"; }).join("<br>");
+      o.innerHTML="<strong>≈ ₹"+Math.round(tot*tariff).toLocaleString('en-US')+" / month · "+Math.round(tot).toLocaleString('en-US')+" kWh</strong>"
+        +(body?"<br><span style='color:#9fb2c8'>"+body+"</span>":"");
+    };
+  }
+
+  // ---- Amount in words (Indian lakh–crore) ----
+  if($("aw_btn")){
+    var ONE=['','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen'];
+    var TEN=['','','twenty','thirty','forty','fifty','sixty','seventy','eighty','ninety'];
+    function two(n){ return n<20?ONE[n]:TEN[Math.floor(n/10)]+(n%10?'-'+ONE[n%10]:''); }
+    function inWords(num){
+      if(num===0) return 'zero';
+      var s='', cr=Math.floor(num/10000000); num%=10000000;
+      var la=Math.floor(num/100000); num%=100000;
+      var th=Math.floor(num/1000); num%=1000;
+      var hu=Math.floor(num/100); num%=100;
+      if(cr) s+=inWords(cr)+' crore ';
+      if(la) s+=two(la)+' lakh ';
+      if(th) s+=two(th)+' thousand ';
+      if(hu) s+=ONE[hu]+' hundred ';
+      if(num){ if(s) s+='and '; s+=two(num); }
+      return s.trim();
+    }
+    $("aw_btn").onclick=function(){
+      var o=$("aw_out"), raw=String($("aw_n").value).replace(/[^0-9.]/g,'');
+      if(raw===''||isNaN(Number(raw))) return err(o,"Enter a number.");
+      var pr=raw.split('.'), rupees=Math.floor(Number(pr[0]||'0')), paise=0;
+      if(pr[1]!==undefined && pr[1]!==''){ paise=Math.round(Number('0.'+pr[1])*100); if(paise>=100){ rupees+=Math.floor(paise/100); paise%=100; } }
+      if(rupees>999999999999) return err(o,"That's beyond the supported range.");
+      var words='Rupees '+inWords(rupees);
+      if(paise>0) words+=' and '+two(paise)+' paise';
+      words+=' only';
+      o.innerHTML="<strong>"+words.charAt(0).toUpperCase()+words.slice(1)+"</strong>";
+    };
+  }
+
+  // ---- Trip distance & fuel cost (haversine) ----
+  if($("tp_btn")){
+    var PL=[
+      ['Delhi',28.6139,77.2090],['Mumbai',19.0760,72.8777],['Kolkata',22.5726,88.3639],
+      ['Chennai',13.0827,80.2707],['Bengaluru',12.9716,77.5946],['Hyderabad',17.3850,78.4867],
+      ['Varanasi (Kashi)',25.3176,82.9739],['Haridwar',29.9457,78.1642],['Rishikesh',30.0869,78.2676],
+      ['Kedarnath',30.7346,79.0669],['Badrinath',30.7433,79.4938],['Tirupati',13.6288,79.4192],
+      ['Rameswaram',9.2876,79.3129],['Puri',19.8135,85.8312],['Dwarka',22.2394,68.9678],
+      ['Ujjain',23.1765,75.7885],['Prayagraj (Allahabad)',25.4358,81.8463],['Ayodhya',26.7922,82.1998],
+      ['Madurai',9.9252,78.1198],['Shirdi',19.7645,74.4769],['Katra (Vaishno Devi)',32.9916,74.9319],
+      ['Bodh Gaya',24.6961,84.9869],['Amritsar',31.6340,74.8723],['Pahalgam (Amarnath base)',34.0161,75.3150],
+      ['Somnath',20.8880,70.4011],['Sabarimala',9.4316,77.0817]
+    ];
+    var A=$("tp_a"),B=$("tp_b");
+    PL.forEach(function(p,i){ var o1=document.createElement('option');o1.value=i;o1.textContent=p[0];A.appendChild(o1); var o2=document.createElement('option');o2.value=i;o2.textContent=p[0];B.appendChild(o2); });
+    A.value='7'; B.value='9';
+    function hav(a,b){ var R=6371, toR=Math.PI/180,
+      dLat=(b[1]-a[1])*toR, dLon=(b[2]-a[2])*toR, la1=a[1]*toR, la2=b[1]*toR,
+      x=Math.sin(dLat/2)*Math.sin(dLat/2)+Math.cos(la1)*Math.cos(la2)*Math.sin(dLon/2)*Math.sin(dLon/2);
+      return 2*R*Math.asin(Math.sqrt(x)); }
+    $("tp_btn").onclick=function(){
+      var o=$("tp_out"), a=PL[+A.value], b=PL[+B.value],
+          mil=num($("tp_mil").value),fuel=num($("tp_fuel").value),ppl=num($("tp_ppl").value),rf=num($("tp_road").value);
+      if(A.value===B.value) return err(o,"Pick two different places.");
+      if(!(mil>0)||isNaN(fuel)||fuel<0) return err(o,"Enter a valid mileage and fuel price.");
+      if(isNaN(rf)||rf<1) rf=1.3; if(isNaN(ppl)||ppl<1) ppl=1;
+      var gc=hav(a,b), road=gc*rf, litres=road/mil, cost=litres*fuel, per=cost/ppl;
+      o.innerHTML="<strong>"+a[0]+" → "+b[0]+"</strong>"
+        +"<br>Straight-line ≈ "+Math.round(gc).toLocaleString('en-US')+" km · by road ≈ "+Math.round(road).toLocaleString('en-US')+" km"
+        +"<br>Fuel ≈ "+litres.toFixed(1)+" L · cost ≈ ₹"+Math.round(cost).toLocaleString('en-US')+" · per person ≈ ₹"+Math.round(per).toLocaleString('en-US');
     };
   }
 })();
