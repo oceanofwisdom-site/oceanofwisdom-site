@@ -17,6 +17,7 @@ header.innerHTML=
  '<nav class="oow-nav" id="oow-nav" aria-label="Primary">'+
   '<a href="/tools.html">Tools</a>'+
   '<a href="/sacred-india-pilgrimage-map.html">Pilgrimage Atlas</a>'+
+  '<a href="/sacred-calendar.html">Sacred Calendar</a>'+
   '<div class="oow-nav-dd"><button type="button" class="oow-nav-ddbtn" aria-expanded="false">Traditions</button>'+
    '<div class="oow-nav-ddmenu"><a href="/hinduism.html">Hinduism</a><a href="/buddhism.html">Buddhism</a><a href="/jainism.html">Jainism</a><a href="/sikhism.html">Sikhism</a><a href="/islam.html">Islam</a><a href="/christianity.html">Christianity</a><a href="/zoroastrianism.html">Zoroastrianism</a></div></div>'+
   '<div class="oow-nav-dd"><button type="button" class="oow-nav-ddbtn" aria-expanded="false">About</button>'+
