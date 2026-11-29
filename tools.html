@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#0a3339">
 <meta name="color-scheme" content="dark">
 <title>Working Tools of the Ancient World | Ocean of Wisdom</title>
-<meta name="description" content="Interactive, offline tools — a land &amp; area unit converter (square feet, gaj, cent, bigha, acre, hectare), a Kuttaka solver, Śulbasūtra geometry, rainwater harvesting, Babylonian base-60, the Maya Long Count and more. All compute in your browser, no internet needed.">
+<meta name="description" content="Interactive, offline tools — a land &amp; area unit converter (square feet, gaj, cent, bigha, acre, hectare), a carbon-footprint estimator, rooftop-solar sizing, a water-footprint and passive-cooling calculator, a working soroban abacus, a Kuttaka solver, Babylonian base-60, the Maya Long Count and more. All compute in your browser, no internet needed.">
 <link rel="canonical" href="https://www.oceanofwisdom.site/tools.html">
 <link rel="icon" href="/favicon.png">
 <link rel="stylesheet" href="/ocean-global.css">
@@ -16,7 +16,7 @@
 .tools-intro{max-width:880px;margin:0 auto}
 .tool-group-label{max-width:900px;margin:34px auto 2px;color:#6fe0d4;font:700 13px/1 'Noto Sans',sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:0 4px}
 .tool-grid{max-width:900px;margin:12px auto 0;display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-.tool-card{background:#0e3d45;border:1px solid #d8ad4340;border-radius:16px;padding:20px 20px 18px;display:flex;flex-direction:column}
+.tool-card{background:#0e3d45;border:1px solid #d8ad4340;border-radius:16px;padding:20px 20px 18px;display:flex;flex-direction:column;min-width:0}
 .tool-card h2{color:#f0d58d;font-size:clamp(18px,2vw,22px);margin:0 0 4px;border:0;padding:0}
 .tool-card .tc-tag{color:#6fe0d4;font:700 11px/1 'Noto Sans',sans-serif;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
 .tool-card p.tc-desc{color:#cdd9e8;font-size:14.5px;line-height:1.55;margin:0 0 14px}
@@ -42,6 +42,15 @@
 .land-table td.v{text-align:right;color:#f3e4b8;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
 .land-table td.s{color:#9fb2c8;font-size:12px;width:1%;white-space:nowrap;padding-left:6px}
 .land-table tr.hl td{background:#5fd3c814}
+.abacus{display:flex;justify-content:center;gap:2px;background:#0b2f36;border:2px solid #7a5a1e;border-radius:12px;padding:16px 10px;margin:4px 0 12px;overflow-x:auto}
+.ab-rod{position:relative;width:44px;min-width:44px;height:236px;display:flex;flex-direction:column;align-items:center}
+.ab-rod::before{content:"";position:absolute;top:6px;bottom:6px;left:50%;width:4px;transform:translateX(-50%);background:#3b2f14;border-radius:2px;z-index:0}
+.ab-heaven{position:relative;z-index:1;height:68px;width:100%;display:flex;flex-direction:column;align-items:center}
+.ab-earth{position:relative;z-index:1;height:150px;width:100%;display:flex;flex-direction:column;align-items:center}
+.ab-bar{height:10px;width:100%;background:linear-gradient(#8a6a24,#5e4717);z-index:1}
+.ab-bead{width:40px;height:26px;border-radius:50%;background:radial-gradient(ellipse at 35% 28%,#f6de93,#caa23f 58%,#9c7a26);border:1px solid #6e5316;cursor:pointer;z-index:1;box-shadow:0 1px 2px #0007;flex:0 0 auto}
+.ab-bead:hover{filter:brightness(1.09)}
+.ab-sp{flex:1 1 auto}
 @media(max-width:620px){
  .tool-grid{grid-template-columns:1fr}
  .tc-fields{grid-template-columns:1fr}
@@ -77,6 +86,119 @@
     <button class="tc-btn" id="lbtn" type="button">Convert</button>
     <div class="tc-out" id="lout">Enter a value and unit, then Convert.</div>
     <p class="tc-note" id="lnote">Fixed units (cent = 1⁄100 acre, gaj = 1 yd², guntha = 1⁄40 acre) are exact. Bigha and katha vary by region — pick the state above.</p>
+  </div>
+
+</div>
+
+<p class="tool-group-label">Sustainability &amp; ecology</p>
+<div class="tool-grid">
+
+  <div class="tool-card full-card">
+    <span class="tc-tag">Climate</span>
+    <h2>Carbon Footprint Estimator</h2>
+    <p class="tc-desc">A rough annual CO₂e estimate from the biggest household sources — electricity, travel, flights and diet. It uses standard published emission factors; an educational guide, not an audit.</p>
+    <div class="tc-fields">
+      <div class="tc-field"><label for="cf_e">Electricity (kWh / month)</label><input id="cf_e" type="text" inputmode="decimal" value="250"></div>
+      <div class="tc-field"><label for="cf_grid">Electricity grid</label><select id="cf_grid">
+        <option value="0.71">India (~0.71 kg/kWh)</option>
+        <option value="0.48">World average (~0.48)</option>
+        <option value="0.58">China (~0.58)</option>
+        <option value="0.37">USA (~0.37)</option>
+        <option value="0.25">EU (~0.25)</option>
+        <option value="0.21">UK (~0.21)</option>
+        <option value="0.03">Mostly renewable (~0.03)</option>
+      </select></div>
+      <div class="tc-field"><label for="cf_km">Car (km / week)</label><input id="cf_km" type="text" inputmode="decimal" value="100"></div>
+      <div class="tc-field"><label for="cf_veh">Vehicle</label><select id="cf_veh">
+        <option value="0">No car</option>
+        <option value="0.09">Motorbike</option>
+        <option value="0.12">Small petrol</option>
+        <option value="0.17" selected>Medium petrol / diesel</option>
+        <option value="0.25">Large / SUV</option>
+        <option value="0.05">Electric (grid-charged)</option>
+      </select></div>
+      <div class="tc-field"><label for="cf_sf">Short flights / yr (return)</label><input id="cf_sf" type="text" inputmode="numeric" value="0"></div>
+      <div class="tc-field"><label for="cf_lf">Long flights / yr (return)</label><input id="cf_lf" type="text" inputmode="numeric" value="0"></div>
+      <div class="tc-field full"><label for="cf_diet">Diet</label><select id="cf_diet">
+        <option value="3.3">Heavy meat</option>
+        <option value="2.5" selected>Average (some meat)</option>
+        <option value="1.9">Low meat / pescatarian</option>
+        <option value="1.7">Vegetarian</option>
+        <option value="1.5">Vegan</option>
+      </select></div>
+    </div>
+    <button class="tc-btn" id="cf_btn" type="button">Estimate</button>
+    <div class="tc-out" id="cf_out">Fill in what you can, then Estimate.</div>
+    <p class="tc-note">Factors: electricity by grid intensity; car per-km averages; short flight ≈ 0.5 t, long flight ≈ 1.8 t return; diet from published lifecycle studies. Real footprints vary widely — read this as a guide to what matters most.</p>
+  </div>
+
+  <div class="tool-card">
+    <span class="tc-tag">Carbon sink</span>
+    <h2>Trees &amp; CO₂</h2>
+    <p class="tc-desc">How much CO₂ a planting absorbs over time — and how many trees it takes to offset a given amount.</p>
+    <div class="tc-fields">
+      <div class="tc-field"><label for="tr_n">Number of trees</label><input id="tr_n" type="text" inputmode="numeric" value="10"></div>
+      <div class="tc-field"><label for="tr_y">Over how many years</label><input id="tr_y" type="text" inputmode="numeric" value="10"></div>
+      <div class="tc-field"><label for="tr_t">Tree stage</label><select id="tr_t">
+        <option value="5">Young sapling (~5 kg/yr)</option>
+        <option value="21" selected>Established tree (~21 kg/yr)</option>
+        <option value="31">Large mature (~31 kg/yr)</option>
+      </select></div>
+      <div class="tc-field"><label for="tr_off">…or offset this CO₂ (t/yr)</label><input id="tr_off" type="text" inputmode="decimal" value=""></div>
+    </div>
+    <button class="tc-btn" id="tr_btn" type="button">Calculate</button>
+    <div class="tc-out" id="tr_out">Enter trees and years.</div>
+    <p class="tc-note">~21 kg CO₂/yr is a common average for an established tree; real uptake depends heavily on species, age and climate, and young trees absorb far less.</p>
+  </div>
+
+  <div class="tool-card">
+    <span class="tc-tag">Solar</span>
+    <h2>Rooftop Solar Sizing</h2>
+    <p class="tc-desc">Size a solar array from your electricity use and local sunshine — with roof area and annual output.</p>
+    <div class="tc-fields">
+      <div class="tc-field"><label for="so_kwh">Use (kWh / month)</label><input id="so_kwh" type="text" inputmode="decimal" value="250"></div>
+      <div class="tc-field"><label for="so_sun">Peak sun hours / day</label><select id="so_sun">
+        <option value="5.5">Very sunny (~5.5)</option>
+        <option value="5.0" selected>Sunny / most of India (~5.0)</option>
+        <option value="4.0">Moderate (~4.0)</option>
+        <option value="3.0">Cloudy / high latitude (~3.0)</option>
+      </select></div>
+      <div class="tc-field"><label for="so_roof">Roof area free (m²)</label><input id="so_roof" type="text" inputmode="decimal" value="30"></div>
+      <div class="tc-field"><label for="so_pr">Performance ratio</label><input id="so_pr" type="text" inputmode="decimal" value="0.75"></div>
+    </div>
+    <button class="tc-btn" id="so_btn" type="button">Size it</button>
+    <div class="tc-out" id="so_out">Enter your usage and sunshine.</div>
+    <p class="tc-note">Needs ≈ 7 m² of panel per kWp. Estimate only — ignores shading, orientation, temperature losses beyond the performance ratio, and panel ageing.</p>
+  </div>
+
+  <div class="tool-card">
+    <span class="tc-tag">Virtual water</span>
+    <h2>Water Footprint</h2>
+    <p class="tc-desc">The hidden water behind what you eat — the "virtual water" used to produce it. Enter a typical week.</p>
+    <div class="tc-fields">
+      <div class="tc-field"><label for="w_beef">Beef (kg/wk)</label><input id="w_beef" type="text" inputmode="decimal" value="0.5"></div>
+      <div class="tc-field"><label for="w_chk">Chicken (kg/wk)</label><input id="w_chk" type="text" inputmode="decimal" value="0.5"></div>
+      <div class="tc-field"><label for="w_rice">Rice (kg/wk)</label><input id="w_rice" type="text" inputmode="decimal" value="1"></div>
+      <div class="tc-field"><label for="w_milk">Milk (L/wk)</label><input id="w_milk" type="text" inputmode="decimal" value="3"></div>
+      <div class="tc-field"><label for="w_egg">Eggs (no./wk)</label><input id="w_egg" type="text" inputmode="numeric" value="6"></div>
+      <div class="tc-field"><label for="w_cof">Coffee (cups/wk)</label><input id="w_cof" type="text" inputmode="numeric" value="7"></div>
+    </div>
+    <button class="tc-btn" id="w_btn" type="button">Add it up</button>
+    <div class="tc-out" id="w_out">Enter your weekly amounts.</div>
+    <p class="tc-note">Global-average production-water figures (Water Footprint Network): beef ≈ 15,400 L/kg, chicken ≈ 4,300, rice ≈ 2,500, milk ≈ 1,000 L/L, egg ≈ 200 L, coffee ≈ 130 L/cup. Local values differ.</p>
+  </div>
+
+  <div class="tool-card">
+    <span class="tc-tag">Passive cooling</span>
+    <h2>Evaporative Cooling Potential</h2>
+    <p class="tc-desc">In hot, dry air, evaporation cools sharply — the principle behind khus screens, earthen pots and desert coolers. Enter today's air to see how far it can fall.</p>
+    <div class="tc-fields">
+      <div class="tc-field"><label for="ev_t">Air temperature (°C)</label><input id="ev_t" type="text" inputmode="decimal" value="40"></div>
+      <div class="tc-field"><label for="ev_rh">Relative humidity (%)</label><input id="ev_rh" type="text" inputmode="decimal" value="20"></div>
+    </div>
+    <button class="tc-btn" id="ev_btn" type="button">Calculate</button>
+    <div class="tc-out" id="ev_out">Enter temperature and humidity.</div>
+    <p class="tc-note">Wet-bulb via Stull's formula; practical drop assumes ~85% effectiveness for direct evaporative cooling. It adds humidity, so it suits dry heat — the climates where India's traditional cooling evolved.</p>
   </div>
 
 </div>
@@ -142,6 +264,22 @@
 
 <p class="tool-group-label">The wider ancient world</p>
 <div class="tool-grid">
+
+  <div class="tool-card full-card">
+    <span class="tc-tag">East Asia · calculating instrument</span>
+    <h2>Soroban — the Abacus</h2>
+    <p class="tc-desc">A working soroban. Move the beads toward the central bar to count: each rod is a decimal place, the single bead above the bar is worth 5, and each of the four below is worth 1. Type a number to see it formed in beads, or move the beads to read the number back.</p>
+    <div class="tc-fields" style="grid-template-columns:1fr">
+      <div class="tc-field full"><label for="abnum">Show a number on the abacus (up to 9 digits)</label><input id="abnum" type="text" inputmode="numeric" value="1234"></div>
+    </div>
+    <div style="display:flex;gap:10px;margin-bottom:12px;flex-wrap:wrap">
+      <button class="tc-btn" id="abset" type="button">Show it</button>
+      <button class="tc-btn" id="abclr" type="button" style="background:#103c44;color:#f0d58d;border:1px solid #d8ad4355">Clear</button>
+    </div>
+    <div class="abacus" id="abacus" role="group" aria-label="Interactive soroban abacus"></div>
+    <div class="tc-out" id="about" style="font-size:22px;text-align:center;letter-spacing:.03em">0</div>
+    <p class="tc-note">The soroban descends from the Chinese suanpan. In skilled hands it rivals a pocket calculator for speed — and it never needs power.</p>
+  </div>
 
   <div class="tool-card">
     <span class="tc-tag">Mesopotamia</span>
@@ -396,6 +534,118 @@
     lstate.onchange=rerun; lu.onchange=rerun;
     $("lv").addEventListener('keydown',function(e){ if(e.key==='Enter') run(); });
   })();
+
+  // ---- Soroban abacus (interactive, offline) ----
+  (function(){
+    var host=$("abacus"); if(!host) return;
+    var RODS=9, st=[]; for(var i=0;i<RODS;i++) st.push({h:0,e:0});
+    function val(){ var n=0; for(var i=0;i<RODS;i++){ n=n*10+(st[i].h*5+st[i].e); } return n; }
+    function sp(){ var d=document.createElement('div'); d.className='ab-sp'; return d; }
+    function heavenBead(i){
+      var b=document.createElement('div'); b.className='ab-bead'+(st[i].h?' on':'');
+      b.setAttribute('role','button'); b.setAttribute('tabindex','0'); b.setAttribute('aria-label','5-bead, rod '+(i+1));
+      b.onclick=function(){ st[i].h=st[i].h?0:1; update(); };
+      return b;
+    }
+    function earthBead(i,idx){
+      var b=document.createElement('div'); b.className='ab-bead'+(idx<st[i].e?' on':'');
+      b.setAttribute('role','button'); b.setAttribute('tabindex','0'); b.setAttribute('aria-label','1-bead, rod '+(i+1));
+      b.onclick=function(){ st[i].e=(idx<st[i].e)?idx:idx+1; update(); };
+      return b;
+    }
+    function render(){
+      host.innerHTML="";
+      for(var i=0;i<RODS;i++){
+        var rod=document.createElement('div'); rod.className='ab-rod';
+        var hv=document.createElement('div'); hv.className='ab-heaven';
+        if(st[i].h){ hv.appendChild(sp()); hv.appendChild(heavenBead(i)); }
+        else { hv.appendChild(heavenBead(i)); hv.appendChild(sp()); }
+        rod.appendChild(hv);
+        var bar=document.createElement('div'); bar.className='ab-bar'; rod.appendChild(bar);
+        var er=document.createElement('div'); er.className='ab-earth';
+        for(var k=0;k<st[i].e;k++) er.appendChild(earthBead(i,k));
+        er.appendChild(sp());
+        for(var k2=st[i].e;k2<4;k2++) er.appendChild(earthBead(i,k2));
+        rod.appendChild(er);
+        host.appendChild(rod);
+      }
+    }
+    function update(){ render(); $("about").textContent=val().toLocaleString('en-US'); }
+    $("abset").onclick=function(){
+      var s=String($("abnum").value).replace(/[^\d]/g,''); if(!s) s="0";
+      if(s.length>RODS) s=s.slice(-RODS); s=s.padStart(RODS,'0');
+      for(var i=0;i<RODS;i++){ var d=+s[i]; st[i].h=d>=5?1:0; st[i].e=d%5; }
+      update();
+    };
+    $("abclr").onclick=function(){ for(var i=0;i<RODS;i++) st[i]={h:0,e:0}; update(); };
+    $("abset").onclick();
+  })();
+
+  // ---- Sustainability & ecology calculators ----
+  if($("cf_btn")){
+    // Carbon footprint
+    $("cf_btn").onclick=function(){
+      var o=$("cf_out");
+      var e=num($("cf_e").value),g=num($("cf_grid").value),km=num($("cf_km").value),veh=num($("cf_veh").value),
+          sf=num($("cf_sf").value),lf=num($("cf_lf").value),diet=num($("cf_diet").value);
+      if([e,km,sf,lf].some(function(x){return isNaN(x)||x<0;})) return err(o,"Enter non-negative numbers (0 is fine).");
+      var elec=e*12*g/1000, car=km*52*veh/1000, fly=sf*0.5+lf*1.8, total=elec+car+fly+diet;
+      function t(x){return x.toFixed(2);}
+      o.innerHTML="<strong>≈ "+t(total)+" tonnes CO₂e / year</strong>"
+        +"<br>Electricity "+t(elec)+" t · Travel "+t(car)+" t · Flights "+t(fly)+" t · Diet "+t(diet)+" t"
+        +"<br><span style='color:#9fb2c8'>For scale: world average ≈ 4.7 t/person, India ≈ 2.0 t, a Paris-aligned target ≈ 2 t by 2030.</span>";
+    };
+    // Trees & CO2
+    $("tr_btn").onclick=function(){
+      var o=$("tr_out"),n=num($("tr_n").value),y=num($("tr_y").value),f=num($("tr_t").value),off=$("tr_off").value.trim();
+      if(isNaN(n)||isNaN(y)||n<0||y<0) return err(o,"Enter a number of trees and years.");
+      var kg=n*f*y;
+      var out="<strong>"+Math.round(kg).toLocaleString('en-US')+" kg</strong> (≈ "+(kg/1000).toFixed(2)+" t) CO₂ absorbed over "+y+" year"+(y==1?"":"s")
+        +"<br><span style='color:#9fb2c8'>About "+Math.round(kg/0.17).toLocaleString('en-US')+" km of average car travel offset.</span>";
+      if(off!==""){ var ot=num(off); if(!isNaN(ot)&&ot>0){ var need=Math.ceil(ot*1000/f);
+        out+="<br><strong>To offset "+ot+" t/yr</strong> you'd need ≈ "+need.toLocaleString('en-US')+" trees of that stage."; } }
+      o.innerHTML=out;
+    };
+    // Solar sizing
+    $("so_btn").onclick=function(){
+      var o=$("so_out"),kwh=num($("so_kwh").value),sun=num($("so_sun").value),roof=num($("so_roof").value),pr=num($("so_pr").value);
+      if(isNaN(kwh)||kwh<=0||isNaN(sun)||sun<=0) return err(o,"Enter your monthly use and sun hours.");
+      if(isNaN(pr)||pr<=0||pr>1) pr=0.75;
+      var need=kwh/(30*sun*pr), area=need*7, gen=need*365*sun*pr, co2=gen*0.71/1000;
+      var out="<strong>To cover your use: ≈ "+need.toFixed(2)+" kWp</strong>"
+        +"<br>Panel area ≈ "+area.toFixed(1)+" m² · Annual output ≈ "+Math.round(gen).toLocaleString('en-US')+" kWh · CO₂ avoided ≈ "+co2.toFixed(2)+" t/yr (India grid)";
+      if(!isNaN(roof)&&roof>0){ var fit=roof/7, fitGen=fit*365*sun*pr, cover=fitGen/(kwh*12)*100;
+        out+="<br><span style='color:#9fb2c8'>Your "+roof+" m² roof fits ≈ "+fit.toFixed(2)+" kWp (~"+Math.round(fitGen).toLocaleString('en-US')+" kWh/yr) — about "+Math.round(cover)+"% of your use.</span>"; }
+      o.innerHTML=out;
+    };
+    // Water footprint
+    $("w_btn").onclick=function(){
+      var o=$("w_out");
+      var V={beef:15400,chk:4300,rice:2500,milk:1000,egg:200,cof:130};
+      var q={beef:num($("w_beef").value),chk:num($("w_chk").value),rice:num($("w_rice").value),milk:num($("w_milk").value),egg:num($("w_egg").value),cof:num($("w_cof").value)};
+      var wk=0, bad=false;
+      Object.keys(V).forEach(function(k){ var x=q[k]; if(isNaN(x)||x<0){bad=true;return;} wk+=x*V[k]; });
+      if(bad) return err(o,"Enter non-negative amounts (0 where none).");
+      o.innerHTML="<strong>≈ "+Math.round(wk).toLocaleString('en-US')+" litres / week</strong>"
+        +"<br>≈ "+Math.round(wk/7).toLocaleString('en-US')+" L/day · ≈ "+Math.round(wk*52).toLocaleString('en-US')+" L/year of hidden production water."
+        +"<br><span style='color:#9fb2c8'>Beef usually dominates — a single kg carries ~15,400 L, so shifting even part of it saves the most.</span>";
+    };
+    // Evaporative cooling (Stull wet-bulb)
+    $("ev_btn").onclick=function(){
+      var o=$("ev_out"),T=num($("ev_t").value),RH=num($("ev_rh").value);
+      if(isNaN(T)||isNaN(RH)) return err(o,"Enter temperature and humidity.");
+      if(RH<1||RH>100) return err(o,"Humidity must be between 1 and 100%.");
+      if(T<-20||T>55) return err(o,"Temperature out of range (−20 to 55 °C).");
+      var at=Math.atan;
+      var Tw=T*at(0.151977*Math.sqrt(RH+8.313659))+at(T+RH)-at(RH-1.676331)
+             +0.00391838*Math.pow(RH,1.5)*at(0.023101*RH)-4.686035;
+      var drop=0.85*(T-Tw), supply=T-drop, maxDrop=T-Tw;
+      var v=drop>=8?"Excellent — strong passive cooling available":drop>=5?"Good — worthwhile cooling":drop>=2?"Limited — modest cooling":"Poor — air is too humid for evaporative cooling";
+      o.innerHTML="<strong>Practical cooling ≈ "+drop.toFixed(1)+" °C drop → about "+supply.toFixed(1)+" °C air</strong>"
+        +"<br>Wet-bulb "+Tw.toFixed(1)+" °C · theoretical maximum drop "+maxDrop.toFixed(1)+" °C"
+        +"<br><span style='color:#9fb2c8'>"+v+".</span>";
+    };
+  }
 })();
 </script>
 </body>
