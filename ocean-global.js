@@ -63,7 +63,7 @@ addEventListener('scroll',function(){header.classList.toggle('oow-scrolled',scro
 
 /* ---- Cinematic hero ---- */
 const hero=document.createElement('section');hero.id='oow-cinematic-hero';
-hero.innerHTML='<img src="/ocean-wisdom-hero.webp" alt="A meditator overlooking a luminous cosmic ocean at sunrise"><div class="oow-star-gap"><a class="oow-global-scroll-cue" href="#oow-page-content" aria-label="Scroll down to explore"><span class="oow-global-scroll-arrow" aria-hidden="true">↓</span><span class="oow-global-scroll-label">Scroll to Explore</span></a></div>';
+hero.innerHTML='<img src="/ocean-wisdom-hero.webp" alt="A meditator overlooking a luminous cosmic ocean at sunrise"><div class="oow-star-gap"></div>';
 const heroImage=hero.querySelector('img');heroImage.addEventListener('error',function(){if(!heroImage.dataset.fallback){heroImage.dataset.fallback='1';heroImage.src='/ocean-wisdom-hero.svg';}else{heroImage.hidden=true;}});
 header.insertAdjacentElement('afterend',hero);
 
