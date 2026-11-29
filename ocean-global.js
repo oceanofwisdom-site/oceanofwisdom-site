@@ -82,4 +82,5 @@ const ctx=canvas.getContext('2d');if(ctx){
 }
 
 const ts=document.createElement('script');ts.src='/oow-translate.js';ts.defer=true;document.head.appendChild(ts);
+const vs=document.createElement('script');vs.src='/oow-visitors.js';vs.defer=true;document.head.appendChild(vs);
 })();
