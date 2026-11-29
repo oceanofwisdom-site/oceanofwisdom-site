@@ -269,3 +269,10 @@ html body{top:0!important}
 .oow-visitors .ov-sep{margin:0 6px;opacity:.55}
 @keyframes ovpulse{0%,100%{opacity:1}50%{opacity:.35}}
 @media(max-width:560px){.oow-visitors{left:8px;bottom:8px;padding:6px 10px;font-size:11px;gap:5px}.oow-visitors .ov-sep{margin:0 4px}}
+/* Ultra-narrow screens (sub-320px, e.g. a folded cover display): shrink the brand + icons so the header never overflows */
+@media(max-width:320px){
+ #oow-global-brand .oow-brandbar{padding:6px 9px;gap:6px}
+ #oow-global-brand .oow-brand-home img{width:clamp(84px,30vw,120px);height:40px}
+ .oow-ico{width:40px;height:40px;border-radius:10px}
+ .oow-ico-group{gap:4px}
+}
