@@ -7,10 +7,10 @@
 
   // ── 1. PASTE YOUR FIREBASE CONFIG HERE ──────────────────────────────
   var CFG = {
-    apiKey: "",
-    authDomain: "",
-    databaseURL: "",   // e.g. https://ocean-of-wisdom-xxxx-default-rtdb.firebaseio.com
-    projectId: ""
+    apiKey: "AIzaSyBXrX13NPmOD7HvWoulhPS5cvU-R3u5NCE",
+    authDomain: "ocean-of-wisdom-10873.firebaseapp.com",
+    databaseURL: "https://ocean-of-wisdom-10873-default-rtdb.firebaseio.com",
+    projectId: "ocean-of-wisdom-10873"
   };
   // ────────────────────────────────────────────────────────────────────
 
