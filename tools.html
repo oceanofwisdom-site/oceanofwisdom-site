@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#0a3339">
 <meta name="color-scheme" content="dark">
 <title>Working Tools of the Ancient World | Ocean of Wisdom</title>
-<meta name="description" content="Interactive, offline-computing tools from ancient India and the wider world — a Kuttaka solver, Śulbasūtra geometry, rainwater harvesting, Babylonian base-60, the Maya Long Count and more.">
+<meta name="description" content="Interactive, offline tools — a land &amp; area unit converter (square feet, gaj, cent, bigha, acre, hectare), a Kuttaka solver, Śulbasūtra geometry, rainwater harvesting, Babylonian base-60, the Maya Long Count and more. All compute in your browser, no internet needed.">
 <link rel="canonical" href="https://www.oceanofwisdom.site/tools.html">
 <link rel="icon" href="/favicon.png">
 <link rel="stylesheet" href="/ocean-global.css">
@@ -34,10 +34,20 @@
 .tc-note{margin-top:10px;color:#92a4b8;font-size:12px;line-height:1.5}
 .tool-card.calendar-card{background:linear-gradient(145deg,#12505a,#0e3d45);justify-content:space-between}
 .tool-card.calendar-card .tc-btn{text-decoration:none;display:inline-flex;align-items:center;gap:7px;margin-top:6px}
+.full-card{grid-column:1/-1}
+.land-fields{grid-template-columns:1fr 1fr 1fr}
+.land-table{width:100%;border-collapse:collapse;margin-top:2px}
+.land-table td{padding:7px 8px;border-bottom:1px solid #ffffff12;font-size:14.5px}
+.land-table td.u{color:#cdd9e8}
+.land-table td.v{text-align:right;color:#f3e4b8;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.land-table td.s{color:#9fb2c8;font-size:12px;width:1%;white-space:nowrap;padding-left:6px}
+.land-table tr.hl td{background:#5fd3c814}
 @media(max-width:620px){
  .tool-grid{grid-template-columns:1fr}
  .tc-fields{grid-template-columns:1fr}
+ .land-fields{grid-template-columns:1fr}
 }
+@media(max-width:520px){ .land-table td.s{display:none} }
 </style>
 <script src="/ocean-global.js" defer></script>
 </head>
@@ -50,6 +60,25 @@
 <div class="oow-callout tools-intro">
 <h3>How these work</h3>
 <p>Each calculator is an <strong>original, transparent implementation</strong> of a historical mathematical idea — it does not claim to reproduce every ancient worked procedure verbatim, and it never confuses the historical setting with the modern formula it uses. The mathematics is exact; the history is handled honestly.</p>
+</div>
+
+<p class="tool-group-label">Practical &amp; everyday life</p>
+<div class="tool-grid">
+
+  <div class="tool-card full-card">
+    <span class="tc-tag">Land &amp; area</span>
+    <h2>Land Unit Converter</h2>
+    <p class="tc-desc">Convert between every common land measure used across India and the world — square feet, gaj, cent, guntha, ground, kanal, marla, bigha, katha, acre, hectare and more. Enter one value and see it in all the others, smallest to largest.</p>
+    <div class="tc-fields land-fields">
+      <div class="tc-field"><label for="lv">Value</label><input id="lv" type="text" inputmode="decimal" value="1"></div>
+      <div class="tc-field"><label for="lu">Unit</label><select id="lu"></select></div>
+      <div class="tc-field"><label for="lstate">Region (for bigha / katha)</label><select id="lstate"></select></div>
+    </div>
+    <button class="tc-btn" id="lbtn" type="button">Convert</button>
+    <div class="tc-out" id="lout">Enter a value and unit, then Convert.</div>
+    <p class="tc-note" id="lnote">Fixed units (cent = 1⁄100 acre, gaj = 1 yd², guntha = 1⁄40 acre) are exact. Bigha and katha vary by region — pick the state above.</p>
+  </div>
+
 </div>
 
 <p class="tool-group-label">Ancient India</p>
@@ -288,6 +317,85 @@
       +"<br><strong>Mechanical advantage:</strong> "+ma.toFixed(3)+"×"
       +"<br><span style='color:#9fb2c8'>A "+e+"-unit effort on a "+ea+"-unit arm balances "+load.toFixed(2)+" units on a "+la+"-unit arm.</span>";
   };
+
+  // ---- Land unit converter (offline; square metre as the exact internal base) ----
+  (function(){
+    var SQFT=0.09290304; // m² per square foot (exact, by definition of the international foot)
+    var BASE=[
+      {k:'sqft',   n:'Square foot (ft²)',        m2:SQFT,          s:'ft²'},
+      {k:'gaj',    n:'Gaj / Square yard',        m2:9*SQFT,        s:'9 ft²'},
+      {k:'sqm',    n:'Square metre (m²)',        m2:1,             s:'SI'},
+      {k:'marla',  n:'Marla',                    m2:272.25*SQFT,   s:'Punjab–Haryana'},
+      {k:'cent',   n:'Cent / Decimal (dismil)',  m2:435.6*SQFT,    s:'1⁄100 acre'},
+      {k:'are',    n:'Are',                      m2:100,           s:'100 m²'},
+      {k:'guntha', n:'Guntha',                   m2:1089*SQFT,     s:'1⁄40 acre'},
+      {k:'ground', n:'Ground',                   m2:2400*SQFT,     s:'Tamil Nadu'},
+      {k:'kanal',  n:'Kanal',                    m2:5445*SQFT,     s:'1⁄8 acre'},
+      {k:'katha',  n:'Katha',                    m2:null, reg:true,s:'regional'},
+      {k:'bigha',  n:'Bigha',                    m2:null, reg:true,s:'regional'},
+      {k:'acre',   n:'Acre',                     m2:43560*SQFT,    s:'43,560 ft²'},
+      {k:'hectare',n:'Hectare',                  m2:10000,         s:'10,000 m²'},
+      {k:'sqkm',   n:'Square kilometre',         m2:1e6,           s:''},
+      {k:'sqmi',   n:'Square mile',              m2:27878400*SQFT, s:''}
+    ];
+    // Bigha size (ft²) and katha-per-bigha, by region — commonly cited conventions, not legal definitions.
+    var REG=[
+      {k:'wb',      n:'West Bengal',               bigha:14400, kpb:20},
+      {k:'assam',   n:'Assam',                     bigha:14400, kpb:5},
+      {k:'bihar',   n:'Bihar',                     bigha:27220, kpb:20},
+      {k:'jharkhand',n:'Jharkhand',                bigha:27211, kpb:20},
+      {k:'up_p',    n:'Uttar Pradesh (pucca)',     bigha:27225, kpb:0},
+      {k:'up_k',    n:'Uttar Pradesh (kaccha)',    bigha:9075,  kpb:0},
+      {k:'uk',      n:'Uttarakhand',               bigha:6804,  kpb:0},
+      {k:'raj_p',   n:'Rajasthan (pucca)',         bigha:27225, kpb:0},
+      {k:'raj_k',   n:'Rajasthan (kaccha)',        bigha:17424, kpb:0},
+      {k:'mp',      n:'Madhya Pradesh',            bigha:12000, kpb:0},
+      {k:'gujarat', n:'Gujarat',                   bigha:17424, kpb:0},
+      {k:'punjab',  n:'Punjab',                    bigha:9070,  kpb:0},
+      {k:'haryana', n:'Haryana',                   bigha:27225, kpb:0},
+      {k:'hp',      n:'Himachal Pradesh',          bigha:8712,  kpb:0}
+    ];
+    var lu=$("lu"), lstate=$("lstate");
+    if(!lu) return;
+    BASE.forEach(function(u){ var o=document.createElement('option'); o.value=u.k; o.textContent=u.n; lu.appendChild(o); });
+    lu.value='cent';
+    REG.forEach(function(r){ var o=document.createElement('option'); o.value=r.k; o.textContent=r.n; lstate.appendChild(o); });
+    lstate.value='wb';
+
+    function regOf(){ for(var i=0;i<REG.length;i++) if(REG[i].k===lstate.value) return REG[i]; return REG[0]; }
+    function m2of(u,r){
+      if(u.k==='bigha') return r.bigha*SQFT;
+      if(u.k==='katha')  return r.kpb>0 ? (r.bigha/r.kpb)*SQFT : null;
+      return u.m2;
+    }
+    function fmt(x){
+      if(x===null||!isFinite(x)) return '—';
+      if(x===0) return '0';
+      var a=Math.abs(x), d;
+      if(a>=100) d=2; else if(a>=1) d=3; else if(a>=0.01) d=5; else d=7;
+      return Number(x.toFixed(d)).toLocaleString('en-US');
+    }
+    function run(){
+      var o=$("lout"), note=$("lnote"), v=num($("lv").value);
+      if(isNaN(v)||v<0) return err(o,"Enter a valid non-negative value.");
+      var r=regOf(), from=BASE.filter(function(u){return u.k===lu.value;})[0], fm=m2of(from,r);
+      if(fm===null) return err(o,"Katha isn’t commonly used in "+r.n+". Pick a region that uses it (West Bengal, Bihar, Assam, Jharkhand), or choose another unit.");
+      var base=v*fm, rows="";
+      BASE.forEach(function(u){
+        var um=m2of(u,r); if(um===null) return;
+        var sub=u.s;
+        if(u.k==='bigha') sub=r.n+' · '+r.bigha.toLocaleString('en-US')+' ft²';
+        if(u.k==='katha') sub=r.n+' · '+Math.round(r.bigha/r.kpb).toLocaleString('en-US')+' ft²';
+        rows+='<tr'+(u.k===from.k?' class="hl"':'')+'><td class="u">'+u.n+'</td><td class="v">'+fmt(base/um)+'</td><td class="s">'+sub+'</td></tr>';
+      });
+      o.innerHTML='<div style="margin-bottom:6px;color:#cdd9e8">'+fmt(v)+' '+from.n.replace(/\s*\(.*\)/,'')+' =</div><table class="land-table"><tbody>'+rows+'</tbody></table>';
+      note.innerHTML='<strong style="color:#b9c6d6">Bigha &amp; katha are not standardised.</strong> They vary by state — and often by district, village, or between “pucca” and “kaccha” measure. These are the most commonly cited conventions (bigha in '+r.n+' ≈ '+r.bigha.toLocaleString('en-US')+' ft²). For anything legal or financial, your registered deed and local land record (patwari / tehsildar) are the authority. The fixed units are exact.';
+    }
+    $("lbtn").onclick=run;
+    function rerun(){ if(/land-table/.test($("lout").innerHTML)) run(); }
+    lstate.onchange=rerun; lu.onchange=rerun;
+    $("lv").addEventListener('keydown',function(e){ if(e.key==='Enter') run(); });
+  })();
 })();
 </script>
 </body>
