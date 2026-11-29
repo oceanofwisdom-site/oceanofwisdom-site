@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a3339">
+<meta name="color-scheme" content="dark">
+<title>Cultures of the World | Ocean of Wisdom</title>
+<meta name="description" content="A browsable reference to the nations of the world — capital, population, major cities, languages, national animal, food and drink, and a note on culture and tradition. A growing, hand-checked resource under the culture pillar.">
+<link rel="canonical" href="https://www.oceanofwisdom.site/cultures-of-the-world.html">
+<link rel="icon" href="/favicon.png">
+<link rel="stylesheet" href="/ocean-global.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Cultures of the World","description":"A browsable reference to the nations of the world — capital, languages, national animal, food, drink and culture.","url":"https://www.oceanofwisdom.site/cultures-of-the-world.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Ocean of Wisdom","url":"https://www.oceanofwisdom.site/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.oceanofwisdom.site/"},{"@type":"ListItem","position":2,"name":"Cultures of the World","item":"https://www.oceanofwisdom.site/cultures-of-the-world.html"}]}</script>
+<style>
+.cw-controls{max-width:960px;margin:14px auto 0;display:flex;flex-direction:column;gap:12px}
+.cw-search{background:#082e34;border:1px solid #1f5560;border-radius:10px;color:#eef3fa;padding:12px 14px;font:500 16px/1.2 'Noto Sans',sans-serif;min-height:46px;width:100%;box-sizing:border-box}
+.cw-search:focus{outline:none;border-color:#5fd3c8}
+.cw-chips{display:flex;flex-wrap:wrap;gap:8px}
+.cw-chip{background:#0e3d45;border:1px solid #d8ad4340;color:#cdd9e8;border-radius:999px;padding:8px 14px;font:600 13px/1 'Noto Sans',sans-serif;cursor:pointer;min-height:38px}
+.cw-chip.on{background:#d8ad43;color:#0a3339;border-color:#d8ad43}
+.cw-count{max-width:960px;margin:14px auto 0;color:#92a4b8;font-size:13px}
+.cw-grid{max-width:960px;margin:10px auto 0;display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.cw-card{background:#0e3d45;border:1px solid #d8ad4340;border-radius:16px;padding:18px 20px;min-width:0}
+.cw-head{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.cw-flag{font-size:34px;line-height:1}
+.cw-name{color:#f0d58d;font-size:clamp(18px,2vw,21px);margin:0;border:0;padding:0}
+.cw-region{color:#6fe0d4;font:700 10.5px/1.3 'Noto Sans',sans-serif;letter-spacing:.08em;text-transform:uppercase;margin-top:2px}
+.cw-dl{display:grid;grid-template-columns:auto 1fr;gap:5px 12px;margin:0}
+.cw-dl dt{color:#9fb2c8;font-size:12.5px;white-space:nowrap}
+.cw-dl dd{color:#e6eef8;font-size:13.5px;margin:0;line-height:1.5}
+.cw-empty{max-width:960px;margin:30px auto;color:#9fb2c8;text-align:center}
+@media(max-width:620px){ .cw-grid{grid-template-columns:1fr} }
+</style>
+<script src="/ocean-global.js" defer></script>
+</head>
+<body>
+<main id="oow-page-content" class="oow-article">
+<nav class="oow-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">›</span> <span aria-current="page">Cultures of the World</span></nav>
+<h1>Cultures of the World</h1>
+<p class="oow-lead">A place to wander among the nations — capital and cities, languages, the national animal, what people commonly eat and drink, and a note on living tradition. Search a country or filter by region.</p>
+
+<div class="oow-callout">
+<h3>How to read this</h3>
+<p>This is a <strong>growing, hand-checked browsing resource</strong>, not a statistical database. Populations are <strong>rounded ~2024 estimates</strong> — for exact figures use a national statistics office or the UN. The <strong>food &amp; drink</strong> lines are <em>representative</em>, not exhaustive, and a nation of millions never reduces to one dish. National animals are marked where they are official symbols. The aim is curiosity and respect, not a verdict on any people.</p>
+</div>
+
+<div class="cw-controls">
+  <input class="cw-search" id="cwSearch" type="search" placeholder="Search a country or capital…" aria-label="Search countries">
+  <div class="cw-chips" id="cwChips"></div>
+</div>
+<p class="cw-count" id="cwCount"></p>
+<div class="cw-grid" id="cwGrid"></div>
+<p class="cw-empty" id="cwEmpty" style="display:none">No country matches that search.</p>
+</main>
+
+<nav class="oow-related" aria-label="Related">
+<h2>Explore further</h2>
+<p><a href="/sacred-india-pilgrimage-map.html">Pilgrimage Atlas</a> · <a href="/tools.html">Working tools</a> · <a href="/hinduism.html">Traditions in depth</a></p>
+</nav>
+<nav class="oow-pagenav" aria-label="Page navigation">
+<a href="/">⌂ Home</a><a href="/tools.html">Tools</a>
+</nav>
+
+<script>
+(function(){
+  "use strict";
+  // Fields: code (ISO-2 for flag), name, region, capital, pop (~2024, rounded), cities, langs, currency, animal, food, culture.
+  var C=[
+    {code:"IN",name:"India",region:"South Asia",capital:"New Delhi",pop:"~1.43 billion",cities:"Mumbai, Delhi, Bengaluru, Kolkata, Chennai, Hyderabad",langs:"Hindi & English, +21 scheduled languages",currency:"Indian rupee (₹)",animal:"Royal Bengal tiger (official)",food:"Rice & wheat staples; chicken the most-eaten meat (a very large vegetarian population); masala chai",culture:"Diwali, Holi and a vast regional diversity of faiths, languages and cuisines."},
+    {code:"PK",name:"Pakistan",region:"South Asia",capital:"Islamabad",pop:"~240 million",cities:"Karachi, Lahore, Faisalabad",langs:"Urdu & English (Punjabi widely spoken)",currency:"Pakistani rupee",animal:"Markhor (official)",food:"Wheat roti & rice; mutton, beef and chicken; chai and lassi",culture:"Eid festivals, Sufi shrines and a strong poetry tradition."},
+    {code:"BD",name:"Bangladesh",region:"South Asia",capital:"Dhaka",pop:"~173 million",cities:"Dhaka, Chittagong, Khulna",langs:"Bengali (Bangla)",currency:"Bangladeshi taka",animal:"Royal Bengal tiger (official)",food:"Rice & fish (hilsa the favourite); beef and chicken; tea",culture:"Pohela Boishakh (Bengali New Year) and a deep riverine culture."},
+    {code:"NP",name:"Nepal",region:"South Asia",capital:"Kathmandu",pop:"~30 million",cities:"Kathmandu, Pokhara, Lalitpur",langs:"Nepali (+ many local languages)",currency:"Nepalese rupee",animal:"Cow (official)",food:"Dal bhat (rice & lentils); goat, buffalo and chicken; chiya (tea)",culture:"Dashain and Tihar; Lumbini, the birthplace of the Buddha."},
+    {code:"LK",name:"Sri Lanka",region:"South Asia",capital:"Sri Jayawardenepura Kotte (Colombo is commercial)",pop:"~22 million",cities:"Colombo, Kandy, Galle",langs:"Sinhala & Tamil",currency:"Sri Lankan rupee",animal:"Junglefowl (national bird)",food:"Rice & curry; fish and chicken; world-famous Ceylon tea",culture:"Vesak (Buddha's day) and the Sinhala & Tamil New Year."},
+    {code:"BT",name:"Bhutan",region:"South Asia",capital:"Thimphu",pop:"~0.79 million",cities:"Thimphu, Paro, Punakha",langs:"Dzongkha",currency:"Bhutanese ngultrum",animal:"Takin (official)",food:"Red rice; ema datshi (chilli & cheese); pork and beef; butter tea (suja)",culture:"Gross National Happiness and vivid tshechu mask-dance festivals."},
+    {code:"CN",name:"China",region:"East & Southeast Asia",capital:"Beijing",pop:"~1.41 billion",cities:"Shanghai, Beijing, Guangzhou, Shenzhen",langs:"Standard Chinese (Mandarin)",currency:"Renminbi / yuan (¥)",animal:"Giant panda (national symbol)",food:"Rice & wheat noodles; pork the most-eaten meat; tea",culture:"Spring Festival (Lunar New Year), the world's largest annual migration."},
+    {code:"JP",name:"Japan",region:"East & Southeast Asia",capital:"Tokyo",pop:"~124 million",cities:"Tokyo, Osaka, Yokohama, Nagoya",langs:"Japanese",currency:"Japanese yen (¥)",animal:"Green pheasant (national bird)",food:"Rice & seafood; pork and chicken; green tea and sake",culture:"Cherry-blossom viewing (hanami); intertwined Shinto and Buddhist life."},
+    {code:"TH",name:"Thailand",region:"East & Southeast Asia",capital:"Bangkok",pop:"~72 million",cities:"Bangkok, Chiang Mai, Nonthaburi",langs:"Thai",currency:"Thai baht",animal:"Thai elephant (official)",food:"Rice; chicken, pork and seafood; Thai iced tea",culture:"Songkran water festival; Theravada Buddhism woven through daily life."},
+    {code:"ID",name:"Indonesia",region:"East & Southeast Asia",capital:"Jakarta (new capital Nusantara under construction)",pop:"~278 million",cities:"Jakarta, Surabaya, Bandung, Medan",langs:"Indonesian (Bahasa Indonesia)",currency:"Indonesian rupiah",animal:"Komodo dragon (official)",food:"Rice; chicken and fish (pork less common in a Muslim-majority country); teh and kopi",culture:"Batik and wayang shadow-puppetry; the world's largest Muslim population across 17,000 islands."},
+    {code:"VN",name:"Vietnam",region:"East & Southeast Asia",capital:"Hanoi",pop:"~99 million",cities:"Ho Chi Minh City, Hanoi, Da Nang",langs:"Vietnamese",currency:"Vietnamese dong",animal:"Water buffalo (cultural symbol)",food:"Rice (pho, rice paper); pork the most-eaten meat; strong cà phê (coffee)",culture:"Tết (Lunar New Year) is the heart of the year."},
+    {code:"SA",name:"Saudi Arabia",region:"Middle East",capital:"Riyadh",pop:"~37 million",cities:"Riyadh, Jeddah, Mecca, Medina",langs:"Arabic",currency:"Saudi riyal",animal:"Arabian camel & falcon (symbols)",food:"Rice (kabsa); lamb and chicken; Arabic coffee (qahwa) with dates",culture:"Mecca and Medina — the holiest cities of Islam and the Hajj pilgrimage."},
+    {code:"AE",name:"United Arab Emirates",region:"Middle East",capital:"Abu Dhabi",pop:"~9.4 million",cities:"Dubai, Abu Dhabi, Sharjah",langs:"Arabic (English widely used)",currency:"UAE dirham",animal:"Arabian oryx (official)",food:"Rice with lamb, camel or chicken; Arabic coffee and dates",culture:"Bedouin heritage, falconry and dhow sailing beneath modern skylines."},
+    {code:"IR",name:"Iran",region:"Middle East",capital:"Tehran",pop:"~89 million",cities:"Tehran, Mashhad, Isfahan",langs:"Persian (Farsi)",currency:"Iranian rial",animal:"Asiatic cheetah (conservation symbol)",food:"Rice (chelo) & kebab; lamb and chicken; black tea (chai)",culture:"Nowruz, the Persian New Year at the spring equinox; a vast poetic heritage."},
+    {code:"TR",name:"Türkiye (Turkey)",region:"Middle East",capital:"Ankara",pop:"~85 million",cities:"Istanbul, Ankara, Izmir",langs:"Turkish",currency:"Turkish lira",animal:"Grey wolf (cultural symbol)",food:"Bread & rice; lamb, beef and chicken; çay (tea)",culture:"A bridge of Europe and Asia across the Bosphorus; deep Ottoman heritage."},
+    {code:"GB",name:"United Kingdom",region:"Europe",capital:"London",pop:"~67 million",cities:"London, Birmingham, Manchester, Glasgow",langs:"English (Welsh, Scots, Gaelic)",currency:"Pound sterling (£)",animal:"Lion (England); emblem animals vary by nation",food:"Varied; beef, pork and chicken; tea a national habit",culture:"Parliamentary monarchy, pub culture and four distinct nations."},
+    {code:"FR",name:"France",region:"Europe",capital:"Paris",pop:"~68 million",cities:"Paris, Marseille, Lyon, Toulouse",langs:"French",currency:"Euro (€)",animal:"Gallic rooster (symbol)",food:"Bread and cheese; beef and pork; wine with meals",culture:"World-renowned cuisine; Bastille Day; café and philosophy traditions."},
+    {code:"IT",name:"Italy",region:"Europe",capital:"Rome",pop:"~59 million",cities:"Rome, Milan, Naples, Turin",langs:"Italian",currency:"Euro (€)",animal:"Italian wolf (symbol)",food:"Pasta and bread; pork and beef; wine and espresso",culture:"Roman and Renaissance heritage; Catholicism; regional food pride."},
+    {code:"DE",name:"Germany",region:"Europe",capital:"Berlin",pop:"~84 million",cities:"Berlin, Hamburg, Munich, Cologne",langs:"German",currency:"Euro (€)",animal:"Federal eagle (Bundesadler)",food:"Bread and potatoes; pork the most-eaten meat; beer",culture:"Oktoberfest, Christmas markets and a strong engineering tradition."},
+    {code:"GR",name:"Greece",region:"Europe",capital:"Athens",pop:"~10.4 million",cities:"Athens, Thessaloniki, Patras",langs:"Greek",currency:"Euro (€)",animal:"Dolphin & phoenix (symbols)",food:"Bread and olive oil; lamb and pork; wine and strong coffee",culture:"Cradle of Western philosophy and democracy; Orthodox Christianity."},
+    {code:"RU",name:"Russia",region:"Europe",capital:"Moscow",pop:"~144 million",cities:"Moscow, Saint Petersburg, Novosibirsk",langs:"Russian",currency:"Russian ruble",animal:"Brown bear (symbol); double-headed eagle (emblem)",food:"Bread and potatoes; pork, beef and chicken; tea",culture:"The world's largest country by area; Orthodox heritage and a great literary canon."},
+    {code:"EG",name:"Egypt",region:"Africa",capital:"Cairo",pop:"~111 million",cities:"Cairo, Alexandria, Giza",langs:"Arabic",currency:"Egyptian pound",animal:"Steppe eagle (Eagle of Saladin)",food:"Bread (aish) & rice; chicken and beef; ful and falafel; tea (shai)",culture:"Ancient Pharaonic civilisation along the Nile, now largely Arab-Muslim."},
+    {code:"NG",name:"Nigeria",region:"Africa",capital:"Abuja",pop:"~223 million",cities:"Lagos, Kano, Ibadan",langs:"English (Hausa, Yoruba, Igbo)",currency:"Nigerian naira",animal:"Eagle (on the coat of arms)",food:"Rice (jollof), yam and cassava; chicken, beef and goat; palm wine",culture:"Africa's most populous nation; Nollywood cinema and 250+ ethnic groups."},
+    {code:"KE",name:"Kenya",region:"Africa",capital:"Nairobi",pop:"~55 million",cities:"Nairobi, Mombasa, Kisumu",langs:"Swahili & English",currency:"Kenyan shilling",animal:"Lion (symbol)",food:"Ugali (maize); nyama choma (grilled meat); beef and goat; chai",culture:"Maasai heritage and world-famous wildlife and long-distance runners."},
+    {code:"ZA",name:"South Africa",region:"Africa",capital:"Pretoria (exec), Cape Town (leg), Bloemfontein (jud)",pop:"~60 million",cities:"Johannesburg, Cape Town, Durban",langs:"12 official (Zulu, Xhosa, Afrikaans, English…)",currency:"South African rand",animal:"Springbok (national animal)",food:"Maize (pap); braai (barbecue); beef and lamb; rooibos tea",culture:"The 'Rainbow Nation' of many peoples and languages."},
+    {code:"ET",name:"Ethiopia",region:"Africa",capital:"Addis Ababa",pop:"~126 million",cities:"Addis Ababa, Dire Dawa",langs:"Amharic (+ many languages)",currency:"Ethiopian birr",animal:"Lion (the Abyssinian lion)",food:"Injera (teff flatbread) with wat stews; beef, lamb and chicken; coffee — its birthplace",culture:"Ancient Orthodox Christianity, its own calendar and script."},
+    {code:"MA",name:"Morocco",region:"Africa",capital:"Rabat",pop:"~37 million",cities:"Casablanca, Rabat, Marrakesh, Fez",langs:"Arabic & Amazigh (Berber)",currency:"Moroccan dirham",animal:"Barbary lion (historic symbol)",food:"Couscous and tagine; lamb and chicken; sweet mint tea",culture:"Walled medinas, Berber heritage and a crossroads of Africa, Arab and Europe."},
+    {code:"US",name:"United States",region:"Americas",capital:"Washington, D.C.",pop:"~335 million",cities:"New York, Los Angeles, Chicago, Houston",langs:"English (no official federal language)",currency:"US dollar ($)",animal:"Bald eagle (national animal)",food:"Highly varied; chicken and beef the most-eaten meats; coffee and soft drinks",culture:"A nation of immigrants; a patchwork of regional cultures and cuisines."},
+    {code:"BR",name:"Brazil",region:"Americas",capital:"Brasília",pop:"~216 million",cities:"São Paulo, Rio de Janeiro, Brasília",langs:"Portuguese",currency:"Brazilian real",animal:"Jaguar (cultural symbol)",food:"Rice & beans (feijoada); beef the most-eaten meat; coffee",culture:"Carnival, football and a vast Amazon and Afro-Brazilian heritage."},
+    {code:"MX",name:"Mexico",region:"Americas",capital:"Mexico City",pop:"~128 million",cities:"Mexico City, Guadalajara, Monterrey",langs:"Spanish (+ many Indigenous languages)",currency:"Mexican peso",animal:"Golden eagle (national animal)",food:"Maize (tortillas); beef, pork and chicken; atole, and tequila",culture:"Día de los Muertos; a living blend of Indigenous and Spanish heritage."},
+    {code:"AR",name:"Argentina",region:"Americas",capital:"Buenos Aires",pop:"~46 million",cities:"Buenos Aires, Córdoba, Rosario",langs:"Spanish",currency:"Argentine peso",animal:"Rufous hornero (national bird)",food:"Beef (asado) — among the world's top beef eaters; wine and mate",culture:"Tango, football and the shared ritual of mate."},
+    {code:"CA",name:"Canada",region:"Americas",capital:"Ottawa",pop:"~40 million",cities:"Toronto, Montréal, Vancouver",langs:"English & French",currency:"Canadian dollar",animal:"Beaver (national animal)",food:"Varied; chicken, beef and pork; maple syrup a signature",culture:"Officially bilingual and multicultural; strong Indigenous and northern heritage."},
+    {code:"AU",name:"Australia",region:"Oceania",capital:"Canberra",pop:"~26 million",cities:"Sydney, Melbourne, Brisbane, Perth",langs:"English",currency:"Australian dollar",animal:"Kangaroo & emu (coat of arms)",food:"Varied; beef, lamb and chicken; the flat white coffee",culture:"The world's oldest living Aboriginal cultures alongside a coastal, outback life."},
+    {code:"NZ",name:"New Zealand",region:"Oceania",capital:"Wellington",pop:"~5.2 million",cities:"Auckland, Wellington, Christchurch",langs:"English, Māori & NZ Sign Language",currency:"New Zealand dollar",animal:"Kiwi (national bird)",food:"Lamb, beef and seafood; the flat white",culture:"Māori heritage — the haka, marae and the Treaty of Waitangi."}
+  ];
+  var REGIONS=["All","South Asia","East & Southeast Asia","Middle East","Europe","Africa","Americas","Oceania"];
+  var $=function(id){return document.getElementById(id);};
+  var state={region:"All",q:""};
+
+  function flag(code){
+    if(!/^[A-Za-z]{2}$/.test(code)) return "🏳️";
+    var base=0x1F1E6, A="A".charCodeAt(0);
+    return String.fromCodePoint(base+code.toUpperCase().charCodeAt(0)-A, base+code.toUpperCase().charCodeAt(1)-A);
+  }
+  function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];}); }
+  function row(dt,dd){ return dd?("<dt>"+dt+"</dt><dd>"+esc(dd)+"</dd>"):""; }
+
+  function card(c){
+    return '<article class="cw-card">'
+      +'<div class="cw-head"><span class="cw-flag" aria-hidden="true">'+flag(c.code)+'</span>'
+      +'<div><h2 class="cw-name">'+esc(c.name)+'</h2><div class="cw-region">'+esc(c.region)+'</div></div></div>'
+      +'<dl class="cw-dl">'
+      +row("Capital",c.capital)+row("Population",c.pop)+row("Major cities",c.cities)
+      +row("Languages",c.langs)+row("Currency",c.currency)+row("National animal",c.animal)
+      +row("Food &amp; drink",c.food)+row("Culture",c.culture)
+      +'</dl></article>';
+  }
+  function render(){
+    var q=state.q.trim().toLowerCase();
+    var list=C.filter(function(c){
+      if(state.region!=="All" && c.region!==state.region) return false;
+      if(q && (c.name+" "+c.capital+" "+c.cities).toLowerCase().indexOf(q)===-1) return false;
+      return true;
+    }).sort(function(a,b){return a.name.localeCompare(b.name);});
+    $("cwGrid").innerHTML=list.map(card).join("");
+    $("cwEmpty").style.display=list.length?"none":"block";
+    $("cwCount").textContent=list.length+" of "+C.length+" countries"+(state.region!=="All"?" · "+state.region:"");
+  }
+  // chips
+  $("cwChips").innerHTML=REGIONS.map(function(r){ return '<button type="button" class="cw-chip'+(r==="All"?" on":"")+'" data-r="'+esc(r)+'">'+esc(r)+'</button>'; }).join("");
+  $("cwChips").addEventListener("click",function(e){
+    var b=e.target.closest(".cw-chip"); if(!b) return;
+    state.region=b.getAttribute("data-r");
+    [].forEach.call($("cwChips").children,function(ch){ ch.classList.toggle("on",ch===b); });
+    render();
+  });
+  $("cwSearch").addEventListener("input",function(){ state.q=this.value; render(); });
+  render();
+})();
+</script>
+</body>
+</html>
