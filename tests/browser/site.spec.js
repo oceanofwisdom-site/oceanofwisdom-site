@@ -14,7 +14,10 @@ const routes = [
   '/ancient-indian-tools.html',
   '/ancient-world-tools.html',
   '/library/index.html',
-  '/calendar/'
+  '/calendar/',
+  '/earth-materials-engine.html',
+  '/nature-and-the-price-of-progress.html',
+  '/image-credits.html'
 ];
 
 test('homepage renders without horizontal overflow or failed local assets', async ({ page }) => {
@@ -47,6 +50,44 @@ for (const route of routes) {
     expect(overflow, `horizontal overflow on ${route}`).toBeLessThanOrEqual(1);
   });
 }
+
+
+test('Earth Materials Engine supports search, filters, profiles and the process model', async ({ page }) => {
+  await page.goto('/earth-materials-engine.html');
+  await expect(page.locator('#material-count')).toContainText('24 material profiles shown');
+  await page.locator('#material-search').fill('zinc');
+  await expect(page.locator('#material-grid .mat-card')).toHaveCount(1);
+  await expect(page.locator('#material-grid')).toContainText('Zinc');
+  await page.locator('#material-grid button').click();
+  await expect(page.locator('#profile-title')).toHaveText('Zinc');
+  await page.locator('#material-search').fill('no-such-material');
+  await expect(page.locator('#material-grid')).toContainText('No materials match this search');
+  await page.locator('#material-search').fill('');
+  await page.locator('[data-filter="modern"]').click();
+  await expect(page.locator('#material-grid .mat-card')).toHaveCount(3);
+  await page.locator('#process-material').selectOption('iron');
+  await page.locator('#run-process').click();
+  await expect(page.locator('#process-result')).toContainText('Illustrative recovered output');
+});
+
+test('Ecology learning page runs the coupled predator-prey model', async ({ page }) => {
+  await page.goto('/nature-and-the-price-of-progress.html');
+  await page.locator('#pest').fill('70');
+  await page.locator('#pred').fill('45');
+  await page.locator('#habitat').fill('65');
+  await page.locator('#simulate').click();
+  await expect(page.locator('#bars > div')).toHaveCount(12);
+  await expect(page.locator('#model-output')).toContainText('After 12 seasonal steps');
+  await expect(page.locator('#model-output')).toContainText('Predator / natural-enemy index');
+});
+
+test('Tools directory links the new learning engines to their canonical pages', async ({ page }) => {
+  await page.goto('/tools.html');
+  await expect(page.locator('.tool-directory-card[href="/earth-materials-engine.html"]')).toHaveCount(1);
+  await expect(page.locator('.tool-directory-card[href="/nature-and-the-price-of-progress.html"]')).toHaveCount(1);
+  await page.locator('.tool-directory-search').fill('Wootz');
+  await expect(page.locator('.tool-directory-card')).toContainText('Wootz');
+});
 
 const KEY_PAGES = ['/', '/ancient-indian-tools.html', '/ancient-world-tools.html', '/classical-languages.html'];
 
