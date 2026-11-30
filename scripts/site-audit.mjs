@@ -327,7 +327,8 @@ if (homepage) {
   const requiredRoutes = [
     "/calendar/", "/tools.html", "/sacred-india-pilgrimage-map.html",
     "/ancient-water-engineering.html", "/architectural-marvels.html",
-    "/lapis-lazuli.html", "/earth-materials-engine.html",
+    "/lapis-lazuli.html", "/library/", "/classical-languages.html",
+    "/who-am-i.html", "/what-is-all-this.html", "/am-i-connected.html", "/i-am-that.html", "/what-is-truth.html", "/what-is-bliss.html", "/earth-materials-engine.html",
     "/nature-and-the-price-of-progress.html"
   ];
   for (const target of requiredRoutes) {
