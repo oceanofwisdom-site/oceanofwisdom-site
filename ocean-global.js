@@ -4,7 +4,7 @@ if(document.getElementById('oow-global-brand'))return;
 
 /* distinct, individually-coded SVG icons */
 var ICON_HOME='<svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.4 12 4l9 7.4"/><path d="M5 10v9h5v-6h4v6h5v-9"/></svg>';
-var ICON_TRANSLATE='<svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.8 2.6 15.2 0 18M12 3c-2.6 2.8-2.6 15.2 0 18"/></svg>';
+var ICON_TRANSLATE='<svg viewBox="0 0 32 24" width="27" height="23" fill="none" aria-hidden="true"><text x="1" y="18" fill="currentColor" font-family="serif" font-size="17" font-weight="700">文</text><text x="17" y="18" fill="currentColor" font-family="Arial,sans-serif" font-size="16" font-weight="700">A</text></svg>';
 var ICON_MENU='<svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>';
 var ICON_CLOSE='<svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>';
 
@@ -25,7 +25,7 @@ header.innerHTML=
  '</nav>'+
  '<div class="oow-ico-group">'+
   '<a class="oow-ico oow-ico-home" href="/" aria-label="Home" title="Home">'+ICON_HOME+'</a>'+
-  '<button class="oow-ico oow-ico-translate" type="button" aria-label="Translate this page" title="Translate" aria-expanded="false">'+ICON_TRANSLATE+'</button>'+
+  '<button class="oow-ico oow-ico-translate" type="button" aria-label="Choose language" title="Language" aria-expanded="false">'+ICON_TRANSLATE+'</button>'+
   '<button class="oow-ico oow-ico-menu" type="button" aria-label="Open menu" title="Menu" aria-expanded="false" aria-controls="oow-nav">'+ICON_MENU+'</button>'+
  '</div>'+
  '<div id="oow-header-translate" aria-hidden="false"></div>'+
