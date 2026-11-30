@@ -173,7 +173,7 @@ test('global navigation remains usable across desktop, tablet and mobile widths'
   for (const size of sizes) {
     await page.setViewportSize({ width: size.width, height: size.height });
     const menuButton = page.locator('.oow-ico-menu');
-    if (size.width <= 900) {
+    if (size.width <= 860) {
       await menuButton.click();
       await expect(page.locator('#oow-global-brand')).toHaveClass(/oow-nav-open/);
     }
@@ -211,7 +211,7 @@ test('Explore dropdown contains all six Core Questions and the Knowledge Library
   await page.goto('/');
   const explore = page.locator('.oow-nav-dd').filter({ has: page.locator('.oow-nav-ddbtn', { hasText: 'Explore' }) });
   await explore.locator('.oow-nav-ddbtn').click();
-  for (const href of ['/who-am-i.html','/what-is-all-this.html','/am-i-connected.html','/i-am-that.html','/what-is-truth.html','/what-is-bliss.html','/library/']) {
+  for (const href of ['/who-am-i.html','/what-is-all-this.html','/am-i-connected.html','/i-am-that.html','/what-is-truth.html','/what-is-bliss.html','/library/','/classical-languages.html']) {
     await expect(explore.locator(`.oow-nav-ddmenu a[href="${href}"]`), `missing Explore link ${href}`).toHaveCount(1);
   }
 });
