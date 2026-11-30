@@ -229,7 +229,7 @@ if (library) {
 
 const toolPages = [
   "calendar/index.html", "tools.html",
-  "ancient-water-engineering.html", "lapis-lazuli.html",
+  "ancient-water-engineering.html", "lapis-lazuli.html", "library/index.html",
   "earth-materials-engine.html", "nature-and-the-price-of-progress.html"
 ];
 for (const file of toolPages) {
