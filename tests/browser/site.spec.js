@@ -55,7 +55,7 @@ for (const route of routes) {
 test('Earth Materials Engine supports search, filters, profiles and the process model', async ({ page }) => {
   await page.goto('/earth-materials-engine.html');
   await expect(page.locator('#material-count')).toContainText('24 material profiles shown');
-  await page.locator('#material-search').fill('zinc');
+  await page.locator('#material-search').fill('sphalerite');
   await expect(page.locator('#material-grid .mat-card')).toHaveCount(1);
   await expect(page.locator('#material-grid')).toContainText('Zinc');
   await page.locator('#material-grid button').click();
