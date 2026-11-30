@@ -287,7 +287,8 @@ if (library) {
 
 const toolPages = [
   "calendar/index.html", "ancient-indian-tools.html", "ancient-world-tools.html",
-  "ancient-water-engineering.html", "lapis-lazuli.html", "wisdom-feed.html"
+  "ancient-water-engineering.html", "lapis-lazuli.html", "wisdom-feed.html",
+  "earth-materials-engine.html", "nature-and-the-price-of-progress.html"
 ];
 for (const file of toolPages) {
   const html = read(file);
