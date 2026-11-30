@@ -81,11 +81,6 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.oceanofwisdom.site/search.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://www.oceanofwisdom.site/sikhism.html</loc>
     <lastmod>2026-11-29</lastmod>
     <priority>0.7</priority>
@@ -135,21 +130,6 @@
   </url>
   <url>
     <loc>https://www.oceanofwisdom.site/classical-languages.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.oceanofwisdom.site/classical-languages-hi.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.oceanofwisdom.site/classical-languages-ta.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.oceanofwisdom.site/classical-languages-es.html</loc>
     <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
