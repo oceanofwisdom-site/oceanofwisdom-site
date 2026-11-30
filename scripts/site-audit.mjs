@@ -355,7 +355,9 @@ for (const file of seoPages) {
   const title = (html.match(/<title\b[^>]*>([\s\S]*?)<\/title>/i) || [])[1] || "";
   const description = (html.match(/<meta\b[^>]*name=["']description["'][^>]*content=["']([^"']*)["'][^>]*>/i) || [])[1] || "";
   const canonical = (html.match(/<link\b[^>]*rel=["']canonical["'][^>]*href=["']([^"']*)["'][^>]*>/i) || [])[1] || "";
-  const expectedCanonical = "https://www.oceanofwisdom.site/" + file;
+  const expectedCanonical = file === "index.html"
+    ? "https://www.oceanofwisdom.site/"
+    : "https://www.oceanofwisdom.site/" + file;
   const jsonBlocks = [...html.matchAll(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)];
   if (!title.trim()) { missingTitle++; fail(file + ": missing title"); }
   if (!description.trim()) { missingDescription++; fail(file + ": missing meta description"); }
