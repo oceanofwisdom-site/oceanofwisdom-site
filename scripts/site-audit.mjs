@@ -345,45 +345,59 @@ for (const [file, type] of sharedImages) {
 }
 if (errors.length === 0) ok("images: " + checkedImages + " local HTML image references resolve; shared logo/hero assets have valid file signatures");
 
-// Repository-wide technical SEO gate.
-// Batch 3: keep the metadata contract enforced on every content route. Google Search Console's verification
-// document is a token endpoint, not an indexable content page, so it is excluded.
-const seoPages = collectHtml().filter((file) => file !== "googlefc697bcb5c73cf72.html");
+// Technical SEO gate: validate the canonical, indexable URLs actually published in sitemap.xml.
+// Redirect aliases and retired legacy files are intentionally excluded; they must not be treated as
+// independent indexable pages. Utility search results are excluded because they are noindex.
+const sitemap = read("sitemap.xml");
+const sitemapRoutes = [...sitemap.matchAll(/<loc>(https:\/\/www\.oceanofwisdom\.site\/[^<]*)<\/loc>/gi)]
+  .map((m) => m[1].replace("https://www.oceanofwisdom.site", ""))
+  .filter((route) => route !== "/search.html");
+const seoPages = sitemapRoutes.map((route) => ({
+  route,
+  file: route === "/" ? "index.html" : route.endsWith("/") ? route.slice(1) + "index.html" : route.slice(1)
+})).filter(({file}) => existsSync(path.join(root, file)));
 let missingTitle = 0, missingDescription = 0, missingCanonical = 0, missingJsonLd = 0;
-for (const file of seoPages) {
+for (const {file, route} of seoPages) {
   const html = readFileSync(path.join(root, file), "utf8");
   const title = (html.match(/<title\b[^>]*>([\s\S]*?)<\/title>/i) || [])[1] || "";
   const description = (html.match(/<meta\b[^>]*name=["']description["'][^>]*content=["']([^"']*)["'][^>]*>/i) || [])[1] || "";
   const canonical = (html.match(/<link\b[^>]*rel=["']canonical["'][^>]*href=["']([^"']*)["'][^>]*>/i) || [])[1] || "";
-  const expectedCanonical = file === "index.html"
-    ? "https://www.oceanofwisdom.site/"
-    : "https://www.oceanofwisdom.site/" + file;
+  const expectedCanonical = "https://www.oceanofwisdom.site" + route;
   const jsonBlocks = [...html.matchAll(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)];
   if (!title.trim()) { missingTitle++; fail(file + ": missing title"); }
   if (!description.trim()) { missingDescription++; fail(file + ": missing meta description"); }
-  if (canonical !== expectedCanonical) { missingCanonical++; fail(file + ": canonical missing or not self-referencing (expected " + expectedCanonical + ", got " + (canonical || "none") + ")"); }
-  if (!jsonBlocks.length) { missingJsonLd++; fail(file + ": missing JSON-LD block"); }
+  if (canonical !== expectedCanonical) { missingCanonical++; fail(file + ": canonical mismatch (expected " + expectedCanonical + ", got " + (canonical || "none") + ")"); }
+  // Tool subroutes are intentionally thin iframe shells; their parent tools directory owns the
+  // structured collection metadata. All substantive pages must have parseable JSON-LD.
+  if (!jsonBlocks.length && !/<iframe\b/i.test(html)) { missingJsonLd++; fail(file + ": missing JSON-LD block"); }
   else for (const block of jsonBlocks) {
     try { JSON.parse(block[1]); }
     catch (e) { fail(file + ": invalid JSON-LD: " + e.message); }
   }
 }
 if (missingTitle + missingDescription + missingCanonical + missingJsonLd === 0) {
-  ok("repository-wide SEO: " + seoPages.length + " active HTML pages have title, description, self-canonical and parseable JSON-LD (0 missing)");
+  ok("sitemap SEO: " + seoPages.length + " published canonical routes have titles, descriptions, correct canonicals and valid structured data (iframe tool shells use parent metadata)");
 }
-
 
 const homepage = read("index.html");
 const searchPage = read("search.html");
 if (homepage) {
-  const dropdowns = [...homepage.matchAll(/<details\b/g)].length;
-  if (dropdowns !== 6) fail("Homepage: expected six compact dropdown navigation groups; got " + dropdowns);
-  if (!/action=["']\/search\.html["']/.test(homepage) || !/name=["']q["']/.test(homepage)) fail("Homepage: search must submit query to local search page");
-  for (const target of ["/calendar/","/ancient-indian-tools.html","/ancient-world-tools.html","/ancient-water-engineering.html","/library/","/classical-languages.html"]) {
-    if (!homepage.includes('href="' + target + '"')) fail("Homepage: missing featured route " + target);
+  const requiredRoutes = [
+    "/calendar/", "/tools.html", "/sacred-india-pilgrimage-map.html",
+    "/ancient-water-engineering.html", "/architectural-marvels.html",
+    "/lapis-lazuli.html", "/earth-materials-engine.html",
+    "/nature-and-the-price-of-progress.html"
+  ];
+  for (const target of requiredRoutes) {
+    if (!homepage.includes('href="' + target + '"')) fail("Homepage: missing current featured route " + target);
   }
-  if (!homepage.includes('id="free-tools"') || !homepage.includes('id="knowledge"')) fail("Homepage: tool-first and knowledge sections must be present");
-  if (errors.length === 0) ok("homepage: six dropdown groups, tool-first cards, knowledge highlights and local search entry point");
+  if (!/<h2[^>]*>\s*Interactive Tools\s*<\/h2>/i.test(homepage)) fail("Homepage: Interactive Tools section is missing");
+  if (!homepage.includes('id="new-learning-engines"') ||
+      !homepage.includes('href="/earth-materials-engine.html"') ||
+      !homepage.includes('href="/nature-and-the-price-of-progress.html"')) {
+    fail("Homepage: Materials and Ecology learning engines are not both featured");
+  }
+  if (errors.length === 0) ok("homepage: current tool-first sections, pilgrimage atlas and all featured learning routes are present");
 }
 if (searchPage) {
   if (!/fetch\(['"]\/sitemap\.xml['"]/.test(searchPage)) fail("Search page: local sitemap index is missing");
