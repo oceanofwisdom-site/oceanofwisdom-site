@@ -201,6 +201,7 @@ test('Core Questions use the shared browser-translation helper, not a translatio
     await expect(page.locator('.oow-ico-translate')).toBeVisible();
     await expect(page.locator('script[src="/ocean-global.js"]')).toHaveCount(1);
   }
+  await expect.poll(() => page.locator('#oow-translate-panel').count()).toBe(1);
   await page.locator('.oow-ico-translate').click();
   await expect(page.locator('#oow-translate-panel')).toBeVisible();
   await expect(page.locator('#oow-translate-panel')).toContainText('Other languages');
@@ -234,6 +235,7 @@ test('question-page scroll cues land on the main content across touch and deskto
 
 test('language panel offers browser translation without loading a third-party proxy', async ({ page }) => {
   await page.goto('/');
+  await expect.poll(() => page.locator('#oow-translate-panel').count()).toBe(1);
   await page.locator('.oow-ico-translate').click();
   await expect(page.locator('#oow-translate-panel')).toBeVisible();
   await expect(page.locator('#oow-translate-panel')).toContainText('Original site language: English');
