@@ -42,15 +42,17 @@
 .land-table td.v{text-align:right;color:#f3e4b8;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
 .land-table td.s{color:#9fb2c8;font-size:12px;width:1%;white-space:nowrap;padding-left:6px}
 .land-table tr.hl td{background:#5fd3c814}
-.abacus{display:flex;justify-content:center;gap:2px;background:#0b2f36;border:2px solid #7a5a1e;border-radius:12px;padding:16px 10px;margin:4px 0 12px;overflow-x:auto}
-.ab-rod{position:relative;width:44px;min-width:44px;height:236px;display:flex;flex-direction:column;align-items:center}
+.abacus{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:clamp(2px,.65vw,6px);align-items:stretch;width:100%;max-width:100%;box-sizing:border-box;background:#0b2f36;border:2px solid #7a5a1e;border-radius:14px;padding:clamp(8px,2vw,16px);margin:4px 0 12px;overflow:hidden}
+.ab-rod{position:relative;width:auto;min-width:0;height:238px;display:flex;flex-direction:column;align-items:center}
 .ab-rod::before{content:"";position:absolute;top:6px;bottom:6px;left:50%;width:4px;transform:translateX(-50%);background:#3b2f14;border-radius:2px;z-index:0}
 .ab-heaven{position:relative;z-index:1;height:68px;width:100%;display:flex;flex-direction:column;align-items:center}
 .ab-earth{position:relative;z-index:1;height:150px;width:100%;display:flex;flex-direction:column;align-items:center}
-.ab-bar{height:10px;width:100%;background:linear-gradient(#8a6a24,#5e4717);z-index:1}
-.ab-bead{width:40px;height:26px;border-radius:50%;background:radial-gradient(ellipse at 35% 28%,#f6de93,#caa23f 58%,#9c7a26);border:1px solid #6e5316;cursor:pointer;z-index:1;box-shadow:0 1px 2px #0007;flex:0 0 auto}
-.ab-bead:hover{filter:brightness(1.09)}
-.ab-sp{flex:1 1 auto}
+.ab-bar{height:10px;width:100%;flex:0 0 10px;background:linear-gradient(#8a6a24,#5e4717);z-index:1}
+.ab-bead{appearance:none;-webkit-appearance:none;display:block;width:min(100%,40px);height:26px;flex:0 0 26px;padding:0;border-radius:50%;background:radial-gradient(ellipse at 35% 28%,#e8c76e,#b58a2d 65%,#80601d);border:1px solid #6e5316;cursor:pointer;z-index:1;box-shadow:0 1px 2px #0007;touch-action:manipulation}
+.ab-bead.on{background:radial-gradient(ellipse at 35% 25%,#fff0b5,#e0b94e 60%,#a77b20);border-color:#f4d77e;box-shadow:0 0 0 2px #d8ad4355,inset 0 1px 2px #fff7}
+.ab-bead:hover,.ab-bead:focus-visible{filter:brightness(1.12);outline:2px solid #6fe0d4;outline-offset:2px}
+.ab-sp{flex:1 1 auto;min-height:0}
+@media(max-width:420px){.abacus{gap:1px;padding:7px}.ab-rod{height:218px}.ab-heaven{height:62px}.ab-earth{height:136px}.ab-bead{height:23px;flex-basis:23px}.ab-bar{height:9px;flex-basis:9px}}
 .con-grp{margin-top:2px}
 .el-head,.el-row{display:grid;grid-template-columns:1.5fr .7fr .9fr .8fr;gap:8px;align-items:center}
 .el-head{color:#6fe0d4;font:700 11px/1.2 'Noto Sans',sans-serif;letter-spacing:.05em;text-transform:uppercase;margin:10px 0 6px}
@@ -378,7 +380,7 @@
     <h2>Soroban — the Abacus</h2>
     <p class="tc-desc">A working soroban. Move the beads toward the central bar to count: each rod is a decimal place, the single bead above the bar is worth 5, and each of the four below is worth 1. Type a number to see it formed in beads, or move the beads to read the number back.</p>
     <div class="tc-fields" style="grid-template-columns:1fr">
-      <div class="tc-field full"><label for="abnum">Show a number on the abacus (up to 9 digits)</label><input id="abnum" type="text" inputmode="numeric" value="1234"></div>
+      <div class="tc-field full"><label for="abnum">Show a number on the abacus (up to 9 digits)</label><input id="abnum" type="text" inputmode="numeric" maxlength="9" pattern="[0-9]{1,9}" value="1234" aria-describedby="abnum-note"><span class="tc-note" id="abnum-note">Enter a whole number from 0 to 999,999,999.</span></div>
     </div>
     <div style="display:flex;gap:10px;margin-bottom:12px;flex-wrap:wrap">
       <button class="tc-btn" id="abset" type="button">Show it</button>
@@ -649,18 +651,20 @@
     var RODS=9, st=[]; for(var i=0;i<RODS;i++) st.push({h:0,e:0});
     function val(){ var n=0; for(var i=0;i<RODS;i++){ n=n*10+(st[i].h*5+st[i].e); } return n; }
     function sp(){ var d=document.createElement('div'); d.className='ab-sp'; return d; }
-    function heavenBead(i){
-      var b=document.createElement('div'); b.className='ab-bead'+(st[i].h?' on':'');
-      b.setAttribute('role','button'); b.setAttribute('tabindex','0'); b.setAttribute('aria-label','5-bead, rod '+(i+1));
-      b.onclick=function(){ st[i].h=st[i].h?0:1; update(); };
+    function makeBead(i,kind,idx,active){
+      var b=document.createElement('button'); b.type='button';
+      b.className='ab-bead'+(active?' on':'');
+      b.setAttribute('aria-label',(kind==='heaven'?'Five':'One')+' bead, place '+(RODS-i));
+      b.setAttribute('aria-pressed',active?'true':'false');
+      b.onclick=function(){
+        if(kind==='heaven') st[i].h=st[i].h?0:1;
+        else st[i].e=(idx<st[i].e)?idx:idx+1;
+        update();
+      };
       return b;
     }
-    function earthBead(i,idx){
-      var b=document.createElement('div'); b.className='ab-bead'+(idx<st[i].e?' on':'');
-      b.setAttribute('role','button'); b.setAttribute('tabindex','0'); b.setAttribute('aria-label','1-bead, rod '+(i+1));
-      b.onclick=function(){ st[i].e=(idx<st[i].e)?idx:idx+1; update(); };
-      return b;
-    }
+    function heavenBead(i){ return makeBead(i,'heaven',0,!!st[i].h); }
+    function earthBead(i,idx){ return makeBead(i,'earth',idx,idx<st[i].e); }
     function render(){
       host.innerHTML="";
       for(var i=0;i<RODS;i++){
@@ -680,8 +684,12 @@
     }
     function update(){ render(); $("about").textContent=val().toLocaleString('en-US'); }
     $("abset").onclick=function(){
-      var s=String($("abnum").value).replace(/[^\d]/g,''); if(!s) s="0";
-      if(s.length>RODS) s=s.slice(-RODS); s=s.padStart(RODS,'0');
+      var raw=String($("abnum").value).trim();
+      if(!/^\d{1,9}$/.test(raw)){
+        $("about").innerHTML='<span class="err">Enter a whole number with 1–9 digits.</span>';
+        $("abnum").focus(); return;
+      }
+      var s=raw.padStart(RODS,'0');
       for(var i=0;i<RODS;i++){ var d=+s[i]; st[i].h=d>=5?1:0; st[i].e=d%5; }
       update();
     };
