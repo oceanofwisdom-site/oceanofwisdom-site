@@ -348,8 +348,8 @@ if (errors.length === 0) ok("images: " + checkedImages + " local HTML image refe
 // Technical SEO gate: validate the canonical, indexable URLs actually published in sitemap.xml.
 // Redirect aliases and retired legacy files are intentionally excluded; they must not be treated as
 // independent indexable pages. Utility search results are excluded because they are noindex.
-const sitemap = read("sitemap.xml");
-const sitemapRoutes = [...sitemap.matchAll(/<loc>(https:\/\/www\.oceanofwisdom\.site\/[^<]*)<\/loc>/gi)]
+const sitemapXml = read("sitemap.xml");
+const sitemapRoutes = [...sitemapXml.matchAll(/<loc>(https:\/\/www\.oceanofwisdom\.site\/[^<]*)<\/loc>/gi)]
   .map((m) => m[1].replace("https://www.oceanofwisdom.site", ""))
   .filter((route) => route !== "/search.html");
 const seoPages = sitemapRoutes.map((route) => ({
