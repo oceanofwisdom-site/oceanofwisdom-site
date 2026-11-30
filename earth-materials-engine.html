@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a3339">
+<title>Earth's Materials & the Making of Civilisation | Ocean of Wisdom</title>
+<meta name="description" content="Explore the minerals, ores, elements, metals, pigments and materials that shaped human civilisation, from lapis lazuli and bronze to steel, silicon and modern technology.">
+<link rel="canonical" href="https://www.oceanofwisdom.site/earth-materials-engine.html">
+<link rel="icon" href="/favicon.png"><link rel="stylesheet" href="/ocean-global.css">
+<style>
+#materials{max-width:1120px;margin:auto;padding:24px clamp(16px,3vw,32px) 70px;color:#e8edf5}
+#materials h1,#materials h2,#materials h3{color:#f0d58d}
+#materials h1{font-size:clamp(30px,5vw,48px);line-height:1.12;margin:12px 0}
+#materials .lead{font-size:clamp(16px,2vw,19px);line-height:1.7;color:#d4e0e9;max-width:850px}
+.breadcrumb{font-size:13px;color:#a9c0ca}.breadcrumb a{color:#6fe0d4}
+.hero-material{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center;margin:22px 0 32px}
+.hero-art{min-height:250px;border-radius:20px;border:1px solid #d8ad4370;overflow:hidden;background:radial-gradient(circle at 50% 40%,#2c7080,#0b3038 70%);display:grid;place-items:center;position:relative}
+.hero-art img{width:100%;height:100%;max-height:330px;object-fit:cover;opacity:.92}
+.hero-art .art-label{position:absolute;bottom:12px;left:12px;background:#071f25dc;padding:8px 12px;border-radius:8px;color:#f0d58d;font-size:12px}
+.panel{background:#0e3d45;border:1px solid #d8ad4340;border-radius:16px;padding:20px;margin:18px 0}
+.panel p{color:#d1dce8;line-height:1.65}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.filters button,.mat-select{background:#082e34;color:#e8edf5;border:1px solid #4b8b8b;border-radius:999px;padding:10px 14px;min-height:42px;cursor:pointer}
+.filters button[aria-pressed=true]{background:#d8ad43;color:#092f35;border-color:#d8ad43;font-weight:700}
+.material-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.mat-card{background:#092f36;border:1px solid #2b6670;border-radius:14px;padding:15px;min-width:0}
+.mat-card h3{margin:5px 0;font-size:18px}
+.mat-card .formula{font-size:21px;color:#fff0bd;font-weight:700}
+.mat-card p{font-size:13px;line-height:1.55;color:#c5d5df}
+.mat-kind{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#6fe0d4;font-weight:700}
+.mat-symbol{height:72px;border-radius:10px;display:grid;place-items:center;font-size:36px;margin-bottom:10px;background:radial-gradient(circle at 35% 25%,#578e91,#0b343c 75%);border:1px solid #ffffff18}
+.mat-card button{background:transparent;border:1px solid #d8ad43;border-radius:999px;color:#f0d58d;padding:8px 13px;min-height:38px;cursor:pointer}
+.detail-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.detail-cell{padding:14px;border-radius:12px;background:#082e34}
+.detail-cell small{color:#6fe0d4;text-transform:uppercase;letter-spacing:.08em;font-weight:700}
+.detail-cell p{margin:5px 0 0}
+select,input{font:inherit}
+.controls{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.controls label{display:grid;gap:7px;color:#cbd8e5;font-size:13px}
+.controls select,.controls input{background:#082e34;color:#fff;border:1px solid #28606a;border-radius:9px;padding:10px;min-height:44px;width:100%}
+.result{background:#082e34;border-left:3px solid #6fe0d4;padding:14px;border-radius:8px;line-height:1.6;margin-top:14px}
+.note{font-size:12px;color:#a8bdc9;line-height:1.55}
+a{color:#6fe0d4}
+@media(max-width:760px){.hero-material{grid-template-columns:1fr}.material-grid{grid-template-columns:repeat(2,1fr)}.controls{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.material-grid,.detail-grid,.controls{grid-template-columns:1fr}}
+</style>
+<script src="/ocean-global.js" defer></script>
+</head>
+<body>
+<main id="materials">
+<nav class="breadcrumb"><a href="/">Home</a> › <a href="/tools.html">Tools</a> › Earth's Materials Engine</nav>
+<section class="hero-material">
+<div>
+<div class="mat-kind">Engine 8 · Geology · Chemistry · Archaeology · Industry</div>
+<h1>Earth's Materials & the Making of Civilisation</h1>
+<p class="lead">From the blue lapis lazuli traded across ancient Asia to the iron that built railways, the copper that carries electricity and the silicon in today's computers: follow the materials that changed what humans could make, build, exchange and imagine.</p>
+<p><a href="/lapis-lazuli.html">Explore the existing Lapis Lazuli research page →</a></p>
+</div>
+<div class="hero-art"><img src="/assets/open-images/lump-of-raw-lapis-lazuli-fad8a112cb.jpg" alt="Natural deep-blue lapis lazuli specimen with pale calcite and golden pyrite flecks" loading="lazy"><span class="art-label">A mineral with a 6,000-year trade history</span></div>
+</section>
+<section class="panel">
+<h2>How to read a material profile</h2>
+<p>Every profile distinguishes the <strong>chemical element</strong>, <strong>mineral</strong>, <strong>ore</strong>, <strong>rock</strong> and <strong>alloy</strong>. A formula is supplied only where the substance has a sufficiently definite composition. Rocks and many ores are mixtures, so their composition is described rather than forced into one formula.</p>
+<div class="detail-grid">
+<div class="detail-cell"><small>Scientific identity</small><p>Scientific or mineral name, formula, element symbol and classification.</p></div>
+<div class="detail-cell"><small>Why it works</small><p>Distinctive physical, chemical, optical, magnetic or biological properties.</p></div>
+<div class="detail-cell"><small>Why humans chose it</small><p>What the property enables, what alternatives existed and why this material was preferred.</p></div>
+<div class="detail-cell"><small>Through time</small><p>Geological origin, extraction, processing, trade, uses, hazards and recycling.</p></div>
+</div>
+</section>
+<section class="panel">
+<h2>Explore the material families</h2>
+<div class="filters" role="group" aria-label="Filter materials">
+<button type="button" data-filter="all" aria-pressed="true">All materials</button>
+<button type="button" data-filter="stone" aria-pressed="false">Stones & pigments</button>
+<button type="button" data-filter="metal" aria-pressed="false">Metals & ores</button>
+<button type="button" data-filter="industrial" aria-pressed="false">Industrial minerals</button>
+<button type="button" data-filter="modern" aria-pressed="false">Modern technology</button>
+</div>
+<div id="material-grid" class="material-grid" aria-live="polite"></div>
+</section>
+<section class="panel" id="profile" aria-live="polite">
+<h2 id="profile-title">Select a material to investigate</h2>
+<div id="profile-content"><p>Choose any profile above. The model will explain its identity, distinctive properties, applications, historical transitions and environmental considerations.</p></div>
+</section>
+<section class="panel">
+<h2>From ore to useful material — a simplified process model</h2>
+<p>Select a material family to explore the transformation chain. The model is educational: actual industrial routes vary with ore grade, impurities, technology and environmental regulation.</p>
+<div class="controls">
+<label>Material
+<select id="process-material"><option value="iron">Iron from hematite</option><option value="copper">Copper from sulfide ore</option><option value="aluminium">Aluminium from bauxite</option><option value="silicon">Silicon from quartz</option><option value="lapis">Lapis lazuli pigment</option></select></label>
+<label>Process efficiency (%)
+<input id="efficiency" type="number" min="10" max="100" value="80"></label>
+<label>Raw feed (kg)
+<input id="feed" type="number" min="1" max="100000" value="1000"></label>
+</div>
+<button class="mat-select" id="run-process" type="button" style="margin-top:12px">Run the transformation model</button>
+<div class="result" id="process-result" aria-live="polite">Choose inputs and run the model.</div>
+<p class="note">The estimated output is a teaching calculation using a simplified theoretical composition and user-selected recovery factor, not a plant design or guaranteed yield. Real extraction also produces tailings, slag, emissions and other residues that must be managed.</p>
+</section>
+<section class="panel">
+<h2>Why these materials mattered across history</h2>
+<p><strong>Stone and pigments:</strong> tools, art, architecture, writing surfaces and long-distance exchange.</p>
+<p><strong>Copper and bronze:</strong> casting, tools, vessels and complex craft specialisation. Bronze is an alloy, commonly copper and tin, with composition varying by period and object.</p>
+<p><strong>Iron and steel:</strong> agricultural tools, construction, machinery, railways and industrial-scale manufacturing.</p>
+<p><strong>Coal, limestone and silica:</strong> energy, ironmaking, cement, glass and chemical industries.</p>
+<p><strong>Silicon, lithium and rare-earth elements:</strong> semiconductors, batteries, magnets, communications and low-carbon energy systems — with important mining, supply-chain and recycling challenges.</p>
+</section>
+<section class="panel">
+<h2>Materials and responsibility</h2>
+<p>Material progress has always involved trade-offs. Mining can support livelihoods and infrastructure while also disturbing land, consuming water and generating hazardous waste. Industrial usefulness does not remove the duty to assess worker safety, communities, biodiversity, emissions, repairability and end-of-life recovery.</p>
+<p>Continue to <a href="/nature-and-the-price-of-progress.html">The Price of Progress: Ecology, Technology & Human Responsibility</a> for the connected predator–prey model, biological pest management, pesticide history and the consequences of chemical and nuclear warfare.</p>
+<p class="note">Historical dates and uses are presented as approximate where archaeological evidence or chronology is disputed. Formulae describe idealised mineral compositions; natural specimens may contain substitutions and impurities.</p>
+</section>
+</main>
+<script>
+const materials=[
+{id:"lapis",name:"Lapis lazuli",kind:"stone",formula:"Rock: variable; lazurite ≈ (Na,Ca)₈(AlSiO₄)₆(S,SO₄,Cl)₂",symbol:"🔵",identity:"A metamorphic rock dominated by lazurite, commonly accompanied by calcite and pyrite. It is not a single pure mineral or one fixed chemical compound.",properties:"Its intense blue colour comes chiefly from sulfur-containing lazurite-group mineral structures; pyrite may create golden flecks.",use:"Highly valued as an ornamental stone and, after laborious processing, as the source of natural ultramarine pigment. Its colour, rarity and durability made it a prestige material.",history:"The Badakhshan deposits in present-day Afghanistan supplied lapis to communities across western and southern Asia for millennia. Trade connected distant courts, workshops and burial traditions.",caution:"Mining and pigment preparation require dust control. Modern ultramarine is commonly synthesised, reducing pressure on natural lapis for pigment.",period:"Neolithic–present"},
+{id:"hematite",name:"Hematite",kind:"metal",formula:"Fe₂O₃",symbol:"🪨",identity:"Iron(III) oxide mineral and a major iron ore.",properties:"High iron content in many deposits; reddish-brown streak; dense and chemically stable under ordinary conditions.",use:"A major feedstock for ironmaking. Reduction removes oxygen from the oxide to produce metallic iron.",history:"Iron ores including hematite supported ancient bloomery production and later large-scale blast-furnace ironmaking.",caution:"Mining, beneficiation and smelting require land, water, energy and tailings management.",period:"Ancient–industrial"},
+{id:"copper",name:"Native copper",kind:"metal",formula:"Cu",symbol:"🟠",identity:"A native chemical element; copper also occurs in oxide and sulfide minerals such as cuprite (Cu₂O) and chalcopyrite (CuFeS₂).",properties:"High electrical and thermal conductivity, ductility and corrosion resistance through protective surface layers.",use:"Easy to shape when native or smelted; later indispensable for wires, motors, plumbing and electronics because it conducts electricity so well.",history:"Native copper was worked before widespread smelting. Copper metallurgy enabled bronze alloys and later electrical infrastructure.",caution:"Mining and smelting sulfide ores can generate sulfur dioxide and metal-bearing wastes unless controlled.",period:"Prehistory–present"},
+{id:"bronze",name:"Bronze",kind:"metal",formula:"Alloy: chiefly Cu + Sn; no single fixed formula",symbol:"🟤",identity:"A family of copper-based alloys, often containing tin; archaeological recipes vary and may include other elements.",properties:"Generally casts well and can be harder than pure copper; properties depend on composition and heat treatment.",use:"Useful for cast tools, vessels, sculptures and fittings where its casting behaviour and mechanical properties were advantageous.",history:"Bronze technologies developed in different regions at different times and depended on mining, trade and specialist craft knowledge.",caution:"Recycling and provenance matter; do not assume every ancient copper alloy is tin bronze.",period:"Bronze Age–present"},
+{id:"iron",name:"Iron",kind:"metal",formula:"Fe",symbol:"⚙️",identity:"Chemical element, atomic number 26. Common ores include hematite (Fe₂O₃) and magnetite (Fe₃O₄).",properties:"Strong, workable after forging; can be alloyed with carbon and other elements. Pure iron is relatively soft; steel properties depend on composition and processing.",use:"Abundant ores and scalable smelting made iron central to tools, agriculture, buildings, machines and transport.",history:"Bloomery ironworking preceded blast furnaces; industrial coke-based ironmaking and steelmaking later transformed production scale.",caution:"Steelmaking is energy-intensive; corrosion protection, reuse and recycling reduce material losses.",period:"Iron Age–present"},
+{id:"bauxite",name:"Bauxite",kind:"metal",formula:"Mixture of hydrated aluminium minerals; no single formula",symbol:"⛰️",identity:"An aluminium-rich residual ore containing variable proportions of gibbsite (Al(OH)₃), boehmite and diaspore (AlO(OH)), plus impurities.",properties:"High aluminium content and suitable mineralogy allow alumina refining.",use:"Principal commercial ore for aluminium. Aluminium is light, corrosion-resistant and recyclable; electrolytic production requires substantial electricity.",history:"Aluminium became widely available only after nineteenth-century advances in chemical refining and electrolytic smelting.",caution:"Bauxite mining changes landscapes; Bayer refining produces alkaline residue ('red mud') requiring engineered storage and reuse strategies.",period:"19th century–present"},
+{id:"coal",name:"Coal",kind:"industrial",formula:"Complex carbon-rich sedimentary material; no single formula",symbol:"⚫",identity:"Combustible sedimentary rock formed from ancient plant matter; rank and composition vary.",properties:"High energy density and, when converted to coke, useful porosity and strength for blast-furnace operation.",use:"Powered steam engines and supplied coke for ironmaking; also used in electricity and chemical industries.",history:"Coal availability, transport, capital, labour and institutions interacted in industrialisation; coal alone did not cause the Industrial Revolution.",caution:"Combustion emits carbon dioxide and air pollutants; mining can damage land and water. Transition and remediation are essential.",period:"Industrial era–present"},
+{id:"limestone",name:"Limestone",kind:"industrial",formula:"Mainly CaCO₃; natural rock composition varies",symbol:"🪨",identity:"Sedimentary rock composed chiefly of calcite, sometimes aragonite, with variable impurities.",properties:"Thermal decomposition produces lime (CaO) and carbon dioxide; reacts with acids.",use:"Essential in cement and lime production, ironmaking flux, agriculture and building stone.",history:"Lime and limestone have been used in construction for thousands of years; Portland cement scaled up modern concrete.",caution:"Cement manufacture releases process CO₂ from calcination as well as fuel emissions.",period:"Ancient–present"},
+{id:"quartz",name:"Quartz",kind:"industrial",formula:"SiO₂",symbol:"💎",identity:"Crystalline silica mineral, one of the most abundant minerals in continental crust.",properties:"Hardness 7 on Mohs scale, chemical durability and piezoelectric behaviour in suitable crystal cuts.",use:"Glass, foundry sand, ceramics, optical components and precision frequency control.",history:"Silica-rich sand enabled glassmaking; highly purified silicon later became foundational to electronics.",caution:"Respirable crystalline silica dust causes silicosis; extraction, cutting and processing need strict dust controls.",period:"Ancient–present"},
+{id:"silicon",name:"Silicon",kind:"modern",formula:"Si",symbol:"▦",identity:"Chemical element, atomic number 14; semiconductor-grade silicon is refined to very high purity.",properties:"Its band structure can be engineered through doping; a stable oxide (SiO₂) supports high-quality insulating layers.",use:"Integrated circuits, solar photovoltaic cells and sensors. Silicon is used because its electronic properties, oxide interface, abundance and mature manufacturing ecosystem work together.",history:"The semiconductor era grew through advances in crystal growth, purification, lithography and device physics in the twentieth century.",caution:"High-purity production and wafer fabrication consume energy, chemicals and water; electronics recycling is difficult but important.",period:"20th century–present"},
+{id:"lithium",name:"Lithium",kind:"modern",formula:"Li",symbol:"🔋",identity:"Chemical element, atomic number 3; occurs in brines and hard-rock minerals such as spodumene (LiAlSi₂O₆).",properties:"Very low atomic mass and favourable electrochemical potential make lithium useful in high-energy rechargeable batteries.",use:"Lithium-ion batteries power portable electronics, electric vehicles and grid storage; cell chemistry also needs other materials.",history:"Commercial rechargeable lithium batteries emerged in the late twentieth century after major advances in electrode chemistry.",caution:"Brine and hard-rock extraction can affect water, land and communities; battery design, repair, collection and recycling matter.",period:"Late 20th century–present"},
+{id:"neodymium",name:"Neodymium",kind:"modern",formula:"Nd",symbol:"🧲",identity:"Rare-earth chemical element, atomic number 60; commonly recovered from minerals such as bastnäsite and monazite.",properties:"When alloyed with iron and boron, forms very strong permanent magnets with high magnetic energy product.",use:"NdFeB magnets enable compact, powerful motors, generators, speakers and precision devices.",history:"High-performance rare-earth magnets developed in the late twentieth century and became important in modern electronics and energy systems.",caution:"Rare-earth separation creates complex chemical waste streams; responsible sourcing and magnet recycling are priorities.",period:"Late 20th century–present"}
+];
+const grid=document.getElementById("material-grid"),profileTitle=document.getElementById("profile-title"),profileContent=document.getElementById("profile-content");
+function showProfile(m){profileTitle.textContent=m.name;profileContent.innerHTML='<div class="detail-grid"><div class="detail-cell"><small>Scientific identity / formula</small><p>'+m.formula+'</p><p>'+m.identity+'</p></div><div class="detail-cell"><small>Distinctive properties</small><p>'+m.properties+'</p></div><div class="detail-cell"><small>Why this material?</small><p>'+m.use+'</p></div><div class="detail-cell"><small>History & environmental responsibility</small><p>'+m.history+'</p><p><strong>Environmental note:</strong> '+m.caution+'</p><p><strong>Broad period:</strong> '+m.period+'</p></div></div>'}
+function render(filter){grid.innerHTML="";materials.filter(m=>filter==="all"||m.kind===filter).forEach(m=>{const card=document.createElement("article");card.className="mat-card";card.innerHTML='<div class="mat-symbol" aria-hidden="true">'+m.symbol+'</div><div class="mat-kind">'+m.kind+'</div><h3>'+m.name+'</h3><div class="formula">'+m.formula+'</div><p>'+m.properties+'</p><button type="button">Explore profile</button>';card.querySelector("button").addEventListener("click",()=>{showProfile(m);document.getElementById("profile").scrollIntoView({behavior:"smooth",block:"start"})});grid.appendChild(card)})}
+document.querySelectorAll("[data-filter]").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll("[data-filter]").forEach(x=>x.setAttribute("aria-pressed","false"));b.setAttribute("aria-pressed","true");render(b.dataset.filter)}));
+render("all");showProfile(materials[0]);
+const routes={iron:{steps:["Mine and beneficiate hematite or magnetite","Prepare ore, coke and limestone","Reduce iron oxide in a furnace","Refine or convert iron into steel"],factor:.70,unit:"iron/steel-rich product"},copper:{steps:["Mine and concentrate copper ore","Smelt or leach according to ore type","Convert and refine copper","Cast or process into usable metal"],factor:.30,unit:"copper (illustrative ore basis)"},aluminium:{steps:["Mine bauxite","Refine alumina by the Bayer process","Electrolyse alumina dissolved in molten cryolite","Cast and alloy aluminium"],factor:.25,unit:"aluminium (illustrative bauxite basis)"},silicon:{steps:["Extract and prepare high-silica quartz","Reduce silica in an electric furnace","Purify metallurgical-grade silicon","Further purify and grow electronic-grade crystals"],factor:.45,unit:"silicon (illustrative feed basis)"},lapis:{steps:["Extract lapis-bearing rock","Select and sort blue-rich material","Crush and grind to pigment grade","Wash and separate pigment fractions"],factor:.12,unit:"pigment-rich fraction (illustrative)"}}; 
+document.getElementById("run-process").addEventListener("click",()=>{const key=document.getElementById("process-material").value,r=routes[key],feed=Math.max(0,Number(document.getElementById("feed").value)),eff=Math.min(100,Math.max(10,Number(document.getElementById("efficiency").value)))/100;if(!Number.isFinite(feed)||feed<=0){document.getElementById("process-result").textContent="Enter a positive feed mass.";return}const out=feed*r.factor*eff;document.getElementById("process-result").innerHTML='<strong>Transformation stages</strong><ol>'+r.steps.map(s=>'<li>'+s+'</li>').join("")+'</ol><strong>Illustrative recovered output:</strong> '+out.toFixed(1)+' kg of '+r.unit+'.<br><span class="note">This is a deliberately simplified scenario estimate, not a measured industrial recovery rate.</span>'});
+</script>
+</body></html>
