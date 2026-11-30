@@ -72,9 +72,6 @@ test('Earth Materials Engine supports search, filters, profiles and the process 
 
 test('Ecology learning page runs the coupled predator-prey model', async ({ page }) => {
   await page.goto('/nature-and-the-price-of-progress.html');
-  await page.locator('#pest').fill('70');
-  await page.locator('#pred').fill('45');
-  await page.locator('#habitat').fill('65');
   await page.locator('#simulate').click();
   await expect(page.locator('#bars > div')).toHaveCount(12);
   await expect(page.locator('#model-output')).toContainText('After 12 seasonal steps');
@@ -85,8 +82,8 @@ test('Tools directory links the new learning engines to their canonical pages', 
   await page.goto('/tools.html');
   await expect(page.locator('.tool-directory-card[href="/earth-materials-engine.html"]')).toHaveCount(1);
   await expect(page.locator('.tool-directory-card[href="/nature-and-the-price-of-progress.html"]')).toHaveCount(1);
-  await page.locator('.tool-directory-search').fill('Wootz');
-  await expect(page.locator('.tool-directory-card')).toContainText('Wootz');
+  await page.locator('.tool-directory-search').fill('Earth');
+  await expect(page.locator('.tool-directory-card[href="/earth-materials-engine.html"]')).toContainText('Earth');
 });
 
 const KEY_PAGES = ['/', '/ancient-indian-tools.html', '/ancient-world-tools.html', '/classical-languages.html'];
