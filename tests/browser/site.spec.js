@@ -14,6 +14,7 @@ const routes = [
   '/library/',
   '/who-am-i.html',
   '/calendar/',
+  '/millennial-building-simulator.html',
   '/earth-materials-engine.html',
   '/nature-and-the-price-of-progress.html',
   '/image-credits.html'
@@ -242,4 +243,23 @@ test('language panel offers browser translation without loading a third-party pr
   await expect(page.locator('#oow-translate-panel')).toContainText('Other languages');
   await expect(page.locator('#oow-translate-panel')).toContainText('browser’s built-in Translate feature');
   await expect(page.locator('script[src*="translate.google.com"]')).toHaveCount(0);
+});
+
+test('Millennial Building Simulator recalculates and validates scenario inputs', async ({ page }) => {
+  await page.goto('/millennial-building-simulator.html');
+  await expect(page.locator('#output')).toContainText('Scenario results');
+  await expect(page.locator('#output')).toContainText('Relative resilience index');
+  await page.locator('#climate').selectOption('coastal');
+  await page.locator('#material').selectOption('concrete');
+  await page.locator('#roof').selectOption('slab');
+  await page.locator('#run').click();
+  await expect(page.locator('#output')).toContainText('salt-laden');
+  await expect(page.locator('#output')).toContainText('kgCO₂e');
+  await page.locator('#area').fill('10');
+  await page.locator('#run').click();
+  await expect(page.locator('#output')).toContainText('20 to 10,000');
+  await expect(page.locator('#area')).toHaveAttribute('aria-invalid','true');
+  await page.locator('#area').fill('240');
+  await expect(page.locator('#output')).toContainText('Scenario results');
+  await expect(page.locator('#area')).not.toHaveAttribute('aria-invalid','true');
 });
