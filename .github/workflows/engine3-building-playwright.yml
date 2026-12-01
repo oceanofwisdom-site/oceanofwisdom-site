@@ -2,7 +2,7 @@ name: Engine 3 isolated Playwright
 
 on:
   push:
-    branches: [feat/engine-3-millennial-building-simulator]
+    branches: [release/three-engines-clean-integration]
     paths:
       - 'millennial-building-simulator.html'
       - 'tests/browser/engine3-building.spec.js'
