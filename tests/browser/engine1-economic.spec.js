@@ -35,7 +35,7 @@ test.describe('Engine 1 — World Economic Power & Development Explorer', () => 
 
   test('historical period controls update the explanation and accessible state', async ({ page }) => {
     const periods = [
-      ['1500–1699', '1500–1699 · Oceanic trade and expanding global connections'],
+      ['1500–1699', '1500–1699 · Oceanic empires and shifting trade networks'],
       ['1700–1857', '1700–1857 · Industrialisation and the colonial transition'],
       ['1858–1947', '1858–1947 · High imperialism and uneven industrial growth'],
       ['1947–1990', '1947–1990 · Independence, reconstruction and competing development models'],
