@@ -1,0 +1,50 @@
+name: Engine 1 isolated Playwright
+
+on:
+  push:
+    branches: [feat/engine-1-world-economic-power]
+    paths:
+      - 'world-economic-power.html'
+      - 'tools.html'
+      - 'sitemap.xml'
+      - 'tests/browser/engine1-economic.spec.js'
+      - '.github/workflows/engine1-economic-playwright.yml'
+      - 'playwright.config.js'
+      - 'package.json'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: engine1-economic-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  engine1-economic:
+    name: Engine 1 economic explorer (six browser profiles)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install test dependencies
+        run: npm install
+      - name: Install Chromium and WebKit
+        run: npx playwright install --with-deps chromium webkit
+      - name: Run only Engine 1 economic explorer tests across all browser profiles
+        run: npx playwright test tests/browser/engine1-economic.spec.js --workers=2
+      - name: Upload Engine 1 Playwright diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: engine1-economic-playwright-report
+          path: |
+            playwright-report/
+            test-results/
+          if-no-files-found: ignore
+          retention-days: 14
