@@ -202,7 +202,9 @@
   }
 
   $('run').addEventListener('click',calculate);
-  ['type','climate','material','roof','horizon','maint','area'].forEach(id => $(id).addEventListener('change',calculate));
+  ['type','climate','material','roof','horizon','maint'].forEach(id => $(id).addEventListener('change',calculate));
+  // Revalidate and refresh immediately as the user edits the numeric floor-area field.
+  $('area').addEventListener('input',calculate);
   calculate();
 })();
 </script>
