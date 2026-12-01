@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a3339">
+<title>World Economic Power & Development Explorer | Ocean of Wisdom</title>
+<meta name="description" content="Explore the rise and transformation of economic power from 1100 to 2100, compare major economies, examine colonial extraction and model India's development pathways to 2047.">
+<link rel="canonical" href="https://www.oceanofwisdom.site/world-economic-power.html">
+<link rel="icon" href="/favicon.png">
+<link rel="stylesheet" href="/ocean-global.css">
+<script src="/ocean-global.js" defer></script>
+<style>
+#wep{max-width:1180px;margin:auto;padding:24px clamp(15px,3vw,34px) 72px;color:#e8edf5}
+#wep h1,#wep h2,#wep h3{color:#f0d58d}
+#wep h1{font-size:clamp(30px,5vw,48px);line-height:1.1;margin:12px 0}
+#wep h2{font-size:clamp(22px,3vw,29px)}
+#wep p{line-height:1.68}
+#wep .muted{color:#bfd0d9}
+#wep .eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6fe0d4;font-weight:700}
+#wep .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center;padding:22px 0 28px}
+#wep .hero-art{min-height:230px;border:1px solid #d8ad4360;border-radius:18px;background:radial-gradient(circle at 50% 45%,#386b70,#0b3038 70%);display:grid;place-items:center;padding:20px;text-align:center}
+#wep .hero-art strong{font-size:clamp(23px,4vw,38px);color:#f0d58d}
+#wep .panel{background:#0e3d45;border:1px solid #d8ad4340;border-radius:16px;padding:18px;margin:18px 0}
+#wep .periods,#wep .country-picks,#wep .tabs{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+#wep button,#wep select,#wep input{font:inherit}
+#wep button{background:#082e34;color:#e8edf5;border:1px solid #4b8b8b;border-radius:999px;padding:10px 14px;min-height:42px;cursor:pointer}
+#wep button[aria-pressed=true],#wep button.active{background:#d8ad43;color:#092f35;border-color:#d8ad43;font-weight:700}
+#wep button:focus-visible,#wep select:focus-visible,#wep input:focus-visible{outline:3px solid #6fe0d4;outline-offset:2px}
+#wep .period-copy{min-height:110px}
+#wep .two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#wep .metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
+#wep .metric{background:#082e34;border:1px solid #2b6670;border-radius:12px;padding:13px;min-width:0}
+#wep .metric small{display:block;color:#6fe0d4;font-size:11px;text-transform:uppercase;letter-spacing:.08em}
+#wep .metric strong{display:block;color:#fff0bd;font-size:20px;margin-top:5px}
+#wep label{display:grid;gap:6px;color:#d5e0e8;font-size:13px}
+#wep select,#wep input[type=number]{width:100%;min-height:44px;padding:10px 12px;border:1px solid #4b8b8b;border-radius:9px;background:#082e34;color:#fff;box-sizing:border-box}
+#wep .controls{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+#wep .chart-wrap{overflow:hidden;background:#082e34;border:1px solid #2b6670;border-radius:12px;padding:12px}
+#wep svg{display:block;width:100%;height:auto}
+#wep .status{padding:10px 12px;border-left:3px solid #6fe0d4;background:#082e34;border-radius:7px;color:#d5e0e8}
+#wep .source{font-size:12px;color:#b7c9d2;line-height:1.6}
+#wep .source a{color:#6fe0d4}
+#wep .scenario-result{font-size:clamp(22px,4vw,32px);color:#fff0bd;font-weight:700}
+#wep .warning{border-left-color:#d8ad43}
+#wep .country-list{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+#wep .country{background:#082e34;border:1px solid #2b6670;border-radius:12px;padding:12px}
+#wep .country h3{font-size:16px;margin:0 0 5px}
+#wep .hidden{display:none!important}
+@media(max-width:720px){#wep .hero,#wep .two-col{grid-template-columns:1fr}#wep .controls{grid-template-columns:1fr 1fr}#wep .country-list{grid-template-columns:1fr 1fr}}
+@media(max-width:440px){#wep .metrics{grid-template-columns:1fr}#wep .controls,#wep .country-list{grid-template-columns:1fr}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"World Economic Power & Development Explorer","url":"https://www.oceanofwisdom.site/world-economic-power.html","description":"Historical economic development, cross-country comparison and transparent scenario modelling from 1100 to 2100.","isPartOf":{"@type":"WebSite","name":"Ocean of Wisdom","url":"https://www.oceanofwisdom.site/"}}</script>
+</head>
+<body>
+<main id="wep">
+<nav aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/tools.html">Tools</a> › World Economic Power Explorer</nav>
+<section class="hero">
+<div>
+<div class="eyebrow">Engine 1 · Economic history · Development · Comparative data</div>
+<h1>World Economic Power & Development Explorer</h1>
+<p class="muted">Trace how production, trade, technology, institutions and empire reshaped economic power—from the medieval world to possible futures. Examine India's long economic history and explore development pathways towards 2047.</p>
+<p class="source">This explorer distinguishes historical estimates, modern observations and user-defined scenarios. A scenario is not a forecast.</p>
+</div>
+<div class="hero-art" role="img" aria-label="Conceptual illustration of connected world economies across historical eras"><strong>1100 — 2100</strong><span>Trade · Production · People · Power</span></div>
+</section>
+
+<section class="panel" aria-labelledby="timeline-title">
+<div class="eyebrow">01 · Historical timeline</div><h2 id="timeline-title">How economic power changed</h2>
+<p class="muted">Choose a period to explore its economic structure. Historical labels are period-aware; modern country names are used only as geographic references.</p>
+<div class="periods" id="periods" role="group" aria-label="Historical period">
+<button type="button" data-period="0" aria-pressed="true">1100–1499</button>
+<button type="button" data-period="1" aria-pressed="false">1500–1699</button>
+<button type="button" data-period="2" aria-pressed="false">1700–1857</button>
+<button type="button" data-period="3" aria-pressed="false">1858–1947</button>
+<button type="button" data-period="4" aria-pressed="false">1947–1990</button>
+<button type="button" data-period="5" aria-pressed="false">1991–2100</button>
+</div>
+<div class="period-copy" aria-live="polite">
+<h3 id="period-heading">1100–1499 · Interconnected pre-modern economies</h3>
+<p id="period-text">The Indian Ocean, overland Silk Roads and trans-Saharan routes linked regional production centres. South Asia and China contained major manufacturing, agricultural and commercial systems. Political authority was distributed among many states and empires; modern national borders did not exist.</p>
+<p class="source" id="period-caveat">Evidence is uneven. Do not read modern national GDP rankings back into this period; historical regions and political entities changed over time.</p>
+</div>
+</section>
+
+<section class="panel" aria-labelledby="compare-title">
+<div class="eyebrow">02 · Compare economies</div><h2 id="compare-title">Long-run GDP per person comparison</h2>
+<p class="muted">The Maddison Project Database provides reconstructed GDP-per-person estimates. Coverage is sparse before 1820 and differs by place and year. This chart uses GDP per person in constant 2011 international dollars—not total GDP, household income or wealth. Population and total-output comparisons require their own clearly matched series.</p>
+<div class="controls">
+<label for="compare-year">Reference year<select id="compare-year"><option>1820</option><option>1870</option><option>1913</option><option>1950</option><option>1973</option><option>1990</option><option>2000</option><option>2010</option><option selected>2018</option><option>2022</option></select></label>
+<label for="compare-metric">Measure<select id="compare-metric"><option value="gdppc">GDP per person (2011 int-$)</option><option value="population" disabled>Population (separate source not yet integrated)</option></select></label>
+<label for="compare-country">Highlight country<select id="compare-country"><option>India</option><option>China</option><option>Netherlands</option><option>United Kingdom</option><option>United States</option><option>Japan</option><option>South Korea</option></select></label>
+</div>
+<div class="chart-wrap"><svg id="comparison-chart" viewBox="0 0 720 300" role="img" aria-label="Country comparison chart"><text x="24" y="40" fill="#e8edf5">Loading historical dataset…</text></svg></div>
+<p id="data-status" class="status" aria-live="polite">Loading Maddison Project Database series…</p>
+<div class="country-list" id="country-summary"></div>
+<p class="source">Dataset: Maddison Project Database 2023, as distributed in the GDP per Capita over the Long Run dataset. The series is an estimate of real GDP per person and population; early historical estimates carry substantial uncertainty. <a href="https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2023" target="_blank" rel="noopener">Maddison Project release</a> · <a href="https://github.com/datasets/gdp-per-capita-long-run" target="_blank" rel="noopener">Dataset and methodology</a>.</p>
+</section>
+
+<section class="panel" aria-labelledby="india-title">
+<div class="eyebrow">03 · India 2047</div><h2 id="india-title">Explore development pathways to 2047</h2>
+<p class="muted">Set a starting GDP value and a constant annual real growth assumption to see the arithmetic outcome over a chosen period. This is a transparent compound-growth calculator, not an official projection or policy target.</p>
+<div class="controls">
+<label for="base-gdp">Starting GDP (₹ lakh crore)<input id="base-gdp" type="number" min="1" max="10000" step="1" value="300"></label>
+<label for="growth-rate">Assumed annual real growth (%)<input id="growth-rate" type="number" min="-5" max="20" step="0.1" value="6"></label>
+<label for="base-year">Starting year<input id="base-year" type="number" min="2020" max="2046" step="1" value="2025"></label>
+</div>
+<div class="metrics">
+<div class="metric"><small>Years modelled</small><strong id="years-out">22</strong></div>
+<div class="metric"><small>Illustrative 2047 GDP</small><strong id="gdp-out">₹1,078 lakh crore</strong></div>
+<div class="metric"><small>Implied total growth</small><strong id="growth-out">259%</strong></div>
+</div>
+<div class="chart-wrap"><svg id="scenario-chart" viewBox="0 0 720 220" role="img" aria-label="Illustrative India GDP scenario chart"></svg></div>
+<p class="status warning">Nominal versus real GDP, inflation, exchange rates, population growth, distribution, employment, productivity and environmental costs matter. This simplified model holds the selected real growth rate constant and must not be treated as a forecast.</p>
+</section>
+
+<section class="panel" aria-labelledby="case-title">
+<div class="eyebrow">04 · Comparative case studies</div><h2 id="case-title">Seven economies, different historical paths</h2>
+<div class="country-list">
+<article class="country"><h3>India / South Asia</h3><p class="muted">Long-distance trade, textiles, agriculture, regional states, colonial extraction and post-independence development.</p></article>
+<article class="country"><h3>China</h3><p class="muted">Imperial state systems, commercial and manufacturing centres, nineteenth-century disruption and modern industrial transformation.</p></article>
+<article class="country"><h3>Netherlands</h3><p class="muted">Maritime trade, finance, shipping and the Dutch Republic's early-modern commercial expansion.</p></article>
+<article class="country"><h3>Britain</h3><p class="muted">Industrialisation, global finance, empire and the transformation of production and trade.</p></article>
+<article class="country"><h3>United States</h3><p class="muted">Continental expansion, industrial scale, mass production, innovation and post-war economic influence.</p></article>
+<article class="country"><h3>Japan</h3><p class="muted">Meiji-era industrialisation, wartime destruction, post-war reconstruction and high-growth decades.</p></article>
+<article class="country"><h3>South Korea</h3><p class="muted">Land reform, export-oriented industrialisation, education, technology and rapid structural change.</p></article>
+</div>
+</section>
+
+<section class="panel" aria-labelledby="method-title">
+<div class="eyebrow">05 · Evidence and method</div><h2 id="method-title">What the numbers can—and cannot—tell us</h2>
+<ul class="muted">
+<li>GDP per person is not the same as total economic size, wealth, wages or wellbeing.</li>
+<li>Historical GDP estimates before 1820 are sparse, reconstructed and uncertain. Do not imply precision that the evidence cannot support.</li>
+<li>Colonial-era economic change must be examined with multiple kinds of evidence: fiscal records, trade, prices, wages, production, deindustrialisation debates and regional variation. A single GDP series cannot prove extraction by itself.</li>
+<li>Human development requires separate measures such as life expectancy, education and the Human Development Index; GDP growth alone is insufficient.</li>
+<li>Comparisons across historical political entities require careful boundaries and explicit notes; present-day country labels are geographic shorthand, not claims of continuous statehood.</li>
+</ul>
+<p class="source">Further data: <a href="https://hdr.undp.org/data-center/documentation-and-downloads" target="_blank" rel="noopener">UNDP Human Development Report data</a> · <a href="https://datahelpdesk.worldbank.org/knowledgebase/articles/889392" target="_blank" rel="noopener">World Bank Indicators API documentation</a>.</p>
+</section>
+</main>
+<script>
+(function(){
+'use strict';
+const periods=[
+{heading:'1100–1499 · Interconnected pre-modern economies',text:'The Indian Ocean, overland Silk Roads and trans-Saharan routes linked regional production centres. South Asia and China contained major manufacturing, agricultural and commercial systems. Political authority was distributed among many states and empires; modern national borders did not exist.',caveat:'Evidence is uneven. Do not read modern national GDP rankings back into this period; historical regions and political entities changed over time.'},
+{heading:'1500–1699 · Oceanic empires and shifting trade networks',text:'European maritime expansion altered the geography of long-distance trade. The Portuguese, Dutch and other European trading powers entered existing Asian commercial networks. Mughal South Asia and Ming–Qing China remained major economic regions; the Dutch Republic became a prominent maritime and financial centre.',caveat:'Trade control, state revenue and production are different measures of economic power. The presence of European companies did not mean that all Asian trade was under European control.'},
+{heading:'1700–1857 · Industrialisation and the colonial transition',text:'Britain industrialised, powered by changes in energy, mechanisation, finance, labour and empire. South Asia experienced expanding East India Company rule and major political-economic change. China faced growing external pressure while retaining a large agrarian and commercial economy.',caveat:'The causes and scale of deindustrialisation and colonial extraction are debated by historians. The engine will distinguish evidence, estimates and interpretations rather than reduce the period to one statistic.'},
+{heading:'1858–1947 · High imperialism and uneven industrial growth',text:'British Crown rule reshaped Indian fiscal, transport and trade institutions. Industrial growth accelerated in Britain, the United States, Germany and Japan, while colonial economies followed different trajectories. Global shocks included the First World War, the Great Depression and the Second World War.',caveat:'Colonial India was not a single uniform economy. Regional industry, agriculture, wages, public finance and living standards require separate treatment.'},
+{heading:'1947–1990 · Independence, reconstruction and competing development models',text:'India pursued planning, public investment and gradual liberalisation before the 1991 reforms. Japan rebuilt into a major industrial economy. South Korea moved from poverty towards export-led industrialisation. China began major reforms from 1978; the United States remained a leading economic and technological power.',caveat:'GDP growth alone does not capture distribution, poverty reduction, education, health or political conditions.'},
+{heading:'1991–2100 · Globalisation, digital transformation and possible futures',text:'India’s 1991 reforms expanded integration with the world economy. China became a major manufacturing and trading power; digital technology, services, supply chains, energy transitions and demographic change reshaped competition. The period after the latest observed data is scenario territory, not historical fact.',caveat:'The 2047 and 2100 views are conditional scenarios. Outcomes depend on productivity, education, infrastructure, institutions, inclusion, climate resilience and global conditions.'}
+];
+const periodsEl=document.getElementById('periods');
+periodsEl.addEventListener('click',e=>{const b=e.target.closest('button[data-period]');if(!b)return;const i=Number(b.dataset.period);periodsEl.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));document.getElementById('period-heading').textContent=periods[i].heading;document.getElementById('period-text').textContent=periods[i].text;document.getElementById('period-caveat').textContent=periods[i].caveat;});
+const countries=['India','China','Netherlands','United Kingdom','United States','Japan','South Korea'];
+const aliases={'United Kingdom':['United Kingdom','Britain','UK'],'United States':['United States','United States of America','USA'],'South Korea':['South Korea','Korea, South','Republic of Korea'],'India':['India'],'China':['China'],'Netherlands':['Netherlands','The Netherlands'],'Japan':['Japan']};
+let rows=[];
+const status=document.getElementById('data-status');
+const chart=document.getElementById('comparison-chart');
+function fmt(n,metric){if(!Number.isFinite(n))return '—';return metric==='population'?new Intl.NumberFormat('en',{notation:'compact',maximumFractionDigits:2}).format(n):new Intl.NumberFormat('en',{maximumFractionDigits:0}).format(n)+' int-$';}
+function renderCompare(){
+ const year=Number(document.getElementById('compare-year').value),metric=document.getElementById('compare-metric').value,highlight=document.getElementById('compare-country').value;
+ const values=countries.map(country=>{const opts=aliases[country];const r=rows.find(x=>opts.includes(x.country)&&Number(x.year)===year&&x[metric]!==''&&Number.isFinite(Number(x[metric])));return {country,value:r?Number(r[metric]):null};});
+ const valid=values.filter(x=>x.value!==null),max=Math.max(1,...valid.map(x=>x.value));let out='<line x1="180" y1="12" x2="180" y2="270" stroke="#6d8a90"/>';
+ values.forEach((v,i)=>{const y=26+i*35,w=v.value===null?0:(v.value/max)*470,active=v.country===highlight;out+='<text x="8" y="'+(y+14)+'" fill="'+(active?'#f0d58d':'#d5e0e8')+'" font-size="13">'+v.country+'</text>';out+='<rect x="180" y="'+y+'" width="'+w.toFixed(1)+'" height="21" rx="4" fill="'+(active?'#d8ad43':'#3c9291')+'"/>';out+='<text x="'+Math.min(660,190+w)+'" y="'+(y+15)+'" fill="#e8edf5" font-size="12">'+(v.value===null?'No estimate':fmt(v.value,metric))+'</text>';});
+ chart.innerHTML=out||'<text x="20" y="40" fill="#e8edf5">No observations for this selection.</text>';
+ const summary=document.getElementById('country-summary');summary.innerHTML='';values.forEach(v=>{const card=document.createElement('article');card.className='country';const h=document.createElement('h3');h.textContent=v.country;const p=document.createElement('p');p.className='muted';p.textContent=v.value===null?'No observation for '+year:fmt(v.value,metric)+(metric==='gdppc'?' per person':' people');card.append(h,p);summary.append(card);});
+ if(!valid.length)status.textContent='No observations for '+year+' in the selected series. Try a later year. Missing values are not zero.';
+ else status.textContent='Showing '+valid.length+' of 7 selected economies for '+year+'. Missing values indicate unavailable estimates, not zero economic activity.';
+}
+['compare-year','compare-metric','compare-country'].forEach(id=>document.getElementById(id).addEventListener('change',renderCompare));
+function loadCsv(){
+ status.textContent='Loading Maddison Project data…';
+ fetch('https://ourworldindata.org/grapher/gdp-per-capita-maddison-project-database.csv?v=1&csvType=full&useColumnShortNames=false')
+ .then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.text();})
+ .then(text=>{const lines=text.trim().split(/\r?\n/);const header=lines.shift().split(',');const countryIndex=header.findIndex(x=>/Entity|Country/.test(x));const codeIndex=header.findIndex(x=>/Code/.test(x));const yearIndex=header.findIndex(x=>/Year/.test(x));const valIndex=header.findIndex(x=>/GDP per capita/.test(x));if(countryIndex<0||yearIndex<0||valIndex<0)throw new Error('Unexpected dataset columns');rows=lines.map(line=>{const c=[];let q=false,v='';for(let i=0;i<line.length;i++){const ch=line[i];if(ch==='"'&&line[i+1]==='"'){v+='"';i++;}else if(ch==='"')q=!q;else if(ch===','&&!q){c.push(v);v='';}else v+=ch;}c.push(v);return {country:c[countryIndex],code:codeIndex>=0?c[codeIndex]:'',year:c[yearIndex],gdppc:c[valIndex],population:''};}).filter(x=>countries.some(n=>aliases[n].includes(x.country))); 
+ // Population is supplied by the companion Maddison series; do not fabricate it from GDP-per-person data.
+ document.getElementById('compare-metric').querySelector('option[value="population"]').disabled=true;
+ renderCompare();
+ status.textContent='GDP-per-person series loaded. Population comparison is disabled until its matching source series is integrated; no population values are inferred.';
+ })
+ .catch(()=>{status.textContent='Historical data could not be loaded. Check your connection and retry; the timeline and 2047 scenario calculator remain available.';chart.innerHTML='<text x="20" y="40" fill="#e8edf5">Dataset unavailable — retry when online.</text>';});
+}
+document.getElementById('compare-metric').addEventListener('change',renderCompare);
+const base=document.getElementById('base-gdp'),rate=document.getElementById('growth-rate'),start=document.getElementById('base-year');
+function scenario(){
+ const b=Number(base.value),r=Number(rate.value),y=Number(start.value),years=2047-y;
+ if(!Number.isFinite(b)||!Number.isFinite(r)||!Number.isFinite(y)||b<=0||r<-5||r>20||y<2020||y>2046){document.getElementById('gdp-out').textContent='Check inputs';return;}
+ const final=b*Math.pow(1+r/100,years),growth=(final/b-1)*100;
+ document.getElementById('years-out').textContent=String(years);
+ document.getElementById('gdp-out').textContent='₹'+final.toLocaleString('en-IN',{maximumFractionDigits:1})+' lakh crore';
+ document.getElementById('growth-out').textContent=growth.toFixed(1)+'%';
+ const svg=document.getElementById('scenario-chart'),pts=[];for(let i=0;i<=years;i++){const val=b*Math.pow(1+r/100,i);pts.push([38+i/Math.max(1,years)*640,180-(val/final)*145]);}
+ const path=pts.map((p,i)=>(i?'L':'M')+p[0].toFixed(1)+' '+p[1].toFixed(1)).join(' ');
+ svg.innerHTML='<line x1="38" y1="180" x2="680" y2="180" stroke="#6d8a90"/><path d="'+path+'" fill="none" stroke="#d8ad43" stroke-width="4"/><text x="38" y="207" fill="#d5e0e8" font-size="12">'+y+'</text><text x="680" y="207" text-anchor="end" fill="#d5e0e8" font-size="12">2047</text><text x="38" y="18" fill="#fff0bd" font-size="13">Illustrative constant-growth path</text>';
+}
+[base,rate,start].forEach(x=>x.addEventListener('input',scenario));
+scenario();loadCsv();
+})();
+</script>
+</body></html>
