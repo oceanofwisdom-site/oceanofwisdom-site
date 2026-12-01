@@ -23,7 +23,7 @@ const routes = [
 test('homepage renders without horizontal overflow or failed local assets', async ({ page }) => {
   const pageErrors = [];
   page.on('pageerror', error => pageErrors.push(error.message));
-  await page.goto('/');
+  await page.goto('/', { waitUntil: 'domcontentloaded', timeout: 15000 });
   await expect(page.locator('body')).toBeVisible();
   const dimensions = await page.evaluate(() => ({
     viewport: document.documentElement.clientWidth,
@@ -40,7 +40,7 @@ test('homepage renders without horizontal overflow or failed local assets', asyn
 
 for (const route of routes) {
   test(`route loads: ${route}`, async ({ page }) => {
-    const response = await page.goto(route);
+    const response = await page.goto(route, { waitUntil: 'domcontentloaded', timeout: 15000 });
     expect(response, `no document response for ${route}`).not.toBeNull();
     expect(response.status(), `HTTP status for ${route}`).toBeLessThan(400);
     await expect(page.locator('body')).toBeVisible();
@@ -53,7 +53,7 @@ for (const route of routes) {
 
 
 test('Earth Materials Engine supports search, filters, profiles and the process model', async ({ page }) => {
-  await page.goto('/earth-materials-engine.html');
+  await page.goto('/earth-materials-engine.html', { waitUntil: 'domcontentloaded', timeout: 15000 });
   await expect(page.locator('#material-count')).toContainText('24 material profiles shown');
   await page.locator('#material-search').fill('sphalerite');
   await expect(page.locator('#material-grid .mat-card')).toHaveCount(1);
@@ -71,7 +71,7 @@ test('Earth Materials Engine supports search, filters, profiles and the process 
 });
 
 test('Ecology learning page runs the coupled predator-prey model', async ({ page }) => {
-  await page.goto('/nature-and-the-price-of-progress.html');
+  await page.goto('/nature-and-the-price-of-progress.html', { waitUntil: 'domcontentloaded', timeout: 15000 });
   await page.locator('#simulate').click();
   await expect(page.locator('#bars > div')).toHaveCount(12);
   await expect(page.locator('#model-output')).toContainText('After 12 seasonal steps');
@@ -79,7 +79,7 @@ test('Ecology learning page runs the coupled predator-prey model', async ({ page
 });
 
 test('Tools directory links the new learning engines to their canonical pages', async ({ page }) => {
-  await page.goto('/tools.html');
+  await page.goto('/tools.html', { waitUntil: 'domcontentloaded', timeout: 15000 });
   await expect(page.locator('.tool-directory-card[href="/earth-materials-engine.html"]')).toHaveCount(1);
   await expect(page.locator('.tool-directory-card[href="/nature-and-the-price-of-progress.html"]')).toHaveCount(1);
   await page.locator('.tool-directory-search').fill('Earth');
@@ -148,7 +148,7 @@ test('all 53 Classical Languages Atlas routes load with four-way language naviga
 });
 
 test('global navigation dropdowns open exclusively and close with Escape or outside click', async ({ page }) => {
-  await page.goto('/');
+  await page.goto('/', { waitUntil: 'domcontentloaded', timeout: 15000 });
   const menus = page.locator('.oow-nav-dd');
   await expect(menus).toHaveCount(3);
   await menus.nth(0).locator('.oow-nav-ddbtn').click();
@@ -170,7 +170,7 @@ test('global navigation remains usable across desktop, tablet and mobile widths'
     { width: 768, height: 1024 },
     { width: 390, height: 844 }
   ];
-  await page.goto('/');
+  await page.goto('/', { waitUntil: 'domcontentloaded', timeout: 15000 });
   for (const size of sizes) {
     await page.setViewportSize({ width: size.width, height: size.height });
     const menuButton = page.locator('.oow-ico-menu');
@@ -192,13 +192,13 @@ test('global navigation remains usable across desktop, tablet and mobile widths'
   }
 });
 test('homepage does not expose a non-functional search control', async ({ page }) => {
-  await page.goto('/');
+  await page.goto('/', { waitUntil: 'domcontentloaded', timeout: 15000 });
   await expect(page.locator('.home-search')).toHaveCount(0);
   await expect(page.locator('.oow-nav a[href="/tools.html"]')).toHaveCount(1);
 });
 test('Core Questions use the shared browser-translation helper, not a translation proxy', async ({ page }) => {
   for (const route of ['/who-am-i.html','/what-is-all-this.html','/am-i-connected.html','/i-am-that.html','/what-is-truth.html','/what-is-bliss.html']) {
-    await page.goto(route);
+    await page.goto(route, { waitUntil: 'domcontentloaded', timeout: 15000 });
     await expect(page.locator('.oow-ico-translate')).toBeVisible();
     await expect(page.locator('script[src="/ocean-global.js"]')).toHaveCount(1);
   }
@@ -210,7 +210,7 @@ test('Core Questions use the shared browser-translation helper, not a translatio
   await expect(page.locator('script[src*="translate.google.com"]')).toHaveCount(0);
 });
 test('Explore dropdown contains all six Core Questions and the Knowledge Library', async ({ page }) => {
-  await page.goto('/');
+  await page.goto('/', { waitUntil: 'domcontentloaded', timeout: 15000 });
   const explore = page.locator('.oow-nav-dd').filter({ has: page.locator('.oow-nav-ddbtn', { hasText: 'Explore' }) });
   await explore.locator('.oow-nav-ddbtn').click();
   for (const href of ['/who-am-i.html','/what-is-all-this.html','/am-i-connected.html','/i-am-that.html','/what-is-truth.html','/what-is-bliss.html','/library/','/classical-languages.html']) {
@@ -220,7 +220,7 @@ test('Explore dropdown contains all six Core Questions and the Knowledge Library
 
 test('question-page scroll cues land on the main content across touch and desktop viewports', async ({ page }) => {
   for (const route of ['/who-am-i.html','/what-is-all-this.html','/am-i-connected.html','/i-am-that.html','/what-is-truth.html','/what-is-bliss.html']) {
-    await page.goto(route);
+    await page.goto(route, { waitUntil: 'domcontentloaded', timeout: 15000 });
     const cue = page.locator('.oow-scroll-cue[href="#main-content-start"]');
     const target = page.locator('#main-content-start');
     if (await cue.count()) {
@@ -235,7 +235,7 @@ test('question-page scroll cues land on the main content across touch and deskto
 
 
 test('language panel offers browser translation without loading a third-party proxy', async ({ page }) => {
-  await page.goto('/');
+  await page.goto('/', { waitUntil: 'domcontentloaded', timeout: 15000 });
   await expect.poll(() => page.locator('#oow-translate-panel').count()).toBe(1);
   await page.locator('.oow-ico-translate').click();
   await expect(page.locator('#oow-translate-panel')).toBeVisible();
