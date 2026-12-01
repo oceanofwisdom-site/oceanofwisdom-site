@@ -2,7 +2,7 @@ name: Engine 1 isolated Playwright
 
 on:
   push:
-    branches: [feat/engine-1-world-economic-power]
+    branches: [release/three-engines-clean-integration]
     paths:
       - 'world-economic-power.html'
       - 'tools.html'
