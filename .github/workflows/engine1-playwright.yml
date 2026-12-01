@@ -9,8 +9,6 @@ on:
       - '.github/workflows/engine1-playwright.yml'
       - 'playwright.config.js'
       - 'package.json'
-  push:
-    branches: [feat/engine-1-building-simulator-v2]
   workflow_dispatch:
 
 permissions:
