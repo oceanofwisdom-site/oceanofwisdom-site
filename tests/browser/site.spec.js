@@ -254,7 +254,7 @@ test('Millennial Building Simulator recalculates and validates scenario inputs',
   await page.locator('#roof').selectOption('slab');
   await page.locator('#run').click();
   await expect(page.locator('#output')).toContainText('salt-resistant');
-  await expect(page.locator('#output')).toContainText('kgCO₂e');
+  await expect(page.locator('#output')).toContainText('tCO₂e');
   await page.locator('#area').fill('10');
   await page.locator('#run').click();
   await expect(page.locator('#output')).toContainText('20 to 10,000');
