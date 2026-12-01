@@ -117,28 +117,93 @@
 </section>
 </main>
 <script>
-(function(){
-const $=id=>document.getElementById(id);
-const material={earth:{carbon:95,dur:9,care:1.05},stone:{carbon:125,dur:10,care:.82},brick:{carbon:190,dur:7,care:1.0},concrete:{carbon:330,dur:7,care:1.12},timber:{carbon:85,dur:7,care:1.15}};
-const climate={hotdry:{dur:1.0,care:1.0,advice:"Prioritise shade, dust-resistant openings, thermal mass and protected water storage."},humid:{dur:.82,care:1.35,advice:"Prioritise cross-ventilation, raised plinths, vapour-aware wall build-ups and rapid roof drainage."},temperate:{dur:1.08,care:.95,advice:"Use seasonal shading, controllable ventilation and robust rain detailing."},cold:{dur:.86,care:1.25,advice:"Detail insulation, vapour control, freeze–thaw resistance and safe snow / ice drainage."},coastal:{dur:.78,care:1.4,advice:"Specify salt-resistant materials, corrosion protection, washable surfaces and frequent inspection."}};
-const roof={tile:{dur:1.1,care:.9,carbon:55},vault:{dur:1.15,care:.85,carbon:90},slab:{dur:.88,care:1.25,carbon:115},green:{dur:1.05,care:1.3,carbon:135}};
-const maintenance={low:{dur:.72,care:1.45,label:"Reactive"},medium:{dur:1,care:1,label:"Planned"},high:{dur:1.18,care:.82,label:"Frequent"}};
-function calculate(){
-const area=Number($("area").value),horizon=Number($("horizon").value);
-if(!Number.isFinite(area)||area<20||area>10000){$("output").textContent="Enter a floor area between 20 and 10,000 m².";return}
-const m=material[$("material").value],c=climate[$("climate").value],r=roof[$("roof").value],mt=maintenance[$("maint").value],t=$("type").value;
-const typeFactor=t==="temple"?1.12:t==="community"?1.06:1;
-const score=Math.max(10,Math.min(100,Math.round((m.dur*c.dur*r.dur*mt.dur*typeFactor)*8.5)));
-const carbon=(area*(m.carbon+r.carbon)*typeFactor/1000);
-const repair=horizon/50*m.care*c.care*r.care*mt.care;
-const replacement=Math.max(0,Math.round((horizon/100)*(1.6/Math.max(.45,score/75))));
-const bandLow=carbon*.82,bandHigh=carbon*1.22;
-$("output").innerHTML='<strong>Scenario comparison</strong><div class="metrics"><div class="metric"><span>Relative durability index</span><strong>'+score+'/100</strong></div><div class="metric"><span>Indicative embodied carbon</span><strong>'+bandLow.toFixed(1)+'–'+bandHigh.toFixed(1)+' tCO₂e</strong></div><div class="metric"><span>Maintenance effort index</span><strong>'+repair.toFixed(1)+'</strong></div><div class="metric"><span>Potential major renewal cycles</span><strong>'+replacement+'</strong></div></div><p><strong>Climate response:</strong> '+c.advice+'</p><p><strong>Interpretation:</strong> '+(score>=75?"This combination scores relatively well within this simplified comparison; verify drainage, detailing and repair access.":score>=55?"This combination has trade-offs. Improve the weakest layer and plan inspection and repair from the outset.":"This combination signals elevated exposure or maintenance risk. Reconsider materials, roof strategy and site-water management.")+'</p><p class="note">Carbon range is a coarse screening estimate, not an environmental product declaration. Maintenance and renewal indices are comparative model outputs, not measured quantities or service-life forecasts.</p>';
-}
-$("run").addEventListener("click",calculate);
-["type","climate","material","roof","horizon","maint","area"].forEach(id=>$(id).addEventListener("change",calculate));
-calculate();
+(() => {
+  'use strict';
+  const $ = id => document.getElementById(id);
+  const model = {
+    materials: {
+      earth: {label:'Stabilised earth / rammed earth', carbon:95, durability:72, repair:1.05, moisture:'Needs a sound plinth, generous eaves and protection from persistent wetting.'},
+      stone: {label:'Locally quarried stone', carbon:125, durability:88, repair:.82, moisture:'Use compatible mortar, manage salts and avoid trapped moisture.'},
+      brick: {label:'Fired clay brick', carbon:190, durability:76, repair:1, moisture:'Detail joints, damp protection and rain exposure for the brick type.'},
+      concrete: {label:'Reinforced concrete', carbon:330, durability:78, repair:1.12, moisture:'Concrete quality, cover depth, cracking and corrosion control govern service life.'},
+      timber: {label:'Certified durable timber', carbon:85, durability:70, repair:1.15, moisture:'Keep timber dry, ventilated and inspectable; durability depends on species and treatment.'}
+    },
+    climates: {
+      hotdry: {label:'Hot and semi-arid', exposure:1, care:1, advice:'Prioritise shade, thermal mass, dust-resistant openings and protected water storage.'},
+      humid: {label:'Warm and humid', exposure:1.2, care:1.3, advice:'Prioritise cross-ventilation, raised plinths, vapour-aware wall assemblies and rapid roof drainage.'},
+      temperate: {label:'Temperate', exposure:.94, care:.95, advice:'Use seasonal shading, controllable ventilation and robust rain detailing.'},
+      cold: {label:'Cold with freeze–thaw', exposure:1.18, care:1.2, advice:'Detail insulation, vapour control, freeze–thaw-resistant materials and safe snow / ice drainage.'},
+      coastal: {label:'Coastal / salt-laden', exposure:1.28, care:1.35, advice:'Specify salt-resistant materials, corrosion protection, washable surfaces and frequent inspection.'}
+    },
+    roofs: {
+      tile: {label:'Repairable pitched tile roof', carbon:55, durability:86, repair:.9, advice:'Replaceable tiles and accessible drainage make localised repairs easier.'},
+      vault: {label:'Masonry vault / dome', carbon:90, durability:90, repair:.85, advice:'Thrust, foundations, waterproofing and skilled masonry detailing are critical.'},
+      slab: {label:'Concrete flat slab', carbon:115, durability:68, repair:1.25, advice:'Waterproofing, falls, outlets and membrane renewal need planned inspection.'},
+      green: {label:'Insulated green roof', carbon:135, durability:78, repair:1.3, advice:'Check waterproofing, root barriers, drainage layers, irrigation and safe access.'}
+    },
+    maintenance: {
+      low: {label:'Reactive repairs', factor:.78, burden:1.45},
+      medium: {label:'Planned periodic care', factor:1, burden:1},
+      high: {label:'Frequent inspection and care', factor:1.12, burden:.82}
+    }
+  };
+
+  const clamp = (n,min,max) => Math.max(min,Math.min(max,n));
+  const number = id => Number($(id).value);
+  const format = n => new Intl.NumberFormat('en-IN',{maximumFractionDigits:1}).format(n);
+  const setError = message => { $('output').textContent = message; };
+
+  function calculate() {
+    const area = number('area');
+    const horizon = number('horizon');
+    if (!Number.isFinite(area) || area < 20 || area > 10000) {
+      setError('Please enter a floor area from 20 to 10,000 m².');
+      $('area').setAttribute('aria-invalid','true');
+      return;
+    }
+    $('area').removeAttribute('aria-invalid');
+
+    const material = model.materials[$('material').value];
+    const climate = model.climates[$('climate').value];
+    const roof = model.roofs[$('roof').value];
+    const maintenance = model.maintenance[$('maint').value];
+    const type = $('type').value;
+    const typeFactor = type === 'temple' ? 1.08 : type === 'community' ? 1.04 : 1;
+
+    // Transparent screening indicators. They are not calibrated service-life predictions.
+    const durability = clamp(Math.round(
+      (material.durability * .48 + roof.durability * .32 + 20) /
+      (climate.exposure * (1 + (1-maintenance.factor)*.22) * typeFactor)
+    ),10,100);
+    const carbonIntensity = material.carbon + roof.carbon;
+    const embodiedCarbon = area * carbonIntensity / 1000;
+    const lowCarbon = embodiedCarbon * .8;
+    const highCarbon = embodiedCarbon * 1.25;
+    const exposureAdjustedCare = climate.care * material.repair * roof.repair * maintenance.burden;
+    const inspectionIndex = exposureAdjustedCare * (horizon / 50);
+    const renewalCycles = Math.max(0,Math.ceil(horizon / (35 + durability * .9)) - 1);
+    const scoreText = durability >= 75 ? 'Relatively resilient within this simplified comparison.' :
+      durability >= 55 ? 'Moderate screening result; improve the weakest design layer.' :
+      'Higher exposure or maintenance risk; reconsider materials, roof and site-water strategy.';
+
+    $('output').innerHTML =
+      '<strong>Scenario results</strong>' +
+      '<div class="metrics">' +
+      '<div class="metric"><span>Relative resilience index</span><strong>' + durability + '/100</strong></div>' +
+      '<div class="metric"><span>Indicative upfront embodied carbon</span><strong>' + format(lowCarbon) + '–' + format(highCarbon) + ' tCO₂e</strong></div>' +
+      '<div class="metric"><span>Inspection / care planning index</span><strong>' + format(inspectionIndex) + '</strong></div>' +
+      '<div class="metric"><span>Illustrative renewal planning intervals</span><strong>' + renewalCycles + '</strong></div>' +
+      '</div>' +
+      '<p><strong>Climate response:</strong> ' + climate.advice + '</p>' +
+      '<p><strong>Wall material:</strong> ' + material.moisture + '</p>' +
+      '<p><strong>Roof strategy:</strong> ' + roof.advice + '</p>' +
+      '<p><strong>Overall reading:</strong> ' + scoreText + '</p>' +
+      '<p class="note">Carbon factors are broad screening assumptions in kgCO₂e/m² for the selected wall and roof categories; they exclude site works, foundations, fit-out, transport variation, end-of-life and operational energy. The low–high band is an uncertainty allowance, not a confidence interval. The care index and renewal count are comparative prompts, not measured quantities or forecasts.</p>';
+  }
+
+  $('run').addEventListener('click',calculate);
+  ['type','climate','material','roof','horizon','maint','area'].forEach(id => $(id).addEventListener('change',calculate));
+  calculate();
 })();
 </script>
 </body>
-</html>
