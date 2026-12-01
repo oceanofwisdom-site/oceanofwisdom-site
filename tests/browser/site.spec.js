@@ -14,6 +14,7 @@ const routes = [
   '/library/',
   '/who-am-i.html',
   '/calendar/',
+  '/millennial-building-simulator.html',
   '/earth-materials-engine.html',
   '/nature-and-the-price-of-progress.html',
   '/image-credits.html'
@@ -125,7 +126,7 @@ const atlasRoutes = [
   ...['', '-hi', '-ta', '-es'].map(suffix => `/classical-languages/translator${suffix}.html`)
 ];
 
-test('all 56 Classical Languages Atlas routes load with four-way language navigation', async ({ page }) => {
+test('all 53 Classical Languages Atlas routes load with four-way language navigation', async ({ page }) => {
   test.setTimeout(180000);
   expect(atlasRoutes).toHaveLength(53);
   for (const route of atlasRoutes) {
