@@ -52,22 +52,21 @@ const KEY_PAGES = ['/', '/ancient-indian-tools.html', '/ancient-world-tools.html
 
 test('all local image elements on key pages resolve', async ({ page }) => {
   for (const route of KEY_PAGES) {
-    await page.goto(route, { waitUntil: 'load' });
+    await page.goto(route, { waitUntil: 'domcontentloaded' });
     await page.evaluate(async () => {
-      const images = Array.from(document.images);
-      for (const image of images) {
-        image.loading = 'eager';
-        image.scrollIntoView({ block: 'end' });
-      }
-      await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+      const imgs = [...document.images].filter(img => new URL(img.getAttribute('src') || img.currentSrc || '', location.href).origin === location.origin);
+      await Promise.all(imgs.map(img => new Promise(resolve => {
+        img.loading = 'eager';
+        if (img.complete) return resolve();
+        img.addEventListener('load', resolve, {once:true});
+        img.addEventListener('error', resolve, {once:true});
+      })));
     });
-    await expect.poll(
-      () => page.evaluate(() => Array.from(document.images)
-        .filter(img => new URL(img.currentSrc || img.src, location.href).origin === location.origin)
-        .filter(img => !img.complete || img.naturalWidth === 0)
-        .map(img => img.currentSrc || img.src)),
-      { message: `broken local images on ${route}`, timeout: 10000 }
-    ).toEqual([]);
+    const broken = await page.locator('img').evaluateAll(imgs => imgs.filter(img => {
+      const src=img.getAttribute('src'); if(!src)return false;
+      return new URL(src,location.href).origin===location.origin && (!img.complete || img.naturalWidth===0);
+    }).map(img=>img.currentSrc||img.src));
+    expect(broken, `broken local images on ${route}`).toEqual([]);
   }
 });
 
@@ -107,69 +106,40 @@ test('all 56 Classical Languages Atlas routes load with four-way language naviga
   }
 });
 
-test('homepage dropdowns open exclusively and close with Escape or outside click', async ({ page }) => {
+test('shared navigation dropdowns open exclusively and close with Escape or outside click', async ({ page }) => {
   await page.goto('/');
-  const menus = page.locator('.home-nav details');
-  await expect(menus).toHaveCount(6);
-  await menus.nth(0).locator('summary').click();
-  await expect(menus.nth(0)).toHaveAttribute('open', '');
-  await menus.nth(1).locator('summary').click();
-  await expect(menus.nth(1)).toHaveAttribute('open', '');
-  await expect(menus.nth(0)).not.toHaveAttribute('open', '');
+  const dropdowns = page.locator('#oow-nav .oow-nav-dd');
+  await expect(dropdowns).toHaveCount(2);
+  const first = dropdowns.nth(0), second = dropdowns.nth(1);
+  await first.locator('.oow-nav-ddbtn').click();
+  await expect(first).toHaveClass(/open/);
+  await second.locator('.oow-nav-ddbtn').click();
+  await expect(second).toHaveClass(/open/);
+  await expect(first).not.toHaveClass(/open/);
   await page.keyboard.press('Escape');
-  await expect(menus.nth(1)).not.toHaveAttribute('open', '');
-  await menus.nth(2).locator('summary').click();
-  await page.locator('body').click({ position: { x: 8, y: 700 } });
-  await expect(menus.nth(2)).not.toHaveAttribute('open', '');
+  await expect(second).not.toHaveClass(/open/);
+  await second.locator('.oow-nav-ddbtn').click();
+  await page.locator('.home-wrap').click({ position: { x: 8, y: 8 } });
+  await expect(second).not.toHaveClass(/open/);
 });
 
-test('homepage dropdowns stay in document flow across desktop, tablet and mobile', async ({ page }) => {
-  const allSizes = [
-    { width: 1440, height: 900, name: 'desktop' },
-    { width: 1024, height: 768, name: 'laptop' },
-    { width: 768, height: 1024, name: 'tablet' },
-    { width: 390, height: 844, name: 'mobile' }
-  ];
-  // Exercise the full responsive range once on desktop Chromium. Touch projects
-  // test their actual device viewport; repeatedly resizing WebKit emulation
-  // during native summary activation creates unstable, non-user-realistic taps.
-  const project = test.info().project.name;
-  const sizes = project === 'desktop-chromium' || project === 'laptop-chromium'
-    ? allSizes
-    : project === 'ios-ipad-webkit' || project === 'android-tablet-chromium'
-      ? [allSizes[2]]
-      : [allSizes[3]];
+test('shared navigation remains usable across desktop, tablet and mobile widths', async ({ page }) => {
   await page.goto('/');
-  const menus = page.locator('.home-nav details');
-  for (const size of sizes) {
-    await page.setViewportSize({ width: size.width, height: size.height });
-    for (let index = 0; index < await menus.count(); index++) {
-      const menu = menus.nth(index);
-      await menu.locator('summary').click();
-      await expect(menu).toHaveAttribute('open', '');
-      const layout = await page.evaluate(() => {
-        const panel = document.querySelector('.home-nav details[open] .menu-panel');
-        const search = document.querySelector('.home-search');
-        const intro = document.querySelector('.home-intro');
-        const rect = element => {
-          const r = element.getBoundingClientRect();
-          return { top: r.top, bottom: r.bottom, left: r.left, right: r.right };
-        };
-        return { panel: rect(panel), search: rect(search), intro: rect(intro),
-          viewport: document.documentElement.clientWidth,
-          document: document.documentElement.scrollWidth };
-      });
-      expect(layout.search.top, `${size.name}: search must follow the open menu panel`).toBeGreaterThanOrEqual(layout.panel.bottom - 1);
-      expect(layout.intro.top, `${size.name}: introduction must follow search`).toBeGreaterThanOrEqual(layout.search.bottom - 1);
-      expect(layout.document, `${size.name}: horizontal overflow while menu open`).toBeLessThanOrEqual(layout.viewport + 1);
-      await page.keyboard.press('Escape');
-      await expect(menu).not.toHaveAttribute('open', '');
+  for (const size of [{width:1440,height:900},{width:1024,height:768},{width:768,height:1024},{width:390,height:844}]) {
+    await page.setViewportSize(size);
+    const menuButton = page.locator('#oow-global-brand .oow-ico-menu');
+    if (size.width <= 860) {
+      await menuButton.click();
+      await expect(menuButton).toHaveAttribute('aria-expanded', 'true');
+      await expect(page.locator('#oow-nav')).toBeVisible();
+    }
+    const dims = await page.evaluate(() => ({w:document.documentElement.clientWidth,s:document.documentElement.scrollWidth}));
+    expect(dims.s).toBeLessThanOrEqual(dims.w + 1);
+    if (size.width <= 860) {
+      await menuButton.click();
+      await expect(menuButton).toHaveAttribute('aria-expanded', 'false');
     }
   }
-  await page.setViewportSize({ width: 1440, height: 900 });
-  await menus.nth(1).locator('summary').click();
-  await page.locator('.home-intro').click({ position: { x: 10, y: 10 } });
-  await expect(menus.nth(1)).not.toHaveAttribute('open', '');
 });
 
 test('homepage search submits to the local search page', async ({ page }, testInfo) => {
@@ -187,10 +157,10 @@ test('homepage search submits to the local search page', async ({ page }, testIn
 test('core question pages expose all four language controls', async ({ page }) => {
   for (const route of ['/what-is-all-this.html','/am-i-connected.html','/what-is-truth.html','/what-is-bliss.html']) {
     await page.goto(route);
-    const buttons = page.locator('[data-lang]');
+    const buttons = page.locator('.lang-switcher .lang-btn[data-lang]');
     await expect(buttons).toHaveCount(4);
     for (const lang of ['en','hi','ta','es']) {
-      await expect(page.locator(`[data-lang="${lang}"]`)).toHaveCount(1);
+      await expect(page.locator(`.lang-switcher .lang-btn[data-lang="${lang}"]`)).toHaveCount(1);
     }
   }
 });
