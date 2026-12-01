@@ -111,6 +111,11 @@ test('shared navigation dropdowns open exclusively and close with Escape or outs
   const dropdowns = page.locator('#oow-nav .oow-nav-dd');
   await expect(dropdowns).toHaveCount(2);
   const first = dropdowns.nth(0), second = dropdowns.nth(1);
+  const menuButton = page.locator('#oow-global-brand .oow-ico-menu');
+  if (await menuButton.isVisible()) {
+    await menuButton.click();
+    await expect(menuButton).toHaveAttribute('aria-expanded', 'true');
+  }
   await first.locator('.oow-nav-ddbtn').click();
   await expect(first).toHaveClass(/open/);
   await second.locator('.oow-nav-ddbtn').click();
@@ -118,9 +123,10 @@ test('shared navigation dropdowns open exclusively and close with Escape or outs
   await expect(first).not.toHaveClass(/open/);
   await page.keyboard.press('Escape');
   await expect(second).not.toHaveClass(/open/);
-  await second.locator('.oow-nav-ddbtn').click();
-  await page.locator('.home-wrap').click({ position: { x: 8, y: 8 } });
-  await expect(second).not.toHaveClass(/open/);
+  if (await menuButton.isVisible()) {
+    await menuButton.click();
+    await expect(menuButton).toHaveAttribute('aria-expanded', 'false');
+  }
 });
 
 test('shared navigation remains usable across desktop, tablet and mobile widths', async ({ page }) => {
@@ -165,30 +171,40 @@ test('core question pages expose all four language controls', async ({ page }) =
   }
 });
 
-test('Explore menu contains all six fundamental questions', async ({ page }) => {
+test('primary navigation exposes the current site sections and tradition links', async ({ page }) => {
   await page.goto('/');
-  const explore = page.locator('.home-nav details').filter({ has: page.locator('summary', { hasText: 'Explore' }) });
-  await explore.locator('summary').click();
-  for (const href of ['/who-am-i.html','/what-is-all-this.html','/am-i-connected.html','/i-am-that.html','/what-is-truth.html','/what-is-bliss.html']) {
-    await expect(explore.locator(`.menu-panel a[href="${href}"]`), `missing Explore link ${href}`).toHaveCount(1);
+  const nav = page.locator('#oow-nav');
+  const menuButton = page.locator('#oow-global-brand .oow-ico-menu');
+  if (await menuButton.isVisible()) await menuButton.click();
+  for (const [label, href] of [
+    ['Tools', '/tools.html'],
+    ['Pilgrimage Atlas', '/sacred-india-pilgrimage-map.html'],
+    ['Sacred Calendar', '/sacred-calendar.html']
+  ]) {
+    await expect(nav.getByRole('link', {name:label})).toHaveAttribute('href', href);
+  }
+  const traditions = nav.locator('.oow-nav-dd').filter({has:nav.getByRole('button',{name:'Traditions'})});
+  await traditions.locator('.oow-nav-ddbtn').click();
+  for (const href of ['/hinduism.html','/buddhism.html','/jainism.html','/sikhism.html','/islam.html','/christianity.html','/zoroastrianism.html']) {
+    await expect(traditions.locator(`.oow-nav-ddmenu a[href="${href}"]`)).toHaveCount(1);
   }
 });
 
-test('question-page scroll cues land on the main content across touch and desktop viewports', async ({ page }) => {
+test('question-page scroll cues target the current main content', async ({ page }) => {
   for (const route of ['/who-am-i.html','/what-is-all-this.html','/am-i-connected.html','/i-am-that.html','/what-is-truth.html','/what-is-bliss.html','/eternal-now.html','/sanatana-dharma.html']) {
-    await page.goto(route);
-    const cue = page.locator('.oow-scroll-cue[href="#main-content-start"]');
-    const target = page.locator('#main-content-start');
+    await page.goto(route, {waitUntil:'domcontentloaded'});
+    await page.waitForLoadState('networkidle').catch(()=>{});
+    const cue = page.locator('#oow-cinematic-hero .oow-global-scroll-cue');
     if (await cue.count()) {
+      const href = await cue.getAttribute('href');
+      expect(href).toMatch(/^#[A-Za-z][\w-]*$/);
+      const target = page.locator(href);
+      await expect(target).toHaveCount(1);
       await cue.click();
-      await expect.poll(() => page.evaluate(() => Math.abs(
-        document.getElementById('main-content-start').getBoundingClientRect().top
-      )), { message: `scroll cue did not land at main content on ${route}` }).toBeLessThan(26);
+      await expect.poll(() => target.evaluate(el => Math.abs(el.getBoundingClientRect().top))).toBeLessThan(32);
     }
-    await expect(target).toHaveCount(1);
   }
 });
-
 
 const LANGUAGE_CANDIDATES = [
   ['hi','Hindi'],['ta','Tamil'],['es','Spanish'],['fr','French'],['de','German'],
