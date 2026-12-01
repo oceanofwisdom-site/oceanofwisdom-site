@@ -24,7 +24,7 @@ body{background:var(--lang-bg);color:var(--lang-ink)}
 .lang-filter{display:grid;grid-template-columns:minmax(0,2fr) minmax(170px,1fr);gap:12px;margin:18px 0}
 .lang-filter input,.lang-filter select{width:100%;min-width:0;padding:12px;border-radius:10px;border:1px solid #6b9b9c;background:#09272d;color:#fff;font:inherit}
 .lang-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:14px}
-.lang-card{display:flex;flex-direction:column;min-width:0;padding:17px;border:1px solid #d8ad4355;border-radius:13px;background:linear-gradient(145deg,#10454c,#12363e);color:var(--lang-ink);text-decoration:none}
+.lang-card[hidden]{display:none!important}.lang-card{display:flex;flex-direction:column;min-width:0;padding:17px;border:1px solid #d8ad4355;border-radius:13px;background:linear-gradient(145deg,#10454c,#12363e);color:var(--lang-ink);text-decoration:none}
 .lang-card:hover,.lang-card:focus-visible{border-color:var(--lang-teal);outline:2px solid transparent;transform:translateY(-2px)}
 .lang-card h3{margin:5px 0;color:var(--lang-gold);font-size:1.13rem}
 .lang-script{min-height:64px;display:flex;align-items:center;overflow-wrap:anywhere;font-size:1.8rem;line-height:1.55;color:#fff0bd;font-family:serif}
@@ -65,7 +65,7 @@ body{background:var(--lang-bg);color:var(--lang-ink)}
 <a class="lang-card" href="/classical-languages/assamese.html" data-name="Assamese অসমীয়া" data-family="Indo-Aryan" data-script="Eastern Nagari Assamese"><div class="lang-script" lang="as">অসমীয়া</div><h3>Assamese</h3><div class="lang-meta">Indo-Aryan · Assamese / Eastern Nagari script</div><span class="open">Open Assamese profile →</span></a>
 <a class="lang-card" href="/classical-languages/bengali.html" data-name="Bengali বাংলা" data-family="Indo-Aryan" data-script="Bengali Eastern Nagari"><div class="lang-script" lang="bn">বাংলা</div><h3>Bengali</h3><div class="lang-meta">Indo-Aryan · Bengali / Eastern Nagari script</div><span class="open">Open Bengali profile →</span></a>
 <a class="lang-card" href="/classical-languages/pali.html" data-name="Pali pāḷi पालि" data-family="Middle Indo-Aryan" data-script="Multiple scripts"><div class="lang-script" lang="pi">पालि · pāḷi</div><h3>Pali</h3><div class="lang-meta">Middle Indo-Aryan · historically written in several scripts</div><span class="open">Open Pali profile →</span></a>
-<a class="lang-card" href="/classical-languages/prakrit.html" data-name="Prakrit प्राकृत" data-family="Middle Indo-Aryan" data-script="Multiple scripts"><div class="lang-script" lang="sa">प्राकृत</div><h3>Prakrit</h3><div class="lang-meta">Middle Indo-Aryan literary-language group · multiple scripts</div><span class="open">Open Prakrit profile →</span></a>
+<a class="lang-card" href="/classical-languages/prakrit.html" data-name="Prakrit प्राकृत" data-family="Middle Indo-Aryan" data-script="Multiple scripts"><div class="lang-script" lang="pra">प्राकृत</div><h3>Prakrit</h3><div class="lang-meta">Middle Indo-Aryan literary-language group · multiple scripts</div><span class="open">Open Prakrit profile →</span></a>
 </div>
 </section>
 <section class="lang-section" aria-labelledby="world-title">
