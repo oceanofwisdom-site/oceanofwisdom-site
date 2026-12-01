@@ -2,6 +2,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&family=Noto+Sans+Kannada:wght@400;500;600;700&family=Noto+Sans+Malayalam:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Sans+Oriya:wght@400;500;600;700&family=Noto+Sans+Gujarati:wght@400;500;600;700&family=Noto+Sans+Gurmukhi:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@400;500;600;700&family=Noto+Sans+Hebrew:wght@400;500;600;700&display=swap');
 :root{--oow-navy:#0a3339;--oow-gold:#d8ad43;--oow-cyan:#5fd3c8}
 html{background:var(--oow-navy)!important}
+/* Global box sizing and media containment: prevent padded legacy containers from exceeding mobile viewports. */
+*,*::before,*::after{box-sizing:border-box}
+img,video,iframe,svg{max-width:100%}
+
 body{background-color:var(--oow-navy);color-scheme:dark}
 body,body p,body li,body a,body button,body input,body textarea,body select,body label,body h1,body h2,body h3,body h4,body h5,body h6,body table,body td,body th{font-family:'Noto Sans','Noto Sans Devanagari','Noto Sans Tamil','Noto Sans Telugu','Noto Sans Kannada','Noto Sans Malayalam','Noto Sans Bengali','Noto Sans Oriya','Noto Sans Gujarati','Noto Sans Gurmukhi','Noto Sans Arabic','Noto Sans Hebrew',sans-serif!important}
 #oow-starfield{position:fixed!important;inset:0!important;width:100vw!important;height:100vh!important;z-index:0!important;pointer-events:none!important;opacity:.46!important}
@@ -253,8 +257,10 @@ html body{top:0!important}
 #oow-header-translate .oow-translate-panel{position:absolute;right:clamp(14px,4vw,42px);top:68px;width:min(94vw,600px);z-index:1002}
 @media(max-width:860px){
  .oow-ico-menu{display:inline-flex}
- .oow-nav{position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:2px;background:#072529;border-bottom:1px solid rgba(216,173,67,.32);padding:8px clamp(14px,4vw,24px) 16px;max-height:0;overflow:hidden;opacity:0;pointer-events:none;transition:max-height .28s ease,opacity .2s ease}
- .oow-nav-open .oow-nav{max-height:86vh;overflow:auto;opacity:1;pointer-events:auto}
+ .oow-nav{position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:2px;background:#072529;border-bottom:1px solid rgba(216,173,67,.32);padding:8px clamp(14px,4vw,24px) 16px;max-height:0;overflow:hidden;opacity:0;pointer-events:none;z-index:1002;transition:max-height .28s ease,opacity .2s ease}
+ .oow-nav-open .oow-nav{max-height:86vh;overflow:auto;opacity:1;pointer-events:auto;z-index:1002}
+ #oow-global-brand.oow-nav-open{overflow:visible}
+ #oow-global-brand.oow-nav-open .oow-brandbar{position:relative;z-index:1002}
  .oow-nav>a,.oow-nav-ddbtn{padding:14px 10px;font-size:16px;width:100%;justify-content:space-between;border-radius:8px}
  .oow-nav-dd{width:100%}
  .oow-nav-ddmenu{position:static;display:none;box-shadow:none;border:0;background:rgba(95,211,200,.07);min-width:0;margin:1px 0 6px;padding:4px 0 4px 10px}
