@@ -26,7 +26,7 @@ test.describe('Engine 1 — World Economic Power & Development Explorer', () => 
     page.on('pageerror', error => errors.push(error.message));
     await expect(page.getByRole('heading', { name: 'World Economic Power & Development Explorer' })).toBeVisible();
     await expect(page.getByRole('heading', { name: 'How economic power changed' })).toBeVisible();
-    await expect(page.getByRole('heading', { name: 'Long-run income and population comparison' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Long-run GDP per person comparison' })).toBeVisible();
     await expect(page.getByRole('heading', { name: 'Explore development pathways to 2047' })).toBeVisible();
     await expect(page.getByRole('heading', { name: 'Seven economies, different historical paths' })).toBeVisible();
     await expect(page.getByRole('heading', { name: 'What the numbers can—and cannot—tell us' })).toBeVisible();
