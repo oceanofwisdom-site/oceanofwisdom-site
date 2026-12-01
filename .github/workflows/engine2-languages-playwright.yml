@@ -2,7 +2,7 @@ name: Engine 2 isolated Playwright
 
 on:
   push:
-    branches: [feat/engine-2-world-languages-scripts]
+    branches: [release/three-engines-clean-integration]
     paths:
       - 'world-ancient-languages.html'
       - 'classical-languages.html'
