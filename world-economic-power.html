@@ -84,11 +84,11 @@
 </section>
 
 <section class="panel" aria-labelledby="compare-title">
-<div class="eyebrow">02 · Compare economies</div><h2 id="compare-title">Long-run income and population comparison</h2>
-<p class="muted">The Maddison Project Database provides reconstructed GDP-per-person and population series. Coverage is sparse before 1820 and differs by place and year. This chart uses GDP per person in constant 2011 international dollars—not total GDP, household income or wealth.</p>
+<div class="eyebrow">02 · Compare economies</div><h2 id="compare-title">Long-run GDP per person comparison</h2>
+<p class="muted">The Maddison Project Database provides reconstructed GDP-per-person estimates. Coverage is sparse before 1820 and differs by place and year. This chart uses GDP per person in constant 2011 international dollars—not total GDP, household income or wealth. Population and total-output comparisons require their own clearly matched series.</p>
 <div class="controls">
 <label for="compare-year">Reference year<select id="compare-year"><option>1820</option><option>1870</option><option>1913</option><option>1950</option><option>1973</option><option>1990</option><option>2000</option><option>2010</option><option selected>2018</option><option>2022</option></select></label>
-<label for="compare-metric">Measure<select id="compare-metric"><option value="gdppc">GDP per person (2011 int-$)</option><option value="population">Population (persons)</option></select></label>
+<label for="compare-metric">Measure<select id="compare-metric"><option value="gdppc">GDP per person (2011 int-$)</option><option value="population" disabled>Population (separate source not yet integrated)</option></select></label>
 <label for="compare-country">Highlight country<select id="compare-country"><option>India</option><option>China</option><option>Netherlands</option><option>United Kingdom</option><option>United States</option><option>Japan</option><option>South Korea</option></select></label>
 </div>
 <div class="chart-wrap"><svg id="comparison-chart" viewBox="0 0 720 300" role="img" aria-label="Country comparison chart"><text x="24" y="40" fill="#e8edf5">Loading historical dataset…</text></svg></div>
