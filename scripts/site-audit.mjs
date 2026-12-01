@@ -47,11 +47,14 @@ const htmlFiles=collectHtml();
 let localRefs=0, localImages=0;
 for(const file of htmlFiles) {
   const html=readFileSync(path.join(root,file),"utf8");
-  for(const m of html.matchAll(/\b(?:href|src)=["']([^"']+)["']/gi)) {
-    const target=localTarget(file,m[1]);
-    if(!target) continue;
-    localRefs++;
-    if(!existsRoute(target)) fail(file + ": broken local reference " + m[1] + " -> " + target);
+  // Parse attributes only inside HTML tags; ignore dynamic JS string fragments.
+  for(const tag of html.matchAll(/<(?:a|link|script|img|source|iframe|form)\\b[^>]*>/gi)) {
+    for(const m of tag[0].matchAll(/\\b(?:href|src|action)=["']([^"']+)["']/gi)) {
+      const target=localTarget(file,m[1]);
+      if(!target) continue;
+      localRefs++;
+      if(!existsRoute(target)) fail(file + ": broken local reference " + m[1] + " -> " + target);
+    }
   }
   for(const m of html.matchAll(/<img\b[^>]*\bsrc=["']([^"']+)["']/gi)) {
     const target=localTarget(file,m[1]);
@@ -66,6 +69,7 @@ if(!errors.length) pass("local links and images resolve ("+localRefs+" local lin
 // Do not require a self-canonical for noindex redirects or retired URL aliases.
 let redirects=0;
 for(const file of htmlFiles) {
+  if(file==="googlefc697bcb5c73cf72.html") continue; // Search Console token is not a content page.
   const html=readFileSync(path.join(root,file),"utf8");
   const robots=(html.match(/<meta\b[^>]*name=["']robots["'][^>]*content=["']([^"']*)["']/i)||[])[1]||"";
   const refresh=(html.match(/<meta\b[^>]*http-equiv=["']refresh["'][^>]*content=["']([^"']*)["']/i)||[])[1]||"";
