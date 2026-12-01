@@ -1,5 +1,9 @@
 name: Ocean of Wisdom browser tests
 
+concurrency:
+  group: ocean-of-wisdom-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 on:
   pull_request:
     branches: [main]
