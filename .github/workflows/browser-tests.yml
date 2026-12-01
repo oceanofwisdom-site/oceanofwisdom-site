@@ -6,7 +6,7 @@ concurrency:
 
 on:
   pull_request:
-    branches: [main, feat/seven-engines-homepage]
+    branches: [main]
   push:
     branches: [main, feat/seven-engines-homepage]
   workflow_dispatch:
