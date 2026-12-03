@@ -22,6 +22,8 @@ header.innerHTML=
    '<div class="oow-nav-ddmenu"><a href="/hinduism.html">Hinduism</a><a href="/buddhism.html">Buddhism</a><a href="/jainism.html">Jainism</a><a href="/sikhism.html">Sikhism</a><a href="/islam.html">Islam</a><a href="/christianity.html">Christianity</a><a href="/zoroastrianism.html">Zoroastrianism</a></div></div>'+
   '<div class="oow-nav-dd"><button type="button" class="oow-nav-ddbtn" aria-expanded="false">About</button>'+
    '<div class="oow-nav-ddmenu"><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/image-credits.html">Image Credits</a></div></div>'+
+  '<div class="oow-nav-dd"><button type="button" class="oow-nav-ddbtn" aria-expanded="false">Explore</button>'+
+   '<div class="oow-nav-ddmenu"><a href="/who-am-i.html">Who Am I?</a><a href="/what-is-all-this.html">What Is All This?</a><a href="/am-i-connected.html">Am I Connected?</a><a href="/i-am-that.html">Tat Tvam Asi — I Am That</a><a href="/what-is-truth.html">What Is Truth?</a><a href="/what-is-bliss.html">What Is Bliss?</a><a href="/library/">Global Knowledge Library</a><a href="/classical-languages.html">Classical Languages Atlas</a><a href="/earth-materials-engine.html">Earth’s Materials Engine</a><a href="/nature-and-the-price-of-progress.html">The Price of Progress</a></div></div>'+
  '</nav>'+
  '<div class="oow-ico-group">'+
   '<a class="oow-ico oow-ico-home" href="/" aria-label="Home" title="Home">'+ICON_HOME+'</a>'+
@@ -57,6 +59,16 @@ document.addEventListener('click',function(e){
   if(!header.contains(e.target)){
     setMenu(false);
     header.querySelectorAll('.oow-nav-dd.open').forEach(function(o){o.classList.remove('open');o.querySelector('.oow-nav-ddbtn').setAttribute('aria-expanded','false');});
+  }
+});
+document.addEventListener('keydown',function(e){
+  if(e.key==='Escape'){
+    setMenu(false);
+    header.querySelectorAll('.oow-nav-dd.open').forEach(function(o){o.classList.remove('open');o.querySelector('.oow-nav-ddbtn').setAttribute('aria-expanded','false');});
+    var languagePanel=document.getElementById('oow-translate-panel');
+    if(languagePanel)languagePanel.hidden=true;
+    var languageButton=header.querySelector('.oow-ico-translate');
+    if(languageButton)languageButton.setAttribute('aria-expanded','false');
   }
 });
 addEventListener('scroll',function(){header.classList.toggle('oow-scrolled',scrollY>8);},{passive:true});

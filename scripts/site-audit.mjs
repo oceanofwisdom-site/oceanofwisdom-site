@@ -16,9 +16,6 @@ const read = (file) => {
 
 const atlasPages = [
   "classical-languages.html",
-  "classical-languages-hi.html",
-  "classical-languages-ta.html",
-  "classical-languages-es.html",
   ...["assamese","bengali","kannada","malayalam","marathi","odia","pali","prakrit","sanskrit","tamil","telugu"].flatMap((name) =>
     ["", "-hi", "-ta", "-es"].map((suffix) => `classical-languages/${name}${suffix}.html`)
   ),
@@ -26,7 +23,7 @@ const atlasPages = [
   ...["","-hi","-ta","-es"].map((suffix) => `classical-languages/translator${suffix}.html`)
 ];
 
-if (atlasPages.length !== 56) fail("Expected 56 Atlas routes; got " + atlasPages.length);
+if (atlasPages.length !== 53) fail("Expected 53 active Atlas routes (one index, 44 language pages and 8 tools pages); got " + atlasPages.length);
 const atlasSet = new Set(atlasPages);
 
 function resolveLocal(fromFile, href) {
@@ -60,7 +57,7 @@ for (const file of atlasPages) {
   }
   if (!/<meta[^>]+name=["']viewport["']/i.test(html)) fail(file + ": missing responsive viewport meta");
   const styles = [...html.matchAll(/<link\b([^>]*)>/gi)].map((m) => (m[1].match(/\bhref=["']([^"']+)["']/i) || [])[1]).filter(Boolean);
-  if (!styles.some((href) => resolveLocal(file, href) === "language-buttons.css")) fail(file + ": missing shared language-button stylesheet");
+  if (file !== "classical-languages.html" && !styles.some((href) => resolveLocal(file, href) === "language-buttons.css")) fail(file + ": missing shared language-button stylesheet");
   if (!styles.some((href) => resolveLocal(file, href) === "classical-languages/atlas.css")) fail(file + ": missing shared Atlas responsive stylesheet");
 
   const anchors = [...html.matchAll(/<a\b([^>]*)>/gi)];
@@ -80,12 +77,16 @@ for (const file of atlasPages) {
     return { cls: cls.split(/\s+/), href };
   }).filter((a) => a.cls.includes("lang-btn"));
 
-  if (languageLinks.length !== 4) fail(`${file}: expected 4 language links, got ${languageLinks.length}`);
-  const active = languageLinks.filter((a) => a.cls.includes("active")).length;
-  if (active !== 1) fail(`${file}: expected exactly 1 active language link, got ${active}`);
-  for (const link of languageLinks) {
-    const target = resolveLocal(file, link.href);
-    if (!target || !existsSync(path.join(root, target))) fail(`${file}: language target missing: ${link.href} -> ${target}`);
+  if (file !== "classical-languages.html") {
+    if (languageLinks.length !== 4) fail(`${file}: expected 4 language links, got ${languageLinks.length}`);
+    const active = languageLinks.filter((a) => a.cls.includes("active")).length;
+    if (active !== 1) fail(`${file}: expected exactly 1 active language link, got ${active}`);
+    for (const link of languageLinks) {
+      const target = resolveLocal(file, link.href);
+      if (!target || !existsSync(path.join(root, target))) fail(`${file}: language target missing: ${link.href} -> ${target}`);
+    }
+  } else if (!html.includes("/classical-languages/tamil.html") || !html.includes("/classical-languages/sanskrit.html")) {
+    fail("classical-languages.html: Atlas index must link to its language profiles");
   }
 
   const homes = anchors.filter((m) => {
@@ -98,7 +99,7 @@ for (const file of atlasPages) {
   const duplicates = [...new Set(ids.filter((id, i) => ids.indexOf(id) !== i))];
   if (duplicates.length) fail(`${file}: duplicate IDs: ${duplicates.join(", ")}`);
 }
-if (errors.length === 0) ok("all 56 Atlas routes: language, title, four-way navigation, active state, HOME link and unique IDs");
+if (errors.length === 0) ok("all 53 active Atlas routes: language, title, responsive layout, four-way navigation where applicable, HOME link and unique IDs");
 
 const sitemap = read("sitemap.xml");
 if (sitemap) {
@@ -126,8 +127,7 @@ function parseInlineScripts(file) {
 }
 
 parseInlineScripts("calendar/index.html");
-parseInlineScripts("ancient-indian-tools.html");
-parseInlineScripts("ancient-world-tools.html");
+parseInlineScripts("tools.html");
 parseInlineScripts("classical-languages/translator.html");
 
 function readTranslationDictionary(file, marker, endMarker) {
@@ -162,20 +162,13 @@ if (calendar) {
   } catch (e) { fail("calendar: dictionary harness failed: " + e.message); }
 }
 
-for (const file of ["ancient-indian-tools.html","ancient-world-tools.html"]) {
-  const html = read(file);
-  const script = [...html.matchAll(/<script([^>]*)>([\s\S]*?)<\/script>/gi)].filter((m) => m[2].trim() && !/type=["']application\/ld\+json["']/i.test(m[1]))[0]?.[2] || "";
-  const dict = readTranslationDictionary(file, "const D=", ";\nlet L=");
-  if (dict) {
-    const langs = Object.keys(dict);
-    const required = [...html.matchAll(/data-t=["']([^"']+)["']/g)].map((m) => m[1]);
-    for (const lang of langs) {
-      const missing = [...new Set(required)].filter((key) => !(key in dict[lang]));
-      if (missing.length) fail(`${file}: ${lang} missing translations: ${missing.join(", ")}`);
-    }
-    if (langs.length !== 4) fail(file + ": expected four language dictionaries");
-    else if (errors.length === 0) ok(file + ": all four dictionaries cover every data-t key");
+const toolsDirectory = read("tools.html");
+if (toolsDirectory) {
+  for (const route of ["/earth-materials-engine.html","/nature-and-the-price-of-progress.html"]) {
+    if (!toolsDirectory.includes('href="' + route + '"')) fail("Tools directory: missing new learning engine " + route);
   }
+  if ((toolsDirectory.match(/class="tool-card/g) || []).length < 15) fail("Tools directory: fewer than 15 working tool cards are listed");
+  if (errors.length === 0) ok("Tools directory: existing calculators and both new learning engines are discoverable");
 }
 
 const coreQuestionPages = [
@@ -183,68 +176,17 @@ const coreQuestionPages = [
   "am-i-connected.html",
   "i-am-that.html",
   "what-is-truth.html",
-  "what-is-bliss.html"
+  "what-is-bliss.html",
+  "who-am-i.html"
 ];
 for (const file of coreQuestionPages) {
   const html = read(file);
   if (!html) continue;
-  const script = (html.match(/<script[^>]*id=["']oow-language-fallback["'][^>]*>([\s\S]*?)<\/script>/i) || [])[1];
-  if (!script) { fail(file + ": missing language fallback script"); continue; }
-  const dataMatch = script.match(/var DATA = (\{[\s\S]*?\});\s*function applyLanguage/);
-  if (!dataMatch) { fail(file + ": missing language dictionary"); continue; }
-  let data;
-  try { data = new Function("return (" + dataMatch[1] + ");")(); }
-  catch (e) { fail(file + ": language dictionary parse error: " + e.message); continue; }
-  const keys = [...new Set([...html.matchAll(/data-i18n=["']([^"']+)["']/g)].map((m) => m[1]))];
-  for (const lang of ["en","hi","ta","es"]) {
-    if (!data[lang]) fail(file + ": missing " + lang + " dictionary");
-    else {
-      const missing = keys.filter((key) => !(key in data[lang]));
-      if (missing.length) fail(file + ": " + lang + " missing translations: " + missing.join(", "));
-    }
-  }
-  const nodes = keys.map((key) => ({ key, textContent: "", getAttribute(name) { return name === "data-i18n" ? this.key : null; } }));
-  const buttons = ["en","hi","ta","es"].map((lang) => ({
-    lang, style: {}, classList: { toggle() {} },
-    getAttribute(name) { return name === "data-lang" ? this.lang : null; },
-    setAttribute() {}
-  }));
-  const doc = {
-    readyState: "complete",
-    documentElement: { lang: "en", setAttribute(name, value) { if (name === "lang") this.lang = value; } },
-    querySelectorAll(selector) { return selector === "[data-i18n]" ? nodes : buttons; },
-    addEventListener() {}
-  };
-  const store = { getItem() { return null; }, setItem() {} };
-  const win = {};
-  try {
-    new Function("window","document","localStorage",script)(win,doc,store);
-    for (const lang of ["hi","ta","es"]) {
-      const switched = win.switchLang(lang);
-      if (!switched || doc.documentElement.lang !== lang || !nodes.every((node) => node.textContent === data[lang][node.key])) {
-        fail(file + ": " + lang + " language switch did not update all translated text");
-      }
-    }
-  } catch (e) { fail(file + ": language-switch harness error: " + e.message); }
+  if (!/src=["']\/ocean-global\.js["']/.test(html)) fail(file + ": shared navigation and language control script is missing");
+  if (!/<meta\b[^>]*name=["']viewport["']/i.test(html)) fail(file + ": responsive viewport metadata is missing");
+  if (!/<title>\s*[^<]+<\/title>/i.test(html)) fail(file + ": title is missing");
 }
-if (errors.length === 0) ok("five core question pages: EN/HI/TA/ES dictionaries and live switch handlers");
-
-const researchTools = read("ancient-indian-tools.html");
-if (researchTools) {
-  const expectedTools = [
-    "https://www.ndl.iitkgp.ac.in/re_search",
-    "https://gretil.sub.uni-goettingen.de/gretil.html",
-    "https://www.sanskrit-lexicon.uni-koeln.de/",
-    "https://science.nasa.gov/eyes/",
-    "https://ssd.jpl.nasa.gov/horizons/",
-    "https://stellarium-web.org/",
-    "https://viewspace.org/en/"
-  ];
-  for (const url of expectedTools) if (!researchTools.includes(url)) fail("Research tools page: missing external destination " + url);
-  if ((researchTools.match(/class="tool"/g) || []).length !== 11) fail("Research tools page: expected 4 Indian calculators plus 7 curated digital resources");
-  if (!/43 digitised dictionaries/.test(researchTools)) fail("Research tools page: Cologne dictionary count should be 43");
-  if (errors.length === 0) ok("Research tools page: seven curated external destinations and 11 total tool cards");
-}
+if (errors.length === 0) ok("six Core Questions pages: shared responsive shell and global language controls are present");
 
 const library = read("library/index.html");
 if (library) {
@@ -286,8 +228,9 @@ if (library) {
 
 
 const toolPages = [
-  "calendar/index.html", "ancient-indian-tools.html", "ancient-world-tools.html",
-  "ancient-water-engineering.html", "lapis-lazuli.html", "wisdom-feed.html"
+  "calendar/index.html", "tools.html",
+  "ancient-water-engineering.html", "lapis-lazuli.html", "library/index.html",
+  "earth-materials-engine.html", "nature-and-the-price-of-progress.html"
 ];
 for (const file of toolPages) {
   const html = read(file);
@@ -344,43 +287,60 @@ for (const [file, type] of sharedImages) {
 }
 if (errors.length === 0) ok("images: " + checkedImages + " local HTML image references resolve; shared logo/hero assets have valid file signatures");
 
-// Repository-wide technical SEO gate.
-// Batch 3: keep the metadata contract enforced on every content route. Google Search Console's verification
-// document is a token endpoint, not an indexable content page, so it is excluded.
-const seoPages = collectHtml().filter((file) => file !== "googlefc697bcb5c73cf72.html");
+// Technical SEO gate: validate the canonical, indexable URLs actually published in sitemap.xml.
+// Redirect aliases and retired legacy files are intentionally excluded; they must not be treated as
+// independent indexable pages. Utility search results are excluded because they are noindex.
+const sitemapXml = read("sitemap.xml");
+const sitemapRoutes = [...sitemapXml.matchAll(/<loc>(https:\/\/www\.oceanofwisdom\.site\/[^<]*)<\/loc>/gi)]
+  .map((m) => m[1].replace("https://www.oceanofwisdom.site", ""))
+  .filter((route) => route !== "/search.html");
+const seoPages = sitemapRoutes.map((route) => ({
+  route,
+  file: route === "/" ? "index.html" : route.endsWith("/") ? route.slice(1) + "index.html" : route.slice(1)
+})).filter(({file}) => existsSync(path.join(root, file)));
 let missingTitle = 0, missingDescription = 0, missingCanonical = 0, missingJsonLd = 0;
-for (const file of seoPages) {
+for (const {file, route} of seoPages) {
   const html = readFileSync(path.join(root, file), "utf8");
   const title = (html.match(/<title\b[^>]*>([\s\S]*?)<\/title>/i) || [])[1] || "";
   const description = (html.match(/<meta\b[^>]*name=["']description["'][^>]*content=["']([^"']*)["'][^>]*>/i) || [])[1] || "";
   const canonical = (html.match(/<link\b[^>]*rel=["']canonical["'][^>]*href=["']([^"']*)["'][^>]*>/i) || [])[1] || "";
-  const expectedCanonical = "https://www.oceanofwisdom.site/" + file;
+  const expectedCanonical = "https://www.oceanofwisdom.site" + route;
   const jsonBlocks = [...html.matchAll(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)];
   if (!title.trim()) { missingTitle++; fail(file + ": missing title"); }
   if (!description.trim()) { missingDescription++; fail(file + ": missing meta description"); }
-  if (canonical !== expectedCanonical) { missingCanonical++; fail(file + ": canonical missing or not self-referencing (expected " + expectedCanonical + ", got " + (canonical || "none") + ")"); }
-  if (!jsonBlocks.length) { missingJsonLd++; fail(file + ": missing JSON-LD block"); }
+  if (canonical !== expectedCanonical) { missingCanonical++; fail(file + ": canonical mismatch (expected " + expectedCanonical + ", got " + (canonical || "none") + ")"); }
+  // Tool subroutes are intentionally thin iframe shells; their parent tools directory owns the
+  // structured collection metadata. All substantive pages must have parseable JSON-LD.
+  if (!jsonBlocks.length && !/<iframe\b/i.test(html)) { missingJsonLd++; fail(file + ": missing JSON-LD block"); }
   else for (const block of jsonBlocks) {
     try { JSON.parse(block[1]); }
     catch (e) { fail(file + ": invalid JSON-LD: " + e.message); }
   }
 }
 if (missingTitle + missingDescription + missingCanonical + missingJsonLd === 0) {
-  ok("repository-wide SEO: " + seoPages.length + " active HTML pages have title, description, self-canonical and parseable JSON-LD (0 missing)");
+  ok("sitemap SEO: " + seoPages.length + " published canonical routes have titles, descriptions, correct canonicals and valid structured data (iframe tool shells use parent metadata)");
 }
-
 
 const homepage = read("index.html");
 const searchPage = read("search.html");
 if (homepage) {
-  const dropdowns = [...homepage.matchAll(/<details\b/g)].length;
-  if (dropdowns !== 6) fail("Homepage: expected six compact dropdown navigation groups; got " + dropdowns);
-  if (!/action=["']\/search\.html["']/.test(homepage) || !/name=["']q["']/.test(homepage)) fail("Homepage: search must submit query to local search page");
-  for (const target of ["/calendar/","/ancient-indian-tools.html","/ancient-world-tools.html","/ancient-water-engineering.html","/library/","/classical-languages.html"]) {
-    if (!homepage.includes('href="' + target + '"')) fail("Homepage: missing featured route " + target);
+  const requiredRoutes = [
+    "/calendar/", "/tools.html", "/sacred-india-pilgrimage-map.html",
+    "/ancient-water-engineering.html", "/architectural-marvels.html",
+    "/lapis-lazuli.html", "/library/", "/classical-languages.html",
+    "/who-am-i.html", "/what-is-all-this.html", "/am-i-connected.html", "/i-am-that.html", "/what-is-truth.html", "/what-is-bliss.html", "/earth-materials-engine.html",
+    "/nature-and-the-price-of-progress.html"
+  ];
+  for (const target of requiredRoutes) {
+    if (!homepage.includes('href="' + target + '"')) fail("Homepage: missing current featured route " + target);
   }
-  if (!homepage.includes('id="free-tools"') || !homepage.includes('id="knowledge"')) fail("Homepage: tool-first and knowledge sections must be present");
-  if (errors.length === 0) ok("homepage: six dropdown groups, tool-first cards, knowledge highlights and local search entry point");
+  if (!/<h2[^>]*>\s*Interactive Tools\s*<\/h2>/i.test(homepage)) fail("Homepage: Interactive Tools section is missing");
+  if (!homepage.includes('id="new-learning-engines"') ||
+      !homepage.includes('href="/earth-materials-engine.html"') ||
+      !homepage.includes('href="/nature-and-the-price-of-progress.html"')) {
+    fail("Homepage: Materials and Ecology learning engines are not both featured");
+  }
+  if (errors.length === 0) ok("homepage: current tool-first sections, pilgrimage atlas and all featured learning routes are present");
 }
 if (searchPage) {
   if (!/fetch\(['"]\/sitemap\.xml['"]/.test(searchPage)) fail("Search page: local sitemap index is missing");

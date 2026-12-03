@@ -1,10 +1,14 @@
 name: Ocean of Wisdom site audit
 
+concurrency:
+  group: ocean-of-wisdom-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 on:
   pull_request:
     branches: [main]
   push:
-    branches: [main, bharata-bhasha-atlas-nov-2026]
+    branches: [main, bharata-bhasha-atlas-nov-2026, feat/seven-engines-homepage]
   workflow_dispatch:
 
 permissions:
