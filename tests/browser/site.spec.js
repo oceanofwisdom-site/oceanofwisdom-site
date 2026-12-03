@@ -98,8 +98,13 @@ test('all 56 Classical Languages Atlas routes load with four-way language naviga
     expect(response, `no response for Atlas route ${route}`).not.toBeNull();
     expect(response.status(), `HTTP status for Atlas route ${route}`).toBeLessThan(400);
     await expect(page.locator('body')).toBeVisible();
-    await expect(page.locator('a.lang-btn')).toHaveCount(4);
-    await expect(page.locator('a.lang-btn.active')).toHaveCount(1);
+    const isBhashaTranslator = route.startsWith('/classical-languages/translator');
+    if (isBhashaTranslator) {
+      await expect(page.locator('nav.lang-switcher')).toHaveCount(0);
+    } else {
+      await expect(page.locator('a.lang-btn')).toHaveCount(4);
+      await expect(page.locator('a.lang-btn.active')).toHaveCount(1);
+    }
     await expect(page.locator('a.home')).toHaveCount(1);
     const lang = await page.locator('html').getAttribute('lang');
     expect(lang, `missing document language on ${route}`).toBeTruthy();
