@@ -1,0 +1,114 @@
+name: Three-engine release validation
+
+on:
+  push:
+    branches: [release/three-engines-clean-integration]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: three-engine-release-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  engine-1:
+    name: Engine 1 isolated Playwright
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install
+      - run: npx playwright install --with-deps chromium webkit
+      - run: npx playwright test tests/browser/engine1-economic.spec.js --workers=2
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: engine1-integration-playwright
+          path: |
+            playwright-report/
+            test-results/
+          if-no-files-found: ignore
+          retention-days: 14
+
+  engine-2:
+    name: Engine 2 isolated Playwright
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install
+      - run: npx playwright install --with-deps chromium webkit
+      - run: npx playwright test tests/browser/engine2-languages.spec.js --workers=2
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: engine2-integration-playwright
+          path: |
+            playwright-report/
+            test-results/
+          if-no-files-found: ignore
+          retention-days: 14
+
+  engine-3:
+    name: Engine 3 isolated Playwright
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install
+      - run: npx playwright install --with-deps chromium webkit
+      - run: npx playwright test tests/browser/engine3-building.spec.js --workers=2
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: engine3-integration-playwright
+          path: |
+            playwright-report/
+            test-results/
+          if-no-files-found: ignore
+          retention-days: 14
+
+  full-regression:
+    name: Full website Playwright regression
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install
+      - run: npx playwright install --with-deps chromium webkit
+      - run: npm run test:browser
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: full-site-integration-playwright
+          path: |
+            playwright-report/
+            test-results/
+          if-no-files-found: ignore
+          retention-days: 14
+
+  site-audit:
+    name: Existing Atlas, tools and Knowledge Library audit
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/site-audit.mjs

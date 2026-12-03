@@ -1,0 +1,50 @@
+name: Engine 2 isolated Playwright
+
+on:
+  push:
+    branches: [release/three-engines-clean-integration]
+    paths:
+      - 'world-ancient-languages.html'
+      - 'classical-languages.html'
+      - 'classical-languages/**'
+      - 'tests/browser/engine2-languages.spec.js'
+      - '.github/workflows/engine2-languages-playwright.yml'
+      - 'playwright.config.js'
+      - 'package.json'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: engine2-languages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  engine2-languages:
+    name: Engine 2 language explorer (six browser profiles)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install test dependencies
+        run: npm install
+      - name: Install Chromium and WebKit
+        run: npx playwright install --with-deps chromium webkit
+      - name: Run only Engine 2 language explorer tests across all browser profiles
+        run: npx playwright test tests/browser/engine2-languages.spec.js --workers=2
+      - name: Upload Engine 2 Playwright diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: engine2-languages-playwright-report
+          path: |
+            playwright-report/
+            test-results/
+          if-no-files-found: ignore
+          retention-days: 14

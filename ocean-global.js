@@ -59,6 +59,16 @@ document.addEventListener('click',function(e){
     header.querySelectorAll('.oow-nav-dd.open').forEach(function(o){o.classList.remove('open');o.querySelector('.oow-nav-ddbtn').setAttribute('aria-expanded','false');});
   }
 });
+document.addEventListener('keydown',function(e){
+  if(e.key==='Escape'){
+    setMenu(false);
+    header.querySelectorAll('.oow-nav-dd.open').forEach(function(o){
+      o.classList.remove('open');
+      o.querySelector('.oow-nav-ddbtn').setAttribute('aria-expanded','false');
+    });
+    header.querySelector('.oow-ico-translate').setAttribute('aria-expanded','false');
+  }
+});
 addEventListener('scroll',function(){header.classList.toggle('oow-scrolled',scrollY>8);},{passive:true});
 
 /* ---- Cinematic hero ---- */

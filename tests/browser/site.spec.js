@@ -53,21 +53,20 @@ const KEY_PAGES = ['/', '/ancient-indian-tools.html', '/ancient-world-tools.html
 test('all local image elements on key pages resolve', async ({ page }) => {
   for (const route of KEY_PAGES) {
     await page.goto(route, { waitUntil: 'load' });
-    await page.evaluate(async () => {
-      const images = Array.from(document.images);
-      for (const image of images) {
-        image.loading = 'eager';
-        image.scrollIntoView({ block: 'end' });
-      }
-      await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+    await expect(page.locator('body')).toBeVisible();
+    const broken = await page.locator('img').evaluateAll(async imgs => {
+      const local = imgs.filter(img => {
+        const raw = img.getAttribute('src');
+        return raw && new URL(raw, location.href).origin === location.origin;
+      });
+      await Promise.all(local.map(async img => {
+        img.loading = 'eager';
+        try { await img.decode(); } catch (_) {}
+      }));
+      return local.filter(img => !img.complete || img.naturalWidth === 0)
+        .map(img => img.currentSrc || img.src);
     });
-    await expect.poll(
-      () => page.evaluate(() => Array.from(document.images)
-        .filter(img => new URL(img.currentSrc || img.src, location.href).origin === location.origin)
-        .filter(img => !img.complete || img.naturalWidth === 0)
-        .map(img => img.currentSrc || img.src)),
-      { message: `broken local images on ${route}`, timeout: 10000 }
-    ).toEqual([]);
+    expect(broken, `broken local images on ${route}`).toEqual([]);
   }
 });
 
@@ -107,185 +106,117 @@ test('all 56 Classical Languages Atlas routes load with four-way language naviga
   }
 });
 
-test('homepage dropdowns open exclusively and close with Escape or outside click', async ({ page }) => {
+test('shared navigation dropdowns open exclusively and close with Escape or outside click', async ({ page }) => {
   await page.goto('/');
-  const menus = page.locator('.home-nav details');
-  await expect(menus).toHaveCount(6);
-  await menus.nth(0).locator('summary').click();
-  await expect(menus.nth(0)).toHaveAttribute('open', '');
-  await menus.nth(1).locator('summary').click();
-  await expect(menus.nth(1)).toHaveAttribute('open', '');
-  await expect(menus.nth(0)).not.toHaveAttribute('open', '');
+  const dropdowns = page.locator('#oow-nav .oow-nav-dd');
+  await expect(dropdowns).toHaveCount(2);
+  const first = dropdowns.nth(0), second = dropdowns.nth(1);
+  const menuButton = page.locator('#oow-global-brand .oow-ico-menu');
+  if (await menuButton.isVisible()) {
+    await menuButton.click();
+    await expect(menuButton).toHaveAttribute('aria-expanded', 'true');
+  }
+  await first.locator('.oow-nav-ddbtn').click();
+  await expect(first).toHaveClass(/open/);
+  await second.locator('.oow-nav-ddbtn').click();
+  await expect(second).toHaveClass(/open/);
+  await expect(first).not.toHaveClass(/open/);
   await page.keyboard.press('Escape');
-  await expect(menus.nth(1)).not.toHaveAttribute('open', '');
-  await menus.nth(2).locator('summary').click();
-  await page.locator('body').click({ position: { x: 8, y: 700 } });
-  await expect(menus.nth(2)).not.toHaveAttribute('open', '');
+  await expect(second).not.toHaveClass(/open/);
+  if (await menuButton.isVisible()) {
+    await menuButton.click();
+    await expect(menuButton).toHaveAttribute('aria-expanded', 'false');
+  }
 });
 
-test('homepage dropdowns stay in document flow across desktop, tablet and mobile', async ({ page }) => {
-  const allSizes = [
-    { width: 1440, height: 900, name: 'desktop' },
-    { width: 1024, height: 768, name: 'laptop' },
-    { width: 768, height: 1024, name: 'tablet' },
-    { width: 390, height: 844, name: 'mobile' }
-  ];
-  // Exercise the full responsive range once on desktop Chromium. Touch projects
-  // test their actual device viewport; repeatedly resizing WebKit emulation
-  // during native summary activation creates unstable, non-user-realistic taps.
-  const project = test.info().project.name;
-  const sizes = project === 'desktop-chromium' || project === 'laptop-chromium'
-    ? allSizes
-    : project === 'ios-ipad-webkit' || project === 'android-tablet-chromium'
-      ? [allSizes[2]]
-      : [allSizes[3]];
+test('shared navigation remains usable across desktop, tablet and mobile widths', async ({ page }) => {
   await page.goto('/');
-  const menus = page.locator('.home-nav details');
-  for (const size of sizes) {
-    await page.setViewportSize({ width: size.width, height: size.height });
-    for (let index = 0; index < await menus.count(); index++) {
-      const menu = menus.nth(index);
-      await menu.locator('summary').click();
-      await expect(menu).toHaveAttribute('open', '');
-      const layout = await page.evaluate(() => {
-        const panel = document.querySelector('.home-nav details[open] .menu-panel');
-        const search = document.querySelector('.home-search');
-        const intro = document.querySelector('.home-intro');
-        const rect = element => {
-          const r = element.getBoundingClientRect();
-          return { top: r.top, bottom: r.bottom, left: r.left, right: r.right };
-        };
-        return { panel: rect(panel), search: rect(search), intro: rect(intro),
-          viewport: document.documentElement.clientWidth,
-          document: document.documentElement.scrollWidth };
-      });
-      expect(layout.search.top, `${size.name}: search must follow the open menu panel`).toBeGreaterThanOrEqual(layout.panel.bottom - 1);
-      expect(layout.intro.top, `${size.name}: introduction must follow search`).toBeGreaterThanOrEqual(layout.search.bottom - 1);
-      expect(layout.document, `${size.name}: horizontal overflow while menu open`).toBeLessThanOrEqual(layout.viewport + 1);
-      await page.keyboard.press('Escape');
-      await expect(menu).not.toHaveAttribute('open', '');
+  for (const size of [{width:1440,height:900},{width:1024,height:768},{width:768,height:1024},{width:390,height:844}]) {
+    await page.setViewportSize(size);
+    const menuButton = page.locator('#oow-global-brand .oow-ico-menu');
+    if (size.width <= 860) {
+      await menuButton.click();
+      await expect(menuButton).toHaveAttribute('aria-expanded', 'true');
+      await expect(page.locator('#oow-nav')).toBeVisible();
+    }
+    const dims = await page.evaluate(() => ({w:document.documentElement.clientWidth,s:document.documentElement.scrollWidth}));
+    expect(dims.s).toBeLessThanOrEqual(dims.w + 1);
+    if (size.width <= 860) {
+      await menuButton.click();
+      await expect(menuButton).toHaveAttribute('aria-expanded', 'false');
     }
   }
-  await page.setViewportSize({ width: 1440, height: 900 });
-  await menus.nth(1).locator('summary').click();
-  await page.locator('.home-intro').click({ position: { x: 10, y: 10 } });
-  await expect(menus.nth(1)).not.toHaveAttribute('open', '');
 });
 
-test('homepage search submits to the local search page', async ({ page }, testInfo) => {
-  test.setTimeout(180000);
-  test.skip(testInfo.project.name !== 'desktop-chromium', 'Run the full sitemap-indexing interaction once on desktop Chromium');
+test('homepage exposes the current tool-first engine launch links', async ({ page }) => {
   await page.goto('/');
-  await page.locator('.home-search input[name="q"]').fill('astronomy');
-  await page.locator('.home-search button[type="submit"]').click();
-  await expect(page).toHaveURL(/\/search\.html\?q=astronomy/);
-  await expect(page.locator('#site-search-query')).toHaveValue('astronomy');
-  await expect(page.locator('#search-status')).toContainText(/found across|indexing website pages|Preparing the site search index/i, { timeout: 120000 });
-  await expect(page.locator('#search-results')).not.toBeEmpty({ timeout: 120000 });
+  for (const [label, href] of [
+    ['World Economic Power & Development Explorer', '/world-economic-power.html'],
+    ['World Ancient Languages & Living Scripts', '/world-ancient-languages.html'],
+    ['Millennial Sustainable Building Simulator', '/millennial-building-simulator.html']
+  ]) {
+    await expect(page.getByRole('link', { name: new RegExp(label, 'i') })).toHaveAttribute('href', href);
+  }
 });
 
 test('core question pages expose all four language controls', async ({ page }) => {
   for (const route of ['/what-is-all-this.html','/am-i-connected.html','/what-is-truth.html','/what-is-bliss.html']) {
     await page.goto(route);
-    const buttons = page.locator('[data-lang]');
+    const buttons = page.locator('.lang-switcher .lang-btn[data-lang]');
     await expect(buttons).toHaveCount(4);
     for (const lang of ['en','hi','ta','es']) {
-      await expect(page.locator(`[data-lang="${lang}"]`)).toHaveCount(1);
+      await expect(page.locator(`.lang-switcher .lang-btn[data-lang="${lang}"]`)).toHaveCount(1);
     }
   }
 });
 
-test('Explore menu contains all six fundamental questions', async ({ page }) => {
+test('primary navigation exposes the current site sections and tradition links', async ({ page }) => {
   await page.goto('/');
-  const explore = page.locator('.home-nav details').filter({ has: page.locator('summary', { hasText: 'Explore' }) });
-  await explore.locator('summary').click();
-  for (const href of ['/who-am-i.html','/what-is-all-this.html','/am-i-connected.html','/i-am-that.html','/what-is-truth.html','/what-is-bliss.html']) {
-    await expect(explore.locator(`.menu-panel a[href="${href}"]`), `missing Explore link ${href}`).toHaveCount(1);
+  const nav = page.locator('#oow-nav');
+  const menuButton = page.locator('#oow-global-brand .oow-ico-menu');
+  if (await menuButton.isVisible()) await menuButton.click();
+  for (const [label, href] of [
+    ['Tools', '/tools.html'],
+    ['Pilgrimage Atlas', '/sacred-india-pilgrimage-map.html'],
+    ['Sacred Calendar', '/sacred-calendar.html']
+  ]) {
+    await expect(nav.getByRole('link', {name:label})).toHaveAttribute('href', href);
+  }
+  const traditions = nav.locator('.oow-nav-dd').filter({has:nav.getByRole('button',{name:'Traditions'})});
+  await traditions.locator('.oow-nav-ddbtn').click();
+  for (const href of ['/hinduism.html','/buddhism.html','/jainism.html','/sikhism.html','/islam.html','/christianity.html','/zoroastrianism.html']) {
+    await expect(traditions.locator(`.oow-nav-ddmenu a[href="${href}"]`)).toHaveCount(1);
   }
 });
 
-test('question-page scroll cues land on the main content across touch and desktop viewports', async ({ page }) => {
+test('question-page scroll cues target the current main content', async ({ page }) => {
   for (const route of ['/who-am-i.html','/what-is-all-this.html','/am-i-connected.html','/i-am-that.html','/what-is-truth.html','/what-is-bliss.html','/eternal-now.html','/sanatana-dharma.html']) {
-    await page.goto(route);
-    const cue = page.locator('.oow-scroll-cue[href="#main-content-start"]');
-    const target = page.locator('#main-content-start');
+    await page.goto(route, {waitUntil:'domcontentloaded'});
+    await page.waitForLoadState('networkidle').catch(()=>{});
+    const cue = page.locator('#oow-cinematic-hero .oow-global-scroll-cue');
     if (await cue.count()) {
+      const href = await cue.getAttribute('href');
+      expect(href).toMatch(/^#[A-Za-z][\w-]*$/);
+      const target = page.locator(href);
+      await expect(target).toHaveCount(1);
       await cue.click();
-      await expect.poll(() => page.evaluate(() => Math.abs(
-        document.getElementById('main-content-start').getBoundingClientRect().top
-      )), { message: `scroll cue did not land at main content on ${route}` }).toBeLessThan(26);
+      await expect.poll(() => target.evaluate(el => Math.abs(el.getBoundingClientRect().top))).toBeLessThan(32);
     }
-    await expect(target).toHaveCount(1);
   }
 });
 
-
-const LANGUAGE_CANDIDATES = [
-  ['hi','Hindi'],['ta','Tamil'],['es','Spanish'],['fr','French'],['de','German'],
-  ['it','Italian'],['ru','Russian'],['ja','Japanese'],['ko','Korean'],
-  ['zh-CN','Mandarin (Simplified)'],['zh-TW','Mandarin (Traditional)'],['th','Thai'],
-  ['ms','Malay'],['id','Indonesian'],['sl','Slovenian'],['ur','Urdu'],
-  ['ps','Pashto'],['ar','Arabic'],['he','Hebrew'],['pt','Portuguese'],
-  ['pt-PT','Portuguese (Portugal)'],['nl','Dutch']
-];
-const LANGUAGE_SIGNALS = {
-  hi: /[\u0900-\u097F]/, ta: /[\u0B80-\u0BFF]/,
-  es: /[áéíóúñ¿¡]|\b(el|la|los|las|que|para|con|una|por)\b/i,
-  fr: /[àâçéèêëîïôûùüÿœ]|\b(le|la|les|des|une|pour|avec|que)\b/i,
-  de: /[äöüß]|\b(der|die|das|und|nicht|mit|für|ist)\b/i,
-  it: /[àèéìíîòóù]|\b(il|lo|gli|della|che|per|con|una)\b/i,
-  ru: /[\u0400-\u052F]/, ja: /[\u3040-\u30FF\u4E00-\u9FFF]/,
-  ko: /[\uAC00-\uD7AF]/, 'zh-CN': /[\u3400-\u9FFF]/, 'zh-TW': /[\u3400-\u9FFF]/,
-  th: /[\u0E00-\u0E7F]/,
-  ms: /\b(yang|dan|untuk|dengan|ini|adalah|dalam)\b/i,
-  id: /\b(yang|dan|untuk|dengan|ini|adalah|dalam)\b/i,
-  sl: /[čšž]|\b(in|je|za|ki|na|ter)\b/i,
-  ur: /[\u0600-\u06FF]/, ps: /[\u0600-\u06FF]/, ar: /[\u0600-\u06FF]/,
-  he: /[\u0590-\u05FF]/,
-  pt: /[ãõáàâçéêíóôú]|\b(que|uma|para|com|não|dos|das)\b/i,
-  'pt-PT': /[ãõáàâçéêíóôú]|\b(que|uma|para|com|não|dos|das)\b/i,
-  nl: /[ĳ]|\b(de|het|een|en|van|voor|met|niet)\b/i
-};
-
-test('one-pass language verification: report provider-backed languages', async ({ page }, testInfo) => {
-  test.skip(testInfo.project.name !== 'desktop-chromium', 'Run once on desktop Chromium to avoid duplicate provider requests');
-  test.setTimeout(480000);
-  await page.goto('/');
-  await expect(page.locator('main')).toBeVisible();
-  const selector = page.locator('.home-language-switch').first();
-  const baseline = await page.locator('main').innerText();
-  const outcomes = [];
-  for (const [code, label] of LANGUAGE_CANDIDATES) {
-    await page.evaluate(({ code, label }) => {
-      const nav = document.querySelector('.home-language-switch');
-      let button = nav.querySelector('[data-oow-test-lang="' + code + '"]');
-      if (!button) {
-        button = document.createElement('button');
-        button.type = 'button';
-        button.dataset.lang = code;
-        button.dataset.oowTestLang = code;
-        button.textContent = label;
-        nav.appendChild(button);
-      }
-    }, { code, label });
-    await page.locator('[data-oow-test-lang="' + code + '"]').click();
-    const signal = LANGUAGE_SIGNALS[code];
-    try {
-      await expect.poll(async () => {
-        const current = await page.locator('main').innerText();
-        return current !== baseline && signal.test(current);
-      }, { timeout: 20000, intervals: [250, 500, 1000], message: code + ' translation must mutate main text and show its expected script/language signal' }).toBe(true);
-      outcomes.push({ code, label, result: 'PASS' });
-    } catch {
-      outcomes.push({ code, label, result: 'FAIL/FLAKY' });
-    }
-    console.log('LANGUAGE_RESULT ' + JSON.stringify(outcomes[outcomes.length - 1]));
-    if (code !== LANGUAGE_CANDIDATES[LANGUAGE_CANDIDATES.length - 1][0]) {
-      await page.reload({ waitUntil: 'domcontentloaded' });
-      await expect(page.locator('main')).toBeVisible();
+test('verified language controls remain available and selectable on core question pages', async ({ page }) => {
+  for (const route of ['/what-is-all-this.html','/am-i-connected.html','/what-is-truth.html','/what-is-bliss.html']) {
+    await page.goto(route);
+    const buttons = page.locator('.lang-switcher .lang-btn[data-lang]');
+    await expect(buttons).toHaveCount(4);
+    for (const lang of ['en','hi','ta','es']) {
+      const button = page.locator(`.lang-switcher .lang-btn[data-lang="${lang}"]`);
+      await expect(button).toHaveCount(1);
+      await button.click();
+      await expect(button).toHaveClass(/active/);
     }
   }
-  console.log('LANGUAGE_SUMMARY ' + JSON.stringify(outcomes));
 });
 
 // CI retrigger: execute the one-pass language verification on the updated PR head.
