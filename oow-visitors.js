@@ -37,10 +37,11 @@
     return b;
   }
 
-  Promise.all([
-    loadScript('https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js'),
-    loadScript('https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js')
-  ]).then(function () {
+  // Load compat SDKs in dependency order: database-compat requires app-compat.
+  loadScript('https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js')
+  .then(function () {
+    return loadScript('https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js');
+  }).then(function () {
     try {
       firebase.initializeApp(CFG);
       var db = firebase.database();
