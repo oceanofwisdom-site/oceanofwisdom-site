@@ -21,6 +21,11 @@
 #wep .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center;padding:22px 0 28px}
 #wep .hero-art{min-height:230px;border:1px solid #d8ad4360;border-radius:18px;background:radial-gradient(circle at 50% 45%,#386b70,#0b3038 70%);display:grid;place-items:center;padding:20px;text-align:center}
 #wep .hero-art strong{font-size:clamp(23px,4vw,38px);color:#f0d58d}
+#wep .hero-art svg{width:100%;max-width:360px;height:auto;display:block}
+#wep .data-visual{margin:16px 0;padding:14px;border:1px solid #2b6670;border-radius:14px;background:#082e34}
+#wep .data-visual figcaption{color:#b7c9d2;font-size:12px;line-height:1.55;margin-top:8px}
+#wep .data-visual h3{margin:0 0 8px;color:#f0d58d}
+
 #wep .panel{background:#0e3d45;border:1px solid #d8ad4340;border-radius:16px;padding:18px;margin:18px 0}
 #wep .periods,#wep .country-picks,#wep .tabs{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
 #wep button,#wep select,#wep input{font:inherit}
@@ -62,10 +67,27 @@
 <p class="muted">Trace how production, trade, technology, institutions and empire reshaped economic power—from the medieval world to possible futures. Examine India's long economic history and explore development pathways towards 2047.</p>
 <p class="source">This explorer distinguishes historical estimates, modern observations and user-defined scenarios. A scenario is not a forecast.</p>
 </div>
-<div class="hero-art" role="img" aria-label="Conceptual illustration of connected world economies across historical eras"><strong>1100 — 2100</strong><span>Trade · Production · People · Power</span></div>
+<div class="hero-art" role="img" aria-label="Original illustration showing trade routes connecting historic economic regions">
+<svg viewBox="0 0 360 220" aria-hidden="true">
+<defs><radialGradient id="globe" cx="38%" cy="32%"><stop stop-color="#7acfc5"/><stop offset="1" stop-color="#174b5a"/></radialGradient></defs>
+<circle cx="180" cy="105" r="82" fill="url(#globe)" stroke="#f0d58d" stroke-width="2"/>
+<path d="M104 87q26-32 56-16l17 22-20 20-5 31-28 14-20-32zM192 49l34 7 20 28-18 18-28-8-18-27zM209 124l29 2 17 26-26 26-23-20z" fill="#d8c38d" opacity=".9"/>
+<g fill="none" stroke="#f0d58d" stroke-width="2.5" stroke-dasharray="5 5"><path d="M65 54Q170-3 280 58"/><path d="M45 145Q178 210 309 132"/><path d="M90 190Q165 92 270 20"/></g>
+<g fill="#6fe0d4" stroke="#082e34" stroke-width="2"><circle cx="65" cy="54" r="7"/><circle cx="280" cy="58" r="7"/><circle cx="45" cy="145" r="7"/><circle cx="309" cy="132" r="7"/></g>
+<g fill="#fff0bd" font-size="11" font-family="sans-serif"><text x="10" y="39">West</text><text x="286" y="44">East</text><text x="12" y="164">Africa</text><text x="278" y="151">Oceania</text></g>
+</svg><strong>1100 — 2100</strong><span>Trade · Production · People · Power</span></div>
 </section>
 
-<section class="panel" aria-labelledby="timeline-title">
+<figure class="data-visual" aria-labelledby="power-map-caption">
+<h3>Connected regions, changing centres of exchange</h3>
+<svg viewBox="0 0 720 230" role="img" aria-labelledby="trade-title trade-desc">
+<title id="trade-title">Schematic historical trade connections</title><desc id="trade-desc">A non-geographic diagram showing maritime and overland connections among East Africa, the Middle East, South Asia, Southeast Asia and East Asia.</desc>
+<rect x="8" y="8" width="704" height="214" rx="12" fill="#0b3038"/>
+<g stroke="#6fe0d4" stroke-width="3" fill="none" stroke-dasharray="7 6"><path d="M90 135Q180 45 265 105T455 92T635 130"/><path d="M265 105Q300 170 455 92"/><path d="M90 135Q260 205 455 92"/><path d="M455 92Q550 45 635 130"/></g>
+<g fill="#d8ad43" stroke="#fff0bd" stroke-width="2"><circle cx="90" cy="135" r="9"/><circle cx="265" cy="105" r="9"/><circle cx="455" cy="92" r="9"/><circle cx="635" cy="130" r="9"/><circle cx="555" cy="178" r="9"/></g>
+<g fill="#edf5f2" font-size="14" font-family="sans-serif"><text x="45" y="162">East Africa</text><text x="222" y="82">West Asia</text><text x="421" y="66">South Asia</text><text x="590" y="158">East Asia</text><text x="514" y="204">SE Asia</text></g>
+</svg><figcaption id="power-map-caption">Conceptual route network only—not a geographic map or measured trade-volume dataset. Routes and centres varied by century and commodity.</figcaption>
+</figure><section class="panel" aria-labelledby="timeline-title">
 <div class="eyebrow">01 · Historical timeline</div><h2 id="timeline-title">How economic power changed</h2>
 <p class="muted">Choose a period to explore its economic structure. Historical labels are period-aware; modern country names are used only as geographic references.</p>
 <div class="periods" id="periods" role="group" aria-label="Historical period">

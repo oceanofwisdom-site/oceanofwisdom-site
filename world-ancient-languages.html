@@ -36,6 +36,21 @@ body{background:var(--lang-bg);color:var(--lang-ink)}
 .lang-empty{display:none;padding:20px;text-align:center;color:#f1d98f}
 .lang-source{font-size:.88rem;color:#c4d7d4;line-height:1.6}
 .lang-footer{border-top:1px solid #d8ad4355;padding:22px;text-align:center;color:#c4d7d4}
+.lang-visual-intro{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:22px 0 28px}
+.lang-visual-card{overflow:hidden;min-width:0;border:1px solid #d8ad4355;border-radius:15px;background:linear-gradient(145deg,#123f47,#0b3036)}
+.lang-visual-art{display:grid;place-items:center;min-height:180px;padding:16px;background:radial-gradient(circle at 50% 35%,#28616a,#0b3036 72%)}
+.lang-visual-art svg{display:block;width:100%;max-width:260px;height:auto}
+.lang-visual-copy{padding:14px 16px 17px}
+.lang-visual-copy h3{margin:0 0 5px;color:var(--lang-gold);font-size:1.05rem}
+.lang-visual-copy p{margin:0;color:#d4e3e0;font-size:.88rem;line-height:1.55}
+.lang-visual-label{display:inline-block;margin-bottom:7px;color:var(--lang-teal);font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.script-sample{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.script-sample-item{padding:12px;border:1px solid #d8ad4355;border-radius:10px;background:#0e3b42;text-align:center}
+.script-sample-item strong{display:block;color:var(--lang-gold);font-size:.9rem}
+.script-sample-item span{display:block;margin-top:5px;color:#fff0bd;font-size:1.45rem;line-height:1.5;overflow-wrap:anywhere}
+.lang-section-intro{max-width:820px;color:#d4e3e0}
+@media(max-width:760px){.lang-visual-intro{grid-template-columns:1fr}.lang-visual-art{min-height:150px}}
+
 @media(max-width:600px){.lang-main{padding:16px 13px 48px}.lang-filter{grid-template-columns:1fr}.lang-hero{padding:30px 14px}}
 </style>
 </head>
@@ -47,6 +62,44 @@ body{background:var(--lang-bg);color:var(--lang-ink)}
 <p>Explore how languages are written, remembered, transmitted and spoken — from India's classical traditions to major language communities around the world.</p>
 </header>
 <main class="lang-main">
+<section class="lang-section" aria-labelledby="writing-world-title">
+<h2 id="writing-world-title">How human writing carries knowledge</h2>
+<p class="lang-section-intro">Writing systems are technologies: they preserve speech, record administration, transmit literature and make knowledge portable. These original vector illustrations are explanatory diagrams, not photographs of specific archaeological objects.</p>
+<div class="lang-visual-intro">
+<article class="lang-visual-card">
+<div class="lang-visual-art">
+<svg viewBox="0 0 280 170" role="img" aria-labelledby="inscription-title inscription-desc"><title id="inscription-title">Schematic stone inscription</title><desc id="inscription-desc">A carved stone slab with rows of abstract inscription marks, representing epigraphic writing.</desc>
+<defs><linearGradient id="stone-grad" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#d6c49b"/><stop offset="1" stop-color="#8c8068"/></linearGradient></defs>
+<path d="M62 14 L218 14 L232 28 L232 151 L48 151 L48 28Z" fill="url(#stone-grad)" stroke="#e7d5aa" stroke-width="3"/>
+<path d="M65 39 H215 M65 68 H215 M65 97 H215 M65 126 H215" stroke="#74664f" stroke-width="2" opacity=".45"/>
+<g fill="none" stroke="#4d493d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M76 31l8 13 8-13m12 0v14m10-14l8 7-8 7m24-14v14m12-14l8 7-8 7m22-14l7 14 7-14"/><path d="M74 59v14m0-7h12m8-7v14m12-14l9 14m8-14l-7 7 7 7m15-14v14m12-14l9 14m10-14v14m10-14l8 7-8 7"/><path d="M76 88l8 14 8-14m12 0v14m12-14l8 7-8 7m20-14v14m12-14l8 7-8 7m18-14v14m12-14l8 14"/><path d="M75 117h13m-6-7v14m18-14l8 14 8-14m12 0v14m12-14l8 7-8 7m20-14v14m12-14l8 14"/></g>
+</svg>
+</div><div class="lang-visual-copy"><span class="lang-visual-label">Epigraphy</span><h3>Writing on durable surfaces</h3><p>Stone, metal and pottery inscriptions can preserve names, orders, donations and public records. Their context and dating matter as much as the marks themselves.</p></div></article>
+<article class="lang-visual-card">
+<div class="lang-visual-art">
+<svg viewBox="0 0 280 170" role="img" aria-labelledby="manuscript-title manuscript-desc"><title id="manuscript-title">Schematic palm-leaf manuscript</title><desc id="manuscript-desc">A bundle of palm leaves tied with cord, bearing rows of script-like marks.</desc>
+<defs><linearGradient id="leaf-grad" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#e6d39b"/><stop offset="1" stop-color="#ad965e"/></linearGradient></defs>
+<g transform="rotate(-4 140 85)"><rect x="32" y="37" width="216" height="96" rx="7" fill="#79694a" opacity=".55"/><rect x="25" y="28" width="216" height="96" rx="7" fill="url(#leaf-grad)" stroke="#f1dfa9" stroke-width="2"/><path d="M46 53H220M46 72H220M46 91H220M46 110H220" stroke="#8a774e" stroke-width="1" opacity=".45"/><g fill="none" stroke="#514832" stroke-width="2.5" stroke-linecap="round"><path d="M50 47q6-8 12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0"/><path d="M50 66q6-8 12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0"/><path d="M50 85q6-8 12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0"/><path d="M50 104q6-8 12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0"/></g><path d="M83 26v100m112-100v100" stroke="#5b3d27" stroke-width="4"/><circle cx="83" cy="76" r="5" fill="#d7b96e"/><circle cx="195" cy="76" r="5" fill="#d7b96e"/></g>
+</svg>
+</div><div class="lang-visual-copy"><span class="lang-visual-label">Manuscript studies</span><h3>Knowledge copied by hand</h3><p>Palm leaf, birch bark, paper and other supports shaped how texts were copied, stored, repaired and transmitted across generations.</p></div></article>
+<article class="lang-visual-card">
+<div class="lang-visual-art">
+<svg viewBox="0 0 280 170" role="img" aria-labelledby="script-title script-desc"><title id="script-title">Script families and letterforms</title><desc id="script-desc">A typographic composition of sample letterforms from Latin, Devanagari, Tamil, Arabic and Chinese writing.</desc>
+<rect x="14" y="16" width="252" height="138" rx="14" fill="#123f47" stroke="#d8ad43" stroke-opacity=".55"/>
+<g fill="#f0d58d" font-family="serif" text-anchor="middle"><text x="76" y="62" font-size="35">अ आ</text><text x="196" y="62" font-size="35">தமிழ்</text><text x="76" y="112" font-size="32">漢字</text><text x="196" y="112" font-size="34">العربية</text></g>
+<path d="M140 27v116" stroke="#6fe0d4" stroke-opacity=".5" stroke-dasharray="4 5"/>
+</svg>
+</div><div class="lang-visual-copy"><span class="lang-visual-label">Palaeography &amp; typography</span><h3>One world, many scripts</h3><p>Letter shapes, writing direction, ligatures and orthographic conventions vary. A script is not the same thing as the language it records.</p></div></article>
+</div>
+<div class="script-sample" aria-label="Selected script specimens">
+<div class="script-sample-item"><strong>Devanagari</strong><span lang="sa">अ आ इ उ</span></div>
+<div class="script-sample-item"><strong>Tamil</strong><span lang="ta">அ ஆ இ உ</span></div>
+<div class="script-sample-item"><strong>Telugu</strong><span lang="te">అ ఆ ఇ ఉ</span></div>
+<div class="script-sample-item"><strong>Kannada</strong><span lang="kn">ಅ ಆ ಇ ಉ</span></div>
+<div class="script-sample-item"><strong>Malayalam</strong><span lang="ml">അ ആ ഇ ഉ</span></div>
+<div class="script-sample-item"><strong>Odia</strong><span lang="or">ଅ ଆ ଇ ଉ</span></div>
+</div>
+</section>
 <div class="lang-note"><strong>Editorial principle:</strong> a language, a script and a literary tradition are related but not interchangeable. Languages may use more than one script; scripts may be shared by several languages; and modern speaker estimates do not measure a language's antiquity or cultural importance.</div>
 <div class="lang-actions">
 <a href="/classical-languages.html">Open the full Bharata Bhasha Atlas →</a>

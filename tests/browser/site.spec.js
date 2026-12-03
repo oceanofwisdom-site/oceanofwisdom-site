@@ -124,8 +124,17 @@ test('shared navigation dropdowns open exclusively and close with Escape or outs
   await expect(first).not.toHaveClass(/open/);
   await page.keyboard.press('Escape');
   await expect(second).not.toHaveClass(/open/);
+  // Escape closes the mobile menu as well; assert its closed state directly.
   if (await menuButton.isVisible()) {
+    await expect(menuButton).toHaveAttribute('aria-expanded', 'false');
+    // Reopen once, then verify an actual outside click closes it.
     await menuButton.click();
+    await expect(menuButton).toHaveAttribute('aria-expanded', 'true');
+    const viewport = page.viewportSize();
+    // The expanded mobile nav overlays the page while open. Click the exposed
+    // bottom strip of the viewport directly, avoiding locator auto-scroll
+    // (which can move the footer underneath the sticky navigation).
+    await page.mouse.click(viewport.width - 8, viewport.height - 8);
     await expect(menuButton).toHaveAttribute('aria-expanded', 'false');
   }
 });

@@ -51,6 +51,13 @@
 #build .principle{padding:14px;border:1px solid #d8ad4340;border-radius:12px;background:#0e3d45}
 #build .principle h3{font:700 16px 'Noto Sans',sans-serif;margin:0 0 6px}
 #build .principle p{font-size:13px;margin:0}
+#build .material-visuals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0}
+#build .material-visual{background:#082e34;border:1px solid #5fd3c855;border-radius:12px;overflow:hidden}
+#build .material-visual svg{display:block;width:100%;height:auto}
+#build .material-visual strong{display:block;padding:10px 12px;color:#f0d58d;font-size:13px}
+#build .material-visual span{display:block;padding:0 12px 12px;color:#b9c9d8;font-size:12px;line-height:1.5}
+@media(max-width:560px){#build .material-visuals{grid-template-columns:1fr}}
+
 @media(max-width:760px){#build .sim-grid{grid-template-columns:1fr}#build .principles{grid-template-columns:1fr}#build .diagram{min-height:270px}}
 @media(max-width:460px){#build .fields{grid-template-columns:1fr}#build .full{grid-column:auto}#build .metrics{grid-template-columns:1fr 1fr}#build .callouts{grid-template-columns:1fr}}
 </style>
@@ -63,6 +70,15 @@
 <h1>Millennial Sustainable Building Simulator</h1>
 <p class="lead" style="margin:0 auto">A building lasts not because one material is magical, but because its structure, climate, water, craft and maintenance work together. Explore those relationships through a transparent educational model.</p>
 </header>
+<section class="panel" aria-labelledby="material-guide-title">
+<div class="eyebrow">MATERIALS · FORM · PERFORMANCE</div>
+<h2 id="material-guide-title">Understand the building fabric</h2>
+<p>These original diagrams are schematic teaching illustrations. Actual performance depends on soil grading, stone type, mortar, reinforcement, workmanship, exposure and maintenance.</p>
+<div class="material-visuals">
+<article class="material-visual"><svg viewBox="0 0 260 130" role="img" aria-label="Schematic rammed earth wall section with compacted layers"><rect width="260" height="130" fill="#123d43"/><rect x="60" y="20" width="140" height="92" rx="3" fill="#b58a5b" stroke="#ead3a4" stroke-width="3"/><path d="M60 38H200M60 57H200M60 76H200M60 95H200" stroke="#715338" stroke-width="3"/><path d="M74 20V112M186 20V112" stroke="#e4c28d" stroke-width="3" opacity=".65"/></svg><strong>Rammed earth</strong><span>Compacted soil lifts; moisture detailing and suitable stabilisation are critical</span></article>
+<article class="material-visual"><svg viewBox="0 0 260 130" role="img" aria-label="Schematic stone masonry wall with interlocking blocks"><rect width="260" height="130" fill="#123d43"/><g fill="#9da7a1" stroke="#d7ded5" stroke-width="2"><path d="M28 22h80v35H28zM113 22h62v35h-62zM180 22h52v35h-52zM15 62h55v38H15zM76 62h91v38H76zM173 62h72v38h-72z"/></g><g stroke="#586a68" stroke-width="2"><path d="M108 22v35M175 22v35M70 62v38M167 62v38"/></g></svg><strong>Stone masonry</strong><span>Interlocking units and compatible mortar; drainage and foundation design matter</span></article>
+<article class="material-visual"><svg viewBox="0 0 260 130" role="img" aria-label="Schematic reinforced concrete section showing steel reinforcement"><rect width="260" height="130" fill="#123d43"/><rect x="56" y="20" width="148" height="92" rx="3" fill="#9da7a8" stroke="#dce4df" stroke-width="3"/><g stroke="#8a302d" stroke-width="5"><path d="M76 35V98M112 35V98M148 35V98M184 35V98M68 50H192M68 82H192"/></g><g fill="#d8ad43"><circle cx="76" cy="50" r="4"/><circle cx="112" cy="82" r="4"/><circle cx="148" cy="50" r="4"/><circle cx="184" cy="82" r="4"/></g></svg><strong>Reinforced concrete</strong><span>Steel and concrete work together; cover, corrosion control and crack management matter</span></article>
+</div></section>
 <section class="panel">
 <div class="eyebrow">01 · Configure a building</div>
 <h2>Set the conditions</h2>
