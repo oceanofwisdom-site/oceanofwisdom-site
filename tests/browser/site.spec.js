@@ -130,7 +130,7 @@ test('shared navigation dropdowns open exclusively and close with Escape or outs
     // Reopen once, then verify an actual outside click closes it.
     await menuButton.click();
     await expect(menuButton).toHaveAttribute('aria-expanded', 'true');
-    await page.locator('main, body').first().click({ position: { x: 8, y: 8 } });
+    await page.locator('footer').click({ position: { x: 12, y: 12 } });
     await expect(menuButton).toHaveAttribute('aria-expanded', 'false');
   }
 });
