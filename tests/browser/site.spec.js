@@ -124,8 +124,13 @@ test('shared navigation dropdowns open exclusively and close with Escape or outs
   await expect(first).not.toHaveClass(/open/);
   await page.keyboard.press('Escape');
   await expect(second).not.toHaveClass(/open/);
+  // Escape closes the mobile menu as well; assert its closed state directly.
   if (await menuButton.isVisible()) {
+    await expect(menuButton).toHaveAttribute('aria-expanded', 'false');
+    // Reopen once, then verify an actual outside click closes it.
     await menuButton.click();
+    await expect(menuButton).toHaveAttribute('aria-expanded', 'true');
+    await page.locator('main, body').first().click({ position: { x: 8, y: 8 } });
     await expect(menuButton).toHaveAttribute('aria-expanded', 'false');
   }
 });
