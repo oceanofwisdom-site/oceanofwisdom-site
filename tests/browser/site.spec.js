@@ -116,6 +116,7 @@ test('shared navigation dropdowns open exclusively and close with Escape or outs
     await menuButton.click();
     await expect(menuButton).toHaveAttribute('aria-expanded', 'true');
   }
+  await expect(first.locator('.oow-nav-ddbtn')).toBeVisible();
   await first.locator('.oow-nav-ddbtn').click();
   await expect(first).toHaveClass(/open/);
   await second.locator('.oow-nav-ddbtn').click();
@@ -182,8 +183,10 @@ test('primary navigation exposes the current site sections and tradition links',
   ]) {
     await expect(nav.getByRole('link', {name:label})).toHaveAttribute('href', href);
   }
-  const traditions = nav.locator('.oow-nav-dd').filter({has:nav.getByRole('button',{name:'Traditions'})});
-  await traditions.locator('.oow-nav-ddbtn').click();
+  const traditionsButton = nav.getByRole('button', {name:'Traditions'});
+  await expect(traditionsButton).toBeVisible();
+  await traditionsButton.click();
+  const traditions = traditionsButton.locator('xpath=..');
   for (const href of ['/hinduism.html','/buddhism.html','/jainism.html','/sikhism.html','/islam.html','/christianity.html','/zoroastrianism.html']) {
     await expect(traditions.locator(`.oow-nav-ddmenu a[href="${href}"]`)).toHaveCount(1);
   }
