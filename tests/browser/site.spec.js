@@ -130,7 +130,11 @@ test('shared navigation dropdowns open exclusively and close with Escape or outs
     // Reopen once, then verify an actual outside click closes it.
     await menuButton.click();
     await expect(menuButton).toHaveAttribute('aria-expanded', 'true');
-    await page.locator('footer').click({ position: { x: 12, y: 12 } });
+    const viewport = page.viewportSize();
+    // The expanded mobile nav overlays the page while open. Click the exposed
+    // bottom strip of the viewport directly, avoiding locator auto-scroll
+    // (which can move the footer underneath the sticky navigation).
+    await page.mouse.click(viewport.width - 8, viewport.height - 8);
     await expect(menuButton).toHaveAttribute('aria-expanded', 'false');
   }
 });
