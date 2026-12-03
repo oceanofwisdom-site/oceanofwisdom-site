@@ -53,3 +53,17 @@ test.describe('Engine 2 — World Ancient Languages & Living Scripts', () => {
     await expect(page.locator('#family-filter')).toBeVisible();
   });
 });
+
+  test('Bhasha translator pages do not show the four site-language buttons', async ({ page }) => {
+    for (const route of [
+      '/classical-languages/translator.html',
+      '/classical-languages/translator-hi.html',
+      '/classical-languages/translator-ta.html',
+      '/classical-languages/translator-es.html'
+    ]) {
+      await page.goto(route);
+      await expect(page.locator('nav.lang-switcher')).toHaveCount(0);
+      await expect(page.locator('.home')).toBeVisible();
+      await expect(page.locator('#text')).toBeVisible();
+    }
+  });
