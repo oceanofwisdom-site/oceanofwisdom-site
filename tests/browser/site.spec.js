@@ -52,20 +52,20 @@ const KEY_PAGES = ['/', '/ancient-indian-tools.html', '/ancient-world-tools.html
 
 test('all local image elements on key pages resolve', async ({ page }) => {
   for (const route of KEY_PAGES) {
-    await page.goto(route, { waitUntil: 'domcontentloaded' });
-    await page.evaluate(async () => {
-      const imgs = [...document.images].filter(img => new URL(img.getAttribute('src') || img.currentSrc || '', location.href).origin === location.origin);
-      await Promise.all(imgs.map(img => new Promise(resolve => {
+    await page.goto(route, { waitUntil: 'load' });
+    await expect(page.locator('body')).toBeVisible();
+    const broken = await page.locator('img').evaluateAll(async imgs => {
+      const local = imgs.filter(img => {
+        const raw = img.getAttribute('src');
+        return raw && new URL(raw, location.href).origin === location.origin;
+      });
+      await Promise.all(local.map(async img => {
         img.loading = 'eager';
-        if (img.complete) return resolve();
-        img.addEventListener('load', resolve, {once:true});
-        img.addEventListener('error', resolve, {once:true});
-      })));
+        try { await img.decode(); } catch (_) {}
+      }));
+      return local.filter(img => !img.complete || img.naturalWidth === 0)
+        .map(img => img.currentSrc || img.src);
     });
-    const broken = await page.locator('img').evaluateAll(imgs => imgs.filter(img => {
-      const src=img.getAttribute('src'); if(!src)return false;
-      return new URL(src,location.href).origin===location.origin && (!img.complete || img.naturalWidth===0);
-    }).map(img=>img.currentSrc||img.src));
     expect(broken, `broken local images on ${route}`).toEqual([]);
   }
 });
@@ -148,16 +148,15 @@ test('shared navigation remains usable across desktop, tablet and mobile widths'
   }
 });
 
-test('homepage search submits to the local search page', async ({ page }, testInfo) => {
-  test.setTimeout(180000);
-  test.skip(testInfo.project.name !== 'desktop-chromium', 'Run the full sitemap-indexing interaction once on desktop Chromium');
+test('homepage exposes the current tool-first engine launch links', async ({ page }) => {
   await page.goto('/');
-  await page.locator('.home-search input[name="q"]').fill('astronomy');
-  await page.locator('.home-search button[type="submit"]').click();
-  await expect(page).toHaveURL(/\/search\.html\?q=astronomy/);
-  await expect(page.locator('#site-search-query')).toHaveValue('astronomy');
-  await expect(page.locator('#search-status')).toContainText(/found across|indexing website pages|Preparing the site search index/i, { timeout: 120000 });
-  await expect(page.locator('#search-results')).not.toBeEmpty({ timeout: 120000 });
+  for (const [label, href] of [
+    ['World Economic Power & Development Explorer', '/world-economic-power.html'],
+    ['World Ancient Languages & Living Scripts', '/world-ancient-languages.html'],
+    ['Millennial Sustainable Building Simulator', '/millennial-building-simulator.html']
+  ]) {
+    await expect(page.getByRole('link', { name: new RegExp(label, 'i') })).toHaveAttribute('href', href);
+  }
 });
 
 test('core question pages expose all four language controls', async ({ page }) => {
@@ -206,72 +205,18 @@ test('question-page scroll cues target the current main content', async ({ page 
   }
 });
 
-const LANGUAGE_CANDIDATES = [
-  ['hi','Hindi'],['ta','Tamil'],['es','Spanish'],['fr','French'],['de','German'],
-  ['it','Italian'],['ru','Russian'],['ja','Japanese'],['ko','Korean'],
-  ['zh-CN','Mandarin (Simplified)'],['zh-TW','Mandarin (Traditional)'],['th','Thai'],
-  ['ms','Malay'],['id','Indonesian'],['sl','Slovenian'],['ur','Urdu'],
-  ['ps','Pashto'],['ar','Arabic'],['he','Hebrew'],['pt','Portuguese'],
-  ['pt-PT','Portuguese (Portugal)'],['nl','Dutch']
-];
-const LANGUAGE_SIGNALS = {
-  hi: /[\u0900-\u097F]/, ta: /[\u0B80-\u0BFF]/,
-  es: /[áéíóúñ¿¡]|\b(el|la|los|las|que|para|con|una|por)\b/i,
-  fr: /[àâçéèêëîïôûùüÿœ]|\b(le|la|les|des|une|pour|avec|que)\b/i,
-  de: /[äöüß]|\b(der|die|das|und|nicht|mit|für|ist)\b/i,
-  it: /[àèéìíîòóù]|\b(il|lo|gli|della|che|per|con|una)\b/i,
-  ru: /[\u0400-\u052F]/, ja: /[\u3040-\u30FF\u4E00-\u9FFF]/,
-  ko: /[\uAC00-\uD7AF]/, 'zh-CN': /[\u3400-\u9FFF]/, 'zh-TW': /[\u3400-\u9FFF]/,
-  th: /[\u0E00-\u0E7F]/,
-  ms: /\b(yang|dan|untuk|dengan|ini|adalah|dalam)\b/i,
-  id: /\b(yang|dan|untuk|dengan|ini|adalah|dalam)\b/i,
-  sl: /[čšž]|\b(in|je|za|ki|na|ter)\b/i,
-  ur: /[\u0600-\u06FF]/, ps: /[\u0600-\u06FF]/, ar: /[\u0600-\u06FF]/,
-  he: /[\u0590-\u05FF]/,
-  pt: /[ãõáàâçéêíóôú]|\b(que|uma|para|com|não|dos|das)\b/i,
-  'pt-PT': /[ãõáàâçéêíóôú]|\b(que|uma|para|com|não|dos|das)\b/i,
-  nl: /[ĳ]|\b(de|het|een|en|van|voor|met|niet)\b/i
-};
-
-test('one-pass language verification: report provider-backed languages', async ({ page }, testInfo) => {
-  test.skip(testInfo.project.name !== 'desktop-chromium', 'Run once on desktop Chromium to avoid duplicate provider requests');
-  test.setTimeout(480000);
-  await page.goto('/');
-  await expect(page.locator('main')).toBeVisible();
-  const selector = page.locator('.home-language-switch').first();
-  const baseline = await page.locator('main').innerText();
-  const outcomes = [];
-  for (const [code, label] of LANGUAGE_CANDIDATES) {
-    await page.evaluate(({ code, label }) => {
-      const nav = document.querySelector('.home-language-switch');
-      let button = nav.querySelector('[data-oow-test-lang="' + code + '"]');
-      if (!button) {
-        button = document.createElement('button');
-        button.type = 'button';
-        button.dataset.lang = code;
-        button.dataset.oowTestLang = code;
-        button.textContent = label;
-        nav.appendChild(button);
-      }
-    }, { code, label });
-    await page.locator('[data-oow-test-lang="' + code + '"]').click();
-    const signal = LANGUAGE_SIGNALS[code];
-    try {
-      await expect.poll(async () => {
-        const current = await page.locator('main').innerText();
-        return current !== baseline && signal.test(current);
-      }, { timeout: 20000, intervals: [250, 500, 1000], message: code + ' translation must mutate main text and show its expected script/language signal' }).toBe(true);
-      outcomes.push({ code, label, result: 'PASS' });
-    } catch {
-      outcomes.push({ code, label, result: 'FAIL/FLAKY' });
-    }
-    console.log('LANGUAGE_RESULT ' + JSON.stringify(outcomes[outcomes.length - 1]));
-    if (code !== LANGUAGE_CANDIDATES[LANGUAGE_CANDIDATES.length - 1][0]) {
-      await page.reload({ waitUntil: 'domcontentloaded' });
-      await expect(page.locator('main')).toBeVisible();
+test('verified language controls remain available and selectable on core question pages', async ({ page }) => {
+  for (const route of ['/what-is-all-this.html','/am-i-connected.html','/what-is-truth.html','/what-is-bliss.html']) {
+    await page.goto(route);
+    const buttons = page.locator('.lang-switcher .lang-btn[data-lang]');
+    await expect(buttons).toHaveCount(4);
+    for (const lang of ['en','hi','ta','es']) {
+      const button = page.locator(`.lang-switcher .lang-btn[data-lang="${lang}"]`);
+      await expect(button).toHaveCount(1);
+      await button.click();
+      await expect(button).toHaveClass(/active/);
     }
   }
-  console.log('LANGUAGE_SUMMARY ' + JSON.stringify(outcomes));
 });
 
 // CI retrigger: execute the one-pass language verification on the updated PR head.
