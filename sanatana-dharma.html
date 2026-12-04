@@ -511,8 +511,6 @@
             pointer-events: none;
         }
     </style>
-    <script src="sd-i18n.js" defer></script>
-
 <link rel="stylesheet" href="/language-buttons.css">
 <link rel="stylesheet" href="/ocean-global.css"><script src="/ocean-global.js" defer></script><link rel="canonical" href="https://www.oceanofwisdom.site/sanatana-dharma.html">
 <link rel="alternate" hreflang="en" href="https://www.oceanofwisdom.site/sanatana-dharma.html">
@@ -543,13 +541,7 @@ html{scroll-behavior:smooth;scroll-padding-top:22px}
                 <div class="breadcrumb">
                     <a href="index.html" data-i18n="breadcrumb-home">Cosmos</a> / <span data-i18n="breadcrumb-current">Sanatana Dharma</span>
                 </div>
-                <div class="lang-switcher">
-                    <button class="lang-btn active" onclick="switchLang('en')">EN</button>
-                    <button class="lang-btn" onclick="switchLang('hi')">हि</button>
-                    <button class="lang-btn" onclick="switchLang('ta')">த</button>
-                    <button class="lang-btn" onclick="switchLang('es')">ES</button>
                 </div>
-            </div>
         </div>
     </header>
     
@@ -3135,37 +3127,6 @@ html{scroll-behavior:smooth;scroll-padding-top:22px}
 
         animateStars();
 
-        // Translation System - NOTE: This is a MASSIVE translation object for comprehensive content
-        // Due to length, only critical translations are included. Expand as needed.
-        
-        // Translations are defined in sd-i18n.js (loaded with defer)
-        
-        let currentLang = 'en';
-        
-        function switchLang(lang) {
-            if (typeof translations === 'undefined') return;
-            currentLang = lang;
-            document.querySelectorAll('[data-i18n]').forEach(elem => {
-                const key = elem.getAttribute('data-i18n');
-                if (translations[lang] && translations[lang][key]) {
-                    elem.textContent = translations[lang][key];
-                }
-            });
-            
-            document.querySelectorAll('.lang-btn').forEach(btn => {
-                btn.classList.toggle('active', btn.getAttribute('onclick') === "switchLang('" + lang + "')");
-            });
-            
-            localStorage.setItem('preferred-lang', lang);
-        }
-        
-        window.addEventListener('DOMContentLoaded', () => {
-            const savedLang = localStorage.getItem('preferred-lang');
-            if (savedLang && typeof translations !== 'undefined' && translations[savedLang]) {
-                const btn = document.querySelector(`.lang-btn[onclick="switchLang('${savedLang}')"]`);
-                if (btn) btn.click();
-            }
-        });
     </script>
 
 <section id="oow-related-topics" aria-labelledby="oow-related-title" style="max-width:1080px;margin:36px auto 28px;padding:20px 22px;border:1px solid #d8ad4380;border-left:4px solid #55d5e2;border-radius:12px;background:#172b49;color:#e8edf5;line-height:1.8"><h2 id="oow-related-title" style="margin:0 0 10px;color:#f0d58d;font-size:1.35rem">Explore related topics in depth</h2><p style="margin:0;color:#d6e0ed"><a href="/indian-classic-wisdom-literature.html">Indian Classic Wisdom and Literature</a> · <a href="/indian-philosophies.html">Indian Philosophies</a> · <a href="/ancient-indian-wisdom.html">Ancient Indian Wisdom</a> · <a href="/calendar/">Surya Siddhanta Calendar</a> · <a href="/library/texts-manuscripts.html">Texts and manuscripts</a></p></section>

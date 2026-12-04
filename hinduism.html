@@ -3125,37 +3125,6 @@ html{scroll-behavior:smooth;scroll-padding-top:22px}
 
         animateStars();
 
-        // Translation System - NOTE: This is a MASSIVE translation object for comprehensive content
-        // Due to length, only critical translations are included. Expand as needed.
-        
-        // Translations are defined in sd-i18n.js (loaded with defer)
-        
-        let currentLang = 'en';
-        
-        function switchLang(lang) {
-            if (typeof translations === 'undefined') return;
-            currentLang = lang;
-            document.querySelectorAll('[data-i18n]').forEach(elem => {
-                const key = elem.getAttribute('data-i18n');
-                if (translations[lang] && translations[lang][key]) {
-                    elem.textContent = translations[lang][key];
-                }
-            });
-            
-            document.querySelectorAll('.lang-btn').forEach(btn => {
-                btn.classList.toggle('active', btn.getAttribute('onclick') === "switchLang('" + lang + "')");
-            });
-            
-            localStorage.setItem('preferred-lang', lang);
-        }
-        
-        window.addEventListener('DOMContentLoaded', () => {
-            const savedLang = localStorage.getItem('preferred-lang');
-            if (savedLang && typeof translations !== 'undefined' && translations[savedLang]) {
-                const btn = document.querySelector(`.lang-btn[onclick="switchLang('${savedLang}')"]`);
-                if (btn) btn.click();
-            }
-        });
     </script>
 
 <section aria-labelledby="hindu-sacred-title" style="max-width:1080px;margin:36px auto 10px;padding:22px 24px;border:1px solid #d8ad4380;border-left:4px solid #d8ad43;border-radius:12px;background:#0e3d45;color:#e8edf5;line-height:1.75">
