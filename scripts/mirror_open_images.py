@@ -108,12 +108,21 @@ def mirror(source_url: str):
 def main():
     pages = sorted(p for p in ROOT.rglob("*.html") if ".git" not in p.parts)
     credits = json.loads(CREDITS_FILE.read_text("utf-8")) if CREDITS_FILE.exists() else {}
-    changed, seen = [], set()
+    changed, seen, skipped = [], set(), {}
     for page in pages:
         original = page.read_text("utf-8")
         def replace(match):
             source = html.unescape(match.group("url"))
-            local, record = mirror(source)
+            try:
+                local, record = mirror(source)
+            except Exception as exc:
+                # Could not verify or fetch this Commons file — a missing page,
+                # an unclear/unconfirmed licence, a network error, or a bad
+                # response. Leave the original reference untouched (the pages
+                # already hide unavailable images gracefully) and report it,
+                # rather than aborting the whole audit on one bad image.
+                skipped[source] = str(exc)
+                return match.group(0)
             rel = os.path.relpath(ROOT / local, page.parent).replace(os.sep, "/")
             credits[local] = record
             seen.add(source)
@@ -133,14 +142,21 @@ def main():
             "<p><a href=\"" + html.escape(item.get("source_page", ""), quote=True) + "\">Original source record</a></p></div></article>"
         )
     credits_page = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>Image Credits | Ocean of Wisdom</title><style>body{margin:0;background:#14233d;color:#edf1f7;font:16px/1.6 Georgia,serif}.wrap{max-width:1000px;margin:auto;padding:28px 20px}h1,h2{color:#d4a843}a{color:#6dd6df}.credit{display:flex;gap:18px;padding:18px 0;border-bottom:1px solid #ffffff30}.credit img{width:180px;height:120px;object-fit:contain;background:#ffffff0c;border-radius:8px}@media(max-width:600px){.credit{display:block}.credit img{width:100%;height:auto;max-height:220px}}</style></head>
-    <body><main class="wrap"><h1>Image Credits & Licences</h1><p>Images listed here are locally hosted for reliability. Their original creators and licence terms remain with the respective rights holders.</p>"""
+    <title>Image Credits | Ocean of Wisdom</title><meta name="description" content="Image credits, original source records and licence information for visual materials used by Ocean of Wisdom."><link rel="canonical" href="https://www.oceanofwisdom.site/image-credits.html"><style>body{margin:0;background:#14233d;color:#edf1f7;font:16px/1.6 Georgia,serif}.wrap{max-width:1000px;margin:auto;padding:28px 20px}h1,h2{color:#d4a843}a{color:#6dd6df}.credit{display:flex;gap:18px;padding:18px 0;border-bottom:1px solid #ffffff30}.credit img{width:180px;height:120px;object-fit:contain;background:#ffffff0c;border-radius:8px}@media(max-width:600px){.credit{display:block}.credit img{width:100%;height:auto;max-height:220px}}</style>
+<meta property="og:type" content="article"><meta property="og:site_name" content="Ocean of Wisdom"><meta property="og:title" content="Image Credits | Ocean of Wisdom"><meta property="og:description" content="Image credits, original source records and licence information for visual materials used by Ocean of Wisdom."><meta property="og:url" content="https://www.oceanofwisdom.site/image-credits.html"><meta property="og:image" content="https://www.oceanofwisdom.site/banner.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Image Credits | Ocean of Wisdom"><meta name="twitter:description" content="Image credits, original source records and licence information for visual materials used by Ocean of Wisdom."><meta name="twitter:image" content="https://www.oceanofwisdom.site/banner.png"></head>
+    <body><main class="wrap"><h1>Image Credits &amp; Licences</h1><p>Images listed here are locally hosted for reliability. Their original creators and licence terms remain with the respective rights holders.</p>"""
     credits_page += "".join(entries) if entries else "<p>No third-party image assets are currently registered.</p>"
     credits_page += "</main></body></html>"
     (ROOT / "image-credits.html").write_text(credits_page, encoding="utf-8")
     print(json.dumps({"pages_scanned":len(pages),"commons_images_mirrored":len(seen),
-                      "pages_rewritten":changed,"asset_count":len(credits)}, indent=2))
-    if not seen:
+                      "pages_rewritten":changed,"asset_count":len(credits),
+                      "skipped_unverified":skipped}, indent=2))
+    if skipped:
+        print(f"\nSkipped {len(skipped)} Commons image(s) that could not be verified or fetched "
+              f"(left as graceful-degradation references):", flush=True)
+        for src, reason in sorted(skipped.items()):
+            print(f"  - {src}\n      {reason}", flush=True)
+    if not seen and not skipped:
         print("No Wikimedia Commons Special:FilePath image sources were found.")
 if __name__ == "__main__":
     main()
