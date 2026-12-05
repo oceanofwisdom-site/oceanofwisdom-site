@@ -577,7 +577,14 @@
 <style>.audio-btn,audio{display:none!important}</style>
 
 <link rel="stylesheet" href="/language-buttons.css">
-<link rel="stylesheet" href="/ocean-global.css"><script src="/ocean-global.js" defer></script></head>
+<link rel="stylesheet" href="/ocean-global.css"><script src="/ocean-global.js" defer></script><link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Ocean of Wisdom">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#0a3339">
+</head>
 <body>
 
 <style></style>
@@ -885,5 +892,6 @@
         
         // Quad-Lingual Multi-Language Engine
     </script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});}</script>
 </body>
 </html>

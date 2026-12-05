@@ -65,6 +65,13 @@ body{background:var(--lang-bg);color:var(--lang-ink)}
 <meta name="twitter:title" content="World Ancient Languages &amp; Living Scripts Engine | Ocean of Wisdom">
 <meta name="twitter:description" content="Explore eleven Indian classical language traditions and major world languages through scripts, writing systems, literary heritage, historical development and speaker populations.">
 <meta name="twitter:image" content="https://www.oceanofwisdom.site/banner.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Ocean of Wisdom">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#0a3339">
 </head>
 <body>
 <header class="lang-hero">
@@ -204,5 +211,6 @@ search.addEventListener('input',filter);
 family.addEventListener('change',filter);
 })();
 </script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});}</script>
 </body>
 </html>

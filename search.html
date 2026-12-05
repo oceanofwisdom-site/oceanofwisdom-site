@@ -23,6 +23,12 @@
 <meta name="twitter:title" content="Search Ocean of Wisdom | Knowledge, Tools &amp;amp; Research">
 <meta name="twitter:description" content="Search Ocean of Wisdom pages, interactive tools, classical languages, literature and open-access research.">
 <meta name="twitter:image" content="https://www.oceanofwisdom.site/banner.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Ocean of Wisdom">
+<meta name="mobile-web-app-capable" content="yes">
 </head>
 <body>
 <main class="page">
@@ -87,4 +93,5 @@ form.addEventListener('submit',event=>{event.preventDefault();const q=input.valu
 const initial=new URLSearchParams(location.search).get('q');if(initial){input.value=initial;runSearch(initial)}
 })();
 </script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});}</script>
 </body></html>

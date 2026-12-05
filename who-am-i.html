@@ -535,6 +535,13 @@ html{scroll-behavior:smooth;scroll-padding-top:22px}
 @media(prefers-reduced-motion:reduce){.oow-scroll-cue .cue-arrow{animation:none}html{scroll-behavior:auto}}
 @media(max-width:600px){.question-order{padding:0 10px;margin-bottom:.65rem}.oow-scroll-cue{margin-top:1rem}}
 </style>
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Ocean of Wisdom">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#0a3339">
 </head>
 <body>
 
@@ -958,5 +965,6 @@ html{scroll-behavior:smooth;scroll-padding-top:22px}
         }
         
     </script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});}</script>
 </body>
 </html>
