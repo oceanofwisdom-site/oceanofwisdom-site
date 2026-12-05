@@ -16,6 +16,8 @@
 <style>
 :root{--navy:#0a3339;--navy2:#0e3d45;--gold:#f0d58d;--gold2:#d8ad43;--teal:#6fe0d4;--ink:#e8edf5;--muted:#9fb2c8}
 .home-wrap{position:relative;z-index:1;max-width:1120px;margin:0 auto;padding:0 clamp(16px,4vw,32px);color:var(--ink);font-family:'Noto Sans',system-ui,sans-serif}
+.home-h1{text-align:center;max-width:880px;margin:clamp(18px,3vw,32px) auto 0;color:var(--gold);font:700 clamp(27px,4.3vw,46px)/1.12 'Noto Serif',serif;display:flex;flex-direction:column;gap:clamp(10px,1.4vw,15px)}
+.home-h1 .home-h1-sub{color:#d3deec;font:400 clamp(15px,1.6vw,18px)/1.55 'Noto Sans',sans-serif;max-width:700px;margin:0 auto}
 .home-intro{text-align:center;max-width:720px;margin:clamp(22px,4vw,40px) auto 0}
 .home-intro p{font-size:clamp(16px,1.5vw,19px);line-height:1.6;color:#d3deec;margin:0 0 20px}
 .home-cta{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-bottom:8px}
@@ -87,6 +89,8 @@
 </head>
 <body>
 <div class="home-wrap" id="oow-page-content">
+
+  <h1 class="home-h1">Ocean of Wisdom<span class="home-h1-sub">Ancient science, sacred traditions and a living pilgrimage atlas — explored through working tools and honest evidence.</span></h1>
 
   <button class="home-fact" id="home-fact" type="button" aria-label="An interesting fact — tap for another">
     <span class="hf-badge">Did you know?</span>
