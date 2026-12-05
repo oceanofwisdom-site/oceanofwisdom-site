@@ -35,12 +35,12 @@
 :where(.lang-switcher .lang-btn:hover,.langs a:hover,.page-language button:hover,.lang-sw .lb:hover){
   background:#55d5e2 !important;
   border-color:#55d5e2 !important;
-  color:#101d35 !important;
+  color:#103135 !important;
 }
 :where(.lang-switcher .lang-btn.active,.langs a.active,.page-language button[aria-pressed="true"],.lang-sw .lb.active){
   background:#d8ad43 !important;
   border-color:#d8ad43 !important;
-  color:#14213a !important;
+  color:#14353a !important;
 }
 @media(max-width:480px){
   :where(.lang-switcher,.langs,.page-language,.lang-sw){width:96% !important;gap:8px !important;margin:1.25rem auto 2rem !important}
@@ -55,7 +55,7 @@
 .langs a.active,.langs a[aria-current="page"],
 .page-language button[aria-pressed="true"],
 .lang-switcher .lang-btn.active,.lang-sw .lb.active{
-  background:#d8ad43 !important;border-color:#d8ad43 !important;color:#14213a !important;
+  background:#d8ad43 !important;border-color:#d8ad43 !important;color:#14353a !important;
 }
 @media(max-width:480px){
   .langs a,.page-language button,.lang-switcher .lang-btn,.lang-sw .lb{
