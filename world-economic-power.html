@@ -22,17 +22,33 @@
 #wep .hero-art{min-height:230px;border:1px solid #d8ad4360;border-radius:18px;background:radial-gradient(circle at 50% 45%,#386b70,#0b3038 70%);display:grid;place-items:center;padding:20px;text-align:center}
 #wep .hero-art strong{font-size:clamp(23px,4vw,38px);color:#f0d58d}
 #wep .hero-art svg{width:100%;max-width:360px;height:auto;display:block}
-#wep .data-visual{margin:16px 0;padding:14px;border:1px solid #2b6670;border-radius:14px;background:#082e34}
-#wep .data-visual figcaption{color:#b7c9d2;font-size:12px;line-height:1.55;margin-top:8px}
-#wep .data-visual h3{margin:0 0 8px;color:#f0d58d}
+
+/* Guide nav */
+#wep .guide-nav{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 18px}
+#wep .guide-nav a{background:#0b3038;border:1px solid #2b6670;color:#cdeae6;border-radius:999px;padding:7px 13px;font-size:13px;font-weight:600;text-decoration:none}
+#wep .guide-nav a:hover,#wep .guide-nav a:focus-visible{background:#d8ad43;color:#092f35;border-color:#d8ad43;outline:none}
+
+/* Bright white enlargeable diagram cards (shared "exhibit on a dark wall" look) */
+#wep .diagram-card{background:#ffffff;border:2px solid #d8ad43;border-radius:16px;padding:14px 14px 12px;margin:16px auto;max-width:900px;box-shadow:0 12px 34px rgba(0,0,0,.4);cursor:zoom-in;position:relative}
+#wep .diagram-card:focus-visible{outline:3px solid #6fe0d4;outline-offset:3px}
+#wep .dc-title{color:#0e3d45;font-weight:800;font-size:16px;margin:2px 4px 8px}
+#wep .diagram-card svg{display:block;width:100%;height:auto;border-radius:10px}
+#wep .dc-cap{color:#3a5560;font-size:12.5px;line-height:1.5;margin:8px 4px 2px}
+#wep .dc-cap a{color:#1f6f78}
+#wep .dc-zoom{position:absolute;top:12px;right:12px;background:#0e3d45;color:#fff0bd;border:1px solid #d8ad43;border-radius:999px;font-size:11.5px;padding:4px 10px;pointer-events:none;font-weight:700}
 
 #wep .panel{background:#0e3d45;border:1px solid #d8ad4340;border-radius:16px;padding:18px;margin:18px 0}
 #wep .periods,#wep .country-picks,#wep .tabs{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
 #wep button,#wep select,#wep input{font:inherit}
-#wep button{background:#082e34;color:#e8edf5;border:1px solid #4b8b8b;border-radius:999px;padding:10px 14px;min-height:42px;cursor:pointer}
-#wep button[aria-pressed=true],#wep button.active{background:#d8ad43;color:#092f35;border-color:#d8ad43;font-weight:700}
+#wep button{background:#082e34;color:#e8edf5;border:1px solid #4b8b8b;border-radius:999px;padding:10px 14px;min-height:42px;cursor:pointer;transition:transform .12s ease,background .15s ease}
+#wep button[aria-pressed=true],#wep button.active{background:#d8ad43;color:#092f35;border-color:#d8ad43;font-weight:700;transform:translateY(-1px)}
+#wep button:hover{border-color:#6fe0d4}
 #wep button:focus-visible,#wep select:focus-visible,#wep input:focus-visible{outline:3px solid #6fe0d4;outline-offset:2px}
 #wep .period-copy{min-height:110px}
+/* colourful era ribbon */
+#wep .era-ribbon{display:flex;border-radius:10px;overflow:hidden;border:1px solid #2b6670;margin:4px 0 2px}
+#wep .era-ribbon span{flex:1;padding:8px 4px;text-align:center;font-size:11px;font-weight:700;color:#06252b;transition:flex .3s ease,filter .2s ease;cursor:pointer;line-height:1.2}
+#wep .era-ribbon span.on{flex:1.6;filter:brightness(1.12) saturate(1.1);box-shadow:inset 0 0 0 2px #fff0bd}
 #wep .two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 #wep .metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
 #wep .metric{background:#082e34;border:1px solid #2b6670;border-radius:12px;padding:13px;min-width:0}
@@ -41,18 +57,29 @@
 #wep label{display:grid;gap:6px;color:#d5e0e8;font-size:13px}
 #wep select,#wep input[type=number]{width:100%;min-height:44px;padding:10px 12px;border:1px solid #4b8b8b;border-radius:9px;background:#082e34;color:#fff;box-sizing:border-box}
 #wep .controls{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-#wep .chart-wrap{overflow:hidden;background:#082e34;border:1px solid #2b6670;border-radius:12px;padding:12px}
-#wep svg{display:block;width:100%;height:auto}
 #wep .status{padding:10px 12px;border-left:3px solid #6fe0d4;background:#082e34;border-radius:7px;color:#d5e0e8}
 #wep .source{font-size:12px;color:#b7c9d2;line-height:1.6}
 #wep .source a{color:#6fe0d4}
 #wep .scenario-result{font-size:clamp(22px,4vw,32px);color:#fff0bd;font-weight:700}
 #wep .warning{border-left-color:#d8ad43}
 #wep .country-list{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-#wep .country{background:#082e34;border:1px solid #2b6670;border-radius:12px;padding:12px}
+#wep .country{background:#082e34;border:1px solid #2b6670;border-radius:12px;padding:12px;transition:transform .15s ease,border-color .15s ease}
+#wep .country:hover{transform:translateY(-3px);border-color:#6fe0d4}
 #wep .country h3{font-size:16px;margin:0 0 5px}
 #wep .hidden{display:none!important}
-@media(max-width:720px){#wep .hero,#wep .two-col{grid-template-columns:1fr}#wep .controls{grid-template-columns:1fr 1fr}#wep .country-list{grid-template-columns:1fr 1fr}}
+
+/* Lightbox */
+#wep-lightbox{position:fixed;inset:0;background:rgba(3,18,21,.9);display:none;z-index:99999;padding:20px;overflow:auto}
+#wep-lightbox.open{display:flex;align-items:flex-start;justify-content:center}
+#wep-lightbox .lb-panel{background:#fff;border-radius:16px;max-width:1080px;width:100%;margin:auto;padding:20px 20px 24px;position:relative;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+#wep-lightbox .lb-title{color:#0e3d45;font-weight:800;font-size:clamp(17px,3vw,23px);margin:0 48px 12px 2px}
+#wep-lightbox .lb-body svg{width:100%;height:auto;display:block}
+#wep-lightbox .lb-cap{color:#3a5560;font-size:13.5px;line-height:1.6;margin-top:14px}
+#wep-lightbox .lb-cap a{color:#1f6f78}
+#wep-lightbox .lb-close{position:absolute;top:12px;right:14px;width:40px;height:40px;border-radius:50%;background:#0e3d45;color:#fff;border:none;font-size:22px;cursor:pointer;line-height:1}
+#wep-lightbox .lb-close:focus-visible{outline:3px solid #6fe0d4;outline-offset:2px}
+
+@media(max-width:720px){#wep .hero,#wep .two-col{grid-template-columns:1fr}#wep .controls{grid-template-columns:1fr 1fr}#wep .country-list{grid-template-columns:1fr 1fr}#wep .era-ribbon span{font-size:9px}}
 @media(max-width:440px){#wep .metrics{grid-template-columns:1fr}#wep .controls,#wep .country-list{grid-template-columns:1fr}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"World Economic Power & Development Explorer","url":"https://www.oceanofwisdom.site/world-economic-power.html","description":"Historical economic development, cross-country comparison and transparent scenario modelling from 1100 to 2100.","isPartOf":{"@type":"WebSite","name":"Ocean of Wisdom","url":"https://www.oceanofwisdom.site/"}}</script>
@@ -83,7 +110,7 @@
 <div class="eyebrow">Engine 1 · Economic history · Development · Comparative data</div>
 <h1>World Economic Power & Development Explorer</h1>
 <p class="muted">Trace how production, trade, technology, institutions and empire reshaped economic power—from the medieval world to possible futures. Examine India's long economic history and explore development pathways towards 2047.</p>
-<p class="source">This explorer distinguishes historical estimates, modern observations and user-defined scenarios. A scenario is not a forecast.</p>
+<p class="source">This explorer distinguishes historical estimates, modern observations and user-defined scenarios. A scenario is not a forecast. <strong style="color:#6fe0d4">Tap any diagram to open it large on a clean white background.</strong></p>
 </div>
 <div class="hero-art" role="img" aria-label="Original illustration showing trade routes connecting historic economic regions">
 <svg viewBox="0 0 360 220" aria-hidden="true">
@@ -96,18 +123,157 @@
 </svg><strong>1100 — 2100</strong><span>Trade · Production · People · Power</span></div>
 </section>
 
-<figure class="data-visual" aria-labelledby="power-map-caption">
-<h3>Connected regions, changing centres of exchange</h3>
-<svg viewBox="0 0 720 230" role="img" aria-labelledby="trade-title trade-desc">
-<title id="trade-title">Schematic historical trade connections</title><desc id="trade-desc">A non-geographic diagram showing maritime and overland connections among East Africa, the Middle East, South Asia, Southeast Asia and East Asia.</desc>
-<rect x="8" y="8" width="704" height="214" rx="12" fill="#0b3038"/>
-<g stroke="#6fe0d4" stroke-width="3" fill="none" stroke-dasharray="7 6"><path d="M90 135Q180 45 265 105T455 92T635 130"/><path d="M265 105Q300 170 455 92"/><path d="M90 135Q260 205 455 92"/><path d="M455 92Q550 45 635 130"/></g>
-<g fill="#d8ad43" stroke="#fff0bd" stroke-width="2"><circle cx="90" cy="135" r="9"/><circle cx="265" cy="105" r="9"/><circle cx="455" cy="92" r="9"/><circle cx="635" cy="130" r="9"/><circle cx="555" cy="178" r="9"/></g>
-<g fill="#edf5f2" font-size="14" font-family="sans-serif"><text x="45" y="162">East Africa</text><text x="222" y="82">West Asia</text><text x="421" y="66">South Asia</text><text x="590" y="158">East Asia</text><text x="514" y="204">SE Asia</text></g>
-</svg><figcaption id="power-map-caption">Conceptual route network only—not a geographic map or measured trade-volume dataset. Routes and centres varied by century and commodity.</figcaption>
-</figure><section class="panel" aria-labelledby="timeline-title">
+<nav class="guide-nav" aria-label="Jump to section">
+<a href="#trade-net">🧭 Trade network</a>
+<a href="#reversal">📉 The Great Reversal</a>
+<a href="#drivers">⚙️ Drivers of power</a>
+<a href="#timeline-title">🕰️ Timeline</a>
+<a href="#compare-title">📊 Compare economies</a>
+<a href="#india-title">🇮🇳 India 2047</a>
+<a href="#case-title">🌍 Case studies</a>
+</nav>
+
+<!-- 1. Trade network (static, enlargeable) -->
+<section id="trade-net">
+<figure class="diagram-card" tabindex="0" role="button" aria-label="Enlarge diagram: the historic trade network">
+<div class="dc-title">🧭 Connected regions — the pre-modern trade network</div><span class="dc-zoom">⤢ Tap to enlarge</span>
+<svg viewBox="0 0 760 400" role="img" aria-label="Schematic map of maritime and overland trade connections among world regions">
+<defs>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eaf5fb"/><stop offset="1" stop-color="#d4ebf5"/></linearGradient>
+<marker id="arw" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" fill="#2a7fb0"/></marker>
+</defs>
+<rect x="0" y="0" width="760" height="400" rx="12" fill="url(#sea)"/>
+<!-- faint landmass blobs -->
+<g fill="#cfe3cf" opacity=".8">
+<path d="M40 150q60-50 150-40q40 30 10 80q-70 50-150 20q-30-30-10-60z"/>
+<path d="M300 90q90-30 180 10q30 60-20 110q-110 40-180-20q-20-60 20-110z"/>
+<path d="M560 120q120-10 170 60q10 80-70 120q-120 10-150-70q-10-70 50-110z"/>
+<path d="M120 300q80-20 150 15q10 50-60 70q-90 10-110-40q0-30 20-45z"/>
+</g>
+<!-- routes -->
+<g fill="none" stroke="#2a7fb0" stroke-width="3.5" stroke-dasharray="9 7" marker-end="url(#arw)" opacity=".92">
+<path d="M120 185Q250 120 335 170"/>
+<path d="M360 175Q470 110 600 165"/>
+<path d="M135 200Q320 310 560 200"/>
+<path d="M600 175Q560 260 470 300"/>
+<path d="M200 330Q300 300 440 300"/>
+</g>
+<!-- hub nodes -->
+<g>
+<g transform="translate(110,185)"><circle r="16" fill="#e76f51" stroke="#fff" stroke-width="3"/><text x="0" y="5" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1</text></g>
+<g transform="translate(345,168)"><circle r="18" fill="#c8871b" stroke="#fff" stroke-width="3"/><text x="0" y="6" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">2</text></g>
+<g transform="translate(610,162)"><circle r="18" fill="#c0392b" stroke="#fff" stroke-width="3"/><text x="0" y="6" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">3</text></g>
+<g transform="translate(470,302)"><circle r="15" fill="#2a9d8f" stroke="#fff" stroke-width="3"/><text x="0" y="5" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">4</text></g>
+<g transform="translate(185,330)"><circle r="14" fill="#6a4c93" stroke="#fff" stroke-width="3"/><text x="0" y="5" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">5</text></g>
+</g>
+<!-- labels -->
+<g font-family="sans-serif" font-weight="700">
+<text x="110" y="148" text-anchor="middle" font-size="15" fill="#06303a">① East Africa</text>
+<text x="345" y="128" text-anchor="middle" font-size="16" fill="#06303a">② South &amp; West Asia</text>
+<text x="610" y="122" text-anchor="middle" font-size="16" fill="#06303a">③ East Asia</text>
+<text x="470" y="345" text-anchor="middle" font-size="15" fill="#06303a">④ SE Asia</text>
+<text x="185" y="372" text-anchor="middle" font-size="14" fill="#06303a">⑤ Europe</text>
+</g>
+<!-- commodity tags -->
+<g font-family="sans-serif" font-size="12" font-weight="600">
+<rect x="210" y="128" width="78" height="22" rx="11" fill="#fff" stroke="#c8871b"/><text x="249" y="143" text-anchor="middle" fill="#8a5a0e">gold · ivory</text>
+<rect x="455" y="118" width="96" height="22" rx="11" fill="#fff" stroke="#c0392b"/><text x="503" y="133" text-anchor="middle" fill="#8f2419">silk · porcelain</text>
+<rect x="300" y="232" width="110" height="22" rx="11" fill="#fff" stroke="#2a9d8f"/><text x="355" y="247" text-anchor="middle" fill="#1b6b61">spices · textiles</text>
+</g>
+</svg>
+<div class="dc-cap">Conceptual route network only—not a geographic map or measured trade-volume dataset. The Indian Ocean, Silk Roads and trans-Saharan routes linked production centres whose importance shifted by century and commodity.</div>
+</figure>
+</section>
+
+<!-- 2. The Great Reversal (static, enlargeable) -->
+<section id="reversal">
+<figure class="diagram-card" tabindex="0" role="button" aria-label="Enlarge diagram: the Great Reversal of world GDP share">
+<div class="dc-title">📉 The Great Reversal — share of world economic output</div><span class="dc-zoom">⤢ Tap to enlarge</span>
+<svg viewBox="0 0 760 420" role="img" aria-label="Line chart showing India's and China's estimated share of world GDP falling then rising, 1700 to 2020">
+<rect x="0" y="0" width="760" height="420" rx="10" fill="#ffffff"/>
+<!-- colonial-era band -->
+<rect x="196" y="40" width="430" height="300" fill="#f3e4c4" opacity=".55"/>
+<text x="411" y="60" text-anchor="middle" font-size="12" font-weight="700" fill="#9a6b16" font-family="sans-serif">era of colonial empires &amp; industrial divergence</text>
+<!-- axes -->
+<line x1="70" y1="40" x2="70" y2="340" stroke="#9fb4bc" stroke-width="1.5"/>
+<line x1="70" y1="340" x2="720" y2="340" stroke="#9fb4bc" stroke-width="1.5"/>
+<!-- y gridlines & labels (0..40%) -->
+<g font-family="sans-serif" font-size="11" fill="#5a7078">
+<line x1="70" y1="265" x2="720" y2="265" stroke="#e3ecef"/><text x="62" y="269" text-anchor="end">10%</text>
+<line x1="70" y1="190" x2="720" y2="190" stroke="#e3ecef"/><text x="62" y="194" text-anchor="end">20%</text>
+<line x1="70" y1="115" x2="720" y2="115" stroke="#e3ecef"/><text x="62" y="119" text-anchor="end">30%</text>
+<text x="62" y="344" text-anchor="end">0%</text>
+</g>
+<!-- x labels -->
+<g font-family="sans-serif" font-size="11" fill="#5a7078" text-anchor="middle">
+<text x="70" y="360">1700</text><text x="196" y="360">1820</text><text x="300" y="360">1870</text><text x="408" y="360">1913</text><text x="512" y="360">1950</text><text x="616" y="360">1990</text><text x="720" y="360">2020</text>
+</g>
+<!-- India line (gold): 24,16,12,7.5,4.2,3.3,7 at x 70,196,300,408,512,616,720; y=340-%*7.5 -->
+<polyline points="70,160 196,220 300,250 408,284 512,308 616,315 720,287" fill="none" stroke="#c8871b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"><animate attributeName="stroke-dashoffset" from="100" to="0" dur="1.4s" fill="freeze"/></polyline>
+<!-- China line (crimson): 22,33,17,9,4.5,4.6,18 -->
+<polyline points="70,175 196,92 300,212 408,272 512,306 616,305 720,205" fill="none" stroke="#c0392b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"><animate attributeName="stroke-dashoffset" from="100" to="0" dur="1.4s" begin="0.2s" fill="freeze"/></polyline>
+<!-- dots -->
+<g fill="#c8871b"><circle cx="70" cy="160" r="4.5"/><circle cx="512" cy="308" r="5.5" stroke="#fff" stroke-width="1.5"/><circle cx="720" cy="287" r="4.5"/></g>
+<g fill="#c0392b"><circle cx="196" cy="92" r="5.5" stroke="#fff" stroke-width="1.5"/><circle cx="512" cy="306" r="4.5"/><circle cx="720" cy="205" r="4.5"/></g>
+<!-- anchor callouts -->
+<g font-family="sans-serif" font-weight="700">
+<text x="88" y="152" font-size="12" fill="#8a5a0e">India ≈24% (1700)</text>
+<text x="196" y="82" font-size="12" fill="#8f2419" text-anchor="middle">China ≈33% (1820)</text>
+<text x="512" y="328" font-size="11" fill="#4a5a60" text-anchor="middle">trough ≈1950</text>
+<text x="724" y="200" font-size="12" fill="#8f2419" text-anchor="end">China rising</text>
+<text x="724" y="283" font-size="12" fill="#8a5a0e" text-anchor="end">India rising</text>
+</g>
+<!-- legend -->
+<g font-family="sans-serif" font-size="13" font-weight="700">
+<rect x="90" y="388" width="18" height="10" rx="3" fill="#c8871b"/><text x="114" y="397" fill="#06303a">India</text>
+<rect x="190" y="388" width="18" height="10" rx="3" fill="#c0392b"/><text x="214" y="397" fill="#06303a">China</text>
+</g>
+</svg>
+<div class="dc-cap">Approximate shares of <strong>world total output</strong> (not GDP per person), based on Maddison Project estimates. Figures are illustrative and rounded; editions and methods differ and pre-1800 estimates carry substantial uncertainty. The shape—high in the pre-industrial era, a deep trough during the colonial and industrial centuries, then a modern recovery—is the robust story. Source: <a href="https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2023" target="_blank" rel="noopener">Maddison Project Database</a>.</div>
+</figure>
+</section>
+
+<!-- 3. Drivers of economic power (static, enlargeable) -->
+<section id="drivers">
+<figure class="diagram-card" tabindex="0" role="button" aria-label="Enlarge diagram: the drivers of economic power">
+<div class="dc-title">⚙️ What drives economic power</div><span class="dc-zoom">⤢ Tap to enlarge</span>
+<svg viewBox="0 0 760 440" role="img" aria-label="Hub and spoke diagram of six drivers of economic power around a central node">
+<rect x="0" y="0" width="760" height="440" rx="10" fill="#ffffff"/>
+<!-- spokes -->
+<g stroke="#c9d6da" stroke-width="2">
+<line x1="380" y1="220" x2="175" y2="110"/><line x1="380" y1="220" x2="585" y2="110"/>
+<line x1="380" y1="220" x2="130" y2="300"/><line x1="380" y1="220" x2="630" y2="300"/>
+<line x1="380" y1="220" x2="300" y2="390"/><line x1="380" y1="220" x2="460" y2="390"/>
+</g>
+<!-- centre -->
+<circle cx="380" cy="220" r="62" fill="#0e4d55" stroke="#d8ad43" stroke-width="3"/>
+<text x="380" y="214" text-anchor="middle" font-size="17" font-weight="800" fill="#fff0bd" font-family="sans-serif">Economic</text>
+<text x="380" y="236" text-anchor="middle" font-size="17" font-weight="800" fill="#fff0bd" font-family="sans-serif">power</text>
+<!-- six driver bubbles -->
+<g font-family="sans-serif" text-anchor="middle">
+<g transform="translate(175,110)"><circle r="52" fill="#2a9d8f"/><text y="-6" font-size="13" font-weight="700" fill="#fff">Productivity</text><text y="12" font-size="12" fill="#eafaf7">&amp; technology</text></g>
+<g transform="translate(585,110)"><circle r="52" fill="#e76f51"/><text y="-6" font-size="13" font-weight="700" fill="#fff">Institutions</text><text y="12" font-size="12" fill="#ffeee9">&amp; rule of law</text></g>
+<g transform="translate(130,300)"><circle r="50" fill="#c8871b"/><text y="-6" font-size="13" font-weight="700" fill="#fff">Energy &amp;</text><text y="12" font-size="12" fill="#fff4df">resources</text></g>
+<g transform="translate(630,300)"><circle r="50" fill="#6a4c93"/><text y="-6" font-size="13" font-weight="700" fill="#fff">Trade &amp;</text><text y="12" font-size="12" fill="#efe8f7">markets</text></g>
+<g transform="translate(300,392)"><circle r="48" fill="#2a7fb0"/><text y="-6" font-size="13" font-weight="700" fill="#fff">Human</text><text y="12" font-size="12" fill="#e4f1f9">capital</text></g>
+<g transform="translate(460,392)"><circle r="48" fill="#4a8c3f"/><text y="-6" font-size="12" font-weight="700" fill="#fff">Capital &amp;</text><text y="12" font-size="12" fill="#e9f5e6">infrastructure</text></g>
+</g>
+</svg>
+<div class="dc-cap">No single factor explains why some economies grew faster than others. Historians and economists weigh these interacting drivers—together with geography, demography, empire and luck. Education and health (human capital) and inclusive institutions appear repeatedly in long-run growth research.</div>
+</figure>
+</section>
+
+<section class="panel" aria-labelledby="timeline-title">
 <div class="eyebrow">01 · Historical timeline</div><h2 id="timeline-title">How economic power changed</h2>
 <p class="muted">Choose a period to explore its economic structure. Historical labels are period-aware; modern country names are used only as geographic references.</p>
+<div class="era-ribbon" id="era-ribbon" role="group" aria-label="Era ribbon">
+<span style="background:#79c3bb" data-period="0" class="on">1100–1499</span>
+<span style="background:#6fb4d6" data-period="1">1500–1699</span>
+<span style="background:#e0a94c" data-period="2">1700–1857</span>
+<span style="background:#e0825a" data-period="3">1858–1947</span>
+<span style="background:#a98cc9" data-period="4">1947–1990</span>
+<span style="background:#7cbf6f" data-period="5">1991–2100</span>
+</div>
 <div class="periods" id="periods" role="group" aria-label="Historical period">
 <button type="button" data-period="0" aria-pressed="true">1100–1499</button>
 <button type="button" data-period="1" aria-pressed="false">1500–1699</button>
@@ -131,7 +297,11 @@
 <label for="compare-metric">Measure<select id="compare-metric"><option value="gdppc">GDP per person (2011 int-$)</option><option value="population" disabled>Population (separate source not yet integrated)</option></select></label>
 <label for="compare-country">Highlight country<select id="compare-country"><option>India</option><option>China</option><option>Netherlands</option><option>United Kingdom</option><option>United States</option><option>Japan</option><option>South Korea</option></select></label>
 </div>
-<div class="chart-wrap"><svg id="comparison-chart" viewBox="0 0 720 300" role="img" aria-label="Country comparison chart"><text x="24" y="40" fill="#e8edf5">Loading historical dataset…</text></svg></div>
+<figure class="diagram-card" tabindex="0" role="button" aria-label="Enlarge chart: long-run GDP per person comparison">
+<div class="dc-title">📊 GDP per person — selected economies</div><span class="dc-zoom">⤢ Tap to enlarge</span>
+<svg id="comparison-chart" viewBox="0 0 720 300" role="img" aria-label="Country comparison chart"><text x="24" y="40" fill="#0e3d45">Loading historical dataset…</text></svg>
+<div class="dc-cap" id="chart-cap">Bars show GDP per person for the selected year; the highlighted country is gold. Missing bars mean no estimate is available for that year—not zero economic activity.</div>
+</figure>
 <p id="data-status" class="status" aria-live="polite">Loading Maddison Project Database series…</p>
 <div class="country-list" id="country-summary"></div>
 <p class="source">Dataset: Maddison Project Database 2023, as distributed in the GDP per Capita over the Long Run dataset. The series is an estimate of real GDP per person and population; early historical estimates carry substantial uncertainty. <a href="https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2023" target="_blank" rel="noopener">Maddison Project release</a> · <a href="https://github.com/datasets/gdp-per-capita-long-run" target="_blank" rel="noopener">Dataset and methodology</a>.</p>
@@ -150,7 +320,11 @@
 <div class="metric"><small>Illustrative 2047 GDP</small><strong id="gdp-out">₹1,078 lakh crore</strong></div>
 <div class="metric"><small>Implied total growth</small><strong id="growth-out">259%</strong></div>
 </div>
-<div class="chart-wrap"><svg id="scenario-chart" viewBox="0 0 720 220" role="img" aria-label="Illustrative India GDP scenario chart"></svg></div>
+<figure class="diagram-card" tabindex="0" role="button" aria-label="Enlarge chart: illustrative India GDP scenario">
+<div class="dc-title">📈 Illustrative constant-growth path to 2047</div><span class="dc-zoom">⤢ Tap to enlarge</span>
+<svg id="scenario-chart" viewBox="0 0 720 240" role="img" aria-label="Illustrative India GDP scenario chart"></svg>
+<div class="dc-cap">A pure compound-growth curve at the rate you choose—a what-if, not a forecast. Change the inputs above and the curve redraws.</div>
+</figure>
 <p class="status warning">Nominal versus real GDP, inflation, exchange rates, population growth, distribution, employment, productivity and environmental costs matter. This simplified model holds the selected real growth rate constant and must not be treated as a forecast.</p>
 </section>
 
@@ -178,6 +352,15 @@
 </ul>
 <p class="source">Further data: <a href="https://hdr.undp.org/data-center/documentation-and-downloads" target="_blank" rel="noopener">UNDP Human Development Report data</a> · <a href="https://datahelpdesk.worldbank.org/knowledgebase/articles/889392" target="_blank" rel="noopener">World Bank Indicators API documentation</a>.</p>
 </section>
+
+<div id="wep-lightbox" role="dialog" aria-modal="true" aria-label="Enlarged diagram" aria-hidden="true">
+<div class="lb-panel">
+<button class="lb-close" type="button" aria-label="Close enlarged diagram">×</button>
+<div class="lb-title" id="lb-title"></div>
+<div class="lb-body" id="lb-body"></div>
+<div class="lb-cap" id="lb-cap"></div>
+</div>
+</div>
 </main>
 <script>
 (function(){
@@ -191,19 +374,34 @@ const periods=[
 {heading:'1991–2100 · Globalisation, digital transformation and possible futures',text:'India’s 1991 reforms expanded integration with the world economy. China became a major manufacturing and trading power; digital technology, services, supply chains, energy transitions and demographic change reshaped competition. The period after the latest observed data is scenario territory, not historical fact.',caveat:'The 2047 and 2100 views are conditional scenarios. Outcomes depend on productivity, education, infrastructure, institutions, inclusion, climate resilience and global conditions.'}
 ];
 const periodsEl=document.getElementById('periods');
-periodsEl.addEventListener('click',e=>{const b=e.target.closest('button[data-period]');if(!b)return;const i=Number(b.dataset.period);periodsEl.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));document.getElementById('period-heading').textContent=periods[i].heading;document.getElementById('period-text').textContent=periods[i].text;document.getElementById('period-caveat').textContent=periods[i].caveat;});
+const ribbon=document.getElementById('era-ribbon');
+function setPeriod(i){
+ periodsEl.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(Number(x.dataset.period)===i)));
+ ribbon.querySelectorAll('span').forEach(x=>x.classList.toggle('on',Number(x.dataset.period)===i));
+ document.getElementById('period-heading').textContent=periods[i].heading;
+ document.getElementById('period-text').textContent=periods[i].text;
+ document.getElementById('period-caveat').textContent=periods[i].caveat;
+}
+periodsEl.addEventListener('click',e=>{const b=e.target.closest('button[data-period]');if(!b)return;setPeriod(Number(b.dataset.period));});
+ribbon.addEventListener('click',e=>{const s=e.target.closest('span[data-period]');if(!s)return;setPeriod(Number(s.dataset.period));});
+
 const countries=['India','China','Netherlands','United Kingdom','United States','Japan','South Korea'];
 const aliases={'United Kingdom':['United Kingdom','Britain','UK'],'United States':['United States','United States of America','USA'],'South Korea':['South Korea','Korea, South','Republic of Korea'],'India':['India'],'China':['China'],'Netherlands':['Netherlands','The Netherlands'],'Japan':['Japan']};
 let rows=[];
 const status=document.getElementById('data-status');
 const chart=document.getElementById('comparison-chart');
 function fmt(n,metric){if(!Number.isFinite(n))return '—';return metric==='population'?new Intl.NumberFormat('en',{notation:'compact',maximumFractionDigits:2}).format(n):new Intl.NumberFormat('en',{maximumFractionDigits:0}).format(n)+' int-$';}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
 function renderCompare(){
  const year=Number(document.getElementById('compare-year').value),metric=document.getElementById('compare-metric').value,highlight=document.getElementById('compare-country').value;
  const values=countries.map(country=>{const opts=aliases[country];const r=rows.find(x=>opts.includes(x.country)&&Number(x.year)===year&&x[metric]!==''&&Number.isFinite(Number(x[metric])));return {country,value:r?Number(r[metric]):null};});
- const valid=values.filter(x=>x.value!==null),max=Math.max(1,...valid.map(x=>x.value));let out='<line x1="180" y1="12" x2="180" y2="270" stroke="#6d8a90"/>';
- values.forEach((v,i)=>{const y=26+i*35,w=v.value===null?0:(v.value/max)*470,active=v.country===highlight;out+='<text x="8" y="'+(y+14)+'" fill="'+(active?'#f0d58d':'#d5e0e8')+'" font-size="13">'+v.country+'</text>';out+='<rect x="180" y="'+y+'" width="'+w.toFixed(1)+'" height="21" rx="4" fill="'+(active?'#d8ad43':'#3c9291')+'"/>';out+='<text x="'+Math.min(660,190+w)+'" y="'+(y+15)+'" fill="#e8edf5" font-size="12">'+(v.value===null?'No estimate':fmt(v.value,metric))+'</text>';});
- chart.innerHTML=out||'<text x="20" y="40" fill="#e8edf5">No observations for this selection.</text>';
+ const valid=values.filter(x=>x.value!==null),max=Math.max(1,...valid.map(x=>x.value));
+ let out='<line x1="180" y1="12" x2="180" y2="270" stroke="#9fb4bc"/>';
+ values.forEach((v,i)=>{const y=26+i*35,w=v.value===null?0:(v.value/max)*470,active=v.country===highlight;
+  out+='<text x="8" y="'+(y+14)+'" fill="'+(active?'#9a6b16':'#0e3d45')+'" font-size="13" font-weight="'+(active?'700':'600')+'">'+esc(v.country)+'</text>';
+  out+='<rect x="180" y="'+y+'" width="0" height="21" rx="4" fill="'+(active?'#d8ad43':'#2a9d8f')+'"><animate attributeName="width" from="0" to="'+w.toFixed(1)+'" dur="0.7s" fill="freeze"/></rect>';
+  out+='<text x="'+Math.min(690,190+w)+'" y="'+(y+15)+'" fill="#0e3d45" font-size="12" font-weight="600">'+(v.value===null?'No estimate':fmt(v.value,metric))+'</text>';});
+ chart.innerHTML=out;
  const summary=document.getElementById('country-summary');summary.innerHTML='';values.forEach(v=>{const card=document.createElement('article');card.className='country';const h=document.createElement('h3');h.textContent=v.country;const p=document.createElement('p');p.className='muted';p.textContent=v.value===null?'No observation for '+year:fmt(v.value,metric)+(metric==='gdppc'?' per person':' people');card.append(h,p);summary.append(card);});
  if(!valid.length)status.textContent='No observations for '+year+' in the selected series. Try a later year. Missing values are not zero.';
  else status.textContent='Showing '+valid.length+' of 7 selected economies for '+year+'. Missing values indicate unavailable estimates, not zero economic activity.';
@@ -213,15 +411,13 @@ function loadCsv(){
  status.textContent='Loading Maddison Project data…';
  fetch('https://ourworldindata.org/grapher/gdp-per-capita-maddison-project-database.csv?v=1&csvType=full&useColumnShortNames=false')
  .then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.text();})
- .then(text=>{const lines=text.trim().split(/\r?\n/);const header=lines.shift().split(',');const countryIndex=header.findIndex(x=>/Entity|Country/.test(x));const codeIndex=header.findIndex(x=>/Code/.test(x));const yearIndex=header.findIndex(x=>/Year/.test(x));const valIndex=header.findIndex(x=>/GDP per capita/.test(x));if(countryIndex<0||yearIndex<0||valIndex<0)throw new Error('Unexpected dataset columns');rows=lines.map(line=>{const c=[];let q=false,v='';for(let i=0;i<line.length;i++){const ch=line[i];if(ch==='"'&&line[i+1]==='"'){v+='"';i++;}else if(ch==='"')q=!q;else if(ch===','&&!q){c.push(v);v='';}else v+=ch;}c.push(v);return {country:c[countryIndex],code:codeIndex>=0?c[codeIndex]:'',year:c[yearIndex],gdppc:c[valIndex],population:''};}).filter(x=>countries.some(n=>aliases[n].includes(x.country))); 
- // Population is supplied by the companion Maddison series; do not fabricate it from GDP-per-person data.
+ .then(text=>{const lines=text.trim().split(/\r?\n/);const header=lines.shift().split(',');const countryIndex=header.findIndex(x=>/Entity|Country/.test(x));const codeIndex=header.findIndex(x=>/Code/.test(x));const yearIndex=header.findIndex(x=>/Year/.test(x));const valIndex=header.findIndex(x=>/GDP per capita/.test(x));if(countryIndex<0||yearIndex<0||valIndex<0)throw new Error('Unexpected dataset columns');rows=lines.map(line=>{const c=[];let q=false,v='';for(let i=0;i<line.length;i++){const ch=line[i];if(ch==='"'&&line[i+1]==='"'){v+='"';i++;}else if(ch==='"')q=!q;else if(ch===','&&!q){c.push(v);v='';}else v+=ch;}c.push(v);return {country:c[countryIndex],code:codeIndex>=0?c[codeIndex]:'',year:c[yearIndex],gdppc:c[valIndex],population:''};}).filter(x=>countries.some(n=>aliases[n].includes(x.country)));
  document.getElementById('compare-metric').querySelector('option[value="population"]').disabled=true;
  renderCompare();
  status.textContent='GDP-per-person series loaded. Population comparison is disabled until its matching source series is integrated; no population values are inferred.';
  })
- .catch(()=>{status.textContent='Historical data could not be loaded. Check your connection and retry; the timeline and 2047 scenario calculator remain available.';chart.innerHTML='<text x="20" y="40" fill="#e8edf5">Dataset unavailable — retry when online.</text>';});
+ .catch(()=>{status.textContent='Historical data could not be loaded. Check your connection and retry; the timeline and 2047 scenario calculator remain available.';chart.innerHTML='<text x="20" y="40" fill="#0e3d45">Dataset unavailable — retry when online.</text>';});
 }
-document.getElementById('compare-metric').addEventListener('change',renderCompare);
 const base=document.getElementById('base-gdp'),rate=document.getElementById('growth-rate'),start=document.getElementById('base-year');
 function scenario(){
  const b=Number(base.value),r=Number(rate.value),y=Number(start.value),years=2047-y;
@@ -230,11 +426,42 @@ function scenario(){
  document.getElementById('years-out').textContent=String(years);
  document.getElementById('gdp-out').textContent='₹'+final.toLocaleString('en-IN',{maximumFractionDigits:1})+' lakh crore';
  document.getElementById('growth-out').textContent=growth.toFixed(1)+'%';
- const svg=document.getElementById('scenario-chart'),pts=[];for(let i=0;i<=years;i++){const val=b*Math.pow(1+r/100,i);pts.push([38+i/Math.max(1,years)*640,180-(val/final)*145]);}
+ const svg=document.getElementById('scenario-chart'),pts=[];for(let i=0;i<=years;i++){const val=b*Math.pow(1+r/100,i);pts.push([54+i/Math.max(1,years)*630,196-(val/final)*170]);}
  const path=pts.map((p,i)=>(i?'L':'M')+p[0].toFixed(1)+' '+p[1].toFixed(1)).join(' ');
- svg.innerHTML='<line x1="38" y1="180" x2="680" y2="180" stroke="#6d8a90"/><path d="'+path+'" fill="none" stroke="#d8ad43" stroke-width="4"/><text x="38" y="207" fill="#d5e0e8" font-size="12">'+y+'</text><text x="680" y="207" text-anchor="end" fill="#d5e0e8" font-size="12">2047</text><text x="38" y="18" fill="#fff0bd" font-size="13">Illustrative constant-growth path</text>';
+ const area=path+' L684 196 L54 196 Z';
+ let grid='';for(let g=0;g<=4;g++){const gy=196-g*42.5;grid+='<line x1="54" y1="'+gy+'" x2="684" y2="'+gy+'" stroke="#e3ecef"/>';}
+ const last=pts[pts.length-1];
+ svg.innerHTML='<rect x="0" y="0" width="720" height="240" rx="8" fill="#ffffff"/>'+grid+
+  '<line x1="54" y1="196" x2="684" y2="196" stroke="#9fb4bc" stroke-width="1.5"/><line x1="54" y1="18" x2="54" y2="196" stroke="#9fb4bc" stroke-width="1.5"/>'+
+  '<path d="'+area+'" fill="#d8ad43" opacity="0.14"/>'+
+  '<path d="'+path+'" fill="none" stroke="#c8871b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"><animate attributeName="stroke-dashoffset" from="100" to="0" dur="1s" fill="freeze"/></path>'+
+  '<circle cx="'+last[0].toFixed(1)+'" cy="'+last[1].toFixed(1)+'" r="5" fill="#c0392b"><animate attributeName="r" from="0" to="5" begin="0.9s" dur="0.3s" fill="freeze"/></circle>'+
+  '<text x="54" y="216" fill="#4a5a60" font-size="12" font-weight="600">'+y+'</text>'+
+  '<text x="684" y="216" text-anchor="end" fill="#4a5a60" font-size="12" font-weight="600">2047</text>'+
+  '<text x="54" y="14" fill="#9a6b16" font-size="13" font-weight="700">Illustrative constant-growth path ('+r+'% / yr)</text>';
 }
 [base,rate,start].forEach(x=>x.addEventListener('input',scenario));
+
+/* Lightbox */
+const lb=document.getElementById('wep-lightbox'),lbTitle=document.getElementById('lb-title'),lbBody=document.getElementById('lb-body'),lbCap=document.getElementById('lb-cap'),lbClose=lb.querySelector('.lb-close');
+let lastFocus=null;
+function openLB(fig){
+ const svg=fig.querySelector('svg');if(!svg)return;
+ lastFocus=fig;
+ const t=fig.querySelector('.dc-title');lbTitle.textContent=t?t.textContent.replace(/^[^A-Za-z0-9]+/,'').trim():'Diagram';
+ lbBody.innerHTML=svg.outerHTML;
+ const c=fig.querySelector('.dc-cap');lbCap.innerHTML=c?c.innerHTML:'';
+ lb.classList.add('open');lb.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';lbClose.focus();
+}
+function closeLB(){lb.classList.remove('open');lb.setAttribute('aria-hidden','true');lbBody.innerHTML='';document.body.style.overflow='';if(lastFocus)lastFocus.focus();}
+document.querySelectorAll('.diagram-card').forEach(fig=>{
+ fig.addEventListener('click',()=>openLB(fig));
+ fig.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLB(fig);}});
+});
+lbClose.addEventListener('click',closeLB);
+lb.addEventListener('click',e=>{if(e.target===lb)closeLB();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&lb.classList.contains('open'))closeLB();});
+
 scenario();loadCsv();
 })();
 </script>
