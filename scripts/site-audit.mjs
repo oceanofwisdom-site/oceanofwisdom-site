@@ -101,7 +101,8 @@ pass("JSON-LD syntax checked when present; not incorrectly required on every HTM
 const engines=[
  ["world-economic-power.html","World Economic Power & Development Explorer"],
  ["world-ancient-languages.html","World Ancient Languages & Living Scripts Engine"],
- ["millennial-building-simulator.html","Millennial Sustainable Building Simulator"]
+ ["millennial-building-simulator.html","Millennial Sustainable Building Simulator"],
+ ["environmental-industrial-microbiology.html","Environmental Studies & Industrial Microbiology Through Time"]
 ];
 for(const [file,title] of engines) {
   const html=read(file);
@@ -110,7 +111,7 @@ for(const [file,title] of engines) {
   if(!/<meta\b[^>]*name=["']description["'][^>]*content=["'][^"']{40,}["']/i.test(html)) fail(file+": meaningful meta description missing");
   if(!/<link\b[^>]*rel=["']canonical["'][^>]*href=["']https:\/\/www\.oceanofwisdom\.site\//i.test(html)) fail(file+": canonical missing or not on Ocean of Wisdom domain");
 }
-if(!errors.length) pass("all three engine pages have titles, meaningful descriptions and canonical URLs");
+if(!errors.length) pass("all four engine pages have titles, meaningful descriptions and canonical URLs");
 
 // 4. Sitemap integrity: every loc must resolve to a repository route and be unique.
 const sitemap=read("sitemap.xml");
@@ -130,7 +131,7 @@ if(sitemap) {
     if(!locs.includes(url)) fail("sitemap missing engine route: "+url);
   }
 }
-if(!errors.length) pass("sitemap URLs are unique, local and include all three engine routes");
+if(!errors.length) pass("sitemap URLs are unique, local and include all four engine routes");
 
 // 5. Protected functionality: verify protected files and core signatures without editing them.
 const calendar=read("calendar/index.html");
@@ -158,7 +159,7 @@ const toolspage=read("tools.html");
 if(toolspage) {
   for(const [file] of engines) if(!toolspage.includes('href="/'+file+'"')) fail("Tools directory missing engine route "+file);
 }
-if(!errors.length) pass("protected calendar entry points and three-engine navigation verified; no protected source files edited");
+if(!errors.length) pass("protected calendar entry points and four-engine navigation verified; no protected source files edited");
 
 // 6. Legacy metadata debt is reported separately, never hidden or misrepresented as a code defect in this release.
 if(warnings.length) {
