@@ -68,6 +68,12 @@
 <meta name="twitter:title" content="World Economic Power &amp; Development Explorer | Ocean of Wisdom">
 <meta name="twitter:description" content="Explore the rise and transformation of economic power from 1100 to 2100, compare major economies, examine colonial extraction and model India&#x27;s development pathways to 2047.">
 <meta name="twitter:image" content="https://www.oceanofwisdom.site/banner.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Ocean of Wisdom">
+<meta name="mobile-web-app-capable" content="yes">
 </head>
 <body>
 <main id="wep">
@@ -232,4 +238,5 @@ function scenario(){
 scenario();loadCsv();
 })();
 </script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});}</script>
 </body></html>

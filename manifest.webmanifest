@@ -1,0 +1,20 @@
+{
+  "name": "Ocean of Wisdom",
+  "short_name": "Ocean Wisdom",
+  "description": "Ancient science, sacred traditions and a living pilgrimage atlas — explored through working tools and honest evidence.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0a3339",
+  "theme_color": "#0a3339",
+  "categories": ["education", "books", "lifestyle"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -86,6 +86,12 @@
 <meta name="twitter:title" content="Ocean of Wisdom — Working Tools &amp; a Pilgrimage Atlas of the Ancient World">
 <meta name="twitter:description" content="Interactive, offline-computing tools and a living pilgrimage atlas for exploring the ancient world — built on evidence, honest about what is known. Astronomy, mathematics, water engineering and sacred places across faiths.">
 <meta name="twitter:image" content="https://www.oceanofwisdom.site/banner.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Ocean of Wisdom">
+<meta name="mobile-web-app-capable" content="yes">
 </head>
 <body>
 <div class="home-wrap" id="oow-page-content">
@@ -290,5 +296,6 @@
   if(btn) btn.addEventListener('click',function(){ i=(i+1)%FACTS.length; show(); });
 })();
 </script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});}</script>
 </body>
 </html>

@@ -61,6 +61,12 @@
 <meta name="twitter:title" content="Sacred India: Pilgrimage Sites Across Faiths | Ocean of Wisdom">
 <meta name="twitter:description" content="Interactive map and guide to India&#x27;s major pilgrimage sites — Hindu, Muslim, Sikh, Christian, Jain, Buddhist and Parsi — with how to reach, what to do, rituals and folklore.">
 <meta name="twitter:image" content="https://www.oceanofwisdom.site/banner.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Ocean of Wisdom">
+<meta name="mobile-web-app-capable" content="yes">
 </head>
 <body>
 <main id="oow-page-content" class="oow-article">
@@ -882,5 +888,6 @@
   else { window.addEventListener('load', initMap); }
 })();
 </script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});}</script>
 </body>
 </html>
