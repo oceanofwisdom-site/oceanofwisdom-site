@@ -12,7 +12,7 @@ var OOW_SOCIAL={
   x:'https://x.com/PrashobRajmohan',
   threads:'https://www.threads.net/@prashob.rajamohan',
   facebook:'',   /* paste your Facebook page/profile URL, e.g. 'https://www.facebook.com/yourpage' */
-  amazon:''      /* optional: your Amazon author page */
+  amazon:'https://www.amazon.com/s?k=Prashob+Rajamohan'   /* short stories on Kindle */
 };
 try{window.OOW_SOCIAL=OOW_SOCIAL;}catch(e){}
 
