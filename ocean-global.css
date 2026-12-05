@@ -297,7 +297,7 @@ html body{top:0!important}
 .oow-footer-social{display:flex;gap:10px;flex-wrap:wrap}
 .oow-footer-social a{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:rgba(111,224,212,.08);border:1px solid rgba(111,224,212,.28);color:#cfe6e2;transition:background .16s ease,border-color .16s ease,color .16s ease,transform .16s ease}
 .oow-footer-social a:hover,.oow-footer-social a:focus-visible{background:#d8ad43;border-color:#d8ad43;color:#07272e;transform:translateY(-3px);outline:none}
-.oow-footer-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.oow-footer-cols{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
 .oow-footer-cols h4{color:#6fe0d4;font:700 12px/1 'Noto Sans',sans-serif;letter-spacing:.12em;text-transform:uppercase;margin:0 0 12px}
 .oow-footer-cols a{display:block;color:#b9cbd6;text-decoration:none;font-size:14px;line-height:1.2;padding:8px 0;transition:color .14s ease}
 .oow-footer-cols a:hover,.oow-footer-cols a:focus-visible{color:#f0d58d;outline:none}

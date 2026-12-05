@@ -132,6 +132,7 @@ if(!document.body.hasAttribute('data-oow-no-footer')){
     '<nav class="oow-footer-cols" aria-label="Footer">'+
       '<div><h4>Explore</h4><a href="/tools.html">All Tools</a><a href="/calendar/">Surya Siddhanta Calendar</a><a href="/sacred-india-pilgrimage-map.html">Pilgrimage Atlas</a><a href="/cultures-of-the-world.html">Cultures of the World</a></div>'+
       '<div><h4>Traditions</h4><a href="/hinduism.html">Hinduism</a><a href="/buddhism.html">Buddhism</a><a href="/jainism.html">Jainism</a><a href="/sikhism.html">Sikhism</a><a href="/islam.html">Islam</a><a href="/christianity.html">Christianity</a></div>'+
+      '<div><h4>Great Questions</h4><a href="/who-am-i.html">Who Am I?</a><a href="/what-is-truth.html">What is Truth?</a><a href="/what-is-bliss.html">What is Bliss?</a><a href="/what-is-all-this.html">What is All This?</a><a href="/am-i-connected.html">Am I Connected?</a><a href="/i-am-that.html">I Am That</a><a href="/eternal-now.html">The Eternal Now</a></div>'+
       '<div><h4>Project</h4><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/image-credits.html">Image Credits</a><a href="/contact.html#reflection">Share a reflection</a></div>'+
     '</nav></div>'+
     '<div class="oow-footer-base"><span>© 2026 Ocean of Wisdom · Created &amp; curated by Prashob Rajamohan</span><a class="oow-footer-reflect" href="/contact.html#reflection">Share your reflection →</a></div>';
