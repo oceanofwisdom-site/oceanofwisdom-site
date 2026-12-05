@@ -1,0 +1,706 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0e4d55">
+<title>Environmental Studies & Industrial Microbiology Through Time | Ocean of Wisdom</title>
+<meta name="description" content="A visual guide to environmental studies and microbiology: the water, carbon and nitrogen cycles, the ozone layer, cells and biodiversity, genetics and genetic engineering, plus a through-time explorer and an interactive bioprocess lab.">
+<link rel="canonical" href="https://www.oceanofwisdom.site/environmental-industrial-microbiology.html">
+<link rel="icon" href="/favicon.png">
+<link rel="stylesheet" href="/ocean-global.css">
+<script src="/ocean-global.js" defer></script>
+<style>
+#eim{max-width:1180px;margin:auto;padding:24px clamp(15px,3vw,34px) 72px;color:#e8edf5}
+#eim h1,#eim h2,#eim h3{color:#f0d58d}
+#eim h1{font-size:clamp(30px,5vw,48px);line-height:1.1;margin:12px 0}
+#eim h2{font-size:clamp(22px,3vw,29px)}
+#eim p{line-height:1.68}
+#eim .muted{color:#bfd0d9}
+#eim .eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6fe0d4;font-weight:700}
+#eim .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center;padding:22px 0 28px}
+#eim .hero-art{min-height:230px;border:1px solid #d8ad4360;border-radius:18px;background:radial-gradient(circle at 50% 40%,#386b70,#0b3038 70%);display:grid;place-items:center;padding:20px;text-align:center}
+#eim .hero-art strong{font-size:clamp(20px,3.4vw,30px);color:#f0d58d}
+#eim .hero-art svg{width:100%;max-width:340px;height:auto;display:block}
+#eim .data-visual{margin:16px 0;padding:14px;border:1px solid #2b6670;border-radius:14px;background:#082e34}
+#eim .data-visual figcaption{color:#b7c9d2;font-size:12px;line-height:1.55;margin-top:8px}
+#eim .data-visual h3{margin:0 0 8px;color:#f0d58d}
+#eim .panel{background:#0e3d45;border:1px solid #d8ad4340;border-radius:16px;padding:18px;margin:18px 0}
+#eim .eras,#eim .tabs{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+#eim button,#eim select,#eim input{font:inherit}
+#eim button{background:#082e34;color:#e8edf5;border:1px solid #4b8b8b;border-radius:999px;padding:10px 14px;min-height:42px;cursor:pointer}
+#eim button[aria-pressed=true],#eim button.active{background:#d8ad43;color:#092f35;border-color:#d8ad43;font-weight:700}
+#eim button:focus-visible,#eim select:focus-visible,#eim input:focus-visible{outline:3px solid #6fe0d4;outline-offset:2px}
+#eim .era-copy{min-height:200px}
+#eim .era-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:12px}
+#eim .fact{background:#082e34;border:1px solid #2b6670;border-radius:12px;padding:13px}
+#eim .fact small{display:block;color:#6fe0d4;font-size:11px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:5px}
+#eim .fact span{color:#eaf2f4}
+#eim .two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#eim .metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
+#eim .metric{background:#082e34;border:1px solid #2b6670;border-radius:12px;padding:13px;min-width:0}
+#eim .metric small{display:block;color:#6fe0d4;font-size:11px;text-transform:uppercase;letter-spacing:.08em}
+#eim .metric strong{display:block;color:#fff0bd;font-size:19px;margin-top:5px;word-break:break-word}
+#eim label{display:grid;gap:6px;color:#d5e0e8;font-size:13px}
+#eim select,#eim input[type=number]{width:100%;min-height:44px;padding:10px 12px;border:1px solid #4b8b8b;border-radius:9px;background:#082e34;color:#fff;box-sizing:border-box}
+#eim input[type=range]{width:100%;accent-color:#d8ad43}
+#eim .controls{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+#eim .slider-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:14px 0}
+#eim .range-val{color:#fff0bd;font-weight:700}
+#eim .vigour-wrap{background:#082e34;border:1px solid #2b6670;border-radius:12px;padding:14px;margin-top:4px}
+#eim .vigour-bar{height:16px;border-radius:999px;background:#0b3038;overflow:hidden;border:1px solid #2b6670;margin:8px 0}
+#eim .vigour-fill{height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,#3c9291,#6fe0d4,#d8ad43);transition:width .3s ease}
+#eim .status{padding:10px 12px;border-left:3px solid #6fe0d4;background:#082e34;border-radius:7px;color:#d5e0e8}
+#eim .warning{border-left-color:#d8ad43}
+#eim .source{font-size:12px;color:#b7c9d2;line-height:1.6}
+#eim .source a{color:#6fe0d4}
+#eim .org-list{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+#eim .org{background:#082e34;border:1px solid #2b6670;border-radius:12px;padding:12px}
+#eim .org h3{font-size:16px;margin:0 0 5px}
+#eim ul.muted li{margin:6px 0}
+#eim .chip{display:inline-block;background:#0b3038;border:1px solid #4b8b8b;border-radius:999px;padding:4px 10px;font-size:12px;color:#cfe3e4;margin:3px 4px 0 0}
+#eim .reactor-svg{display:block;width:100%;max-width:520px;margin:0 auto;height:auto}
+#eim .guide-nav{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 2px}
+#eim .guide-nav a{background:#082e34;border:1px solid #4b8b8b;border-radius:999px;padding:8px 13px;font-size:13px;color:#cfe3e4;text-decoration:none}
+#eim .guide-nav a:hover{border-color:#d8ad43;color:#fff0bd}
+#eim .infographic{width:100%;max-width:780px;margin:12px auto;height:auto;display:block;background:#0b3038;border:1px solid #2b6670;border-radius:14px}
+#eim .legend{display:flex;flex-wrap:wrap;gap:14px;margin:10px 0 4px;font-size:12.5px;color:#cfe3e4}
+#eim .legend span{display:inline-flex;align-items:center;gap:6px}
+#eim .legend i{width:13px;height:13px;border-radius:3px;display:inline-block;flex:0 0 auto}
+#eim .domain-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:12px}
+#eim .scale-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+#eim .cycle-copy{min-height:150px;margin-top:6px}
+#eim .cycle-panel{display:none}
+#eim .cycle-panel.active{display:block}
+#eim .pill{display:inline-block;background:#0b3038;border:1px solid #4b8b8b;border-radius:999px;padding:3px 10px;font-size:12px;color:#cfe3e4;margin:3px 4px 0 0}
+#eim .micro-flag{color:#6fe0d4;font-weight:700}
+@media(max-width:720px){#eim .hero,#eim .two-col,#eim .era-grid,#eim .slider-row,#eim .domain-grid,#eim .scale-grid{grid-template-columns:1fr}#eim .controls{grid-template-columns:1fr 1fr}#eim .org-list{grid-template-columns:1fr 1fr}}
+@media(max-width:440px){#eim .metrics{grid-template-columns:1fr}#eim .controls,#eim .org-list{grid-template-columns:1fr}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Environmental Studies & Industrial Microbiology Through Time","url":"https://www.oceanofwisdom.site/environmental-industrial-microbiology.html","description":"An interactive through-time explorer and mini bioprocess lab tracing how microbes shaped industry from ancient fermentation to modern environmental biotechnology.","isPartOf":{"@type":"WebSite","name":"Ocean of Wisdom","url":"https://www.oceanofwisdom.site/"},"citation":{"@type":"Book","name":"Microbe Saga","author":{"@type":"Person","name":"Bal Phondke"},"publisher":{"@type":"Organization","name":"National Book Trust, India"}}}</script>
+
+<!-- Social / SEO preview tags -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Ocean of Wisdom">
+<meta property="og:title" content="Environmental Studies &amp; Industrial Microbiology Through Time | Ocean of Wisdom">
+<meta property="og:description" content="A visual guide to environmental studies and microbiology: Earth's cycles, the ozone layer, cells, biodiversity, genetics and genetic engineering, plus a through-time explorer and interactive bioprocess lab.">
+<meta property="og:url" content="https://www.oceanofwisdom.site/environmental-industrial-microbiology.html">
+<meta property="og:image" content="https://www.oceanofwisdom.site/banner.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Environmental Studies &amp; Industrial Microbiology Through Time | Ocean of Wisdom">
+<meta name="twitter:description" content="A visual guide to environmental studies and microbiology: Earth's cycles, the ozone layer, cells, biodiversity, genetics and genetic engineering, plus a through-time explorer and interactive bioprocess lab.">
+<meta name="twitter:image" content="https://www.oceanofwisdom.site/banner.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Ocean of Wisdom">
+<meta name="mobile-web-app-capable" content="yes">
+</head>
+<body>
+<main id="eim">
+<nav aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/tools.html">Tools</a> › Industrial Microbiology Through Time</nav>
+<section class="hero">
+<div>
+<div class="eyebrow">Engine 4 · Environmental studies · Industrial microbiology · Bioprocess</div>
+<h1>Environmental Studies & Industrial Microbiology Through Time</h1>
+<p class="muted">Follow how invisible organisms became engines of industry—from ancient bread, curd and fibre-retting, through germ theory and the antibiotic revolution, to recombinant cell factories, bioremediation and the circular bioeconomy. Then step into a mini bioprocess lab and see how a microbe, a substrate and the right conditions turn into a product.</p>
+<p class="source">This explorer separates established history, standard microbiology concepts and user-driven illustrative calculations. The lab is an educational model, not a laboratory prediction.</p>
+</div>
+<div class="hero-art" role="img" aria-label="Original illustration of a bioreactor feeding microbial cultures that yield industrial and environmental products">
+<svg viewBox="0 0 340 220" aria-hidden="true">
+<defs><radialGradient id="broth" cx="50%" cy="38%"><stop stop-color="#7acfc5"/><stop offset="1" stop-color="#15454f"/></radialGradient></defs>
+<rect x="126" y="40" width="88" height="140" rx="20" fill="url(#broth)" stroke="#f0d58d" stroke-width="2"/>
+<rect x="150" y="18" width="40" height="26" rx="6" fill="#0b3038" stroke="#d8ad43" stroke-width="2"/>
+<line x1="170" y1="44" x2="170" y2="150" stroke="#0b3038" stroke-width="4"/>
+<g fill="#0b3038"><ellipse cx="170" cy="150" rx="22" ry="7"/><ellipse cx="170" cy="120" rx="26" ry="7"/><ellipse cx="170" cy="90" rx="22" ry="6"/></g>
+<g fill="#fff0bd"><circle cx="150" cy="105" r="4"/><circle cx="190" cy="130" r="4"/><circle cx="162" cy="160" r="3.5"/><circle cx="184" cy="95" r="3.5"/><circle cx="156" cy="135" r="3"/></g>
+<path d="M126 170q-40 0 -40-34" fill="none" stroke="#6fe0d4" stroke-width="3" stroke-dasharray="5 5"/>
+<path d="M214 170q40 0 40-34" fill="none" stroke="#6fe0d4" stroke-width="3" stroke-dasharray="5 5"/>
+<g fill="#d8ad43" stroke="#fff0bd" stroke-width="1.5"><circle cx="78" cy="128" r="9"/><circle cx="262" cy="128" r="9"/></g>
+<g fill="#eaf2f4" font-size="10" font-family="sans-serif"><text x="52" y="156">substrate</text><text x="238" y="156">product</text></g>
+</svg><strong>Fermentation → Industry</strong><span>Microbes · Processes · Environment</span></div>
+</section>
+
+<nav class="panel" aria-label="Guide contents" style="padding:16px 18px">
+<div class="eyebrow">Explore this guide</div>
+<h2 style="margin:6px 0 2px">A systematic tour, from a single cell to a living planet</h2>
+<p class="muted" style="margin:6px 0 10px">Built for students, environmentalists and nature lovers. Jump to any part—each one pairs plain explanations with a visual diagram.</p>
+<div class="guide-nav">
+<a href="#living-world">🔬 The living world</a>
+<a href="#cycles">🔄 Earth's cycles</a>
+<a href="#ecology">🌿 Ecology &amp; biodiversity</a>
+<a href="#genetics">🧬 Genetics &amp; engineering</a>
+<a href="#explorer-title">⏳ Microbes through time</a>
+<a href="#lab-title">⚗️ Bioprocess lab</a>
+<a href="#env-title">♻️ Environmental biotech</a>
+</div>
+</nav>
+
+<section class="panel" id="living-world" aria-labelledby="living-title">
+<div class="eyebrow">01 · The living world</div><h2 id="living-title">Three domains of life, two kinds of cell</h2>
+<p class="muted">All living things are grouped into three great domains. Two of them—<strong>Bacteria</strong> and <strong>Archaea</strong>—are single microscopic cells without a nucleus. The third, <strong>Eukarya</strong>, includes protists, fungi, plants and animals, whose cells keep their DNA inside a nucleus.</p>
+<figure>
+<svg class="infographic" viewBox="0 0 720 300" role="img" aria-labelledby="tol-t tol-d">
+<title id="tol-t">The three-domain tree of life</title><desc id="tol-d">A common ancestor branches into Bacteria on one branch and, on the other, into Archaea and Eukarya.</desc>
+<rect x="6" y="6" width="708" height="288" rx="12" fill="#0b3038"/>
+<text x="24" y="38" fill="#f0d58d" font-family="sans-serif" font-size="15" font-weight="bold">Life shares one origin</text>
+<g stroke="#6fe0d4" stroke-width="4" fill="none" stroke-linecap="round">
+<path d="M70 165L170 165"/>
+<path d="M170 165Q170 80 500 80"/>
+<path d="M170 165Q170 200 330 200"/>
+<path d="M330 200Q330 160 500 160"/>
+<path d="M330 200Q330 235 500 235"/>
+</g>
+<circle cx="70" cy="165" r="7" fill="#d8ad43" stroke="#fff0bd" stroke-width="2"/>
+<circle cx="170" cy="165" r="4.5" fill="#6fe0d4"/>
+<circle cx="330" cy="200" r="4.5" fill="#6fe0d4"/>
+<text x="56" y="192" fill="#cfe3e4" font-family="sans-serif" font-size="12">LUCA — common ancestor</text>
+<g font-family="sans-serif">
+<rect x="500" y="62" width="170" height="36" rx="9" fill="#13414a" stroke="#4b8b8b"/><text x="516" y="85" fill="#eaf2f4" font-size="15">🦠 Bacteria</text>
+<rect x="500" y="142" width="170" height="36" rx="9" fill="#13414a" stroke="#4b8b8b"/><text x="516" y="165" fill="#eaf2f4" font-size="15">🌋 Archaea</text>
+<rect x="500" y="217" width="170" height="36" rx="9" fill="#13414a" stroke="#4b8b8b"/><text x="516" y="240" fill="#eaf2f4" font-size="15">🌳 Eukarya</text>
+</g>
+<text x="300" y="285" text-anchor="middle" fill="#9fc0c6" font-family="sans-serif" font-size="12">Archaea &amp; Eukarya share a more recent branch.</text>
+</svg>
+<figcaption class="source">Schematic cladogram, not to scale. Based on the widely accepted three-domain classification (Woese).</figcaption>
+</figure>
+<div class="domain-grid">
+<article class="fact"><small>🦠 Bacteria</small><span>Single prokaryotic cells everywhere—soil, water, air, our gut. Drivers of decay, disease, nitrogen fixation and most industrial fermentation.</span></article>
+<article class="fact"><small>🌋 Archaea</small><span>Prokaryotes that often thrive in extremes—boiling springs, acid, salt, deep sediments. <span class="micro-flag">Methanogen archaea</span> make the methane in biogas, marshes and cattle.</span></article>
+<article class="fact"><small>🌳 Eukarya</small><span>Cells with a nucleus and organelles: protists, fungi, plants and animals. The only domain with large multicellular life.</span></article>
+</div>
+<h3 style="margin-top:18px">Prokaryotic vs eukaryotic cells</h3>
+<figure>
+<svg class="infographic" viewBox="0 0 720 260" role="img" aria-labelledby="cell-t cell-d">
+<title id="cell-t">Prokaryotic and eukaryotic cells compared</title><desc id="cell-d">A prokaryotic cell has free-floating DNA and no membrane-bound organelles; a eukaryotic cell has a nucleus and organelles.</desc>
+<rect x="6" y="6" width="708" height="248" rx="12" fill="#0b3038"/>
+<text x="150" y="36" fill="#f0d58d" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle">Prokaryote (bacteria / archaea)</text>
+<rect x="40" y="56" width="230" height="160" rx="60" fill="#14454e" stroke="#6fe0d4" stroke-width="2.5"/>
+<path d="M90 120q30-24 60 0t60 0" fill="none" stroke="#d8ad43" stroke-width="3"/>
+<text x="155" y="160" fill="#eaf2f4" font-family="sans-serif" font-size="11" text-anchor="middle">free-floating DNA</text>
+<text x="155" y="236" fill="#9fc0c6" font-family="sans-serif" font-size="11" text-anchor="middle">no nucleus · no organelles · tiny</text>
+<text x="560" y="36" fill="#f0d58d" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle">Eukaryote (plant / animal / fungus)</text>
+<rect x="430" y="56" width="250" height="160" rx="40" fill="#14454e" stroke="#6fe0d4" stroke-width="2.5"/>
+<circle cx="540" cy="128" r="34" fill="#13414a" stroke="#d8ad43" stroke-width="2.5"/><circle cx="540" cy="128" r="10" fill="#d8ad43"/>
+<text x="540" y="180" fill="#eaf2f4" font-family="sans-serif" font-size="11" text-anchor="middle">nucleus</text>
+<ellipse cx="470" cy="90" rx="16" ry="9" fill="#2b6670"/><ellipse cx="620" cy="100" rx="16" ry="9" fill="#2b6670"/><ellipse cx="600" cy="175" rx="16" ry="9" fill="#2b6670"/>
+<text x="555" y="236" fill="#9fc0c6" font-family="sans-serif" font-size="11" text-anchor="middle">nucleus + organelles · larger</text>
+</svg>
+<figcaption class="source">Simplified schematic. Real cells vary greatly in shape and contents.</figcaption>
+</figure>
+<div class="scale-grid">
+<article class="fact"><small>Unicellular life</small><span>One self-sufficient cell is the whole organism—bacteria, archaea, many protists and algae, and yeasts. Most of Earth's biomass and biochemistry is microbial.</span></article>
+<article class="fact"><small>Multicellular life</small><span>Many specialised cells cooperate as one body—plants, animals and most fungi—allowing tissues, organs and large size.</span></article>
+</div>
+</section>
+
+<section class="panel" id="cycles" aria-labelledby="cycles-title">
+<div class="eyebrow">02 · Earth's cycles</div><h2 id="cycles-title">The cycles that keep the planet alive</h2>
+<p class="muted">Elements and water move in great loops through air, rock, water and living things. Microbes run many of the key steps. Choose a cycle to explore it.</p>
+<div class="cycle-tabs" id="cycle-tabs" role="group" aria-label="Choose a cycle">
+<button type="button" data-cycle="water" aria-pressed="true">💧 Water cycle</button>
+<button type="button" data-cycle="carbon" aria-pressed="false">🌍 Carbon cycle</button>
+<button type="button" data-cycle="nitrogen" aria-pressed="false">🌱 Nitrogen cycle</button>
+<button type="button" data-cycle="ozone" aria-pressed="false">🛡️ Ozone layer</button>
+</div>
+
+<div class="cycle-panel active" id="cyc-water">
+<figure>
+<svg class="infographic" viewBox="0 0 720 340" role="img" aria-labelledby="wc-t wc-d">
+<title id="wc-t">The water cycle</title><desc id="wc-d">Water evaporates from oceans and transpires from plants, forms clouds, falls as precipitation, and returns by runoff and groundwater.</desc>
+<defs><marker id="ahW" markerWidth="11" markerHeight="11" refX="7" refY="3.2" orient="auto"><path d="M0 0L8 3.2L0 6.4Z" fill="#6fe0d4"/></marker>
+<linearGradient id="skyW" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e3d45"/><stop offset="1" stop-color="#0b3038"/></linearGradient></defs>
+<rect x="6" y="6" width="708" height="328" rx="12" fill="url(#skyW)"/>
+<circle cx="70" cy="60" r="26" fill="#d8ad43" opacity=".85"/><text x="70" y="65" text-anchor="middle" font-size="18">☀️</text>
+<path d="M430 50q0-26 28-26t30 20q26-4 30 22t-26 26H440q-30 0-28-30z" fill="#2b6670" stroke="#6fe0d4" stroke-width="2"/>
+<text x="470" y="52" text-anchor="middle" fill="#eaf2f4" font-family="sans-serif" font-size="12">cloud</text>
+<path d="M30 300L240 300L140 210Z" fill="#14454e" stroke="#4b8b8b"/>
+<rect x="6" y="300" width="708" height="34" fill="#13515c"/><text x="80" y="324" fill="#cfe3e4" font-family="sans-serif" font-size="13">🌊 ocean</text>
+<g font-family="sans-serif"><text x="560" y="150" text-anchor="middle" font-size="22">🌳</text><text x="600" y="150" text-anchor="middle" font-size="22">🌲</text></g>
+<g stroke="#6fe0d4" stroke-width="3" fill="none" marker-end="url(#ahW)">
+<path d="M300 300Q330 200 430 90"/>
+<path d="M580 165Q540 130 500 92"/>
+<path d="M470 82Q360 60 250 150"/>
+<path d="M150 210Q130 260 120 298"/>
+</g>
+<g font-family="sans-serif" font-size="11.5" fill="#fff0bd">
+<text x="300" y="235" transform="rotate(-48 300 235)">evaporation</text>
+<text x="520" y="135">transpiration</text>
+<text x="300" y="96">precipitation</text>
+<text x="70" y="255">runoff</text>
+</g>
+<text x="400" y="330" fill="#9fc0c6" font-family="sans-serif" font-size="11">infiltration → groundwater → back to rivers &amp; sea</text>
+</svg>
+<figcaption class="source">Schematic. The sun powers evaporation; plants add water by transpiration; what falls returns through soil, rivers and groundwater.</figcaption>
+</figure>
+<div class="cycle-copy">
+<h3>Water cycle</h3>
+<p class="muted">Solar heat evaporates ocean water; plants release water vapour by <strong>transpiration</strong>. Vapour cools into clouds, falls as rain or snow, then runs off into rivers or soaks into the ground as <strong>groundwater</strong> before returning to the sea.</p>
+<p class="muted"><span class="micro-flag">Why it matters:</span> fresh water is finite and unevenly shared. Deforestation, paving and a warming climate all shift where and how hard the rain falls.</p>
+<div><span class="pill">evaporation</span><span class="pill">condensation</span><span class="pill">precipitation</span><span class="pill">transpiration</span><span class="pill">groundwater</span></div>
+</div>
+</div>
+
+<div class="cycle-panel" id="cyc-carbon">
+<figure>
+<svg class="infographic" viewBox="0 0 720 340" role="img" aria-labelledby="cc-t cc-d">
+<title id="cc-t">The carbon cycle</title><desc id="cc-d">Carbon dioxide moves between the atmosphere, plants, animals, soil, oceans and fossil fuels through photosynthesis, respiration, decomposition and combustion.</desc>
+<defs><marker id="ahC" markerWidth="11" markerHeight="11" refX="7" refY="3.2" orient="auto"><path d="M0 0L8 3.2L0 6.4Z" fill="#6fe0d4"/></marker></defs>
+<rect x="6" y="6" width="708" height="328" rx="12" fill="#0b3038"/>
+<rect x="210" y="24" width="300" height="40" rx="20" fill="#13414a" stroke="#4b8b8b"/><text x="360" y="50" text-anchor="middle" fill="#fff0bd" font-family="sans-serif" font-size="15">Atmospheric CO₂</text>
+<text x="150" y="300" text-anchor="middle" font-size="30">🌳</text><text x="150" y="322" text-anchor="middle" fill="#cfe3e4" font-family="sans-serif" font-size="11">plants</text>
+<text x="370" y="300" text-anchor="middle" font-size="28">🐄</text><text x="370" y="322" text-anchor="middle" fill="#cfe3e4" font-family="sans-serif" font-size="11">animals</text>
+<text x="560" y="300" text-anchor="middle" font-size="28">🏭</text><text x="560" y="322" text-anchor="middle" fill="#cfe3e4" font-family="sans-serif" font-size="11">fossil fuels</text>
+<text x="630" y="150" text-anchor="middle" font-size="26">🌊</text><text x="632" y="172" text-anchor="middle" fill="#cfe3e4" font-family="sans-serif" font-size="11">ocean</text>
+<g stroke="#6fe0d4" stroke-width="3" fill="none" marker-end="url(#ahC)">
+<path d="M250 70Q190 160 155 268"/>
+<path d="M165 268Q240 150 300 72"/>
+<path d="M370 280Q380 180 380 72"/>
+<path d="M560 280Q520 180 470 72"/>
+<path d="M470 66Q560 110 616 140"/>
+</g>
+<g font-family="sans-serif" font-size="11" fill="#fff0bd">
+<text x="150" y="150" transform="rotate(70 150 150)">photosynthesis</text>
+<text x="270" y="150" transform="rotate(-66 270 150)">respiration</text>
+<text x="386" y="170">respiration</text>
+<text x="520" y="170" transform="rotate(64 520 170)">combustion</text>
+<text x="540" y="96">ocean uptake</text>
+</g>
+<text x="360" y="250" text-anchor="middle" font-size="18">🦠</text><text x="360" y="268" text-anchor="middle" fill="#6fe0d4" font-family="sans-serif" font-size="11">decomposers return carbon to soil &amp; air</text>
+</svg>
+<figcaption class="source">Schematic. Photosynthesis pulls CO₂ down; respiration, decomposition and burning fossil fuels release it.</figcaption>
+</figure>
+<div class="cycle-copy">
+<h3>Carbon cycle</h3>
+<p class="muted">Plants and algae capture CO₂ by <strong>photosynthesis</strong>. Animals and plants release it by <strong>respiration</strong>. <span class="micro-flag">Microbial decomposers</span> break down dead matter, returning carbon to soil and air. Oceans absorb and release huge amounts.</p>
+<p class="muted"><span class="micro-flag">Why it matters:</span> burning coal, oil and gas moves carbon locked away for millions of years into the air far faster than the cycle removes it—the core of climate change.</p>
+<div><span class="pill">photosynthesis</span><span class="pill">respiration</span><span class="pill">decomposition</span><span class="pill">combustion</span><span class="pill">ocean uptake</span></div>
+</div>
+</div>
+
+<div class="cycle-panel" id="cyc-nitrogen">
+<figure>
+<svg class="infographic" viewBox="0 0 720 340" role="img" aria-labelledby="nc-t nc-d">
+<title id="nc-t">The nitrogen cycle</title><desc id="nc-d">Nitrogen gas is fixed by bacteria into ammonia, converted to nitrates by nitrifying bacteria, taken up by plants, and returned to the air by denitrifying bacteria.</desc>
+<defs><marker id="ahN" markerWidth="11" markerHeight="11" refX="7" refY="3.2" orient="auto"><path d="M0 0L8 3.2L0 6.4Z" fill="#6fe0d4"/></marker></defs>
+<rect x="6" y="6" width="708" height="328" rx="12" fill="#0b3038"/>
+<rect x="250" y="22" width="220" height="40" rx="20" fill="#13414a" stroke="#4b8b8b"/><text x="360" y="48" text-anchor="middle" fill="#fff0bd" font-family="sans-serif" font-size="15">Atmospheric N₂ (78% of air)</text>
+<g font-family="sans-serif">
+<rect x="60" y="150" width="150" height="46" rx="10" fill="#14454e" stroke="#6fe0d4"/><text x="135" y="170" text-anchor="middle" fill="#eaf2f4" font-size="13">Ammonia</text><text x="135" y="187" text-anchor="middle" fill="#9fc0c6" font-size="11">NH₃ / NH₄⁺</text>
+<rect x="290" y="150" width="140" height="46" rx="10" fill="#14454e" stroke="#6fe0d4"/><text x="360" y="170" text-anchor="middle" fill="#eaf2f4" font-size="13">Nitrite</text><text x="360" y="187" text-anchor="middle" fill="#9fc0c6" font-size="11">NO₂⁻</text>
+<rect x="500" y="150" width="150" height="46" rx="10" fill="#14454e" stroke="#6fe0d4"/><text x="575" y="170" text-anchor="middle" fill="#eaf2f4" font-size="13">Nitrate</text><text x="575" y="187" text-anchor="middle" fill="#9fc0c6" font-size="11">NO₃⁻</text>
+<rect x="300" y="268" width="150" height="44" rx="10" fill="#13414a" stroke="#d8ad43"/><text x="375" y="295" text-anchor="middle" fill="#fff0bd" font-size="13">🌱 Plants</text>
+</g>
+<g stroke="#6fe0d4" stroke-width="2.6" fill="none" marker-end="url(#ahN)">
+<path d="M280 64Q150 90 135 146"/>
+<path d="M210 173L286 173"/>
+<path d="M430 173L496 173"/>
+<path d="M560 196Q470 240 452 272"/>
+<path d="M300 300Q150 300 300 70"/>
+</g>
+<g font-family="sans-serif" font-size="10.5" fill="#fff0bd">
+<text x="150" y="105">① fixation (bacteria)</text>
+<text x="222" y="165">② nitrification</text>
+<text x="442" y="165">③ nitrification</text>
+<text x="470" y="245">④ uptake</text>
+<text x="196" y="300">⑤ denitrification → N₂</text>
+</g>
+<text x="375" y="258" text-anchor="middle" font-size="16">🦠</text>
+</svg>
+<figcaption class="source">Schematic. Each labelled step except plant uptake is driven mainly by <strong>specialised bacteria</strong>.</figcaption>
+</figure>
+<div class="cycle-copy">
+<h3>Nitrogen cycle</h3>
+<p class="muted">Air is 78% nitrogen gas, but living things can't use it directly. <span class="micro-flag">Nitrogen-fixing bacteria</span> (often in legume roots) turn N₂ into ammonia; <span class="micro-flag">nitrifying bacteria</span> convert it to nitrate; plants absorb it; and <span class="micro-flag">denitrifying bacteria</span> return nitrogen to the air.</p>
+<p class="muted"><span class="micro-flag">Why it matters:</span> synthetic fertiliser flooded the cycle with reactive nitrogen—boosting food but also causing algal blooms, dead zones and pollution.</p>
+<div><span class="pill">fixation</span><span class="pill">nitrification</span><span class="pill">assimilation</span><span class="pill">ammonification</span><span class="pill">denitrification</span></div>
+</div>
+</div>
+
+<div class="cycle-panel" id="cyc-ozone">
+<figure>
+<svg class="infographic" viewBox="0 0 720 340" role="img" aria-labelledby="oz-t oz-d">
+<title id="oz-t">The ozone layer</title><desc id="oz-d">A layer of ozone in the stratosphere absorbs harmful ultraviolet radiation from the sun, shielding life at the surface.</desc>
+<defs><linearGradient id="atm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#071f24"/><stop offset="1" stop-color="#0e3d45"/></linearGradient></defs>
+<rect x="6" y="6" width="708" height="328" rx="12" fill="url(#atm)"/>
+<circle cx="70" cy="56" r="24" fill="#d8ad43"/><text x="70" y="62" text-anchor="middle" font-size="16">☀️</text>
+<g stroke="#f0d58d" stroke-width="2.4"><line x1="90" y1="70" x2="180" y2="150"/><line x1="100" y1="64" x2="230" y2="150"/><line x1="110" y1="80" x2="150" y2="150"/></g>
+<text x="150" y="110" fill="#fff0bd" font-family="sans-serif" font-size="12" transform="rotate(38 150 110)">UV rays</text>
+<rect x="40" y="150" width="640" height="40" rx="10" fill="#2b6670" stroke="#6fe0d4" stroke-width="2"/>
+<text x="360" y="176" text-anchor="middle" fill="#fff0bd" font-family="sans-serif" font-size="15">🛡️ Ozone layer (O₃) — stratosphere</text>
+<g stroke="#6fd38a" stroke-width="2.4" opacity=".7"><line x1="250" y1="190" x2="210" y2="250"/><line x1="360" y1="190" x2="360" y2="250"/><line x1="470" y1="190" x2="505" y2="250"/></g>
+<text x="360" y="230" text-anchor="middle" fill="#9fc0c6" font-family="sans-serif" font-size="11">most UV absorbed; only safe light passes</text>
+<rect x="6" y="296" width="708" height="38" fill="#13515c"/><text x="360" y="320" text-anchor="middle" fill="#eaf2f4" font-family="sans-serif" font-size="13">🌍 life at the surface — protected</text>
+</svg>
+<figcaption class="source">Schematic. Stratospheric ozone forms and breaks apart continuously as it absorbs ultraviolet light.</figcaption>
+</figure>
+<div class="cycle-copy">
+<h3>Ozone layer</h3>
+<p class="muted">High in the <strong>stratosphere</strong>, oxygen and ozone (O₃) constantly form and split as they soak up the sun's harmful <strong>ultraviolet</strong> rays—shielding DNA, skin and crops below.</p>
+<p class="muted"><span class="micro-flag">Why it matters:</span> CFC chemicals thinned the layer and opened the Antarctic "ozone hole." The 1987 <strong>Montreal Protocol</strong> phased them out—one of the world's great environmental successes—and the layer is slowly healing. (Note: ozone protection is a chemical, not microbial, story.)</p>
+<div><span class="pill">stratosphere</span><span class="pill">UV absorption</span><span class="pill">CFCs</span><span class="pill">ozone hole</span><span class="pill">Montreal Protocol</span></div>
+</div>
+</div>
+</section>
+
+<section class="panel" id="ecology" aria-labelledby="ecology-title">
+<div class="eyebrow">03 · Ecology &amp; biodiversity</div><h2 id="ecology-title">How living things fit together</h2>
+<p class="muted"><strong>Ecology</strong> studies the relationships between organisms and their environment. It helps to see life organised at nested levels, and energy flowing from the sun up through food.</p>
+<div class="scale-grid">
+<figure style="margin:0">
+<svg class="infographic" viewBox="0 0 360 320" role="img" aria-labelledby="lvl-t lvl-d">
+<title id="lvl-t">Levels of biological organisation</title><desc id="lvl-d">From organism up through population, community, ecosystem, biome and biosphere.</desc>
+<rect x="6" y="6" width="348" height="308" rx="12" fill="#0b3038"/>
+<g font-family="sans-serif" font-size="13">
+<rect x="30" y="30" width="300" height="38" rx="9" fill="#143f47" stroke="#4b8b8b"/><text x="180" y="54" text-anchor="middle" fill="#eaf2f4">Organism — one living thing</text>
+<rect x="50" y="76" width="260" height="38" rx="9" fill="#17464f" stroke="#4b8b8b"/><text x="180" y="100" text-anchor="middle" fill="#eaf2f4">Population — same species</text>
+<rect x="70" y="122" width="220" height="38" rx="9" fill="#1b4d56" stroke="#4b8b8b"/><text x="180" y="146" text-anchor="middle" fill="#eaf2f4">Community — many species</text>
+<rect x="55" y="168" width="250" height="38" rx="9" fill="#1f545d" stroke="#6fe0d4"/><text x="180" y="192" text-anchor="middle" fill="#fff0bd">Ecosystem — life + environment</text>
+<rect x="70" y="214" width="220" height="38" rx="9" fill="#235b64" stroke="#4b8b8b"/><text x="180" y="238" text-anchor="middle" fill="#eaf2f4">Biome — e.g. forest, desert</text>
+<rect x="40" y="260" width="280" height="40" rx="9" fill="#2a6670" stroke="#d8ad43"/><text x="180" y="285" text-anchor="middle" fill="#fff0bd">🌍 Biosphere — all life on Earth</text>
+</g>
+</svg>
+<figcaption class="source">Each level contains the one above it.</figcaption>
+</figure>
+<figure style="margin:0">
+<svg class="infographic" viewBox="0 0 360 320" role="img" aria-labelledby="pyr-t pyr-d">
+<title id="pyr-t">Energy pyramid of a food chain</title><desc id="pyr-d">Energy flows from producers up through consumers, decreasing at each level; decomposers recycle all of it.</desc>
+<rect x="6" y="6" width="348" height="308" rx="12" fill="#0b3038"/>
+<polygon points="180,30 230,90 130,90" fill="#2a6670" stroke="#d8ad43"/><text x="180" y="78" text-anchor="middle" fill="#fff0bd" font-family="sans-serif" font-size="11">🦅 top predators</text>
+<polygon points="130,92 230,92 265,152 95,152" fill="#235b64" stroke="#4b8b8b"/><text x="180" y="130" text-anchor="middle" fill="#eaf2f4" font-family="sans-serif" font-size="11">🦊 secondary consumers</text>
+<polygon points="95,154 265,154 300,214 60,214" fill="#1b4d56" stroke="#4b8b8b"/><text x="180" y="192" text-anchor="middle" fill="#eaf2f4" font-family="sans-serif" font-size="11">🐇 primary consumers</text>
+<polygon points="60,216 300,216 330,280 30,280" fill="#17464f" stroke="#6fe0d4"/><text x="180" y="254" text-anchor="middle" fill="#fff0bd" font-family="sans-serif" font-size="11">🌿 producers (plants)</text>
+<text x="180" y="302" text-anchor="middle" fill="#6fe0d4" font-family="sans-serif" font-size="11">🦠 decomposers recycle every level</text>
+</svg>
+<figcaption class="source">Only a fraction of energy passes up each step, so top predators are few.</figcaption>
+</figure>
+</div>
+<h3 style="margin-top:18px">Species &amp; biodiversity</h3>
+<p class="muted">A <strong>species</strong> is a group that can breed together and produce fertile offspring. <strong>Biodiversity</strong>—the variety of life—comes in three layers:</p>
+<div class="domain-grid">
+<article class="fact"><small>Genetic diversity</small><span>Variety of genes within a species—the raw material for adaptation and survival.</span></article>
+<article class="fact"><small>Species diversity</small><span>The number and balance of different species in a place.</span></article>
+<article class="fact"><small>Ecosystem diversity</small><span>The range of habitats—forests, wetlands, reefs, grasslands—across a region.</span></article>
+</div>
+<h3 style="margin-top:18px">Pressures on nature</h3>
+<div class="domain-grid">
+<article class="fact"><small>🏗️ Habitat loss</small><span>Clearing forests, draining wetlands and urban sprawl—the biggest driver of extinction.</span></article>
+<article class="fact"><small>🌡️ Climate change</small><span>Warming and shifting rainfall push species beyond the ranges they can survive.</span></article>
+<article class="fact"><small>🛢️ Pollution</small><span>Plastics, chemicals, excess nutrients and noise degrade land, water and air.</span></article>
+<article class="fact"><small>🐍 Invasive species</small><span>Species moved to new places can out-compete and wipe out natives.</span></article>
+<article class="fact"><small>🎣 Overexploitation</small><span>Overfishing, hunting and logging faster than nature can replenish.</span></article>
+<article class="fact"><small>🌳 Conservation</small><span>Protected areas, restoration, sustainable use and global agreements help life recover.</span></article>
+</div>
+</section>
+
+<section class="panel" id="genetics" aria-labelledby="genetics-title">
+<div class="eyebrow">04 · Genetics &amp; genetic engineering</div><h2 id="genetics-title">The code of life, and how we read and rewrite it</h2>
+<p class="muted"><strong>DNA</strong> is a twisted ladder whose rungs are pairs of bases (A–T, G–C). A stretch of DNA that codes for a trait is a <strong>gene</strong>; all of an organism's DNA is its <strong>genome</strong>.</p>
+<figure>
+<svg class="infographic" viewBox="0 0 720 240" role="img" aria-labelledby="dna-t dna-d">
+<title id="dna-t">DNA and the central dogma</title><desc id="dna-d">A DNA double helix is transcribed to RNA and translated to protein.</desc>
+<defs><marker id="ahG" markerWidth="11" markerHeight="11" refX="7" refY="3.2" orient="auto"><path d="M0 0L8 3.2L0 6.4Z" fill="#d8ad43"/></marker></defs>
+<rect x="6" y="6" width="708" height="228" rx="12" fill="#0b3038"/>
+<g stroke="#6fe0d4" stroke-width="3" fill="none"><path d="M70 40Q110 80 70 120Q30 160 70 200"/><path d="M130 40Q90 80 130 120Q170 160 130 200"/></g>
+<g stroke="#d8ad43" stroke-width="3"><line x1="74" y1="56" x2="126" y2="56"/><line x1="64" y1="88" x2="136" y2="88"/><line x1="74" y1="120" x2="126" y2="120"/><line x1="64" y1="152" x2="136" y2="152"/><line x1="74" y1="184" x2="126" y2="184"/></g>
+<text x="100" y="224" text-anchor="middle" fill="#fff0bd" font-family="sans-serif" font-size="13">DNA</text>
+<g font-family="sans-serif" font-size="13">
+<line x1="150" y1="120" x2="260" y2="120" stroke="#d8ad43" stroke-width="2.6" marker-end="url(#ahG)"/><text x="205" y="110" text-anchor="middle" fill="#9fc0c6" font-size="11">transcription</text>
+<rect x="265" y="96" width="110" height="48" rx="10" fill="#14454e" stroke="#6fe0d4"/><text x="320" y="125" text-anchor="middle" fill="#eaf2f4">RNA</text>
+<line x1="380" y1="120" x2="490" y2="120" stroke="#d8ad43" stroke-width="2.6" marker-end="url(#ahG)"/><text x="435" y="110" text-anchor="middle" fill="#9fc0c6" font-size="11">translation</text>
+<rect x="495" y="96" width="120" height="48" rx="10" fill="#13414a" stroke="#d8ad43"/><text x="555" y="125" text-anchor="middle" fill="#fff0bd">Protein</text>
+</g>
+<text x="620" y="190" fill="#9fc0c6" font-family="sans-serif" font-size="11" text-anchor="middle">proteins build &amp;</text><text x="620" y="206" fill="#9fc0c6" font-family="sans-serif" font-size="11" text-anchor="middle">run the cell</text>
+</svg>
+<figcaption class="source">The "central dogma": genes are copied into RNA, which is read to build proteins—the molecules that do the work of life.</figcaption>
+</figure>
+<h3 style="margin-top:14px">Genetic engineering: rewriting the code</h3>
+<p class="muted">By cutting and pasting DNA, we can give a microbe a new instruction—turning it into a living factory. This is how human insulin, enzymes, vaccines and many medicines are now made.</p>
+<figure>
+<svg class="infographic" viewBox="0 0 720 260" role="img" aria-labelledby="rdna-t rdna-d">
+<title id="rdna-t">Recombinant DNA workflow</title><desc id="rdna-d">A gene is cut with restriction enzymes and joined into a plasmid, which is put into bacteria that then produce the desired protein.</desc>
+<defs><marker id="ahR" markerWidth="11" markerHeight="11" refX="7" refY="3.2" orient="auto"><path d="M0 0L8 3.2L0 6.4Z" fill="#6fe0d4"/></marker></defs>
+<rect x="6" y="6" width="708" height="248" rx="12" fill="#0b3038"/>
+<g font-family="sans-serif" font-size="12" text-anchor="middle">
+<rect x="30" y="70" width="120" height="54" rx="10" fill="#14454e" stroke="#6fe0d4"/><text x="90" y="92" fill="#eaf2f4">① Target gene</text><text x="90" y="110" fill="#9fc0c6" font-size="10.5">e.g. insulin gene</text>
+<circle cx="250" cy="97" r="40" fill="none" stroke="#d8ad43" stroke-width="3"/><text x="250" y="150" fill="#eaf2f4">② Plasmid</text><text x="250" y="166" fill="#9fc0c6" font-size="10.5">circular DNA vector</text>
+<rect x="360" y="60" width="130" height="74" rx="10" fill="#13414a" stroke="#6fe0d4"/><text x="425" y="86" fill="#fff0bd">③ Cut &amp; paste</text><text x="425" y="104" fill="#9fc0c6" font-size="10.5">restriction enzyme</text><text x="425" y="120" fill="#9fc0c6" font-size="10.5">+ DNA ligase</text>
+<text x="600" y="60" font-size="26">🦠</text><text x="600" y="92" fill="#eaf2f4">④ Into bacteria</text><text x="600" y="110" fill="#9fc0c6" font-size="10.5">transformation</text>
+<rect x="520" y="170" width="160" height="60" rx="10" fill="#1f545d" stroke="#d8ad43"/><text x="600" y="194" fill="#fff0bd">⑤ Grow &amp; harvest</text><text x="600" y="212" fill="#9fc0c6" font-size="10.5">protein product</text>
+</g>
+<g stroke="#6fe0d4" stroke-width="2.6" fill="none" marker-end="url(#ahR)">
+<path d="M152 97L205 97"/>
+<path d="M295 97L356 97"/>
+<path d="M492 97L560 80"/>
+<path d="M600 120L600 166"/>
+</g>
+</svg>
+<figcaption class="source">Simplified. Real workflows add selection, sequencing, scale-up and purification—links straight to the bioprocess lab below.</figcaption>
+</figure>
+<div style="margin-top:4px">
+<span class="chip">Recombinant insulin</span><span class="chip">GM crops</span><span class="chip">Vaccines</span><span class="chip">Industrial enzymes</span><span class="chip">Gene therapy</span><span class="chip">CRISPR editing</span><span class="chip">Biofuels</span>
+</div>
+<p class="status warning" style="margin-top:12px">Powerful tools raise real questions—safety, ecological impact, access, consent and fairness. Genetic engineering is tightly regulated, and its ethics are debated worldwide; this section explains the science, it does not settle the debate.</p>
+</section>
+
+<figure class="data-visual" aria-labelledby="timeline-caption">
+<h3>Seven turning points, one continuous story</h3>
+<svg viewBox="0 0 720 150" role="img" aria-labelledby="arc-title arc-desc">
+<title id="arc-title">Timeline arc of industrial microbiology</title><desc id="arc-desc">A schematic arc marking seven eras from ancient empirical fermentation to modern synthetic biology and environmental biotechnology.</desc>
+<rect x="8" y="8" width="704" height="134" rx="12" fill="#0b3038"/>
+<path d="M40 110Q360 10 680 110" fill="none" stroke="#6fe0d4" stroke-width="3" stroke-dasharray="7 6"/>
+<g fill="#d8ad43" stroke="#fff0bd" stroke-width="2"><circle cx="40" cy="110" r="8"/><circle cx="150" cy="70" r="8"/><circle cx="255" cy="46" r="8"/><circle cx="360" cy="38" r="8"/><circle cx="465" cy="46" r="8"/><circle cx="570" cy="70" r="8"/><circle cx="680" cy="110" r="8"/></g>
+<g fill="#eaf2f4" font-size="11" font-family="sans-serif" text-anchor="middle"><text x="40" y="134">Ancient</text><text x="150" y="58">1850s</text><text x="255" y="34">1900s</text><text x="360" y="26">1940s</text><text x="465" y="34">1960s</text><text x="570" y="58">1973+</text><text x="680" y="134">Today</text></g>
+</svg><figcaption id="timeline-caption">A conceptual arc, not a scaled time axis. Dates mark widely recognised turning points; progress was gradual and overlapping, with many contributors worldwide.</figcaption>
+</figure>
+
+<section class="panel" aria-labelledby="explorer-title">
+<div class="eyebrow">05 · Through-time explorer</div><h2 id="explorer-title">How microbes became industrial</h2>
+<p class="muted">Choose an era to see who and what drove it, the organisms and processes involved, and the environmental dimension that runs alongside the industrial one.</p>
+<div class="eras" id="eras" role="group" aria-label="Historical era">
+<button type="button" data-era="0" aria-pressed="true">Before 1850 · Empirical fermentation</button>
+<button type="button" data-era="1" aria-pressed="false">1850–1900 · Germ theory</button>
+<button type="button" data-era="2" aria-pressed="false">1900–1940 · First fermentations</button>
+<button type="button" data-era="3" aria-pressed="false">1940–1960 · Antibiotics</button>
+<button type="button" data-era="4" aria-pressed="false">1960–1973 · Amino acids &amp; enzymes</button>
+<button type="button" data-era="5" aria-pressed="false">1973–2000 · Recombinant DNA</button>
+<button type="button" data-era="6" aria-pressed="false">2000–now · Synthetic &amp; green</button>
+</div>
+<div class="era-copy" aria-live="polite">
+<h3 id="era-heading"></h3>
+<p id="era-text"></p>
+<div class="era-grid">
+<div class="fact"><small>Key organisms</small><span id="era-org"></span></div>
+<div class="fact"><small>Key processes &amp; products</small><span id="era-proc"></span></div>
+<div class="fact"><small>Environmental dimension</small><span id="era-env"></span></div>
+<div class="fact"><small>Keep in mind</small><span id="era-caveat"></span></div>
+</div>
+</div>
+</section>
+
+<section class="panel" aria-labelledby="lab-title">
+<div class="eyebrow">06 · Mini bioprocess lab</div><h2 id="lab-title">Build a fermentation</h2>
+<p class="muted">Pick a product. The lab shows the organism, substrate, bioreactor mode and the physicochemical window it needs, then lets you adjust temperature, pH and aeration to see how far you are from that organism's comfort zone. The vigour reading is a teaching estimate, not a measured yield.</p>
+<div class="controls">
+<label for="lab-product">Target product<select id="lab-product"></select></label>
+<label for="lab-temp">Temperature: <span class="range-val" id="temp-val">30 °C</span><input id="lab-temp" type="range" min="4" max="70" step="1" value="30"></label>
+<label for="lab-ph">pH: <span class="range-val" id="ph-val">5.0</span><input id="lab-ph" type="range" min="1" max="12" step="0.1" value="5"></label>
+</div>
+<div class="slider-row">
+<label for="lab-aer">Aeration regime<select id="lab-aer"><option value="aerobic">Aerated (oxygen supplied)</option><option value="anaerobic">Sealed (no oxygen)</option></select></label>
+<div></div>
+</div>
+<div class="metrics">
+<div class="metric"><small>Organism</small><strong id="out-org">—</strong></div>
+<div class="metric"><small>Substrate</small><strong id="out-sub">—</strong></div>
+<div class="metric"><small>Bioreactor mode</small><strong id="out-mode">—</strong></div>
+</div>
+<div class="metrics">
+<div class="metric"><small>Oxygen need</small><strong id="out-o2">—</strong></div>
+<div class="metric"><small>Comfort window</small><strong id="out-window">—</strong></div>
+<div class="metric"><small>Illustrative yield</small><strong id="out-yield">—</strong></div>
+</div>
+<div class="vigour-wrap">
+<strong style="color:#fff0bd">Process vigour (teaching estimate): <span id="vigour-pct">0%</span></strong>
+<div class="vigour-bar"><div class="vigour-fill" id="vigour-fill"></div></div>
+<p id="vigour-note" class="muted" style="margin:6px 0 0;font-size:13px"></p>
+</div>
+<p class="status" id="lab-env" aria-live="polite" style="margin-top:14px"></p>
+<p class="status warning">This lab models only how close your temperature, pH and aeration are to each organism's known optimum. Real bioprocess yield also depends on strain, medium composition, inoculum, feeding strategy, scale, sterility, oxygen transfer and downstream recovery. Do not treat the vigour reading as a laboratory result.</p>
+</section>
+
+<figure class="data-visual" aria-labelledby="reactor-caption">
+<h3>Anatomy of a stirred-tank bioreactor</h3>
+<svg class="reactor-svg" viewBox="0 0 360 260" role="img" aria-labelledby="reactor-title reactor-desc">
+<title id="reactor-title">Labelled stirred-tank bioreactor</title><desc id="reactor-desc">A diagram showing the motor, impeller shaft, Rushton impellers, air sparger, cooling jacket, and pH and oxygen probes of a stirred-tank bioreactor.</desc>
+<rect x="100" y="55" width="120" height="175" rx="18" fill="#0f3a42" stroke="#f0d58d" stroke-width="2"/>
+<rect x="94" y="60" width="132" height="165" rx="20" fill="none" stroke="#3c9291" stroke-width="6" opacity=".5"/>
+<rect x="148" y="14" width="24" height="24" rx="4" fill="#0b3038" stroke="#d8ad43" stroke-width="2"/>
+<line x1="160" y1="38" x2="160" y2="200" stroke="#cfe3e4" stroke-width="4"/>
+<g fill="#d8ad43"><rect x="134" y="120" width="52" height="8" rx="2"/><rect x="134" y="168" width="52" height="8" rx="2"/></g>
+<path d="M150 230q10 10 20 0" fill="none"/>
+<g fill="#6fe0d4"><circle cx="150" cy="215" r="3"/><circle cx="170" cy="210" r="3"/><circle cx="160" cy="220" r="3"/><circle cx="178" cy="218" r="2.5"/></g>
+<line x1="160" y1="230" x2="160" y2="248" stroke="#cfe3e4" stroke-width="3"/>
+<circle cx="160" cy="250" r="4" fill="#0b3038" stroke="#6fe0d4" stroke-width="2"/>
+<g stroke="#f0d58d" stroke-width="1.5" fill="none"><line x1="172" y1="26" x2="250" y2="26"/><line x1="186" y1="124" x2="250" y2="124"/><line x1="100" y1="90" x2="40" y2="90"/><line x1="100" y1="170" x2="40" y2="170"/><line x1="160" y1="250" x2="250" y2="250"/></g>
+<g fill="#eaf2f4" font-size="11" font-family="sans-serif"><text x="254" y="30">Motor / drive</text><text x="254" y="128">Rushton impeller</text><text x="4" y="86">pH probe</text><text x="4" y="94" fill="#9fc0c6" font-size="9">&amp; dissolved O₂</text><text x="4" y="174">Cooling jacket</text><text x="254" y="254">Air sparger</text></g>
+</svg><figcaption id="reactor-caption">Schematic only. Impellers mix and distribute oxygen, the sparger bubbles sterile air, the jacket removes metabolic heat, and probes feed temperature, pH and dissolved-oxygen control loops.</figcaption>
+</figure>
+
+<section class="panel" aria-labelledby="concepts-title">
+<div class="eyebrow">07 · Core concepts</div><h2 id="concepts-title">The vocabulary of a bioprocess</h2>
+<div class="two-col">
+<div>
+<h3>Upstream → downstream</h3>
+<p class="muted">A bioprocess runs in three parts: <strong>upstream</strong> (strain, inoculum, medium and sterilisation), <strong>fermentation</strong> (growth and product formation in the bioreactor), and <strong>downstream</strong> (separation, purification and formulation). Downstream recovery is often the most expensive stage.</p>
+<h3>Primary vs secondary metabolites</h3>
+<p class="muted"><strong>Primary metabolites</strong> (ethanol, amino acids, organic acids) form during active growth. <strong>Secondary metabolites</strong> (antibiotics such as penicillin) form mainly after growth slows, which is why their fermentations are managed in distinct growth and production phases.</p>
+</div>
+<div>
+<h3>Batch · fed-batch · continuous</h3>
+<p class="muted"><strong>Batch:</strong> everything added at the start, harvested at the end. <strong>Fed-batch:</strong> nutrients fed gradually to avoid overflow metabolism and reach high cell density—the workhorse of antibiotics and recombinant proteins. <strong>Continuous:</strong> fresh medium in, broth out, at steady state.</p>
+<h3>Strain improvement</h3>
+<p class="muted">Industrial yields rose through <strong>mutation and selection</strong>, then <strong>recombinant DNA</strong> and today <strong>metabolic and synthetic-biology engineering</strong>—redesigning an organism's pathways to over-produce a target compound.</p>
+</div>
+</div>
+<div style="margin-top:10px">
+<span class="chip">Sterile technique</span><span class="chip">Oxygen transfer (kLa)</span><span class="chip">Inoculum build-up</span><span class="chip">Overflow metabolism</span><span class="chip">Yield coefficient</span><span class="chip">Immobilised cells</span>
+</div>
+</section>
+
+<section class="panel" aria-labelledby="env-title">
+<div class="eyebrow">08 · Environmental microbiology &amp; biotech</div><h2 id="env-title">Microbes that clean, recycle and power</h2>
+<p class="muted">The same microbial metabolism that makes products also runs the planet's nutrient cycles—and modern environmental engineering puts it to work.</p>
+<div class="org-list">
+<article class="org"><h3>Activated sludge</h3><p class="muted">Aerated microbial communities digest organic pollutants in sewage—the backbone of municipal wastewater treatment since 1914.</p></article>
+<article class="org"><h3>Anaerobic digestion</h3><p class="muted">Mixed anaerobes convert sludge, manure and food waste into biogas (methane) and digestate, recovering energy and nutrients.</p></article>
+<article class="org"><h3>Bioremediation</h3><p class="muted">Bacteria and fungi degrade oil, solvents and pesticides; others immobilise heavy metals, cleaning contaminated soil and water.</p></article>
+<article class="org"><h3>Nutrient removal</h3><p class="muted">Nitrifying, denitrifying and phosphate-accumulating organisms strip nitrogen and phosphorus to protect rivers and lakes.</p></article>
+<article class="org"><h3>Bioleaching</h3><p class="muted">Acidophilic microbes extract copper, gold and other metals from low-grade ores with less energy than smelting.</p></article>
+<article class="org"><h3>Circular bioeconomy</h3><p class="muted">Engineered microbes and enzymes turn agricultural and plastic waste into fuels, bioplastics and chemicals.</p></article>
+</div>
+<p class="source">Environmental and industrial microbiology are two faces of one discipline: metabolism that yields a product also consumes a substrate and leaves a footprint, so process choices are also environmental choices.</p>
+</section>
+
+<section class="panel" aria-labelledby="org-title">
+<div class="eyebrow">09 · Workhorse organisms</div><h2 id="org-title">A few microbes behind a great deal of industry</h2>
+<div class="org-list" id="org-cards"></div>
+</section>
+
+<section class="panel" aria-labelledby="method-title">
+<div class="eyebrow">10 · Evidence &amp; method</div><h2 id="method-title">What this engine does and does not claim</h2>
+<ul class="muted">
+<li>Dates mark widely recognised milestones. Science advanced gradually with many contributors across the world; single "inventor" and single "year" stories are simplifications.</li>
+<li>Optimal temperature, pH and oxygen ranges are typical textbook values for representative species. Real industrial strains are specially selected and may differ.</li>
+<li>The vigour reading is a transparent proximity-to-optimum calculation for teaching only. It deliberately ignores medium, scale, control and downstream recovery, which dominate real yield.</li>
+<li>"Illustrative yield" entries describe the general scale or theoretical limit of a process, not a guaranteed output. Ethanol's ~0.51 g/g figure, for example, is the theoretical maximum, not a plant value.</li>
+<li>Environmental notes highlight the direction of impact (energy, water, waste, emissions), not a measured life-cycle assessment.</li>
+</ul>
+<p class="source" style="border-left:3px solid #d8ad43;background:#082e34;border-radius:7px;padding:12px 14px;margin:14px 0">
+<strong style="color:#f0d58d">Recommended companion reading.</strong> For a warm, story-first introduction to this whole subject, read <em>Microbe Saga</em> by <strong>Bal Phondke</strong> (pen name of Dr G. P. Phondke), published by the <a href="https://www.nbtindia.gov.in/" target="_blank" rel="noopener">National Book Trust, India</a> — Marathi original <span lang="mr">सूक्ष्मजीवाची कहाणी</span>. It traces how microbes shape food, medicine, industry and the environment, and its spirit — accessible, human and wide-ranging — guided this engine's through-time storytelling. With thanks for the recommendation.</p>
+<p class="source">Further reading: <a href="https://en.wikipedia.org/wiki/Industrial_microbiology" target="_blank" rel="noopener">Industrial microbiology</a> · <a href="https://en.wikipedia.org/wiki/Activated_sludge" target="_blank" rel="noopener">Activated sludge process</a> · <a href="https://en.wikipedia.org/wiki/Fermentation" target="_blank" rel="noopener">Fermentation</a>. Consult a current microbiology or bioprocess-engineering textbook for authoritative values.</p>
+</section>
+</main>
+<script>
+(function(){
+'use strict';
+const eras=[
+ {heading:'Before 1850 · Fermentation without knowing why',
+  text:'For thousands of years people harnessed microbes they could not see. Bread rose, grape juice became wine, milk turned to curd and cheese, grains became beer, and vegetables were preserved by souring. In India, batters for idli and dosa were left to ferment, and milk was set into dahi. Plant stems were "retted" in water so microbes could loosen fibres for rope and linen. The craft was real; the cause was unknown.',
+  org:'Wild yeasts (Saccharomyces), lactic-acid bacteria, Acetobacter, mixed natural cultures.',
+  proc:'Bread, beer, wine, vinegar, cheese, curd, fermented batters, fibre retting, composting of organic waste.',
+  env:'Fermentation and composting recycled nutrients and preserved food without refrigeration—an early circular use of microbial metabolism.',
+  caveat:'This was empirical craft passed down by observation. Attributing it to known organisms is hindsight; no one had yet seen or named a microbe as the cause.'},
+ {heading:'1850–1900 · Germ theory and the birth of microbiology',
+  text:'Louis Pasteur showed that fermentation and spoilage are caused by living microorganisms, introduced gentle heating ("pasteurisation") and challenged spontaneous generation. Robert Koch developed pure-culture technique and criteria linking microbes to disease. Meanwhile Sergei Winogradsky and Martinus Beijerinck founded environmental microbiology—studying soil bacteria, nitrogen fixation and enrichment culture—showing microbes drive the nutrient cycles of nature.',
+  org:'Yeasts and bacteria studied as pure cultures; nitrogen-fixing and chemosynthetic soil bacteria.',
+  proc:'Pure-culture method, sterilisation, pasteurisation, pure-yeast brewing (Hansen at Carlsberg), enrichment culture.',
+  env:'Winogradsky and Beijerinck revealed microbes as the recyclers of nitrogen, sulphur and carbon—the foundation of environmental microbiology.',
+  caveat:'Germ theory had many contributors and fierce debate. These decades built the method; large-scale industrial fermentation came next.'},
+ {heading:'1900–1940 · The first true industrial fermentations',
+  text:'Microbiology met the factory. During the First World War, Chaim Weizmann’s acetone–butanol–ethanol fermentation with Clostridium supplied solvents for munitions. In 1919 citric acid was produced industrially by the mould Aspergillus niger, ending reliance on imported citrus. And in 1914 Ardern and Lockett developed the activated-sludge process, turning microbial communities into the core of modern sewage treatment.',
+  org:'Clostridium acetobutylicum, Aspergillus niger, mixed wastewater communities.',
+  proc:'ABE solvent fermentation, surface-culture citric acid, lactic and gluconic acids, activated-sludge wastewater treatment.',
+  env:'Activated sludge made cities liveable by cleaning wastewater biologically—environmental microbiology becoming large-scale infrastructure.',
+  caveat:'These were mostly surface or simple fermentations. Deep, aerated, sterile tanks were not yet routine.'},
+ {heading:'1940–1960 · The antibiotic and submerged-culture revolution',
+  text:'The demand for penicillin in the Second World War forced a leap to deep-tank submerged fermentation, aerated and stirred under sterile conditions, with corn-steep-liquor media and high-yielding Penicillium strains developed at the Peoria laboratory. Selman Waksman’s group found streptomycin. Sterile bioreactor engineering and systematic strain improvement were born, defining modern industrial microbiology.',
+  org:'Penicillium chrysogenum, Streptomyces griseus and relatives.',
+  proc:'Submerged aerated fed-batch fermentation, antibiotic production, mutation-and-selection strain improvement, solvent-based downstream recovery.',
+  env:'Antibiotic manufacture generates large volumes of spent broth and solvent, making waste treatment part of the process.',
+  caveat:'Yields rose through thousands of mutation-and-screening cycles; the dramatic improvements took years of incremental work.'},
+ {heading:'1960–1973 · Amino acids, enzymes and single-cell protein',
+  text:'Fermentation expanded from medicine into food and chemicals. Japanese researchers produced L-glutamate (the savoury taste of MSG) with Corynebacterium glutamicum, launching a vast amino-acid industry. Microbial enzymes—especially proteases for detergents—became major products, and immobilised enzymes and cells allowed reusable, continuous processes.',
+  org:'Corynebacterium glutamicum, Bacillus species, industrial fungi.',
+  proc:'Amino-acid fermentation, detergent and food enzymes, immobilised biocatalysts, single-cell protein.',
+  env:'Enzyme-based processes often replaced harsher chemical steps, cutting energy use and hazardous reagents.',
+  caveat:'Single-cell protein proved technically feasible but struggled commercially against cheap feed; not every promising process scaled economically.'},
+ {heading:'1973–2000 · Recombinant DNA and the biotechnology industry',
+  text:'In 1973 Cohen and Boyer demonstrated recombinant DNA, letting scientists insert chosen genes into microbes. The microbe became a programmable factory. In 1982 recombinant human insulin made in Escherichia coli became the first genetically engineered medicine approved for people, followed by growth hormone, vaccines and many proteins. The polymerase chain reaction and metabolic engineering accelerated the field.',
+  org:'Recombinant Escherichia coli and Saccharomyces cerevisiae as expression hosts.',
+  proc:'Recombinant protein fermentation, high-cell-density fed-batch, inclusion-body recovery and refolding, metabolic engineering.',
+  env:'Biological routes can replace petrochemical synthesis, though recombinant processes still demand energy, sterile water and careful containment.',
+  caveat:'Not all proteins fold correctly in bacteria; host choice, expression level and downstream refolding are real constraints, not formalities.'},
+ {heading:'2000–now · Synthetic biology and the green bioeconomy',
+  text:'Genome sequencing, DNA synthesis and genome editing turned cell engineering into a design discipline. Engineered yeast produces a precursor of the antimalarial artemisinin; engineered microbes make 1,3-propanediol for fabrics; bioremediation tackles oil spills and pollutants; anaerobic digestion and biofuels recover energy; and enzymes drive a circular economy that breaks down waste and plastics.',
+  org:'Engineered yeast and bacteria, CRISPR-edited strains, environmental consortia.',
+  proc:'Metabolic and synthetic-biology production, bioremediation, biogas and biofuels, bioleaching, enzymatic recycling.',
+  env:'The central promise is replacing fossil and polluting routes with renewable, lower-emission bioprocesses—real gains, but with their own land, water and energy trade-offs.',
+  caveat:'"Greener than fossil" is directional, not automatic. Each bioprocess needs its own life-cycle assessment before claiming an environmental benefit.'}
+];
+const erasEl=document.getElementById('eras');
+function showEra(i){
+ const e=eras[i];
+ document.getElementById('era-heading').textContent=e.heading;
+ document.getElementById('era-text').textContent=e.text;
+ document.getElementById('era-org').textContent=e.org;
+ document.getElementById('era-proc').textContent=e.proc;
+ document.getElementById('era-env').textContent=e.env;
+ document.getElementById('era-caveat').textContent=e.caveat;
+}
+erasEl.addEventListener('click',ev=>{const b=ev.target.closest('button[data-era]');if(!b)return;const i=Number(b.dataset.era);erasEl.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));showEra(i);});
+showEra(0);
+
+// --- Mini bioprocess lab ---
+const products=[
+ {name:'Ethanol (bioethanol)',org:'Saccharomyces cerevisiae',sub:'Sugars / molasses',mode:'Batch, anaerobic',o2:'Anaerobic',t:31,tLo:28,tHi:35,ph:4.8,phLo:4,phHi:6,aer:'anaerobic',yield:'Up to ~0.51 g/g glucose (theoretical max)',env:'Renewable fuel and solvent, but feedstock farming uses land and water; CO₂ is released during fermentation.'},
+ {name:'Citric acid',org:'Aspergillus niger',sub:'Sucrose / molasses',mode:'Submerged or surface, aerobic',o2:'Aerobic',t:29,tLo:26,tHi:33,ph:2.5,phLo:1.8,phHi:3.5,aer:'aerobic',yield:'High conversion of sugar to acid',env:'Replaced citrus extraction; needs low-metal medium and generates acidic waste streams to neutralise.'},
+ {name:'Penicillin',org:'Penicillium chrysogenum',sub:'Glucose + corn steep liquor',mode:'Fed-batch, submerged, aerobic',o2:'Aerobic',t:25,tLo:23,tHi:27,ph:6.5,phLo:6,phHi:7,aer:'aerobic',yield:'Secondary metabolite; yield set by strain and feeding',env:'Large volumes of spent broth and extraction solvent require treatment and recovery.'},
+ {name:'Acetone–butanol–ethanol',org:'Clostridium acetobutylicum',sub:'Starch / molasses',mode:'Batch, strictly anaerobic',o2:'Anaerobic',t:36,tLo:33,tHi:38,ph:5.5,phLo:4.5,phHi:6.5,aer:'anaerobic',yield:'Roughly 6:3:1 butanol:acetone:ethanol by mass',env:'Renewable solvents, but product recovery from dilute broth is energy-intensive.'},
+ {name:'L-Glutamate (MSG)',org:'Corynebacterium glutamicum',sub:'Glucose / molasses',mode:'Fed-batch, aerobic',o2:'Aerobic',t:32,tLo:30,tHi:37,ph:7,phLo:6.5,phHi:7.5,aer:'aerobic',yield:'Very high; among the largest fermentation industries',env:'Massive scale means large nutrient and water demand; spent biomass is often reused as feed or fertiliser.'},
+ {name:'Lactic acid',org:'Lactobacillus species',sub:'Glucose / whey',mode:'Batch, microaerophilic',o2:'Low / anaerobic',t:40,tLo:37,tHi:45,ph:5.8,phLo:5,phHi:6.5,aer:'anaerobic',yield:'High; feedstock for PLA bioplastic',env:'Enables compostable bioplastics; can valorise dairy whey that would otherwise be waste.'},
+ {name:'Recombinant insulin',org:'Escherichia coli (recombinant)',sub:'Defined glucose medium',mode:'High-cell-density fed-batch, aerobic',o2:'Aerobic',t:37,tLo:35,tHi:39,ph:7,phLo:6.7,phHi:7.3,aer:'aerobic',yield:'Precise pharmaceutical product; purity over quantity',env:'Replaced animal-sourced insulin; requires sterile water, energy and strict biosafety containment.'},
+ {name:'Wastewater treatment / biogas',org:'Mixed microbial consortium',sub:'Organic wastewater / sludge',mode:'Activated sludge (aerobic) or digestion (anaerobic)',o2:'Aerobic or anaerobic',t:30,tLo:20,tHi:38,ph:7.2,phLo:6.5,phHi:8,aer:'aerobic',yield:'Pollutant removal; biogas as energy by-product',env:'Core pollution-control process; anaerobic digestion also recovers renewable methane and nutrients.'}
+];
+const sel=document.getElementById('lab-product');
+products.forEach((p,i)=>{const o=document.createElement('option');o.value=String(i);o.textContent=p.name;sel.appendChild(o);});
+const tR=document.getElementById('lab-temp'),phR=document.getElementById('lab-ph'),aerR=document.getElementById('lab-aer');
+function gauss(x,opt,lo,hi){const half=Math.max((hi-lo)/2,0.5);const d=(x-opt)/half;return Math.exp(-0.5*d*d);}
+function runLab(){
+ const p=products[Number(sel.value)];
+ const t=Number(tR.value),ph=Number(phR.value),aer=aerR.value;
+ document.getElementById('temp-val').textContent=t+' °C';
+ document.getElementById('ph-val').textContent=ph.toFixed(1);
+ document.getElementById('out-org').textContent=p.org;
+ document.getElementById('out-sub').textContent=p.sub;
+ document.getElementById('out-mode').textContent=p.mode;
+ document.getElementById('out-o2').textContent=p.o2;
+ document.getElementById('out-window').textContent=p.tLo+'–'+p.tHi+' °C · pH '+p.phLo+'–'+p.phHi;
+ document.getElementById('out-yield').textContent=p.yield;
+ document.getElementById('lab-env').textContent='Environmental note — '+p.env;
+ const tScore=gauss(t,p.t,p.tLo,p.tHi),phScore=gauss(ph,p.ph,p.phLo,p.phHi);
+ let aerScore=1,aerMsg='';
+ if(p.aer==='aerobic'&&aer!=='aerobic'){aerScore=0.25;aerMsg=' This organism needs oxygen—a sealed vessel starves it.';}
+ else if(p.aer==='anaerobic'&&aer!=='anaerobic'){aerScore=0.3;aerMsg=' This is an anaerobic process—oxygen inhibits or kills the culture.';}
+ const vig=Math.round(tScore*phScore*aerScore*100);
+ document.getElementById('vigour-pct').textContent=vig+'%';
+ document.getElementById('vigour-fill').style.width=vig+'%';
+ let note;
+ if(vig>=80)note='Conditions sit close to this organism’s optimum—healthy, productive growth in the model.';
+ else if(vig>=50)note='Workable, but off-optimum conditions would slow growth and reduce product in practice.';
+ else if(vig>=20)note='Stressful conditions—real cultures would grow poorly and risk stalling.';
+ else note='Far outside the comfort zone—little or no productive fermentation in the model.';
+ document.getElementById('vigour-note').textContent=note+aerMsg;
+}
+[sel,tR,phR,aerR].forEach(el=>el.addEventListener('input',runLab));
+sel.addEventListener('change',runLab);
+// Organism cards derived from the lab dataset (unique organisms)
+const orgSeen={},orgWrap=document.getElementById('org-cards');
+products.forEach(p=>{if(orgSeen[p.org])return;orgSeen[p.org]=1;const a=document.createElement('article');a.className='org';const h=document.createElement('h3');h.textContent=p.org;const d=document.createElement('p');d.className='muted';d.textContent='Makes '+p.name.toLowerCase()+' from '+p.sub.toLowerCase()+'.';a.append(h,d);orgWrap.append(a);});
+runLab();
+
+// --- Earth's cycles tabs ---
+const cycleTabs=document.getElementById('cycle-tabs');
+if(cycleTabs){
+ cycleTabs.addEventListener('click',ev=>{
+  const b=ev.target.closest('button[data-cycle]');if(!b)return;
+  const key=b.dataset.cycle;
+  cycleTabs.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+  document.querySelectorAll('.cycle-panel').forEach(p=>p.classList.toggle('active',p.id==='cyc-'+key));
+ });
+}
+})();
+</script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});}</script>
+</body></html>
