@@ -284,6 +284,10 @@ html body{top:0!important}
 .oow-topic-tag{display:inline-flex;align-items:center;min-height:44px;padding:10px 18px;border-radius:999px;border:1px solid rgba(216,173,67,.5);background:rgba(23,43,73,.5);color:#f0d58d;text-decoration:none;font:600 14px/1 'Noto Sans',system-ui,-apple-system,sans-serif;transition:background .16s ease,border-color .16s ease,color .16s ease,transform .16s ease}
 .oow-topic-tag:hover,.oow-topic-tag:focus-visible{background:rgba(85,213,226,.14);border-color:#6fe0d4;color:#fff;outline:none;transform:translateY(-2px)}
 
+/* Legacy per-page starfield canvases are redundant with the global #oow-starfield
+   and were rendering in-flow (creating a tall empty gap); hide them site-wide. */
+#stars-canvas{display:none!important}
+
 /* ===== Global site footer (injected by ocean-global.js) ===== */
 .oow-footer{position:relative;z-index:1;margin-top:clamp(48px,7vw,86px);background:linear-gradient(180deg,#0a2f36,#06232a);border-top:1px solid rgba(216,173,67,.32);color:#b9cbd6;font-family:'Noto Sans',system-ui,-apple-system,sans-serif}
 .oow-footer-inner{max-width:1120px;margin:0 auto;padding:clamp(34px,5vw,56px) clamp(18px,4vw,32px) 12px;display:grid;grid-template-columns:1.25fr 2fr;gap:clamp(26px,4vw,52px)}
