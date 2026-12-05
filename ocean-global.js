@@ -2,6 +2,20 @@
 (()=>{'use strict';
 if(document.getElementById('oow-global-brand'))return;
 
+/* =======================================================================
+   CONNECT / SOCIAL  —  paste your public profile URLs between the quotes.
+   An icon appears in the site-wide footer only when its URL is filled in,
+   so no broken links are ever shown. Leave a value as '' to hide its icon.
+   ======================================================================= */
+var OOW_SOCIAL={
+  instagram:'https://www.instagram.com/prashob.rajamohan/',
+  x:'https://x.com/PrashobRajmohan',
+  threads:'https://www.threads.net/@prashob.rajamohan',
+  facebook:'',   /* paste your Facebook page/profile URL, e.g. 'https://www.facebook.com/yourpage' */
+  amazon:'https://www.amazon.com/s?k=Prashob+Rajamohan'   /* short stories on Kindle */
+};
+try{window.OOW_SOCIAL=OOW_SOCIAL;}catch(e){}
+
 /* distinct, individually-coded SVG icons */
 var ICON_HOME='<svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.4 12 4l9 7.4"/><path d="M5 10v9h5v-6h4v6h5v-9"/></svg>';
 var ICON_TRANSLATE='<svg viewBox="0 0 32 24" width="27" height="23" fill="none" aria-hidden="true"><text x="1" y="18" fill="currentColor" font-family="serif" font-size="17" font-weight="700">文</text><text x="17" y="18" fill="currentColor" font-family="Arial,sans-serif" font-size="16" font-weight="700">A</text></svg>';
@@ -90,6 +104,38 @@ const ctx=canvas.getContext('2d');if(ctx){
  function startAnim(){if(!reduced&&!raf)raf=requestAnimationFrame(draw);}
  function stopAnim(){if(raf){cancelAnimationFrame(raf);raf=0;}}
  document.addEventListener('visibilitychange',function(){document.hidden?stopAnim():startAnim();});window.addEventListener('resize',resize,{passive:true});resize();if(!reduced)startAnim();
+}
+
+/* ---- Global footer (one consistent footer on every page) ---- */
+if(!document.body.hasAttribute('data-oow-no-footer')){
+  var existing=document.querySelector('footer');
+  var SI={
+    instagram:'<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2.2c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.42.56.22.96.48 1.38.9.42.42.68.82.9 1.38.17.42.37 1.06.42 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.42 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.17-1.06.37-2.23.42-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.42a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.17-.42-.37-1.06-.42-2.23C2.21 15.58 2.2 15.2 2.2 12s.01-3.58.07-4.85c.05-1.17.25-1.8.42-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.17 1.06-.37 2.23-.42C8.42 2.21 8.8 2.2 12 2.2Zm0 1.8c-3.14 0-3.5.01-4.74.07-.9.04-1.38.19-1.7.32-.43.17-.74.37-1.06.69-.32.32-.52.63-.69 1.06-.13.32-.28.8-.32 1.7C3.42 8.5 3.4 8.86 3.4 12s.01 3.5.07 4.74c.04.9.19 1.38.32 1.7.17.43.37.74.69 1.06.32.32.63.52 1.06.69.32.13.8.28 1.7.32 1.24.06 1.6.07 4.74.07s3.5-.01 4.74-.07c.9-.04 1.38-.19 1.7-.32.43-.17.74-.37 1.06-.69.32-.32.52-.63.69-1.06.13-.32.28-.8.32-1.7.06-1.24.07-1.6.07-4.74s-.01-3.5-.07-4.74c-.04-.9-.19-1.38-.32-1.7a2.9 2.9 0 0 0-.69-1.06 2.9 2.9 0 0 0-1.06-.69c-.32-.13-.8-.28-1.7-.32C15.5 4.01 15.14 4 12 4Zm0 3.06A4.94 4.94 0 1 1 7.06 12 4.94 4.94 0 0 1 12 7.06Zm0 1.8A3.14 3.14 0 1 0 15.14 12 3.14 3.14 0 0 0 12 8.86Zm5.14-3.2a1.15 1.15 0 1 1-1.15 1.15 1.15 1.15 0 0 1 1.15-1.15Z"/></svg>',
+    x:'<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M18.9 2.5h3.3l-7.2 8.23 8.47 11.2h-6.63l-5.2-6.8-5.95 6.8H2.4l7.7-8.8L1.95 2.5h6.8l4.7 6.22L18.9 2.5Zm-1.16 17.5h1.83L7.3 4.4H5.33l12.4 15.6Z"/></svg>',
+    threads:'<svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M16.7 11.1c-.08-.04-.17-.08-.25-.11-.15-2.74-1.65-4.3-4.16-4.32h-.03c-1.5 0-2.76.64-3.53 1.8l1.39.95c.57-.86 1.46-1.04 2.14-1.04h.02c.85 0 1.49.25 1.9.73.3.35.5.84.6 1.45-.75-.13-1.56-.17-2.42-.12-2.43.14-3.99 1.56-3.88 3.53.05 1 .55 1.86 1.4 2.42.72.47 1.65.7 2.62.65 1.28-.07 2.28-.56 2.98-1.45.53-.68.87-1.55 1.02-2.65.62.37 1.07.87 1.33 1.46.44 1.01.46 2.67-.89 4.02-1.19 1.18-2.61 1.69-4.76 1.71-2.39-.02-4.19-.79-5.37-2.28C5.13 16.3 4.57 14.4 4.55 12c.02-2.4.58-4.3 1.67-5.65C7.4 4.86 9.2 4.09 11.59 4.07c2.4.02 4.24.79 5.46 2.29.6.73 1.05 1.65 1.35 2.72l1.62-.43c-.36-1.32-.93-2.46-1.7-3.4C16.3 3.3 14.06 2.33 11.6 2.31h-.01C9.13 2.33 6.92 3.3 5.4 5.09 4.03 6.7 3.33 8.94 3.3 11.99v.02c.03 3.05.73 5.29 2.1 6.9 1.52 1.79 3.73 2.76 6.19 2.78h.01c2.65-.02 4.52-.73 6.06-2.26 1.99-1.98 1.93-4.46 1.27-5.98-.47-1.09-1.37-1.97-2.6-2.56Zm-4.3 4.68c-1.07.06-2.18-.42-2.23-1.43-.04-.75.53-1.58 2.3-1.68.2-.01.4-.02.59-.02.64 0 1.24.06 1.79.18-.2 2.56-1.4 2.89-2.44 2.95Z"/></svg>',
+    facebook:'<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12Z"/></svg>',
+    amazon:'<svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor" aria-hidden="true"><path d="M18.4 17.2c-2.1 1.55-5.15 2.37-7.77 2.37-3.67 0-6.98-1.36-9.48-3.62-.2-.18-.02-.42.22-.28 2.7 1.57 6.03 2.51 9.48 2.51 2.33 0 4.88-.48 7.23-1.48.36-.15.66.23.31.5Zm.87-1c-.27-.34-1.77-.16-2.44-.08-.2.02-.23-.15-.05-.28 1.2-.84 3.16-.6 3.39-.32.23.29-.06 2.26-1.18 3.2-.17.15-.34.07-.26-.12.26-.64.85-2.07.59-2.4Z"/><path d="M16.6 13.9V8.07c0-2.47-.53-4.37-3.4-4.37-1.08 0-2.15.4-2.5 1.57-.05.17-.19.23-.33.22l-1.84-.2c-.16-.03-.33-.16-.28-.4C8.67 1.9 10.9 1.1 12.9 1.1c1.02 0 2.36.27 3.17 1.05 1.02.96.93 2.24.93 3.64v3.3c0 .99.41 1.43.8 1.96.13.19.16.41 0 .55-.44.37-1.23 1.05-1.66 1.43-.14.12-.34.13-.5.03Z" opacity="0"/></svg>',
+    mail:'<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.6 7 8.4 6.2L20.4 7"/></svg>'
+  };
+  var social='';
+  if(OOW_SOCIAL.instagram)social+='<a href="'+OOW_SOCIAL.instagram+'" target="_blank" rel="noopener me" aria-label="Instagram">'+SI.instagram+'</a>';
+  if(OOW_SOCIAL.x)social+='<a href="'+OOW_SOCIAL.x+'" target="_blank" rel="noopener me" aria-label="X (formerly Twitter)">'+SI.x+'</a>';
+  if(OOW_SOCIAL.threads)social+='<a href="'+OOW_SOCIAL.threads+'" target="_blank" rel="noopener me" aria-label="Threads">'+SI.threads+'</a>';
+  if(OOW_SOCIAL.facebook)social+='<a href="'+OOW_SOCIAL.facebook+'" target="_blank" rel="noopener me" aria-label="Facebook">'+SI.facebook+'</a>';
+  if(OOW_SOCIAL.amazon)social+='<a href="'+OOW_SOCIAL.amazon+'" target="_blank" rel="noopener me" aria-label="Books on Amazon">'+SI.amazon+'</a>';
+  social+='<a href="/contact.html" aria-label="Contact and feedback">'+SI.mail+'</a>';
+  var f=document.createElement('footer');f.className='oow-footer';
+  f.innerHTML='<div class="oow-footer-inner">'+
+    '<div class="oow-footer-brand"><a class="oow-footer-logo" href="/"><img src="/logo.png" alt="" width="46" height="46" loading="lazy"><span>Ocean of Wisdom</span></a>'+
+    '<p>Ancient science, sacred traditions and a living pilgrimage atlas — explored through working tools and honest evidence.</p>'+
+    '<div class="oow-footer-social" aria-label="Connect">'+social+'</div></div>'+
+    '<nav class="oow-footer-cols" aria-label="Footer">'+
+      '<div><h4>Explore</h4><a href="/tools.html">All Tools</a><a href="/calendar/">Surya Siddhanta Calendar</a><a href="/sacred-india-pilgrimage-map.html">Pilgrimage Atlas</a><a href="/cultures-of-the-world.html">Cultures of the World</a></div>'+
+      '<div><h4>Traditions</h4><a href="/hinduism.html">Hinduism</a><a href="/buddhism.html">Buddhism</a><a href="/jainism.html">Jainism</a><a href="/sikhism.html">Sikhism</a><a href="/islam.html">Islam</a><a href="/christianity.html">Christianity</a></div>'+
+      '<div><h4>Project</h4><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/image-credits.html">Image Credits</a><a href="/contact.html#reflection">Share a reflection</a></div>'+
+    '</nav></div>'+
+    '<div class="oow-footer-base"><span>© 2026 Ocean of Wisdom · Created &amp; curated by Prashob Rajamohan</span><a class="oow-footer-reflect" href="/contact.html#reflection">Share your reflection →</a></div>';
+  if(existing&&existing.parentNode){existing.parentNode.replaceChild(f,existing);}else{document.body.appendChild(f);}
 }
 
 const ts=document.createElement('script');ts.src='/oow-translate.js';ts.defer=true;document.head.appendChild(ts);

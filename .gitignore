@@ -1,0 +1,6 @@
+
+# Local Playwright / npm artifacts (CI installs fresh)
+node_modules/
+test-results/
+playwright-report/
+package-lock.json

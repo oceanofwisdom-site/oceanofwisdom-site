@@ -10,7 +10,7 @@
     <meta property="og:title" content="Sanatana Dharma: The Eternal Path">
     <meta property="og:description" content="Complete guide to Hindu philosophy - Vedas, Upanishads, Epics, and eternal wisdom">
     <meta property="og:type" content="article">
-    <meta property="og:url" content="https://www.oceanofwisdom.site/sanatana-dharma.html">
+    <meta property="og:url" content="https://www.oceanofwisdom.site/hinduism.html">
     
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -157,33 +157,6 @@
         .breadcrumb a {
             color: var(--cyan);
             text-decoration: none;
-        }
-        
-        .lang-switcher {
-            display: flex;
-            gap: 0.5rem;
-        }
-        
-        .lang-btn {
-            background: transparent;
-            border: 1px solid rgba(77, 217, 232, 0.3);
-            color: var(--text-dim);
-            padding: 0.4rem 0.8rem;
-            border-radius: 4px;
-            cursor: pointer;
-            font-size: 0.9rem;
-            transition: all 0.3s;
-        }
-        
-        .lang-btn:hover {
-            border-color: var(--cyan);
-            color: var(--cyan);
-        }
-        
-        .lang-btn.active {
-            background: var(--cyan);
-            color: var(--navy);
-            border-color: var(--cyan);
         }
         
         .hero {
@@ -524,6 +497,14 @@ html{scroll-behavior:smooth;scroll-padding-top:22px}
 @media(prefers-reduced-motion:reduce){.oow-scroll-cue .cue-arrow{animation:none}html{scroll-behavior:auto}}
 @media(max-width:600px){.question-order{padding:0 10px;margin-bottom:.65rem}.oow-scroll-cue{margin-top:1rem}}
 </style>
+
+<!-- Social / SEO preview tags -->
+<meta property="og:site_name" content="Ocean of Wisdom">
+<meta property="og:image" content="https://www.oceanofwisdom.site/banner.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hinduism (Sanatana Dharma) — The Eternal Path | Ocean of Wisdom">
+<meta name="twitter:description" content="A comprehensive journey through Hindu philosophy - from Vedic Rishis to Upanishads, Shankaracharya to the Bhagavad Gita. The complete eternal path in one page.">
+<meta name="twitter:image" content="https://www.oceanofwisdom.site/banner.png">
 </head>
 <body>
 <a class="oow-home-button" href="index.html" aria-label="Return to Ocean of Wisdom home">⌂ <span>HOME</span></a><style>.oow-home-button{position:sticky;top:0;z-index:1001;display:flex;align-items:center;justify-content:center;gap:9px;width:max-content;min-height:44px;margin:12px 16px 0 auto;padding:9px 20px;border:1px solid #d4a843;border-radius:999px;background:#10203a;color:#f5f0e6;text-decoration:none;font:600 14px/1.2 Arial,sans-serif;letter-spacing:.08em;box-shadow:0 5px 18px #07142633}.oow-home-button:first-letter{font-size:20px;color:#d4a843}.oow-home-button:focus-visible{outline:3px solid #4dd9e8;outline-offset:3px}@media(max-width:600px){.oow-home-button{margin:10px 14px 0 auto;min-height:46px;padding:10px 22px}}</style>
@@ -3125,37 +3106,6 @@ html{scroll-behavior:smooth;scroll-padding-top:22px}
 
         animateStars();
 
-        // Translation System - NOTE: This is a MASSIVE translation object for comprehensive content
-        // Due to length, only critical translations are included. Expand as needed.
-        
-        // Translations are defined in sd-i18n.js (loaded with defer)
-        
-        let currentLang = 'en';
-        
-        function switchLang(lang) {
-            if (typeof translations === 'undefined') return;
-            currentLang = lang;
-            document.querySelectorAll('[data-i18n]').forEach(elem => {
-                const key = elem.getAttribute('data-i18n');
-                if (translations[lang] && translations[lang][key]) {
-                    elem.textContent = translations[lang][key];
-                }
-            });
-            
-            document.querySelectorAll('.lang-btn').forEach(btn => {
-                btn.classList.toggle('active', btn.getAttribute('onclick') === "switchLang('" + lang + "')");
-            });
-            
-            localStorage.setItem('preferred-lang', lang);
-        }
-        
-        window.addEventListener('DOMContentLoaded', () => {
-            const savedLang = localStorage.getItem('preferred-lang');
-            if (savedLang && typeof translations !== 'undefined' && translations[savedLang]) {
-                const btn = document.querySelector(`.lang-btn[onclick="switchLang('${savedLang}')"]`);
-                if (btn) btn.click();
-            }
-        });
     </script>
 
 <section aria-labelledby="hindu-sacred-title" style="max-width:1080px;margin:36px auto 10px;padding:22px 24px;border:1px solid #d8ad4380;border-left:4px solid #d8ad43;border-radius:12px;background:#0e3d45;color:#e8edf5;line-height:1.75">
@@ -3165,7 +3115,7 @@ html{scroll-behavior:smooth;scroll-padding-top:22px}
 <p style="margin:0;color:#d6e0ed">And the jyotiṣa — the astronomy and timekeeping that fix every festival and auspicious hour — is something you can compute for yourself in the <a href="/calendar/" style="color:#6fe0d4">Surya Siddhanta Calendar</a>.</p>
 </section>
 
-<section id="oow-related-topics" aria-labelledby="oow-related-title" style="max-width:1080px;margin:16px auto 28px;padding:20px 22px;border:1px solid #d8ad4380;border-left:4px solid #5fd3c8;border-radius:12px;background:#114a54;color:#e8edf5;line-height:1.8"><h2 id="oow-related-title" style="margin:0 0 10px;color:#f0d58d;font-size:1.35rem">Explore related topics in depth</h2><p style="margin:0;color:#d6e0ed"><a href="/sacred-india-pilgrimage-map.html">Hindu sacred places (Pilgrimage Atlas)</a> · <a href="/calendar/">Surya Siddhanta Calendar</a> · <a href="/tools.html">Working tools of the ancient world</a> · <a href="/buddhism.html">Buddhism</a> · <a href="/jainism.html">Jainism</a> · <a href="/sikhism.html">Sikhism</a></p></section>
+<section class="oow-topic-tags" aria-labelledby="oow-tags-title"><h2 id="oow-tags-title">Explore related topics</h2><nav aria-label="Related topics"><a class="oow-topic-tag" href="/sacred-india-pilgrimage-map.html">Pilgrimage Atlas</a><a class="oow-topic-tag" href="/ancient-cosmology.html">Ancient Cosmology</a><a class="oow-topic-tag" href="/architectural-marvels.html">Architectural Marvels</a><a class="oow-topic-tag" href="/classical-languages.html">Classical Languages</a><a class="oow-topic-tag" href="/buddhism.html">Buddhism</a><a class="oow-topic-tag" href="/jainism.html">Jainism</a></nav></section>
 
 <script>
 (function(){

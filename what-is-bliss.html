@@ -174,33 +174,6 @@
             text-decoration: none;
         }
         
-        .lang-switcher { position: relative; z-index: 1000; pointer-events: auto;
-            display: flex;
-            gap: 0.5rem;
-        }
-        
-        .lang-btn {
-            background: transparent;
-            border: 1px solid rgba(77, 217, 232, 0.3);
-            color: var(--text-dim);
-            padding: 0.4rem 0.8rem;
-            border-radius: 4px;
-            cursor: pointer;
-            font-size: 0.9rem;
-            transition: all 0.3s;
-        }
-        
-        .lang-btn:hover {
-            border-color: var(--cyan);
-            color: var(--cyan);
-        }
-        
-        .lang-btn.active {
-            background: var(--cyan);
-            color: var(--navy);
-            border-color: var(--cyan);
-        }
-        
         .hero {
             padding: 5.5rem 2rem 4rem;
             text-align: center;
@@ -397,15 +370,9 @@ html{scroll-behavior:smooth;scroll-padding-top:22px}
 </style>
 </head>
 <body>
-<a class="oow-home-button" href="index.html" aria-label="Return to Ocean of Wisdom home">⌂ <span>HOME</span></a><style>.oow-home-button{position:sticky;top:0;z-index:1001;display:flex;align-items:center;justify-content:center;gap:9px;width:max-content;min-height:44px;margin:12px 16px 0 auto;padding:9px 20px;border:1px solid #d4a843;border-radius:999px;background:#10203a;color:#f5f0e6;text-decoration:none;font:600 14px/1.2 Arial,sans-serif;letter-spacing:.08em;box-shadow:0 5px 18px #07142633}.oow-home-button:first-letter{font-size:20px;color:#d4a843}.oow-home-button:focus-visible{outline:3px solid #4dd9e8;outline-offset:3px}@media(max-width:600px){.oow-home-button{margin:10px 14px 0 auto;min-height:46px;padding:10px 22px}}</style>
 
-<nav class="lang-switcher" aria-label="Choose language">
-<button type="button" class="lang-btn active" data-lang="en" onclick="switchLang('en')">EN</button>
-<button type="button" class="lang-btn" data-lang="hi" onclick="switchLang('hi')">हि</button>
-<button type="button" class="lang-btn" data-lang="ta" onclick="switchLang('ta')">த</button>
-<button type="button" class="lang-btn" data-lang="es" onclick="switchLang('es')">ES</button>
-</nav>
-<div class="oow-page-banner" style="max-width:1200px;margin:18px auto 28px;padding:0 16px"><img src="banner.png" alt="Ocean of Wisdom — sacred teachings and shared knowledge" style="display:block;width:100%;height:auto;max-height:300px;object-fit:cover;border-radius:14px;border:1px solid rgba(212,168,67,.45);box-shadow:0 10px 32px rgba(0,0,0,.25)"></div>
+
+
 
 <canvas id="stars-canvas"></canvas>
     
@@ -520,6 +487,8 @@ html{scroll-behavior:smooth;scroll-padding-top:22px}
     
 <section id="oow-related-topics" aria-labelledby="oow-related-title" style="max-width:1080px;margin:36px auto 28px;padding:20px 22px;border:1px solid #d8ad4380;border-left:4px solid #55d5e2;border-radius:12px;background:#172b49;color:#e8edf5;line-height:1.8"><h2 id="oow-related-title" style="margin:0 0 10px;color:#f0d58d;font-size:1.35rem">Explore related topics in depth</h2><p style="margin:0;color:#d6e0ed"><a href="/indian-philosophies.html">Indian Philosophies</a> · <a href="/buddhism.html">Buddhist teachings</a> · <a href="/jainism.html">Jain traditions</a> · <a href="/sanatana-dharma.html">Sanatana Dharma</a> · <a href="/indian-classic-wisdom-literature.html">Indian literary and philosophical sources</a></p></section>
 </main>
+<section class="oow-topic-tags" aria-labelledby="oow-inquiry-title"><h2 id="oow-inquiry-title">Continue the inquiry</h2><nav aria-label="Related questions"><a class="oow-topic-tag" href="/who-am-i.html">Who Am I?</a><a class="oow-topic-tag" href="/what-is-truth.html">What is Truth?</a><a class="oow-topic-tag" href="/what-is-all-this.html">What is All This?</a><a class="oow-topic-tag" href="/i-am-that.html">I Am That</a><a class="oow-topic-tag" href="/am-i-connected.html">Am I Connected?</a><a class="oow-topic-tag" href="/eternal-now.html">The Eternal Now</a></nav></section>
+
     
     <footer>
         <div class="container">
@@ -565,221 +534,7 @@ html{scroll-behavior:smooth;scroll-padding-top:22px}
         }
         animateStars();
         
-        const translations = {
-            en: {
-                "breadcrumb-home": "Cosmos",
-                "breadcrumb-current": "What Is Bliss?",
-                "question-order": "Fifth Question Every Human Soul Asks",
-                "scroll-cue": "Scroll to Explore",
-                "page-title": "What Is Bliss?",
-                "page-subtitle": "Beyond pleasure and achievement — the joy that is your own nature",
-                "teaching-translation": "Sat-Chit-Ananda — Existence, Consciousness, Bliss",
-                "teaching-explanation": "Bliss is not a feeling we chase, nor a reward we earn, nor something the world finally hands us. Ananda — bliss — is the third face of the Absolute itself: Sat-Chit-Ananda, Being, Consciousness, Bliss. The Taittiriya Upanishad declares it — Raso vai sah, He is verily bliss (2.7) — and the sage Bhrigu, inquiring into the real, at last knew Bliss as Brahman (3.6). The joy we glimpse in love, in beauty, in a moment of stillness is not produced by the object; it is a reflection of the bliss that is already our own nature, briefly uncovered when desire goes quiet. Each tradition below names that joy differently — and each insists it is finally realized within, never acquired from without.",
-                "traditions-title": "How 12 Traditions Describe the Highest Bliss",
-                "synthesis-title": "The Bliss That Was Never Absent",
-                "trad1-label": "VEDIC TRADITION",
-                "trad2-label": "ISLAMIC TRADITION",
-                "trad3-label": "CHRISTIAN TRADITION",
-                "trad4-label": "BUDDHIST TRADITION",
-                "trad5-label": "SIKH TRADITION",
-                "trad6-label": "JEWISH TRADITION",
-                "trad7-label": "TAOIST TRADITION",
-                "trad8-label": "BAHA'I TRADITION",
-                "trad9-label": "ZOROASTRIAN TRADITION",
-                "trad10-label": "JAIN TRADITION",
-                "trad11-label": "SUFI TRADITION",
-                "trad12-label": "CONFUCIAN TRADITION",
-                "related-title": "Explore Related Wisdom",
-                "related1": "What Is All This?",
-                "related2": "What Is Truth?",
-                "related3": "← Return to Ocean of Wisdom",
-                "footer-text": "© 2026 | A creative brand by Prashob Rajamohan"
-            },
-            hi: {
-                "breadcrumb-home": "ब्रह्मांड",
-                "breadcrumb-current": "आनंद क्या है?",
-                "question-order": "पाँचवाँ प्रश्न जो हर मानव आत्मा पूछती है",
-                "scroll-cue": "आगे जानने के लिए नीचे जाएँ",
-                "page-title": "आनंद क्या है?",
-                "page-subtitle": "सुख और उपलब्धि से परे — वह आनंद जो आपका अपना स्वरूप है",
-                "teaching-translation": "सच्चिदानंद — सत्, चित्, आनंद",
-                "teaching-explanation": "आनंद वह भावना नहीं जिसका हम पीछा करते हैं, न कोई पुरस्कार जिसे हम अर्जित करते हैं, न कुछ जो संसार अंततः हमें देता है। आनंद परब्रह्म का तीसरा स्वरूप है — सच्चिदानंद: सत्, चित्, आनंद। तैत्तिरीय उपनिषद घोषित करता है — रसो वै सः, वही आनंद है (2.7) — और ऋषि भृगु ने अंततः आनंद को ब्रह्म के रूप में जाना (3.6)। प्रेम में, सौंदर्य में, ठहराव के क्षण में जो आनंद हम पाते हैं वह वस्तु से उत्पन्न नहीं होता; वह उस आनंद का प्रतिबिंब है जो पहले से ही हमारा स्वरूप है, जो इच्छा के शांत होने पर क्षण भर प्रकट होता है। नीचे हर परंपरा उस आनंद को अलग नाम देती है — और हर एक कहती है कि वह भीतर ही पाया जाता है, बाहर से कभी अर्जित नहीं।",
-                "traditions-title": "12 परंपराएं परम आनंद का वर्णन कैसे करती हैं",
-                "synthesis-title": "वह आनंद जो कभी अनुपस्थित नहीं था",
-                "trad1-label": "वैदिक परंपरा",
-                "trad2-label": "इस्लामी परंपरा",
-                "trad3-label": "ईसाई परंपरा",
-                "trad4-label": "बौद्ध परंपरा",
-                "trad5-label": "सिख परंपरा",
-                "trad6-label": "यहूदी परंपरा",
-                "trad7-label": "ताओवादी परंपरा",
-                "trad8-label": "बहाई परंपरा",
-                "trad9-label": "पारसी परंपरा",
-                "trad10-label": "जैन परंपरा",
-                "trad11-label": "सूफ़ी परंपरा",
-                "trad12-label": "कन्फ़्यूशियस परंपरा",
-                "related-title": "संबंधित ज्ञान देखें",
-                "related1": "यह सब क्या है?",
-                "related2": "सत्य क्या है?",
-                "related3": "← ब्रह्मांड पर वापस जाएं",
-                "footer-text": "© 2026 | प्रशोब राजमोहन द्वारा एक रचनात्मक ब्रांड"
-            },
-            ta: {
-                "breadcrumb-home": "காஸ்மாஸ்",
-                "breadcrumb-current": "பேரின்பம் என்றால் என்ன?",
-                "question-order": "ஒவ்வொரு மனித ஆன்மாவும் கேட்கும் ஐந்தாவது கேள்வி",
-                "scroll-cue": "மேலும் அறிய கீழே செல்லவும்",
-                "page-title": "பேரின்பம் என்றால் என்ன?",
-                "page-subtitle": "இன்பம் மற்றும் சாதனைக்கு அப்பால் — உங்கள் சொந்த இயல்பாகிய ஆனந்தம்",
-                "teaching-translation": "சச்சிதானந்தம் — சத், சித், ஆனந்தம்",
-                "teaching-explanation": "பேரின்பம் நாம் துரத்தும் உணர்வு அல்ல, நாம் சம்பாதிக்கும் வெகுமதி அல்ல, உலகம் இறுதியில் நமக்குத் தரும் ஒன்றும் அல்ல. ஆனந்தம் என்பது பரம்பொருளின் மூன்றாம் முகம் — சச்சிதானந்தம்: சத், சித், ஆனந்தம். தைத்திரிய உபநிடதம் அறிவிக்கிறது — ரஸோ வை ஸஃ, அவரே ஆனந்தம் (2.7) — பிருகு முனிவர் இறுதியில் ஆனந்தத்தையே பிரம்மமாக அறிந்தார் (3.6). காதலில், அழகில், அமைதியின் கணத்தில் நாம் காணும் மகிழ்ச்சி பொருளால் உருவாவதில்லை; அது ஏற்கனவே நம் இயல்பாகவே உள்ள ஆனந்தத்தின் பிரதிபலிப்பே, ஆசை அமைதியாகும்போது சிறிது நேரம் வெளிப்படுகிறது. கீழே ஒவ்வொரு பாரம்பரியமும் அந்த மகிழ்ச்சியை வெவ்வேறு பெயரிட்டு அழைக்கிறது — ஒவ்வொன்றும் அது உள்ளேயே உணரப்படுகிறது, வெளியில் இருந்து ஒருபோதும் பெறப்படுவதில்லை என்கிறது.",
-                "traditions-title": "12 பாரம்பரியங்கள் பேரின்பத்தை எப்படி விவரிக்கின்றன",
-                "synthesis-title": "ஒருபோதும் மறையாத ஆனந்தம்",
-                "trad1-label": "வேத பாரம்பரியம்",
-                "trad2-label": "இஸ்லாமிய பாரம்பரியம்",
-                "trad3-label": "கிறிஸ்தவ பாரம்பரியம்",
-                "trad4-label": "பௌத்த பாரம்பரியம்",
-                "trad5-label": "சீக்கிய பாரம்பரியம்",
-                "trad6-label": "யூத பாரம்பரியம்",
-                "trad7-label": "தாவோ பாரம்பரியம்",
-                "trad8-label": "பஹாய் பாரம்பரியம்",
-                "trad9-label": "ஜொராஸ்ட்ரிய பாரம்பரியம்",
-                "trad10-label": "சமண பாரம்பரியம்",
-                "trad11-label": "சூஃபி பாரம்பரியம்",
-                "trad12-label": "கன்ஃபூசிய பாரம்பரியம்",
-                "related-title": "தொடர்புடைய ஞானத்தை ஆராயுங்கள்",
-                "related1": "இது என்ன?",
-                "related2": "உண்மை என்றால் என்ன?",
-                "related3": "← காஸ்மாஸுக்குத் திரும்பு",
-                "footer-text": "© 2026 | பிரஷோப் ராஜமோகனின் படைப்பு பிராண்ட்"
-            },
-            es: {
-                "breadcrumb-home": "Cosmos",
-                "breadcrumb-current": "¿Qué es la dicha?",
-                "question-order": "Quinta pregunta que se hace toda alma humana",
-                "scroll-cue": "Desplázate para explorar",
-                "page-title": "¿Qué es la dicha?",
-                "page-subtitle": "Más allá del placer y el logro — la dicha que es tu propia naturaleza",
-                "teaching-translation": "Sat-Chit-Ananda — Ser, Conciencia, Dicha",
-                "teaching-explanation": "La dicha no es un sentimiento que perseguimos, ni una recompensa que ganamos, ni algo que el mundo finalmente nos entrega. Ananda — la dicha — es el tercer rostro del Absoluto: Sat-Chit-Ananda, Ser, Conciencia, Dicha. El Taittiriya Upanishad lo declara — Raso vai sah, Él es verdaderamente dicha (2.7) — y el sabio Bhrigu, indagando en lo real, al fin conoció la Dicha como Brahman (3.6). La alegría que vislumbramos en el amor, en la belleza, en un momento de quietud no la produce el objeto; es un reflejo de la dicha que ya es nuestra propia naturaleza, brevemente descubierta cuando el deseo se aquieta. Cada tradición a continuación nombra esa alegría de un modo distinto — y cada una insiste en que se realiza dentro, nunca se adquiere desde fuera.",
-                "traditions-title": "Cómo 12 tradiciones describen la dicha suprema",
-                "synthesis-title": "La dicha que nunca estuvo ausente",
-                "trad1-label": "TRADICIÓN VÉDICA",
-                "trad2-label": "TRADICIÓN ISLÁMICA",
-                "trad3-label": "TRADICIÓN CRISTIANA",
-                "trad4-label": "TRADICIÓN BUDISTA",
-                "trad5-label": "TRADICIÓN SIKH",
-                "trad6-label": "TRADICIÓN JUDÍA",
-                "trad7-label": "TRADICIÓN TAOÍSTA",
-                "trad8-label": "TRADICIÓN BAHÁ'Í",
-                "trad9-label": "TRADICIÓN ZOROÁSTRICA",
-                "trad10-label": "TRADICIÓN JAINISTA",
-                "trad11-label": "TRADICIÓN SUFÍ",
-                "trad12-label": "TRADICIÓN CONFUCIANA",
-                "related-title": "Explorar sabiduría relacionada",
-                "related1": "¿Qué es todo esto?",
-                "related2": "¿Qué es la verdad?",
-                "related3": "← Regresar al Cosmos",
-                "footer-text": "© 2026 | Una marca creativa de Prashob Rajamohan"
-            }
-        };
-
-        let currentLang = 'en';
-        
-        function applyOowLanguage(lang) {
-    if (!Object.prototype.hasOwnProperty.call(translations, lang)) return;
-    const dict = translations[lang];
-    document.querySelectorAll('[data-i18n]').forEach(function(el) {
-        const key = el.getAttribute('data-i18n');
-        if (Object.prototype.hasOwnProperty.call(dict, key)) el.textContent = dict[key];
-    });
-    document.querySelectorAll('.lang-switcher .lang-btn').forEach(function(btn) {
-        const active = btn.getAttribute('data-lang') === lang;
-        btn.classList.toggle('active', active);
-        btn.setAttribute('aria-pressed', active ? 'true' : 'false');
-    });
-    document.documentElement.lang = lang;
-    window.OOW_CURRENT_LANGUAGE = lang;
-    try { localStorage.setItem('oow-language', lang); localStorage.setItem('preferred-lang', lang); } catch(e) {}
-}
-window.switchLang = applyOowLanguage;
-window.setLanguage = applyOowLanguage;
-/* Delegated capture-phase handler: works even when page controls are re-rendered. */
-document.addEventListener('click', function(e) {
-    const btn = e.target && e.target.closest ? e.target.closest('.lang-switcher .lang-btn[data-lang]') : null;
-    if (!btn) return;
-    e.preventDefault();
-    e.stopPropagation();
-    applyOowLanguage(btn.getAttribute('data-lang'));
-}, true);
-document.querySelectorAll('.lang-switcher .lang-btn').forEach(function(btn) {
-    btn.type = 'button';
-    btn.removeAttribute('onclick');
-});
-(function() {
-    let saved = 'en';
-    try {
-        const v = localStorage.getItem('oow-language') || localStorage.getItem('preferred-lang') || 'en';
-        if (Object.prototype.hasOwnProperty.call(translations, v)) saved = v;
-    } catch(e) {}
-    applyOowLanguage(saved);
-})();
     </script>
-<script id="oow-language-fallback">
-/* Independent language controller; deliberately separate from page scripts. */
-(function () {
-  var DATA = {"en":{"breadcrumb-home":"Cosmos","breadcrumb-current":"What Is Bliss?","page-title":"What Is Bliss?","page-subtitle":"Beyond pleasure and achievement — the joy that is your own nature","teaching-translation":"Sat-Chit-Ananda — Existence, Consciousness, Bliss","teaching-explanation":"Bliss is not a feeling we chase, nor a reward we earn, nor something the world finally hands us. Ananda — bliss — is the third face of the Absolute itself: Sat-Chit-Ananda, Being, Consciousness, Bliss. The Taittiriya Upanishad declares it — Raso vai sah, He is verily bliss (2.7) — and the sage Bhrigu, inquiring into the real, at last knew Bliss as Brahman (3.6). The joy we glimpse in love, in beauty, in a moment of stillness is not produced by the object; it is a reflection of the bliss that is already our own nature, briefly uncovered when desire goes quiet. Each tradition below names that joy differently — and each insists it is finally realized within, never acquired from without.","traditions-title":"How 12 Traditions Describe the Highest Bliss","synthesis-title":"The Bliss That Was Never Absent","trad1-label":"VEDIC TRADITION","trad2-label":"ISLAMIC TRADITION","trad3-label":"CHRISTIAN TRADITION","trad4-label":"BUDDHIST TRADITION","trad5-label":"SIKH TRADITION","trad6-label":"JEWISH TRADITION","trad7-label":"TAOIST TRADITION","trad8-label":"BAHA'I TRADITION","trad9-label":"ZOROASTRIAN TRADITION","trad10-label":"JAIN TRADITION","trad11-label":"SUFI TRADITION","trad12-label":"CONFUCIAN TRADITION","related-title":"Explore Related Wisdom","related1":"What Is All This?","related2":"What Is Truth?","related3":"← Return to Ocean of Wisdom","footer-text":"© 2026 | A creative brand by Prashob Rajamohan","question-order":"Fifth Question Every Human Soul Asks","scroll-cue":"Scroll to Explore"},"hi":{"breadcrumb-home":"ब्रह्मांड","breadcrumb-current":"आनंद क्या है?","page-title":"आनंद क्या है?","page-subtitle":"सुख और उपलब्धि से परे — वह आनंद जो आपका अपना स्वरूप है","teaching-translation":"सच्चिदानंद — सत्, चित्, आनंद","teaching-explanation":"आनंद वह भावना नहीं जिसका हम पीछा करते हैं, न कोई पुरस्कार जिसे हम अर्जित करते हैं, न कुछ जो संसार अंततः हमें देता है। आनंद परब्रह्म का तीसरा स्वरूप है — सच्चिदानंद: सत्, चित्, आनंद। तैत्तिरीय उपनिषद घोषित करता है — रसो वै सः, वही आनंद है (2.7) — और ऋषि भृगु ने अंततः आनंद को ब्रह्म के रूप में जाना (3.6)। प्रेम में, सौंदर्य में, ठहराव के क्षण में जो आनंद हम पाते हैं वह वस्तु से उत्पन्न नहीं होता; वह उस आनंद का प्रतिबिंब है जो पहले से ही हमारा स्वरूप है, जो इच्छा के शांत होने पर क्षण भर प्रकट होता है। नीचे हर परंपरा उस आनंद को अलग नाम देती है — और हर एक कहती है कि वह भीतर ही पाया जाता है, बाहर से कभी अर्जित नहीं।","traditions-title":"12 परंपराएं परम आनंद का वर्णन कैसे करती हैं","synthesis-title":"वह आनंद जो कभी अनुपस्थित नहीं था","trad1-label":"वैदिक परंपरा","trad2-label":"इस्लामी परंपरा","trad3-label":"ईसाई परंपरा","trad4-label":"बौद्ध परंपरा","trad5-label":"सिख परंपरा","trad6-label":"यहूदी परंपरा","trad7-label":"ताओवादी परंपरा","trad8-label":"बहाई परंपरा","trad9-label":"पारसी परंपरा","trad10-label":"जैन परंपरा","trad11-label":"सूफ़ी परंपरा","trad12-label":"कन्फ़्यूशियस परंपरा","related-title":"संबंधित ज्ञान देखें","related1":"यह सब क्या है?","related2":"सत्य क्या है?","related3":"← ब्रह्मांड पर वापस जाएं","footer-text":"© 2026 | प्रशोब राजमोहन द्वारा एक रचनात्मक ब्रांड","question-order":"हर मनुष्य के मन में उठने वाला पाँचवाँ प्रश्न","scroll-cue":"आगे जानने के लिए नीचे जाएँ"},"ta":{"breadcrumb-home":"காஸ்மாஸ்","breadcrumb-current":"பேரின்பம் என்றால் என்ன?","page-title":"பேரின்பம் என்றால் என்ன?","page-subtitle":"இன்பம் மற்றும் சாதனைக்கு அப்பால் — உங்கள் சொந்த இயல்பாகிய ஆனந்தம்","teaching-translation":"சச்சிதானந்தம் — சத், சித், ஆனந்தம்","teaching-explanation":"பேரின்பம் நாம் துரத்தும் உணர்வு அல்ல, நாம் சம்பாதிக்கும் வெகுமதி அல்ல, உலகம் இறுதியில் நமக்குத் தரும் ஒன்றும் அல்ல. ஆனந்தம் என்பது பரம்பொருளின் மூன்றாம் முகம் — சச்சிதானந்தம்: சத், சித், ஆனந்தம். தைத்திரிய உபநிடதம் அறிவிக்கிறது — ரஸோ வை ஸஃ, அவரே ஆனந்தம் (2.7) — பிருகு முனிவர் இறுதியில் ஆனந்தத்தையே பிரம்மமாக அறிந்தார் (3.6). காதலில், அழகில், அமைதியின் கணத்தில் நாம் காணும் மகிழ்ச்சி பொருளால் உருவாவதில்லை; அது ஏற்கனவே நம் இயல்பாகவே உள்ள ஆனந்தத்தின் பிரதிபலிப்பே, ஆசை அமைதியாகும்போது சிறிது நேரம் வெளிப்படுகிறது. கீழே ஒவ்வொரு பாரம்பரியமும் அந்த மகிழ்ச்சியை வெவ்வேறு பெயரிட்டு அழைக்கிறது — ஒவ்வொன்றும் அது உள்ளேயே உணரப்படுகிறது, வெளியில் இருந்து ஒருபோதும் பெறப்படுவதில்லை என்கிறது.","traditions-title":"12 பாரம்பரியங்கள் பேரின்பத்தை எப்படி விவரிக்கின்றன","synthesis-title":"ஒருபோதும் மறையாத ஆனந்தம்","trad1-label":"வேத பாரம்பரியம்","trad2-label":"இஸ்லாமிய பாரம்பரியம்","trad3-label":"கிறிஸ்தவ பாரம்பரியம்","trad4-label":"பௌத்த பாரம்பரியம்","trad5-label":"சீக்கிய பாரம்பரியம்","trad6-label":"யூத பாரம்பரியம்","trad7-label":"தாவோ பாரம்பரியம்","trad8-label":"பஹாய் பாரம்பரியம்","trad9-label":"ஜொராஸ்ட்ரிய பாரம்பரியம்","trad10-label":"சமண பாரம்பரியம்","trad11-label":"சூஃபி பாரம்பரியம்","trad12-label":"கன்ஃபூசிய பாரம்பரியம்","related-title":"தொடர்புடைய ஞானத்தை ஆராயுங்கள்","related1":"இது என்ன?","related2":"உண்மை என்றால் என்ன?","related3":"← காஸ்மாஸுக்குத் திரும்பு","footer-text":"© 2026 | பிரஷோப் ராஜமோகனின் படைப்பு பிராண்ட்","question-order":"ஒவ்வொரு மனித ஆன்மாவும் கேட்கும் ஐந்தாவது கேள்வி","scroll-cue":"மேலும் அறிய கீழே செல்லவும்"},"es":{"breadcrumb-home":"Cosmos","breadcrumb-current":"¿Qué es la dicha?","page-title":"¿Qué es la dicha?","page-subtitle":"Más allá del placer y el logro — la dicha que es tu propia naturaleza","teaching-translation":"Sat-Chit-Ananda — Ser, Conciencia, Dicha","teaching-explanation":"La dicha no es un sentimiento que perseguimos, ni una recompensa que ganamos, ni algo que el mundo finalmente nos entrega. Ananda — la dicha — es el tercer rostro del Absoluto: Sat-Chit-Ananda, Ser, Conciencia, Dicha. El Taittiriya Upanishad lo declara — Raso vai sah, Él es verdaderamente dicha (2.7) — y el sabio Bhrigu, indagando en lo real, al fin conoció la Dicha como Brahman (3.6). La alegría que vislumbramos en el amor, en la belleza, en un momento de quietud no la produce el objeto; es un reflejo de la dicha que ya es nuestra propia naturaleza, brevemente descubierta cuando el deseo se aquieta. Cada tradición a continuación nombra esa alegría de un modo distinto — y cada una insiste en que se realiza dentro, nunca se adquiere desde fuera.","traditions-title":"Cómo 12 tradiciones describen la dicha suprema","synthesis-title":"La dicha que nunca estuvo ausente","trad1-label":"TRADICIÓN VÉDICA","trad2-label":"TRADICIÓN ISLÁMICA","trad3-label":"TRADICIÓN CRISTIANA","trad4-label":"TRADICIÓN BUDISTA","trad5-label":"TRADICIÓN SIKH","trad6-label":"TRADICIÓN JUDÍA","trad7-label":"TRADICIÓN TAOÍSTA","trad8-label":"TRADICIÓN BAHÁ'Í","trad9-label":"TRADICIÓN ZOROÁSTRICA","trad10-label":"TRADICIÓN JAINISTA","trad11-label":"TRADICIÓN SUFÍ","trad12-label":"TRADICIÓN CONFUCIANA","related-title":"Explorar sabiduría relacionada","related1":"¿Qué es todo esto?","related2":"¿Qué es la verdad?","related3":"← Regresar al Cosmos","footer-text":"© 2026 | Una marca creativa de Prashob Rajamohan","question-order":"La quinta pregunta que se hace todo ser humano","scroll-cue":"Desplázate para explorar"}};
-  function applyLanguage(lang) {
-    var dict = DATA[lang];
-    if (!dict) return false;
-    document.querySelectorAll('[data-i18n]').forEach(function (node) {
-      var key = node.getAttribute('data-i18n');
-      if (Object.prototype.hasOwnProperty.call(dict, key)) node.textContent = dict[key];
-    });
-    document.querySelectorAll('.lang-switcher .lang-btn[data-lang]').forEach(function (button) {
-      var active = button.getAttribute('data-lang') === lang;
-      button.classList.toggle('active', active);
-      button.setAttribute('aria-pressed', active ? 'true' : 'false');
-    });
-    document.documentElement.setAttribute('lang', lang);
-    window.OOW_CURRENT_LANGUAGE = lang;
-    try {
-      localStorage.setItem('oow-language', lang);
-      localStorage.setItem('preferred-lang', lang);
-    } catch (e) {}
-    return true;
-  }
-  window.oowSetLanguage = applyLanguage;
-  window.switchLang = applyLanguage;
-  window.setLanguage = applyLanguage;
-  document.addEventListener('click', function (event) {
-    var button = event.target && event.target.closest
-      ? event.target.closest('.lang-switcher .lang-btn[data-lang]') : null;
-    if (!button) return;
-    event.preventDefault();
-    applyLanguage(button.getAttribute('data-lang'));
-  }, true);
-  function init() {
-    var preferred = 'en';
-    try {
-      var saved = localStorage.getItem('oow-language') || localStorage.getItem('preferred-lang');
-      if (DATA[saved]) preferred = saved;
-    } catch (e) {}
-    applyLanguage(preferred);
-    document.querySelectorAll('.lang-switcher .lang-btn[data-lang]').forEach(function (button) {
-      button.setAttribute('onclick', "window.oowSetLanguage('" + button.getAttribute('data-lang') + "'); return false;");
-      button.style.pointerEvents = 'auto';
-      button.style.touchAction = 'manipulation';
-    });
-  }
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', init, { once: true });
-  } else {
-    init();
-  }
-})();
-</script>
-
 <section class="oow-faq" aria-labelledby="oow-faq-title" style="max-width:1000px;margin:3rem auto;padding:2rem 1.25rem;border:1px solid rgba(212,168,67,.35);border-radius:14px;background:rgba(15,26,48,.55)">
 <h2 id="oow-faq-title">Frequently Asked Questions</h2>
 <details style="margin:1rem 0;padding:1rem;border-bottom:1px solid rgba(77,217,232,.2)"><summary style="cursor:pointer;font-weight:700;color:#d4a843">What is bliss?</summary><p style="margin:.75rem 0 0">Bliss is often used for profound or enduring fulfilment, but traditions differ on whether it is an emotion, a spiritual realisation or a quality of ultimate reality.</p></details>

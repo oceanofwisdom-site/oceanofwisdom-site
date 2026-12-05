@@ -81,31 +81,26 @@ test('no broken Wikimedia hotlink remains on the Bengali atlas page', async ({ p
 
 const atlasRoutes = [
   '/classical-languages.html',
-  '/classical-languages-hi.html',
-  '/classical-languages-ta.html',
-  '/classical-languages-es.html',
   ...['assamese','bengali','kannada','malayalam','marathi','odia','pali','prakrit','sanskrit','tamil','telugu']
-    .flatMap(name => ['', '-hi', '-ta', '-es'].map(suffix => `/classical-languages/${name}${suffix}.html`)),
-  ...['', '-hi', '-ta', '-es'].map(suffix => `/classical-languages/connections${suffix}.html`),
-  ...['', '-hi', '-ta', '-es'].map(suffix => `/classical-languages/translator${suffix}.html`)
+    .map(name => `/classical-languages/${name}.html`),
+  '/classical-languages/connections.html',
+  '/classical-languages/translator.html'
 ];
 
-test('all 56 Classical Languages Atlas routes load with four-way language navigation', async ({ page }) => {
+test('all Classical Languages Atlas routes load with a document language and global home', async ({ page }) => {
   test.setTimeout(180000);
-  expect(atlasRoutes).toHaveLength(56);
+  expect(atlasRoutes).toHaveLength(14);
   for (const route of atlasRoutes) {
     const response = await page.goto(route, { waitUntil: 'domcontentloaded', timeout: 15000 });
     expect(response, `no response for Atlas route ${route}`).not.toBeNull();
     expect(response.status(), `HTTP status for Atlas route ${route}`).toBeLessThan(400);
     await expect(page.locator('body')).toBeVisible();
-    const isBhashaTranslator = route.startsWith('/classical-languages/translator');
-    if (isBhashaTranslator) {
+    // The Bhasha translator must never surface the four-way site-language switcher.
+    if (route.startsWith('/classical-languages/translator')) {
       await expect(page.locator('nav.lang-switcher')).toHaveCount(0);
-    } else {
-      await expect(page.locator('a.lang-btn')).toHaveCount(4);
-      await expect(page.locator('a.lang-btn.active')).toHaveCount(1);
     }
-    await expect(page.locator('a.home')).toHaveCount(1);
+    // Every atlas page carries the shared header, whose brand links home.
+    await expect(page.locator('a.oow-brand-home')).toHaveCount(1);
     const lang = await page.locator('html').getAttribute('lang');
     expect(lang, `missing document language on ${route}`).toBeTruthy();
   }
@@ -174,17 +169,6 @@ test('homepage exposes the current tool-first engine launch links', async ({ pag
   }
 });
 
-test('core question pages expose all four language controls', async ({ page }) => {
-  for (const route of ['/what-is-all-this.html','/am-i-connected.html','/what-is-truth.html','/what-is-bliss.html']) {
-    await page.goto(route);
-    const buttons = page.locator('.lang-switcher .lang-btn[data-lang]');
-    await expect(buttons).toHaveCount(4);
-    for (const lang of ['en','hi','ta','es']) {
-      await expect(page.locator(`.lang-switcher .lang-btn[data-lang="${lang}"]`)).toHaveCount(1);
-    }
-  }
-});
-
 test('primary navigation exposes the current site sections and tradition links', async ({ page }) => {
   await page.goto('/');
   const nav = page.locator('#oow-nav');
@@ -221,19 +205,3 @@ test('question-page scroll cues target the current main content', async ({ page 
     }
   }
 });
-
-test('verified language controls remain available and selectable on core question pages', async ({ page }) => {
-  for (const route of ['/what-is-all-this.html','/am-i-connected.html','/what-is-truth.html','/what-is-bliss.html']) {
-    await page.goto(route);
-    const buttons = page.locator('.lang-switcher .lang-btn[data-lang]');
-    await expect(buttons).toHaveCount(4);
-    for (const lang of ['en','hi','ta','es']) {
-      const button = page.locator(`.lang-switcher .lang-btn[data-lang="${lang}"]`);
-      await expect(button).toHaveCount(1);
-      await button.click();
-      await expect(button).toHaveClass(/active/);
-    }
-  }
-});
-
-// CI retrigger: execute the one-pass language verification on the updated PR head.

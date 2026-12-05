@@ -54,16 +54,11 @@ test.describe('Engine 2 — World Ancient Languages & Living Scripts', () => {
   });
 });
 
-  test('Bhasha translator pages do not show the four site-language buttons', async ({ page }) => {
-    for (const route of [
-      '/classical-languages/translator.html',
-      '/classical-languages/translator-hi.html',
-      '/classical-languages/translator-ta.html',
-      '/classical-languages/translator-es.html'
-    ]) {
-      await page.goto(route);
-      await expect(page.locator('nav.lang-switcher')).toHaveCount(0);
-      await expect(page.locator('.home')).toBeVisible();
-      await expect(page.locator('#text')).toBeVisible();
-    }
+  test('Bhasha translator page does not show the four site-language buttons', async ({ page }) => {
+    await page.goto('/classical-languages/translator.html');
+    // The four-way site-language switcher must not appear on the translator tool.
+    await expect(page.locator('nav.lang-switcher')).toHaveCount(0);
+    // The global header still provides a way home, and the translator input loads.
+    await expect(page.locator('a.oow-brand-home')).toBeVisible();
+    await expect(page.locator('#text')).toBeVisible();
   });
