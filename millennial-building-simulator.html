@@ -59,6 +59,34 @@
 
 @media(max-width:760px){#build .sim-grid{grid-template-columns:1fr}#build .principles{grid-template-columns:1fr}#build .diagram{min-height:270px}}
 @media(max-width:460px){#build .fields{grid-template-columns:1fr}#build .full{grid-column:auto}#build .metrics{grid-template-columns:1fr 1fr}#build .callouts{grid-template-columns:1fr}}
+
+/* Guide nav */
+#build .guide-nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 auto 16px;justify-content:center}
+#build .guide-nav a{background:#0b3038;border:1px solid #2b6670;color:#cdeae6;border-radius:999px;padding:7px 13px;font-size:13px;font-weight:600;text-decoration:none}
+#build .guide-nav a:hover,#build .guide-nav a:focus-visible{background:#d8ad43;color:#092f35;border-color:#d8ad43;outline:none}
+
+/* Bright white enlargeable diagram cards */
+#build .diagram-card{background:#fff;border:2px solid #d8ad43;border-radius:16px;padding:14px 14px 12px;margin:16px auto;max-width:900px;box-shadow:0 12px 34px rgba(0,0,0,.4);cursor:zoom-in;position:relative}
+#build .diagram-card.sm{max-width:none;margin:0}
+#build .diagram-card:focus-visible{outline:3px solid #6fe0d4;outline-offset:3px}
+#build .dc-title{color:#0e3d45;font-weight:800;font-size:15px;margin:2px 4px 8px}
+#build .diagram-card svg{display:block;width:100%;height:auto;border-radius:10px}
+#build .dc-cap{color:#3a5560;font-size:12px;line-height:1.5;margin:8px 4px 2px}
+#build .dc-cap a{color:#1f6f78}
+#build .dc-zoom{position:absolute;top:10px;right:10px;background:#0e3d45;color:#fff0bd;border:1px solid #d8ad43;border-radius:999px;font-size:10.5px;padding:3px 9px;pointer-events:none;font-weight:700}
+#build .mat-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0}
+@media(max-width:560px){#build .mat-cards{grid-template-columns:1fr}}
+
+/* Lightbox */
+#build-lightbox{position:fixed;inset:0;background:rgba(3,18,21,.9);display:none;z-index:99999;padding:20px;overflow:auto}
+#build-lightbox.open{display:flex;align-items:flex-start;justify-content:center}
+#build-lightbox .lb-panel{background:#fff;border-radius:16px;max-width:1080px;width:100%;margin:auto;padding:20px 20px 24px;position:relative;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+#build-lightbox .lb-title{color:#0e3d45;font-weight:800;font-size:clamp(17px,3vw,23px);margin:0 48px 12px 2px}
+#build-lightbox .lb-body svg{width:100%;height:auto;display:block}
+#build-lightbox .lb-cap{color:#3a5560;font-size:13.5px;line-height:1.6;margin-top:14px}
+#build-lightbox .lb-cap a{color:#1f6f78}
+#build-lightbox .lb-close{position:absolute;top:12px;right:14px;width:40px;height:40px;border-radius:50%;background:#0e3d45;color:#fff;border:none;font-size:22px;cursor:pointer;line-height:1}
+#build-lightbox .lb-close:focus-visible{outline:3px solid #6fe0d4;outline-offset:2px}
 </style>
 
 <!-- Social / SEO preview tags -->
@@ -83,22 +111,64 @@
 <main id="build">
 <div class="crumb"><a href="/">Home</a> / <a href="/tools.html">Interactive Tools</a> / Millennial Building Simulator</div>
 <header style="text-align:center;margin:26px auto 30px">
-<div class="eyebrow">ENGINE 1 · DESIGN FOR LONG LIFE</div>
+<div class="eyebrow">ENGINE 3 · DESIGN FOR LONG LIFE</div>
 <h1>Millennial Sustainable Building Simulator</h1>
 <p class="lead" style="margin:0 auto">A building lasts not because one material is magical, but because its structure, climate, water, craft and maintenance work together. Explore those relationships through a transparent educational model.</p>
 </header>
+<nav class="guide-nav" aria-label="Jump to section">
+<a href="#material-guide-title">🧱 Building fabric</a>
+<a href="#cutaway-title">🏠 Building cutaway</a>
+<a href="#sim-title">🎛️ Run a scenario</a>
+<a href="#tradeoff-title">⚖️ Material trade-offs</a>
+<a href="#principles-title">📐 Design principles</a>
+</nav>
+<p style="text-align:center;color:#6fe0d4;font-weight:700;margin:-4px 0 6px">Tap any diagram to open it large on a clean white background.</p>
 <section class="panel" aria-labelledby="material-guide-title">
 <div class="eyebrow">MATERIALS · FORM · PERFORMANCE</div>
 <h2 id="material-guide-title">Understand the building fabric</h2>
 <p>These original diagrams are schematic teaching illustrations. Actual performance depends on soil grading, stone type, mortar, reinforcement, workmanship, exposure and maintenance.</p>
-<div class="material-visuals">
-<article class="material-visual"><svg viewBox="0 0 260 130" role="img" aria-label="Schematic rammed earth wall section with compacted layers"><rect width="260" height="130" fill="#123d43"/><rect x="60" y="20" width="140" height="92" rx="3" fill="#b58a5b" stroke="#ead3a4" stroke-width="3"/><path d="M60 38H200M60 57H200M60 76H200M60 95H200" stroke="#715338" stroke-width="3"/><path d="M74 20V112M186 20V112" stroke="#e4c28d" stroke-width="3" opacity=".65"/></svg><strong>Rammed earth</strong><span>Compacted soil lifts; moisture detailing and suitable stabilisation are critical</span></article>
-<article class="material-visual"><svg viewBox="0 0 260 130" role="img" aria-label="Schematic stone masonry wall with interlocking blocks"><rect width="260" height="130" fill="#123d43"/><g fill="#9da7a1" stroke="#d7ded5" stroke-width="2"><path d="M28 22h80v35H28zM113 22h62v35h-62zM180 22h52v35h-52zM15 62h55v38H15zM76 62h91v38H76zM173 62h72v38h-72z"/></g><g stroke="#586a68" stroke-width="2"><path d="M108 22v35M175 22v35M70 62v38M167 62v38"/></g></svg><strong>Stone masonry</strong><span>Interlocking units and compatible mortar; drainage and foundation design matter</span></article>
-<article class="material-visual"><svg viewBox="0 0 260 130" role="img" aria-label="Schematic reinforced concrete section showing steel reinforcement"><rect width="260" height="130" fill="#123d43"/><rect x="56" y="20" width="148" height="92" rx="3" fill="#9da7a8" stroke="#dce4df" stroke-width="3"/><g stroke="#8a302d" stroke-width="5"><path d="M76 35V98M112 35V98M148 35V98M184 35V98M68 50H192M68 82H192"/></g><g fill="#d8ad43"><circle cx="76" cy="50" r="4"/><circle cx="112" cy="82" r="4"/><circle cx="148" cy="50" r="4"/><circle cx="184" cy="82" r="4"/></g></svg><strong>Reinforced concrete</strong><span>Steel and concrete work together; cover, corrosion control and crack management matter</span></article>
+<div class="mat-cards">
+<figure class="diagram-card sm" tabindex="0" role="button" aria-label="Enlarge diagram: rammed earth wall">
+<div class="dc-title">🟫 Rammed earth</div><span class="dc-zoom">⤢</span>
+<svg viewBox="0 0 300 200" role="img" aria-label="Rammed earth wall built from compacted soil lifts">
+<rect width="300" height="200" rx="8" fill="#fff"/>
+<defs><linearGradient id="earthG" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#d7b081"/><stop offset="1" stop-color="#a9814f"/></linearGradient></defs>
+<rect x="46" y="28" width="208" height="128" rx="4" fill="url(#earthG)" stroke="#7a5a35" stroke-width="3"/>
+<g stroke="#8a6238" stroke-width="3" opacity=".8"><path d="M46 54H254M46 80H254M46 106H254M46 132H254"/></g>
+<g stroke="#f0dcae" stroke-width="2" opacity=".6"><path d="M46 41H254M46 67H254M46 93H254M46 119H254M46 145H254"/></g>
+<text x="150" y="178" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="700" fill="#7a5a35">compacted soil lifts, layer by layer</text>
+</svg>
+<div class="dc-cap">Needs a sound plinth, generous eaves and protection from persistent wetting. Stabilisation and moisture detailing are critical.</div>
+</figure>
+<figure class="diagram-card sm" tabindex="0" role="button" aria-label="Enlarge diagram: stone masonry wall">
+<div class="dc-title">🪨 Stone masonry</div><span class="dc-zoom">⤢</span>
+<svg viewBox="0 0 300 200" role="img" aria-label="Stone masonry wall of interlocking blocks with mortar joints">
+<rect width="300" height="200" rx="8" fill="#fff"/>
+<g stroke="#6f7d7a" stroke-width="2">
+<rect x="40" y="30" width="76" height="34" rx="3" fill="#aeb8b2"/><rect x="120" y="30" width="60" height="34" rx="3" fill="#c0c8c2"/><rect x="184" y="30" width="76" height="34" rx="3" fill="#aeb8b2"/>
+<rect x="40" y="68" width="52" height="38" rx="3" fill="#c0c8c2"/><rect x="96" y="68" width="92" height="38" rx="3" fill="#aeb8b2"/><rect x="192" y="68" width="68" height="38" rx="3" fill="#c0c8c2"/>
+<rect x="40" y="110" width="80" height="36" rx="3" fill="#b7c0ba"/><rect x="124" y="110" width="64" height="36" rx="3" fill="#a6b0aa"/><rect x="192" y="110" width="68" height="36" rx="3" fill="#b7c0ba"/>
+</g>
+<text x="150" y="178" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="700" fill="#5a6a67">interlocking units + compatible mortar</text>
+</svg>
+<div class="dc-cap">Durable when drained and detailed well; use compatible mortar, manage salts and avoid trapped moisture. Foundations matter.</div>
+</figure>
+<figure class="diagram-card sm" tabindex="0" role="button" aria-label="Enlarge diagram: reinforced concrete section">
+<div class="dc-title">⬜ Reinforced concrete</div><span class="dc-zoom">⤢</span>
+<svg viewBox="0 0 300 200" role="img" aria-label="Reinforced concrete section showing steel reinforcement bars and aggregate">
+<rect width="300" height="200" rx="8" fill="#fff"/>
+<rect x="44" y="28" width="212" height="128" rx="4" fill="#c3cacb" stroke="#8c9698" stroke-width="3"/>
+<g fill="#9aa3a3" opacity=".7"><circle cx="70" cy="60" r="4"/><circle cx="120" cy="48" r="3"/><circle cx="170" cy="66" r="4"/><circle cx="210" cy="50" r="3"/><circle cx="90" cy="110" r="4"/><circle cx="150" cy="128" r="3"/><circle cx="200" cy="112" r="4"/><circle cx="235" cy="135" r="3"/></g>
+<g stroke="#c0392b" stroke-width="5"><path d="M70 42V142M118 42V142M166 42V142M214 42V142M58 66H242M58 118H242"/></g>
+<g fill="#8f2419"><circle cx="70" cy="66" r="4.5"/><circle cx="166" cy="118" r="4.5"/><circle cx="214" cy="66" r="4.5"/><circle cx="118" cy="118" r="4.5"/></g>
+<text x="150" y="178" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="700" fill="#8c5a2a">steel rebar + concrete working together</text>
+</svg>
+<div class="dc-cap">Performance governed by mix, cover depth, cracking and corrosion control. High embodied carbon; detail durability deliberately.</div>
+</figure>
 </div></section>
 <section class="panel">
 <div class="eyebrow">01 · Configure a building</div>
-<h2>Set the conditions</h2>
+<h2 id="sim-title">Set the conditions</h2>
 <p>Change the scenario and compare how design choices affect indicative durability, embodied carbon and maintenance demand. This is a learning model, not a bill of quantities or structural design.</p>
 <div class="sim-grid">
 <div>
@@ -115,10 +185,58 @@
 <div id="output" class="result" aria-live="polite">Choose your conditions, then run the scenario. Results update locally in your browser.</div>
 </div>
 <div>
-<div class="diagram" role="img" aria-label="Illustrative cutaway of a climate-responsive building showing roof, walls, plinth and foundations">
-<div class="house"><div class="roof"></div><div class="walls"><div class="window"></div><div class="door"></div><div class="window"></div></div><div class="plinth"></div><div class="footing"></div></div>
-</div>
-<div class="diagram-caption">Conceptual cutaway · roof, openings, plinth and foundation must be designed as one system</div>
+<figure class="diagram-card sm" id="cutaway-title" tabindex="0" role="button" aria-label="Enlarge diagram: climate-responsive building cutaway">
+<div class="dc-title">🏠 A building designed as one system</div><span class="dc-zoom">⤢ Tap to enlarge</span>
+<svg viewBox="0 0 760 470" role="img" aria-label="Cutaway of a climate-responsive building showing roof and drainage, wall assembly, plinth and foundation">
+<rect width="760" height="470" rx="10" fill="#fff"/>
+<rect x="0" y="0" width="760" height="336" fill="#eaf5fb"/>
+<!-- sun -->
+<circle cx="95" cy="72" r="26" fill="#f6c745"/><g stroke="#f6c745" stroke-width="3"><path d="M95 30V14M95 130V114M43 72H27M163 72H147M58 35 47 24M132 35 143 24M58 109 47 120"/></g>
+<!-- ground -->
+<rect x="0" y="336" width="760" height="134" fill="#d9c9a8"/><rect x="0" y="336" width="760" height="134" fill="#c9b68f" opacity=".4"/>
+<line x1="0" y1="336" x2="760" y2="336" stroke="#a88f5e" stroke-width="2"/>
+<!-- footing -->
+<path d="M224 410 L240 336 L380 336 L396 410 Z" fill="#8f9a97" stroke="#5f6b68" stroke-width="2.5"/>
+<g stroke="#5f6b68" stroke-width="1.5" opacity=".6"><path d="M250 350 L240 372M290 350 L278 400M330 350 L318 400M370 350 L380 372"/></g>
+<!-- plinth -->
+<rect x="192" y="314" width="236" height="24" rx="2" fill="#9aa6a2" stroke="#6f7d7a" stroke-width="2.5"/>
+<!-- walls -->
+<rect x="210" y="182" width="200" height="132" fill="#d9b784" stroke="#8a6a3f" stroke-width="3"/>
+<rect x="210" y="182" width="200" height="132" fill="url(#wallHatch)" opacity=".25"/>
+<defs><pattern id="wallHatch" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="16" stroke="#8a6a3f" stroke-width="1"/></pattern></defs>
+<!-- window + door -->
+<rect x="238" y="212" width="52" height="52" fill="#67b7c6" stroke="#255e6b" stroke-width="4"/><path d="M264 212V264M238 238H290" stroke="#255e6b" stroke-width="3"/>
+<rect x="326" y="238" width="54" height="76" fill="#7a5436" stroke="#4e361f" stroke-width="3"/><circle cx="370" cy="278" r="3" fill="#f0d58d"/>
+<!-- roof -->
+<path d="M300 96 L452 184 L148 184 Z" fill="#c5602f" stroke="#7d3a18" stroke-width="3"/>
+<g stroke="#e08a52" stroke-width="2" opacity=".8"><path d="M300 118 L410 182M300 118 L190 182M300 140 L372 182M300 140 L228 182"/></g>
+<!-- eaves drip + drainage arrow -->
+<g fill="#3a9fd0"><circle cx="455" cy="200" r="4"/><circle cx="458" cy="224" r="4"/><circle cx="461" cy="250" r="4"/><circle cx="464" cy="280" r="4"/></g>
+<path d="M468 306 Q486 340 520 344" fill="none" stroke="#2a7fb0" stroke-width="4" marker-end="url(#da)"/>
+<defs><marker id="da" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" fill="#2a7fb0"/></marker></defs>
+<!-- callouts -->
+<g font-family="sans-serif">
+<g stroke="#0e3d45" stroke-width="1.5"><path d="M452 186 L520 150" fill="none"/><path d="M410 248 L520 240" fill="none"/><path d="M428 326 L520 320" fill="none"/><path d="M388 392 L520 400" fill="none"/></g>
+<g>
+<circle cx="520" cy="150" r="13" fill="#2a7fb0"/><text x="520" y="155" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">1</text>
+<text x="540" y="146" font-size="14" font-weight="800" fill="#0e3d45">Roof &amp; drainage</text><text x="540" y="164" font-size="11.5" fill="#3a5560">eaves, falls &amp; a replaceable covering</text>
+</g>
+<g>
+<circle cx="520" cy="240" r="13" fill="#c8871b"/><text x="520" y="245" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">2</text>
+<text x="540" y="236" font-size="14" font-weight="800" fill="#0e3d45">Wall assembly</text><text x="540" y="254" font-size="11.5" fill="#3a5560">matched to rain, heat, salt &amp; local craft</text>
+</g>
+<g>
+<circle cx="520" cy="320" r="13" fill="#2a9d8f"/><text x="520" y="325" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">3</text>
+<text x="540" y="316" font-size="14" font-weight="800" fill="#0e3d45">Plinth &amp; ground</text><text x="540" y="334" font-size="11.5" fill="#3a5560">controls splashback &amp; capillary moisture</text>
+</g>
+<g>
+<circle cx="520" cy="400" r="13" fill="#6a4c93"/><text x="520" y="405" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">4</text>
+<text x="540" y="396" font-size="14" font-weight="800" fill="#0e3d45">Foundation</text><text x="540" y="414" font-size="11.5" fill="#3a5560">soil investigation &amp; engineered load paths</text>
+</g>
+</g>
+</svg>
+<div class="dc-cap">Conceptual cutaway — not to scale. Roof, openings, plinth and foundation must be designed as one system; water is managed from the ridge all the way to the soil.</div>
+</figure>
 <div class="callouts">
 <div class="callout"><b>Roof & drainage</b>Keep water away from walls; make coverings accessible and replaceable.</div>
 <div class="callout"><b>Wall assembly</b>Match material and finish to rain, heat, salt and local craft.</div>
@@ -127,10 +245,60 @@
 </div>
 </div>
 </div>
+<figure class="diagram-card" tabindex="0" role="button" aria-label="Enlarge chart: live scenario results">
+<div class="dc-title">📟 Live scenario dashboard</div><span class="dc-zoom">⤢ Tap to enlarge</span>
+<svg id="result-visual" viewBox="0 0 760 240" role="img" aria-label="Scenario results dashboard with a resilience gauge and key indicators"></svg>
+<div class="dc-cap">Updates instantly as you change the controls above. The gauge is a comparative screening score (not a predicted service life); the tiles mirror the detailed figures in the results panel.</div>
+</figure>
 </section>
-<section class="panel">
+<section class="panel" aria-labelledby="tradeoff-title">
+<div class="eyebrow">MATERIAL TRADE-OFFS</div>
+<h2 id="tradeoff-title">Durability is not the same as low carbon</h2>
+<p>No material wins on every axis. This chart plots the model's own broad screening values for the five wall materials: how durable each tends to be (right = more durable) against its indicative upfront embodied carbon (higher = more carbon). The point is the trade-off, not a ranking.</p>
+<figure class="diagram-card" tabindex="0" role="button" aria-label="Enlarge chart: material durability versus embodied carbon">
+<div class="dc-title">⚖️ Durability vs embodied carbon (wall material)</div><span class="dc-zoom">⤢ Tap to enlarge</span>
+<svg viewBox="0 0 760 440" role="img" aria-label="Scatter plot of wall materials by durability index and embodied carbon">
+<rect width="760" height="440" rx="10" fill="#fff"/>
+<!-- axes -->
+<line x1="90" y1="40" x2="90" y2="372" stroke="#9fb4bc" stroke-width="1.5"/>
+<line x1="90" y1="372" x2="712" y2="372" stroke="#9fb4bc" stroke-width="1.5"/>
+<!-- y gridlines: carbon 0..350 -->
+<g font-family="sans-serif" font-size="11" fill="#5a7078">
+<line x1="90" y1="372" x2="712" y2="372" stroke="#e3ecef"/><text x="82" y="376" text-anchor="end">0</text>
+<line x1="90" y1="283" x2="712" y2="283" stroke="#e3ecef"/><text x="82" y="287" text-anchor="end">100</text>
+<line x1="90" y1="194" x2="712" y2="194" stroke="#e3ecef"/><text x="82" y="198" text-anchor="end">200</text>
+<line x1="90" y1="105" x2="712" y2="105" stroke="#e3ecef"/><text x="82" y="109" text-anchor="end">300</text>
+</g>
+<text x="28" y="210" transform="rotate(-90 28 210)" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#0e3d45">embodied carbon → (kgCO₂e/m²)</text>
+<text x="400" y="406" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#0e3d45">durability index → (more durable)</text>
+<!-- x labels 60..95 mapped to 90..712 -->
+<g font-family="sans-serif" font-size="11" fill="#5a7078" text-anchor="middle">
+<text x="90" y="390">60</text><text x="264" y="390">70</text><text x="438" y="390">80</text><text x="612" y="390">90</text>
+</g>
+<!-- points: x=90+(d-60)/35*622 ; y=372-(c/350)*297 -->
+<g font-family="sans-serif" font-weight="700">
+<!-- timber d70 c85 -->
+<circle cx="264" cy="300" r="12" fill="#4a8c3f" stroke="#fff" stroke-width="2.5"/><text x="264" y="285" text-anchor="middle" font-size="12.5" fill="#2f5e28">Timber</text>
+<!-- earth d72 c95 -->
+<circle cx="299" cy="291" r="12" fill="#c8871b" stroke="#fff" stroke-width="2.5"/><text x="312" y="279" font-size="12.5" fill="#8a5a0e">Rammed earth</text>
+<!-- brick d76 c190 -->
+<circle cx="369" cy="211" r="12" fill="#c0392b" stroke="#fff" stroke-width="2.5"/><text x="385" y="208" font-size="12.5" fill="#8f2419">Fired brick</text>
+<!-- stone d88 c125 -->
+<circle cx="578" cy="266" r="12" fill="#2a7fb0" stroke="#fff" stroke-width="2.5"/><text x="578" y="251" text-anchor="middle" font-size="12.5" fill="#1a5a80">Stone</text>
+<!-- concrete d78 c330 -->
+<circle cx="404" cy="92" r="12" fill="#7a7f85" stroke="#fff" stroke-width="2.5"/><text x="420" y="89" font-size="12.5" fill="#4a4f54">Reinforced concrete</text>
+</g>
+<!-- sweet-spot hint -->
+<rect x="520" y="240" width="150" height="52" rx="10" fill="#e7f6f3" stroke="#2a9d8f" opacity=".9"/>
+<text x="595" y="262" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#1b6b61">durable + moderate</text>
+<text x="595" y="279" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#1b6b61">carbon (well detailed)</text>
+</svg>
+<div class="dc-cap">Screening values for the <strong>wall material only</strong>, in kgCO₂e/m²; they exclude foundations, roof, transport, end-of-life and operational energy. Real figures depend on sourcing, mix, species, workmanship and local lifecycle data — use those for real projects.</div>
+</figure>
+</section>
+<section class="panel" aria-labelledby="principles-title">
 <div class="eyebrow">02 · Read the design principles</div>
-<h2>What makes a building endure?</h2>
+<h2 id="principles-title">What makes a building endure?</h2>
 <div class="principles">
 <div class="principle"><h3>Climate before fashion</h3><p>Orientation, shade, cross-ventilation, thermal mass and rain detailing reduce energy demand and moisture damage.</p></div>
 <div class="principle"><h3>Repair before replacement</h3><p>Accessible services, replaceable roof layers, local skills and standard components make long-term care practical.</p></div>
@@ -148,6 +316,14 @@
 <p><a href="/architectural-marvels.html" style="color:#6fe0d4">Architectural Marvels</a> · <a href="/ancient-water-engineering.html" style="color:#6fe0d4">Ancient Water Engineering</a></p>
 <p class="note">Educational exploration only. This tool does not provide structural calculations, code compliance, cost quotations, geotechnical advice or a guarantee of a building's lifespan. Consult licensed architects and structural, geotechnical and building-services engineers.</p>
 </section>
+<div id="build-lightbox" role="dialog" aria-modal="true" aria-label="Enlarged diagram" aria-hidden="true">
+<div class="lb-panel">
+<button class="lb-close" type="button" aria-label="Close enlarged diagram">×</button>
+<div class="lb-title" id="lb-title"></div>
+<div class="lb-body" id="lb-body"></div>
+<div class="lb-cap" id="lb-cap"></div>
+</div>
+</div>
 </main>
 <script>
 (() => {
@@ -232,6 +408,34 @@
       '<p><strong>Roof strategy:</strong> ' + roof.advice + '</p>' +
       '<p><strong>Overall reading:</strong> ' + scoreText + '</p>' +
       '<p class="note">Carbon factors are broad screening assumptions in kgCO₂e/m² for the selected wall and roof categories; they exclude site works, foundations, fit-out, transport variation, end-of-life and operational energy. The low–high band is an uncertainty allowance, not a confidence interval. The care index and renewal count are comparative prompts, not measured quantities or forecasts.</p>';
+
+    drawResultVisual(durability, lowCarbon, highCarbon, inspectionIndex, renewalCycles);
+  }
+
+  function fmtRange(a,b){ return format(a) + '–' + format(b); }
+  function drawResultVisual(dur,lowC,highC,inspection,renewals){
+    const svg = $('result-visual'); if(!svg) return;
+    const band = dur>=75?'#2fa85a':dur>=55?'#d8a43a':'#d8443a';
+    const cx=175,cy=192,r=118,frac=Math.max(0,Math.min(1,dur/100));
+    const bg='M'+(cx-r)+' '+cy+' A'+r+' '+r+' 0 0 1 '+(cx+r)+' '+cy;
+    let out='<rect width="760" height="240" rx="10" fill="#fff"/>';
+    out+='<path d="'+bg+'" fill="none" stroke="#e4ecef" stroke-width="22" stroke-linecap="round"/>';
+    out+='<path d="'+bg+'" fill="none" stroke="'+band+'" stroke-width="22" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="'+(100-frac*100).toFixed(1)+'"><animate attributeName="stroke-dashoffset" from="100" to="'+(100-frac*100).toFixed(1)+'" dur="0.8s" fill="freeze"/></path>';
+    out+='<text x="'+cx+'" y="'+(cy-14)+'" text-anchor="middle" font-family="sans-serif" font-size="48" font-weight="800" fill="'+band+'">'+dur+'</text>';
+    out+='<text x="'+cx+'" y="'+(cy+12)+'" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#0e3d45">/ 100 resilience</text>';
+    out+='<text x="'+(cx-r)+'" y="'+(cy+24)+'" font-family="sans-serif" font-size="11" fill="#5a7078">low</text>';
+    out+='<text x="'+(cx+r)+'" y="'+(cy+24)+'" text-anchor="end" font-family="sans-serif" font-size="11" fill="#5a7078">high</text>';
+    const tiles=[
+      {l:'Indicative embodied carbon',v:fmtRange(lowC,highC)+' tCO₂e',c:'#c8871b'},
+      {l:'Inspection / care index',v:format(inspection),c:'#2a7fb0'},
+      {l:'Renewal planning intervals',v:String(renewals),c:'#6a4c93'}
+    ];
+    tiles.forEach((t,i)=>{const ty=30+i*66;
+      out+='<rect x="360" y="'+ty+'" width="372" height="54" rx="10" fill="#f4f8f9" stroke="'+t.c+'" stroke-width="2"/>';
+      out+='<rect x="360" y="'+ty+'" width="8" height="54" rx="4" fill="'+t.c+'"/>';
+      out+='<text x="382" y="'+(ty+22)+'" font-family="sans-serif" font-size="12.5" font-weight="700" fill="#3a5560">'+t.l+'</text>';
+      out+='<text x="382" y="'+(ty+45)+'" font-family="sans-serif" font-size="18" font-weight="800" fill="#0e3d45">'+t.v+'</text>';});
+    svg.innerHTML=out;
   }
 
   $('run').addEventListener('click',calculate);
@@ -239,6 +443,16 @@
   // Revalidate and refresh immediately as the user edits the numeric floor-area field.
   $('area').addEventListener('input',calculate);
   calculate();
+
+  /* Lightbox */
+  const lb=document.getElementById('build-lightbox'),lbTitle=document.getElementById('lb-title'),lbBody=document.getElementById('lb-body'),lbCap=document.getElementById('lb-cap'),lbClose=lb.querySelector('.lb-close');
+  let lastFocus=null;
+  function openLB(fig){const svg=fig.querySelector('svg');if(!svg)return;lastFocus=fig;const t=fig.querySelector('.dc-title');lbTitle.textContent=t?t.textContent.replace(/^[^A-Za-z0-9]+/,'').trim():'Diagram';lbBody.innerHTML=svg.outerHTML;const c=fig.querySelector('.dc-cap');lbCap.innerHTML=c?c.innerHTML:'';lb.classList.add('open');lb.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';lbClose.focus();}
+  function closeLB(){lb.classList.remove('open');lb.setAttribute('aria-hidden','true');lbBody.innerHTML='';document.body.style.overflow='';if(lastFocus)lastFocus.focus();}
+  document.querySelectorAll('.diagram-card').forEach(fig=>{fig.addEventListener('click',()=>openLB(fig));fig.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLB(fig);}});});
+  lbClose.addEventListener('click',closeLB);
+  lb.addEventListener('click',e=>{if(e.target===lb)closeLB();});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&lb.classList.contains('open'))closeLB();});
 })();
 </script>
 <script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});}</script>
