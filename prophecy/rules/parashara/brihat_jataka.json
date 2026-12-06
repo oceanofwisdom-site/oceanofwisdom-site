@@ -1,0 +1,71 @@
+{
+  "title": "Brihat Jataka (Varahamihira) — chapters not used elsewhere, and cross-checks",
+  "status": "text-verified",
+  "source": "Brihat Jataka, tr. N. Chidambaram Iyer (1885); public domain",
+  "relation": "Chapters IX, X, XI and XX are already used (ashtakavarga.json, profession.json, yogas.json, planets_in_houses.json). This file records the rest, chapter by chapter; death and life-span material goes to the reference-only library.",
+  "I_definitions": {
+    "source": "I.1–20",
+    "agreements": "Kalapurusha limbs, nakshatra quarters per sign, sign shapes, trimsamsa lords (odd: Mars 5, Saturn 5, Jupiter 8, Mercury 7, Venus 5; even reversed), vargas, hora and drekkana lords, vargottama, moolatrikonas, upachayas, kendras, panaparas, apoklimas — all as in foundation.json and Phaladeepika I–III.",
+    "differences": [
+      "I.10: the night signs (Aries, Taurus, Gemini, Cancer, Sagittarius, Capricorn) except Gemini rise with their feet (prishtodaya); Pisces rises both ways — agrees with Phaladeepika, differs from BPHS on Sagittarius (bphs_background.json).",
+      "I.12: some give the hora lords as the lords of the sign and of its 11th, and the drekkana lords as the lords of the sign, its 12th and 11th — recorded, not used.",
+      "I.15: some do not count the 3rd, 6th, 10th, 11th as upachayas from the Lagna (recorded)."
+    ],
+    "unique": [
+      "I.17: kendras that are biped (1st), aquatic (4th), centiped (7th) and quadruped (10th) are especially strong.",
+      "I.19: the Lagna is strong only when occupied or aspected by its lord, Jupiter or Mercury; kendra signs are naturally strong; biped signs strong by day, quadrupeds at night, centipeds at twilight. Sign measures (rising-time units) Aries to Virgo 20, 24, 28, 32, 36, 40; Libra to Pisces 40, 36, 32, 28, 24, 20.",
+      "I.20: sign colours — Aries red, Taurus white, Gemini parrot-green, Cancer pale rose, Leo black-white, Virgo variegated, Libra black, Scorpio golden, Sagittarius husk-coloured, Capricorn white-red, Aquarius mongoose-brown, Pisces fish-coloured; a sign is 'depressed' (plava) toward its lord's direction."
+    ]
+  },
+  "II_planets": {
+    "source": "II.1–21",
+    "agreements": "Names, complexions, deities (as BPHS 3), gender, elements, gunas, descriptions, dhatus, abodes, seasons, aspects (with BJ's rule of proportion between the aspect points), periods, tastes, temporary friendship, dig bala, kala bala and natural strength — as BPHS 3 and Phaladeepika II–IV.",
+    "differences": [
+      "II.5 directions: Sun east, Venus SE, Mars south, Rahu SW, Saturn west, Moon NW, Mercury north, Jupiter NE.",
+      "II.12 metals: Sun copper, Moon gems, Mars gold, Mercury brass, Jupiter silver, Venus pearls, Saturn iron (Phaladeepika II.30 differs). Garments: Sun coarse, Moon new, Mars singed, Mercury wet, Jupiter half-used, Venus strong, Saturn torn.",
+      "II.15: 'some' give other natural friendships (Sun: Jupiter; Moon: Jupiter, Mercury; Mars: Venus, Mercury; Mercury: Moon, Mars, Jupiter, Venus, Saturn; Jupiter: Sun, Moon, Mercury, Venus, Saturn; Venus: Mars, Mercury, Jupiter, Saturn; Saturn: Mercury, Jupiter, Venus); Varahamihira then gives Satyacharya's rule (II.15–17), which matches BPHS 3.55 exactly — the library's table.",
+      "II.18: some also count planets in a planet's exaltation sign as temporary friends.",
+      "II.19: some read dig bala by triplicity (Mercury, Jupiter strong in fire signs; Sun, Mars in earth; Saturn in air; Moon, Venus in water) — recorded, not used.",
+      "II.20: cheshta bala — Sun and Moon in the six signs from Capricorn (uttarayana); others when retrograde, joined with the Moon, very bright, or the northern planet in war."
+    ]
+  },
+  "III_non_human_births": {
+    "source": "III.1–8",
+    "rule": "Charts of animals and plants: malefics strong, benefics weak, a neuter planet in a kendra or aspecting the Lagna — the creature is shown by the Moon's dwadashamsa; weak Lagna, Moon, Jupiter and Sun — a tree, its kind by the lord of the rising navamsa (Sun strong-cored, Saturn ugly, Moon milky or oily, Mars thorny or sour, Jupiter fruit-bearing, Mercury fruitless, Venus flowering). Animal limbs from the signs (Aries head … Pisces tail).",
+    "use": "Not applicable to visitors; recorded."
+  },
+  "IV_conception": {
+    "source": "IV.1–22",
+    "rules": [
+      "IV.1 Menses with the Moon in an apachaya place from the natal Moon, aspected by Mars, are fertile; union with the Moon otherwise placed and aspected by a benefic male planet.",
+      "IV.2 Malefics on or aspecting the setting sign at union: anger; benefics: joy.",
+      "IV.3 Sun, Moon, Venus and Mars in own navamsas, or Jupiter in the 1st, 5th or 9th at union: conception (commentator: or Sun and Venus in upachayas of the man's chart, Mars and Moon in the woman's).",
+      "IV.4 Mars or Saturn in the 7th from the Sun or Moon at conception: illness of husband or wife.",
+      "IV.5 At a day conception the Sun and Venus stand for father and mother (night: Saturn and Moon); odd/even signs for them: happiness.",
+      "IV.10 Benefics with the Moon or in the Lagna, or in the 2nd, 4th, 5th, 7th, 9th, 10th from them, with malefics in the 3rd/11th and the Sun aspecting: a safe delivery.",
+      "IV.16 Month lords of pregnancy: Venus, Mars, Jupiter, Sun, Moon, Saturn, Mercury (months 1–7); the embryo's development by month.",
+      "IV.17–20 Birth defects from certain combinations (mute, teeth at birth, hunchback, lameness, deafness, blindness), not if Jupiter aspects.",
+      "IV.21 Expected birth month and time from the Moon's dwadashamsa and the rising navamsa at conception.",
+      "IV.22 Unusually long gestations (Saturn's or the Moon's navamsa rising with Saturn in the 7th)."
+    ],
+    "not_used": "IV.11–15 (sex of the child, twins, triplets, neuter births) — the sex of children is not predicted.",
+    "reference_only": "IV.6–9 (the pregnant woman's death, miscarriage) are kept in the reference-only library.",
+    "use": "Not applied to visitors (no conception chart is asked for); recorded."
+  },
+  "V_circumstances_of_birth": {
+    "source": "V.1–24",
+    "use": "Optional birth-time check questions only (e.g. 'was your father present?'); never stated as facts.",
+    "rules": [
+      "V.1–2 The Lagna unaspected by the Moon, or Saturn in the Lagna, Mars in the 7th, or the Moon between Mercury and Venus: the father away at the birth (the Sun in the 8th/9th in a movable sign — abroad; fixed — in his own country; dual — returning).",
+      "V.4 The Sun in a quadruped sign with strong planets in dual signs: twins.",
+      "V.10–13 Places of birth by the rising sign or navamsa and Saturn's position and aspects (a temple, garden, palace, sacrificial hall, cowshed, roadside, inside a building; vargottama navamsa — the mother's own house).",
+      "V.16 A strong paternal planet: birth in the father's house; maternal: the mother's house.",
+      "V.17 Moon in Saturn's navamsa, in the 4th, aspected by or with Saturn, or in a watery navamsa: birth in a dark place; malefics in the 4th or 7th: a hard labour.",
+      "V.18 The lamp's oil from the Moon, wick from the Lagna, kind from the Sun's sign; the door toward the strongest kendra planet.",
+      "V.19 The house: Saturn strong — old and rebuilt; Mars — partly burnt; Moon — new; Sun — wooden and weak; Mercury — built by many hands; Venus — beautiful, painted; Jupiter — strong (Saravali: the room by the planet with the Sun).",
+      "V.20–22 The delivery room's side of the house and the bed's corner by the rising sign; the number of attendants by the planets between the Lagna and the Moon.",
+      "V.23–24 Body build from the rising navamsa lord or strongest planet; complexion from the lord of the Moon's navamsa; marks and wounds where malefics occupy the limb-signs of the rising drekkana."
+    ],
+    "omitted": "V.3 (a 'serpent' birth), V.6 (illegitimacy), V.7 and V.10 (the father in custody, birth in prison), V.12 (birth at a cremation ground) and V.14–15 (desertion by the mother, the deserted child's death) are kept in the reference-only library."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "report_use": "never",
+  "why": "Infant death and life-span calculations are never applied (levels.json).",
+  "title": "Brihat Jataka VI–VII (early death and length of life)",
+  "status": "text-verified",
+  "source": "Brihat Jataka (Iyer 1885) chapters VI–VII",
+  "VI_balarishta": [
+    "VI.1 Birth at twilight with the Moon's hora rising and malefics at sign-ends; or the Moon and three malefics one in each kendra: early death.",
+    "VI.2 Cancer or Scorpio rising with malefics in the eastern half and benefics in the western; or malefics in the 12th and 2nd, or 6th and 8th.",
+    "VI.3 Malefics in the Lagna, 7th and the Moon's sign, the Moon unaspected by benefics.",
+    "VI.4 Waning Moon in the 12th, malefics in the Lagna and 8th, no benefic in kendras.",
+    "VI.5 Moon with a malefic in the 1st, 7th, 8th or 12th, no benefic in kendras.",
+    "VI.6 Moon in the 6th or 8th aspected by a malefic: soon; by a benefic only: at 8; by both: at 4; a benefic there aspected by strong malefics, or the Lagna lord in the 7th defeated by a malefic: within a month.",
+    "VI.7 Waning Moon in the Lagna with malefics in the 8th and kendras; Moon hemmed in the 4th, 7th or 8th; Moon hemmed in the Lagna with malefics in the 7th and 8th: mother and child.",
+    "VI.8 Moon in a sign's last navamsa unaspected by benefics; malefics in the 5th and 9th; Moon in the Lagna with malefics in the 7th.",
+    "VI.9 Eclipsed Moon in the Lagna with a malefic and Mars in the 8th: mother and child (the Sun likewise: by weapons); Sun or Moon in the Lagna with malefics in the 5th, 8th, 9th, unaided.",
+    "VI.10 Saturn, Sun, Moon, Mars in the 12th, 9th, 1st, 8th unless a strong Jupiter aspects all four.",
+    "VI.11 Moon with a malefic in the 5th, 7th, 9th, 12th, 1st or 8th without Venus, Mercury or Jupiter.",
+    "VI.12 Timing: when the Moon reaches the sign of the strongest killing planet, its own birth sign or the Lagna, within a year."
+  ],
+  "VI_antidotes": [
+    "VI.13–28 (numbered 1–16 in the translation): a strong Jupiter in the Lagna; a strong Lagna lord unafflicted and aspected by benefics from kendras; the Moon in the 8th in a drekkana of Jupiter, Mercury or Venus; a full Moon in benefic signs between benefics aspected by Venus; a strong Mercury, Venus or Jupiter in a kendra; the Moon in the 6th in Jupiter's drekkana; a full Moon between benefics; a full Moon, or a waning Moon by day / waxing Moon by night, even in the 6th or 8th; a full Moon aspected by Jupiter from a kendra; Jupiter, Moon, Venus, Mercury in benefic houses, navamsas or drekkanas; the Moon-sign lord or a benefic in a kendra; malefics in benefic vargas aspected by benefics; Rahu in the 3rd, 6th or 11th aspected by benefics; all planets in sirshodaya signs; a victorious benefic aspected by another; a full Moon aspected by all planets."
+  ],
+  "VII_ayurdaya": {
+    "pinda": "VII.1–4: years at exaltation Sun 19, Moon 25, Mars 15, Mercury 12, Jupiter 15, Venus 21, Saturn 20 (Maya, Yavana, Manittha, Parashara); half at debilitation; the Lagna gives one year per risen navamsa (some: per sign from Aries); enemy sign −⅓ (not Mars); combust −½ (not Saturn, Venus); a malefic in the Lagna reduces (total × navamsas from Aries ÷ 108), halved with benefic aspect; chakrapata reductions for malefics in the 12th to 7th (all, ½, ⅓ …).",
+    "full_spans": "VII.5: man and elephant 120 years 5 days; horse 32; ass and camel 25; buffalo and ox 24; dog 12; goat 16.",
+    "maximum": "VII.6: Pisces' last navamsa rising, Mercury just past Taurus 0°25′, all others exalted: 120 years 5 days (worked example).",
+    "critique": "VII.7–8: pindayu (Vishnugupta, Devaswami, Siddhasena) never gives under 20 years after balarishta; some astrologers call its maximum combination a raja yoga — the commentator defends both.",
+    "jeevasarma_satya": "VII.9: Jeevasarma — each planet at most 1/7 of 120y 5d; Satyacharya — years equal to navamsas traversed from Aries (max 12), supported by many (amsayu).",
+    "note": "The remainder of chapter VII (other methods, the Lagna's share, which method to use) agrees with Phaladeepika XXII and BPHS 43 (ayurdaya_phaladeepika.json, longevity_bphs.json)."
+  }
+}
