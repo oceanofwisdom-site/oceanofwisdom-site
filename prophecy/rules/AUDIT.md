@@ -76,3 +76,10 @@ Recorded in the files with both versions and the reason: ayanamsa per system; wh
 - Planets in the twelve houses (a gap: the library had house lords but no planet placements): `parashara/planets_in_houses.json` from Phaladeepika VIII (108 placements), cross-checked with Brihat Jataka XX, whose dignity scale (XX.11: exalted 100%, moolatrikona 75%, own 50%, friend 25%, enemy under 25%, debilitated or combust 0) is now an engine rule. Life span, family deaths and character/sexual verdicts are left out.
 - Two-planet conjunctions and the Moon by sign and navamsa under aspect: `parashara/conjunctions.json` from Phaladeepika XVIII (21 pairs, 72 + 42 cells). Crime, character and sexual verdicts keep their polarity but no wording.
 - Phaladeepika XVII ('Exit from the World', 28 slokas): entirely transits that time death; studied, never used.
+- How to judge a house: `parashara/bhava_judgment.json` from Phaladeepika XV (strengthening and weakening conditions, difficult dashas, dual lordship, bhava sandhi, karakas, bhavat-bhavam). The house karakas already in foundation.json match XV.17 exactly (now tested).
+
+## 8. Still unread (lower value; for the site owner to decide)
+
+- Phaladeepika IX (Lagna signs: mostly appearance and character verdicts), X (7th house) and XII (children) — would cross-check BPHS 18 and 16, already in the library; XIV (diseases) and XIII (longevity) — XIII is never predicted; XVI (general house effects), XXIII–XXIV (Ashtakavarga effects), XXV (upagrahas), XXVII (ascetic yogas).
+- Phaladeepika XI (women's horoscopes): gender-based; skipped under the gender policy unless the site owner wants it for visitors who choose 'female'.
+- Brihat Jataka chapters beyond those cross-checked (e.g. XII Nabhasa yogas, XVI–XIX nakshatra and sign effects).

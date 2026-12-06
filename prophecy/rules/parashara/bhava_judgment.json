@@ -1,0 +1,83 @@
+{
+  "title": "How to judge a house (bhava)",
+  "status": "text-verified",
+  "source": "Phaladeepika (Sastri 1937) chapter XV, slokas 1–24",
+  "use": "The engine's method for scoring every house before the life-area readings are written. Strength from definitions.json (Vimshopaka) decides 'strong' and 'weak'.",
+  "strengthens": [
+    {
+      "source": "XV.1",
+      "rule": "The house is occupied or aspected by benefics, by its own lord, or by lords of good houses, and is free of malefic occupation and aspect; the planets concerned are not debilitated, combust or in enemy signs. A malefic that owns the house also protects it."
+    },
+    {
+      "source": "XV.2",
+      "rule": "Benefics or the house lord in the 5th, 9th, 2nd, 4th, 7th or 10th from the house, with no malefic there or aspecting: the house is strong. Mixed occupation gives mixed results."
+    },
+    {
+      "source": "XV.5",
+      "rule": "A house whose lord is in the 6th, 8th or 12th is weakened, but a benefic aspect on the house restores it."
+    },
+    {
+      "source": "XV.7",
+      "rule": "In their dashas, these bring success to a house when strong: malefics in the 3rd, 6th or 11th from it; benefics in kendras and trikonas from it; planets friendly to its lord."
+    },
+    {
+      "source": "XV.9–10",
+      "rule": "The house occupied by the Lagna lord prospers, even if the Lagna lord is a malefic or also owns a dusthana; the Lagna lord pushes forward the houses owned by the planets joining or aspecting it."
+    }
+  ],
+  "weakens": [
+    {
+      "source": "XV.2",
+      "rule": "Malefics in the 5th, 9th, 2nd, 4th, 7th or 10th from the house, or aspecting it, with no benefic: the house declines."
+    },
+    {
+      "source": "XV.3",
+      "rule": "The house lord in the 8th, combust, debilitated or in an enemy sign, without benefic aspect or company: the house is badly damaged; a malefic so placed in the house makes it worse."
+    },
+    {
+      "source": "XV.4",
+      "rule": "Malefics in the 6th, 8th or 12th from the house damage it; benefics there cannot help it."
+    },
+    {
+      "source": "XV.5",
+      "rule": "The house holds the lord of the 6th, 8th or 12th: weakened, unless a benefic aspects it."
+    },
+    {
+      "source": "XV.6",
+      "rule": "The house, its lord and its karaka all weak and hemmed in between malefics, or joined or aspected only by malefic or hostile planets, or malefics in the 4th, 8th, 12th, 5th or 9th from them: the house is badly damaged. Two or three such conditions together make it certain."
+    },
+    {
+      "source": "XV.9",
+      "rule": "A house lord in the 6th, 8th or 12th reverses the house's good: a weak lord does great harm, a strong lord only slight harm."
+    }
+  ],
+  "difficult_dashas": {
+    "source": "XV.7–8, 12",
+    "rule": "A house's difficult periods are the dashas of: the lord of the 8th from it; the lord of the 22nd drekkana from it; weak planets in the 6th, 7th or 8th from it; planets very hostile to its lord; planets with no Ashtakavarga points in their own sign. XV.8 adds, from the Lagna: the 3rd lord, the Moon, the occupant and aspecter of the 8th, Saturn, the lord of Mandi's sign, and a weak Rahu.",
+    "safety": "For houses that stand for people (3rd siblings, 4th mother, 5th children, 7th spouse, 9th father) a 'difficult period' is reported only as strain in that relationship or concern for that person's wellbeing, never as their loss or death."
+  },
+  "dual_lordship": {
+    "source": "XV.11",
+    "rule": "A planet ruling two houses gives the full effect of its moolatrikona house and half of the other. In its dasha both come: by one view the house that comes first in order fills the first half of the dasha; by another, a planet in an odd sign gives the first-counted house first and one in an even sign the other first.",
+    "engine": "school-choice: the first view (order of houses) is used, as the text states it first."
+  },
+  "bhava_sandhi": {
+    "source": "XV.13–14",
+    "rule": "A planet at the junction of two houses (bhava sandhi) gives no house effect even if exalted and strong; full effect at the exact middle of the house, and in between by proportion (rule of three).",
+    "engine": "Same scaling as planets_in_houses.json; a planet within 1° of a sandhi counts as 0."
+  },
+  "benefics_in_dusthanas": {
+    "source": "XV.18–19 and translator's note",
+    "rule": "Benefics promote the houses they occupy and malefics damage them, except in the 6th, 8th and 12th, where malefics increase those houses' troubles and benefics reduce them; i.e. benefics in good houses help, benefics in bad houses reduce the bad, malefics in good houses spoil, malefics in bad houses do harm."
+  },
+  "karakas": {
+    "source": "XV.15–17",
+    "rule": "House karakas as in foundation.json (checked by the test suite). Planet significations: Sun — self, father, influence, health, vigour; Moon — heart, understanding, favour of authority, mother, affluence; Mars — courage, illness, younger siblings, land, rivals; Mercury — learning, relatives, judgement, maternal uncle, friends, speech; Jupiter — wisdom, wealth, body, children, knowledge; Venus — spouse, vehicles, ornaments, love, pleasures; Saturn — livelihood, adversity, servants; Rahu — paternal grandfather; Ketu — maternal grandfather.",
+    "not_predicted": "Saturn's signification of the length of life and the cause of death (XV.16) is never used."
+  },
+  "bhavat_bhavam": {
+    "source": "XV.20–24",
+    "rule": "To judge any house, treat it as the Lagna and read the twelve houses from it. People are judged the same way from their karaka: the Sun's sign as the father's Lagna (2nd from it his prosperity, 3rd his siblings, 5th his intelligence, 6th his troubles and health, 9th his merit, 10th his work, 11th his income, 12th his losses); the Moon for the mother, Mars for siblings, and so on.",
+    "not_predicted": "The 8th from the karaka (the relative's longevity and death, XV.23) is never read."
+  }
+}

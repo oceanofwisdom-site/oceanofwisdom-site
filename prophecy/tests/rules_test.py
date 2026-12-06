@@ -215,5 +215,11 @@ for k, c in _cells:
     check(f"conjunction cell valid: {k}", c["polarity"] in ("+", "-", "0") and ("result" in c or "omitted" in c) and all(i in themes for i in c.get("illness", [])))
     check(f"conjunction no verdict words: {k}", not _re.search(r"\b(thief|cheat|sinner|sinful|wicked|rogue|killing|adulter\w*|wives)\b", c.get("result", "").lower()))
 
+# 21. House karakas in foundation.json agree with Phaladeepika XV.17.
+_ph17 = {1:["Sun"],2:["Jupiter"],3:["Mars"],4:["Moon","Mercury"],5:["Jupiter"],6:["Saturn","Mars"],7:["Venus"],8:["Saturn"],9:["Sun","Jupiter"],10:["Jupiter","Sun","Mercury","Saturn"],11:["Jupiter"],12:["Saturn"]}
+_hk = found["karakas"]["house_karakas"]
+for h, ps in _ph17.items():
+    check(f"house karakas match Phaladeepika XV.17: {h}", set(_hk[str(h)]) == set(ps), str(_hk[str(h)]))
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)
