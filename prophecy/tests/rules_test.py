@@ -146,5 +146,14 @@ def _walk(o):
 for f in files: _walk(json.loads(f.read_text(encoding="utf-8")))
 check("every area tag maps to a life area", not (_tags - _mapped), str(sorted(_tags - _mapped)))
 
+# 13. Pratyantar: all 81 pairs present; every illness has a Candid theme; no death wording outside not_predicted.
+pr = json.loads((ROOT / "parashara/pratyantar.json").read_text(encoding="utf-8"))["pairs"]
+_pl = ["Sun","Moon","Mars","Rahu","Jupiter","Saturn","Mercury","Ketu","Venus"]
+check("pratyantar: 81 pairs", set(pr) == {f"{a}-{b}" for a in _pl for b in _pl})
+for k, v in pr.items():
+    miss = [i for i in v["explicit"]["illness"] if i not in themes]
+    check(f"pratyantar candid themes: {k}", not miss, str(miss))
+    check(f"pratyantar no death wording: {k}", "death" not in (v["effects"] + json.dumps(v["explicit"].get("illness"))).lower())
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)

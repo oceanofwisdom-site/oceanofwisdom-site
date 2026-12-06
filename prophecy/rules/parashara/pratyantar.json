@@ -1,0 +1,667 @@
+{
+  "title": "Effects of the pratyantar (sub-sub) dashas",
+  "source": "BPHS (Santhanam) chapter 61, slokas 2–82",
+  "status": "text-verified",
+  "structure": "Each effect depends on the antardasha lord and the pratyantar lord (81 pairs); the mahadasha does not change it.",
+  "general_rule": {
+    "source": "BPHS 61.2",
+    "rule": "The listed effects are the general (default) effects. 'Such inauspicious effects will not be produced if [the pratyantar lord] be in a trine etc., be the lord of an auspicious house, be in an auspicious house and in a benefic varga. All other pratyantar effects should be judged in this manner.'",
+    "engine": "A '-' pair is softened to neutral when the pratyantar lord is in a trine or kendra, lords a trine, and has Vimshopaka strength above 10; a '+' pair is weakened when the lord is in a dusthana and weak."
+  },
+  "duration_rule": {
+    "source": "BPHS 61.1",
+    "rule": "Pratyantar length = antardasha length × the pratyantar lord's Vimshottari years ÷ 120, in the Vimshottari order starting from the antardasha lord."
+  },
+  "pairs": {
+    "Sun-Sun": {
+      "polarity": "-",
+      "effects": "arguments, loss of money, worry for spouse",
+      "explicit": {
+        "illness": [
+          "headaches"
+        ]
+      }
+    },
+    "Sun-Moon": {
+      "polarity": "-",
+      "effects": "agitation, quarrels, loss of money, mental strain",
+      "explicit": {
+        "illness": [
+          "mental anguish"
+        ]
+      }
+    },
+    "Sun-Mars": {
+      "polarity": "-",
+      "effects": "trouble from authorities and rivals; risk of fire and weapons",
+      "explicit": {
+        "illness": [
+          "injuries and wounds"
+        ]
+      }
+    },
+    "Sun-Rahu": {
+      "polarity": "-",
+      "effects": "risk of weapons, loss of money and position, mental strain",
+      "explicit": {
+        "illness": [
+          "phlegm disorders",
+          "mental anguish"
+        ]
+      }
+    },
+    "Sun-Jupiter": {
+      "polarity": "+",
+      "effects": "success, more money, gold, clothes and vehicles",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Sun-Saturn": {
+      "polarity": "-",
+      "effects": "loss of money, losses of livestock, agitation",
+      "explicit": {
+        "illness": [
+          "illness (not named)"
+        ]
+      }
+    },
+    "Sun-Mercury": {
+      "polarity": "+",
+      "effects": "warm relations with relatives, good food, gains, religious mindedness, respect from authorities",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Sun-Ketu": {
+      "polarity": "-",
+      "effects": "loss of money, trouble with authorities and rivals",
+      "explicit": {
+        "illness": [],
+        "not_predicted": "The text also speaks of danger to life here; never predicted."
+      }
+    },
+    "Sun-Venus": {
+      "polarity": "0",
+      "effects": "moderate results; some gains",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Moon-Moon": {
+      "polarity": "+",
+      "effects": "land, money and property; respect from authorities; good food",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Moon-Mars": {
+      "polarity": "+",
+      "effects": "wisdom, respect, more money, happiness for relatives — but watch for rivals",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Moon-Rahu": {
+      "polarity": "+",
+      "effects": "well-being and gains through authorities (danger if Rahu is with a malefic)",
+      "explicit": {
+        "illness": [],
+        "not_predicted": "The text also speaks of danger to life here; never predicted."
+      }
+    },
+    "Moon-Jupiter": {
+      "polarity": "+",
+      "effects": "enjoyment, dignity, learning from a teacher, high position, gems",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Moon-Saturn": {
+      "polarity": "-",
+      "effects": "loss of money and reputation",
+      "explicit": {
+        "illness": [
+          "bile disorders"
+        ]
+      }
+    },
+    "Moon-Mercury": {
+      "polarity": "+",
+      "effects": "a child's birth, vehicles, progress in education, clothes and grains",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Moon-Ketu": {
+      "polarity": "-",
+      "effects": "quarrels with religious people, loss of happiness, distress all round",
+      "explicit": {
+        "illness": [],
+        "not_predicted": "The text also speaks of danger to life here; never predicted."
+      }
+    },
+    "Moon-Venus": {
+      "polarity": "+",
+      "effects": "money, enjoyment, a daughter's birth, good food, good relations with all",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Moon-Sun": {
+      "polarity": "+",
+      "effects": "happiness, grain and clothes, success everywhere",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Mars-Mars": {
+      "polarity": "-",
+      "effects": "trouble from rivals, quarrels",
+      "explicit": {
+        "illness": [
+          "blood disorders"
+        ],
+        "not_predicted": "The text also speaks of danger to life here; never predicted."
+      }
+    },
+    "Mars-Rahu": {
+      "polarity": "-",
+      "effects": "loss of money and position, poor food, quarrels with rivals",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Mars-Jupiter": {
+      "polarity": "-",
+      "effects": "poor judgement, distress, sorrow, quarrels, ambitions not met",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Mars-Saturn": {
+      "polarity": "-",
+      "effects": "harm to one's employer, distress, loss of money, rivals, anxiety, quarrels",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Mars-Mercury": {
+      "polarity": "-",
+      "effects": "poor judgement, loss of money, loss of goods and friends",
+      "explicit": {
+        "illness": [
+          "fevers"
+        ]
+      }
+    },
+    "Mars-Ketu": {
+      "polarity": "-",
+      "effects": "lethargy, trouble from authorities, risk of weapons",
+      "explicit": {
+        "illness": [
+          "illness (not named)"
+        ],
+        "not_predicted": "The text also speaks of danger to life here; never predicted."
+      }
+    },
+    "Mars-Venus": {
+      "polarity": "-",
+      "effects": "sorrow, trouble from authorities, risk of weapons",
+      "explicit": {
+        "illness": [
+          "dysentery",
+          "vomiting"
+        ]
+      }
+    },
+    "Mars-Sun": {
+      "polarity": "+",
+      "effects": "more land and money, satisfaction, visits of friends, happiness all round",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Mars-Moon": {
+      "polarity": "+",
+      "effects": "gains (from the south), success in every venture",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Rahu-Rahu": {
+      "polarity": "-",
+      "effects": "the text speaks of imprisonment and risk of injury",
+      "explicit": {
+        "illness": [
+          "illness (not named)",
+          "injuries and wounds"
+        ]
+      }
+    },
+    "Rahu-Mars": {
+      "polarity": "-",
+      "effects": "loss of money, agitation",
+      "explicit": {
+        "illness": [
+          "abdominal and anal complaints",
+          "bile disorders",
+          "blood disorders"
+        ]
+      }
+    },
+    "Rahu-Jupiter": {
+      "polarity": "+",
+      "effects": "respect everywhere, vehicles, money",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Rahu-Saturn": {
+      "polarity": "-",
+      "effects": "the text speaks of strict confinement; loss of pleasures; rivals",
+      "explicit": {
+        "illness": [
+          "rheumatism"
+        ]
+      }
+    },
+    "Rahu-Mercury": {
+      "polarity": "+",
+      "effects": "success in all ventures; unusual gains through one's spouse",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Rahu-Ketu": {
+      "polarity": "-",
+      "effects": "poor judgement, rivals, obstacles, loss of money, quarrels, agitation",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Rahu-Venus": {
+      "polarity": "-",
+      "effects": "trouble from authorities, loss of vehicles, poor food, trouble for spouse, family sorrow",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Rahu-Sun": {
+      "polarity": "-",
+      "effects": "rivals, worry for children, negligence",
+      "explicit": {
+        "illness": [
+          "fevers"
+        ],
+        "not_predicted": "The text also speaks of danger to life here; never predicted."
+      }
+    },
+    "Rahu-Moon": {
+      "polarity": "-",
+      "effects": "agitation, quarrels, worry, loss of reputation, fear, worry about father",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Jupiter-Jupiter": {
+      "polarity": "+",
+      "effects": "gold and more money",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Jupiter-Saturn": {
+      "polarity": "+",
+      "effects": "more land, vehicles and grain",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Jupiter-Mercury": {
+      "polarity": "+",
+      "effects": "success in education, clothes and jewels, visits of friends",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Jupiter-Ketu": {
+      "polarity": "-",
+      "effects": "risk from water and theft",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Jupiter-Venus": {
+      "polarity": "+",
+      "effects": "learning of many kinds, gold, clothes, ornaments, well-being and satisfaction",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Jupiter-Sun": {
+      "polarity": "+",
+      "effects": "gains through authorities, friends and parents; respect everywhere",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Jupiter-Moon": {
+      "polarity": "+",
+      "effects": "no distress; money and vehicles; success in ventures",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Jupiter-Mars": {
+      "polarity": "-",
+      "effects": "risk of weapons; trouble from rivals",
+      "explicit": {
+        "illness": [
+          "anal pain",
+          "burning in the stomach",
+          "indigestion"
+        ]
+      }
+    },
+    "Jupiter-Rahu": {
+      "polarity": "-",
+      "effects": "friction with subordinates; loss of money and distress through them",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Saturn-Saturn": {
+      "polarity": "-",
+      "effects": "quarrels, trouble from subordinates",
+      "explicit": {
+        "illness": [
+          "bodily distress"
+        ]
+      }
+    },
+    "Saturn-Mercury": {
+      "polarity": "-",
+      "effects": "poor judgement, quarrels, dangers, anxiety about food, loss of money, rivals",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Saturn-Ketu": {
+      "polarity": "-",
+      "effects": "the text speaks of captivity by rivals; loss of lustre, hunger, anxiety and agony",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Saturn-Venus": {
+      "polarity": "+",
+      "effects": "ambitions fulfilled, well-being in the family, success and gains in ventures",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Saturn-Sun": {
+      "polarity": "0",
+      "effects": "authority conferred, but family quarrels",
+      "explicit": {
+        "illness": [
+          "fevers"
+        ]
+      }
+    },
+    "Saturn-Moon": {
+      "polarity": "0",
+      "effects": "sharper intelligence and a big new venture, but loss of lustre and heavy spending",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Saturn-Mars": {
+      "polarity": "-",
+      "effects": "loss of courage, worry for a child, risk from fire and rivals",
+      "explicit": {
+        "illness": [
+          "bile and wind disorders"
+        ]
+      }
+    },
+    "Saturn-Rahu": {
+      "polarity": "-",
+      "effects": "loss of money, clothes and land; going abroad",
+      "explicit": {
+        "illness": [],
+        "not_predicted": "The text also speaks of danger to life here; never predicted."
+      }
+    },
+    "Saturn-Jupiter": {
+      "polarity": "-",
+      "effects": "losses through others that cannot be prevented, quarrels, agitation",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Mercury-Mercury": {
+      "polarity": "+",
+      "effects": "growth of intelligence and education, money, clothes",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Mercury-Ketu": {
+      "polarity": "-",
+      "effects": "poor food",
+      "explicit": {
+        "illness": [
+          "stomach trouble",
+          "eye trouble",
+          "bile disorders",
+          "blood disorders"
+        ]
+      }
+    },
+    "Mercury-Venus": {
+      "polarity": "0",
+      "effects": "gains (from the north) and authority, but loss of livestock",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Mercury-Sun": {
+      "polarity": "-",
+      "effects": "loss of splendour",
+      "explicit": {
+        "illness": [
+          "illness (not named)",
+          "heart trouble"
+        ]
+      }
+    },
+    "Mercury-Moon": {
+      "polarity": "+",
+      "effects": "marriage, money and property, a daughter's birth, enjoyment all round",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Mercury-Mars": {
+      "polarity": "0",
+      "effects": "religious mindedness and more money, but risk from fire, rivals and weapons",
+      "explicit": {
+        "illness": [
+          "injuries and wounds"
+        ]
+      }
+    },
+    "Mercury-Rahu": {
+      "polarity": "-",
+      "effects": "quarrels, trouble through a woman, trouble from authorities",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Mercury-Jupiter": {
+      "polarity": "+",
+      "effects": "high position, authority and respect from authorities, education, intelligence",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Mercury-Saturn": {
+      "polarity": "-",
+      "effects": "loss of money",
+      "explicit": {
+        "illness": [
+          "bile and wind disorders",
+          "injuries and wounds"
+        ]
+      }
+    },
+    "Ketu-Ketu": {
+      "polarity": "-",
+      "effects": "sudden setbacks, going abroad, loss of money",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Ketu-Venus": {
+      "polarity": "-",
+      "effects": "loss of money through foreign authorities, loss of livestock",
+      "explicit": {
+        "illness": [
+          "eye trouble",
+          "headaches"
+        ]
+      }
+    },
+    "Ketu-Sun": {
+      "polarity": "-",
+      "effects": "friction with friends, defeat, arguments",
+      "explicit": {
+        "illness": [],
+        "not_predicted": "The text also speaks of danger to life here; never predicted."
+      }
+    },
+    "Ketu-Moon": {
+      "polarity": "-",
+      "effects": "loss of grain, misunderstandings",
+      "explicit": {
+        "illness": [
+          "bodily distress",
+          "dysentery"
+        ]
+      }
+    },
+    "Ketu-Mars": {
+      "polarity": "-",
+      "effects": "risk of weapons and fire; trouble from subordinates and rivals",
+      "explicit": {
+        "illness": [
+          "injuries and wounds"
+        ]
+      }
+    },
+    "Ketu-Rahu": {
+      "polarity": "-",
+      "effects": "trouble through women, rivals and subordinates",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Ketu-Jupiter": {
+      "polarity": "-",
+      "effects": "loss of friends, money and clothes; loss of good name at home; troubles everywhere",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Ketu-Saturn": {
+      "polarity": "-",
+      "effects": "loss of livestock and friends, very small gains",
+      "explicit": {
+        "illness": [
+          "bodily distress"
+        ]
+      }
+    },
+    "Ketu-Mercury": {
+      "polarity": "-",
+      "effects": "confusion, agitation, failure in studies and ventures",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Venus-Venus": {
+      "polarity": "+",
+      "effects": "clothes, vehicles, jewels; romance",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Venus-Sun": {
+      "polarity": "-",
+      "effects": "trouble from authorities and rivals; small gains",
+      "explicit": {
+        "illness": [
+          "rheumatic fever",
+          "headaches"
+        ]
+      }
+    },
+    "Venus-Moon": {
+      "polarity": "+",
+      "effects": "a daughter's birth, gifts from authorities, authority",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Venus-Mars": {
+      "polarity": "-",
+      "effects": "quarrels and many kinds of distress",
+      "explicit": {
+        "illness": [
+          "blood and bile disorders"
+        ]
+      }
+    },
+    "Venus-Rahu": {
+      "polarity": "-",
+      "effects": "quarrels with spouse, danger, trouble from authorities and rivals",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Venus-Jupiter": {
+      "polarity": "+",
+      "effects": "high position, money, clothes, jewels, ornaments and vehicles",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Venus-Saturn": {
+      "polarity": "0",
+      "effects": "gains of livestock, metal and grain, with bodily pains",
+      "explicit": {
+        "illness": [
+          "bodily pain"
+        ]
+      }
+    },
+    "Venus-Mercury": {
+      "polarity": "+",
+      "effects": "money, knowledge, authority, gains from shared funds",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Venus-Ketu": {
+      "polarity": "0",
+      "effects": "leaving home, with gains at times",
+      "explicit": {
+        "illness": [],
+        "not_predicted": "The text also speaks of danger to life here; never predicted."
+      }
+    }
+  },
+  "safety": "Mentions of premature death or danger to life are kept only as 'not_predicted'."
+}

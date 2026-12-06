@@ -115,6 +115,16 @@
     "illness (not named)": "general wellbeing",
     "mental anguish": "mind and stress",
     "mental illness": "mind and stress",
-    "pain in the arms": "arms and shoulders"
+    "pain in the arms": "arms and shoulders",
+    "phlegm disorders": "chest and breathing",
+    "vomiting": "digestion",
+    "abdominal and anal complaints": "digestion",
+    "anal pain": "digestion",
+    "burning in the stomach": "digestion",
+    "bile and wind disorders": "digestion and joints",
+    "stomach trouble": "digestion",
+    "heart trouble": "heart",
+    "rheumatic fever": "joints and fevers",
+    "blood and bile disorders": "blood and digestion"
   }
 }
