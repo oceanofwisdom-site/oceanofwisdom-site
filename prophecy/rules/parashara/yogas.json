@@ -18,7 +18,164 @@
       "When a good lord and a bad lord combine, the better lordship prevails.",
       "Rahu and Ketu act according to their sign lord, their position and the planets joining them (sloka 16)."
     ],
-    "natural_nature": "Jupiter and Venus are benefics, the Moon is a mild benefic (full Moon stronger), Mercury takes the nature of the planets joining him. The Sun, Saturn and Mars are malefics, in increasing order of strength (BPHS 34.8–10)."
+    "natural_nature": "Jupiter and Venus are benefics, the Moon is a mild benefic (full Moon stronger), Mercury takes the nature of the planets joining him. The Sun, Saturn and Mars are malefics, in increasing order of strength (BPHS 34.8–10).",
+    "by_lagna_bphs34": {
+      "source": "BPHS (Santhanam) 34.19–44",
+      "status": "text-verified",
+      "table": {
+        "Aries": {
+          "benefic": [
+            "Jupiter",
+            "Sun"
+          ],
+          "malefic": [
+            "Saturn",
+            "Mercury",
+            "Venus"
+          ],
+          "notes": "Mars, though 8th lord, helps other benefics; Saturn with Jupiter alone gives no yoga; Jupiter under a malefic's influence turns adverse."
+        },
+        "Taurus": {
+          "benefic": [
+            "Saturn",
+            "Sun"
+          ],
+          "malefic": [
+            "Jupiter",
+            "Venus",
+            "Moon"
+          ],
+          "yoga_karaka": "Saturn",
+          "notes": "Mercury somewhat good."
+        },
+        "Gemini": {
+          "benefic": [
+            "Venus"
+          ],
+          "malefic": [
+            "Mars",
+            "Jupiter",
+            "Sun"
+          ],
+          "notes": "Jupiter with Saturn as for Aries."
+        },
+        "Cancer": {
+          "benefic": [
+            "Mars",
+            "Jupiter",
+            "Moon"
+          ],
+          "malefic": [
+            "Venus",
+            "Mercury"
+          ],
+          "yoga_karaka": "Mars"
+        },
+        "Leo": {
+          "benefic": [
+            "Mars",
+            "Jupiter",
+            "Sun"
+          ],
+          "malefic": [
+            "Mercury",
+            "Venus",
+            "Saturn"
+          ],
+          "notes": "Jupiter with Venus gives no good result."
+        },
+        "Virgo": {
+          "benefic": [
+            "Mercury",
+            "Venus"
+          ],
+          "malefic": [
+            "Mars",
+            "Jupiter",
+            "Moon"
+          ],
+          "notes": "Venus with Mercury gives yoga; the Sun by association."
+        },
+        "Libra": {
+          "benefic": [
+            "Saturn",
+            "Mercury"
+          ],
+          "malefic": [
+            "Jupiter",
+            "Sun",
+            "Mars"
+          ],
+          "yoga_karaka": "Moon with Mercury (raja yoga)",
+          "notes": "Venus neutral."
+        },
+        "Scorpio": {
+          "benefic": [
+            "Jupiter",
+            "Moon"
+          ],
+          "malefic": [
+            "Venus",
+            "Mercury",
+            "Saturn"
+          ],
+          "yoga_karaka": "Sun and Moon",
+          "notes": "Mars neutral."
+        },
+        "Sagittarius": {
+          "benefic": [
+            "Mars",
+            "Sun"
+          ],
+          "malefic": [
+            "Venus"
+          ],
+          "yoga_karaka": "Sun with Mercury",
+          "notes": "Jupiter neutral."
+        },
+        "Capricorn": {
+          "benefic": [
+            "Venus",
+            "Mercury"
+          ],
+          "malefic": [
+            "Mars",
+            "Jupiter",
+            "Moon"
+          ],
+          "yoga_karaka": "Venus",
+          "notes": "Sun neutral."
+        },
+        "Aquarius": {
+          "benefic": [
+            "Venus",
+            "Saturn"
+          ],
+          "malefic": [
+            "Jupiter",
+            "Moon",
+            "Mars"
+          ],
+          "yoga_karaka": "Venus",
+          "notes": "Mercury mixed."
+        },
+        "Pisces": {
+          "benefic": [
+            "Mars",
+            "Moon"
+          ],
+          "malefic": [
+            "Saturn",
+            "Venus",
+            "Sun",
+            "Mercury"
+          ],
+          "yoga_karaka": "Mars with Jupiter",
+          "notes": "34.43–44 (found in the raw scan; it agrees with what the rules of 34.2–7 give)."
+        }
+      },
+      "not_predicted": "The 'killer' (maraka) designations in each sloka are handled only by maraka.json's level rules; deaths are never predicted."
+    }
   },
   "association_rule": {
     "status": "text-verified",
@@ -417,6 +574,18 @@
         "source": "XXVII.8",
         "rule": "Four planets with the 10th lord in a kendra or trikona, or three strong planets in a good house: a successful spiritual life; more benefics in good houses — an order respected by all; otherwise less respected."
       }
+    ]
+  },
+  "lunar_yogas_bphs37_1_4": {
+    "source": "BPHS 37.1–4",
+    "status": "text-verified",
+    "rules": [
+      "37.1 The Moon in a kendra, panapara or apoklima from the Sun: wealth, intelligence and skill little, middling or excellent.",
+      "37.2–4 Day birth: the Moon in own or a friend's navamsa aspected by Jupiter — wealth and happiness; night birth: the same with Venus's aspect; otherwise the aspect brings less wealth."
+    ],
+    "areas": [
+      "money",
+      "intelligence"
     ]
   }
 }
