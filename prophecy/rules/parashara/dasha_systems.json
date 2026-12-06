@@ -378,5 +378,29 @@
       "rule": "Sandhya: each sign from the Lagna gets 1/12 of the full span (10 years of 120). Pachaka within each: × 6 ÷ 31 for the first part, half of that for the next three, a third for the remaining eight."
     }
   },
-  "reference_only": "The Shoola dasha (46.181–182, designed to time death), the kalachakra jump effects that name deaths (46.101–111) and the deha-jeeva death readings are kept in the reference-only library."
+  "reference_only": "The Shoola dasha (46.181–182, designed to time death), the kalachakra jump effects that name deaths (46.101–111) and the deha-jeeva death readings are kept in the reference-only library.",
+  "house_lord_dashas_bphs48": {
+    "source": "BPHS (Santhanam) chapter 48, slokas 1–20",
+    "status": "text-verified",
+    "rules": [
+      "48.1 A 10th lord (any lord) in a good house and own or exaltation sign gives a good dasha; debilitated in a bad house, adverse. Placement decides more than natural nature.",
+      "48.2–8 Dasha of the lord of: 1 — physical wellbeing; 2 — distress; 3 — unfavourable; 4 — house and land; 5 — progress in learning, joy from children; 6 — trouble from rivals, ill health; 7 — distress to the spouse; 8 — financial losses; 9 — learning, religious feeling, unexpected gains; 10 — recognition and awards from authority; 11 — obstacles to gains, illness; 12 — distress, illness.",
+      "Translator: the planet's place at the start of the dasha matters as well as at birth — in a trikona then, good; in the 6th, 8th or 12th, adverse. A well-placed 2nd lord gives wealth; a well-placed 7th lord, marriage and celebrations; 3rd, 6th and 11th lords in their own houses are not harmful.",
+      "48.9–13 9th and 10th lords with the 5th lord: good dashas; any planet with the 5th lord: good; 10th and 4th lords with the 9th lord: good; a kendra lord in a trikona or a trikona lord in a kendra: very good.",
+      "48.14–17 Dusthana lords joined to a trikona lord become good; planets joined to (or aspected by) kendra or trikona lords so placed are good; 9th and Lagna lords exchanging: very good; 10th and Lagna lords exchanging: high position in their dashas.",
+      "48.18–20 Lords of the 3rd, 6th and 11th, planets in those houses or joined to them: unfavourable; planets joined to the 2nd or 7th lords in the 2nd or 7th, and planets in the 8th: unfavourable."
+    ],
+    "not_predicted": "48.2–8 adds 'possibility of death' for the 2nd, 7th and 8th lords' dashas; never stated (maraka periods are handled by maraka.json's level rules)."
+  },
+  "sub_period_rules_bphs51": {
+    "source": "BPHS (Santhanam) chapter 51, slokas 1–16",
+    "status": "text-verified",
+    "rules": [
+      "51.1–2 Antardasha = (dasha years × sub-lord's years) ÷ total; pratyantar likewise; the first sub-period is the dasha lord's, then in dasha order.",
+      "51.3–4 Chara, Kendradi and similar planet dashas: sub-periods of 1/9 each, the dasha lord first, then planets in kendras, panaparas, apoklimas by strength.",
+      "51.5–6 Sign dashas: 12 sub-periods of 1/12 each, starting from the dasha sign or its 7th, whichever is stronger; forward for odd signs, backward for even.",
+      "51.7–12 Movable dasha sign: twelve signs in order; fixed: every sixth sign; dual: the sign, its kendras, then kendras from its 5th and 9th. The dasha-holding sign is the paka rashi; the bhoga rashi is as far from it as it is from the dasha-giving sign. Malefics on paka and bhoga: bodily pain and worry; benefics: enjoyment.",
+      "51.13–16 Pinda, amsa and nisarga dashas: sub-period shares — the dasha lord's conjunct planet 1/1, a planet in a trine ½, in the 4th or 8th ¼, in the 7th 1/7 (the translation also lists ⅓ for another place); only the strongest planet in a place counts; bring the fractions to a common denominator and divide the dasha in proportion."
+    ]
+  }
 }

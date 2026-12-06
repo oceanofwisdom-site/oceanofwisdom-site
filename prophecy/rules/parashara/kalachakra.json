@@ -231,5 +231,26 @@
     "note": "The scan shows '…2, 9, 20, 18, 20 and 50' with the Moon's figure lost; the Moon's 1 year completes the standard total of 120 (also Brihat Jataka's natural dasha).",
     "status": "text-verified"
   },
-  "longevity_parts": "XXII.14 (paramayus as life span), XXII.16 (life ending with a dasha), XXII.18–29, 31–32 (amsa, pinda and naisargika ayurdaya) are kept in the reference-only library."
+  "longevity_parts": "XXII.14 (paramayus as life span), XXII.16 (life ending with a dasha), XXII.18–29, 31–32 (amsa, pinda and naisargika ayurdaya) are kept in the reference-only library.",
+  "bphs49_effects": {
+    "source": "BPHS (Santhanam) chapter 49, slokas 1–37",
+    "status": "text-verified",
+    "sign_dashas": "49.1–5 Dasha of a sign owned or occupied by: Sun — blood and bile trouble; Moon — wealth, clothes, fame, children; Mars — bilious fever, gout, wounds; Mercury — wealth, children; Jupiter — more children, wealth, enjoyment; Venus — learning, marriage, wealth; Saturn — adverse events.",
+    "navamsa_dashas": {
+      "Aries": "Aries blood trouble; Taurus wealth and produce; Gemini knowledge; Cancer wealth; Leo rivals; Virgo strain for the spouse; Libra high position; Scorpio (not predicted); Sagittarius wealth",
+      "Taurus": "Capricorn adverse; Aquarius business profit; Pisces success; Scorpio fire risk; Libra recognition and respect; Virgo rivals; Cancer strain for the spouse; Leo eye trouble; Gemini obstacles to livelihood",
+      "Gemini": "Taurus wealth; Aries fever; Pisces warmth with maternal uncle; Aquarius more rivals; Capricorn thieves; Sagittarius more arms; Taurus (2nd) a weapon injury; Gemini enjoyment",
+      "Cancer": "Cancer distress; Leo displeasure of authority; Virgo respect from relatives; Libra generosity; Scorpio obstacles from the father; Sagittarius learning and wealth; Capricorn water risk; Aquarius produce; Pisces wealth and enjoyment",
+      "Leo": "Scorpio distress, disputes; Libra great gains; Virgo wealth; Cancer wild animals; Leo a child; Gemini more rivals; Taurus gains from cattle; Aries animals; Pisces long journeys",
+      "Virgo": "Aquarius wealth; Capricorn gains; Sagittarius time with relatives; Aries joy from the mother; Taurus children; Gemini more rivals; Cancer a romance; Leo illness worsens; Virgo more children",
+      "Libra": "Libra gains; Scorpio good relations with relatives; Sagittarius joy from the father; Capricorn disputes with the mother; Aquarius a child and gains; Pisces entanglement with rivals; Scorpio disputes with women; Libra water risk; Virgo more gains",
+      "Scorpio": "Cancer gains; Leo opposition to authority; Gemini land; Taurus gains; Aries reptiles; Pisces water risk; Aquarius business profit; Capricorn profit / illness (printed twice); Sagittarius gains",
+      "Sagittarius": "Aries gains; Taurus more land; Gemini (lost); Cancer success; Leo more savings; Virgo disputes; Libra gains; Scorpio illness; Sagittarius joy from children",
+      "Capricorn": "Capricorn joy from children; Aquarius produce; Pisces wellbeing; Scorpio poison risk; Libra gains; Virgo more rivals; Cancer property; Leo wild animals; Gemini a fall",
+      "Aquarius": "Taurus gains; Aries eye trouble; Pisces long journeys; Aquarius more wealth; Capricorn success; Sagittarius more rivals; Aries loss of enjoyment; Taurus (not predicted); Gemini wellbeing",
+      "Pisces": "Cancer more wealth; Leo recognition; Virgo gains; Libra gains from all sides; Scorpio fever; Sagittarius more rivals; Capricorn marital disputes; Aquarius water risk; Pisces good fortune"
+    },
+    "remedies": "49.35: mantras and oblations for adverse dashas (shown only with the remedies tick).",
+    "not_predicted": "The Scorpio navamsa of Aries and the Taurus navamsa of Aquarius are read as death; never stated."
+  }
 }
