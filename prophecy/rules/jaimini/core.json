@@ -98,9 +98,11 @@
     "dual_lords": "For a sign with two lords (Scorpio: Mars and Ketu; Aquarius: Saturn and Rahu), use the stronger (BPHS 29.6–7)."
   },
   "karakamsa": {
-    "status": "standard",
-    "source": "Jaimini Sutras, chapter 1",
-    "rule": "The navamsa sign of the Atmakaraka. Planets in and aspecting this sign (and the 12th from it, for spirituality) describe the person's deeper calling and inclinations."
+    "status": "text-verified",
+    "source": "BPHS (Santhanam) chapter 33, slokas 1–11",
+    "rule": "The karakamsa is the navamsa sign occupied by the Atmakaraka. Planets in it and in the angles and trines from it, taken in the birth chart, describe the person's calling.",
+    "bphs_33_9_11": "Benefics alone in the karakamsa and in the lagna's navamsa, aspected by benefics, give high standing. Benefics free of malefics in the angles or trines from the karakamsa give wealth and learning; a mix of benefics and malefics gives mixed results.",
+    "not_used": "BPHS 33.2–8 links each karakamsa sign to dangers from animals, water, fire and the like; these are not used."
   },
   "chara_dasha": {
     "status": "text-verified",
