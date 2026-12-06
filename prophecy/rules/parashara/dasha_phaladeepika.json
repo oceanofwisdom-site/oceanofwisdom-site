@@ -1,0 +1,98 @@
+{
+  "title": "Dasha effects in Phaladeepika (second source)",
+  "source": "Phaladeepika (V. Subrahmanya Sastri, 1937), Adhyayas XIX and XX",
+  "status": "text-verified",
+  "natural_effects": {
+    "source": "XIX.5–21",
+    "note": "The 'general' effects from each planet's own nature (BPHS 47.2); placement and lordship then modify them.",
+    "Sun": {
+      "good_placement": "wealth through authorities and enterprise, journeys, wide fame, success in business, devotion to duty",
+      "bad_placement": "quarrels, displeasure of authorities, worry for relatives, wandering, mental strain",
+      "explicit_illness": [
+        "eye trouble",
+        "stomach trouble",
+        "dental trouble"
+      ]
+    },
+    "Moon": {
+      "good": "peace of mind, success in all business, good food, spouse and children, ornaments and land",
+      "strength_by_phase": "Moderate in the first ten days of the lunar month, full in the middle ten, waning in the last ten (XIX.8)."
+    },
+    "Mars": {
+      "good": "gains through land, authorities and contests; more land",
+      "bad": "quarrels with family, bad company, loss of money",
+      "explicit_illness": [
+        "bile disorders",
+        "blood disorders",
+        "fevers"
+      ]
+    },
+    "Mercury": {
+      "good": "friends, comfort, fame among the learned, eloquence, helping others, happiness of family, a high position"
+    },
+    "Jupiter": {
+      "good": "virtuous deeds, children, honour from authorities and the great, vehicles, family together, wishes fulfilled"
+    },
+    "Venus": {
+      "good": "pleasures, vehicles, jewels, intellectual pursuits, travel by sea, gifts from authorities"
+    },
+    "Saturn": {
+      "bad": "loss in farming, gossip, staff leaving, absence from home, sudden losses of property and happiness",
+      "explicit_illness": [
+        "gout",
+        "rheumatism"
+      ]
+    },
+    "Rahu": {
+      "bad": "trouble from authorities and rivals, a troubled mind, insults, scandal, loss of office, failed undertakings",
+      "good_if": "with a benefic and outside the 6th, 8th and 12th: fully auspicious, affluence, wishes fulfilled (XIX.15)",
+      "sign_note": "In Virgo, Pisces or Scorpio: honour, land and staff, but liable to be lost when the dasha ends (XIX.16)",
+      "explicit_illness": [
+        "leg injury",
+        "eye trouble",
+        "headaches"
+      ]
+    }
+  },
+  "lordship_effects": {
+    "source": "XX.2–20",
+    "rule": "A strong lord's dasha brings the good matters of the house it rules; a weak lord's (debilitated, in an enemy's sign, combust, or in the 6th, 8th or 12th) brings its troubles (XX.14).",
+    "strong": {
+      "1": "well-being and success",
+      "2": "family gains, good food, earning through speech and teaching, eloquence",
+      "5": "a child's birth, respect, joy with relatives, an advisory post",
+      "6": "overcomes rivals by bold acts; good health",
+      "7": "new clothes and jewels, pleasures with one's partner, marriages and festivities in the family, pleasure trips",
+      "8": "debts cleared, rise in position, quarrels end",
+      "10": "undertakings completed successfully, a happy life, wide renown, a settled position, good news, great respect",
+      "11": "steady income, reunion with relatives, domestic happiness and prosperity",
+      "12": "spending on good causes, meritorious acts, honours from authorities"
+    },
+    "weak": {
+      "1": "anxiety, change or loss of work and position",
+      "3": "bad advice, hidden opposition, humiliation",
+      "5": "stomach trouble, displeasure of authorities, weakness",
+      "6": "theft and reverses",
+      "7": "separation from one's partner, trouble through relationships",
+      "9": "hardship, trouble for spouse and children",
+      "11": "bad news, worry for a brother or children, deception",
+      "12": "various illnesses"
+    },
+    "explicit_illness": {
+      "5": [
+        "stomach trouble"
+      ],
+      "11": [
+        "ear trouble"
+      ],
+      "7": [
+        "illness of the private parts"
+      ],
+      "12": [
+        "illness (not named)"
+      ]
+    },
+    "not_predicted": "XX.15–19 also speak of imprisonment, the death of a brother, a son, the father or an elder in weak lords' dashas; never predicted (imprisonment may appear at Explicit level only as 'trouble with authorities')."
+  },
+  "cross_check": "Agrees with BPHS 47 (strong lord in good houses gives good results; in the 6th, 8th or 12th, debilitated or in an enemy's sign, bad results) and Jataka Parijata XVIII."
+}

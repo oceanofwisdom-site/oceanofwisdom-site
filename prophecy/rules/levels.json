@@ -130,6 +130,8 @@
     "childhood illness": "general wellbeing",
     "hidden illness": "general wellbeing",
     "cough and lung trouble": "chest and breathing",
-    "wind disorders": "joints and nerves"
+    "wind disorders": "joints and nerves",
+    "ear trouble": "ears",
+    "illness of the private parts": "private health"
   }
 }
