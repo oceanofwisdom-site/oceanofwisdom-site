@@ -1,0 +1,66 @@
+{
+  "report_use": "never",
+  "why": "Infant and family deaths are never predicted (levels.json).",
+  "title": "Evils at birth and their antidotes (BPHS 9–10)",
+  "status": "text-verified",
+  "source": "BPHS (Santhanam) chapters 9–10",
+  "chapter_9": {
+    "general": "9.1–2: judge evils (arishta) from the Lagna first; premature-death combinations operate to age 24, so no definite life-span judgement before then (translator: the Lagna governs to 32, the Moon 32–64, the Sun after 64).",
+    "short_life_9_3_23": [
+      "Moon in the 6th, 8th or 12th aspected by a malefic: early death (to 8 with a benefic aspect); a retrograde benefic there aspected by a malefic, the Lagna empty of benefics: within a month.",
+      "Saturn, Mars and Sun together in the 5th: death of mother and brother.",
+      "Mars in the 1st or 8th with Saturn or the Sun or malefic aspect, no benefic aspect: immediate danger.",
+      "Saturn and Mars aspecting the Lagna with the luminaries joined to Rahu: a fortnight.",
+      "Saturn 10th, Moon 6th, Mars 7th: child and mother.",
+      "Saturn in the 1st, Moon 8th, Jupiter 3rd.",
+      "Sun 9th, Mars 7th, Jupiter and Venus 11th: a month.",
+      "Any planet (especially the luminaries, Venus, Rahu) in the 12th: short life, unless one of these four aspects the 12th.",
+      "Moon with a malefic in the 8th, 7th or 1st, unrelated to benefics.",
+      "Birth at twilight (3 ghatis before sunrise and after sunset), in a Moon hora, or at gandanta (last navamsa of Cancer, Scorpio, Pisces), with the Moon and malefics in kendras.",
+      "Scorpio Lagna with all malefics in the eastern half and benefics in the western (vajra-mushti).",
+      "Malefics in the 12th and 6th or 8th and 2nd with the Lagna hemmed by malefics.",
+      "Malefics in the 1st and 7th with the Moon joined to a malefic.",
+      "Waning Moon in the Lagna with malefics in the 8th and a kendra.",
+      "Moon in the 1st, 8th, 12th or 7th hemmed by malefics.",
+      "Moon in the Lagna hemmed with a malefic in the 7th or 8th: child and mother.",
+      "Saturn, Sun, Mars in the 12th, 9th, 8th unaspected by benefics.",
+      "A malefic in the 7th or rising decanate with a waning Moon in the Lagna.",
+      "All weak planets in apoklimas: 2 or 6 months."
+    ],
+    "mother_9_24_33": [
+      "Moon aspected by three malefics.",
+      "Rahu, Mercury, Venus, Sun, Saturn in the 2nd: born after the father's death; the mother also at risk.",
+      "Moon 7th/8th from a malefic, with a malefic, aspected by a strong malefic.",
+      "Sun exalted or debilitated in the 7th: fed on goat's milk, not the mother's (Saturn in the 4th likewise, translator).",
+      "A malefic in the 4th from the Moon in an enemy sign, no benefic in a kendra.",
+      "Malefics in the 6th and 12th: evil to the mother; in the 4th and 10th: to the father.",
+      "Mercury in the 2nd with malefics in the 1st, 7th, 12th: the whole family.",
+      "Jupiter, Saturn, Rahu in the 1st, 2nd, 3rd.",
+      "Malefics in trines from a waning Moon without benefics: the mother abandons the child.",
+      "Mars and Saturn together in a kendra from the Moon in one navamsa: two mothers."
+    ],
+    "father_9_34_45": [
+      "Saturn, Mars, Moon in the 1st, 7th, 6th.",
+      "Jupiter in the 1st with Saturn, Sun, Mars, Mercury in the 2nd: the father dies at the native's marriage.",
+      "Sun with or hemmed by malefics and a malefic in the 7th from it.",
+      "Sun 7th, Mars 10th, Rahu 12th.",
+      "Mars in the 10th in an enemy sign.",
+      "Moon 6th, Saturn 1st, Mars 7th.",
+      "Sun aspected by Saturn in an Aries or Scorpio navamsa: the father left or died before the birth.",
+      "Malefics in the 4th, 10th and 12th: both parents abandon the child.",
+      "Rahu and Jupiter together in an enemy sign as the 1st or 4th: the father does not see the native till the 23rd year.",
+      "Sun indicates the father, Moon the mother; malefic aspect, hemming, or malefics in the 6th, 8th or 4th from them harm the parent."
+    ]
+  },
+  "chapter_10_antidotes": [
+    "10.2 One of Mercury, Jupiter, Venus in a kendra destroys all evils.",
+    "10.3 A single strong Jupiter in the Lagna wards off all evils (Bhrigu: medium life if Jupiter is debilitated or in an enemy or malefic sign there).",
+    "10.4 A strong Lagna lord in a kendra counteracts all evils.",
+    "10.5 A benefic aspecting the Lagna for a night birth in the bright fortnight, or a malefic for a day birth in the dark fortnight: evils destroyed.",
+    "10.6 The Sun in the 12th for Libra Lagna: a hundred years.",
+    "10.7 Mars joined or aspected (by benefics): good for mother and child.",
+    "10.8 Malefics in the 4th/10th harm the father unless hemmed by benefics or with benefics in trines or kendras.",
+    "10.9 Malefics hemmed by benefics with benefics in kendras and trines: evils vanish soon."
+  ],
+  "reportable_use": "The protective factors of chapter 10 are recorded here only; they are not shown, since showing protection implies the danger."
+}

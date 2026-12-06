@@ -200,5 +200,526 @@
   "redeeming": {
     "source": "XXV.30",
     "rule": "A strong lord of Gulika's sign in a kendra, trikona, own, exaltation or friend's sign: great wealth, beauty, high respect and renown."
+  },
+  "bphs_25": {
+    "source": "BPHS (Santhanam) chapter 25, slokas 1–87",
+    "status": "text-verified",
+    "rule": "Effects of Dhuma, Vyatipata, Paridhi, Indrachapa, Upaketu (Dhwaja), Gulika and Prana-pada in the twelve houses. They come in the dashas of their dispositors (translator); weigh them against the planets in the same house; a strong, well-placed dispositor reduces their harm and a weak one blocks their good (25.86–87).",
+    "houses": {
+      "Dhuma": {
+        "1": {
+          "polarity": "-",
+          "effect": "brave, fine eyes; quick temper",
+          "illness": [],
+          "character_verdict_omitted": true
+        },
+        "2": {
+          "polarity": "-",
+          "effect": "wealthy but sickly; humiliation from authority",
+          "illness": [
+            "illness (not named)"
+          ],
+          "character_verdict_omitted": true
+        },
+        "3": {
+          "polarity": "+",
+          "effect": "intelligent, bold, cheerful, eloquent; people and wealth",
+          "illness": []
+        },
+        "4": {
+          "polarity": "0",
+          "effect": "learned in many subjects; grief through separation from a partner",
+          "illness": []
+        },
+        "5": {
+          "polarity": "-",
+          "effect": "few children, little money, few friends",
+          "illness": []
+        },
+        "6": {
+          "polarity": "+",
+          "effect": "strong, overcomes rivals, brilliant, famous, healthy",
+          "illness": []
+        },
+        "7": {
+          "polarity": "-",
+          "effect": "shortage of money; little lustre",
+          "illness": [],
+          "character_verdict_omitted": true
+        },
+        "8": {
+          "polarity": "0",
+          "effect": "enthusiastic and truthful, but lacking courage; hard-hearted",
+          "illness": [],
+          "character_verdict_omitted": true
+        },
+        "9": {
+          "polarity": "+",
+          "effect": "children and fortune, wealth, honour, kindness, religious, good to relatives",
+          "illness": []
+        },
+        "10": {
+          "polarity": "+",
+          "effect": "children and fortune, cheerful, intelligent, happy, truthful",
+          "illness": []
+        },
+        "11": {
+          "polarity": "+",
+          "effect": "wealth, produce and gold; good looks; arts; modest; a singer",
+          "illness": []
+        },
+        "12": {
+          "polarity": "-",
+          "effect": "",
+          "illness": [],
+          "character_verdict_omitted": true
+        }
+      },
+      "Vyatipata": {
+        "1": {
+          "polarity": "-",
+          "effect": "troubled by miseries",
+          "illness": [],
+          "character_verdict_omitted": true
+        },
+        "2": {
+          "polarity": "-",
+          "effect": "enjoys pleasures; grateful",
+          "illness": [
+            "bile disorders"
+          ],
+          "character_verdict_omitted": true
+        },
+        "3": {
+          "polarity": "+",
+          "effect": "steady, a fighter, generous, very rich, favoured by authority, a leader",
+          "illness": []
+        },
+        "4": {
+          "polarity": "0",
+          "effect": "relatives and support (rest of the verse lost)",
+          "illness": []
+        },
+        "5": {
+          "polarity": "-",
+          "effect": "shortage of money; attractive",
+          "illness": [
+            "bile and wind disorders"
+          ],
+          "character_verdict_omitted": true
+        },
+        "6": {
+          "polarity": "+",
+          "effect": "overcomes rivals, very strong, skilled in arms and arts, peaceable",
+          "illness": []
+        },
+        "7": {
+          "polarity": "-",
+          "effect": "difficulties with money, partner and children; unhappy",
+          "illness": [],
+          "character_verdict_omitted": true
+        },
+        "8": {
+          "polarity": "-",
+          "effect": "eye trouble, misfortune",
+          "illness": [
+            "eye trouble",
+            "blood disorders"
+          ],
+          "character_verdict_omitted": true
+        },
+        "9": {
+          "polarity": "+",
+          "effect": "many businesses and friends, very learned, devoted to the spouse, eloquent",
+          "illness": []
+        },
+        "10": {
+          "polarity": "+",
+          "effect": "rich, religious, peaceful, very learned, far-sighted",
+          "illness": []
+        },
+        "11": {
+          "polarity": "+",
+          "effect": "very wealthy, honoured, truthful, firm in policy, many vehicles",
+          "illness": []
+        },
+        "12": {
+          "polarity": "-",
+          "effect": "quick-tempered, many activities; strained family ties",
+          "illness": [
+            "limb trouble"
+          ],
+          "character_verdict_omitted": true
+        }
+      },
+      "Paridhi": {
+        "1": {
+          "polarity": "+",
+          "effect": "learned, truthful, peaceful, rich, children, charitable, respected by elders",
+          "illness": []
+        },
+        "2": {
+          "polarity": "+",
+          "effect": "wealthy, charming, happy, religious, a leader",
+          "illness": []
+        },
+        "3": {
+          "polarity": "+",
+          "effect": "devoted to the spouse, charming, pious, good to his people, respects elders",
+          "illness": []
+        },
+        "4": {
+          "polarity": "+",
+          "effect": "kind, has everything, helpful even to rivals, a singer",
+          "illness": []
+        },
+        "5": {
+          "polarity": "+",
+          "effect": "affluent, virtuous, affectionate, religious, dear to the spouse",
+          "illness": []
+        },
+        "6": {
+          "polarity": "+",
+          "effect": "famous, wealthy, children and pleasures, helpful, overcomes rivals",
+          "illness": []
+        },
+        "7": {
+          "polarity": "-",
+          "effect": "few children, little happiness, average intelligence",
+          "illness": [],
+          "character_verdict_omitted": true
+        },
+        "8": {
+          "polarity": "+",
+          "effect": "spiritual, peaceful, strong, decisive, religious, gentle",
+          "illness": []
+        },
+        "9": {
+          "polarity": "+",
+          "effect": "children, happiness, brilliance, great wealth, honour",
+          "illness": []
+        },
+        "10": {
+          "polarity": "+",
+          "effect": "skilled in arts, enjoys life, strong, learned",
+          "illness": []
+        },
+        "11": {
+          "polarity": "+",
+          "effect": "virtuous, intelligent, popular",
+          "illness": [
+            "indigestion"
+          ],
+          "character_verdict_omitted": true
+        },
+        "12": {
+          "polarity": "-",
+          "effect": "a spendthrift, unhappy, firm",
+          "illness": [],
+          "character_verdict_omitted": true
+        }
+      },
+      "Indrachapa": {
+        "1": {
+          "polarity": "+",
+          "effect": "wealth, produce and gold; grateful, agreeable, free of troubles",
+          "illness": []
+        },
+        "2": {
+          "polarity": "+",
+          "effect": "affable, very rich, modest, learned, charming, religious",
+          "illness": []
+        },
+        "3": {
+          "polarity": "-",
+          "effect": "tight with money; skilled in many arts; unfriendly",
+          "illness": [
+            "limb trouble"
+          ],
+          "character_verdict_omitted": true
+        },
+        "4": {
+          "polarity": "+",
+          "effect": "happy, livestock, wealth and produce, honoured by authority, healthy",
+          "illness": []
+        },
+        "5": {
+          "polarity": "+",
+          "effect": "splendid, far-sighted, pious, affable, prospers in all undertakings",
+          "illness": []
+        },
+        "6": {
+          "polarity": "+",
+          "effect": "overcomes rivals, happy, affectionate, abundance in undertakings",
+          "illness": []
+        },
+        "7": {
+          "polarity": "+",
+          "effect": "wealthy, virtuous, learned, religious, agreeable",
+          "illness": []
+        },
+        "8": {
+          "polarity": "-",
+          "effect": "takes up others' work",
+          "illness": [
+            "limb trouble"
+          ],
+          "character_verdict_omitted": true
+        },
+        "9": {
+          "polarity": "+",
+          "effect": "spiritual practice, very learned, famous",
+          "illness": []
+        },
+        "10": {
+          "polarity": "+",
+          "effect": "many children, abundant wealth and livestock, famous",
+          "illness": []
+        },
+        "11": {
+          "polarity": "+",
+          "effect": "gains, good health, fiery, devoted to the spouse, knows mantras",
+          "illness": []
+        },
+        "12": {
+          "polarity": "-",
+          "effect": "shortage of money",
+          "illness": [],
+          "character_verdict_omitted": true
+        }
+      },
+      "Upaketu (Dhwaja)": {
+        "1": {
+          "polarity": "+",
+          "effect": "skilled in all learning, happy, eloquent, agreeable",
+          "illness": []
+        },
+        "2": {
+          "polarity": "+",
+          "effect": "an affable speaker, a poet, scholarly, honoured, modest",
+          "illness": []
+        },
+        "3": {
+          "polarity": "-",
+          "effect": "tight with money, thin, short of money",
+          "illness": [
+            "illness (not named)"
+          ],
+          "character_verdict_omitted": true
+        },
+        "4": {
+          "polarity": "+",
+          "effect": "charming, virtuous, gentle, devoted to learning, happy",
+          "illness": []
+        },
+        "5": {
+          "polarity": "+",
+          "effect": "happy, skilled in arts, resourceful, intelligent, eloquent, respects elders",
+          "illness": []
+        },
+        "6": {
+          "polarity": "+",
+          "effect": "overcomes rivals, many relatives, brave, splendid (a worry for maternal relatives)",
+          "illness": []
+        },
+        "7": {
+          "polarity": "-",
+          "effect": "",
+          "illness": [],
+          "character_verdict_omitted": true
+        },
+        "8": {
+          "polarity": "-",
+          "effect": "little marital happiness",
+          "illness": [],
+          "character_verdict_omitted": true
+        },
+        "9": {
+          "polarity": "+",
+          "effect": "cheerful, helpful to all, skilled in religious rites",
+          "illness": []
+        },
+        "10": {
+          "polarity": "+",
+          "effect": "happiness and fortune, generous",
+          "illness": []
+        },
+        "11": {
+          "polarity": "+",
+          "effect": "steady gains, religious, honoured, affluent, fortunate, brave",
+          "illness": []
+        },
+        "12": {
+          "polarity": "-",
+          "effect": "brave but quick-tempered",
+          "illness": [],
+          "character_verdict_omitted": true
+        }
+      },
+      "Gulika": {
+        "1": {
+          "polarity": "-",
+          "effect": "eye trouble; few children",
+          "illness": [
+            "eye trouble"
+          ],
+          "character_verdict_omitted": true,
+          "not_predicted": "The verse or the translator's note adds a life-span or family-death reading; never used."
+        },
+        "2": {
+          "polarity": "-",
+          "effect": "unhappiness and shortage of money",
+          "illness": [],
+          "character_verdict_omitted": true
+        },
+        "3": {
+          "polarity": "+",
+          "effect": "good looks, a local leader, honoured by authority",
+          "illness": []
+        },
+        "4": {
+          "polarity": "-",
+          "effect": "little happiness",
+          "illness": [
+            "bile and wind disorders"
+          ],
+          "character_verdict_omitted": true
+        },
+        "5": {
+          "polarity": "-",
+          "effect": "shortage of money",
+          "illness": [],
+          "character_verdict_omitted": true,
+          "not_predicted": "The verse or the translator's note adds a life-span or family-death reading; never used."
+        },
+        "6": {
+          "polarity": "+",
+          "effect": "no rivals, strong, splendid, liked by the spouse, enthusiastic, friendly, children, courage",
+          "illness": []
+        },
+        "7": {
+          "polarity": "-",
+          "effect": "an unhappy marriage, little friendship",
+          "illness": [
+            "general weakness"
+          ],
+          "character_verdict_omitted": true
+        },
+        "8": {
+          "polarity": "-",
+          "effect": "hunger, unhappiness, shortage of money, quick temper",
+          "illness": [],
+          "character_verdict_omitted": true
+        },
+        "9": {
+          "polarity": "-",
+          "effect": "many ordeals; undertakings bear little fruit",
+          "illness": [
+            "general weakness"
+          ],
+          "character_verdict_omitted": true,
+          "not_predicted": "The verse or the translator's note adds a life-span or family-death reading; never used."
+        },
+        "10": {
+          "polarity": "+",
+          "effect": "children, happiness, devotion, meditation",
+          "illness": []
+        },
+        "11": {
+          "polarity": "+",
+          "effect": "a leader, helpful to relatives, short stature, high position",
+          "illness": [],
+          "character_verdict_omitted": true
+        },
+        "12": {
+          "polarity": "-",
+          "effect": "misfortune, sluggishness",
+          "illness": [
+            "limb trouble"
+          ],
+          "character_verdict_omitted": true
+        }
+      },
+      "Prana-pada": {
+        "1": {
+          "polarity": "-",
+          "effect": "weakness",
+          "illness": [
+            "illness (not named)",
+            "general weakness"
+          ],
+          "character_verdict_omitted": true
+        },
+        "2": {
+          "polarity": "+",
+          "effect": "abundant produce, wealth, helpers and children",
+          "illness": []
+        },
+        "3": {
+          "polarity": "-",
+          "effect": "proud, hard-hearted",
+          "illness": [],
+          "character_verdict_omitted": true
+        },
+        "4": {
+          "polarity": "+",
+          "effect": "happy, friendly, gentle, truthful",
+          "illness": []
+        },
+        "5": {
+          "polarity": "+",
+          "effect": "happy, kind, affectionate, does good",
+          "illness": []
+        },
+        "6": {
+          "polarity": "-",
+          "effect": "pressure from relatives and rivals; sharp; affluent",
+          "illness": [
+            "indigestion",
+            "illness (not named)"
+          ],
+          "character_verdict_omitted": true
+        },
+        "7": {
+          "polarity": "-",
+          "effect": "fierce appearance",
+          "illness": [],
+          "character_verdict_omitted": true
+        },
+        "8": {
+          "polarity": "-",
+          "effect": "troubles through authority, relatives, helpers and children",
+          "illness": [
+            "illness (not named)"
+          ]
+        },
+        "9": {
+          "polarity": "+",
+          "effect": "children, great wealth, fortune, charm, skill",
+          "illness": []
+        },
+        "10": {
+          "polarity": "+",
+          "effect": "brave, intelligent, skilful, an able administrator, devout",
+          "illness": []
+        },
+        "11": {
+          "polarity": "+",
+          "effect": "famous, virtuous, learned, wealthy, close to the mother",
+          "illness": []
+        },
+        "12": {
+          "polarity": "-",
+          "effect": "strained family ties",
+          "illness": [
+            "eye trouble",
+            "limb trouble"
+          ],
+          "character_verdict_omitted": true
+        }
+      }
+    },
+    "nature": "Gulika like Saturn, Kala like Rahu, Ardhaprahara like Mercury, Yamakantaka like Jupiter (translator, as Phaladeepika XXV.20).",
+    "omitted": "Character and sexual verdicts are kept in the reference-only library."
   }
 }

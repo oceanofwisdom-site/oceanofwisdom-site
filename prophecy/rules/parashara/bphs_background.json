@@ -1,0 +1,65 @@
+{
+  "title": "BPHS background, sign descriptions and special ascendants",
+  "status": "text-verified",
+  "sources": [
+    "BPHS (Santhanam) chapters 1–2, 4, 5"
+  ],
+  "chapters_1_2": {
+    "source": "BPHS 1.1–24, 2.1–13",
+    "astrology": "Jyotisha has three branches — Hora (birth charts), Ganita (calculation), Samhita (mundane); Hora is the most excellent (1.1–4). Teach it only to the peaceful, respectful, truthful and devout (1.5–8).",
+    "incarnations": {
+      "Sun": "Rama",
+      "Moon": "Krishna",
+      "Mars": "Narasimha",
+      "Mercury": "Buddha",
+      "Jupiter": "Vamana",
+      "Venus": "Parashurama",
+      "Saturn": "Kurma",
+      "Rahu": "Varaha",
+      "Ketu": "Matsya"
+    },
+    "rule_2_8": "Beings with more of the divine portion are divine; those with more of the individual portion are mortal, born from the planets and returning to them according to karma.",
+    "use": "Background for the 'About the traditions' page; no predictions."
+  },
+  "chapter_4": {
+    "source": "BPHS 4.1–30",
+    "hora": "'Hora' comes from aho-ratra (day-night) with the first and last syllables dropped (4.1–2).",
+    "kalapurusha": "Aries to Pisces: head, face, arms, heart, belly, hips, below the navel, private parts, thighs, knees, ankles, feet (4.4); from the Lagna for an individual. Malefics on a limb: scars or trouble; benefics: strength and beauty (translator).",
+    "classes": "Movable, fixed, dual in turn; odd signs male and 'cruel', even female and 'soft'; Aries trine bilious, Taurus trine windy, Gemini trine mixed, Cancer trine phlegmatic (4.5).",
+    "medical_note": "Translator: an afflicted phlegmatic sign on the 6th with a phlegmatic planet — lung trouble; windy — rheumatism, colic; bilious — jaundice, early greying.",
+    "signs": {
+      "Aries": "blood-red; large; quadruped; night-strong; courage; east; royal; hills; rajas; prishtodaya; fire; Mars",
+      "Taurus": "white; Venus; long; quadruped; night-strong; south; villages and traders; earth; prishtodaya",
+      "Gemini": "sirshodaya; a man and woman with mace and lute; west; air; biped; night-strong; villages; windy; grass-green; Mercury",
+      "Cancer": "pale red; forests; Brahmins; night-strong; many-footed; bulky; sattva; water; prishtodaya; Moon",
+      "Leo": "Sun; sattva; quadruped; royal; forests; sirshodaya; large white body; east; day-strong",
+      "Virgo": "hills; day-strong; sirshodaya; medium build; biped; south; grain and fire in hand; traders; variegated; tamas; Mercury",
+      "Libra": "sirshodaya; day-strong; black; rajas; west; land; biped; medium build; Venus",
+      "Scorpio": "slender; many-footed; holes; north; day-strong; reddish-brown; water and land; hairy; sharp; Mars",
+      "Sagittarius": "sirshodaya; Jupiter; sattva; tawny; night-strong; fire; royal; first half biped, second quadruped; even build; bow; east; land",
+      "Capricorn": "Saturn; tamas; earth; south; night-strong; prishtodaya; large; variegated; forests and land; first half quadruped, second footless in water",
+      "Aquarius": "a man holding a pot; deep brown; medium; biped; day-strong; deep water; air; sirshodaya; tamas; west; Saturn",
+      "Pisces": "two fish head to tail; night-strong; water; sattva; resolute; water-dwelling; footless; medium; north; rises both ways; Jupiter"
+    },
+    "differences_from_phaladeepika": "BPHS makes Gemini and Sagittarius sirshodaya; Phaladeepika I.8 lists Gemini as ubhayodaya and Sagittarius as prishtodaya. The library's sign table follows BPHS.",
+    "nisheka_lagna": {
+      "source": "4.25–30",
+      "rule": "Days from conception (coitus) to birth ≈ (angular distance Saturn→Gulika) + (Lagna cusp → 9th cusp, forward) + (if the Lagna lord is below the horizon) the Moon's degrees in its sign; 1° = 1 day (solar days). The conception chart then shows the experience in the womb.",
+      "not_predicted": "The text adds the parents' longevity and death from it; never used.",
+      "use": "Optional birth-time check only."
+    }
+  },
+  "chapter_5": {
+    "source": "BPHS 5.1–24",
+    "bhava_lagna": "Sun's longitude at sunrise + 1 sign per 5 ghatis (2 hours) since sunrise.",
+    "hora_lagna": "Sun at sunrise + 1 sign per 2½ ghatis (1 hour).",
+    "ghati_lagna": "Sun at sunrise + 1 sign per ghati (24 minutes), vighatis ÷ 2 as degrees (Narada).",
+    "use": "Draw bhava charts from each special Lagna; a planet in the same house in all four charts shows that house's effects strongly (5.9).",
+    "cusp_rule": "Benares edition: a planet on the cusp gives full effect; at the bhava sandhi none; within 15° after the cusp effects diminish, within 15° before they increase.",
+    "varnada": {
+      "source": "5.10–15, 21–24",
+      "rule": "Count Aries→Lagna (odd Lagna, forward) or Pisces→Lagna backward (even); likewise for the Hora Lagna; add the counts if both odd or both even, else take the difference; an odd result counted from Aries forward, an even from Pisces backward gives the varnada of the Lagna; likewise for every house. Varnada dasha: from the stronger of Lagna and Hora Lagna, years = signs from the Lagna to its varnada; sub-periods 1/12; forward or backward by odd or even."
+    },
+    "reference_only": "5.16–20 (the varnada's trines afflicted: life ends in that dasha; the 7th, 11th, 3rd, 5th, 4th, 9th from the varnada for the longevity of spouse, siblings, children, mother, father) is kept in the reference-only library."
+  }
+}
