@@ -1,7 +1,10 @@
 {
   "title": "Arab–Persian astrology core rules",
-  "texts": ["Kitab al-Tafhim li-Awa'il Sina'at al-Tanjim (Al-Biruni, 1029)", "Abu Ma'shar, on the revolutions of the years of nativities"],
-  "availability_note": "Scans of Al-Biruni and Abu Ma'shar (in Latin or English) are being searched for on Wikimedia Commons. Until checked, these rules stay 'standard'.",
+  "texts": [
+    "Kitab al-Tafhim li-Awa'il Sina'at al-Tanjim (Al-Biruni, 1029)",
+    "Abu Ma'shar, on the revolutions of the years of nativities"
+  ],
+  "availability_note": "Checked against Al-Biruni, Book of Instruction in the Elements of the Art of Astrology (Kitab al-Tafhim, 1029), tr. R. Ramsay Wright (1934). Abu Ma'shar is only available in medieval Latin editions, so his rules are taken through Al-Biruni.",
   "setup": {
     "status": "school-choice",
     "zodiac": "Tropical (as used by Al-Biruni and Abu Ma'shar)",
@@ -10,48 +13,248 @@
   },
   "planet_natures": {
     "status": "standard",
-    "benefics": {"greater":"Jupiter","lesser":"Venus"},
-    "malefics": {"greater":"Saturn","lesser":"Mars"},
-    "mixed": ["Mercury (takes on the nature of the planets it joins)", "Sun", "Moon"]
+    "benefics": {
+      "greater": "Jupiter",
+      "lesser": "Venus"
+    },
+    "malefics": {
+      "greater": "Saturn",
+      "lesser": "Mars"
+    },
+    "mixed": [
+      "Mercury (takes on the nature of the planets it joins)",
+      "Sun",
+      "Moon"
+    ]
   },
   "firdaria": {
-    "status": "school-choice",
-    "source": "Abu Ma'shar; Al-Biruni",
-    "day_birth": [["Sun",10],["Venus",8],["Mercury",13],["Moon",9],["Saturn",11],["Jupiter",12],["Mars",7],["North Node",3],["South Node",2]],
-    "night_birth": [["Moon",9],["Saturn",11],["Jupiter",12],["Mars",7],["Sun",10],["Venus",8],["Mercury",13],["North Node",3],["South Node",2]],
+    "status": "text-verified",
+    "source": "Al-Biruni, Book of Instruction in the Elements of the Art of Astrology (Kitab al-Tafhim, 1029), tr. R. Ramsay Wright (1934), §395 and the table at §436–459",
+    "day_birth": [
+      [
+        "Sun",
+        10
+      ],
+      [
+        "Venus",
+        8
+      ],
+      [
+        "Mercury",
+        13
+      ],
+      [
+        "Moon",
+        9
+      ],
+      [
+        "Saturn",
+        11
+      ],
+      [
+        "Jupiter",
+        12
+      ],
+      [
+        "Mars",
+        7
+      ],
+      [
+        "North Node",
+        3
+      ],
+      [
+        "South Node",
+        2
+      ]
+    ],
+    "night_birth": [
+      [
+        "Moon",
+        9
+      ],
+      [
+        "Saturn",
+        11
+      ],
+      [
+        "Jupiter",
+        12
+      ],
+      [
+        "Mars",
+        7
+      ],
+      [
+        "Sun",
+        10
+      ],
+      [
+        "Venus",
+        8
+      ],
+      [
+        "Mercury",
+        13
+      ],
+      [
+        "North Node",
+        3
+      ],
+      [
+        "South Node",
+        2
+      ]
+    ],
     "total_years": 75,
     "after_75": "The cycle starts again from the beginning.",
     "sub_periods": "Each planetary period divides into 7 equal sub-periods. The first belongs to the period lord, then the others follow in Chaldean order (Saturn, Jupiter, Mars, Sun, Venus, Mercury, Moon), continuing from the period lord. The node periods have no sub-periods.",
-    "options": ["Nodes at the end of the night sequence (Abu Ma'shar as usually read)", "Nodes placed after Mars in night births (a later variant)"],
     "chosen": "Nodes at the end of the night sequence",
-    "reading": "The period lord's condition in the birth chart (dignity, house, aspects from benefics or malefics) shows how that span of life goes; the sub-lord colours each part of it."
+    "reading": "The period lord's condition in the birth chart (dignity, house, aspects from benefics or malefics) shows how that span of life goes; the sub-lord colours each part of it.",
+    "biruni": "'The first period always begins with the sun in a diurnal nativity and with the moon in a nocturnal one; the second with Venus in the one case, in the other with Saturn, the remaining periods with the other planets in descending order. The years of each period are distributed equally between the seven planets, the first seventh belonging exclusively to the chronocrator of the period, the second to it in partnership with the planet next below it, and so on.' The nodes' periods have no partnership, 'whether day or night', and the whole spans 75 years.",
+    "chosen_reason": "Al-Biruni's table places the nodes at the end in both day and night births, which settles the earlier school choice."
   },
   "profections": {
-    "status": "standard",
-    "source": "Abu Ma'shar",
+    "status": "text-verified",
+    "source": "Al-Biruni, Book of Instruction in the Elements of the Art of Astrology (Kitab al-Tafhim, 1029), tr. R. Ramsay Wright (1934), §517 (the terminus, intihā') and §521 (used at each birthday)",
     "annual": "The ascendant moves forward one sign for each year of life. The sign reached is the profected ascendant for that year, and its ruler is the Lord of the Year.",
     "monthly": "Within the year, the profected sign moves forward one more sign for each month.",
-    "reading": "Matters of the house the profection reaches are emphasised that year. A well-placed Lord of the Year promises a good year; transits and the solar return involving it matter most."
+    "reading": "Matters of the house the profection reaches are emphasised that year. A well-placed Lord of the Year promises a good year; transits and the solar return involving it matter most.",
+    "biruni": "The point 'moves in the direction of the succession of signs through a whole sign in a complete solar year… if the terminus of the first year was in 10° of Cancer, that of next year would be in 10° of Leo.' At each birthday the profections, the lord of the revolutionary figure (solar return) and the firdaria are examined (§521)."
   },
   "solar_return": {
-    "status": "standard",
-    "source": "Abu Ma'shar (tahwil sini al-mawalid)",
+    "status": "text-verified",
+    "source": "Al-Biruni, Book of Instruction in the Elements of the Art of Astrology (Kitab al-Tafhim, 1029), tr. R. Ramsay Wright (1934), §521 (the lord of the revolutionary figure, sāhib al-dawr)",
     "rule": "A chart cast for the moment the Sun returns to its exact birth longitude each year. Compare it with the birth chart, especially the Lord of the Year and the planets on the angles.",
-    "location_choice": {"status":"school-choice","chosen":"Birthplace","why":"The engine doesn't ask where the visitor will be on their birthday."}
+    "location_choice": {
+      "status": "school-choice",
+      "chosen": "Birthplace",
+      "why": "The engine doesn't ask where the visitor will be on their birthday."
+    }
   },
   "lots": {
-    "status": "standard",
-    "source": "Al-Biruni, Kitab al-Tafhim (chapter on the lots)",
-    "fortune": {"day":"Ascendant + Moon − Sun","night":"Ascendant + Sun − Moon","signifies":"body, wealth and worldly fortune"},
-    "spirit": {"day":"Ascendant + Sun − Moon","night":"Ascendant + Moon − Sun","signifies":"mind, intentions, career and action"},
-    "use": "A profection or transit reaching the Lot of Fortune or its ruler highlights money; reaching the Lot of Spirit highlights career and purpose."
+    "status": "text-verified",
+    "source": "Al-Biruni, Book of Instruction in the Elements of the Art of Astrology (Kitab al-Tafhim, 1029), tr. R. Ramsay Wright (1934), §475 (the Part of Fortune, sahm al-sa'ādah), with a worked example",
+    "fortune": {
+      "day": "Ascendant + Moon − Sun",
+      "night": "Ascendant + Sun − Moon",
+      "signifies": "body, wealth and worldly fortune"
+    },
+    "spirit": {
+      "day": "Ascendant + Sun − Moon",
+      "night": "Ascendant + Moon − Sun",
+      "signifies": "mind, intentions, career and action",
+      "status": "standard"
+    },
+    "use": "A profection or transit reaching the Lot of Fortune or its ruler highlights money; reaching the Lot of Spirit highlights career and purpose.",
+    "biruni": "The Part of Fortune is as far from the ascendant, in the order of the signs, as the Moon is from the Sun; Al-Biruni's figures show the diurnal and nocturnal (reversed) forms."
   },
   "dignities": {
     "status": "standard",
-    "domiciles": {"Sun":["Leo"],"Moon":["Cancer"],"Mercury":["Gemini","Virgo"],"Venus":["Taurus","Libra"],"Mars":["Aries","Scorpio"],"Jupiter":["Sagittarius","Pisces"],"Saturn":["Capricorn","Aquarius"]},
-    "exaltations": {"Sun":["Aries",19],"Moon":["Taurus",3],"Mercury":["Virgo",15],"Venus":["Pisces",27],"Mars":["Capricorn",28],"Jupiter":["Cancer",15],"Saturn":["Libra",21]},
-    "triplicities_day_night": {"Fire":["Sun","Jupiter"],"Earth":["Venus","Moon"],"Air":["Saturn","Mercury"],"Water":["Venus","Mars"]},
+    "domiciles": {
+      "Sun": [
+        "Leo"
+      ],
+      "Moon": [
+        "Cancer"
+      ],
+      "Mercury": [
+        "Gemini",
+        "Virgo"
+      ],
+      "Venus": [
+        "Taurus",
+        "Libra"
+      ],
+      "Mars": [
+        "Aries",
+        "Scorpio"
+      ],
+      "Jupiter": [
+        "Sagittarius",
+        "Pisces"
+      ],
+      "Saturn": [
+        "Capricorn",
+        "Aquarius"
+      ]
+    },
+    "exaltations": {
+      "Sun": [
+        "Aries",
+        19
+      ],
+      "Moon": [
+        "Taurus",
+        3
+      ],
+      "Mercury": [
+        "Virgo",
+        15
+      ],
+      "Venus": [
+        "Pisces",
+        27
+      ],
+      "Mars": [
+        "Capricorn",
+        28
+      ],
+      "Jupiter": [
+        "Cancer",
+        15
+      ],
+      "Saturn": [
+        "Libra",
+        21
+      ]
+    },
+    "triplicities_day_night": {
+      "Fire": [
+        "Sun",
+        "Jupiter"
+      ],
+      "Earth": [
+        "Venus",
+        "Moon"
+      ],
+      "Air": [
+        "Saturn",
+        "Mercury"
+      ],
+      "Water": [
+        "Venus",
+        "Mars"
+      ]
+    },
     "triplicity_note": "Dorothean triplicity rulers (day, night) as used by the Arab authors; a third, participating ruler is also listed in the texts.",
-    "verification_note": "The water triplicity varies between authors; check against Al-Biruni."
+    "triplicities_day_night_participating": {
+      "status": "text-verified",
+      "source": "Al-Biruni, Book of Instruction in the Elements of the Art of Astrology (Kitab al-Tafhim, 1029), tr. R. Ramsay Wright (1934), §445",
+      "Fire": [
+        "Sun",
+        "Jupiter",
+        "Saturn"
+      ],
+      "Earth": [
+        "Venus",
+        "Moon",
+        "Mars"
+      ],
+      "Air": [
+        "Saturn",
+        "Mercury",
+        "Jupiter"
+      ],
+      "Water": [
+        "Venus",
+        "Mars",
+        "Moon"
+      ]
+    }
+  },
+  "lord_of_the_year_world": {
+    "source": "Al-Biruni, Book of Instruction in the Elements of the Art of Astrology (Kitab al-Tafhim, 1029), tr. R. Ramsay Wright (1934), §520",
+    "note": "For world years Al-Biruni describes the 'Salkhudāh' (lord of the year) and notes the Hindu rule of giving each year to the next planet in the order of the weekday lords; used only as background."
   }
 }
