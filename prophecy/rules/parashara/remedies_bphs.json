@@ -1,0 +1,88 @@
+{
+  "title": "Remedies (BPHS 83–96) and conclusion (BPHS 97)",
+  "status": "text-verified",
+  "source": "BPHS (Santhanam) chapters 83–97",
+  "show_only_if": "show_remedies tick (levels.json). Remedies are described as 'the classical text prescribes', never as a promise.",
+  "planet_worship_84": {
+    "source": "84.1–27",
+    "idols": {
+      "Sun": "copper",
+      "Moon": "rock crystal",
+      "Mars": "red sandalwood",
+      "Mercury": "gold",
+      "Jupiter": "gold",
+      "Venus": "silver",
+      "Saturn": "iron",
+      "Rahu": "glass (as translated)",
+      "Ketu": "bell-metal"
+    },
+    "alternative": "Or draw them in their colours on cloth, each in its direction.",
+    "forms": {
+      "Sun": "two arms, seated on a lotus, a lotus in hand, red, in a seven-horse chariot",
+      "Moon": "white, white robes, mace and boon-giving hand, ten-horse chariot",
+      "Mars": "red garland and robes, four arms with spear, trident, mace and boon",
+      "Mercury": "yellow garland and robes, four arms with sword, shield, mace and boon",
+      "Jupiter": "yellow, four arms with staff, rosary, water-pot and boon",
+      "Venus": "fair, the same four emblems",
+      "Saturn": "sapphire lustre, four arms with trident, bow, arrow and boon",
+      "Rahu": "fierce face, four arms with sword, shield, trident and boon, blue, on a lion",
+      "Ketu": "smoky, two arms with mace and boon, on a donkey"
+    },
+    "offerings": "84.15–16: flowers and cloth of the planet's colour, sandal, lamp, incense, its metal and grain, given to Brahmins.",
+    "homa_woods": {
+      "Sun": "arka",
+      "Moon": "palasha",
+      "Mars": "khadira",
+      "Mercury": "apamarga",
+      "Jupiter": "peepal",
+      "Venus": "udumbara",
+      "Saturn": "shami",
+      "Rahu": "durva",
+      "Ketu": "kusha"
+    },
+    "homa_count": "108 or 28 offerings with honey, ghee, curd or milk.",
+    "food": {
+      "Sun": "rice with jaggery",
+      "Moon": "rice in milk",
+      "Mars": "havishya",
+      "Mercury": "rice with milk",
+      "Jupiter": "curd rice",
+      "Venus": "rice with ghee",
+      "Saturn": "rice with sesame",
+      "Rahu": "rice with meat (as printed)",
+      "Ketu": "rice with mixed grains"
+    },
+    "gifts": "84.25: gifts per planet, ending with iron weapons for Rahu and a goat for Ketu (the rest of the list is lost in the scan).",
+    "rule": "84.26–27: worship the planet causing trouble at the time; Brahma's boon to the planets was 'do good to those who worship you'."
+  },
+  "curses_83": {
+    "source": "83.1–111",
+    "summary": "Combinations naming a curse (serpent, father, mother, brother, maternal uncle, Brahmin, wife, or neglected ancestral rites, or simply planetary affliction) behind the lack of a son, each with remedies: a gold Naga idol with gifts of a cow, land, sesame and gold (serpent); shraddha at Gaya, feeding Brahmins, kanyadana, a cow (father); a sea bath at Rameswaram, a lakh of Gayatri, gifts for the malefics, circling a peepal 1008 times (mother); and so on; for planetary causes, the planets' worship, japa, yantras and medicine; hearing the Harivamsha.",
+    "engine": "The combinations themselves are moral verdicts about past lives and are kept in the reference-only library; the children files already give the planetary indications without the curse narrative."
+  },
+  "inauspicious_births_85_96": {
+    "source": "85–96",
+    "circumstances": "Birth on amavasya; on krishna chaturdashi; in Bhadra karana; in the birth stars of a sibling or parent; at a solar ingress; at pata or vyatipata; at eclipses; at the three gandantas; in yamaghanta, tithi-kshaya or dagdha yoga; a daughter after three sons or the reverse; unusual deliveries.",
+    "reportable_effects": {
+      "level": "candid",
+      "rules": [
+        "86: birth on amavasya — financial struggle (the text: 'always poor').",
+        "90: birth at a solar ingress (named by weekday: Ghora, Dhvankshi, Mahodari, Manda, Mandakini, Mishra, Rakshasi) — early hardship that remedies turn round.",
+        "91: birth at an eclipse — ailments, distress, money trouble."
+      ]
+    },
+    "gandanta_definitions": {
+      "source": "92.1–5",
+      "tithi": "the last 2 ghatis of purna tithis (5, 10, 15) and the first 2 of nanda tithis (1, 6, 11)",
+      "nakshatra": "the last 2 ghatis of Revati, Ashlesha and Jyeshtha and the first 2 of Ashwini, Magha and Moola",
+      "lagna": "the last ½ ghati of Pisces, Cancer, Scorpio and the first ½ of Aries, Leo, Sagittarius",
+      "abhukta_moola": "the last 6 ghatis of Jyeshtha and the first 8 of Moola, the most sensitive"
+    },
+    "remedies": "Kalasha worship, homa to the nine planets, gifts of gold, cows, sesame and food, sprinkling the child and parents (86–96); for gandantas: a bullock, a cow, or gold, and the father sees the child after the rites (92); for abhukta-moola: worship of the star's deity (Nirriti for Moola, Indra for Jyeshtha) (93–94); one cow can replace elaborate rites (94.7–9).",
+    "reference_only": "The deaths of parents, siblings and in-laws attributed to these births (87, 89, 92, 93, 94.10–13), abandoning the child (93) or the mother (96), are kept in the reference-only library and never reported."
+  },
+  "conclusion_97": {
+    "source": "97.1–25",
+    "rule": "Teach this science only to the gentle, devoted, truthful and capable; only one who knows time and planetary positions can understand it, and only the knowledgeable and truthful can predict well; reading it brings strength and wealth."
+  }
+}

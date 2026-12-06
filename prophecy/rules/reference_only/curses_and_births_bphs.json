@@ -1,0 +1,25 @@
+{
+  "report_use": "never",
+  "why": "Moral verdicts about past lives and deaths of relatives are never stated (levels.json).",
+  "title": "Curses, inauspicious births and their death readings (BPHS 83, 85–96)",
+  "status": "text-verified",
+  "source": "BPHS (Santhanam)",
+  "curses_83": [
+    "83.7–8 Jupiter, the Lagna lord and the 5th lord all weak; or strong Sun, Mars, Rahu, Saturn in the 5th with Jupiter and the 5th lord weak: no son.",
+    "83.9–16 Serpent's curse: Rahu in the 5th aspected by Mars; 5th lord with Rahu and the Moon in the 5th; Jupiter with Rahu, weak 5th lord, Lagna lord with Mars; Jupiter with Mars, Rahu in the Lagna, 5th lord in a dusthana; Mercury as 5th lord in a Mars navamsa with Mars, Rahu and Gulika in the Lagna; Aries or Scorpio 5th with its lord joined (to Rahu); Sun, Saturn, Mars, Rahu, Mercury, Jupiter in the 5th with weak 5th and Lagna lords; Lagna lord or Jupiter with Rahu and the 5th lord with Mars.",
+    "83.20–30 Father's curse in a past life: eleven combinations (debilitated Sun in a Saturn navamsa hemmed in the 5th; the Sun as 5th lord in a trine hemmed and aspected by malefics; etc.).",
+    "83.34–50 Mother's curse: thirteen combinations (debilitated Moon as 5th lord hemmed with malefics in the 4th and 5th; etc.).",
+    "83.51–61 Brother's curse; 83.65–68 maternal uncle's; 83.71–78 a Brahmin's (insulting a Brahmin when proud of power); 83.82–92 the wife's; 83.95–105 neglect of parents' last rites (the departed becomes an evil spirit) — each with its combinations.",
+    "Translator: 'childlessness' here means no male issue, who performs the parents' last rites."
+  ],
+  "births": [
+    "87.1–3 Krishna chaturdashi in six parts: 1 auspicious; 2 the father's death; 3 the mother's; 4 the maternal uncle's; 5 the whole family; 6 loss of wealth or the native's death.",
+    "89.1–7 Birth in the star of a sibling or parent: their death or death-like suffering.",
+    "91 Eclipse births: danger of death.",
+    "92.1 Gandanta births, journeys and functions: risk of death.",
+    "93.1–2 Abhukta-moola: the child abandoned or the father not seeing its face for 8 years.",
+    "94.10–13 A girl born in Jyeshtha 'destroys' her husband's elder brother; in Vishakha 4: his younger brother; Ashlesha 2–4: the mother-in-law; Moola 1–3: the father-in-law — a cow given at the marriage removes it.",
+    "95 A daughter after three sons or a son after three daughters: ominous for both families.",
+    "96 Unusual deliveries (early or late by months, without limbs, animal-shaped): ominous; the text advises abandoning such women or animals; pregnancy at 15–16 inauspicious; a cow calving with the Sun in Leo or a buffalo with the Sun in Capricorn: disastrous for the owner."
+  ]
+}
