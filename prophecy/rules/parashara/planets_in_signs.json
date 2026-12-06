@@ -1,0 +1,78 @@
+{
+  "title": "Planets in the signs",
+  "status": "text-verified",
+  "source": "Brihat Jataka (Iyer 1885) chapter XVIII, slokas 1–20 (Moon: moon_nakshatra_sign.json)",
+  "use": "'Your nature'; strength rule of XVII.13 applies (full effect only when the planet and its sign lord are strong).",
+  "planets": {
+    "Sun": {
+      "Aries": "wide fame, able, fond of travel, modest means",
+      "Taurus": "trade in cloth and perfumes",
+      "Gemini": "learned in grammar and astrology, wealthy",
+      "Cancer": "independent; works for others; tiring journeys",
+      "Leo": "powerful; fond of forests, hills and pastures",
+      "Virgo": "skilled in writing, painting, literature and mathematics; refined build",
+      "Libra": "fond of travel; chemistry",
+      "Scorpio": "fierce, impulsive; learned in arms; earns through dangerous trades",
+      "Sagittarius": "respected by the wise, rich, independent, learned in medicine and sculpture",
+      "Capricorn": "modest means",
+      "Aquarius": "modest means",
+      "Pisces": "rich through water produce, respected by women, a birthmark on the matching limb"
+    },
+    "Mars": {
+      "Aries, Scorpio": "respected by authority, fond of travel, a commander or trader, rich, marks of wounds, enjoys the senses",
+      "Taurus, Libra": "well groomed, versed in games of skill; timid; rough-skinned",
+      "Gemini, Virgo": "bright appearance, children, helpful, skilled in music and contest, fearless",
+      "Cancer": "rich through sea journeys; a limb that needs care",
+      "Leo": "bears hardship patiently, fearless, fond of forests; few children; little money",
+      "Sagittarius, Pisces": "many rivals, an adviser to authority, wide fame, fearless; few children",
+      "Capricorn": "very rich, many children, high position",
+      "Aquarius": "grief, little money, fond of travel, independent"
+    },
+    "Mercury": {
+      "Taurus, Libra": "a teacher or preacher, many children, always earning, generous, respects teachers",
+      "Gemini": "talkative, learned in sciences, music, dance and painting; sweet speech; comfortable",
+      "Cancer": "earns through water-related work",
+      "Leo": "little comfort or wealth; travels",
+      "Virgo": "generous, learned, virtuous, comfortable, patient, (intelligent)",
+      "Capricorn, Aquarius": "works for others, a sculptor; little money; debts",
+      "Sagittarius": "respected by authority, learned in sciences and law",
+      "Pisces": "good at friendship, reads others' views, skilled in crafts",
+      "Aries, Scorpio": "(verdicts only — omitted)"
+    },
+    "Jupiter": {
+      "Aries, Scorpio": "a commander, very rich, several children, generous, good helpers, patient, bright, happy in marriage",
+      "Taurus, Libra": "healthy, comfortable, rich, friends and children, generous",
+      "Gemini, Virgo": "many clothes, houses, helpers, children and friends; an adviser; comfortable",
+      "Cancer": "gems, children, wealth, influence, intelligence",
+      "Leo": "as Cancer, and a commander",
+      "Sagittarius, Pisces": "governs a region, an adviser or commander, or very rich",
+      "Aquarius": "as Cancer (the commentator reads 'as the Sun' in some copies)",
+      "Capricorn": "little wealth, grief"
+    },
+    "Venus": {
+      "Taurus, Libra": "wealth by own effort, favoured by authority, important among relatives, famous, fearless",
+      "Gemini": "works for authority, rich, musical",
+      "Virgo": "(lost in the scan)",
+      "Capricorn, Aquarius": "liked by all",
+      "Cancer": "(verdicts; two marriages, timid)",
+      "Leo": "money through women; an excellent spouse; few children",
+      "Sagittarius": "excellent qualities, rich",
+      "Pisces": "learned, in authority, rich, respected by authority, liked by all",
+      "Aries, Scorpio": "(verdicts only — omitted)"
+    },
+    "Saturn": {
+      "Aries": "fond of travel; separated from friends",
+      "Scorpio": "careless at work (the text adds imprisonment and blows — Explicit only)",
+      "Gemini, Virgo": "grief, little money, few children",
+      "Taurus": "modest means",
+      "Libra": "a leader in town, army or village; rich",
+      "Cancer": "little money, poor teeth, separated from the mother; few children",
+      "Leo": "grief; few children",
+      "Sagittarius, Pisces": "a trusted official, good children and spouse, wealthy, a leading man of town, army or village",
+      "Capricorn, Aquarius": "head of a town, village or army; lasting wealth and authority; weak eyes"
+    }
+  },
+  "lagna_and_houses": "XVIII.20: the sign effects given for the Moon apply also to the rising sign; strong houses with strong lords give their matters (a strong Lagna and lord — strong physique; a strong 2nd and lord — wealth).",
+  "omitted": "Character, sexual and caste verdicts (e.g. Sun in Taurus, Cancer, Libra, Capricorn, Aquarius; Mars in Aries, Taurus, Aquarius; Mercury in Aries, Scorpio, Gemini, Leo; Venus in Aries, Scorpio, Capricorn, Aquarius, Cancer; Saturn in Aries, Gemini, Taurus, Leo, Capricorn), and the commentator's extracts from Satyacharya on rising signs (which include manner of death), are kept in the reference-only library.",
+  "not_predicted": "Saturn in Sagittarius or Pisces: 'an excellent death' — never stated."
+}
