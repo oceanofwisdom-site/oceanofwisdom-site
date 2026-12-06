@@ -95,7 +95,8 @@
     "nature": {
       "tags": [
         "character",
-        "general"
+        "general",
+        "nature"
       ],
       "rule": "Describes the person (shown in 'Your nature'); never produces a timed event."
     }

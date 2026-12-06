@@ -1,0 +1,649 @@
+{
+  "title": "Detailed house effects",
+  "source": "BPHS (Santhanam) chapters 12–23",
+  "status": "text-verified",
+  "rules": [
+    {
+      "source": "BPHS 12.1",
+      "condition": "Lagna lord with a malefic, or in the 6th, 8th or 12th",
+      "effect": "less physical well-being",
+      "area": "health",
+      "polarity": "-",
+      "level": "candid"
+    },
+    {
+      "source": "BPHS 12.1",
+      "condition": "Lagna lord in a kendra or trikona",
+      "effect": "bodily comfort at all times",
+      "area": "health",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 12.1",
+      "condition": "Lagna lord debilitated, combust or in an enemy's sign (cured if a benefic is in a kendra or trikona)",
+      "effect": "illness",
+      "area": "health",
+      "polarity": "-",
+      "level": "explicit"
+    },
+    {
+      "source": "BPHS 12.3",
+      "condition": "Lagna or the Moon joined or aspected by a malefic with no benefic aspect",
+      "effect": "weaker health",
+      "area": "health",
+      "polarity": "-",
+      "level": "candid"
+    },
+    {
+      "source": "BPHS 12.4",
+      "condition": "A benefic in, or aspecting, the lagna",
+      "effect": "a pleasing appearance and bodily well-being",
+      "area": "nature",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 12.5",
+      "condition": "Lagna lord, Mercury, Jupiter or Venus in a kendra or trikona",
+      "effect": "wealth, intelligence and favour of those in power",
+      "area": "money",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 12.5",
+      "condition": "Lagna lord in a movable sign aspected by a benefic",
+      "effect": "fame, wealth and comforts",
+      "area": "reputation",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 12.11",
+      "condition": "—",
+      "effect": "Judge the 1st-house matters from the Moon as well as from the lagna.",
+      "area": "nature",
+      "polarity": "0",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 12.12–15",
+      "condition": "Decanate rising and malefics/benefics in the houses",
+      "effect": "maps houses to body parts (scars where malefics fall, marks where benefics fall)",
+      "area": "health",
+      "polarity": "0",
+      "level": "explicit"
+    },
+    {
+      "source": "BPHS 13.1",
+      "condition": "2nd lord in the 2nd, a kendra or trikona; a benefic in the 2nd",
+      "effect": "wealth grows",
+      "area": "money",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 13.1",
+      "condition": "2nd lord in the 6th, 8th or 12th; a malefic in the 2nd",
+      "effect": "finances decline",
+      "area": "money",
+      "polarity": "-",
+      "level": "candid"
+    },
+    {
+      "source": "BPHS 13.3",
+      "condition": "Jupiter in the 2nd as its lord, or with Mars",
+      "effect": "wealth",
+      "area": "money",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 13.4",
+      "condition": "2nd and 11th lords exchanged, or joined in a kendra or trikona",
+      "effect": "acquisition of wealth",
+      "area": "money",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 13.5",
+      "condition": "2nd lord in a kendra and 11th lord in a trine from it, or aspected or joined by Jupiter and Venus",
+      "effect": "wealth",
+      "area": "money",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 13.6",
+      "condition": "2nd and 11th lords in evil houses and a malefic in the 2nd; or both combust or with malefics",
+      "effect": "serious financial hardship",
+      "area": "money",
+      "polarity": "-",
+      "level": "candid"
+    },
+    {
+      "source": "BPHS 13.8",
+      "condition": "2nd and 11th lords in the 6th, 8th or 12th, Mars in the 11th and Rahu in the 2nd",
+      "effect": "losses through penalties from authorities",
+      "area": "money",
+      "polarity": "-",
+      "level": "candid"
+    },
+    {
+      "source": "BPHS 13.9",
+      "condition": "Jupiter in the 11th, Venus in the 2nd, a benefic in the 12th and the 2nd lord with a benefic",
+      "effect": "spending on religious and charitable causes",
+      "area": "money",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 13.10",
+      "condition": "2nd lord in its own sign or exalted",
+      "effect": "cares for family, helps others, fame",
+      "area": "reputation",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 13.11",
+      "condition": "2nd lord with a benefic in a good division",
+      "effect": "effortless family wealth",
+      "area": "money",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 13.12",
+      "condition": "2nd lord strong / in the 6th, 8th or 12th",
+      "effect": "beautiful eyes / eye trouble",
+      "area": "health",
+      "polarity": "0",
+      "level": "explicit"
+    },
+    {
+      "source": "BPHS 14.1–2",
+      "condition": "3rd house joined or aspected by a benefic; or the 3rd lord with Mars aspecting or in the 3rd",
+      "effect": "siblings and courage",
+      "area": "family_and_children",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 15.2",
+      "condition": "4th occupied by its lord or the lagna lord, aspected by a benefic",
+      "effect": "full comfort in housing",
+      "area": "home_and_property",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 15.3",
+      "condition": "4th lord in its own sign, own navamsa or exaltation (text reads '5th lord'; translator's note)",
+      "effect": "land, vehicles and a home",
+      "area": "home_and_property",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 15.4",
+      "condition": "10th lord with the 4th lord in a kendra or trikona",
+      "effect": "beautiful houses",
+      "area": "home_and_property",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 15.5",
+      "condition": "Mercury in the lagna and the 4th lord a benefic aspected by another benefic",
+      "effect": "honoured by relatives",
+      "area": "family_and_children",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 15.7",
+      "condition": "4th lord and Venus in kendras with Mercury exalted",
+      "effect": "a happy mother",
+      "area": "family_and_children",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 16.1",
+      "condition": "Lagna and 5th lords in own signs, kendras or trikonas",
+      "effect": "full happiness through children",
+      "area": "family_and_children",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 16.1, 16.8",
+      "condition": "5th lord in the 6th, 8th or 12th, in an enemy's sign, debilitated, combust or with malefics",
+      "effect": "difficulty or delay in having children",
+      "area": "family_and_children",
+      "polarity": "-",
+      "level": "candid"
+    },
+    {
+      "source": "BPHS 16.12",
+      "condition": "5th lord strong and the 5th aspected by strong Mercury, Jupiter and Venus",
+      "effect": "many children",
+      "area": "family_and_children",
+      "polarity": "+",
+      "level": "candid"
+    },
+    {
+      "source": "BPHS 16.13",
+      "condition": "5th lord with the Moon or in her decanate",
+      "effect": "daughters",
+      "area": "family_and_children",
+      "polarity": "0",
+      "level": "candid"
+    },
+    {
+      "source": "BPHS 16.16",
+      "condition": "5th lord exalted or in the 2nd, 5th or 9th, or joined or aspected by Jupiter",
+      "effect": "children will come",
+      "area": "family_and_children",
+      "polarity": "+",
+      "level": "candid"
+    },
+    {
+      "source": "BPHS 16.18–20",
+      "condition": "Jupiter in the 5th with its lord joined to Venus; the 5th lord in a kendra with Jupiter; Jupiter in the 9th with Venus in the 9th from it and the lagna lord",
+      "effect": "a child around age 32–33; 30 or 36; 40 respectively",
+      "area": "family_and_children",
+      "polarity": "+",
+      "level": "candid"
+    },
+    {
+      "source": "BPHS 17.2–3",
+      "condition": "6th lord in the 6th, lagna or 8th; relatives' karakas joined to the 6th lord",
+      "effect": "scars or ulcers on the body part of the 6th sign; similar for that relative",
+      "area": "health",
+      "polarity": "-",
+      "level": "explicit"
+    },
+    {
+      "source": "BPHS 17.6–19",
+      "condition": "Various combinations of the lagna lord, 6th lord, Mars, Mercury, Saturn and Rahu",
+      "effect": "named illnesses (face, skin, fevers) and the ages at which the text times them",
+      "area": "health",
+      "polarity": "-",
+      "level": "explicit"
+    },
+    {
+      "source": "BPHS 17.26",
+      "condition": "6th and 11th lords exchanged",
+      "effect": "loss of money through rivals in the 31st year",
+      "area": "money",
+      "polarity": "-",
+      "level": "candid"
+    },
+    {
+      "source": "BPHS 17.27",
+      "condition": "5th lord in the 6th, 6th lord with Jupiter and the 12th lord in the lagna",
+      "effect": "friction with one's children",
+      "area": "family_and_children",
+      "polarity": "-",
+      "level": "candid"
+    },
+    {
+      "source": "BPHS 18.1",
+      "condition": "7th lord in its own sign or exaltation",
+      "effect": "full happiness in marriage",
+      "area": "relationships",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 18.2",
+      "condition": "7th lord in the 6th, 8th or 12th (not in own sign or exaltation)",
+      "effect": "spouse's health a concern",
+      "area": "relationships",
+      "polarity": "-",
+      "level": "candid"
+    },
+    {
+      "source": "BPHS 18.4",
+      "condition": "7th lord strong and joined or aspected by a benefic",
+      "effect": "wealth, honour, happiness and fortune",
+      "area": "relationships",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 18.4, 18.19",
+      "condition": "7th lord debilitated, combust or in an enemy's sign; other combinations in 18.19",
+      "effect": "spouse's health a concern; possibly more than one marriage",
+      "area": "relationships",
+      "polarity": "-",
+      "level": "candid"
+    },
+    {
+      "source": "BPHS 18.14",
+      "condition": "7th lord exalted and the 7th occupied by a strong lagna lord and a benefic",
+      "effect": "a virtuous spouse and a growing family",
+      "area": "relationships",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 18.16",
+      "condition": "7th house or lord with a malefic, especially if weak",
+      "effect": "troubles for the spouse",
+      "area": "relationships",
+      "polarity": "-",
+      "level": "candid"
+    },
+    {
+      "source": "BPHS 18.18",
+      "condition": "Moon in the 7th, 7th lord in the 12th and Venus weak",
+      "effect": "less marital happiness",
+      "area": "relationships",
+      "polarity": "-",
+      "level": "candid"
+    },
+    {
+      "source": "BPHS 18.30–34",
+      "condition": "Combinations given in the verses",
+      "effect": "marriage around ages 22/27, 23/26, 25/33, 31/33 or 27/30",
+      "area": "relationships",
+      "polarity": "0",
+      "level": "candid"
+    },
+    {
+      "source": "BPHS 20.1",
+      "condition": "9th lord strong in the 9th; or Jupiter in the 9th, its lord in a kendra and the lagna lord strong",
+      "effect": "fortunate; very fortunate",
+      "area": "money",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 20.3",
+      "condition": "9th lord strong, Venus in the 9th and Jupiter in a kendra",
+      "effect": "a fortunate father",
+      "area": "family_and_children",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 20.4",
+      "condition": "9th lord debilitated and Mars in the 2nd or 4th from the 9th",
+      "effect": "father of modest means",
+      "area": "family_and_children",
+      "polarity": "-",
+      "level": "candid"
+    },
+    {
+      "source": "BPHS 20.7",
+      "condition": "9th lord in the 10th, aspected by a benefic",
+      "effect": "a wealthy and respected father",
+      "area": "family_and_children",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 20.8",
+      "condition": "Sun deeply exalted and the 9th lord in the 11th; or Sun in a trine and the 9th lord in the 7th with Jupiter",
+      "effect": "virtuous and devoted to father",
+      "area": "family_and_children",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 20.10",
+      "condition": "9th lord in the 2nd and 2nd lord in the 9th",
+      "effect": "fortune, vehicles and fame after the 32nd year",
+      "area": "money",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 20.11",
+      "condition": "Lagna lord in the 9th with the 6th lord",
+      "effect": "friction with father",
+      "area": "family_and_children",
+      "polarity": "-",
+      "level": "candid"
+    },
+    {
+      "source": "BPHS 20.12, 20.31",
+      "condition": "10th and 3rd lords weak with the 9th lord debilitated or combust; Saturn and the Moon in the 9th with the lagna lord debilitated",
+      "effect": "severe hardship",
+      "area": "money",
+      "polarity": "-",
+      "level": "candid"
+    },
+    {
+      "source": "BPHS 20.26",
+      "condition": "Venus deeply exalted with the 9th lord and Saturn in the 3rd",
+      "effect": "abundant fortune",
+      "area": "money",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 20.27",
+      "condition": "Jupiter in the 9th with its lord in a kendra / Mercury deeply exalted with the 9th lord in the 9th",
+      "effect": "abundant fortune after the 20th / 36th year",
+      "area": "money",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 20.29",
+      "condition": "Lagna and 9th lords exchanged with Jupiter in the 7th",
+      "effect": "gains of wealth and vehicles",
+      "area": "money",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 20.30",
+      "condition": "Rahu in the 5th, its dispositor in the 8th and the 9th lord debilitated",
+      "effect": "little fortune",
+      "area": "money",
+      "polarity": "-",
+      "level": "candid"
+    },
+    {
+      "source": "BPHS 21.2",
+      "condition": "10th lord strong, exalted or in own sign or navamsa",
+      "effect": "fame, good deeds and happiness from father",
+      "area": "career",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 21.3",
+      "condition": "10th lord weak",
+      "effect": "obstacles at work",
+      "area": "career",
+      "polarity": "-",
+      "level": "candid"
+    },
+    {
+      "source": "BPHS 21.4",
+      "condition": "10th lord with a benefic or in a good house / the opposite",
+      "effect": "gains through authorities and business / the opposite",
+      "area": "career",
+      "polarity": "0",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 21.8",
+      "condition": "10th lord exalted with Jupiter and the 9th lord in the 10th; or the 11th lord in the 10th and 10th lord in the lagna; or 10th and 11th lords together in a kendra",
+      "effect": "honour, wealth and courage; a happy life",
+      "area": "career",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 21.11",
+      "condition": "Rahu, Sun, Saturn and Mars in the 11th",
+      "effect": "interruption of work",
+      "area": "career",
+      "polarity": "-",
+      "level": "candid"
+    },
+    {
+      "source": "BPHS 21.12",
+      "condition": "Jupiter in Pisces with Venus, the lagna lord strong and the Moon exalted",
+      "effect": "learned and wealthy",
+      "area": "learning",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 21.13",
+      "condition": "10th lord in the 11th, 11th lord in the lagna and Venus in the 10th",
+      "effect": "precious stones (luxury)",
+      "area": "money",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 21.14–15",
+      "condition": "10th lord exalted in a kendra or trikona with or aspected by Jupiter; or with the lagna lord in the lagna and the Moon in a kendra or trikona",
+      "effect": "worthy deeds",
+      "area": "career",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 21.18",
+      "condition": "10th lord debilitated with malefics in the 10th and 7th",
+      "effect": "obstacles to one's work",
+      "area": "career",
+      "polarity": "-",
+      "level": "candid"
+    },
+    {
+      "source": "BPHS 21.19",
+      "condition": "Moon in the 10th with the 10th lord in a trine from it and the lagna lord in a kendra; or the 11th lord in the 10th with a strong 10th lord aspected by Jupiter",
+      "effect": "fame",
+      "area": "reputation",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 22.2",
+      "condition": "11th lord in the 11th, a kendra or trikona, or exalted (even if combust)",
+      "effect": "many gains",
+      "area": "money",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 22.3",
+      "condition": "11th lord in the 2nd with the 2nd lord in a kendra with Jupiter",
+      "effect": "great gains",
+      "area": "money",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 22.4–8",
+      "condition": "Combinations given in the verses",
+      "effect": "large gains in the 36th, 40th or 33rd year",
+      "area": "money",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 22.7",
+      "condition": "Jupiter, Mercury and the Moon in the 9th",
+      "effect": "wealth, grain, fortune and jewels",
+      "area": "money",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 22.9–10",
+      "condition": "11th and 2nd lords exchanged / 11th and 3rd lords exchanged",
+      "effect": "fortune after marriage / wealth through siblings",
+      "area": "money",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 22.11",
+      "condition": "11th lord debilitated, combust or in the 6th, 8th or 12th with a malefic",
+      "effect": "few gains despite effort",
+      "area": "money",
+      "polarity": "-",
+      "level": "candid"
+    },
+    {
+      "source": "BPHS 23.1",
+      "condition": "12th lord with a benefic, in its own sign or exalted, or a benefic in the 12th",
+      "effect": "spending on good causes; comforts",
+      "area": "money",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 23.5",
+      "condition": "12th lord in the 6th or 8th, or in a hostile or debilitated navamsa",
+      "effect": "troubled by expenses; less happiness",
+      "area": "money",
+      "polarity": "-",
+      "level": "candid"
+    },
+    {
+      "source": "BPHS 23.8",
+      "condition": "—",
+      "effect": "Planets above the horizon give visible results; below the horizon, hidden results.",
+      "area": "nature",
+      "polarity": "0",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 23.10",
+      "condition": "A benefic in the 12th with its lord exalted or with a benefic",
+      "effect": "spiritual liberation",
+      "area": "spirituality",
+      "polarity": "+",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 23.11–12",
+      "condition": "12th house and lord with or aspected by malefics / benefics",
+      "effect": "much travel to distant lands / travel within one's own country",
+      "area": "travel",
+      "polarity": "0",
+      "level": "reserved"
+    },
+    {
+      "source": "BPHS 23.14",
+      "condition": "Lagna and 12th lords exchanged, with Venus",
+      "effect": "spending on religious causes",
+      "area": "spirituality",
+      "polarity": "+",
+      "level": "reserved"
+    }
+  ],
+  "not_predicted": [
+    "19 (all): life span",
+    "14.3, 14.7, 14.14: death of siblings",
+    "16.4, 16.21–23: loss of children and their ages",
+    "18.3, 18.17, 18.35–42: death of spouse and its timing",
+    "20.5, 20.13 onward: father's life span and death",
+    "17.20–28: dangers and accidents dated by age in childhood (only adult ages could ever apply; not used)"
+  ],
+  "not_used_any_level": [
+    "16.14–15: verses questioning the visitor's parentage (defamatory to the parents)",
+    "18.7–9: descriptions of the partner's body and sexual habits",
+    "18.3: libido judgements",
+    "18.22–29: marriage ages from 5 to 19 (child marriage); only ages 22 and over are used",
+    "23.9: 'will go to hell'",
+    "21.5–7, 21.16–17, 23.13: moral verdicts ('bad deeds', 'sinful earnings')",
+    "15.8–14 and 16.24 onward: livestock, vehicles in childhood, numbers of sons (not meaningful today)",
+    "12.8–10: circumstances of birth"
+  ]
+}
