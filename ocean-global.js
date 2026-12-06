@@ -1,5 +1,7 @@
 /* Ocean of Wisdom — starfield, sticky header with 3 distinct icon controls, cinematic hero */
 (()=>{'use strict';
+/* Clear a language choice left by retired per-page translation buttons. */
+try{localStorage.removeItem('oow-language')}catch(e){}
 if(document.getElementById('oow-global-brand'))return;
 
 /* =======================================================================
