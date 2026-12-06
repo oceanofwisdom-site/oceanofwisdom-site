@@ -66,8 +66,8 @@
     }
   },
   "rashi_drishti": {
-    "status": "standard",
-    "source": "Jaimini Sutras, chapter 1",
+    "status": "text-verified",
+    "source": "BPHS (Santhanam) chapter 8, slokas 1–3; Jaimini Sutras as summarised by Murthy",
     "rule": "Signs aspect signs, and planets aspect through the sign they occupy. Movable signs aspect all fixed signs except the one next to them. Fixed signs aspect all movable signs except the one next to them. Dual signs aspect the other three dual signs.",
     "movable": [
       "Aries",
@@ -89,13 +89,13 @@
     ]
   },
   "arudha": {
-    "status": "standard",
-    "source": "Jaimini Sutras; BPHS, chapter on arudha padas",
+    "status": "text-verified",
+    "source": "BPHS (Santhanam) chapter 29, slokas 1–7",
     "rule": "Count from a house to its lord; count the same number of signs again from the lord. The sign reached is that house's arudha (pada).",
-    "exception": "If the arudha falls in the house itself or the 7th from it, take the 10th sign from that point instead.",
+    "exception": "If the count lands on the house itself (lord in its own house), take the 10th sign from it; if it lands on the 7th from the house (lord in the 7th), take the 4th sign from the original house. A lord in the 4th from its house gives that 4th sign itself (BPHS 29.4–5).",
     "arudha_lagna": "The arudha of the 1st house: how the world sees the person; their image and status.",
     "upapada": "The arudha of the 12th house: used for marriage and partnership.",
-    "dual_lords": "For Scorpio and Aquarius, use the stronger of the two lords (Mars or Ketu; Saturn or Rahu)."
+    "dual_lords": "For a sign with two lords (Scorpio: Mars and Ketu; Aquarius: Saturn and Rahu), use the stronger (BPHS 29.6–7)."
   },
   "karakamsa": {
     "status": "standard",
@@ -103,22 +103,38 @@
     "rule": "The navamsa sign of the Atmakaraka. Planets in and aspecting this sign (and the 12th from it, for spirituality) describe the person's deeper calling and inclinations."
   },
   "chara_dasha": {
-    "status": "school-choice",
-    "source": "K.N. Rao, Predicting Through Jaimini's Chara Dasha",
-    "options": [
-      "K.N. Rao",
-      "Iranganti Rangacharya",
-      "Sanjay Rath",
-      "other traditional commentaries"
-    ],
-    "chosen": "K.N. Rao",
-    "first_sign": "The dasha sequence starts from the lagna sign.",
-    "direction": "If the 9th sign from the lagna is one of Aries, Taurus, Gemini, Libra, Scorpio or Sagittarius, the dashas run forward through the zodiac; if it is one of Cancer, Leo, Virgo, Capricorn, Aquarius or Pisces, they run backward.",
-    "length": "For each dasha sign, count from that sign to the sign its lord occupies (forward if the dasha sign is Aries, Taurus, Gemini, Libra, Scorpio or Sagittarius; backward otherwise), and subtract 1. The result is the number of years; 0 counts as 12.",
-    "adjustments": "Add 1 year if the lord is exalted; subtract 1 if it is debilitated.",
-    "dual_lords": "For Scorpio and Aquarius, use the stronger lord according to the Jaimini strength rules.",
-    "sub_periods": "Each sign dasha divides into 12 equal sub-periods, following the same direction from the dasha sign.",
-    "verification_note": "The direction and counting rules must be checked against K.N. Rao's book; schools differ here more than anywhere else in Jaimini."
+    "status": "text-verified",
+    "source": "BPHS (Santhanam) chapter 46, slokas 155–167; G.V. Prabhakara Murthy, Introduction to Jaimini Astrology (chara dasa, Parasara method)",
+    "chosen": "Parashara method as given in BPHS 46 and set out by Murthy (the same rules K.N. Rao's book teaches)",
+    "first_sign": "The dashas always start from the lagna.",
+    "direction": "If the 9th sign from the lagna is oja, the dashas run forward through the zodiac; if yugma, backward (BPHS 46.167).",
+    "length": "Years = the number of signs from the dasha sign to the sign of its lord, not counting the dasha sign itself (e.g. Aries with Mars in Gemini: 3 − 1 = 2 years). Count forward for oja signs and backward for yugma signs (BPHS 46.155–156; Murthy).",
+    "adjustments": "Lord in its own sign: 12 years. Lord exalted: +1 year; debilitated: −1 year. Never more than 12 or less than 1 (Murthy).",
+    "dual_lords": "Scorpio (Mars, Ketu) and Aquarius (Saturn, Rahu): if both lords are in their own sign, 12 years; if one is in its own sign and the other elsewhere, count to the other; otherwise count to the stronger: (1) Mars or Saturn is stronger if it is the Atmakaraka (Murthy); (2) the lord joined by more planets; (3) the lord in the stronger sign (dual > fixed > movable); (4) the lord giving more years. A lord with an exalted planet decides the count (BPHS 46.158–166; Murthy).",
+    "sub_periods": "Each sign's dasha divides into 12 equal sub-periods (an 8-year dasha gives 8-month sub-periods). The FIRST sub-period is the second sign from the dasha sign; the direction is forward if the 9th sign from the dasha sign is oja, backward if yugma (Murthy).",
+    "groups": {
+      "oja / savya (counted forward)": [
+        "Aries",
+        "Taurus",
+        "Gemini",
+        "Libra",
+        "Scorpio",
+        "Sagittarius"
+      ],
+      "yugma / apasavya (counted backward)": [
+        "Cancer",
+        "Leo",
+        "Virgo",
+        "Capricorn",
+        "Aquarius",
+        "Pisces"
+      ],
+      "note": "BPHS calls these the odd and even 'padas' of three signs each."
+    },
+    "repeat": "After the first cycle the sign periods repeat in the same order (Murthy).",
+    "corrections": [
+      "The draft started the sub-periods from the dasha sign itself and ran them in the main direction; both corrected from Murthy."
+    ]
   },
   "reading_rules": {
     "status": "standard",
