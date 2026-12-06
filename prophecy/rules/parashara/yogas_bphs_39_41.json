@@ -1,0 +1,112 @@
+{
+  "title": "Raja yogas and wealth yogas (BPHS 39, 41) — complete",
+  "status": "text-verified",
+  "sources": [
+    "BPHS (Santhanam) chapters 39 and 41"
+  ],
+  "relation": "yogas.json already holds 39.21, 39.33–37, 39.48, 41.9–17 and 41.28; this file holds every rule of both chapters.",
+  "raja_yogas_39": {
+    "source": "39.1–48",
+    "method": "Judge from both the karakamsa Lagna (atmakaraka with putrakaraka) and the natal Lagna (Lagna lord with 5th lord); results full, half or a quarter by strength (39.3–5).",
+    "rules": [
+      "39.6–7 Maha raja yoga: Lagna and 5th lords exchange; or atmakaraka and putrakaraka in the Lagna, the 5th, exaltation, own sign or own navamsa aspected by a benefic — fame and happiness.",
+      "39.8 Lagna lord and atmakaraka in the 1st, 5th or 7th joined or aspected by a benefic.",
+      "39.9–10 Benefics in the 2nd, 4th and 5th from the Lagna lord or atmakaraka; or malefics in the 3rd and 6th from them.",
+      "39.11 Venus in the karakamsa, the 5th from it, the Lagna or the arudha Lagna with or aspected by Jupiter or the Moon: in circles of power.",
+      "39.12 Even one planet aspecting the Lagna, Hora Lagna and Ghati Lagna.",
+      "39.13–14 One planet occupying or aspecting all six vargas of the Lagna (full, half or quarter by aspect strength).",
+      "39.15 Exalted or own-sign planets in the Lagna, Hora Lagna and Ghati Lagna; or exalted planets in the rasi, drekkana and navamsa Lagnas.",
+      "39.16 The Moon and a benefic in the arudha Lagna, Jupiter in the 2nd, both aspected by exalted or own-sign planets.",
+      "39.17 Benefics in the 1st, 2nd and 4th with a malefic in the 3rd.",
+      "39.18 One of Moon, Jupiter, Venus, Mercury exalted in the 2nd: wealth.",
+      "39.19 Debilitated planets in the 6th, 8th and 3rd with the Lagna lord exalted or in own sign aspecting the Lagna.",
+      "39.20 The 6th, 8th and 12th lords debilitated, in enemy signs or combust, with the Lagna lord in own or exaltation sign aspecting the Lagna.",
+      "39.21 10th lord in own or exaltation sign aspecting the Lagna; or benefics in kendras.",
+      "39.22 Atmakaraka in a benefic's sign or navamsa: wealth; benefics in kendras from the karakamsa: high position.",
+      "39.23 Arudha Lagna and darapada in mutual kendras, 3/11 or trines.",
+      "39.24–25 Two or all of Bhava, Hora and Ghati Lagnas aspected by exalted planets; or those Lagnas with their drekkanas and navamsas aspected by one planet.",
+      "39.26–27 An exalted planet (especially the Moon) or Jupiter/Venus in the arudha pada without malefic argala; or a benefic-sign arudha pada with the Moon and Jupiter in the 2nd.",
+      "39.28 A debilitated 6th, 8th or 12th lord aspecting the Lagna.",
+      "39.29–31 A lord of the 4th, 10th, 2nd or 11th aspecting the Lagna with Venus aspecting the 11th from the arudha Lagna and a benefic in the arudha Lagna; or a debilitated planet in the 6th, 8th, 3rd or 11th aspecting the Lagna.",
+      "39.33–34 5th and 9th lords in mutual aspect, conjunction or opposition.",
+      "39.35 4th and 10th lords exchanging, aspected by the 5th and 9th lords.",
+      "39.36 Lords of the 5th, 10th, 4th and 1st together in the 9th: wide fame.",
+      "39.37 4th or 10th lord with the 5th or 9th lord.",
+      "39.39 Jupiter in own sign as the 9th with Venus or the 5th lord.",
+      "39.40 Birth within 2½ ghatis (60 minutes) of local midday or midnight (true, from sunrise/sunset halves).",
+      "39.41 Moon and Venus in mutual 3/11 and aspect.",
+      "39.43 The Lagna in an uttama amsa aspected by four or more planets other than the Moon.",
+      "39.44–46 One to three planets exalted: high position or wealth; four or five exalted or in moolatrikona: high position even from humble birth; six exalted: the highest.",
+      "39.47 One of Jupiter, Venus, Mercury exalted with a benefic in a kendra.",
+      "39.48 All benefics in kendras and malefics in the 3rd, 6th and 11th: rises to the top even from humble birth."
+    ],
+    "areas": [
+      "career",
+      "status"
+    ]
+  },
+  "wealth_yogas_41": {
+    "source": "41.1–28",
+    "great_affluence": [
+      "41.2 Venus in its own sign as the 5th with Mars in the 11th.",
+      "41.3 Mercury in its own sign as the 5th with the Moon, Mars and Jupiter in the 11th.",
+      "41.4 The Sun in Leo as the 5th with Saturn, Moon and Jupiter in the 11th.",
+      "41.5 Saturn in its own sign as the 5th with Sun and Moon in the 11th.",
+      "41.6 Jupiter in its own sign as the 5th with Mercury in the 11th.",
+      "41.7 Mars in its own sign as the 5th with Venus in the 11th.",
+      "41.8 The Moon in Cancer as the 5th with Saturn in the 11th."
+    ],
+    "wealth": [
+      "41.9 Sun in Leo Lagna joined or aspected by Mars and Jupiter.",
+      "41.10 Moon in Cancer Lagna with Mercury and Jupiter.",
+      "41.11 Mars in its own sign as Lagna with Mercury, Venus and Saturn.",
+      "41.12 Mercury in its own sign as Lagna with Saturn and Jupiter.",
+      "41.13 Jupiter in its own sign as Lagna with Mercury and Mars.",
+      "41.14 Venus in its own sign as Lagna with Saturn and Mercury.",
+      "41.15 Saturn in its own sign as Lagna with Mars and Jupiter.",
+      "41.16 The 9th and 5th lords, and planets joined to them, give wealth in their dashas.",
+      "41.17 Judge these by the strength and placement of the planets involved."
+    ],
+    "vaiseshikamsa_of_lords": {
+      "source": "41.18–27",
+      "kendra_lord": {
+        "parijata": "liberal",
+        "uttama": "very liberal",
+        "gopura": "prowess",
+        "simhasana": "honoured",
+        "paravata": "brave",
+        "devaloka": "heads an assembly",
+        "brahmaloka": "a sage",
+        "airavata": "delighted and celebrated"
+      },
+      "fifth_lord": {
+        "parijata": "the learning of his tradition",
+        "uttama": "excellent learning",
+        "gopura": "wide honours",
+        "simhasana": "ministership",
+        "paravata": "knowledge of the Supreme",
+        "devaloka": "a karma yogi",
+        "brahmaloka": "devoted to God",
+        "airavata": "pious"
+      },
+      "ninth_lord": {
+        "parijata": "visits holy places",
+        "uttama": "(and did so in past lives)",
+        "gopura": "performs rituals",
+        "simhasana": "mighty, truthful, self-controlled, devoted to the Supreme",
+        "paravata": "the greatest of ascetics",
+        "devaloka": "a renunciate",
+        "brahmaloka": "great rituals, high attainment",
+        "airavata": "the embodiment of dharma"
+      }
+    },
+    "kendra_trikona": {
+      "source": "41.28 and the following slokas",
+      "rule": "Kendras are Vishnu-sthanas, trikonas Lakshmi-sthanas: a kendra lord related to a trikona lord (exchange, aspect, conjunction strongest; mutual kendra or trikona weaker) gives raja yoga; its degree rises with their vaiseshikamsas, from parijata (a protector of people) to simhasana (the highest), with mythic examples (Harishchandra, Manu, Bali, Yudhishthira) for the highest amsas."
+    },
+    "areas": [
+      "money",
+      "career"
+    ]
+  }
+}
