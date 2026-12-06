@@ -131,5 +131,20 @@ tot = {p: sum(len(v) for v in c.values()) for p, c in av.items()}
 check("Ashtakavarga totals per planet", tot == {"Sun":48,"Moon":49,"Mars":39,"Mercury":54,"Jupiter":56,"Venus":52,"Saturn":39}, str(tot))
 check("Sarvashtakavarga total 337", sum(tot.values()) == 337)
 
+# 12. Every area tag in the library maps to a life area or to 'nature' (decisions.json).
+dec = json.loads((ROOT / "decisions.json").read_text(encoding="utf-8"))["life_areas"]
+_mapped = {t.split(" (")[0] for v in dec["mapping"].values() for t in v} | set(dec["list"]) | set(dec["nature"]["tags"])
+_tags = set()
+def _walk(o):
+    if isinstance(o, dict):
+        for k, v in o.items():
+            if k == "areas" and isinstance(v, list): _tags.update(v)
+            elif k == "area" and isinstance(v, str): _tags.add(v)
+            else: _walk(v)
+    elif isinstance(o, list):
+        for v in o: _walk(v)
+for f in files: _walk(json.loads(f.read_text(encoding="utf-8")))
+check("every area tag maps to a life area", not (_tags - _mapped), str(sorted(_tags - _mapped)))
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)

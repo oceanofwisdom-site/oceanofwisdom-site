@@ -16,6 +16,8 @@ Status of the core rule library before the questionnaire is designed.
 
 ## 2. Books downloaded but not yet used
 
+Update: Brihat Jataka and Jataka Parijata have now been used to cross-check the yogas, dashas and Ashtakavarga (see section 6).
+
 | Book | What it could add |
 |---|---|
 | Brihat Jataka (Iyer 1885; Suryanarain Rao 1919) | Cross-checks for yogas, dasha effects and planet natures. |
@@ -31,14 +33,16 @@ Many verified rules depend on terms the library does not yet define. Without the
 
 | Term used in rules | Needed from | Status |
 |---|---|---|
-| "strong / weak / endowed with strength" (BPHS 47, 52–60, 41; Jaimini) | BPHS ch. 27 (Shadbala) or a defined dignity-based strength | missing |
-| "combust" | standard combustion distances from the Sun | missing |
-| "own navamsa / exalted navamsa / benefic navamsa / own varga" | BPHS ch. 6 (divisional charts, at least navamsa) | missing |
-| Avasthas (Yuva, Kumara, Vriddha, Mrita; Jagrat, Supta) | BPHS ch. 45 (and the 11.14 note) | partly (in the note only) |
-| "defeated in planetary war" | BPHS ch. 3 / ch. 27 | missing |
-| Ashtakavarga transit strength | BPHS ch. 66–72 | missing |
+| "strong / weak / endowed with strength" (BPHS 47, 52–60, 41; Jaimini) | BPHS ch. 7 (Vimshopaka strength) | **done** — parashara/definitions.json |
+| "combust" | BPHS ch. 7 translator's table | **done** |
+| "own navamsa / exalted navamsa / benefic navamsa / own varga" | BPHS ch. 6 (all sixteen divisional charts) | **done** |
+| Avasthas | BPHS ch. 45 (four schemes) | **done** |
+| "defeated in planetary war" | BPHS 27.20 and translator's note | **done** (school choice) |
+| Ashtakavarga transit strength | BPHS ch. 66–72, Brihat Jataka IX | **done** — parashara/ashtakavarga.json |
 
 ## 4. Design gaps (no book covers these; they are engine decisions)
+
+Update: all seven are now decided in decisions.json (life areas, time windows, synthesis, birth-time certainty, gender policy, high latitudes, time and place).
 
 1. **Synthesis:** no rule yet says how the eight traditions combine into one forecast (how agreement is counted, how disagreements are shown, how each tradition is weighted).
 2. **Common life areas:** each tradition names areas differently; a single list (career, money, relationships, health, family, learning, travel, spirituality) and a mapping from every rule's area to it is needed.
@@ -51,3 +55,12 @@ Many verified rules depend on terms the library does not yet define. Without the
 ## 5. Disagreements already settled (school choices)
 
 Recorded in the files with both versions and the reason: ayanamsa per system; whole-sign vs Placidus; Rahu/Ketu transits (Phaladeepika vs Muhurta Chintamani); Chandra bala (classical vs Raman); dasha balance (BPHS time vs modern arc); 7 vs 8 chara karakas; chara dasha method; firdaria node placement (settled by Al-Biruni); which hand to read (Brihat Samhita vs Cheiro); Rahu's numerology planet (Indian vs Cheiro); KP marriage negation printed as 4, 6, 10 once; luck-pillar start-age rounding.
+
+## 6. Cross-check with Brihat Jataka and Jataka Parijata
+
+- Lunar yogas (Adhi, Sunapha, Anapha, Durudhara, Kemadruma): agree with BPHS; Kemadruma's cancellation recorded in both forms; Adhi's seven grades added.
+- Gaja Kesari: Jataka Parijata VII.116 gives the basic form (Jupiter in a kendra from the Moon); the earlier exclusion was corrected, with BPHS's stricter form kept as the full yoga.
+- Budha-Aditya and Chandra-Mangala: absent from BPHS, Phaladeepika, Brihat Jataka and Jataka Parijata; still excluded.
+- Raja yogas: Brihat Jataka XI adds the Yavana school's exaltation-based yogas, recorded as a separate school.
+- Dashas: Jataka Parijata XVIII.6 and 14 confirm BPHS 47.5–6 and add the dasha-start chart; Brihat Jataka VIII uses a different natal dasha (not used).
+- Ashtakavarga: Brihat Jataka IX settles the Moon's table where the BPHS print differs; the two books mark favourable places in opposite ways (dots vs lines), so the library stores favourable places explicitly.

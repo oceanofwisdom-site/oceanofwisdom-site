@@ -1,0 +1,223 @@
+{
+  "title": "Engine design decisions (not covered by any book)",
+  "status": "engine-design",
+  "note": "These are choices about how the engine applies the rule library. None of them changes what a rule says.",
+  "life_areas": {
+    "list": [
+      "career",
+      "money",
+      "relationships",
+      "family_and_children",
+      "home_and_property",
+      "health",
+      "learning",
+      "travel",
+      "spirituality",
+      "reputation",
+      "rivals_and_disputes",
+      "happiness_and_comfort"
+    ],
+    "mapping": {
+      "career": [
+        "career",
+        "authority",
+        "status (when about work)",
+        "profession",
+        "job_or_service",
+        "business"
+      ],
+      "money": [
+        "wealth",
+        "money_gains",
+        "income"
+      ],
+      "relationships": [
+        "relationships",
+        "marriage",
+        "partnership",
+        "spouse"
+      ],
+      "family_and_children": [
+        "children",
+        "family",
+        "siblings",
+        "parents",
+        "relatives"
+      ],
+      "home_and_property": [
+        "home",
+        "property_or_vehicle",
+        "land",
+        "vehicles"
+      ],
+      "health": [
+        "health",
+        "wellbeing",
+        "body",
+        "vitality"
+      ],
+      "learning": [
+        "learning",
+        "education_success",
+        "intelligence"
+      ],
+      "travel": [
+        "travel",
+        "foreign_travel",
+        "journeys"
+      ],
+      "spirituality": [
+        "spirituality",
+        "devotion",
+        "dharma",
+        "religion"
+      ],
+      "reputation": [
+        "reputation",
+        "status",
+        "honour",
+        "fame",
+        "conduct"
+      ],
+      "rivals_and_disputes": [
+        "rivals",
+        "winning_a_dispute",
+        "courage",
+        "resilience",
+        "support"
+      ],
+      "happiness_and_comfort": [
+        "happiness",
+        "comforts"
+      ]
+    },
+    "rule": "Every rule's area tag maps to one of these twelve areas, or to 'nature'; the test suite checks that none is left unmapped. Health appears according to the visitor's report level.",
+    "nature": {
+      "tags": [
+        "character",
+        "general"
+      ],
+      "rule": "Describes the person (shown in 'Your nature'); never produces a timed event."
+    }
+  },
+  "time_windows": {
+    "tomorrow": [
+      "Tara bala and Chandra bala (Muhurta Chintamani, Raman)",
+      "Moon's transit with vedha and its Ashtakavarga points",
+      "running pratyantar dasha",
+      "KP ruling planets at the moment of the request, and the Moon's star and sub tomorrow",
+      "BaZi day pillar against the natal pillars; Tong Shu day officer",
+      "Cheiro's day method; personal day number",
+      "Western Moon transits"
+    ],
+    "next_7_days": [
+      "the daily items for each of the seven days, summarised",
+      "Sun, Mercury, Venus and Mars transits",
+      "KP: the Sun and Moon passing the signs, stars and subs of the running significators"
+    ],
+    "next_30_days": [
+      "Sun, Mercury, Venus and Mars transits with vedha and Ashtakavarga",
+      "running antardasha and pratyantar dashas",
+      "monthly profection",
+      "BaZi month pillar",
+      "personal month number"
+    ],
+    "next_180_days": [
+      "antardashas (and their start charts)",
+      "Jupiter, Saturn, Rahu and Ketu transits with vedha and Sarvashtakavarga",
+      "chara dasha sub-period",
+      "firdaria sub-period",
+      "Western slow transits and the progressed Moon",
+      "BaZi luck pillar and year pillar against the natal chart"
+    ],
+    "next_365_days": [
+      "mahadasha and the antardashas falling in the year",
+      "chara dasha",
+      "annual profection and the Lord of the Year",
+      "solar return",
+      "BaZi year pillar (Tai Sui) against the natal chart",
+      "personal year number",
+      "Western outer-planet transits"
+    ],
+    "background_layers": [
+      "yogas, Samudrika, palm and thumb, numerology traits, personality questions: they describe the person and strengthen or soften the timed indications, but never create a timed event on their own"
+    ]
+  },
+  "synthesis": {
+    "votes": "For each life area and time window, every tradition gives one vote: favourable (+1), unfavourable (−1) or no indication (0), with the rules that produced it.",
+    "weights_by_status": {
+      "text-verified": 1.0,
+      "school-choice": 0.9,
+      "standard": 0.7,
+      "popular": 0.5
+    },
+    "labels": {
+      "strongly indicated": "at least five traditions agree in the same direction and none of the others strongly disagree",
+      "indicated": "three or four agree, the rest neutral or mixed",
+      "mixed": "traditions disagree; both sides are shown",
+      "quiet": "no tradition gives a clear indication"
+    },
+    "disagreement": "Disagreements are never averaged away: the report shows which traditions point each way and why.",
+    "why_button": "Every statement links to the rules (book, chapter and verse) that produced it.",
+    "traditions": [
+      "Parashara",
+      "KP",
+      "Jaimini",
+      "Western",
+      "Arab",
+      "Chinese",
+      "Numerology",
+      "Samudrika and palmistry"
+    ]
+  },
+  "birth_time": {
+    "question": "How sure are you of your birth time? Exact (to the minute) / within 15 minutes / within an hour / within two hours / I don't know.",
+    "exact_or_15_min": "All rules used.",
+    "within_1_or_2_hours": "The chart is computed at both ends of the range; any rule whose result changes is marked 'depends on the exact birth time' and left out of the agreement count.",
+    "unknown": {
+      "left_out": [
+        "the lagna and every rule counted from it (Parashara houses, yogas based on house lords)",
+        "KP cusps and cuspal sub-lords",
+        "Jaimini chara dasha and arudhas",
+        "Western houses and angles; profections",
+        "Arab profections and the Lot of Fortune (and firdaria if day or night is uncertain)",
+        "BaZi hour pillar",
+        "Vimshottari balance is kept only if the Moon's nakshatra is the same all day"
+      ],
+      "used_instead": "Houses are counted from the Moon's sign (Chandra lagna) for Parashara transits, as the texts themselves do for Gochara; Western readings use planets in signs only."
+    }
+  },
+  "gender": {
+    "options": "The questionnaire asks: male / female / prefer not to say or another identity.",
+    "rule": "For a visitor who does not identify as male or female, every rule that needs gender to decide how it applies is skipped.",
+    "skipped": [
+      "Brihat Samhita's men's and women's feature verses (chapters 68 and 70) and its right-hand/left-hand rule",
+      "BaZi luck pillars (their direction depends on gender) and the Kua number",
+      "KP and BPHS rules worded for a husband or wife are shown as 'partner'"
+    ],
+    "still_used": [
+      "the barley-grain thumb mark, children lines, voice and skin (stated for all)",
+      "Cheiro's palmistry, which reads the right hand for everyone and is not gender-based",
+      "all astrological, KP, Jaimini, Western, Arab and numerology rules, which do not depend on gender",
+      "BaZi year, month, day and hour pillars and their yearly interactions"
+    ]
+  },
+  "high_latitude": {
+    "rule": "Placidus house cusps cannot be computed beyond about 66° latitude.",
+    "kp": "Above that latitude the KP cuspal sub-lord rules are skipped, with a note; KP significators by planet position still apply.",
+    "western": "Whole-sign houses are used instead, with a note."
+  },
+  "time_and_place": {
+    "time_zone": "Historical time zones and daylight-saving rules from the IANA time-zone database (built into browsers); local mean time where no standard time existed.",
+    "place": "The visitor picks the birthplace from an offline list of cities with latitude and longitude, or enters coordinates; nothing is sent to a server.",
+    "vedic_day": "The Hindu day runs from sunrise to sunrise (day lord, tara bala).",
+    "chinese_day": "The Chinese day changes at 23:00 local solar time.",
+    "moment_of_judgement": "KP ruling planets use the moment the visitor submits the questionnaire."
+  },
+  "ayanamsa_per_system": {
+    "Parashara and Jaimini": "Lahiri",
+    "KP": "Krishnamurti (from his printed table)",
+    "Western and Arab": "tropical (no ayanamsa)",
+    "Chinese": "solar terms from the Sun's tropical longitude"
+  }
+}
