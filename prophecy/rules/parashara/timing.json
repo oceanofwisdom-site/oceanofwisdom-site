@@ -1,11 +1,35 @@
 {
   "title": "Parashara timing: Vimshottari dasha, transits (Gochara), Tara bala and Chandra bala",
-  "texts": ["Brihat Parashara Hora Shastra", "Phaladeepika (Mantreswara)", "Muhurta Chintamani (Daivajna Rama)"],
+  "texts": [
+    "Brihat Parashara Hora Shastra",
+    "Phaladeepika (Mantreswara)",
+    "Muhurta Chintamani (Daivajna Rama)"
+  ],
   "vimshottari": {
     "status": "standard",
     "source": "BPHS, chapter on the Vimshottari dasha",
-    "order": ["Ketu","Venus","Sun","Moon","Mars","Rahu","Jupiter","Saturn","Mercury"],
-    "years": {"Ketu":7,"Venus":20,"Sun":6,"Moon":10,"Mars":7,"Rahu":18,"Jupiter":16,"Saturn":19,"Mercury":17},
+    "order": [
+      "Ketu",
+      "Venus",
+      "Sun",
+      "Moon",
+      "Mars",
+      "Rahu",
+      "Jupiter",
+      "Saturn",
+      "Mercury"
+    ],
+    "years": {
+      "Ketu": 7,
+      "Venus": 20,
+      "Sun": 6,
+      "Moon": 10,
+      "Mars": 7,
+      "Rahu": 18,
+      "Jupiter": 16,
+      "Saturn": 19,
+      "Mercury": 17
+    },
     "total_years": 120,
     "start_rule": "The first dasha belongs to the lord of the nakshatra the Moon occupies at birth.",
     "balance_rule": "Balance of the first dasha at birth = (portion of the Moon's nakshatra still to be travelled ÷ 13°20′) × that lord's years.",
@@ -13,7 +37,11 @@
     "pratyantardasha_rule": "Each sub-period divides again in the same proportions, starting with the sub-lord.",
     "year_length": {
       "status": "school-choice",
-      "options": ["365.25 days (solar year)", "365.2422 days (tropical year)", "360 days (savana year)"],
+      "options": [
+        "365.25 days (solar year)",
+        "365.2422 days (tropical year)",
+        "360 days (savana year)"
+      ],
       "chosen": "365.25 days",
       "why": "The convention used by most modern Parashari software, so visitors can compare our dates with other tools."
     },
@@ -29,35 +57,144 @@
     }
   },
   "gochara": {
-    "status": "standard",
-    "source": "Phaladeepika, chapter on transits (Gochara)",
+    "status": "text-verified",
+    "source": "Phaladeepika, Adhyaya XXVI, slokas 1–8 (V. Subrahmanya Sastri translation, 1937)",
     "reference_point": "Houses are counted from the natal Moon sign (Janma Rashi).",
     "favourable_houses": {
-      "Sun":[3,6,10,11],
-      "Moon":[1,3,6,7,10,11],
-      "Mars":[3,6,11],
-      "Mercury":[2,4,6,8,10,11],
-      "Jupiter":[2,5,7,9,11],
-      "Venus":[1,2,3,4,5,8,9,11,12],
-      "Saturn":[3,6,11],
-      "Rahu":[3,6,11],
-      "Ketu":[3,6,11]
+      "Sun": [
+        3,
+        6,
+        10,
+        11
+      ],
+      "Moon": [
+        1,
+        3,
+        6,
+        7,
+        10,
+        11
+      ],
+      "Mars": [
+        3,
+        6,
+        11
+      ],
+      "Mercury": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        11
+      ],
+      "Jupiter": [
+        2,
+        5,
+        7,
+        9,
+        11
+      ],
+      "Venus": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        8,
+        9,
+        11,
+        12
+      ],
+      "Saturn": [
+        3,
+        6,
+        11
+      ],
+      "Rahu": [
+        3,
+        6,
+        10,
+        11
+      ],
+      "Ketu": [
+        3,
+        6,
+        10,
+        11
+      ]
     },
     "vedha": {
       "rule": "A favourable transit is cancelled (obstructed) if another planet is transiting its vedha house at the same time.",
       "pairs_good_to_vedha": {
-        "Sun":{"3":9,"6":12,"10":4,"11":5},
-        "Moon":{"1":5,"3":9,"6":12,"7":2,"10":4,"11":8},
-        "Mars":{"3":12,"6":9,"11":5},
-        "Mercury":{"2":5,"4":3,"6":9,"8":1,"10":8,"11":12},
-        "Jupiter":{"2":12,"5":4,"7":3,"9":10,"11":8},
-        "Venus":{"1":8,"2":7,"3":1,"4":10,"5":9,"8":5,"9":11,"11":6,"12":3},
-        "Saturn":{"3":12,"6":9,"11":5},
-        "Rahu":{"3":12,"6":9,"11":5},
-        "Ketu":{"3":12,"6":9,"11":5}
+        "Sun": {
+          "3": 9,
+          "6": 12,
+          "10": 4,
+          "11": 5
+        },
+        "Moon": {
+          "1": 5,
+          "3": 9,
+          "6": 12,
+          "7": 2,
+          "10": 4,
+          "11": 8
+        },
+        "Mars": {
+          "3": 12,
+          "6": 9,
+          "11": 5
+        },
+        "Mercury": {
+          "2": 5,
+          "4": 3,
+          "6": 9,
+          "8": 1,
+          "10": 8,
+          "11": 12
+        },
+        "Jupiter": {
+          "2": 12,
+          "5": 4,
+          "7": 3,
+          "9": 10,
+          "11": 8
+        },
+        "Venus": {
+          "1": 8,
+          "2": 7,
+          "3": 1,
+          "4": 10,
+          "5": 9,
+          "8": 5,
+          "9": 11,
+          "12": 6,
+          "11": 3
+        },
+        "Saturn": {
+          "3": 12,
+          "6": 9,
+          "11": 5
+        },
+        "Rahu": {
+          "3": 9,
+          "6": 12,
+          "10": 4,
+          "11": 5
+        },
+        "Ketu": {
+          "3": 9,
+          "6": 12,
+          "10": 4,
+          "11": 5
+        }
       },
-      "exceptions": "There is no vedha between the Sun and Saturn, or between the Moon and Mercury (they are father and son).",
-      "verification_note": "The Venus pairs especially must be checked against the text; printed tables differ slightly."
+      "exceptions": "Sloka 3: no vedha from Saturn on the Sun (and sloka 5: none from the Sun on Saturn). Sloka 4: no vedha from Mercury on the Moon; sloka 6: none from the Moon on Mercury. They are father and son.",
+      "corrections": [
+        "Venus: 11th is obstructed by the 3rd and 12th by the 6th (the draft had these swapped).",
+        "Rahu and Ketu: favourable in 3, 6, 10 and 11 with the Sun's vedha places (the draft had used Saturn's)."
+      ]
     },
     "slow_planet_weight": {
       "status": "standard",
@@ -70,22 +207,68 @@
       "ardhashtama": "Saturn transiting the 4th from the natal Moon: pressures at home and work.",
       "ashtama_shani": "Saturn transiting the 8th from the natal Moon: obstacles and delays.",
       "report_wording": "Described as periods of hard work and patience, never as danger."
-    }
+    },
+    "rahu_ketu_note": "Sloka 2: \"Rahu and Ketu are similar to the Sun\", so they share the Sun's favourable houses and vedha places."
   },
   "tara_bala": {
     "status": "standard",
     "source": "Muhurta Chintamani",
     "rule": "Count from the birth nakshatra to the day's nakshatra (counting the birth nakshatra as 1), then take the remainder after dividing by 9 (a remainder of 0 counts as 9).",
     "taras": [
-      {"n":1,"name":"Janma","meaning":"birth star","quality":"mixed"},
-      {"n":2,"name":"Sampat","meaning":"wealth","quality":"good"},
-      {"n":3,"name":"Vipat","meaning":"danger","quality":"difficult"},
-      {"n":4,"name":"Kshema","meaning":"well-being","quality":"good"},
-      {"n":5,"name":"Pratyak","meaning":"obstacles","quality":"difficult"},
-      {"n":6,"name":"Sadhana","meaning":"achievement","quality":"good"},
-      {"n":7,"name":"Naidhana","meaning":"destruction","quality":"most difficult"},
-      {"n":8,"name":"Mitra","meaning":"friend","quality":"good"},
-      {"n":9,"name":"Parama Mitra","meaning":"great friend","quality":"very good"}
+      {
+        "n": 1,
+        "name": "Janma",
+        "meaning": "birth star",
+        "quality": "mixed"
+      },
+      {
+        "n": 2,
+        "name": "Sampat",
+        "meaning": "wealth",
+        "quality": "good"
+      },
+      {
+        "n": 3,
+        "name": "Vipat",
+        "meaning": "danger",
+        "quality": "difficult"
+      },
+      {
+        "n": 4,
+        "name": "Kshema",
+        "meaning": "well-being",
+        "quality": "good"
+      },
+      {
+        "n": 5,
+        "name": "Pratyak",
+        "meaning": "obstacles",
+        "quality": "difficult"
+      },
+      {
+        "n": 6,
+        "name": "Sadhana",
+        "meaning": "achievement",
+        "quality": "good"
+      },
+      {
+        "n": 7,
+        "name": "Naidhana",
+        "meaning": "destruction",
+        "quality": "most difficult"
+      },
+      {
+        "n": 8,
+        "name": "Mitra",
+        "meaning": "friend",
+        "quality": "good"
+      },
+      {
+        "n": 9,
+        "name": "Parama Mitra",
+        "meaning": "great friend",
+        "quality": "very good"
+      }
     ],
     "report_wording": "Difficult taras are worded as 'a day to go slowly and avoid big decisions', never as danger."
   },
@@ -93,7 +276,10 @@
     "status": "standard",
     "source": "Muhurta Chintamani; Phaladeepika (Moon's transit)",
     "rule": "The Moon transiting the 1st, 3rd, 6th, 7th, 10th or 11th sign from the natal Moon gives a strong day.",
-    "chandrashtama": {"status":"popular","rule":"The Moon transiting the 8th sign from the natal Moon (about 2¼ days a month) is a day for caution and rest."}
+    "chandrashtama": {
+      "status": "popular",
+      "rule": "The Moon transiting the 8th sign from the natal Moon (about 2¼ days a month) is a day for caution and rest."
+    }
   },
   "daily_reading_rule": {
     "status": "school-choice",

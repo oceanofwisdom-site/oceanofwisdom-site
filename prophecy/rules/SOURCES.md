@@ -1,0 +1,34 @@
+# Source texts studied for the rule library
+
+Full texts read from the Internet Archive to check the rules. The texts themselves are not stored in this repository: several are modern translations still under copyright, and the library only records rules, in our own words, with references.
+
+| Title | Year | Where |
+|---|---|---|
+| Mantreswaras Phaladeepika | 1937 | [archive.org/details/in.ernet.dli.2015.92117](https://archive.org/details/in.ernet.dli.2015.92117) |
+| The Brihat Jataka of Varaha Mihira | 1885 | [archive.org/details/brihatjatakavar00iyergoog](https://archive.org/details/brihatjatakavar00iyergoog) |
+| Brihat Jataka English Translation | 1919 | [archive.org/details/in.ernet.dli.2015.406251](https://archive.org/details/in.ernet.dli.2015.406251) |
+| The Bṛihat Saṃhitâ of Varaha Mihira | 1884 | [archive.org/details/bihatsahitvarah00iyergoog](https://archive.org/details/bihatsahitvarah00iyergoog) |
+| Varahamihiras Brihat Samhita,vol.i-ii | 1946 | [archive.org/details/in.ernet.dli.2015.102832](https://archive.org/details/in.ernet.dli.2015.102832) |
+| Brihat Parashara Hora Shastra | — | [archive.org/details/BPHSEnglish](https://archive.org/details/BPHSEnglish) |
+| Brihat Parāśara Horā Śhāstra By R. Santhanam | — | [archive.org/details/brihatparasarahorashastrabyr.santhanam](https://archive.org/details/brihatparasarahorashastrabyr.santhanam) |
+| The Muhurtachintamani | 1954 | [archive.org/details/in.ernet.dli.2015.326601](https://archive.org/details/in.ernet.dli.2015.326601) |
+| Muhurtha Or Electional Astrology | 1948 | [archive.org/details/in.ernet.dli.2015.128092](https://archive.org/details/in.ernet.dli.2015.128092) |
+| Jaimini Sutras | 1949 | [archive.org/details/in.ernet.dli.2015.486584](https://archive.org/details/in.ernet.dli.2015.486584) |
+| Jaimini Sutras, 1911 Edition | 1911 | [archive.org/details/1_20230902_20230902_1035](https://archive.org/details/1_20230902_20230902_1035) |
+| [ Prabhakara Murthy] Introduction To Jaimini Astrology | — | [archive.org/details/prabhakara-murthy-introduction-to-jaimini-astrology](https://archive.org/details/prabhakara-murthy-introduction-to-jaimini-astrology) |
+| Krishnamurti Padhdhati Vol-i | — | [archive.org/details/in.ernet.dli.2015.128044](https://archive.org/details/in.ernet.dli.2015.128044) |
+| Advanced Stellar Astrology | 1922 | [archive.org/details/in.ernet.dli.2015.352942](https://archive.org/details/in.ernet.dli.2015.352942) |
+| Nadi Jyothisha Or The Stellar System Of Astrology Part-ii | 1931 | [archive.org/details/in.ernet.dli.2015.134427](https://archive.org/details/in.ernet.dli.2015.134427) |
+| R Gopalakrishna And Row Meena Nadi Jyothisha Or The Stellar System Of Astrology 3 Vols | — | [archive.org/details/rgopalakrishnaandrowmeenanadijyothishaorthestellarsystemofastrology3vols](https://archive.org/details/rgopalakrishnaandrowmeenanadijyothishaorthestellarsystemofastrology3vols) |
+| Cheiro's language of the hand : a complete practical work on the sciences of cheirognomy and cheiromancy, containing the system, rules, and experience of Cheiro (Count de Hamong) [pseud.] Fifty-five full-page illustrations, and over two hundred engravings of lines, mounts, and marks; drawings of the seven types | 1897 | [archive.org/details/b28096563](https://archive.org/details/b28096563) |
+| Cheiros Book Of Numbers | — | [archive.org/details/in.ernet.dli.2015.70770](https://archive.org/details/in.ernet.dli.2015.70770) |
+| Palmistry For All | 1894 | [archive.org/details/in.ernet.dli.2015.219079](https://archive.org/details/in.ernet.dli.2015.219079) |
+| Indian palmistry | 1895 | [archive.org/details/indianpalmistry00daleiala](https://archive.org/details/indianpalmistry00daleiala) |
+| Sariraka Sastra( Indian Science Of Palmistry) With Eng Trans By V. A. K. Ayer 1960 London B. Taraporevala Sons And Co Private Ltd | — | [archive.org/details/judo_sariraka-sastra-indian-science-of-palmistry-with-eng-trans-by-v.-a.-k.-ayer-1960](https://archive.org/details/judo_sariraka-sastra-indian-science-of-palmistry-with-eng-trans-by-v.-a.-k.-ayer-1960) |
+| Ptolemy's Tetrabiblos, or Quadripartite: being four books of the influence of the stars | 1822 | [archive.org/details/ptolemystetrabi00procgoog](https://archive.org/details/ptolemystetrabi00procgoog) |
+| Christian Astrology | 1647 | [archive.org/details/ca-william-lilly](https://archive.org/details/ca-william-lilly) |
+| The Book of Instruction in the Elements of the Art of Astrology | — | [archive.org/details/albirunibookofinstruction](https://archive.org/details/albirunibookofinstruction) |
+| Jataka Parijata by V. Subrahmanya Sastri | 1932 | [archive.org/details/JatakaParijata1932](https://archive.org/details/JatakaParijata1932) |
+| What The Stars Foretell Transit - Gochara & Astakavarga | — | [archive.org/details/WhatTheStarsForetellTransitGocharaAstakavarga](https://archive.org/details/WhatTheStarsForetellTransitGocharaAstakavarga) |
+| Bazi The Destiny Code ( Book 1) 2005 Your Guide To The Four Pillar Of Destiny | 2005 | [archive.org/details/bazi-the-destiny-code-book-1-2005-your-guide-to-the-four-pillar-of-destiny](https://archive.org/details/bazi-the-destiny-code-book-1-2005-your-guide-to-the-four-pillar-of-destiny) |
+| Prognostications On Revolutions Or Solar Figures | — | [archive.org/details/prognosticationsonrevolutionsorsolar](https://archive.org/details/prognosticationsonrevolutionsorsolar) |
