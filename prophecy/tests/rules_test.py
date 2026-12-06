@@ -125,5 +125,11 @@ for (y, m, d_), exp in [((1956,2,12),"Ji You"),((1956,2,13),"Geng Xu"),((1956,2,
     i = (_jdn(y, m, d_) + 49) % 60
     check(f"BaZi day pillar {y}-{m:02d}-{d_:02d} = {exp}", f"{_S[i % 10]} {_B[i % 12]}" == exp)
 
+# 11. Ashtakavarga totals: 48, 49, 39, 54, 56, 52, 39 = 337 (standard Parashari totals).
+av = json.loads((ROOT / "parashara/ashtakavarga.json").read_text(encoding="utf-8"))["favourable_places"]
+tot = {p: sum(len(v) for v in c.values()) for p, c in av.items()}
+check("Ashtakavarga totals per planet", tot == {"Sun":48,"Moon":49,"Mars":39,"Mercury":54,"Jupiter":56,"Venus":52,"Saturn":39}, str(tot))
+check("Sarvashtakavarga total 337", sum(tot.values()) == 337)
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)

@@ -1,0 +1,186 @@
+{
+  "title": "Definitions the Parashara, KP and Jaimini rules depend on",
+  "status": "text-verified",
+  "divisional_charts": {
+    "source": "BPHS (Santhanam) chapter 6, slokas 5–41; uses from chapter 7, slokas 1–8",
+    "D1 rashi": {
+      "rule": "the sign itself",
+      "use": "body and life in general"
+    },
+    "D2 hora": {
+      "rule": "odd signs: 0°–15° Sun's hora, 15°–30° Moon's; even signs reversed",
+      "use": "wealth"
+    },
+    "D3 drekkana": {
+      "rule": "three 10° parts: the sign itself, its 5th and its 9th",
+      "use": "siblings"
+    },
+    "D4 chaturthamsa": {
+      "rule": "four 7°30′ parts: the sign, its 4th, 7th and 10th",
+      "use": "fortunes (property)"
+    },
+    "D7 saptamsa": {
+      "rule": "seven parts; odd signs count from the sign itself, even signs from its 7th",
+      "use": "children"
+    },
+    "D9 navamsa": {
+      "rule": "nine 3°20′ parts; movable signs count from the sign itself, fixed signs from its 9th, dual signs from its 5th",
+      "use": "spouse; strength of planets"
+    },
+    "D10 dasamsa": {
+      "rule": "ten 3° parts; odd signs from the sign itself, even signs from its 9th",
+      "use": "power, position and career"
+    },
+    "D12 dvadasamsa": {
+      "rule": "twelve 2°30′ parts counted from the sign itself",
+      "use": "parents"
+    },
+    "D16 shodasamsa": {
+      "rule": "sixteen parts from Aries (movable), Leo (fixed) or Sagittarius (dual)",
+      "use": "vehicles and comforts"
+    },
+    "D20 vimsamsa": {
+      "rule": "twenty parts from Aries (movable), Sagittarius (fixed) or Leo (dual)",
+      "use": "worship and spiritual progress"
+    },
+    "D24 siddhamsa": {
+      "rule": "twenty-four parts from Leo (odd signs) or Cancer (even signs)",
+      "use": "learning"
+    },
+    "D27 bhamsa": {
+      "rule": "twenty-seven parts from Aries for every sign (Bhamsa starts from the movable signs: Aries, Cancer, Libra, Capricorn for the four groups)",
+      "use": "strength and weakness",
+      "note": "BPHS: distribution 'commences from Aries and other movable signs'; the engine starts fire signs from Aries, earth from Cancer, air from Libra, water from Capricorn."
+    },
+    "D30 trimsamsa": {
+      "rule": "odd signs: Mars 0°–5°, Saturn 5°–10°, Jupiter 10°–18°, Mercury 18°–25°, Venus 25°–30°; even signs reversed (Venus 0°–5°, Mercury 5°–12°, Jupiter 12°–20°, Saturn 20°–25°, Mars 25°–30°)",
+      "use": "misfortunes"
+    },
+    "D40 khavedamsa": {
+      "rule": "forty parts from Aries (odd signs) or Libra (even signs)",
+      "use": "auspicious and inauspicious effects"
+    },
+    "D45 akshavedamsa": {
+      "rule": "forty-five parts from Aries (movable), Leo (fixed) or Sagittarius (dual)",
+      "use": "general indications"
+    },
+    "D60 shashtiamsa": {
+      "rule": "take the degrees in the sign, multiply by 2, divide by 12; remainder + 1 counted from the sign gives the D60 sign",
+      "use": "general indications"
+    }
+  },
+  "strength": {
+    "chosen": "Vimshopaka (20-point) strength",
+    "source": "BPHS (Santhanam) chapter 7, slokas 17–32",
+    "rule": "Score a planet in each divisional chart by the relationship of the sign's lord to it: own 20, great friend 18, friend 15, neutral 10, enemy 7, great enemy 5 (the 'varga vishwa'). Multiply each by the weight of that chart and divide by 20; add up.",
+    "weights": {
+      "shad_varga": {
+        "D1": 6,
+        "D2": 2,
+        "D3": 4,
+        "D9": 5,
+        "D12": 2,
+        "D30": 1
+      },
+      "sapta_varga": {
+        "D1": 5,
+        "D2": 2,
+        "D3": 3,
+        "D7": 2.5,
+        "D9": 4.5,
+        "D12": 2,
+        "D30": 1
+      },
+      "dasa_varga": {
+        "D1": 3,
+        "D60": 5,
+        "others (D2, D3, D7, D9, D10, D12, D16, D30)": 1.5
+      },
+      "shodasa_varga": {
+        "D2": 1,
+        "D30": 1,
+        "D3": 1,
+        "D16": 2,
+        "D9": 3,
+        "D1": 3.5,
+        "D60": 4,
+        "other nine": 0.5
+      }
+    },
+    "engine_uses": "shodasa_varga (all 16 charts) for 'strong / weak' in the dasha and yoga rules",
+    "meaning": {
+      "below 5": "not able to give good results",
+      "5–10": "some good results",
+      "10–15": "middling results",
+      "above 15": "wholly favourable results"
+    },
+    "sun_distance": "A planet in the 7th from the Sun is fully effective; one at the Sun's longitude loses its good effects; in between, by proportion (7.28–29).",
+    "not_used": "Shadbala (chapter 27) is a further six-fold strength; it needs many additional calculations and is not used, since chapter 7 itself ties Vimshopaka strength to dasha results (7.30–32).",
+    "classification": "BPHS 7.30–32 grades dasha results by Vimshopaka strength (Poorna … Atiswalpa); the engine maps them onto the four bands above."
+  },
+  "combustion": {
+    "source": "BPHS (Santhanam), translator's table in chapter 7 (notes to slokas 28–29)",
+    "degrees_from_sun": {
+      "Moon": {
+        "direct": 12
+      },
+      "Mars": {
+        "direct": 17,
+        "retrograde": 8
+      },
+      "Mercury": {
+        "direct": 14,
+        "retrograde": 12
+      },
+      "Jupiter": {
+        "direct": 11,
+        "retrograde": 11
+      },
+      "Venus": {
+        "direct": 10,
+        "retrograde": 8
+      },
+      "Saturn": {
+        "direct": 16,
+        "retrograde": 16
+      }
+    },
+    "nodes": "Rahu and Ketu are never treated as combust.",
+    "note": "The Surya Siddhanta gives Saturn 15°; the library follows the BPHS translator's 16°."
+  },
+  "avasthas": {
+    "source": "BPHS (Santhanam) chapter 45",
+    "baladi": {
+      "rule": "Odd signs: 0°–6° infant, 6°–12° youthful, 12°–18° adolescent, 18°–24° old, 24°–30° dead; reversed in even signs (45.3).",
+      "results": {
+        "infant": "one quarter",
+        "youthful": "half",
+        "adolescent": "full",
+        "old": "negligible",
+        "dead": "nil"
+      },
+      "note": "Santhanam's translation of 45.3–4 names Yuva (adolescent, 12°–18°) as full; BPHS 11.14 counts Kumara and Yuva as the good states."
+    },
+    "jagradadi": {
+      "rule": "Own sign or exaltation: awake (full results); friend's or neutral's sign: dreaming (medium); enemy's sign or debilitation: sleeping (nil) (45.5–6)."
+    },
+    "deeptadi": {
+      "rule": "Exalted: Deepta; own sign: Swastha; great friend's sign: Pramudita; friend's sign: Santa; neutral's: Deena; with a malefic: Vikala; enemy's sign: Khala; combust: Kopa (45.8–10)."
+    },
+    "lajjitadi": {
+      "rule": "Lajjita: in the 5th with a node, the Sun, Saturn or Mars. Garvita: exalted or in moolatrikona. Kshudita: in an enemy's sign, with or aspected by an enemy, or with Saturn. Trushita: in a water sign aspected by a malefic and no benefic. Mudita: in a friend's sign, or with or aspected by a benefic, or with Jupiter. Kshobhita: with the Sun and joined or aspected by a malefic or an enemy (45.11–18).",
+      "effects": "Garvita and Mudita bring gains, homes and happiness; Lajjita, Kshudita, Kshobhita and Trushita damage the house the planet occupies (45.19–29).",
+      "safety": "45.19–23's statements about the death of a spouse or children are never used."
+    }
+  },
+  "planetary_war": {
+    "status": "school-choice",
+    "source": "BPHS (Santhanam) 27.20 (strength adjustment) and the translator's note to 11.14–16 citing C.G. Rajan",
+    "rule": "Two of Mars, Mercury, Jupiter, Venus and Saturn at the same longitude to the minute, on the same side of the ecliptic, are at war; the one with the greater latitude wins. The loser's house loses its strength (11.14–16).",
+    "alternative": "Many modern authors use 'within 1°'; the engine follows the definition given with BPHS."
+  },
+  "retrograde": {
+    "source": "BPHS (Santhanam) 27.21–23",
+    "rule": "Mars to Saturn have eight kinds of motion (retrograde, stationary, slow, etc.); retrogression is read from the ephemeris."
+  }
+}
