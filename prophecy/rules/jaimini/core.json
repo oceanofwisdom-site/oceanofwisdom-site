@@ -139,13 +139,29 @@
     ]
   },
   "reading_rules": {
-    "status": "standard",
+    "status": "text-verified",
+    "source": "G.V. Prabhakara Murthy, Introduction to Jaimini Astrology, chapter on chara dasa results (summarising BPHS chapter 50, 'Effects of the Chara etc. dasha')",
     "rules": [
-      "During a sign's dasha, judge results from that sign as a temporary lagna: what occupies and aspects it, and the houses it falls in from the natal lagna.",
-      "Career rises in a dasha whose sign is aspected by or holds the Amatyakaraka or the 10th lord.",
-      "Partnership matters come up in dashas connected to the Darakaraka or the upapada.",
-      "Malefics in the 3rd and 6th from the arudha lagna give boldness and success over rivals; benefics there give a gentler, less combative nature."
+      "A sign's dasha gives full, medium or poor results according to the strength of its lord.",
+      "A dasha sign ruled by a benefic, or holding a benefic, gives auspicious results. Benefic signs: Taurus, Libra, Sagittarius, Pisces, Gemini, Virgo.",
+      "Auspicious sign with a malefic in it: good first, then difficult. Inauspicious sign with a benefic: difficult first, then good. Auspicious sign with both: difficult first, then good. Inauspicious sign with a malefic: difficult throughout.",
+      "Benefics in the 2nd and 5th from the dasha sign: success and favour from authorities; malefics there: unfavourable.",
+      "Malefics in the 3rd and 6th: success and victory; benefics there: troubles and failure.",
+      "Any planet in the 11th: success and gains; benefics in the 11th: all-round success; malefics in the 11th: obstacles.",
+      "Benefics in the 5th and 8th: happiness and good health; malefics in the 5th, 8th and 9th: troubles.",
+      "Benefics in the 9th: religious inclination; malefics: the opposite; both: mixed.",
+      "Malefics in the 4th: loss or change of home; in the 10th: loss of status.",
+      "Benefics in the kendras from the dasha sign: all-round success and wealth.",
+      "Benefic in the dasha sign and in the sign before it: auspicious; malefics in both: inauspicious.",
+      "Benefics in the 5th, 8th and 12th: favourable; malefics there: unfavourable.",
+      "An exalted or own-sign planet in the dasha sign: favourable; an empty dasha sign: unfavourable.",
+      "Venus in the 2nd from the dasha sign: unusual wealth; with the Moon: land, vehicles and property.",
+      "Rahu in the 2nd: disputes over family property, with some benefit."
     ],
-    "verification_note": "Check each reading rule against the Sutras and K.N. Rao before release."
+    "explicit_only": [
+      "Malefics in the 7th: health worries for the spouse; in the 5th: worries about a child; in the 9th: worries about the father (Candid and Explicit only)."
+    ],
+    "note": "Murthy adds: consider the birth chart and the transits over the dasha sign before concluding.",
+    "replaces": "Four earlier draft rules that had no text source."
   }
 }

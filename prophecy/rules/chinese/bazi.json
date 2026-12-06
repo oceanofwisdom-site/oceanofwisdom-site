@@ -24,7 +24,7 @@
     ]
   },
   "stems": {
-    "status": "standard",
+    "status": "text-verified",
     "list": [
       {
         "n": 1,
@@ -96,7 +96,8 @@
         "element": "Water",
         "polarity": "Yin"
       }
-    ]
+    ],
+    "source": "Joey Yap, BaZi: The Destiny Code (stem names, elements and polarities in the text)"
   },
   "branches": {
     "status": "standard",
@@ -253,7 +254,7 @@
     "hidden_note": "The first hidden stem is the main qi. Hidden stems are used for the Ten Gods and for strength."
   },
   "pillars": {
-    "status": "standard",
+    "status": "text-verified",
     "year": {
       "rule": "The year pillar changes at Lichun (the Sun at 315° tropical longitude, about 4 February), not at Chinese New Year.",
       "note": "The popular zodiac animal changes at Chinese New Year; the report explains the difference when a birthday falls between the two.",

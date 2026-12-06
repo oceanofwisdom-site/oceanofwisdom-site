@@ -7,8 +7,9 @@
   ],
   "honesty_note": "The Lo Shu square is ancient, but reading it from a birth date, and Indian numerology as practised today, are modern methods (about the last 100 years). The report says so.",
   "reduction": {
-    "status": "standard",
-    "rule": "Add the digits of a number repeatedly until one digit (1–9) remains."
+    "status": "text-verified",
+    "rule": "Add the digits of a number repeatedly until one digit (1–9) remains.",
+    "source": "Cheiro's Book of Numbers, chapter II ('natural addition')"
   },
   "lo_shu": {
     "square": [
@@ -75,8 +76,9 @@
       "source": "Cheiro's Book of Numbers, chapter II ('The day of birth giving a key number')"
     },
     "bhagyank": {
-      "status": "standard",
-      "rule": "Destiny number: all digits of the full date of birth added and reduced (e.g. 29-08-1985 → 2+9+0+8+1+9+8+5 = 42 → 6)."
+      "status": "popular",
+      "rule": "Destiny number: all digits of the full date of birth added and reduced (e.g. 29-08-1985 → 2+9+0+8+1+9+8+5 = 42 → 6).",
+      "note": "Cheiro works from the birth day; the destiny number from the full date is modern Indian practice. Shown as such."
     },
     "planets": {
       "status": "text-verified",

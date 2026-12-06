@@ -51,14 +51,15 @@
       "why": "The convention used by most modern Parashari software, so visitors can compare our dates with other tools."
     },
     "reading_rules": {
-      "status": "standard",
+      "status": "text-verified",
       "rules": [
         "A period gives the results of the houses its lord rules and occupies, and of what the lord naturally signifies (its karakas).",
         "A strong, well-placed lord (exalted, own sign, kendra or trikona) gives good results; a weak or afflicted lord gives mixed or difficult results.",
         "Lords of kendras and trikonas bring progress; lords of the 6th, 8th and 12th bring obstacles or expenses unless otherwise strong.",
         "The sub-period lord colours the major period: read both together, and their relationship (friends, enemies, and their positions from each other).",
         "Rahu and Ketu give the results of the sign lord they occupy and of the planets that join or aspect them."
-      ]
+      ],
+      "source": "BPHS (Santhanam) 47.2–6 and chapters 52–60 (see dasha_effects.json and antardasha/)"
     },
     "start_rule": "Sloka 12–14: counting from Krittika (Sun), the dasha lords run Sun, Moon, Mars, Rahu, Jupiter, Saturn, Mercury, Ketu, Venus; the lord for the birth nakshatra begins the sequence."
   },
@@ -203,8 +204,9 @@
       ]
     },
     "slow_planet_weight": {
-      "status": "standard",
-      "rule": "Saturn, Jupiter, Rahu and Ketu set the tone for months and years; Mars for weeks; the Sun, Mercury and Venus for days to weeks; the Moon for a single day."
+      "status": "engine-design",
+      "rule": "Saturn, Jupiter, Rahu and Ketu set the tone for months and years; Mars for weeks; the Sun, Mercury and Venus for days to weeks; the Moon for a single day.",
+      "note": "Not a rule from the texts: how much weight the engine gives each transit in each time window."
     },
     "saturn_periods": {
       "status": "popular",

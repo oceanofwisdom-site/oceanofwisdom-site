@@ -1,0 +1,53 @@
+# Rule library audit
+
+Status of the core rule library before the questionnaire is designed.
+
+## 1. Rules not yet checked against a book
+
+| Item | Status | Why |
+|---|---|---|
+| Chinese: elements cycle, branches and hidden stems, Ten Gods, clashes and combinations, Tong Shu day officers | standard | The only English BaZi text (Joey Yap, 2005) shows these as tables that were lost in the scan; no classical text is available in English. |
+| Arab: Lot of Spirit | standard | Al-Biruni lists many lots; the Lot of Spirit passage was not found in the scan. |
+| Western: planet meanings; Ptolemy's terms | standard | Lilly's planet chapters and term table are only partly legible. |
+| Nadi: thumb pattern types (loop, whorl, arch) | standard | Fingerprint classification, not a Nadi text; Nadi itself is explainer-only. |
+| Lo Shu grid, Kua number, destiny number (bhagyank), personal years | popular | Modern methods with no classical book; the report labels them as modern. |
+| "Sade Sati" and related Saturn names; Chandrashtama | popular | Widely used names, not in BPHS or Phaladeepika as such; labelled. |
+| Weight given to slow and fast transits per time window | engine-design | Not a rule from any book; an engine choice, labelled as such. |
+
+## 2. Books downloaded but not yet used
+
+| Book | What it could add |
+|---|---|
+| Brihat Jataka (Iyer 1885; Suryanarain Rao 1919) | Cross-checks for yogas, dasha effects and planet natures. |
+| Jataka Parijata (1932) | Further yogas and dasha rules. |
+| "What the Stars Foretell: Transits, Gochara and Ashtakavarga" | Ashtakavarga transit method. |
+| Simmonite, Prognostications on Revolutions (solar returns) | Western/Arab solar return reading. |
+| Cheiro, Palmistry for All | Duplicates Language of the Hand. |
+| Ptolemy's Tetrabiblos (beyond aspects) | Planet natures, terms, timing. |
+
+## 3. BPHS chapters referenced by the rules but not yet written into the library
+
+Many verified rules depend on terms the library does not yet define. Without these the engine would have to guess, so they must be added before the engine is built:
+
+| Term used in rules | Needed from | Status |
+|---|---|---|
+| "strong / weak / endowed with strength" (BPHS 47, 52–60, 41; Jaimini) | BPHS ch. 27 (Shadbala) or a defined dignity-based strength | missing |
+| "combust" | standard combustion distances from the Sun | missing |
+| "own navamsa / exalted navamsa / benefic navamsa / own varga" | BPHS ch. 6 (divisional charts, at least navamsa) | missing |
+| Avasthas (Yuva, Kumara, Vriddha, Mrita; Jagrat, Supta) | BPHS ch. 45 (and the 11.14 note) | partly (in the note only) |
+| "defeated in planetary war" | BPHS ch. 3 / ch. 27 | missing |
+| Ashtakavarga transit strength | BPHS ch. 66–72 | missing |
+
+## 4. Design gaps (no book covers these; they are engine decisions)
+
+1. **Synthesis:** no rule yet says how the eight traditions combine into one forecast (how agreement is counted, how disagreements are shown, how each tradition is weighted).
+2. **Common life areas:** each tradition names areas differently; a single list (career, money, relationships, health, family, learning, travel, spirituality) and a mapping from every rule's area to it is needed.
+3. **Time windows:** which methods feed tomorrow, 7, 30, 180 and 365 days.
+4. **Unknown or uncertain birth time:** lagna, houses, KP cusps and BaZi hour pillar depend on it; a fallback is needed (e.g. Moon-sign chart, and a confidence note).
+5. **Gender-specific rules** (Samudrika, BaZi luck direction, which hand to read): a policy for visitors who do not identify as male or female.
+6. **High latitudes:** Placidus cusps fail above about 66°; a fallback house system is needed for KP and Western there.
+7. **Historical time zones and daylight saving** for the birthplace.
+
+## 5. Disagreements already settled (school choices)
+
+Recorded in the files with both versions and the reason: ayanamsa per system; whole-sign vs Placidus; Rahu/Ketu transits (Phaladeepika vs Muhurta Chintamani); Chandra bala (classical vs Raman); dasha balance (BPHS time vs modern arc); 7 vs 8 chara karakas; chara dasha method; firdaria node placement (settled by Al-Biruni); which hand to read (Brihat Samhita vs Cheiro); Rahu's numerology planet (Indian vs Cheiro); KP marriage negation printed as 4, 6, 10 once; luck-pillar start-age rounding.

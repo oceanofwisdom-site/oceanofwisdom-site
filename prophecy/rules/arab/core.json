@@ -12,7 +12,7 @@
     "sect": "A day birth has the Sun above the horizon; a night birth has it below. Sect decides the firdaria order and the formulas for the Lots."
   },
   "planet_natures": {
-    "status": "standard",
+    "status": "text-verified",
     "benefics": {
       "greater": "Jupiter",
       "lesser": "Venus"
@@ -25,7 +25,8 @@
       "Mercury (takes on the nature of the planets it joins)",
       "Sun",
       "Moon"
-    ]
+    ],
+    "source": "Al-Biruni, Book of Instruction (on beneficent and maleficent planets): Jupiter and Venus beneficent, especially Jupiter; Saturn and Mars maleficent, especially Saturn"
   },
   "firdaria": {
     "status": "text-verified",
@@ -150,7 +151,7 @@
     "biruni": "The Part of Fortune is as far from the ascendant, in the order of the signs, as the Moon is from the Sun; Al-Biruni's figures show the diurnal and nocturnal (reversed) forms."
   },
   "dignities": {
-    "status": "standard",
+    "status": "text-verified",
     "domiciles": {
       "Sun": [
         "Leo"
@@ -251,7 +252,8 @@
         "Mars",
         "Moon"
       ]
-    }
+    },
+    "source": "Al-Biruni §440 onward (domiciles) and §445 (triplicities)"
   },
   "lord_of_the_year_world": {
     "source": "Al-Biruni, Book of Instruction in the Elements of the Art of Astrology (Kitab al-Tafhim, 1029), tr. R. Ramsay Wright (1934), §520",

@@ -374,22 +374,24 @@
     "compound": "Natural friend + temporary friend = great friend; friend + enemy = neutral; neutral + friend = friend; neutral + enemy = enemy; enemy + enemy = great enemy."
   },
   "natural_benefics_malefics": {
-    "status": "standard",
+    "status": "text-verified",
+    "source": "BPHS (Santhanam) 34.8–10",
     "benefics": [
       "Jupiter",
       "Venus",
-      "Mercury (when not joined with malefics)",
-      "Moon (waxing; strong when bright)"
+      "Moon (mild; strong when full)",
+      "Mercury (when joined with benefics)"
     ],
     "malefics": [
-      "Saturn",
-      "Mars",
       "Sun",
+      "Mars",
+      "Saturn",
       "Rahu",
       "Ketu",
       "Mercury (when joined with malefics)",
-      "Moon (waning; weak when dark)"
-    ]
+      "waning Moon"
+    ],
+    "order": "Full Moon, Mercury, Jupiter, Venus are progressively stronger benefics; weak Moon, Sun, Saturn, Mars progressively stronger malefics (34.8–10)."
   },
   "aspects": {
     "status": "text-verified",
@@ -704,8 +706,8 @@
     }
   },
   "karakas": {
-    "status": "standard",
-    "source": "BPHS, chapter on significators (karakas)",
+    "status": "text-verified",
+    "source": "BPHS (Santhanam) 3.12–13 (planetary governances) and 32.18–24 (constant significators)",
     "Sun": [
       "father",
       "soul and self-confidence",
@@ -814,10 +816,20 @@
       "children": "Jupiter (and the 5th from Jupiter)",
       "spouse": "Venus (and the 7th from Venus)",
       "note": "Sloka 22–24 also names the 8th from Saturn for death; never used."
-    }
+    },
+    "bphs_3_12": {
+      "Sun": "the soul",
+      "Moon": "the mind",
+      "Mars": "strength",
+      "Mercury": "speech",
+      "Jupiter": "knowledge and happiness",
+      "Venus": "potency",
+      "Saturn": "grief"
+    },
+    "note": "The per-planet lists above 'bphs_3_12' (career, comforts, etc.) are standard elaborations used for report wording; the verified core is BPHS 3.12–13 and 32.18–24."
   },
   "nakshatras": {
-    "status": "standard",
+    "status": "text-verified",
     "source": "BPHS, chapter on nakshatras and the Vimshottari dasha",
     "span_degrees": 13.3333333333,
     "pada_degrees": 3.3333333333,
@@ -998,7 +1010,8 @@
     ],
     "lords_status": "text-verified",
     "lords_source": "BPHS, R. Santhanam translation, chapter 46, slokas 12–15 (counted from Krittika = Sun, which gives Ashwini = Ketu)",
-    "deities_status": "standard"
+    "deities_status": "standard",
+    "note": "Lords verified (BPHS 46.12–15); the deity list is the standard one, used only as descriptive colour."
   },
   "house_strength_rule": {
     "status": "text-verified",

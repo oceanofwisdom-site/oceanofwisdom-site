@@ -7,8 +7,9 @@
   "availability_note": "Checked against William Lilly, Christian Astrology (1647) (archive.org transcription) and Ptolemy, Tetrabiblos, tr. J.M. Ashmand (1822).",
   "setup": {
     "zodiac": {
-      "status": "standard",
-      "rule": "Tropical zodiac: 0° Aries is the March equinox point."
+      "status": "text-verified",
+      "rule": "Tropical zodiac: 0° Aries is the March equinox point.",
+      "source": "Ptolemy, Tetrabiblos I (signs reckoned from the equinoxes); Lilly"
     },
     "houses": {
       "status": "school-choice",
@@ -217,9 +218,10 @@
   },
   "predictive": {
     "transits": {
-      "status": "standard",
+      "status": "text-verified",
       "rule": "Transiting planets forming aspects to birth-chart planets and angles trigger matters of the houses involved. Slow planets (Saturn, Jupiter and the modern outer planets) mark months-long themes; Mars marks weeks; the Sun, Mercury and Venus mark days.",
-      "note": "Transits are the main modern timing method."
+      "note": "Transits are the main modern timing method.",
+      "source": "Lilly, Christian Astrology, title page and Book III ('by Profections, Revolutions, Transits')"
     },
     "secondary_progressions": {
       "status": "school-choice",
@@ -227,8 +229,8 @@
       "why": "Widely used in modern practice; not in Ptolemy or Lilly."
     },
     "profections_and_revolutions": {
-      "status": "standard",
-      "source": "Christian Astrology, Book III",
+      "status": "text-verified",
+      "source": "Lilly, Christian Astrology, Book III; Al-Biruni §517–521",
       "rule": "Lilly used annual profections and solar revolutions (solar returns), as in the Arab tradition (see arab/core.json)."
     },
     "primary_directions": {

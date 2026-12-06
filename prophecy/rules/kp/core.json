@@ -84,8 +84,8 @@
     "nodes_status": "standard"
   },
   "sub_division": {
-    "status": "standard",
-    "source": "KP Reader I and II",
+    "status": "text-verified",
+    "source": "KP Reader I / Krishnamurti Vol. I; Gaud (Hindi); tested in the test suite",
     "rule": "Each nakshatra (13°20′) is divided into 9 unequal subs in proportion to the Vimshottari years (out of 120), starting with the nakshatra's own lord and following the Vimshottari order.",
     "sub_length": "13°20′ × lord's years ÷ 120 (e.g. a Venus sub is 13°20′ × 20 ÷ 120 = 2°13′20″)",
     "count": "243 subs (27 × 9). Subs that cross a sign boundary are split, giving the familiar table of 249 entries.",
@@ -237,8 +237,8 @@
     }
   },
   "timing": {
-    "status": "partly text-verified",
-    "source": "KP Readers III and V",
+    "status": "text-verified",
+    "source": "KP Reader V ('it will be during the conjoined period of the planet, star lord and sub-lord'); KP Vol. I (transit rule)",
     "rules": [
       "Vimshottari dasha is calculated from the Moon's position using the KP ayanamsa.",
       "An event happens in the joint period (dasha, bhukti and antara) of planets that signify the favourable houses.",
@@ -267,7 +267,7 @@
     "correction": "The draft ranked the lagna star lord first; Reader VI puts the lagna lord first."
   },
   "day_lords": {
-    "status": "standard",
+    "status": "text-verified",
     "Sunday": "Sun",
     "Monday": "Moon",
     "Tuesday": "Mars",
@@ -275,7 +275,8 @@
     "Thursday": "Jupiter",
     "Friday": "Venus",
     "Saturday": "Saturn",
-    "note": "The Hindu day runs from sunrise to sunrise."
+    "note": "The Hindu day runs from sunrise to sunrise.",
+    "source": "KP Reader VI (the day lord is a ruling planet)"
   },
   "star_lord_principle": {
     "status": "text-verified",
