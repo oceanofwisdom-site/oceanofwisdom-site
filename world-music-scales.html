@@ -140,6 +140,37 @@
 #mus-lightbox .lb-cap{color:#3a5560;font-size:13.5px;line-height:1.6;margin-top:14px}
 #mus-lightbox .lb-close{position:absolute;top:12px;right:14px;width:40px;height:40px;border-radius:50%;background:#0e3d45;color:#fff;border:none;font-size:22px;cursor:pointer;line-height:1}
 
+#mus .tunes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:6px}
+#mus .tcard2{background:#082e34;border:1px solid #2b6670;border-radius:15px;overflow:hidden;display:flex;flex-direction:column}
+#mus .tcard2 figure{margin:0;position:relative;background:#06262b}
+#mus .tcard2 img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+#mus .tcard2 figcaption{position:absolute;left:0;right:0;bottom:0;padding:16px 10px 5px;font-size:10.5px;line-height:1.35;color:#e6eef1;background:linear-gradient(transparent,rgba(0,0,0,.72))}
+#mus .tcard2 figcaption a{color:#bff3ec}
+#mus .tc-body{padding:14px 15px 16px;display:flex;flex-direction:column;gap:8px}
+#mus .tc-body .tag{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#6fe0d4;font-weight:700}
+#mus .tc-body h3{margin:0;font-size:19px}
+#mus .tc-body>p{margin:0;font-size:14px;color:#d4e3e9;line-height:1.6}
+#mus .tracks{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:8px}
+#mus .tracks li{background:#0b3038;border:1px solid #23596180;border-radius:12px;padding:8px}
+#mus .tracks li.playing{border-color:#d8ad43;box-shadow:0 0 0 1px #d8ad4370}
+#mus .trk{width:100%;display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;text-align:left;border-radius:10px!important;padding:6px 8px!important;min-height:52px}
+#mus .trk .ic{width:36px;height:36px;border-radius:50%;background:#d8ad43;color:#092f35;display:grid;place-items:center;font-size:14px;font-weight:900}
+#mus .trk[aria-pressed=true]{background:#082e34!important;color:#e8edf5!important;border-color:#d8ad43!important;font-weight:400!important}
+#mus .trk .tt b{display:block;font-size:14.5px;color:#fff3c9;line-height:1.3}
+#mus .trk .tt small{display:block;font-size:12.3px;color:#bcd1d8;line-height:1.35;margin-top:1px}
+#mus .badge{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.03em;border-radius:999px;padding:3px 8px;white-space:nowrap;vertical-align:middle}
+#mus .badge.real{background:#1f6b4f;color:#d7ffe9;border:1px solid #4fc08d}
+#mus .badge.gen{background:#4a3a12;color:#ffe7a8;border:1px solid #d8ad43}
+#mus .trk .meta{display:flex;flex-direction:column;align-items:flex-end;gap:4px}
+#mus .trk .dur{font-size:11.5px;color:#9fc1cc;font-variant-numeric:tabular-nums}
+#mus .tbar{height:4px;border-radius:2px;background:#1c4a52;margin:7px 4px 4px;overflow:hidden}
+#mus .tbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#6fe0d4,#d8ad43)}
+#mus .cred{font-size:11.3px;color:#93b3bd;line-height:1.45;margin:2px 4px 0}
+#mus .cred a{color:#7fd8cf}
+#mus .cred.err{color:#f6b49a}
+#mus .tnote{font-size:12.8px!important;color:#cfe3ea!important;background:#123a5a;border:1px solid #3f7fa8;border-radius:10px;padding:8px 10px;line-height:1.55!important}
+@media(max-width:760px){#mus .tunes{grid-template-columns:1fr}}
+@media(max-width:560px){#mus .trk{grid-template-columns:auto 1fr}#mus .trk .meta{grid-column:2;flex-direction:row;align-items:center;justify-content:flex-start}}
 @media(max-width:1000px){#mus .icards{grid-template-columns:repeat(3,minmax(0,1fr))}#mus .exp-grid,#mus .heritage{grid-template-columns:1fr 1fr}}
 @media(max-width:860px){#mus .controls{grid-template-columns:1fr 1fr}#mus .trad-pick{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:760px){#mus .hero,#mus .two-col,#mus .tcards{grid-template-columns:1fr}#mus .kb{height:200px}}
@@ -206,6 +237,7 @@
 <a href="#modes">🪜 Modes &amp; palai</a>
 <a href="#traditions">🌍 Ten traditions</a>
 <a href="#instruments">🪕 Instruments</a>
+<a href="#tunes">🎻 Famous tunes</a>
 <a href="#heritage">🇮🇳 India's heritage</a>
 <a href="#game">👂 Ear game</a>
 </nav>
@@ -321,9 +353,17 @@
 <div class="icards" id="icards"></div>
 </section>
 
-<!-- 09 HERITAGE -->
+<!-- 09 FAMOUS TUNES -->
+<section class="panel" id="tunes" aria-labelledby="tunes-title">
+<div class="eyebrow">09 · Famous tunes on real instruments</div><h2 id="tunes-title">Listen: sacred chants, carols and folk tunes of the world</h2>
+<p class="muted">Tap a tune to hear it. Clips marked <span class="badge real">Real recording</span> were made by real musicians and singers and are shared under free licences on Wikimedia Commons, so you hear the true voice of each instrument. Where no free recording of a tune exists, this page plays it on its own synthesiser, marked <span class="badge gen">Generated</span>. Long performances are shortened to excerpts.</p>
+<div class="tunes" id="tune-cards"></div>
+<p class="source">Every recording and photograph is credited on its card, with a link to its original source record and licence. Excerpts were trimmed and volume-matched for this page; CC BY-SA material is shared here under the same licence.</p>
+</section>
+
+<!-- 10 HERITAGE -->
 <section class="panel" id="heritage" aria-labelledby="her-title">
-<div class="eyebrow">09 · India's musical heritage</div><h2 id="her-title">From Sama Veda to the harmonium</h2>
+<div class="eyebrow">10 · India's musical heritage</div><h2 id="her-title">From Sama Veda to the harmonium</h2>
 <div class="heritage">
 <article class="hcard"><div class="ht">Vedic chant</div><h3>The Sama Veda</h3><p>The Sama Veda sets Rigvedic verses to melody, and Indian tradition sees it as the root of its music. Its chanting, preserved orally for millennia, is part of the Vedic chanting inscribed by UNESCO as intangible heritage.</p></article>
 <article class="hcard"><div class="ht">Theory · Natyashastra</div><h3>Bharata's 22 shrutis</h3><p>The Natyashastra, attributed to Bharata and dated variously between about 200 BCE and 200 CE, divides the octave into 22 <em>shrutis</em> (microtonal steps) and describes the seven svaras, scales (grama) and modes (murchhana).</p></article>
@@ -337,9 +377,9 @@
 </div>
 </section>
 
-<!-- 10 GAME -->
+<!-- 11 GAME -->
 <section class="panel" id="game" aria-labelledby="game-title">
-<div class="eyebrow">10 · Ear game</div><h2 id="game-title">Guess the swara</h2>
+<div class="eyebrow">11 · Ear game</div><h2 id="game-title">Guess the swara</h2>
 <div class="game">
 <p class="muted" style="margin-top:0">You will hear <strong>Sa</strong>, then a mystery note from the major scale (raga Bilawal / Shankarabharanam). Which svara is it? Trained musicians learn to recognise each note against Sa.</p>
 <div class="lab-actions" style="margin-top:0"><button type="button" class="primary" id="g-new">▶ New note</button><button type="button" id="g-again">↻ Hear again</button><span class="score" id="g-score" style="font-weight:800;color:#fff0bd">Score: 0 / 0</span></div>
@@ -348,9 +388,9 @@
 </div>
 </section>
 
-<!-- 11 SOURCES -->
+<!-- 12 SOURCES -->
 <section class="panel" id="sources" aria-labelledby="src-title">
-<div class="eyebrow">11 · How this lab works &amp; sources</div><h2 id="src-title">Method and further reading</h2>
+<div class="eyebrow">12 · How this lab works &amp; sources</div><h2 id="src-title">Method and further reading</h2>
 <ul class="muted">
 <li><strong>Live synthesis.</strong> Every note is produced by your browser's Web Audio engine: reed-like oscillators for the harmonium, a physical "plucked string" model (Karplus–Strong) for the veena, sitar, koto, guqin, oud and lyre, and bell-like partials for the gamelan.</li>
 <li><strong>Tuning models.</strong> Indian scales use pure (just) ratios; the Chinese scale uses stacked fifths (Pythagorean); Arab and Persian scales use a common 24-step approximation; Japanese and European scales use equal temperament; gamelan values are illustrative, because every set is tuned differently.</li>
@@ -503,7 +543,7 @@ function audio(){
  if(ctx.state==='suspended')ctx.resume();return ctx;}
 volEl.addEventListener('input',()=>{if(master)master.gain.value=Number(volEl.value)*0.9;});
 dvolEl.addEventListener('input',()=>{if(droneBus)droneBus.gain.value=Number(dvolEl.value)*0.8;});
-function out(node,dest){node.connect(dest||master);node.connect(revIn);}
+function out(node,dest){node.connect(dest||master);if(!dest||!dest._bus)node.connect(revIn);}
 
 const ksCache=new Map();
 function ks(f,dur,damp,bright){const key=f.toFixed(2)+'|'+dur+'|'+damp+'|'+bright;if(ksCache.has(key))return ksCache.get(key);
@@ -527,7 +567,9 @@ const VOICES={
  lyre:{label:'Lyre / kithara',type:'pluck',dur:2.2,damp:0.9955,bright:0.48,gain:0.5},
  oud:{label:'Oud',type:'pluck',dur:1.6,damp:0.991,bright:0.55,gain:0.55},
  santur:{label:'Santur',type:'pluck',dur:1.8,damp:0.9945,bright:1,gain:0.38,chorus:true},
- gamelan:{label:'Gamelan metallophone',type:'metal'}
+ gamelan:{label:'Gamelan metallophone',type:'metal'},
+ handbell:{label:'English handbell',type:'bell'},
+ gayageum:{label:'Gayageum (Korean zither)',type:'pluck',dur:2.4,damp:0.9955,bright:0.42,gain:0.6,vib:true}
 };
 function playNote(f,voiceName,when,dest){const c=audio();if(!c)return {stop(){}};const V=VOICES[voiceName]||VOICES.harmonium;const t=Math.max(c.currentTime,when||0);
  if(V.type==='reed'){const g=c.createGain();g.gain.setValueAtTime(0.0001,t);g.gain.linearRampToValueAtTime(0.15,t+0.05);
@@ -546,6 +588,7 @@ function playNote(f,voiceName,when,dest){const c=audio();if(!c)return {stop(){}}
  if(V.type==='pluck'){const mk=(det)=>{const k=ks(f*det,V.dur,V.damp,V.bright);const s=c.createBufferSource();s.buffer=k.buf;s.playbackRate.value=k.rate;return s;};
   const g=c.createGain();g.gain.value=V.gain;const srcs=[mk(1)];if(V.chorus)srcs.push(mk(1.0025));
   let node=g;if(V.buzz){const sh=buzz();const bp=c.createBiquadFilter();bp.type='highshelf';bp.frequency.value=2500;bp.gain.value=4;srcs.forEach(s=>s.connect(sh));sh.connect(bp);bp.connect(g);}else srcs.forEach(s=>s.connect(g));
+  if(V.vib){srcs.forEach(s=>{const l=c.createOscillator();l.frequency.value=5.5;const lg=c.createGain();lg.gain.setValueAtTime(0,t);lg.gain.linearRampToValueAtTime(s.playbackRate.value*0.006,t+0.45);l.connect(lg);lg.connect(s.playbackRate);l.start(t);l.stop(t+V.dur);});}
   out(node,dest);srcs.forEach(s=>s.start(t));return {stop(){},sustain:false};}
  if(V.type==='flute'){const g=c.createGain();g.gain.setValueAtTime(0.0001,t);g.gain.linearRampToValueAtTime(0.2,t+0.09);out(g,dest);
   const o=c.createOscillator();o.type='sine';o.frequency.value=f;const o2=c.createOscillator();o2.type='sine';o2.frequency.value=f*2;const g2=c.createGain();g2.gain.value=0.16;
@@ -554,6 +597,9 @@ function playNote(f,voiceName,when,dest){const c=audio();if(!c)return {stop(){}}
   const ns=c.createBufferSource();ns.buffer=nb;ns.loop=true;const bp=c.createBiquadFilter();bp.type='bandpass';bp.frequency.value=f*2;bp.Q.value=2;const ng=c.createGain();ng.gain.value=0.05;
   o.connect(g);o2.connect(g2);g2.connect(g);ns.connect(bp);bp.connect(ng);ng.connect(g);[o,o2,lfo,ns].forEach(x=>x.start(t));
   return {stop(){const n=c.currentTime;g.gain.cancelScheduledValues(n);g.gain.setValueAtTime(Math.max(0.0001,g.gain.value),n);g.gain.linearRampToValueAtTime(0.0001,n+0.18);[o,o2,lfo,ns].forEach(x=>x.stop(n+0.2));},sustain:true};}
+ if(V.type==='bell'){const g=c.createGain();g.gain.value=1;out(g,dest);const ratios=[1,3.0,2.0,4.1,5.43],amps=[.55,.3,.08,.1,.05],decs=[3.6,1.7,2.2,.8,.45];
+  ratios.forEach((r,i)=>{const o=c.createOscillator();o.type='sine';o.frequency.value=f*r;const e=c.createGain();e.gain.setValueAtTime(0.0001,t);e.gain.exponentialRampToValueAtTime(0.3*amps[i],t+0.004);e.gain.exponentialRampToValueAtTime(0.0001,t+decs[i]);o.connect(e);e.connect(g);o.start(t);o.stop(t+decs[i]+0.05);});
+  return {stop(){},sustain:false};}
  if(V.type==='metal'){const g=c.createGain();g.gain.value=1;out(g,dest);const ratios=[1,1,2.76,5.4,8.93],amps=[.5,.32,.18,.08,.035],decs=[3.4,3.0,1.2,.6,.3];
   ratios.forEach((r,i)=>{const o=c.createOscillator();o.type='sine';o.frequency.value=f*r+(i===1?3.2:0);const e=c.createGain();e.gain.setValueAtTime(0.0001,t);e.gain.exponentialRampToValueAtTime(0.32*amps[i],t+0.003);e.gain.exponentialRampToValueAtTime(0.0001,t+decs[i]);o.connect(e);e.connect(g);o.start(t);o.stop(t+decs[i]+0.05);});
   return {stop(){},sustain:false};}
@@ -636,7 +682,7 @@ document.addEventListener('keyup',e=>release('k'+e.key.toLowerCase()));
 /* scale playback */
 let seqTimers=[];
 function clearSeq(){seqTimers.forEach(clearTimeout);seqTimers=[];}
-function stopAll(){clearSeq();held.forEach((h,id)=>release(id));stopDrone();keyEls.forEach(k=>k.classList.remove('on'));}
+function stopAll(){if(typeof tStop==='function')tStop();clearSeq();held.forEach((h,id)=>release(id));stopDrone();keyEls.forEach(k=>k.classList.remove('on'));}
 document.getElementById('stop-all').addEventListener('click',()=>{stopAll();droneSel.value='off';});
 function scaleSteps(m){const hc=homeCents();const cs=(m.c||m.g.map(n=>n.c));const rel=[...new Set(cs.map(c=>((c-hc)%1200+1200)%1200))].sort((a,b)=>a-b);return rel.map(r=>hc+r);}
 function playSeq(cents,voice,step,dest,highlight){if(!audio())return;clearSeq();const vname=voice||voiceSel.value;let t=0;const so=highlight?octOff:0;const fs=cents.map(c=>freqFor(c,so));
@@ -761,6 +807,34 @@ const TC=[
 const INS=[['🪗','Harmonium','India (from Europe)','harmonium','hind',0,'Hand-pumped reed organ, the voice of bhajans and qawwali.'],['🪕','Veena','South India','veena','carn',1,'Plucked lute with a long fretted neck; Saraswati\'s instrument.'],['🎸','Sitar','North India','sitar','hind',0,'Buzzing jawari bridge and sympathetic strings.'],['🪈','Bansuri','India','bansuri','hind',2,'Bamboo flute of Krishna and the countryside.'],['🪉','Yazh','Ancient Tamil Nadu','yazh','tamil',6,'Ancient Tamil harp praised in Sangam poetry.'],['🎐','Guqin','China','guqin','china',0,'Seven-string zither of scholars, over 3,000 years old.'],['🎏','Koto','Japan','koto','japan',2,'Thirteen-string zither with movable bridges.'],['🏺','Lyre / kithara','Ancient Greece','lyre','greek',0,'The plucked lyre of Apollo and the poets.'],['🌙','Oud','Arab world','oud','arab',0,'Fretless short-necked lute, ancestor of the European lute.'],['🔨','Santur','Iran','santur','persia',1,'Hammered dulcimer with 72 strings.'],['🔔','Saron / gender','Indonesia','gamelan','gamelan',0,'Bronze metallophones of the gamelan.'],['🎹','Piano','Europe','piano','west',0,'The equal-tempered keyboard that standardised Western tuning.']];
 (function(){const box=document.getElementById('icards');box.innerHTML=INS.map((x,i)=>'<div class="icard"><span class="ie" aria-hidden="true">'+x[0]+'</span><h3>'+esc(x[1])+'</h3><small>'+esc(x[2])+'</small><p>'+esc(x[6])+'</p><button type="button" data-i="'+i+'">▶ Hear it</button></div>').join('');
  box.addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(!b)return;const x=INS[b.dataset.i];const t=T.find(z=>z.id===x[4]);const m=t.modes[x[5]];const saveT=ti,saveM=mi;ti=T.indexOf(t);mi=x[5];const up=scaleSteps(m);ti=saveT;mi=saveM;const tt=tuning;tuning='trad';playSeq(up.concat([up[0]+1200]),x[3],x[3]==='gamelan'?0.45:0.38);setTimeout(()=>{tuning=tt;},20);});})();
+
+/* =================== FAMOUS TUNES =================== */
+const AUD='/assets/audio/world-music/',IMG='/assets/open-images/';
+const TUNES=[{"img":"saraswati-veena-bangalore-museum.jpg","alt":"A Saraswati veena with its large wooden resonator and carved neck, in the Government Museum, Bangalore","photo":{"by":"Param munde","lic":"CC BY-SA 4.0","licurl":"https://creativecommons.org/licenses/by-sa/4.0/","src":"https://commons.wikimedia.org/wiki/File:Saraswati_veena_-_Collections_of_the_Government_Museum_(Bangalore)-TTT17_(9).jpg"},"tag":"Hindu devotional · India","name":"Veena, nadaswaram and the Gayatri Mantra","story":"The Saraswati veena, held by the goddess of learning herself, is the classic instrument of South Indian music. In temples, the nadaswaram (a long double-reed pipe) and the thavil drum are the auspicious sound of every festival and wedding.","note":"The Gayatri Mantra (Rig Veda 3.62.10) is traditionally chanted, not played: its melody comes from the Vedic accents, low, middle and rising. So the first clip is a real chanted recording, followed by real veena and temple music.","tracks":[{"t":"Gayatri Mantra","s":"Chanted with its Vedic tones","kind":"real","file":"gayatri-mantra.mp3","dur":"0:22","cred":{"by":"Rameshvar","lic":"Free Art License 1.3","licurl":"https://artlibre.org/licence/lal/en/","src":"https://commons.wikimedia.org/wiki/File:Gayatri_Mantra_as_it_is.ogg"}},{"t":"Shri Nilotpala Nayike, on the veena","s":"A Muthuswami Dikshitar kriti in raga Ritigowla, played by L. Ramakrishnan (excerpt)","kind":"real","file":"veena-nilotpala-nayike.mp3","dur":"1:30","cred":{"by":"L. Ramakrishnan","lic":"CC0","licurl":"https://creativecommons.org/publicdomain/zero/1.0/","src":"https://commons.wikimedia.org/wiki/File:Shri_Nilotpala_Nayike,_rendered_on_the_Veena_by_L_Ramakishnan.ogg"}},{"t":"Nadaswaram and thavil at temple worship","s":"Recorded during Deeparadhana, the temple lamp ritual (excerpt)","kind":"real","file":"nadaswaram-temple.mp3","dur":"1:30","cred":{"by":"Vis M","lic":"CC BY 4.0","licurl":"https://creativecommons.org/licenses/by/4.0/","src":"https://commons.wikimedia.org/wiki/File:Thakil_&_Nadaswaram_during_temple_Deeparadhana.ogg"}}]},{"img":"rababis-near-golden-temple.jpg","alt":"Photograph of rabab players near the Golden Temple in Amritsar, taken in January 1903","photo":{"by":"Unknown photographer","lic":"Public domain","licurl":"","src":"https://commons.wikimedia.org/wiki/File:Photograph_of_rabab_players_(rababis)_titled_'Lute_Players_Near_the_Golden_Temple',_taken_on_28_January_1903.jpg"},"tag":"Sikh · Punjab","name":"Rabab and the Mool Mantar","story":"Bhai Mardana played the rabab beside Guru Nanak as he sang his hymns, so the rabab is honoured as the first instrument of Sikh kirtan. Later the taus, dilruba, sarinda and today the harmonium joined it in singing Gurbani in raag.","note":"The Mool Mantar, beginning Ik Onkar, opens the Guru Granth Sahib. In kirtan it is sung in many raags, so it has no single fixed tune. We found no freely licensed kirtan recording, so you hear the Mool Mantar recited with careful pronunciation (shudh uchaaran).","tracks":[{"t":"Mool Mantar (Ik Onkar…)","s":"Recited with shudh uchaaran, careful pronunciation","kind":"real","file":"mool-mantar.mp3","dur":"0:22","cred":{"by":"Usingh0663","lic":"CC BY-SA 4.0","licurl":"https://creativecommons.org/licenses/by-sa/4.0/","src":"https://commons.wikimedia.org/wiki/File:The_Mūl_Mantar,_the_opening_verse_of_the_Sikh_scripture,_with_\"Shudh_Ucharan\".wav"}}]},{"img":"sitar-met-museum.jpg","alt":"A sitar with a gourd resonator, long fretted neck and carved decoration, in the Metropolitan Museum of Art","photo":{"by":"The Metropolitan Museum of Art","lic":"CC0","licurl":"https://creativecommons.org/publicdomain/zero/1.0/","src":"https://commons.wikimedia.org/wiki/File:Sitar_MET_C10563_1994.63.jpg"},"tag":"Hindustani · North India","name":"Sitar and mohan veena","story":"The sitar, with its buzzing bridge and shimmering sympathetic strings, became the world-famous voice of Hindustani music. The mohan veena is a modern Indian slide guitar created by Pandit Vishwa Mohan Bhatt, who won a Grammy Award in 1994.","note":"","tracks":[{"t":"Raga Sohini, 1904","s":"Among the earliest sitar recordings ever made, by Ustad Imdad Khan (excerpt)","kind":"real","file":"sitar-imdad-khan-1904.mp3","dur":"1:30","cred":{"by":"Imdad Khan (recorded 1904)","lic":"Public domain","licurl":"","src":"https://commons.wikimedia.org/wiki/File:Sohini_Qawwali.ogg"}},{"t":"Vande Mataram, on the mohan veena","s":"Played by Pandit Vishwa Mohan Bhatt at Bhopal, 2017 (excerpt)","kind":"real","file":"mohan-veena-vande-mataram.mp3","dur":"1:35","cred":{"by":"Suyash Dwivedi","lic":"CC BY-SA 4.0","licurl":"https://creativecommons.org/licenses/by-sa/4.0/","src":"https://commons.wikimedia.org/wiki/File:Vande_Mataram_on_Mohan_Veena.ogg"}}]},{"img":"qanun-cairo-osaka-museum.jpg","alt":"A trapezoid-shaped qanun zither from Cairo with many strings, displayed in a museum","photo":{"by":"Yanajin33","lic":"CC BY-SA 3.0","licurl":"https://creativecommons.org/licenses/by-sa/3.0/","src":"https://commons.wikimedia.org/wiki/File:National_Museum_of_Ethnology,_Osaka_-_Qanun_-_Cairo_in_Egypt_-_Made_in_the_1990s.jpg"},"tag":"Islamic world · Arab maqam","name":"Qanun, the zither of the maqam","story":"The qanun is a trapezoid zither of around 78 strings, plucked with finger picks. Small brass levers let the player raise or lower notes by fractions of a tone, so it can play the in-between intervals of the Arab maqam. It has accompanied singers from Cairo to Baghdad for centuries.","note":"In Islamic worship the call to prayer (adhan) and Quran recitation are always vocal, and many Muslims regard instruments as unsuitable for them. So this card offers the classical maqam music of the Islamic world, not instrumental versions of sacred recitation.","tracks":[{"t":"Arabic maqam on the qanun","s":"A demonstration of the Arabic qanun by Ariel Qassis","kind":"real","file":"qanun-arabic.mp3","dur":"1:18","cred":{"by":"Ariel Qassis","lic":"CC BY-SA 2.5","licurl":"https://creativecommons.org/licenses/by-sa/2.5/","src":"https://commons.wikimedia.org/wiki/File:ArabicQanunSample.ogg"}}]},{"img":"english-handbells-whitechapel.jpg","alt":"Two brass English handbells with leather handles, made by the Whitechapel Bell Foundry in London","photo":{"by":"Oosoom","lic":"CC BY-SA 3.0","licurl":"https://creativecommons.org/licenses/by-sa/3.0/","src":"https://commons.wikimedia.org/wiki/File:Handbells_Whitechapel.jpg"},"tag":"Christmas · England","name":"English handbells and Christmas carols","story":"Tuned handbells were developed in England, traditionally so that church bell-ringers could practise their peals indoors. Handbell choirs now ring carols every December. Here are four carols: one played on this page's handbell synthesiser, and three real historic recordings.","note":"","tracks":[{"t":"God Rest You Merry, Gentlemen","s":"One of the oldest English carols, rung on synthesised handbells","kind":"gen","mel":"godrest","voice":"handbell","dur":"__GODREST__","cred":{"note":"Played live by this page's handbell synthesiser, from a public-domain arrangement."}},{"t":"God Rest You Merry, Gentlemen, early recording","s":"“The Carol Singers” on an Edison Blue Amberol cylinder, early 20th century (excerpt)","kind":"real","file":"god-rest-edison.mp3","dur":"__EDISON__","cred":{"by":"The Carol Singers (Edison)","lic":"Public domain","licurl":"","src":"https://commons.wikimedia.org/wiki/File:God_Rest_You_Merry,_Gentlemen.ogg"}},{"t":"Silent Night, on a music box","s":"A 19th-century Polyphon disc music box plays the 1818 Austrian carol","kind":"real","file":"silent-night-music-box.mp3","dur":"0:57","cred":{"by":"Unknown (19th-century music box)","lic":"Public domain","licurl":"","src":"https://commons.wikimedia.org/wiki/File:Stille_Nacht.ogg"}},{"t":"Coventry Carol","s":"A 16th-century English carol, played by the U.S. Army Band (excerpt)","kind":"real","file":"coventry-carol-army-band.mp3","dur":"__COVENTRY__","cred":{"by":"U.S. Army Band","lic":"Public domain","licurl":"","src":"https://commons.wikimedia.org/wiki/File:U.S._Army_Band_-_Coventry_Carol.ogg"}}]},{"img":"erhu-player.jpg","alt":"A musician playing the erhu, a two-string Chinese fiddle held upright on the knee","photo":{"by":"WANGYIFAN2024","lic":"CC0","licurl":"https://creativecommons.org/publicdomain/zero/1.0/","src":"https://commons.wikimedia.org/wiki/File:Erhu_playing.jpg"},"tag":"China","name":"Erhu, the two-string fiddle","story":"The erhu has just two strings, a snakeskin-covered sound box and a bow threaded between the strings. Its singing, crying tone made it China's best-loved solo instrument. Erquan Yingyue (The Moon Reflected in Second Spring) was composed by Abing, a blind street musician of Wuxi, and recorded shortly before his death in 1950.","note":"","tracks":[{"t":"Erquan Yingyue (二泉映月)","s":"Abing's The Moon Reflected in Second Spring, played by Zhang Peijian (excerpt)","kind":"real","file":"erhu-erquan-yingyue.mp3","dur":"1:40","cred":{"by":"Zhang Peijian (performer), recorded by David290","lic":"CC BY-SA 4.0","licurl":"https://creativecommons.org/licenses/by-sa/4.0/","src":"https://commons.wikimedia.org/wiki/File:二泉映月.ogg"}}]},{"img":"kemence-galata-mevlevihanesi.jpg","alt":"A Turkish classical kemençe, a small pear-shaped bowed fiddle, displayed in the Galata Mevlevi lodge in Istanbul","photo":{"by":"Dosseman","lic":"CC BY-SA 4.0","licurl":"https://creativecommons.org/licenses/by-sa/4.0/","src":"https://commons.wikimedia.org/wiki/File:Istanbul_Galata_Mevlevihanesi_Musical_instruments_Kemance_in_2016_3162.jpg"},"tag":"Turkey","name":"Kemençe, oud and kanun","story":"Ottoman classical music was played on the small pear-shaped kemençe, the oud and the kanun, and was also cultivated in Sufi lodges such as the Galata Mevlevihanesi, where this kemençe is kept. A saz semaisi is an instrumental form, usually in a lilting ten-beat rhythm.","note":"","tracks":[{"t":"Hüseyni Saz Semaisi","s":"Hafız Kemal Bey (kemençe) and Hayriye Hanım (oud), early 20th-century recording (excerpt)","kind":"real","file":"husseyni-saz-semaisi.mp3","dur":"1:30","cred":{"by":"Unknown (historic recording)","lic":"Public domain","licurl":"","src":"https://commons.wikimedia.org/wiki/File:Husseyni_Saz_Semayissi_.ogg"}},{"t":"Turkish kanun","s":"A demonstration of the Turkish kanun by Ariel Qassis","kind":"real","file":"kanun-turkish.mp3","dur":"__KANUN__","cred":{"by":"Ariel Qassis","lic":"CC BY-SA 2.5","licurl":"https://creativecommons.org/licenses/by-sa/2.5/","src":"https://commons.wikimedia.org/wiki/File:TurkishKanunSample.ogg"}}]},{"img":"cretan-lyra.jpg","alt":"A Cretan lyra, a pear-shaped three-string bowed instrument made of wood","photo":{"by":"Lemur12","lic":"CC BY 3.0","licurl":"https://creativecommons.org/licenses/by/3.0/","src":"https://commons.wikimedia.org/wiki/File:Cretan_lyra.jpg"},"tag":"Greece","name":"Cretan lyra and the kalamatianos","story":"The Cretan lyra is a pear-shaped, three-string fiddle played upright on the knee, the heart of Crete's dance music. The kalamatianos, a circle dance in a lively seven-beat rhythm, is danced at Greek celebrations everywhere.","note":"","tracks":[{"t":"Cretan lyra","s":"A short demonstration by a Cretan lyra virtuoso","kind":"real","file":"cretan-lyra.mp3","dur":"__LYRA__","cred":{"by":"Aerakis Cretan Musical Workshop (Seistron)","lic":"CC BY 3.0","licurl":"https://creativecommons.org/licenses/by/3.0/","src":"https://commons.wikimedia.org/wiki/File:Cretan_Lyra_-_Sample.mp3"}},{"t":"Kalamatiano, 1924","s":"A Greek folk dance song sung by Sotirios Stasinopoulos, recorded in 1924 (excerpt)","kind":"real","file":"kalamatiano-1924.mp3","dur":"1:35","cred":{"by":"Sotirios Stasinopoulos (recorded 1924)","lic":"Public domain","licurl":"","src":"https://commons.wikimedia.org/wiki/File:Calamatiano_(1924).ogg"}}]},{"img":"koto-fumie-hihara.jpg","alt":"Fumie Hihara playing the koto, a long Japanese zither with movable bridges, in concert","photo":{"by":"Jean-Pierre Dalbéra","lic":"CC BY 2.0","licurl":"https://creativecommons.org/licenses/by/2.0/","src":"https://commons.wikimedia.org/wiki/File:Koto_by_Fumie_Hihara_2016.png"},"tag":"Japan","name":"Koto and Sakura Sakura","story":"The koto, a 13-string zither with movable bridges, came to Japan from China over a thousand years ago. Sakura Sakura, the song of cherry blossoms, is the best-known Japanese melody; it was printed as a beginner's koto piece in 1888.","note":"","tracks":[{"t":"Koto performance","s":"A musician plays the 13-string koto","kind":"real","file":"koto-performance.mp3","dur":"0:30","cred":{"by":"Torsodog","lic":"CC BY 3.0","licurl":"https://creativecommons.org/licenses/by/3.0/","src":"https://commons.wikimedia.org/wiki/File:Koto_performance.ogg"}},{"t":"Sakura Sakura (さくら さくら)","s":"The cherry blossom song, on synthesised koto","kind":"gen","mel":"sakura","voice":"koto","dur":"__SAKURA__","cred":{"note":"Played live by this page's koto synthesiser. The melody is traditional and in the public domain."}}]},{"img":"gayageum-musician-seoul.jpg","alt":"A traditional musician in hanbok playing the gayageum, a 12-string Korean zither, in Seoul","photo":{"by":"Paul Walk","lic":"CC BY 4.0","licurl":"https://creativecommons.org/licenses/by/4.0/","src":"https://commons.wikimedia.org/wiki/File:Gayageum_Traditional_Musician,_Seoul.jpg"},"tag":"Korea","name":"Gayageum and Arirang","story":"According to the 12th-century Samguk Sagi, the 12-string gayageum was created in the kingdom of Gaya around the 6th century. Players press the strings beside the bridges to bend and shake the notes. Arirang, Korea's unofficial anthem, is on UNESCO's heritage list.","note":"","tracks":[{"t":"Gayageum folk song","s":"A folk song excerpt, played at the Korean Cultural Centre in Budapest","kind":"real","file":"gayageum-folk-song.mp3","dur":"0:45","cred":{"by":"Xia","lic":"CC BY-SA 4.0","licurl":"https://creativecommons.org/licenses/by-sa/4.0/","src":"https://commons.wikimedia.org/wiki/File:Traditional_gayageum_play.ogg"}},{"t":"Arirang, sung","s":"A tenor with the U.S. Army Strings","kind":"real","file":"arirang-army-strings.mp3","dur":"__ARMY__","cred":{"by":"U.S. Army Strings","lic":"Public domain","licurl":"","src":"https://commons.wikimedia.org/wiki/File:Arirang_(USAS).ogg"}}]}];
+const MELS={};
+function lic(c){return (c.src?'<a href="'+c.src+'" target="_blank" rel="noopener">':'')+esc(c.by)+(c.src?'</a>':'')+' · '+(c.licurl?'<a href="'+c.licurl+'" target="_blank" rel="noopener">'+esc(c.lic)+'</a>':esc(c.lic));}
+(function(){const box=document.getElementById('tune-cards');
+ box.innerHTML=TUNES.map((k,ci)=>'<article class="tcard2"><figure><img src="'+IMG+k.img+'" alt="'+esc(k.alt)+'" loading="lazy" width="900" height="563"><figcaption>Photo: '+lic(k.photo)+'</figcaption></figure><div class="tc-body"><div class="tag">'+esc(k.tag)+'</div><h3>'+esc(k.name)+'</h3><p>'+esc(k.story)+'</p><ul class="tracks">'+k.tracks.map((t,ti)=>'<li><button type="button" class="trk" data-c="'+ci+'" data-t="'+ti+'" aria-pressed="false"><span class="ic" aria-hidden="true">▶</span><span class="tt"><b>'+esc(t.t)+'</b><small>'+esc(t.s)+'</small></span><span class="meta">'+(t.kind==='real'?'<span class="badge real">Real recording</span>':'<span class="badge gen">Generated</span>')+'<span class="dur">'+esc(t.dur)+'</span></span></button><div class="tbar"><i></i></div><p class="cred">'+(t.kind==='real'?'Recording: '+lic(t.cred):esc(t.cred.note))+'</p></li>').join('')+'</ul>'+(k.note?'<p class="tnote">'+esc(k.note)+'</p>':'')+'</div></article>').join('');
+ box.addEventListener('click',e=>{const b=e.target.closest('button.trk');if(b)tPlay(b);});})();
+const tAudio=new Audio();tAudio.preload='none';let tCur=null,tGen=null,tRaf=0;
+function tUI(on){if(!tCur)return;const b=tCur.btn;b.setAttribute('aria-pressed',String(on));b.querySelector('.ic').textContent=on?'❚❚':'▶';b.closest('li').classList.toggle('playing',on);}
+function tReset(){if(tCur){tUI(false);tCur.bar.style.width='0%';}tCur=null;cancelAnimationFrame(tRaf);}
+function tStop(){tAudio.pause();if(tGen){tGen.stop();tGen=null;}tReset();}
+function tPlay(btn){
+ if(tCur&&tCur.btn===btn){if(tGen){tStop();return;}if(!tAudio.paused){tAudio.pause();tUI(false);}else{tAudio.play().catch(()=>{});tUI(true);}return;}
+ stopAll();const tr=TUNES[btn.dataset.c].tracks[btn.dataset.t];const li=btn.closest('li');
+ tCur={btn,bar:li.querySelector('.tbar i'),cred:li.querySelector('.cred'),tr};tUI(true);
+ if(tr.kind==='real'){tAudio.src=AUD+tr.file;tAudio.play().catch(err=>{if(err&&err.name==='NotAllowedError')return;});}
+ else{const g=playMelody(MELS[tr.mel],tr.voice);if(!g){tReset();return;}tGen=g;const me=tCur;
+  const tick=()=>{if(tCur!==me)return;const p=(ctx.currentTime-g.start)/g.total;me.bar.style.width=Math.min(100,Math.max(0,p*100))+'%';if(p>=1){tGen=null;tReset();return;}tRaf=requestAnimationFrame(tick);};tRaf=requestAnimationFrame(tick);}}
+tAudio.addEventListener('timeupdate',()=>{if(tCur&&!tGen&&tAudio.duration)tCur.bar.style.width=(tAudio.currentTime/tAudio.duration*100)+'%';});
+tAudio.addEventListener('ended',()=>{if(!tGen)tReset();});
+tAudio.addEventListener('error',()=>{if(tCur&&!tGen&&tAudio.getAttribute('src')){tCur.cred.classList.add('err');tCur.cred.textContent='Sorry, this recording could not be loaded. Please check your connection and try again.';tReset();}});
+function playMelody(m,voice){const c=audio();if(!c||!m)return null;const bus=c.createGain();bus._bus=true;bus.gain.value=m.gain||1;bus.connect(master);bus.connect(revIn);
+ const spb=60/m.bpm,ev=m.ev.slice().sort((a,b)=>a[0]-b[0]);const start=c.currentTime+0.15;const last=ev.length?ev[ev.length-1][0]:0;let i=0,dead=false;
+ const sched=()=>{if(dead)return;const lim=c.currentTime+1.2;while(i<ev.length&&start+ev[i][0]*spb<lim){const [b,n]=ev[i];playNote(440*Math.pow(2,(n-69)/12),voice,start+b*spb,bus);i++;}};
+ sched();const timer=setInterval(sched,250);
+ return {start,total:last*spb+2.5,stop(){dead=true;clearInterval(timer);const n=c.currentTime;bus.gain.cancelScheduledValues(n);bus.gain.setTargetAtTime(0,n,0.04);setTimeout(()=>{try{bus.disconnect();}catch(_){}} ,500);}};}
 
 /* =================== EAR GAME =================== */
 const GN=[['Sa','सा',0],['Re','रे',204],['Ga','ग',386],['Ma','म',498],['Pa','प',702],['Dha','ध',884],['Ni','नि',1088]];
