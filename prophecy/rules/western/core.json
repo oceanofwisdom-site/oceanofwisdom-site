@@ -1,57 +1,240 @@
 {
   "title": "Western astrology core rules",
-  "texts": ["Tetrabiblos (Ptolemy, 2nd century)", "Christian Astrology (William Lilly, 1647)"],
-  "availability_note": "Public-domain scans of both books exist on Wikimedia Commons and are being downloaded. Rules are checked against them as they arrive.",
+  "texts": [
+    "Tetrabiblos (Ptolemy, 2nd century)",
+    "Christian Astrology (William Lilly, 1647)"
+  ],
+  "availability_note": "Checked against William Lilly, Christian Astrology (1647) (archive.org transcription) and Ptolemy, Tetrabiblos, tr. J.M. Ashmand (1822).",
   "setup": {
-    "zodiac": {"status":"standard","rule":"Tropical zodiac: 0° Aries is the March equinox point."},
-    "houses": {"status":"school-choice","options":["Placidus","Regiomontanus (Lilly)","Whole sign","Equal"],"chosen":"Placidus","why":"The most widely used system today, so visitors can compare with other tools. Lilly used Regiomontanus."},
-    "outer_planets": {"status":"school-choice","chosen":"Include Uranus, Neptune and Pluto in transits only","why":"Ptolemy and Lilly didn't know these planets, but modern practitioners widely use their transits. The report labels them as modern."}
+    "zodiac": {
+      "status": "standard",
+      "rule": "Tropical zodiac: 0° Aries is the March equinox point."
+    },
+    "houses": {
+      "status": "school-choice",
+      "options": [
+        "Placidus",
+        "Regiomontanus (Lilly)",
+        "Whole sign",
+        "Equal"
+      ],
+      "chosen": "Placidus",
+      "why": "The most widely used system today, so visitors can compare with other tools. Lilly used Regiomontanus."
+    },
+    "outer_planets": {
+      "status": "school-choice",
+      "chosen": "Include Uranus, Neptune and Pluto in transits only",
+      "why": "Ptolemy and Lilly didn't know these planets, but modern practitioners widely use their transits. The report labels them as modern."
+    }
   },
   "planets": {
     "status": "standard",
     "source": "Tetrabiblos, Book I; Christian Astrology, Book I",
-    "Sun":"vitality, identity, authority, father",
-    "Moon":"emotions, home, the public, mother",
-    "Mercury":"thinking, communication, trade, study",
-    "Venus":"love, beauty, pleasure, harmony",
-    "Mars":"drive, courage, conflict, competition",
-    "Jupiter":"growth, luck, wisdom, generosity (greater benefic)",
-    "Saturn":"discipline, limits, time, responsibility (greater malefic)"
+    "Sun": "vitality, identity, authority, father",
+    "Moon": "emotions, home, the public, mother",
+    "Mercury": "thinking, communication, trade, study",
+    "Venus": "love, beauty, pleasure, harmony",
+    "Mars": "drive, courage, conflict, competition",
+    "Jupiter": "growth, luck, wisdom, generosity (greater benefic)",
+    "Saturn": "discipline, limits, time, responsibility (greater malefic)"
   },
   "dignities": {
-    "status": "standard",
-    "source": "Christian Astrology, Book I (table of essential dignities)",
-    "domicile": {"Sun":["Leo"],"Moon":["Cancer"],"Mercury":["Gemini","Virgo"],"Venus":["Taurus","Libra"],"Mars":["Aries","Scorpio"],"Jupiter":["Sagittarius","Pisces"],"Saturn":["Capricorn","Aquarius"]},
-    "exaltation": {"Sun":["Aries",19],"Moon":["Taurus",3],"Mercury":["Virgo",15],"Venus":["Pisces",27],"Mars":["Capricorn",28],"Jupiter":["Cancer",15],"Saturn":["Libra",21]},
+    "status": "text-verified",
+    "source": "William Lilly, Christian Astrology (1647), Book I (planet chapters and the table of essential dignities)",
+    "domicile": {
+      "Sun": [
+        "Leo"
+      ],
+      "Moon": [
+        "Cancer"
+      ],
+      "Mercury": [
+        "Gemini",
+        "Virgo"
+      ],
+      "Venus": [
+        "Taurus",
+        "Libra"
+      ],
+      "Mars": [
+        "Aries",
+        "Scorpio"
+      ],
+      "Jupiter": [
+        "Sagittarius",
+        "Pisces"
+      ],
+      "Saturn": [
+        "Capricorn",
+        "Aquarius"
+      ]
+    },
+    "exaltation": {
+      "Sun": [
+        "Aries",
+        19
+      ],
+      "Moon": [
+        "Taurus",
+        3
+      ],
+      "Mercury": [
+        "Virgo",
+        15
+      ],
+      "Venus": [
+        "Pisces",
+        27
+      ],
+      "Mars": [
+        "Capricorn",
+        28
+      ],
+      "Jupiter": [
+        "Cancer",
+        15
+      ],
+      "Saturn": [
+        "Libra",
+        21
+      ]
+    },
     "detriment_rule": "The sign opposite a planet's domicile.",
     "fall_rule": "The sign opposite a planet's exaltation.",
-    "scores": {"domicile":5,"exaltation":4,"triplicity":3,"term":2,"face":1,"detriment":-5,"fall":-4,"note":"Lilly's point scores. Terms and faces are taken from Lilly's tables once the scan is checked."}
+    "scores": {
+      "status": "text-verified",
+      "source": "William Lilly, Christian Astrology (1647), 'A ready table whereby to examine the fortitudes and debilities of the planets'",
+      "domicile_or_mutual_reception": 5,
+      "exaltation": 4,
+      "triplicity": 3,
+      "term": 2,
+      "face": 1,
+      "detriment": -5,
+      "fall": -4,
+      "accidental": {
+        "in the 10th or 1st house": 5,
+        "in the 7th, 4th or 11th": 4,
+        "in the 2nd or 5th": 3,
+        "in the 9th": 2,
+        "in the 3rd": 1,
+        "in the 12th": -5,
+        "in the 8th or 6th": -2,
+        "retrograde": -5,
+        "slow in motion": -2
+      },
+      "note": "Lilly's further accidental scores (combustion, aspects to malefics, etc.) are not legible in the scan and stay 'standard'."
+    },
+    "exaltation_check": "Lilly gives the Sun 19° Aries, the Moon 3° Taurus, Mercury 15° Virgo, Venus 27° Pisces and Mars 28° Capricorn; Jupiter in Cancer and Saturn in Libra (their degrees, 15° and 21°, are not legible in the scan and stay 'standard').",
+    "triplicities": {
+      "status": "text-verified",
+      "source": "William Lilly, Christian Astrology (1647)",
+      "fire": {
+        "day": "Sun",
+        "night": "Jupiter"
+      },
+      "earth": {
+        "day": "Venus",
+        "night": "Moon"
+      },
+      "air": {
+        "day": "Saturn",
+        "night": "Mercury"
+      },
+      "water": {
+        "day": "Mars",
+        "night": "Mars"
+      },
+      "note": "Lilly: Mars 'according to Ptolemy and Naibod, ruleth onely that Triplicity both day and night' (unlike the Dorothean scheme used by the Arab authors)."
+    },
+    "faces": {
+      "status": "text-verified",
+      "source": "William Lilly, Christian Astrology (1647)",
+      "rule": "Each sign's three 10° faces follow the Chaldean order (Saturn, Jupiter, Mars, Sun, Venus, Mercury, Moon), starting with Mars for 0°–10° Aries, then the Sun, then Venus."
+    },
+    "terms": {
+      "status": "standard",
+      "note": "Lilly uses Ptolemy's terms (e.g. Aries: Jupiter 0°–6°, Venus 6°–14°…); the full table is not legible in the scan."
+    }
   },
   "aspects": {
-    "status": "standard",
-    "source": "Tetrabiblos, Book I (the Ptolemaic aspects)",
+    "status": "text-verified",
+    "source": "Ptolemy, Tetrabiblos, tr. J.M. Ashmand (1822), Book I, 'Mutual configurations of the signs'",
     "list": [
-      {"name":"conjunction","angle":0,"nature":"blends; intensifies"},
-      {"name":"sextile","angle":60,"nature":"opportunity, mild harmony"},
-      {"name":"square","angle":90,"nature":"tension, challenge, pressure to act"},
-      {"name":"trine","angle":120,"nature":"ease, flow, support"},
-      {"name":"opposition","angle":180,"nature":"polarity, relationships, confrontation"}
+      {
+        "name": "conjunction",
+        "angle": 0,
+        "nature": "blends; intensifies"
+      },
+      {
+        "name": "sextile",
+        "angle": 60,
+        "nature": "opportunity, mild harmony"
+      },
+      {
+        "name": "square",
+        "angle": 90,
+        "nature": "tension, challenge, pressure to act"
+      },
+      {
+        "name": "trine",
+        "angle": 120,
+        "nature": "ease, flow, support"
+      },
+      {
+        "name": "opposition",
+        "angle": 180,
+        "nature": "polarity, relationships, confrontation"
+      }
     ],
-    "natal_orbs": {"status":"school-choice","chosen":"8° for the Sun and Moon, 6° for other planets","why":"A common modern simplification of Lilly's planetary orbs (moieties)."},
-    "transit_orbs": {"status":"school-choice","chosen":"1° for exact timing; 3° for 'building' and 'fading' windows"}
+    "natal_orbs": {
+      "status": "school-choice",
+      "chosen": "8° for the Sun and Moon, 6° for other planets",
+      "why": "A common modern simplification of Lilly's planetary orbs (moieties)."
+    },
+    "transit_orbs": {
+      "status": "school-choice",
+      "chosen": "1° for exact timing; 3° for 'building' and 'fading' windows"
+    },
+    "ptolemy": "Opposition (six signs, 180°), trine (four signs, 120°), square (three signs, 90°) and sextile (two signs, 60°); the conjunction is treated in later chapters."
   },
   "houses": {
-    "status": "standard",
-    "source": "Christian Astrology, Book I",
-    "1":"self, body, life direction","2":"money and possessions","3":"siblings, short trips, communication","4":"home, family, property, endings",
-    "5":"children, creativity, pleasure, romance","6":"work, routine, service, health habits","7":"marriage, partners, open rivals, contracts","8":"shared money, inheritance, transformation",
-    "9":"long journeys, higher learning, religion, philosophy","10":"career, reputation, honours","11":"friends, hopes, benefactors, gains","12":"hidden matters, retreat, sacrifice, institutions",
-    "safety_note": "The 8th house's traditional link with death is never used."
+    "status": "text-verified",
+    "source": "William Lilly, Christian Astrology (1647), Book I, chapters on the twelve houses",
+    "1": "self, body, life direction",
+    "2": "money and possessions",
+    "3": "siblings, short trips, communication",
+    "4": "home, family, property, endings",
+    "5": "children, creativity, pleasure, romance",
+    "6": "work, routine, service, health habits",
+    "7": "marriage, partners, open rivals, contracts",
+    "8": "shared money, inheritance, transformation",
+    "9": "long journeys, higher learning, religion, philosophy",
+    "10": "career, reputation, honours",
+    "11": "friends, hopes, benefactors, gains",
+    "12": "hidden matters, retreat, sacrifice, institutions",
+    "safety_note": "The 8th house's traditional link with death is never used.",
+    "lilly_notes": "Lilly gives the 1st house 'the life of man, the stature, colour'; the 3rd brethren, sisters and kindred; the 4th 'parents, lands, tenements' and fathers in general (BPHS puts the father in the 9th and 10th); the 7th marriage and the spouse."
   },
   "predictive": {
-    "transits": {"status":"standard","rule":"Transiting planets forming aspects to birth-chart planets and angles trigger matters of the houses involved. Slow planets (Saturn, Jupiter and the modern outer planets) mark months-long themes; Mars marks weeks; the Sun, Mercury and Venus mark days.","note":"Transits are the main modern timing method."},
-    "secondary_progressions": {"status":"school-choice","rule":"Each day after birth corresponds to a year of life. Progressed Moon changing sign or house (about every 2½ years) marks a new emotional chapter.","why":"Widely used in modern practice; not in Ptolemy or Lilly."},
-    "profections_and_revolutions": {"status":"standard","source":"Christian Astrology, Book III","rule":"Lilly used annual profections and solar revolutions (solar returns), as in the Arab tradition (see arab/core.json)."},
-    "primary_directions": {"status":"school-choice","chosen":"Not used","why":"Highly sensitive to the exact birth time; few visitors know their birth time to the minute."}
+    "transits": {
+      "status": "standard",
+      "rule": "Transiting planets forming aspects to birth-chart planets and angles trigger matters of the houses involved. Slow planets (Saturn, Jupiter and the modern outer planets) mark months-long themes; Mars marks weeks; the Sun, Mercury and Venus mark days.",
+      "note": "Transits are the main modern timing method."
+    },
+    "secondary_progressions": {
+      "status": "school-choice",
+      "rule": "Each day after birth corresponds to a year of life. Progressed Moon changing sign or house (about every 2½ years) marks a new emotional chapter.",
+      "why": "Widely used in modern practice; not in Ptolemy or Lilly."
+    },
+    "profections_and_revolutions": {
+      "status": "standard",
+      "source": "Christian Astrology, Book III",
+      "rule": "Lilly used annual profections and solar revolutions (solar returns), as in the Arab tradition (see arab/core.json)."
+    },
+    "primary_directions": {
+      "status": "school-choice",
+      "chosen": "Not used",
+      "why": "Highly sensitive to the exact birth time; few visitors know their birth time to the minute."
+    }
   }
 }
