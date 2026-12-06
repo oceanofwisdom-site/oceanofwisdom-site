@@ -890,12 +890,13 @@
       "lord": 8,
       "house": 8,
       "polarity": "0",
-      "effects": "(the verse concerns life span)",
+      "effects": "",
       "explicit": {
         "illness": []
       },
       "character_verdict_omitted": true,
-      "not_predicted": "The verse also speaks of death, life span or the loss of a child or spouse; never predicted."
+      "not_predicted": "The verse also speaks of death, life span or the loss of a child or spouse; never predicted.",
+      "report_note": "Nothing reportable: every effect in this verse is one the engine never predicts or is a character verdict."
     },
     "8-9": {
       "lord": 8,

@@ -132,6 +132,18 @@
     "cough and lung trouble": "chest and breathing",
     "wind disorders": "joints and nerves",
     "ear trouble": "ears",
-    "illness of the private parts": "private health"
+    "illness of the private parts": "private health",
+    "bleeding": "blood",
+    "breathing trouble": "chest and breathing",
+    "chronic illness": "general wellbeing",
+    "delirium": "mind and stress",
+    "heat troubles": "heat",
+    "heatstroke": "heat",
+    "loss of appetite": "digestion",
+    "piles": "digestion",
+    "seizures (epilepsy)": "nerves",
+    "sensitivity to heat and cold": "general wellbeing",
+    "serious illness": "general wellbeing",
+    "swollen veins": "blood circulation"
   }
 }

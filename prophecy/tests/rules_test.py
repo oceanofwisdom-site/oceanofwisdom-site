@@ -160,7 +160,17 @@ bl = json.loads((ROOT / "parashara/bhava_lords.json").read_text(encoding="utf-8"
 check("bhava lords: 144 placements", set(bl) == {f"{a}-{b}" for a in range(1,13) for b in range(1,13)})
 for k, v in bl.items():
     check(f"bhava lord candid themes: {k}", all(i in themes for i in v["explicit"]["illness"]))
-    check(f"bhava lord no death wording: {k}", not _re.search(r"\\b(death|die|dies|died|life span)\\b", v["effects"].lower()))
+    check(f"bhava lord no death wording: {k}", not _re.search(r"\b(death|die|dies|died|life span)\b", v["effects"].lower()))
+
+# 15. Sookshma and prana (BPHS 62–63): 81 pairs each; Candid themes; no death wording outside not_predicted/not_used.
+sp = json.loads((ROOT / "parashara/sookshma_prana.json").read_text(encoding="utf-8"))
+for lvl in ("sookshma", "prana"):
+    check(f"{lvl}: 81 pairs", set(sp[lvl]) == {f"{a}-{b}" for a in _pl for b in _pl})
+    for k, v in sp[lvl].items():
+        check(f"{lvl} polarity valid: {k}", v["polarity"] in ("+", "-", "0"))
+        check(f"{lvl} candid themes: {k}", all(i in themes for i in v["explicit"]["illness"]), str(v["explicit"]["illness"]))
+        shown = (v["effects"] + json.dumps(v["explicit"].get("illness")) + v["explicit"].get("text_adds", "")).lower()
+        check(f"{lvl} no death or crime wording: {k}", not _re.search(r"\b(death|die|dies|died|murder|poison by|life span|longevity|imprison\w*)\b", v["effects"].lower()) and "death" not in shown)
 
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)
