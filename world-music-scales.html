@@ -1,0 +1,796 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0e4d55">
+<title>World Music Lab: Sa Re Ga Ma Across Civilisations | Ocean of Wisdom</title>
+<meta name="description" content="Play a live harmonium tuned to ten musical traditions — Hindustani, Carnatic, ancient Tamil Pann, Chinese, Japanese, ancient Greek, Arab maqam, Persian dastgah, Indonesian gamelan and European solfège — and hear how Sa Re Ga Ma is named and tuned around the world.">
+<link rel="canonical" href="https://www.oceanofwisdom.site/world-music-scales.html">
+<link rel="icon" href="/favicon.png">
+<link rel="stylesheet" href="/ocean-global.css">
+<script src="/ocean-global.js" defer></script>
+<style>
+#mus{max-width:1180px;margin:auto;padding:24px clamp(15px,3vw,34px) 72px;color:#e8edf5}
+#mus [id]{scroll-margin-top:124px}
+#mus h1,#mus h2,#mus h3{color:#f0d58d}
+#mus h1{font-size:clamp(30px,5vw,48px);line-height:1.1;margin:12px 0}
+#mus h2{font-size:clamp(22px,3vw,29px)}
+#mus p{line-height:1.68}
+#mus .muted{color:#bfd0d9}
+#mus .eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6fe0d4;font-weight:700}
+#mus .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center;padding:22px 0 14px}
+#mus .hero-art{border:1px solid #d8ad4360;border-radius:18px;background:radial-gradient(circle at 50% 40%,#3c5f7a,#0b3038 70%);display:grid;place-items:center;padding:16px;text-align:center}
+#mus .hero-art svg{width:100%;max-width:380px;height:auto;display:block}
+#mus .hero-art strong{font-size:clamp(19px,3vw,27px);color:#f0d58d}
+#mus .source{font-size:12.5px;color:#b7c9d2;line-height:1.6}
+#mus .source a,#mus .muted a,#mus .tcard a{color:#6fe0d4}
+#mus .panel{background:#0e3d45;border:1px solid #d8ad4340;border-radius:16px;padding:18px;margin:18px 0}
+#mus button,#mus select,#mus input{font:inherit}
+#mus button{background:#082e34;color:#e8edf5;border:1px solid #4b8b8b;border-radius:999px;padding:9px 14px;min-height:42px;cursor:pointer;transition:transform .12s ease,background .15s ease}
+#mus button:hover{border-color:#6fe0d4}
+#mus button[aria-pressed=true]{background:#d8ad43;color:#092f35;border-color:#d8ad43;font-weight:700}
+#mus button:focus-visible,#mus select:focus-visible,#mus input:focus-visible{outline:3px solid #6fe0d4;outline-offset:2px}
+#mus select{width:100%;min-height:44px;padding:8px 10px;border:1px solid #4b8b8b;border-radius:9px;background:#0b3038;color:#fff}
+#mus input[type=range]{width:100%;accent-color:#d8ad43}
+#mus .guide-nav{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 10px}
+#mus .guide-nav a{background:#0b3038;border:1px solid #2b6670;color:#cdeae6;border-radius:999px;padding:7px 13px;font-size:13px;font-weight:600;text-decoration:none}
+#mus .guide-nav a:hover,#mus .guide-nav a:focus-visible{background:#d8ad43;color:#092f35;border-color:#d8ad43;outline:none}
+#mus .notice{display:flex;gap:12px;align-items:flex-start;background:#123a5a;border:1px solid #6fb7e0;border-radius:12px;padding:12px 14px;margin:8px 0 4px;color:#dcefff;font-size:14.5px;line-height:1.6}
+
+/* lab */
+#mus .lab{background:linear-gradient(180deg,#0b3038,#0a2a31);border:2px solid #d8ad43;border-radius:18px;padding:16px;margin-top:10px}
+#mus .trad-pick{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px}
+#mus .trad-pick button{border-radius:12px;padding:8px 10px;font-size:13.5px;line-height:1.2;display:flex;gap:7px;align-items:center;text-align:left;min-height:48px}
+#mus .trad-pick .em{font-size:20px;flex:0 0 auto}
+#mus .controls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0 8px}
+#mus .controls label,#mus .ctl{display:grid;gap:5px;color:#cfe0e6;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+#mus .seg{display:flex;gap:4px;flex-wrap:wrap}
+#mus .seg button{flex:1 1 auto;min-height:40px;padding:6px 8px;font-size:12.5px;border-radius:9px;text-transform:none;letter-spacing:0}
+#mus .mode-info{background:#082e34;border:1px solid #2b6670;border-left:4px solid #d8ad43;border-radius:10px;padding:10px 12px;color:#e2edf1;font-size:14.5px;line-height:1.6;margin:8px 0 12px}
+#mus .mode-info b{color:#fff0bd}
+#mus .kb-wrap{background:linear-gradient(180deg,#7a4a22,#4e2c12);border-radius:14px;padding:14px 12px 12px;box-shadow:inset 0 2px 0 #a0683a,0 10px 26px rgba(0,0,0,.45)}
+#mus .kb-top{display:flex;justify-content:space-between;align-items:center;margin:-4px 2px 8px;color:#f3d9a6;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+#mus .bellows{height:8px;border-radius:4px;background:repeating-linear-gradient(90deg,#2b170a 0 6px,#5a3518 6px 12px);margin-bottom:8px}
+#mus .kb{position:relative;display:flex;height:230px;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+#mus .kb .k{touch-action:none;-webkit-tap-highlight-color:transparent;font-family:inherit}
+#mus .wk{flex:1 1 0;min-width:0;position:relative;background:linear-gradient(180deg,#fffdf7,#efe5cb)!important;border:1px solid #5a4422!important;border-radius:0 0 10px 10px!important;margin:0 1px;padding:0 2px 8px!important;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;color:#2a1d08!important;min-height:0!important;transition:background .06s}
+#mus .bk{position:absolute;top:0;height:58%;background:linear-gradient(180deg,#3d3128,#15100c)!important;border:1px solid #000!important;border-radius:0 0 8px 8px!important;color:#f6e6c2!important;z-index:2;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:0 1px 6px!important;min-height:0!important}
+#mus .k .kn{font-weight:800;font-size:clamp(11px,1.6vw,16px);line-height:1.1;text-align:center;white-space:nowrap;display:block}
+#mus .k .ks{font-size:clamp(9px,1.2vw,12px);line-height:1.15;opacity:.85;text-align:center;margin-top:2px;white-space:nowrap;display:block}
+#mus .bk .kn{font-size:clamp(10px,1.35vw,15px)}
+#mus .bk .ks{font-size:clamp(8px,.95vw,11px);letter-spacing:-.02em}
+#mus .k .kk{font-size:9.5px;opacity:.55;margin-top:3px;font-family:monospace}
+#mus .wk.out{background:linear-gradient(180deg,#d9d1bd,#c3b99f)!important;color:#7b6c4e!important}
+#mus .bk.out{background:linear-gradient(180deg,#5d544c,#3a332d)!important;color:#bdb19a!important}
+#mus .k.home::before{content:"";position:absolute;top:8px;left:50%;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:#d8ad43;box-shadow:0 0 0 2px #fff3}
+#mus .k.on{background:linear-gradient(180deg,#ffe58a,#e0a92b)!important;color:#2a1d08!important}
+#mus .bk.on{background:linear-gradient(180deg,#ffd35a,#c98a12)!important}
+#mus .now{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center;background:#082e34;border:1px solid #2b6670;border-radius:12px;padding:12px 14px;margin-top:12px;min-height:84px}
+#mus .now .big{font-size:clamp(30px,5vw,46px);font-weight:800;color:#fff0bd;line-height:1;min-width:84px;text-align:center}
+#mus .now .det{font-size:14px;color:#d4e3e9;line-height:1.55}
+#mus .now .det b{color:#fff}
+#mus .lab-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+#mus .lab-actions .primary{background:#d8ad43;color:#092f35;border-color:#d8ad43;font-weight:800}
+#mus .kbd-hint{font-size:12.5px;color:#9fc1cc}
+
+/* table */
+#mus .tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+#mus table.names{border-collapse:separate;border-spacing:4px;width:100%;min-width:760px;font-size:13.5px}
+#mus table.names th{color:#6fe0d4;text-align:left;font-size:12px;padding:6px 8px;white-space:nowrap}
+#mus table.names td{padding:0}
+#mus table.names th[scope=row],#mus table.names thead th:first-child{position:sticky;left:0;z-index:1;background:#0e3d45;box-shadow:6px 0 8px -4px rgba(0,0,0,.45)}
+@media(max-width:560px){#mus table.names th[scope=row]{font-size:11px;white-space:normal;max-width:84px;padding:4px}}
+#mus table.names td button{width:100%;border-radius:9px;min-height:50px;padding:5px 6px;font-size:13px;line-height:1.2;display:flex;flex-direction:column;align-items:center;justify-content:center}
+#mus table.names td button small{font-size:10.5px;opacity:.8}
+#mus table.names td.empty{color:#55797f;text-align:center}
+
+/* experiments */
+#mus .exp-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+#mus .exp{background:#082e34;border:1px solid #2b6670;border-radius:13px;padding:14px;display:flex;flex-direction:column;gap:8px}
+#mus .exp h3{margin:0;font-size:17px}
+#mus .exp p{margin:0;font-size:14px;color:#d4e3e9;line-height:1.6}
+#mus .exp .row{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+#mus .exp .row button{min-height:38px;padding:6px 12px;font-size:13px}
+
+/* diagrams */
+#mus .diagram-card{background:#fff;border:2px solid #d8ad43;border-radius:16px;padding:14px 14px 12px;margin:16px auto;max-width:920px;box-shadow:0 12px 34px rgba(0,0,0,.4);cursor:zoom-in;position:relative}
+#mus .diagram-card:focus-visible{outline:3px solid #6fe0d4;outline-offset:3px}
+#mus .dc-title{color:#0e3d45;font-weight:800;font-size:16px;margin:2px 4px 8px;padding-right:120px}
+#mus .diagram-card svg{display:block;width:100%;height:auto;border-radius:10px}
+#mus .dc-cap{color:#3a5560;font-size:12.5px;line-height:1.5;margin:8px 4px 2px}
+#mus .dc-zoom{position:absolute;top:12px;right:12px;background:#0e3d45;color:#fff0bd;border:1px solid #d8ad43;border-radius:999px;font-size:11.5px;padding:4px 10px;pointer-events:none;font-weight:700}
+#mus .two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+
+/* cards */
+#mus .tcards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#mus .tcard{background:#082e34;border:1px solid #2b6670;border-radius:13px;padding:14px}
+#mus .tcard h3{margin:0 0 4px;font-size:18px;display:flex;gap:8px;align-items:center}
+#mus .tcard .tag{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#6fe0d4;font-weight:700}
+#mus .tcard p{font-size:14px;margin:6px 0 0;color:#d4e3e9;line-height:1.6}
+#mus .tcard .play{margin-top:10px;min-height:38px;padding:6px 14px;font-size:13px}
+#mus .icards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+#mus .icard{background:#082e34;border:1px solid #2b6670;border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:5px}
+#mus .icard .ie{font-size:30px;line-height:1}
+#mus .icard h3{margin:0;font-size:15.5px}
+#mus .icard small{color:#6fe0d4;font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:.07em}
+#mus .icard p{margin:0;font-size:12.8px;color:#d4e3e9;line-height:1.5}
+#mus .icard button{margin-top:auto;min-height:36px;padding:5px 10px;font-size:12.5px}
+#mus .heritage{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+#mus .hcard{background:#082e34;border:1px solid #2b6670;border-radius:13px;padding:14px}
+#mus .hcard .ht{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#6fe0d4;font-weight:700}
+#mus .hcard h3{font-size:17px;margin:4px 0 6px}
+#mus .hcard p{font-size:14px;margin:0;color:#d4e3e9;line-height:1.6}
+
+/* ear game */
+#mus .game{background:#082e34;border:1px solid #2b6670;border-radius:14px;padding:16px}
+#mus .gbtns{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:12px 0}
+#mus .gbtns button{border-radius:10px;font-weight:800;min-height:50px;padding:4px}
+#mus .gbtns button small{display:block;font-weight:600;font-size:11px;opacity:.8}
+#mus .gfb{min-height:26px;font-weight:700}
+#mus .gfb.ok{color:#5fd39a}#mus .gfb.no{color:#f19a7c}
+
+#mus-lightbox{position:fixed;inset:0;background:rgba(3,18,21,.9);display:none;z-index:99999;padding:20px;overflow:auto}
+#mus-lightbox.open{display:flex;align-items:flex-start;justify-content:center}
+#mus-lightbox .lb-panel{background:#fff;border-radius:16px;max-width:1100px;width:100%;margin:auto;padding:20px 20px 24px;position:relative;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+#mus-lightbox .lb-title{color:#0e3d45;font-weight:800;font-size:clamp(17px,3vw,23px);margin:0 48px 12px 2px}
+#mus-lightbox .lb-hint{display:none;color:#1f6f78;font-size:12.5px;font-weight:700;margin:-4px 2px 8px}
+#mus-lightbox .lb-body{overflow-x:auto;-webkit-overflow-scrolling:touch}
+#mus-lightbox .lb-body svg{width:100%;height:auto;display:block}
+#mus-lightbox .lb-cap{color:#3a5560;font-size:13.5px;line-height:1.6;margin-top:14px}
+#mus-lightbox .lb-close{position:absolute;top:12px;right:14px;width:40px;height:40px;border-radius:50%;background:#0e3d45;color:#fff;border:none;font-size:22px;cursor:pointer;line-height:1}
+
+@media(max-width:1000px){#mus .icards{grid-template-columns:repeat(3,minmax(0,1fr))}#mus .exp-grid,#mus .heritage{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){#mus .controls{grid-template-columns:1fr 1fr}#mus .trad-pick{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){#mus .hero,#mus .two-col,#mus .tcards{grid-template-columns:1fr}#mus .kb{height:200px}}
+@media(max-width:640px){#mus-lightbox{padding:10px}#mus-lightbox .lb-panel{padding:16px 12px 20px}#mus-lightbox .lb-hint{display:block}#mus .dc-title{padding-right:0;margin-top:26px}}
+@media(max-width:560px){#mus{padding-left:10px;padding-right:10px}#mus .panel{padding:14px 12px}#mus .lab{padding:12px 10px}#mus .trad-pick{grid-template-columns:1fr 1fr}#mus .exp-grid,#mus .heritage,#mus .icards{grid-template-columns:1fr 1fr}#mus .gbtns{grid-template-columns:repeat(4,minmax(0,1fr))}#mus .kb-wrap{padding:10px 6px 8px}#mus .diagram-card{padding:10px 8px;margin:14px -4px}#mus .now{grid-template-columns:1fr;text-align:center}}
+@media(max-width:400px){#mus .exp-grid,#mus .heritage{grid-template-columns:1fr}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"World Music Lab: Sa Re Ga Ma Across Civilisations","url":"https://www.oceanofwisdom.site/world-music-scales.html","description":"An interactive, playable guide to the musical scales and note names of ten world traditions, with a live harmonium tuned to each.","isPartOf":{"@type":"WebSite","name":"Ocean of Wisdom","url":"https://www.oceanofwisdom.site/"},"about":["Music theory","Indian classical music","Raga","Maqam","Dastgah","Gamelan","Chinese music","Japanese music","Ancient Greek music","Musical tuning"]}</script>
+
+<!-- Social / SEO preview tags -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Ocean of Wisdom">
+<meta property="og:title" content="World Music Lab: Sa Re Ga Ma Across Civilisations | Ocean of Wisdom">
+<meta property="og:description" content="Play a live harmonium tuned to Indian, Tamil, Chinese, Japanese, Greek, Arab, Persian, gamelan and European scales — and hear the world’s Sa Re Ga Ma.">
+<meta property="og:url" content="https://www.oceanofwisdom.site/world-music-scales.html">
+<meta property="og:image" content="https://www.oceanofwisdom.site/banner.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="World Music Lab: Sa Re Ga Ma Across Civilisations | Ocean of Wisdom">
+<meta name="twitter:description" content="Play a live harmonium tuned to Indian, Tamil, Chinese, Japanese, Greek, Arab, Persian, gamelan and European scales — and hear the world’s Sa Re Ga Ma.">
+<meta name="twitter:image" content="https://www.oceanofwisdom.site/banner.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Ocean of Wisdom">
+<meta name="mobile-web-app-capable" content="yes">
+</head>
+<body>
+<main id="mus">
+<nav aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/tools.html">Tools</a> › World Music Lab</nav>
+
+<section class="hero">
+<div>
+<div class="eyebrow">Engine 7 · Music · Sound · Mathematics</div>
+<h1>World Music Lab: Sa Re Ga Ma Across Civilisations</h1>
+<p class="muted">India sings <strong>Sa Re Ga Ma Pa Dha Ni</strong>. China built its music on <strong>gōng shāng jué zhǐ yǔ</strong>. Arab musicians climb from <strong>Rast</strong> to <strong>Dukah</strong> and <strong>Sikah</strong>; Europe sings <strong>Do Re Mi</strong>; Greek lyre players named their strings <em>hypatē</em> to <em>nētē</em>; and Tamil poets called the notes <strong>kural, tuttam, kaikkilai…</strong> Play a live harmonium tuned to ten traditions, hear the microtones a piano cannot play, and discover the one interval almost every culture shares.</p>
+<p class="source"><strong style="color:#6fe0d4">All sounds are generated live in your browser — no recordings.</strong> Tap any diagram to enlarge it.</p>
+</div>
+<div class="hero-art" role="img" aria-label="Original illustration: a harmonium keyboard with note names from different traditions floating above it">
+<svg viewBox="0 0 380 220" aria-hidden="true">
+<g font-family="sans-serif" font-weight="800" text-anchor="middle">
+<text x="70" y="40" font-size="22" fill="#f0d58d">सा</text><text x="150" y="30" font-size="22" fill="#ffb4a8">宫</text><text x="230" y="42" font-size="18" fill="#a8e6ff">Rast</text><text x="310" y="32" font-size="18" fill="#d8c3ff">Do</text>
+<text x="110" y="76" font-size="16" fill="#9fe0cf">kural</text><text x="200" y="80" font-size="16" fill="#ffd9a0">hypatē</text><text x="295" y="74" font-size="16" fill="#f7c6e6">ji · 1</text>
+</g>
+<rect x="30" y="98" width="320" height="104" rx="12" fill="#6a3f1c" stroke="#d8ad43" stroke-width="2"/>
+<rect x="42" y="108" width="296" height="8" rx="4" fill="#2b170a"/>
+<g fill="#fffaf0" stroke="#5a4422">
+<rect x="44" y="122" width="26" height="72" rx="3"/><rect x="72" y="122" width="26" height="72" rx="3"/><rect x="100" y="122" width="26" height="72" rx="3"/><rect x="128" y="122" width="26" height="72" rx="3"/><rect x="156" y="122" width="26" height="72" rx="3" fill="#ffe08a"/><rect x="184" y="122" width="26" height="72" rx="3"/><rect x="212" y="122" width="26" height="72" rx="3"/><rect x="240" y="122" width="26" height="72" rx="3"/><rect x="268" y="122" width="26" height="72" rx="3"/><rect x="296" y="122" width="26" height="72" rx="3"/>
+</g>
+<g fill="#1d1510"><rect x="63" y="122" width="16" height="42" rx="2"/><rect x="91" y="122" width="16" height="42" rx="2"/><rect x="147" y="122" width="16" height="42" rx="2"/><rect x="175" y="122" width="16" height="42" rx="2"/><rect x="203" y="122" width="16" height="42" rx="2"/><rect x="259" y="122" width="16" height="42" rx="2"/><rect x="287" y="122" width="16" height="42" rx="2"/></g>
+<path d="M169 112 q10 -18 20 0" stroke="#ffe08a" stroke-width="2" fill="none"/><path d="M163 104 q16 -30 32 0" stroke="#ffe08a" stroke-width="1.5" fill="none" opacity=".6"/>
+</svg>
+<strong>10 traditions · 1 harmonium</strong><span>Tap · Listen · Compare</span></div>
+</section>
+
+<div class="notice" role="note"><span style="font-size:22px" aria-hidden="true">🔊</span><div><b>Turn your sound on.</b> Browsers start audio only after you tap, so press any key to begin. Headphones give the best sound. On an iPhone, make sure the silent switch is off.</div></div>
+
+<nav class="guide-nav" aria-label="Jump to section">
+<a href="#lab">🎹 Sound lab</a>
+<a href="#names">🔤 Seven names</a>
+<a href="#experiments">🎧 Listening experiments</a>
+<a href="#fifths">🔺 The universal fifth</a>
+<a href="#tuning">📏 Tuning compared</a>
+<a href="#modes">🪜 Modes &amp; palai</a>
+<a href="#traditions">🌍 Ten traditions</a>
+<a href="#instruments">🪕 Instruments</a>
+<a href="#heritage">🇮🇳 India's heritage</a>
+<a href="#game">👂 Ear game</a>
+</nav>
+
+<!-- 01 LAB -->
+<section class="panel" id="lab" aria-labelledby="lab-title">
+<div class="eyebrow">01 · The sound lab</div><h2 id="lab-title">A harmonium for ten traditions</h2>
+<p class="muted">Choose a tradition, then a raga, maqam, dastgah or mode. The keys relabel themselves in that tradition's note names and retune to its intervals. Bright keys belong to the chosen scale, and the gold dot marks its home note. Shaded keys are still playable.</p>
+<div class="lab">
+<div class="trad-pick" id="trad-pick" role="group" aria-label="Choose a musical tradition"></div>
+<div class="controls">
+<label for="mode-sel">Raga / mode<select id="mode-sel"></select></label>
+<label for="voice-sel">Instrument sound<select id="voice-sel"></select></label>
+<label for="tonic-sel">Home pitch (Sa)<select id="tonic-sel"></select></label>
+<label for="drone-sel">Drone<select id="drone-sel"><option value="off">Off</option><option value="tanpura">Tanpura (plucked)</option><option value="pad">Sustained drone</option></select></label>
+<div class="ctl"><span>Tuning</span><div class="seg" id="tuning-seg" role="group" aria-label="Tuning"><button type="button" data-t="trad" aria-pressed="true">Traditional</button><button type="button" data-t="tet" aria-pressed="false">Piano (12-TET)</button></div></div>
+<div class="ctl"><span>Octave</span><div class="seg" id="oct-seg" role="group" aria-label="Octave"><button type="button" data-o="-1" aria-pressed="false">Low</button><button type="button" data-o="0" aria-pressed="true">Middle</button><button type="button" data-o="1" aria-pressed="false">High</button></div></div>
+<label for="vol">Volume<input id="vol" type="range" min="0" max="1" step="0.01" value="0.7"></label>
+<label for="drone-vol">Drone volume<input id="drone-vol" type="range" min="0" max="1" step="0.01" value="0.45"></label>
+</div>
+<div class="mode-info" id="mode-info" aria-live="polite"></div>
+<div class="kb-wrap">
+<div class="kb-top"><span id="kb-name">Harmonium</span><span id="kb-range"></span></div>
+<div class="bellows" aria-hidden="true"></div>
+<div class="kb" id="kb" role="group" aria-label="Keyboard: press keys to play notes"></div>
+</div>
+<div class="now" id="now" aria-live="polite"><div class="big">♪</div><div class="det">Press a key to hear a note. Its name, tuning and frequency will appear here.</div></div>
+<div class="lab-actions">
+<button type="button" class="primary" id="play-scale">▶ Play the scale (up &amp; down)</button>
+<button type="button" id="stop-all">■ Stop all sound</button>
+<span class="kbd-hint" id="kbd-hint">On a computer you can also play with your keyboard: the keys A S D F G H J K L for the bright keys, and W E R T Y U I O for the dark keys.</span>
+</div>
+</div>
+</section>
+
+<!-- 02 NAMES -->
+<section class="panel" id="names" aria-labelledby="names-title">
+<div class="eyebrow">02 · Seven names for seven steps</div><h2 id="names-title">The world's "Sa Re Ga Ma"</h2>
+<p class="muted">Each column is a step of the scale; each row is a tradition's name for it. Tap any name to hear it in that tradition's tuning. Some systems are built on five notes rather than seven. Their "missing" steps appear as optional notes in brackets, or as a dash.</p>
+<div class="tbl-wrap"><table class="names" id="names-table"></table></div>
+<p class="source">Pitch names in Sanskrit (Sa = Shadja, Re = Rishabha, Ga = Gandhara, Ma = Madhyama, Pa = Panchama, Dha = Dhaivata, Ni = Nishada). The Tamil names are commonly matched to Sa–Ni in this order, though some scholars align them differently. Greek names are lyre-string names in one octave of the Dorian mode.</p>
+</section>
+
+<!-- 03 EXPERIMENTS -->
+<section class="panel" id="experiments" aria-labelledby="exp-title">
+<div class="eyebrow">03 · Listening experiments</div><h2 id="exp-title">Hear what makes each tradition unique</h2>
+<div class="exp-grid">
+<div class="exp"><h3>🔺 The universal fifth</h3><p>Sa with Pa, gong with zhi, Rast with Nawa, Do with Sol: a frequency ratio of 3 : 2. Nearly every musical culture treats it as the most stable interval after the octave.</p><div class="row"><button type="button" data-x="fifth">▶ Sa + Pa together</button><button type="button" data-x="octave">▶ Octave (2 : 1)</button></div></div>
+<div class="exp"><h3>🌏 Bhupali meets China</h3><p>Raga Bhupali (Sa Re Ga Pa Dha) and the Chinese gong scale use the same five steps, found at opposite ends of Asia. Indian tuning uses a pure 5:4 third; Chinese tuning stacks fifths, so its Ga is about 22 cents higher.</p><div class="row"><button type="button" data-x="bhupali">▶ Bhupali</button><button type="button" data-x="gong">▶ Chinese gong</button></div></div>
+<div class="exp"><h3>🎯 Three kinds of "Ga"</h3><p>Komal Ga (minor third), the Arab <strong>Sikah</strong> (a "neutral" third, between the two) and shuddha Ga (major third). The middle one gives maqam its unmistakable colour, and a piano cannot play it.</p><div class="row"><button type="button" data-x="thirds">▶ Hear all three</button></div></div>
+<div class="exp"><h3>🏛️ Greek quarter tones</h3><p>Ancient Greek theory had three "genera". The enharmonic genus split a semitone into two quarter tones, about 2,400 years before modern microtonal music.</p><div class="row"><button type="button" data-x="diatonic">▶ Diatonic</button><button type="button" data-x="chromatic">▶ Chromatic</button><button type="button" data-x="enharmonic">▶ Enharmonic</button></div></div>
+<div class="exp"><h3>🔔 Gamelan vs piano</h3><p>Slendro divides the octave into five nearly equal steps of about 240 cents. No piano key matches them. Hear slendro on a metallophone, then the nearest piano notes.</p><div class="row"><button type="button" data-x="slendro">▶ Slendro</button><button type="button" data-x="slendro-tet">▶ Nearest piano notes</button></div></div>
+<div class="exp"><h3>🎻 Pure vs piano Ga</h3><p>Against a Sa drone, a pure Ga (ratio 5:4) blends smoothly. The piano's equal-tempered Ga is 14 cents sharp and "beats" gently. Singers trained with a tanpura can hear the difference.</p><div class="row"><button type="button" data-x="pure-ga">▶ Pure Ga + Sa</button><button type="button" data-x="tet-ga">▶ Piano Ga + Sa</button></div></div>
+</div>
+<p class="source">A <strong>cent</strong> is one hundredth of a piano semitone; an octave has 1,200 cents. Most listeners can notice differences of about 5–10 cents between two notes played one after the other.</p>
+</section>
+
+<!-- 04 FIFTHS -->
+<section class="panel" id="fifths" aria-labelledby="fifths-title">
+<div class="eyebrow">04 · Building scales from fifths</div><h2 id="fifths-title">How China and Greece built the same scale</h2>
+<p class="muted">Ancient Chinese theorists made scales by alternately cutting a pipe or string by a third and lengthening it by a third: the <em>sānfēn sǔnyì</em> method described in early texts. Greek tradition credits Pythagoras with the same 3 : 2 ratio. Stack four fifths and you get the five-note scale shared by China, Bhupali and Mohanam; two more give seven notes. After twelve fifths you overshoot seven octaves by a small gap, the "Pythagorean comma".</p>
+<figure class="diagram-card" tabindex="0" role="button" aria-label="Enlarge diagram: building scales by stacking fifths">
+<div class="dc-title">🔺 Stacking fifths: from five notes to twelve</div><span class="dc-zoom">⤢ Tap to enlarge</span>
+<svg id="fifths-svg" viewBox="0 0 920 470" role="img" aria-label="Circle of twelve notes with arrows showing how stacking fifths produces the five-note and seven-note scales"></svg>
+<div class="dc-cap">In 1584 the Ming prince Zhu Zaiyu published an exact mathematical solution to the comma: dividing the octave into twelve equal steps (equal temperament). Simon Stevin in Europe reached the same idea at about the same time.</div>
+</figure>
+</section>
+
+<!-- 05 TUNING -->
+<section class="panel" id="tuning" aria-labelledby="tuning-title">
+<div class="eyebrow">05 · Tuning compared</div><h2 id="tuning-title">One octave, many ways to divide it</h2>
+<p class="muted">Each row places one scale on the same 1,200-cent ruler. The grey lines are piano keys. Notice how Indian, Arab, Persian, Greek and gamelan notes often fall <em>between</em> them.</p>
+<figure class="diagram-card" tabindex="0" role="button" aria-label="Enlarge chart: scales of ten traditions on a cents ruler">
+<div class="dc-title">📏 Scales on a ruler of cents</div><span class="dc-zoom">⤢ Tap to enlarge</span>
+<svg id="ruler-svg" viewBox="0 0 920 560" role="img" aria-label="Chart of twelve scales plotted against a ruler from 0 to 1200 cents with piano-key grid lines"></svg>
+<div class="dc-cap">Values are the models used in this lab. Real performers vary intonation with the raga or maqam, the region and the phrase. Indian musicians glide between notes (meend, gamaka), and every gamelan set is tuned uniquely.</div>
+</figure>
+</section>
+
+<!-- 06 MODES -->
+<section class="panel" id="modes" aria-labelledby="modes-title">
+<div class="eyebrow">06 · Modes, palai and tetrachords</div><h2 id="modes-title">One ladder, many starting points</h2>
+<p class="muted">Start the same seven-note ladder on a different step and you get a new mode. Ancient Tamil musicians did exactly this, shifting the tonic (<em>kural tiripu</em>) to derive their seven great <strong>palai</strong>. Carnatic music knows these scales as melakarta ragas, and European music as the church modes. Greek theorists built their scales from four-note units called <strong>tetrachords</strong>.</p>
+<div class="two-col">
+<figure class="diagram-card" style="margin:0" tabindex="0" role="button" aria-label="Enlarge diagram: seven modes of one scale">
+<div class="dc-title">🪜 Seven modes of one ladder</div><span class="dc-zoom">⤢ Tap to enlarge</span>
+<svg id="palai-svg" viewBox="0 0 620 470" role="img" aria-label="Seven rows of whole and half steps showing Tamil palai, Carnatic raga and Western mode names"></svg>
+<div class="dc-cap">Raga equivalents follow one widely cited modern reconstruction. Scholars differ on several identifications, especially Sevvazhippalai. The modern Western mode names are medieval and do not match ancient Greek usage.</div>
+</figure>
+<figure class="diagram-card" style="margin:0" tabindex="0" role="button" aria-label="Enlarge diagram: the three Greek tetrachord genera">
+<div class="dc-title">🏛️ The three Greek genera</div><span class="dc-zoom">⤢ Tap to enlarge</span>
+<svg id="tetra-svg" viewBox="0 0 620 470" role="img" aria-label="Three tetrachords spanning a perfect fourth: diatonic, chromatic and enharmonic, with their intervals in cents"></svg>
+<div class="dc-cap">After Aristoxenus (4th century BCE). Two tetrachords plus a whole tone make an octave. Later theorists such as Archytas and Ptolemy gave precise ratios for each genus.</div>
+</figure>
+</div>
+</section>
+
+<!-- 07 TRADITIONS -->
+<section class="panel" id="traditions" aria-labelledby="trad-title">
+<div class="eyebrow">07 · Ten musical traditions</div><h2 id="trad-title">Theorists, treatises and living traditions</h2>
+<figure class="diagram-card" tabindex="0" role="button" aria-label="Enlarge diagram: timeline of music theory around the world">
+<div class="dc-title">⏳ A world timeline of music theory</div><span class="dc-zoom">⤢ Tap to enlarge</span>
+<svg id="tl-svg" viewBox="0 0 640 640" role="img" aria-label="Timeline of music theory milestones from Vedic chant to the 2021 UNESCO listing of gamelan"></svg>
+<div class="dc-cap">Many early dates are approximate. The Natyashastra and Silappatikaram in particular are dated differently by different scholars.</div>
+</figure>
+<div class="tcards" id="tcards"></div>
+</section>
+
+<!-- 08 INSTRUMENTS -->
+<section class="panel" id="instruments" aria-labelledby="ins-title">
+<div class="eyebrow">08 · Instruments of the world</div><h2 id="ins-title">Hear the instrument voices</h2>
+<p class="muted">Each button plays a short scale with a synthesised voice inspired by the instrument. These are simple digital models built from oscillators and plucked-string physics, not recordings, so real instruments sound far richer.</p>
+<div class="icards" id="icards"></div>
+</section>
+
+<!-- 09 HERITAGE -->
+<section class="panel" id="heritage" aria-labelledby="her-title">
+<div class="eyebrow">09 · India's musical heritage</div><h2 id="her-title">From Sama Veda to the harmonium</h2>
+<div class="heritage">
+<article class="hcard"><div class="ht">Vedic chant</div><h3>The Sama Veda</h3><p>The Sama Veda sets Rigvedic verses to melody, and Indian tradition sees it as the root of its music. Its chanting, preserved orally for millennia, is part of the Vedic chanting inscribed by UNESCO as intangible heritage.</p></article>
+<article class="hcard"><div class="ht">Theory · Natyashastra</div><h3>Bharata's 22 shrutis</h3><p>The Natyashastra, attributed to Bharata and dated variously between about 200 BCE and 200 CE, divides the octave into 22 <em>shrutis</em> (microtonal steps) and describes the seven svaras, scales (grama) and modes (murchhana).</p></article>
+<article class="hcard"><div class="ht">Tamil · Pann</div><h3>Pann, yazh and Tevaram</h3><p>Sangam poetry praises the <em>yazh</em>, an ancient Tamil harp. The epic Silappatikaram describes the seven notes and the derivation of the palai modes. The Tevaram hymns (7th–9th centuries) are set to panns and are still sung in temples by Oduvars.</p></article>
+<article class="hcard"><div class="ht">Medieval · 13th century</div><h3>Sangita Ratnakara</h3><p>Sharngadeva's 13th-century treatise became the great reference work for both later Hindustani and Carnatic traditions, systematising ragas, talas and instruments.</p></article>
+<article class="hcard"><div class="ht">Carnatic · 16th–19th c.</div><h3>Purandara Dasa and the Trinity</h3><p>Purandara Dasa (1484–1564), "father of Carnatic music", created graded lessons in raga Mayamalavagowla still used today. The 72-melakarta scheme arose in the 17th century, and Tyagaraja, Muthuswami Dikshitar and Syama Sastri composed its classics.</p></article>
+<article class="hcard"><div class="ht">Hindustani · 20th century</div><h3>Bhatkhande's ten thaats</h3><p>V. N. Bhatkhande travelled India collecting compositions and grouped Hindustani ragas into ten parent scales (thaats) such as Bilawal, Kalyan and Bhairav, making the music teachable in modern schools.</p></article>
+<article class="hcard"><div class="ht">The harmonium story</div><h3>From Paris to every Indian home</h3><p>The harmonium was developed in Europe in the 19th century. By about 1875 Dwarkanath Ghose of Calcutta was making the hand-pumped, floor-played version Indians use today. Critics argued its fixed tuning could not play shrutis or glides, and All India Radio banned it from 1940; the ban was eased only in 1971.</p></article>
+<article class="hcard"><div class="ht">The drone · tanpura</div><h3>Why Sa is always sounding</h3><p>The tanpura's buzzing bridge (<em>jawari</em>) creates a halo of overtones around Sa and Pa. Against it, singers can hear every shade of intonation. This lab's drone imitates its Pa–Sa–Sa–Sa pattern.</p></article>
+<article class="hcard"><div class="ht">Living heritage</div><h3>A tradition that keeps growing</h3><p>From Thyagaraja Aradhana in Thiruvaiyaru to Sawai Gandharva in Pune, India's great festivals keep classical music alive, while film, devotional and folk music carry ragas into everyday life.</p></article>
+</div>
+</section>
+
+<!-- 10 GAME -->
+<section class="panel" id="game" aria-labelledby="game-title">
+<div class="eyebrow">10 · Ear game</div><h2 id="game-title">Guess the swara</h2>
+<div class="game">
+<p class="muted" style="margin-top:0">You will hear <strong>Sa</strong>, then a mystery note from the major scale (raga Bilawal / Shankarabharanam). Which svara is it? Trained musicians learn to recognise each note against Sa.</p>
+<div class="lab-actions" style="margin-top:0"><button type="button" class="primary" id="g-new">▶ New note</button><button type="button" id="g-again">↻ Hear again</button><span class="score" id="g-score" style="font-weight:800;color:#fff0bd">Score: 0 / 0</span></div>
+<div class="gbtns" id="g-btns"></div>
+<div class="gfb" id="g-fb" aria-live="polite"></div>
+</div>
+</section>
+
+<!-- 11 SOURCES -->
+<section class="panel" id="sources" aria-labelledby="src-title">
+<div class="eyebrow">11 · How this lab works &amp; sources</div><h2 id="src-title">Method and further reading</h2>
+<ul class="muted">
+<li><strong>Live synthesis.</strong> Every note is produced by your browser's Web Audio engine: reed-like oscillators for the harmonium, a physical "plucked string" model (Karplus–Strong) for the veena, sitar, koto, guqin, oud and lyre, and bell-like partials for the gamelan.</li>
+<li><strong>Tuning models.</strong> Indian scales use pure (just) ratios; the Chinese scale uses stacked fifths (Pythagorean); Arab and Persian scales use a common 24-step approximation; Japanese and European scales use equal temperament; gamelan values are illustrative, because every set is tuned differently.</li>
+<li><strong>A simplification.</strong> A raga or maqam is much more than a scale: it has characteristic phrases, ornaments, emphasised notes and moods that only a living musician can convey.</li>
+</ul>
+<p class="source">Further reading: <a href="https://unesdoc.unesco.org/" target="_blank" rel="noopener">UNESCO Intangible Cultural Heritage</a> · <a href="https://ich.unesco.org/en/RL/the-radif-of-iranian-music-00279" target="_blank" rel="noopener">The Radif of Iranian music (UNESCO)</a> · <a href="https://ccrma.stanford.edu/~arvindh/cmt/the_12_notes.html" target="_blank" rel="noopener">The 12 notes of Carnatic music (Stanford CCRMA)</a> · <a href="https://soundingchina.fas.harvard.edu/Service.html" target="_blank" rel="noopener">Chinese music theory (Harvard)</a> · <a href="https://www.indiaartreview.com/stories/rk-bijapure-and-akashvanis-infamous-harmonium-ban/" target="_blank" rel="noopener">The harmonium ban at All India Radio</a> · <a href="https://www.tamilvu.org/courses/diploma/d061/d0613/html/d06131et.htm" target="_blank" rel="noopener">Tamil Virtual Academy: Tamil music</a> · <a href="https://www.maqamworld.com/" target="_blank" rel="noopener">Maqam World</a> · <a href="https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API" target="_blank" rel="noopener">Web Audio API</a>.</p>
+</section>
+
+<div id="mus-lightbox" role="dialog" aria-modal="true" aria-label="Enlarged diagram" aria-hidden="true">
+<div class="lb-panel">
+<button class="lb-close" type="button" aria-label="Close enlarged diagram">×</button>
+<div class="lb-title" id="lb-title"></div>
+<div class="lb-hint" id="lb-hint">↔ Swipe sideways to see the whole diagram</div>
+<div class="lb-body" id="lb-body"></div>
+<div class="lb-cap" id="lb-cap"></div>
+</div>
+</div>
+</main>
+<script>
+(function(){
+'use strict';
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+
+/* =================== TRADITIONS =================== */
+const J12=[0,112,204,316,386,498,590,702,814,884,996,1088];
+const E12=[0,100,200,300,400,500,600,700,800,900,1000,1100];
+const B12=[0,1,0,1,0,0,1,0,1,0,1,0];
+function G(c,n,s,b){return c.map((x,i)=>({c:x,n:n[i],s:s[i]||'',b:!!b[i]}));}
+const TAMIL_DEG=[['Kural','குரல்'],['Tuttam','துத்தம்'],['Kaikkilai','கைக்கிளை'],['Uzhai','உழை'],['Ili','இளி'],['Vilari','விளரி'],['Taram','தாரம்']];
+const T=[
+{id:'hind',name:'Hindustani',em:'🪷',voice:'harmonium',drone:'tanpura',
+ gamut:G(J12,['Sa','re','Re','ga','Ga','Ma','Ma′','Pa','dha','Dha','ni','Ni'],['सा','komal','रे','komal','ग','म','tivra','प','komal','ध','komal','नि'],B12),
+ intro:'North Indian classical music. Lower-case names are <b>komal</b> (flat) notes; Ma′ is <b>tivra</b> (sharp) Ma. Tuned in pure ratios.',
+ modes:[
+ {n:'Bilawal',c:[0,204,386,498,702,884,1088],d:'Parent scale (thaat) with all pure notes, the same steps as the Western major scale. A raga of the late morning.'},
+ {n:'Yaman',c:[0,204,386,590,702,884,1088],d:'An evening raga of the Kalyan thaat, with tivra Ma. Often among the first ragas students learn.'},
+ {n:'Bhupali',c:[0,204,386,702,884],d:'A five-note (pentatonic) evening raga: Sa Re Ga Pa Dha. Carnatic music calls this scale Mohanam.'},
+ {n:'Bhairav',c:[0,112,386,498,702,814,1088],d:'A solemn dawn raga with komal Re and komal Dha. Carnatic music has the same scale as Mayamalavagowla.'},
+ {n:'Kafi',c:[0,204,316,498,702,884,996],d:'A gentle scale with komal Ga and komal Ni, loved in light classical and folk music such as Holi songs.'},
+ {n:'Bhairavi',c:[0,112,316,498,702,814,996],d:'All flat notes (Re, Ga, Dha, Ni). Concerts traditionally close with Bhairavi.'},
+ {n:'Todi',c:[0,112,316,590,702,814,1088],d:'An intense morning raga with komal Re, Ga, Dha and tivra Ma.'},
+ {n:'Malkauns',c:[0,316,498,814,996],d:'A deep, meditative late-night pentatonic raga: Sa ga Ma dha ni. Carnatic music calls it Hindolam.'},
+ {n:'Marwa',c:[0,112,386,590,884,1088],d:'A sunset raga that omits Pa, giving it a restless, yearning quality.'}]},
+{id:'carn',name:'Carnatic',em:'🪔',voice:'veena',drone:'tanpura',
+ gamut:G(J12,['Sa','R1','R2','G2','G3','M1','M2','Pa','D1','D2','N2','N3'],['ஸ','','=G1','=R3','','','','ப','','=N1','=D3',''],B12),
+ intro:'South Indian classical music names the twelve positions R1, R2, G2… Some share a pitch (R2 = G1). Tuned in pure ratios.',
+ modes:[
+ {n:'Mayamalavagowla',c:[0,112,386,498,702,814,1088],d:'The raga of the first lessons, as arranged by Purandara Dasa. Melakarta 15.'},
+ {n:'Shankarabharanam',c:[0,204,386,498,702,884,1088],d:'Melakarta 29: the same scale as Bilawal and the Western major scale.'},
+ {n:'Kalyani',c:[0,204,386,590,702,884,1088],d:'Melakarta 65, with prati madhyama (M2). The Hindustani Yaman is closely related.'},
+ {n:'Mohanam',c:[0,204,386,702,884],d:'A joyous pentatonic raga, the same scale as Bhupali, and as the ancient Tamil Mullaippann.'},
+ {n:'Kharaharapriya',c:[0,204,316,498,702,884,996],d:'Melakarta 22, a rich scale suited to elaborate improvisation.'},
+ {n:'Hanumatodi',c:[0,112,316,498,702,814,996],d:'Melakarta 8, often simply called Todi in Carnatic music. Deeply emotional.'},
+ {n:'Hindolam',c:[0,316,498,814,996],d:'A pentatonic raga with the same scale as Malkauns.'},
+ {n:'Hamsadhwani',c:[0,204,386,702,1088],d:'A bright pentatonic raga, popular at the start of concerts.'},
+ {n:'Abhogi',c:[0,204,316,498,884],d:'A pentatonic raga with a tender, devotional mood.'}]},
+{id:'tamil',name:'Tamil Pann',em:'🌺',voice:'yazh',drone:'tanpura',degNames:TAMIL_DEG,
+ gamut:G(J12,['Sa','R1','R2','G2','G3','M1','M2','Pa','D1','D2','N2','N3'],[],B12),
+ intro:'Ancient Tamil music named its seven notes <b>kural, tuttam, kaikkilai, uzhai, ili, vilari, taram</b>. Here the notes of each pann are labelled in that order. The yazh voice imitates the ancient Tamil harp.',
+ modes:[
+ {n:'Sempalai (≈ Harikambhoji)',c:[0,204,386,498,702,884,996],d:'One of the seven great palai modes (ezhu perum palai), derived from one another by shifting the tonic (kural tiripu).'},
+ {n:'Padumalaippalai (≈ Natabhairavi)',c:[0,204,316,498,702,814,996],d:'A palai mode equated in modern reconstructions with Natabhairavi.'},
+ {n:'Arumpalai (≈ Shankarabharanam)',c:[0,204,386,498,702,884,1088],d:'Equated by many scholars with Shankarabharanam; some sources suggest Kalyani instead.'},
+ {n:'Kodippalai (≈ Kharaharapriya)',c:[0,204,316,498,702,884,996],d:'Equated by many scholars with Kharaharapriya; sources differ.'},
+ {n:'Vilarippalai (≈ Todi)',c:[0,112,316,498,702,814,996],d:'Equated by many scholars with Hanumatodi; sources differ.'},
+ {n:'Merchempalai (≈ Kalyani)',c:[0,204,386,590,702,884,1088],d:'Equated by many scholars with Kalyani (Mechakalyani).'},
+ {n:'Mullaippann (≈ Mohanam)',c:[0,204,386,702,884],d:'The five-note pann of the mullai (forest) landscape, equivalent to Mohanam: Sa Ri Ga Pa Da.'}]},
+{id:'china',name:'China',em:'🏮',voice:'guqin',drone:'pad',
+ gamut:G([0,204,408,498,612,702,906,996,1110],['宫','商','角','清角','变徵','徵','羽','清羽','变宫'],['gōng','shāng','jué','qīngjué','biànzhǐ','zhǐ','yǔ','qīngyǔ','biàngōng'],[0,0,0,1,1,0,0,1,1]),
+ intro:'Classical Chinese theory rests on five notes, <b>gōng shāng jué zhǐ yǔ</b>, generated by stacking fifths (<em>sānfēn sǔnyì</em>). Extra "changing" notes make seven-note scales.',
+ modes:[
+ {n:'Gōng mode (宫调式)',c:[0,204,408,702,906],h:0,d:'The pentatonic scale starting on gōng: bright and open, the same steps as Bhupali.'},
+ {n:'Shāng mode (商调式)',c:[0,204,408,702,906],h:204,d:'The same five notes, now centred on shāng.'},
+ {n:'Jué mode (角调式)',c:[0,204,408,702,906],h:408,d:'The five notes centred on jué.'},
+ {n:'Zhǐ mode (徵调式)',c:[0,204,408,702,906],h:702,d:'The five notes centred on zhǐ, very common in folk song.'},
+ {n:'Yǔ mode (羽调式)',c:[0,204,408,702,906],h:906,d:'The five notes centred on yǔ, with a plaintive, minor-like feeling.'},
+ {n:'Yǎyuè (雅乐) heptatonic',c:[0,204,408,612,702,906,1110],d:'The seven-note "elegant music" scale of court ritual, adding biànzhǐ and biàngōng.'},
+ {n:'Qīngyuè (清乐) heptatonic',c:[0,204,408,498,702,906,1110],d:'A seven-note scale with qīngjué, the same steps as the Western major scale.'}]},
+{id:'japan',name:'Japan',em:'🎎',voice:'koto',drone:'pad',
+ gamut:G(E12,['壱越','断金','平調','勝絶','下無','双調','鳧鐘','黄鐘','鸞鏡','盤渉','神仙','上無'],['Ichikotsu','Tangin','Hyōjō','Shōsetsu','Shimomu','Sōjō','Fushō','Ōshiki','Rankei','Banshiki','Shinsen','Kamimu'],B12),
+ intro:'Keys carry the names of Japan\'s twelve traditional pitches (<b>jūniritsu</b>), starting from Ichikotsu. Scales are shown in equal temperament as a modern approximation.',
+ modes:[
+ {n:'In (Miyako-bushi)',c:[0,100,500,700,800],d:'The haunting "city" scale of koto and shamisen music, with two semitone steps.'},
+ {n:'Yō',c:[0,200,500,700,900],d:'The brighter "countryside" pentatonic of folk song, without semitones.'},
+ {n:'Hirajōshi',c:[0,200,300,700,800],d:'A classic koto tuning, associated with the 17th-century musician Yatsuhashi Kengyō.'},
+ {n:'Ryūkyū (Okinawan)',c:[0,400,500,700,1100],d:'The distinctive scale of Okinawan folk music and the sanshin.'},
+ {n:'Gagaku Ryo',c:[0,200,400,700,900],d:'A court-music (gagaku) mode inherited from Chinese theory; the same steps as the gōng scale.'}]},
+{id:'greek',name:'Ancient Greece',em:'🏛️',voice:'lyre',drone:'pad',
+ intro:'Greek theorists built octaves from two tetrachords. Keys show the modern letter names; in the Dorian mode they also show the lyre-string names.',
+ modes:[
+ {n:'Dorian (diatonic)',g:G([0,90,294,498,702,792,996],['E','F','G','A','B','C','D'],['hypatē','parhypatē','lichanos','mesē','paramesē','tritē','paranētē'],[]),d:'The central mode of Greek music, in Pythagorean tuning. Mesē (A) was the "middle" string around which melodies turned.'},
+ {n:'Dorian (chromatic genus)',g:G([0,100,200,498,702,802,902],['E','F','F♯','A','B','C','C♯'],['hypatē','','','mesē','paramesē','',''],[]),d:'Each tetrachord has two semitones followed by a minor third, giving a sweet, unusual colour.'},
+ {n:'Dorian (enharmonic genus)',g:G([0,50,100,498,702,752,802],['E','E↑','F','A','B','B↑','C'],['hypatē','¼ tone','','mesē','paramesē','¼ tone',''],[]),d:'Quarter tones! Two tiny steps and a large leap of a major third. Aristoxenus regarded it as the most refined genus.'},
+ {n:'Phrygian',g:G([0,204,294,498,702,906,996],['D','E','F','G','A','B','C'],[],[]),d:'The octave species running from D to D (in modern terms).'},
+ {n:'Lydian',g:G([0,204,408,498,702,906,1110],['C','D','E','F','G','A','B'],[],[]),d:'The octave species running from C to C.'},
+ {n:'Mixolydian',g:G([0,90,294,498,588,792,996],['B','C','D','E','F','G','A'],[],[]),d:'The octave species from B to B, which Plato associated with lament.'},
+ {n:'Hypodorian',g:G([0,204,294,498,702,792,996],['A','B','C','D','E','F','G'],[],[]),d:'The octave species from A to A, like the modern natural minor.'}]},
+{id:'arab',name:'Arab maqam',em:'🌙',voice:'oud',drone:'pad',
+ gamut:G([0,200,300,350,400,500,600,700,800,900,1000,1050,1100],['Rast','Dukah','Kurd','Sikah','Busalik','Jaharkah','Hijaz','Nawa','Hisar','Husayni','Ajam','Awj','Mahur'],['راست','دوكاه','كرد','سيكاه','بوسليك','جهاركاه','حجاز','نوى','حصار','حسيني','عجم','أوج','ماهور'],[0,0,1,0,1,0,1,0,1,0,1,0,1]),
+ intro:'Each note of the Arab scale has a name. <b>Sikah</b> and <b>Awj</b> sit halfway between piano notes, the famous "neutral" intervals. Shown in a common 24-step approximation.',
+ modes:[
+ {n:'Maqam Rast',c:[0,200,350,500,700,900,1050],d:'The "straight" or foundational maqam, with neutral third (Sikah) and neutral seventh (Awj).'},
+ {n:'Maqam Bayati',c:[200,350,500,700,900,1000,0],h:200,d:'Centred on Dukah, beginning with a neutral second. One of the most widely used maqams, from the call to prayer to folk songs.'},
+ {n:'Maqam Hijaz',c:[200,300,600,700,900,1000,0],h:200,d:'Its augmented second (between Kurd and Hijaz) gives it the colour many listeners associate with the Middle East; compare raga Bhairav.'},
+ {n:'Maqam Saba',c:[200,350,500,600,900,1000,0],h:200,d:'A deeply sorrowful maqam whose lowered fourth makes it unlike any Western scale.'},
+ {n:'Maqam Sikah',c:[350,500,700,900,1050,0,200],h:350,d:'Centred on the neutral note Sikah itself.'},
+ {n:'Maqam Kurd',c:[200,300,500,700,900,1000,0],h:200,d:'Like the Phrygian mode and raga Bhairavi: a semitone above the tonic.'},
+ {n:'Maqam Nahawand',c:[0,200,300,500,700,800,1100],d:'Similar to the Western harmonic minor scale.'},
+ {n:'Maqam Ajam',c:[0,200,400,500,700,900,1100],d:'The same steps as the Western major scale.'}]},
+{id:'persia',name:'Persian dastgah',em:'🕌',voice:'santur',drone:'pad',
+ gamut:G([0,150,200,300,350,400,500,700,800,850,900,1000,1050,1100],['Do','Re','Re','Mi♭','Mi','Mi','Fa','Sol','La♭','La','La','Si♭','Si','Si'],['','koron','','','koron','','','','','koron','','','koron',''],[0,1,0,1,1,0,0,0,1,1,0,1,1,0]),
+ intro:'Persian musicians use Do Re Mi names with the <b>koron</b> sign (a note lowered by about a quarter tone), introduced by Ali-Naqi Vaziri. Shown in a 24-step approximation; real koron intervals vary.',
+ modes:[
+ {n:'Dastgah Shur',c:[0,150,300,500,700,800,1000],d:'The "mother" of many Persian modes, beginning with a koron second.'},
+ {n:'Dastgah Mahur',c:[0,200,400,500,700,900,1100],d:'Bright and majestic, close to the Western major scale.'},
+ {n:'Dastgah Homayoun',c:[0,150,400,500,700,800,1000],d:'Noble and expressive, with a koron second and a large step to the third.'},
+ {n:'Dastgah Chahargah',c:[0,150,400,500,700,850,1100],d:'Powerful and dramatic, with two koron notes and two wide steps.'},
+ {n:'Avaz-e Esfahan',c:[0,200,300,500,700,850,1100],d:'A lyrical avaz (sub-mode) associated with Homayoun.'}]},
+{id:'gamelan',name:'Gamelan',em:'🔔',voice:'gamelan',drone:'off',
+ intro:'Javanese and Balinese gamelan use two tuning systems: <b>slendro</b> (five near-equal steps) and <b>pelog</b> (seven unequal steps). Notes are numbered and named ji, ro, lu, pat, mo, nem, pi. Every gamelan is tuned uniquely; these values are illustrative.',
+ modes:[
+ {n:'Slendro',g:G([0,240,480,720,960],['1','2','3','5','6'],['ji','ro','lu','mo','nem'],[]),d:'Five roughly equal steps of about 240 cents, between a piano\'s whole tone and minor third.'},
+ {n:'Pelog (all seven)',g:G([0,120,270,540,670,785,950],['1','2','3','4','5','6','7'],['ji','ro','lu','pat','mo','nem','pi'],[]),d:'Seven unequal steps. In practice musicians use five-note selections called pathet.'},
+ {n:'Pelog pathet lima',g:G([0,120,270,540,670,785,950],['1','2','3','4','5','6','7'],['ji','ro','lu','pat','mo','nem','pi'],[]),c:[0,120,270,670,785],d:'Pelog using notes 1 2 3 5 6.'},
+ {n:'Pelog pathet barang',g:G([0,120,270,540,670,785,950],['1','2','3','4','5','6','7'],['ji','ro','lu','pat','mo','nem','pi'],[]),c:[120,270,670,785,950],h:120,d:'Pelog using notes 2 3 5 6 7.'}]},
+{id:'west',name:'Europe (solfège)',em:'🎼',voice:'piano',drone:'off',
+ gamut:G(E12,['Do','Do♯','Re','Mi♭','Mi','Fa','Fa♯','Sol','La♭','La','Si♭','Ti'],['C','C♯','D','E♭','E','F','F♯','G','A♭','A','B♭','B'],B12),
+ intro:'European solfège (Do Re Mi…) comes from Guido of Arezzo (11th century). Shown in 12-tone equal temperament, the tuning of the modern piano.',
+ modes:[
+ {n:'Major (Ionian)',c:[0,200,400,500,700,900,1100],d:'The major scale: the same steps as Bilawal, Shankarabharanam and Maqam Ajam.'},
+ {n:'Natural minor (Aeolian)',c:[0,200,300,500,700,800,1000],d:'The same steps as Asavari thaat and Natabhairavi.'},
+ {n:'Dorian',c:[0,200,300,500,700,900,1000],d:'A medieval church mode, the same steps as Kafi and Kharaharapriya.'},
+ {n:'Harmonic minor',c:[0,200,300,500,700,800,1100],d:'A minor scale with a raised seventh; compare Maqam Nahawand and raga Kirwani.'},
+ {n:'Major pentatonic',c:[0,200,400,700,900],d:'Do Re Mi Sol La: found in folk music worldwide, including Bhupali and the Chinese gōng scale.'}]}
+];
+T.forEach(t=>{if(t.gamut)t.modes.forEach(m=>{if(!m.g)m.g=t.gamut;});else t.modes.forEach(m=>{});});
+
+/* =================== AUDIO ENGINE =================== */
+let ctx=null,master=null,droneBus=null,revIn=null;
+const volEl=document.getElementById('vol'),dvolEl=document.getElementById('drone-vol');
+function audio(){
+ if(!ctx){const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return null;ctx=new AC();
+  const comp=ctx.createDynamicsCompressor();comp.threshold.value=-14;comp.ratio.value=4;comp.connect(ctx.destination);
+  master=ctx.createGain();master.gain.value=Number(volEl.value)*0.9;master.connect(comp);
+  droneBus=ctx.createGain();droneBus.gain.value=Number(dvolEl.value)*0.8;droneBus.connect(master);
+  // simple generated reverb
+  const len=Math.floor(ctx.sampleRate*1.8),ir=ctx.createBuffer(2,len,ctx.sampleRate);
+  for(let ch=0;ch<2;ch++){const d=ir.getChannelData(ch);for(let i=0;i<len;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/len,3);}
+  const conv=ctx.createConvolver();conv.buffer=ir;revIn=ctx.createGain();revIn.gain.value=0.16;revIn.connect(conv);conv.connect(comp);}
+ if(ctx.state==='suspended')ctx.resume();return ctx;}
+volEl.addEventListener('input',()=>{if(master)master.gain.value=Number(volEl.value)*0.9;});
+dvolEl.addEventListener('input',()=>{if(droneBus)droneBus.gain.value=Number(dvolEl.value)*0.8;});
+function out(node,dest){node.connect(dest||master);node.connect(revIn);}
+
+const ksCache=new Map();
+function ks(f,dur,damp,bright){const key=f.toFixed(2)+'|'+dur+'|'+damp+'|'+bright;if(ksCache.has(key))return ksCache.get(key);
+ const sr=ctx.sampleRate,N=Math.max(2,Math.floor(sr/f-0.5)),len=Math.floor(sr*dur),b=ctx.createBuffer(1,len,sr),d=b.getChannelData(0),r=new Float32Array(N);
+ let last=0;for(let i=0;i<N;i++){const w=Math.random()*2-1;last=bright*w+(1-bright)*last;r[i]=last;}
+ let idx=0,peak=0;for(let i=0;i<len;i++){const nx=idx+1===N?0:idx+1;const v=r[idx];r[idx]=damp*0.5*(v+r[nx]);d[i]=v;const a=v<0?-v:v;if(a>peak)peak=a;idx=nx;}
+ if(peak>0)for(let i=0;i<len;i++)d[i]/=peak;
+ const res={buf:b,rate:f*(N+0.5)/sr};if(ksCache.size>160)ksCache.clear();ksCache.set(key,res);return res;}
+let shaperCurve=null;
+function buzz(){if(!shaperCurve){const n=1024;shaperCurve=new Float32Array(n);for(let i=0;i<n;i++){const x=i/(n-1)*2-1;shaperCurve[i]=Math.tanh(2.6*x+0.25*x*x);}}const s=ctx.createWaveShaper();s.curve=shaperCurve;return s;}
+
+const VOICES={
+ harmonium:{label:'Harmonium',type:'reed'},
+ piano:{label:'Piano',type:'piano'},
+ veena:{label:'Veena (plucked)',type:'pluck',dur:2.4,damp:0.9965,bright:0.75,gain:0.5},
+ sitar:{label:'Sitar',type:'pluck',dur:2.6,damp:0.9975,bright:0.95,gain:0.42,buzz:true},
+ yazh:{label:'Yazh (Tamil harp)',type:'pluck',dur:2.2,damp:0.996,bright:0.5,gain:0.5},
+ bansuri:{label:'Bansuri / ney (flute)',type:'flute'},
+ guqin:{label:'Guqin (zither)',type:'pluck',dur:2.6,damp:0.9962,bright:0.32,gain:0.6},
+ koto:{label:'Koto',type:'pluck',dur:1.8,damp:0.993,bright:0.62,gain:0.5},
+ lyre:{label:'Lyre / kithara',type:'pluck',dur:2.2,damp:0.9955,bright:0.48,gain:0.5},
+ oud:{label:'Oud',type:'pluck',dur:1.6,damp:0.991,bright:0.55,gain:0.55},
+ santur:{label:'Santur',type:'pluck',dur:1.8,damp:0.9945,bright:1,gain:0.38,chorus:true},
+ gamelan:{label:'Gamelan metallophone',type:'metal'}
+};
+function playNote(f,voiceName,when,dest){const c=audio();if(!c)return {stop(){}};const V=VOICES[voiceName]||VOICES.harmonium;const t=Math.max(c.currentTime,when||0);
+ if(V.type==='reed'){const g=c.createGain();g.gain.setValueAtTime(0.0001,t);g.gain.linearRampToValueAtTime(0.15,t+0.05);
+  const lp=c.createBiquadFilter();lp.type='lowpass';lp.frequency.value=Math.min(4200,f*7);lp.Q.value=0.6;
+  const pk=c.createBiquadFilter();pk.type='peaking';pk.frequency.value=1150;pk.gain.value=5;pk.Q.value=1.1;
+  const o1=c.createOscillator();o1.type='sawtooth';o1.frequency.value=f;
+  const o2=c.createOscillator();o2.type='sawtooth';o2.frequency.value=f*1.0035;const g2=c.createGain();g2.gain.value=0.55;
+  const o3=c.createOscillator();o3.type='square';o3.frequency.value=f/2;const g3=c.createGain();g3.gain.value=0.22;
+  o1.connect(lp);o2.connect(g2);g2.connect(lp);o3.connect(g3);g3.connect(lp);lp.connect(pk);pk.connect(g);out(g,dest);
+  [o1,o2,o3].forEach(o=>o.start(t));
+  return {stop(){const n=c.currentTime;g.gain.cancelScheduledValues(n);g.gain.setValueAtTime(Math.max(0.0001,g.gain.value),n);g.gain.linearRampToValueAtTime(0.0001,n+0.12);[o1,o2,o3].forEach(o=>o.stop(n+0.15));},sustain:true};}
+ if(V.type==='piano'){const parts=[1,2,3,4,5,6],amps=[1,.42,.22,.12,.07,.04];const g=c.createGain();g.gain.value=1;out(g,dest);const os=[];
+  const base=Math.max(0.9,3.2-f/380);
+  parts.forEach((p,i)=>{const o=c.createOscillator();o.type='sine';o.frequency.value=f*p*(1+0.0004*p*p);const e=c.createGain();e.gain.setValueAtTime(0.0001,t);e.gain.exponentialRampToValueAtTime(0.2*amps[i],t+0.005);e.gain.exponentialRampToValueAtTime(0.0001,t+base/(1+0.35*i));o.connect(e);e.connect(g);o.start(t);o.stop(t+base+0.1);os.push(o);});
+  return {stop(){const n=c.currentTime;g.gain.setTargetAtTime(0.0001,n+0.05,0.09);},sustain:false};}
+ if(V.type==='pluck'){const mk=(det)=>{const k=ks(f*det,V.dur,V.damp,V.bright);const s=c.createBufferSource();s.buffer=k.buf;s.playbackRate.value=k.rate;return s;};
+  const g=c.createGain();g.gain.value=V.gain;const srcs=[mk(1)];if(V.chorus)srcs.push(mk(1.0025));
+  let node=g;if(V.buzz){const sh=buzz();const bp=c.createBiquadFilter();bp.type='highshelf';bp.frequency.value=2500;bp.gain.value=4;srcs.forEach(s=>s.connect(sh));sh.connect(bp);bp.connect(g);}else srcs.forEach(s=>s.connect(g));
+  out(node,dest);srcs.forEach(s=>s.start(t));return {stop(){},sustain:false};}
+ if(V.type==='flute'){const g=c.createGain();g.gain.setValueAtTime(0.0001,t);g.gain.linearRampToValueAtTime(0.2,t+0.09);out(g,dest);
+  const o=c.createOscillator();o.type='sine';o.frequency.value=f;const o2=c.createOscillator();o2.type='sine';o2.frequency.value=f*2;const g2=c.createGain();g2.gain.value=0.16;
+  const lfo=c.createOscillator();lfo.frequency.value=5.2;const lg=c.createGain();lg.gain.setValueAtTime(0,t);lg.gain.linearRampToValueAtTime(f*0.0045,t+0.5);lfo.connect(lg);lg.connect(o.frequency);lg.connect(o2.frequency);
+  const nb=c.createBuffer(1,c.sampleRate,c.sampleRate),nd=nb.getChannelData(0);for(let i=0;i<nd.length;i++)nd[i]=Math.random()*2-1;
+  const ns=c.createBufferSource();ns.buffer=nb;ns.loop=true;const bp=c.createBiquadFilter();bp.type='bandpass';bp.frequency.value=f*2;bp.Q.value=2;const ng=c.createGain();ng.gain.value=0.05;
+  o.connect(g);o2.connect(g2);g2.connect(g);ns.connect(bp);bp.connect(ng);ng.connect(g);[o,o2,lfo,ns].forEach(x=>x.start(t));
+  return {stop(){const n=c.currentTime;g.gain.cancelScheduledValues(n);g.gain.setValueAtTime(Math.max(0.0001,g.gain.value),n);g.gain.linearRampToValueAtTime(0.0001,n+0.18);[o,o2,lfo,ns].forEach(x=>x.stop(n+0.2));},sustain:true};}
+ if(V.type==='metal'){const g=c.createGain();g.gain.value=1;out(g,dest);const ratios=[1,1,2.76,5.4,8.93],amps=[.5,.32,.18,.08,.035],decs=[3.4,3.0,1.2,.6,.3];
+  ratios.forEach((r,i)=>{const o=c.createOscillator();o.type='sine';o.frequency.value=f*r+(i===1?3.2:0);const e=c.createGain();e.gain.setValueAtTime(0.0001,t);e.gain.exponentialRampToValueAtTime(0.32*amps[i],t+0.003);e.gain.exponentialRampToValueAtTime(0.0001,t+decs[i]);o.connect(e);e.connect(g);o.start(t);o.stop(t+decs[i]+0.05);});
+  return {stop(){},sustain:false};}
+ return {stop(){}};}
+
+/* drone */
+let droneTimer=null,dronePad=null;
+function stopDrone(){if(droneTimer){clearInterval(droneTimer);droneTimer=null;}if(dronePad){dronePad.forEach(v=>v.stop());dronePad=null;}}
+function startDrone(){stopDrone();const type=droneSel.value;if(type==='off'||!audio())return;const hc=homeCents();
+ if(type==='tanpura'){const seq=[[hc+702-1200],[hc+1200-1200],[hc],[hc-1200]];let i=0;
+  const tick=()=>{const c=ctx;const f=freqFor(seq[i%4][0],0);i++;const k=ks(f,4.2,0.9992,0.85);const s=c.createBufferSource();s.buffer=k.buf;s.playbackRate.value=k.rate;const sh=buzz();const bp=c.createBiquadFilter();bp.type='bandpass';bp.frequency.value=f*6;bp.Q.value=0.7;const dry=c.createGain();dry.gain.value=0.5;const wet=c.createGain();wet.gain.value=0.35;s.connect(dry);s.connect(sh);sh.connect(bp);bp.connect(wet);dry.connect(droneBus);wet.connect(droneBus);s.start();};
+  tick();droneTimer=setInterval(tick,950);}
+ else{dronePad=[playNote(freqFor(hc-1200,0),'harmonium',0,droneBus),playNote(freqFor(hc-498,0),'harmonium',0,droneBus)];}}
+
+/* =================== STATE & UI =================== */
+let ti=0,mi=0,tuning='trad',octOff=0;
+const tradPick=document.getElementById('trad-pick'),modeSel=document.getElementById('mode-sel'),voiceSel=document.getElementById('voice-sel'),tonicSel=document.getElementById('tonic-sel'),droneSel=document.getElementById('drone-sel');
+const kb=document.getElementById('kb'),nowEl=document.getElementById('now'),modeInfo=document.getElementById('mode-info');
+const TONICS=[['G3',-5],['G♯3',-4],['A3',-3],['A♯3',-2],['B3',-1],['C4',0],['C♯4',1],['D4',2],['D♯4',3],['E4',4],['F4',5],['F♯4',6]];
+TONICS.forEach(([n,s])=>tonicSel.add(new Option('Sa = '+n+' ('+(261.6256*Math.pow(2,s/12)).toFixed(1)+' Hz)',s)));tonicSel.value='0';
+Object.keys(VOICES).forEach(k=>voiceSel.add(new Option(VOICES[k].label,k)));
+T.forEach((t,i)=>{const b=document.createElement('button');b.type='button';b.dataset.i=i;b.setAttribute('aria-pressed',String(i===0));b.innerHTML='<span class="em" aria-hidden="true">'+t.em+'</span><span>'+esc(t.name)+'</span>';tradPick.appendChild(b);});
+function tonicHz(){return 261.6256*Math.pow(2,Number(tonicSel.value)/12);}
+function tune(c){return tuning==='tet'?Math.round(c/100)*100:c;}
+function freqFor(c,oct){return tonicHz()*Math.pow(2,(tune(c)+1200*oct)/1200);}
+function curMode(){return T[ti].modes[mi];}
+function gamut(){return curMode().g;}
+function inMode(c){const m=curMode();return !m.c||m.c.includes(c);}
+function homeCents(){const m=curMode();return m.h!==undefined?m.h:(m.c?Math.min(...m.c.filter(x=>x<1200)):0);}
+function westName(f){const midi=69+12*Math.log2(f/440),r=Math.round(midi),names=['C','C♯','D','D♯','E','F','F♯','G','G♯','A','A♯','B'];const cents=Math.round((midi-r)*100);return names[(r%12+12)%12]+(Math.floor(r/12)-1)+(cents?(' '+(cents>0?'+':'')+cents+'¢'):'');}
+function labelFor(note){const t=T[ti];if(t.degNames){const m=curMode();if(m.c&&m.c.includes(note.c)){const sorted=m.c.slice().sort((a,b)=>a-b);const d=sorted.indexOf(note.c);if(d>=0&&d<7)return {n:t.degNames[d][0],s:t.degNames[d][1]};}return {n:note.n,s:''};}return {n:note.n,s:note.s};}
+
+const WKEYS='asdfghjkl;\'',BKEYS='wertyuiop[]';
+let keyEls=[];
+function narrow(){return kb.clientWidth<700;}
+function renderKeys(){const g=gamut(),octs=narrow()?1:2,list=[];
+ for(let o=0;o<octs;o++)g.forEach((n,idx)=>list.push({n,idx,oct:o+octOff}));list.push({n:g[0],idx:0,oct:octs+octOff});
+ kb.innerHTML='';keyEls=[];const whites=list.filter(k=>!k.n.b),W=whites.length,ww=100/W;let wi=0,gapBlacks=[];
+ const placeBlacks=()=>{const k=gapBlacks.length;if(!k)return;const bw=Math.min(0.62,0.86/k)*ww;gapBlacks.forEach((el,j)=>{const center=wi*ww+(j-(k-1)/2)*bw*1.08;el.style.left=(center-bw/2)+'%';el.style.width=bw+'%';});gapBlacks=[];};
+ let wkIdx=0,bkIdx=0;
+ list.forEach(k=>{const b=document.createElement('button');b.type='button';const lab=labelFor(k.n);const isIn=inMode(k.n.c);
+  b.className='k '+(k.n.b?'bk':'wk')+(isIn?'':' out')+(isIn&&k.n.c===homeCents()?' home':'');
+  const f=freqFor(k.n.c,k.oct);b.dataset.c=k.n.c;b.dataset.o=k.oct;
+  const keyChar=k.n.b?(BKEYS[bkIdx]||''):(WKEYS[wkIdx]||'');if(k.n.b)bkIdx++;else wkIdx++;
+  b.dataset.key=keyChar;b.setAttribute('aria-label',lab.n+(lab.s?' ('+lab.s+')':'')+', '+f.toFixed(1)+' hertz'+(isIn?'':', outside this scale'));
+  b.innerHTML='<span class="kn">'+esc(lab.n)+'</span>'+(lab.s?'<span class="ks">'+esc(lab.s)+'</span>':'')+(keyChar&&!('ontouchstart' in window)?'<span class="kk">'+esc(keyChar.toUpperCase())+'</span>':'');
+  if(k.n.b){gapBlacks.push(b);}else{placeBlacks();wi++;}
+  kb.appendChild(b);keyEls.push(b);});
+ placeBlacks();fitLabels();
+ document.getElementById('kb-range').textContent=octs===1?'1 octave':'2 octaves';
+ document.getElementById('kb-name').textContent=VOICES[voiceSel.value].label;}
+
+function fitLabels(){keyEls.forEach(k=>{const max=k.clientWidth-3;k.querySelectorAll('.kn,.ks').forEach(sp=>{sp.style.fontSize='';let fs=parseFloat(getComputedStyle(sp).fontSize),g=0;while(sp.offsetWidth>max&&fs>6.5&&g++<24){fs-=0.5;sp.style.fontSize=fs+'px';}});});}
+function setTrad(i){ti=i;mi=0;const t=T[ti];tradPick.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.i)===i)));
+ modeSel.innerHTML='';t.modes.forEach((m,j)=>modeSel.add(new Option(m.n,j)));voiceSel.value=t.voice;droneSel.value=t.drone;ksCache.clear();refresh();}
+function refresh(){const t=T[ti],m=curMode();modeInfo.innerHTML='<b>'+esc(t.name)+' · '+esc(m.n)+'.</b> '+esc(m.d)+'<br><span style="color:#bfd0d9">'+t.intro+'</span>';renderKeys();if(droneTimer||dronePad)startDrone();}
+tradPick.addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(b){stopAll();setTrad(Number(b.dataset.i));}});
+modeSel.addEventListener('change',()=>{mi=Number(modeSel.value);refresh();});
+voiceSel.addEventListener('change',()=>{document.getElementById('kb-name').textContent=VOICES[voiceSel.value].label;});
+tonicSel.addEventListener('change',()=>{ksCache.clear();refresh();});
+droneSel.addEventListener('change',()=>{if(droneSel.value==='off')stopDrone();else startDrone();});
+document.getElementById('tuning-seg').addEventListener('click',e=>{const b=e.target.closest('button[data-t]');if(!b)return;tuning=b.dataset.t;document.querySelectorAll('#tuning-seg button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));refresh();});
+document.getElementById('oct-seg').addEventListener('click',e=>{const b=e.target.closest('button[data-o]');if(!b)return;octOff=Number(b.dataset.o);document.querySelectorAll('#oct-seg button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));renderKeys();});
+
+/* key press handling */
+const held=new Map();
+function showNow(el){const c=Number(el.dataset.c),o=Number(el.dataset.o),f=freqFor(c,o);const note=gamut().find(n=>n.c===c)||{n:'',s:''};const lab=labelFor(note);const inn=inMode(c);
+ const shown=tune(c),diff=shown-Math.round(shown/100)*100;
+ nowEl.innerHTML='<div class="big">'+esc(lab.s&&/[^\x00-\x7F]/.test(lab.s)?lab.s:lab.n)+'</div><div class="det"><b>'+esc(lab.n)+(lab.s?' · '+esc(lab.s):'')+'</b> — '+esc(T[ti].name)+(inn?'':' <span style="color:#f1b48a">(outside this scale)</span>')+'<br>'+shown+' cents above Sa'+(tuning==='tet'?' (piano tuning)':(diff?' · '+(diff>0?'+':'')+diff+' cents from the nearest piano key':' · matches a piano key'))+'<br>'+f.toFixed(1)+' Hz · nearest piano note '+westName(f)+'</div>';}
+function press(el,id){if(held.has(id))return;const c=Number(el.dataset.c),o=Number(el.dataset.o);const v=playNote(freqFor(c,o),voiceSel.value);held.set(id,{v,el});el.classList.add('on');showNow(el);}
+function release(id){const h=held.get(id);if(!h)return;held.delete(id);h.v.stop();h.el.classList.remove('on');}
+kb.addEventListener('pointerdown',e=>{const el=e.target.closest('.k');if(!el)return;e.preventDefault();try{el.setPointerCapture(e.pointerId);}catch(_){}press(el,'p'+e.pointerId);});
+['pointerup','pointercancel','lostpointercapture'].forEach(ev=>kb.addEventListener(ev,e=>release('p'+e.pointerId)));
+kb.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.closest('.k')&&!e.repeat){e.preventDefault();press(e.target.closest('.k'),'kbd-focus');}});
+kb.addEventListener('keyup',e=>{if(e.key==='Enter'||e.key===' ')release('kbd-focus');});
+kb.addEventListener('contextmenu',e=>e.preventDefault());
+document.addEventListener('keydown',e=>{if(e.repeat||e.ctrlKey||e.metaKey||e.altKey)return;const tag=(e.target.tagName||'').toLowerCase();if(tag==='input'||tag==='select'||tag==='textarea')return;const k=e.key.toLowerCase();const el=keyEls.find(x=>x.dataset.key===k);if(!el)return;const r=document.getElementById('lab').getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;e.preventDefault();press(el,'k'+k);});
+document.addEventListener('keyup',e=>release('k'+e.key.toLowerCase()));
+
+/* scale playback */
+let seqTimers=[];
+function clearSeq(){seqTimers.forEach(clearTimeout);seqTimers=[];}
+function stopAll(){clearSeq();held.forEach((h,id)=>release(id));stopDrone();keyEls.forEach(k=>k.classList.remove('on'));}
+document.getElementById('stop-all').addEventListener('click',()=>{stopAll();droneSel.value='off';});
+function scaleSteps(m){const hc=homeCents();const cs=(m.c||m.g.map(n=>n.c));const rel=[...new Set(cs.map(c=>((c-hc)%1200+1200)%1200))].sort((a,b)=>a-b);return rel.map(r=>hc+r);}
+function playSeq(cents,voice,step,dest,highlight){if(!audio())return;clearSeq();const vname=voice||voiceSel.value;let t=0;const so=highlight?octOff:0;const fs=cents.map(c=>freqFor(c,so));
+ cents.forEach((c,ci)=>{seqTimers.push(setTimeout(()=>{const f=fs[ci];const v=playNote(f,vname,0,dest);setTimeout(()=>v.stop(),step*900);
+  if(highlight){const norm=((c%1200)+1200)%1200,oc=octOff+Math.floor(c/1200);const el=keyEls.find(k=>Number(k.dataset.c)===norm&&Number(k.dataset.o)===oc);if(el){el.classList.add('on');showNow(el);setTimeout(()=>el.classList.remove('on'),step*850);}}},t*1000));t+=step;});}
+document.getElementById('play-scale').addEventListener('click',()=>{const m=curMode(),up=scaleSteps(m);const seq=up.concat([up[0]+1200]).concat(up.slice().reverse());playSeq(seq,null,0.42,null,true);});
+
+/* =================== NAMES TABLE =================== */
+const NAMES=[
+ ['Hindustani','hind',0,[['Sa','सा'],['Re','रे'],['Ga','ग'],['Ma','म'],['Pa','प'],['Dha','ध'],['Ni','नि']]],
+ ['Carnatic','carn',1,[['Sa','ஸ'],['Ri','ரி'],['Ga','க'],['Ma','ம'],['Pa','ப'],['Da','த'],['Ni','நி']]],
+ ['Tamil Pann','tamil',2,TAMIL_DEG.map(x=>[x[0],x[1]])],
+ ['China','china',5,[['gōng','宫'],['shāng','商'],['jué','角'],['(biànzhǐ)','变徵'],['zhǐ','徵'],['yǔ','羽'],['(biàngōng)','变宫']]],
+ ['Japan (gagaku)','japan',4,[['kyū','宮'],['shō','商'],['kaku','角'],null,['chi','徴'],['u','羽'],null]],
+ ['Ancient Greece','greek',0,[['hypatē',''],['parhypatē',''],['lichanos',''],['mesē',''],['paramesē',''],['tritē',''],['paranētē','']]],
+ ['Arab maqam','arab',0,[['Rast','راست'],['Dukah','دوكاه'],['Sikah','سيكاه'],['Jaharkah','جهاركاه'],['Nawa','نوى'],['Husayni','حسيني'],['Awj','أوج']]],
+ ['Persian','persia',1,[['Do',''],['Re',''],['Mi',''],['Fa',''],['Sol',''],['La',''],['Si','']]],
+ ['Gamelan (pelog)','gamelan',1,[['ji','1'],['ro','2'],['lu','3'],['pat','4'],['mo','5'],['nem','6'],['pi','7']]],
+ ['Europe','west',0,[['Do','C'],['Re','D'],['Mi','E'],['Fa','F'],['Sol','G'],['La','A'],['Ti','B']]]
+];
+(function(){const tb=document.getElementById('names-table');let h='<thead><tr><th>Tradition</th>';for(let i=1;i<=7;i++)h+='<th>Step '+i+'</th>';h+='</tr></thead><tbody>';
+ NAMES.forEach(([lab,id,modeIdx,cells],r)=>{h+='<tr><th scope="row">'+esc(lab)+'</th>';cells.forEach((c,i)=>{h+=c?'<td><button type="button" data-r="'+r+'" data-i="'+i+'">'+esc(c[0])+(c[1]?'<small>'+esc(c[1])+'</small>':'')+'</button></td>':'<td class="empty">—</td>';});h+='</tr>';});
+ tb.innerHTML=h+'</tbody>';
+ tb.addEventListener('click',e=>{const b=e.target.closest('button[data-r]');if(!b)return;const [lab,id,modeIdx]=NAMES[b.dataset.r];const t=T.find(x=>x.id===id);const m=t.modes[modeIdx];
+  const steps=(m.c||m.g.map(n=>n.c)).slice().sort((a,b)=>a-b);let c;const i=Number(b.dataset.i);
+  if(id==='china'){c=[0,204,408,612,702,906,1110][i];}else if(id==='japan'){c=[0,200,400,null,700,900,null][i];}else c=steps[i];
+  if(c===undefined||c===null)return;audio();const v=playNote(freqFor(c,0),t.voice);setTimeout(()=>v.stop(),700);});})();
+
+/* =================== EXPERIMENTS =================== */
+function chord(cents,voice,dur){audio();const vs=cents.map(c=>playNote(freqFor(c,0),voice||'harmonium'));setTimeout(()=>vs.forEach(v=>v.stop()),(dur||2.2)*1000);}
+const EXP={
+ fifth:()=>chord([0,702],'harmonium'),
+ octave:()=>chord([0,1200],'harmonium'),
+ bhupali:()=>playSeq([0,204,386,702,884,1200],'veena',0.5),
+ gong:()=>playSeq([0,204,408,702,906,1200],'guqin',0.5),
+ thirds:()=>playSeq([0,316,0,350,0,386],'harmonium',0.6),
+ diatonic:()=>playSeq([0,90,294,498],'lyre',0.55),
+ chromatic:()=>playSeq([0,100,200,498],'lyre',0.55),
+ enharmonic:()=>playSeq([0,50,100,498],'lyre',0.55),
+ slendro:()=>playSeq([0,240,480,720,960,1200],'gamelan',0.55),
+ 'slendro-tet':()=>playSeq([0,200,500,700,1000,1200],'gamelan',0.55),
+ 'pure-ga':()=>{const t=tuning;tuning='trad';chord([0,386],'harmonium',3);tuning=t;},
+ 'tet-ga':()=>{const t=tuning;tuning='trad';chord([0,400],'harmonium',3);tuning=t;}
+};
+document.getElementById('experiments').addEventListener('click',e=>{const b=e.target.closest('button[data-x]');if(!b)return;const t=tuning;tuning='trad';EXP[b.dataset.x]();setTimeout(()=>{tuning=t;},10);});
+
+/* =================== DIAGRAMS =================== */
+(function fifths(){const cx=285,cy=235,R=158;const names=['C','C♯','D','D♯','E','F','F♯','G','G♯','A','A♯','B'];
+ const info={0:['Sa','宫 gōng'],7:['Pa','徵 zhǐ'],2:['Re','商 shāng'],9:['Dha','羽 yǔ'],4:['Ga','角 jué'],11:['Ni','变宫'],6:['Ma′','变徵']};
+ const order=[0,7,2,9,4,11,6,1,8,3,10,5];const pos=k=>{const a=(k*30-90)*Math.PI/180;return [cx+R*Math.cos(a),cy+R*Math.sin(a)];};
+ let s='<rect width="920" height="470" rx="10" fill="#fff"/><defs><marker id="fA" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L12 6L0 12Z" fill="#c8971f"/></marker><marker id="fB" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L12 6L0 12Z" fill="#1f7f99"/></marker></defs>';
+ s+='<circle cx="'+cx+'" cy="'+cy+'" r="'+R+'" fill="none" stroke="#e3ecef" stroke-width="2"/>';
+ for(let i=0;i<order.length-1;i++){const [x1,y1]=pos(order[i]),[x2,y2]=pos(order[i+1]);const col=i<4?'#c8971f':i<6?'#1f7f99':'#c9d5da';const sh=0.86;const xa=x1+(x2-x1)*0.08,ya=y1+(y2-y1)*0.08,xb=x1+(x2-x1)*sh,yb=y1+(y2-y1)*sh;
+  s+='<line x1="'+xa.toFixed(1)+'" y1="'+ya.toFixed(1)+'" x2="'+xb.toFixed(1)+'" y2="'+yb.toFixed(1)+'" stroke="'+col+'" stroke-width="'+(i<6?3:1.5)+'"'+(i<4?' marker-end="url(#fA)"':i<6?' marker-end="url(#fB)"':' stroke-dasharray="4 4"')+'/>';}
+ for(let k=0;k<12;k++){const [x,y]=pos(k);const st=order.indexOf(k);const inP=st<5,in7=st<7;
+  s+='<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="19" fill="'+(inP?'#fbe7b0':in7?'#d6eef4':'#f1f4f5')+'" stroke="'+(inP?'#c8971f':in7?'#1f7f99':'#b9c6cb')+'" stroke-width="2"/><text x="'+x.toFixed(1)+'" y="'+(y+4.5).toFixed(1)+'" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="800" fill="#22343a">'+names[k]+'</text>';
+  const an=(k*30-90)*Math.PI/180,ca=Math.cos(an),sa=Math.sin(an),lx=cx+(R+30)*ca,ly=cy+(R+30)*sa;const anc=ca>0.35?'start':ca<-0.35?'end':'middle';
+  const y1=sa<-0.7?ly-16:sa>0.7?ly+6:ly-3,y2=y1+14;
+  s+='<text x="'+lx.toFixed(1)+'" y="'+y1.toFixed(1)+'" text-anchor="'+anc+'" font-family="sans-serif" font-size="11" fill="#5a7078">step '+(st+1)+'</text>';
+  if(info[k])s+='<text x="'+lx.toFixed(1)+'" y="'+y2.toFixed(1)+'" text-anchor="'+anc+'" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#0e3d45">'+info[k][0]+' · '+info[k][1]+'</text>';}
+ const tx=568;s+='<g font-family="sans-serif" fill="#22343a"><text x="'+tx+'" y="60" font-size="15" font-weight="800" fill="#0e3d45">Each step goes up a fifth (× 3/2)</text>';
+ const lines=[['#c8971f','Steps 1–5: C G D A E','= the pentatonic scale: gōng zhǐ shāng yǔ jué,','or Sa Pa Re Dha Ga (Bhupali / Mohanam)'],['#1f7f99','Steps 6–7: B and F♯','= seven notes: the Chinese yǎyuè scale with','biàngōng and biànzhǐ (Ni and tivra Ma′)'],['#9fb0b6','Steps 8–12: C♯ G♯ D♯ A♯ F','complete all twelve notes of the octave.','']];
+ lines.forEach((l,i)=>{const y=100+i*78;s+='<rect x="'+tx+'" y="'+(y-14)+'" width="14" height="14" rx="3" fill="'+l[0]+'"/><text x="'+(tx+24)+'" y="'+(y-2)+'" font-size="13.5" font-weight="800">'+l[1]+'</text><text x="'+(tx+24)+'" y="'+(y+17)+'" font-size="12.5">'+l[2]+'</text><text x="'+(tx+24)+'" y="'+(y+34)+'" font-size="12.5">'+l[3]+'</text>';});
+ s+='<rect x="'+tx+'" y="330" width="340" height="92" rx="12" fill="#fbf1d8" stroke="#c8971f"/><text x="'+(tx+16)+'" y="356" font-size="13.5" font-weight="800" fill="#7a5608">The Pythagorean comma</text><text x="'+(tx+16)+'" y="378" font-size="12.5">Twelve pure fifths overshoot seven octaves</text><text x="'+(tx+16)+'" y="396" font-size="12.5">by about 23.5 cents, so the circle never quite</text><text x="'+(tx+16)+'" y="414" font-size="12.5">closes. Equal temperament spreads the gap out.</text></g>';
+ document.getElementById('fifths-svg').innerHTML=s;})();
+
+(function ruler(){const rows=[
+ ['Hindustani · Bilawal (just)',[0,204,386,498,702,884,1088],'#d4892a'],
+ ['Hindustani · Bhupali (just)',[0,204,386,702,884],'#d4892a'],
+ ['Tamil · Mullaippann',[0,204,386,702,884],'#c2557a'],
+ ['China · gōng (stacked fifths)',[0,204,408,702,906],'#c0392b'],
+ ['Japan · In scale',[0,100,500,700,800],'#8a4fb0'],
+ ['Greece · Dorian enharmonic',[0,50,100,498,702,752,802],'#b07a1a'],
+ ['Arab · Maqam Rast',[0,200,350,500,700,900,1050],'#1a5a80'],
+ ['Persian · Shur',[0,150,300,500,700,800,1000],'#2f8a55'],
+ ['Gamelan · slendro',[0,240,480,720,960],'#6a7a20'],
+ ['Gamelan · pelog',[0,120,270,540,670,785,950],'#6a7a20'],
+ ['Europe · major (12-TET)',[0,200,400,500,700,900,1100],'#3c4f9e']];
+ const x0=250,x1=890,top=50,rh=42;const X=c=>x0+c/1200*(x1-x0);let s='<rect width="920" height="560" rx="10" fill="#fff"/><g font-family="sans-serif">';
+ for(let c=0;c<=1200;c+=100){const x=X(c);s+='<line x1="'+x+'" y1="'+(top-10)+'" x2="'+x+'" y2="'+(top+rows.length*rh-10)+'" stroke="'+(c%1200===0?'#9fb4bc':'#e3ecef')+'" stroke-width="'+(c%1200===0?2:1.5)+'"/><text x="'+x+'" y="'+(top-16)+'" text-anchor="middle" font-size="10.5" fill="#5a7078">'+c+'</text>';}
+ rows.forEach(([lab,cs,col],i)=>{const y=top+i*rh+10;s+='<text x="'+(x0-12)+'" y="'+(y+4)+'" text-anchor="end" font-size="12.5" font-weight="700" fill="#22343a">'+esc(lab)+'</text><line x1="'+x0+'" y1="'+y+'" x2="'+x1+'" y2="'+y+'" stroke="#eef3f5" stroke-width="10" stroke-linecap="round"/>';
+  cs.forEach(c=>{const off=Math.abs(c-Math.round(c/100)*100)>=10;s+='<circle cx="'+X(c).toFixed(1)+'" cy="'+y+'" r="7" fill="'+col+'" stroke="'+(off?'#000':'#fff')+'" stroke-width="'+(off?1.6:1.5)+'"/>';});});
+ const ly=top+rows.length*rh+18;s+='<circle cx="'+x0+'" cy="'+ly+'" r="7" fill="#888" stroke="#000" stroke-width="1.6"/><text x="'+(x0+14)+'" y="'+(ly+4)+'" font-size="12" fill="#22343a">dark outline = at least 10 cents away from the nearest piano key</text><text x="'+x0+'" y="'+(ly+28)+'" font-size="12" fill="#5a7078">cents above the home note (Sa) → 1,200 = one octave</text></g>';
+ document.getElementById('ruler-svg').innerHTML=s;})();
+
+(function palai(){const rows=[['Arumpalai','Shankarabharanam','Ionian (major)','TTSTTTS'],['Kodippalai','Kharaharapriya','Dorian','TSTTTST'],['Vilarippalai','Hanumatodi','Phrygian','STTTSTT'],['Merchempalai','Kalyani','Lydian','TTTSTTS'],['Sempalai','Harikambhoji','Mixolydian','TTSTTST'],['Padumalaippalai','Natabhairavi','Aeolian (minor)','TSTTSTT'],['Sevvazhippalai','debated','Locrian','STTSTTT']];
+ const x0=20,u=24,top=64,rh=54;let s='<rect width="620" height="470" rx="10" fill="#fff"/><g font-family="sans-serif"><text x="'+x0+'" y="30" font-size="12" font-weight="800" fill="#0e3d45">Step pattern (T = whole step, S = half step)</text><text x="330" y="30" font-size="12" font-weight="800" fill="#0e3d45">Tamil palai · Carnatic · Western</text>';
+ rows.forEach(([ta,ca,we,p],i)=>{let x=x0;const y=top+i*rh;[...p].forEach(ch=>{const w=(ch==='T'?2:1)*u;s+='<rect x="'+x+'" y="'+(y-16)+'" width="'+(w-3)+'" height="30" rx="5" fill="'+(ch==='T'?'#9fd3b0':'#f3c27a')+'"/><text x="'+(x+(w-3)/2)+'" y="'+(y+4)+'" text-anchor="middle" font-size="12" font-weight="800" fill="#22343a">'+ch+'</text>';x+=w;});
+  s+='<text x="330" y="'+(y-2)+'" font-size="13.5" font-weight="800" fill="#7a2e4f">'+ta+'</text><text x="330" y="'+(y+15)+'" font-size="12" fill="#22343a">≈ '+ca+' · '+we+'</text>';});
+ s+='<text x="'+x0+'" y="452" font-size="11.5" fill="#5a7078">Each row starts the same ladder on a different step (a "tonic shift").</text></g>';
+ document.getElementById('palai-svg').innerHTML=s;})();
+
+(function tetra(){const rows=[['Diatonic',[0,90,294,498],['90','204','204'],'#2f8a55'],['Chromatic',[0,100,200,498],['100','100','298'],'#c8971f'],['Enharmonic',[0,50,100,498],['50','50','398'],'#c0392b']];
+ const x0=80,x1=560,X=c=>x0+c/498*(x1-x0);let s='<rect width="620" height="470" rx="10" fill="#fff"/><g font-family="sans-serif"><text x="310" y="34" text-anchor="middle" font-size="13" font-weight="800" fill="#0e3d45">A tetrachord spans a perfect fourth (4 : 3, ≈ 498 cents)</text>';
+ rows.forEach(([n,cs,iv,col],i)=>{const y=110+i*120;s+='<text x="'+x0+'" y="'+(y-34)+'" font-size="15" font-weight="800" fill="'+col+'">'+n+'</text><line x1="'+x0+'" y1="'+y+'" x2="'+x1+'" y2="'+y+'" stroke="#dfe8eb" stroke-width="6" stroke-linecap="round"/>';
+  cs.forEach((c,j)=>{s+='<circle cx="'+X(c).toFixed(1)+'" cy="'+y+'" r="10" fill="'+col+'"/>';if(j<3){const mx=(X(c)+X(cs[j+1]))/2;s+='<text x="'+mx.toFixed(1)+'" y="'+(y+30)+'" text-anchor="middle" font-size="12" font-weight="700" fill="#22343a">'+iv[j]+'¢</text>';}});
+  s+='<text x="'+x0+'" y="'+(y-12)+'" font-size="11" fill="#5a7078" text-anchor="middle">hypatē</text><text x="'+x1+'" y="'+(y-12)+'" font-size="11" fill="#5a7078" text-anchor="middle">mesē</text>';});
+ s+='<text x="310" y="452" text-anchor="middle" font-size="11.5" fill="#5a7078">The two outer notes stay fixed; the inner two "movable" notes define the genus.</text></g>';
+ document.getElementById('tetra-svg').innerHTML=s;})();
+
+(function tl(){const ev=[['c. 1000 BCE','Sama Veda chant sets Vedic hymns to melody (India)'],['6th c. BCE','Pythagoras credited with octave 2:1 and fifth 3:2 (Greece)'],['433 BCE','Bells of Marquis Yi of Zeng: a tuned set of 65 bronze bells (China)'],['4th c. BCE','Aristoxenus: Elements of Harmony (Greece)'],['c. 200 BCE–200 CE','Natyashastra: 22 shrutis and seven svaras (India)'],['c. 1st c. CE','Seikilos epitaph, often called the oldest complete notated song'],['Early centuries CE','Silappatikaram describes Tamil notes and palai'],['7th–9th c.','Tevaram hymns set to panns (Tamil Nadu)'],['10th c.','Al-Farabi: Great Book of Music (Arab–Persian world)'],['c. 1025','Guido of Arezzo: Ut Re Mi solmisation (Italy)'],['13th c.','Sharngadeva: Sangita Ratnakara; Safi al-Din al-Urmawi on maqam'],['1584','Zhu Zaiyu: exact twelve-tone equal temperament (China)'],['17th c.','The 72-melakarta scheme of Carnatic ragas'],['19th c.','Persian radif codified into dastgahs'],['1932','Cairo Congress of Arab Music'],['2021','UNESCO inscribes Indonesian gamelan as intangible heritage']];
+ let s='<rect width="640" height="640" rx="10" fill="#fff"/><line x1="160" y1="30" x2="160" y2="610" stroke="#9fd8e6" stroke-width="6" stroke-linecap="round"/><g font-family="sans-serif">';
+ ev.forEach(([y,t],i)=>{const yy=44+i*36;s+='<circle cx="160" cy="'+(yy-4)+'" r="7" fill="#1f7f99" stroke="#fff" stroke-width="2"/><text x="146" y="'+yy+'" text-anchor="end" font-size="12" font-weight="800" fill="#0f5a6e">'+esc(y)+'</text><text x="176" y="'+yy+'" font-size="12.5" fill="#22343a">'+esc(t)+'</text>';});
+ document.getElementById('tl-svg').innerHTML=s+'</g>';})();
+
+/* =================== TRADITION CARDS =================== */
+const TC=[
+ ['hind','🪷','Hindustani music','North India','Grew from the shared roots of Indian music and absorbed Persian influences at the Delhi and Mughal courts. Ragas are tied to times of day and moods, and are shaped by gharanas (stylistic lineages). Key texts include the Natyashastra and the Sangita Ratnakara; in the 20th century V. N. Bhatkhande organised ragas into ten thaats.'],
+ ['carn','🪔','Carnatic music','South India','Built around composed songs (kritis) and rich ornamentation (gamaka). Purandara Dasa laid out its teaching method, and the 72 melakarta scales classify its ragas. The Trinity of Tyagaraja, Muthuswami Dikshitar and Syama Sastri created much of the core repertoire in the 18th–19th centuries.'],
+ ['tamil','🌺','Ancient Tamil Pann','Tamil Nadu','Sangam poetry links panns to the five landscapes (tinai), and praises the yazh harp. The Silappatikaram explains the seven notes and how palai modes arise by tonic shift. Tevaram hymns are still sung to panns in Shiva temples, and many panns survive as Carnatic ragas.'],
+ ['china','🏮','Chinese music','China','The 65 tuned bells from the tomb of Marquis Yi of Zeng (433 BCE) show advanced pitch theory 2,400 years ago. Twelve pitch pipes (lǜ) were derived by stacking fifths; in 1584 Zhu Zaiyu published an exact equal temperament. The guqin zither tradition is listed by UNESCO.'],
+ ['japan','🎎','Japanese music','Japan','Gagaku court music came from China and Korea in the 7th–8th centuries and is still performed. Koto, shakuhachi and shamisen music use pentatonic scales; in the late 19th century the scholar Uehara Rokushirō described the contrast between the "in" and "yō" scales.'],
+ ['greek','🏛️','Ancient Greek music','Greece','The Pythagoreans linked music to number ratios; Aristoxenus described scales by ear in cents-like units; Ptolemy refined the mathematics. Greek modes and tetrachords shaped Arab and European theory. The Seikilos epitaph (about the 1st century CE) preserves a short song with its notation, often called the oldest complete surviving composition.'],
+ ['arab','🌙','Arab maqam','Arab world','Theorists such as al-Kindi, al-Farabi and Safi al-Din al-Urmawi described scales, intervals and the oud in detail. A maqam is a family of melodic paths built from smaller units (ajnas). The 1932 Cairo Congress debated tuning, including the 24-quarter-tone model.'],
+ ['persia','🕌','Persian dastgah','Iran','Persian classical music is organised into dastgahs and avazes, collections of melodic models (gushe) passed down in the radif, systematised in the 19th century. The Radif of Iranian music was inscribed by UNESCO in 2009. Instruments include the tar, setar, santur, kamancheh and ney.'],
+ ['gamelan','🔔','Indonesian gamelan','Java & Bali','Ensembles of bronze gongs and metallophones, tuned as a set so that instruments from different gamelans cannot be mixed. Slendro and pelog give the music its shimmering, interlocking sound. Debussy heard gamelan at the 1889 Paris Exposition; UNESCO listed it in 2021.'],
+ ['west','🎼','European music','Europe','Guido of Arezzo named the notes Ut Re Mi Fa Sol La from a Latin hymn; Ut became Do, and Si/Ti was added. Keyboard tuning moved from pure ratios through "well" temperaments to 12-tone equal temperament, which allows free movement between keys.']];
+(function(){const box=document.getElementById('tcards');box.innerHTML=TC.map(([id,em,n,tag,txt])=>'<article class="tcard"><div class="tag">'+tag+'</div><h3><span aria-hidden="true">'+em+'</span>'+n+'</h3><p>'+esc(txt)+'</p><button type="button" class="play" data-t="'+id+'">▶ Hear a scale · open in the lab</button></article>').join('');
+ box.addEventListener('click',e=>{const b=e.target.closest('button[data-t]');if(!b)return;const i=T.findIndex(t=>t.id===b.dataset.t);stopAll();setTrad(i);document.getElementById('lab').scrollIntoView({behavior:'smooth'});setTimeout(()=>document.getElementById('play-scale').click(),600);});})();
+
+/* =================== INSTRUMENTS =================== */
+const INS=[['🪗','Harmonium','India (from Europe)','harmonium','hind',0,'Hand-pumped reed organ, the voice of bhajans and qawwali.'],['🪕','Veena','South India','veena','carn',1,'Plucked lute with a long fretted neck; Saraswati\'s instrument.'],['🎸','Sitar','North India','sitar','hind',0,'Buzzing jawari bridge and sympathetic strings.'],['🪈','Bansuri','India','bansuri','hind',2,'Bamboo flute of Krishna and the countryside.'],['🪉','Yazh','Ancient Tamil Nadu','yazh','tamil',6,'Ancient Tamil harp praised in Sangam poetry.'],['🎐','Guqin','China','guqin','china',0,'Seven-string zither of scholars, over 3,000 years old.'],['🎏','Koto','Japan','koto','japan',2,'Thirteen-string zither with movable bridges.'],['🏺','Lyre / kithara','Ancient Greece','lyre','greek',0,'The plucked lyre of Apollo and the poets.'],['🌙','Oud','Arab world','oud','arab',0,'Fretless short-necked lute, ancestor of the European lute.'],['🔨','Santur','Iran','santur','persia',1,'Hammered dulcimer with 72 strings.'],['🔔','Saron / gender','Indonesia','gamelan','gamelan',0,'Bronze metallophones of the gamelan.'],['🎹','Piano','Europe','piano','west',0,'The equal-tempered keyboard that standardised Western tuning.']];
+(function(){const box=document.getElementById('icards');box.innerHTML=INS.map((x,i)=>'<div class="icard"><span class="ie" aria-hidden="true">'+x[0]+'</span><h3>'+esc(x[1])+'</h3><small>'+esc(x[2])+'</small><p>'+esc(x[6])+'</p><button type="button" data-i="'+i+'">▶ Hear it</button></div>').join('');
+ box.addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(!b)return;const x=INS[b.dataset.i];const t=T.find(z=>z.id===x[4]);const m=t.modes[x[5]];const saveT=ti,saveM=mi;ti=T.indexOf(t);mi=x[5];const up=scaleSteps(m);ti=saveT;mi=saveM;const tt=tuning;tuning='trad';playSeq(up.concat([up[0]+1200]),x[3],x[3]==='gamelan'?0.45:0.38);setTimeout(()=>{tuning=tt;},20);});})();
+
+/* =================== EAR GAME =================== */
+const GN=[['Sa','सा',0],['Re','रे',204],['Ga','ग',386],['Ma','म',498],['Pa','प',702],['Dha','ध',884],['Ni','नि',1088]];
+let gTarget=null,gDone=0,gRight=0,gAns=false;const gb=document.getElementById('g-btns'),gfb=document.getElementById('g-fb');
+gb.innerHTML=GN.map((g,i)=>'<button type="button" data-i="'+i+'">'+g[0]+'<small>'+g[1]+'</small></button>').join('');
+function gPlay(){if(gTarget===null)return;const tt=tuning;tuning='trad';playSeq([0,GN[gTarget][2]],'harmonium',0.75);tuning=tt;}
+document.getElementById('g-new').addEventListener('click',()=>{gTarget=Math.floor(Math.random()*7);gAns=false;gfb.textContent='Listen: Sa, then the mystery note…';gfb.className='gfb';gPlay();});
+document.getElementById('g-again').addEventListener('click',gPlay);
+gb.addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(!b)return;if(gTarget===null){gfb.textContent='Press “New note” first.';return;}const i=Number(b.dataset.i);
+ if(!gAns){gDone++;if(i===gTarget)gRight++;gAns=true;document.getElementById('g-score').textContent='Score: '+gRight+' / '+gDone;}
+ if(i===gTarget){gfb.textContent='✔ Yes, it was '+GN[i][0]+'! Press “New note” for another.';gfb.className='gfb ok';}else{gfb.textContent='✘ That was not '+GN[i][0]+'. Try again, or press “Hear again”.';gfb.className='gfb no';}
+ audio();const tt=tuning;tuning='trad';const v=playNote(freqFor(GN[i][2],0),'harmonium');setTimeout(()=>v.stop(),500);tuning=tt;});
+
+/* =================== INIT =================== */
+setTrad(0);
+let rw=kb.clientWidth;window.addEventListener('resize',()=>{if(Math.abs(kb.clientWidth-rw)>40){rw=kb.clientWidth;renderKeys();}});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stopAll();});
+if('ontouchstart' in window)document.getElementById('kbd-hint').style.display='none';
+
+/* =================== LIGHTBOX =================== */
+const lb=document.getElementById('mus-lightbox'),lbTitle=document.getElementById('lb-title'),lbBody=document.getElementById('lb-body'),lbCap=document.getElementById('lb-cap'),lbClose=lb.querySelector('.lb-close');let lastFocus=null;
+function openLB(fig){const svg=fig.querySelector('svg');if(!svg)return;lastFocus=fig;const t=fig.querySelector('.dc-title');lbTitle.textContent=t?t.textContent.replace(/^[^A-Za-z0-9]+/,'').trim():'Diagram';lbBody.innerHTML=svg.outerHTML;
+ const big=lbBody.querySelector('svg'),vb=svg.viewBox&&svg.viewBox.baseVal;let need=false;if(big&&vb&&vb.width){const w=Math.round(vb.width*0.86);need=w>(window.innerWidth-40);big.style.minWidth=need?w+'px':'';}document.getElementById('lb-hint').style.visibility=need?'visible':'hidden';
+ const c=fig.querySelector('.dc-cap');lbCap.innerHTML=c?c.innerHTML:'';lb.classList.add('open');lb.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';lbClose.focus();}
+function closeLB(){lb.classList.remove('open');lb.setAttribute('aria-hidden','true');lbBody.innerHTML='';document.body.style.overflow='';if(lastFocus)lastFocus.focus();}
+document.querySelectorAll('.diagram-card').forEach(fig=>{fig.addEventListener('click',e=>{if(e.target.closest('a'))return;openLB(fig);});fig.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLB(fig);}});});
+lbClose.addEventListener('click',closeLB);lb.addEventListener('click',e=>{if(e.target===lb)closeLB();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&lb.classList.contains('open'))closeLB();});
+})();
+</script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});}</script>
+<script>(function(){var l=document.getElementById('mus-lightbox');if(!l)return;if(l.parentNode!==document.body)document.body.appendChild(l);l.style.setProperty('position','fixed','important');l.style.setProperty('z-index','100000','important');})();</script>
+</body></html>
