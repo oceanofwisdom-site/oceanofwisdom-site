@@ -171,5 +171,22 @@
     "strength_as_effect": "Each strength (dig bala, dina bala etc.) obtained is the measure of good from that source; 60 minus it, the measure of harm; whichever predominates colours that planet's dasha and houses (28.11–14).",
     "bhava_effects": "28.15–20: combine bhava strength and its lord's strength; add benefic occupants, aspects, dignities and Ashtakavarga bindus to the good and subtract from the bad (the reverse for malefics); a bhava spanning two signs follows the sign with more bindus, or the average.",
     "engine": "Stored; not used for the forecast (Vimshopaka decides strength)."
+  },
+  "rasmi_bphs73": {
+    "source": "BPHS (Santhanam) chapter 73, slokas 1–23",
+    "status": "text-verified",
+    "max_rays": {
+      "Sun": 10,
+      "Moon": 9,
+      "Mars": 5,
+      "Mercury": 5,
+      "Jupiter": 7,
+      "Venus": 8,
+      "Saturn": 5
+    },
+    "rule": "Rays = (planet − its deep debilitation point, taken ≤ 6 signs) × its maximum rays ÷ 6 (in signs). Corrections (other acharyas): own sign ×3/2; great friend ×4/3; friend ×6/5; enemy ½; great enemy ×2/5; neutral unchanged (exaltation and moolatrikona factors are lost in the scan).",
+    "effects": "73.8–18: the total rays of all planets grade the person's standing — from 'poor and unhappy even in an eminent family' (1–5) through 'modest means' and 'wealthy, supports several families' to leadership roles supporting 50, then 100–1000 people, and the highest positions for the largest totals (the exact boundaries are partly lost in the scan).",
+    "adapt": "73.19–20: judge the result against the person's own circumstances. 73.21: planets moving from debilitation toward exaltation give full effects; from exaltation toward debilitation, less.",
+    "engine": "Stored; the rays total may be shown as a general 'strength of the chart' note, not used in the forecast."
   }
 }

@@ -1,0 +1,24 @@
+{
+  "title": "Sudarshana chakra",
+  "status": "text-verified",
+  "source": "BPHS (Santhanam) chapter 74, slokas 1–28",
+  "chakra": "74.4–9: three concentric rings of twelve houses — from the Lagna (inner), the Moon (middle) and the Sun (outer); each house is read from all three. The Sun is benefic only in the first house here; exalted malefics do no harm.",
+  "judging": [
+    "74.10 A house occupied or aspected by its lord or a benefic grows; by a malefic, suffers.",
+    "74.11–13 Occupants decide (or aspects, if empty); more benefics than malefics — good; more malefics — bad; equal — the stronger side; equal strength — mixed.",
+    "74.14 Empty and unaspected: judge by its lord.",
+    "74.15–16 A benefic in mostly malefic vargas loses its good; a malefic in mostly benefic vargas loses its harm (saptavarga).",
+    "74.17 Judge all houses before declaring results."
+  ],
+  "when_to_use": "74.19–20: use the Sudarshana chakra only when the Sun and Moon are in different signs from each other and from the Lagna; if two or all three share a sign, judge from the birth chart alone.",
+  "periods": {
+    "source": "74.21–26",
+    "rule": "Each house in turn is 'Lagna of the year' for one year from birth (house 1 in year 1, house 2 in year 2 … repeating every 12 years); within each year each house in turn rules one month; pratyantar 2½ days each; vidasha 12½ ghatis each.",
+    "judgement": "At the start of a period: benefics in the 1st, 4th, 7th, 10th, 5th, 9th or 8th from the period's house — favourable; a house holding only Rahu or Ketu, or more malefics — harmful; benefics in the 6th or 12th from it — unfavourable; malefics in the 3rd, 6th and 11th from it — those houses good.",
+    "engine": "Feeds the 365-day (year house), 30-day (month house) and 7-day/tomorrow (pratyantar house) windows as one Parashari indication, when the 74.19–20 condition holds."
+  },
+  "with_ashtakavarga": "74.27–28: check each period against Ashtakavarga; agreement gives full effect, disagreement — weigh the stronger.",
+  "areas": [
+    "general"
+  ]
+}
