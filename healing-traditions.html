@@ -1,0 +1,769 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0e4d55">
+<title>Healing Traditions of the World: Ancient to Modern Medicine | Ocean of Wisdom</title>
+<meta name="description" content="An interactive guide to the world’s healing traditions — Ayurveda, Siddha, Unani, Sowa Rigpa, Yoga & Naturopathy, Homeopathy, Chinese, Arab–Persian, ancient Egyptian and Greek medicine, and modern evidence-based medicine — with honest notes on evidence and safety.">
+<link rel="canonical" href="https://www.oceanofwisdom.site/healing-traditions.html">
+<link rel="icon" href="/favicon.png">
+<link rel="stylesheet" href="/ocean-global.css">
+<script src="/ocean-global.js" defer></script>
+<style>
+#heal{max-width:1180px;margin:auto;padding:24px clamp(15px,3vw,34px) 72px;color:#e8edf5}
+#heal h1,#heal h2,#heal h3{color:#f0d58d}
+#heal h1{font-size:clamp(30px,5vw,48px);line-height:1.1;margin:12px 0}
+#heal h2{font-size:clamp(22px,3vw,29px)}
+#heal p{line-height:1.68}
+#heal .muted{color:#bfd0d9}
+#heal .eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6fe0d4;font-weight:700}
+#heal .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center;padding:22px 0 14px}
+#heal .hero-art{border:1px solid #d8ad4360;border-radius:18px;background:radial-gradient(circle at 50% 40%,#2f6a62,#0b3038 70%);display:grid;place-items:center;padding:16px;text-align:center}
+#heal .hero-art svg{width:100%;max-width:380px;height:auto;display:block}
+#heal .hero-art strong{font-size:clamp(19px,3vw,27px);color:#f0d58d}
+#heal .source{font-size:12.5px;color:#b7c9d2;line-height:1.6}
+#heal .source a,#heal .muted a,#heal .hcard a{color:#6fe0d4}
+#heal .panel{background:#0e3d45;border:1px solid #d8ad4340;border-radius:16px;padding:18px;margin:18px 0}
+#heal button,#heal select{font:inherit}
+#heal button{background:#082e34;color:#e8edf5;border:1px solid #4b8b8b;border-radius:999px;padding:9px 14px;min-height:42px;cursor:pointer;transition:transform .12s ease,background .15s ease}
+#heal button:hover{border-color:#6fe0d4}
+#heal button[aria-pressed=true]{background:#d8ad43;color:#092f35;border-color:#d8ad43;font-weight:700}
+#heal button:focus-visible,#heal select:focus-visible{outline:3px solid #6fe0d4;outline-offset:2px}
+#heal select{width:100%;min-height:44px;padding:8px 10px;border:1px solid #4b8b8b;border-radius:9px;background:#0b3038;color:#fff}
+#heal .guide-nav{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 10px}
+#heal .guide-nav a{background:#0b3038;border:1px solid #2b6670;color:#cdeae6;border-radius:999px;padding:7px 13px;font-size:13px;font-weight:600;text-decoration:none}
+#heal .guide-nav a:hover,#heal .guide-nav a:focus-visible{background:#d8ad43;color:#092f35;border-color:#d8ad43;outline:none}
+#heal .notice{display:flex;gap:12px;align-items:flex-start;background:#3a2a0e;border:1px solid #d8ad43;border-radius:12px;padding:12px 14px;margin:8px 0 4px;color:#fbecc4;font-size:14.5px;line-height:1.6}
+#heal .notice b{color:#ffe08a}
+
+#heal .diagram-card{background:#fff;border:2px solid #d8ad43;border-radius:16px;padding:14px 14px 12px;margin:16px auto;max-width:920px;box-shadow:0 12px 34px rgba(0,0,0,.4);cursor:zoom-in;position:relative}
+#heal .diagram-card:focus-visible{outline:3px solid #6fe0d4;outline-offset:3px}
+#heal .dc-title{color:#0e3d45;font-weight:800;font-size:16px;margin:2px 4px 8px;padding-right:120px}
+#heal .diagram-card svg{display:block;width:100%;height:auto;border-radius:10px}
+#heal .dc-cap{color:#3a5560;font-size:12.5px;line-height:1.5;margin:8px 4px 2px}
+#heal .dc-zoom{position:absolute;top:12px;right:12px;background:#0e3d45;color:#fff0bd;border:1px solid #d8ad43;border-radius:999px;font-size:11.5px;padding:4px 10px;pointer-events:none;font-weight:700}
+
+/* explorer */
+#heal .tiles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:14px 0}
+#heal .tile{display:flex;align-items:center;gap:9px;border-radius:12px!important;padding:9px 11px!important;min-height:58px;text-align:left;color:#0b2328!important;border:2px solid transparent!important;font-weight:700;font-size:13.5px;line-height:1.25}
+#heal .tile .em{font-size:24px;line-height:1;flex:0 0 auto}
+#heal .tile[aria-pressed=true]{border-color:#fff!important;box-shadow:0 0 0 3px #d8ad43;transform:translateY(-2px)}
+#heal .sys-panel{background:#082e34;border:1px solid #2b6670;border-radius:14px;padding:16px;min-height:320px}
+#heal .sys-head{display:flex;gap:14px;align-items:center;border-radius:12px;padding:12px 14px;color:#0b2328;margin-bottom:12px}
+#heal .sys-head .em{font-size:40px;line-height:1}
+#heal .sys-head h3{margin:0;color:#0b2328;font-size:clamp(19px,3vw,25px)}
+#heal .sys-head small{display:block;font-weight:700;font-size:12.5px;opacity:.8}
+#heal .sys-idea{font-size:15.5px;color:#eef5f8;margin:0 0 12px}
+#heal .sys-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#heal .sys-box{background:#0e3d45;border:1px solid #2b6670;border-radius:10px;padding:10px 12px}
+#heal .sys-box small{display:block;color:#6fe0d4;font-size:11px;text-transform:uppercase;letter-spacing:.07em;font-weight:700;margin-bottom:3px}
+#heal .sys-box p{margin:0;font-size:14px;color:#d9e6ec;line-height:1.55}
+#heal .sys-box.ev{border-left:4px solid #6fe0d4}
+#heal .sys-box.sf{border-left:4px solid #e0a030}
+
+/* compare */
+#heal .cmp-pick{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;margin:10px 0}
+#heal .cmp-pick .vs{font-weight:800;color:#f0d58d}
+#heal .cmp-table{width:100%;border-collapse:separate;border-spacing:0 6px;font-size:14px}
+#heal .cmp-table th{text-align:left;color:#6fe0d4;font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;padding:8px 10px;vertical-align:top;width:16%}
+#heal .cmp-table td{background:#082e34;border:1px solid #2b6670;padding:9px 11px;color:#d9e6ec;line-height:1.5;vertical-align:top;width:42%}
+#heal .cmp-table thead td{font-weight:800;font-size:15px;color:#0b2328;border:none}
+
+/* plants */
+#heal .filters{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+#heal .filters button{min-height:36px;padding:6px 12px;font-size:13px}
+#heal .flabel{font-size:12px;color:#6fe0d4;font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin-top:10px}
+#heal .plants{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+#heal .plant{background:#082e34;border:1px solid #2b6670;border-radius:13px;padding:14px;display:flex;flex-direction:column;gap:6px}
+#heal .plant h3{margin:0;font-size:17px;display:flex;gap:8px;align-items:center}
+#heal .plant .sci{font-style:italic;color:#9fc1cc;font-size:12.5px;margin-top:-4px}
+#heal .plant .trad{display:flex;flex-wrap:wrap;gap:4px}
+#heal .plant .trad span{font-size:11px;background:#0e3d45;border:1px solid #2b6670;border-radius:999px;padding:2px 8px;color:#cdeae6}
+#heal .plant p{margin:0;font-size:13.5px;color:#d4e3e9;line-height:1.55}
+#heal .plant p b{color:#fff0bd}
+#heal .badge{align-self:flex-start;font-size:11.5px;font-weight:800;border-radius:999px;padding:3px 10px}
+#heal .b-drug{background:#5fd39a;color:#06301d}
+#heal .b-some{background:#e8c25a;color:#3b2a02}
+#heal .b-limited{background:#e59a7a;color:#3b1406}
+#heal .legend{display:flex;flex-wrap:wrap;gap:10px;font-size:12.5px;color:#cfe0e6;margin:6px 0}
+
+/* quiz */
+#heal .quiz{display:grid;gap:10px}
+#heal .q{background:#082e34;border:1px solid #2b6670;border-radius:12px;padding:12px 14px}
+#heal .q p{margin:0 0 8px;font-weight:700;color:#eef5f8}
+#heal .q .qb{display:flex;gap:8px;flex-wrap:wrap}
+#heal .q .qb button{min-height:36px;padding:6px 16px;font-size:13.5px}
+#heal .q .ans{margin-top:8px;font-size:14px;line-height:1.55;color:#d4e3e9;display:none}
+#heal .q.done .ans{display:block}
+#heal .q .ok{color:#5fd39a;font-weight:800}
+#heal .q .no{color:#f19a7c;font-weight:800}
+#heal .score{font-weight:800;color:#fff0bd}
+
+/* heritage */
+#heal .heritage{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+#heal .hcard{background:#082e34;border:1px solid #2b6670;border-radius:13px;padding:14px;transition:transform .15s ease,border-color .15s ease}
+#heal .hcard:hover{transform:translateY(-3px);border-color:#6fe0d4}
+#heal .hcard .ht{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#6fe0d4;font-weight:700}
+#heal .hcard h3{font-size:17px;margin:4px 0 6px}
+#heal .hcard p{font-size:14px;margin:0;color:#d4e3e9;line-height:1.6}
+#heal .two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#heal .status{padding:10px 12px;border-left:3px solid #6fe0d4;background:#082e34;border-radius:7px;color:#d5e0e8}
+#heal .warning{border-left-color:#d8ad43}
+#heal ul.checks{padding-left:0;list-style:none;margin:8px 0}
+#heal ul.checks li{position:relative;padding:6px 0 6px 28px;line-height:1.6;color:#d4e3e9}
+#heal ul.checks li::before{content:"✔";position:absolute;left:4px;top:6px;color:#6fe0d4;font-weight:800}
+#heal ul.xs li::before{content:"⚠";color:#e0a030}
+#heal table.sum{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:8px}
+#heal table.sum th,#heal table.sum td{border:1px solid #2b6670;padding:8px 10px;text-align:left;vertical-align:top;line-height:1.5}
+#heal table.sum th{background:#082e34;color:#6fe0d4}
+#heal table.sum td{color:#d9e6ec}
+#heal .tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+
+#heal-lightbox{position:fixed;inset:0;background:rgba(3,18,21,.9);display:none;z-index:99999;padding:20px;overflow:auto}
+#heal-lightbox.open{display:flex;align-items:flex-start;justify-content:center}
+#heal-lightbox .lb-panel{background:#fff;border-radius:16px;max-width:1100px;width:100%;margin:auto;padding:20px 20px 24px;position:relative;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+#heal-lightbox .lb-title{color:#0e3d45;font-weight:800;font-size:clamp(17px,3vw,23px);margin:0 48px 12px 2px}
+#heal-lightbox .lb-body{overflow-x:auto;-webkit-overflow-scrolling:touch}
+#heal-lightbox .lb-body svg{width:100%;height:auto;display:block}
+#heal-lightbox .lb-cap{color:#3a5560;font-size:13.5px;line-height:1.6;margin-top:14px}
+#heal-lightbox .lb-close{position:absolute;top:12px;right:14px;width:40px;height:40px;border-radius:50%;background:#0e3d45;color:#fff;border:none;font-size:22px;cursor:pointer;line-height:1}
+#heal-lightbox .lb-close:focus-visible{outline:3px solid #6fe0d4;outline-offset:2px}
+
+@media(max-width:980px){#heal .tiles{grid-template-columns:repeat(3,minmax(0,1fr))}#heal .plants,#heal .heritage{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){#heal .hero,#heal .two-col,#heal .sys-grid{grid-template-columns:1fr}#heal .cmp-pick{grid-template-columns:1fr}#heal .cmp-pick .vs{text-align:center}#heal .cmp-table th{display:none}#heal .cmp-table td{font-size:13px;padding:8px}#heal .cmp-table td::before{content:attr(data-k);display:block;color:#6fe0d4;font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;margin-bottom:2px}}
+@media(max-width:640px){#heal-lightbox .lb-panel{padding:16px 12px 20px}#heal-lightbox .lb-body svg{min-width:640px}#heal .dc-title{padding-right:0;margin-top:26px}}
+@media(max-width:560px){#heal .tiles{grid-template-columns:1fr 1fr}#heal .plants,#heal .heritage{grid-template-columns:1fr}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Healing Traditions of the World: Ancient to Modern Medicine","url":"https://www.oceanofwisdom.site/healing-traditions.html","description":"An interactive guide to the world's healing traditions and their history, with honest notes on scientific evidence and safety.","isPartOf":{"@type":"WebSite","name":"Ocean of Wisdom","url":"https://www.oceanofwisdom.site/"},"about":["History of medicine","Ayurveda","Siddha medicine","Unani medicine","Sowa Rigpa","Yoga","Naturopathy","Homeopathy","Traditional Chinese medicine","Evidence-based medicine"]}</script>
+
+<!-- Social / SEO preview tags -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Ocean of Wisdom">
+<meta property="og:title" content="Healing Traditions of the World: Ancient to Modern Medicine | Ocean of Wisdom">
+<meta property="og:description" content="Ayurveda, Siddha, Unani, Sowa Rigpa, Yoga & Naturopathy, Homeopathy, Chinese, Arab–Persian and Greek medicine, and modern medicine — their history, ideas, evidence and safety.">
+<meta property="og:url" content="https://www.oceanofwisdom.site/healing-traditions.html">
+<meta property="og:image" content="https://www.oceanofwisdom.site/banner.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Healing Traditions of the World: Ancient to Modern Medicine | Ocean of Wisdom">
+<meta name="twitter:description" content="Ayurveda, Siddha, Unani, Sowa Rigpa, Yoga & Naturopathy, Homeopathy, Chinese, Arab–Persian and Greek medicine, and modern medicine — their history, ideas, evidence and safety.">
+<meta name="twitter:image" content="https://www.oceanofwisdom.site/banner.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Ocean of Wisdom">
+<meta name="mobile-web-app-capable" content="yes">
+</head>
+<body>
+<main id="heal">
+<nav aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/tools.html">Tools</a> › Healing Traditions</nav>
+
+<section class="hero">
+<div>
+<div class="eyebrow">Engine 6 · Medicine · History · Evidence</div>
+<h1>Healing Traditions of the World</h1>
+<p class="muted">For as long as people have fallen ill, they have searched for ways to heal. Egyptian surgeons set broken bones, Charaka and Sushruta wrote encyclopaedias of medicine, Siddhars composed healing verses in Tamil, Ibn Sina's <em>Canon</em> taught Europe for five centuries, and a herb from an old Chinese handbook became a Nobel-winning malaria drug. Explore ten great healing traditions, from ancient times to modern evidence-based medicine: what each believes about the body, how it diagnoses and treats, what science has found, and how to stay safe.</p>
+<p class="source"><strong style="color:#6fe0d4">Tap any diagram to open it large on a clean white background.</strong></p>
+</div>
+<div class="hero-art" role="img" aria-label="Original illustration: a mortar and pestle, a leaf, a palm-leaf manuscript and a microscope in a circle">
+<svg viewBox="0 0 380 230" aria-hidden="true">
+<circle cx="190" cy="108" r="92" fill="none" stroke="#d8ad43" stroke-width="2" stroke-dasharray="4 6"/>
+<!-- mortar -->
+<path d="M110 120 h70 l-8 34 h-54z" fill="#c9a26a" stroke="#6b4a1f" stroke-width="2"/><rect x="106" y="114" width="78" height="9" rx="4" fill="#e3c08a" stroke="#6b4a1f" stroke-width="2"/><rect x="150" y="70" width="10" height="56" rx="5" transform="rotate(28 155 98)" fill="#a77b46" stroke="#6b4a1f" stroke-width="2"/>
+<!-- leaf -->
+<path d="M205 60 C 250 40, 285 70, 270 118 C 228 120, 200 98, 205 60Z" fill="#5fbf7a" stroke="#1f6b3a" stroke-width="2"/><path d="M210 66 L 266 114" stroke="#1f6b3a" stroke-width="2"/>
+<!-- palm leaf manuscript -->
+<rect x="196" y="132" width="110" height="18" rx="6" fill="#e8d39b" stroke="#8a6a2a" stroke-width="2"/><g stroke="#8a6a2a" stroke-width="1.2"><line x1="206" y1="138" x2="296" y2="138"/><line x1="206" y1="144" x2="280" y2="144"/></g><circle cx="225" cy="141" r="2.2" fill="#8a6a2a"/>
+<!-- microscope -->
+<g transform="translate(150,30)" stroke="#2c4752" stroke-width="2" fill="#9fd0e0"><rect x="12" y="0" width="12" height="30" rx="3" transform="rotate(-25 18 15)"/><path d="M8 44 h34" fill="none"/><path d="M30 26 q14 6 8 18" fill="none"/></g>
+<text x="190" y="222" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#fff0bd">ancient wisdom · modern evidence</text>
+</svg>
+<strong>10 traditions · 5,000 years</strong><span>Ideas · Diagnosis · Treatment · Evidence</span></div>
+</section>
+
+<div class="notice" role="note"><span style="font-size:22px" aria-hidden="true">⚕️</span><div><b>Educational, not medical advice.</b> This page describes the history and ideas of healing traditions. It cannot diagnose or treat anyone. Please consult a qualified, registered practitioner, never stop prescribed treatment without your doctor, and in an emergency seek modern medical care at once.</div></div>
+
+<nav class="guide-nav" aria-label="Jump to section">
+<a href="#timeline">⏳ Timeline</a>
+<a href="#explorer">🧭 Explore the traditions</a>
+<a href="#theories">⚖️ Balance of the body</a>
+<a href="#flow">🌍 How knowledge travelled</a>
+<a href="#diagnosis">🩺 Diagnosis</a>
+<a href="#compare">🔀 Compare two</a>
+<a href="#plants">🌿 Healing plants</a>
+<a href="#modern">🔬 Modern medicine</a>
+<a href="#heritage">🇮🇳 India's heritage</a>
+<a href="#evidence">📊 Evidence &amp; safety</a>
+<a href="#quiz">❓ Quiz</a>
+</nav>
+
+<!-- 01 TIMELINE -->
+<section class="panel" id="timeline" aria-labelledby="tl-title">
+<div class="eyebrow">01 · Five thousand years of healing</div><h2 id="tl-title">A timeline of the world's medicine</h2>
+<p class="muted">Healing traditions grew up in parallel across the ancient world—and borrowed from each other far more than is often realised.</p>
+<figure class="diagram-card" tabindex="0" role="button" aria-label="Enlarge diagram: timeline of world medicine">
+<div class="dc-title">⏳ Milestones in the history of medicine</div><span class="dc-zoom">⤢ Tap to enlarge</span>
+<svg viewBox="0 0 920 360" role="img" aria-label="Timeline from the Edwin Smith Papyrus about 1600 BCE to the 2015 Nobel Prize for artemisinin">
+<rect width="920" height="360" rx="10" fill="#fff"/>
+<g font-family="sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">
+<rect x="20" y="168" width="270" height="22" rx="4" fill="#e9c27a"/><text x="155" y="183" fill="#4a3404">Ancient</text>
+<rect x="290" y="168" width="220" height="22" fill="#9fd3b0"/><text x="400" y="183" fill="#0e3d24">Classical</text>
+<rect x="510" y="168" width="150" height="22" fill="#b7c4ea"/><text x="585" y="183" fill="#1d2a5a">Medieval</text>
+<rect x="660" y="168" width="240" height="22" rx="4" fill="#9fd8e6"/><text x="780" y="183" fill="#0b3a48">Modern</text>
+</g>
+<g stroke="#0e3d45" stroke-width="2">
+<line x1="60" y1="158" x2="60" y2="168"/><line x1="200" y1="158" x2="200" y2="168"/><line x1="340" y1="158" x2="340" y2="168"/><line x1="480" y1="158" x2="480" y2="168"/><line x1="620" y1="158" x2="620" y2="168"/><line x1="760" y1="158" x2="760" y2="168"/>
+<line x1="130" y1="190" x2="130" y2="200"/><line x1="270" y1="190" x2="270" y2="200"/><line x1="410" y1="190" x2="410" y2="200"/><line x1="550" y1="190" x2="550" y2="200"/><line x1="690" y1="190" x2="690" y2="200"/><line x1="840" y1="190" x2="840" y2="200"/>
+</g>
+<g font-family="sans-serif" text-anchor="middle">
+<g><circle cx="60" cy="150" r="7" fill="#b07a1a"/><text x="60" y="70" font-size="12" font-weight="800" fill="#7a5608">c. 1600 BCE</text><text x="60" y="88" font-size="11" fill="#22343a">Edwin Smith</text><text x="60" y="103" font-size="11" fill="#22343a">Papyrus</text><text x="60" y="118" font-size="10.5" fill="#5a7078">(Egyptian surgery)</text></g>
+<g><circle cx="200" cy="150" r="7" fill="#b07a1a"/><text x="200" y="70" font-size="12" font-weight="800" fill="#7a5608">c. 400 BCE</text><text x="200" y="88" font-size="11" fill="#22343a">Hippocrates:</text><text x="200" y="103" font-size="11" fill="#22343a">disease has</text><text x="200" y="118" font-size="11" fill="#22343a">natural causes</text></g>
+<g><circle cx="340" cy="150" r="7" fill="#2f8a55"/><text x="340" y="70" font-size="12" font-weight="800" fill="#1f6b3a">c. 100 BCE</text><text x="340" y="88" font-size="11" fill="#22343a">Huangdi Neijing</text><text x="340" y="103" font-size="11" fill="#22343a">(Chinese classic)</text></g>
+<g><circle cx="480" cy="150" r="7" fill="#2f8a55"/><text x="480" y="70" font-size="12" font-weight="800" fill="#1f6b3a">c. 7th century</text><text x="480" y="88" font-size="11" fill="#22343a">Vagbhata's</text><text x="480" y="103" font-size="11" fill="#22343a">Ashtanga Hridaya</text></g>
+<g><circle cx="620" cy="150" r="7" fill="#3c4f9e"/><text x="620" y="70" font-size="12" font-weight="800" fill="#2a3a7a">c. 12th century</text><text x="620" y="88" font-size="11" fill="#22343a">Gyushi: Sowa</text><text x="620" y="103" font-size="11" fill="#22343a">Rigpa codified</text></g>
+<g><circle cx="760" cy="150" r="7" fill="#1f7f99"/><text x="760" y="70" font-size="12" font-weight="800" fill="#0f5a6e">1860s–1880s</text><text x="760" y="88" font-size="11" fill="#22343a">Germ theory</text><text x="760" y="103" font-size="11" fill="#22343a">(Pasteur, Koch)</text></g>
+<g><circle cx="130" cy="208" r="7" fill="#b07a1a"/><text x="130" y="236" font-size="12" font-weight="800" fill="#7a5608">c. 11th c. BCE</text><text x="130" y="254" font-size="11" fill="#22343a">Babylonian</text><text x="130" y="269" font-size="11" fill="#22343a">Diagnostic Handbook</text></g>
+<g><circle cx="270" cy="208" r="7" fill="#2f8a55"/><text x="270" y="236" font-size="12" font-weight="800" fill="#1f6b3a">BCE – early CE</text><text x="270" y="254" font-size="11" fill="#22343a">Charaka &amp; Sushruta</text><text x="270" y="269" font-size="11" fill="#22343a">Samhitas take shape</text><text x="270" y="284" font-size="10.5" fill="#5a7078">(compiled over centuries)</text></g>
+<g><circle cx="410" cy="208" r="7" fill="#2f8a55"/><text x="410" y="236" font-size="12" font-weight="800" fill="#1f6b3a">c. 200 CE</text><text x="410" y="254" font-size="11" fill="#22343a">Galen</text><text x="410" y="269" font-size="11" fill="#22343a">(Greek–Roman)</text></g>
+<g><circle cx="550" cy="208" r="7" fill="#3c4f9e"/><text x="550" y="236" font-size="12" font-weight="800" fill="#2a3a7a">1025</text><text x="550" y="254" font-size="11" fill="#22343a">Ibn Sina's</text><text x="550" y="269" font-size="11" fill="#22343a">Canon of Medicine</text></g>
+<g><circle cx="690" cy="208" r="7" fill="#1f7f99"/><text x="690" y="236" font-size="12" font-weight="800" fill="#0f5a6e">1796</text><text x="690" y="254" font-size="11" fill="#22343a">Jenner's vaccine;</text><text x="690" y="269" font-size="11" fill="#22343a">Hahnemann's</text><text x="690" y="284" font-size="11" fill="#22343a">homeopathy</text></g>
+<g><circle cx="840" cy="208" r="7" fill="#1f7f99"/><text x="840" y="236" font-size="12" font-weight="800" fill="#0f5a6e">1928 → 2015</text><text x="840" y="254" font-size="11" fill="#22343a">Penicillin …</text><text x="840" y="269" font-size="11" fill="#22343a">Nobel for</text><text x="840" y="284" font-size="11" fill="#22343a">artemisinin</text></g>
+</g>
+<text x="460" y="330" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#5a7078">Not to scale. Siddha is not placed: its traditional origins are ancient, but most surviving texts are medieval or later.</text>
+</svg>
+<div class="dc-cap">Many ancient dates are approximate and debated by scholars—especially those of the Charaka and Sushruta Samhitas, which were compiled and revised over several centuries.</div>
+</figure>
+</section>
+
+<!-- 02 EXPLORER -->
+<section class="panel" id="explorer" aria-labelledby="ex-title">
+<div class="eyebrow">02 · Explore the traditions</div><h2 id="ex-title">Ten healing traditions</h2>
+<p class="muted">Tap a tradition to see where it came from, its key texts and ideas, how it diagnoses and treats illness, where it is practised today—and an honest summary of the scientific evidence and safety.</p>
+<div class="tiles" id="sys-tiles" role="group" aria-label="Choose a healing tradition"></div>
+<div class="sys-panel" id="sys-panel" aria-live="polite"></div>
+</section>
+
+<!-- 03 THEORIES -->
+<section class="panel" id="theories" aria-labelledby="th-title">
+<div class="eyebrow">03 · The balance of the body</div><h2 id="th-title">Doshas, humours, nyépa and qi</h2>
+<p class="muted">A striking idea runs through many traditional systems: health is <strong>balance</strong> between a few basic forces, and illness is imbalance. Ayurveda, Siddha and Sowa Rigpa count three; Greek, Arab and Unani medicine four; Chinese medicine speaks of yin and yang and five phases. Modern medicine has its own version—<strong>homeostasis</strong>, the body's self-regulation—studied in organs, cells and molecules.</p>
+<figure class="diagram-card" tabindex="0" role="button" aria-label="Enlarge diagram: the balancing forces of five traditional systems">
+<div class="dc-title">⚖️ The balancing forces of the body</div><span class="dc-zoom">⤢ Tap to enlarge</span>
+<svg viewBox="0 0 920 400" role="img" aria-label="Five circles showing Ayurveda's three doshas, Siddha's three humours, Sowa Rigpa's three nyepa, the four humours of Greek and Unani medicine, and yin-yang with five phases in Chinese medicine">
+<rect width="920" height="400" rx="10" fill="#fff"/>
+<g font-family="sans-serif" text-anchor="middle">
+<!-- Ayurveda -->
+<g transform="translate(95,170)">
+<path d="M0 0 L0 -78 A78 78 0 0 1 67.5 39 Z" fill="#a9d4f2"/><path d="M0 0 L67.5 39 A78 78 0 0 1 -67.5 39 Z" fill="#f6a77d"/><path d="M0 0 L-67.5 39 A78 78 0 0 1 0 -78 Z" fill="#a8d89a"/>
+<circle r="78" fill="none" stroke="#2e4a52" stroke-width="2"/>
+<text x="30" y="-20" font-size="12.5" font-weight="800" fill="#1b4466">Vata</text><text x="0" y="52" font-size="12.5" font-weight="800" fill="#7a2e0e">Pitta</text><text x="-30" y="-20" font-size="12.5" font-weight="800" fill="#24521b">Kapha</text>
+<text y="-104" font-size="15" font-weight="800" fill="#0e3d45">Ayurveda</text>
+<text y="106" font-size="11" fill="#22343a">air + space · fire + water</text><text y="121" font-size="11" fill="#22343a">· earth + water</text>
+<text y="146" font-size="11" fill="#5a7078" font-style="italic">3 doshas</text>
+</g>
+<!-- Siddha -->
+<g transform="translate(275,170)">
+<path d="M0 0 L0 -78 A78 78 0 0 1 67.5 39 Z" fill="#b9dcf4"/><path d="M0 0 L67.5 39 A78 78 0 0 1 -67.5 39 Z" fill="#f8b48e"/><path d="M0 0 L-67.5 39 A78 78 0 0 1 0 -78 Z" fill="#b8e0a8"/>
+<circle r="78" fill="none" stroke="#2e4a52" stroke-width="2"/>
+<text x="30" y="-20" font-size="12.5" font-weight="800" fill="#1b4466">Vatham</text><text x="0" y="52" font-size="12.5" font-weight="800" fill="#7a2e0e">Pitham</text><text x="-30" y="-20" font-size="12.5" font-weight="800" fill="#24521b">Kabam</text>
+<text y="-104" font-size="15" font-weight="800" fill="#0e3d45">Siddha</text>
+<text y="106" font-size="11" fill="#22343a">Tamil: vali · azhal · iyam</text>
+<text y="146" font-size="11" fill="#5a7078" font-style="italic">3 life forces</text>
+</g>
+<!-- Sowa Rigpa -->
+<g transform="translate(455,170)">
+<path d="M0 0 L0 -78 A78 78 0 0 1 67.5 39 Z" fill="#c7d6f5"/><path d="M0 0 L67.5 39 A78 78 0 0 1 -67.5 39 Z" fill="#f4c27a"/><path d="M0 0 L-67.5 39 A78 78 0 0 1 0 -78 Z" fill="#cfe6c7"/>
+<circle r="78" fill="none" stroke="#2e4a52" stroke-width="2"/>
+<text x="30" y="-20" font-size="12.5" font-weight="800" fill="#1d2a5a">rLung</text><text x="0" y="52" font-size="12.5" font-weight="800" fill="#6a3c04">mKhris-pa</text><text x="-30" y="-20" font-size="12.5" font-weight="800" fill="#24521b">Bad-kan</text>
+<text y="-104" font-size="15" font-weight="800" fill="#0e3d45">Sowa Rigpa</text>
+<text y="106" font-size="11" fill="#22343a">wind · bile · phlegm</text>
+<text y="146" font-size="11" fill="#5a7078" font-style="italic">3 nyépa</text>
+</g>
+<!-- Greek / Unani -->
+<g transform="translate(635,170)">
+<path d="M0 0 L0 -78 A78 78 0 0 1 78 0 Z" fill="#f08a8a"/><path d="M0 0 L78 0 A78 78 0 0 1 0 78 Z" fill="#f5dd77"/><path d="M0 0 L0 78 A78 78 0 0 1 -78 0 Z" fill="#8f8f9e"/><path d="M0 0 L-78 0 A78 78 0 0 1 0 -78 Z" fill="#bfe3f0"/>
+<circle r="78" fill="none" stroke="#2e4a52" stroke-width="2"/>
+<text x="30" y="-28" font-size="11.5" font-weight="800" fill="#6a1010">Blood</text><text x="32" y="36" font-size="11" font-weight="800" fill="#5a4404">Yellow</text><text x="32" y="50" font-size="11" font-weight="800" fill="#5a4404">bile</text><text x="-32" y="36" font-size="11" font-weight="800" fill="#fff">Black</text><text x="-32" y="50" font-size="11" font-weight="800" fill="#fff">bile</text><text x="-32" y="-28" font-size="11.5" font-weight="800" fill="#174a5e">Phlegm</text>
+<text y="-104" font-size="15" font-weight="800" fill="#0e3d45">Greek &amp; Unani</text>
+<text y="106" font-size="11" fill="#22343a">dam · safra · sauda · balgham</text>
+<text y="146" font-size="11" fill="#5a7078" font-style="italic">4 humours</text>
+</g>
+<!-- TCM -->
+<g transform="translate(820,170)">
+<circle r="78" fill="#fff" stroke="#2e4a52" stroke-width="2"/>
+<path d="M0 -42 A42 42 0 0 1 0 42 A21 21 0 0 1 0 0 A21 21 0 0 0 0 -42Z" fill="#1d2a30"/>
+<circle r="42" fill="none" stroke="#1d2a30" stroke-width="2"/>
+<circle cy="-21" r="6" fill="#1d2a30"/><circle cy="21" r="6" fill="#fff" stroke="#1d2a30" stroke-width="1"/>
+<g font-size="10" font-weight="800"><text y="-54" fill="#c0392b">Fire</text><text x="58" y="-10" fill="#8a6a2a">Earth</text><text x="30" y="62" fill="#5a6a75">Metal</text><text x="-30" y="62" fill="#1a5a80">Water</text><text x="-58" y="-10" fill="#2f8a55">Wood</text></g>
+<text y="-104" font-size="15" font-weight="800" fill="#0e3d45">Chinese medicine</text>
+<text y="106" font-size="11" fill="#22343a">yin · yang · qi</text>
+<text y="146" font-size="11" fill="#5a7078" font-style="italic">5 phases</text>
+</g>
+</g>
+<text x="460" y="372" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#3a5560">Similar ideas do not prove a common origin: scholars still debate how far these systems influenced each other.</text>
+</svg>
+<div class="dc-cap">These concepts belong to each tradition's own framework. They do not map one-to-one onto each other, or onto anatomy and physiology as understood today.</div>
+</figure>
+</section>
+
+<!-- 04 FLOW -->
+<section class="panel" id="flow" aria-labelledby="fl-title">
+<div class="eyebrow">04 · How medical knowledge travelled</div><h2 id="fl-title">Translators, traders and pilgrims</h2>
+<p class="muted">Medicine never stayed in one place. In 8th–10th-century Baghdad, scholars translated Greek, Persian and Indian medical works—including the Charaka and Sushruta Samhitas—into Arabic. Those Arabic books were later translated into Latin and shaped European medicine, while Persian-speaking physicians brought the same tradition to India as Unani.</p>
+<figure class="diagram-card" tabindex="0" role="button" aria-label="Enlarge diagram: how medical knowledge travelled between civilisations">
+<div class="dc-title">🌍 The great exchange of medical knowledge</div><span class="dc-zoom">⤢ Tap to enlarge</span>
+<svg viewBox="0 0 920 500" role="img" aria-label="Schematic map with arrows: Egypt to Greece, Greece and India to Baghdad, Baghdad to Europe and to India, India to Tibet, China to Tibet, Europe to India">
+<rect width="920" height="500" rx="10" fill="#f6fbfc"/>
+<defs><marker id="fa" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto"><path d="M0 0L14 7L0 14Z" fill="#0e3d45"/></marker>
+<marker id="fb" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto"><path d="M0 0L14 7L0 14Z" fill="#b5602f"/></marker></defs>
+<g fill="none" stroke-width="2.5">
+<path d="M150 278 Q170 220 222 184" stroke="#0e3d45" marker-end="url(#fa)"/>
+<path d="M300 165 Q350 180 382 210" stroke="#0e3d45" marker-end="url(#fa)"/>
+<path d="M600 354 Q560 300 500 262" stroke="#0e3d45" marker-end="url(#fa)"/>
+<path d="M430 262 Q460 380 580 386" stroke="#b5602f" marker-end="url(#fb)"/>
+<path d="M380 207 Q250 100 176 82" stroke="#0e3d45" marker-end="url(#fa)"/>
+<path d="M650 352 Q670 280 692 218" stroke="#0e3d45" marker-end="url(#fa)"/>
+<path d="M800 136 L754 172" stroke="#0e3d45" marker-end="url(#fa)"/>
+<path d="M58 70 H28 V462 H640 V412" stroke="#b5602f" stroke-dasharray="7 5" marker-end="url(#fb)"/>
+</g>
+<g font-family="sans-serif" text-anchor="middle" font-weight="800">
+<g transform="translate(116,70)"><rect x="-58" y="-24" width="116" height="48" rx="12" fill="#e5ebf7" stroke="#3c4f9e" stroke-width="2"/><text y="-2" font-size="14" fill="#2a3a7a">Europe</text><text y="14" font-size="10.5" font-weight="600" fill="#2a3a7a">medieval universities</text></g>
+<g transform="translate(250,160)"><rect x="-50" y="-22" width="100" height="44" rx="12" fill="#fbf1d8" stroke="#b07a1a" stroke-width="2"/><text y="5" font-size="14" fill="#7a5608">Greece</text></g>
+<g transform="translate(120,300)"><rect x="-56" y="-22" width="112" height="44" rx="12" fill="#fbf1d8" stroke="#b07a1a" stroke-width="2"/><text y="-1" font-size="14" fill="#7a5608">Egypt</text><text y="14" font-size="10.5" font-weight="600" fill="#7a5608">&amp; Mesopotamia</text></g>
+<g transform="translate(450,235)"><rect x="-70" y="-28" width="140" height="56" rx="12" fill="#e7f0fa" stroke="#1a5a80" stroke-width="2"/><text y="-4" font-size="14" fill="#1a5a80">Baghdad</text><text y="13" font-size="10.5" font-weight="600" fill="#1a5a80">&amp; Persia</text></g>
+<g transform="translate(640,380)"><rect x="-56" y="-26" width="112" height="52" rx="12" fill="#e6f5ea" stroke="#2f8a55" stroke-width="2"/><text y="0" font-size="15" fill="#1f6b3a">India</text><text y="16" font-size="10.5" font-weight="600" fill="#1f6b3a">Ayurveda · Siddha</text></g>
+<g transform="translate(700,192)"><rect x="-50" y="-24" width="100" height="48" rx="12" fill="#eeeaf8" stroke="#6a4c93" stroke-width="2"/><text y="-1" font-size="14" fill="#4a3368">Tibet</text><text y="14" font-size="10.5" font-weight="600" fill="#4a3368">Sowa Rigpa</text></g>
+<g transform="translate(850,120)"><rect x="-56" y="-24" width="112" height="48" rx="12" fill="#fde9e6" stroke="#c0392b" stroke-width="2"/><text y="-1" font-size="14" fill="#8a2a1f">China</text><text y="14" font-size="10.5" font-weight="600" fill="#8a2a1f">Huangdi Neijing</text></g>
+</g>
+<g font-family="sans-serif" font-size="11" fill="#22343a">
+<text x="196" y="246">Egyptian remedies</text><text x="196" y="260">admired by Greeks</text>
+<text x="322" y="150">Greek texts into Arabic</text><text x="322" y="164">(8th–10th c.)</text>
+<text x="300" y="80">Arabic books into Latin (12th c. on);</text><text x="300" y="94">Ibn Sina’s Canon taught for 500 years</text>
+<text x="576" y="282" font-weight="700" fill="#1f6b3a">Charaka &amp;</text><text x="576" y="296" font-weight="700" fill="#1f6b3a">Sushruta</text><text x="576" y="310" fill="#1f6b3a">into Arabic</text>
+<text x="330" y="408" font-weight="700" fill="#8a3a14">Unani arrives with the Delhi</text><text x="330" y="422" fill="#8a3a14">Sultanate and the Mughals</text>
+<text x="704" y="286">Indian medical texts</text><text x="704" y="300">translated into Tibetan</text>
+<text x="770" y="196">Chinese</text><text x="770" y="210">influences</text>
+<text x="300" y="452" font-weight="700" fill="#8a3a14">Modern medicine and homeopathy reach India from Europe (19th century)</text>
+</g>
+</svg>
+<div class="dc-cap">A simplified schematic, not a geographic map. Many more exchanges took place—for example along the Silk Roads and Indian Ocean trade routes, and through Buddhist monasteries.</div>
+</figure>
+</section>
+
+<!-- 05 DIAGNOSIS -->
+<section class="panel" id="diagnosis" aria-labelledby="dg-title">
+<div class="eyebrow">05 · How healers diagnose</div><h2 id="dg-title">Pulse, tongue, urine—and the laboratory</h2>
+<p class="muted">Long before blood tests, physicians in many lands learned to read the body through the <strong>pulse</strong>, the <strong>tongue</strong> and the <strong>urine</strong>. Siddha's eightfold examination, Unani's <em>nabz</em>, Sowa Rigpa's urine analysis and Chinese three-position pulse reading are all highly developed arts. Modern medicine adds laboratory tests and imaging.</p>
+<figure class="diagram-card" tabindex="0" role="button" aria-label="Enlarge chart: diagnostic methods used by different traditions">
+<div class="dc-title">🩺 Who uses which diagnostic method?</div><span class="dc-zoom">⤢ Tap to enlarge</span>
+<svg id="dx-matrix" viewBox="0 0 920 400" role="img" aria-label="Matrix of seven traditions against six diagnostic methods, showing which methods are central or used"></svg>
+<div class="dc-cap">A simplified summary of classical practice. Today many practitioners of traditional systems in India also use laboratory reports and imaging.</div>
+</figure>
+</section>
+
+<!-- 06 COMPARE -->
+<section class="panel" id="compare" aria-labelledby="cmp-title">
+<div class="eyebrow">06 · Compare two traditions</div><h2 id="cmp-title">Side by side</h2>
+<p class="muted">Choose any two traditions to compare their origins, ideas, methods and evidence.</p>
+<div class="cmp-pick">
+<label><span class="flabel" style="display:block;margin:0 0 4px">First tradition</span><select id="cmp-a" aria-label="First tradition"></select></label>
+<div class="vs">vs</div>
+<label><span class="flabel" style="display:block;margin:0 0 4px">Second tradition</span><select id="cmp-b" aria-label="Second tradition"></select></label>
+</div>
+<div class="tbl-wrap"><table class="cmp-table" id="cmp-table"></table></div>
+</section>
+
+<!-- 07 PLANTS -->
+<section class="panel" id="plants" aria-labelledby="pl-title">
+<div class="eyebrow">07 · Healing plants: tradition meets the laboratory</div><h2 id="pl-title">From herb to medicine</h2>
+<p class="muted">About a quarter of modern medicines trace back to plants or other natural sources. Some traditional herbs became world-changing drugs; others are still being studied; and for many, the evidence is weak. Filter the plants below—each card shows the traditional use, what research has found, and a safety note.</p>
+<figure class="diagram-card" tabindex="0" role="button" aria-label="Enlarge diagram: how a traditional herb becomes a tested medicine">
+<div class="dc-title">🌿 From traditional herb to tested medicine</div><span class="dc-zoom">⤢ Tap to enlarge</span>
+<svg viewBox="0 0 920 300" role="img" aria-label="Four steps: traditional use, active compound isolated, tested in clinical trials, approved medicine, with three examples">
+<rect width="920" height="300" rx="10" fill="#fff"/>
+<defs><marker id="ha" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto"><path d="M0 0L14 7L0 14Z" fill="#0e3d45"/></marker></defs>
+<g font-family="sans-serif" text-anchor="middle">
+<g transform="translate(30,24)"><rect width="190" height="92" rx="14" fill="#e6f5ea" stroke="#2f8a55" stroke-width="2"/><text x="95" y="32" font-size="24">🌿</text><text x="95" y="58" font-size="14" font-weight="800" fill="#1f6b3a">① Traditional use</text><text x="95" y="77" font-size="11" fill="#22343a">healers notice an effect</text></g>
+<g transform="translate(255,24)"><rect width="190" height="92" rx="14" fill="#e7f0fa" stroke="#1a5a80" stroke-width="2"/><text x="95" y="32" font-size="24">⚗️</text><text x="95" y="58" font-size="14" font-weight="800" fill="#1a5a80">② Compound isolated</text><text x="95" y="77" font-size="11" fill="#22343a">chemists find the active molecule</text></g>
+<g transform="translate(480,24)"><rect width="190" height="92" rx="14" fill="#fbf1d8" stroke="#b07a1a" stroke-width="2"/><text x="95" y="32" font-size="24">📋</text><text x="95" y="58" font-size="14" font-weight="800" fill="#7a5608">③ Clinical trials</text><text x="95" y="77" font-size="11" fill="#22343a">dose, benefit and harms tested</text></g>
+<g transform="translate(705,24)"><rect width="190" height="92" rx="14" fill="#eeeaf8" stroke="#6a4c93" stroke-width="2"/><text x="95" y="32" font-size="24">💊</text><text x="95" y="58" font-size="14" font-weight="800" fill="#4a3368">④ Approved medicine</text><text x="95" y="77" font-size="11" fill="#22343a">exact, reliable dose</text></g>
+</g>
+<g stroke="#0e3d45" stroke-width="2.5" marker-end="url(#ha)"><line x1="222" y1="70" x2="251" y2="70"/><line x1="447" y1="70" x2="476" y2="70"/><line x1="672" y1="70" x2="701" y2="70"/></g>
+<g font-family="sans-serif" font-size="12.5">
+<g transform="translate(30,148)"><rect width="865" height="38" rx="9" fill="#f4f8f9"/><text x="14" y="24" font-weight="800" fill="#7a5608">Willow bark</text><text x="160" y="24" fill="#22343a">Egyptian &amp; Greek pain remedy → salicin → acetylsalicylic acid → <tspan font-weight="800">aspirin</tspan> (1899)</text></g>
+<g transform="translate(30,194)"><rect width="865" height="38" rx="9" fill="#f4f8f9"/><text x="14" y="24" font-weight="800" fill="#1f6b3a">Sarpagandha</text><text x="160" y="24" fill="#22343a">Ayurvedic remedy → Indian clinical reports (1949) → <tspan font-weight="800">reserpine</tspan> (1952), an early blood-pressure drug</text></g>
+<g transform="translate(30,240)"><rect width="865" height="38" rx="9" fill="#f4f8f9"/><text x="14" y="24" font-weight="800" fill="#8a2a1f">Qinghao</text><text x="160" y="24" fill="#22343a">4th-century Chinese fever remedy → <tspan font-weight="800">artemisinin</tspan> (1972) → WHO front-line malaria drugs; Nobel Prize 2015</text></g>
+</g>
+</svg>
+<div class="dc-cap">Turning a plant into a medicine means finding the active ingredient, its safe dose and whether it truly beats a placebo. A raw herb's strength can vary greatly from batch to batch.</div>
+</figure>
+<div class="flabel">Filter by tradition</div>
+<div class="filters" id="f-trad" role="group" aria-label="Filter plants by tradition"></div>
+<div class="flabel">Filter by strength of evidence</div>
+<div class="filters" id="f-ev" role="group" aria-label="Filter plants by evidence"></div>
+<div class="legend"><span><span class="badge b-drug">Proven medicine</span> a purified drug from this plant is established</span><span><span class="badge b-some">Some evidence</span> promising trials, more needed</span><span><span class="badge b-limited">Limited / unproven</span> mainly lab or small studies</span></div>
+<div class="plants" id="plants-grid" aria-live="polite"></div>
+</section>
+
+<!-- 08 MODERN -->
+<section class="panel" id="modern" aria-labelledby="md-title">
+<div class="eyebrow">08 · The rise of modern medicine</div><h2 id="md-title">How testing changed everything</h2>
+<p class="muted">Modern medicine grew from anatomy, the microscope, chemistry and—above all—the <strong>controlled test</strong>. In 1747 James Lind compared six treatments for scurvy on a ship and found that citrus fruit worked. Germ theory, vaccines, anaesthesia, antibiotics and clean water followed. Together with better nutrition and sanitation, they more than doubled human life expectancy in about a century and a half.</p>
+<div class="two-col">
+<figure class="diagram-card" style="margin:0" tabindex="0" role="button" aria-label="Enlarge diagram: milestones of modern medicine">
+<div class="dc-title">🔬 Milestones of modern medicine</div><span class="dc-zoom">⤢ Tap to enlarge</span>
+<svg viewBox="0 0 600 560" role="img" aria-label="Vertical list of modern medicine milestones from Vesalius in 1543 to mRNA vaccines in 2020">
+<rect width="600" height="560" rx="10" fill="#fff"/>
+<line x1="120" y1="30" x2="120" y2="540" stroke="#9fd8e6" stroke-width="6" stroke-linecap="round"/>
+<g font-family="sans-serif" id="ms-list"></g>
+</svg>
+<div class="dc-cap">A small selection. Many discoveries were made by teams, and earlier work by others—across many countries—paved the way.</div>
+</figure>
+<figure class="diagram-card" style="margin:0" tabindex="0" role="button" aria-label="Enlarge chart: global life expectancy since 1800">
+<div class="dc-title">📈 Global life expectancy at birth</div><span class="dc-zoom">⤢ Tap to enlarge</span>
+<svg viewBox="0 0 600 560" role="img" aria-label="Line chart of approximate world life expectancy: about 29 years in 1800, 32 in 1900, 46 in 1950, 58 in 1970, 66 in 2000 and 73 in 2019">
+<rect width="600" height="560" rx="10" fill="#fff"/>
+<g font-family="sans-serif" font-size="12" fill="#5a7078">
+<line x1="70" y1="470" x2="570" y2="470" stroke="#9fb4bc"/>
+<line x1="70" y1="390" x2="570" y2="390" stroke="#e3ecef"/><text x="60" y="394" text-anchor="end">20</text>
+<line x1="70" y1="310" x2="570" y2="310" stroke="#e3ecef"/><text x="60" y="314" text-anchor="end">40</text>
+<line x1="70" y1="230" x2="570" y2="230" stroke="#e3ecef"/><text x="60" y="234" text-anchor="end">60</text>
+<line x1="70" y1="150" x2="570" y2="150" stroke="#e3ecef"/><text x="60" y="154" text-anchor="end">80</text>
+<text x="60" y="474" text-anchor="end">0</text>
+<text x="70" y="492" text-anchor="middle">1800</text><text x="300" y="492" text-anchor="middle">1900</text><text x="415" y="492" text-anchor="middle">1950</text><text x="530" y="492" text-anchor="middle">2000</text>
+<text x="22" y="300" transform="rotate(-90 22 300)" text-anchor="middle" font-weight="700" fill="#3a5560">years</text>
+</g>
+<polyline points="70,354 300,342 415,286 461,238 530,206 574,178" fill="none" stroke="#1f7f99" stroke-width="4" stroke-linejoin="round" stroke-dasharray="1000" stroke-dashoffset="1000"><animate attributeName="stroke-dashoffset" from="1000" to="0" dur="1.6s" fill="freeze"/></polyline>
+<g fill="#1f7f99"><circle cx="70" cy="354" r="5"/><circle cx="300" cy="342" r="5"/><circle cx="415" cy="286" r="5"/><circle cx="461" cy="238" r="5"/><circle cx="530" cy="206" r="5"/><circle cx="574" cy="178" r="5"/></g>
+<g font-family="sans-serif" font-size="12.5" font-weight="800" fill="#0e3d45">
+<text x="78" y="342">≈29</text><text x="300" y="330" text-anchor="middle">≈32</text><text x="405" y="274" text-anchor="end">≈46</text><text x="452" y="226" text-anchor="end">≈58</text><text x="522" y="194" text-anchor="end">≈66</text><text x="572" y="164" text-anchor="end">≈73</text>
+</g>
+<g font-family="sans-serif" font-size="12" fill="#22343a">
+<text x="90" y="80" font-weight="800" fill="#0e3d45">What drove the rise?</text>
+<text x="90" y="100">• clean water, sanitation, better food</text>
+<text x="90" y="118">• vaccines and antibiotics</text>
+<text x="90" y="136">• safer childbirth; far fewer child deaths</text>
+</g>
+<text x="300" y="530" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#5a7078">Approximate world averages (2019 shown, before the COVID-19 dip).</text>
+</svg>
+<div class="dc-cap">Approximate values based on historical estimates compiled by <a href="https://ourworldindata.org/life-expectancy" target="_blank" rel="noopener">Our World in Data</a>. Early figures are uncertain, and the low averages of the past were driven mostly by very high child mortality.</div>
+</figure>
+</div>
+</section>
+
+<!-- 09 HERITAGE -->
+<section class="panel" id="heritage" aria-labelledby="hr-title">
+<div class="eyebrow">09 · India's healing heritage</div><h2 id="hr-title">Where India shaped the world's medicine</h2>
+<p class="muted">India is unusual: it officially recognises six traditional systems—<strong>A</strong>yurveda, <strong>Y</strong>oga &amp; Naturopathy, <strong>U</strong>nani, <strong>S</strong>iddha, Sowa Rigpa and <strong>H</strong>omoeopathy (AYUSH)—alongside modern medicine, each with its own colleges and regulators.</p>
+<div class="heritage">
+<article class="hcard"><div class="ht">Surgery · Sushruta Samhita</div><h3>Sushruta, a pioneer of surgery</h3><p>The Sushruta Samhita describes more than a hundred surgical instruments, training on models such as gourds and dead animals, cataract couching, and rebuilding a severed nose with a flap of skin from the cheek. In 1794 a London magazine reported an Indian forehead-flap nose operation seen near Pune, which helped inspire modern plastic surgery.</p></article>
+<article class="hcard"><div class="ht">Palm leaves · Tamil Nadu</div><h3>The Siddhars' manuscripts</h3><p>Siddha knowledge survives in thousands of Tamil verses on palm leaves, attributed to Agastya, Thirumoolar, Bogar and other Siddhars. Its <em>envagai thervu</em>—eightfold examination of pulse, touch, tongue, complexion, speech, eyes, stool and urine—remains central to practice. The National Institute of Siddha in Chennai leads teaching and research.</p></article>
+<article class="hcard"><div class="ht">Kerala · Ayurveda</div><h3>Kerala's living Ayurveda</h3><p>Kerala's Ashtavaidya physician families preserved classical Ayurveda for generations. P. S. Varier founded the Arya Vaidya Sala at Kottakkal in 1902, and Kerala's therapies—from oil treatments to panchakarma—are now known around the world.</p></article>
+<article class="hcard"><div class="ht">Delhi · Unani</div><h3>Hakim Ajmal Khan and Tibbia College</h3><p>Unani came to India with Persian-speaking physicians and flourished under the Mughals. Hakim Ajmal Khan (1868–1927), physician and freedom fighter, rebuilt Delhi's Tibbia College; its new building, begun in 1916, was inaugurated by Gandhi in 1921. India marks Unani Day on his birthday, 11 February.</p></article>
+<article class="hcard"><div class="ht">Himalaya · Sowa Rigpa</div><h3>The amchis of the Himalaya</h3><p>In Ladakh, Sikkim, Himachal, Arunachal and Darjeeling, traditional doctors called <em>amchis</em> have practised Sowa Rigpa for centuries. Men-Tsee-Khang was founded in Dharamshala in 1961, Parliament recognised Sowa Rigpa as an Indian system of medicine in 2010, and the National Institute of Sowa Rigpa is based in Leh.</p></article>
+<article class="hcard"><div class="ht">Nature cure · 1946</div><h3>Gandhi and nature cure</h3><p>Gandhi was a lifelong advocate of diet, fasting, water and earth treatments. In March 1946 he ran a nature-cure campaign at Uruli Kanchan near Pune. The National Institute of Naturopathy in Pune grew from the nature-cure clinic he supported, and its new campus, Nisarg Gram, recalls that campaign.</p></article>
+<article class="hcard"><div class="ht">Yoga · 21 June</div><h3>Yoga to the world</h3><p>From Patanjali's <em>Yoga Sutras</em> to the 15th-century <em>Hatha Yoga Pradipika</em> and modern teachers, yoga travelled from India to every continent. Since 2015 the United Nations' International Day of Yoga has been marked on 21 June.</p></article>
+<article class="hcard"><div class="ht">Smallpox · before Jenner</div><h3>Inoculation (tika)</h3><p>18th-century European accounts—notably J. Z. Holwell's in 1767—describe Bengali practitioners inoculating people against smallpox with material from mild cases, well before Jenner's 1796 vaccine. How old the practice was is still debated by historians.</p></article>
+<article class="hcard"><div class="ht">Modern medicine in India</div><h3>Ross, Haffkine and Brahmachari</h3><p>Ronald Ross proved in Secunderabad in 1897 that mosquitoes carry malaria (Nobel Prize, 1902). Waldemar Haffkine developed a plague vaccine in Bombay in 1897. Upendranath Brahmachari created urea stibamine (1922) to treat the deadly kala-azar.</p></article>
+<article class="hcard"><div class="ht">Hypertension · 1949–52</div><h3>Sarpagandha to reserpine</h3><p>Indian doctors, including R. J. Vakil, reported in the 1940s that the Ayurvedic herb sarpagandha (<em>Rauvolfia serpentina</em>) lowered blood pressure. Reserpine, isolated from it in 1952, became one of the first modern drugs for hypertension.</p></article>
+<article class="hcard"><div class="ht">Protecting knowledge</div><h3>Turmeric, neem and the TKDL</h3><p>In 1997 a US patent on using turmeric to heal wounds was revoked after India's CSIR showed the use was ancient knowledge. To prevent such "biopiracy", India built the Traditional Knowledge Digital Library, which documents traditional formulations for patent examiners worldwide.</p></article>
+<article class="hcard"><div class="ht">Today · global</div><h3>AYUSH and the WHO centre</h3><p>The Ministry of AYUSH became a full ministry in 2014. In April 2022 the foundation stone was laid in Jamnagar, Gujarat, for the WHO Global Centre for Traditional Medicine, which aims to bring data, research and standards to traditional medicine worldwide.</p></article>
+</div>
+</section>
+
+<!-- 10 EVIDENCE -->
+<section class="panel" id="evidence" aria-labelledby="ev-title">
+<div class="eyebrow">10 · Evidence &amp; safety</div><h2 id="ev-title">How do we know what works?</h2>
+<p class="muted">Respecting a tradition and testing its claims are not opposites. Many people feel better after any caring treatment—because of the <strong>placebo effect</strong>, because many illnesses improve on their own, or because symptoms come and go. That is why the only reliable way to know whether a treatment works—whether it is 3,000 years old or brand new—is a fair test comparing it with a placebo or with existing treatment.</p>
+<div class="two-col">
+<figure class="diagram-card" style="margin:0" tabindex="0" role="button" aria-label="Enlarge diagram: the pyramid of medical evidence">
+<div class="dc-title">📊 The pyramid of evidence</div><span class="dc-zoom">⤢ Tap to enlarge</span>
+<svg viewBox="0 0 600 470" role="img" aria-label="Evidence pyramid from tradition and anecdote at the base to systematic reviews at the top">
+<rect width="600" height="470" rx="10" fill="#fff"/>
+<g font-family="sans-serif" text-anchor="middle">
+<path d="M300 30 L360 110 L240 110 Z" fill="#2f8a55"/><text x="300" y="92" font-size="11.5" font-weight="800" fill="#fff">Reviews</text>
+<path d="M240 116 L360 116 L420 196 L180 196 Z" fill="#5aa86f"/><text x="300" y="152" font-size="13" font-weight="800" fill="#fff">Randomised</text><text x="300" y="170" font-size="13" font-weight="800" fill="#fff">controlled trials</text>
+<path d="M180 202 L420 202 L480 282 L120 282 Z" fill="#a3c96a"/><text x="300" y="238" font-size="13" font-weight="800" fill="#24400c">Cohort &amp; case–control</text><text x="300" y="256" font-size="13" font-weight="800" fill="#24400c">studies</text>
+<path d="M120 288 L480 288 L540 368 L60 368 Z" fill="#e8c25a"/><text x="300" y="334" font-size="13" font-weight="800" fill="#3b2a02">Case reports &amp; laboratory studies</text>
+<path d="M60 374 L540 374 L580 430 L20 430 Z" fill="#e59a7a"/><text x="300" y="408" font-size="13" font-weight="800" fill="#3b1406">Tradition, expert opinion, anecdote</text>
+</g>
+<g font-family="sans-serif" font-size="11.5" fill="#3a5560"><text x="400" y="56">stronger</text><text x="400" y="70">evidence ↑</text></g>
+<text x="300" y="458" text-anchor="middle" font-family="sans-serif" font-size="11.5" fill="#5a7078">Tradition is a valuable starting point for research—not the end of it.</text>
+</svg>
+<div class="dc-cap">"Reviews" means systematic reviews and meta-analyses, which pool all good trials on a question. Well-designed studies of any tradition can climb this pyramid.</div>
+</figure>
+<div>
+<h3>✅ Where the evidence is encouraging</h3>
+<ul class="checks">
+<li><strong>Yoga</strong> for chronic low back pain (recommended in some medical guidelines) and for stress.</li>
+<li><strong>Ginger</strong> for nausea in pregnancy; <strong>acupuncture</strong> for some chronic pain, with modest effects.</li>
+<li><strong>Drugs from traditional plants</strong>: artemisinin, aspirin, morphine, quinine, digoxin, reserpine.</li>
+</ul>
+<h3>⚠️ Where caution is needed</h3>
+<ul class="checks xs">
+<li><strong>"Natural" does not mean safe.</strong> Herbs can be toxic, contaminated or mislabelled.</li>
+<li><strong>Heavy metals:</strong> a 2008 US study found lead, mercury or arsenic in about one in five Ayurvedic products sold online. Buy only licensed products.</li>
+<li><strong>Herb–drug interactions:</strong> ginkgo, ginseng and others can affect blood thinners; St John's wort weakens many medicines.</li>
+<li><strong>Homeopathy:</strong> major reviews, including Australia's NHMRC (2015), found no reliable evidence that it works better than placebo for any condition.</li>
+<li><strong>Delay is the biggest danger:</strong> replacing effective treatment for cancer, infections, diabetes or heart disease can cost lives.</li>
+</ul>
+</div>
+</div>
+<h3 style="margin-top:18px">🧭 A visitor's checklist</h3>
+<ul class="checks">
+<li>Choose <strong>registered practitioners</strong>—in India, AYUSH systems are regulated by national commissions, and modern medicine by the National Medical Commission.</li>
+<li><strong>Tell every doctor</strong> about every remedy, herb or supplement you take.</li>
+<li><strong>Never stop</strong> prescribed medicine on your own, and be wary of anyone who promises a "cure for everything".</li>
+<li>Be extra careful in <strong>pregnancy, with children and the elderly</strong>, and with chronic illness.</li>
+<li>For chest pain, stroke signs, severe injury, high fever in a baby or breathing difficulty—<strong>go to emergency care immediately</strong>.</li>
+</ul>
+</section>
+
+<!-- 11 QUIZ -->
+<section class="panel" id="quiz" aria-labelledby="qz-title">
+<div class="eyebrow">11 · Test yourself</div><h2 id="qz-title">Fact or myth?</h2>
+<p class="muted">Seven quick statements. Score: <span class="score" id="q-score">0 / 0</span></p>
+<div class="quiz" id="quiz-list"></div>
+</section>
+
+<!-- 12 SOURCES -->
+<section class="panel" id="sources" aria-labelledby="src-title">
+<div class="eyebrow">12 · Sources &amp; method</div><h2 id="src-title">How this page was made</h2>
+<ul class="muted">
+<li><strong>Respectful and evidence-led.</strong> Each tradition is described in its own terms; claims about effectiveness are kept separate and based on published reviews.</li>
+<li><strong>Dates are approximate.</strong> Ancient texts were compiled over long periods; where scholars disagree we give ranges.</li>
+<li><strong>Not medical advice.</strong> Nothing here should be used to diagnose or treat illness.</li>
+</ul>
+<p class="source">Further reading: <a href="https://www.who.int/news/item/25-03-2022-who-establishes-the-global-centre-for-traditional-medicine-in-india" target="_blank" rel="noopener">WHO Global Centre for Traditional Medicine</a> · <a href="https://ayush.gov.in/" target="_blank" rel="noopener">Ministry of AYUSH</a> · <a href="https://www.nccih.nih.gov/health/ayurvedic-medicine-in-depth" target="_blank" rel="noopener">NCCIH: Ayurvedic medicine</a> · <a href="https://www.nccih.nih.gov/health/traditional-chinese-medicine-what-you-need-to-know" target="_blank" rel="noopener">NCCIH: Traditional Chinese medicine</a> · <a href="https://www.nhmrc.gov.au/about-us/resources/homeopathy" target="_blank" rel="noopener">NHMRC review of homeopathy (2015)</a> · <a href="https://www.nobelprize.org/prizes/medicine/2015/tu/facts/" target="_blank" rel="noopener">Nobel Prize: Tu Youyou</a> · <a href="https://jamanetwork.com/journals/jama/fullarticle/182425" target="_blank" rel="noopener">Saper et al., JAMA 2008 (metals in Ayurvedic products)</a> · <a href="https://prsindia.org/billtrack/the-indian-medicine-central-council-amendment-bill-2010" target="_blank" rel="noopener">Sowa Rigpa recognition, 2010</a> · <a href="https://imhd.tn.gov.in/fundatmental-concepts/" target="_blank" rel="noopener">Siddha concepts (Govt. of Tamil Nadu)</a> · <a href="https://en.wikipedia.org/wiki/Ayurvedic_and_Unani_Tibbia_College" target="_blank" rel="noopener">Tibbia College</a> · <a href="https://www.mkgandhi.org/articles/Gandhi-and-nature-cure.php" target="_blank" rel="noopener">Gandhi and nature cure</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/20471616/" target="_blank" rel="noopener">History of homeopathy in India</a> · <a href="https://www.jameslindlibrary.org/" target="_blank" rel="noopener">James Lind Library (history of fair tests)</a> · <a href="https://ourworldindata.org/life-expectancy" target="_blank" rel="noopener">Our World in Data: life expectancy</a>.</p>
+</section>
+
+<div id="heal-lightbox" role="dialog" aria-modal="true" aria-label="Enlarged diagram" aria-hidden="true">
+<div class="lb-panel">
+<button class="lb-close" type="button" aria-label="Close enlarged diagram">×</button>
+<div class="lb-title" id="lb-title"></div>
+<div class="lb-body" id="lb-body"></div>
+<div class="lb-cap" id="lb-cap"></div>
+</div>
+</div>
+</main>
+<script>
+(function(){
+'use strict';
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+
+/* ---------- Traditions ---------- */
+const S=[
+{id:"ancient",name:"Egypt, Mesopotamia & Greece",short:"Ancient Egypt & Greece",em:"🏛️",col:"#f0cf86",
+ era:"c. 3000 BCE – 200 CE",region:"Nile valley, Mesopotamia, Greece and Rome",
+ texts:"Edwin Smith Papyrus (c. 1600 BCE, surgery for wounds); Ebers Papyrus (c. 1550 BCE, hundreds of remedies); Babylonian Diagnostic Handbook (c. 11th century BCE); the Hippocratic Corpus; the works of Galen",
+ idea:"Egyptian and Mesopotamian healers combined practical remedies with prayers and spells. Greek physicians of the Hippocratic school taught that disease has natural causes, and explained health as a balance of four humours.",
+ forces:"Four humours — blood, phlegm, yellow bile and black bile — linked to the qualities hot, cold, wet and dry",
+ diagnosis:"Careful observation of the patient and the course of the illness; pulse (greatly developed by Galen) and urine",
+ treatments:"Diet, exercise, herbal drugs, wound care and bandaging, surgery for injuries, bloodletting; temple healing at shrines of Asclepius",
+ figures:"Imhotep (later revered as a god of healing), Esagil-kin-apli, Hippocrates (c. 460–370 BCE), Galen (129–c. 216 CE)",
+ today:"No longer practised as complete systems, but their ideas live on in Unani medicine, and the Hippocratic Oath still inspires medical ethics.",
+ india:"Greek humoral medicine reached India many centuries later through Unani.",
+ evidence:"Historically important: careful observation and the search for natural causes were lasting advances. Humoral theory was abandoned once physiology and germ theory explained disease.",
+ safety:"Bloodletting, a standard treatment for some 2,000 years, often harmed or killed patients."},
+{id:"ayurveda",name:"Ayurveda",short:"Ayurveda",em:"🌿",col:"#a8d89a",
+ era:"Roots in the Vedic period; classical texts compiled over the 1st millennium BCE to c. 7th century CE",region:"Indian subcontinent; now worldwide",
+ texts:"Charaka Samhita (internal medicine), Sushruta Samhita (surgery) and Vagbhata's Ashtanga Hridaya (c. 7th century) — the 'great three' (Brihat Trayi)",
+ idea:"'The knowledge of life'. Health is a balance of three doshas formed from the five great elements, supported by good digestion (agni), daily and seasonal routines and a calm mind. Its aim is to protect the health of the healthy as well as to cure the sick.",
+ forces:"Three doshas — Vata (air + space: movement), Pitta (fire + water: transformation) and Kapha (earth + water: structure)",
+ diagnosis:"Questioning and observation; the later eightfold examination (ashtavidha pariksha) covers pulse (nadi), tongue, urine, stool, voice, skin, eyes and general appearance",
+ treatments:"Diet and lifestyle, herbal and herbo-mineral medicines, panchakarma purification, oil therapies and massage, rasayana (rejuvenation), and surgery in the Sushruta tradition",
+ figures:"Charaka, Sushruta, Vagbhata; Dhanvantari, the divine patron of medicine",
+ today:"Officially recognised in India (AYUSH), Nepal and Sri Lanka, with degree courses (BAMS), hospitals and a large herbal industry; popular worldwide as a wellness system.",
+ india:"Kerala's Ashtavaidya families and institutions such as the Arya Vaidya Sala, Kottakkal (founded 1902) keep classical practice alive.",
+ evidence:"Research is growing and some herbs show promise in trials, but for most classical formulations large, high-quality clinical trials are still few.",
+ safety:"Some herbo-mineral medicines (rasa aushadhi) deliberately contain metals; studies have found lead, mercury or arsenic in a share of products sold online. Buy only licensed products and tell your doctor what you take."},
+{id:"siddha",name:"Siddha",short:"Siddha",em:"🪔",col:"#f4b98a",
+ era:"Traced by tradition to Agastya and the 18 Siddhars; most surviving texts are medieval or later",region:"Tamil Nadu, Puducherry, Sri Lanka and Tamil communities worldwide",
+ texts:"Thousands of Tamil verses on palm-leaf manuscripts attributed to Siddhars such as Agastya, Thirumoolar, Theraiyar and Bogar",
+ idea:"Siddha means 'perfected'. The body is a small copy of the universe, built from five elements, and health is the balance of three life forces. It is closely linked with yoga, alchemy and the quest for a long, healthy life.",
+ forces:"Three life forces (uyir thathukkal) — Vatham, Pitham and Kabam (in Tamil also vali, azhal and iyam)",
+ diagnosis:"Envagai thervu, the eightfold examination: pulse (naadi, the most important), touch, tongue, complexion, speech, eyes, stool and urine — including neerkuri, the oil-drop urine test",
+ treatments:"Herbal medicines and distinctive mineral and metal preparations (parpam, chenduram), diet, varmam (vital-point therapy), thokkanam (massage) and yoga",
+ figures:"Agastya (traditionally the founder), Thirumoolar (author of the Thirumanthiram), Theraiyar, Bogar",
+ today:"Recognised in India under AYUSH, with the National Institute of Siddha in Chennai and government colleges and hospitals in Tamil Nadu; also practised in Sri Lanka.",
+ india:"A medical system written in Tamil; its palm-leaf manuscripts are being catalogued and digitised.",
+ evidence:"Some clinical and laboratory studies exist, but large, high-quality trials of Siddha treatments are scarce.",
+ safety:"As with Ayurveda, metal-based preparations need strict quality control and qualified supervision."},
+{id:"tcm",name:"Traditional Chinese medicine",short:"Chinese medicine",em:"☯️",col:"#f5a3a0",
+ era:"Classical theory from c. 2nd–1st century BCE (Han dynasty); older roots",region:"China; related systems in Japan (Kampo) and Korea; worldwide",
+ texts:"Huangdi Neijing (Yellow Emperor's Inner Classic), Shennong Bencao Jing (classic of medicinal substances), Zhang Zhongjing's Shanghan Lun, Li Shizhen's Bencao Gangmu (1578)",
+ idea:"Health is the smooth flow of qi (vital energy) through channels called meridians and a balance of yin and yang; organs and functions influence each other through the five phases.",
+ forces:"Yin and yang; the five phases — wood, fire, earth, metal and water; qi, blood and body fluids",
+ diagnosis:"Looking (especially at the tongue), listening and smelling, asking, and feeling the pulse at three positions on each wrist",
+ treatments:"Herbal formulas, acupuncture, moxibustion, cupping, tuina massage, diet, tai chi and qigong",
+ figures:"Zhang Zhongjing, Hua Tuo, Sun Simiao, Li Shizhen; in modern times Tu Youyou",
+ today:"Practised in Chinese hospitals alongside modern medicine; acupuncture is used worldwide. The WHO's ICD-11 includes a supplementary chapter on traditional medicine conditions.",
+ india:"Buddhist exchanges carried medical ideas between India and China.",
+ evidence:"Artemisinin, inspired by a 4th-century remedy, became a front-line malaria drug (Nobel Prize 2015). Acupuncture shows modest benefit for some chronic pain; many other claims lack strong evidence.",
+ safety:"Some herbs are dangerous — aristolochic acid causes kidney failure and cancer — and products from endangered animals harm wildlife."},
+{id:"sowa",name:"Sowa Rigpa (Tibetan medicine)",short:"Sowa Rigpa",em:"🏔️",col:"#c3cdf2",
+ era:"Codified in its present form c. 12th century; roots in the 8th century",region:"Tibet, Himalayan India, Bhutan, Nepal, Mongolia",
+ texts:"Gyushi ('Four Tantras'), attributed to Yuthog Yönten Gönpo; the Blue Beryl commentary and its celebrated medical paintings (17th century)",
+ idea:"'The science of healing'. It blends Indian Ayurveda and Buddhist philosophy with Chinese and Persian influences, and sees ignorance, desire and anger as the deepest roots of the three faults that cause illness.",
+ forces:"Three nyépa — rLung (wind), mKhris-pa (bile) and Bad-kan (phlegm)",
+ diagnosis:"Pulse reading, close examination of urine (colour, bubbles, smell) and tongue, and detailed questioning",
+ treatments:"Herbal-mineral pills (including 'precious pills'), diet and behaviour, moxibustion, golden-needle and other external therapies, alongside Buddhist practice",
+ figures:"Yuthog Yönten Gönpo; Desi Sangye Gyatso (author of the Blue Beryl)",
+ today:"Recognised as an Indian system of medicine in 2010; Men-Tsee-Khang in Dharamshala (1961); National Institute of Sowa Rigpa in Leh; also official in Bhutan, Mongolia and China.",
+ india:"Himalayan amchis (traditional doctors) in Ladakh, Sikkim, Himachal, Arunachal and Darjeeling have practised it for centuries.",
+ evidence:"Very few modern clinical trials, mostly small. Research and regulation are expanding since official recognition.",
+ safety:"Some precious pills contain processed mercury; independent safety research is limited."},
+{id:"arab",name:"Arab & Persian medicine",short:"Arab–Persian",em:"📜",col:"#9fd2e8",
+ era:"c. 750–1500 CE, the Islamic golden age",region:"Baghdad, Persia, Damascus, Cairo, Córdoba",
+ texts:"Al-Razi's Comprehensive Book (al-Hawi) and his treatise on smallpox and measles; Ibn Sina's Canon of Medicine (1025); al-Zahrawi's illustrated surgical encyclopaedia",
+ idea:"Scholars of Baghdad's translation movement gathered Greek, Persian and Indian medicine — including Arabic versions of Charaka and Sushruta — organised it, tested it in practice and added much of their own.",
+ forces:"The Greek four humours and temperaments, systematised and refined",
+ diagnosis:"Pulse, urine, case history and careful clinical observation; al-Razi kept case records and compared treated and untreated patients",
+ treatments:"Pharmacology on a new scale, surgery with purpose-made instruments, and hospitals (bimaristans) with wards, pharmacies, libraries and teaching",
+ figures:"Al-Razi (c. 854–925), Ibn Sina (980–1037), al-Zahrawi (c. 936–1013), Ibn al-Nafis (1213–1288), who described blood circulating through the lungs",
+ today:"Its heir in South Asia is Unani. Ibn Sina's Canon remained a standard textbook in European universities into the 17th century.",
+ india:"Indian physicians worked in Baghdad, and the medical traditions of Persia and India enriched each other.",
+ evidence:"Historically important: hospitals, pharmacies, the licensing of doctors and systematic clinical observation were lasting advances.",
+ safety:"Like Greek medicine, it relied on bloodletting and humoral ideas that modern medicine has abandoned."},
+{id:"unani",name:"Unani",short:"Unani",em:"⚗️",col:"#e7c7f0",
+ era:"In India from about the 12th–13th century; roots in Greek and Arab–Persian medicine",region:"India (the largest network of institutions), Pakistan, Bangladesh, Iran, Central Asia",
+ texts:"Ibn Sina's Canon and other Arabic and Persian classics, with many later works written in India in Persian and Urdu",
+ idea:"Unani ('Greek') medicine keeps the Hippocratic idea that health is the balance of four humours and of each person's temperament (mizaj), supported by six essentials of life: air, food and drink, movement and rest, sleep and wakefulness, retention and elimination, and emotions.",
+ forces:"Four humours — dam (blood), balgham (phlegm), safra (yellow bile) and sauda (black bile)",
+ diagnosis:"Pulse (nabz), urine (baul) and stool, interpreted with the patient's temperament",
+ treatments:"Diet, regimental therapies (ilaj bil tadbeer) such as cupping, leeches, massage and baths, herbal compounds, and historically surgery",
+ figures:"Hakim Ajmal Khan (1868–1927); the Hamdard tradition (founded in Delhi, 1906)",
+ today:"Recognised under AYUSH, with BUMS degrees, a Central Council for Research in Unani Medicine, and Unani Day on 11 February, Hakim Ajmal Khan's birthday.",
+ india:"Came with the Delhi Sultanate and flourished under the Mughals; India now has the world's largest network of Unani colleges and hospitals.",
+ evidence:"Clinical research is limited and mostly small-scale.",
+ safety:"Cupping and leech therapy need strict hygiene; some compounds contain metals."},
+{id:"yoga",name:"Yoga & Naturopathy",short:"Yoga & Naturopathy",em:"🧘",col:"#9fe0cf",
+ era:"Yoga: Patanjali's Yoga Sutras from the early centuries CE (dates debated); naturopathy: 19th-century Europe, in India from the 20th century",region:"India; worldwide",
+ texts:"Patanjali's Yoga Sutras; the Hatha Yoga Pradipika (15th century); for naturopathy, Louis Kuhne's New Science of Healing and Gandhi's writings on nature cure",
+ idea:"Yoga unites posture (asana), breathing (pranayama), ethics and meditation to steady body and mind. Naturopathy holds that the body heals itself when given the right conditions — wholesome food, water, fresh air, sunlight, rest and activity.",
+ forces:"Yoga: prana (life breath) and the subtle body; naturopathy: the five elements and the body's own vitality",
+ diagnosis:"Assessment of lifestyle, diet, posture and breathing",
+ treatments:"Asanas, pranayama and meditation; fasting, diet, hydrotherapy, mud packs, sun baths and massage",
+ figures:"Patanjali, Svatmarama; Vincent Priessnitz and Sebastian Kneipp (water cures), Louis Kuhne; Mahatma Gandhi",
+ today:"Both recognised under AYUSH (BNYS degree); the International Day of Yoga has been marked on 21 June since 2015; National Institute of Naturopathy, Pune.",
+ india:"Gandhi led a nature-cure campaign at Uruli Kanchan near Pune in 1946.",
+ evidence:"Good evidence that yoga helps chronic low back pain, and moderate evidence for stress and anxiety. Many naturopathic claims have not been tested.",
+ safety:"Some postures need care with injuries, glaucoma or pregnancy; long fasts are unsafe for people with diabetes or eating disorders."},
+{id:"homeo",name:"Homeopathy",short:"Homeopathy",em:"💧",col:"#b8dcf5",
+ era:"Founded by Samuel Hahnemann in 1796; in India from the 19th century",region:"Germany, India (one of its largest users) and worldwide",
+ texts:"Hahnemann's Organon of the Healing Art (1810); materia medica and repertories",
+ idea:"'Like cures like': a substance that causes symptoms in a healthy person is given in tiny doses to treat similar symptoms. Remedies are repeatedly diluted and shaken (potentisation), often far beyond the point where any molecule of the original substance remains.",
+ forces:"A 'vital force' whose disturbance is thought to produce symptoms",
+ diagnosis:"Long, detailed case-taking of physical, mental and emotional symptoms to match a single remedy",
+ treatments:"Highly diluted remedies, usually as sugar pills or drops",
+ figures:"Samuel Hahnemann (1755–1843); J. M. Honigberger, who practised in Lahore in the 1830s",
+ today:"Recognised in India since 1973 (BHMS degrees; National Commission for Homoeopathy). World Homoeopathy Day is 10 April, Hahnemann's birthday.",
+ india:"Became especially popular in Bengal from the late 19th century; India today has one of the largest numbers of homeopaths in the world.",
+ evidence:"Major reviews, including Australia's NHMRC (2015), found no health condition for which there is reliable evidence that homeopathy works better than placebo. Patients often value the long, attentive consultations.",
+ safety:"The remedies themselves are usually harmless, but relying on them instead of effective treatment for serious illness can be dangerous."},
+{id:"modern",name:"Modern (evidence-based) medicine",short:"Modern medicine",em:"🔬",col:"#a3e2f0",
+ era:"From the 16th–19th centuries; scientific medicine since the late 1800s",region:"Worldwide",
+ texts:"Vesalius's Fabrica (1543), Harvey on the circulation of blood (1628); today, peer-reviewed research and clinical guidelines",
+ idea:"Disease is explained through anatomy, physiology, microbiology, genetics and biochemistry. Treatments are tested in controlled studies and adopted or dropped according to the evidence. It is sometimes called 'allopathy', a word coined by Hahnemann that doctors themselves rarely use.",
+ forces:"Homeostasis — the body's self-regulation — studied in organs, cells and molecules",
+ diagnosis:"History and physical examination, plus laboratory tests, imaging (X-ray, ultrasound, CT, MRI) and genetic tests",
+ treatments:"Medicines, vaccines, surgery and anaesthesia, radiotherapy, rehabilitation, and public health measures such as clean water and sanitation",
+ figures:"Vesalius, Harvey, Lind, Jenner, Semmelweis, Snow, Pasteur, Koch, Lister, Fleming",
+ today:"The mainstream health system in nearly every country; in India, MBBS degrees regulated by the National Medical Commission.",
+ india:"Ronald Ross proved mosquito transmission of malaria in Secunderabad (1897), and Indian manufacturers supply a large share of the world's generic medicines and vaccines.",
+ evidence:"The strongest evidence base of any system, built on randomised trials and systematic reviews — though evidence is still incomplete for many conditions, and research can be biased.",
+ safety:"Side effects, over-prescription, antibiotic resistance and high costs are real problems — which is exactly why testing and regulation matter."}
+];
+const tiles=document.getElementById('sys-tiles'),panel=document.getElementById('sys-panel');
+S.forEach((s,i)=>{const b=document.createElement('button');b.type='button';b.className='tile';b.style.background=s.col;b.dataset.i=i;b.setAttribute('aria-pressed',String(i===1));b.innerHTML='<span class="em" aria-hidden="true">'+s.em+'</span><span>'+esc(s.short)+'</span>';tiles.appendChild(b);});
+function box(k,v,cls){return '<div class="sys-box'+(cls?' '+cls:'')+'"><small>'+k+'</small><p>'+esc(v)+'</p></div>';}
+function showSys(i){const s=S[i];tiles.querySelectorAll('.tile').forEach(t=>t.setAttribute('aria-pressed',String(Number(t.dataset.i)===i)));
+ panel.innerHTML='<div class="sys-head" style="background:'+s.col+'"><span class="em" aria-hidden="true">'+s.em+'</span><div><h3>'+esc(s.name)+'</h3><small>'+esc(s.era)+'</small></div></div>'+
+ '<p class="sys-idea">'+esc(s.idea)+'</p><div class="sys-grid">'+box('Where',s.region)+box('Key texts',s.texts)+box('Balancing forces',s.forces)+box('Diagnosis',s.diagnosis)+box('Treatments',s.treatments)+box('Key figures',s.figures)+box('Today',s.today)+box('India connection',s.india)+box('What the evidence says',s.evidence,'ev')+box('Safety note',s.safety,'sf')+'</div>';}
+tiles.addEventListener('click',e=>{const b=e.target.closest('.tile');if(b)showSys(Number(b.dataset.i));});
+showSys(1);
+
+/* ---------- Compare ---------- */
+const ca=document.getElementById('cmp-a'),cb=document.getElementById('cmp-b'),ct=document.getElementById('cmp-table');
+S.forEach((s,i)=>{ca.add(new Option(s.name,i));cb.add(new Option(s.name,i));});ca.value='1';cb.value='9';
+const rows=[['era','When'],['region','Where'],['idea','Core idea'],['forces','Balancing forces'],['diagnosis','Diagnosis'],['treatments','Treatments'],['today','Today'],['evidence','Evidence']];
+function compare(){const a=S[ca.value],b=S[cb.value];
+ let h='<thead><tr><th></th><td style="background:'+a.col+'">'+a.em+' '+esc(a.name)+'</td><td style="background:'+b.col+'">'+b.em+' '+esc(b.name)+'</td></tr></thead><tbody>';
+ rows.forEach(([k,l])=>{h+='<tr><th scope="row">'+l+'</th><td data-k="'+l+'">'+esc(a[k])+'</td><td data-k="'+l+'">'+esc(b[k])+'</td></tr>';});
+ ct.innerHTML=h+'</tbody>';}
+ca.addEventListener('change',compare);cb.addEventListener('change',compare);compare();
+
+/* ---------- Diagnosis matrix ---------- */
+(function(){const sys=['Ayurveda','Siddha','Unani','Sowa Rigpa','Chinese','Homeopathy','Modern'];
+ const m=[['Pulse',[2,2,2,2,2,0,1]],['Tongue',[1,1,0,1,2,0,1]],['Urine',[1,1,2,2,0,0,2]],['Eyes, skin & voice',[1,1,1,1,1,0,1]],['Detailed questioning',[1,1,1,1,1,2,2]],['Lab tests & imaging',[0,0,0,0,0,0,2]]];
+ const x0=190,cw=100,y0=70,rh=44;let o='<rect width="920" height="400" rx="10" fill="#fff"/><g font-family="sans-serif">';
+ sys.forEach((s,i)=>{o+='<text x="'+(x0+i*cw+cw/2)+'" y="'+(y0-16)+'" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0e3d45">'+s+'</text>';});
+ m.forEach(([n,v],r)=>{const y=y0+r*rh;o+='<rect x="20" y="'+y+'" width="880" height="'+(rh-4)+'" rx="8" fill="'+(r%2?'#f4f8f9':'#eaf3f5')+'"/><text x="34" y="'+(y+25)+'" font-size="13" font-weight="700" fill="#22343a">'+n+'</text>';
+  v.forEach((c,i)=>{const cx=x0+i*cw+cw/2,cy=y+(rh-4)/2;if(c===2)o+='<circle cx="'+cx+'" cy="'+cy+'" r="11" fill="#1f7f99"/>';else if(c===1)o+='<circle cx="'+cx+'" cy="'+cy+'" r="10" fill="#fff" stroke="#1f7f99" stroke-width="3"/><path d="M'+cx+' '+(cy-10)+' A10 10 0 0 1 '+cx+' '+(cy+10)+' Z" fill="#1f7f99"/>';else o+='<text x="'+cx+'" y="'+(cy+5)+'" text-anchor="middle" font-size="14" fill="#a9bcc3">–</text>';});});
+ const ly=y0+m.length*rh+26;o+='<circle cx="220" cy="'+ly+'" r="9" fill="#1f7f99"/><text x="236" y="'+(ly+4)+'" font-size="12" fill="#22343a">central to the method</text><circle cx="420" cy="'+ly+'" r="8" fill="#fff" stroke="#1f7f99" stroke-width="3"/><path d="M420 '+(ly-8)+' A8 8 0 0 1 420 '+(ly+8)+' Z" fill="#1f7f99"/><text x="436" y="'+(ly+4)+'" font-size="12" fill="#22343a">used</text><text x="520" y="'+(ly+4)+'" font-size="14" fill="#a9bcc3">–</text><text x="536" y="'+(ly+4)+'" font-size="12" fill="#22343a">not a classical method</text></g>';
+ document.getElementById('dx-matrix').innerHTML=o;})();
+
+/* ---------- Plants ---------- */
+const P=[
+{n:"Willow bark",sci:"Salix species",em:"🌳",t:["Ancient"],tl:["Egyptian","Greek"],use:"Chewed or brewed for pain and fever since antiquity.",found:"Contains salicin. Chemists made acetylsalicylic acid from a related compound — aspirin, launched in 1899.",ev:"drug",safe:"Aspirin can cause stomach bleeding and should not be given to children with viral illnesses (Reye's syndrome)."},
+{n:"Opium poppy",sci:"Papaver somniferum",em:"🌺",t:["Ancient","Arab"],tl:["Mesopotamian","Greek","Arab–Persian","Unani"],use:"Used for pain, cough, diarrhoea and sleep since ancient times.",found:"Morphine was isolated in the early 1800s and remains essential for severe pain; codeine also comes from opium.",ev:"drug",safe:"Highly addictive; opioid misuse causes many deaths. Only under medical supervision."},
+{n:"Sarpagandha",sci:"Rauvolfia serpentina",em:"🌱",t:["Ayurveda","Arab"],tl:["Ayurveda","Unani"],use:"Used for snakebite, sleeplessness and mental agitation.",found:"Indian doctors reported its blood-pressure-lowering effect in the 1940s; reserpine, isolated in 1952, became an early drug for hypertension.",ev:"drug",safe:"Reserpine can cause depression and has largely been replaced by newer medicines."},
+{n:"Qinghao (sweet wormwood)",sci:"Artemisia annua",em:"🌾",t:["TCM"],tl:["Chinese medicine"],use:"Ge Hong's 4th-century handbook recommended a cold-water extract for fevers.",found:"Tu Youyou's team isolated artemisinin in 1972; artemisinin combination therapies are now the WHO's front-line malaria treatment. Nobel Prize, 2015.",ev:"drug",safe:"The WHO advises against treating malaria with the raw herb or tea — the dose is unreliable and can lead to treatment failure."},
+{n:"Ma huang",sci:"Ephedra sinica",em:"🌿",t:["TCM"],tl:["Chinese medicine"],use:"Used for asthma, colds and cough for some 2,000 years.",found:"Ephedrine was isolated in 1885 by Nagai Nagayoshi and became a medicine for asthma and low blood pressure.",ev:"drug",safe:"Ephedra weight-loss supplements were banned in the USA in 2004 after heart attacks and strokes."},
+{n:"Cinchona bark",sci:"Cinchona species",em:"🪵",t:["Other"],tl:["Andean traditions"],use:"Bark from the Andes used against fevers and shivering.",found:"Quinine, isolated in 1820, was the main malaria treatment for over a century. Cinchona was planted in the Nilgiris and Darjeeling in the 19th century.",ev:"drug",safe:"Quinine can cause dangerous heart-rhythm and blood problems; it is not for self-treatment."},
+{n:"Foxglove",sci:"Digitalis purpurea",em:"🌸",t:["Other"],tl:["European folk medicine"],use:"A folk remedy for 'dropsy' — swelling caused by heart failure.",found:"William Withering's careful 1785 study led to digoxin, still used for some heart conditions.",ev:"drug",safe:"The plant is poisonous; even the medicine needs precise dosing and monitoring."},
+{n:"Ginger",sci:"Zingiber officinale",em:"🫚",t:["Ayurveda","TCM","Arab"],tl:["Ayurveda","Chinese medicine","Unani"],use:"Called 'the universal medicine' in Ayurveda; used for digestion, nausea and colds.",found:"Trials suggest ginger modestly reduces nausea and vomiting in pregnancy.",ev:"some",safe:"Safe as food; large doses may add to bleeding risk with blood thinners."},
+{n:"Ashwagandha",sci:"Withania somnifera",em:"🍂",t:["Ayurveda"],tl:["Ayurveda"],use:"A rasayana (rejuvenating) herb for strength, stress and sleep.",found:"Small, short trials suggest it may ease stress and improve sleep; larger and longer studies are needed.",ev:"some",safe:"Rare cases of liver injury; avoid in pregnancy, and seek advice with thyroid disease or other medicines."},
+{n:"Turmeric",sci:"Curcuma longa",em:"🟡",t:["Ayurveda","Siddha","TCM"],tl:["Ayurveda","Siddha","Chinese medicine"],use:"Used for wounds, skin problems, inflammation and digestion; a symbol of purity in Indian homes.",found:"Curcumin has many effects in the laboratory, but it is poorly absorbed, and human trials are small and mixed.",ev:"limited",safe:"Safe as a spice; rare liver injury reported with concentrated supplements; may interact with blood thinners."},
+{n:"Neem",sci:"Azadirachta indica",em:"🌳",t:["Ayurveda","Siddha","Arab"],tl:["Ayurveda","Siddha","Unani"],use:"For skin disease, dental care (neem twigs), fevers and as an insect repellent.",found:"Lab studies show antibacterial and insecticidal activity; good clinical evidence for medical use is limited.",ev:"limited",safe:"Neem oil is poisonous if swallowed, especially for babies and young children."},
+{n:"Tulsi (holy basil)",sci:"Ocimum tenuiflorum",em:"🌿",t:["Ayurveda","Siddha"],tl:["Ayurveda","Siddha"],use:"For coughs, colds and stress; sacred in Hindu homes.",found:"A few small trials report benefits for stress and blood sugar; the evidence is preliminary.",ev:"limited",safe:"Generally safe as a tea; little safety data in pregnancy."},
+{n:"Ginseng",sci:"Panax ginseng",em:"🥕",t:["TCM"],tl:["Chinese medicine"],use:"Prized for vitality, fatigue and healthy ageing.",found:"Results for fatigue and thinking are mixed; no strong evidence for most claims.",ev:"limited",safe:"May interact with warfarin and diabetes medicines; can affect sleep."},
+{n:"Black seed (kalonji)",sci:"Nigella sativa",em:"⚫",t:["Arab"],tl:["Arab–Persian","Unani"],use:"A traditional saying calls it 'a cure for everything except death'.",found:"Small trials on blood pressure, cholesterol and asthma suggest possible benefit, but the evidence is low quality.",ev:"limited",safe:"Generally safe in food amounts."}
+];
+const TR=[['all','All'],['Ayurveda','Ayurveda'],['Siddha','Siddha'],['Arab','Arab–Persian & Unani'],['TCM','Chinese'],['Ancient','Ancient Egypt & Greece'],['Other','Other traditions']];
+const EV=[['all','All'],['drug','Proven medicine'],['some','Some evidence'],['limited','Limited / unproven']];
+const EVL={drug:['b-drug','Proven medicine (purified drug)'],some:['b-some','Some evidence'],limited:['b-limited','Limited / unproven']};
+let ft='all',fe='all';
+function mkFilters(el,list,get,set){list.forEach(([k,l])=>{const b=document.createElement('button');b.type='button';b.dataset.k=k;b.textContent=l;b.setAttribute('aria-pressed',String(k===get()));el.appendChild(b);});
+ el.addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(!b)return;set(b.dataset.k);el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));drawPlants();});}
+mkFilters(document.getElementById('f-trad'),TR,()=>ft,v=>ft=v);
+mkFilters(document.getElementById('f-ev'),EV,()=>fe,v=>fe=v);
+function drawPlants(){const g=document.getElementById('plants-grid');const list=P.filter(p=>(ft==='all'||p.t.includes(ft))&&(fe==='all'||p.ev===fe));
+ g.innerHTML=list.length?list.map(p=>'<article class="plant"><h3><span aria-hidden="true">'+p.em+'</span>'+esc(p.n)+'</h3><div class="sci">'+esc(p.sci)+'</div><div class="trad">'+p.tl.map(t=>'<span>'+esc(t)+'</span>').join('')+'</div><span class="badge '+EVL[p.ev][0]+'">'+EVL[p.ev][1]+'</span><p><b>Traditional use:</b> '+esc(p.use)+'</p><p><b>What research found:</b> '+esc(p.found)+'</p><p><b>⚠ Safety:</b> '+esc(p.safe)+'</p></article>').join(''):'<p class="muted">No plants match both filters — try another combination.</p>';}
+drawPlants();
+
+/* ---------- Modern milestones ---------- */
+(function(){const ms=[['1543','Vesalius publishes accurate human anatomy'],['1628','Harvey shows the heart pumps blood in a circuit'],['1747','Lind’s controlled test cures scurvy with citrus'],['1796','Jenner’s smallpox vaccine'],['1846','Ether anaesthesia makes painless surgery possible'],['1847','Semmelweis: handwashing saves mothers’ lives'],['1854','John Snow traces cholera to a water pump'],['1860s–80s','Pasteur and Koch prove germ theory; Lister’s antiseptics'],['1895','Röntgen discovers X-rays'],['1921–22','Insulin first used to treat diabetes'],['1928','Fleming discovers penicillin (mass-produced in the 1940s)'],['1948','First modern randomised trial (streptomycin for TB)'],['1980','WHO declares smallpox eradicated'],['2020','mRNA vaccines against COVID-19']];
+ let o='';ms.forEach(([y,t],i)=>{const yy=48+i*36;o+='<circle cx="120" cy="'+(yy-4)+'" r="7" fill="#1f7f99" stroke="#fff" stroke-width="2"/><text x="104" y="'+yy+'" text-anchor="end" font-size="12.5" font-weight="800" fill="#0f5a6e">'+y+'</text><text x="138" y="'+yy+'" font-size="12.5" fill="#22343a">'+esc(t)+'</text>';});
+ document.getElementById('ms-list').innerHTML=o;})();
+
+/* ---------- Quiz ---------- */
+const Q=[
+["The ancestor of aspirin came from willow bark.",true,"Willow bark contains salicin, used against pain since antiquity; aspirin (1899) is a related compound made by chemists."],
+["If a remedy is natural, it must be safe.",false,"Many plants are toxic (foxglove, aristolochia), and herbal products can be contaminated with heavy metals or interact with medicines."],
+["The Sushruta Samhita describes rebuilding a nose with a skin flap.",true,"It describes reconstructing the nose with skin from the cheek — one of the earliest known descriptions of plastic surgery."],
+["A Nobel Prize was awarded for a drug inspired by an old Chinese herbal text.",true,"Tu Youyou shared the 2015 Nobel Prize for artemisinin, inspired by Ge Hong's 4th-century handbook."],
+["Herbal supplements cannot interact with prescription medicines.",false,"They can: St John's wort weakens many drugs, and ginkgo or ginseng can affect blood thinners. Always tell your doctor."],
+["Ibn Sina's Canon of Medicine was taught in European universities for centuries.",true,"Written in 1025, its Latin translation remained a standard textbook into the 17th century."],
+["Most homeopathic remedies contain a strong dose of the original substance.",false,"Typical remedies are diluted so much that often no molecule of the original substance is likely to remain."]];
+let done=0,right=0;const ql=document.getElementById('quiz-list'),sc=document.getElementById('q-score');
+Q.forEach(([s,a,ex],i)=>{const d=document.createElement('div');d.className='q';d.innerHTML='<p>'+(i+1)+'. '+esc(s)+'</p><div class="qb"><button type="button" data-v="1">Fact</button><button type="button" data-v="0">Myth</button></div><div class="ans" aria-live="polite"></div>';
+ d.querySelector('.qb').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||d.classList.contains('done'))return;const ok=(b.dataset.v==='1')===a;d.classList.add('done');done++;if(ok)right++;
+  d.querySelectorAll('.qb button').forEach(x=>{x.disabled=true;x.setAttribute('aria-pressed',String(x===b));});
+  d.querySelector('.ans').innerHTML='<span class="'+(ok?'ok':'no')+'">'+(ok?'✔ Correct':'✘ Not quite')+' — it is a '+(a?'fact':'myth')+'.</span> '+esc(ex);sc.textContent=right+' / '+done;});
+ ql.appendChild(d);});
+
+/* ---------- Lightbox ---------- */
+const lb=document.getElementById('heal-lightbox'),lbTitle=document.getElementById('lb-title'),lbBody=document.getElementById('lb-body'),lbCap=document.getElementById('lb-cap'),lbClose=lb.querySelector('.lb-close');
+let lastFocus=null;
+function openLB(fig){const svg=fig.querySelector('svg');if(!svg)return;lastFocus=fig;const t=fig.querySelector('.dc-title');lbTitle.textContent=t?t.textContent.replace(/^[^A-Za-z0-9]+/,'').trim():'Diagram';lbBody.innerHTML=svg.outerHTML;const c=fig.querySelector('.dc-cap');lbCap.innerHTML=c?c.innerHTML:'';lb.classList.add('open');lb.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';lbClose.focus();}
+function closeLB(){lb.classList.remove('open');lb.setAttribute('aria-hidden','true');lbBody.innerHTML='';document.body.style.overflow='';if(lastFocus)lastFocus.focus();}
+document.querySelectorAll('.diagram-card').forEach(fig=>{fig.addEventListener('click',e=>{if(e.target.closest('a'))return;openLB(fig);});fig.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLB(fig);}});});
+lbClose.addEventListener('click',closeLB);
+lb.addEventListener('click',e=>{if(e.target===lb)closeLB();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&lb.classList.contains('open'))closeLB();});
+})();
+</script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});}</script>
+</body></html>
