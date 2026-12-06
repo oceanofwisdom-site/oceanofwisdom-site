@@ -1,0 +1,854 @@
+{
+  "title": "Transit (gochara) effects by house, timing within the sign, and nakshatra methods",
+  "status": "text-verified",
+  "source": "Phaladeepika (Sastri 1937) chapter XXVI, slokas 9–50 (slokas 1–8 are in timing.json)",
+  "reference_point": "Counted from the natal Moon sign (XXVI.1).",
+  "effects_by_house": {
+    "source": "XXVI.9–24",
+    "planets": {
+      "Sun": {
+        "1": {
+          "polarity": "-",
+          "effect": "fatigue, loss of money, irritability, a tiring journey",
+          "illness": [
+            "illness (not named)"
+          ]
+        },
+        "2": {
+          "polarity": "-",
+          "effect": "loss of money, unhappiness, being deceived",
+          "illness": []
+        },
+        "3": {
+          "polarity": "+",
+          "effect": "a new position, money, happiness, good health, rivals overcome",
+          "illness": []
+        },
+        "4": {
+          "polarity": "-",
+          "effect": "impediments in intimate life",
+          "illness": [
+            "illness (not named)"
+          ]
+        },
+        "5": {
+          "polarity": "-",
+          "effect": "mental agitation, embarrassment",
+          "illness": [
+            "illness (not named)"
+          ]
+        },
+        "6": {
+          "polarity": "+",
+          "effect": "illness and rivals removed, sorrows and worries dispelled",
+          "illness": []
+        },
+        "7": {
+          "polarity": "-",
+          "effect": "tiring travel, humiliation",
+          "illness": [
+            "stomach trouble",
+            "anal pain"
+          ]
+        },
+        "8": {
+          "polarity": "-",
+          "effect": "fear, quarrels, displeasure of authority",
+          "illness": [
+            "illness (not named)"
+          ]
+        },
+        "9": {
+          "polarity": "-",
+          "effect": "danger, humiliation, separation from relatives, low spirits",
+          "illness": []
+        },
+        "10": {
+          "polarity": "+",
+          "effect": "a great undertaking completed",
+          "illness": []
+        },
+        "11": {
+          "polarity": "+",
+          "effect": "a new position, honour, wealth, good health",
+          "illness": []
+        },
+        "12": {
+          "polarity": "-",
+          "effect": "sorrow, loss of money, quarrels with friends",
+          "illness": [
+            "fevers"
+          ]
+        }
+      },
+      "Moon": {
+        "1": {
+          "polarity": "+",
+          "effect": "rising fortune",
+          "illness": []
+        },
+        "2": {
+          "polarity": "-",
+          "effect": "loss of money",
+          "illness": []
+        },
+        "3": {
+          "polarity": "+",
+          "effect": "success",
+          "illness": []
+        },
+        "4": {
+          "polarity": "-",
+          "effect": "fear",
+          "illness": []
+        },
+        "5": {
+          "polarity": "-",
+          "effect": "sorrow",
+          "illness": []
+        },
+        "6": {
+          "polarity": "+",
+          "effect": "freedom from illness",
+          "illness": []
+        },
+        "7": {
+          "polarity": "+",
+          "effect": "happiness",
+          "illness": []
+        },
+        "8": {
+          "polarity": "-",
+          "effect": "untoward events",
+          "illness": []
+        },
+        "9": {
+          "polarity": "-",
+          "effect": "illness",
+          "illness": [
+            "illness (not named)"
+          ]
+        },
+        "10": {
+          "polarity": "+",
+          "effect": "wishes fulfilled",
+          "illness": []
+        },
+        "11": {
+          "polarity": "+",
+          "effect": "joy",
+          "illness": []
+        },
+        "12": {
+          "polarity": "-",
+          "effect": "expense",
+          "illness": []
+        }
+      },
+      "Mars": {
+        "1": {
+          "polarity": "-",
+          "effect": "low spirits, separation from relatives",
+          "illness": [
+            "blood and bile disorders",
+            "heat troubles"
+          ]
+        },
+        "2": {
+          "polarity": "-",
+          "effect": "fear, harsh words, loss of money",
+          "illness": []
+        },
+        "3": {
+          "polarity": "+",
+          "effect": "success and happiness, gold ornaments",
+          "illness": []
+        },
+        "4": {
+          "polarity": "-",
+          "effect": "loss of position, sorrow through relatives",
+          "illness": [
+            "dysentery"
+          ]
+        },
+        "5": {
+          "polarity": "-",
+          "effect": "worry through a child, quarrels with relatives",
+          "illness": [
+            "fevers",
+            "mental anguish"
+          ]
+        },
+        "6": {
+          "polarity": "+",
+          "effect": "strife ends, rivals withdraw, illness eases, victory, gains, success",
+          "illness": []
+        },
+        "7": {
+          "polarity": "-",
+          "effect": "friction with the spouse",
+          "illness": [
+            "eye trouble",
+            "stomach pain"
+          ]
+        },
+        "8": {
+          "polarity": "-",
+          "effect": "loss of money and honour",
+          "illness": [
+            "fevers",
+            "bleeding"
+          ]
+        },
+        "9": {
+          "polarity": "-",
+          "effect": "humiliation through losses; weakness",
+          "illness": [
+            "general weakness"
+          ]
+        },
+        "10": {
+          "polarity": "-",
+          "effect": "failure or wrong steps; exhaustion",
+          "illness": []
+        },
+        "11": {
+          "polarity": "+",
+          "effect": "gains, good health, more land",
+          "illness": []
+        },
+        "12": {
+          "polarity": "-",
+          "effect": "loss of money",
+          "illness": [
+            "heat troubles"
+          ]
+        }
+      },
+      "Mercury": {
+        "1": {
+          "polarity": "-",
+          "effect": "loss of money",
+          "illness": []
+        },
+        "2": {
+          "polarity": "+",
+          "effect": "gains",
+          "illness": []
+        },
+        "3": {
+          "polarity": "-",
+          "effect": "fear of rivals",
+          "illness": []
+        },
+        "4": {
+          "polarity": "+",
+          "effect": "money comes in",
+          "illness": []
+        },
+        "5": {
+          "polarity": "-",
+          "effect": "quarrels with spouse and children",
+          "illness": []
+        },
+        "6": {
+          "polarity": "+",
+          "effect": "success",
+          "illness": []
+        },
+        "7": {
+          "polarity": "-",
+          "effect": "misunderstandings",
+          "illness": []
+        },
+        "8": {
+          "polarity": "+",
+          "effect": "children and wealth",
+          "illness": []
+        },
+        "9": {
+          "polarity": "-",
+          "effect": "impediments",
+          "illness": []
+        },
+        "10": {
+          "polarity": "+",
+          "effect": "happiness all round",
+          "illness": []
+        },
+        "11": {
+          "polarity": "+",
+          "effect": "prosperity",
+          "illness": []
+        },
+        "12": {
+          "polarity": "-",
+          "effect": "fear of humiliation",
+          "illness": []
+        }
+      },
+      "Jupiter": {
+        "1": {
+          "polarity": "-",
+          "effect": "leaving one's place, heavy spending, ill-will",
+          "illness": []
+        },
+        "2": {
+          "polarity": "+",
+          "effect": "money, domestic happiness, words carry weight",
+          "illness": []
+        },
+        "3": {
+          "polarity": "-",
+          "effect": "loss of position, separation from friends, business obstacles",
+          "illness": [
+            "illness (not named)"
+          ]
+        },
+        "4": {
+          "polarity": "-",
+          "effect": "sorrow through relatives, humiliation, danger",
+          "illness": []
+        },
+        "5": {
+          "polarity": "+",
+          "effect": "children, good company, favour of authority",
+          "illness": []
+        },
+        "6": {
+          "polarity": "-",
+          "effect": "trouble from rivals and cousins",
+          "illness": [
+            "illness (not named)"
+          ]
+        },
+        "7": {
+          "polarity": "+",
+          "effect": "auspicious travel, happiness with the spouse, children",
+          "illness": []
+        },
+        "8": {
+          "polarity": "-",
+          "effect": "tiring journeys, bad luck, loss of money, misery",
+          "illness": []
+        },
+        "9": {
+          "polarity": "+",
+          "effect": "every prosperity",
+          "illness": []
+        },
+        "10": {
+          "polarity": "-",
+          "effect": "risk to property, position and children",
+          "illness": []
+        },
+        "11": {
+          "polarity": "+",
+          "effect": "children, a new position, honour",
+          "illness": []
+        },
+        "12": {
+          "polarity": "-",
+          "effect": "grief and fear through property",
+          "illness": []
+        }
+      },
+      "Venus": {
+        "1": {
+          "polarity": "+",
+          "effect": "every kind of enjoyment",
+          "illness": []
+        },
+        "2": {
+          "polarity": "+",
+          "effect": "gains",
+          "illness": []
+        },
+        "3": {
+          "polarity": "+",
+          "effect": "prosperity",
+          "illness": []
+        },
+        "4": {
+          "polarity": "+",
+          "effect": "more happiness and friends",
+          "illness": []
+        },
+        "5": {
+          "polarity": "+",
+          "effect": "children",
+          "illness": []
+        },
+        "6": {
+          "polarity": "-",
+          "effect": "mishap",
+          "illness": []
+        },
+        "7": {
+          "polarity": "-",
+          "effect": "trouble for the spouse",
+          "illness": []
+        },
+        "8": {
+          "polarity": "+",
+          "effect": "wealth",
+          "illness": []
+        },
+        "9": {
+          "polarity": "+",
+          "effect": "happiness",
+          "illness": []
+        },
+        "10": {
+          "polarity": "-",
+          "effect": "quarrels",
+          "illness": []
+        },
+        "11": {
+          "polarity": "+",
+          "effect": "safety",
+          "illness": []
+        },
+        "12": {
+          "polarity": "+",
+          "effect": "money",
+          "illness": []
+        }
+      },
+      "Saturn": {
+        "1": {
+          "polarity": "-",
+          "effect": "illness and difficulty",
+          "illness": [
+            "illness (not named)"
+          ],
+          "not_predicted": "The sloka also names a death or the loss of a family member; never predicted."
+        },
+        "2": {
+          "polarity": "-",
+          "effect": "trouble to wealth and children",
+          "illness": []
+        },
+        "3": {
+          "polarity": "+",
+          "effect": "a position or job, helpers and money",
+          "illness": []
+        },
+        "4": {
+          "polarity": "-",
+          "effect": "loss through relatives and money",
+          "illness": [],
+          "not_predicted": "The sloka also names a death or the loss of a family member; never predicted."
+        },
+        "5": {
+          "polarity": "-",
+          "effect": "declining money, confusion",
+          "illness": [],
+          "not_predicted": "The sloka also names a death or the loss of a family member; never predicted."
+        },
+        "6": {
+          "polarity": "+",
+          "effect": "happiness all round",
+          "illness": []
+        },
+        "7": {
+          "polarity": "-",
+          "effect": "the spouse suffers, travel, fear",
+          "illness": []
+        },
+        "8": {
+          "polarity": "-",
+          "effect": "losses in children, livestock, friends and money",
+          "illness": [
+            "illness (not named)"
+          ]
+        },
+        "9": {
+          "polarity": "-",
+          "effect": "financial loss, obstacles to good works, constant sorrow",
+          "illness": [],
+          "not_predicted": "The sloka also names a death or the loss of a family member; never predicted."
+        },
+        "10": {
+          "polarity": "-",
+          "effect": "loss of honour",
+          "illness": [
+            "illness (not named)"
+          ]
+        },
+        "11": {
+          "polarity": "+",
+          "effect": "every happiness and wealth, unique honour",
+          "illness": []
+        },
+        "12": {
+          "polarity": "-",
+          "effect": "fruitless work, money taken by rivals, illness in the family",
+          "illness": []
+        }
+      },
+      "Rahu": {
+        "1": {
+          "polarity": "-",
+          "effect": "illness",
+          "illness": [
+            "illness (not named)"
+          ],
+          "not_predicted": "The sloka also names a death or the loss of a family member; never predicted."
+        },
+        "2": {
+          "polarity": "-",
+          "effect": "loss of money",
+          "illness": []
+        },
+        "3": {
+          "polarity": "+",
+          "effect": "happiness",
+          "illness": []
+        },
+        "4": {
+          "polarity": "-",
+          "effect": "sorrow",
+          "illness": []
+        },
+        "5": {
+          "polarity": "-",
+          "effect": "financial loss",
+          "illness": []
+        },
+        "6": {
+          "polarity": "+",
+          "effect": "happiness",
+          "illness": []
+        },
+        "7": {
+          "polarity": "-",
+          "effect": "loss",
+          "illness": []
+        },
+        "8": {
+          "polarity": "-",
+          "effect": "danger",
+          "illness": [],
+          "not_predicted": "The sloka also names a death or the loss of a family member; never predicted."
+        },
+        "9": {
+          "polarity": "-",
+          "effect": "loss",
+          "illness": []
+        },
+        "10": {
+          "polarity": "+",
+          "effect": "gain",
+          "illness": []
+        },
+        "11": {
+          "polarity": "+",
+          "effect": "happiness",
+          "illness": []
+        },
+        "12": {
+          "polarity": "-",
+          "effect": "expense",
+          "illness": []
+        }
+      }
+    },
+    "ketu": "Rahu and Ketu are treated alike (XXVI.2)."
+  },
+  "when_in_the_sign": {
+    "source": "XXVI.25",
+    "rule": "Mars and the Sun give their transit effects in the first decanate (0–10°) of a sign; Jupiter and Venus in the middle decanate; the Moon and Saturn in the last; Mercury and Rahu throughout."
+  },
+  "modifiers": [
+    {
+      "source": "XXVI.30",
+      "rule": "An unfavourable transit aspected by a benefic, or a favourable one aspected by a malefic, comes to nothing; likewise when aspected by its enemies."
+    },
+    {
+      "source": "XXVI.31",
+      "rule": "A planet transiting an unfavourable house does no harm if exalted or in its own sign; in a favourable house and well dignified, full good."
+    },
+    {
+      "source": "XXVI.32",
+      "rule": "A planet transiting a favourable house gives nothing if debilitated, in an enemy sign or combust; in an unfavourable house so placed, aggravated harm."
+    },
+    {
+      "source": "XXVI.41",
+      "rule": "Transits through signs with many Ashtakavarga points are always good, even the 6th, 8th or 12th."
+    }
+  ],
+  "serious_transits": {
+    "source": "XXVI.33–34",
+    "rule": "Saturn, the Sun, Mars or Jupiter transiting the 12th, 8th or 1st from the Moon: fall from position, loss of money. The Moon in the 8th, Mars in the 7th, Rahu in the 9th, Venus in the 6th, Jupiter in the 3rd, the Sun in the 5th, Saturn in the 1st and Mercury in the 4th: loss of honour and money.",
+    "level": "candid",
+    "not_predicted": "Both slokas add danger to life; never stated."
+  },
+  "nakshatra_limbs": {
+    "source": "XXVI.35–40",
+    "rule": "The 27 nakshatras counted from the birth star are laid on the limbs of a figure; the transiting planet's star decides the result.",
+    "Sun": [
+      {
+        "stars": "1",
+        "limb": "face",
+        "effect": "loss",
+        "polarity": "-"
+      },
+      {
+        "stars": "2–5",
+        "limb": "head",
+        "effect": "money comes in",
+        "polarity": "+"
+      },
+      {
+        "stars": "6–9",
+        "limb": "chest",
+        "effect": "success",
+        "polarity": "+"
+      },
+      {
+        "stars": "10–13",
+        "limb": "right hand",
+        "effect": "gain",
+        "polarity": "+"
+      },
+      {
+        "stars": "14–19",
+        "limb": "feet",
+        "effect": "loss of money",
+        "polarity": "-"
+      },
+      {
+        "stars": "20–23",
+        "limb": "left hand",
+        "effect": "illness",
+        "polarity": "-"
+      },
+      {
+        "stars": "24–25",
+        "limb": "eyes",
+        "effect": "gain",
+        "polarity": "+"
+      },
+      {
+        "stars": "26–27",
+        "limb": "private parts",
+        "effect": "danger (not predicted)",
+        "polarity": "-"
+      }
+    ],
+    "Moon": [
+      {
+        "stars": "1–2",
+        "limb": "face",
+        "effect": "great fear",
+        "polarity": "-"
+      },
+      {
+        "stars": "3–6",
+        "limb": "head",
+        "effect": "safety",
+        "polarity": "+"
+      },
+      {
+        "stars": "7–8",
+        "limb": "back",
+        "effect": "rivals subdued",
+        "polarity": "+"
+      },
+      {
+        "stars": "9–10",
+        "limb": "eyes",
+        "effect": "gain",
+        "polarity": "+"
+      },
+      {
+        "stars": "11–15",
+        "limb": "chest",
+        "effect": "peace of mind",
+        "polarity": "+"
+      },
+      {
+        "stars": "16–18",
+        "limb": "left hand",
+        "effect": "quarrels",
+        "polarity": "-"
+      },
+      {
+        "stars": "19–24",
+        "limb": "feet",
+        "effect": "travel abroad",
+        "polarity": "0"
+      },
+      {
+        "stars": "25–27",
+        "limb": "right hand",
+        "effect": "gain",
+        "polarity": "+"
+      }
+    ],
+    "Mars": [
+      {
+        "stars": "1–2",
+        "limb": "face",
+        "effect": "danger (not predicted)",
+        "polarity": "-"
+      },
+      {
+        "stars": "3–8",
+        "limb": "feet",
+        "effect": "quarrels",
+        "polarity": "-"
+      },
+      {
+        "stars": "9–11",
+        "limb": "chest",
+        "effect": "success",
+        "polarity": "+"
+      },
+      {
+        "stars": "12–15",
+        "limb": "left hand",
+        "effect": "want",
+        "polarity": "-"
+      },
+      {
+        "stars": "16–17",
+        "limb": "head",
+        "effect": "gain",
+        "polarity": "+"
+      },
+      {
+        "stars": "18–21",
+        "limb": "face",
+        "effect": "great fear",
+        "polarity": "-"
+      },
+      {
+        "stars": "22–25",
+        "limb": "right hand",
+        "effect": "happiness",
+        "polarity": "+"
+      },
+      {
+        "stars": "26–27",
+        "limb": "feet",
+        "effect": "travel abroad",
+        "polarity": "0"
+      }
+    ],
+    "Mercury, Jupiter, Venus": [
+      {
+        "stars": "1–3",
+        "limb": "head",
+        "effect": "sorrow",
+        "polarity": "-"
+      },
+      {
+        "stars": "4–6",
+        "limb": "face",
+        "effect": "gain",
+        "polarity": "+"
+      },
+      {
+        "stars": "7–12",
+        "limb": "hands",
+        "effect": "something untoward",
+        "polarity": "-"
+      },
+      {
+        "stars": "13–17",
+        "limb": "belly",
+        "effect": "much money",
+        "polarity": "+"
+      },
+      {
+        "stars": "18–19",
+        "limb": "private parts",
+        "effect": "loss",
+        "polarity": "-"
+      },
+      {
+        "stars": "20–27",
+        "limb": "feet",
+        "effect": "honour and fame",
+        "polarity": "+"
+      }
+    ],
+    "Saturn, Rahu, Ketu": [
+      {
+        "stars": "1",
+        "limb": "face",
+        "effect": "grief",
+        "polarity": "-"
+      },
+      {
+        "stars": "2–5",
+        "limb": "right hand",
+        "effect": "happiness",
+        "polarity": "+"
+      },
+      {
+        "stars": "6–8",
+        "limb": "right leg",
+        "effect": "travel",
+        "polarity": "0"
+      },
+      {
+        "stars": "9–11",
+        "limb": "left leg",
+        "effect": "loss",
+        "polarity": "-"
+      },
+      {
+        "stars": "12–15",
+        "limb": "left hand",
+        "effect": "gain",
+        "polarity": "+"
+      },
+      {
+        "stars": "16–20",
+        "limb": "belly",
+        "effect": "pleasure",
+        "polarity": "+"
+      },
+      {
+        "stars": "21–23",
+        "limb": "head",
+        "effect": "happiness",
+        "polarity": "+"
+      },
+      {
+        "stars": "24–25",
+        "limb": "eyes",
+        "effect": "happiness",
+        "polarity": "+"
+      },
+      {
+        "stars": "26–27",
+        "limb": "back",
+        "effect": "danger (not predicted)",
+        "polarity": "-"
+      }
+    ],
+    "note": "The Moon's table in the scan omits the 15th–16th boundary; it is read as 11–15 chest, 16–18 left hand by the stated counts (5 and 3)."
+  },
+  "latta": {
+    "source": "XXVI.42–47",
+    "rule": "Forward lattas: the 12th star from the Sun's, 3rd from Mars's, 6th from Jupiter's, 8th from Saturn's; rear lattas (counted backward): 5th from Venus's, 7th from Mercury's, 9th from Rahu's, 22nd from the Moon's. When the birth star is a latta: illness and anguish — the Sun's: business ruined; Rahu's and Ketu's: misery; Venus's: quarrels; Mercury's: loss of position; the Moon's: a great loss. Several together: the evil doubles or trebles.",
+    "not_predicted": "Jupiter's latta: the text adds death and ruin of relatives."
+  },
+  "sarvatobhadra": {
+    "source": "XXVI.48 and the translator's appended extracts (Horaratna, Rajavijaya)",
+    "rule": "A 9×9 chakra of 28 nakshatras (from Krittika), vowels, consonants, 12 signs, tithi groups and weekdays; a transiting planet throws vedha left, forward and right (direct: left; retrograde: right; mean: front; Sun and Moon always left; Rahu and Ketu always right). Benefic vedha helps, malefic vedha harms the stars, letters of one's name, signs and tithis it strikes.",
+    "special_stars": "From the birth star: 10th karma, 19th adhana, 23rd vainasika, 18th samudayika, 16th sanghatika, 26th jati, 27th desa, 28th abhisheka. Malefic vedha: karma — sorrow; adhana — absence from home; vainasika — quarrels with relatives; samudayika — something untoward; sanghatika — loss; desa — leaving one's country; benefic vedha — good.",
+    "solar_upagrahas": "From the Sun's star: 5th vidyunmukha, 8th shula, 14th sannipata, 18th ketu, 21st ulka, 22nd kampa, 23rd vajraka, 24th nirghata — obstacles to undertakings when transited.",
+    "status": "translator's supplement, recorded; the name-letter parts need the visitor's name in Sanskrit syllables and are not used by the engine."
+  },
+  "remedies": {
+    "source": "XXVI.49–50",
+    "show_only_if": "show_remedies tick",
+    "rule": "For planets badly placed in dasha, bhukti, Ashtakavarga or transit: prayers and mantras of those planets, propitiatory rites, good deeds, vows, gifts and worship. Planets favour those who are harmless, self-controlled, honestly earning and disciplined."
+  },
+  "reference_only": "XXVI.26–29 (vedha of the birth star by the Sun's star, the dangerous stars 1, 3, 5, 7, 10, 19, 23 under malefic transit, transits and eclipses on the birth stars) and the death readings of the sarvatobhadra extract are kept in the reference-only library."
+}

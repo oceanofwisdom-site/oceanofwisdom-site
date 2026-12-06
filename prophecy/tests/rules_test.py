@@ -253,5 +253,16 @@ for k, sq in kc["sequences"]["table"].items():
     tot = sum(_ky[_lordsign[s]] for s in sq)
     check(f"Kalachakra paramayus: {k}", len(sq) == 9 and tot == _exp[star][int(q) - 1], f"sum {tot}")
 
+# 26. Gochara effects (Phaladeepika XXVI.9–24): 12 houses per planet; Candid themes; favourable houses agree with timing.json.
+ge = json.loads((ROOT / "parashara/gochara_effects.json").read_text(encoding="utf-8"))["effects_by_house"]["planets"]
+for p, hs in ge.items():
+    check(f"gochara effects 12 houses: {p}", set(hs) == {str(i) for i in range(1, 13)})
+    for k, c in hs.items():
+        check(f"gochara effect candid themes: {p} {k}", all(i in themes for i in c["illness"]))
+        check(f"gochara effect no death wording: {p} {k}", not _re.search(r"\b(death|die|dies|died|funeral)\b", c["effect"].lower()))
+for p in ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Saturn"]:
+    fav = {int(k) for k, c in ge[p].items() if c["polarity"] == "+"}
+    check(f"gochara effects agree with favourable houses: {p}", fav == set(g["favourable_houses"][p]), f"{sorted(fav)} vs {g['favourable_houses'][p]}")
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)

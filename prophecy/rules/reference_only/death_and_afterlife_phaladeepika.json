@@ -46,5 +46,16 @@
       "XVII.15–28 Saturn, Jupiter, Sun and Moon over the positions of the 6th, 8th, 12th lords, the 8th-drekkana lord and Mandi; Saturn's own birth position; the Sun in the 6th, 7th or 12th from natal Venus; day and night births differ for Gulika and Mandi."
     ],
     "reportable_part": "XVII.1 (a house 'suffering' under Saturn's transit) is not used in reports either, because for people-houses it is a death formula."
+  },
+  "transit_death_stars": {
+    "source": "XXVI.26–29, 33–34 and the translator's sarvatobhadra extract",
+    "rules": [
+      "XXVI.26 On a 28-star vedha diagram, the Sun's star striking the birth star: danger to life; the 19th (adhana): fear; the 10th: loss of money; with a malefic: death.",
+      "XXVI.27 These stars struck by other malefics: death may happen; by benefics, no danger.",
+      "XXVI.28 Malefics transiting the 19th, 10th, 3rd, 1st, 23rd, 5th or 7th star: danger to life; benefics: only business failure.",
+      "XXVI.29 The birth stars (1st, 10th, 19th) on a day of a solar ingress, other planetary ingress, eclipse, planetary war or meteor fall: death or similar.",
+      "XXVI.33–34 the dangerous transits from the Moon (also in gochara_effects.json without the death reading).",
+      "Sarvatobhadra: malefic vedha on both sides of all five elements of one's name: death; with a solar upagraha: death in sickness or battle; janma star struck by malefics: death; jati star: family destruction; abhisheka: imprisonment."
+    ]
   }
 }
