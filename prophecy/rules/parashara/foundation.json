@@ -1,0 +1,154 @@
+{
+  "title": "Parashara foundation: signs, planets, dignities, relationships and houses",
+  "texts": ["Brihat Parashara Hora Shastra (BPHS)", "Brihat Jataka (Varahamihira)"],
+  "zodiac": {
+    "rule": "Sidereal zodiac. Planet longitudes are tropical longitude minus the ayanamsa.",
+    "ayanamsa": {
+      "status": "school-choice",
+      "options": ["Lahiri (Chitrapaksha)", "Raman", "Krishnamurti (KP)", "Yukteshwar"],
+      "chosen": "Lahiri (Chitrapaksha)",
+      "why": "Adopted by the Government of India's Calendar Reform Committee (1955) and used by most Parashari practitioners. KP files use the KP ayanamsa instead.",
+      "source": "Calendar Reform Committee report, 1955"
+    },
+    "houses": {
+      "status": "school-choice",
+      "options": ["whole sign (rashi = bhava)", "equal from lagna degree", "Sripati"],
+      "chosen": "whole sign",
+      "why": "The sign containing the lagna is the first house. This is the classical Parashari reading of the rashi chart."
+    }
+  },
+  "signs": [
+    {"n":1,"sa":"Mesha","en":"Aries","lord":"Mars","element":"fire","modality":"movable (chara)","gender":"male (odd)"},
+    {"n":2,"sa":"Vrishabha","en":"Taurus","lord":"Venus","element":"earth","modality":"fixed (sthira)","gender":"female (even)"},
+    {"n":3,"sa":"Mithuna","en":"Gemini","lord":"Mercury","element":"air","modality":"dual (dvisvabhava)","gender":"male (odd)"},
+    {"n":4,"sa":"Karka","en":"Cancer","lord":"Moon","element":"water","modality":"movable (chara)","gender":"female (even)"},
+    {"n":5,"sa":"Simha","en":"Leo","lord":"Sun","element":"fire","modality":"fixed (sthira)","gender":"male (odd)"},
+    {"n":6,"sa":"Kanya","en":"Virgo","lord":"Mercury","element":"earth","modality":"dual (dvisvabhava)","gender":"female (even)"},
+    {"n":7,"sa":"Tula","en":"Libra","lord":"Venus","element":"air","modality":"movable (chara)","gender":"male (odd)"},
+    {"n":8,"sa":"Vrischika","en":"Scorpio","lord":"Mars","element":"water","modality":"fixed (sthira)","gender":"female (even)"},
+    {"n":9,"sa":"Dhanu","en":"Sagittarius","lord":"Jupiter","element":"fire","modality":"dual (dvisvabhava)","gender":"male (odd)"},
+    {"n":10,"sa":"Makara","en":"Capricorn","lord":"Saturn","element":"earth","modality":"movable (chara)","gender":"female (even)"},
+    {"n":11,"sa":"Kumbha","en":"Aquarius","lord":"Saturn","element":"air","modality":"fixed (sthira)","gender":"male (odd)"},
+    {"n":12,"sa":"Meena","en":"Pisces","lord":"Jupiter","element":"water","modality":"dual (dvisvabhava)","gender":"female (even)"}
+  ],
+  "signs_status": "standard",
+  "dignities": {
+    "status": "standard",
+    "source": "BPHS, chapter on the nature of planets (exaltation, debilitation and moolatrikona)",
+    "exaltation": {"Sun":["Aries",10],"Moon":["Taurus",3],"Mars":["Capricorn",28],"Mercury":["Virgo",15],"Jupiter":["Cancer",5],"Venus":["Pisces",27],"Saturn":["Libra",20]},
+    "debilitation_rule": "The sign and degree exactly opposite the exaltation point (7th sign, same degree).",
+    "moolatrikona": {"Sun":["Leo",0,20],"Moon":["Taurus",4,30],"Mars":["Aries",0,12],"Mercury":["Virgo",16,20],"Jupiter":["Sagittarius",0,10],"Venus":["Libra",0,15],"Saturn":["Aquarius",0,20]},
+    "own_signs": {"Sun":["Leo"],"Moon":["Cancer"],"Mars":["Aries","Scorpio"],"Mercury":["Gemini","Virgo"],"Jupiter":["Sagittarius","Pisces"],"Venus":["Taurus","Libra"],"Saturn":["Capricorn","Aquarius"]},
+    "rahu_ketu": {
+      "status": "school-choice",
+      "options": ["Rahu exalted in Taurus, Ketu in Scorpio", "Rahu exalted in Gemini, Ketu in Sagittarius"],
+      "chosen": "Rahu exalted in Taurus, Ketu in Scorpio",
+      "why": "The more widely followed view. The report won't lean heavily on node dignity either way."
+    },
+    "strength_order": "exalted > moolatrikona > own sign > great friend's sign > friend's sign > neutral sign > enemy's sign > great enemy's sign > debilitated"
+  },
+  "natural_relationships": {
+    "status": "standard",
+    "source": "BPHS, chapter on planetary relationships (naisargika maitri)",
+    "Sun":     {"friends":["Moon","Mars","Jupiter"],"neutral":["Mercury"],"enemies":["Venus","Saturn"]},
+    "Moon":    {"friends":["Sun","Mercury"],"neutral":["Mars","Jupiter","Venus","Saturn"],"enemies":[]},
+    "Mars":    {"friends":["Sun","Moon","Jupiter"],"neutral":["Venus","Saturn"],"enemies":["Mercury"]},
+    "Mercury": {"friends":["Sun","Venus"],"neutral":["Mars","Jupiter","Saturn"],"enemies":["Moon"]},
+    "Jupiter": {"friends":["Sun","Moon","Mars"],"neutral":["Saturn"],"enemies":["Mercury","Venus"]},
+    "Venus":   {"friends":["Mercury","Saturn"],"neutral":["Mars","Jupiter"],"enemies":["Sun","Moon"]},
+    "Saturn":  {"friends":["Mercury","Venus"],"neutral":["Jupiter"],"enemies":["Sun","Moon","Mars"]}
+  },
+  "temporary_relationships": {
+    "status": "standard",
+    "source": "BPHS, chapter on planetary relationships (tatkalika maitri)",
+    "rule": "A planet in the 2nd, 3rd, 4th, 10th, 11th or 12th sign from another is its temporary friend; in any other position, its temporary enemy.",
+    "compound": "Natural friend + temporary friend = great friend; friend + enemy = neutral; neutral + friend = friend; neutral + enemy = enemy; enemy + enemy = great enemy."
+  },
+  "natural_benefics_malefics": {
+    "status": "standard",
+    "benefics": ["Jupiter","Venus","Mercury (when not joined with malefics)","Moon (waxing; strong when bright)"],
+    "malefics": ["Saturn","Mars","Sun","Rahu","Ketu","Mercury (when joined with malefics)","Moon (waning; weak when dark)"]
+  },
+  "aspects": {
+    "status": "standard",
+    "source": "BPHS, chapter on aspects (graha drishti)",
+    "all_planets": "Every planet fully aspects the 7th sign from itself.",
+    "special": {"Mars":[4,8],"Jupiter":[5,9],"Saturn":[3,10]},
+    "rahu_ketu": {"status":"school-choice","chosen":"5th, 7th and 9th, like Jupiter","why":"A common Parashari practice; some schools give the nodes no special aspects."}
+  },
+  "houses": {
+    "status": "standard",
+    "source": "BPHS, chapters on the effects of the houses (bhava)",
+    "note": "Areas marked safety-excluded exist in the texts but the engine never predicts them.",
+    "1":  {"name":"Tanu","areas":["self","body and vitality","personality","appearance","overall direction of life"]},
+    "2":  {"name":"Dhana","areas":["wealth and savings","family","speech","food","early education"]},
+    "3":  {"name":"Sahaja","areas":["courage and initiative","younger siblings","communication","short journeys","skills with the hands"]},
+    "4":  {"name":"Sukha","areas":["mother","home","property and land","vehicles","inner peace","schooling"]},
+    "5":  {"name":"Putra","areas":["children","intelligence and creativity","learning","past merit (purva punya)","romance","mantra and devotion"]},
+    "6":  {"name":"Ari","areas":["competition and rivals","debts and loans","daily work and service","health routines"]},
+    "7":  {"name":"Yuvati","areas":["spouse and marriage","partnerships","business dealings","public dealings","travel"]},
+    "8":  {"name":"Randhra","areas":["sudden changes","hidden matters and research","inheritance and joint money","obstacles"],"safety_excluded":["longevity","death"]},
+    "9":  {"name":"Dharma","areas":["fortune and luck","father","teachers and gurus","higher learning","long journeys","dharma and pilgrimage"]},
+    "10": {"name":"Karma","areas":["career and profession","status and reputation","authority","achievements"]},
+    "11": {"name":"Labha","areas":["gains and income","fulfilment of wishes","elder siblings","friends and networks"]},
+    "12": {"name":"Vyaya","areas":["expenses and losses","foreign lands and distant places","sleep and rest","spiritual liberation (moksha)","charity"]}
+  },
+  "house_groups": {
+    "status": "standard",
+    "kendra (angles)": [1,4,7,10],
+    "trikona (trines)": [1,5,9],
+    "dusthana (difficult)": [6,8,12],
+    "upachaya (growing)": [3,6,10,11],
+    "maraka": {"houses":[2,7],"safety_excluded":true}
+  },
+  "karakas": {
+    "status": "standard",
+    "source": "BPHS, chapter on significators (karakas)",
+    "Sun":["father","soul and self-confidence","authority and government","health and vitality"],
+    "Moon":["mother","mind and emotions","public","travel by water"],
+    "Mars":["younger siblings","courage and energy","land and property","engineering and sport"],
+    "Mercury":["speech and intellect","trade and business","writing","maternal relatives"],
+    "Jupiter":["children","wisdom and teachers","wealth","dharma"],
+    "Venus":["spouse and love","comforts and luxury","arts and music","vehicles"],
+    "Saturn":["discipline and hard work","servants and labour","delay","old age"],
+    "Rahu":["foreign things and people","the unconventional","sudden gains or confusion","technology"],
+    "Ketu":["detachment","spirituality and moksha","research","sudden breaks"],
+    "house_karakas": {"1":["Sun"],"2":["Jupiter"],"3":["Mars"],"4":["Moon","Mercury"],"5":["Jupiter"],"6":["Mars","Saturn"],"7":["Venus"],"8":["Saturn"],"9":["Jupiter","Sun"],"10":["Sun","Mercury","Jupiter","Saturn"],"11":["Jupiter"],"12":["Saturn"]}
+  },
+  "nakshatras": {
+    "status": "standard",
+    "source": "BPHS, chapter on nakshatras and the Vimshottari dasha",
+    "span_degrees": 13.3333333333,
+    "pada_degrees": 3.3333333333,
+    "lord_cycle": ["Ketu","Venus","Sun","Moon","Mars","Rahu","Jupiter","Saturn","Mercury"],
+    "list": [
+      {"n":1,"name":"Ashwini","deity":"Ashvins","lord":"Ketu"},
+      {"n":2,"name":"Bharani","deity":"Yama","lord":"Venus"},
+      {"n":3,"name":"Krittika","deity":"Agni","lord":"Sun"},
+      {"n":4,"name":"Rohini","deity":"Brahma (Prajapati)","lord":"Moon"},
+      {"n":5,"name":"Mrigashira","deity":"Soma","lord":"Mars"},
+      {"n":6,"name":"Ardra","deity":"Rudra","lord":"Rahu"},
+      {"n":7,"name":"Punarvasu","deity":"Aditi","lord":"Jupiter"},
+      {"n":8,"name":"Pushya","deity":"Brihaspati","lord":"Saturn"},
+      {"n":9,"name":"Ashlesha","deity":"Sarpas (Nagas)","lord":"Mercury"},
+      {"n":10,"name":"Magha","deity":"Pitris","lord":"Ketu"},
+      {"n":11,"name":"Purva Phalguni","deity":"Bhaga","lord":"Venus"},
+      {"n":12,"name":"Uttara Phalguni","deity":"Aryaman","lord":"Sun"},
+      {"n":13,"name":"Hasta","deity":"Savitr","lord":"Moon"},
+      {"n":14,"name":"Chitra","deity":"Tvashtr (Vishvakarma)","lord":"Mars"},
+      {"n":15,"name":"Swati","deity":"Vayu","lord":"Rahu"},
+      {"n":16,"name":"Vishakha","deity":"Indra and Agni","lord":"Jupiter"},
+      {"n":17,"name":"Anuradha","deity":"Mitra","lord":"Saturn"},
+      {"n":18,"name":"Jyeshtha","deity":"Indra","lord":"Mercury"},
+      {"n":19,"name":"Mula","deity":"Nirriti","lord":"Ketu"},
+      {"n":20,"name":"Purva Ashadha","deity":"Apah (the waters)","lord":"Venus"},
+      {"n":21,"name":"Uttara Ashadha","deity":"Vishvedevas","lord":"Sun"},
+      {"n":22,"name":"Shravana","deity":"Vishnu","lord":"Moon"},
+      {"n":23,"name":"Dhanishta","deity":"Vasus","lord":"Mars"},
+      {"n":24,"name":"Shatabhisha","deity":"Varuna","lord":"Rahu"},
+      {"n":25,"name":"Purva Bhadrapada","deity":"Aja Ekapada","lord":"Jupiter"},
+      {"n":26,"name":"Uttara Bhadrapada","deity":"Ahir Budhnya","lord":"Saturn"},
+      {"n":27,"name":"Revati","deity":"Pushan","lord":"Mercury"}
+    ]
+  }
+}
