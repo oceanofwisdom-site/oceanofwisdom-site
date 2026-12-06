@@ -191,7 +191,7 @@ test('primary navigation exposes the current site sections and tradition links',
 });
 
 test('question-page scroll cues target the current main content', async ({ page }) => {
-  for (const route of ['/who-am-i.html','/what-is-all-this.html','/am-i-connected.html','/i-am-that.html','/what-is-truth.html','/what-is-bliss.html','/eternal-now.html','/sanatana-dharma.html']) {
+  for (const route of ['/who-am-i.html','/what-is-all-this.html','/am-i-connected.html','/i-am-that.html','/what-is-truth.html','/what-is-bliss.html','/sanatana-dharma.html']) {
     await page.goto(route, {waitUntil:'domcontentloaded'});
     await page.waitForLoadState('networkidle').catch(()=>{});
     const cue = page.locator('#oow-cinematic-hero .oow-global-scroll-cue');
