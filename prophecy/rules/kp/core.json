@@ -234,6 +234,67 @@
       ],
       "status": "text-verified",
       "source": "KP Reader III (Predictive Stellar Astrology) (finance and fortune)"
+    },
+    "competitive_exam": {
+      "favour": [
+        4,
+        9,
+        11
+      ],
+      "status": "text-verified",
+      "source": "KP Reader III (Predictive Stellar Astrology) ('if the dasa, bhukti and antra period governing planets are significators of houses 4, 9 and 11, you will come out successful')",
+      "note": "General education uses 4 and 9 (Reader III); a competitive examination adds the 11th."
+    },
+    "transfer_or_change_of_place": {
+      "favour": [
+        3,
+        10,
+        12
+      ],
+      "status": "text-verified",
+      "source": "KP Reader VI (Horary Astrology) ('One can expect transfer during the conjoined period of the significators of houses 3, 10 and 12')",
+      "variant": "Another worked example in Reader VI uses 3, 9 and 12."
+    },
+    "selling_property": {
+      "favour": [
+        3,
+        5,
+        10
+      ],
+      "status": "text-verified",
+      "source": "KP Reader III (Predictive Stellar Astrology) ('For disposal, study the houses 3, 5 and 10' — the 12th from 4, 6 and 11)"
+    },
+    "recovering_money_owed": {
+      "favour": [
+        2,
+        6,
+        10,
+        11
+      ],
+      "status": "text-verified",
+      "source": "KP Reader III (Predictive Stellar Astrology) ('Debt can be realised when one runs the beneficial periods of the planets occupying or owning the houses 2, 6, 10 and 11')"
+    },
+    "promotion_or_rise": {
+      "cusp": 10,
+      "favour": [
+        2,
+        6,
+        10,
+        11
+      ],
+      "status": "text-verified",
+      "source": "KP Reader VI (Horary Astrology) (the sub-lord of the 11th cusp connected with 2, 6, 10 or 11 gives a positive answer)"
+    },
+    "ill_health": {
+      "signifiers": [
+        6,
+        8,
+        12
+      ],
+      "status": "text-verified",
+      "source": "KP Reader III (Predictive Stellar Astrology) (significators in the star and sub of significators of 6, 8 and 12)",
+      "level": "candid (as a health caution) / explicit",
+      "safety": "Shown as a period needing health care; never as a prediction of death."
     }
   },
   "timing": {
