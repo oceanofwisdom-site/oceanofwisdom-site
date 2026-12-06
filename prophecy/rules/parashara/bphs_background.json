@@ -61,5 +61,221 @@
       "rule": "Count Aries→Lagna (odd Lagna, forward) or Pisces→Lagna backward (even); likewise for the Hora Lagna; add the counts if both odd or both even, else take the difference; an odd result counted from Aries forward, an even from Pisces backward gives the varnada of the Lagna; likewise for every house. Varnada dasha: from the stronger of Lagna and Hora Lagna, years = signs from the Lagna to its varnada; sub-periods 1/12; forward or backward by odd or even."
     },
     "reference_only": "5.16–20 (the varnada's trines afflicted: life ends in that dasha; the 7th, 11th, 3rd, 5th, 4th, 9th from the varnada for the longevity of spouse, siblings, children, mother, father) is kept in the reference-only library."
+  },
+  "chapter_3": {
+    "source": "BPHS (Santhanam) chapter 3, slokas 1–74",
+    "status": "text-verified",
+    "calculation": "3.8–9: planetary positions by observation (drik-ganita); the Lagna from local rising times.",
+    "benefic_malefic": "3.11: malefics — Sun, Saturn, Mars, waning Moon, Rahu, Ketu; Mercury with a malefic (in foundation.json).",
+    "governance": {
+      "Sun": "soul",
+      "Moon": "mind",
+      "Mars": "strength",
+      "Mercury": "speech",
+      "Jupiter": "knowledge and happiness",
+      "Venus": "potency",
+      "Saturn": "sorrow"
+    },
+    "cabinet": {
+      "Sun": "king",
+      "Moon": "queen",
+      "Mars": "commander",
+      "Mercury": "prince",
+      "Jupiter": "minister",
+      "Venus": "minister",
+      "Saturn": "servant",
+      "Rahu, Ketu": "army"
+    },
+    "complexion": {
+      "Sun": "blood-red",
+      "Moon": "tawny (white in other texts)",
+      "Mars": "blood-red, not tall",
+      "Mercury": "grass-green",
+      "Jupiter": "tawny",
+      "Venus": "variegated",
+      "Saturn": "dark"
+    },
+    "deities": {
+      "Sun": "Agni",
+      "Moon": "Varuna",
+      "Mars": "Subrahmanya",
+      "Mercury": "Maha Vishnu",
+      "Jupiter": "Indra",
+      "Venus": "Sachi",
+      "Saturn": "Brahma"
+    },
+    "deities_note": "Phaladeepika II.27 gives a different list (Rudra, Amba, Guha, Vishnu, Brahma, Lakshmi, Yama); both recorded.",
+    "gender": {
+      "male": [
+        "Sun",
+        "Mars",
+        "Jupiter"
+      ],
+      "female": [
+        "Moon",
+        "Venus"
+      ],
+      "neuter": [
+        "Mercury",
+        "Saturn"
+      ]
+    },
+    "elements": {
+      "Mars": "fire",
+      "Mercury": "earth",
+      "Jupiter": "ether",
+      "Venus": "water",
+      "Saturn": "air"
+    },
+    "gunas": {
+      "sattva": [
+        "Sun",
+        "Moon",
+        "Jupiter"
+      ],
+      "rajas": [
+        "Venus",
+        "Mercury"
+      ],
+      "tamas": [
+        "Mars",
+        "Saturn"
+      ]
+    },
+    "descriptions": {
+      "Sun": "honey-coloured eyes, square body, clean habits, bilious, intelligent, little hair",
+      "Moon": "windy and phlegmatic, learned, round body, auspicious looks, sweet speech, changeable",
+      "Mars": "blood-red eyes, changeable, generous, bilious, quick-tempered, thin waist and body",
+      "Mercury": "attractive, uses words with many meanings, fond of jokes, all three humours",
+      "Jupiter": "large body, tawny hair and eyes, phlegmatic, intelligent, learned",
+      "Venus": "charming, splendid, noble, lovely eyes, a poet, phlegmatic and windy, curly hair",
+      "Saturn": "thin and tall, tawny eyes, windy, large teeth, slow, lame, coarse hair",
+      "Rahu": "smoky, bluish, forest-dwelling, frightening, windy, intelligent",
+      "Ketu": "like Rahu"
+    },
+    "dhatus": {
+      "Sun": "bones",
+      "Moon": "blood",
+      "Mars": "marrow",
+      "Mercury": "skin",
+      "Jupiter": "fat",
+      "Venus": "semen",
+      "Saturn": "muscle"
+    },
+    "abodes": {
+      "Sun": "temple",
+      "Moon": "watery place",
+      "Mars": "place of fire",
+      "Mercury": "playground",
+      "Jupiter": "treasury",
+      "Venus": "bedroom",
+      "Saturn": "refuse ground"
+    },
+    "periods": {
+      "Sun": "ayana (half-year)",
+      "Moon": "muhurta",
+      "Mars": "day",
+      "Mercury": "season (ritu)",
+      "Jupiter": "month",
+      "Venus": "fortnight",
+      "Saturn": "year"
+    },
+    "periods_note": "Phaladeepika II.24 gives Mercury two months — the same as a ritu.",
+    "strength": {
+      "directional": {
+        "east": [
+          "Mercury",
+          "Jupiter"
+        ],
+        "south": [
+          "Sun",
+          "Mars"
+        ],
+        "west": [
+          "Saturn"
+        ],
+        "north": [
+          "Moon",
+          "Venus"
+        ]
+      },
+      "night": [
+        "Moon",
+        "Mars",
+        "Saturn"
+      ],
+      "always": [
+        "Mercury"
+      ],
+      "day": [
+        "Jupiter",
+        "Sun",
+        "Venus"
+      ],
+      "fortnight": "malefics strong in the dark half, benefics in the bright half",
+      "ayana": "malefics in dakshinayana, benefics in uttarayana",
+      "time_lords": "lords of year, month, day, hora in increasing strength",
+      "natural": "increasing: Saturn, Mars, Mercury, Jupiter, Venus, Moon, Sun (shadbala.json)"
+    },
+    "trees": {
+      "Sun": "stout-trunked trees",
+      "Saturn": "useless trees",
+      "Moon": "milky trees",
+      "Mars": "bitter trees",
+      "Venus": "flowering plants",
+      "Jupiter": "fruit trees",
+      "Mercury": "fruitless trees"
+    },
+    "robes": {
+      "Jupiter": "saffron",
+      "Venus": "silk",
+      "Sun": "red silk",
+      "Moon": "white silk",
+      "Mercury": "black silk",
+      "Mars": "red",
+      "Saturn": "multi-coloured",
+      "Rahu": "multi-coloured",
+      "Ketu": "rags"
+    },
+    "gems": {
+      "Rahu": "lead (metal) and blue gem (as translated)",
+      "Ketu": "(lost)"
+    },
+    "dhatu_mula_jiva": {
+      "dhatu": [
+        "Rahu",
+        "Mars",
+        "Saturn",
+        "Moon"
+      ],
+      "mula": [
+        "Sun",
+        "Venus"
+      ],
+      "jiva": [
+        "Mercury",
+        "Jupiter",
+        "Ketu (by the remaining list)"
+      ]
+    },
+    "saturn": "3.48: the eldest planet; the largest naisargika years.",
+    "dignities": "3.49–54: exaltation and moolatrikona exactly as foundation.json (Moon's moolatrikona: the rest of Taurus after 3°; Mercury: Virgo 15–20°; Venus: first half of Libra).",
+    "effect_ratio": "3.59–60: exalted — full good; moolatrikona — ¾; own sign — ½; friend's sign — ¼; neutral — ⅛; debilitated or enemy sign — nil; bad effects the reverse. (Brihat Jataka XX.11, in planets_in_houses.json, gives a close scale; BPHS adds the ⅛ for neutral signs.)",
+    "upagrahas": "3.61–64: Dhuma = Sun + 133°20′ (4 signs 13°20′); Vyatipata = 360° − Dhuma; Parivesha = Vyatipata + 180°; Chapa = 360° − Parivesha; Upaketu = Chapa + 16°40′; Upaketu + 30° = the Sun (as Phaladeepika XXV.5).",
+    "upagraha_effects": "3.65: one of these afflicting the Sun harms the family line; with the Moon, longevity (not used); with the Lagna, wisdom.",
+    "gulika_bphs": {
+      "source": "3.66–70",
+      "rule": "Divide the day into 8 equal parts, given to the planets from the weekday lord (the 8th part lordless); at night divide into 8 from the lord of the 5th weekday. Saturn's part is Gulika, the Sun's Kala, Mars's Mrityu, Jupiter's Yamaghantaka, Mercury's Ardhaprahara. Gulika's longitude is the degree rising at the START of Saturn's part.",
+      "school_choice": "Phaladeepika XXV.2 gives Mandi at the END of fixed ghatikas instead; the engine uses BPHS (start of Saturn's part) for Gulika and records Phaladeepika's Mandi separately."
+    },
+    "prana_pada": {
+      "source": "3.71–74",
+      "rule": "Birth time in vighatis ÷ 15 → signs, degrees; add to the Sun if it is in a movable sign; add 240° more if fixed, 120° more if dual. Prana-pada in the 2nd, 5th, 9th, 4th, 10th or 11th from the Lagna: an auspicious birth; elsewhere less so."
+    },
+    "reference": "3.21 planetary castes and 3.41 Rahu outcaste, Ketu mixed caste are kept in the reference-only library."
+  },
+  "chapter_8": {
+    "source": "BPHS 8.1–9",
+    "rule": "Sign aspects: movable signs aspect the three fixed signs other than the adjacent one; fixed signs aspect the three movable signs other than the adjacent one; dual signs aspect the other three dual signs; planets aspect as their signs do, and planets in aspected signs are aspected (in jaimini/core.json). Diagram: Aries and Taurus east, Gemini NE, Cancer and Leo north, Virgo NW, Libra and Scorpio west, Sagittarius SW, Capricorn and Aquarius south, Pisces SE."
   }
 }

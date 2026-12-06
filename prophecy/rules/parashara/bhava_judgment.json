@@ -79,5 +79,25 @@
     "source": "XV.20–24",
     "rule": "To judge any house, treat it as the Lagna and read the twelve houses from it. People are judged the same way from their karaka: the Sun's sign as the father's Lagna (2nd from it his prosperity, 3rd his siblings, 5th his intelligence, 6th his troubles and health, 9th his merit, 10th his work, 11th his income, 12th his losses); the Moon for the mother, Mars for siblings, and so on.",
     "not_predicted": "The 8th from the karaka (the relative's longevity and death, XV.23) is never read."
+  },
+  "bphs_11": {
+    "source": "BPHS (Santhanam) chapter 11, slokas 1–16",
+    "status": "text-verified",
+    "indications": {
+      "1": "physique, appearance, intellect, complexion, vigour or weakness, happiness and grief, nature",
+      "2": "wealth, food, family, enemies, metals and gems (and death — not used)",
+      "3": "valour, attendants, siblings, initiation, journeys",
+      "4": "(lost in the scan) … lands and houses",
+      "5": "amulets and mantras, learning, knowledge, children, authority, loss of position",
+      "6": "maternal uncle, enemies, ulcers, stepmother (doubts about death — not used)",
+      "7": "spouse, travel, trade, loss of sight (death — not used)",
+      "8": "battle, enemies, forts, wealth of the dead, past and future (longevity — not used)",
+      "9": "fortune, spouse's brother, religion, brother's wife, pilgrimage",
+      "10": "authority, position, livelihood, honour, father, living abroad, debts",
+      "11": "(lost in the scan)",
+      "12": "expenses, enemies' history (one's death — not used)"
+    },
+    "prosperity": "11.14–16: a house prospers when joined or aspected by a benefic, or when its lord is in the youthful (yuva), awake (prabuddha) or adolescent (kumara) state, or in the 10th. It declines when unaspected by its lord, its lord is with a malefic or a lord of the 3rd, 6th, 8th, 11th or 12th, defeated in planetary war, or in the old (vriddha), dead (mrita) or sleeping (supta) state (translator: vriddha 18–24° of an odd sign / 6–12° of an even sign; mrita the last 6° of an odd / first 6° of an even sign; supta debilitated or in an enemy sign).",
+    "planetary_war_note": "Translator: planets at the same longitude (not the luminaries) are at war; per C. G. Rajan the one with the higher latitude wins (see definitions.json for the school choice)."
   }
 }
