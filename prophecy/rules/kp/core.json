@@ -101,7 +101,13 @@
       "4. The owner of the house"
     ],
     "nodes_rule": "Rahu and Ketu act as agents: they signify what their sign lord and star lord signify, and what the planets joining or aspecting them signify.",
-    "star_lord_principle": "A planet gives the results of the houses signified by its star lord; its sub-lord decides whether those results are favourable or not."
+    "star_lord_principle": "A planet gives the results of the houses signified by its star lord; its sub-lord decides whether those results are favourable or not.",
+    "definition": {
+      "status": "text-verified",
+      "source": "Raghunandan Prasad Gaud, Nakshatra Jyotish (Krishnamurti Paddhati sahit), Hindi — chapter on the KP concept, quoting Krishnamurti; chapter on KP and transits",
+      "rule": "A planet acts as the agent of its star lord: it gives the results of the houses its star lord occupies and owns. It also gives the results of the house it occupies and the houses it owns. All these houses are the houses it signifies (it is their 'significator'). Whether these results come out good or bad depends on its sub-lord."
+    },
+    "levels_status": "standard — the four-level strength order is from KP Reader III, which could not be read; Gaud's book confirms the ingredients (star lord's houses, occupation, ownership) but not their ranking."
   },
   "cuspal_sub_lord": {
     "status": "standard",
@@ -311,5 +317,18 @@
     "status": "text-verified",
     "source": "K.S. Krishnamurti, Krishnamurti Padhdhati Vol. I, chapter on subdivision of dasas",
     "rule": "The dasha lord rules the first sub-period, followed by the other eight in Vimshottari order, each in proportion to its years (same as BPHS)."
-  }
+  },
+  "sub_lord_principle": {
+    "status": "text-verified",
+    "source": "Raghunandan Prasad Gaud, Nakshatra Jyotish (Krishnamurti Paddhati sahit), Hindi — chapter on the KP concept, quoting Krishnamurti",
+    "krishnamurti_quote": "Planet is the source of the result, constellation indicates the nature of the result, and the sub is the deciding factor whether the result is favourable or unfavourable.",
+    "rule": "A planet in a sign is the source; its star lord (nakshatra lord) shapes the nature of the result; its sub-lord decides whether the result will be good or bad for the person. Krishnamurti's image: a lamp seen through coloured glass for the sign, a second pane for the star and a third, outermost pane for the sub, which sets the final colour."
+  },
+  "still_unverified": [
+    "the four-level significator strength order (Reader III)",
+    "the cuspal sub-lord rule for whether an event is promised (Reader III)",
+    "event house groups other than marriage, children and profession, and all negating houses (Readers III–IV)",
+    "ruling planets (Reader VI)"
+  ],
+  "secondary_sources_not_used": "'Nakshatra Jyotish: Cuspal Interlinks and Sub-Sub Theory' (Hindi) teaches a later offshoot school, not Krishnamurti's own KP, so it is not used to verify KP rules."
 }
