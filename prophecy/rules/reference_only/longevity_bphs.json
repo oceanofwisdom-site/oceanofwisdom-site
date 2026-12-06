@@ -10,5 +10,38 @@
     "19.4–7 Long life: 6th lord in the 12th; 6th and 12th lords in the 6th and 12th; 6th lord in the Lagna and 12th lord in the 8th; lords of the 5th, 8th and 1st in own navamsa, own or friendly signs; lords of the 1st, 8th, 10th and Saturn in kendras, trikonas or the 11th.",
     "19.8–13 Short life: weak Lagna lord with the 8th lord in a kendra (20–32 years); 8th lord debilitated with a malefic in the 8th and a weak Lagna lord; 8th, 8th lord and 12th with malefics (at birth); malefics in kendras/trikonas, benefics in 6/8, debilitated 8th lord in the Lagna; 5th, 8th and 8th lord with malefics; 8th lord in the 8th with the Moon among malefics unaided (within a month).",
     "19.14–15 Long life: exalted Lagna lord with the Moon in the 11th and Jupiter in the 8th; a very strong Lagna lord aspected by a benefic from a kendra (also wealthy and virtuous)."
-  ]
+  ],
+  "chapter_43": {
+    "source": "BPHS (Santhanam) chapter 43",
+    "methods": {
+      "pindayu": "43.4–15: years at deep exaltation Sun 19, Moon 25, Mars 15, Mercury 12, Jupiter 15, Venus 21, Saturn 20; half at debilitation, proportional between. Reductions: combust ½ (not Venus, Saturn); enemy sign ⅓ (not when retrograde); malefics in the 12th, 11th, 10th, 9th, 8th, 7th lose all, ½, ⅓, ¼, ⅕, ⅙ (benefics half that; only the strongest in a house; the waning Moon counts as benefic); a malefic in the Lagna loses (Lagna sphuta in minutes × its years ÷ 21600), halved with benefic aspect; only the largest single reduction applies. The Lagna adds 1 year per sign from Aries (or per navamsa, if the navamsa Lagna lord is stronger). Result in savana years; × 0.9856 for solar years (translator).",
+      "nisargayu": "43.16–17: Moon 1, Mars 2, Mercury 9, Venus 20, Jupiter 18, Sun 20, Saturn 50 years (confirms the natural-dasha figures in kalachakra.json).",
+      "amsayu": "43.18–22: longitude × 108, less multiples of 12, read as years; same reductions; ×3 if retrograde or exalted, ×2 in own sign, navamsa or drekkana (only the largest multiplier, only the largest reduction).",
+      "other_beings": "43.23–29: scale by full spans — gods and sages endless; eagles, owls, parrots, crows, snakes 1000; falcons, monkeys, bears, frogs 300; demons 150; humans 120; horses 32; donkeys and camels 25; oxen and buffaloes 24; peacocks 20; goats and rams 16; swans 14; cuckoos, dogs, doves 12; (others 8).",
+      "choice": "43.30–32: Lagna strongest → amsayu; Sun → pindayu; Moon → nisargayu; two equal → average of two; three equal → average of three.",
+      "three_pairs": "43.33–46: pairs (Lagna lord & 8th lord), (Saturn & Moon), (Lagna & Hora Lagna): both movable, or fixed+dual → long; movable+fixed, or both dual → medium; movable+dual, or both fixed → short; take the majority; if all differ, the Lagna–Hora Lagna pair (unless the Moon is in the 1st or 7th, then the Saturn–Moon pair). Long: 120/108/96 years by three/two/one groups; medium 80/72/64; short 32/36/40; refine by the contributors' degrees (full at the start of a sign, nil at the end).",
+      "saturn_jupiter": "43.47–50: Saturn as a contributor lowers the class one step (some: raises; no change if in own or exaltation sign or with only malefics); Jupiter in the 1st or 7th with only benefics raises it one step.",
+      "classes": "43.51–54: balarishta 8, yogarishta 20, short 32, medium 64, long 120, divine 1000, beyond that amitayu (by merit).",
+      "special_yogas": "43.55–58: Cancer Lagna with Jupiter and the Moon, Venus and Mercury in kendras, others in 3/6/11 — limitless; benefics in kendras/trikonas, malefics in 3/6/11, a benefic 8th — divine span; Cancer Lagna, Jupiter in a kendra in gopuramsa, Venus in a trine in paravatamsa — to the end of the yuga; Jupiter in the Lagna in simhasanamsa, Saturn in devalokamsa, Mars in paravatamsa — a sage's span."
+    },
+    "long_life_yogas": [
+      "43.60 A benefic in a kendra with the Lagna lord joined or aspected by a benefic (Jupiter especially).",
+      "43.61 Lagna lord in a kendra with or aspected by Jupiter and Venus.",
+      "43.62 Three planets exalted including the Lagna and 8th lords, no malefic in the 8th.",
+      "43.63 Three planets in the 8th in exaltation, own or friendly vargas with a strong Lagna lord.",
+      "43.64 Saturn or the Lagna lord with an exalted planet.",
+      "43.65–66 Malefics in 3/6/11 with benefics in kendras; or benefics in 6/7/8 with malefics in 3/11.",
+      "43.67 8th lord friendly to the Sun, malefics in 6/12, Lagna lord in a kendra.",
+      "43.68 A malefic in the 8th with an exalted 10th lord.",
+      "43.69–70 A dual Lagna with its lord in a kendra, exaltation or trine; or two malefics in kendras from a strong Lagna lord.",
+      "43.71–73 The stronger of the Lagna and 8th lords in a kendra / panapara / apoklima: long / medium / short; or by the Lagna lord's friendship with the Sun."
+    ],
+    "short_life_yogas": [
+      "43.74 Mars and the 3rd lord, or the 8th lord and Saturn, combust or afflicted.",
+      "43.75 Lagna lord in a dusthana with malefics, no benefic contact.",
+      "43.76 Malefics in kendras without benefic contact and a weak Lagna lord.",
+      "43.77 Malefics in the 12th and 2nd without benefic contact.",
+      "43.78 Lagna and 8th lords without dignity or strength: short; helped by others: medium."
+    ]
+  }
 }
