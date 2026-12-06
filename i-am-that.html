@@ -385,27 +385,6 @@
             font-style: italic;
         }
         
-        .central-teaching .audio-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            background: rgba(77, 217, 232, 0.15);
-            border: 1px solid var(--cyan);
-            color: var(--cyan);
-            padding: 0.6rem 1.2rem;
-            border-radius: 25px;
-            cursor: pointer;
-            font-size: 0.9rem;
-            margin-top: 1rem;
-            transition: all 0.3s ease;
-        }
-        
-        .central-teaching .audio-btn:hover {
-            background: var(--cyan);
-            color: var(--navy);
-            transform: scale(1.05);
-        }
-
         /* Core Philosophy Insight Box */
         .philosophical-premise {
             background: rgba(77, 217, 232, 0.04);
@@ -574,7 +553,6 @@
             .central-teaching { padding: 2rem 1rem; }
         }
     </style>
-<style>.audio-btn,audio{display:none!important}</style>
 
 <link rel="stylesheet" href="/language-buttons.css">
 <link rel="stylesheet" href="/ocean-global.css"><script src="/ocean-global.js" defer></script><link rel="manifest" href="/manifest.webmanifest">
@@ -839,56 +817,6 @@
             requestAnimationFrame(animateStars);
         }
         animateStars();
-        
-        // MAIN AUDIO PLAYER FOR TAT TVAM ASI
-        let mainAudioPlaying = false;
-        let mainAudio = null;
-        
-        function playMainAudio() {
-            // Try MP3 first, fallback to Web Speech API
-            const mp3Path = 'audio/tat-tvam-asi.mp3';
-            
-            if (!mainAudio) {
-                mainAudio = new Audio(mp3Path);
-                mainAudio.preload = 'metadata';
-                
-                mainAudio.addEventListener('error', function() {
-                    // Fallback to Web Speech API
-                    useSpeechSynthesis('Tat Tvam Asi', 'hi-IN');
-                });
-                
-                mainAudio.addEventListener('ended', function() {
-                    mainAudioPlaying = false;
-                });
-            }
-            
-            if (mainAudioPlaying) {
-                mainAudio.pause();
-                mainAudio.currentTime = 0;
-                mainAudioPlaying = false;
-            } else {
-                mainAudio.play().catch(err => {
-                    useSpeechSynthesis('Tat Tvam Asi', 'hi-IN');
-                });
-                mainAudioPlaying = true;
-            }
-        }
-        
-        function useSpeechSynthesis(text, lang) {
-            if ('speechSynthesis' in window) {
-                window.speechSynthesis.cancel();
-                const utterance = new SpeechSynthesisUtterance(text);
-                utterance.lang = lang;
-                utterance.rate = 0.75;
-                utterance.pitch = 0.9;
-                window.speechSynthesis.speak(utterance);
-                utterance.onend = function() {
-                    mainAudioPlaying = false;
-                };
-            } else {
-                alert('Audio playback not supported in your browser.');
-            }
-        }
         
         // Quad-Lingual Multi-Language Engine
     </script>

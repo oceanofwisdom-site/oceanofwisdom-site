@@ -457,27 +457,6 @@
             font-style: italic;
         }
         
-        .audio-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            background: rgba(77, 217, 232, 0.15);
-            border: 1px solid var(--cyan);
-            color: var(--cyan);
-            padding: 0.6rem 1.2rem;
-            border-radius: 25px;
-            cursor: pointer;
-            font-size: 0.9rem;
-            margin-top: 1rem;
-            transition: all 0.3s ease;
-        }
-        
-        .audio-btn:hover {
-            background: var(--cyan);
-            color: var(--navy);
-            transform: scale(1.05);
-        }
-        
         /* Back Link */
         .back-link {
             display: inline-flex;
@@ -907,62 +886,6 @@ html{scroll-behavior:smooth;scroll-padding-top:22px}
         
         animateStars();
         
-        // Audio System
-        const audioPlayers = {};
-        let currentlyPlaying = null;
-        
-        function playAudio(audioId, mp3Path, fallbackText, fallbackLang) {
-            if (currentlyPlaying && currentlyPlaying !== audioId) {
-                if (audioPlayers[currentlyPlaying]) {
-                    audioPlayers[currentlyPlaying].pause();
-                    audioPlayers[currentlyPlaying].currentTime = 0;
-                }
-                if (window.speechSynthesis) {
-                    window.speechSynthesis.cancel();
-                }
-            }
-            
-            if (mp3Path) {
-                if (!audioPlayers[audioId]) {
-                    audioPlayers[audioId] = new Audio(mp3Path);
-                    audioPlayers[audioId].preload = 'metadata';
-                    
-                    audioPlayers[audioId].addEventListener('error', function() {
-                        useSpeechSynthesis(fallbackText, fallbackLang);
-                    });
-                    
-                    audioPlayers[audioId].addEventListener('ended', function() {
-                        currentlyPlaying = null;
-                    });
-                }
-                
-                currentlyPlaying = audioId;
-                audioPlayers[audioId].play().catch(err => {
-                    useSpeechSynthesis(fallbackText, fallbackLang);
-                });
-            } else {
-                useSpeechSynthesis(fallbackText, fallbackLang);
-            }
-        }
-        
-        function useSpeechSynthesis(text, lang) {
-            if ('speechSynthesis' in window) {
-                window.speechSynthesis.cancel();
-                
-                const utterance = new SpeechSynthesisUtterance(text);
-                utterance.lang = lang;
-                utterance.rate = 0.75;
-                utterance.pitch = 0.9;
-                
-                window.speechSynthesis.speak(utterance);
-                
-                utterance.onend = function() {
-                    currentlyPlaying = null;
-                };
-            } else {
-                alert('Audio playback not supported in your browser.');
-            }
-        }
         
     </script>
 <script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});}</script>

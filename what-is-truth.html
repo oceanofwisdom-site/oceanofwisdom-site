@@ -231,28 +231,6 @@
             padding: 0 2rem;
         }
         
-        .audio-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            background: rgba(77, 217, 232, 0.15);
-            border: 1px solid var(--cyan);
-            color: var(--cyan);
-            padding: 0.8rem 1.5rem;
-            border-radius: 25px;
-            cursor: pointer;
-            font-size: 1rem;
-            margin-top: 2rem;
-            text-decoration: none;
-            transition: all 0.3s;
-        }
-        
-        .audio-btn:hover {
-            background: var(--cyan);
-            color: var(--navy);
-            transform: scale(1.05);
-        }
-        
         .section-title {
             font-family: 'Cormorant Garamond', serif;
             font-size: clamp(2rem, 4vw, 3rem);
@@ -540,18 +518,6 @@ html{scroll-behavior:smooth;scroll-padding-top:22px}
             requestAnimationFrame(animateStars);
         }
         animateStars();
-        
-        function playAudio() {
-            const audio = new Audio('audio/sat.mp3');
-            audio.play().catch(() => {
-                if ('speechSynthesis' in window) {
-                    const utterance = new SpeechSynthesisUtterance('Satyameva Jayate');
-                    utterance.lang = 'hi-IN';
-                    utterance.rate = 0.75;
-                    window.speechSynthesis.speak(utterance);
-                }
-            });
-        }
         
     </script>
 <section class="oow-faq" aria-labelledby="oow-faq-title" style="max-width:1000px;margin:3rem auto;padding:2rem 1.25rem;border:1px solid rgba(212,168,67,.35);border-radius:14px;background:rgba(15,26,48,.55)">
