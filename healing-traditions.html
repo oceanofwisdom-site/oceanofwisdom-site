@@ -25,6 +25,7 @@
 #heal .source{font-size:12.5px;color:#b7c9d2;line-height:1.6}
 #heal .source a,#heal .muted a,#heal .hcard a{color:#6fe0d4}
 #heal .panel{background:#0e3d45;border:1px solid #d8ad4340;border-radius:16px;padding:18px;margin:18px 0}
+#heal section[id]{scroll-margin-top:124px}
 #heal button,#heal select{font:inherit}
 #heal button{background:#082e34;color:#e8edf5;border:1px solid #4b8b8b;border-radius:999px;padding:9px 14px;min-height:42px;cursor:pointer;transition:transform .12s ease,background .15s ease}
 #heal button:hover{border-color:#6fe0d4}
@@ -129,10 +130,13 @@
 #heal-lightbox .lb-cap{color:#3a5560;font-size:13.5px;line-height:1.6;margin-top:14px}
 #heal-lightbox .lb-close{position:absolute;top:12px;right:14px;width:40px;height:40px;border-radius:50%;background:#0e3d45;color:#fff;border:none;font-size:22px;cursor:pointer;line-height:1}
 #heal-lightbox .lb-close:focus-visible{outline:3px solid #6fe0d4;outline-offset:2px}
+#heal-lightbox .lb-hint{display:none;color:#1f6f78;font-size:12.5px;font-weight:700;margin:-4px 2px 8px}
+@media(max-width:640px){#heal-lightbox .lb-hint{display:block}}
 
 @media(max-width:980px){#heal .tiles{grid-template-columns:repeat(3,minmax(0,1fr))}#heal .plants,#heal .heritage{grid-template-columns:1fr 1fr}}
 @media(max-width:760px){#heal .hero,#heal .two-col,#heal .sys-grid{grid-template-columns:1fr}#heal .cmp-pick{grid-template-columns:1fr}#heal .cmp-pick .vs{text-align:center}#heal .cmp-table th{display:none}#heal .cmp-table td{font-size:13px;padding:8px}#heal .cmp-table td::before{content:attr(data-k);display:block;color:#6fe0d4;font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;margin-bottom:2px}}
-@media(max-width:640px){#heal-lightbox .lb-panel{padding:16px 12px 20px}#heal-lightbox .lb-body svg{min-width:640px}#heal .dc-title{padding-right:0;margin-top:26px}}
+@media(max-width:640px){#heal-lightbox{padding:10px}#heal-lightbox .lb-panel{padding:16px 12px 20px}#heal .dc-title{padding-right:0;margin-top:26px}}
+@media(max-width:560px){#heal{padding-left:10px;padding-right:10px}#heal .panel{padding:14px 12px}#heal .diagram-card{padding:10px 8px;margin:14px -4px}}
 @media(max-width:560px){#heal .tiles{grid-template-columns:1fr 1fr}#heal .plants,#heal .heritage{grid-template-columns:1fr}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Healing Traditions of the World: Ancient to Modern Medicine","url":"https://www.oceanofwisdom.site/healing-traditions.html","description":"An interactive guide to the world's healing traditions and their history, with honest notes on scientific evidence and safety.","isPartOf":{"@type":"WebSite","name":"Ocean of Wisdom","url":"https://www.oceanofwisdom.site/"},"about":["History of medicine","Ayurveda","Siddha medicine","Unani medicine","Sowa Rigpa","Yoga","Naturopathy","Homeopathy","Traditional Chinese medicine","Evidence-based medicine"]}</script>
@@ -542,6 +546,7 @@
 <div class="lb-panel">
 <button class="lb-close" type="button" aria-label="Close enlarged diagram">×</button>
 <div class="lb-title" id="lb-title"></div>
+<div class="lb-hint" id="lb-hint">↔ Swipe sideways to see the whole diagram</div>
 <div class="lb-body" id="lb-body"></div>
 <div class="lb-cap" id="lb-cap"></div>
 </div>
@@ -757,7 +762,7 @@ Q.forEach(([s,a,ex],i)=>{const d=document.createElement('div');d.className='q';d
 /* ---------- Lightbox ---------- */
 const lb=document.getElementById('heal-lightbox'),lbTitle=document.getElementById('lb-title'),lbBody=document.getElementById('lb-body'),lbCap=document.getElementById('lb-cap'),lbClose=lb.querySelector('.lb-close');
 let lastFocus=null;
-function openLB(fig){const svg=fig.querySelector('svg');if(!svg)return;lastFocus=fig;const t=fig.querySelector('.dc-title');lbTitle.textContent=t?t.textContent.replace(/^[^A-Za-z0-9]+/,'').trim():'Diagram';lbBody.innerHTML=svg.outerHTML;const c=fig.querySelector('.dc-cap');lbCap.innerHTML=c?c.innerHTML:'';lb.classList.add('open');lb.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';lbClose.focus();}
+function openLB(fig){const svg=fig.querySelector('svg');if(!svg)return;lastFocus=fig;const t=fig.querySelector('.dc-title');lbTitle.textContent=t?t.textContent.replace(/^[^A-Za-z0-9]+/,'').trim():'Diagram';lbBody.innerHTML=svg.outerHTML;const big=lbBody.querySelector('svg'),vb=svg.viewBox&&svg.viewBox.baseVal;let need=false;if(big&&vb&&vb.width){const w=Math.round(vb.width*0.86);const avail=lbBody.clientWidth||window.innerWidth;need=w>avail+4;big.style.minWidth=need?w+'px':'';}document.getElementById('lb-hint').style.visibility=need?'visible':'hidden';const c=fig.querySelector('.dc-cap');lbCap.innerHTML=c?c.innerHTML:'';lb.classList.add('open');lb.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';lbClose.focus();}
 function closeLB(){lb.classList.remove('open');lb.setAttribute('aria-hidden','true');lbBody.innerHTML='';document.body.style.overflow='';if(lastFocus)lastFocus.focus();}
 document.querySelectorAll('.diagram-card').forEach(fig=>{fig.addEventListener('click',e=>{if(e.target.closest('a'))return;openLB(fig);});fig.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLB(fig);}});});
 lbClose.addEventListener('click',closeLB);
