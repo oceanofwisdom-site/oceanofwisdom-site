@@ -405,127 +405,236 @@
     "partial": "All planets also aspect the 3rd and 10th with ¼ strength, the 5th and 9th with ½, and the 4th and 8th with ¾. The special aspects of Saturn, Jupiter and Mars on those houses are full."
   },
   "houses": {
-    "status": "standard",
-    "source": "BPHS, chapters on the effects of the houses (bhava)",
-    "note": "Areas marked safety-excluded exist in the texts but the engine never predicts them.",
+    "status": "text-verified",
+    "source": "BPHS (Santhanam), chapter 11, slokas 2–13",
+    "note": "'bphs' lists Parashara's own words; 'report_areas' are what the report uses, drawn from them. 'standard_areas' come from later classical lists (e.g. Phaladeepika I) and are still to be checked line by line. Areas under 'safety_excluded' are never predicted.",
     "1": {
       "name": "Tanu",
-      "areas": [
-        "self",
-        "body and vitality",
-        "personality",
+      "bphs": [
+        "physique",
         "appearance",
-        "overall direction of life"
+        "intellect",
+        "complexion",
+        "vigour",
+        "weakness",
+        "happiness",
+        "grief",
+        "innate nature"
+      ],
+      "report_areas": [
+        "self and personality",
+        "body and vitality",
+        "happiness and grief"
       ]
     },
     "2": {
       "name": "Dhana",
-      "areas": [
+      "bphs": [
+        "wealth",
+        "grains (food)",
+        "family",
+        "enemies",
+        "metals",
+        "precious stones"
+      ],
+      "safety_excluded": [
+        "death"
+      ],
+      "report_areas": [
         "wealth and savings",
         "family",
-        "speech",
         "food",
-        "early education"
+        "valuables"
+      ],
+      "standard_areas": [
+        "speech"
       ]
     },
     "3": {
       "name": "Sahaja",
-      "areas": [
-        "courage and initiative",
-        "younger siblings",
-        "communication",
+      "bphs": [
+        "valour",
+        "servants and attendants",
+        "brothers and sisters",
+        "initiatory instructions",
+        "journeys"
+      ],
+      "safety_excluded": [
+        "parents' death"
+      ],
+      "report_areas": [
+        "courage",
+        "siblings",
         "short journeys",
-        "skills with the hands"
+        "helpers and staff"
       ]
     },
     "4": {
       "name": "Sukha",
-      "areas": [
+      "bphs": [
+        "conveyances",
+        "relatives",
         "mother",
-        "home",
-        "property and land",
+        "happiness",
+        "treasure",
+        "lands and houses"
+      ],
+      "report_areas": [
+        "home and property",
         "vehicles",
-        "inner peace",
-        "schooling"
+        "mother",
+        "relatives",
+        "inner happiness"
       ]
     },
     "5": {
       "name": "Putra",
-      "areas": [
-        "children",
-        "intelligence and creativity",
+      "bphs": [
+        "amulets",
+        "sacred spells (mantra)",
         "learning",
-        "past merit (purva punya)",
-        "romance",
-        "mantra and devotion"
+        "knowledge",
+        "sons (children)",
+        "royalty (authority)",
+        "fall of position"
+      ],
+      "report_areas": [
+        "children",
+        "learning and knowledge",
+        "devotion and mantra",
+        "authority"
       ]
     },
     "6": {
       "name": "Ari",
-      "areas": [
-        "competition and rivals",
-        "debts and loans",
-        "daily work and service",
-        "health routines"
+      "bphs": [
+        "maternal uncle",
+        "enemies",
+        "ulcers (illness)",
+        "stepmother"
+      ],
+      "safety_excluded": [
+        "doubts about death"
+      ],
+      "report_areas": [
+        "rivals and disputes",
+        "maternal relatives",
+        "health care (shown only as gentle 'take care' advice)"
+      ],
+      "standard_areas": [
+        "debts",
+        "service and daily work"
       ]
     },
     "7": {
       "name": "Yuvati",
-      "areas": [
-        "spouse and marriage",
-        "partnerships",
-        "business dealings",
-        "public dealings",
-        "travel"
+      "bphs": [
+        "wife (spouse)",
+        "travel",
+        "trade"
+      ],
+      "safety_excluded": [
+        "loss of sight",
+        "death"
+      ],
+      "report_areas": [
+        "marriage and partnership",
+        "travel",
+        "trade and business"
       ]
     },
     "8": {
       "name": "Randhra",
-      "areas": [
-        "sudden changes",
-        "hidden matters and research",
-        "inheritance and joint money",
-        "obstacles"
+      "bphs": [
+        "battle",
+        "enemies",
+        "forts",
+        "wealth of the dead (inheritance)",
+        "events past and to come"
       ],
       "safety_excluded": [
-        "longevity",
-        "death"
+        "longevity"
+      ],
+      "report_areas": [
+        "inheritance and others' money",
+        "obstacles"
+      ],
+      "standard_areas": [
+        "sudden changes",
+        "research and hidden matters"
       ]
     },
     "9": {
       "name": "Dharma",
-      "areas": [
+      "bphs": [
+        "fortunes",
+        "wife's brother",
+        "religion",
+        "brother's wife",
+        "visits to shrines"
+      ],
+      "report_areas": [
         "fortune and luck",
-        "father",
-        "teachers and gurus",
+        "religion and dharma",
+        "pilgrimage"
+      ],
+      "standard_areas": [
+        "father and teachers (BPHS treats the father under both the 9th and 10th)",
         "higher learning",
-        "long journeys",
-        "dharma and pilgrimage"
+        "long journeys"
       ]
     },
     "10": {
       "name": "Karma",
-      "areas": [
+      "bphs": [
+        "royalty (authority)",
+        "place (position)",
+        "profession (livelihood)",
+        "honour",
+        "father",
+        "living in foreign lands",
+        "debts"
+      ],
+      "report_areas": [
         "career and profession",
-        "status and reputation",
+        "honour and status",
         "authority",
-        "achievements"
+        "living abroad"
       ]
     },
     "11": {
       "name": "Labha",
-      "areas": [
-        "gains and income",
-        "fulfilment of wishes",
+      "bphs": [
+        "all articles (acquisitions)",
+        "son's wife",
+        "income",
+        "prosperity",
+        "quadrupeds"
+      ],
+      "report_areas": [
+        "income and gains",
+        "prosperity",
+        "fulfilment of wishes"
+      ],
+      "standard_areas": [
         "elder siblings",
         "friends and networks"
       ]
     },
     "12": {
       "name": "Vyaya",
-      "areas": [
-        "expenses and losses",
-        "foreign lands and distant places",
+      "bphs": [
+        "expenses",
+        "history of enemies"
+      ],
+      "safety_excluded": [
+        "one's own death"
+      ],
+      "report_areas": [
+        "expenses and losses"
+      ],
+      "standard_areas": [
+        "foreign lands",
         "sleep and rest",
         "spiritual liberation (moksha)",
         "charity"
@@ -533,12 +642,25 @@
     }
   },
   "house_groups": {
-    "status": "standard",
+    "status": "text-verified",
+    "source": "Phaladeepika (Sastri 1937), Adhyaya I, slokas 17–18",
     "kendra (angles)": [
       1,
       4,
       7,
       10
+    ],
+    "panaphara (succedent)": [
+      2,
+      5,
+      8,
+      11
+    ],
+    "apoklima (cadent)": [
+      3,
+      6,
+      9,
+      12
     ],
     "trikona (trines)": [
       1,
@@ -555,6 +677,10 @@
       6,
       10,
       11
+    ],
+    "chaturasra": [
+      4,
+      8
     ],
     "maraka": {
       "houses": [
@@ -664,6 +790,17 @@
       "12": [
         "Saturn"
       ]
+    },
+    "constant_significators_bphs": {
+      "status": "text-verified",
+      "source": "BPHS (Santhanam) chapter 32, slokas 18–24",
+      "father": "the stronger of the Sun and Venus (and the 9th from the Sun)",
+      "mother": "the stronger of the Moon and Mars (and the 4th from the Moon)",
+      "siblings": "Mars (and the 3rd from Mars)",
+      "maternal relatives": "Mercury (and the 6th from Mercury)",
+      "children": "Jupiter (and the 5th from Jupiter)",
+      "spouse": "Venus (and the 7th from Venus)",
+      "note": "Sloka 22–24 also names the 8th from Saturn for death; never used."
     }
   },
   "nakshatras": {
@@ -849,5 +986,22 @@
     "lords_status": "text-verified",
     "lords_source": "BPHS, R. Santhanam translation, chapter 46, slokas 12–15 (counted from Krittika = Sun, which gives Ashwini = Ketu)",
     "deities_status": "standard"
+  },
+  "house_strength_rule": {
+    "status": "text-verified",
+    "source": "BPHS (Santhanam), chapter 11, slokas 14–16",
+    "prospers": [
+      "a benefic occupies or aspects the house",
+      "its lord is in Yuva or Kumara avastha (6°–18° of an odd sign; 12°–24° of an even sign)",
+      "its lord is in Jagrat avastha (own sign or exaltation)",
+      "its lord is in the 10th house"
+    ],
+    "suffers": [
+      "the house is not aspected by its lord",
+      "its lord is joined with a malefic, or with the lord of the 3rd, 6th, 8th, 11th or 12th",
+      "its lord is defeated in planetary war",
+      "its lord is in Vriddha, Mrita or Supta avastha"
+    ],
+    "translator_note": "A debilitated or combust lord cancels the good conditions (translator's note)."
   }
 }

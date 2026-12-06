@@ -5,11 +5,11 @@
     "Predicting Through Jaimini's Chara Dasha (K.N. Rao)",
     "Brihat Parashara Hora Shastra, Jaimini chapters"
   ],
-  "availability_note": "K.N. Rao's book is under copyright. Old translations of the Sutras are being searched for on Wikimedia Commons. Until checked, these rules stay 'standard'.",
+  "availability_note": "The scanned 1949 translation of the Jaimini Sutras is unreadable (bad text recognition), and the '1911 edition' on the Internet Archive turned out to be the Purva Mimamsa Sutras, a different work. Rules are checked against BPHS's Jaimini chapters and Murthy's introduction; K.N. Rao's book is not available.",
   "chara_karakas": {
     "status": "school-choice",
-    "source": "Jaimini Sutras, chapter 1; BPHS",
-    "rule": "Rank the seven planets Sun to Saturn by their degrees within their signs (ignoring the sign). The highest is the Atmakaraka; and so on down to the lowest, the Darakaraka.",
+    "source": "BPHS (Santhanam) chapter 32, slokas 1–17; G.V. Prabhakara Murthy, Introduction to Jaimini Astrology (citing Jaimini Sutras 1.1.11)",
+    "rule": "Rank the seven planets Sun to Saturn by the degrees, then minutes, then seconds they have travelled within their signs (ignoring the sign; ignore retrogression). The highest is the Atmakaraka, the lowest the Darakaraka. (BPHS 32.3–8; Murthy)",
     "order": [
       {
         "rank": 1,
@@ -48,12 +48,22 @@
       }
     ],
     "options": [
-      "7 karakas (Sun to Saturn)",
-      "8 karakas (including Rahu, counted backwards from 30°)"
+      "Jaimini 7-karaka scheme (chosen): Atma, Amatya, Bhratri, Matri, Putra, Gnati, Dara — follows the order of the houses (Murthy, citing Jaimini; K.N. Rao)",
+      "BPHS 8-karaka scheme: Atma, Amatya, Bhratri, Matri, Pitri, Putra, Gnati, Dara (Stree), with Rahu included and his degrees counted backward from 30° (BPHS 32.3–17)",
+      "BPHS 7-planet variant: 'some consider Matru karaka and Putra karaka as identical' (BPHS 32.13–17)"
     ],
     "chosen": "7 karakas",
-    "why": "Used in K.N. Rao's method, which the engine follows for chara dasha.",
-    "tie_rule": "If two planets have exactly the same degree, compare minutes and then seconds."
+    "why": "The Jaimini parts of the engine follow the Jaimini commentators and K.N. Rao, who use 7 karakas without Pitri. BPHS's 8-karaka scheme is recorded as the alternative.",
+    "vacancy_rule": {
+      "status": "text-verified",
+      "source": "BPHS 32.13–17; Murthy",
+      "rule": "If two planets have exactly the same longitude in their signs, both hold the same karaka and one karaka is left vacant. Rahu (degrees counted backward from 30°) fills the next vacancy, but never the Atmakaraka in the 7-karaka scheme; any further vacancy is filled by the natural significator (e.g. Venus for spouse, Jupiter for children)."
+    },
+    "atmakaraka_rule": {
+      "status": "text-verified",
+      "source": "BPHS 32.9–12",
+      "rule": "The Atmakaraka is the most important planet: if it is afflicted, other karakas cannot give their good effects fully; if it is favourable, other karakas cannot impose their bad effects fully."
+    }
   },
   "rashi_drishti": {
     "status": "standard",
