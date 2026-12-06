@@ -195,5 +195,15 @@ for k, c in sr["birth_lord_in_return_house"]["grid"].items():
 for r in sr["angles"] + sr["planets_in_return_houses"]:
     check(f"solar return rule complete: {r['rule'][:40]}", r["polarity"] in ("+", "-", "0") and all(i in themes for i in r.get("illness", [])))
 
+# 19. Planets in houses (Phaladeepika VIII): 108 placements; Candid themes; no life-span or death wording.
+ph = json.loads((ROOT / "parashara/planets_in_houses.json").read_text(encoding="utf-8"))
+_np = PLANETS + ["Rahu", "Ketu"]
+check("planets in houses: 108 placements", set(ph["placements"]) == {f"{p}-{h}" for p in _np for h in range(1, 13)})
+for k, v in ph["placements"].items():
+    check(f"planet in house candid themes: {k}", all(i in themes for i in v["explicit"]["illness"]))
+    check(f"planet in house no life-span wording: {k}", not _re.search(r"\b(death|die|dies|died|long-lived|short-lived|life span|longevity|cruel|sinful|wicked|homicide)\b", v["description"].lower()))
+for r in ph["sign_specific"]:
+    check(f"planet sign rule candid themes: {r['rule']}", all(i in themes for i in r.get("illness", [])))
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)

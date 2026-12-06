@@ -1,0 +1,1388 @@
+{
+  "title": "Planets in the twelve houses (from the Lagna)",
+  "status": "text-verified",
+  "source": "Phaladeepika (Sastri 1937) chapter VIII, slokas 1–35",
+  "use": "Background layer ('Your nature' and the life areas): it describes the person and strengthens or softens timed indications, but never creates a timed event on its own (decisions.json, background_layers).",
+  "strength_rules": [
+    {
+      "source": "Phaladeepika VIII.34",
+      "rule": "A planet gives the full effect of its house when its distance from the start of its sign equals the Lagna degree's distance from the start of the Lagna sign."
+    },
+    {
+      "source": "Phaladeepika VIII.35",
+      "rule": "Full effect at the middle of the house (bhava madhya); less as the planet moves away from it.",
+      "engine": "Effect strength = 1 at the bhava middle, falling linearly to 0.5 at the house edges (engine-design scaling of the sloka)."
+    },
+    {
+      "source": "Phaladeepika VIII.34",
+      "rule": "Rahu gives effects like Saturn, Ketu like Mars, where the text is silent."
+    },
+    {
+      "source": "Brihat Jataka (Iyer 1885) XX.11 and note",
+      "rule": "Good effects come to pass in full when the planet is exalted; three-quarters in moolatrikona; half in its own sign; a quarter in a friend's sign; less than a quarter in an enemy's sign; not at all when debilitated or combust. Bad effects scale the other way: full when debilitated or combust, three-quarters in an enemy's sign, half in a friend's, a quarter in its own sign, less than a quarter in moolatrikona, none when exalted.",
+      "engine": "Multiply each placement's effect by this factor (enemy sign = 0.2, the 'less than a quarter' read as 0.2 — engine-design), then by the bhava-middle factor."
+    },
+    {
+      "source": "Brihat Jataka XX.10 note (Satyacharya)",
+      "rule": "Benefics promote the house they occupy and malefics reduce it, except in the 6th, 8th and 12th, where it is the reverse (a benefic in the 6th ruins rivals; a malefic there increases them; a benefic in the 12th prevents loss)."
+    }
+  ],
+  "sign_specific": [
+    {
+      "source": "Phaladeepika VIII.1",
+      "rule": "Sun in the Lagna in Cancer",
+      "illness": [
+        "eye trouble"
+      ]
+    },
+    {
+      "source": "Phaladeepika VIII.1",
+      "rule": "Sun in the Lagna in Aries",
+      "illness": [
+        "eye trouble"
+      ]
+    },
+    {
+      "source": "Phaladeepika VIII.1",
+      "rule": "Sun in the Lagna in Leo",
+      "illness": [
+        "eye trouble"
+      ],
+      "note": "the text says night-blindness (Explicit only)"
+    },
+    {
+      "source": "Phaladeepika VIII.1",
+      "rule": "Sun in the Lagna in Libra",
+      "effect": "shortage of money",
+      "not_predicted": "loss of children — never predicted"
+    }
+  ],
+  "birth_time": "Needs the Lagna: skipped when the birth time is unknown (decisions.json, birth_time).",
+  "safety": "Life span (long or short), the loss of a parent, spouse, child or sibling, and character, crime and sexual verdicts in the slokas (cruel, sinful, wicked, homicide, intrigues) are never stated; such entries carry 'not_predicted' or 'character_verdict_omitted'. Descriptions are in our own words.",
+  "placements": {
+    "Sun-1": {
+      "polarity": "-",
+      "description": "energetic in temper, proud, brave and impatient; tall, lean build; can be slow to start work",
+      "areas": [
+        "nature"
+      ],
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "Sun-2": {
+      "polarity": "-",
+      "description": "money, learning and ease of speech come with effort",
+      "areas": [
+        "wealth",
+        "learning"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Sun-3": {
+      "polarity": "+",
+      "description": "strong, brave, well-off and generous, though friction with relatives",
+      "areas": [
+        "courage",
+        "wealth",
+        "siblings"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Sun-4": {
+      "polarity": "-",
+      "description": "little ease at home, property and close ties; service to the state; inherited property spent",
+      "areas": [
+        "home",
+        "career"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Sun-5": {
+      "polarity": "-",
+      "description": "intelligent and a traveller, but happiness, money and children come with difficulty",
+      "areas": [
+        "intelligence",
+        "children"
+      ],
+      "explicit": {
+        "illness": [],
+        "not_predicted": "The verse also speaks of life span or the loss of a parent, spouse, child or sibling; never predicted."
+      }
+    },
+    "Sun-6": {
+      "polarity": "+",
+      "description": "high position, fame, good qualities, wealth and victory over rivals",
+      "areas": [
+        "status",
+        "rivals",
+        "wealth"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Sun-7": {
+      "polarity": "-",
+      "description": "displeasure of authority, wandering, delays or strain in marriage, humiliation",
+      "areas": [
+        "marriage",
+        "status"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Sun-8": {
+      "polarity": "-",
+      "description": "loss of money and friends",
+      "areas": [
+        "wealth"
+      ],
+      "explicit": {
+        "illness": [
+          "eye trouble"
+        ],
+        "not_predicted": "The verse also speaks of life span or the loss of a parent, spouse, child or sibling; never predicted."
+      }
+    },
+    "Sun-9": {
+      "polarity": "+",
+      "description": "children and relatives, reverence for the sacred",
+      "areas": [
+        "spirituality",
+        "family"
+      ],
+      "explicit": {
+        "illness": [],
+        "not_predicted": "The verse also speaks of life span or the loss of a parent, spouse, child or sibling; never predicted."
+      }
+    },
+    "Sun-10": {
+      "polarity": "+",
+      "description": "children, vehicles, praise, intelligence, wealth, strength, fame, high position",
+      "areas": [
+        "career",
+        "status",
+        "wealth"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Sun-11": {
+      "polarity": "+",
+      "description": "great wealth, high position, freedom from sorrow",
+      "areas": [
+        "wealth",
+        "status"
+      ],
+      "explicit": {
+        "illness": [],
+        "not_predicted": "The verse also speaks of life span or the loss of a parent, spouse, child or sibling; never predicted."
+      }
+    },
+    "Sun-12": {
+      "polarity": "-",
+      "description": "strained relations with the father; little money and few children",
+      "areas": [
+        "wealth",
+        "parents"
+      ],
+      "explicit": {
+        "illness": [
+          "eye trouble"
+        ]
+      }
+    },
+    "Moon-1": {
+      "polarity": "+",
+      "description": "waxing Moon: strong constitution, fearless, powerful and wealthy; waning Moon: the reverse",
+      "areas": [
+        "health",
+        "wealth"
+      ],
+      "explicit": {
+        "illness": [],
+        "not_predicted": "The verse also speaks of life span or the loss of a parent, spouse, child or sibling; never predicted."
+      }
+    },
+    "Moon-2": {
+      "polarity": "+",
+      "description": "rich, learned or gently spoken",
+      "areas": [
+        "wealth",
+        "learning"
+      ],
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "Moon-3": {
+      "polarity": "0",
+      "description": "siblings; strong and powerful but tight with money",
+      "areas": [
+        "siblings",
+        "courage"
+      ],
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "Moon-4": {
+      "polarity": "+",
+      "description": "happy, generous, with friends, vehicles and renown",
+      "areas": [
+        "home",
+        "happiness",
+        "fame"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Moon-5": {
+      "polarity": "+",
+      "description": "good children, great intelligence, gentle manner; may become a minister",
+      "areas": [
+        "children",
+        "intelligence",
+        "status"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Moon-6": {
+      "polarity": "-",
+      "description": "humiliation; health needs care",
+      "areas": [
+        "health"
+      ],
+      "explicit": {
+        "illness": [
+          "stomach pain"
+        ],
+        "not_predicted": "The verse also speaks of life span or the loss of a parent, spouse, child or sibling; never predicted."
+      }
+    },
+    "Moon-7": {
+      "polarity": "+",
+      "description": "good-looking and loved by an attractive partner",
+      "areas": [
+        "marriage"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Moon-8": {
+      "polarity": "-",
+      "description": "prone to illness",
+      "areas": [
+        "health"
+      ],
+      "explicit": {
+        "illness": [
+          "illness (not named)"
+        ],
+        "not_predicted": "The verse also speaks of life span or the loss of a parent, spouse, child or sibling; never predicted."
+      }
+    },
+    "Moon-9": {
+      "polarity": "+",
+      "description": "prosperous, virtuous, blessed with children; undertakings succeed from the start",
+      "areas": [
+        "wealth",
+        "children",
+        "dharma"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Moon-10": {
+      "polarity": "+",
+      "description": "does good deeds and helps the virtuous",
+      "areas": [
+        "career",
+        "reputation"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Moon-11": {
+      "polarity": "+",
+      "description": "high-minded, with wealth, children and helpers",
+      "areas": [
+        "wealth",
+        "children"
+      ],
+      "explicit": {
+        "illness": [],
+        "not_predicted": "The verse also speaks of life span or the loss of a parent, spouse, child or sibling; never predicted."
+      }
+    },
+    "Moon-12": {
+      "polarity": "-",
+      "description": "disliked by others, unhappiness, insult, inactivity",
+      "areas": [
+        "happiness",
+        "reputation"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Mars-1": {
+      "polarity": "-",
+      "description": "adventurous, with an injured limb",
+      "areas": [
+        "nature",
+        "health"
+      ],
+      "explicit": {
+        "illness": [
+          "injuries and wounds"
+        ],
+        "not_predicted": "The verse also speaks of life span or the loss of a parent, spouse, child or sibling; never predicted."
+      },
+      "character_verdict_omitted": true
+    },
+    "Mars-2": {
+      "polarity": "-",
+      "description": "learning and money come with difficulty; dependence on poor company",
+      "areas": [
+        "wealth",
+        "learning"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Mars-3": {
+      "polarity": "+",
+      "description": "good qualities, wealth, bravery, unbeaten and happy; few or no brothers",
+      "areas": [
+        "courage",
+        "wealth",
+        "siblings"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Mars-4": {
+      "polarity": "-",
+      "description": "little ease with friends, mother, land, home and vehicles",
+      "areas": [
+        "home",
+        "parents"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Mars-5": {
+      "polarity": "-",
+      "description": "unhappiness, few children, reverses, weak resolve",
+      "areas": [
+        "children",
+        "happiness"
+      ],
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "Mars-6": {
+      "polarity": "+",
+      "description": "wealthy, famous, high position and victory",
+      "areas": [
+        "rivals",
+        "wealth",
+        "status"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Mars-7": {
+      "polarity": "-",
+      "description": "illness and wandering; strain in marriage",
+      "areas": [
+        "marriage",
+        "health"
+      ],
+      "explicit": {
+        "illness": [
+          "illness (not named)"
+        ],
+        "not_predicted": "The verse also speaks of life span or the loss of a parent, spouse, child or sibling; never predicted."
+      },
+      "character_verdict_omitted": true
+    },
+    "Mars-8": {
+      "polarity": "-",
+      "description": "poverty and unpopularity",
+      "areas": [
+        "wealth",
+        "reputation"
+      ],
+      "explicit": {
+        "illness": [
+          "bodily distress"
+        ],
+        "not_predicted": "The verse also speaks of life span or the loss of a parent, spouse, child or sibling; never predicted."
+      }
+    },
+    "Mars-9": {
+      "polarity": "-",
+      "description": "favour with those in power but disliked by others",
+      "areas": [
+        "status"
+      ],
+      "explicit": {
+        "illness": [],
+        "not_predicted": "The verse also speaks of life span or the loss of a parent, spouse, child or sibling; never predicted."
+      },
+      "character_verdict_omitted": true
+    },
+    "Mars-10": {
+      "polarity": "+",
+      "description": "high position; generous; praised by important people",
+      "areas": [
+        "career",
+        "status"
+      ],
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "Mars-11": {
+      "polarity": "+",
+      "description": "wealth and happiness; brave and free of sorrow",
+      "areas": [
+        "wealth",
+        "happiness"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Mars-12": {
+      "polarity": "-",
+      "description": "marriage delayed or strained",
+      "areas": [
+        "marriage"
+      ],
+      "explicit": {
+        "illness": [
+          "eye trouble"
+        ]
+      },
+      "character_verdict_omitted": true
+    },
+    "Mercury-1": {
+      "polarity": "+",
+      "description": "sweet and clever speech, sharp wit, wide learning",
+      "areas": [
+        "learning",
+        "intelligence"
+      ],
+      "explicit": {
+        "illness": [],
+        "not_predicted": "The verse also speaks of life span or the loss of a parent, spouse, child or sibling; never predicted."
+      }
+    },
+    "Mercury-2": {
+      "polarity": "+",
+      "description": "earns by own talent; a poet; sincere, attractive speech; good food",
+      "areas": [
+        "wealth",
+        "learning"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Mercury-3": {
+      "polarity": "0",
+      "description": "brave, with good siblings, but tiredness and low spirits",
+      "areas": [
+        "siblings",
+        "courage"
+      ],
+      "explicit": {
+        "illness": [],
+        "not_predicted": "The verse also speaks of life span or the loss of a parent, spouse, child or sibling; never predicted."
+      }
+    },
+    "Mercury-4": {
+      "polarity": "+",
+      "description": "learned and witty; happy, with friends, land, produce, wealth and comforts",
+      "areas": [
+        "home",
+        "learning",
+        "wealth"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Mercury-5": {
+      "polarity": "+",
+      "description": "learned, happy and courageous; several children",
+      "areas": [
+        "learning",
+        "children"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Mercury-6": {
+      "polarity": "0",
+      "description": "overcomes rivals, but quick to anger in disputes and harsh in speech",
+      "areas": [
+        "rivals"
+      ],
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "Mercury-7": {
+      "polarity": "+",
+      "description": "learned, well dressed, distinguished; a well-to-do spouse",
+      "areas": [
+        "marriage",
+        "learning"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Mercury-8": {
+      "polarity": "+",
+      "description": "widely known; supports the family; a leader",
+      "areas": [
+        "fame",
+        "family"
+      ],
+      "explicit": {
+        "illness": [],
+        "not_predicted": "The verse also speaks of life span or the loss of a parent, spouse, child or sibling; never predicted."
+      }
+    },
+    "Mercury-9": {
+      "polarity": "+",
+      "description": "learning, wealth, good conduct, religious feeling, eloquence",
+      "areas": [
+        "learning",
+        "dharma",
+        "wealth"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Mercury-10": {
+      "polarity": "+",
+      "description": "success in all undertakings; learning, strength, intelligence, happiness; truthful",
+      "areas": [
+        "career",
+        "learning"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Mercury-11": {
+      "polarity": "+",
+      "description": "truthful, very rich, happy, with helpers",
+      "areas": [
+        "wealth",
+        "happiness"
+      ],
+      "explicit": {
+        "illness": [],
+        "not_predicted": "The verse also speaks of life span or the loss of a parent, spouse, child or sibling; never predicted."
+      }
+    },
+    "Mercury-12": {
+      "polarity": "-",
+      "description": "unhappiness, little learning, humiliation, inactivity",
+      "areas": [
+        "learning",
+        "happiness"
+      ],
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "Jupiter-1": {
+      "polarity": "+",
+      "description": "handsome, fortunate, fearless, blessed with children",
+      "areas": [
+        "nature",
+        "children",
+        "happiness"
+      ],
+      "explicit": {
+        "illness": [],
+        "not_predicted": "The verse also speaks of life span or the loss of a parent, spouse, child or sibling; never predicted."
+      }
+    },
+    "Jupiter-2": {
+      "polarity": "+",
+      "description": "eloquent, a connoisseur of food, pleasant face, wealthy and learned",
+      "areas": [
+        "wealth",
+        "learning"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Jupiter-3": {
+      "polarity": "-",
+      "description": "treated with disrespect, tight with money; a well-known brother",
+      "areas": [
+        "siblings",
+        "reputation"
+      ],
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "Jupiter-4": {
+      "polarity": "+",
+      "description": "happy, living with mother, friends, helpers, children, spouse and plenty",
+      "areas": [
+        "home",
+        "family",
+        "happiness"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Jupiter-5": {
+      "polarity": "0",
+      "description": "intelligent and an adviser to those in power, but worry over children",
+      "areas": [
+        "intelligence",
+        "children",
+        "career"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Jupiter-6": {
+      "polarity": "0",
+      "description": "overcomes rivals; skilled in ritual; but inactive and slighted",
+      "areas": [
+        "rivals"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Jupiter-7": {
+      "polarity": "+",
+      "description": "a good spouse and children; amiable and more generous than the father",
+      "areas": [
+        "marriage",
+        "children"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Jupiter-8": {
+      "polarity": "-",
+      "description": "poverty; work in service of others",
+      "areas": [
+        "wealth"
+      ],
+      "explicit": {
+        "illness": [],
+        "not_predicted": "The verse also speaks of life span or the loss of a parent, spouse, child or sibling; never predicted."
+      },
+      "character_verdict_omitted": true
+    },
+    "Jupiter-9": {
+      "polarity": "+",
+      "description": "a famous adviser; wealth and children; eager to do good",
+      "areas": [
+        "dharma",
+        "status",
+        "wealth"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Jupiter-10": {
+      "polarity": "+",
+      "description": "right conduct, renowned for virtue, very rich, a friend of those in power",
+      "areas": [
+        "career",
+        "reputation",
+        "wealth"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Jupiter-11": {
+      "polarity": "+",
+      "description": "wealthy, fearless, travels in comfort; few children",
+      "areas": [
+        "wealth",
+        "children"
+      ],
+      "explicit": {
+        "illness": [],
+        "not_predicted": "The verse also speaks of life span or the loss of a parent, spouse, child or sibling; never predicted."
+      }
+    },
+    "Jupiter-12": {
+      "polarity": "-",
+      "description": "disliked by others, harsh speech, few children, inactivity",
+      "areas": [
+        "reputation",
+        "children"
+      ],
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "Venus-1": {
+      "polarity": "+",
+      "description": "healthy, good-looking and happy",
+      "areas": [
+        "health",
+        "happiness"
+      ],
+      "explicit": {
+        "illness": [],
+        "not_predicted": "The verse also speaks of life span or the loss of a parent, spouse, child or sibling; never predicted."
+      }
+    },
+    "Venus-2": {
+      "polarity": "+",
+      "description": "a poet, with riches of many kinds",
+      "areas": [
+        "wealth",
+        "learning"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Venus-3": {
+      "polarity": "-",
+      "description": "delays or strain in marriage; unhappiness, shortage of money, unpopularity",
+      "areas": [
+        "marriage",
+        "wealth"
+      ],
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "Venus-4": {
+      "polarity": "+",
+      "description": "good vehicles, home, jewels, clothes and comforts",
+      "areas": [
+        "home",
+        "comforts"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Venus-5": {
+      "polarity": "+",
+      "description": "great wealth, protective of others, wise, blessed with children",
+      "areas": [
+        "wealth",
+        "children",
+        "intelligence"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Venus-6": {
+      "polarity": "-",
+      "description": "no rivals but little money; sorrow",
+      "areas": [
+        "rivals",
+        "wealth"
+      ],
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "Venus-7": {
+      "polarity": "0",
+      "description": "a good spouse and wealth, but strain in marriage",
+      "areas": [
+        "marriage",
+        "wealth"
+      ],
+      "explicit": {
+        "illness": [],
+        "not_predicted": "The verse also speaks of life span or the loss of a parent, spouse, child or sibling; never predicted."
+      },
+      "character_verdict_omitted": true
+    },
+    "Venus-8": {
+      "polarity": "+",
+      "description": "rich and in a high position",
+      "areas": [
+        "wealth",
+        "status"
+      ],
+      "explicit": {
+        "illness": [],
+        "not_predicted": "The verse also speaks of life span or the loss of a parent, spouse, child or sibling; never predicted."
+      }
+    },
+    "Venus-9": {
+      "polarity": "+",
+      "description": "spouse, friends and children; prosperity through favour of those in power",
+      "areas": [
+        "family",
+        "wealth"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Venus-10": {
+      "polarity": "+",
+      "description": "widely known, with friends; contented in a high position",
+      "areas": [
+        "career",
+        "fame"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Venus-11": {
+      "polarity": "+",
+      "description": "rich and comfortable",
+      "areas": [
+        "wealth",
+        "comforts"
+      ],
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "Venus-12": {
+      "polarity": "+",
+      "description": "pleasures, wealth and splendour",
+      "areas": [
+        "wealth",
+        "comforts"
+      ],
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "Saturn-1": {
+      "polarity": "0",
+      "description": "in its exaltation or own sign: equal to a ruler, a leader of a city; in other signs: hardship and want from childhood, slow and untidy",
+      "areas": [
+        "status",
+        "wealth"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Saturn-2": {
+      "polarity": "0",
+      "description": "early shortage of money; later life abroad with vehicles, wealth and comforts",
+      "areas": [
+        "wealth",
+        "travel"
+      ],
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "Saturn-3": {
+      "polarity": "+",
+      "description": "very intelligent, generous, happy in marriage — yet inactive at times and prone to sorrow",
+      "areas": [
+        "intelligence",
+        "marriage"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Saturn-4": {
+      "polarity": "-",
+      "description": "unhappy, without a settled home or vehicles; sickly in early years",
+      "areas": [
+        "home",
+        "health"
+      ],
+      "explicit": {
+        "illness": [
+          "childhood illness"
+        ],
+        "not_predicted": "The verse also speaks of life span or the loss of a parent, spouse, child or sibling; never predicted."
+      }
+    },
+    "Saturn-5": {
+      "polarity": "-",
+      "description": "restlessness and confusion; few children; little money or happiness",
+      "areas": [
+        "children",
+        "happiness"
+      ],
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "Saturn-6": {
+      "polarity": "+",
+      "description": "wealthy, a hearty eater, stubborn and self-respecting — though rivals can get the upper hand",
+      "areas": [
+        "wealth",
+        "rivals"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Saturn-7": {
+      "polarity": "-",
+      "description": "a difficult marriage, shortage of money, wandering, distress",
+      "areas": [
+        "marriage",
+        "wealth"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Saturn-8": {
+      "polarity": "-",
+      "description": "shortage of money, hunger, friends turn away",
+      "areas": [
+        "wealth"
+      ],
+      "explicit": {
+        "illness": [
+          "piles"
+        ]
+      },
+      "character_verdict_omitted": true
+    },
+    "Saturn-9": {
+      "polarity": "-",
+      "description": "little fortune, wealth, children or religious merit",
+      "areas": [
+        "dharma",
+        "wealth",
+        "children"
+      ],
+      "explicit": {
+        "illness": [],
+        "not_predicted": "The verse also speaks of life span or the loss of a parent, spouse, child or sibling; never predicted."
+      },
+      "character_verdict_omitted": true
+    },
+    "Saturn-10": {
+      "polarity": "+",
+      "description": "a high position or adviser to it; farming; brave, rich and renowned",
+      "areas": [
+        "career",
+        "status",
+        "wealth"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Saturn-11": {
+      "polarity": "+",
+      "description": "lasting wealth and good income; brave and healthy",
+      "areas": [
+        "wealth",
+        "health"
+      ],
+      "explicit": {
+        "illness": [],
+        "not_predicted": "The verse also speaks of life span or the loss of a parent, spouse, child or sibling; never predicted."
+      }
+    },
+    "Saturn-12": {
+      "polarity": "-",
+      "description": "shortage of money, few children, defeat by rivals",
+      "areas": [
+        "wealth",
+        "rivals"
+      ],
+      "explicit": {
+        "illness": [
+          "bodily distress"
+        ]
+      },
+      "character_verdict_omitted": true
+    },
+    "Rahu-1": {
+      "polarity": "0",
+      "description": "wealth and strength, but health of the head and face needs care",
+      "areas": [
+        "wealth",
+        "health"
+      ],
+      "explicit": {
+        "illness": [
+          "headaches"
+        ],
+        "not_predicted": "The verse also speaks of life span or the loss of a parent, spouse, child or sibling; never predicted."
+      }
+    },
+    "Rahu-2": {
+      "polarity": "0",
+      "description": "gains through authority, tender-hearted and happy, but quick-tempered and guarded in speech",
+      "areas": [
+        "wealth"
+      ],
+      "explicit": {
+        "illness": [
+          "dental trouble"
+        ]
+      }
+    },
+    "Rahu-3": {
+      "polarity": "+",
+      "description": "proud, strong-willed and wealthy; friction with brothers",
+      "areas": [
+        "courage",
+        "wealth",
+        "siblings"
+      ],
+      "explicit": {
+        "illness": [],
+        "not_predicted": "The verse also speaks of life span or the loss of a parent, spouse, child or sibling; never predicted."
+      }
+    },
+    "Rahu-4": {
+      "polarity": "-",
+      "description": "sorrow, though friends and happy times now and then",
+      "areas": [
+        "home",
+        "happiness"
+      ],
+      "explicit": {
+        "illness": [],
+        "not_predicted": "The verse also speaks of life span or the loss of a parent, spouse, child or sibling; never predicted."
+      },
+      "character_verdict_omitted": true
+    },
+    "Rahu-5": {
+      "polarity": "-",
+      "description": "few children, hardness",
+      "areas": [
+        "children"
+      ],
+      "explicit": {
+        "illness": [
+          "stomach pain"
+        ]
+      }
+    },
+    "Rahu-6": {
+      "polarity": "+",
+      "description": "wealthy; rivals trouble but do not prevail",
+      "areas": [
+        "wealth",
+        "rivals"
+      ],
+      "explicit": {
+        "illness": [
+          "anal pain"
+        ],
+        "not_predicted": "The verse also speaks of life span or the loss of a parent, spouse, child or sibling; never predicted."
+      }
+    },
+    "Rahu-7": {
+      "polarity": "-",
+      "description": "loss of money and separation from the beloved",
+      "areas": [
+        "marriage",
+        "wealth"
+      ],
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "Rahu-8": {
+      "polarity": "-",
+      "description": "few children",
+      "areas": [
+        "children"
+      ],
+      "explicit": {
+        "illness": [
+          "wind disorders",
+          "injuries and wounds"
+        ],
+        "not_predicted": "The verse also speaks of life span or the loss of a parent, spouse, child or sibling; never predicted."
+      },
+      "character_verdict_omitted": true
+    },
+    "Rahu-9": {
+      "polarity": "0",
+      "description": "head of the clan or a local leader, but contrary in speech",
+      "areas": [
+        "status"
+      ],
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "Rahu-10": {
+      "polarity": "0",
+      "description": "famous and fearless; works on others' affairs; few children",
+      "areas": [
+        "career",
+        "fame"
+      ],
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "Rahu-11": {
+      "polarity": "+",
+      "description": "prosperous; few children",
+      "areas": [
+        "wealth"
+      ],
+      "explicit": {
+        "illness": [
+          "ear trouble"
+        ],
+        "not_predicted": "The verse also speaks of life span or the loss of a parent, spouse, child or sibling; never predicted."
+      }
+    },
+    "Rahu-12": {
+      "polarity": "-",
+      "description": "heavy spending",
+      "areas": [
+        "wealth"
+      ],
+      "explicit": {
+        "illness": [
+          "phlegm disorders"
+        ]
+      },
+      "character_verdict_omitted": true
+    },
+    "Ketu-1": {
+      "polarity": "-",
+      "description": "unhappiness, loss of position, poor company",
+      "areas": [
+        "happiness",
+        "status"
+      ],
+      "explicit": {
+        "illness": [
+          "bodily distress"
+        ]
+      },
+      "character_verdict_omitted": true
+    },
+    "Ketu-2": {
+      "polarity": "-",
+      "description": "little learning or money; harsh speech; living off others",
+      "areas": [
+        "wealth",
+        "learning"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Ketu-3": {
+      "polarity": "+",
+      "description": "strength, wealth and fame; happy marriage and good food",
+      "areas": [
+        "courage",
+        "wealth",
+        "marriage"
+      ],
+      "explicit": {
+        "illness": [],
+        "not_predicted": "The verse also speaks of life span or the loss of a parent, spouse, child or sibling; never predicted."
+      }
+    },
+    "Ketu-4": {
+      "polarity": "-",
+      "description": "loss of lands, vehicles and happiness; living abroad, dependent on others",
+      "areas": [
+        "home",
+        "travel"
+      ],
+      "explicit": {
+        "illness": [],
+        "not_predicted": "The verse also speaks of life span or the loss of a parent, spouse, child or sibling; never predicted."
+      }
+    },
+    "Ketu-5": {
+      "polarity": "-",
+      "description": "few children; unsettling influences",
+      "areas": [
+        "children"
+      ],
+      "explicit": {
+        "illness": [
+          "stomach trouble"
+        ],
+        "not_predicted": "The verse also speaks of life span or the loss of a parent, spouse, child or sibling; never predicted."
+      },
+      "character_verdict_omitted": true
+    },
+    "Ketu-6": {
+      "polarity": "+",
+      "description": "magnanimous, with the best qualities; lasting fame, firmness, authority, victory over rivals, wishes fulfilled",
+      "areas": [
+        "rivals",
+        "fame",
+        "status"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Ketu-7": {
+      "polarity": "-",
+      "description": "disrespect; strain in marriage",
+      "areas": [
+        "marriage",
+        "reputation"
+      ],
+      "explicit": {
+        "illness": [
+          "abdominal and anal complaints"
+        ],
+        "not_predicted": "The verse also speaks of life span or the loss of a parent, spouse, child or sibling; never predicted."
+      },
+      "character_verdict_omitted": true
+    },
+    "Ketu-8": {
+      "polarity": "-",
+      "description": "separation from friends, quarrels, injury from weapons, disappointment",
+      "areas": [
+        "relationships"
+      ],
+      "explicit": {
+        "illness": [
+          "injuries and wounds"
+        ],
+        "not_predicted": "The verse also speaks of life span or the loss of a parent, spouse, child or sibling; never predicted."
+      }
+    },
+    "Ketu-9": {
+      "polarity": "-",
+      "description": "bad luck and shortage of money",
+      "areas": [
+        "wealth",
+        "parents"
+      ],
+      "explicit": {
+        "illness": [],
+        "not_predicted": "The verse also speaks of life span or the loss of a parent, spouse, child or sibling; never predicted."
+      },
+      "character_verdict_omitted": true
+    },
+    "Ketu-10": {
+      "polarity": "0",
+      "description": "energetic, bold and widely known, but obstacles to good works",
+      "areas": [
+        "career",
+        "fame"
+      ],
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "Ketu-11": {
+      "polarity": "+",
+      "description": "saves money, many good qualities, enjoys life, gets what is needed",
+      "areas": [
+        "wealth",
+        "happiness"
+      ],
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Ketu-12": {
+      "polarity": "-",
+      "description": "wasted wealth",
+      "areas": [
+        "wealth"
+      ],
+      "explicit": {
+        "illness": [
+          "eye trouble"
+        ]
+      },
+      "character_verdict_omitted": true
+    }
+  },
+  "cross_check": {
+    "source": "Brihat Jataka (Iyer 1885) chapter XX, stanzas 1–11",
+    "result": "The two books agree on the broad direction of most placements; Phaladeepika gives fuller lists. The engine uses Phaladeepika's readings and records Brihat Jataka's where it differs.",
+    "differences": [
+      "Sun in the 2nd: Brihat Jataka — much wealth, but authorities take it away; Phaladeepika — little wealth.",
+      "Sun in the 6th: Brihat Jataka gives 'powerful but subdued by a rival', with variant readings that rivals are ruined (Yavana and Satyacharya differ); Phaladeepika — victory over rivals.",
+      "Sun in the 9th: Brihat Jataka — children, wealth and comfort (a variant reading says the opposite); Phaladeepika agrees with the main reading.",
+      "Moon in the 1st: Brihat Jataka — harsh unless the Lagna is Cancer, Aries or Taurus; Phaladeepika — good if waxing, the reverse if waning.",
+      "Mercury in the 3rd: Brihat Jataka gives a character verdict (not used); Phaladeepika — brave with good siblings.",
+      "Venus in the 7th: Brihat Jataka — quarrelsome; Phaladeepika — a good spouse with strain.",
+      "Saturn in the 1st: Brihat Jataka lists Libra, Sagittarius, Capricorn, Aquarius or Pisces as the good Lagnas; Phaladeepika only its own and exaltation signs (Libra, Capricorn, Aquarius). The engine marks Sagittarius and Pisces as 'the texts differ'.",
+      "For Mars, Mercury, Venus and Saturn in most houses, Brihat Jataka simply refers to the Sun's or Jupiter's readings; Phaladeepika's separate readings are used."
+    ],
+    "engine": "Where the two texts point in opposite directions, the placement counts as 'mixed' (0) in the agreement count and both readings are shown."
+  }
+}
