@@ -8,7 +8,7 @@
     "KP Reader V: Transit",
     "KP Reader VI: Horary Astrology"
   ],
-  "availability_note": "Checked against Krishnamurti Padhdhati Vol. I (the founder's first reader) and R. Gopalakrishna Row ('Meena'), Nadi Jyothisha or the Stellar System of Astrology (1931), the stellar work KP grew from. KP Readers III–VI and Advanced Stellar Astrology could not be read (one is not online; the other's scan is unreadable), so rules that only those books contain stay 'standard'.",
+  "availability_note": "Checked against all six KP Readers (archive.org item 'kp-readers', supplied by the site owner), Krishnamurti Padhdhati Vol. I, Meena's Stellar System (1931) and Gaud's Hindi KP text. Advanced Stellar Astrology's scan is unreadable and is not needed.",
   "setup": {
     "status": "text-verified",
     "source": "K.S. Krishnamurti, Krishnamurti Padhdhati Vol. I (Casting the Horoscope), chapters on houses and ayanamsa",
@@ -92,13 +92,14 @@
     "computed": "The engine calculates the table exactly from this rule, so no copying of a printed table is needed."
   },
   "significators": {
-    "status": "standard",
-    "source": "KP Reader III",
+    "status": "text-verified",
+    "source": "KP Reader III (Predictive Stellar Astrology) ('Rule is ever universal to find out the significators')",
     "levels_strongest_first": [
-      "1. Planets in the star (nakshatra) of a planet occupying the house",
-      "2. Planets occupying the house",
-      "3. Planets in the star of the house's owner (lord of the cusp sign)",
-      "4. The owner of the house"
+      "1. Planets in the star (constellation) of the occupants of the houses concerned",
+      "2. The occupants of those houses (weaker than planets in their stars)",
+      "3. Planets in the star of the lords of those houses",
+      "4. The lords of those houses",
+      "5. Planets joined with or aspected by the above"
     ],
     "nodes_rule": "Rahu and Ketu act as agents: they signify what their sign lord and star lord signify, and what the planets joining or aspecting them signify.",
     "star_lord_principle": "A planet gives the results of the houses signified by its star lord; its sub-lord decides whether those results are favourable or not.",
@@ -107,17 +108,19 @@
       "source": "Raghunandan Prasad Gaud, Nakshatra Jyotish (Krishnamurti Paddhati sahit), Hindi — chapter on the KP concept, quoting Krishnamurti; chapter on KP and transits",
       "rule": "A planet acts as the agent of its star lord: it gives the results of the houses its star lord occupies and owns. It also gives the results of the house it occupies and the houses it owns. All these houses are the houses it signifies (it is their 'significator'). Whether these results come out good or bad depends on its sub-lord."
     },
-    "levels_status": "standard — the four-level strength order is from KP Reader III, which could not be read; Gaud's book confirms the ingredients (star lord's houses, occupation, ownership) but not their ranking."
+    "levels_status": "text-verified (Reader III adds the fifth level)",
+    "sub_condition": "A significator delivers the matter in its periods when it is in the sub of a significator of the favourable houses (Reader III, rules on wealth)."
   },
   "cuspal_sub_lord": {
-    "status": "standard",
-    "source": "KP Reader III",
-    "rule": "Whether a matter is promised is judged from the sub-lord of the relevant house cusp. If that sub-lord (through its star lord) signifies the houses favourable for the matter, the event is promised; if it signifies the negating houses, it is denied or delayed."
+    "status": "text-verified",
+    "source": "KP Reader IV (Marriage, Married Life and Children); KP Reader III (Predictive Stellar Astrology)",
+    "rule": "Whether a matter is promised is judged from the sub-lord of the relevant cusp. Krishnamurti: 'note the sub-lord of the 7th cusp; if the sub-lord is connected with [the negating] houses, one will be denied of marriage' and 'it is the sub lord which is mainly responsible to give clear idea' (Reader IV). The same method is applied to every cusp (Reader III).",
+    "selection": "From the significators, reject those in the sub of planets signifying the negating houses (the 12th from each favourable house) and keep those in the sub of planets signifying the favourable houses; the event comes in their conjoined periods (Reader IV, worked example)."
   },
   "event_house_groups": {
-    "status": "partly text-verified",
+    "status": "text-verified",
     "source": "KP Readers III and IV",
-    "note": "Groups without a 'text-verified' status (and all the negating houses) come from KP Readers III–IV, which could not be read; they stay 'standard'.",
+    "note": "Negating houses are the 12th from each favourable house, as Krishnamurti states (Reader IV).",
     "marriage": {
       "cusp": 7,
       "favour": [
@@ -130,115 +133,80 @@
         6,
         10
       ],
-      "source": "K.S. Krishnamurti, Krishnamurti Padhdhati Vol. I (houses 2, 7 and 11 'indicate marriage' / the partner)",
-      "status": "text-verified"
+      "status": "text-verified",
+      "source": "KP Reader IV (Marriage, Married Life and Children)",
+      "note": "One passage prints '4, 6 and 10', but the reasoning given ('12th house to the houses 2, 7 and 11') and later passages give 1, 6, 10; houses 1, 6, 10 and 12 are judged for separation."
     },
     "job_or_service": {
       "cusp": 10,
       "favour": [
         2,
         6,
-        10,
-        11
+        10
       ],
       "negate": [
         1,
         5,
-        9
-      ],
-      "source": "K.S. Krishnamurti, Krishnamurti Padhdhati Vol. I (lords of the 2nd, 6th and 10th show profession and service)",
-      "status": "text-verified"
-    },
-    "promotion_or_rise": {
-      "cusp": 10,
-      "favour": [
-        2,
-        6,
-        10,
-        11
-      ],
-      "negate": [
-        5,
-        8,
+        9,
         12
-      ]
+      ],
+      "status": "text-verified",
+      "source": "KP Reader III (Predictive Stellar Astrology) ('For termination of service, the houses 1, 5, 9 & 12')"
     },
     "business": {
-      "cusp": 7,
-      "favour": [
-        7,
-        10,
-        11
-      ],
-      "negate": [
-        6,
-        8,
-        12
-      ]
-    },
-    "money_gains": {
-      "cusp": 11,
       "favour": [
         2,
-        6,
-        11
+        7,
+        10
       ],
-      "negate": [
-        5,
-        8,
-        12
-      ]
+      "status": "text-verified",
+      "source": "KP Reader III (Predictive Stellar Astrology) ('For business, judge houses 2, 7 and 10')",
+      "partnership_breaks": "if the sub-lord is a significator of the 6th or 12th",
+      "correction": "The draft had 7, 10, 11."
     },
     "education_success": {
-      "cusp": 4,
       "favour": [
         4,
-        9,
-        11
+        9
       ],
-      "negate": [
-        3,
-        8
-      ]
+      "status": "text-verified",
+      "source": "KP Reader III (Predictive Stellar Astrology)",
+      "note": "Planets connected with houses 4 and 9 give education; lords of 1 and 4 connected also show good education.",
+      "correction": "The draft had 4, 9, 11."
     },
     "property_or_vehicle": {
-      "cusp": 4,
-      "favour": [
+      "property_favour": [
         4,
         11,
         12
       ],
-      "negate": [
-        3,
-        5,
-        10
-      ]
+      "vehicle_favour": [
+        4,
+        9,
+        10,
+        11
+      ],
+      "status": "text-verified",
+      "source": "KP Reader III (Predictive Stellar Astrology) ('To own any building, one is to note the houses 4, 11 and 12'; vehicles 4, 9, 10, 11)"
     },
     "foreign_travel": {
-      "cusp": 12,
       "favour": [
         3,
         9,
         12
       ],
-      "negate": [
-        2,
-        8,
-        11
-      ]
+      "status": "text-verified",
+      "source": "KP Reader VI (Horary Astrology) ('For overseas one is to judge the houses 3, 9 and 12')"
     },
     "winning_a_dispute": {
-      "cusp": 6,
       "favour": [
-        1,
         6,
         11
       ],
-      "negate": [
-        5,
-        7,
-        12
-      ]
+      "status": "text-verified",
+      "source": "KP Reader VI (Horary Astrology) (races, competition, litigation, election)",
+      "caveat": "A significator of 6 and 11 placed in the star of a retrograde planet cannot give the win in its periods; it does so once a significator in the star of a direct planet rules.",
+      "correction": "The draft had 1, 6, 11."
     },
     "children": {
       "cusp": 5,
@@ -252,11 +220,21 @@
         4,
         10
       ],
-      "safety_note": "Shown only as a general family-blessings theme; never as a pregnancy prediction.",
-      "source": "K.S. Krishnamurti, Krishnamurti Padhdhati Vol. I (houses 2, 5 and 11 indicate the birth of children)",
-      "status": "text-verified"
+      "status": "text-verified",
+      "source": "KP Reader IV (Marriage, Married Life and Children) and Vol. I",
+      "note": "The 4th (12th from the 5th) is named as denying children; 1 and 10 follow from the same 12th-house rule. Shown only as a family-blessings theme, never as a pregnancy prediction."
     },
-    "verification_note": "Negating groups differ slightly between KP authors; check against the Readers."
+    "verification_note": "Negating groups differ slightly between KP authors; check against the Readers.",
+    "wealth": {
+      "favour": [
+        2,
+        6,
+        10,
+        11
+      ],
+      "status": "text-verified",
+      "source": "KP Reader III (Predictive Stellar Astrology) (finance and fortune)"
+    }
   },
   "timing": {
     "status": "partly text-verified",
@@ -274,16 +252,19 @@
     }
   },
   "ruling_planets": {
-    "status": "standard",
-    "source": "KP Reader VI",
-    "list_strongest_first": [
-      "lagna star lord",
-      "lagna sign lord",
-      "Moon star lord",
-      "Moon sign lord",
-      "day lord"
+    "status": "text-verified",
+    "source": "KP Reader VI (Horary Astrology)",
+    "rule": "Ruling planets at the moment of judgement are matched against the significators; the common planets give the timing. Ruling planets in the star or sub of a retrograde planet are rejected (Reader VI).",
+    "list": [
+      "lord of the lagna rising at the moment of judgement",
+      "lord of the star (nakshatra) the lagna falls in",
+      "lord of the star the Moon is transiting",
+      "lord of the sign the Moon is transiting",
+      "lord of the day"
     ],
-    "rule": "Planets in the star of a node take the node's place; a ruling planet in the star of a retrograde planet is weakened. Used in the report to cross-check tomorrow's and this week's readings."
+    "strength": "'Always the lord of lagna is stronger than the lord of the star, the lord of star is stronger than the lord of Moon sign and the lord of Moon sign is stronger than the lord of the day' (Reader VI).",
+    "engine_use": "The moment of judgement is the moment the visitor submits the questionnaire.",
+    "correction": "The draft ranked the lagna star lord first; Reader VI puts the lagna lord first."
   },
   "day_lords": {
     "status": "standard",
@@ -324,11 +305,6 @@
     "krishnamurti_quote": "Planet is the source of the result, constellation indicates the nature of the result, and the sub is the deciding factor whether the result is favourable or unfavourable.",
     "rule": "A planet in a sign is the source; its star lord (nakshatra lord) shapes the nature of the result; its sub-lord decides whether the result will be good or bad for the person. Krishnamurti's image: a lamp seen through coloured glass for the sign, a second pane for the star and a third, outermost pane for the sub, which sets the final colour."
   },
-  "still_unverified": [
-    "the four-level significator strength order (Reader III)",
-    "the cuspal sub-lord rule for whether an event is promised (Reader III)",
-    "event house groups other than marriage, children and profession, and all negating houses (Readers III–IV)",
-    "ruling planets (Reader VI)"
-  ],
+  "still_unverified": [],
   "secondary_sources_not_used": "'Nakshatra Jyotish: Cuspal Interlinks and Sub-Sub Theory' (Hindi) teaches a later offshoot school, not Krishnamurti's own KP, so it is not used to verify KP rules."
 }
