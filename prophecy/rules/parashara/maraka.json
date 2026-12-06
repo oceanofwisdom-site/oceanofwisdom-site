@@ -1,0 +1,30 @@
+{
+  "title": "Maraka periods and longevity (BPHS chapters 43–44)",
+  "source": "BPHS (Santhanam) chapter 44, slokas 1–21",
+  "status": "text-verified",
+  "maraka_rules": {
+    "level": "explicit",
+    "rules": [
+      "The 3rd and 8th are the houses of longevity; the 2nd and 7th (12th from each) are the maraka houses, the 2nd being the stronger (44.2–5).",
+      "Marakas are: the lords of the 2nd and 7th; malefics in the 2nd or 7th; malefics joined with the lords of the 2nd or 7th (44.3–5).",
+      "Also capable of acting as marakas: a benefic related to the 12th lord, the 8th lord, and strong malefics (44.6–7).",
+      "A malefic's maraka dasha acts in the sub-period of a malefic, not of a benefic (44.8).",
+      "An ill-disposed Saturn related to a maraka takes precedence (44.9)."
+    ],
+    "report_explicit": "Periods of maraka planets are named as maraka periods and described as 'a serious period for health in the classical texts — a good time for a medical check-up'.",
+    "report_candid": "'A period the classical texts treat with caution.'",
+    "report_reserved": "Not shown.",
+    "not_predicted": "BPHS ties these periods to the timing of death according to the life span; the engine never says so, never computes a life span and never predicts death at any level."
+  },
+  "longevity_education": {
+    "level": "explicit",
+    "applied_to_chart": false,
+    "panel_text": [
+      "Classical Indian astrology divides life spans into short (before about 31 years), medium (to 64), long (64 to 100) and supreme (beyond 100) — BPHS 44.10–14.",
+      "BPHS itself says longevity cannot be judged before the age of 20, and that it is one of the most difficult subjects, needing several separate methods (BPHS chapters 43–44).",
+      "The 2nd and 7th houses and their lords are called 'maraka' houses and planets, and the 3rd and 8th houses of longevity.",
+      "This engine has studied these rules but deliberately does not apply them to anyone's chart. No method has been shown to predict life span, and a prediction about it could cause real harm."
+    ],
+    "source": "BPHS chapters 43–44"
+  }
+}

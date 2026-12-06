@@ -94,5 +94,20 @@ for y, v in ay["table_from_book"].items():
     worst = max(worst, abs(int(deg) * 60 + int(mi) - (a + b * int(y))))
 check("KP ayanamsa formula within 1.2′ of every clean table entry", worst <= 1.2, f"worst {worst:.2f}′")
 
+# 8. Report levels: every sub-period carries explicit data; candid themes cover every illness; no death wording leaks.
+lv = json.loads((ROOT / "levels.json").read_text(encoding="utf-8"))
+themes = lv["health_themes_candid"]
+for f in sorted((ROOT / "parashara/antardasha").glob("*.json")):
+    if f.name == "index.json": continue
+    d = json.loads(f.read_text(encoding="utf-8"))
+    for sub, v in d["subs"].items():
+        e = v.get("explicit")
+        check(f"explicit data present: {d['maha']}/{sub}", bool(e))
+        if not e: continue
+        missing = [i for i in e["illness"] + e.get("maraka", {}).get("illness", []) if i not in themes]
+        check(f"candid theme for every illness: {d['maha']}/{sub}", not missing, str(missing))
+        shown = json.dumps({k: x for k, x in e.items() if k != "not_predicted"}).lower()
+        check(f"no death wording in report fields: {d['maha']}/{sub}", "death" not in shown and "longevity" not in shown)
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)

@@ -23,7 +23,7 @@
     ]
   },
   "how_used": "For each sub-period the engine checks every condition in the file against the birth chart; matching 'good_when' conditions add the listed good effects, matching 'bad_when' conditions add the listed cautions, and 'timing' notes place them at the start, middle or end of the sub-period.",
-  "safety": "Every rule tied to the lord of the 2nd or 7th (maraka) is left out, together with all mentions of death, illness, poison, weapons, imprisonment and similar. The remedial measures BPHS gives (charity, mantras) are not shown either.",
+  "safety": "Report levels (see levels.json): 'good'/'bad' give the Reserved and Candid wording; 'explicit' holds the full list of illnesses the text names, the maraka note (lord of the 2nd or 7th) and the remedies (shown only if the visitor ticks 'Show traditional remedies'). Mentions of death are kept only as 'not_predicted' and are never shown at any level.",
   "gaps": [
     "The Santhanam scan lacks slokas 56.64–68; they were taken from the second scan of the same translation."
   ]

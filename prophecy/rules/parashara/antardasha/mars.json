@@ -24,7 +24,28 @@
       "bad": [
         "trouble with authorities",
         "need for health care"
-      ]
+      ],
+      "explicit": {
+        "source": "BPHS 54.1–8",
+        "illness": [
+          "urinary trouble",
+          "injuries and wounds",
+          "bodily pain",
+          "mental anguish"
+        ],
+        "maraka": {
+          "rule": "If this sub-period lord rules (or, where stated, occupies) the 2nd or 7th house, BPHS treats the period as a maraka period.",
+          "illness": [
+            "bodily pain",
+            "mental anguish"
+          ],
+          "report": "A serious period for health in the classical texts — a good time for a medical check-up."
+        },
+        "remedies": [
+          "Rudra japa",
+          "gift of a bull"
+        ]
+      }
     },
     "Rahu": {
       "source": "54.9–14",
@@ -48,7 +69,18 @@
         "losses of property",
         "need for health care",
         "loss of wealth"
-      ]
+      ],
+      "explicit": {
+        "source": "BPHS 54.9–14",
+        "illness": [
+          "injuries and wounds",
+          "bile disorders"
+        ],
+        "remedies": [
+          "Mrityunjaya japa"
+        ],
+        "not_predicted": "The text also speaks of death here; the engine never predicts it, at any level."
+      }
     },
     "Jupiter": {
       "source": "54.15–22",
@@ -78,7 +110,23 @@
         "trouble with authorities",
         "loss of staff",
         "friction with siblings"
-      ]
+      ],
+      "explicit": {
+        "source": "BPHS 54.15–22",
+        "illness": [
+          "fevers",
+          "bile disorders"
+        ],
+        "maraka": {
+          "rule": "If this sub-period lord rules (or, where stated, occupies) the 2nd or 7th house, BPHS treats the period as a maraka period.",
+          "illness": [
+            "fevers",
+            "bile disorders"
+          ],
+          "report": "A serious period for health in the classical texts — a good time for a medical check-up."
+        },
+        "not_predicted": "The text also speaks of death here; the engine never predicts it, at any level."
+      }
     },
     "Saturn": {
       "source": "54.23–35",
@@ -108,7 +156,27 @@
         "defeat by rivals",
         "family dissension"
       ],
-      "exception_note": "BPHS 54.30–32: in Mars's dasha, Saturn placed well from the dasha lord gives bad results. The translator stresses this reversal of the usual rule."
+      "exception_note": "BPHS 54.30–32: in Mars's dasha, Saturn placed well from the dasha lord gives bad results. The translator stresses this reversal of the usual rule.",
+      "explicit": {
+        "source": "BPHS 54.23–35",
+        "illness": [
+          "rheumatism",
+          "urinary trouble",
+          "mental anguish"
+        ],
+        "maraka": {
+          "rule": "If this sub-period lord rules (or, where stated, occupies) the 2nd or 7th house, BPHS treats the period as a maraka period.",
+          "illness": [
+            "mental anguish"
+          ],
+          "report": "A serious period for health in the classical texts — a good time for a medical check-up."
+        },
+        "remedies": [
+          "Mrityunjaya japa",
+          "worship of Lord Shiva"
+        ],
+        "not_predicted": "The text also speaks of death here; the engine never predicts it, at any level."
+      }
     },
     "Mercury": {
       "source": "54.36–47",
@@ -144,7 +212,21 @@
         "quarrels",
         "loss of reputation",
         "harsh speech"
-      ]
+      ],
+      "explicit": {
+        "source": "BPHS 54.36–47",
+        "illness": [
+          "illness (not named)"
+        ],
+        "maraka": {
+          "rule": "If this sub-period lord rules (or, where stated, occupies) the 2nd or 7th house, BPHS treats the period as a maraka period.",
+          "illness": [],
+          "report": "A serious period for health in the classical texts — a good time for a medical check-up."
+        },
+        "remedies": [
+          "recitation of the Vishnu Sahasranama"
+        ]
+      }
     },
     "Ketu": {
       "source": "54.48–54",
@@ -172,7 +254,28 @@
         "worry for spouse and children",
         "loss of reputation",
         "loss of wealth"
-      ]
+      ],
+      "explicit": {
+        "source": "BPHS 54.48–54",
+        "illness": [
+          "fevers",
+          "dysentery",
+          "skin disease (leprosy)"
+        ],
+        "maraka": {
+          "rule": "If this sub-period lord rules (or, where stated, occupies) the 2nd or 7th house, BPHS treats the period as a maraka period.",
+          "illness": [
+            "fevers",
+            "dysentery",
+            "skin disease (leprosy)"
+          ],
+          "report": "A serious period for health in the classical texts — a good time for a medical check-up."
+        },
+        "remedies": [
+          "recitation of the Vishnu Sahasranama",
+          "gift of a goat"
+        ]
+      }
     },
     "Venus": {
       "source": "54.55–63",
@@ -205,7 +308,24 @@
         "trouble with authorities",
         "family dissension",
         "worry for spouse and children"
-      ]
+      ],
+      "explicit": {
+        "source": "BPHS 54.55–63",
+        "illness": [
+          "bodily pain",
+          "bodily distress"
+        ],
+        "maraka": {
+          "rule": "If this sub-period lord rules (or, where stated, occupies) the 2nd or 7th house, BPHS treats the period as a maraka period.",
+          "illness": [
+            "bodily pain"
+          ],
+          "report": "A serious period for health in the classical texts — a good time for a medical check-up."
+        },
+        "remedies": [
+          "gift of a female buffalo"
+        ]
+      }
     },
     "Sun": {
       "source": "54.64–69",
@@ -232,7 +352,28 @@
         "bodily strain",
         "failure in ventures",
         "need for health care"
-      ]
+      ],
+      "explicit": {
+        "source": "BPHS 54.64–69",
+        "illness": [
+          "fevers",
+          "dysentery",
+          "trouble in the forehead",
+          "risk of poisoning",
+          "bodily distress"
+        ],
+        "maraka": {
+          "rule": "If this sub-period lord rules (or, where stated, occupies) the 2nd or 7th house, BPHS treats the period as a maraka period.",
+          "illness": [
+            "fevers",
+            "risk of poisoning"
+          ],
+          "report": "A serious period for health in the classical texts — a good time for a medical check-up."
+        },
+        "remedies": [
+          "worship of the Sun"
+        ]
+      }
     },
     "Moon": {
       "source": "54.70–76",
@@ -256,7 +397,26 @@
       "bad": [
         "worry for spouse and children",
         "loss of land and wealth"
-      ]
+      ],
+      "explicit": {
+        "source": "BPHS 54.70–76",
+        "illness": [
+          "bodily distress"
+        ],
+        "maraka": {
+          "rule": "If this sub-period lord rules (or, where stated, occupies) the 2nd or 7th house, BPHS treats the period as a maraka period.",
+          "illness": [
+            "bodily distress"
+          ],
+          "report": "A serious period for health in the classical texts — a good time for a medical check-up."
+        },
+        "remedies": [
+          "worship of Goddess Durga",
+          "worship of Goddess Lakshmi",
+          "recitation of mantras"
+        ],
+        "not_predicted": "The text also speaks of death here; the engine never predicts it, at any level."
+      }
     }
   }
 }

@@ -25,7 +25,26 @@
         "loss of wealth",
         "friction with relatives",
         "anxiety in official duties"
-      ]
+      ],
+      "explicit": {
+        "source": "BPHS 58.1–5",
+        "illness": [
+          "rheumatism",
+          "stomach pain"
+        ],
+        "maraka": {
+          "rule": "If this sub-period lord rules (or, where stated, occupies) the 2nd or 7th house, BPHS treats the period as a maraka period.",
+          "illness": [
+            "rheumatism",
+            "stomach pain"
+          ],
+          "report": "A serious period for health in the classical texts — a good time for a medical check-up."
+        },
+        "remedies": [
+          "recitation of the Vishnu Sahasranama"
+        ],
+        "not_predicted": "The text also speaks of death here; the engine never predicts it, at any level."
+      }
     },
     "Ketu": {
       "source": "58.6–12",
@@ -52,7 +71,23 @@
         "quarrels",
         "sorrow",
         "bad company"
-      ]
+      ],
+      "explicit": {
+        "source": "BPHS 58.6–12",
+        "illness": [
+          "bodily distress"
+        ],
+        "maraka": {
+          "rule": "If this sub-period lord rules (or, where stated, occupies) the 2nd or 7th house, BPHS treats the period as a maraka period.",
+          "illness": [
+            "bodily distress"
+          ],
+          "report": "A serious period for health in the classical texts — a good time for a medical check-up."
+        },
+        "remedies": [
+          "gift of a goat"
+        ]
+      }
     },
     "Venus": {
       "source": "58.13–19",
@@ -76,7 +111,26 @@
         "loss of reputation",
         "separation from relatives",
         "bodily strain"
-      ]
+      ],
+      "explicit": {
+        "source": "BPHS 58.13–19",
+        "illness": [
+          "fevers",
+          "dysentery",
+          "heart disease",
+          "bodily distress"
+        ],
+        "maraka": {
+          "rule": "If this sub-period lord rules (or, where stated, occupies) the 2nd or 7th house, BPHS treats the period as a maraka period.",
+          "illness": [],
+          "report": "A serious period for health in the classical texts — a good time for a medical check-up."
+        },
+        "remedies": [
+          "worship of Goddess Durga",
+          "recitation of mantras"
+        ],
+        "not_predicted": "The text also speaks of death here; the engine never predicts it, at any level."
+      }
     },
     "Sun": {
       "source": "58.20–25",
@@ -99,7 +153,24 @@
       "bad": [
         "mental strain",
         "separation from friends"
-      ]
+      ],
+      "explicit": {
+        "source": "BPHS 58.20–25",
+        "illness": [
+          "headaches",
+          "bile disorders",
+          "mental anguish"
+        ],
+        "maraka": {
+          "rule": "If this sub-period lord rules (or, where stated, occupies) the 2nd or 7th house, BPHS treats the period as a maraka period.",
+          "illness": [],
+          "report": "A serious period for health in the classical texts — a good time for a medical check-up."
+        },
+        "remedies": [
+          "worship of the Sun"
+        ],
+        "not_predicted": "The text also speaks of death here; the engine never predicts it, at any level."
+      }
     },
     "Moon": {
       "source": "58.26–35",
@@ -129,7 +200,25 @@
         "loss of reputation",
         "loss of wealth through spouse",
         "losses in farming"
-      ]
+      ],
+      "explicit": {
+        "source": "BPHS 58.26–35",
+        "illness": [
+          "bodily distress"
+        ],
+        "maraka": {
+          "rule": "If this sub-period lord rules (or, where stated, occupies) the 2nd or 7th house, BPHS treats the period as a maraka period.",
+          "illness": [
+            "bodily distress"
+          ],
+          "report": "A serious period for health in the classical texts — a good time for a medical check-up."
+        },
+        "remedies": [
+          "worship of Goddess Durga",
+          "recitation of mantras"
+        ],
+        "not_predicted": "The text also speaks of death here; the engine never predicts it, at any level."
+      }
     },
     "Mars": {
       "source": "58.36–46",
@@ -159,7 +248,26 @@
         "obstacles in business",
         "loss of wealth"
       ],
-      "timing": "With malefics in the 8th or 12th from Mercury: trouble and loss of position at the start, gains in the middle, trouble with authorities at the end."
+      "timing": "With malefics in the 8th or 12th from Mercury: trouble and loss of position at the start, gains in the middle, trouble with authorities at the end.",
+      "explicit": {
+        "source": "BPHS 58.36–46",
+        "illness": [
+          "fevers",
+          "injuries and wounds",
+          "gout",
+          "bodily distress",
+          "mental anguish"
+        ],
+        "maraka": {
+          "rule": "If this sub-period lord rules (or, where stated, occupies) the 2nd or 7th house, BPHS treats the period as a maraka period.",
+          "illness": [],
+          "report": "A serious period for health in the classical texts — a good time for a medical check-up."
+        },
+        "remedies": [
+          "Mrityunjaya japa"
+        ],
+        "not_predicted": "The text also speaks of death here; the engine never predicts it, at any level."
+      }
     },
     "Rahu": {
       "source": "58.47–55",
@@ -186,7 +294,24 @@
         "loss of position",
         "fears",
         "loss of reputation"
-      ]
+      ],
+      "explicit": {
+        "source": "BPHS 58.47–55",
+        "illness": [
+          "fevers",
+          "rheumatism",
+          "heart disease",
+          "indigestion"
+        ],
+        "remedies": [
+          "worship of Goddess Durga",
+          "worship of Goddess Lakshmi",
+          "gift of a tawny cow",
+          "gift of a female buffalo",
+          "recitation of mantras"
+        ],
+        "not_predicted": "The text also speaks of death here; the engine never predicts it, at any level."
+      }
     },
     "Jupiter": {
       "source": "58.56–66",
@@ -219,7 +344,28 @@
         "anxiety",
         "friction with spouse",
         "quarrels"
-      ]
+      ],
+      "explicit": {
+        "source": "BPHS 58.56–66",
+        "illness": [
+          "fevers",
+          "risk of poisoning",
+          "bodily distress"
+        ],
+        "maraka": {
+          "rule": "If this sub-period lord rules (or, where stated, occupies) the 2nd or 7th house, BPHS treats the period as a maraka period.",
+          "illness": [
+            "bodily distress"
+          ],
+          "report": "A serious period for health in the classical texts — a good time for a medical check-up."
+        },
+        "remedies": [
+          "recitation of the Vishnu Sahasranama",
+          "worship of Lord Shiva",
+          "gift of gold"
+        ],
+        "not_predicted": "The text also speaks of death here; the engine never predicts it, at any level."
+      }
     },
     "Saturn": {
       "source": "58.67–72",
@@ -245,7 +391,24 @@
         "mental strain",
         "travel abroad",
         "bad dreams"
-      ]
+      ],
+      "explicit": {
+        "source": "BPHS 58.67–72",
+        "illness": [
+          "mental anguish"
+        ],
+        "maraka": {
+          "rule": "If this sub-period lord rules (or, where stated, occupies) the 2nd or 7th house, BPHS treats the period as a maraka period.",
+          "illness": [],
+          "report": "A serious period for health in the classical texts — a good time for a medical check-up."
+        },
+        "remedies": [
+          "Mrityunjaya japa",
+          "gift of a black cow",
+          "gift of a female buffalo"
+        ],
+        "not_predicted": "The text also speaks of death here; the engine never predicts it, at any level."
+      }
     }
   }
 }

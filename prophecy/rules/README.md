@@ -30,8 +30,13 @@ Every rule file is JSON. Every rule records where it comes from and how sure we 
 
 The engine's report only uses rules marked `text-verified`, `standard` or `school-choice`. A rule marked `popular` is shown with a note saying where it comes from.
 
-## Safety rules (all traditions)
+## Report levels and safety (all traditions)
 
-- No predictions of death, life span, serious illness, accidents, divorce or pregnancy. Rules about these exist in the texts, but the engine doesn't use them.
-- Health appears only as gentle "take care" periods, with advice to see a doctor.
-- All wording in the report is our own. We follow the books' rules, but we don't copy modern copyrighted translations.
+Visitors choose **Reserved**, **Candid** or **Explicit** (see `levels.json`):
+
+- **Reserved:** gentle wording; health only as 'take care' periods.
+- **Candid:** difficult periods named plainly; illnesses shown as body areas or themes; maraka periods as 'treated with caution'. Requires an 'I understand' tick.
+- **Explicit:** the texts' full lists, including the illnesses they name (with a 'see a doctor' note) and maraka periods named as serious periods for health. Requires the warning tick and an 18+ confirmation.
+- **Remedies** appear at any level only if the visitor ticks 'Show traditional remedies'.
+- **Never, at any level:** predictions, direct or veiled, of the visitor's death, life span or a family member's death. Such rules are recorded as 'not_predicted'. Explicit reports include a general educational panel on what the texts say about longevity (`parashara/maraka.json`), not applied to the visitor's chart.
+- All report wording is our own; modern copyrighted translations are never copied.
