@@ -64,3 +64,10 @@ Recorded in the files with both versions and the reason: ayanamsa per system; wh
 - Raja yogas: Brihat Jataka XI adds the Yavana school's exaltation-based yogas, recorded as a separate school.
 - Dashas: Jataka Parijata XVIII.6 and 14 confirm BPHS 47.5–6 and add the dasha-start chart; Brihat Jataka VIII uses a different natal dasha (not used).
 - Ashtakavarga: Brihat Jataka IX settles the Moon's table where the BPHS print differs; the two books mark favourable places in opposite ways (dots vs lines), so the library stores favourable places explicitly.
+
+## 7. Lower-priority chapters added
+
+- BPHS 62–63 (sookshma and prana dashas): `parashara/sookshma_prana.json`, 81 + 81 pairs. Santhanam's scan omits 63.56–62; read in the second BPHS copy (63.57 partly unreadable, noted). Used only for 'tomorrow' with an exact birth time.
+- Cheiro's minor lines (health line, via lasciva, line of intuition, Girdle of Venus, Ring of Saturn, bracelets, marriage and children lines): added to `samudrika/palmistry_cheiro.json`. His readings of a spouse's or child's death, and his shortened-life readings, are recorded as `not_predicted`; the sex of children is not predicted.
+- Phaladeepika V (profession) cross-checked with Brihat Jataka X: `parashara/profession.json`. Both agree on the method; crime and moral-verdict occupations are left out.
+- Test fix: the bhava-lord death-word check had a doubled backslash and could never fail; corrected, and it caught one placeholder text (8th lord in the 8th), now blanked.

@@ -353,6 +353,339 @@
           "result": "appreciation of art without the means of expressing it"
         }
       ]
+    },
+    "health": {
+      "where": "the hepatica: from the Mount of Mercury down toward the line of life",
+      "source": "Cheiro, The Language of the Hand (1897), Part II ch. XIII",
+      "options": [
+        {
+          "option": "absent",
+          "polarity": "+",
+          "area": "health",
+          "result": "a robust, healthy constitution"
+        },
+        {
+          "option": "present in any form",
+          "polarity": "0",
+          "area": "health",
+          "result": "some point of health to look after"
+        },
+        {
+          "option": "straight down the hand",
+          "polarity": "+",
+          "area": "health",
+          "result": "a wiry, resilient kind of health"
+        },
+        {
+          "option": "crossing the hand and touching the life line",
+          "polarity": "-",
+          "area": "health",
+          "result": "something slowly drawing on the health and constitution",
+          "illness": [
+            "illness (not named)"
+          ]
+        },
+        {
+          "option": "rising from the heart line and running into the life line",
+          "polarity": "-",
+          "area": "health",
+          "result": "heart weakness; if pale and broad, weak heart action and poor circulation",
+          "illness": [
+            "heart trouble"
+          ]
+        },
+        {
+          "option": "small red spots",
+          "polarity": "-",
+          "area": "health",
+          "result": "a tendency to fevers",
+          "illness": [
+            "fevers"
+          ]
+        },
+        {
+          "option": "twisted and irregular",
+          "polarity": "-",
+          "area": "health",
+          "result": "biliousness and liver complaints",
+          "illness": [
+            "bile disorders",
+            "liver trouble"
+          ]
+        },
+        {
+          "option": "made of short straight pieces",
+          "polarity": "-",
+          "area": "health",
+          "result": "poor digestion",
+          "illness": [
+            "indigestion"
+          ]
+        },
+        {
+          "option": "small islands, with long filbert nails",
+          "polarity": "-",
+          "area": "health",
+          "result": "weak lungs and chest",
+          "illness": [
+            "cough and lung trouble"
+          ]
+        },
+        {
+          "option": "small islands, with broad nails",
+          "polarity": "-",
+          "area": "health",
+          "result": "throat trouble",
+          "illness": [
+            "throat trouble"
+          ]
+        },
+        {
+          "option": "heavily marked, joining the heart and head lines only",
+          "polarity": "-",
+          "area": "health",
+          "result": "risk of brain fever",
+          "illness": [
+            "brain fever"
+          ]
+        }
+      ],
+      "not_predicted": "Cheiro's reading of where the health line meets the life line as a time of death is never used."
+    },
+    "via_lasciva": {
+      "where": "the sister health line, running off the palm into the wrist",
+      "source": "Cheiro, The Language of the Hand (1897), Part II ch. XIV",
+      "options": [
+        {
+          "option": "present, running into the wrist",
+          "polarity": "0",
+          "area": "character",
+          "result": "strong passions and drive"
+        }
+      ],
+      "not_predicted": "Cheiro's reading that it shortens life when it crosses into the Mount of Venus is never used."
+    },
+    "intuition": {
+      "where": "a semicircle from the Mount of Mercury to the Mount of Luna",
+      "source": "Cheiro, The Language of the Hand (1897), Part II ch. XIV",
+      "options": [
+        {
+          "option": "present",
+          "polarity": "+",
+          "area": "character",
+          "result": "an impressionable, keenly sensitive nature; presentiments and vivid dreams"
+        }
+      ]
+    },
+    "girdle_of_venus": {
+      "where": "a semicircle from between the first and second fingers to between the third and fourth",
+      "source": "Cheiro, The Language of the Hand (1897), Part II ch. XV",
+      "options": [
+        {
+          "option": "present",
+          "polarity": "0",
+          "area": "character",
+          "result": "a sensitive, intellectual nature, changeable in mood, easily hurt; great bursts of enthusiasm"
+        },
+        {
+          "option": "unbroken",
+          "polarity": "-",
+          "area": "health",
+          "result": "a highly strung temperament inclined to low spirits",
+          "illness": [
+            "mental anguish"
+          ]
+        },
+        {
+          "option": "running over the side of the hand to touch the marriage line",
+          "polarity": "-",
+          "area": "relationships",
+          "result": "the temperament can strain the marriage; exacting and hard to live with"
+        }
+      ],
+      "note": "Cheiro links it to sensuality only on a broad, thick hand; that reading is not used."
+    },
+    "ring_of_saturn": {
+      "where": "a ring round the base of the second finger",
+      "source": "Cheiro, The Language of the Hand (1897), Part II ch. XV",
+      "options": [
+        {
+          "option": "present",
+          "polarity": "-",
+          "area": "career",
+          "result": "big plans given up half-way; little steady success without persistence"
+        }
+      ]
+    },
+    "bracelets": {
+      "where": "lines across the wrist",
+      "source": "Cheiro, The Language of the Hand (1897), Part II ch. XV",
+      "options": [
+        {
+          "option": "well and clearly marked",
+          "polarity": "+",
+          "area": "health",
+          "result": "strong health and a robust constitution"
+        },
+        {
+          "option": "first bracelet high, arching into the palm",
+          "polarity": "-",
+          "area": "health",
+          "result": "a weakness of the internal organs, including in bearing children",
+          "illness": [
+            "weakness of the internal organs"
+          ]
+        }
+      ],
+      "note": "Cheiro himself gives the bracelets little weight."
+    },
+    "marriage": {
+      "where": "lines on the side of the hand and across the Mount of Mercury, above the heart line",
+      "source": "Cheiro, The Language of the Hand (1897), Part II ch. XVI",
+      "principle": "The lines record strong influences of people, not the ceremony; long lines are marriages, short lines deep affections. Confirm with influence lines by the fate and life lines.",
+      "timing": {
+        "near the heart line": "about 14–21",
+        "middle of the mount": "about 21–28",
+        "three quarters up": "about 28–35"
+      },
+      "options": [
+        {
+          "option": "long, straight and clear",
+          "polarity": "+",
+          "area": "relationships",
+          "result": "a marriage or deep union"
+        },
+        {
+          "option": "short",
+          "polarity": "0",
+          "area": "relationships",
+          "result": "a deep affection, or a marriage contemplated"
+        },
+        {
+          "option": "an influence line from the Luna side joining a strong fate line, with a clear marriage line",
+          "polarity": "+",
+          "area": "wealth",
+          "result": "a wealthy union"
+        },
+        {
+          "option": "the influence line rising straight on Luna, then into the fate line",
+          "polarity": "0",
+          "area": "relationships",
+          "result": "a union more of fancy than of deep affection"
+        },
+        {
+          "option": "the influence line stronger than the fate line",
+          "polarity": "0",
+          "area": "relationships",
+          "result": "the partner will be the stronger personality"
+        },
+        {
+          "option": "the influence line close to the fate line and running evenly with it",
+          "polarity": "+",
+          "area": "relationships",
+          "result": "the happiest sign of marriage"
+        },
+        {
+          "option": "curving upward",
+          "polarity": "0",
+          "area": "relationships",
+          "result": "marriage is not likely"
+        },
+        {
+          "option": "fine hairlines dropping from it toward the heart line",
+          "polarity": "-",
+          "area": "relationships",
+          "result": "troubles brought on by the partner's ill health"
+        },
+        {
+          "option": "an island",
+          "polarity": "-",
+          "area": "relationships",
+          "result": "great trouble in married life, and a separation while the island lasts"
+        },
+        {
+          "option": "a drooping fork at the end",
+          "polarity": "-",
+          "area": "relationships",
+          "result": "divorce or legal separation (more certain if a fine line runs to the Plain of Mars)"
+        },
+        {
+          "option": "full of islands and drooping lines",
+          "polarity": "-",
+          "area": "relationships",
+          "result": "the greatest unhappiness in marriage; Cheiro warns against marrying"
+        },
+        {
+          "option": "full of islands and forked",
+          "polarity": "-",
+          "area": "relationships",
+          "result": "unhappiness in marriage"
+        },
+        {
+          "option": "broken in two",
+          "polarity": "-",
+          "area": "relationships",
+          "result": "a sudden break in married life"
+        },
+        {
+          "option": "a branch to the Mount of Sun and into the sun line",
+          "polarity": "+",
+          "area": "status",
+          "result": "marriage to a distinguished person"
+        },
+        {
+          "option": "a branch down to cut the sun line",
+          "polarity": "-",
+          "area": "status",
+          "result": "loss of position through marriage"
+        },
+        {
+          "option": "a deep line from the top of the mount cutting it",
+          "polarity": "-",
+          "area": "relationships",
+          "result": "great obstacles and opposition to the marriage"
+        },
+        {
+          "option": "a fine line running parallel and almost touching",
+          "polarity": "+",
+          "area": "relationships",
+          "result": "a deep affection after marriage"
+        }
+      ],
+      "not_predicted": "Cheiro's readings of a downward curve and a cross on the curve as the partner's death (and how) are never used; a downward-curving line is shown only as 'a line the texts treat with caution'."
+    },
+    "children": {
+      "where": "fine upright lines from the end of the marriage line",
+      "source": "Cheiro, The Language of the Hand (1897), Part II ch. XVII",
+      "principle": "Read with the Mount of Venus: a full mount makes children more likely. Counted from the outer edge inward.",
+      "options": [
+        {
+          "option": "clearly marked",
+          "polarity": "+",
+          "area": "children",
+          "result": "strong, healthy children"
+        },
+        {
+          "option": "very faint or wavy",
+          "polarity": "-",
+          "area": "children",
+          "result": "delicate children"
+        },
+        {
+          "option": "starting with a small island, then well marked",
+          "polarity": "0",
+          "area": "children",
+          "result": "a child delicate early in life who grows healthy"
+        },
+        {
+          "option": "one line longer and stronger than the rest",
+          "polarity": "+",
+          "area": "children",
+          "result": "one child especially important to the parent"
+        }
+      ],
+      "not_predicted": "A line ending at an island (read by Cheiro as a child's death) is never used.",
+      "not_used": "Cheiro's reading of broad and fine lines as sons and daughters, and his men's-hand note, are left out (sex prediction and gender-based)."
     }
   },
   "levels": {

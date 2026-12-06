@@ -172,5 +172,18 @@ for lvl in ("sookshma", "prana"):
         shown = (v["effects"] + json.dumps(v["explicit"].get("illness")) + v["explicit"].get("text_adds", "")).lower()
         check(f"{lvl} no death or crime wording: {k}", not _re.search(r"\b(death|die|dies|died|murder|poison by|life span|longevity|imprison\w*)\b", v["effects"].lower()) and "death" not in shown)
 
+# 16. Cheiro's palm lines: every option complete; illnesses have Candid themes; no death wording in results.
+pc = json.loads((ROOT / "samudrika/palmistry_cheiro.json").read_text(encoding="utf-8"))
+for name, ln in pc["lines"].items():
+    for o in ln["options"]:
+        check(f"palm option complete: {name} / {o['option']}", o["polarity"] in ("+", "-", "0") and o["area"] and o["result"])
+        check(f"palm candid themes: {name} / {o['option']}", all(i in themes for i in o.get("illness", [])))
+        check(f"palm no death wording: {name} / {o['option']}", not _re.search(r"\b(death|die|dies|died|life span|shortens)\b", o["result"].lower()))
+
+# 17. Profession (Phaladeepika V, Brihat Jataka X): every planet has a source of money and a kind of work.
+pf = json.loads((ROOT / "parashara/profession.json").read_text(encoding="utf-8"))
+check("profession: source of money for all seven planets", set(pf["source_of_money"]["by_planet"]) == set(PLANETS))
+check("profession: kind of work for all seven navamsa lords", set(pf["kind_of_work"]["by_navamsa_lord"]) == set(PLANETS))
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)

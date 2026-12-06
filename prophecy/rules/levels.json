@@ -144,6 +144,10 @@
     "seizures (epilepsy)": "nerves",
     "sensitivity to heat and cold": "general wellbeing",
     "serious illness": "general wellbeing",
-    "swollen veins": "blood circulation"
+    "swollen veins": "blood circulation",
+    "brain fever": "head",
+    "liver trouble": "liver and digestion",
+    "throat trouble": "throat",
+    "weakness of the internal organs": "general wellbeing"
   }
 }

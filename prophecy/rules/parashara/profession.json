@@ -1,0 +1,80 @@
+{
+  "title": "Profession and sources of income (10th place and the 10th lord's navamsa)",
+  "status": "text-verified",
+  "sources": [
+    "Phaladeepika (Sastri 1937) chapter V, slokas 1–9",
+    "Brihat Jataka (Iyer 1885) chapter X, stanzas 1–4 (cross-check)"
+  ],
+  "agreement": "Both texts give the same method: planets in the 10th from the Lagna or the Moon show who the money comes through; the navamsa lord of the 10th lord shows the kind of work. Phaladeepika adds the 10th from the Sun and the place of earning (V.9); Brihat Jataka adds the friend/enemy/own-sign rule (X.4).",
+  "source_of_money": {
+    "source": "Phaladeepika V.1; Brihat Jataka X.1",
+    "rule": "Take the 10th from the Lagna or the Moon, whichever is stronger (Brihat Jataka: from both, each giving a source). A planet in it shows money through:",
+    "by_planet": {
+      "Sun": "father",
+      "Moon": "mother",
+      "Mars": "rivals or competitors",
+      "Mercury": "friends",
+      "Jupiter": "siblings",
+      "Venus": "spouse",
+      "Saturn": "employees or helpers"
+    },
+    "several_planets": "Several planets in the 10th: several sources (Brihat Jataka X.1 note).",
+    "area": "money"
+  },
+  "kind_of_work": {
+    "source": "Phaladeepika V.1–8; Brihat Jataka X.1–3",
+    "rule": "Find the lords of the 10th from the Lagna, the Moon and the Sun; note the navamsa each occupies; the lord of that navamsa gives the kind of work. The strongest of the three leads (Phaladeepika); Brihat Jataka lets all three apply. Brihat Jataka uses this only when the 10th is empty; Phaladeepika always.",
+    "engine": "Uses the strongest of the three (Vimshopaka) as the main line of work and the other two as secondary; if a planet occupies the 10th, its 'source of money' is shown as well.",
+    "by_navamsa_lord": {
+      "Sun": {
+        "text": "fruit trees, wool, medicine, metalwork, mantras, service under a ruler or respected person (Ph. V.2); perfumes, gold, wool, medicine (BJ X.2)",
+        "modern": "government and administration, medicine and pharmacy, jewellery and metals, leadership roles"
+      },
+      "Moon": {
+        "text": "water products such as pearls and coral, farming and cattle, pilgrimage, trade in clothes, serving a woman (Ph. V.3); farming, water products, through women (BJ X.2)",
+        "modern": "agriculture and food, shipping and fluids, textiles and clothing, hospitality, care and public-facing work"
+      },
+      "Mars": {
+        "text": "metals, battle, cooking, land, gold, weapons, bold ventures (Ph. V.4); metals and minerals, fire, weapons, bold acts (BJ X.2)",
+        "modern": "defence, police and security, engineering, surgery, real estate, cooking, sports"
+      },
+      "Mercury": {
+        "text": "poetry, scripture study, writing and clerical work, astrology, priestly work (Ph. V.5); writer, accountant, handicrafts (BJ X.2)",
+        "modern": "writing, accounting, commerce, IT and communication, teaching, crafts and design"
+      },
+      "Jupiter": {
+        "text": "help of priests and gods, royal favour, reciting Puranas, study of shastras, teaching morality and religion, money-lending (Ph. V.6); through priests, the learned, mines, virtuous acts (BJ X.3)",
+        "modern": "teaching, law, finance and banking, advisory roles, religion, mining"
+      },
+      "Venus": {
+        "text": "through a woman, cattle and horses, music and dance, silver, perfumes, milk, ornaments and silk, companion to a ruler, poetry (Ph. V.7); gems, silver and metals, cows and buffaloes (BJ X.3)",
+        "modern": "arts, music and entertainment, fashion and beauty, jewellery, luxury goods, dairy, hospitality"
+      },
+      "Saturn": {
+        "text": "roots and fruits, hard physical labour, servants, carrying loads, sculpture, woodwork (Ph. V.8); hard labour, carrying burdens (BJ X.3)",
+        "modern": "labour-intensive industries, construction, mining, woodwork, logistics, agriculture, management of workers"
+      }
+    },
+    "left_out": "Occupations the texts list that are crimes or moral verdicts (fraud, gambling, lying, theft, spying, harming others, earning through immoral people, executioner, 'low deeds') are never stated about the visitor.",
+    "modern_note": "The 'modern' column is an engine-design rendering of the texts' lists into today's fields; the report shows the text's list alongside it.",
+    "areas": [
+      "career"
+    ]
+  },
+  "strength": {
+    "source": "Phaladeepika V.9",
+    "rule": "A strong navamsa lord: money with little effort. A weak one: little money from the work.",
+    "area": "money"
+  },
+  "place_of_earning": {
+    "source": "Phaladeepika V.9",
+    "rule": "If the 10th house (or the sign of the 10th lord's navamsa) is occupied or aspected by its own lord, or the navamsa is in a fixed sign: earning in one's own country. If occupied or aspected by other planets: earning away from one's own country.",
+    "area": "travel"
+  },
+  "how_the_money_comes": {
+    "source": "Brihat Jataka X.4",
+    "rule": "The yoga planet (the planet in the 10th, or the navamsa lord) in a friend's sign: money through a friend; in an enemy's sign: through a rival; in its own sign: from home. The Sun exalted as the yoga planet: by one's own effort. Strong benefics in the 11th, 1st or 2nd: money in many ways.",
+    "timing": "These effects come in the dasha or antardasha of that planet (Brihat Jataka X.4; VIII.20: 'in the antardasha of a planet the occupation will be that given for it').",
+    "area": "money"
+  }
+}
