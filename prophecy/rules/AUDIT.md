@@ -23,7 +23,7 @@ Update: Brihat Jataka and Jataka Parijata have now been used to cross-check the 
 | Brihat Jataka (Iyer 1885; Suryanarain Rao 1919) | Cross-checks for yogas, dasha effects and planet natures. |
 | Jataka Parijata (1932) | Further yogas and dasha rules. |
 | "What the Stars Foretell: Transits, Gochara and Ashtakavarga" | Ashtakavarga transit method. |
-| Simmonite, Prognostications on Revolutions (solar returns) | Western/Arab solar return reading. |
+| Simmonite, Prognostications on Revolutions (solar returns) | **Used** — western/solar_return.json. |
 | Cheiro, Palmistry for All | Duplicates Language of the Hand. |
 | Ptolemy's Tetrabiblos (beyond aspects) | Planet natures, terms, timing. |
 
@@ -71,3 +71,5 @@ Recorded in the files with both versions and the reason: ayanamsa per system; wh
 - Cheiro's minor lines (health line, via lasciva, line of intuition, Girdle of Venus, Ring of Saturn, bracelets, marriage and children lines): added to `samudrika/palmistry_cheiro.json`. His readings of a spouse's or child's death, and his shortened-life readings, are recorded as `not_predicted`; the sex of children is not predicted.
 - Phaladeepika V (profession) cross-checked with Brihat Jataka X: `parashara/profession.json`. Both agree on the method; crime and moral-verdict occupations are left out.
 - Test fix: the bhava-lord death-word check had a doubled backslash and could never fail; corrected, and it caught one placeholder text (8th lord in the 8th), now blanked.
+- Simmonite's solar-return aphorisms 1–126: `western/solar_return.json` — method, angles, planets in return houses, and a 140-cell grid (birth lord of house X in return house Y). The scan's planet symbols are garbled, so symbol-dependent variants are not used; aphorisms 127 onward (Uranus and aspects) are not used; deaths and sexual-conduct verdicts are left out.
+- Kakshya (one-eighth-sign) Ashtakavarga timing: searched for but not found in any downloaded text (BPHS, Phaladeepika, Jataka Parijata, Gochara book), so not added.

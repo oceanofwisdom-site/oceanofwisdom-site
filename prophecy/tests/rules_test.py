@@ -185,5 +185,15 @@ pf = json.loads((ROOT / "parashara/profession.json").read_text(encoding="utf-8")
 check("profession: source of money for all seven planets", set(pf["source_of_money"]["by_planet"]) == set(PLANETS))
 check("profession: kind of work for all seven navamsa lords", set(pf["kind_of_work"]["by_navamsa_lord"]) == set(PLANETS))
 
+# 18. Solar return (Simmonite): grid keys are house pairs; readings carry no death wording.
+sr = json.loads((ROOT / "western/solar_return.json").read_text(encoding="utf-8"))
+for k, c in sr["birth_lord_in_return_house"]["grid"].items():
+    x, y = (int(n) for n in k.split("-"))
+    check(f"solar return cell valid: {k}", 1 <= x <= 12 and 1 <= y <= 12 and ("well_placed" in c or "afflicted" in c or "report" in c))
+    txt = (c.get("well_placed", "") + " " + c.get("afflicted", "")).lower()
+    check(f"solar return no death wording: {k}", not _re.search(r"\b(death|die|dies|died|legacy|legacies|will made|suicide|murder)\b", txt))
+for r in sr["angles"] + sr["planets_in_return_houses"]:
+    check(f"solar return rule complete: {r['rule'][:40]}", r["polarity"] in ("+", "-", "0") and all(i in themes for i in r.get("illness", [])))
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)

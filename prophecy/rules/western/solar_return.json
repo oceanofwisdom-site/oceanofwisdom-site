@@ -1,0 +1,854 @@
+{
+  "title": "Solar return (revolution) reading rules",
+  "status": "text-verified",
+  "source": "J.W. Simmonite, Prognostications on Revolutions (c. 1850s; public domain), aphorisms 1–126",
+  "scan_note": "The planet symbols are badly garbled in the scan (one symbol often stands for two planets). Only rules whose planet or house is unambiguous are used; symbol-dependent rules are listed under 'not_used'.",
+  "method": {
+    "chart": "Cast for the moment the Sun returns to its exact birth longitude (aphorisms 1–2), at the birthplace (see arab/core.json, school choice). Tropical zodiac.",
+    "key_principle": "The yearly chart is read through the birth chart: the significator of a matter is the lord of that house AT BIRTH, and the solar-return house it falls in shows where its effect is felt (aphorisms 16, 23). The return's ascendant is only 'accidental'.",
+    "birth_chart_first": "A poor birth chart gains little from a good return; a birth-chart evil is softened, never removed, by a good return (aphorism 12).",
+    "firmness": "The return is firmer if the birth ascendant rises again, or if the birth chart's house lords rule the same houses again (aphorism 24).",
+    "good_bad": "Planets returning to their birth places, or in sextile, trine or parallel to them: a good year; in hard aspect to their birth places: a difficult year (aphorisms 5–6, 25).",
+    "well_placed_rule": "The grid's readings assume the ruler is well placed, dignified and well aspected; if it is badly placed, the contrary is to be expected (aphorism 57)."
+  },
+  "angles": [
+    {
+      "rule": "Return ascendant and MC in good aspect to the birth angles, or the same as them",
+      "result": "good health, prosperity and increase of means, especially if the ascendant lords are dignified",
+      "polarity": "+",
+      "source": "aphorism 14",
+      "area": "health"
+    },
+    {
+      "rule": "Return ascendant in hard aspect to the birth angles",
+      "result": "a difficult year in the matters the return ascendant signifies in the birth chart",
+      "polarity": "-",
+      "source": "aphorism 15",
+      "area": "general"
+    },
+    {
+      "rule": "The sign of the birth 6th, 7th or 12th rises in the return",
+      "result": "a year of illness, open opposition, or the other matters of those houses, especially if they were afflicted at birth",
+      "polarity": "-",
+      "source": "aphorism 17",
+      "area": "health",
+      "illness": [
+        "illness (not named)"
+      ]
+    },
+    {
+      "rule": "The sign of the birth 7th rises in the return",
+      "result": "disputes and lawsuits; the native marries or wishes to",
+      "polarity": "0",
+      "source": "aphorism 18",
+      "area": "relationships"
+    },
+    {
+      "rule": "The return ascendant falls on the birth Moon's place",
+      "result": "journeys that year",
+      "polarity": "0",
+      "source": "aphorism 39",
+      "area": "travel"
+    }
+  ],
+  "planets_in_return_houses": [
+    {
+      "rule": "Mars in the return 1st",
+      "result": "illness",
+      "polarity": "-",
+      "source": "aphorism 58",
+      "area": "health",
+      "illness": [
+        "illness (not named)"
+      ]
+    },
+    {
+      "rule": "Saturn badly placed in the return 2nd",
+      "result": "losses through common people",
+      "polarity": "-",
+      "source": "aphorism 64",
+      "area": "money"
+    },
+    {
+      "rule": "Many planets in the return 3rd",
+      "result": "many short journeys; with benefics there, pleasant ones and good relations with neighbours",
+      "polarity": "0",
+      "source": "aphorism 72",
+      "area": "travel"
+    },
+    {
+      "rule": "Fortunate, dignified planets in the return 4th",
+      "result": "happiness, and benefit through home and family",
+      "polarity": "+",
+      "source": "aphorism 80",
+      "area": "home"
+    },
+    {
+      "rule": "Malefics in the return 6th, or in hard aspect to its ruler",
+      "result": "a risky year for health; trouble from staff",
+      "polarity": "-",
+      "source": "aphorism 91",
+      "area": "health",
+      "illness": [
+        "illness (not named)"
+      ]
+    },
+    {
+      "rule": "The return ascendant ruler and the Moon strong and in good aspect to the 6th ruler",
+      "result": "a healthy year; any illness short",
+      "polarity": "+",
+      "source": "aphorism 91",
+      "area": "health"
+    },
+    {
+      "rule": "Saturn in the return 10th",
+      "result": "a sudden fall in business and standing",
+      "polarity": "-",
+      "source": "aphorism 112",
+      "area": "career",
+      "explicit_only": "the text adds disgrace or imprisonment"
+    },
+    {
+      "rule": "Jupiter in the return 10th",
+      "result": "rise in standing; the reverse of Saturn there",
+      "polarity": "+",
+      "source": "aphorism 112",
+      "area": "career"
+    },
+    {
+      "rule": "Benefics in the return 11th in good aspect",
+      "result": "benefits through friends",
+      "polarity": "+",
+      "source": "aphorism 117",
+      "area": "support"
+    },
+    {
+      "rule": "Benefics in the return 12th",
+      "result": "strong rivals who do no harm; moderate worries",
+      "polarity": "+",
+      "source": "aphorism 122",
+      "area": "rivals"
+    },
+    {
+      "rule": "Malefics or many planets in the return 12th",
+      "result": "many and stronger rivals",
+      "polarity": "-",
+      "source": "aphorism 122",
+      "area": "rivals"
+    },
+    {
+      "rule": "Lord of the 1st stronger than lord of the 12th",
+      "result": "the native overcomes rivals (the reverse if the 12th lord is stronger)",
+      "polarity": "+",
+      "source": "aphorism 122",
+      "area": "rivals"
+    }
+  ],
+  "birth_lord_in_return_house": {
+    "key": "'X-Y': the lord of house X in the BIRTH chart falls in house Y of the SOLAR RETURN.",
+    "source": "aphorisms 20–21, 51–126 (first house 51–59, second 60–71, third 72–77, fourth 78–85, fifth 86–90, sixth 91–95, seventh 96–100, eighth 101–105, ninth 106–111, tenth 112–116, eleventh 117–121, twelfth 122–126)",
+    "missing_cells": "Cells the text does not give are absent; the engine gives no reading for them.",
+    "grid": {
+      "1-1": {
+        "area": "health",
+        "well_placed": "health and contentment of mind",
+        "afflicted": "poor health and discontent"
+      },
+      "1-2": {
+        "area": "health",
+        "well_placed": "gain by one's own industry and perseverance",
+        "afflicted": "the contrary of the good reading (aphorism 57)"
+      },
+      "1-3": {
+        "area": "health",
+        "well_placed": "short journeys to relatives; benefits by and to siblings",
+        "afflicted": "ill luck for oneself and close relatives"
+      },
+      "1-4": {
+        "area": "health",
+        "well_placed": "building or repairing property, visiting the father, closing earlier bargains",
+        "afflicted": "the contrary of the good reading (aphorism 57)"
+      },
+      "1-5": {
+        "area": "health",
+        "well_placed": "pleasure, time with children, successful speculation",
+        "afflicted": "the contrary of the good reading (aphorism 57)"
+      },
+      "1-6": {
+        "area": "health",
+        "well_placed": "hiring help; buying small livestock",
+        "afflicted": "the contrary of the good reading (aphorism 57)"
+      },
+      "1-7": {
+        "area": "health",
+        "well_placed": "courtship; marriage possible if other indications agree",
+        "afflicted": "the contrary of the good reading (aphorism 57)"
+      },
+      "1-8": {
+        "area": "health",
+        "report": "nothing reportable",
+        "not_predicted": "The text also speaks of a death (the native's or a family member's) or of inheritance through a death here; never predicted."
+      },
+      "1-9": {
+        "area": "health",
+        "well_placed": "study; thoughts of long journeys",
+        "afflicted": "the contrary of the good reading (aphorism 57)"
+      },
+      "1-10": {
+        "area": "health",
+        "well_placed": "good business; a move to a better position",
+        "afflicted": "the contrary of the good reading (aphorism 57)"
+      },
+      "1-11": {
+        "area": "health",
+        "well_placed": "friends; busy with money from business",
+        "afflicted": "the contrary of the good reading (aphorism 57)"
+      },
+      "1-12": {
+        "area": "health",
+        "well_placed": "no need to fear enemies",
+        "afflicted": "the contrary of the good reading (aphorism 57)"
+      },
+      "2-1": {
+        "area": "money",
+        "well_placed": "gain and a good supply of ready money",
+        "afflicted": "money disappointments; avoid giving or taking credit"
+      },
+      "2-2": {
+        "area": "money",
+        "well_placed": "riches through one's trade",
+        "afflicted": "losses in trade and overspending"
+      },
+      "2-3": {
+        "area": "money",
+        "well_placed": "gain through relatives, neighbours and short journeys",
+        "afflicted": "losses through the same"
+      },
+      "2-4": {
+        "area": "money",
+        "well_placed": "benefit from family, land and houses",
+        "afflicted": "being wronged out of possessions; damage to property"
+      },
+      "2-5": {
+        "area": "money",
+        "well_placed": "a good time to speculate; possible birth of a child; benefit from children",
+        "afflicted": "speculation and pleasure-taking to be avoided"
+      },
+      "2-6": {
+        "area": "money",
+        "well_placed": "gain through workers, helpers, small livestock, tenants",
+        "afflicted": "the contrary of the good reading (aphorism 57)"
+      },
+      "2-7": {
+        "area": "money",
+        "well_placed": "gain through spouse, contracts and business partners; lawsuits won",
+        "afflicted": "domestic unhappiness; unprofitable buying and selling; outwitted by opponents"
+      },
+      "2-8": {
+        "area": "money",
+        "afflicted": "labour, sorrow and strife",
+        "not_predicted": "The text also speaks of a death (the native's or a family member's) or of inheritance through a death here; never predicted."
+      },
+      "2-9": {
+        "area": "money",
+        "well_placed": "gain through learning, travel, lecturing",
+        "afflicted": "bad journeys and money losses"
+      },
+      "2-10": {
+        "area": "money",
+        "well_placed": "business flourishes; rising public esteem; civic office possible",
+        "afflicted": "loss of honours and public standing"
+      },
+      "2-11": {
+        "area": "money",
+        "well_placed": "money from business comes in; a surplus of cash",
+        "afflicted": "losses by lending to friends; false friends"
+      },
+      "2-12": {
+        "area": "money",
+        "well_placed": "not troubled by enemies; gain from large livestock",
+        "afflicted": "enemies get the upper hand"
+      },
+      "3-1": {
+        "area": "siblings",
+        "well_placed": "benefits by and to siblings; advantageous short journeys",
+        "afflicted": "ill luck for oneself and close relatives"
+      },
+      "3-4": {
+        "area": "siblings",
+        "well_placed": "benefits through relatives; busy with property or documents",
+        "afflicted": "the contrary of the good reading (aphorism 57)"
+      },
+      "3-5": {
+        "area": "siblings",
+        "well_placed": "pleasant journeys",
+        "afflicted": "risky travel"
+      },
+      "3-6": {
+        "area": "siblings",
+        "well_placed": "avoid short journeys and gatherings",
+        "afflicted": "if the ruler is a malefic, avoid bonds and family documents; deceit by relatives"
+      },
+      "3-7": {
+        "area": "siblings",
+        "well_placed": "marriage and travel, though friends interfere",
+        "afflicted": "slander about oneself and spouse from within the family"
+      },
+      "3-8": {
+        "area": "siblings",
+        "well_placed": "travel is unfavourable while the ruler passes the 8th",
+        "afflicted": "the contrary of the good reading (aphorism 57)",
+        "not_predicted": "The text also speaks of a death (the native's or a family member's) or of inheritance through a death here; never predicted."
+      },
+      "3-9": {
+        "area": "siblings",
+        "well_placed": "a long journey; writing, study and publishing go well",
+        "afflicted": "avoid important journeys and publishing"
+      },
+      "3-10": {
+        "area": "siblings",
+        "well_placed": "business and professional journeys pay; trade prospers",
+        "afflicted": "avoid business journeys; loss of standing"
+      },
+      "3-11": {
+        "area": "siblings",
+        "well_placed": "good friends met while travelling",
+        "afflicted": "false neighbours and deceitful relatives"
+      },
+      "3-12": {
+        "area": "siblings",
+        "afflicted": "sorrows and enemies through relatives and short journeys",
+        "explicit_only": "the text adds danger of imprisonment"
+      },
+      "4-1": {
+        "area": "home",
+        "well_placed": "benefits through property",
+        "afflicted": "losses or damage to property; the father troubled over property"
+      },
+      "4-2": {
+        "area": "home",
+        "well_placed": "gain through property; a time to buy, build, farm or lend",
+        "afflicted": "the contrary of the good reading (aphorism 57)"
+      },
+      "4-3": {
+        "area": "home",
+        "well_placed": "advantageous journeys; visits to relatives",
+        "afflicted": "the contrary of the good reading (aphorism 57)"
+      },
+      "4-4": {
+        "area": "home",
+        "well_placed": "a busy time with family property; buying property favoured",
+        "afflicted": "avoid anything to do with inheritance"
+      },
+      "4-5": {
+        "area": "home",
+        "afflicted": "bad speculations; expenses through children"
+      },
+      "4-6": {
+        "area": "home",
+        "afflicted": "repairs to property, medical bills, trouble with workers",
+        "not_predicted": "The text also speaks of a death (the native's or a family member's) or of inheritance through a death here; never predicted."
+      },
+      "4-7": {
+        "area": "home",
+        "well_placed": "money through spouse or partner; domestic happiness",
+        "afflicted": "friction with in-laws; family quarrels"
+      },
+      "4-8": {
+        "area": "home",
+        "well_placed": "gifts through the spouse",
+        "afflicted": "the contrary of the good reading (aphorism 57)"
+      },
+      "4-9": {
+        "area": "home",
+        "well_placed": "a profitable journey",
+        "afflicted": "illness from a journey"
+      },
+      "4-10": {
+        "area": "home",
+        "well_placed": "gain in office and trade through the father or an elder; a position of public trust",
+        "afflicted": "the contrary of the good reading (aphorism 57)"
+      },
+      "4-11": {
+        "area": "home",
+        "well_placed": "improving circumstances; older people as friends",
+        "afflicted": "the father's health needs care"
+      },
+      "4-12": {
+        "area": "home",
+        "afflicted": "many private enemies; tenants may cheat"
+      },
+      "5-2": {
+        "area": "children",
+        "well_placed": "gain through children",
+        "afflicted": "losses through pleasure and gambling; avoid doubtful speculation"
+      },
+      "5-3": {
+        "area": "children",
+        "well_placed": "pleasure trips; visits to relatives; children helped by the family",
+        "afflicted": "the contrary of the good reading (aphorism 57)"
+      },
+      "5-4": {
+        "area": "children",
+        "well_placed": "children benefit; one's undertakings go well",
+        "afflicted": "children have bad luck"
+      },
+      "5-5": {
+        "area": "children",
+        "well_placed": "good prospects; children honour the native; guard against excess",
+        "afflicted": "the contrary of the good reading (aphorism 57)"
+      },
+      "5-6": {
+        "area": "children",
+        "well_placed": "illness in the family, yet gain through workers and children",
+        "afflicted": "the contrary of the good reading (aphorism 57)"
+      },
+      "5-7": {
+        "area": "children",
+        "well_placed": "love and harmony with children",
+        "afflicted": "discord with children"
+      },
+      "5-8": {
+        "area": "children",
+        "afflicted": "children hard to manage",
+        "not_predicted": "The text also speaks of a death (the native's or a family member's) or of inheritance through a death here; never predicted."
+      },
+      "5-9": {
+        "area": "children",
+        "well_placed": "gain through children, speculation and long journeys",
+        "afflicted": "the contrary of the good reading (aphorism 57)"
+      },
+      "5-10": {
+        "area": "children",
+        "well_placed": "honour through children; favour of superiors",
+        "afflicted": "disgrace through children"
+      },
+      "5-11": {
+        "area": "children",
+        "well_placed": "strong bond with children",
+        "afflicted": "troubles and quarrels for the children"
+      },
+      "5-12": {
+        "area": "children",
+        "afflicted": "no money to be expected from children"
+      },
+      "6-1": {
+        "area": "health",
+        "well_placed": "good relations with staff; livestock does well",
+        "afflicted": "the contrary of the good reading (aphorism 57)"
+      },
+      "6-2": {
+        "area": "health",
+        "well_placed": "gain through employees and small livestock",
+        "afflicted": "the contrary of the good reading (aphorism 57)"
+      },
+      "6-3": {
+        "area": "health",
+        "afflicted": "illness on a journey; avoid short trips and visits to relatives"
+      },
+      "6-4": {
+        "area": "health",
+        "afflicted": "bad luck for the father or his property; avoid moving house or property deals",
+        "not_predicted": "The text also speaks of a death (the native's or a family member's) or of inheritance through a death here; never predicted."
+      },
+      "6-5": {
+        "area": "health",
+        "afflicted": "illness from intemperance: surfeit, fever, inflammation"
+      },
+      "6-6": {
+        "area": "health",
+        "well_placed": "health and success through workers",
+        "afflicted": "theft by staff; poor health"
+      },
+      "6-7": {
+        "area": "health",
+        "afflicted": "theft by staff; the spouse's health needs care",
+        "omitted": "a sexual-conduct verdict"
+      },
+      "6-8": {
+        "area": "health",
+        "report": "nothing reportable",
+        "not_predicted": "The text also speaks of a death (the native's or a family member's) or of inheritance through a death here; never predicted."
+      },
+      "6-9": {
+        "area": "health",
+        "afflicted": "illness on a journey; better to stay home"
+      },
+      "6-10": {
+        "area": "health",
+        "afflicted": "trouble from landlord and superiors; loss of office"
+      },
+      "6-11": {
+        "area": "health",
+        "afflicted": "hopes frustrated; a friend may turn against the native"
+      },
+      "6-12": {
+        "area": "health",
+        "afflicted": "worry about staff; loss of livestock"
+      },
+      "7-1": {
+        "area": "marriage",
+        "well_placed": "a hard-working spouse; lawsuits and disputes won; dealings succeed",
+        "afflicted": "discord and reproach"
+      },
+      "7-2": {
+        "area": "marriage",
+        "well_placed": "the spouse brings benefit",
+        "afflicted": "the spouse wastes money; loss of goods",
+        "not_predicted": "The text also speaks of a death (the native's or a family member's) or of inheritance through a death here; never predicted."
+      },
+      "7-3": {
+        "area": "marriage",
+        "well_placed": "visits to siblings",
+        "afflicted": "keep away from quarrels with relatives and neighbours; avoid short journeys and moves"
+      },
+      "7-4": {
+        "area": "marriage",
+        "well_placed": "prosperous home life; benefit from the spouse",
+        "afflicted": "misfortune for the spouse"
+      },
+      "7-5": {
+        "area": "marriage",
+        "well_placed": "harmony with the spouse; possibly a child",
+        "afflicted": "disagreement with the spouse; overspending; rebellious children"
+      },
+      "7-6": {
+        "area": "marriage",
+        "afflicted": "quarrels with the spouse; private enemies become open ones; if single, not a year to marry"
+      },
+      "7-7": {
+        "area": "marriage",
+        "well_placed": "the domestic sphere prospers",
+        "afflicted": "the contrary of the good reading (aphorism 57)"
+      },
+      "7-8": {
+        "area": "marriage",
+        "well_placed": "marriage to a wealthy partner; an honest business partner",
+        "afflicted": "a business partner may cheat"
+      },
+      "7-9": {
+        "area": "marriage",
+        "afflicted": "separation from the spouse; avoid journeys, especially by water"
+      },
+      "7-10": {
+        "area": "marriage",
+        "well_placed": "honour, gain in office, help through the spouse; if single, a good partner",
+        "afflicted": "loss of office; trade losses",
+        "not_predicted": "The text also speaks of a death (the native's or a family member's) or of inheritance through a death here; never predicted."
+      },
+      "7-11": {
+        "area": "marriage",
+        "well_placed": "friends gained through spouse and children",
+        "afflicted": "quarrels with the spouse and in-laws"
+      },
+      "7-12": {
+        "area": "marriage",
+        "well_placed": "a good spouse; faithful helpers",
+        "afflicted": "unhappy marriage; quarrels and lawsuits; friends turn against the native",
+        "not_predicted": "The text also speaks of a death (the native's or a family member's) or of inheritance through a death here; never predicted.",
+        "explicit_only": "the text adds danger of imprisonment for debt"
+      },
+      "8-1": {
+        "area": "general",
+        "afflicted": "a very risky year for health; irregular living",
+        "not_predicted": "The text also speaks of a death (the native's or a family member's) or of inheritance through a death here; never predicted."
+      },
+      "8-2": {
+        "area": "general",
+        "well_placed": "benefit through the spouse; may be named executor",
+        "afflicted": "losses and damage to property"
+      },
+      "8-3": {
+        "area": "general",
+        "afflicted": "avoid short journeys and foolish disputes",
+        "not_predicted": "The text also speaks of a death (the native's or a family member's) or of inheritance through a death here; never predicted."
+      },
+      "8-4": {
+        "area": "general",
+        "afflicted": "risk of a fall; loss of property; parents' health needs care"
+      },
+      "8-5": {
+        "area": "general",
+        "well_placed": "children prosper and honour the native",
+        "afflicted": "children hard to manage; risk from reckless sport or haste",
+        "not_predicted": "The text also speaks of a death (the native's or a family member's) or of inheritance through a death here; never predicted."
+      },
+      "8-6": {
+        "area": "general",
+        "well_placed": "may start new business",
+        "afflicted": "illness; trouble from staff"
+      },
+      "8-7": {
+        "area": "general",
+        "well_placed": "good health; gain through the spouse",
+        "afflicted": "the contrary of the good reading (aphorism 57)",
+        "not_predicted": "The text also speaks of a death (the native's or a family member's) or of inheritance through a death here; never predicted."
+      },
+      "8-9": {
+        "area": "general",
+        "report": "nothing reportable",
+        "not_predicted": "The text also speaks of a death (the native's or a family member's) or of inheritance through a death here; never predicted."
+      },
+      "8-10": {
+        "area": "general",
+        "well_placed": "honour from superiors; a time to aim higher",
+        "afflicted": "legal trouble",
+        "explicit_only": "the text says 'brought to justice and punished'"
+      },
+      "8-11": {
+        "area": "general",
+        "well_placed": "gains from property or friends",
+        "afflicted": "few faithful friends"
+      },
+      "8-12": {
+        "area": "general",
+        "afflicted": "powerful, hostile enemies",
+        "explicit_only": "the text adds danger of imprisonment"
+      },
+      "9-1": {
+        "area": "travel",
+        "well_placed": "study, learning and science connected with work",
+        "afflicted": "unfortunate journeys; little progress in learning"
+      },
+      "9-2": {
+        "area": "travel",
+        "well_placed": "profitable journeys",
+        "afflicted": "losses in business, travel and religious circles"
+      },
+      "9-3": {
+        "area": "travel",
+        "well_placed": "a strong wish to travel; honour from relatives",
+        "afflicted": "the contrary of the good reading (aphorism 57)"
+      },
+      "9-4": {
+        "area": "travel",
+        "afflicted": "avoid long journeys this year; parents' health needs care",
+        "not_predicted": "The text also speaks of a death (the native's or a family member's) or of inheritance through a death here; never predicted."
+      },
+      "9-5": {
+        "area": "travel",
+        "well_placed": "honour; children gain by moving abroad; travel for business",
+        "afflicted": "the contrary of the good reading (aphorism 57)"
+      },
+      "9-6": {
+        "area": "travel",
+        "well_placed": "profit through organisations and business",
+        "afflicted": "the contrary of the good reading (aphorism 57)"
+      },
+      "9-7": {
+        "area": "travel",
+        "well_placed": "friends on journeys; a kind spouse",
+        "afflicted": "strife while travelling; disputes with foreigners"
+      },
+      "9-8": {
+        "area": "travel",
+        "well_placed": "a journey may be taken",
+        "afflicted": "persecution; trouble with the law or debt",
+        "explicit_only": "the text adds danger of imprisonment"
+      },
+      "9-9": {
+        "area": "travel",
+        "well_placed": "fortunate in religion; studious; an advantageous journey",
+        "afflicted": "the contrary of the good reading (aphorism 57)"
+      },
+      "9-10": {
+        "area": "travel",
+        "well_placed": "honour through learning or religion; work flourishes; successful journeys",
+        "afflicted": "money lost on journeys; disappointments"
+      },
+      "9-11": {
+        "area": "travel",
+        "well_placed": "friends and the expected gains from travel",
+        "afflicted": "small profits from long journeys"
+      },
+      "9-12": {
+        "area": "travel",
+        "afflicted": "persecution over beliefs; moving because of enemies; deceit by siblings"
+      },
+      "10-1": {
+        "area": "career",
+        "well_placed": "honour, prosperity and authority; success with superiors",
+        "afflicted": "the contrary of the good reading (aphorism 57)"
+      },
+      "10-2": {
+        "area": "career",
+        "well_placed": "gain in business; good purchasing; apply for public office",
+        "afflicted": "the contrary of the good reading (aphorism 57)"
+      },
+      "10-3": {
+        "area": "career",
+        "well_placed": "business journeys, orders and bargains",
+        "afflicted": "caution with journeys and new acquaintances"
+      },
+      "10-4": {
+        "area": "career",
+        "well_placed": "profit in business and property; good for building, farming, buying",
+        "afflicted": "no gain from business or property; the mother's health or means need care"
+      },
+      "10-5": {
+        "area": "career",
+        "well_placed": "credit through children; good for promotion and speculation",
+        "afflicted": "bad speculation and disgrace"
+      },
+      "10-6": {
+        "area": "career",
+        "well_placed": "improving business, but illness from overwork",
+        "afflicted": "the contrary of the good reading (aphorism 57)"
+      },
+      "10-7": {
+        "area": "career",
+        "well_placed": "approval; a faithful, supportive spouse; trade grows",
+        "afflicted": "the contrary of the good reading (aphorism 57)"
+      },
+      "10-8": {
+        "area": "career",
+        "report": "nothing reportable",
+        "not_predicted": "The text also speaks of a death (the native's or a family member's) or of inheritance through a death here; never predicted."
+      },
+      "10-9": {
+        "area": "career",
+        "well_placed": "promotion; gain by long journeys; possible emigration; gain through science or literature",
+        "afflicted": "the contrary of the good reading (aphorism 57)"
+      },
+      "10-10": {
+        "area": "career",
+        "well_placed": "honour, respect, success in business, promotion",
+        "afflicted": "losses and risk of business failure"
+      },
+      "10-11": {
+        "area": "career",
+        "well_placed": "gain through one's calling; many good friends; children flourish",
+        "afflicted": "losses; slack business"
+      },
+      "10-12": {
+        "area": "career",
+        "well_placed": "trade journeys; honest workers",
+        "afflicted": "losses through relatives"
+      },
+      "11-1": {
+        "area": "support",
+        "well_placed": "sincere friends; children prosper; rivals seek friendship",
+        "afflicted": "friends can do no good"
+      },
+      "11-2": {
+        "area": "support",
+        "well_placed": "gain through friends; new associates; loans if needed",
+        "afflicted": "care with money lent or borrowed"
+      },
+      "11-3": {
+        "area": "support",
+        "well_placed": "friends on journeys; good relations with neighbours and siblings",
+        "afflicted": "be careful in all of these"
+      },
+      "11-4": {
+        "area": "support",
+        "well_placed": "a kind father; but avoid signing notes, buying and selling",
+        "afflicted": "the contrary of the good reading (aphorism 57)"
+      },
+      "11-5": {
+        "area": "support",
+        "well_placed": "affection with children, who prosper",
+        "afflicted": "avoid speculation and pleasure ventures"
+      },
+      "11-6": {
+        "area": "support",
+        "well_placed": "fortunate in family; trustworthy staff",
+        "afflicted": "the contrary of the good reading (aphorism 57)"
+      },
+      "11-7": {
+        "area": "support",
+        "well_placed": "a thrifty, faithful spouse; helpful in-laws; business brightens; lawsuits won; marriage possible",
+        "afflicted": "the contrary of the good reading (aphorism 57)"
+      },
+      "11-8": {
+        "area": "support",
+        "well_placed": "helping friends in their work; do not speculate",
+        "afflicted": "the contrary of the good reading (aphorism 57)"
+      },
+      "11-9": {
+        "area": "support",
+        "well_placed": "satisfying long journeys; trade abroad",
+        "afflicted": "the contrary of the good reading (aphorism 57)"
+      },
+      "11-10": {
+        "area": "support",
+        "well_placed": "benefit through friends' support; honour; hopes fulfilled",
+        "afflicted": "losses; opposition; slander",
+        "explicit_only": "the text adds danger of imprisonment"
+      },
+      "11-11": {
+        "area": "support",
+        "well_placed": "happiness, friends, success; hopes realised",
+        "afflicted": "false friends; slow returns"
+      },
+      "11-12": {
+        "area": "support",
+        "well_placed": "expectations realised",
+        "afflicted": "friends deceive; hopes cut off; business dealings fail"
+      },
+      "12-1": {
+        "area": "rivals",
+        "afflicted": "many enemies; risk of disgrace and rash folly; domestic troubles"
+      },
+      "12-2": {
+        "area": "rivals",
+        "afflicted": "setbacks and losses in money matters"
+      },
+      "12-3": {
+        "area": "rivals",
+        "afflicted": "disagreements with relatives; losses and thieves on journeys"
+      },
+      "12-4": {
+        "area": "rivals",
+        "afflicted": "avoid property and building; risk of loss by fire or flood",
+        "not_predicted": "The text also speaks of a death (the native's or a family member's) or of inheritance through a death here; never predicted."
+      },
+      "12-5": {
+        "area": "rivals",
+        "afflicted": "troublesome children; avoid speculation"
+      },
+      "12-6": {
+        "area": "rivals",
+        "afflicted": "theft by staff; health affected; trouble from workers"
+      },
+      "12-7": {
+        "area": "rivals",
+        "afflicted": "danger from enemies; lawsuits; domestic suffering",
+        "omitted": "a sexual-conduct verdict about the spouse"
+      },
+      "12-8": {
+        "area": "rivals",
+        "afflicted": "avoid journeys, especially near water",
+        "not_predicted": "The text also speaks of a death (the native's or a family member's) or of inheritance through a death here; never predicted."
+      },
+      "12-9": {
+        "area": "rivals",
+        "afflicted": "enemies while travelling; persecution in a religious community; reputation attacked"
+      },
+      "12-10": {
+        "area": "rivals",
+        "afflicted": "enemies attack the reputation; envy; avoid debt and business journeys; benefics soften this"
+      },
+      "12-11": {
+        "area": "rivals",
+        "well_placed": "an old enemy seeks friendship",
+        "afflicted": "disappointment through friends; avoid those who once deceived"
+      },
+      "12-12": {
+        "area": "rivals",
+        "afflicted": "risk of falls and injury from animals",
+        "explicit_only": "the text adds danger of imprisonment"
+      }
+    }
+  },
+  "transits_in_the_year": {
+    "rule": "Transits over the birth angles, house cusps and planet places through the year time its events; a slow planet's transit by body is stronger than by aspect; repeated hard transits to the same place double the effect (aphorisms 40–48). The Moon's transits show day-to-day events (aphorism 49). The lord of the birth ascendant transiting a house cusp brings that house's matters forward, good or bad by the transiting planet's nature (aphorisms 50, 59).",
+    "engine": "Used together with the Western transit rules already in western/core.json."
+  },
+  "not_used": [
+    "Aphorisms 28–29, 34, 46, 73, 78–79, 81, 83, 93–94, 96–97, 100–102, 104, 109, 115, 119, 124–125 and the eclipse rules: deaths of the native, parents, spouse, children or relatives, and suicide — never predicted.",
+    "Aphorisms 94, 96, 125: sexual-conduct verdicts — left out.",
+    "Aphorisms 127–147 (Uranus and the planets' aspects to each other's places): they rest on Uranus, which the traditional Western layer (Ptolemy, Lilly) does not use, and on garbled planet symbols.",
+    "Planet-specific variants inside aphorisms 60–126 where the symbol cannot be read with certainty (e.g. 'if ¢ rule...')."
+  ]
+}
