@@ -1,0 +1,74 @@
+{
+  "title": "KP (Krishnamurti Paddhati) core rules",
+  "texts": ["KP Reader I: Casting the Horoscope", "KP Reader II: Fundamental Principles", "KP Reader III: Predictive Stellar Astrology", "KP Reader IV: Marriage, Married Life and Children", "KP Reader V: Transit", "KP Reader VI: Horary Astrology"],
+  "availability_note": "The KP Readers are still under copyright and no free copy can be fetched from here. These rules come from general knowledge of KP and stay 'standard' until a practitioner or a copy of the Readers confirms them.",
+  "setup": {
+    "status": "standard",
+    "source": "KP Reader I",
+    "ayanamsa": "KP (Krishnamurti) ayanamsa, about 6 minutes of arc less than Lahiri",
+    "houses": "Placidus house cusps; each cusp's sign lord, star lord and sub-lord are noted",
+    "nodes": "Mean nodes (Rahu and Ketu)"
+  },
+  "sub_division": {
+    "status": "standard",
+    "source": "KP Reader I and II",
+    "rule": "Each nakshatra (13°20′) is divided into 9 unequal subs in proportion to the Vimshottari years (out of 120), starting with the nakshatra's own lord and following the Vimshottari order.",
+    "sub_length": "13°20′ × lord's years ÷ 120 (e.g. a Venus sub is 13°20′ × 20 ÷ 120 = 2°13′20″)",
+    "count": "243 subs (27 × 9). Subs that cross a sign boundary are split, giving the familiar table of 249 entries.",
+    "computed": "The engine calculates the table exactly from this rule, so no copying of a printed table is needed."
+  },
+  "significators": {
+    "status": "standard",
+    "source": "KP Reader III",
+    "levels_strongest_first": [
+      "1. Planets in the star (nakshatra) of a planet occupying the house",
+      "2. Planets occupying the house",
+      "3. Planets in the star of the house's owner (lord of the cusp sign)",
+      "4. The owner of the house"
+    ],
+    "nodes_rule": "Rahu and Ketu act as agents: they signify what their sign lord and star lord signify, and what the planets joining or aspecting them signify.",
+    "star_lord_principle": "A planet gives the results of the houses signified by its star lord; its sub-lord decides whether those results are favourable or not."
+  },
+  "cuspal_sub_lord": {
+    "status": "standard",
+    "source": "KP Reader III",
+    "rule": "Whether a matter is promised is judged from the sub-lord of the relevant house cusp. If that sub-lord (through its star lord) signifies the houses favourable for the matter, the event is promised; if it signifies the negating houses, it is denied or delayed."
+  },
+  "event_house_groups": {
+    "status": "standard",
+    "source": "KP Readers III and IV",
+    "note": "Houses that support an event, and houses that negate it (generally the 12th from each supporting house).",
+    "marriage": {"cusp":7,"favour":[2,7,11],"negate":[1,6,10]},
+    "job_or_service": {"cusp":10,"favour":[2,6,10,11],"negate":[1,5,9]},
+    "promotion_or_rise": {"cusp":10,"favour":[2,6,10,11],"negate":[5,8,12]},
+    "business": {"cusp":7,"favour":[7,10,11],"negate":[6,8,12]},
+    "money_gains": {"cusp":11,"favour":[2,6,11],"negate":[5,8,12]},
+    "education_success": {"cusp":4,"favour":[4,9,11],"negate":[3,8]},
+    "property_or_vehicle": {"cusp":4,"favour":[4,11,12],"negate":[3,5,10]},
+    "foreign_travel": {"cusp":12,"favour":[3,9,12],"negate":[2,8,11]},
+    "winning_a_dispute": {"cusp":6,"favour":[1,6,11],"negate":[5,7,12]},
+    "children": {"cusp":5,"favour":[2,5,11],"negate":[1,4,10],"safety_note":"Shown only as a general family-blessings theme; never as a pregnancy prediction."},
+    "verification_note": "Negating groups differ slightly between KP authors; check against the Readers."
+  },
+  "timing": {
+    "status": "standard",
+    "source": "KP Readers III and V",
+    "rules": [
+      "Vimshottari dasha is calculated from the Moon's position using the KP ayanamsa.",
+      "An event happens in the joint period (dasha, bhukti and antara) of planets that signify the favourable houses.",
+      "The event is fixed in time when the transiting Sun, Moon (and for longer spans Jupiter) pass through signs, stars and subs owned by those significators.",
+      "Ruling planets at the moment of judgement must agree with the significators for the event to be confirmed."
+    ]
+  },
+  "ruling_planets": {
+    "status": "standard",
+    "source": "KP Reader VI",
+    "list_strongest_first": ["lagna star lord", "lagna sign lord", "Moon star lord", "Moon sign lord", "day lord"],
+    "rule": "Planets in the star of a node take the node's place; a ruling planet in the star of a retrograde planet is weakened. Used in the report to cross-check tomorrow's and this week's readings."
+  },
+  "day_lords": {
+    "status": "standard",
+    "Sunday":"Sun","Monday":"Moon","Tuesday":"Mars","Wednesday":"Mercury","Thursday":"Jupiter","Friday":"Venus","Saturday":"Saturn",
+    "note": "The Hindu day runs from sunrise to sunrise."
+  }
+}

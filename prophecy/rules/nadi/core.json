@@ -1,0 +1,21 @@
+{
+  "title": "Nadi thumb tradition (Vaitheeswaran Koil)",
+  "status": "explainer-only",
+  "honesty_note": "Nadi readers use a thumb impression to find the bundle of palm leaves that matches a person. The leaves are private family manuscripts and no book publishes the rules for turning a thumb into a prediction, so the engine cannot give a Nadi reading. It explains the tradition and records the visitor's thumb pattern.",
+  "tradition": {
+    "custom": "Right thumb for men and left thumb for women, as the readers ask.",
+    "process": "The reader classifies the thumb impression, searches for leaf bundles of that class, and reads out statements until the leaf that matches the visitor is found."
+  },
+  "thumb_patterns": {
+    "status": "standard",
+    "source": "Standard fingerprint classification (dermatoglyphics), not a Nadi text",
+    "types": [
+      {"name":"loop","note":"ridges enter and leave on the same side; the most common pattern"},
+      {"name":"whorl","note":"ridges form circles or spirals"},
+      {"name":"arch","note":"ridges flow from one side to the other with a rise in the middle"},
+      {"name":"composite","note":"a mix of patterns, such as a double loop"}
+    ],
+    "capture": "The visitor photographs the thumb and confirms the pattern by tapping the matching drawing."
+  },
+  "use_in_report": "Shown as the visitor's thumb class in the Nadi tradition, with an explanation of what a Nadi reader would do next. No prediction is made from it."
+}

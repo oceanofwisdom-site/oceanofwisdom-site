@@ -1,0 +1,123 @@
+{
+  "title": "Jaimini core rules",
+  "texts": [
+    "Jaimini Upadesa Sutras",
+    "Predicting Through Jaimini's Chara Dasha (K.N. Rao)",
+    "Brihat Parashara Hora Shastra, Jaimini chapters"
+  ],
+  "availability_note": "K.N. Rao's book is under copyright. Old translations of the Sutras are being searched for on Wikimedia Commons. Until checked, these rules stay 'standard'.",
+  "chara_karakas": {
+    "status": "school-choice",
+    "source": "Jaimini Sutras, chapter 1; BPHS",
+    "rule": "Rank the seven planets Sun to Saturn by their degrees within their signs (ignoring the sign). The highest is the Atmakaraka; and so on down to the lowest, the Darakaraka.",
+    "order": [
+      {
+        "rank": 1,
+        "name": "Atmakaraka",
+        "signifies": "the self, the soul's main lesson"
+      },
+      {
+        "rank": 2,
+        "name": "Amatyakaraka",
+        "signifies": "career, advisers, profession"
+      },
+      {
+        "rank": 3,
+        "name": "Bhratrikaraka",
+        "signifies": "siblings, courage, teachers in some schools"
+      },
+      {
+        "rank": 4,
+        "name": "Matrikaraka",
+        "signifies": "mother, home, education"
+      },
+      {
+        "rank": 5,
+        "name": "Putrakaraka",
+        "signifies": "children, creativity, followers"
+      },
+      {
+        "rank": 6,
+        "name": "Gnatikaraka",
+        "signifies": "rivals, obstacles, illness (used only as 'challenges')"
+      },
+      {
+        "rank": 7,
+        "name": "Darakaraka",
+        "signifies": "spouse and partners"
+      }
+    ],
+    "options": [
+      "7 karakas (Sun to Saturn)",
+      "8 karakas (including Rahu, counted backwards from 30°)"
+    ],
+    "chosen": "7 karakas",
+    "why": "Used in K.N. Rao's method, which the engine follows for chara dasha.",
+    "tie_rule": "If two planets have exactly the same degree, compare minutes and then seconds."
+  },
+  "rashi_drishti": {
+    "status": "standard",
+    "source": "Jaimini Sutras, chapter 1",
+    "rule": "Signs aspect signs, and planets aspect through the sign they occupy. Movable signs aspect all fixed signs except the one next to them. Fixed signs aspect all movable signs except the one next to them. Dual signs aspect the other three dual signs.",
+    "movable": [
+      "Aries",
+      "Cancer",
+      "Libra",
+      "Capricorn"
+    ],
+    "fixed": [
+      "Taurus",
+      "Leo",
+      "Scorpio",
+      "Aquarius"
+    ],
+    "dual": [
+      "Gemini",
+      "Virgo",
+      "Sagittarius",
+      "Pisces"
+    ]
+  },
+  "arudha": {
+    "status": "standard",
+    "source": "Jaimini Sutras; BPHS, chapter on arudha padas",
+    "rule": "Count from a house to its lord; count the same number of signs again from the lord. The sign reached is that house's arudha (pada).",
+    "exception": "If the arudha falls in the house itself or the 7th from it, take the 10th sign from that point instead.",
+    "arudha_lagna": "The arudha of the 1st house: how the world sees the person; their image and status.",
+    "upapada": "The arudha of the 12th house: used for marriage and partnership.",
+    "dual_lords": "For Scorpio and Aquarius, use the stronger of the two lords (Mars or Ketu; Saturn or Rahu)."
+  },
+  "karakamsa": {
+    "status": "standard",
+    "source": "Jaimini Sutras, chapter 1",
+    "rule": "The navamsa sign of the Atmakaraka. Planets in and aspecting this sign (and the 12th from it, for spirituality) describe the person's deeper calling and inclinations."
+  },
+  "chara_dasha": {
+    "status": "school-choice",
+    "source": "K.N. Rao, Predicting Through Jaimini's Chara Dasha",
+    "options": [
+      "K.N. Rao",
+      "Iranganti Rangacharya",
+      "Sanjay Rath",
+      "other traditional commentaries"
+    ],
+    "chosen": "K.N. Rao",
+    "first_sign": "The dasha sequence starts from the lagna sign.",
+    "direction": "If the 9th sign from the lagna is one of Aries, Taurus, Gemini, Libra, Scorpio or Sagittarius, the dashas run forward through the zodiac; if it is one of Cancer, Leo, Virgo, Capricorn, Aquarius or Pisces, they run backward.",
+    "length": "For each dasha sign, count from that sign to the sign its lord occupies (forward if the dasha sign is Aries, Taurus, Gemini, Libra, Scorpio or Sagittarius; backward otherwise), and subtract 1. The result is the number of years; 0 counts as 12.",
+    "adjustments": "Add 1 year if the lord is exalted; subtract 1 if it is debilitated.",
+    "dual_lords": "For Scorpio and Aquarius, use the stronger lord according to the Jaimini strength rules.",
+    "sub_periods": "Each sign dasha divides into 12 equal sub-periods, following the same direction from the dasha sign.",
+    "verification_note": "The direction and counting rules must be checked against K.N. Rao's book; schools differ here more than anywhere else in Jaimini."
+  },
+  "reading_rules": {
+    "status": "standard",
+    "rules": [
+      "During a sign's dasha, judge results from that sign as a temporary lagna: what occupies and aspects it, and the houses it falls in from the natal lagna.",
+      "Career rises in a dasha whose sign is aspected by or holds the Amatyakaraka or the 10th lord.",
+      "Partnership matters come up in dashas connected to the Darakaraka or the upapada.",
+      "Malefics in the 3rd and 6th from the arudha lagna give boldness and success over rivals; benefics there give a gentler, less combative nature."
+    ],
+    "verification_note": "Check each reading rule against the Sutras and K.N. Rao before release."
+  }
+}

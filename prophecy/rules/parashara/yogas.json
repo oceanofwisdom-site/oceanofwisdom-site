@@ -1,0 +1,31 @@
+{
+  "title": "Parashara yogas (planetary combinations) used in the report",
+  "texts": ["Brihat Parashara Hora Shastra", "Phaladeepika", "Brihat Jataka"],
+  "association_rule": {
+    "status": "standard",
+    "rule": "Two planets are associated if they are conjunct (same sign), in mutual aspect, or in exchange of signs (each in the other's sign, parivartana). Exchange is the strongest, then conjunction, then mutual aspect."
+  },
+  "yogas": [
+    {"id":"ruchaka","name":"Ruchaka (Pancha Mahapurusha)","status":"standard","source":"BPHS; Phaladeepika","condition":"Mars in its own sign or exaltation, in a kendra (1, 4, 7, 10) from the lagna","meaning":"courage, leadership, energy, success in action and competition","areas":["career","courage"]},
+    {"id":"bhadra","name":"Bhadra (Pancha Mahapurusha)","status":"standard","source":"BPHS; Phaladeepika","condition":"Mercury in its own sign or exaltation, in a kendra from the lagna","meaning":"intelligence, eloquence, skill in trade, learning and writing","areas":["learning","career"]},
+    {"id":"hamsa","name":"Hamsa (Pancha Mahapurusha)","status":"standard","source":"BPHS; Phaladeepika","condition":"Jupiter in its own sign or exaltation, in a kendra from the lagna","meaning":"wisdom, respect, good conduct, spiritual inclination","areas":["learning","spirituality","reputation"]},
+    {"id":"malavya","name":"Malavya (Pancha Mahapurusha)","status":"standard","source":"BPHS; Phaladeepika","condition":"Venus in its own sign or exaltation, in a kendra from the lagna","meaning":"comforts, artistic gifts, happy relationships, refinement","areas":["relationships","comforts","arts"]},
+    {"id":"sasa","name":"Sasa (Pancha Mahapurusha)","status":"standard","source":"BPHS; Phaladeepika","condition":"Saturn in its own sign or exaltation, in a kendra from the lagna","meaning":"authority over people, organisation, persistence, rise through hard work","areas":["career","authority"]},
+    {"id":"gajakesari","name":"Gajakesari","status":"standard","source":"BPHS; Phaladeepika","condition":"Jupiter in a kendra (1, 4, 7, 10) from the Moon","meaning":"respect, prosperity, a lasting good name","areas":["reputation","wealth"]},
+    {"id":"budhaditya","name":"Budha-Aditya","status":"standard","source":"Phaladeepika","condition":"Sun and Mercury in the same sign","meaning":"intelligence, skill and recognition for one's abilities","areas":["learning","career"]},
+    {"id":"chandra_mangala","name":"Chandra-Mangala","status":"standard","source":"Phaladeepika","condition":"Moon and Mars in the same sign","meaning":"earning ability, enterprise and drive for wealth","areas":["wealth"]},
+    {"id":"raja","name":"Raja yoga","status":"standard","source":"BPHS, chapter on raja yogas","condition":"The lord of a kendra (1, 4, 7, 10) associated with the lord of a trikona (1, 5, 9). Strongest with the lords of the 9th and 10th (dharma-karma adhipati).","meaning":"rise in status, authority and success, especially during the periods of the planets involved","areas":["career","status"]},
+    {"id":"dhana","name":"Dhana yoga","status":"standard","source":"BPHS, chapter on wealth yogas","condition":"Association between the lords of the 2nd, 5th, 9th and 11th houses (and the lagna lord)","meaning":"accumulation of wealth, especially in the periods of the planets involved","areas":["wealth"]},
+    {"id":"viparita","name":"Viparita raja yoga","status":"standard","source":"BPHS","condition":"The lord of the 6th, 8th or 12th placed in the 6th, 8th or 12th house (Harsha, Sarala and Vimala respectively)","meaning":"success that comes after difficulty; rivals and obstacles end up helping","areas":["career","resilience"]},
+    {"id":"sunapha","name":"Sunapha","status":"standard","source":"BPHS; Brihat Jataka","condition":"A planet other than the Sun (and the nodes) in the 2nd from the Moon","meaning":"self-earned wealth and good reputation","areas":["wealth"]},
+    {"id":"anapha","name":"Anapha","status":"standard","source":"BPHS; Brihat Jataka","condition":"A planet other than the Sun (and the nodes) in the 12th from the Moon","meaning":"good health habits, good manners and contentment","areas":["wellbeing"]},
+    {"id":"durudhara","name":"Durudhara","status":"standard","source":"BPHS; Brihat Jataka","condition":"Planets other than the Sun (and the nodes) on both sides of the Moon (2nd and 12th)","meaning":"comforts, generosity and support from others","areas":["wealth","comforts"]},
+    {"id":"kemadruma","name":"Kemadruma","status":"standard","source":"BPHS; Brihat Jataka","condition":"No planet other than the Sun and the nodes in the 2nd or 12th from the Moon, and none in a kendra from the lagna or the Moon (the cancelling conditions remove the yoga)","meaning":"phases of feeling unsupported; success needs self-reliance","report_wording":"Worded gently as 'build your own support network'; never as poverty or misfortune.","areas":["support"]},
+    {"id":"adhi","name":"Adhi yoga","status":"standard","source":"BPHS; Phaladeepika","condition":"Benefics (Jupiter, Venus, Mercury) in the 6th, 7th and 8th from the Moon","meaning":"leadership, comfort and victory over rivals","areas":["career","status"]},
+    {"id":"neecha_bhanga","name":"Neecha bhanga raja yoga","status":"standard","source":"Phaladeepika","condition":"A debilitated planet whose debilitation is cancelled, e.g. the lord of its debilitation sign or exaltation sign is in a kendra from the lagna or the Moon","meaning":"a weakness turned into strength; rise after an early struggle","areas":["resilience","career"],"verification_note":"Cancellation conditions vary between texts; check against Phaladeepika."}
+  ],
+  "timing_rule": {
+    "status": "standard",
+    "rule": "A yoga gives its results mainly during the dasha or antardasha of the planets that form it, and when transits activate those planets or houses."
+  }
+}

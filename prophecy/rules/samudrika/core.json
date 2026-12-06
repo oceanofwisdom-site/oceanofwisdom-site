@@ -1,0 +1,19 @@
+{
+  "title": "Samudrika Lakshanam: face, palm and thumb",
+  "texts": ["Brihat Samhita (Varahamihira), the chapters on the features of men and women", "Hasta Samudrika (palm section of Samudrika Shastra)"],
+  "status": "pending-text",
+  "honesty_note": "This is the tradition where general knowledge is weakest. No interpretation rules will be written from memory. They will be taken from the public-domain English translation of Brihat Samhita found on Wikimedia Commons (download in progress), and from a public-domain palmistry text if one is found.",
+  "planned_features": {
+    "face": ["face shape", "forehead (height, width, lines)", "eyebrows", "eyes", "nose", "lips", "chin", "ears"],
+    "palm": ["hand shape", "fingers (length, relative lengths)", "life line", "head line", "heart line", "fate line", "mounts", "special marks (e.g. fish, conch, lotus, wheel)"],
+    "thumb": ["thumb length and shape", "the yava (barley-grain) mark"]
+  },
+  "capture_rule": {
+    "status": "school-choice",
+    "rule": "The camera measures face proportions on the visitor's phone. For palm and thumb, the visitor's photo is shown beside clear drawings and the visitor confirms each feature, because phone cameras can't reliably detect fine lines.",
+    "privacy": "All photos are processed on the device and erased at the end of the session."
+  },
+  "exclusions": {
+    "rule": "Verses that judge a person's worth, character or fate by body shape in demeaning ways (especially the harsher verses about women's bodies) are left out. Verses predicting death, life span or illness are left out under the safety rules."
+  }
+}
