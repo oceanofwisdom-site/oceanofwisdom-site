@@ -420,5 +420,394 @@
       }
     ],
     "excluded": "Cheiro's links between thumb types and nationalities, and his remarks on thumbs of the dying and of people with mental disabilities, are not used."
+  },
+  "signs": {
+    "source": "Cheiro, Language of the Hand, chapters on the star, cross, square, circle, spot, grille, triangle and related marks",
+    "status": "text-verified",
+    "principle": "A sign's meaning depends on the mount or line it touches, and must agree with the character of the whole hand ('the star could have little power on a hand containing a weak line of head').",
+    "star": [
+      {
+        "option": "on the highest point of Jupiter",
+        "polarity": "+",
+        "area": "reputation",
+        "result": "great honour, power and position; ambition fulfilled",
+        "level": "reserved"
+      },
+      {
+        "option": "low on Jupiter, at the base of the first finger",
+        "polarity": "+",
+        "area": "reputation",
+        "result": "contact with distinguished people",
+        "level": "reserved"
+      },
+      {
+        "option": "on the Mount of the Sun",
+        "polarity": "0",
+        "area": "money",
+        "result": "wealth and position, but not always contentment",
+        "level": "reserved"
+      },
+      {
+        "option": "formed by the sun line",
+        "polarity": "+",
+        "area": "reputation",
+        "result": "fame through talent and work in the arts",
+        "level": "reserved"
+      },
+      {
+        "option": "on Mercury",
+        "polarity": "+",
+        "area": "career",
+        "result": "brilliance in science, business or speaking",
+        "level": "reserved"
+      },
+      {
+        "option": "on lower Mars (under Mercury)",
+        "polarity": "+",
+        "area": "reputation",
+        "result": "honours through patience and fortitude",
+        "level": "reserved"
+      },
+      {
+        "option": "on upper Mars (under Jupiter)",
+        "polarity": "+",
+        "area": "reputation",
+        "result": "distinction through struggle or competition",
+        "level": "reserved"
+      },
+      {
+        "option": "on Luna",
+        "polarity": "+",
+        "area": "learning",
+        "result": "celebrity through imagination",
+        "level": "reserved"
+      },
+      {
+        "option": "on Venus",
+        "polarity": "+",
+        "area": "relationships",
+        "result": "great success in love",
+        "level": "reserved"
+      },
+      {
+        "option": "on the fingertips",
+        "polarity": "+",
+        "area": "career",
+        "result": "good fortune in whatever is attempted",
+        "level": "reserved"
+      },
+      {
+        "option": "on the nail phalange of the thumb",
+        "polarity": "+",
+        "area": "career",
+        "result": "success through willpower",
+        "level": "reserved"
+      },
+      {
+        "option": "on Saturn",
+        "polarity": "-",
+        "area": "general",
+        "result": "a fateful, dramatic life ('a child of fate')",
+        "level": "candid"
+      }
+    ],
+    "cross": {
+      "rule": "Usually a sign of trouble, disappointment or a change brought about by trouble.",
+      "options": [
+        {
+          "option": "on Jupiter",
+          "polarity": "+",
+          "area": "relationships",
+          "result": "a great love comes into the life (early, mid or late life by its position)",
+          "level": "reserved"
+        },
+        {
+          "option": "on the Mount of the Sun",
+          "polarity": "-",
+          "area": "career",
+          "result": "disappointment in the pursuit of fame, art or wealth",
+          "level": "candid"
+        },
+        {
+          "option": "on lower Mars",
+          "polarity": "-",
+          "area": "rivals_and_disputes",
+          "result": "dangerous opposition from rivals",
+          "level": "candid"
+        },
+        {
+          "option": "on Venus, small and close to the life line",
+          "polarity": "-",
+          "area": "family_and_children",
+          "result": "quarrels with near relatives",
+          "level": "candid"
+        },
+        {
+          "option": "between the fate and life lines",
+          "polarity": "-",
+          "area": "career",
+          "result": "opposition from relatives in one's career; a change of direction",
+          "level": "candid"
+        },
+        {
+          "option": "near Luna, beside the fate line",
+          "polarity": "-",
+          "area": "travel",
+          "result": "a disappointing journey",
+          "level": "candid"
+        },
+        {
+          "option": "beside the sun line",
+          "polarity": "-",
+          "area": "career",
+          "result": "disappointment in position",
+          "level": "candid"
+        },
+        {
+          "option": "running into the fate line",
+          "polarity": "-",
+          "area": "money",
+          "result": "disappointment over money",
+          "level": "candid"
+        },
+        {
+          "option": "touching the head line from above",
+          "polarity": "-",
+          "area": "health",
+          "result": "an injury to the head",
+          "level": "explicit"
+        }
+      ],
+      "not_used": "Cheiro's crosses on Mercury ('dishonest nature') and the crosses he links to violent death or the death of a loved one are not used."
+    },
+    "square": {
+      "rule": "'The mark of preservation': protection at that point from whatever danger threatened.",
+      "options": [
+        {
+          "option": "on the fate line, the line passing through",
+          "polarity": "+",
+          "area": "money",
+          "result": "a serious financial crisis, with the danger averted",
+          "level": "reserved"
+        },
+        {
+          "option": "touching the fate line under Saturn",
+          "polarity": "+",
+          "area": "health",
+          "result": "protection from accident",
+          "level": "reserved"
+        },
+        {
+          "option": "on the head line",
+          "polarity": "+",
+          "area": "health",
+          "result": "protection of the mind during great strain",
+          "level": "reserved"
+        },
+        {
+          "option": "on the heart line",
+          "polarity": "-",
+          "area": "relationships",
+          "result": "a heavy emotional trouble",
+          "level": "candid"
+        },
+        {
+          "option": "on the life line",
+          "polarity": "+",
+          "area": "health",
+          "result": "protection at that point, even where the line breaks",
+          "level": "reserved"
+        },
+        {
+          "option": "on Venus inside the life line",
+          "polarity": "+",
+          "area": "relationships",
+          "result": "protection from trouble brought on by passion",
+          "level": "reserved"
+        }
+      ]
+    },
+    "circle": {
+      "rule": "Favourable only on the Mount of the Sun; elsewhere it tells against success; touching a main line, difficulty breaking free of a problem at that point.",
+      "options": [
+        {
+          "option": "on the Mount of the Sun",
+          "polarity": "+",
+          "area": "reputation",
+          "result": "favourable for fame",
+          "level": "reserved"
+        },
+        {
+          "option": "on any other mount",
+          "polarity": "-",
+          "area": "career",
+          "result": "works against success there",
+          "level": "candid"
+        }
+      ],
+      "not_used": "'danger from drowning' (Luna) is not used."
+    },
+    "spot": {
+      "rule": "Usually a sign of temporary illness.",
+      "level": "explicit",
+      "options": [
+        {
+          "option": "bright red on the head line",
+          "polarity": "-",
+          "area": "health",
+          "result": "a blow or fall",
+          "level": "explicit"
+        },
+        {
+          "option": "dark on a line",
+          "polarity": "-",
+          "area": "health",
+          "result": "a nervous illness",
+          "level": "explicit"
+        },
+        {
+          "option": "bright red on the life or health line",
+          "polarity": "-",
+          "area": "health",
+          "result": "fever",
+          "level": "explicit"
+        }
+      ]
+    },
+    "grille": {
+      "rule": "Obstacles to that mount's qualities, brought on by one's own tendencies.",
+      "options": [
+        {
+          "option": "on Jupiter",
+          "polarity": "-",
+          "area": "character",
+          "result": "pride and the urge to dominate",
+          "level": "candid"
+        },
+        {
+          "option": "on Saturn",
+          "polarity": "-",
+          "area": "character",
+          "result": "melancholy",
+          "level": "candid"
+        },
+        {
+          "option": "on the Sun",
+          "polarity": "-",
+          "area": "character",
+          "result": "vanity and craving for fame",
+          "level": "candid"
+        },
+        {
+          "option": "on Mercury",
+          "polarity": "-",
+          "area": "character",
+          "result": "instability",
+          "level": "candid"
+        },
+        {
+          "option": "on Luna",
+          "polarity": "-",
+          "area": "character",
+          "result": "restlessness and discontent",
+          "level": "candid"
+        },
+        {
+          "option": "on Venus",
+          "polarity": "-",
+          "area": "relationships",
+          "result": "fickleness in love",
+          "level": "candid"
+        }
+      ]
+    },
+    "triangle": [
+      {
+        "option": "on Jupiter",
+        "polarity": "+",
+        "area": "career",
+        "result": "unusual skill in managing people and affairs",
+        "level": "reserved"
+      },
+      {
+        "option": "on Saturn",
+        "polarity": "+",
+        "area": "spirituality",
+        "result": "talent for mystical and occult study",
+        "level": "reserved"
+      },
+      {
+        "option": "on the Sun",
+        "polarity": "+",
+        "area": "reputation",
+        "result": "practical art; calm about success and fame",
+        "level": "reserved"
+      },
+      {
+        "option": "on Mercury",
+        "polarity": "+",
+        "area": "money",
+        "result": "success in business or money",
+        "level": "reserved"
+      },
+      {
+        "option": "on Mars",
+        "polarity": "+",
+        "area": "character",
+        "result": "calm and presence of mind in a crisis",
+        "level": "reserved"
+      },
+      {
+        "option": "on Luna",
+        "polarity": "+",
+        "area": "learning",
+        "result": "method applied to imagination",
+        "level": "reserved"
+      },
+      {
+        "option": "on Venus",
+        "polarity": "+",
+        "area": "relationships",
+        "result": "self-control and calm in love",
+        "level": "reserved"
+      }
+    ],
+    "other_marks": [
+      {
+        "option": "tripod or spear-head on any mount",
+        "polarity": "+",
+        "area": "general",
+        "result": "success in that mount's qualities",
+        "level": "reserved"
+      },
+      {
+        "option": "'croix mystique' in the quadrangle",
+        "polarity": "+",
+        "area": "spirituality",
+        "result": "mysticism and interest in the occult",
+        "level": "reserved"
+      },
+      {
+        "option": "Ring of Solomon (round the base of the first finger)",
+        "polarity": "+",
+        "area": "spirituality",
+        "result": "mastery of occult knowledge",
+        "level": "reserved"
+      },
+      {
+        "option": "hand covered in a net of fine lines",
+        "polarity": "-",
+        "area": "character",
+        "result": "a very nervous, sensitive nature easily worried by small things",
+        "level": "candid"
+      },
+      {
+        "option": "very smooth hand with few lines",
+        "polarity": "+",
+        "area": "character",
+        "result": "a calm, even temperament",
+        "level": "reserved"
+      }
+    ]
   }
 }
