@@ -1,0 +1,36 @@
+{
+  "title": "Body features of women; moles and marks (BPHS 81–82)",
+  "status": "text-verified",
+  "source": "BPHS (Santhanam) chapters 81–82",
+  "gender_scope": "female for chapter 81; both for chapter 82",
+  "use": "Only face and hand features can be read from the camera; the rest is recorded. Results are 'fortunate' or 'less fortunate'; widowhood, chastity and sexual-organ readings are never reported.",
+  "face_and_hands_81": {
+    "thumbs": "81.41 lotus-bud shaped: auspicious; thin and irregular: less so.",
+    "palms": "81.42–43 pink, raised in the middle, fingers close, soft, few lines: happiness and comfort; no lines: shortage of money; prominent veins: hardship.",
+    "palm_signs": "81.45–50 a clear, pink, deep line: happiness; fish: very lucky; swastika: wealth; lotus: high standing; conch, umbrella, tortoise: mother of a leader; balance, elephant, bull, horse: married into trade; house or vajra: lucky, a learned child; chariot, plough, yoke: married into farming; chamara, goad, trident, sword, mace, spear, trumpet: high standing. 81.52 crow, frog, jackal, wolf, scorpion, snake, donkey, camel, cat shapes: hardship.",
+    "fingers_and_nails": "81.53–55 tender, tapering, hairless fingers: auspicious; very small, bony, gapped, hairy: hardship. Pink, raised, well-shaped nails: auspicious; depressed, dull, yellow, white or spotted: less so.",
+    "neck_throat_chin": "81.57–60 neck with three folds, round, tender: auspicious; throat straight and full: auspicious; chin pink and firm: auspicious.",
+    "mouth_lips_teeth": "81.62–67 a well-shaped, fragrant mouth: luck; a red, smooth, divided lower lip and a pink upper lip: happiness; 32 smooth white even teeth: lucky; yellow, black, gapped or double teeth: less so.",
+    "tongue_and_smile": "81.68–72 red soft tongue: happiness; dark: quarrelsome; thick: shortage; a smile that lifts the cheeks without showing the teeth: lucky.",
+    "nose": "81.73–74 evenly round with small nostrils: auspicious; thick at the tip and flat in the middle: less so; very small or very large: quarrelsome.",
+    "eyes": "81.75–79 black pupils, milk-white whites, large, black lashes: lucky; honey-coloured eyes: fortune; soft black lashes and bow-shaped, smooth, separate brows: happiness and fame.",
+    "ears_forehead_head_hair": "81.80–85 long rounded ears: children and happiness; a half-moon forehead three fingers high without veins or hair: fortunate, spouse and children; a swastika mark on the forehead: high standing; a high round head: happiness; soft black long fine hair (or honey-coloured on a fair person): good fortune.",
+    "note": "81.85: most features apply to men too."
+  },
+  "body_81_recorded": "81.3–40, 56: feet, toes, heels, legs, knees, thighs, waist, hips, abdomen, navel, breasts, chest, armpits, arms, back — recorded in the reference-only library (they include chastity and widowhood verdicts).",
+  "moles_82": {
+    "source": "82.1–15",
+    "rules": [
+      "A mole, spot or hair-whorl on the left side of a woman or the right side of a man is auspicious.",
+      "A mole on a woman's chest: fortunate; a red mark on the right breast: many children and enjoyment; on the left: one child.",
+      "A red mole on the forehead or between the brows: high position; on the cheeks: fine food.",
+      "A red mark on a woman's nose: married to a dignitary.",
+      "Marks below the navel are auspicious for both.",
+      "Moles on a man's ears, cheeks or neck: good fortune, the first child a son (sex of the child not reported); on the thighs: hardship.",
+      "A trident mark on the forehead: high position for either.",
+      "Right-turning hair whorls on the heart, navel, hands, right back, or between navel and private parts: auspicious; left-turning: less so; on the neck, forehead or crown: inauspicious."
+    ],
+    "camera": "Only facial moles can be read from the camera; others need the visitor's own answer."
+  },
+  "reference_only": "Chastity, widowhood and death readings (e.g. 81.68 white tongue, 81.75 raised eyes, 82.7 black nose mark, 82.13–14 whorls on stomach or back, 82.15 marriage prolonging a man's life) are kept in the reference-only library."
+}

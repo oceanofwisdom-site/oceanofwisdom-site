@@ -67,5 +67,75 @@
     "marriage",
     "children",
     "health"
-  ]
+  ],
+  "bphs_80": {
+    "source": "BPHS (Santhanam) chapter 80, slokas 1–55",
+    "status": "text-verified",
+    "gender_scope": "female",
+    "houses": "80.2–4: as for men, plus: appearance from the Lagna, children from the 5th, the partner's fortune from the 7th (the 8th's widowhood reading is never used).",
+    "reportable": [
+      {
+        "source": "80.5",
+        "rule": "Lagna and Moon in even signs: fine qualities, steadfast, attractive, healthy.",
+        "polarity": "+"
+      },
+      {
+        "source": "80.7",
+        "rule": "One in an odd and one in an even sign: qualities of both, by the stronger.",
+        "polarity": "0"
+      },
+      {
+        "source": "80.17–21",
+        "rule": "A benefic in the 7th: a happy, faithful marriage; benefics and malefics there: mixed; a movable 7th: a partner often away.",
+        "polarity": "0",
+        "area": "marriage"
+      },
+      {
+        "source": "80.22–25",
+        "rule": "The 7th or setting navamsa of Mercury: a learned, clever partner; Jupiter: a meritorious, self-controlled partner; Venus: a fortunate, good-looking partner; Leo: a gentle, hard-working partner; the Moon: an affectionate, gentle partner; mixed signs: mixed.",
+        "area": "marriage"
+      },
+      {
+        "source": "80.34, 38–41",
+        "rule": "Moon and Venus with Saturn or Mars and the 5th afflicted; Sun and Moon in a Leo or Cancer 8th; Moon and Venus in an Aries, Scorpio, Capricorn or Aquarius Lagna aspected by malefics; Jupiter and Venus with Mars, or Mars with Saturn, in the 8th: difficulty conceiving.",
+        "level": "candid",
+        "area": "children",
+        "illness": [
+          "reproductive health trouble"
+        ]
+      },
+      {
+        "source": "80.36",
+        "rule": "Venus and the Moon in a Gemini or Virgo Lagna: happy and comfortable in the parental home.",
+        "polarity": "+"
+      },
+      {
+        "source": "80.37",
+        "rule": "Moon, Mercury and Venus in the Lagna: many good qualities and happiness; Jupiter there: happiness, wealth and children.",
+        "polarity": "+"
+      },
+      {
+        "source": "80.46",
+        "rule": "The 7th lord or a benefic in the 7th from the Lagna or Moon cancels the 'visha kanya' combination (80.43–45, a verdict).",
+        "polarity": "+"
+      },
+      {
+        "source": "80.52",
+        "rule": "Jupiter, Mars, Mercury and Venus strong with an even Lagna: learned in the sciences, a teacher of philosophy.",
+        "polarity": "+",
+        "area": "learning"
+      },
+      {
+        "source": "80.53",
+        "rule": "A malefic in the 7th and a planet in the 8th: a renunciate inclination.",
+        "area": "spirituality"
+      },
+      {
+        "source": "80.48–49",
+        "rule": "The combination for losing a partner applies to men as well; when two people with it marry each other, it ceases to act (recorded; the loss itself is never predicted).",
+        "level": "explicit"
+      }
+    ],
+    "omitted": "80.6, 9–16, 17–21 (partner verdicts), 26–33, 35, 42–45, 50–51 (character, sexual and chastity verdicts by trimsamsa and 8th-house planets) and 80.40, 47, 54–55 (still-birth, widowhood, dying before or with the husband) are kept in the reference-only library."
+  }
 }
