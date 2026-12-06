@@ -34,3 +34,9 @@ Full texts read from the Internet Archive to check the rules. The texts themselv
 | Prognostications On Revolutions Or Solar Figures | — | [archive.org/details/prognosticationsonrevolutionsorsolar](https://archive.org/details/prognosticationsonrevolutionsorsolar) |
 | KP Readers I–VI (K.S. Krishnamurti), supplied by the site owner | — | [archive.org/details/kp-readers](https://archive.org/details/kp-readers) |
 | Nakshatra Jyotish (Krishnamurti Paddhati sahit), R.P. Gaud (Hindi) | — | [archive.org/details/hwbm_nakshatra-jyotish-krishnamurti-paddhati-sahit-by-raghunandan-prasad-gaud-hi](https://archive.org/details/hwbm_nakshatra-jyotish-krishnamurti-paddhati-sahit-by-raghunandan-prasad-gaud-hi) |
+
+## Studied but not used
+
+- *Indian Palmistry* (Mrs J.B. Dale, 1895): mostly a re-telling of 17th-century European cheiromancy (Rothman and Wharton); Indian palmistry is taken from Brihat Samhita and Sariraka Sastra instead.
+- *Advanced Stellar Astrology* (K.S. Krishnamurti): the archive scan is unreadable; the KP Readers cover its rules.
+- *Nakshatra Jyotish: Cuspal Interlinks and Sub-Sub Theory* (Hindi): a later offshoot of KP, not Krishnamurti's own system.

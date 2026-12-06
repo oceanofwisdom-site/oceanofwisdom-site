@@ -359,5 +359,66 @@
     "reserved": "'+' readings only; '-' readings become 'an area to nurture'.",
     "candid": "All readings in plain words.",
     "explicit": "All readings with Cheiro's own words quoted (public domain), never including his death readings."
+  },
+  "thumb": {
+    "source": "Cheiro, chapter 'The Thumb'",
+    "principle": "The thumb's three phalanges stand for will (nail phalange), logic (middle) and love (base, bordering the Mount of Venus).",
+    "options": [
+      {
+        "option": "long and well formed",
+        "polarity": "+",
+        "area": "character",
+        "result": "strength of intellectual will"
+      },
+      {
+        "option": "well balanced, held moderately from the hand",
+        "polarity": "+",
+        "area": "character",
+        "result": "dignity, independence and sound judgement"
+      },
+      {
+        "option": "short and thick",
+        "polarity": "-",
+        "area": "character",
+        "result": "obstinacy; force rather than reason"
+      },
+      {
+        "option": "small and weak",
+        "polarity": "-",
+        "area": "character",
+        "result": "weak will and low energy"
+      },
+      {
+        "option": "held at a right angle to the hand",
+        "polarity": "-",
+        "area": "character",
+        "result": "fiercely independent; hard to manage, inclined to aggression"
+      },
+      {
+        "option": "nail phalange much the longest",
+        "polarity": "-",
+        "area": "character",
+        "result": "relies on will alone, not on reason"
+      },
+      {
+        "option": "middle phalange much longer than the nail phalange",
+        "polarity": "-",
+        "area": "character",
+        "result": "reasons well but lacks the will to act"
+      },
+      {
+        "option": "supple joint (bends back)",
+        "polarity": "+",
+        "area": "relationships",
+        "result": "adaptable and at home anywhere; generous, but a spendthrift of money and time"
+      },
+      {
+        "option": "stiff joint",
+        "polarity": "+",
+        "area": "career",
+        "result": "practical, determined, cautious and steady; a strong sense of justice"
+      }
+    ],
+    "excluded": "Cheiro's links between thumb types and nationalities, and his remarks on thumbs of the dying and of people with mental disabilities, are not used."
   }
 }

@@ -1,0 +1,92 @@
+{
+  "title": "Sariraka Sastra: principal lines and palm regions",
+  "status": "text-verified",
+  "source": "Sariraka Sastra (Kartikeya school of Kerala palmistry), tr. V.A.K. Ayer, 1960 — used for its rules, worded in our own words (the translation is under copyright)",
+  "scope": "The text names 153 lines (rekhas). Identifying most of them depends on the book's diagrams, which the scan does not preserve, so the engine uses only the principal lines below, each of which can be drawn clearly for the visitor to match.",
+  "regions_sthanas": {
+    "note": "Sariraka Sastra's own map of the palm, different from the Western mounts.",
+    "Pithru (father)": "pad below the first finger, above the Bandha line",
+    "Mathru (mother)": "pad below the middle finger",
+    "Vidya (learning)": "pad below the ring finger",
+    "Jaya (spouse)": "outer edge above the Dharma region, often up to the little finger",
+    "Dharma (righteousness)": "on the outer edge of the palm (Karabha), about a finger's width",
+    "Sathru (rivals)": "hollow below the Pithru region toward the thumb",
+    "Brathru (siblings)": "upper half of the thumb's base pad",
+    "Bandhu (relatives)": "lower half of the thumb's base pad",
+    "Putra (children)": "middle phalange of the little finger"
+  },
+  "lines": [
+    {
+      "line": "Rohini / Atma rekha",
+      "where": "the line rising near the first finger and curving round the base of the thumb (the life line)",
+      "polarity": "+",
+      "area": "general",
+      "result": "the main line of life; a bright mustard-seed-like dot on it marks the birth of a son at the age it indicates",
+      "timing": "Ages are read along the line from end to end.",
+      "not_predicted": "The text measures the length of life by this line; the engine never does."
+    },
+    {
+      "line": "Rohini with a dark spot",
+      "where": "a dark spot on the Rohini line",
+      "polarity": "-",
+      "area": "reputation",
+      "result": "loss of reputation at the age the spot indicates"
+    },
+    {
+      "line": "Manibandha rekha in a chain",
+      "where": "the wrist line formed like a chain",
+      "polarity": "+",
+      "area": "learning",
+      "result": "great learning"
+    },
+    {
+      "line": "Gomati (Vidya rekha, line of learning)",
+      "where": "from the foot of Rohini across the palm to the middle phalange of the ring finger",
+      "polarity": "+",
+      "area": "learning",
+      "result": "learned in all sciences and arts, with plenty of wealth"
+    },
+    {
+      "line": "Dhanila (Vidyadhara rekha)",
+      "where": "from the wrist upward to the top phalange of the ring finger",
+      "polarity": "+",
+      "area": "wealth",
+      "result": "great wealth"
+    },
+    {
+      "line": "Oordhwa rekha reaching the middle finger",
+      "where": "an upward line from the Atma rekha reaching the middle finger",
+      "polarity": "+",
+      "area": "wealth",
+      "result": "a prosperous life",
+      "not_predicted": "The text also links it to living a hundred years; not used."
+    },
+    {
+      "line": "Oordhwa rekha stopping at the upper Bandha line",
+      "where": "an upward line from the Atma rekha that stops at the upper horizontal line",
+      "polarity": "-",
+      "area": "wealth",
+      "result": "the opposite: prosperity held back"
+    },
+    {
+      "line": "Madhavi",
+      "where": "a vertical line at the top of the thumb",
+      "polarity": "+",
+      "area": "wealth",
+      "result": "great prosperity; several such lines bring lasting happiness and a dislike of liquor"
+    },
+    {
+      "line": "Hemavetrika (Sri rekha)",
+      "where": "a golden-looking line at the base phalange of the thumb, alone or with one or two more",
+      "polarity": "+",
+      "area": "wealth",
+      "result": "all kinds of wealth"
+    }
+  ],
+  "which_hand": "The text describes the right hand first and then says the left hand's geography is the same; the engine reads the hand prescribed by Brihat Samhita (right for men, left for women).",
+  "levels": {
+    "reserved": "'+' readings only.",
+    "candid": "All readings in plain words.",
+    "explicit": "All readings, worded closely, with the text's own line names (no copying of the copyrighted translation)."
+  }
+}
