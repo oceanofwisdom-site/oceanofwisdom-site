@@ -109,5 +109,12 @@ for f in sorted((ROOT / "parashara/antardasha").glob("*.json")):
         shown = json.dumps({k: x for k, x in e.items() if k != "not_predicted"}).lower()
         check(f"no death wording in report fields: {d['maha']}/{sub}", "death" not in shown and "longevity" not in shown)
 
+# 9. Samudrika: every option is complete and every feature cites a verse.
+sam = json.loads((ROOT / "samudrika/core.json").read_text(encoding="utf-8"))
+AREAS = {"wealth","status","learning","children","happiness","character","relationships","health","spirituality","career","conduct"}
+for f in sam["features"]:
+    ok = bool(f.get("verse")) and all(o["polarity"] in "+-" and o["area"] in AREAS and o["result"] for o in f["options"])
+    check(f"Samudrika feature complete: {f['part']}", ok)
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)

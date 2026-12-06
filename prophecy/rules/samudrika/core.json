@@ -1,19 +1,984 @@
 {
-  "title": "Samudrika Lakshanam: face, palm and thumb",
-  "texts": ["Brihat Samhita (Varahamihira), the chapters on the features of men and women", "Hasta Samudrika (palm section of Samudrika Shastra)"],
-  "status": "pending-text",
-  "honesty_note": "This is the tradition where general knowledge is weakest. No interpretation rules will be written from memory. They will be taken from the public-domain English translation of Brihat Samhita found on Wikimedia Commons (download in progress), and from a public-domain palmistry text if one is found.",
-  "planned_features": {
-    "face": ["face shape", "forehead (height, width, lines)", "eyebrows", "eyes", "nose", "lips", "chin", "ears"],
-    "palm": ["hand shape", "fingers (length, relative lengths)", "life line", "head line", "heart line", "fate line", "mounts", "special marks (e.g. fish, conch, lotus, wheel)"],
-    "thumb": ["thumb length and shape", "the yava (barley-grain) mark"]
+  "title": "Samudrika Lakshanam: face, hands, palm and thumb",
+  "status": "text-verified",
+  "sources": [
+    "Brihat Samhita (Varahamihira), tr. N. Chidambaram Iyer, 1884 (public domain) — chapter 68 (On the features of man) and chapter 70 (On the features of women)",
+    "V. Subrahmanya Sastri's translation (1946), used to cross-check every hand verse"
+  ],
+  "which_hand": {
+    "rule": "Examine the right hand of a man and the left hand of a woman.",
+    "source": "Iyer's note to Brihat Samhita 70.10",
+    "matches": "The same custom the Nadi readers at Vaitheeswaran Koil follow for the thumb."
   },
-  "capture_rule": {
-    "status": "school-choice",
-    "rule": "The camera measures face proportions on the visitor's phone. For palm and thumb, the visitor's photo is shown beside clear drawings and the visitor confirms each feature, because phone cameras can't reliably detect fine lines.",
-    "privacy": "All photos are processed on the device and erased at the end of the session."
+  "examination_order": {
+    "source": "68.1",
+    "rule": "Varahamihira lists twelve things to examine: body features, complexion, voice, strength, joints, gloss, colour, face shape, height, weight, disposition and gait. The engine uses the face and hands (camera and photo) and voice and skin (questions)."
   },
+  "levels": {
+    "reserved": "Only '+' results are stated; each '-' result becomes 'Samudrika suggests nurturing your {area}'.",
+    "candid": "'+' and '-' results in plain words (the 'result' field), without quotes.",
+    "explicit": "Every result, with the verse number and Iyer's 1884 wording quoted (public domain)."
+  },
+  "combining": {
+    "rule": "Varahamihira closes chapter 70 with 'Generally vice follows deformity and virtue follows beauty' (70.23); the engine does not use that line. Results are tallied by area (wealth, status, learning, children, happiness, character, relationships, health, spirituality, career); the report gives each area's balance of '+' and '-' features.",
+    "status": "school-choice"
+  },
+  "features": [
+    {
+      "part": "face shape",
+      "capture": "camera + confirm",
+      "applies_to": "men",
+      "verse": "68.54–56",
+      "options": [
+        {
+          "option": "full and handsome",
+          "polarity": "+",
+          "area": "happiness",
+          "result": "happy, enjoys life's pleasures"
+        },
+        {
+          "option": "large",
+          "polarity": "+",
+          "area": "happiness",
+          "result": "happy"
+        },
+        {
+          "option": "beautiful, clear, smooth and even",
+          "polarity": "+",
+          "area": "status",
+          "result": "high standing"
+        },
+        {
+          "option": "long",
+          "polarity": "-",
+          "area": "wealth",
+          "result": "poverty"
+        },
+        {
+          "option": "very small",
+          "polarity": "-",
+          "area": "character",
+          "result": "miserliness"
+        },
+        {
+          "option": "sunken",
+          "polarity": "-",
+          "area": "children",
+          "result": "few or no sons"
+        },
+        {
+          "option": "feminine (men only)",
+          "polarity": "-",
+          "area": "children",
+          "result": "few or no sons"
+        }
+      ],
+      "note": "Round and oblong faces are linked in the text to dishonesty; that verdict is not used (see exclusions)."
+    },
+    {
+      "part": "forehead",
+      "capture": "camera + confirm",
+      "applies_to": "men",
+      "verse": "68.70–72",
+      "options": [
+        {
+          "option": "shaped like the half moon",
+          "polarity": "+",
+          "area": "wealth",
+          "result": "wealth"
+        },
+        {
+          "option": "broad, like the pearl oyster",
+          "polarity": "+",
+          "area": "learning",
+          "result": "becomes a teacher"
+        },
+        {
+          "option": "high",
+          "polarity": "+",
+          "area": "status",
+          "result": "high standing"
+        },
+        {
+          "option": "narrow",
+          "polarity": "-",
+          "area": "wealth",
+          "result": "poverty"
+        },
+        {
+          "option": "uneven",
+          "polarity": "-",
+          "area": "wealth",
+          "result": "poverty"
+        },
+        {
+          "option": "low",
+          "polarity": "-",
+          "area": "conduct",
+          "result": "the text links it to imprisonment and harsh deeds"
+        }
+      ]
+    },
+    {
+      "part": "eyebrows",
+      "capture": "camera + confirm",
+      "applies_to": "men",
+      "verse": "68.68–69",
+      "options": [
+        {
+          "option": "bent like the young moon",
+          "polarity": "+",
+          "area": "wealth",
+          "result": "wealth"
+        },
+        {
+          "option": "long and not meeting",
+          "polarity": "+",
+          "area": "wealth",
+          "result": "wealth"
+        },
+        {
+          "option": "high and broad",
+          "polarity": "+",
+          "area": "happiness",
+          "result": "lives in comfort"
+        },
+        {
+          "option": "unequal",
+          "polarity": "-",
+          "area": "wealth",
+          "result": "poverty"
+        },
+        {
+          "option": "broken",
+          "polarity": "-",
+          "area": "wealth",
+          "result": "poverty"
+        }
+      ]
+    },
+    {
+      "part": "eyes",
+      "capture": "camera + confirm",
+      "applies_to": "men",
+      "verse": "68.64–67",
+      "options": [
+        {
+          "option": "like lotus petals",
+          "polarity": "+",
+          "area": "wealth",
+          "result": "wealth"
+        },
+        {
+          "option": "large",
+          "polarity": "+",
+          "area": "status",
+          "result": "high office (minister)"
+        },
+        {
+          "option": "red at the corners",
+          "polarity": "+",
+          "area": "wealth",
+          "result": "wealth and prosperity"
+        },
+        {
+          "option": "honey-coloured",
+          "polarity": "+",
+          "area": "wealth",
+          "result": "great wealth"
+        },
+        {
+          "option": "glossy",
+          "polarity": "+",
+          "area": "wealth",
+          "result": "great wealth and comfort"
+        },
+        {
+          "option": "like an elephant's",
+          "polarity": "+",
+          "area": "status",
+          "result": "high standing"
+        },
+        {
+          "option": "blue-lotus coloured",
+          "polarity": "+",
+          "area": "learning",
+          "result": "learning"
+        },
+        {
+          "option": "cat-like",
+          "polarity": "-",
+          "area": "character",
+          "result": "a harsh nature"
+        },
+        {
+          "option": "looking obliquely",
+          "polarity": "-",
+          "area": "character",
+          "result": "a harsh nature"
+        },
+        {
+          "option": "meek and imploring",
+          "polarity": "-",
+          "area": "wealth",
+          "result": "poverty"
+        },
+        {
+          "option": "exceedingly black",
+          "polarity": "-",
+          "area": "health",
+          "result": "the text links it to blindness"
+        }
+      ]
+    },
+    {
+      "part": "nose",
+      "capture": "camera + confirm",
+      "applies_to": "men",
+      "verse": "68.60–62",
+      "options": [
+        {
+          "option": "like a parrot's beak",
+          "polarity": "+",
+          "area": "happiness",
+          "result": "lives in comfort"
+        },
+        {
+          "option": "long",
+          "polarity": "+",
+          "area": "wealth",
+          "result": "wealth"
+        },
+        {
+          "option": "straight with small nostrils, handsome",
+          "polarity": "+",
+          "area": "wealth",
+          "result": "wealth"
+        },
+        {
+          "option": "tip bent down",
+          "polarity": "+",
+          "area": "wealth",
+          "result": "wealth"
+        },
+        {
+          "option": "bent to the right",
+          "polarity": "-",
+          "area": "character",
+          "result": "harsh nature and gluttony"
+        }
+      ]
+    },
+    {
+      "part": "lips",
+      "capture": "camera + confirm",
+      "applies_to": "men",
+      "verse": "68.51–52",
+      "options": [
+        {
+          "option": "lower lip red and straight",
+          "polarity": "+",
+          "area": "status",
+          "result": "high standing"
+        },
+        {
+          "option": "lower lip small",
+          "polarity": "-",
+          "area": "wealth",
+          "result": "poverty"
+        },
+        {
+          "option": "split, cut, dry or of bad colour",
+          "polarity": "-",
+          "area": "wealth",
+          "result": "poverty"
+        }
+      ]
+    },
+    {
+      "part": "chin",
+      "capture": "camera + confirm",
+      "applies_to": "men",
+      "verse": "68.51",
+      "options": [
+        {
+          "option": "fleshy",
+          "polarity": "+",
+          "area": "wealth",
+          "result": "wealth"
+        },
+        {
+          "option": "very small and long",
+          "polarity": "-",
+          "area": "wealth",
+          "result": "poverty"
+        }
+      ]
+    },
+    {
+      "part": "cheeks",
+      "capture": "camera + confirm",
+      "applies_to": "men",
+      "verse": "68.60",
+      "options": [
+        {
+          "option": "not sunken",
+          "polarity": "+",
+          "area": "happiness",
+          "result": "lives in comfort"
+        },
+        {
+          "option": "fleshy",
+          "polarity": "+",
+          "area": "status",
+          "result": "high office (minister)"
+        }
+      ]
+    },
+    {
+      "part": "ears",
+      "capture": "camera + confirm",
+      "applies_to": "men",
+      "verse": "68.58–59",
+      "options": [
+        {
+          "option": "cup-shaped",
+          "polarity": "+",
+          "area": "happiness",
+          "result": "lives in comfort"
+        },
+        {
+          "option": "tapering to a point",
+          "polarity": "+",
+          "area": "status",
+          "result": "high standing (Sastri 1946: command)"
+        },
+        {
+          "option": "broad",
+          "polarity": "+",
+          "area": "wealth",
+          "result": "wealth"
+        },
+        {
+          "option": "fleshy and hanging",
+          "polarity": "+",
+          "area": "happiness",
+          "result": "lives well"
+        },
+        {
+          "option": "small",
+          "polarity": "-",
+          "area": "character",
+          "result": "miserliness"
+        },
+        {
+          "option": "full of veins",
+          "polarity": "-",
+          "area": "character",
+          "result": "a harsh nature"
+        }
+      ]
+    },
+    {
+      "part": "teeth",
+      "capture": "camera + confirm",
+      "applies_to": "men",
+      "verse": "68.52",
+      "options": [
+        {
+          "option": "glossy, close, sharp and even",
+          "polarity": "+",
+          "area": "happiness",
+          "result": "happiness"
+        }
+      ]
+    },
+    {
+      "part": "head",
+      "capture": "camera + confirm",
+      "applies_to": "men",
+      "verse": "68.79–80",
+      "options": [
+        {
+          "option": "round",
+          "polarity": "+",
+          "area": "wealth",
+          "result": "wealth (many cattle)"
+        },
+        {
+          "option": "broad and round like an umbrella",
+          "polarity": "+",
+          "area": "status",
+          "result": "high standing"
+        },
+        {
+          "option": "pot-shaped",
+          "polarity": "+",
+          "area": "spirituality",
+          "result": "fond of meditation"
+        },
+        {
+          "option": "slightly sunken",
+          "polarity": "+",
+          "area": "status",
+          "result": "greatness"
+        }
+      ]
+    },
+    {
+      "part": "hair",
+      "capture": "photo + confirm",
+      "applies_to": "men",
+      "verse": "68.81–82",
+      "options": [
+        {
+          "option": "glossy, black, soft, curling, growing singly",
+          "polarity": "+",
+          "area": "happiness",
+          "result": "great comfort"
+        },
+        {
+          "option": "brown, thick, split, dry or growing in clumps",
+          "polarity": "-",
+          "area": "wealth",
+          "result": "poverty"
+        }
+      ]
+    },
+    {
+      "part": "hand: wrists",
+      "capture": "photo + confirm",
+      "applies_to": "men",
+      "verse": "68.38",
+      "options": [
+        {
+          "option": "hidden, firm and close-jointed",
+          "polarity": "+",
+          "area": "status",
+          "result": "high standing"
+        },
+        {
+          "option": "loose and cracking",
+          "polarity": "-",
+          "area": "wealth",
+          "result": "poverty"
+        }
+      ]
+    },
+    {
+      "part": "hand: palm shape and colour",
+      "capture": "photo + confirm",
+      "applies_to": "men",
+      "verse": "68.39–40",
+      "options": [
+        {
+          "option": "round and hollow",
+          "polarity": "+",
+          "area": "wealth",
+          "result": "wealth"
+        },
+        {
+          "option": "raised",
+          "polarity": "+",
+          "area": "character",
+          "result": "generosity"
+        },
+        {
+          "option": "red",
+          "polarity": "+",
+          "area": "wealth",
+          "result": "wealth"
+        },
+        {
+          "option": "deeply hollow",
+          "polarity": "-",
+          "area": "wealth",
+          "result": "does not inherit father's property"
+        },
+        {
+          "option": "uneven",
+          "polarity": "-",
+          "area": "wealth",
+          "result": "poverty and harshness (following Sastri's reading of 'viṣama')"
+        },
+        {
+          "option": "dry and rough",
+          "polarity": "-",
+          "area": "wealth",
+          "result": "poverty"
+        }
+      ],
+      "note": "Iyer renders verse 40 as 'palms of both hands alike'; Sastri (1946) reads 'unequal or uneven', which fits the Sanskrit; the library follows Sastri."
+    },
+    {
+      "part": "hand: nails",
+      "capture": "photo + confirm",
+      "applies_to": "men",
+      "verse": "68.41",
+      "options": [
+        {
+          "option": "red",
+          "polarity": "+",
+          "area": "status",
+          "result": "high standing"
+        },
+        {
+          "option": "flat and split",
+          "polarity": "-",
+          "area": "wealth",
+          "result": "poverty"
+        },
+        {
+          "option": "dull or of bad colour",
+          "polarity": "-",
+          "area": "character",
+          "result": "mistaken views (Sastri: dependence on others)"
+        }
+      ]
+    },
+    {
+      "part": "hand: fingers",
+      "capture": "photo + confirm",
+      "applies_to": "men",
+      "verse": "68.36, 68.42–43",
+      "options": [
+        {
+          "option": "long",
+          "polarity": "+",
+          "area": "happiness",
+          "result": "lives in comfort"
+        },
+        {
+          "option": "without skin folds",
+          "polarity": "+",
+          "area": "status",
+          "result": "popularity"
+        },
+        {
+          "option": "slender",
+          "polarity": "+",
+          "area": "learning",
+          "result": "intelligence"
+        },
+        {
+          "option": "close together",
+          "polarity": "+",
+          "area": "wealth",
+          "result": "earns much"
+        },
+        {
+          "option": "long finger joints",
+          "polarity": "+",
+          "area": "status",
+          "result": "popularity"
+        },
+        {
+          "option": "flat",
+          "polarity": "-",
+          "area": "career",
+          "result": "serves under others"
+        },
+        {
+          "option": "far apart",
+          "polarity": "-",
+          "area": "wealth",
+          "result": "poverty"
+        }
+      ],
+      "note": "Verse 37's 'large fingers' (poverty in Iyer, wealth-hoarding in Sastri) is left out because the translations disagree."
+    },
+    {
+      "part": "palm lines",
+      "capture": "photo + confirm",
+      "applies_to": "men",
+      "verse": "68.43–44, 68.50",
+      "options": [
+        {
+          "option": "glossy and deep",
+          "polarity": "+",
+          "area": "wealth",
+          "result": "wealth"
+        },
+        {
+          "option": "three lines from the wrist reaching the middle of the palm",
+          "polarity": "+",
+          "area": "status",
+          "result": "high standing"
+        },
+        {
+          "option": "rough and faint",
+          "polarity": "-",
+          "area": "wealth",
+          "result": "poverty"
+        },
+        {
+          "option": "very many lines, or none",
+          "polarity": "-",
+          "area": "wealth",
+          "result": "poverty"
+        },
+        {
+          "option": "broken lines",
+          "polarity": "-",
+          "area": "health",
+          "result": "the text links it to a fall (accident)"
+        }
+      ]
+    },
+    {
+      "part": "palm marks",
+      "capture": "photo + confirm (tap matching drawing)",
+      "applies_to": "men",
+      "verse": "68.44–49",
+      "options": [
+        {
+          "option": "pair of fish",
+          "polarity": "+",
+          "area": "character",
+          "result": "feeds many people (generosity)"
+        },
+        {
+          "option": "thunderbolt (vajra)",
+          "polarity": "+",
+          "area": "wealth",
+          "result": "wealth"
+        },
+        {
+          "option": "fish tail",
+          "polarity": "+",
+          "area": "learning",
+          "result": "learning"
+        },
+        {
+          "option": "conch, umbrella, palanquin, elephant, horse or lotus",
+          "polarity": "+",
+          "area": "status",
+          "result": "high standing"
+        },
+        {
+          "option": "pot, lotus stalk, flag or goad",
+          "polarity": "+",
+          "area": "wealth",
+          "result": "keeper of treasure"
+        },
+        {
+          "option": "rope-like twist or triangle",
+          "polarity": "+",
+          "area": "wealth",
+          "result": "wealth"
+        },
+        {
+          "option": "swastika (Sastri)",
+          "polarity": "+",
+          "area": "status",
+          "result": "lordship"
+        },
+        {
+          "option": "wheel, sword, axe, club, spear or bow",
+          "polarity": "+",
+          "area": "career",
+          "result": "command of others"
+        },
+        {
+          "option": "mortar",
+          "polarity": "+",
+          "area": "spirituality",
+          "result": "performs sacred rites"
+        },
+        {
+          "option": "crocodile, banner or store-room",
+          "polarity": "+",
+          "area": "wealth",
+          "result": "great wealth"
+        },
+        {
+          "option": "altar shape at the root of the thumb",
+          "polarity": "+",
+          "area": "spirituality",
+          "result": "performs sacred rites"
+        },
+        {
+          "option": "tank, temple or triangle",
+          "polarity": "+",
+          "area": "character",
+          "result": "charitable deeds"
+        }
+      ]
+    },
+    {
+      "part": "children lines",
+      "capture": "photo + confirm",
+      "applies_to": "all",
+      "verse": "68.49",
+      "options": [
+        {
+          "option": "strong lines below the thumb",
+          "polarity": "+",
+          "area": "children",
+          "result": "sons"
+        },
+        {
+          "option": "fine lines below the thumb",
+          "polarity": "+",
+          "area": "children",
+          "result": "daughters"
+        }
+      ],
+      "note": "Shown only as a family theme at Candid and Explicit levels."
+    },
+    {
+      "part": "thumb: barley-grain (yava) mark",
+      "capture": "photo + confirm",
+      "applies_to": "all",
+      "verse": "68.42",
+      "options": [
+        {
+          "option": "barley-grain mark in the middle of the thumb",
+          "polarity": "+",
+          "area": "wealth",
+          "result": "wealth"
+        },
+        {
+          "option": "barley-grain mark at the root of the thumb",
+          "polarity": "+",
+          "area": "children",
+          "result": "sons"
+        }
+      ],
+      "note": "Sastri (1946) agrees: 'Rich are those that have the figure of barley-corn in the middle of their thumb; blessed with sons, when the figure is at the bottom.'"
+    },
+    {
+      "part": "voice",
+      "capture": "question",
+      "applies_to": "all",
+      "verse": "68.95; 70.7",
+      "options": [
+        {
+          "option": "deep and resonant (like a drum, a lion or thunder)",
+          "polarity": "+",
+          "area": "status",
+          "result": "high standing"
+        },
+        {
+          "option": "sweet, clear, like the cuckoo or swan (women)",
+          "polarity": "+",
+          "area": "happiness",
+          "result": "happiness"
+        },
+        {
+          "option": "hoarse and rough",
+          "polarity": "-",
+          "area": "happiness",
+          "result": "poverty and unhappiness"
+        }
+      ]
+    },
+    {
+      "part": "skin and glow",
+      "capture": "question",
+      "applies_to": "all",
+      "verse": "68.98, 68.101–102",
+      "options": [
+        {
+          "option": "glossy skin",
+          "polarity": "+",
+          "area": "wealth",
+          "result": "wealth"
+        },
+        {
+          "option": "soft skin",
+          "polarity": "+",
+          "area": "happiness",
+          "result": "happiness"
+        },
+        {
+          "option": "glossy mouth, tongue, teeth, eyes and nails",
+          "polarity": "+",
+          "area": "wealth",
+          "result": "wealth and children"
+        },
+        {
+          "option": "bright and glossy colouring",
+          "polarity": "+",
+          "area": "status",
+          "result": "high standing"
+        },
+        {
+          "option": "dull, unpleasant colouring",
+          "polarity": "-",
+          "area": "wealth",
+          "result": "poverty"
+        }
+      ]
+    },
+    {
+      "part": "women: lips and teeth",
+      "capture": "camera + confirm",
+      "applies_to": "women",
+      "verse": "70.6, 70.21, 70.23",
+      "options": [
+        {
+          "option": "lower lip red, full and beautiful; teeth even like jasmine buds",
+          "polarity": "+",
+          "area": "relationships",
+          "result": "happy married life"
+        },
+        {
+          "option": "teeth large, uneven, gums dark",
+          "polarity": "-",
+          "area": "happiness",
+          "result": "miseries"
+        },
+        {
+          "option": "upper lip raised",
+          "polarity": "-",
+          "area": "character",
+          "result": "quarrelsome nature"
+        },
+        {
+          "option": "hair on the upper lip",
+          "polarity": "-",
+          "area": "happiness",
+          "result": "miseries"
+        }
+      ]
+    },
+    {
+      "part": "women: nose and eyes",
+      "capture": "camera + confirm",
+      "applies_to": "women",
+      "verse": "70.7",
+      "options": [
+        {
+          "option": "nose smooth and beautiful, nostrils even",
+          "polarity": "+",
+          "area": "happiness",
+          "result": "happiness"
+        },
+        {
+          "option": "eyes the colour of the blue lotus",
+          "polarity": "+",
+          "area": "happiness",
+          "result": "happiness"
+        }
+      ]
+    },
+    {
+      "part": "women: brows and forehead",
+      "capture": "camera + confirm",
+      "applies_to": "women",
+      "verse": "70.8",
+      "options": [
+        {
+          "option": "brows not meeting, not broad, curved like the young moon",
+          "polarity": "+",
+          "area": "happiness",
+          "result": "happiness"
+        },
+        {
+          "option": "forehead like the half moon, even",
+          "polarity": "+",
+          "area": "happiness",
+          "result": "happiness"
+        }
+      ]
+    },
+    {
+      "part": "women: ears and hair",
+      "capture": "camera + confirm",
+      "applies_to": "women",
+      "verse": "70.9",
+      "options": [
+        {
+          "option": "ears not too long, fleshy, soft and alike",
+          "polarity": "+",
+          "area": "happiness",
+          "result": "happiness"
+        },
+        {
+          "option": "hair glossy, black, soft, growing singly",
+          "polarity": "+",
+          "area": "happiness",
+          "result": "happiness"
+        },
+        {
+          "option": "ears unequal",
+          "polarity": "-",
+          "area": "happiness",
+          "result": "grief"
+        }
+      ]
+    },
+    {
+      "part": "women: neck",
+      "capture": "camera + confirm",
+      "applies_to": "women",
+      "verse": "70.18",
+      "options": [
+        {
+          "option": "short",
+          "polarity": "-",
+          "area": "wealth",
+          "result": "poverty"
+        },
+        {
+          "option": "large",
+          "polarity": "-",
+          "area": "character",
+          "result": "an angry temper"
+        }
+      ]
+    },
+    {
+      "part": "women: hands",
+      "capture": "photo + confirm",
+      "applies_to": "women",
+      "verse": "70.10–12, 70.22",
+      "options": [
+        {
+          "option": "marks of a pitcher, seat, horse, elephant, chariot, bilva tree, post, arrow, wreath, pendant, chamara, goad, barley grain, mountain, flag, arch, fish, swastika, altar, fan, conch, umbrella or lotus",
+          "polarity": "+",
+          "area": "status",
+          "result": "high standing ('will become a queen')"
+        },
+        {
+          "option": "wrists hidden, hands soft like the lotus, long finger joints",
+          "polarity": "+",
+          "area": "status",
+          "result": "high standing"
+        },
+        {
+          "option": "palm neither deep nor raised, with good lines",
+          "polarity": "+",
+          "area": "relationships",
+          "result": "a long married life, children, comfort and wealth"
+        },
+        {
+          "option": "a line from the wrist to the middle finger, or upright lines",
+          "polarity": "+",
+          "area": "status",
+          "result": "she or her husband rises to high standing"
+        },
+        {
+          "option": "lines shaped like a hawk, wolf, crow, heron, serpent or owl; hands dry, veined or unequal",
+          "polarity": "-",
+          "area": "wealth",
+          "result": "poverty and misery"
+        }
+      ]
+    }
+  ],
   "exclusions": {
-    "rule": "Verses that judge a person's worth, character or fate by body shape in demeaning ways (especially the harsher verses about women's bodies) are left out. Verses predicting death, life span or illness are left out under the safety rules."
-  }
+    "never_predicted": "Verses on death, age or life span: 68.6, 68.9, 68.16, 68.23, 68.24, 68.29, 68.31, 68.37, 68.42 (long life), 68.50 (line to the forefinger = age), 68.58 (unnatural death), 68.59, 68.60 (long life), 68.61, 68.63, 68.68, 68.72 (assassination), 68.75–78 (forehead lines = age), 68.79; 70.13, 70.14 (children dying early), 70.18, 70.20 (relatives' deaths).",
+    "not_used_any_level": [
+      "Verses on intimate body parts and bodily fluids (68.7–16; 70.3): not something the engine can or should ask about.",
+      "Accusations of crime, sexual misconduct or gender slurs (e.g. 'thief', 'cheat', 'murder', 'women under prohibition', 'unchaste', 'hermaphrodite', 'impotent'): 68.3, 68.25, 68.41, 68.55–57, 68.61, 68.62, 68.65, 68.69, 68.76; 70.16, 70.19, 70.21. Judging a visitor's morality from their face would be defamatory and is left out at every level.",
+      "Height and weight verses (68.105–107), which use ancient units and would read as body-shaming.",
+      "'Generally vice follows deformity' (70.23)."
+    ]
+  },
+  "verified_against_second_translation": [
+    "68.38–50 (hands, nails, palm lines and marks): Sastri 1946 agrees, except verse 40 (corrected) and verse 37 (left out)",
+    "68.51–59 (chin, lips, face, ears): Sastri agrees, with small differences in wording"
+  ]
 }
