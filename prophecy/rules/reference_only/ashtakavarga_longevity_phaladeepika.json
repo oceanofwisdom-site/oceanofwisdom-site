@@ -1,7 +1,7 @@
 {
   "report_use": "never",
   "why": "Death and life-span timing are never applied (levels.json).",
-  "title": "Ashtakavarga death and life-span methods (Phaladeepika XXIII–XXIV)",
+  "title": "Ashtakavarga death and life-span methods (Phaladeepika XXIII–XXIV; BPHS 70–71)",
   "status": "text-verified",
   "source": "Phaladeepika (Sastri 1937) XXIII.11; XXIV.1–8, 13–15, 27–33",
   "rules": [
@@ -14,5 +14,13 @@
     "XXIV.13, 15 Saturn's sodhya pinda × points in the 8th from the Lagna ÷ 27: the nakshatra Jupiter or Saturn transits at death; the quotient is the life span in years.",
     "XXIV.14 Sums from the Lagna to Saturn and from Saturn to the Lagna: years of danger.",
     "XXIV.27–33 Ashtakavarga ayurdaya: (rasi product + graha product) × 7 ÷ 27 years per planet (27 years a mandala); halve if conjoined, debilitated or combust; reduce a third in an enemy sign, the visible half, defeated in war or in the Sun–Moon pata; only the largest reduction; total × 324 ÷ 365 — the planets' dasha periods, 'the best of all dasha methods'."
+  ],
+  "bphs": [
+    "70.7–14 Rekhas of the 9th from the Sun × yoga pinda ÷ 27 (nakshatra) or ÷ 12 (sign): Saturn there or in trines — the father's distress or death (death if the dasha is adverse, e.g. the 4th lord's; Rahu, Saturn or Mars in the 4th from the Sun then).",
+    "70.21–23 Rekhas of the 4th from the Moon × the Moon's yoga pinda: the mother's distress or death under Saturn's transit.",
+    "70.24–27 Rekhas of the 3rd from Mars × Mars's yoga pinda: siblings; a weak Mars — short-lived siblings.",
+    "70.28–29 4th from Mercury: family; 70.30–33 5th from Jupiter: children; 70.34–36 7th from Venus: the wife's distress.",
+    "70.37–42 Rekhas from the Lagna to Saturn and from Saturn to the Lagna give years of distress, their sum a possible year of death with an adverse dasha; rekhas of the 8th from Saturn × yoga pinda ÷ 27 / ÷ 12 — the nakshatra/sign whose transit by Saturn brings death (with a maraka dasha).",
+    "71.1–4 Life span: each sign in each chart contributes by rekhas — 0: 2 days, 1: 1½ days, 2: 1 day, 3: ½ day, 4: 7½ days (as printed), 5: 2 years, 6: 4 years, 7: 6 years, 8: 8 years; half the total per chart; the sum over all charts is the life span (example 66 years)."
   ]
 }

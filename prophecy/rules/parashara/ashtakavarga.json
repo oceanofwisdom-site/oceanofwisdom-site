@@ -591,5 +591,28 @@
       "note": "The print is partly illegible; the library computes the Sarvashtakavarga from the favourable-place tables, which give the same 337."
     },
     "reference_only": "XXIII.11 (zero points), XXIV.1–8 (father's and mother's death), XXIV.13–15 (the native's death and life span) and XXIV.27–33 (Ashtakavarga ayurdaya and its dasha) are kept in the reference-only library."
+  },
+  "bphs_67_70": {
+    "source": "BPHS (Santhanam) chapters 67–70",
+    "status": "text-verified",
+    "trikona_shodhana": "67.1–5: in each triplicity (Aries-Leo-Sagittarius etc.), give the least figure… (subtract the smallest from all three); if one is zero, no reduction; if all equal, all become zero (agrees with Phaladeepika XXIV.16–17).",
+    "ekadhipatya_shodhana": "68.1–5: only if both signs of a lord still have figures; both empty of planets and unequal — both take the smaller (the translator's example subtracts the difference); both occupied — none; occupied one smaller — subtract it from the unoccupied; occupied one larger — clear the unoccupied; both empty and equal — clear both; one occupied and one not (equal) — clear the unoccupied; the Sun's and Moon's single signs are not reduced. Agrees in substance with Phaladeepika XXIV.18–22.",
+    "pinda": "69.1–4: rasi pinda = Σ reduced figure × sign multiplier; graha pinda = Σ reduced figure of occupied signs × planet multiplier; yoga pinda = rasi + graha pinda. Multipliers: Taurus, Leo 10; Gemini, Scorpio 8; Aries, Libra 7; Virgo, Capricorn 5 (the text prints 6, but its own worked example uses 5, as Phaladeepika); Cancer 4, Sagittarius 9, Aquarius 11, Pisces 12. Planets: Jupiter 10, Mars 8, Venus 7, Mercury 5 (printed 6 once; the example uses 5), Sun, Moon, Saturn 5.",
+    "karakas_of_charts": "70.1–6: from the Sun — soul, nature, strength, joys and sorrows; Moon — mind, wisdom, joy, mother; Mars — siblings, strength, qualities, land; Mercury — business, livelihood, friends; Jupiter — health, learning, children, wealth; Venus — marriage, enjoyments, vehicles; Saturn — sources of maintenance, sorrows, dangers, losses (and life span — not used).",
+    "house_harm_rule": "70.1–6: reduced figure of a house in a planet's chart × yoga pinda ÷ 27 = nakshatra; Saturn transiting it (or its trines) harms that house's matters; ÷ 12 gives the sign similarly.",
+    "good_transits": [
+      "70.19–20 Avoid marriages and other auspicious events in the month (Sun's transit) and Jupiter-year of the sign with most dots (unfavourable marks) in the Sun's chart; prefer the sign with most rekhas (favourable).",
+      "70.21 Likewise for the Moon's transit.",
+      "70.24–27 Mars transiting a sign with many rekhas in its chart: land, happiness with the spouse, joy for siblings; through a sign without rekhas: strain for siblings.",
+      "70.28–29 Mercury transiting a high-rekha sign: happiness for family, maternal uncle and friends.",
+      "70.30–33 Rekhas in the 5th from Jupiter (in its chart): many — great joy from children; few — little; their number (unless in Jupiter's debilitation or enemy sign) or the navamsas traversed by the 5th lord from Jupiter suggests the number of children.",
+      "70.34–36 Venus transiting high-rekha signs: wealth, land, happiness, marriage — from the direction of the 7th from Venus and its trines.",
+      "70.43–44 Saturn transiting high-rekha signs in its chart: good; high-dot signs: harm."
+    ],
+    "relatives": {
+      "rule": "70.15–18: a native born with the Lagna 8th from the father's Lagna (or the father's 8th lord in the native's Lagna) takes over the father's responsibilities; the father prospers in the dasha of the 4th lord from the Sun (as printed); the 4th lord in the Lagna or 11th (or 11th/10th from the Moon): an obedient child; born in the 3rd from the father's Lagna or Moon: uses the inheritance well; in the 10th: inherits his good qualities; the 10th lord in the Lagna: more distinguished than the father.",
+      "level": "explicit"
+    },
+    "reference_only": "70.7–14, 21–23, 24–42 (Saturn's transits timing the death or distress of father, mother, siblings, spouse, children and the native) and chapter 71 (life span from rekhas) are kept in the reference-only library."
   }
 }
