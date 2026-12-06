@@ -272,5 +272,17 @@ _rank = ["Saturn", "Mars", "Mercury", "Jupiter", "Venus", "Moon", "Sun"]
 for i, p in enumerate(_rank):
     check(f"naisargika bala: {p}", abs(sb["naisargika_bala"]["virupas"][p] - 60 / 7 * (i + 1)) < 0.01)
 
+# 28. Phaladeepika I–III against the library: exaltation degrees, natural relationships, aspects.
+pdf = json.loads((ROOT / "parashara/phaladeepika_definitions.json").read_text(encoding="utf-8"))
+for p, v in pdf["chapter_I"]["dignities"]["exaltation_degrees"].items():
+    check(f"exaltation degree BPHS = Phaladeepika I.6: {p}", found["dignities"]["exaltation"][p] == v, str(found["dignities"]["exaltation"][p]))
+_nr = found["natural_relationships"]
+for p, rel in pdf["chapter_II"]["natural_relationships"].items():
+    if p == "rule": continue
+    for kind in ("friends", "neutral", "enemies"):
+        if kind in rel:
+            check(f"relationship BPHS = Phaladeepika II.21–22: {p} {kind}", set(rel[kind]) <= set(_nr[p][kind]) or set(rel[kind]) == set(_nr[p][kind]), f"Ph {rel[kind]} vs BPHS {_nr[p][kind]}")
+check("special aspects BPHS = Phaladeepika II.23", found["aspects"]["special"] == {"Mars": [4, 8], "Jupiter": [5, 9], "Saturn": [3, 10]})
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)

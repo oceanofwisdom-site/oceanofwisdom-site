@@ -1,0 +1,625 @@
+{
+  "title": "Definitions, planet significations and divisions (Phaladeepika I–III)",
+  "status": "text-verified",
+  "source": "Phaladeepika (Sastri 1937) chapters I–III",
+  "relation_to_foundation": "foundation.json and definitions.json (BPHS) remain the primary tables; this file records Phaladeepika's versions and the extra data it gives. The test suite checks where they overlap.",
+  "chapter_I": {
+    "birth_time": {
+      "source": "I.3",
+      "rule": "Fix the birth time precisely, compute the planets, then the bhavas and strengths, and only then judge effects."
+    },
+    "kalapurusha": {
+      "source": "I.4",
+      "limbs_from_lagna": [
+        "head",
+        "face",
+        "chest",
+        "heart",
+        "belly",
+        "hips",
+        "groin",
+        "private parts",
+        "thighs",
+        "knees",
+        "calves",
+        "feet"
+      ],
+      "rikshasandhi": "The ends of Scorpio, Pisces and Cancer (others: of every sign) are sign-junctions."
+    },
+    "sign_abodes": {
+      "source": "I.5",
+      "Aries": "forest",
+      "Taurus": "water-meadow",
+      "Gemini": "bedroom",
+      "Cancer": "a chasm with water",
+      "Leo": "mountain",
+      "Virgo": "land with water and crops",
+      "Libra": "a merchant's house",
+      "Scorpio": "a hole or cavity",
+      "Sagittarius": "a ruler's residence",
+      "Capricorn": "a watery forest",
+      "Aquarius": "a potter's place",
+      "Pisces": "water"
+    },
+    "dignities": {
+      "source": "I.6–7",
+      "exaltation_degrees": {
+        "Sun": [
+          "Aries",
+          10
+        ],
+        "Moon": [
+          "Taurus",
+          3
+        ],
+        "Mars": [
+          "Capricorn",
+          28
+        ],
+        "Mercury": [
+          "Virgo",
+          15
+        ],
+        "Jupiter": [
+          "Cancer",
+          5
+        ],
+        "Venus": [
+          "Pisces",
+          27
+        ],
+        "Saturn": [
+          "Libra",
+          20
+        ]
+      },
+      "moolatrikona": {
+        "Sun": "Leo 0–20°",
+        "Moon": "Taurus 3–30° (the 27° after its exaltation)",
+        "Mars": "Aries 0–12°",
+        "Mercury": "Virgo 15–20°",
+        "Jupiter": "Sagittarius 0–10°",
+        "Venus": "Libra 0–5°",
+        "Saturn": "Aquarius 0–20°"
+      },
+      "differences_from_library": "Moolatrikona spans differ for the Moon (library, from BPHS: Taurus 4–30°) and Venus (library: Libra 0–15°); Mercury's 15–20° matches the library's '16th to 20th degree'. The library keeps BPHS; Phaladeepika's spans are recorded."
+    },
+    "sign_types": {
+      "source": "I.7–9",
+      "biped": [
+        "first half of Sagittarius",
+        "Virgo",
+        "Gemini",
+        "Aquarius",
+        "Libra"
+      ],
+      "keeta": [
+        "Scorpio"
+      ],
+      "watery": [
+        "Cancer",
+        "second half of Capricorn",
+        "Pisces"
+      ],
+      "quadruped": [
+        "Aries",
+        "Taurus",
+        "Leo",
+        "second half of Sagittarius",
+        "first half of Capricorn"
+      ],
+      "prishtodaya": [
+        "Taurus",
+        "Cancer",
+        "Sagittarius",
+        "Aries",
+        "Capricorn"
+      ],
+      "ubhayodaya": [
+        "Gemini (as given)",
+        "Pisces"
+      ],
+      "sirshodaya": "the rest",
+      "nocturnal": "the prishtodaya signs and Gemini; the other six diurnal",
+      "urdhva_adho": "From the sign the Sun last left, the next four are urdhva, adho, sama, vakra in order, repeating.",
+      "other": "Movable/fixed/dual; dwara/bahya/garbha; dhatu/mula/jiva; krura/saumya; odd/even; male/female; Aries, Taurus, Gemini, Cancer with their trines rule east, south, west, north. The six houses from the 7th are the left side of the body."
+    },
+    "house_names": {
+      "source": "I.10–16",
+      "1": "self, body, rising, present, birth",
+      "2": "wealth, learning, family, food, right eye, face, documents, speech",
+      "3": "courage, valour, siblings, right ear, army",
+      "4": "home, land, maternal uncle, relatives, friends, vehicles, mother, cattle, clothes, ornaments, happiness, water",
+      "5": "intelligence, mind, foresight, children, belly, scripture, tradition, ministry",
+      "6": "debt, weapons, thieves, wounds, illness, enemies, paternal relatives, battle, fear, humiliation",
+      "7": "desire, passion, travel, people, spouse, the setting point",
+      "8": "obstacles, mental pain, defeat, blame, impurity, servants, (life span and death — not used)",
+      "9": "teacher, deity, father, fortune from the past, worship, penance, merit, grandchildren, noble family",
+      "10": "commerce, rank, honour, work, success, fame, livelihood, conduct, command",
+      "11": "gain, income, acquisition, fulfilment, elder siblings, left ear, good news",
+      "12": "misery, feet, left eye, loss, spies, poverty, bed, expenses, confinement"
+    },
+    "house_groups": {
+      "source": "I.16–18",
+      "hidden (leena)": [
+        3,
+        6,
+        8,
+        12
+      ],
+      "dusthana": [
+        6,
+        8,
+        12
+      ],
+      "kendra": [
+        1,
+        4,
+        7,
+        10
+      ],
+      "panapara": [
+        2,
+        5,
+        8,
+        11
+      ],
+      "apoklima": [
+        3,
+        6,
+        9,
+        12
+      ],
+      "chaturasra": [
+        4,
+        8
+      ],
+      "upachaya": [
+        3,
+        6,
+        10,
+        11
+      ],
+      "trikona": [
+        5,
+        9
+      ]
+    }
+  },
+  "chapter_II": {
+    "significations": {
+      "source": "II.1–7 (see also XV.15–16 in bhava_judgment.json)",
+      "Venus": "wealth, vehicles, clothes, ornaments, hoarded goods, music and dance, spouse, happiness, perfumes, flowers, intimacy, bed, home, prosperity, poetry, sport, ministership, charming speech, marriage, festivity",
+      "Saturn": "fear, degradation, misery, humiliation, illness, poverty, labour, reproach, impurity, misfortune, constancy, low company, buffaloes, drowsiness, debts, iron, servitude, farm tools, confinement (and life span and death — not used)"
+    },
+    "appearance": {
+      "source": "II.8–14",
+      "Sun": "bilious; strong bones; little hair; dark red complexion; reddish-brown eyes; red clothes; square build; brave, quick-tempered, strong arms",
+      "Moon": "large body, young and old; slim and fair; lovely eyes; black thin hair; rules blood; soft speech; white clothes; wind and phlegm; mild",
+      "Mars": "slender waist; curly shining hair; fierce eyes; bilious; red clothes and complexion; quick-tempered but very generous; youthful; rules marrow",
+      "Mercury": "green like durva grass; all three humours; prominent veins; pleasant speech; long red eyes; green clothes; rules skin; fond of fun",
+      "Jupiter": "yellowish body; brown eyes and hair; broad chest; large body; phlegmatic; very intelligent; deep voice; rules fat",
+      "Venus": "many-coloured clothes; black curly hair; large limbs; wind and phlegm; colour of durva shoots; lovely; broad eyes",
+      "Saturn": "dark; lame; windy; deep-set eyes; lean, tall, veined; slow; rules muscle; large nails and teeth; stiff hair; old; black clothes"
+    },
+    "places_and_directions": {
+      "source": "II.15–16",
+      "Sun": "Shiva temple, open bright places, dry land; east",
+      "Moon": "Parvati's shrine, women's places, water, herbs, places of honey or liquor; north-west",
+      "Mars": "places of fire, battlefields, rough places; south",
+      "Mercury": "places of the learned, Vishnu shrine, assemblies, playgrounds, halls of calculation; north",
+      "Jupiter": "treasury, peepal tree, temples and homes of priests; north-east",
+      "Venus": "pleasure quarters, inner apartments, dance halls, bedrooms; south-east",
+      "Saturn": "poor and dirty quarters, Sasta's temple; west",
+      "Rahu, Ketu": "ant-hills, snake holes; south-west"
+    },
+    "people_and_animals": {
+      "source": "II.17–20",
+      "Sun": "Shiva worshipper, physician, ruler, sacrificer, minister; tiger, deer, ruddy goose",
+      "Moon": "Sasta worshipper, woman, washer, farmer; water animals, hare, antelope, crane, partridge",
+      "Mars": "cook, soldier, goldsmith; ram, cock, jackal, monkey, vulture",
+      "Mercury": "cowherd, scholar, artisan, accountant, Vishnu devotee; Garuda, chataka, parrot, cat",
+      "Jupiter": "astrologer, minister, teacher, priest, head of an order, dignitary; pigeon, horse, swan",
+      "Venus": "musician, wealthy person, merchant, dancer, weaver; peacock, buffalo, parrot, cow",
+      "Saturn": "oil-presser, servant, hunter, blacksmith; elephant, crow, cuckoo",
+      "Rahu, Ketu": "snake-catcher; ass, wolf, camel, serpent, mosquito, bug, insect, owl"
+    },
+    "natural_relationships": {
+      "source": "II.21–22",
+      "Sun": {
+        "neutral": [
+          "Mercury"
+        ],
+        "enemies": [
+          "Saturn",
+          "Venus"
+        ]
+      },
+      "Moon": {
+        "friends": [
+          "Sun",
+          "Mercury"
+        ],
+        "enemies": []
+      },
+      "Mars": {
+        "neutral": [
+          "Venus",
+          "Saturn"
+        ],
+        "enemies": [
+          "Mercury"
+        ]
+      },
+      "Mercury": {
+        "friends": [
+          "Venus",
+          "Sun"
+        ],
+        "enemies": [
+          "Moon"
+        ]
+      },
+      "Jupiter": {
+        "neutral": [
+          "Saturn"
+        ],
+        "enemies": [
+          "Venus",
+          "Mercury"
+        ]
+      },
+      "Venus": {
+        "friends": [
+          "Saturn",
+          "Mercury"
+        ],
+        "neutral": [
+          "Jupiter",
+          "Mars"
+        ]
+      },
+      "Saturn": {
+        "friends": [
+          "Venus",
+          "Mercury"
+        ],
+        "neutral": [
+          "Jupiter"
+        ]
+      },
+      "rule": "Unnamed planets take the remaining relationship (II.22)."
+    },
+    "temporary_friendship": {
+      "source": "II.23",
+      "rule": "Planets in the 2nd, 3rd, 4th, 10th, 11th or 12th from each other are temporary friends; combine with natural relationships into great friend … great enemy."
+    },
+    "aspects": {
+      "source": "II.23",
+      "rule": "All planets: ¼ on the 3rd and 10th, ½ on the 5th and 9th, ¾ on the 4th and 8th, full on the 7th; Saturn full on the 3rd and 10th, Jupiter on the 5th and 9th, Mars on the 4th and 8th."
+    },
+    "periods": {
+      "source": "II.24",
+      "Sun": "half a year",
+      "Moon": "a muhurta",
+      "Mars": "a day",
+      "Mercury": "two months",
+      "Jupiter": "a month",
+      "Venus": "a fortnight",
+      "Saturn": "a year"
+    },
+    "gunas": {
+      "source": "II.24",
+      "sattva": [
+        "Moon",
+        "Jupiter",
+        "Sun"
+      ],
+      "rajas": [
+        "Venus",
+        "Mercury"
+      ],
+      "tamas": [
+        "Mars",
+        "Saturn"
+      ]
+    },
+    "seasons": {
+      "source": "II.24",
+      "grishma": [
+        "Sun",
+        "Mars"
+      ],
+      "varsha": [
+        "Moon"
+      ],
+      "sharad": [
+        "Mercury"
+      ],
+      "hemanta": [
+        "Jupiter"
+      ],
+      "shishira": [
+        "Saturn"
+      ],
+      "vasanta": [
+        "Venus"
+      ]
+    },
+    "family": {
+      "source": "II.25",
+      "rule": "Day birth: Sun father, Venus mother; night birth: Saturn father, Moon mother (otherwise paternal uncle and maternal aunt). Moon left eye, Sun right eye; Mars younger sibling, Jupiter elder sibling."
+    },
+    "senses": {
+      "source": "II.26",
+      "rule": "Moon the body, Sun the soul; Mercury smell, Venus and Moon taste, Sun and Mars sight, Jupiter sound, Saturn, Rahu, Ketu touch."
+    },
+    "malefics": {
+      "source": "II.27",
+      "rule": "Waning Moon, Sun, Mars, Rahu, Ketu, Saturn; Mercury joined to any of them."
+    },
+    "gender": {
+      "source": "II.27",
+      "male": [
+        "Sun",
+        "Mars",
+        "Jupiter"
+      ],
+      "female": [
+        "Venus",
+        "Rahu",
+        "Moon"
+      ],
+      "neuter": [
+        "Ketu",
+        "Mercury",
+        "Saturn"
+      ]
+    },
+    "deities": {
+      "source": "II.27",
+      "Sun": "Rudra",
+      "Moon": "Amba",
+      "Mars": "Guha",
+      "Mercury": "Vishnu",
+      "Jupiter": "Brahma",
+      "Venus": "Lakshmi",
+      "Saturn": "Yama",
+      "Rahu": "Adisesha",
+      "Ketu": "Brahma"
+    },
+    "elements": {
+      "source": "II.27",
+      "Sun": "fire",
+      "Moon": "water",
+      "Mars": "fire",
+      "Mercury": "earth",
+      "Jupiter": "ether",
+      "Venus": "water",
+      "Saturn": "air"
+    },
+    "grains": {
+      "source": "II.28",
+      "Sun": "wheat",
+      "Moon": "rice",
+      "Mars": "toor dal",
+      "Mercury": "green gram",
+      "Jupiter": "Bengal gram",
+      "Venus": "cow-gram (field bean)",
+      "Saturn": "sesame",
+      "Rahu": "black gram",
+      "Ketu": "horse gram"
+    },
+    "gems": {
+      "source": "II.29",
+      "Sun": "ruby",
+      "Moon": "pearl",
+      "Mars": "coral",
+      "Mercury": "emerald",
+      "Jupiter": "topaz (yellow sapphire)",
+      "Venus": "diamond",
+      "Saturn": "blue sapphire",
+      "Rahu": "agate (gomedha)",
+      "Ketu": "cat's eye / lapis (as translated)",
+      "use": "Remedies only, and only with the 'show remedies' tick."
+    },
+    "metals": {
+      "source": "II.30",
+      "Sun": "copper",
+      "Moon": "bell-metal",
+      "Mars": "copper ore",
+      "Mercury": "lead",
+      "Jupiter": "gold",
+      "Venus": "silver",
+      "Saturn": "iron",
+      "Rahu": "lead",
+      "Ketu": "earthenware"
+    },
+    "tastes": {
+      "source": "II.31",
+      "Sun": "pungent",
+      "Mars": "bitter",
+      "Moon": "salty",
+      "Mercury": "mixed",
+      "Jupiter": "sweet",
+      "Venus": "sour",
+      "Saturn": "astringent"
+    },
+    "marks_and_ages": {
+      "source": "II.32",
+      "marks": "Sun, Jupiter, Mercury, Mars on the right side; the others on the left — Sun hip, Moon head, Mars back, Mercury armpit, Jupiter shoulder, Venus face, Saturn leg.",
+      "ages": {
+        "Sun": 50,
+        "Moon": 70,
+        "Mars": 16,
+        "Mercury": 20,
+        "Jupiter": 30,
+        "Venus": 7,
+        "Saturn": 100,
+        "Rahu": 100
+      }
+    },
+    "nodes": {
+      "source": "II.33–35",
+      "Rahu": "dark, tall; skin trouble, hiccups (character verdicts omitted)",
+      "Ketu": "red fierce look, smoky colour, armed, lean (verdicts omitted)",
+      "friends": "Mercury, Saturn and Venus are friends of both nodes; Mars neutral; the rest enemies."
+    },
+    "badly_placed": {
+      "source": "II.36",
+      "rule": "Combust, debilitated (sign or navamsa), in an enemy's house, or in the 6th, 8th or 12th: badly placed; otherwise well placed. A query on water for irrigation: the Moon in the 12th, 11th, 1st, 6th, 5th or 7th promises more water."
+    },
+    "trees": {
+      "source": "II.37",
+      "Sun": "tall, strong-cored trees",
+      "Moon": "creepers, herbs, sappy flowering plants",
+      "Venus": "creepers, sappy flowering plants",
+      "Rahu, Ketu": "bushes",
+      "Mars": "thorny trees",
+      "Saturn": "thorny, sapless, weak trees",
+      "Jupiter": "fruit trees",
+      "Mercury": "fruitless trees"
+    }
+  },
+  "chapter_III": {
+    "vargas": {
+      "source": "III.1–2, 4, 6",
+      "dasavarga": [
+        "rasi",
+        "hora",
+        "drekkana",
+        "saptamsa",
+        "navamsa",
+        "dasamsa",
+        "dwadasamsa",
+        "shodasamsa",
+        "trimsamsa",
+        "shashtyamsa"
+      ],
+      "note": "III.1 lists kalamsa (1/16) where others have shodasamsa.",
+      "saptavarga": "rasi, hora, drekkana, saptamsa, navamsa, dwadasamsa, trimsamsa",
+      "shadvarga": "the saptavarga without the saptamsa",
+      "hora": "odd signs: Sun then Moon; even: Moon then Sun",
+      "drekkana": "lords of the sign, its 5th and its 9th",
+      "dwadasamsa": "counted from the sign itself",
+      "trimsamsa": "odd: Mars 5°, Saturn 5°, Jupiter 8°, Mercury 7°, Venus 5°; even: Venus 5°, Mercury 7°, Jupiter 8°, Saturn 5°, Mars 5°",
+      "navamsa": "from Aries, Capricorn, Libra, Cancer for fire, earth, air, water signs",
+      "saptamsa": "odd from the sign, even from its 7th",
+      "dasamsa": "odd from the sign, even from its 9th",
+      "shodasamsa": "odd: lords of the 12 signs from the sign, then Brahma, Vishnu, Hara, Sun; even reversed",
+      "krura_shashtyamsas_odd": [
+        1,
+        2,
+        8,
+        9,
+        10,
+        11,
+        12,
+        15,
+        16,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        39,
+        40,
+        42,
+        43,
+        44,
+        48,
+        51,
+        52,
+        59
+      ],
+      "shashtyamsa_even": "the krura and saumya ones swap in even signs"
+    },
+    "weight": {
+      "source": "III.2–3",
+      "rule": "Some hold the navamsa equal to the rasi. Effect is full in the rasi, half in other vargas, a quarter in the shodasamsa, dasamsa and shashtyamsa."
+    },
+    "age_avasthas": {
+      "source": "III.3, 10",
+      "rule": "In odd signs the 6° parts are infant, youth, adolescent, old, dying; reversed in even signs. Effects: progressing, happy, high position, illness, (the last: not predicted)."
+    },
+    "vaiseshikamsa": {
+      "source": "III.6–9",
+      "rule": "Count the vargas (of 10, or 13 by some) in which the planet is in moolatrikona, own sign, exaltation, kendra or vargottama (friend's sign too in III.7).",
+      "names": {
+        "2": "Parijata",
+        "3": "Uttama",
+        "4": "Gopura",
+        "5": "Simhasana",
+        "6": "Paravata",
+        "7": "Devaloka",
+        "8": "Suraloka",
+        "9": "Airavata"
+      },
+      "effects": {
+        "Parijata": "respect, good qualities, wealth, happiness, power",
+        "Uttama": "modest, clever, well behaved",
+        "Gopura": "good intellect, wealth, land, cattle, a house",
+        "Simhasana": "close to or equal to those in power",
+        "Paravata": "fine vehicles and possessions",
+        "Devaloka": "widely renowned for good qualities, high position",
+        "Suraloka": "good luck, wealth, produce, children, high position",
+        "Airavata": "honoured by the powerful"
+      }
+    },
+    "weak_vargas": {
+      "source": "III.10",
+      "rule": "Weak in 9 to 1 of the 10 vargas: ruin, grief, calamity, unhappiness, love of relatives, foremost among relatives, friend of the powerful, wealthy, high position; strong in all: the best of leaders.",
+      "not_predicted": "Weak in all ten: the text reads death."
+    },
+    "lagna_amsas": {
+      "source": "III.11–12",
+      "rule": "Benefics strong in the shadvargas: wealth. The Lagna in krura amsas: poverty, unless their lords are strong (then high position). A strong lord of the rising navamsa, drekkana or sign: happiness, standing like a ruler, or rule. Malefics in the Sun's hora of odd signs: sturdy and wealthy; benefics in the Moon's hora of even signs: bright, mild, graceful; mixed — mixed.",
+      "not_predicted": "'long life' and 'short-lived' in these slokas."
+    },
+    "drekkana_types": {
+      "source": "III.13–14",
+      "ayudha (armed)": "last of Leo, Aries, Sagittarius, Libra, Gemini; first of Sagittarius and Aries; middle of Virgo and Gemini",
+      "pasa (noose)": "middle of Scorpio",
+      "nigala (fetter)": "first of Capricorn",
+      "vulture-faced": "first of Leo and Aquarius, middle of Libra",
+      "bird": "last of Taurus",
+      "pig-faced": "first of Cancer",
+      "serpent": "first of Scorpio, last of Cancer and Pisces",
+      "quadruped": "second of Aries and Taurus, first of Leo, last of Scorpio",
+      "quality": "Dual signs: bad, middling, good; movable: good, middling, bad; fixed: bad, good, mixed — as the rising decanate.",
+      "omitted": "III.14: those born with serpent or quadruped decanates rising are 'without wealth, cruel, vile' — a verdict (reference-only)."
+    },
+    "rising_lords": {
+      "source": "III.15",
+      "rule": "Lords of the rising drekkana, trimsamsa, dwadasamsa or hora strong and well placed: good qualities, cleverness, wealth, children, renown, comfort.",
+      "not_predicted": "'long-lived'"
+    },
+    "birth_time_check": {
+      "source": "III.16",
+      "rule": "The birth Lagna is in a trine to the sign of the lord of Mandi's sign, or to the navamsa of the lord of Mandi's navamsa sign, or to Gulika's navamsa sign; with a strong Moon, use the Moon instead of Mandi.",
+      "engine": "Offered as a birth-time check, not a correction."
+    },
+    "moon_and_trimsamsa": {
+      "source": "III.17",
+      "rule": "The Moon in its own or a friend's decanate: good looks and qualities; in an uttama varga, very lucky; otherwise the qualities of its sign lord. Planets in their own trimsamsa fulfil their karakatva. One planet in own or exaltation sign joined or aspected by a friend: a wealthy leader."
+    },
+    "dignity_avasthas": {
+      "source": "III.18–20",
+      "states": {
+        "pradeepta (blazing)": "exalted",
+        "sukhita (happy)": "moolatrikona",
+        "swastha (confident)": "own sign",
+        "mudita (delighted)": "friend's sign",
+        "shanta (calm)": "in a benefic's varga",
+        "shakta (capable)": "bright and unobscured",
+        "peedita (tortured)": "defeated by another planet",
+        "deena (base)": "in a malefic's varga",
+        "dukhita (distressed)": "enemy's sign",
+        "bheeta (afraid)": "debilitated",
+        "vikala (failing)": "combust"
+      },
+      "rule": "Full good in pradeepta, none in vikala, proportionate between; effects match the names."
+    }
+  }
+}
