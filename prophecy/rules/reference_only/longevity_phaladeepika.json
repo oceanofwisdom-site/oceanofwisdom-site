@@ -1,0 +1,127 @@
+{
+  "report_use": "never",
+  "why": "Agreed with the site owner: the library keeps every chapter, but no prediction, direct or veiled, of the visitor's death, life span or a family member's death is ever made (levels.json, never_at_any_level). Files in reference_only are not read by the report engine; the test suite enforces this tag.",
+  "wording": "Paraphrased in our own words from the translation, with sloka numbers.",
+  "title": "Length of life and childhood dangers (Phaladeepika XIII)",
+  "status": "text-verified",
+  "source": "Phaladeepika (Sastri 1937) chapter XIII, slokas 1–25",
+  "moment_of_birth": {
+    "source": "XIII.2",
+    "rule": "Schools differ on which moment fixes the birth Lagna: conception; the head emerging; the child touching the ground; or the child fully separated from the mother.",
+    "note": "Recorded for completeness; the engine uses the recorded birth time as given by the visitor."
+  },
+  "first_twelve_years": {
+    "source": "XIII.3–5",
+    "rule": "Length of life is not judged in the first twelve years; dangers in years 1–4, 5–8 and 9–12 are ascribed to the mother's, the father's and the child's own past karma; birthday rites and proper medical care are prescribed till the 12th year."
+  },
+  "categories": {
+    "source": "XIII.6–7",
+    "balarishta": "to 8 years",
+    "yogarishta": "to 20",
+    "alpa (short)": "to 32",
+    "madhya (medium)": "to 70",
+    "purna (full)": "to 100",
+    "note": "Life is reckoned as 100 years, divided into three portions."
+  },
+  "birth_moment_dangers": {
+    "source": "XIII.8–11",
+    "rules": [
+      "Births in the evil yogas Dinamrityu, Dinaroga or Vishaghatika are dangerous for the child (translator's notes list the nakshatra quarters, day-time only).",
+      "Moon in Pushya, Purvashadha or Chitra: by quarter, danger to father, mother, child or maternal uncle.",
+      "Moon in Moola with no benefic link to the Lagna: quarters 1–3 danger to father, mother, family; the 4th quarter brings prosperity. Aslesha gives the reverse.",
+      "Birth at the very end of a sign joined or aspected by a malefic; at a gandanta; at the junction of a kendra with a malefic: danger to the child (a gandanta survivor becomes eminent)."
+    ],
+    "mrityu_bhaga": {
+      "source": "XIII.10–11",
+      "rule": "The Moon at these degrees, in a kendra or the 8th, is dangerous.",
+      "degrees_aries_to_pisces": [
+        26,
+        12,
+        13,
+        25,
+        24,
+        11,
+        26,
+        14,
+        13,
+        25,
+        5,
+        12
+      ],
+      "other_view": [
+        8,
+        9,
+        22,
+        22,
+        25,
+        14,
+        4,
+        21,
+        18,
+        20,
+        21,
+        10
+      ]
+    }
+  },
+  "balarishta_combinations": {
+    "source": "XIII.12",
+    "rules": [
+      "malefics alone in the 8th and kendras",
+      "malefics in the 1st and 8th",
+      "malefics in the 1st and 7th",
+      "Moon or Lagna hemmed between malefics",
+      "weak Moon in the 6th, 8th or 12th",
+      "waning Moon with a malefic in the 1st, 5th, 7th or 9th",
+      "malefics in the 7th and 8th",
+      "no benefic in or aspecting a kendra"
+    ]
+  },
+  "timing_in_childhood": {
+    "source": "XIII.13",
+    "rule": "Weak, badly placed lord of the Lagna or Moon sign: danger within as many years as that sign's number from Aries; drekkana lord: months; navamsa lord: days."
+  },
+  "life_span_methods": [
+    {
+      "source": "XIII.14",
+      "rule": "Three pairs — (A) drekkana signs of Lagna and Moon, (B) dwadasamsa signs of the Lagna lord and Moon-sign lord, (C) dwadasamsa signs of the Lagna lord and 8th lord. Movable–movable, movable–fixed, movable–dual give long, medium, short; fixed with dual, movable, fixed give long, medium, short; dual with fixed, dual, movable give long, medium, short."
+    },
+    {
+      "source": "XIII.15",
+      "rule": "Benefics and the Lagna lord in kendras, panaparas or apoklimas: long, medium, short (the reverse for the 8th lord and malefics). Friendship between (1) Moon-sign lord and the lord of the 8th from the Moon, (2) Lagna lord and 8th lord, (3) Sun and Lagna lord: friends long, enemies short, neutral medium."
+    },
+    {
+      "source": "XIII.16",
+      "rule": "Lagna lord and Lagna-navamsa lord stronger than the lords of the 8th from each: long life; the same from the Moon."
+    },
+    {
+      "source": "XIII.17",
+      "rule": "An 8th lord stronger than the Lagna lord in a kendra with malefics in the 8th and 12th: short or medium, or full with ups and downs."
+    },
+    {
+      "source": "XIII.25",
+      "rule": "Also judge by Sripati's dashas, Ashtakavarga, Kalachakra dasha and the nakshatra dasha."
+    }
+  ],
+  "timing_methods": [
+    {
+      "source": "XIII.18",
+      "rule": "Saturn's transit over the sum of the longitudes of Saturn, Jupiter, Sun and Moon, in his 1st, 2nd or 3rd cycle for short, medium or long life, with an adverse dasha."
+    },
+    {
+      "source": "XIII.19",
+      "rule": "An afflicted, combust, debilitated Lagna lord transiting a dusthana or the Lagna; likewise from the navamsa, drekkana and Moon Lagnas."
+    }
+  ],
+  "protective_factors": {
+    "source": "XIII.20–24",
+    "rules": [
+      "Moon, its sign lord and the Lagna lord well placed, aspected by benefics and strong: a very favourable time.",
+      "A strong Lagna lord in a kendra, aspected only by benefics, wards off early dangers and gives long life with distinction.",
+      "A strong, bright Jupiter in the Lagna alone wards off many evils.",
+      "A waxing Moon in a trikona, kendra or the 11th, in a sign or navamsa of the Sun, Moon or Jupiter, wards off ills.",
+      "No malefics in houses 1, 4, 5, 7, 8, 9, 10 with the Lagna lord and Jupiter in kendras: a long, healthy, comfortable life."
+    ],
+    "note": "The health parts of these (e.g. 'free from disease') may inform the health area only through rules stated elsewhere in reportable files; this file itself is never read by the report."
+  }
+}

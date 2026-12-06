@@ -1,0 +1,50 @@
+{
+  "report_use": "never",
+  "why": "Agreed with the site owner: the library keeps every chapter, but no prediction, direct or veiled, of the visitor's death, life span or a family member's death is ever made (levels.json, never_at_any_level). Files in reference_only are not read by the report engine; the test suite enforces this tag.",
+  "wording": "Paraphrased in our own words from the translation, with sloka numbers.",
+  "title": "Manner and timing of death; past and future births (Phaladeepika XIV.12–29 and XVII)",
+  "status": "text-verified",
+  "source": "Phaladeepika (Sastri 1937) chapter XIV slokas 12–29; chapter XVII slokas 1–28",
+  "manner_of_death": {
+    "source": "XIV.12–20",
+    "rules": [
+      "The cause follows the strongest planet in or aspecting the 8th; if none, the 8th sign's nature or the house holding the 8th lord; failing that, the 8th lord or the 22nd-drekkana lord (12–13).",
+      "Planet causes (14–15): Sun — fire, high fever, bile, weapons; Moon — cholera, watery and lung disease; Mars — fire, spells, weapons; Mercury — anaemia, giddiness; Jupiter — easily, or phlegm; Venus — venereal disease; Saturn — wind disease, typhoid-like fever; Rahu — skin disease, poison, venom, pox; Ketu — unnatural causes.",
+      "Also from the sign of the 8th lord's navamsa (16–19): Aries bile, heat, liver; Taurus the three humours, fire, weapons; Gemini catarrh, asthma, colic; Cancer insanity, wind, anorexia; Leo beasts, fever, boils, enemies; Virgo women, venereal disease, a fall; Libra brain fever, typhoid; Scorpio spleen, jaundice, sprue; Sagittarius trees, water, wood, weapons; Capricorn stomach, appetite, mind; Aquarius cough, fever, consumption; Pisces drowning, watery disease.",
+      "Malefic 8th with a malefic in it or a malefic nakshatra: violent causes; two malefics in kendras aspecting each other: the ruler's displeasure, weapons, poison, fire (20)."
+    ],
+    "peaceful_or_painful": {
+      "source": "XIV.21",
+      "rule": "12th house or its lord in a benefic sign or navamsa, or with a benefic: a peaceful end; otherwise painful."
+    }
+  },
+  "afterlife": {
+    "source": "XIV.22–23",
+    "rule": "12th lord exalted, in a friend's sign or benefic varga, or with a benefic: an upward course; otherwise downward (some read it from whether the 12th is a sirshodaya sign). The planet with the 12th lord, in the 12th or in its navamsa names the world: Sun or Moon Kailasa, Venus Swarga, Mars the Earth, Mercury Vaikuntha, Saturn Yama's world, Jupiter Brahmaloka, Rahu other islands, Ketu hell."
+  },
+  "past_and_future_births": {
+    "source": "XIV.24–29",
+    "rules": [
+      "The 9th lord shows the past birth, the 5th lord the future birth: their dignity, signs and drekkanas describe the place and kind of birth.",
+      "Exalted: a world of gods; debilitated or enemy sign: foreign lands; own, friendly or neutral sign: India (25). Jupiter Aryavarta, Venus and Moon lands of sacred rivers, Mercury holy places, Saturn foreign lands, Sun hills and forests, Mars Bihar (26).",
+      "Fixed, prishtodaya, downward-facing signs with malefics: plant births; movable, sirshodaya, upward-facing with benefics: animal births (27). Exalted, own or a friend of the Lagna lord's sign: human; neutral: beast; enemy or debilitation: bird (28).",
+      "Both lords together: born in one's own place; equal strength: the same community (29)."
+    ],
+    "not_used_even_as_reference_output": "Caste and community statements are recorded only as the text's content."
+  },
+  "death_timing_transits": {
+    "source": "XVII.1–28",
+    "summary": "Saturn, Jupiter, the Sun and the Moon transiting signs and navamsas (or their trines) derived from the 8th lord, the 12th lord, the 6th lord, the 22nd drekkana lord, Mandi, Gulika, Yamakantaka and sums or differences of planetary longitudes; separate formulas for the death of the native, a brother (XVII.6), the father and mother (XVII.7) and a son (XVII.8). XVII.1 adds: Saturn transiting the sign and navamsa of the 8th or 12th lord from any house (or their trines) 'destroys' that house.",
+    "rules": [
+      "XVII.1 Saturn over the rasi/navamsa of the 8th or 12th lord from a bhava, or trines: that bhava suffers.",
+      "XVII.2 Saturn over the rasi/navamsa of the 8th lord, Gulika, Saturn or the 22nd-drekkana lord, or trines.",
+      "XVII.3 Jupiter over the rasi/amsa of the rising-drekkana lord, the 8th lord or the 22nd-drekkana lord, or trines.",
+      "XVII.4 Sun over its own dwadasamsa sign, the navamsa sign of the 8th lord or the Lagna lord, or trines (another reading: Jupiter).",
+      "XVII.5 Moon over the rasi/navamsa of the 8th lord or the Sun, or trines; from the Lagna or the Moon.",
+      "XVII.6–8 Jupiter or Saturn over points from longitude differences (Lagna lord − Yamakantaka; Saturn − Moon; Rahu − Mars for a brother; Sun − Yamakantaka and Yamakantaka − Mandi for the father; Sun − Moon and Moon − Mandi for the mother; the 5th-star lord − Yamakantaka for a son).",
+      "XVII.9–14 further sums and differences of Lagna, Sun, Moon, Mandi, Saturn, Yamakantaka and the five upagrahas, including the month (Sun's position) and the Moon and Lagna at the moment.",
+      "XVII.15–28 Saturn, Jupiter, Sun and Moon over the positions of the 6th, 8th, 12th lords, the 8th-drekkana lord and Mandi; Saturn's own birth position; the Sun in the 6th, 7th or 12th from natal Venus; day and night births differ for Gulika and Mandi."
+    ],
+    "reportable_part": "XVII.1 (a house 'suffering' under Saturn's transit) is not used in reports either, because for people-houses it is a death formula."
+  }
+}

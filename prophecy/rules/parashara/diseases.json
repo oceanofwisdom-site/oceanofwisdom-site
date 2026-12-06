@@ -1,0 +1,231 @@
+{
+  "title": "Illness indications (planets and combinations)",
+  "status": "text-verified",
+  "source": "Phaladeepika (Sastri 1937) chapter XIV, slokas 1–11",
+  "levels": "Candid: body areas only (levels.json themes). Explicit: the named illnesses with sloka and the 'not a medical diagnosis — see a doctor' note. Reserved: 'take care of your health' only.",
+  "where_to_look": {
+    "source": "XIV.1",
+    "rule": "Illness is read from planets in the 6th, in the 8th and 12th, the 6th lord, and planets joined with the 6th lord. Name a particular illness only when two, three or more independent indications agree.",
+    "engine": "An illness is shown only if at least two separate rules in this file (or in the dasha files) name it or its body area."
+  },
+  "by_planet": {
+    "source": "XIV.2–9",
+    "planets": {
+      "Sun": {
+        "illness": [
+          "fevers",
+          "bile disorders",
+          "burning sensations",
+          "seizures (epilepsy)",
+          "heart disease",
+          "eye trouble",
+          "skin trouble",
+          "bone trouble",
+          "injuries and wounds",
+          "risk of poisoning"
+        ],
+        "other": "trouble from rivals, authority, fire, animals; worry for spouse and children"
+      },
+      "Moon": {
+        "illness": [
+          "lethargy",
+          "phlegm disorders",
+          "diarrhoea",
+          "boils",
+          "fevers",
+          "indigestion",
+          "loss of appetite",
+          "jaundice",
+          "mental illness",
+          "blood disorders"
+        ],
+        "other": "risk from water and animals; trouble from or to women"
+      },
+      "Mars": {
+        "illness": [
+          "blood disorders",
+          "bile disorders",
+          "fevers",
+          "skin disease (leprosy)",
+          "eye trouble",
+          "appendicitis",
+          "seizures (epilepsy)",
+          "bone trouble",
+          "skin trouble",
+          "injuries and wounds",
+          "risk of poisoning",
+          "throat trouble",
+          "dental trouble",
+          "ear trouble"
+        ],
+        "other": "risk from fire and weapons; trouble from authority, rivals and thieves; quarrels with siblings, children and friends"
+      },
+      "Mercury": {
+        "illness": [
+          "mental illness",
+          "speech trouble",
+          "eye trouble",
+          "throat trouble",
+          "fevers",
+          "bile and wind disorders",
+          "phlegm disorders",
+          "risk of poisoning",
+          "skin trouble",
+          "anaemia",
+          "nervous disorders"
+        ],
+        "other": "bad dreams, exhaustion; the text also names imprisonment (Explicit only)"
+      },
+      "Jupiter": {
+        "illness": [
+          "appendicitis",
+          "fevers",
+          "mental anguish",
+          "fainting",
+          "phlegm disorders",
+          "ear trouble",
+          "giddiness"
+        ],
+        "other": "trouble over temple or religious matters; loss of hoarded wealth; offence to elders and the learned"
+      },
+      "Venus": {
+        "illness": [
+          "anaemia",
+          "phlegm disorders",
+          "wind disorders",
+          "eye trouble",
+          "urinary trouble",
+          "illness of the private parts"
+        ],
+        "other": "loss of a close friendship"
+      },
+      "Saturn": {
+        "illness": [
+          "wind disorders",
+          "phlegm disorders",
+          "leg trouble",
+          "lethargy",
+          "mental illness",
+          "stomach pain",
+          "heart trouble",
+          "injuries and wounds",
+          "mental anguish"
+        ],
+        "other": "misfortune, helpers leaving, worry for spouse and children"
+      },
+      "Rahu": {
+        "illness": [
+          "heart trouble",
+          "skin disease (leprosy)",
+          "mental illness",
+          "risk of poisoning",
+          "leg trouble"
+        ],
+        "other": "worry for spouse and children"
+      },
+      "Ketu": {
+        "illness": [],
+        "other": "trouble through disputes with priests, officials or rivals"
+      }
+    },
+    "not_used": "Mentions of demons, spirits, deities and curses are not reported; Mandi's sloka (XIV.9) concerns the death of relatives and is not used."
+  },
+  "combinations": [
+    {
+      "source": "XIV.10",
+      "rule": "Moon and Sun in the 12th and 2nd, joined or aspected by Saturn and Mars",
+      "illness": [
+        "eye trouble"
+      ]
+    },
+    {
+      "source": "XIV.10",
+      "rule": "The 3rd and 11th houses and Jupiter joined or aspected by Saturn and Mars",
+      "illness": [
+        "ear trouble"
+      ]
+    },
+    {
+      "source": "XIV.10",
+      "rule": "Mars in the 5th with the 6th or 8th lord",
+      "illness": [
+        "stomach pain"
+      ]
+    },
+    {
+      "source": "XIV.10",
+      "rule": "The 8th and 6th lords in the 7th and 8th with malefics",
+      "illness": [
+        "anal pain"
+      ]
+    },
+    {
+      "source": "XIV.10",
+      "rule": "Venus in that same position",
+      "illness": [
+        "illness of the private parts"
+      ]
+    },
+    {
+      "source": "XIV.11",
+      "rule": "Sun in the 6th or 8th",
+      "illness": [
+        "fevers"
+      ]
+    },
+    {
+      "source": "XIV.11",
+      "rule": "Mars or Ketu in the 6th or 8th",
+      "illness": [
+        "ulcers"
+      ]
+    },
+    {
+      "source": "XIV.11",
+      "rule": "Venus in the 6th or 8th",
+      "illness": [
+        "illness of the private parts"
+      ]
+    },
+    {
+      "source": "XIV.11",
+      "rule": "Jupiter in the 6th or 8th",
+      "illness": [
+        "wasting illness"
+      ]
+    },
+    {
+      "source": "XIV.11",
+      "rule": "Saturn in the 6th or 8th",
+      "illness": [
+        "nervous disorders"
+      ]
+    },
+    {
+      "source": "XIV.11",
+      "rule": "Rahu aspected by Mars in the 6th or 8th",
+      "illness": [
+        "boils"
+      ]
+    },
+    {
+      "source": "XIV.11",
+      "rule": "Saturn with the Moon in the 6th or 8th",
+      "illness": [
+        "spleen trouble"
+      ]
+    },
+    {
+      "source": "XIV.11",
+      "rule": "Waning Moon with a malefic in the 6th or 8th in a watery sign",
+      "illness": [
+        "fluid retention",
+        "wasting illness"
+      ]
+    }
+  ],
+  "translator_caution": "XIV.11 note: 'great care should be used in making predictions; common sense and experience are to be the guide.'",
+  "areas": [
+    "health"
+  ]
+}

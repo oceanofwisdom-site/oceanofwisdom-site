@@ -149,6 +149,17 @@
     "liver trouble": "liver and digestion",
     "throat trouble": "throat",
     "weakness of the internal organs": "general wellbeing",
-    "limb trouble": "arms and legs"
+    "limb trouble": "arms and legs",
+    "bone trouble": "bones",
+    "diarrhoea": "digestion",
+    "boils": "skin",
+    "jaundice": "liver and digestion",
+    "appendicitis": "abdomen",
+    "speech trouble": "speech and throat",
+    "fainting": "general strength",
+    "giddiness": "balance and head",
+    "leg trouble": "legs",
+    "spleen trouble": "abdomen",
+    "fluid retention": "kidneys and fluids"
   }
 }

@@ -221,5 +221,20 @@ _hk = found["karakas"]["house_karakas"]
 for h, ps in _ph17.items():
     check(f"house karakas match Phaladeepika XV.17: {h}", set(_hk[str(h)]) == set(ps), str(_hk[str(h)]))
 
+# 22. Reference-only files are tagged never-reported; reportable files never point into reference_only.
+for f in sorted((ROOT / "reference_only").glob("*.json")):
+    d = json.loads(f.read_text(encoding="utf-8"))
+    check(f"reference_only tagged report_use=never: {f.name}", d.get("report_use") == "never")
+for f in files:
+    if "reference_only" in f.parts: continue
+    check(f"reportable file does not use reference_only: {f.relative_to(ROOT)}", "reference_only/" not in f.read_text(encoding="utf-8") or f.name in ("levels.json",))
+
+# 23. Diseases (Phaladeepika XIV.1–11): every illness has a Candid theme.
+ds = json.loads((ROOT / "parashara/diseases.json").read_text(encoding="utf-8"))
+for p, v in ds["by_planet"]["planets"].items():
+    check(f"disease candid themes: {p}", all(i in themes for i in v["illness"]), str([i for i in v["illness"] if i not in themes]))
+for c in ds["combinations"]:
+    check(f"disease combination candid themes: {c['rule'][:40]}", all(i in themes for i in c["illness"]))
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)
