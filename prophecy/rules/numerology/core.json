@@ -1,10 +1,33 @@
 {
   "title": "Lo Shu grid and Indian (Chaldean) numerology",
-  "texts": ["The Lo Shu square (ancient Chinese tradition)", "Cheiro's Book of Numbers (1926)", "Modern Indian numerology practice"],
+  "texts": [
+    "The Lo Shu square (ancient Chinese tradition)",
+    "Cheiro's Book of Numbers (1926)",
+    "Modern Indian numerology practice"
+  ],
   "honesty_note": "The Lo Shu square is ancient, but reading it from a birth date, and Indian numerology as practised today, are modern methods (about the last 100 years). The report says so.",
-  "reduction": {"status":"standard","rule":"Add the digits of a number repeatedly until one digit (1–9) remains."},
+  "reduction": {
+    "status": "standard",
+    "rule": "Add the digits of a number repeatedly until one digit (1–9) remains."
+  },
   "lo_shu": {
-    "square": [[4,9,2],[3,5,7],[8,1,6]],
+    "square": [
+      [
+        4,
+        9,
+        2
+      ],
+      [
+        3,
+        5,
+        7
+      ],
+      [
+        8,
+        1,
+        6
+      ]
+    ],
     "square_status": "standard",
     "square_note": "Every row, column and diagonal adds up to 15.",
     "birth_grid": {
@@ -14,27 +37,27 @@
     },
     "digit_meanings": {
       "status": "popular",
-      "1":"communication, self-expression (Water, North)",
-      "2":"sensitivity, intuition, cooperation (Earth, South-west)",
-      "3":"imagination, memory, planning (Wood, East)",
-      "4":"order, method, practicality (Wood, South-east)",
-      "5":"balance, the centre, emotional steadiness (Earth, centre)",
-      "6":"home, responsibility, creativity (Metal, North-west)",
-      "7":"reflection, learning through experience (Metal, West)",
-      "8":"knowledge, wealth-building, persistence (Earth, North-east)",
-      "9":"ambition, idealism, humanitarian drive (Fire, South)"
+      "1": "communication, self-expression (Water, North)",
+      "2": "sensitivity, intuition, cooperation (Earth, South-west)",
+      "3": "imagination, memory, planning (Wood, East)",
+      "4": "order, method, practicality (Wood, South-east)",
+      "5": "balance, the centre, emotional steadiness (Earth, centre)",
+      "6": "home, responsibility, creativity (Metal, North-west)",
+      "7": "reflection, learning through experience (Metal, West)",
+      "8": "knowledge, wealth-building, persistence (Earth, North-east)",
+      "9": "ambition, idealism, humanitarian drive (Fire, South)"
     },
     "planes": {
       "status": "popular",
       "note": "Names vary between authors; the engine uses these.",
-      "4-9-2":"mental plane (thinking)",
-      "3-5-7":"emotional plane (feeling)",
-      "8-1-6":"practical plane (doing)",
-      "4-3-8":"thought plane (planning)",
-      "9-5-1":"will plane (determination)",
-      "2-7-6":"action plane (carrying through)",
-      "4-5-6":"determination diagonal",
-      "2-5-8":"spirituality diagonal"
+      "4-9-2": "mental plane (thinking)",
+      "3-5-7": "emotional plane (feeling)",
+      "8-1-6": "practical plane (doing)",
+      "4-3-8": "thought plane (planning)",
+      "9-5-1": "will plane (determination)",
+      "2-7-6": "action plane (carrying through)",
+      "4-5-6": "determination diagonal",
+      "2-5-8": "spirituality diagonal"
     },
     "kua_number": {
       "status": "popular",
@@ -46,30 +69,320 @@
     }
   },
   "indian": {
-    "moolank": {"status":"standard","rule":"Birth number: the day of the month reduced to one digit (e.g. the 29th → 2+9 = 11 → 2)."},
-    "bhagyank": {"status":"standard","rule":"Destiny number: all digits of the full date of birth added and reduced (e.g. 29-08-1985 → 2+9+0+8+1+9+8+5 = 42 → 6)."},
-    "planets": {
+    "moolank": {
+      "status": "text-verified",
+      "rule": "Birth number: the day of the month reduced to one digit (e.g. the 29th → 2+9 = 11 → 2).",
+      "source": "Cheiro's Book of Numbers, chapter II ('The day of birth giving a key number')"
+    },
+    "bhagyank": {
       "status": "standard",
-      "1":"Sun","2":"Moon","3":"Jupiter","4":"Rahu","5":"Mercury","6":"Venus","7":"Ketu","8":"Saturn","9":"Mars",
-      "note": "Cheiro used Uranus for 4 and Neptune for 7; Indian practice uses Rahu and Ketu."
+      "rule": "Destiny number: all digits of the full date of birth added and reduced (e.g. 29-08-1985 → 2+9+0+8+1+9+8+5 = 42 → 6)."
+    },
+    "planets": {
+      "status": "text-verified",
+      "1": "Sun",
+      "2": "Moon",
+      "3": "Jupiter",
+      "4": "Rahu",
+      "5": "Mercury",
+      "6": "Venus",
+      "7": "Ketu",
+      "8": "Saturn",
+      "9": "Mars",
+      "note": "Cheiro used Uranus for 4 and Neptune for 7; Indian practice uses Rahu and Ketu.",
+      "source": "Cheiro's Book of Numbers, chapters III–XI",
+      "cheiro": {
+        "1": "Sun",
+        "2": "Moon",
+        "3": "Jupiter",
+        "4": "Uranus (linked to the Sun, written 4–1)",
+        "5": "Mercury",
+        "6": "Venus",
+        "7": "Neptune (linked to the Moon, written 7–2)",
+        "8": "Saturn",
+        "9": "Mars"
+      },
+      "engine": "school-choice: Indian practice gives 4 to Rahu and 7 to Ketu; the report shows both."
     },
     "chaldean_letters": {
-      "status": "standard",
-      "source": "Cheiro's Book of Numbers",
-      "values": {"A":1,"B":2,"C":3,"D":4,"E":5,"F":8,"G":3,"H":5,"I":1,"J":1,"K":2,"L":3,"M":4,"N":5,"O":7,"P":8,"Q":1,"R":2,"S":3,"T":4,"U":6,"V":6,"W":6,"X":5,"Y":1,"Z":7},
+      "status": "text-verified",
+      "source": "Cheiro's Book of Numbers: the 'ancient Chaldean and Hebrew alphabet' table (N–Z legible in the scan) and the worked name examples (A, B, D, E, H, I, J, L, M confirmed)",
+      "values": {
+        "A": 1,
+        "B": 2,
+        "C": 3,
+        "D": 4,
+        "E": 5,
+        "F": 8,
+        "G": 3,
+        "H": 5,
+        "I": 1,
+        "J": 1,
+        "K": 2,
+        "L": 3,
+        "M": 4,
+        "N": 5,
+        "O": 7,
+        "P": 8,
+        "Q": 1,
+        "R": 2,
+        "S": 3,
+        "T": 4,
+        "U": 6,
+        "V": 6,
+        "W": 6,
+        "X": 5,
+        "Y": 1,
+        "Z": 7
+      },
       "note": "In the Chaldean system no letter has the value 9.",
-      "name_number": "Add the values of the letters of the name the person commonly uses; keep the compound number (e.g. 23) for its meaning and the reduced digit for its planet."
+      "name_number": "Add the values of the letters of the name the person commonly uses; keep the compound number (e.g. 23) for its meaning and the reduced digit for its planet.",
+      "unconfirmed_in_scan": [
+        "C",
+        "F",
+        "G",
+        "K"
+      ],
+      "no_nine": "'No single letter was ascribed to' 9, which stands for the nine-lettered name of God (Cheiro)."
     },
     "personal_cycles": {
       "status": "popular",
       "personal_year": "Birth day + birth month + the current year, reduced.",
       "personal_month": "Personal year + the calendar month number, reduced.",
       "personal_day": "Personal month + the day of the month, reduced.",
-      "themes": {"1":"new starts","2":"patience and partnership","3":"expression and social life","4":"hard work and foundations","5":"change and travel","6":"home, family and responsibility","7":"rest, study and reflection","8":"money, power and results","9":"completion and letting go"}
+      "themes": {
+        "1": "new starts",
+        "2": "patience and partnership",
+        "3": "expression and social life",
+        "4": "hard work and foundations",
+        "5": "change and travel",
+        "6": "home, family and responsibility",
+        "7": "rest, study and reflection",
+        "8": "money, power and results",
+        "9": "completion and letting go"
+      }
     },
     "friendly_numbers": {
-      "status": "popular",
-      "rule": "Numbers whose planets are natural friends (from the Parashara relationships) are treated as friendly; enemies as unfriendly. Used to mark which days of a month suit the person best."
+      "status": "text-verified",
+      "source": "Cheiro's Book of Numbers ('interchangeable numbers')",
+      "groups": [
+        "1, 2, 4 and 7 are interchangeable",
+        "3, 6 and 9 are interchangeable",
+        "5 gets on with all numbers, best with its own (5, 14, 23)",
+        "8 is linked with 4"
+      ],
+      "replaces": "The earlier rule based on Parashara's planetary friendships, which Cheiro does not use."
+    },
+    "birth_number_traits": {
+      "status": "text-verified",
+      "source": "Cheiro's Book of Numbers, chapters III–XI",
+      "1": "creative, inventive, strongly individual, determined",
+      "2": "gentle, imaginative, artistic, romantic; less forceful in carrying out ideas",
+      "3": "ambitious, disciplined, rising to authority (Jupiter)",
+      "4": "sees things from the opposite angle; challenges rules; makes secret opponents",
+      "5": "versatile, quick, highly strung, makes friends easily, dislikes plodding work",
+      "6": "magnetic, loved, determined; devoted in attachment",
+      "7": "independent, original, restless, drawn to travel and the mystical",
+      "8": "deep, intense, often misunderstood and lonely; plays a fateful role",
+      "9": "a fighter: energetic, courageous, determined"
+    },
+    "lucky_days": {
+      "status": "text-verified",
+      "source": "Cheiro's Book of Numbers",
+      "1": [
+        "Sunday",
+        "Monday"
+      ],
+      "2": [
+        "Sunday",
+        "Monday",
+        "Friday"
+      ],
+      "3": [
+        "Thursday",
+        "Friday",
+        "Tuesday"
+      ],
+      "4": [
+        "Saturday",
+        "Sunday",
+        "Monday"
+      ],
+      "5": [
+        "Wednesday",
+        "Friday"
+      ],
+      "6": [
+        "Tuesday",
+        "Thursday",
+        "Friday"
+      ],
+      "7": [
+        "Sunday",
+        "Monday"
+      ],
+      "8": [
+        "Saturday",
+        "Sunday",
+        "Monday"
+      ],
+      "9": [
+        "Tuesday",
+        "Thursday",
+        "Friday"
+      ],
+      "rule": "Days are especially good when one of the person's own numbers (or an interchangeable number) falls on them."
+    },
+    "lucky_colours": {
+      "status": "text-verified",
+      "source": "Cheiro's Book of Numbers, chapter on colours",
+      "1": "all shades of brown, yellow and gold",
+      "2": "all shades of green, cream and white (avoid black, purple, dark red)",
+      "3": "mauve, violet, lilac",
+      "4": "'electric' colours: blues, greys, half shades (avoid strong colours)",
+      "5": "light shades of all colours, light grey, white, glistening fabrics (avoid dark colours)",
+      "6": "all shades of blue; rose or pink as secondary",
+      "7": "pale green, white, yellow, gold; pastel shades",
+      "8": "dark grey, dark blue, purple, black (avoid light, gaudy colours)",
+      "9": "red, rose, crimson, pink, red-purple, the darker shades best",
+      "engine_use": "Compared with the visitor's favourite colour: a match strengthens the report's harmony note; a mismatch suggests colours to add."
+    },
+    "compound_numbers": {
+      "status": "text-verified",
+      "source": "Cheiro's Book of Numbers, chapter XIII (numbers 10–52)",
+      "meanings": {
+        "10": {
+          "polarity": "+",
+          "meaning": "honour, faith and self-confidence; plans likely carried out ('Wheel of Fortune')"
+        },
+        "11": {
+          "polarity": "-",
+          "meaning": "hidden dangers, trials and treachery from others"
+        },
+        "12": {
+          "polarity": "-",
+          "meaning": "anxiety; being sacrificed for others' plans ('the Victim')"
+        },
+        "13": {
+          "polarity": "0",
+          "meaning": "change of plans and place; power that must be used wisely; not unlucky in itself"
+        },
+        "14": {
+          "polarity": "0",
+          "meaning": "movement and change; good for money and business, but with risk from others' rashness"
+        },
+        "15": {
+          "polarity": "+",
+          "meaning": "magnetism, eloquence, artistic gifts; fortunate for money, gifts and favours"
+        },
+        "16": {
+          "polarity": "-",
+          "meaning": "sudden reversals and accidents; defeat of plans ('the Shattered Citadel')"
+        },
+        "17": {
+          "polarity": "+",
+          "meaning": "spiritual strength, peace and love; a name that lives on ('Star of the Magi')"
+        },
+        "18": {
+          "polarity": "-",
+          "meaning": "bitter quarrels, deception, danger from the elements; take great care"
+        },
+        "19": {
+          "polarity": "+",
+          "meaning": "happiness, success, esteem and honour ('the Sun')"
+        },
+        "20": {
+          "polarity": "0",
+          "meaning": "a call to new purpose; delays in worldly matters ('the Awakening')"
+        },
+        "21": {
+          "polarity": "+",
+          "meaning": "advancement, honours and victory after a long struggle ('the Crown of the Magi')"
+        },
+        "22": {
+          "polarity": "-",
+          "meaning": "illusion and false judgement through others' influence"
+        },
+        "23": {
+          "polarity": "+",
+          "meaning": "success and protection from those in high places ('Royal Star of the Lion')"
+        },
+        "24": {
+          "polarity": "+",
+          "meaning": "help from people of rank; gain through love"
+        },
+        "25": {
+          "polarity": "+",
+          "meaning": "strength gained through experience and early trials"
+        },
+        "26": {
+          "polarity": "-",
+          "meaning": "losses through partnerships, speculation and bad advice"
+        },
+        "27": {
+          "polarity": "+",
+          "meaning": "authority, power and reward for creative work ('the Sceptre')"
+        },
+        "28": {
+          "polarity": "-",
+          "meaning": "great promise at risk of loss through trust in others; starting over"
+        },
+        "29": {
+          "polarity": "-",
+          "meaning": "uncertainty, deception and unreliable friends"
+        },
+        "30": {
+          "polarity": "0",
+          "meaning": "thoughtful, mentally superior; neither fortunate nor unfortunate"
+        },
+        "31": {
+          "polarity": "0",
+          "meaning": "self-contained and isolated; not fortunate materially"
+        },
+        "32": {
+          "polarity": "+",
+          "meaning": "fortunate if one holds to one's own judgement"
+        },
+        "37": {
+          "polarity": "+",
+          "meaning": "good friendships and partnerships, fortunate in love"
+        },
+        "43": {
+          "polarity": "-",
+          "meaning": "upheaval, strife and failure"
+        },
+        "51": {
+          "polarity": "+",
+          "meaning": "the warrior: sudden advancement, especially for leaders, but with opponents and danger"
+        }
+      },
+      "same_as": {
+        "33": "24",
+        "34": "25",
+        "35": "26",
+        "36": "27",
+        "38": "29",
+        "39": "30",
+        "40": "31",
+        "41": "32",
+        "42": "24",
+        "44": "26",
+        "45": "27",
+        "46": "37",
+        "47": "29",
+        "48": "30",
+        "49": "31",
+        "50": "32",
+        "52": "43"
+      },
+      "not_predicted": "Cheiro's number 51 also mentions assassination; never used.",
+      "use": "The single number shows how a person appears to others; the compound number the hidden forces behind the career (Cheiro)."
+    },
+    "day_method": {
+      "status": "text-verified",
+      "source": "Cheiro's Book of Numbers, end of chapter XIII (worked example of John Smith, 26 April)",
+      "rule": "To judge a day: take the name's number, add the reduced number of the date's day (26 → 8) and reduce, then add the birth number; read the final compound number's meaning. If it is unfavourable, try the following days until a favourable number appears.",
+      "engine_use": "Feeds the numerology part of the 'tomorrow' and '7 days' readings."
     }
   }
 }
