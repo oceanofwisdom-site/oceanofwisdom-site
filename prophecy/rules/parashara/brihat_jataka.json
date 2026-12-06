@@ -67,5 +67,68 @@
       "V.23–24 Body build from the rising navamsa lord or strongest planet; complexion from the lord of the Moon's navamsa; marks and wounds where malefics occupy the limb-signs of the rising drekkana."
     ],
     "omitted": "V.3 (a 'serpent' birth), V.6 (illegitimacy), V.7 and V.10 (the father in custody, birth in prison), V.12 (birth at a cremation ground) and V.14–15 (desertion by the mother, the deserted child's death) are kept in the reference-only library."
+  },
+  "VIII_dashas": {
+    "source": "VIII.1–22",
+    "status_in_engine": "school-choice: Brihat Jataka's natal dasha (ayur dasha) is stored but not used for timing; Vimshottari (BPHS) drives the forecast.",
+    "order": "VIII.1–2: the strongest of Lagna, Sun and Moon gives the first dasha; then planets in kendras, panaparas, apoklimas from it — by strength, then longer period, then earlier heliacal rising. Lengths as the planets' ayurdaya years (chapter VII).",
+    "sub_periods": "VIII.3–4: a planet with the dasha lord ½ of the lord's share; in its 5th or 9th ⅓; in the 7th 1/7; in the 4th or 8th ¼; common denominator, divide in proportion.",
+    "kinds": "VIII.5–7: sampoorna (strongest, at deep exaltation); rikta (weak, at deep debilitation); anishta (debilitated and in an enemy navamsa); avarohini (moving from exaltation toward debilitation; madhyama if in a friendly or exalted navamsa); arohini (rising from debilitation; adhama if in an enemy or debilitated navamsa); mishra (good place but debilitated/enemy navamsa). The names describe the results.",
+    "lagna_dasha": "VIII.8: dual Lagna — 1st, 2nd, 3rd drekkana rising: adhama, madhyama, uttama; movable — uttama, madhyama, adhama; fixed — adhama, uttama, madhyama.",
+    "naisargika": "VIII.9: Moon 1, Mars 2, Mercury 9, Venus 20, Jupiter 18, Sun 20, Saturn 50; a natal and natural dasha of the same planet together: prosperity (Yavana: a final benefic Lagna dasha — disputed).",
+    "effects": {
+      "Sun": {
+        "good": "wealth through perfumes, ivory and animal products, gold, roads, those in power, contests; courage, perseverance, renown",
+        "bad": "trouble through spouse, child, money, rivals, weapons, fire or authority; quarrels with helpers; worry; chest pain"
+      },
+      "Moon": {
+        "good": "benefit from mantras, the learned, sugar-cane, milk, ghee, cloth, flowers, sesame, food; respect for the good; a daughter; growing wisdom",
+        "bad": "sleep and sloth, loss of wisdom, wealth and renown, quarrels with the powerful"
+      },
+      "Mars": {
+        "good": "contests won; wealth through siblings, authority, land, wool and goats",
+        "bad": "friction with children, friends, spouse, siblings and teachers; thirst, blood, fever and bile trouble, injury to limbs"
+      },
+      "Mercury": {
+        "good": "wealth through messages and errands, friends, teachers and the learned; renown among scholars; metals, lands, popularity, comfort; growing wisdom; good deeds",
+        "bad": "harsh speech, grief, worry, disorders of the three humours"
+      },
+      "Jupiter": {
+        "good": "wealth through worship, learning, valour, skill, bearing, mantras, authority and the Vedas; gold, horses, gems; friendship of good rulers",
+        "bad": "learning that demands effort; journeys on foot; ear pain; quarrels with wicked people"
+      },
+      "Venus": {
+        "good": "music, pleasures, perfumes, fine food and clothes, gems; good looks, valour; learning; wishes fulfilled; friends; skill in trade and farming; hidden treasure",
+        "bad": "quarrels with crowds, authority and the wicked; trouble from friends"
+      },
+      "Saturn": {
+        "good": "animals and helpers; rules villages or towns; renown; produce",
+        "bad": "phlegm and wind complaints; jealousy, anger, distraction, danger, sloth, grief; dependents gain the upper hand; impaired organs"
+      }
+    },
+    "rules": [
+      "VIII.19 A benefic dasha gives good, a malefic bad, a mixed one both; the Lagna dasha gives the effects of the Lagna lord's dasha.",
+      "VIII.19 note: planets in upachayas, bright and moving well at birth give good dashas; defeated or dim ones, bad; at the start of a sub-period, a planet aspected by benefics or in benefic/friendly vargas is strong.",
+      "VIII.20 Benefic dashas bring the planet's metals, malefic dashas lose them; in a planet's sub-period one's occupation follows the planet (chapter X); the effects of houses, signs, aspects and yogas (except nabhasa) come in the dasha of the strongest yoga planet.",
+      "VIII.21 In a planet's dasha the complexion and senses follow its element (Mercury earth — fragrance; Venus and Moon water — taste; Mars and Sun fire — appearance; Saturn air — touch; Jupiter ether — sound); from these the running dasha may be guessed.",
+      "VIII.22 Good effects of benefic dashas come at once."
+    ],
+    "omitted": "VIII.12–18: 'cruel', 'addicted to sinful deeds', 'vicious', 'ridicules others', sexual readings — verdicts (reference-only); 'imprisonment' in Mercury's malefic dasha shown only at Explicit.",
+    "reference_only": "VIII.19 note: sub-period lords so placed 'will cause death' — never used."
+  },
+  "XII_nabhasa": {
+    "source": "XII.1–19",
+    "rule": "The same 32 nabhasa yogas as BPHS 35 (nabhasa_yogas.json) — 3 asraya, 2 dala, 20 akriti, 7 sankhya; 1800 varieties for the 12 Lagnas.",
+    "differences": "BJ counts 8 kinds of ardhachandra (seven continuous houses starting from a non-kendra); a person in it leads others, is handsome and favoured by authority. The commentator reads Vajra and Yava with the benefic/malefic definitions of BPHS. No conflicting definitions were found."
+  },
+  "XIII_lunar_yogas": {
+    "source": "XIII.1–9",
+    "agreements": "XIII.1 Moon in kendra/panapara/apoklima from the Sun — poor/moderate/excellent conduct, wealth, knowledge, intelligence and skill; in own or great-friend navamsa aspected by Jupiter (day) or Venus (night) — wealth and comfort (BPHS 37.1–4). XIII.2 Adhi yoga (BPHS 37.5). XIII.4–6 Sunapha (31 kinds), Anapha (31), Durudhara (180), Kemadruma (BPHS 37.7–13). XIII.9 benefics in upachayas from the Lagna (very rich) or Moon (moderately rich); two — moderate; one — small (BPHS 37.6).",
+    "unique": [
+      "XIII.7–8 The yoga planet of Sunapha/Anapha/Durudhara colours the result: Mars — active, combative, wealthy, acts without thinking; Mercury — skilled, well-spoken, artistic; Jupiter — wealthy, virtuous, comfortable, respected by authority; Venus — very wealthy and pleasure-loving; Saturn — commands others' resources and people, many undertakings, leads groups.",
+      "XIII.8 Day birth: the Moon above the horizon brings hardship, below it prosperity; night birth: the reverse.",
+      "XIII.9 The wealth yoga of benefics in upachayas overrides other bad yogas."
+    ],
+    "omitted": "XIII.6 Kemadruma: dirty, wicked, menial (verdict, reference-only); XIII.7 Venus: 'afflicted with sexual passion'."
   }
 }
