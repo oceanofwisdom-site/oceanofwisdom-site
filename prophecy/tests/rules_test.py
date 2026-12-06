@@ -205,5 +205,15 @@ for k, v in ph["placements"].items():
 for r in ph["sign_specific"]:
     check(f"planet sign rule candid themes: {r['rule']}", all(i in themes for i in r.get("illness", [])))
 
+# 20. Conjunctions (Phaladeepika XVIII): 21 pairs, 12×6 sign table, 7×6 navamsa table; omitted cells carry no wording.
+cj = json.loads((ROOT / "parashara/conjunctions.json").read_text(encoding="utf-8"))
+check("conjunctions: 21 pairs", len(cj["conjunctions"]["pairs"]) == 21)
+check("Moon sign table: 12 signs × 6 aspects", len(cj["moon_sign_aspected"]["table"]) == 12 and all(len(v) == 6 for v in cj["moon_sign_aspected"]["table"].values()))
+check("Moon navamsa table: 7 × 6", len(cj["moon_navamsa_aspected"]["table"]) == 7 and all(len(v) == 6 for v in cj["moon_navamsa_aspected"]["table"].values()))
+_cells = list(cj["conjunctions"]["pairs"].items()) + [(f"{a}/{b}", c) for t in ("moon_sign_aspected", "moon_navamsa_aspected") for a, r in cj[t]["table"].items() for b, c in r.items()]
+for k, c in _cells:
+    check(f"conjunction cell valid: {k}", c["polarity"] in ("+", "-", "0") and ("result" in c or "omitted" in c) and all(i in themes for i in c.get("illness", [])))
+    check(f"conjunction no verdict words: {k}", not _re.search(r"\b(thief|cheat|sinner|sinful|wicked|rogue|killing|adulter\w*|wives)\b", c.get("result", "").lower()))
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)

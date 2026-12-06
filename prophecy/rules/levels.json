@@ -148,6 +148,7 @@
     "brain fever": "head",
     "liver trouble": "liver and digestion",
     "throat trouble": "throat",
-    "weakness of the internal organs": "general wellbeing"
+    "weakness of the internal organs": "general wellbeing",
+    "limb trouble": "arms and legs"
   }
 }

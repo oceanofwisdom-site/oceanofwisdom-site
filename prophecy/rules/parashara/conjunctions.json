@@ -1,0 +1,745 @@
+{
+  "title": "Two-planet conjunctions and the Moon's sign and navamsa under aspect",
+  "status": "text-verified",
+  "source": "Phaladeepika (Sastri 1937) chapter XVIII, slokas 1–17",
+  "use": "Background layer ('Your nature', career leanings); never a timed event.",
+  "conjunctions": {
+    "source": "XVIII.1–5",
+    "pairs": {
+      "Sun-Moon": {
+        "polarity": "0",
+        "area": "career",
+        "result": "skill with machinery and stonework"
+      },
+      "Sun-Mars": {
+        "polarity": "-",
+        "omitted": "character verdict in the text; not stated"
+      },
+      "Sun-Mercury": {
+        "polarity": "+",
+        "area": "intelligence",
+        "result": "clever, intelligent, well known and happy"
+      },
+      "Sun-Jupiter": {
+        "polarity": "0",
+        "area": "character",
+        "result": "helps others",
+        "omitted": "part of the verse is a character or sexual verdict; not stated"
+      },
+      "Sun-Venus": {
+        "polarity": "0",
+        "area": "career",
+        "result": "earning through the performing arts or through arms"
+      },
+      "Sun-Saturn": {
+        "polarity": "0",
+        "area": "career",
+        "result": "skill in metalwork and pottery"
+      },
+      "Moon-Mars": {
+        "polarity": "0",
+        "area": "career",
+        "result": "trade in tools, drinks and earthenware",
+        "omitted": "part of the verse is a character or sexual verdict; not stated"
+      },
+      "Moon-Mercury": {
+        "polarity": "+",
+        "area": "reputation",
+        "result": "sweet, modest speech; skill as an interpreter; good luck and fame"
+      },
+      "Moon-Jupiter": {
+        "polarity": "+",
+        "area": "wealth",
+        "result": "overcomes rivals; head of the family; wealthy — though changeable"
+      },
+      "Moon-Venus": {
+        "polarity": "0",
+        "area": "career",
+        "result": "skill in weaving, tailoring and dyeing"
+      },
+      "Moon-Saturn": {
+        "polarity": "0",
+        "omitted": "the verse is a statement about the native's mother's marriage; not used"
+      },
+      "Mars-Mercury": {
+        "polarity": "0",
+        "area": "career",
+        "result": "trade in herbs, oils and medicines; skill in boxing"
+      },
+      "Mars-Jupiter": {
+        "polarity": "+",
+        "area": "status",
+        "result": "a civic leader, or wealthy"
+      },
+      "Mars-Venus": {
+        "polarity": "0",
+        "area": "career",
+        "result": "skilled; work with livestock or in wrestling",
+        "omitted": "part of the verse is a character or sexual verdict; not stated"
+      },
+      "Mars-Saturn": {
+        "polarity": "-",
+        "area": "happiness",
+        "result": "unhappiness and unpopularity",
+        "omitted": "part of the verse is a character or sexual verdict; not stated"
+      },
+      "Mercury-Jupiter": {
+        "polarity": "+",
+        "area": "career",
+        "result": "the performing arts: music and dance"
+      },
+      "Mercury-Venus": {
+        "polarity": "+",
+        "area": "status",
+        "result": "eloquent; owns land; presides over an assembly"
+      },
+      "Mercury-Saturn": {
+        "polarity": "-",
+        "omitted": "character and sexual verdict in the text; not stated"
+      },
+      "Jupiter-Venus": {
+        "polarity": "+",
+        "area": "learning",
+        "result": "good learning, wealth, a spouse and many good qualities"
+      },
+      "Jupiter-Saturn": {
+        "polarity": "0",
+        "area": "career",
+        "result": "crafts and food trades (barber, potter or cook in the text)"
+      },
+      "Venus-Saturn": {
+        "polarity": "0",
+        "area": "career",
+        "result": "skill in writing and painting; wealth rising through marriage",
+        "illness": [
+          "eye trouble"
+        ]
+      }
+    },
+    "three_or_more": "With more than two planets in one house, combine the readings of every pair (XVIII.5)."
+  },
+  "moon_sign_aspected": {
+    "source": "XVIII.6–11",
+    "key": "Moon's sign, then the aspecting planet",
+    "order_in_text": [
+      "Mars",
+      "Mercury",
+      "Jupiter",
+      "Venus",
+      "Saturn",
+      "Sun"
+    ],
+    "table": {
+      "Aries": {
+        "Mars": {
+          "polarity": "+",
+          "area": "status",
+          "result": "high position"
+        },
+        "Mercury": {
+          "polarity": "+",
+          "area": "learning",
+          "result": "learning"
+        },
+        "Jupiter": {
+          "polarity": "+",
+          "area": "status",
+          "result": "high position"
+        },
+        "Venus": {
+          "polarity": "+",
+          "area": "status",
+          "result": "high position"
+        },
+        "Saturn": {
+          "polarity": "-",
+          "omitted": "character, crime or sexual verdict in the text; not stated"
+        },
+        "Sun": {
+          "polarity": "-",
+          "area": "wealth",
+          "result": "shortage of money"
+        }
+      },
+      "Taurus": {
+        "Mars": {
+          "polarity": "-",
+          "area": "wealth",
+          "result": "shortage of money"
+        },
+        "Mercury": {
+          "polarity": "-",
+          "omitted": "character, crime or sexual verdict in the text; not stated"
+        },
+        "Jupiter": {
+          "polarity": "+",
+          "area": "reputation",
+          "result": "respect from others"
+        },
+        "Venus": {
+          "polarity": "+",
+          "area": "status",
+          "result": "high position"
+        },
+        "Saturn": {
+          "polarity": "+",
+          "area": "wealth",
+          "result": "wealth"
+        },
+        "Sun": {
+          "polarity": "0",
+          "area": "career",
+          "result": "working under others"
+        }
+      },
+      "Gemini": {
+        "Mars": {
+          "polarity": "0",
+          "area": "career",
+          "result": "trade in metal tools"
+        },
+        "Mercury": {
+          "polarity": "+",
+          "area": "status",
+          "result": "high position"
+        },
+        "Jupiter": {
+          "polarity": "+",
+          "area": "learning",
+          "result": "learning"
+        },
+        "Venus": {
+          "polarity": "+",
+          "area": "courage",
+          "result": "fearlessness"
+        },
+        "Saturn": {
+          "polarity": "0",
+          "area": "career",
+          "result": "textiles"
+        },
+        "Sun": {
+          "polarity": "-",
+          "area": "wealth",
+          "result": "shortage of money"
+        }
+      },
+      "Cancer": {
+        "Mars": {
+          "polarity": "0",
+          "area": "career",
+          "result": "defence or security work"
+        },
+        "Mercury": {
+          "polarity": "+",
+          "area": "learning",
+          "result": "learning"
+        },
+        "Jupiter": {
+          "polarity": "+",
+          "area": "learning",
+          "result": "wisdom"
+        },
+        "Venus": {
+          "polarity": "+",
+          "area": "status",
+          "result": "high position"
+        },
+        "Saturn": {
+          "polarity": "0",
+          "area": "career",
+          "result": "trade in metals"
+        },
+        "Sun": {
+          "polarity": "-",
+          "area": "health",
+          "result": "eye health",
+          "illness": [
+            "eye trouble"
+          ]
+        }
+      },
+      "Leo": {
+        "Mars": {
+          "polarity": "+",
+          "area": "status",
+          "result": "high position"
+        },
+        "Mercury": {
+          "polarity": "0",
+          "area": "career",
+          "result": "astrology or counsel"
+        },
+        "Jupiter": {
+          "polarity": "+",
+          "area": "wealth",
+          "result": "wealth"
+        },
+        "Venus": {
+          "polarity": "+",
+          "area": "status",
+          "result": "high position"
+        },
+        "Saturn": {
+          "polarity": "0",
+          "area": "career",
+          "result": "personal-care trades"
+        },
+        "Sun": {
+          "polarity": "+",
+          "area": "status",
+          "result": "high position"
+        }
+      },
+      "Virgo": {
+        "Mars": {
+          "polarity": "+",
+          "area": "intelligence",
+          "result": "cleverness"
+        },
+        "Mercury": {
+          "polarity": "+",
+          "area": "status",
+          "result": "high position"
+        },
+        "Jupiter": {
+          "polarity": "+",
+          "area": "status",
+          "result": "leadership"
+        },
+        "Venus": {
+          "polarity": "+",
+          "area": "intelligence",
+          "result": "skill in many things"
+        },
+        "Saturn": {
+          "polarity": "+",
+          "area": "status",
+          "result": "high position"
+        },
+        "Sun": {
+          "polarity": "+",
+          "area": "status",
+          "result": "high position"
+        }
+      },
+      "Libra": {
+        "Mars": {
+          "polarity": "-",
+          "omitted": "character, crime or sexual verdict in the text; not stated"
+        },
+        "Mercury": {
+          "polarity": "+",
+          "area": "status",
+          "result": "high position"
+        },
+        "Jupiter": {
+          "polarity": "0",
+          "area": "career",
+          "result": "goldsmith work or jewellery"
+        },
+        "Venus": {
+          "polarity": "0",
+          "area": "career",
+          "result": "trade"
+        },
+        "Saturn": {
+          "polarity": "-",
+          "omitted": "character, crime or sexual verdict in the text; not stated"
+        },
+        "Sun": {
+          "polarity": "-",
+          "omitted": "character, crime or sexual verdict in the text; not stated"
+        }
+      },
+      "Scorpio": {
+        "Mars": {
+          "polarity": "+",
+          "area": "status",
+          "result": "high position"
+        },
+        "Mercury": {
+          "polarity": "0",
+          "area": "children",
+          "result": "twins"
+        },
+        "Jupiter": {
+          "polarity": "+",
+          "area": "status",
+          "result": "high position"
+        },
+        "Venus": {
+          "polarity": "0",
+          "area": "career",
+          "result": "laundry and cleaning trades"
+        },
+        "Saturn": {
+          "polarity": "-",
+          "area": "health",
+          "result": "a limb that needs care",
+          "illness": [
+            "limb trouble"
+          ]
+        },
+        "Sun": {
+          "polarity": "-",
+          "area": "wealth",
+          "result": "shortage of money"
+        }
+      },
+      "Sagittarius": {
+        "Mars": {
+          "polarity": "-",
+          "omitted": "character, crime or sexual verdict in the text; not stated"
+        },
+        "Mercury": {
+          "polarity": "+",
+          "area": "family",
+          "result": "protects relatives"
+        },
+        "Jupiter": {
+          "polarity": "+",
+          "area": "status",
+          "result": "high position"
+        },
+        "Venus": {
+          "polarity": "+",
+          "area": "reputation",
+          "result": "a support to many people"
+        },
+        "Saturn": {
+          "polarity": "-",
+          "omitted": "character, crime or sexual verdict in the text; not stated"
+        },
+        "Sun": {
+          "polarity": "-",
+          "omitted": "character, crime or sexual verdict in the text; not stated"
+        }
+      },
+      "Capricorn": {
+        "Mars": {
+          "polarity": "+",
+          "area": "status",
+          "result": "high position"
+        },
+        "Mercury": {
+          "polarity": "+",
+          "area": "status",
+          "result": "high position"
+        },
+        "Jupiter": {
+          "polarity": "+",
+          "area": "status",
+          "result": "high position"
+        },
+        "Venus": {
+          "polarity": "+",
+          "area": "learning",
+          "result": "wisdom"
+        },
+        "Saturn": {
+          "polarity": "+",
+          "area": "wealth",
+          "result": "wealth"
+        },
+        "Sun": {
+          "polarity": "-",
+          "area": "wealth",
+          "result": "shortage of money"
+        }
+      },
+      "Aquarius": {
+        "Mars": {
+          "polarity": "-",
+          "omitted": "character, crime or sexual verdict in the text; not stated"
+        },
+        "Mercury": {
+          "polarity": "+",
+          "area": "status",
+          "result": "high position"
+        },
+        "Jupiter": {
+          "polarity": "+",
+          "area": "status",
+          "result": "leadership"
+        },
+        "Venus": {
+          "polarity": "-",
+          "omitted": "character, crime or sexual verdict in the text; not stated"
+        },
+        "Saturn": {
+          "polarity": "+",
+          "area": "status",
+          "result": "high position"
+        },
+        "Sun": {
+          "polarity": "+",
+          "area": "reputation",
+          "result": "respect from others"
+        }
+      },
+      "Pisces": {
+        "Mars": {
+          "polarity": "-",
+          "omitted": "character, crime or sexual verdict in the text; not stated"
+        },
+        "Mercury": {
+          "polarity": "+",
+          "area": "intelligence",
+          "result": "wit"
+        },
+        "Jupiter": {
+          "polarity": "+",
+          "area": "status",
+          "result": "high position"
+        },
+        "Venus": {
+          "polarity": "+",
+          "area": "learning",
+          "result": "learning"
+        },
+        "Saturn": {
+          "polarity": "-",
+          "omitted": "character, crime or sexual verdict in the text; not stated"
+        },
+        "Sun": {
+          "polarity": "-",
+          "omitted": "character, crime or sexual verdict in the text; not stated"
+        }
+      }
+    },
+    "also_for": "The same table applies to the Moon's dwadasamsa (XVIII.16)."
+  },
+  "moon_navamsa_aspected": {
+    "source": "XVIII.12–15",
+    "key": "lord of the Moon's navamsa, then the aspecting planet",
+    "order_in_text": [
+      "Sun",
+      "Mars",
+      "Mercury",
+      "Jupiter",
+      "Venus",
+      "Saturn"
+    ],
+    "table": {
+      "Mars": {
+        "Sun": {
+          "polarity": "0",
+          "area": "career",
+          "result": "security or civic guard work"
+        },
+        "Mars": {
+          "polarity": "-",
+          "omitted": "character, crime or sexual verdict in the text; not stated"
+        },
+        "Mercury": {
+          "polarity": "0",
+          "area": "career",
+          "result": "martial skill"
+        },
+        "Jupiter": {
+          "polarity": "+",
+          "area": "status",
+          "result": "high position"
+        },
+        "Venus": {
+          "polarity": "+",
+          "area": "wealth",
+          "result": "wealth"
+        },
+        "Saturn": {
+          "polarity": "-",
+          "omitted": "character, crime or sexual verdict in the text; not stated"
+        }
+      },
+      "Venus": {
+        "Sun": {
+          "polarity": "-",
+          "omitted": "character, crime or sexual verdict in the text; not stated"
+        },
+        "Mars": {
+          "polarity": "-",
+          "omitted": "character, crime or sexual verdict in the text; not stated"
+        },
+        "Mercury": {
+          "polarity": "+",
+          "area": "learning",
+          "result": "a gift for poetry"
+        },
+        "Jupiter": {
+          "polarity": "+",
+          "area": "learning",
+          "result": "writing good literary works"
+        },
+        "Venus": {
+          "polarity": "+",
+          "area": "comforts",
+          "result": "a life of comforts"
+        },
+        "Saturn": {
+          "polarity": "-",
+          "omitted": "character, crime or sexual verdict in the text; not stated"
+        }
+      },
+      "Mercury": {
+        "Sun": {
+          "polarity": "0",
+          "area": "career",
+          "result": "acting or performing"
+        },
+        "Mars": {
+          "polarity": "-",
+          "omitted": "character, crime or sexual verdict in the text; not stated"
+        },
+        "Mercury": {
+          "polarity": "+",
+          "area": "learning",
+          "result": "outstanding writing"
+        },
+        "Jupiter": {
+          "polarity": "+",
+          "area": "status",
+          "result": "an advisory or ministerial role"
+        },
+        "Venus": {
+          "polarity": "+",
+          "area": "career",
+          "result": "skill in music"
+        },
+        "Saturn": {
+          "polarity": "0",
+          "area": "career",
+          "result": "mechanical and technical skill"
+        }
+      },
+      "Moon": {
+        "Sun": {
+          "polarity": "0",
+          "area": "character",
+          "result": "a slender build"
+        },
+        "Mars": {
+          "polarity": "-",
+          "omitted": "character, crime or sexual verdict in the text; not stated"
+        },
+        "Mercury": {
+          "polarity": "+",
+          "area": "spirituality",
+          "result": "spiritual discipline"
+        },
+        "Jupiter": {
+          "polarity": "+",
+          "area": "status",
+          "result": "an important person"
+        },
+        "Venus": {
+          "polarity": "0",
+          "area": "career",
+          "result": "working for a woman"
+        },
+        "Saturn": {
+          "polarity": "+",
+          "area": "character",
+          "result": "a strong sense of duty"
+        }
+      },
+      "Sun": {
+        "Sun": {
+          "polarity": "-",
+          "omitted": "character, crime or sexual verdict in the text; not stated"
+        },
+        "Mars": {
+          "polarity": "+",
+          "area": "status",
+          "result": "close to people in power"
+        },
+        "Mercury": {
+          "polarity": "+",
+          "area": "wealth",
+          "result": "unexpected wealth"
+        },
+        "Jupiter": {
+          "polarity": "+",
+          "area": "status",
+          "result": "high position"
+        },
+        "Venus": {
+          "polarity": "-",
+          "area": "children",
+          "result": "few or no children"
+        },
+        "Saturn": {
+          "polarity": "-",
+          "omitted": "character, crime or sexual verdict in the text; not stated"
+        }
+      },
+      "Jupiter": {
+        "Sun": {
+          "polarity": "+",
+          "area": "courage",
+          "result": "known for courage"
+        },
+        "Mars": {
+          "polarity": "0",
+          "area": "career",
+          "result": "martial skill"
+        },
+        "Mercury": {
+          "polarity": "+",
+          "area": "intelligence",
+          "result": "wit"
+        },
+        "Jupiter": {
+          "polarity": "+",
+          "area": "status",
+          "result": "an advisory or ministerial role"
+        },
+        "Venus": {
+          "polarity": "0",
+          "area": "character",
+          "result": "self-restraint"
+        },
+        "Saturn": {
+          "polarity": "+",
+          "area": "character",
+          "result": "a strong sense of duty"
+        }
+      },
+      "Saturn": {
+        "Sun": {
+          "polarity": "-",
+          "area": "children",
+          "result": "few children"
+        },
+        "Mars": {
+          "polarity": "-",
+          "area": "happiness",
+          "result": "unhappiness despite money"
+        },
+        "Mercury": {
+          "polarity": "-",
+          "omitted": "character, crime or sexual verdict in the text; not stated"
+        },
+        "Jupiter": {
+          "polarity": "+",
+          "area": "character",
+          "result": "a strong sense of duty"
+        },
+        "Venus": {
+          "polarity": "-",
+          "omitted": "character, crime or sexual verdict in the text; not stated"
+        },
+        "Saturn": {
+          "polarity": "-",
+          "omitted": "character, crime or sexual verdict in the text; not stated"
+        }
+      }
+    },
+    "also_for": "Read the Sun in its navamsas, aspected by the Moon and the others, in the same way (XVIII.15)."
+  },
+  "strength": {
+    "source": "XVIII.17",
+    "rule": "Good effects are full, middling or small as the Moon is vargottama, in its own navamsa, or in another's; bad effects the reverse. If the lord of the Moon's navamsa is strong, the sign table is set aside and only the navamsa table applies."
+  },
+  "safety": "Crime, character and sexual verdicts ('thief', 'cheat', 'sinner', 'fond of killing', adultery, and the verse on the native's mother) are never stated; the cell keeps its polarity so the engine still knows the combination is adverse."
+}
