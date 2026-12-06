@@ -214,78 +214,103 @@
       "ashtama_shani": "Saturn transiting the 8th from the natal Moon: obstacles and delays.",
       "report_wording": "Described as periods of hard work and patience, never as danger."
     },
-    "rahu_ketu_note": "Sloka 2: \"Rahu and Ketu are similar to the Sun\", so they share the Sun's favourable houses and vedha places."
+    "rahu_ketu_note": "Sloka 2: \"Rahu and Ketu are similar to the Sun\", so they share the Sun's favourable houses and vedha places.",
+    "cross_check": {
+      "status": "text-verified",
+      "source": "Muhurta Chintamani (1954 edition with Sanskrit commentary), Gochara prakarana, verses 1–4",
+      "result": "The favourable houses and vedha places for the Sun, Moon, Mars, Mercury, Jupiter, Venus and Saturn agree with Phaladeepika, including the father–son exceptions (Sun–Saturn, Moon–Mercury)."
+    },
+    "rahu_ketu_school": {
+      "status": "school-choice",
+      "options": [
+        "Like the Sun: favourable in 3, 6, 10, 11 (Phaladeepika XXVI.2)",
+        "Like Saturn: favourable in 3, 6, 11 (Muhurta Chintamani, Gochara 1, grouping Rahu with Mars and Saturn; its commentary quotes Sharngadhara: 'the results of Rahu and Ketu are all like Saturn's')"
+      ],
+      "chosen": "Like the Sun (Phaladeepika)",
+      "why": "Phaladeepika is the designated main text for transits. The two differ only on the 10th house."
+    }
   },
   "tara_bala": {
-    "status": "standard",
-    "source": "Muhurta Chintamani",
-    "rule": "Count from the birth nakshatra to the day's nakshatra (counting the birth nakshatra as 1), then take the remainder after dividing by 9 (a remainder of 0 counts as 9).",
+    "status": "text-verified",
+    "source": "B.V. Raman, Muhurtha or Electional Astrology (1948), chapter on Tarabala; Muhurta Chintamani 3.19 (Tara bala as the first strength to secure)",
+    "rule": "Count from the birth nakshatra to the day's nakshatra (inclusive) and divide by 9; the remainder (9 if none) gives the tara.",
     "taras": [
       {
         "n": 1,
         "name": "Janma",
-        "meaning": "birth star",
-        "quality": "mixed"
+        "meaning_raman": "danger to the body",
+        "quality": "unfavourable"
       },
       {
         "n": 2,
         "name": "Sampat",
-        "meaning": "wealth",
+        "meaning_raman": "wealth and prosperity",
         "quality": "good"
       },
       {
         "n": 3,
         "name": "Vipat",
-        "meaning": "danger",
-        "quality": "difficult"
+        "meaning_raman": "dangers, losses and accidents",
+        "quality": "unfavourable"
       },
       {
         "n": 4,
         "name": "Kshema",
-        "meaning": "well-being",
+        "meaning_raman": "prosperity",
         "quality": "good"
       },
       {
         "n": 5,
         "name": "Pratyak",
-        "meaning": "obstacles",
-        "quality": "difficult"
+        "meaning_raman": "obstacles",
+        "quality": "unfavourable"
       },
       {
         "n": 6,
         "name": "Sadhana",
-        "meaning": "achievement",
+        "meaning_raman": "realisation of ambitions",
         "quality": "good"
       },
       {
         "n": 7,
         "name": "Naidhana",
-        "meaning": "destruction",
-        "quality": "most difficult"
+        "meaning_raman": "dangers",
+        "quality": "unfavourable"
       },
       {
         "n": 8,
         "name": "Mitra",
-        "meaning": "friend",
+        "meaning_raman": "good",
         "quality": "good"
       },
       {
         "n": 9,
         "name": "Parama Mitra",
-        "meaning": "great friend",
+        "meaning_raman": "very favourable",
         "quality": "very good"
       }
     ],
-    "report_wording": "Difficult taras are worded as 'a day to go slowly and avoid big decisions', never as danger."
+    "report_wording": "Difficult taras are worded as 'a day to go slowly and avoid big decisions', never as danger.",
+    "exceptions": {
+      "status": "text-verified",
+      "source": "Raman 1948",
+      "partial": "When a day is otherwise good, only the first 1, 7, 3 and 8 ghatis (24 minutes each) of the Janma, Vipat, Pratyak and Naidhana nakshatras are treated as harmful.",
+      "janma_good_for": "The birth star is favourable for sacred rites, agriculture, buying land and beginning studies."
+    }
   },
   "chandra_bala": {
-    "status": "standard",
+    "status": "school-choice",
     "source": "Muhurta Chintamani; Phaladeepika (Moon's transit)",
-    "rule": "The Moon transiting the 1st, 3rd, 6th, 7th, 10th or 11th sign from the natal Moon gives a strong day.",
     "chandrashtama": {
       "status": "popular",
       "rule": "The Moon transiting the 8th sign from the natal Moon (about 2¼ days a month) is a day for caution and rest."
-    }
+    },
+    "options": [
+      "Moon's transit (Phaladeepika XXVI.2; Muhurta Chintamani Gochara 1): favourable in the 1st, 3rd, 6th, 7th, 10th and 11th from the birth Moon",
+      "Raman (1948): the Moon should not be in the 6th, 8th or 12th from the birth Moon"
+    ],
+    "chosen": "Classical transit rule (1, 3, 6, 7, 10, 11 favourable)",
+    "why": "Both classical texts agree on it; Raman's modern summary differs only on the 6th house. Both agree the 8th and 12th are unfavourable."
   },
   "daily_reading_rule": {
     "status": "school-choice",
