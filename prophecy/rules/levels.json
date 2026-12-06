@@ -125,6 +125,11 @@
     "stomach trouble": "digestion",
     "heart trouble": "heart",
     "rheumatic fever": "joints and fevers",
-    "blood and bile disorders": "blood and digestion"
+    "blood and bile disorders": "blood and digestion",
+    "leg injury": "legs and injuries",
+    "childhood illness": "general wellbeing",
+    "hidden illness": "general wellbeing",
+    "cough and lung trouble": "chest and breathing",
+    "wind disorders": "joints and nerves"
   }
 }

@@ -155,5 +155,12 @@ for k, v in pr.items():
     check(f"pratyantar candid themes: {k}", not miss, str(miss))
     check(f"pratyantar no death wording: {k}", "death" not in (v["effects"] + json.dumps(v["explicit"].get("illness"))).lower())
 
+# 14. Bhava lords: all 144 placements; illnesses have Candid themes; no death wording.
+bl = json.loads((ROOT / "parashara/bhava_lords.json").read_text(encoding="utf-8"))["placements"]
+check("bhava lords: 144 placements", set(bl) == {f"{a}-{b}" for a in range(1,13) for b in range(1,13)})
+for k, v in bl.items():
+    check(f"bhava lord candid themes: {k}", all(i in themes for i in v["explicit"]["illness"]))
+    check(f"bhava lord no death wording: {k}", not _re.search(r"\\b(death|die|dies|died|life span)\\b", v["effects"].lower()))
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)

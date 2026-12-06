@@ -1,0 +1,1386 @@
+{
+  "title": "Effects of each house lord placed in each house",
+  "source": "BPHS (Santhanam) chapter 24, slokas 1–144",
+  "status": "text-verified",
+  "how_used": "For every house lord, the engine reads its placement; the effect colours the house's life area in the birth reading and in the periods of that lord. 'Benefic/malefic' conditions within a verse are applied where stated.",
+  "wording": "Effects are in our own words. Verses that judge morality (adultery, theft, dishonesty) are left out at every level ('character_verdict_omitted'). Polygamy in the text is rendered as 'possibly more than one marriage'.",
+  "modifiers": "Translator's notes are not used, except where they only restate the verse.",
+  "placements": {
+    "1-1": {
+      "lord": 1,
+      "house": 1,
+      "polarity": "+",
+      "effects": "good health and vigour, intelligence; a restless mind; possibly more than one marriage",
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true,
+      "not_predicted": "The verse also speaks of death, life span or the loss of a child or spouse; never predicted."
+    },
+    "1-2": {
+      "lord": 1,
+      "house": 2,
+      "polarity": "+",
+      "effects": "gains, learning, happiness, good qualities, religious, respected; wealth by own effort; some delay in having children",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "1-3": {
+      "lord": 1,
+      "house": 3,
+      "polarity": "+",
+      "effects": "great courage, wealth, honour, intelligence and happiness; respected",
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "1-4": {
+      "lord": 1,
+      "house": 4,
+      "polarity": "+",
+      "effects": "happiness from both parents, many siblings, virtue and charm; prosperity by own effort",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "1-5": {
+      "lord": 1,
+      "house": 5,
+      "polarity": "0",
+      "effects": "moderate happiness from children, honour, a quick temper, favour of those in power",
+      "explicit": {
+        "illness": []
+      },
+      "not_predicted": "The verse also speaks of death, life span or the loss of a child or spouse; never predicted."
+    },
+    "1-6": {
+      "lord": 1,
+      "house": 6,
+      "polarity": "-",
+      "effects": "weaker physical happiness; trouble from rivals unless a benefic aspects (good for Taurus and Scorpio lagnas)",
+      "explicit": {
+        "illness": [
+          "illness (not named)"
+        ]
+      }
+    },
+    "1-7": {
+      "lord": 1,
+      "house": 7,
+      "polarity": "0",
+      "effects": "if the lord is a benefic: wandering and hardship, or high rank if the planet is strong",
+      "explicit": {
+        "illness": []
+      },
+      "not_predicted": "The verse also speaks of death, life span or the loss of a child or spouse; never predicted."
+    },
+    "1-8": {
+      "lord": 1,
+      "house": 8,
+      "polarity": "-",
+      "effects": "learned, but a quick temper and poor health",
+      "explicit": {
+        "illness": [
+          "illness (not named)"
+        ]
+      },
+      "character_verdict_omitted": true
+    },
+    "1-9": {
+      "lord": 1,
+      "house": 9,
+      "polarity": "+",
+      "effects": "fortunate, well liked, devout, skilful, eloquent; blessed with spouse, children and wealth",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "1-10": {
+      "lord": 1,
+      "house": 10,
+      "polarity": "+",
+      "effects": "happiness from father, honour from authorities, fame, self-earned wealth",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "1-11": {
+      "lord": 1,
+      "house": 11,
+      "polarity": "+",
+      "effects": "constant gains, good qualities and fame",
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "1-12": {
+      "lord": 1,
+      "house": 12,
+      "polarity": "-",
+      "effects": "without benefic aspect: less physical happiness, fruitless spending, a quick temper",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "2-1": {
+      "lord": 2,
+      "house": 1,
+      "polarity": "0",
+      "effects": "children and wealth, but friction with family; works for others",
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "2-2": {
+      "lord": 2,
+      "house": 2,
+      "polarity": "+",
+      "effects": "wealthy and proud; possibly more than one marriage; delay with children",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "2-3": {
+      "lord": 2,
+      "house": 3,
+      "polarity": "0",
+      "effects": "with a benefic: courage, wisdom, virtue (and thrift); with a malefic: unorthodox views",
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "2-4": {
+      "lord": 2,
+      "house": 4,
+      "polarity": "+",
+      "effects": "all kinds of wealth; exalted and with Jupiter: very high standing",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "2-5": {
+      "lord": 2,
+      "house": 5,
+      "polarity": "+",
+      "effects": "wealth for the person and the children; family life less happy",
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true,
+      "not_predicted": "The verse also speaks of death, life span or the loss of a child or spouse; never predicted."
+    },
+    "2-6": {
+      "lord": 2,
+      "house": 6,
+      "polarity": "0",
+      "effects": "with a benefic: gains through rivals; with a malefic: losses through rivals",
+      "explicit": {
+        "illness": [
+          "leg injury"
+        ]
+      }
+    },
+    "2-7": {
+      "lord": 2,
+      "house": 7,
+      "polarity": "0",
+      "effects": "may work in healing professions",
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "2-8": {
+      "lord": 2,
+      "house": 8,
+      "polarity": "0",
+      "effects": "land and wealth, but less marital happiness and less support from an elder brother",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "2-9": {
+      "lord": 2,
+      "house": 9,
+      "polarity": "+",
+      "effects": "wealth, diligence and skill; some childhood illness, later health and happiness; pilgrimage",
+      "explicit": {
+        "illness": [
+          "childhood illness"
+        ]
+      }
+    },
+    "2-10": {
+      "lord": 2,
+      "house": 10,
+      "polarity": "+",
+      "effects": "honour, learning and much wealth; possibly more than one marriage; less happiness from children",
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "2-11": {
+      "lord": 2,
+      "house": 11,
+      "polarity": "+",
+      "effects": "all kinds of wealth, constant effort, honour and fame",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "2-12": {
+      "lord": 2,
+      "house": 12,
+      "polarity": "-",
+      "effects": "adventurous but short of money; the eldest child brings less happiness",
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "3-1": {
+      "lord": 3,
+      "house": 1,
+      "polarity": "+",
+      "effects": "self-made wealth, devotion, courage and intelligence (though not book-learned)",
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "3-2": {
+      "lord": 3,
+      "house": 2,
+      "polarity": "-",
+      "effects": "heavy build, little drive, less happiness",
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "3-3": {
+      "lord": 3,
+      "house": 3,
+      "polarity": "+",
+      "effects": "happiness through siblings, wealth, children, cheerfulness",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "3-4": {
+      "lord": 3,
+      "house": 4,
+      "polarity": "0",
+      "effects": "happy, wealthy and intelligent; a difficult spouse",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "3-5": {
+      "lord": 3,
+      "house": 5,
+      "polarity": "+",
+      "effects": "children and virtue; with a malefic, a strong-willed spouse",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "3-6": {
+      "lord": 3,
+      "house": 6,
+      "polarity": "-",
+      "effects": "friction with siblings and a maternal uncle; affluent; close to a maternal aunt",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "3-7": {
+      "lord": 3,
+      "house": 7,
+      "polarity": "0",
+      "effects": "service to authorities; less happy in youth, happier later",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "3-8": {
+      "lord": 3,
+      "house": 8,
+      "polarity": "-",
+      "effects": "livelihood by serving others",
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true,
+      "not_predicted": "The verse also speaks of death, life span or the loss of a child or spouse; never predicted."
+    },
+    "3-9": {
+      "lord": 3,
+      "house": 9,
+      "polarity": "0",
+      "effects": "less happiness from father; fortune through spouse; happiness from children",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "3-10": {
+      "lord": 3,
+      "house": 10,
+      "polarity": "+",
+      "effects": "all kinds of happiness and self-made wealth",
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "3-11": {
+      "lord": 3,
+      "house": 11,
+      "polarity": "+",
+      "effects": "constant gains in trade, intelligence (not book-learned), enterprise, service to others",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "3-12": {
+      "lord": 3,
+      "house": 12,
+      "polarity": "-",
+      "effects": "spending on wrong things; a difficult father; fortune through a woman or spouse",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "4-1": {
+      "lord": 4,
+      "house": 1,
+      "polarity": "+",
+      "effects": "learning, virtue, ornaments, land, vehicles, happiness from mother",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "4-2": {
+      "lord": 4,
+      "house": 2,
+      "polarity": "+",
+      "effects": "pleasures, all kinds of wealth, family life, honour, enterprise",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "4-3": {
+      "lord": 4,
+      "house": 3,
+      "polarity": "+",
+      "effects": "courage, helpers, generosity, virtue, self-earned wealth, good health",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "4-4": {
+      "lord": 4,
+      "house": 4,
+      "polarity": "+",
+      "effects": "high office, all kinds of wealth, skill, virtue, honour, learning, a happy marriage",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "4-5": {
+      "lord": 4,
+      "house": 5,
+      "polarity": "+",
+      "effects": "happy, liked by all, devout, virtuous, honoured, self-earned wealth",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "4-6": {
+      "lord": 4,
+      "house": 6,
+      "polarity": "-",
+      "effects": "less happiness from mother, a quick temper, independent, ill-disposed",
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "4-7": {
+      "lord": 4,
+      "house": 7,
+      "polarity": "0",
+      "effects": "high education, but gives up or loses inherited property; shy in public",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "4-8": {
+      "lord": 4,
+      "house": 8,
+      "polarity": "-",
+      "effects": "few domestic comforts and less happiness from parents",
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "4-9": {
+      "lord": 4,
+      "house": 9,
+      "polarity": "+",
+      "effects": "liked by all, devout, virtuous, honoured, every kind of happiness",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "4-10": {
+      "lord": 4,
+      "house": 10,
+      "polarity": "+",
+      "effects": "honours from authorities, pleasures, self-mastery",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "4-11": {
+      "lord": 4,
+      "house": 11,
+      "polarity": "+",
+      "effects": "generous, virtuous, charitable and helpful",
+      "explicit": {
+        "illness": [
+          "hidden illness"
+        ]
+      }
+    },
+    "4-12": {
+      "lord": 4,
+      "house": 12,
+      "polarity": "-",
+      "effects": "few domestic comforts, bad habits, indolence",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "5-1": {
+      "lord": 5,
+      "house": 1,
+      "polarity": "+",
+      "effects": "scholarly, happiness from children; but miserly and crafty",
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "5-2": {
+      "lord": 5,
+      "house": 2,
+      "polarity": "+",
+      "effects": "many children and wealth, devoted to family and spouse, honour and fame",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "5-3": {
+      "lord": 5,
+      "house": 3,
+      "polarity": "0",
+      "effects": "attached to siblings; miserly; focused on own work",
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "5-4": {
+      "lord": 5,
+      "house": 4,
+      "polarity": "+",
+      "effects": "happy, mother's happiness, wealth, intelligence; high office or a teacher",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "5-5": {
+      "lord": 5,
+      "house": 5,
+      "polarity": "0",
+      "effects": "with a benefic: children; with a malefic: difficulty having children; virtuous, liked by friends",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "5-6": {
+      "lord": 5,
+      "house": 6,
+      "polarity": "-",
+      "effects": "children who become opponents, or adoption",
+      "explicit": {
+        "illness": []
+      },
+      "not_predicted": "The verse also speaks of death, life span or the loss of a child or spouse; never predicted."
+    },
+    "5-7": {
+      "lord": 5,
+      "house": 7,
+      "polarity": "+",
+      "effects": "honour, religion, happiness from children, helpful to others",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "5-8": {
+      "lord": 5,
+      "house": 8,
+      "polarity": "-",
+      "effects": "less happiness from children, a quick temper, less happiness",
+      "explicit": {
+        "illness": [
+          "cough and lung trouble"
+        ]
+      }
+    },
+    "5-9": {
+      "lord": 5,
+      "house": 9,
+      "polarity": "+",
+      "effects": "princely standing, writes books, fame, distinction in the family",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "5-10": {
+      "lord": 5,
+      "house": 10,
+      "polarity": "+",
+      "effects": "raja yoga: various pleasures and great fame",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "5-11": {
+      "lord": 5,
+      "house": 11,
+      "polarity": "+",
+      "effects": "learned, well liked, an author, skilful; many children and wealth",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "5-12": {
+      "lord": 5,
+      "house": 12,
+      "polarity": "-",
+      "effects": "less happiness from own children; adoption possible",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "6-1": {
+      "lord": 6,
+      "house": 1,
+      "polarity": "0",
+      "effects": "famous, rich, honoured, adventurous and virtuous, but friction with own people",
+      "explicit": {
+        "illness": [
+          "illness (not named)"
+        ]
+      }
+    },
+    "6-2": {
+      "lord": 6,
+      "house": 2,
+      "polarity": "+",
+      "effects": "adventurous, well known in the community, lives away from home, happy, a skilled speaker",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "6-3": {
+      "lord": 6,
+      "house": 3,
+      "polarity": "-",
+      "effects": "quick temper, low courage, friction with siblings, disobedient staff",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "6-4": {
+      "lord": 6,
+      "house": 4,
+      "polarity": "0",
+      "effects": "less happiness from mother; intelligent, very rich, but jealous and fickle",
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "6-5": {
+      "lord": 6,
+      "house": 5,
+      "polarity": "0",
+      "effects": "fluctuating finances, friction with children and friends; happy, kind but self-centred",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "6-6": {
+      "lord": 6,
+      "house": 6,
+      "polarity": "0",
+      "effects": "friction with relatives but friendly to others; moderate wealth",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "6-7": {
+      "lord": 6,
+      "house": 7,
+      "polarity": "-",
+      "effects": "less happiness in marriage; famous, virtuous, honoured, adventurous and wealthy",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "6-8": {
+      "lord": 6,
+      "house": 8,
+      "polarity": "-",
+      "effects": "illness and opponents",
+      "explicit": {
+        "illness": [
+          "illness (not named)"
+        ]
+      },
+      "character_verdict_omitted": true
+    },
+    "6-9": {
+      "lord": 6,
+      "house": 9,
+      "polarity": "0",
+      "effects": "trade in building materials (wood and stone); fluctuating professional fortunes",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "6-10": {
+      "lord": 6,
+      "house": 10,
+      "polarity": "0",
+      "effects": "known among own people, distant from father, happy abroad",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "6-11": {
+      "lord": 6,
+      "house": 11,
+      "polarity": "+",
+      "effects": "gains through rivals, virtue and enterprise; somewhat less happiness from children",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "6-12": {
+      "lord": 6,
+      "house": 12,
+      "polarity": "-",
+      "effects": "spending on bad habits, hostility to the learned",
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "7-1": {
+      "lord": 7,
+      "house": 1,
+      "polarity": "-",
+      "effects": "skilful but low in courage",
+      "explicit": {
+        "illness": [
+          "wind disorders"
+        ]
+      },
+      "character_verdict_omitted": true
+    },
+    "7-2": {
+      "lord": 7,
+      "house": 2,
+      "polarity": "0",
+      "effects": "gains through spouse; procrastination; possibly more than one marriage",
+      "explicit": {
+        "illness": []
+      },
+      "not_predicted": "The verse also speaks of death, life span or the loss of a child or spouse; never predicted."
+    },
+    "7-3": {
+      "lord": 7,
+      "house": 3,
+      "polarity": "-",
+      "effects": "difficulty with children; a daughter is likely",
+      "explicit": {
+        "illness": []
+      },
+      "not_predicted": "The verse also speaks of death, life span or the loss of a child or spouse; never predicted."
+    },
+    "7-4": {
+      "lord": 7,
+      "house": 4,
+      "polarity": "0",
+      "effects": "truthful, intelligent and religious; an independent spouse",
+      "explicit": {
+        "illness": [
+          "dental trouble"
+        ]
+      }
+    },
+    "7-5": {
+      "lord": 7,
+      "house": 5,
+      "polarity": "+",
+      "effects": "honour, virtue, constant delight and all kinds of wealth",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "7-6": {
+      "lord": 7,
+      "house": 6,
+      "polarity": "-",
+      "effects": "a delicate-health spouse, friction with spouse, quick temper, less happiness",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "7-7": {
+      "lord": 7,
+      "house": 7,
+      "polarity": "+",
+      "effects": "happiness through spouse, courage, skill and intelligence",
+      "explicit": {
+        "illness": [
+          "wind disorders"
+        ]
+      }
+    },
+    "7-8": {
+      "lord": 7,
+      "house": 8,
+      "polarity": "-",
+      "effects": "less marital happiness; spouse's health a concern",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "7-9": {
+      "lord": 7,
+      "house": 9,
+      "polarity": "+",
+      "effects": "well disposed to spouse; many undertakings",
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "7-10": {
+      "lord": 7,
+      "house": 10,
+      "polarity": "0",
+      "effects": "religious, wealth and children; an independent spouse",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "7-11": {
+      "lord": 7,
+      "house": 11,
+      "polarity": "0",
+      "effects": "gains through spouse; daughters more than sons; less happiness from children",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "7-12": {
+      "lord": 7,
+      "house": 12,
+      "polarity": "-",
+      "effects": "hardship and thrift; livelihood in clothing; a spendthrift spouse",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "8-1": {
+      "lord": 8,
+      "house": 1,
+      "polarity": "-",
+      "effects": "less physical happiness",
+      "explicit": {
+        "illness": [
+          "injuries and wounds"
+        ]
+      },
+      "character_verdict_omitted": true
+    },
+    "8-2": {
+      "lord": 8,
+      "house": 2,
+      "polarity": "-",
+      "effects": "low vigour; little wealth, and lost money not regained",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "8-3": {
+      "lord": 8,
+      "house": 3,
+      "polarity": "-",
+      "effects": "less happiness from siblings; indolence; few helpers",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "8-4": {
+      "lord": 8,
+      "house": 4,
+      "polarity": "-",
+      "effects": "without house, land or happiness",
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true,
+      "not_predicted": "The verse also speaks of death, life span or the loss of a child or spouse; never predicted."
+    },
+    "8-5": {
+      "lord": 8,
+      "house": 5,
+      "polarity": "0",
+      "effects": "dull-witted, few children, wealthy",
+      "explicit": {
+        "illness": []
+      },
+      "not_predicted": "The verse also speaks of death, life span or the loss of a child or spouse; never predicted."
+    },
+    "8-6": {
+      "lord": 8,
+      "house": 6,
+      "polarity": "0",
+      "effects": "victory over rivals; some illness; childhood dangers from snakes and water",
+      "explicit": {
+        "illness": [
+          "illness (not named)"
+        ]
+      }
+    },
+    "8-7": {
+      "lord": 8,
+      "house": 7,
+      "polarity": "-",
+      "effects": "possibly two marriages; with a malefic, setbacks in business",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "8-8": {
+      "lord": 8,
+      "house": 8,
+      "polarity": "0",
+      "effects": "(the verse concerns life span)",
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true,
+      "not_predicted": "The verse also speaks of death, life span or the loss of a child or spouse; never predicted."
+    },
+    "8-9": {
+      "lord": 8,
+      "house": 9,
+      "polarity": "-",
+      "effects": "unorthodox; a difficult spouse",
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "8-10": {
+      "lord": 8,
+      "house": 10,
+      "polarity": "-",
+      "effects": "less happiness from father; livelihood unstable (benefic aspect removes these evils)",
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "8-11": {
+      "lord": 8,
+      "house": 11,
+      "polarity": "0",
+      "effects": "with a malefic: hardship in childhood, happier later; with a benefic: better",
+      "explicit": {
+        "illness": []
+      },
+      "not_predicted": "The verse also speaks of death, life span or the loss of a child or spouse; never predicted."
+    },
+    "8-12": {
+      "lord": 8,
+      "house": 12,
+      "polarity": "-",
+      "effects": "spending on wrong things",
+      "explicit": {
+        "illness": []
+      },
+      "not_predicted": "The verse also speaks of death, life span or the loss of a child or spouse; never predicted."
+    },
+    "9-1": {
+      "lord": 9,
+      "house": 1,
+      "polarity": "+",
+      "effects": "fortunate, honoured by authorities, virtuous, charming, learned and respected",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "9-2": {
+      "lord": 9,
+      "house": 2,
+      "polarity": "+",
+      "effects": "scholarly, liked by all, wealthy, happiness from spouse and children",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "9-3": {
+      "lord": 9,
+      "house": 3,
+      "polarity": "+",
+      "effects": "happiness from siblings, wealth, virtue and charm",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "9-4": {
+      "lord": 9,
+      "house": 4,
+      "polarity": "+",
+      "effects": "houses, vehicles, happiness, all kinds of wealth, devoted to mother",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "9-5": {
+      "lord": 9,
+      "house": 5,
+      "polarity": "+",
+      "effects": "children and prosperity, respect for elders, boldness, charity, learning",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "9-6": {
+      "lord": 9,
+      "house": 6,
+      "polarity": "-",
+      "effects": "meagre prosperity, less happiness from maternal relatives, troubled by rivals",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "9-7": {
+      "lord": 9,
+      "house": 7,
+      "polarity": "+",
+      "effects": "happiness after marriage, virtue and fame",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "9-8": {
+      "lord": 9,
+      "house": 8,
+      "polarity": "-",
+      "effects": "not prosperous; less happiness from an elder brother",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "9-9": {
+      "lord": 9,
+      "house": 9,
+      "polarity": "+",
+      "effects": "abundant fortune, virtue, beauty, much happiness from siblings",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "9-10": {
+      "lord": 9,
+      "house": 10,
+      "polarity": "+",
+      "effects": "the highest positions (leader, minister, commander), virtue, liked by all",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "9-11": {
+      "lord": 9,
+      "house": 11,
+      "polarity": "+",
+      "effects": "daily growing gains, respect for elders, virtue and merit",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "9-12": {
+      "lord": 9,
+      "house": 12,
+      "polarity": "-",
+      "effects": "loss of fortune; spends on good causes and hospitality until short of money",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "10-1": {
+      "lord": 10,
+      "house": 1,
+      "polarity": "+",
+      "effects": "scholarly, famous, a poet; some childhood illness, happier later; wealth grows",
+      "explicit": {
+        "illness": [
+          "childhood illness"
+        ]
+      }
+    },
+    "10-2": {
+      "lord": 10,
+      "house": 2,
+      "polarity": "+",
+      "effects": "wealthy, virtuous, honoured by authorities, charitable, happiness from father",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "10-3": {
+      "lord": 10,
+      "house": 3,
+      "polarity": "+",
+      "effects": "happiness from siblings and staff; courage, virtue, eloquence and truthfulness",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "10-4": {
+      "lord": 10,
+      "house": 4,
+      "polarity": "+",
+      "effects": "happy, caring for mother, vehicles, land and houses, virtue and wealth",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "10-5": {
+      "lord": 10,
+      "house": 5,
+      "polarity": "+",
+      "effects": "all kinds of learning, constant delight, wealth and children",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "10-6": {
+      "lord": 10,
+      "house": 6,
+      "polarity": "-",
+      "effects": "less happiness from father; skilful but short of money; troubled by rivals",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "10-7": {
+      "lord": 10,
+      "house": 7,
+      "polarity": "+",
+      "effects": "happiness through spouse; intelligent, virtuous, eloquent, truthful and religious",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "10-8": {
+      "lord": 10,
+      "house": 8,
+      "polarity": "-",
+      "effects": "few good deeds; inclined to blame others",
+      "explicit": {
+        "illness": []
+      },
+      "not_predicted": "The verse also speaks of death, life span or the loss of a child or spouse; never predicted."
+    },
+    "10-9": {
+      "lord": 10,
+      "house": 9,
+      "polarity": "+",
+      "effects": "rises to the highest standing; wealth and children",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "10-10": {
+      "lord": 10,
+      "house": 10,
+      "polarity": "+",
+      "effects": "skilled in all work, courageous, truthful, respects elders",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "10-11": {
+      "lord": 10,
+      "house": 11,
+      "polarity": "+",
+      "effects": "wealth, happiness and children; virtuous and always delighted",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "10-12": {
+      "lord": 10,
+      "house": 12,
+      "polarity": "-",
+      "effects": "expenses through authorities, fear of rivals, worry despite skill",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "11-1": {
+      "lord": 11,
+      "house": 1,
+      "polarity": "+",
+      "effects": "genuine, rich, happy, a poet, eloquent; constant gains",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "11-2": {
+      "lord": 11,
+      "house": 2,
+      "polarity": "+",
+      "effects": "all kinds of wealth and accomplishment, charitable, religious, happy",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "11-3": {
+      "lord": 11,
+      "house": 3,
+      "polarity": "+",
+      "effects": "skilful, wealthy, happiness from siblings",
+      "explicit": {
+        "illness": [
+          "gout"
+        ]
+      }
+    },
+    "11-4": {
+      "lord": 11,
+      "house": 4,
+      "polarity": "+",
+      "effects": "gains from maternal relatives, pilgrimage, happiness of house and land",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "11-5": {
+      "lord": 11,
+      "house": 5,
+      "polarity": "+",
+      "effects": "happy, educated, virtuous children; religious and happy",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "11-6": {
+      "lord": 11,
+      "house": 6,
+      "polarity": "-",
+      "effects": "living abroad, troubled by rivals",
+      "explicit": {
+        "illness": [
+          "illness (not named)"
+        ]
+      },
+      "character_verdict_omitted": true
+    },
+    "11-7": {
+      "lord": 11,
+      "house": 7,
+      "polarity": "+",
+      "effects": "gains through spouse's family; generous and virtuous",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "11-8": {
+      "lord": 11,
+      "house": 8,
+      "polarity": "-",
+      "effects": "reversals in undertakings",
+      "explicit": {
+        "illness": []
+      },
+      "not_predicted": "The verse also speaks of death, life span or the loss of a child or spouse; never predicted."
+    },
+    "11-9": {
+      "lord": 11,
+      "house": 9,
+      "polarity": "+",
+      "effects": "fortunate, skilful, truthful, honoured by authorities and affluent",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "11-10": {
+      "lord": 11,
+      "house": 10,
+      "polarity": "+",
+      "effects": "honoured by authorities, religious, intelligent, truthful, self-controlled",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "11-11": {
+      "lord": 11,
+      "house": 11,
+      "polarity": "+",
+      "effects": "gains in every undertaking; learning and happiness grow daily",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "11-12": {
+      "lord": 11,
+      "house": 12,
+      "polarity": "0",
+      "effects": "spends on good causes; friendships with foreigners; possibly more than one marriage",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "12-1": {
+      "lord": 12,
+      "house": 1,
+      "polarity": "-",
+      "effects": "spendthrift, weak constitution, short of money and learning",
+      "explicit": {
+        "illness": [
+          "phlegm disorders"
+        ]
+      }
+    },
+    "12-2": {
+      "lord": 12,
+      "house": 2,
+      "polarity": "+",
+      "effects": "spends on good causes, religious, sweet-spoken, virtuous and happy",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "12-3": {
+      "lord": 12,
+      "house": 3,
+      "polarity": "-",
+      "effects": "less happiness from siblings; self-centred",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "12-4": {
+      "lord": 12,
+      "house": 4,
+      "polarity": "-",
+      "effects": "less happiness from mother; steady losses of land, vehicles and houses",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "12-5": {
+      "lord": 12,
+      "house": 5,
+      "polarity": "-",
+      "effects": "difficulty with children and learning; spends on pilgrimage for a child",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "12-6": {
+      "lord": 12,
+      "house": 6,
+      "polarity": "-",
+      "effects": "friction with own people, quick temper, misery",
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "12-7": {
+      "lord": 12,
+      "house": 7,
+      "polarity": "-",
+      "effects": "expenses through spouse, less marital happiness, low strength",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "12-8": {
+      "lord": 12,
+      "house": 8,
+      "polarity": "+",
+      "effects": "constant gains, pleasant speech, good qualities",
+      "explicit": {
+        "illness": []
+      },
+      "not_predicted": "The verse also speaks of death, life span or the loss of a child or spouse; never predicted."
+    },
+    "12-9": {
+      "lord": 12,
+      "house": 9,
+      "polarity": "-",
+      "effects": "disrespects elders, friction even with friends, self-seeking",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "12-10": {
+      "lord": 12,
+      "house": 10,
+      "polarity": "-",
+      "effects": "expenses through authorities; moderate happiness from father",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "12-11": {
+      "lord": 12,
+      "house": 11,
+      "polarity": "-",
+      "effects": "losses; raised by others; occasional gains through others",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "12-12": {
+      "lord": 12,
+      "house": 12,
+      "polarity": "-",
+      "effects": "heavy expenses, less physical happiness, irritability",
+      "explicit": {
+        "illness": []
+      }
+    }
+  }
+}
