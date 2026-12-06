@@ -1,0 +1,235 @@
+{
+  "title": "Kalachakra dasha and Naisargika dasha",
+  "status": "text-verified",
+  "source": "Phaladeepika (Sastri 1937) chapter XXII, slokas 1–17, 30",
+  "status_in_engine": "school-choice: stored complete; not used for the forecast windows, since Phaladeepika itself (XXII.30) calls the nakshatra (Vimshottari) dasha the best and allows Kalachakra only when the lord of the Moon's navamsa is strong. Available as an optional cross-check layer.",
+  "years": {
+    "source": "XXII.3",
+    "Sun": 5,
+    "Moon": 21,
+    "Mars": 7,
+    "Mercury": 9,
+    "Jupiter": 10,
+    "Venus": 16,
+    "Saturn": 4,
+    "rule": "A sign's dasha lasts the years of its lord."
+  },
+  "triads": {
+    "source": "XXII.1–2, 7",
+    "rule": "Nakshatras are taken in triads from Ashwini: Ashwini–Bharani–Krittika are apasavya (clockwise, Aries onward); Rohini–Mrigasira–Ardra are savya (reverse, from Scorpio); and so on alternately. In an apasavya triad the 3rd star repeats the 1st star's formulas (Krittika = Ashwini); in a savya triad the 3rd repeats the 2nd (Ardra = Mrigasira)."
+  },
+  "sequences": {
+    "source": "XXII.5–9",
+    "rule": "Nine sign-periods for each nakshatra quarter; the sum of their years is that quarter's full span (paramayus).",
+    "table": {
+      "Aswini-1": [
+        "Aries",
+        "Taurus",
+        "Gemini",
+        "Cancer",
+        "Leo",
+        "Virgo",
+        "Libra",
+        "Scorpio",
+        "Sagittarius"
+      ],
+      "Aswini-2": [
+        "Capricorn",
+        "Aquarius",
+        "Pisces",
+        "Scorpio",
+        "Libra",
+        "Virgo",
+        "Cancer",
+        "Leo",
+        "Gemini"
+      ],
+      "Aswini-3": [
+        "Taurus",
+        "Aries",
+        "Pisces",
+        "Aquarius",
+        "Capricorn",
+        "Sagittarius",
+        "Aries",
+        "Taurus",
+        "Gemini"
+      ],
+      "Aswini-4": [
+        "Cancer",
+        "Leo",
+        "Virgo",
+        "Libra",
+        "Scorpio",
+        "Sagittarius",
+        "Capricorn",
+        "Aquarius",
+        "Pisces"
+      ],
+      "Bharani-1": [
+        "Scorpio",
+        "Libra",
+        "Virgo",
+        "Cancer",
+        "Leo",
+        "Gemini",
+        "Taurus",
+        "Aries",
+        "Pisces"
+      ],
+      "Bharani-2": [
+        "Aquarius",
+        "Capricorn",
+        "Sagittarius",
+        "Aries",
+        "Taurus",
+        "Gemini",
+        "Cancer",
+        "Leo",
+        "Virgo"
+      ],
+      "Bharani-3": [
+        "Libra",
+        "Scorpio",
+        "Sagittarius",
+        "Capricorn",
+        "Aquarius",
+        "Pisces",
+        "Scorpio",
+        "Libra",
+        "Virgo"
+      ],
+      "Bharani-4": [
+        "Cancer",
+        "Leo",
+        "Gemini",
+        "Taurus",
+        "Aries",
+        "Pisces",
+        "Aquarius",
+        "Capricorn",
+        "Sagittarius"
+      ],
+      "Rohini-1": [
+        "Sagittarius",
+        "Capricorn",
+        "Aquarius",
+        "Pisces",
+        "Aries",
+        "Taurus",
+        "Gemini",
+        "Leo",
+        "Cancer"
+      ],
+      "Rohini-2": [
+        "Virgo",
+        "Libra",
+        "Scorpio",
+        "Pisces",
+        "Aquarius",
+        "Capricorn",
+        "Sagittarius",
+        "Scorpio",
+        "Libra"
+      ],
+      "Rohini-3": [
+        "Virgo",
+        "Leo",
+        "Cancer",
+        "Gemini",
+        "Taurus",
+        "Aries",
+        "Sagittarius",
+        "Capricorn",
+        "Aquarius"
+      ],
+      "Rohini-4": [
+        "Pisces",
+        "Aries",
+        "Taurus",
+        "Gemini",
+        "Leo",
+        "Cancer",
+        "Virgo",
+        "Libra",
+        "Scorpio"
+      ],
+      "Mrigasira-1": [
+        "Pisces",
+        "Aquarius",
+        "Capricorn",
+        "Sagittarius",
+        "Scorpio",
+        "Libra",
+        "Virgo",
+        "Leo",
+        "Cancer"
+      ],
+      "Mrigasira-2": [
+        "Gemini",
+        "Taurus",
+        "Aries",
+        "Sagittarius",
+        "Capricorn",
+        "Aquarius",
+        "Pisces",
+        "Aries",
+        "Taurus"
+      ],
+      "Mrigasira-3": [
+        "Gemini",
+        "Leo",
+        "Cancer",
+        "Virgo",
+        "Libra",
+        "Scorpio",
+        "Pisces",
+        "Aquarius",
+        "Capricorn"
+      ],
+      "Mrigasira-4": [
+        "Sagittarius",
+        "Scorpio",
+        "Libra",
+        "Virgo",
+        "Leo",
+        "Cancer",
+        "Gemini",
+        "Taurus",
+        "Aries"
+      ]
+    }
+  },
+  "start": {
+    "source": "XXII.10–11",
+    "rule": "The first dasha is that of the sign of the Moon's nakshatra quarter, for the unexpired portion of the quarter; later dashas follow the formula's order (vakyakrama)."
+  },
+  "jumps": {
+    "source": "XXII.12",
+    "rule": "Junctions at the end of Cancer, Scorpio and Pisces in the sequence make 'frog', 'horse' and 'lion's look' jumps (manduka, turaga, simhavalokana); those periods are difficult."
+  },
+  "sub_periods": {
+    "source": "XXII.13",
+    "rule": "Bhukti = (years of the sub-sign's lord × years of the dasha sign's lord) ÷ the quarter's paramayus."
+  },
+  "effects": {
+    "source": "XXII.15",
+    "rule": "Use the same effects as given for the planets' dashas."
+  },
+  "naisargika_dasha": {
+    "source": "XXII.17",
+    "years": {
+      "Moon": 1,
+      "Mars": 2,
+      "Mercury": 9,
+      "Venus": 20,
+      "Jupiter": 18,
+      "Sun": 20,
+      "Saturn": 50
+    },
+    "rule": "Natural dasha in this order (by natural strength); the Yavanas add a benefic Lagna dasha after them, not accepted by others.",
+    "note": "The scan shows '…2, 9, 20, 18, 20 and 50' with the Moon's figure lost; the Moon's 1 year completes the standard total of 120 (also Brihat Jataka's natural dasha).",
+    "status": "text-verified"
+  },
+  "longevity_parts": "XXII.14 (paramayus as life span), XXII.16 (life ending with a dasha), XXII.18–29, 31–32 (amsa, pinda and naisargika ayurdaya) are kept in the reference-only library."
+}

@@ -161,6 +161,8 @@
     "leg trouble": "legs",
     "spleen trouble": "abdomen",
     "fluid retention": "kidneys and fluids",
-    "reproductive health trouble": "reproductive health"
+    "reproductive health trouble": "reproductive health",
+    "neck pain": "neck",
+    "hernia": "abdomen"
   }
 }

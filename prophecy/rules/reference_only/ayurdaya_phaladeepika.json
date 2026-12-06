@@ -1,0 +1,52 @@
+{
+  "report_use": "never",
+  "why": "Life-span calculations are never applied to the visitor (levels.json).",
+  "title": "Ayurdaya (life-span) calculations — Phaladeepika XXII",
+  "status": "text-verified",
+  "source": "Phaladeepika (Sastri 1937) chapter XXII, slokas 14, 16, 18–32",
+  "paramayus": {
+    "source": "XXII.14",
+    "rule": "The sum of a Kalachakra formula's years is the full life span for that quarter: 100, 85, 83, 86 repeated thrice from Aries in apasavya; 86, 83, 85, 100 from Scorpio in savya."
+  },
+  "dasha_coincidence": {
+    "source": "XXII.16",
+    "rule": "Dasha cycles counted from the 5th (utpanna), 8th (adhana) and 4th (maha) stars from the birth star: when their ends coincide with each other or with the birth-star cycle, life ends with that dasha; short, medium and long lives end at the dasha of the 3rd, 7th and 5th stars (vipat, vadha, pratyak)."
+  },
+  "amsayurdaya": {
+    "source": "XXII.18–20 (Satyacharya)",
+    "rule": "Longitude in minutes, less multiples of 2400, divided by 200 gives years; ×3 if retrograde or exalted, ×2 in own sign, navamsa, drekkana or vargottama; ½ if debilitated or combust (not Venus, Saturn). Malefics in the 12th, 11th, 10th, 9th, 8th, 7th lose all, ½, ⅓, ¼, ⅕, ⅙ (benefics half that); only the strongest in a house reduces; all but Mars lose ⅓ in enemy signs. The Lagna adds years equal to its risen navamsas. Only the highest multiplication and the largest reduction apply (XXII.20, from Brihat Jataka)."
+  },
+  "pindayurdaya": {
+    "source": "XXII.21–24",
+    "years_at_exaltation": {
+      "Sun": 19,
+      "Moon": 25,
+      "Mars": 15,
+      "Mercury": 12,
+      "Jupiter": 15,
+      "Venus": 21,
+      "Saturn": 20
+    },
+    "rule": "Full at deep exaltation, half at debilitation, proportional between; the same reductions; a malefic in the Lagna reduces by (total × Lagna's degrees-minutes ÷ 360), halved if a benefic aspects. Lagna years by navamsa or sign, whichever is stronger. Favoured by Manittha, Chanakya and Maya; faulted by Satyacharya and Varahamihira."
+  },
+  "jeevasarma": {
+    "source": "XXII.25",
+    "rule": "Each planet's maximum is ⅐ of 120 years 5 days, with the same reductions."
+  },
+  "full_life": {
+    "source": "XXII.26, 31",
+    "rule": "Schools: 120 years; three Saturn revolutions; 1000 lunar revolutions; the author: 100 years in Kali Yuga. Full spans for men and elephants 120 years 5 days; horses 32; asses and camels 25; bulls and buffaloes 24; dogs 12; sheep and goats 16."
+  },
+  "ayur_dasha": {
+    "source": "XXII.27",
+    "rule": "The strongest of Lagna, Sun and Moon gives the first dasha, then planets in kendras, panaparas, apoklimas by strength, then by longer ayurdaya, then by earlier heliacal rising; default order Lagna, Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn. Strength by distance from the bhava sandhi."
+  },
+  "which_method": {
+    "source": "XXII.28–29",
+    "rule": "Amsayurdaya when the Lagna is strongest, pindayurdaya when the Sun is, naisargika when the Moon is; if all three are equally strong, average all three; if two, average the two; if all weak, Jeevasarma's method."
+  },
+  "condition": {
+    "source": "XXII.32",
+    "rule": "These spans are said to hold for those who live virtuously, with self-control, wholesome food and devotion."
+  }
+}

@@ -236,5 +236,22 @@ for p, v in ds["by_planet"]["planets"].items():
 for c in ds["combinations"]:
     check(f"disease combination candid themes: {c['rule'][:40]}", all(i in themes for i in c["illness"]))
 
+# 24. Phaladeepika antardashas (XXI): 81; Candid themes; no death wording.
+pa = json.loads((ROOT / "parashara/antardasha_phaladeepika.json").read_text(encoding="utf-8"))["bhuktis"]
+check("Phaladeepika bhuktis: 81", set(pa) == {f"{a}-{b}" for a in _pl for b in _pl})
+for k, v in pa.items():
+    check(f"Phaladeepika bhukti candid themes: {k}", all(i in themes for i in v["explicit"]["illness"]), str(v["explicit"]["illness"]))
+    check(f"Phaladeepika bhukti no death wording: {k}", not _re.search(r"\b(death|die|dies|died|exit|loss of life|life span)\b", v["effects"].lower()))
+
+# 25. Kalachakra (Phaladeepika XXII): each quarter's nine periods sum to its stated paramayus (100, 85, 83, 86 apasavya; 86, 83, 85, 100 savya).
+kc = json.loads((ROOT / "parashara/kalachakra.json").read_text(encoding="utf-8"))
+_ky = {k: v for k, v in kc["years"].items() if isinstance(v, int)}
+_lordsign = lord
+_exp = {"Aswini": [100, 85, 83, 86], "Bharani": [100, 85, 83, 86], "Rohini": [86, 83, 85, 100], "Mrigasira": [86, 83, 85, 100]}
+for k, sq in kc["sequences"]["table"].items():
+    star, q = k.split("-")
+    tot = sum(_ky[_lordsign[s]] for s in sq)
+    check(f"Kalachakra paramayus: {k}", len(sq) == 9 and tot == _exp[star][int(q) - 1], f"sum {tot}")
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)

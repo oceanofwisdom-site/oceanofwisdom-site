@@ -1,0 +1,778 @@
+{
+  "title": "Antardasha (bhukti) effects — Phaladeepika",
+  "status": "text-verified",
+  "source": "Phaladeepika (Sastri 1937) chapter XXI, slokas 1–84",
+  "relation_to_bphs": "A second source for the 81 sub-periods in antardasha/*.json (BPHS 47–60). BPHS gives conditional readings (good when…, bad when…); Phaladeepika gives a default reading. The engine applies the BPHS condition first and shows Phaladeepika's reading alongside; when the BPHS condition and Phaladeepika's default point opposite ways, the sub-period counts as 'mixed'.",
+  "method": {
+    "source": "XXI.1–2",
+    "rule": "Antardasha years = mahadasha years × sub-period lord's years ÷ 120 (remainders ×12 ÷120 for months, ×30 ÷120 for days); sub-periods run in Vimshottari order from the dasha lord. Effects given for a planet hold in its dasha, bhukti and antara alike."
+  },
+  "adapt": {
+    "source": "XXI.84",
+    "rule": "State each effect to suit the person's circumstances and work; the same pattern applies to deeper sub-periods."
+  },
+  "key": "'Dasha-Bhukti'",
+  "bhuktis": {
+    "Sun-Sun": {
+      "polarity": "+",
+      "effects": "fame through favour of authority, travel through wild and hilly country, money",
+      "explicit": {
+        "illness": [
+          "fevers",
+          "heat troubles"
+        ],
+        "not_predicted": "The sloka also speaks of death or the loss of a family member; never predicted (kept in the reference-only library)."
+      }
+    },
+    "Sun-Moon": {
+      "polarity": "+",
+      "effects": "rivals overcome, troubles end, money, farming and building, friends (if the Moon is weak: illness and risk of fire)",
+      "explicit": {
+        "illness": [
+          "wasting illness"
+        ]
+      }
+    },
+    "Sun-Mars": {
+      "polarity": "-",
+      "effects": "loss of position, trouble from rivals and authority, friction with relatives, loss of money",
+      "explicit": {
+        "illness": [
+          "illness (not named)",
+          "injuries and wounds"
+        ]
+      }
+    },
+    "Sun-Rahu": {
+      "polarity": "-",
+      "effects": "new rivals, money lost or stolen, troubles",
+      "explicit": {
+        "illness": [
+          "headaches",
+          "eye trouble",
+          "risk of poisoning"
+        ]
+      },
+      "character_verdict_omitted": true
+    },
+    "Sun-Jupiter": {
+      "polarity": "+",
+      "effects": "rivals overcome, money from many sources, worship, respect for elders and relatives",
+      "explicit": {
+        "illness": [
+          "ear trouble",
+          "wasting illness"
+        ]
+      }
+    },
+    "Sun-Saturn": {
+      "polarity": "-",
+      "effects": "loss of money, separation from children, heavy spending, sudden loss of goods or helpers",
+      "explicit": {
+        "illness": [
+          "phlegm disorders"
+        ],
+        "not_predicted": "The sloka also speaks of death or the loss of a family member; never predicted (kept in the reference-only library)."
+      }
+    },
+    "Sun-Mercury": {
+      "polarity": "-",
+      "effects": "loss of land",
+      "explicit": {
+        "illness": [
+          "skin trouble",
+          "ulcers",
+          "skin disease (leprosy)",
+          "jaundice",
+          "stomach pain",
+          "bile and wind disorders"
+        ]
+      }
+    },
+    "Sun-Ketu": {
+      "polarity": "-",
+      "effects": "loss of friends, friction with family, trouble from rivals, loss of money and position, illness of elders",
+      "explicit": {
+        "illness": [
+          "leg trouble",
+          "headaches"
+        ]
+      }
+    },
+    "Sun-Venus": {
+      "polarity": "-",
+      "effects": "farming work, loss of house, money and produce, serious illness in spouse and children",
+      "explicit": {
+        "illness": [
+          "headaches",
+          "stomach pain",
+          "anal pain"
+        ]
+      }
+    },
+    "Moon-Moon": {
+      "polarity": "+",
+      "effects": "birth of a daughter, new clothes, meeting good people, the mother happy, comforts",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Moon-Mars": {
+      "polarity": "-",
+      "effects": "anxiety, trouble from rivals and thieves, loss of money",
+      "explicit": {
+        "illness": [
+          "bile disorders",
+          "blood disorders"
+        ]
+      }
+    },
+    "Moon-Rahu": {
+      "polarity": "-",
+      "effects": "reproach, more rivals, illness among relatives, risk from storms",
+      "explicit": {
+        "illness": [
+          "fevers",
+          "indigestion"
+        ]
+      }
+    },
+    "Moon-Jupiter": {
+      "polarity": "+",
+      "effects": "generosity, happiness, new clothes and ornaments, friends, high honour",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Moon-Saturn": {
+      "polarity": "-",
+      "effects": "a great calamity; illness for friends, children and spouse",
+      "explicit": {
+        "illness": [
+          "illness (not named)"
+        ],
+        "not_predicted": "The sloka also speaks of death or the loss of a family member; never predicted (kept in the reference-only library)."
+      }
+    },
+    "Moon-Mercury": {
+      "polarity": "+",
+      "effects": "steady gains of wealth, vehicles, livestock and ornaments; happiness; clear thinking",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Moon-Ketu": {
+      "polarity": "-",
+      "effects": "loss of balance, money and relatives; risk from water; trouble for dependants",
+      "explicit": {
+        "illness": [
+          "mental anguish"
+        ]
+      }
+    },
+    "Moon-Venus": {
+      "polarity": "+",
+      "effects": "dealings in water, vehicles, gold, jewels, trade and farming; children, friends and livestock",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Moon-Sun": {
+      "polarity": "+",
+      "effects": "honour from authority, great courage, recovery from illness, rivals decline",
+      "explicit": {
+        "illness": [
+          "bile and wind disorders"
+        ]
+      }
+    },
+    "Mars-Mars": {
+      "polarity": "-",
+      "effects": "separation from siblings; money from land and lawsuits; trouble from cousins, fire, rivals, authority and thieves",
+      "explicit": {
+        "illness": [
+          "bile disorders",
+          "heat troubles",
+          "injuries and wounds"
+        ]
+      }
+    },
+    "Mars-Rahu": {
+      "polarity": "-",
+      "effects": "risk from weapons, fire, thieves, rivals and authority; big calamities",
+      "explicit": {
+        "illness": [
+          "risk of poisoning",
+          "stomach pain",
+          "eye trouble",
+          "headaches"
+        ],
+        "not_predicted": "The sloka also speaks of death or the loss of a family member; never predicted (kept in the reference-only library)."
+      }
+    },
+    "Mars-Jupiter": {
+      "polarity": "+",
+      "effects": "worship, pilgrimage, good deeds, hospitality; new children and friends",
+      "explicit": {
+        "illness": [
+          "ear trouble",
+          "phlegm disorders"
+        ]
+      }
+    },
+    "Mars-Saturn": {
+      "polarity": "-",
+      "effects": "trouble after trouble for children, spouse and elders; grief; loss and theft of money",
+      "explicit": {
+        "illness": [
+          "heat troubles",
+          "wind disorders"
+        ]
+      }
+    },
+    "Mars-Mercury": {
+      "polarity": "-",
+      "effects": "fear of rivals, thieves, loss of money and livestock, trouble from authority",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Mars-Ketu": {
+      "polarity": "-",
+      "effects": "risk from lightning, fire and weapons; leaving one's country; loss of money",
+      "explicit": {
+        "illness": [],
+        "not_predicted": "The sloka also speaks of death or the loss of a family member; never predicted (kept in the reference-only library)."
+      }
+    },
+    "Mars-Venus": {
+      "polarity": "-",
+      "effects": "defeat, living abroad, theft, loss of helpers",
+      "explicit": {
+        "illness": [
+          "eye trouble"
+        ]
+      }
+    },
+    "Mars-Sun": {
+      "polarity": "+",
+      "effects": "honour from authority, fame and power in contests, helpers, wealth, produce; income through bold deeds",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Mars-Moon": {
+      "polarity": "+",
+      "effects": "wealth and children, rivals leave, clothes, furnishings, jewels; trouble for elders",
+      "explicit": {
+        "illness": [
+          "spleen trouble",
+          "bile disorders"
+        ]
+      }
+    },
+    "Rahu-Rahu": {
+      "polarity": "-",
+      "effects": "separation from loved ones, harsh words, mental anguish through bad people, risk from snakes",
+      "explicit": {
+        "illness": [
+          "risk of poisoning"
+        ],
+        "not_predicted": "The sloka also speaks of death or the loss of a family member; never predicted (kept in the reference-only library)."
+      },
+      "character_verdict_omitted": true
+    },
+    "Rahu-Jupiter": {
+      "polarity": "+",
+      "effects": "happiness, worship, freedom from illness, pleasant company, study of scripture",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Rahu-Saturn": {
+      "polarity": "-",
+      "effects": "friction with children, spouse or siblings; loss of helpers and position",
+      "explicit": {
+        "illness": [
+          "bile and wind disorders",
+          "injuries and wounds"
+        ]
+      }
+    },
+    "Rahu-Mercury": {
+      "polarity": "+",
+      "effects": "children and wealth, friends, skill and cleverness in business",
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "Rahu-Ketu": {
+      "polarity": "-",
+      "effects": "risk from fire, weapons and rivals; harm to friends and elders; quarrels with friends",
+      "explicit": {
+        "illness": [
+          "fevers",
+          "headaches",
+          "risk of poisoning",
+          "injuries and wounds"
+        ]
+      }
+    },
+    "Rahu-Venus": {
+      "polarity": "0",
+      "effects": "marriage, comforts, vehicles, land — but quarrels with relatives",
+      "explicit": {
+        "illness": [
+          "phlegm disorders",
+          "wind disorders"
+        ]
+      }
+    },
+    "Rahu-Sun": {
+      "polarity": "-",
+      "effects": "trouble from rivals and authority; risk from fire and weapons; new troubles; illness for spouse and children",
+      "explicit": {
+        "illness": [
+          "eye trouble",
+          "risk of poisoning"
+        ]
+      }
+    },
+    "Rahu-Moon": {
+      "polarity": "-",
+      "effects": "quarrels, mental anguish, farming work, loss of money, livestock; misfortune for friends; risk from water",
+      "explicit": {
+        "illness": [
+          "mental anguish"
+        ],
+        "not_predicted": "The sloka also speaks of death or the loss of a family member; never predicted (kept in the reference-only library)."
+      }
+    },
+    "Rahu-Mars": {
+      "polarity": "-",
+      "effects": "risk from authority, fire, thieves and weapons; disturbance to position",
+      "explicit": {
+        "illness": [
+          "heart trouble",
+          "eye trouble",
+          "serious illness"
+        ],
+        "not_predicted": "The sloka also speaks of death or the loss of a family member; never predicted (kept in the reference-only library)."
+      }
+    },
+    "Jupiter-Jupiter": {
+      "polarity": "+",
+      "effects": "good luck, splendour, esteem, good qualities, a good child, honour from authority, meeting teachers and good people, wishes fulfilled",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Jupiter-Saturn": {
+      "polarity": "0",
+      "effects": "rise to eminence and happiness, yet illness in the family and livestock, heavy spending, fear, illness of children",
+      "explicit": {
+        "illness": [
+          "eye trouble"
+        ]
+      },
+      "character_verdict_omitted": true
+    },
+    "Jupiter-Mercury": {
+      "polarity": "0",
+      "effects": "texts differ: some say grief and illness; others only good — worship, children, wealth, happiness",
+      "explicit": {
+        "illness": [
+          "bile and wind disorders"
+        ]
+      },
+      "character_verdict_omitted": true
+    },
+    "Jupiter-Ketu": {
+      "polarity": "-",
+      "effects": "friction with helpers, mental anguish, trouble for spouse and children, separation from elders",
+      "explicit": {
+        "illness": [
+          "injuries and wounds",
+          "mental anguish"
+        ],
+        "not_predicted": "The sloka also speaks of death or the loss of a family member; never predicted (kept in the reference-only library)."
+      }
+    },
+    "Jupiter-Venus": {
+      "polarity": "+",
+      "effects": "goods, livestock, produce, clothes, utensils, a spouse, children, good food, furnishings, ornaments; devotion",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Jupiter-Sun": {
+      "polarity": "+",
+      "effects": "victory, honour from authority, fame, vehicles, a very prosperous life",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Jupiter-Moon": {
+      "polarity": "+",
+      "effects": "rivals overcome, money, farm profits, trade goods, high fame, devotion",
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "Jupiter-Mars": {
+      "polarity": "+",
+      "effects": "relatives pleased, money from rivals, good land, good deeds, recognised power — a slight hurt to an elder",
+      "explicit": {
+        "illness": [
+          "eye trouble"
+        ]
+      }
+    },
+    "Jupiter-Rahu": {
+      "polarity": "-",
+      "effects": "distress through relatives, mental anguish, illness, thieves, illness of elders or the young, trouble from authority and rivals, loss of money",
+      "explicit": {
+        "illness": [
+          "illness (not named)",
+          "mental anguish"
+        ]
+      }
+    },
+    "Saturn-Saturn": {
+      "polarity": "0",
+      "effects": "more farming, helpers and livestock; money through working people; friendship with an elderly woman; sluggishness",
+      "explicit": {
+        "illness": [
+          "wind disorders"
+        ]
+      },
+      "character_verdict_omitted": true
+    },
+    "Saturn-Mercury": {
+      "polarity": "+",
+      "effects": "prosperity, happiness, honour from authority, success, friends; illness of siblings and children",
+      "explicit": {
+        "illness": [
+          "bile and wind disorders"
+        ]
+      },
+      "character_verdict_omitted": true
+    },
+    "Saturn-Ketu": {
+      "polarity": "-",
+      "effects": "trouble from rivals, quarrels with children and spouse, misfortune, risk from snakes",
+      "explicit": {
+        "illness": [
+          "wind disorders",
+          "heat troubles"
+        ]
+      }
+    },
+    "Saturn-Venus": {
+      "polarity": "+",
+      "effects": "happy with friends, spouse and children; money from farming and sea trade; wide renown",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Saturn-Sun": {
+      "polarity": "-",
+      "effects": "danger from rivals; illness of elders; loss of money and produce",
+      "explicit": {
+        "illness": [
+          "stomach trouble",
+          "eye trouble"
+        ],
+        "not_predicted": "The sloka also speaks of death or the loss of a family member; never predicted (kept in the reference-only library)."
+      }
+    },
+    "Saturn-Moon": {
+      "polarity": "-",
+      "effects": "trouble for friends, risk of illness, fear of water and wind",
+      "explicit": {
+        "illness": [
+          "illness (not named)"
+        ],
+        "not_predicted": "The sloka also speaks of death or the loss of a family member; never predicted (kept in the reference-only library)."
+      }
+    },
+    "Saturn-Mars": {
+      "polarity": "-",
+      "effects": "loss of position, quarrels with relatives, more rivals; risk from fire, weapons or poison",
+      "explicit": {
+        "illness": [
+          "serious illness",
+          "fevers",
+          "hernia",
+          "eye trouble"
+        ]
+      }
+    },
+    "Saturn-Rahu": {
+      "polarity": "-",
+      "effects": "going astray",
+      "explicit": {
+        "illness": [
+          "diabetes",
+          "spleen trouble",
+          "fevers",
+          "injuries and wounds",
+          "illness of the private parts"
+        ],
+        "not_predicted": "The sloka also speaks of death or the loss of a family member; never predicted (kept in the reference-only library)."
+      }
+    },
+    "Saturn-Jupiter": {
+      "polarity": "+",
+      "effects": "worship, happy home life with spouse and children, great increase in wealth and produce",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Mercury-Mercury": {
+      "polarity": "+",
+      "effects": "virtue, learned company, a clear mind, money through the learned, fame through learning, lasting happiness",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Mercury-Ketu": {
+      "polarity": "-",
+      "effects": "misery, sorrow, quarrels, confusion, unfriendly company, loss of land and vehicles",
+      "explicit": {
+        "illness": [
+          "nervous disorders"
+        ]
+      }
+    },
+    "Mercury-Venus": {
+      "polarity": "+",
+      "effects": "worship and respect for elders, gifts, right conduct, clothes and ornaments, friends",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Mercury-Sun": {
+      "polarity": "+",
+      "effects": "gold, coral and vehicles kept at home; good food; honour from authority",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Mercury-Moon": {
+      "polarity": "-",
+      "effects": "health troubles",
+      "explicit": {
+        "illness": [
+          "headaches",
+          "eye trouble",
+          "skin disease (leprosy)",
+          "skin trouble",
+          "neck pain"
+        ],
+        "not_predicted": "The sloka also speaks of death or the loss of a family member; never predicted (kept in the reference-only library)."
+      }
+    },
+    "Mercury-Mars": {
+      "polarity": "-",
+      "effects": "risk from fire and thieves, misery, loss of position",
+      "explicit": {
+        "illness": [
+          "eye trouble",
+          "wind disorders"
+        ]
+      }
+    },
+    "Mercury-Rahu": {
+      "polarity": "-",
+      "effects": "loss of honour or position; risk from fire, poison or water",
+      "explicit": {
+        "illness": [
+          "headaches",
+          "eye trouble",
+          "stomach trouble"
+        ],
+        "not_predicted": "The sloka also speaks of death or the loss of a family member; never predicted (kept in the reference-only library)."
+      }
+    },
+    "Mercury-Jupiter": {
+      "polarity": "+",
+      "effects": "freedom from illness, rivals overcome, fear gone, spiritual progress, honour from authority, right conduct",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Mercury-Saturn": {
+      "polarity": "-",
+      "effects": "heavy loss of money and merit, failure in business",
+      "explicit": {
+        "illness": [
+          "phlegm disorders",
+          "wind disorders"
+        ]
+      }
+    },
+    "Ketu-Ketu": {
+      "polarity": "-",
+      "effects": "quarrels with rivals, friction with friends, harsh words, staying in others' houses, loss of money",
+      "explicit": {
+        "illness": [
+          "fevers",
+          "burning sensations"
+        ]
+      }
+    },
+    "Ketu-Venus": {
+      "polarity": "-",
+      "effects": "a quarrel with a respected person, friction with spouse and relatives, birth of a daughter, humiliation",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Ketu-Sun": {
+      "polarity": "0",
+      "effects": "friction with relatives, gain through foreign travel, contests; illness",
+      "explicit": {
+        "illness": [
+          "fevers",
+          "phlegm disorders",
+          "wind disorders"
+        ],
+        "not_predicted": "The sloka also speaks of death or the loss of a family member; never predicted (kept in the reference-only library)."
+      }
+    },
+    "Ketu-Moon": {
+      "polarity": "0",
+      "effects": "sudden gains and losses, separation from a child, a difficult childbirth, helpers and daughters",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Ketu-Mars": {
+      "polarity": "-",
+      "effects": "quarrels in the family, risk from snakes, thieves and fire, trouble from rivals",
+      "explicit": {
+        "illness": [],
+        "not_predicted": "The sloka also speaks of death or the loss of a family member; never predicted (kept in the reference-only library)."
+      }
+    },
+    "Ketu-Rahu": {
+      "polarity": "-",
+      "effects": "quarrels stirred by rivals, risk from authority, fire, thieves and snakes, harsh remarks",
+      "explicit": {
+        "illness": []
+      },
+      "character_verdict_omitted": true
+    },
+    "Ketu-Jupiter": {
+      "polarity": "+",
+      "effects": "a good child, worship, income from land or a find, gifts, a large sum of money, honour from authority",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Ketu-Saturn": {
+      "polarity": "-",
+      "effects": "trouble with or from helpers and others, quarrels with rivals, loss of money and position",
+      "explicit": {
+        "illness": [
+          "injuries and wounds"
+        ]
+      }
+    },
+    "Ketu-Mercury": {
+      "polarity": "0",
+      "effects": "a good child, appreciation from a wealthy patron, money from land — but trouble from a chief rival and losses in livestock and farming",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Venus-Venus": {
+      "polarity": "+",
+      "effects": "clothes, ornaments, vehicles, perfumes, comforts, good looks and money from authority",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Venus-Sun": {
+      "polarity": "-",
+      "effects": "risk from authority; trouble from elders and family",
+      "explicit": {
+        "illness": [
+          "eye trouble",
+          "stomach trouble",
+          "trouble in the cheeks"
+        ]
+      }
+    },
+    "Venus-Moon": {
+      "polarity": "-",
+      "effects": "loss of money; health troubles",
+      "explicit": {
+        "illness": [
+          "dental trouble",
+          "headaches",
+          "bile and wind disorders",
+          "diarrhoea",
+          "spleen trouble",
+          "wasting illness"
+        ]
+      }
+    },
+    "Venus-Mars": {
+      "polarity": "0",
+      "effects": "gold, copper and land — but loss of a post",
+      "explicit": {
+        "illness": [
+          "blood and bile disorders"
+        ]
+      },
+      "character_verdict_omitted": true
+    },
+    "Venus-Rahu": {
+      "polarity": "0",
+      "effects": "a find, a child, good news, honour with relatives, rivals restrained — yet risk from fire, thieves and poison",
+      "explicit": {
+        "illness": [
+          "risk of poisoning"
+        ]
+      }
+    },
+    "Venus-Jupiter": {
+      "polarity": "+",
+      "effects": "religious duties, worship, happy family life, the enjoyments of authority",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Venus-Saturn": {
+      "polarity": "+",
+      "effects": "honour from civic leaders, officials or authority; a good partner; wealth and comforts",
+      "explicit": {
+        "illness": []
+      }
+    },
+    "Venus-Mercury": {
+      "polarity": "+",
+      "effects": "joy from children, great happiness, power and fame, rivals overcome",
+      "explicit": {
+        "illness": [
+          "phlegm disorders",
+          "wind disorders"
+        ]
+      }
+    },
+    "Venus-Ketu": {
+      "polarity": "-",
+      "effects": "little happiness concerning children, risk from fire, losses",
+      "explicit": {
+        "illness": [
+          "limb trouble"
+        ]
+      },
+      "character_verdict_omitted": true
+    }
+  }
+}
