@@ -1,0 +1,18 @@
+{
+  "report_use": "never",
+  "why": "Death and life-span timing are never applied (levels.json).",
+  "title": "Ashtakavarga death and life-span methods (Phaladeepika XXIII–XXIV)",
+  "status": "text-verified",
+  "source": "Phaladeepika (Sastri 1937) XXIII.11; XXIV.1–8, 13–15, 27–33",
+  "rules": [
+    "XXIII.11 A sign with no points in a planet's chart: danger to life when that planet transits it.",
+    "XXIV.1–3 Points in the 9th from the Sun × sodhya pinda ÷ 27: Saturn transiting that nakshatra (or its trines) — trouble or death for the father.",
+    "XXIV.4 The father's death in the dasha of the lord of the navamsa of the 4th lord, or of the 4th lord.",
+    "XXIV.5–6 Sun's sodhya pinda × points in the 8th from the Sun ÷ 12: the Sun transiting that sign or its trines — the father's death; likewise for others with the other planets.",
+    "XXIV.7 Moon's sodhya pinda × points in the 4th from the Moon ÷ 27: Saturn over that nakshatra or trines — the mother's death.",
+    "XXIV.8 The Sun transiting trines of the navamsas of the 4th and 8th lords from the Moon: loss of the mother; from the Lagna or Sun for the father.",
+    "XXIV.13, 15 Saturn's sodhya pinda × points in the 8th from the Lagna ÷ 27: the nakshatra Jupiter or Saturn transits at death; the quotient is the life span in years.",
+    "XXIV.14 Sums from the Lagna to Saturn and from Saturn to the Lagna: years of danger.",
+    "XXIV.27–33 Ashtakavarga ayurdaya: (rasi product + graha product) × 7 ÷ 27 years per planet (27 years a mandala); halve if conjoined, debilitated or combust; reduce a third in an enemy sign, the visible half, defeated in war or in the Sun–Moon pata; only the largest reduction; total × 324 ÷ 365 — the planets' dasha periods, 'the best of all dasha methods'."
+  ]
+}

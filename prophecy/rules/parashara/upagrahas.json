@@ -1,0 +1,204 @@
+{
+  "title": "Upagrahas (Mandi/Gulika, Yamakantaka and the shadow points)",
+  "status": "text-verified",
+  "source": "Phaladeepika (Sastri 1937) chapter XXV, slokas 1–30",
+  "list": {
+    "source": "XXV.1",
+    "items": [
+      "Mandi (Gulika)",
+      "Yamakantaka",
+      "Ardhaprahara",
+      "Kala",
+      "Dhuma",
+      "Vyatipata (Pata)",
+      "Paridhi (Parivesha)",
+      "Indrachapa (Kodanda)",
+      "Upaketu"
+    ]
+  },
+  "computation": {
+    "day_ghatika_ends": {
+      "source": "XXV.2–4",
+      "note": "For a 30-ghatika day, the point rises at the END of these ghatikas from sunrise, Sunday to Saturday; scale in proportion to the actual day length and take the ascendant at that moment.",
+      "Mandi": [
+        26,
+        22,
+        18,
+        14,
+        10,
+        6,
+        2
+      ],
+      "Yamakantaka": [
+        18,
+        14,
+        10,
+        6,
+        2,
+        26,
+        22
+      ],
+      "Ardhaprahara": [
+        14,
+        10,
+        6,
+        2,
+        26,
+        22,
+        18
+      ],
+      "Kala": [
+        2,
+        26,
+        22,
+        18,
+        14,
+        10,
+        6
+      ]
+    },
+    "night_Mandi": {
+      "source": "XXV.2",
+      "ghatika_ends_sunday_to_saturday": [
+        10,
+        6,
+        2,
+        26,
+        22,
+        18,
+        14
+      ],
+      "rule": "At night the muhurta lords are counted from the lord of the 5th weekday; scale by night length."
+    },
+    "sun_based": {
+      "source": "XXV.5",
+      "rules": [
+        "Dhuma = Sun + 4 signs 13°20′",
+        "Vyatipata = 12 signs − Dhuma",
+        "Paridhi = Vyatipata + 6 signs",
+        "Indrachapa = 12 signs − Paridhi",
+        "Upaketu = Indrachapa + 16°40′",
+        "Check: Upaketu + 1 sign = the Sun"
+      ]
+    }
+  },
+  "nature": {
+    "source": "XXV.18–21",
+    "rule": "Gulika is the most powerful for harm, like Saturn; Yamakantaka the most powerful for good, like Jupiter; Ardhaprahara like Mercury (good in a house with many Ashtakavarga points, bad otherwise); Kala like Rahu; the others have half Mandi's power for harm. Whatever Gulika joins is harmed; whatever Yamakantaka joins is helped."
+  },
+  "gulika_in_houses": {
+    "source": "XXV.8–14",
+    "reportable": {
+      "2": [
+        "-",
+        "unpleasant speech, quarrels, shortage of money, living abroad"
+      ],
+      "3": [
+        "0",
+        "free of distress and fear; aloof and proud; few or no siblings"
+      ],
+      "4": [
+        "-",
+        "few relatives, vehicles or money"
+      ],
+      "6": [
+        "+",
+        "overcomes many rivals, a good child, brave"
+      ],
+      "7": [
+        "-",
+        "quarrels; little learning"
+      ],
+      "8": [
+        "-",
+        "weak eyes, short stature",
+        [
+          "eye trouble"
+        ]
+      ],
+      "9": [
+        "-",
+        "estranged from elders and children"
+      ],
+      "10": [
+        "-",
+        "neglect of religious duties, ungenerous"
+      ],
+      "11": [
+        "+",
+        "happiness, children, intelligence, power and good looks"
+      ],
+      "12": [
+        "-",
+        "shortage of money, heavy spending"
+      ]
+    },
+    "birth_check": {
+      "source": "XXV.14",
+      "rule": "The birth Lagna (or Moon sign) falls in a trine to Gulika's sign or navamsa — a check on the recorded birth time."
+    },
+    "omitted": "Gulika in the 1st, 5th and 7th and the rest of these slokas are character, sexual and life-span verdicts (reference-only library)."
+  },
+  "gulika_with_planets": {
+    "source": "XXV.15–17",
+    "reportable": {
+      "Mercury": [
+        "-",
+        "mental strain",
+        [
+          "mental illness"
+        ]
+      ],
+      "Rahu": [
+        "-",
+        "a poison-related illness",
+        [
+          "risk of poisoning"
+        ]
+      ],
+      "Ketu": [
+        "-",
+        "risk from fire",
+        []
+      ],
+      "Saturn": [
+        "-",
+        "skin disease",
+        [
+          "skin disease (leprosy)"
+        ]
+      ]
+    },
+    "tyajya": "Gulika's time coinciding with the day's tyajya period at birth: a reversal of fortune.",
+    "omitted": "With the Sun, Moon and Mars: harm to father, mother, brother; with Jupiter and Venus: moral verdicts (reference-only)."
+  },
+  "shadow_points_on_houses": {
+    "source": "XXV.22–25",
+    "rule": "A house and its lord joined by Dhuma and the others suffer (Parashara). Dhuma: heat, fire, mental anguish; Vyatipata: risk from horned animals; Paridhi: fear of water, watery illness (the text adds imprisonment); Indrachapa: hurt by stones or weapons; Upaketu: falls, business ruin, lightning. These come in the dasha of the lord of the house the point occupies.",
+    "illness": [
+      "heat troubles",
+      "mental anguish",
+      "fluid retention",
+      "injuries and wounds"
+    ]
+  },
+  "upaketu_in_houses": {
+    "source": "XXV.26",
+    "reportable": {
+      "3": "courage",
+      "4": "unhappiness",
+      "6": "worry through rivals",
+      "10": "inclined to travel",
+      "11": "gain"
+    },
+    "omitted": "The 1st (short life), 5th (loss of children), 7th, 8th (ending life badly), 9th and 12th are life-span, family-loss or moral readings (reference-only)."
+  },
+  "omens": {
+    "source": "XXV.27–29",
+    "rule": "Dhuma and the others move unseen; seen, they are portents: Dhuma a smoke cloud or comet, Vyatipata a meteor, Paridhi a halo round Sun or Moon, Indrachapa the rainbow, Upaketu a comet."
+  },
+  "redeeming": {
+    "source": "XXV.30",
+    "rule": "A strong lord of Gulika's sign in a kendra, trikona, own, exaltation or friend's sign: great wealth, beauty, high respect and renown."
+  }
+}

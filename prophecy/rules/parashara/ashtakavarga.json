@@ -476,7 +476,8 @@
     "Mars": "matches BPHS 66.23–27 except two names dropped from the printed lists (Venus in the 2nd, Saturn in the 5th), restored by the text's own counts",
     "Mercury": "matches BPHS 66.28–30; the printed '7th' list is the 6th-house list (it matches the 6th and the stated count)",
     "Venus": "matches BPHS 66.35–38 (the illegible 9th confirmed by the stated count 'one in the 9th')",
-    "Moon": "BPHS 66.20–22 as printed differs for Jupiter (2nd vs 12th); Brihat Jataka IX.2 gives the standard 1, 4, 7, 8, 10, 11, 12 from Jupiter, which the library follows"
+    "Moon": "BPHS 66.20–22 as printed differs for Jupiter (2nd vs 12th); Brihat Jataka IX.2 gives the standard 1, 4, 7, 8, 10, 11, 12 from Jupiter, which the library follows",
+    "phaladeepika_XXIII": "Phaladeepika XXIII.3–9 agrees with the library in every cell except two: Moon from Jupiter (Phaladeepika 1, 2, 4, 7, 8, 10, 11 — the BPHS print's reading; Sastri's own footnote gives Varahamihira's 1, 4, 7, 8, 10, 11, 12, which the library follows) and Venus from Mars (Phaladeepika 3, 5, 6, 9, 11, 12; BPHS 66.35–38 names Mars among the unfavourable contributors in the 5th and not in the 4th, so the library keeps 3, 4, 6, 9, 11, 12). Totals are identical. Recorded as text variants; the test suite checks the library against BPHS."
   },
   "transit_rule": {
     "source": "BPHS (Santhanam) 66 (notes to 16–19) and 72.3–6",
@@ -487,5 +488,108 @@
       "Start important undertakings when the Moon (or the relevant planet) transits the sign with the most points (72.3–5)."
     ]
   },
-  "not_predicted": "BPHS 66 and 70 also use Ashtakavarga to time longevity and the death or suffering of relatives (e.g. 70.7–9); these are never used."
+  "not_predicted": "BPHS 66 and 70 also use Ashtakavarga to time longevity and the death or suffering of relatives (e.g. 70.7–9); these are never used.",
+  "phaladeepika": {
+    "source": "Phaladeepika (Sastri 1937) chapters XXIII–XXIV",
+    "points_in_transit": {
+      "source": "XXIII.11",
+      "rule": "A planet transiting a sign holding n points in its own Ashtakavarga: 1 loss, 2 expense, 3 and 4 anxiety, 5 wishes fulfilled, 6 a partner or companion, 7 wealth or property, 8 high position.",
+      "not_predicted": "0 points is read as danger to life (reference-only library)."
+    },
+    "dignity": {
+      "source": "XXIII.10 and note",
+      "rule": "Own, exaltation, friendly or upachaya signs strengthen the Ashtakavarga good; debilitated, enemy or apachaya signs weaken it. A good house with few points or a bad house with many: the effects cancel."
+    },
+    "eight_charts": {
+      "source": "XXIII.12–15",
+      "rule": "Read the twelve houses from each of the eight contributors; the house with most points counted from a karaka is the matter that prospers when planets transit it; many planets transiting a high-point house promote it strongly."
+    },
+    "kakshya": {
+      "source": "XXIII.16–19",
+      "rule": "Each sign is divided into eight equal parts of 3°45′, owned in order by Saturn, Jupiter, Mars, the Sun, Venus, Mercury, the Moon and the Lagna. A transiting planet gives a favourable point's result while passing the part owned by the contributor that gave the point.",
+      "order": [
+        "Saturn",
+        "Jupiter",
+        "Mars",
+        "Sun",
+        "Venus",
+        "Mercury",
+        "Moon",
+        "Lagna"
+      ],
+      "note": "This is the kakshya rule the earlier audit could not find; it is in Phaladeepika XXIII."
+    },
+    "sarvashtakavarga": {
+      "source": "XXIII.20–22; XXIV.36–40",
+      "rules": [
+        "XXIII.20: signs with more than 28 points are favourable for transits; fewer, adverse in proportion.",
+        "XXIV.37: 30 or more always good; 25–30 middling; under 25 sorrow (agrees with BPHS 72).",
+        "XXIII.21: the points in the good houses from the Moon, or in the houses of planets well placed from the Moon, above 28: good.",
+        "XXIII.22: do important things when planets transit the signs with most points.",
+        "XXIV.38: 11th more than 10th, 12th less than 11th, and the Lagna more than the 12th: a happy and prosperous life.",
+        "XXIV.39–40: transits over houses with more points give good results — except the 6th, 8th and 12th."
+      ],
+      "school_choice": "The engine uses BPHS/XXIV.37's bands (30+, 25–30, under 25); XXIII.20's single threshold of 28 is recorded."
+    },
+    "house_lords": {
+      "source": "XXIII.23–24",
+      "rule": "A malefic in its own sign promotes the house it occupies; debilitated or in an enemy sign, damages it. A benefic owning a dusthana harms the house it occupies even when exalted; an exalted malefic owning good houses helps."
+    },
+    "reductions": {
+      "source": "XXIV.16–22",
+      "trikona": "In each triplicity (1-5-9 signs), subtract the smallest figure from all three; if one is zero, no reduction; if two are zero, remove the third; if all equal, remove all.",
+      "ekadhipatya": "For the two signs of one lord (not the Sun's or Moon's): only if both have points; if one is occupied and has fewer, make the other equal to it; if the occupied one has more, remove the other; if equal and one occupied, remove the unoccupied; both unoccupied and equal, remove both; both occupied, none; both unoccupied and unequal, reduce the larger to the smaller."
+    },
+    "multipliers": {
+      "source": "XXIV.23–26",
+      "rasi": {
+        "Taurus": 10,
+        "Leo": 10,
+        "Gemini": 8,
+        "Scorpio": 8,
+        "Libra": 7,
+        "Aries": 7,
+        "Virgo": 5,
+        "Capricorn": 5,
+        "Cancer": 4,
+        "Sagittarius": 9,
+        "Aquarius": 11,
+        "Pisces": 12
+      },
+      "graha": {
+        "Jupiter": 10,
+        "Mars": 8,
+        "Venus": 7,
+        "Mercury": 5,
+        "Sun": 5,
+        "Moon": 5,
+        "Saturn": 5
+      },
+      "rule": "Multiply each sign's reduced figure by its rasi factor and by the factor of planets occupying it; the sum is the sodhya pinda."
+    },
+    "relatives": {
+      "source": "XXIV.9–12",
+      "rules": [
+        "Points in the 3rd from Mars (Mars's chart): number of siblings; 4th from Mercury (Mercury's chart): relatives or maternal uncles.",
+        "Contributors to the 5th from Jupiter (Jupiter's chart), less those in enemy or debilitation signs: number of children; or the reduced total less the points in malefic signs.",
+        "Venus's chart: the sign with most points gives the direction of the partner's home; a partner born in that sign or Lagna brings children; few points, less wealth and children through the partner."
+      ],
+      "level": "explicit"
+    },
+    "years_of_calamity_and_good": {
+      "source": "XXIV.41–43",
+      "rules": [
+        "Sum the Sarvashtakavarga points from the Lagna to Saturn (inclusive), ×7 ÷27: a year of calamity or illness; likewise from Saturn to the Lagna, and for Mars and Rahu.",
+        "Sum the points in houses occupied by benefics, ×7 ÷27: a year of good fortune (children, wealth, happiness)."
+      ],
+      "engine": "Age-years; used only in the 365-day window if the computed age falls in it.",
+      "not_predicted": "XXIV.14 (the same sums for Saturn's chart) is read as danger to life; reference-only."
+    },
+    "sarva_table": {
+      "source": "XXIV.34–35",
+      "rule": "Phaladeepika prints each planet's contribution to the Sarvashtakavarga by house (e.g. the Sun 3, 3, 3, 3, 2, 3, 4, 5, 3, 5, 1, 2 = 43 in that print), totalling 337.",
+      "note": "The print is partly illegible; the library computes the Sarvashtakavarga from the favourable-place tables, which give the same 337."
+    },
+    "reference_only": "XXIII.11 (zero points), XXIV.1–8 (father's and mother's death), XXIV.13–15 (the native's death and life span) and XXIV.27–33 (Ashtakavarga ayurdaya and its dasha) are kept in the reference-only library."
+  }
 }
