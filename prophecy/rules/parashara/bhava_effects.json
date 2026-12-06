@@ -1,0 +1,167 @@
+{
+  "title": "General effects of the twelve houses and house timing",
+  "status": "text-verified",
+  "source": "Phaladeepika (Sastri 1937) chapter XVI, slokas 1–35",
+  "natal": [
+    {
+      "source": "XVI.1",
+      "area": "nature",
+      "rule": "Appearance follows the rising-navamsa lord or the strongest planet; complexion the lord of the Moon's navamsa; body proportions the rising sign and the signs as limbs of the zodiac's figure (Kalapurusha)."
+    },
+    {
+      "source": "XVI.2",
+      "area": "status",
+      "rule": "Lagna lord bright in a kendra or trikona, exalted or in its own sign, the 8th lord not in a kendra, a benefic in the Lagna: wealth, honour, good qualities, praise from those in power, fortune, a fine physique, fearlessness and a happy family.",
+      "not_predicted": "'long-lived' in the sloka"
+    },
+    {
+      "source": "XVI.3",
+      "area": "home",
+      "rule": "The planet joined with the Lagna lord shows where one lives: well placed — a good place and company; strong — patronage of someone eminent; exalted — high position; own sign — one's native place; movable sign — always moving; fixed — settled; dual — mixed."
+    },
+    {
+      "source": "XVI.4",
+      "area": "health",
+      "rule": "A bright Lagna lord: fame; well placed: happiness and prosperity; in a dusthana, a malefic's or enemy's sign or debilitated: hardship and a poor place to live. A strong Lagna: happiness, growth and prominence; a weak Lagna: setbacks, sadness and illness.",
+      "illness": [
+        "illness (not named)"
+      ]
+    },
+    {
+      "source": "XVI.5–6",
+      "area": "wealth",
+      "rule": "2nd lord in the Lagna with benefics in the 2nd: fine qualities, a prosperous family, wealth, affability, foresight. The planet joined to the 2nd lord colours learning: Sun — knowledge and wealth used for others; Saturn — little learning; Jupiter — scripture and law; Mercury — politics; Venus — the arts of love; Moon — some arts; Mars — hard physical work; Rahu or Ketu — unclear speech. Malefics in the 2nd: little money.",
+      "omitted": "Mars backbiting, Ketu falsehood, 'fool'"
+    },
+    {
+      "source": "XVI.7",
+      "area": "siblings",
+      "rule": "Strong 3rd and Lagna lords in exchange: brave, daring and helpful to siblings."
+    },
+    {
+      "source": "XVI.8",
+      "area": "siblings",
+      "rule": "Strong 3rd lord with a benefic and a strong Mars well placed: siblings prosper; weak or badly placed: trouble for siblings.",
+      "not_predicted": "'loss of brothers'"
+    },
+    {
+      "source": "XVI.9",
+      "area": "siblings",
+      "rule": "3rd house, its lord and Mars in odd signs aspected by Jupiter, Sun and Mars: as many brothers as the navamsa shows."
+    },
+    {
+      "source": "XVI.10",
+      "area": "parents",
+      "rule": "Strong 4th lord and Moon with benefics, and benefics in the 4th: the mother's happiness; also benefics well placed from the Moon.",
+      "not_predicted": "the mother's death (4th lord and Moon in dusthanas, hemmed and afflicted)"
+    },
+    {
+      "source": "XVI.12",
+      "area": "family",
+      "rule": "Judge father, siblings and children likewise from their houses, karakas, house lords, the Lagna and its lord."
+    },
+    {
+      "source": "XVI.13",
+      "area": "comforts",
+      "rule": "4th lord and Venus well placed in the Lagna and 4th: vehicles, high position, gold, silk, jewels, ornaments, fine furnishings and livestock."
+    },
+    {
+      "source": "XVI.14",
+      "area": "home",
+      "rule": "4th lord in a dusthana or with Sun and Mars, or Sun and Mars in the 4th: risk of fire at the home; Rahu or Saturn in the 4th with its lord: an old, run-down house; an enemy planet in the 4th or with its lord: property taken by rivals."
+    },
+    {
+      "source": "XVI.15",
+      "area": "intelligence",
+      "rule": "5th in a sign or navamsa of Mercury, or Mercury there; or the 5th lord well placed in a high varga division: intelligent and open-hearted."
+    },
+    {
+      "source": "XVI.16",
+      "area": "rivals",
+      "rule": "Malefics in the 6th; Lagna lord with or aspected by a strong 6th lord; Lagna lord in the 6th; 6th lord in a kendra with malefics: constant trouble from rivals."
+    },
+    {
+      "source": "XVI.17",
+      "area": "health",
+      "rule": "Lagna lord stronger than the 6th lord, in a benefic sign or navamsa and aspected by a benefic, with a strong 4th lord in a kendra or trikona: robust health, comfort and happiness."
+    },
+    {
+      "source": "XVI.18",
+      "area": "rivals",
+      "rule": "6th lord in a dusthana, debilitated, in an enemy sign or combust, weaker than the Lagna lord, with the Sun in the 9th (variant: a benefic in the 6th): rivals are defeated."
+    },
+    {
+      "source": "XVI.19",
+      "area": "rivals",
+      "rule": "Houses owned by the planet with the 6th lord, occupied by the 6th lord, or owned by a planet in the 6th turn hostile."
+    },
+    {
+      "source": "XVI.20",
+      "area": "marriage",
+      "rule": "7th joined or aspected by a benefic and a strong 7th lord: a good-natured spouse, a happy marriage, children."
+    },
+    {
+      "source": "XVI.24",
+      "area": "parents",
+      "rule": "Sun and Moon in trine to Saturn and Mars: the child separated from both parents; with Jupiter's aspect, protected.",
+      "level": "explicit",
+      "not_predicted": "'long-lived' in the sloka"
+    },
+    {
+      "source": "XVI.25–26",
+      "area": "parents",
+      "rule": "Saturn ruling the 9th in a movable sign without benefic aspect, or the Sun in a dusthana: raised by a foster-father; 9th or its lord in a movable sign with Saturn, and a strong 12th lord: adoption.",
+      "level": "explicit"
+    },
+    {
+      "source": "XVI.27",
+      "area": "career",
+      "rule": "A benefic in the 10th and a strong 10th lord in a kendra or trikona in own or exaltation sign, or the Lagna lord in the 10th: widely respected and renowned, virtuous, wealthy like a ruler.",
+      "not_predicted": "'long-lived' in the sloka"
+    },
+    {
+      "source": "XVI.28",
+      "area": "career",
+      "rule": "Sun or Mars in the 10th: a powerful person, liked by people; with a well-placed 10th lord, great undertakings; benefics in the 10th: good works.",
+      "omitted": "Rahu, Saturn, Ketu in the 10th — a moral verdict"
+    },
+    {
+      "source": "XVI.29",
+      "area": "money",
+      "rule": "Gains come from the matters of the house owned by the planet with the 11th lord, the house holding the 11th lord, and planets in the 11th."
+    },
+    {
+      "source": "XVI.30",
+      "area": "money",
+      "rule": "Losses come through the matters of the house owned by a planet in the 12th and the house holding the 12th lord."
+    }
+  ],
+  "timing": [
+    {
+      "source": "XVI.31",
+      "area": "general",
+      "rule": "A house's matters succeed when the Lagna lord transits a trine of the sign or navamsa of the house lord, or the house itself; or the house lord transits a trine of the Lagna lord's sign or navamsa, or the Lagna; or the two lords conjoin or aspect; or the house karaka transits with the lord of the Lagna sign or the Moon sign."
+    },
+    {
+      "source": "XVI.32",
+      "area": "general",
+      "rule": "Jupiter transiting a trine of the sign or navamsa of the house lord brings the house's good results."
+    },
+    {
+      "source": "XVI.33",
+      "area": "rivals",
+      "rule": "Lagna lord and 6th lord conjoining in transit: rivals come under control if the 6th lord is weaker; otherwise the reverse."
+    },
+    {
+      "source": "XVI.34",
+      "area": "relationships",
+      "rule": "When the Lagna lord and a house lord are enemies (natural or temporary, or 6/8 apart), their transit conjunction brings rivalry with the person that house stands for; when friends, a new friendship."
+    },
+    {
+      "source": "XVI.35",
+      "area": "general",
+      "rule": "The Lagna lord conjoining a house lord in transit brings that house success if the house lord is strong; judge from the Moon too."
+    }
+  ],
+  "reference_only": "XVI.10–11 (the mother's death and funeral rites), XVI.21–23 (long life; the father's early death or long life) are kept in the reference-only library."
+}
