@@ -1,0 +1,261 @@
+{
+  "maha": "Jupiter",
+  "source": "BPHS (Santhanam) chapter 56; slokas 65–68 from the second scan (BPHSEnglish), missing from the first",
+  "status": "text-verified",
+  "subs": {
+    "Jupiter": {
+      "source": "56.1–7",
+      "good_when": [
+        "exalted or in own sign",
+        "in a kendra or trine from the lagna"
+      ],
+      "good": [
+        "great riches",
+        "respect from authorities",
+        "vehicles and clothes",
+        "a new house",
+        "rising fortune",
+        "success in ventures",
+        "exceptional profit from employer",
+        "happiness of spouse and children"
+      ],
+      "bad_when": [
+        "debilitated or in debilitated navamsa",
+        "in the 6th, 8th or 12th from the lagna"
+      ],
+      "bad": [
+        "bad company",
+        "great distress",
+        "slander by relatives",
+        "employer's displeasure",
+        "separation from family",
+        "loss of wealth"
+      ]
+    },
+    "Saturn": {
+      "source": "56.8–19",
+      "good_when": [
+        "strong, exalted, in own sign, a kendra or trine",
+        "in a kendra, trine, 11th or 2nd from Jupiter"
+      ],
+      "good": [
+        "high position",
+        "clothes, wealth and vehicles",
+        "happiness from children and friends",
+        "journey west",
+        "meeting officials and gains from them",
+        "land, house and children",
+        "gains even through rivals"
+      ],
+      "bad_when": [
+        "in the 6th, 8th or 12th from the lagna",
+        "combust",
+        "in an enemy's sign",
+        "in the 6th, 8th or 12th from Jupiter",
+        "with a malefic"
+      ],
+      "bad": [
+        "loss of wealth",
+        "mental strain",
+        "worry for spouse and children",
+        "unhappy events at home",
+        "loss of employment",
+        "friction with relatives",
+        "obstacles in business"
+      ]
+    },
+    "Mercury": {
+      "source": "56.20–31",
+      "good_when": [
+        "exalted, in own sign, a kendra or trine",
+        "with Jupiter",
+        "in a kendra, 5th or 9th from Jupiter"
+      ],
+      "good": [
+        "wealth",
+        "bodily well-being",
+        "high position",
+        "fulfilment of ambitions",
+        "vehicles and clothes",
+        "gains in one's own country",
+        "happiness from parents"
+      ],
+      "bad_when": [
+        "aspected by Mars",
+        "in the 6th, 8th or 12th from Jupiter",
+        "with a malefic without benefic aspect",
+        "with malefics in the 6th, 8th or 12th from the lagna"
+      ],
+      "bad": [
+        "more rivals",
+        "loss of comforts",
+        "loss in business",
+        "loss of wealth",
+        "travel abroad",
+        "risk of theft while travelling",
+        "anger",
+        "distress without reason"
+      ],
+      "timing": "With a malefic but aspected by a benefic: good at the start, losses and strain at the end."
+    },
+    "Ketu": {
+      "source": "56.32–38",
+      "good_when": [
+        "with or aspected by benefics (moderate gains)",
+        "in the 5th, 9th, 4th or 10th from Jupiter"
+      ],
+      "good": [
+        "moderate enjoyment and wealth",
+        "vehicles",
+        "favour of authorities",
+        "success in desired areas",
+        "profit in business",
+        "gains from foreign dignitaries"
+      ],
+      "bad_when": [
+        "in the 6th, 8th or 12th from Jupiter",
+        "with malefics"
+      ],
+      "bad": [
+        "loss of wealth through authorities",
+        "loss of strength",
+        "friction with father and brother",
+        "mental strain"
+      ]
+    },
+    "Venus": {
+      "source": "56.39–50",
+      "good_when": [
+        "in a kendra, trine or 11th from the lagna, or in own sign, aspected by benefics",
+        "in a kendra, trine or 2nd from Jupiter"
+      ],
+      "good": [
+        "vehicles",
+        "wealth through authorities",
+        "enjoyment",
+        "income from journeys east",
+        "well-being in the family",
+        "happiness from parents",
+        "devotion and charity",
+        "happiness with spouse",
+        "more children",
+        "music and learned company",
+        "helping relatives"
+      ],
+      "bad_when": [
+        "in the 6th, 8th or 12th from Jupiter or the lagna",
+        "debilitated",
+        "with Saturn or Rahu (quarrels, friction with spouse and in-laws)"
+      ],
+      "bad": [
+        "quarrels",
+        "friction with relatives",
+        "worry for spouse and children",
+        "loss of wealth"
+      ]
+    },
+    "Sun": {
+      "source": "56.51–57",
+      "good_when": [
+        "strong, exalted, in own sign, a kendra, trine, 3rd, 11th or 2nd from the lagna"
+      ],
+      "good": [
+        "wealth",
+        "respect",
+        "happiness",
+        "vehicles and ornaments",
+        "children",
+        "good relations with authorities",
+        "success in ventures"
+      ],
+      "bad_when": [
+        "in the 6th, 8th or 12th from the lagna or from Jupiter"
+      ],
+      "bad": [
+        "nervous strain",
+        "laziness",
+        "hostility towards others",
+        "separation from relatives",
+        "distress without reason"
+      ]
+    },
+    "Moon": {
+      "source": "56.58–63",
+      "good_when": [
+        "in a kendra, trine or 11th from the lagna",
+        "exalted or in own sign",
+        "full and strong and well placed from Jupiter"
+      ],
+      "good": [
+        "respect from authorities",
+        "prosperity",
+        "happiness of spouse and children",
+        "good food",
+        "reputation for good deeds",
+        "more children and grandchildren",
+        "religious and charitable inclination"
+      ],
+      "bad_when": [
+        "weak or with malefics",
+        "in the 6th, 8th or 12th from the lagna or from Jupiter"
+      ],
+      "bad": [
+        "loss of wealth and relatives",
+        "wandering abroad",
+        "trouble with authorities",
+        "quarrels over shared property",
+        "worry about mother"
+      ]
+    },
+    "Mars": {
+      "source": "56.65–71",
+      "good_when": [
+        "exalted, in own sign, exalted or own navamsa",
+        "in a kendra, trine, 11th or 2nd, with or aspected by benefics"
+      ],
+      "good": [
+        "celebrations such as marriage",
+        "land",
+        "growth of strength and courage",
+        "success in all ventures",
+        "wealth and good food",
+        "favour of authorities",
+        "happiness of spouse and children"
+      ],
+      "bad_when": [
+        "in the 8th or 12th from Jupiter",
+        "debilitated with or aspected by malefics"
+      ],
+      "bad": [
+        "loss of wealth and home"
+      ],
+      "timing": "Bad case: worst at the start, easing later."
+    },
+    "Rahu": {
+      "source": "56.72–80",
+      "good_when": [
+        "exalted, in own sign or moolatrikona",
+        "in a kendra or trine from the lagna",
+        "aspected by a kendra lord",
+        "with or aspected by a benefic"
+      ],
+      "good": [
+        "inclination to yoga",
+        "wealth in the first five months",
+        "leadership of a place",
+        "meeting foreign dignitaries",
+        "well-being in the family",
+        "long journeys and pilgrimage"
+      ],
+      "bad_when": [
+        "with a malefic in the 8th or 12th from Jupiter"
+      ],
+      "bad": [
+        "domestic troubles",
+        "friction with siblings and relatives",
+        "bad dreams",
+        "quarrels without reason"
+      ]
+    }
+  }
+}

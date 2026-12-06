@@ -1,0 +1,256 @@
+{
+  "maha": "Venus",
+  "source": "BPHS (Santhanam) chapter 60",
+  "status": "text-verified",
+  "subs": {
+    "Venus": {
+      "source": "60.1–11",
+      "good_when": [
+        "strong in a kendra, trine or 11th from the lagna",
+        "exalted, in own sign, exalted or own navamsa",
+        "with or aspected by a benefic in a friendly navamsa, in the 3rd, 6th or 11th"
+      ],
+      "good": [
+        "wealth",
+        "children",
+        "well-being",
+        "recognition",
+        "high position",
+        "a new house",
+        "happiness of spouse and children",
+        "friendship",
+        "success in business",
+        "journey west"
+      ],
+      "bad_when": [
+        "with or aspected by a malefic in the 6th, 8th or 12th from the lagna"
+      ],
+      "bad": [
+        "friction with officials",
+        "loss of friends and relatives",
+        "worry for spouse and children"
+      ]
+    },
+    "Sun": {
+      "source": "60.12–20",
+      "good_when": [
+        "exalted, in own sign",
+        "in a kendra, trine, 2nd or 11th from the lagna or from Venus"
+      ],
+      "good": [
+        "high position and wealth",
+        "happiness of spouse, children and parents",
+        "happiness from employer",
+        "meeting friends",
+        "marriage",
+        "name and fame",
+        "rising fortune"
+      ],
+      "bad_when": [
+        "in the 6th, 8th or 12th from the lagna",
+        "debilitated or in an enemy's sign"
+      ],
+      "bad": [
+        "distress",
+        "harsh speech",
+        "worry about father",
+        "loss of relatives",
+        "trouble with authorities",
+        "losses in farming"
+      ],
+      "text_note": "Sloka 12 in this edition says the Sun gives trouble in any sign other than exaltation or debilitation; the translator considers this a textual error and points to the Chowkhamba reading, under which slokas 13–15 apply normally. The engine follows slokas 13–18."
+    },
+    "Moon": {
+      "source": "60.21–29",
+      "good_when": [
+        "exalted or in own sign",
+        "with the 9th or 10th lord or benefics",
+        "in a kendra, trine or 11th",
+        "in a kendra, trine, 3rd or 11th from Venus"
+      ],
+      "good": [
+        "wealth, vehicles and clothes through authorities",
+        "happiness in the family",
+        "prosperity",
+        "devotion",
+        "company of musicians and the learned",
+        "honours",
+        "exceptional profit in business",
+        "leadership of a place"
+      ],
+      "timing": "Good from Venus: fitness at the start, bodily strain near the end.",
+      "bad_when": [
+        "debilitated",
+        "combust",
+        "in the 6th, 8th or 12th from the lagna or from Venus"
+      ],
+      "bad": [
+        "loss of wealth",
+        "fears",
+        "bodily strain",
+        "trouble with authorities",
+        "travel abroad or pilgrimage",
+        "worry for spouse and children",
+        "separation from relatives"
+      ]
+    },
+    "Mars": {
+      "source": "60.30–35",
+      "good_when": [
+        "in a kendra, trine or 11th from the lagna",
+        "exalted or in own sign",
+        "with the lagna, 9th or 10th lord"
+      ],
+      "good": [
+        "high position",
+        "property",
+        "clothes and ornaments",
+        "land",
+        "desired things"
+      ],
+      "bad_when": [
+        "in the 6th, 8th or 12th from the lagna or from Venus"
+      ],
+      "bad": [
+        "worry about parents",
+        "loss of position",
+        "quarrels",
+        "trouble with officials",
+        "extravagant spending"
+      ]
+    },
+    "Rahu": {
+      "source": "60.36–44",
+      "good_when": [
+        "in a kendra, trine or 11th",
+        "exalted or in own sign",
+        "with or aspected by benefics",
+        "in the 3rd, 6th, 10th or 11th from the lagna"
+      ],
+      "good": [
+        "great enjoyment",
+        "wealth",
+        "visits of friends",
+        "successful journeys",
+        "land",
+        "victory over rivals",
+        "enthusiasm",
+        "favour of authorities",
+        "successful travel abroad and safe return",
+        "pilgrimage"
+      ],
+      "timing": "Good for the first five months; health care needed near the end.",
+      "bad_when": [
+        "with a malefic in the 8th or 12th from Venus"
+      ],
+      "bad": [
+        "trouble for self and parents",
+        "friction with people"
+      ]
+    },
+    "Jupiter": {
+      "source": "60.45–51",
+      "good_when": [
+        "exalted or in own sign",
+        "in a kendra or trine from the lagna or from Venus"
+      ],
+      "good": [
+        "recovery of lost position",
+        "property",
+        "respect from friends and authorities",
+        "wealth",
+        "recognition and reputation",
+        "vehicles",
+        "learned company",
+        "study",
+        "children",
+        "happiness of parents"
+      ],
+      "bad_when": [
+        "in the 6th, 8th or 12th from Venus with a malefic"
+      ],
+      "bad": [
+        "trouble with authorities",
+        "quarrels",
+        "mental strain",
+        "loss of position",
+        "travel abroad"
+      ]
+    },
+    "Saturn": {
+      "source": "60.52–57",
+      "good_when": [
+        "exalted, in own sign, a kendra, trine or own navamsa"
+      ],
+      "good": [
+        "great enjoyment",
+        "visits of friends and relatives",
+        "recognition",
+        "a daughter's birth",
+        "pilgrimage",
+        "authority"
+      ],
+      "bad_when": [
+        "debilitated (lethargy, spending more than income)",
+        "in the 8th, 11th or 12th from the lagna or from Venus"
+      ],
+      "bad": [
+        "troubles at the start",
+        "worry for parents, spouse and children",
+        "travel abroad",
+        "losses in profession"
+      ],
+      "text_note": "This edition lists the 11th among the bad places here, unlike other chapters; recorded as printed."
+    },
+    "Mercury": {
+      "source": "60.60–66",
+      "good_when": [
+        "in a kendra, trine or 11th from the lagna or from Venus",
+        "exalted or in own sign"
+      ],
+      "good": [
+        "rising fortune",
+        "children",
+        "gains through a court decision",
+        "learned and literary company",
+        "visits of friends",
+        "happiness from employer"
+      ],
+      "bad_when": [
+        "in the 6th, 8th or 12th from Venus",
+        "weak",
+        "with a malefic"
+      ],
+      "bad": [
+        "distress",
+        "living in others' houses",
+        "losses in business"
+      ],
+      "timing": "Bad case: some good at the start, moderate in the middle, health care needed at the end."
+    },
+    "Ketu": {
+      "source": "60.67–74",
+      "good_when": [
+        "exalted or in own sign",
+        "related to a yoga karaka",
+        "with positional strength"
+      ],
+      "good": [
+        "from the very start: exceptional gains in profession",
+        "victory over rivals at the end"
+      ],
+      "timing": "Moderate in the middle, with occasional distress.",
+      "bad_when": [
+        "in the 8th or 12th from Venus",
+        "with a malefic"
+      ],
+      "bad": [
+        "quarrels without cause",
+        "excessive spending",
+        "friction with spouse and children",
+        "travel abroad",
+        "loss in ventures"
+      ]
+    }
+  }
+}

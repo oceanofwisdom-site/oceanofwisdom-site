@@ -1,0 +1,274 @@
+{
+  "maha": "Rahu",
+  "source": "BPHS (Santhanam) chapter 55",
+  "status": "text-verified",
+  "subs": {
+    "Rahu": {
+      "source": "55.1–7",
+      "good_when": [
+        "in Cancer, Scorpio, Virgo or Sagittarius and in the 3rd, 6th, 10th or 11th from the lagna",
+        "with a yoga karaka in exaltation"
+      ],
+      "good": [
+        "high position",
+        "enthusiasm",
+        "good relations with authorities",
+        "happiness of spouse and children",
+        "more property"
+      ],
+      "bad_when": [
+        "in the 8th or 12th from the lagna",
+        "with malefics"
+      ],
+      "bad": [
+        "friction with officials",
+        "trouble for relatives",
+        "worry for spouse and children"
+      ]
+    },
+    "Jupiter": {
+      "source": "55.8–20",
+      "good_when": [
+        "exalted, in own sign, own or exalted navamsa",
+        "in a kendra or trine from the lagna",
+        "strong in a kendra, trine, 11th, 2nd or 3rd from Rahu"
+      ],
+      "good": [
+        "gain of position",
+        "patience",
+        "victory over rivals",
+        "steady growth of wealth",
+        "vehicles",
+        "meetings with officials",
+        "success in ventures",
+        "pilgrimage",
+        "happiness of spouse, children and grandchildren",
+        "land",
+        "charitable inclination"
+      ],
+      "bad_when": [
+        "debilitated",
+        "combust",
+        "in the 6th, 8th or 12th from the lagna",
+        "in an enemy's sign",
+        "with malefics",
+        "in the 6th, 8th or 12th from Rahu"
+      ],
+      "bad": [
+        "loss of wealth",
+        "obstacles at work",
+        "loss of reputation",
+        "worry for spouse and children",
+        "bodily strain"
+      ],
+      "translator_note": "The translator suspects an error in the text where a bad Jupiter is said to bring government authority, and reads it as trouble from authorities."
+    },
+    "Saturn": {
+      "source": "55.21–29",
+      "good_when": [
+        "in a kendra or trine",
+        "exalted, in own sign or moolatrikona",
+        "in the 3rd or 11th"
+      ],
+      "good": [
+        "favour for loyal service",
+        "celebrations such as marriage",
+        "gains of wealth",
+        "return home"
+      ],
+      "mixed": "Some loss through officials on journeys west, and less income through lethargy.",
+      "bad_when": [
+        "debilitated or in an enemy's sign",
+        "in the 8th or 12th from the lagna",
+        "in the 6th, 8th or 12th from Rahu"
+      ],
+      "bad": [
+        "trouble from subordinates, authorities and rivals",
+        "worry for spouse, children and relatives",
+        "disputes over shared property",
+        "loss of reputation",
+        "quarrels",
+        "travel abroad"
+      ]
+    },
+    "Mercury": {
+      "source": "55.30–39",
+      "good_when": [
+        "exalted",
+        "strong in a kendra or the 5th",
+        "in a kendra, 11th, 3rd, 9th or 10th from Rahu"
+      ],
+      "good": [
+        "raja yoga",
+        "well-being in the family",
+        "profit in business",
+        "vehicles",
+        "marriage and celebrations",
+        "recognition and reputation",
+        "good health",
+        "fulfilment of wishes",
+        "religious inclination"
+      ],
+      "timing": "Good results especially on Wednesdays and in Mercury's month.",
+      "bad_when": [
+        "in the 6th, 8th or 12th",
+        "aspected by Saturn"
+      ],
+      "bad": [
+        "loss of fortune",
+        "dishonesty",
+        "unwise actions",
+        "quarrels",
+        "worry for spouse and children"
+      ]
+    },
+    "Ketu": {
+      "source": "55.40–45",
+      "general": [
+        "travel abroad",
+        "trouble with authorities"
+      ],
+      "good_when": [
+        "with or aspected by benefics",
+        "with the lagna lord (wealth)",
+        "in a kendra or trine from the lagna"
+      ],
+      "good": [
+        "enjoyment",
+        "wealth",
+        "recognition"
+      ],
+      "bad_when": [
+        "with the 8th lord",
+        "weak in the 8th or 12th from the lagna"
+      ],
+      "bad": [
+        "bodily strain and mental tension",
+        "separation from parents",
+        "friction with relatives",
+        "mental strain"
+      ]
+    },
+    "Venus": {
+      "source": "55.46–59",
+      "good_when": [
+        "strong in a kendra, trine or 11th from the lagna",
+        "exalted, in own sign, exalted or own navamsa",
+        "in a kendra, trine, 11th or 10th from Rahu"
+      ],
+      "good": [
+        "wealth",
+        "children",
+        "well-being",
+        "recognition",
+        "high position",
+        "comforts",
+        "a new house",
+        "happiness of spouse and children",
+        "friendships",
+        "exceptional profit in business",
+        "fulfilment of desires"
+      ],
+      "bad_when": [
+        "in the 6th, 8th or 12th from the lagna",
+        "debilitated or in an enemy's sign",
+        "with Saturn, Mars or Rahu",
+        "with malefics in the 6th, 8th or 12th from Rahu"
+      ],
+      "bad": [
+        "quarrels",
+        "separation from a child or father",
+        "trouble for relatives",
+        "property disputes",
+        "unhappiness for spouse and children",
+        "fines or penalties"
+      ]
+    },
+    "Sun": {
+      "source": "55.60–67",
+      "good_when": [
+        "exalted, in own sign, the 11th, a kendra or trine",
+        "in exalted or own navamsa",
+        "joined or aspected by the lagna, 9th or 10th lord",
+        "in a kendra, trine, 3rd or 11th from Rahu"
+      ],
+      "good": [
+        "good relations with authorities",
+        "growth of wealth",
+        "popularity and respect",
+        "help from government",
+        "travel abroad",
+        "fulfilment of ambitions",
+        "happiness of children",
+        "recognition abroad"
+      ],
+      "bad_when": [
+        "debilitated",
+        "in the 6th, 8th or 12th from Rahu"
+      ],
+      "bad": [
+        "quarrels",
+        "trouble with authorities",
+        "travel",
+        "risk from rivals and theft"
+      ]
+    },
+    "Moon": {
+      "source": "55.68–75",
+      "good_when": [
+        "exalted, in own sign, a kendra, trine or 11th",
+        "in a friend's sign aspected by benefics",
+        "in the 5th, 9th, a kendra or 11th from Rahu"
+      ],
+      "good": [
+        "high position",
+        "respect from officials",
+        "wealth",
+        "good health",
+        "happiness from children",
+        "vehicles",
+        "more house and land",
+        "success all round",
+        "good reputation",
+        "devotion"
+      ],
+      "bad_when": [
+        "weak in the 6th, 8th or 12th from Rahu"
+      ],
+      "bad": [
+        "disturbances at home and in farming",
+        "risk of theft on journeys",
+        "digestive care needed"
+      ]
+    },
+    "Mars": {
+      "source": "55.76–83",
+      "good_when": [
+        "in the 11th, 5th, 9th or a kendra from the lagna",
+        "aspected by benefics",
+        "exalted or in own sign",
+        "in a kendra, 5th, 9th, 3rd or 11th from Rahu"
+      ],
+      "good": [
+        "recovery of lost position and wealth",
+        "property at home",
+        "good harvests",
+        "journeys",
+        "meetings with officials",
+        "well-being of children and employer",
+        "leadership",
+        "enthusiasm",
+        "gains through relatives"
+      ],
+      "bad_when": [
+        "in the 6th, 8th or 12th from Rahu, aspected by malefics"
+      ],
+      "bad": [
+        "worry for spouse, children and siblings",
+        "loss of position",
+        "friction with family",
+        "risk of theft"
+      ]
+    }
+  }
+}

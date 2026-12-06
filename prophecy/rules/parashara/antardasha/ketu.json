@@ -1,0 +1,262 @@
+{
+  "maha": "Ketu",
+  "source": "BPHS (Santhanam) chapter 59",
+  "status": "text-verified",
+  "subs": {
+    "Ketu": {
+      "source": "59.1–6",
+      "good_when": [
+        "in a kendra or trine from the lagna",
+        "with the lagna lord",
+        "related to the 9th, 10th or 4th lord"
+      ],
+      "good": [
+        "happiness from spouse and children",
+        "recognition (with some mental strain)",
+        "land"
+      ],
+      "bad_when": [
+        "debilitated and in the 8th or 12th from the lagna with a combust planet"
+      ],
+      "bad": [
+        "loss of reputation",
+        "loss of wealth",
+        "worry for spouse and children",
+        "restlessness"
+      ]
+    },
+    "Venus": {
+      "source": "59.7–15",
+      "good_when": [
+        "exalted or in own sign",
+        "with the 10th lord in a kendra or trine (and with the 9th lord: rising fortune)",
+        "in a kendra, trine, 3rd or 11th from Ketu"
+      ],
+      "good": [
+        "favour of authorities",
+        "good fortune",
+        "recovery of lost position",
+        "vehicles",
+        "pilgrimage",
+        "land",
+        "good health",
+        "well-being in the family"
+      ],
+      "bad_when": [
+        "in the 6th, 8th or 12th from Ketu",
+        "debilitated or with a debilitated planet",
+        "in the 6th or 8th from the lagna"
+      ],
+      "bad": [
+        "quarrels without cause",
+        "loss of wealth",
+        "quarrels with relatives",
+        "loss of reputation",
+        "worry for spouse"
+      ]
+    },
+    "Sun": {
+      "source": "59.16–24",
+      "good_when": [
+        "exalted or in own sign",
+        "with or aspected by a benefic in a kendra, trine or 11th",
+        "in a kendra, trine, 2nd or 11th from Ketu"
+      ],
+      "good": [
+        "wealth",
+        "favour of authorities",
+        "pious deeds",
+        "fulfilment of ambitions",
+        "physical fitness",
+        "children",
+        "small leadership"
+      ],
+      "bad_when": [
+        "with malefics in the 8th or 12th from the lagna",
+        "with malefics in the 8th or 12th from Ketu"
+      ],
+      "bad": [
+        "trouble with authorities",
+        "separation from parents",
+        "travel abroad",
+        "friction with friends",
+        "sorrows",
+        "loss of wealth"
+      ],
+      "timing": "Bad case: distress at the start, easing towards the end."
+    },
+    "Moon": {
+      "source": "59.25–36",
+      "good_when": [
+        "exalted, in own sign, a kendra, trine, 11th or 2nd from the lagna (full results when waxing)",
+        "strong in a kendra, trine or 11th from Ketu"
+      ],
+      "good": [
+        "recognition",
+        "enthusiasm",
+        "well-being",
+        "a house and land",
+        "exceptional gains",
+        "success in business",
+        "happiness of spouse and children",
+        "success through relatives"
+      ],
+      "timing": "Good case from Ketu: good at the start, good relations with authorities in the middle, trouble or distant travel at the end.",
+      "bad_when": [
+        "debilitated",
+        "in the 6th, 8th or 12th from the lagna",
+        "in the 6th, 8th or 12th from Ketu"
+      ],
+      "bad": [
+        "unhappiness",
+        "obstacles in ventures",
+        "separation from parents",
+        "losses in business",
+        "loss of wealth",
+        "anxiety",
+        "friction with relatives",
+        "worry for a brother"
+      ]
+    },
+    "Mars": {
+      "source": "59.37–44",
+      "good_when": [
+        "exalted or in own sign with or aspected by benefics",
+        "related to the 9th or 10th lord (land, enjoyment)",
+        "in a kendra, trine, 3rd or 11th from Ketu"
+      ],
+      "good": [
+        "land",
+        "more wealth",
+        "a new garden",
+        "wealth through authorities",
+        "recognition",
+        "popularity and reputation",
+        "happiness from children and friends"
+      ],
+      "bad_when": [
+        "in the 8th, 12th or 2nd from Ketu"
+      ],
+      "bad": [
+        "troubles on journeys abroad",
+        "unnecessary troubles",
+        "quarrels"
+      ],
+      "note": "Some good effects mixed in even in the bad case (59.42)."
+    },
+    "Rahu": {
+      "source": "59.45–50",
+      "good_when": [
+        "exalted, in own or a friend's sign",
+        "in a kendra, trine, 11th or 2nd from the lagna"
+      ],
+      "good": [
+        "growth of wealth",
+        "land and property",
+        "gains from foreign dignitaries"
+      ],
+      "timing": "Some trouble at the start, then all well.",
+      "bad_when": [
+        "with a malefic in the 8th or 12th from the lagna"
+      ],
+      "bad": [
+        "weakness",
+        "loss of reputation",
+        "quarrels"
+      ]
+    },
+    "Jupiter": {
+      "source": "59.51–60",
+      "good_when": [
+        "exalted or in own sign",
+        "with the lagna, 9th or 10th lord in a kendra or trine",
+        "with a benefic in a kendra, trine, 3rd or 11th from Ketu"
+      ],
+      "good": [
+        "growth of wealth",
+        "favour of authorities",
+        "enthusiasm",
+        "vehicles",
+        "children",
+        "pious deeds",
+        "victory over rivals",
+        "fine clothes and ornaments",
+        "travel abroad",
+        "caring for relatives"
+      ],
+      "bad_when": [
+        "debilitated",
+        "in the 6th, 8th or 12th from the lagna"
+      ],
+      "bad": [
+        "loss of wealth",
+        "separation from spouse and children",
+        "bodily strain"
+      ],
+      "timing": "Bad case: some good at the start, then adverse results."
+    },
+    "Saturn": {
+      "source": "59.61–68",
+      "general_condition": "Saturn without strength or dignity",
+      "general": [
+        "distress for self and relatives",
+        "fines",
+        "leaving one's post",
+        "travel abroad"
+      ],
+      "good_when": [
+        "in a trine in Pisces",
+        "in Libra (exaltation) or its own sign",
+        "in a good navamsa",
+        "with a benefic in a kendra, trine or 3rd from the lagna"
+      ],
+      "good": [
+        "success in all ventures",
+        "happiness from employer",
+        "comfortable journeys",
+        "more happiness and property at home",
+        "meetings with dignitaries"
+      ],
+      "bad_when": [
+        "in the 8th or 12th from the lagna (loss of wealth, lethargy)",
+        "with a malefic in the 6th, 8th or 12th from Ketu"
+      ],
+      "bad": [
+        "bodily strain",
+        "obstacles in ventures",
+        "lethargy",
+        "loss of reputation"
+      ]
+    },
+    "Mercury": {
+      "source": "59.69–79",
+      "good_when": [
+        "in a kendra or trine from the lagna",
+        "exalted or in own sign",
+        "with the 9th or 10th lord (learned company, rising fortune)",
+        "in a kendra, trine or 11th from Ketu"
+      ],
+      "good": [
+        "high position",
+        "charity",
+        "wealth and land",
+        "children",
+        "sudden celebrations such as marriage",
+        "well-being in the family",
+        "good health",
+        "exceptional profit in business"
+      ],
+      "bad_when": [
+        "with Saturn, Mars or Rahu in the 6th, 8th or 12th from the lagna",
+        "weak in the 6th, 8th or 12th from Ketu"
+      ],
+      "bad": [
+        "friction with officials",
+        "living in others' houses",
+        "loss of wealth and vehicles",
+        "worry for spouse and children"
+      ],
+      "timing": "With malefics in dusthanas: some good at the start, better in the middle, bad at the end. Weak from Ketu: distress at the start, pilgrimage in the middle."
+    }
+  }
+}

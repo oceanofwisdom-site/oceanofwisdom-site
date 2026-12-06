@@ -1,0 +1,30 @@
+{
+  "title": "Vimshottari antardasha (sub-period) effects",
+  "source": "BPHS (R. Santhanam translation), chapters 52–60",
+  "status": "text-verified",
+  "files": {
+    "Sun": "sun.json",
+    "Moon": "moon.json",
+    "Mars": "mars.json",
+    "Rahu": "rahu.json",
+    "Jupiter": "jupiter.json",
+    "Saturn": "saturn.json",
+    "Mercury": "mercury.json",
+    "Ketu": "ketu.json",
+    "Venus": "venus.json"
+  },
+  "general_pattern": {
+    "status": "text-verified",
+    "rule": "Across chapters 52–60, a sub-period is favourable when its lord is exalted, in its own sign, or in a kendra, trine or 11th from the lagna (and often from the dasha lord too); unfavourable when it is in the 6th, 8th or 12th from the dasha lord or the lagna, debilitated, combust, or with malefics. Each file records the exact conditions for that pairing, which take precedence over this pattern.",
+    "exceptions": [
+      "Saturn in Mars's dasha is unfavourable when well placed from Mars (54.30–32)",
+      "Ketu in Saturn's dasha is unfavourable even when well placed (57.16–18)",
+      "Mercury badly placed in Saturn's dasha gives good results first and trouble later (57.12–13)"
+    ]
+  },
+  "how_used": "For each sub-period the engine checks every condition in the file against the birth chart; matching 'good_when' conditions add the listed good effects, matching 'bad_when' conditions add the listed cautions, and 'timing' notes place them at the start, middle or end of the sub-period.",
+  "safety": "Every rule tied to the lord of the 2nd or 7th (maraka) is left out, together with all mentions of death, illness, poison, weapons, imprisonment and similar. The remedial measures BPHS gives (charity, mantras) are not shown either.",
+  "gaps": [
+    "The Santhanam scan lacks slokas 56.64–68; they were taken from the second scan of the same translation."
+  ]
+}

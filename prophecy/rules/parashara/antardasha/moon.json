@@ -1,0 +1,249 @@
+{
+  "maha": "Moon",
+  "source": "BPHS (Santhanam) chapter 53",
+  "status": "text-verified",
+  "subs": {
+    "Moon": {
+      "source": "53.1–6",
+      "good_when": [
+        "exalted or in own sign",
+        "in a kendra or trine",
+        "joined with the 9th or 10th lord"
+      ],
+      "good": [
+        "high position",
+        "devotion",
+        "great happiness",
+        "name and fame"
+      ],
+      "bad_when": [
+        "debilitated",
+        "with malefics",
+        "in the 6th, 8th or 12th"
+      ],
+      "bad": [
+        "loss of wealth and position",
+        "lethargy",
+        "trouble with authorities",
+        "worry about mother",
+        "loss of relatives"
+      ]
+    },
+    "Mars": {
+      "source": "53.7–12",
+      "good_when": [
+        "in a kendra or trine",
+        "exalted or in own sign (great comfort)"
+      ],
+      "good": [
+        "rising fortune",
+        "recognition",
+        "success in all efforts",
+        "prosperity at home",
+        "profit in business"
+      ],
+      "bad_when": [
+        "in the 6th, 8th or 12th from the lagna",
+        "with or aspected by malefics in the 6th, 8th or 12th from the dasha lord"
+      ],
+      "bad": [
+        "bodily strain",
+        "losses at home and in business",
+        "friction with staff and authorities",
+        "separation from relatives",
+        "short temper"
+      ]
+    },
+    "Rahu": {
+      "source": "53.13–21",
+      "good_when": [
+        "aspected by benefics",
+        "in the 3rd, 6th, 10th or 11th",
+        "with a yoga karaka",
+        "in a kendra, trine, 3rd or 11th from the dasha lord (pilgrimage, charity)"
+      ],
+      "good": [
+        "success in all ventures",
+        "vehicles and clothes from authorities",
+        "pilgrimage and charitable works"
+      ],
+      "bad_when": [
+        "in a kendra or trine from the lagna (good at first, then trouble)",
+        "weak and in the 8th or 12th from the dasha lord"
+      ],
+      "bad": [
+        "loss of position",
+        "mental strain",
+        "worry for spouse and children",
+        "loss of friends and reputation"
+      ]
+    },
+    "Jupiter": {
+      "source": "53.22–31",
+      "good_when": [
+        "in a kendra or trine from the lagna",
+        "in own sign or exalted",
+        "in the 3rd or 11th from the dasha lord"
+      ],
+      "good": [
+        "high position",
+        "celebrations at home",
+        "clothes and ornaments",
+        "wealth, land and vehicles",
+        "success in ventures",
+        "happiness from siblings",
+        "courage and patience",
+        "marriage in the family"
+      ],
+      "bad_when": [
+        "in the 6th, 8th or 12th",
+        "combust",
+        "debilitated",
+        "with malefics",
+        "weak and in the 6th, 8th or 12th from the Moon"
+      ],
+      "bad": [
+        "worry for teachers and children",
+        "loss of position",
+        "mental strain",
+        "quarrels",
+        "loss of home and land",
+        "journeys away from home"
+      ],
+      "timing": "Bad case: good at the start, distress at the end."
+    },
+    "Saturn": {
+      "source": "53.32–38",
+      "good_when": [
+        "in a kendra or trine from the lagna",
+        "in own sign, own navamsa or exalted",
+        "aspected by or with benefics",
+        "strong in the 11th",
+        "in a kendra or trine from the dasha lord (mixed: gains, but some family friction)"
+      ],
+      "good": [
+        "children",
+        "friendships",
+        "wealth and property",
+        "profit in business",
+        "riches through authorities"
+      ],
+      "bad_when": [
+        "in the 6th, 8th, 12th or 2nd",
+        "debilitated"
+      ],
+      "bad": [
+        "trouble from many people",
+        "opposition from rivals",
+        "pilgrimages"
+      ]
+    },
+    "Mercury": {
+      "source": "53.39–46",
+      "good_when": [
+        "in a kendra or trine",
+        "in own sign, own navamsa or exalted",
+        "strong",
+        "in a kendra, trine, 11th or 2nd from the dasha lord"
+      ],
+      "good": [
+        "wealth",
+        "recognition",
+        "study of scriptures and learning",
+        "company of the learned",
+        "children",
+        "satisfaction",
+        "profit in business",
+        "vehicles and ornaments",
+        "good health"
+      ],
+      "bad_when": [
+        "in the 6th, 8th or 12th from the dasha lord",
+        "debilitated"
+      ],
+      "bad": [
+        "bodily strain",
+        "losses in farming",
+        "worry for spouse and children"
+      ]
+    },
+    "Ketu": {
+      "source": "53.47–52",
+      "good_when": [
+        "strong in a kendra, trine or the 3rd from the lagna",
+        "strong in a kendra, 9th, 5th or 11th from the dasha lord"
+      ],
+      "good": [
+        "wealth",
+        "enjoyment",
+        "happiness of spouse and children",
+        "religious inclination"
+      ],
+      "timing": "Some loss at the start, then all well; or (second case) some loss at the end.",
+      "bad_when": [
+        "in the 8th or 12th from the dasha lord",
+        "with or aspected by malefics"
+      ],
+      "bad": [
+        "obstacles from rivals",
+        "quarrels"
+      ]
+    },
+    "Venus": {
+      "source": "53.53–64",
+      "good_when": [
+        "in a kendra, trine, 11th, 4th or 9th from the lagna",
+        "exalted or in own sign",
+        "with the dasha lord",
+        "in the 2nd, exalted or in own sign, or with the 11th lord there",
+        "with the 9th or 11th lord",
+        "in a kendra or trine from the dasha lord"
+      ],
+      "good": [
+        "high position",
+        "clothes, ornaments and vehicles",
+        "happiness of spouse and children",
+        "a new house",
+        "good health",
+        "good reputation",
+        "more land and houses",
+        "unexpected gains",
+        "rising fortune",
+        "fulfilment of ambitions"
+      ],
+      "bad_when": [
+        "debilitated",
+        "combust",
+        "with or aspected by malefics",
+        "in the 6th, 8th or 12th from the dasha lord"
+      ],
+      "bad": [
+        "loss of property",
+        "opposition from authorities",
+        "sorrows",
+        "forced travel abroad"
+      ]
+    },
+    "Sun": {
+      "source": "53.65–70",
+      "good_when": [
+        "exalted or in own sign",
+        "in a kendra, 5th, 9th, 11th, 2nd or 3rd"
+      ],
+      "good": [
+        "recovery of lost position and wealth",
+        "happiness in the family",
+        "land with the help of friends and authorities",
+        "blessings of children"
+      ],
+      "timing": "Health care needed near the end.",
+      "bad_when": [
+        "in the 8th or 12th from the dasha lord"
+      ],
+      "bad": [
+        "trouble with authorities",
+        "difficulties in travel abroad"
+      ]
+    }
+  }
+}

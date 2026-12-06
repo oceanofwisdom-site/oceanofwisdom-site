@@ -1,0 +1,263 @@
+{
+  "maha": "Sun",
+  "source": "BPHS (Santhanam) chapter 52",
+  "status": "text-verified",
+  "subs": {
+    "Sun": {
+      "source": "52.1–3",
+      "good_when": [
+        "exalted",
+        "in own sign",
+        "in the 11th, a kendra or a trine"
+      ],
+      "good": [
+        "gain of wealth and grains"
+      ],
+      "bad_when": [
+        "debilitated",
+        "in a bad house or sign"
+      ],
+      "bad": [
+        "adverse results"
+      ],
+      "other": "medium results in other houses",
+      "maraka_note": "lord of the 2nd or 7th: safety-excluded"
+    },
+    "Moon": {
+      "source": "52.4–14",
+      "good_when": [
+        "in a kendra or trine",
+        "exalted or in own sign (fullest)",
+        "benefics in the 1st, 9th or a kendra from the dasha lord"
+      ],
+      "good": [
+        "marriage or family celebrations",
+        "gain of wealth and property",
+        "a house, land and vehicles",
+        "children",
+        "favour of authorities",
+        "fulfilment of ambitions"
+      ],
+      "bad_when": [
+        "waning",
+        "with malefics",
+        "in the 6th, 8th or 12th",
+        "in the 6th, 8th or 12th from the dasha lord",
+        "weak"
+      ],
+      "bad": [
+        "worry for spouse and children",
+        "failures in ventures",
+        "disputes",
+        "loss of staff",
+        "trouble with authorities",
+        "loss of wealth",
+        "mental strain",
+        "difficult journeys",
+        "loss of position"
+      ]
+    },
+    "Mars": {
+      "source": "52.15–22",
+      "good_when": [
+        "exalted or in own sign",
+        "in a kendra or trine",
+        "joined with the lagna lord (fullest)"
+      ],
+      "good": [
+        "land, wealth and a house",
+        "gains all round",
+        "high position",
+        "victory over rivals",
+        "peace of mind",
+        "family comforts"
+      ],
+      "bad_when": [
+        "in the 8th or 12th from the dasha lord",
+        "with malefics",
+        "without dignity or strength",
+        "debilitated or weak"
+      ],
+      "bad": [
+        "harshness",
+        "mental strain",
+        "loss of relatives",
+        "disputes with siblings",
+        "failure in ventures",
+        "loss of wealth through authorities"
+      ]
+    },
+    "Rahu": {
+      "source": "52.23–31",
+      "timing": "If Rahu is in a kendra or trine from the lagna, the first two months bring losses and worries, then the bad effects pass.",
+      "good_when": [
+        "with benefics or in a benefic navamsa (after the first two months)",
+        "in an upachaya house (3, 6, 10, 11) from the lagna",
+        "with a yoga karaka",
+        "well placed from the dasha lord"
+      ],
+      "good": [
+        "comfort and satisfaction",
+        "good health",
+        "favour of authorities",
+        "recognition, good fortune and fame",
+        "happiness in the family"
+      ],
+      "bad_when": [
+        "weak",
+        "in the 8th or 12th from the dasha lord"
+      ],
+      "bad": [
+        "loss of position",
+        "losses of property",
+        "worry for spouse and children"
+      ]
+    },
+    "Jupiter": {
+      "source": "52.32–39",
+      "good_when": [
+        "in a kendra or trine from the lagna",
+        "exalted, in own sign or own varga",
+        "lord of the 9th or 10th (high position)",
+        "well placed from the dasha lord"
+      ],
+      "good": [
+        "marriage",
+        "favour of authorities",
+        "wealth",
+        "children",
+        "fulfilment of ambitions",
+        "high position and vehicles",
+        "good fortune",
+        "charity and devotion"
+      ],
+      "bad_when": [
+        "in the 6th or 8th from the dasha lord",
+        "with malefics"
+      ],
+      "bad": [
+        "worry for spouse and children",
+        "trouble with authorities",
+        "goals not achieved",
+        "loss of wealth",
+        "mental worries"
+      ]
+    },
+    "Saturn": {
+      "source": "52.40–47",
+      "good_when": [
+        "in a kendra or trine from the lagna",
+        "exalted, in own or a friend's sign, with a friendly planet"
+      ],
+      "good": [
+        "victory over rivals",
+        "enjoyment",
+        "family celebrations",
+        "more property",
+        "recognition",
+        "fame",
+        "wealth from many sources"
+      ],
+      "bad_when": [
+        "in the 8th or 12th from the dasha lord",
+        "with malefics",
+        "debilitated (also separation from parents, wandering)"
+      ],
+      "bad": [
+        "loss in ventures",
+        "loss of wealth",
+        "quarrels and disputes"
+      ],
+      "timing": "Loss of friends at the start, good results in the middle, distress at the end."
+    },
+    "Mercury": {
+      "source": "52.48–57",
+      "good_when": [
+        "in a kendra or trine from the lagna",
+        "joined with the 9th lord (very good)",
+        "in the 9th, 5th or 10th",
+        "in a trine etc. from the dasha lord"
+      ],
+      "good": [
+        "high position",
+        "enthusiasm",
+        "happiness from spouse and children",
+        "vehicles",
+        "clothes and ornaments",
+        "pilgrimage",
+        "respect and popularity",
+        "religious works",
+        "wealth",
+        "children",
+        "fame"
+      ],
+      "bad_when": [
+        "in the 6th, 8th or 12th from the dasha lord"
+      ],
+      "bad": [
+        "bodily strain",
+        "disturbed peace of mind",
+        "worry for spouse and children"
+      ],
+      "timing": "Bad case: difficulties at the start, some good in the middle, trouble with authorities and travel abroad at the end."
+    },
+    "Ketu": {
+      "source": "52.58–64",
+      "general": [
+        "bodily strain",
+        "mental strain",
+        "loss of wealth",
+        "trouble with authorities",
+        "quarrels with relatives"
+      ],
+      "good_when": [
+        "in the 3rd, 6th, 10th or 11th from the lagna"
+      ],
+      "good": [
+        "happiness from spouse and children",
+        "satisfaction",
+        "more friends",
+        "clothes",
+        "renown"
+      ],
+      "bad_when": [
+        "in the 8th or 12th from the dasha lord"
+      ],
+      "bad": [
+        "loss of position",
+        "loss of friends and wealth",
+        "travel abroad",
+        "trouble from rivals"
+      ],
+      "timing": "With the lagna lord: some happiness at the start, distress in the middle."
+    },
+    "Venus": {
+      "source": "52.65–73",
+      "good_when": [
+        "in a kendra or trine",
+        "exalted, in own sign, own varga or a friend's sign"
+      ],
+      "good": [
+        "marriage and happiness with spouse",
+        "property",
+        "travel",
+        "meeting people of standing",
+        "high position",
+        "riches",
+        "celebrations at home",
+        "jewels, clothes and vehicles",
+        "enthusiasm",
+        "good reputation"
+      ],
+      "bad_when": [
+        "in the 6th, 8th or 12th from the dasha lord"
+      ],
+      "bad": [
+        "trouble with authorities",
+        "mental strain",
+        "worry for spouse and children"
+      ],
+      "timing": "Bad case: moderate at the start, good in the middle; loss of reputation and position and friction with relatives at the end."
+    }
+  }
+}

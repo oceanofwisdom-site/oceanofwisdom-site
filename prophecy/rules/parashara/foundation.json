@@ -240,13 +240,26 @@
       ]
     },
     "rahu_ketu": {
-      "status": "school-choice",
-      "options": [
-        "Rahu exalted in Taurus, Ketu in Scorpio",
-        "Rahu exalted in Gemini, Ketu in Sagittarius"
-      ],
-      "chosen": "Rahu exalted in Taurus, Ketu in Scorpio",
-      "why": "The more widely followed view. The report won't lean heavily on node dignity either way."
+      "status": "text-verified",
+      "source": "BPHS (Santhanam) chapter 47, slokas 34–39",
+      "exaltation": {
+        "Rahu": "Taurus",
+        "Ketu": "Scorpio"
+      },
+      "debilitation": {
+        "Rahu": "Scorpio",
+        "Ketu": "Taurus"
+      },
+      "moolatrikona": {
+        "Rahu": "Gemini",
+        "Ketu": "Sagittarius"
+      },
+      "own_sign": {
+        "Rahu": "Aquarius",
+        "Ketu": "Scorpio"
+      },
+      "variant": "Sloka 39 notes that some hold Virgo as Rahu's own sign and Pisces as Ketu's.",
+      "replaces": "The earlier school-choice entry; BPHS states these dignities directly."
     },
     "strength_order": "exalted > moolatrikona > own sign > great friend's sign > friend's sign > neutral sign > enemy's sign > great enemy's sign > debilitated"
   },
