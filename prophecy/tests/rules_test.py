@@ -116,5 +116,14 @@ for f in sam["features"]:
     ok = bool(f.get("verse")) and all(o["polarity"] in "+-" and o["area"] in AREAS and o["result"] for o in f["options"])
     check(f"Samudrika feature complete: {f['part']}", ok)
 
+# 10. BaZi day pillar formula reproduces the Ten Thousand Year Calendar (Joey Yap, 1956 page).
+def _jdn(y, m, d):
+    a = (14 - m) // 12; y2 = y + 4800 - a; m2 = m + 12 * a - 3
+    return d + (153 * m2 + 2) // 5 + 365 * y2 + y2 // 4 - y2 // 100 + y2 // 400 - 32045
+_S = "Jia Yi Bing Ding Wu Ji Geng Xin Ren Gui".split(); _B = "Zi Chou Yin Mao Chen Si Wu Wei Shen You Xu Hai".split()
+for (y, m, d_), exp in [((1956,2,12),"Ji You"),((1956,2,13),"Geng Xu"),((1956,2,14),"Xin Hai"),((1956,3,12),"Wu Yin"),((1956,3,13),"Ji Mao"),((1956,3,14),"Geng Chen"),((2000,1,1),"Wu Wu")]:
+    i = (_jdn(y, m, d_) + 49) % 60
+    check(f"BaZi day pillar {y}-{m:02d}-{d_:02d} = {exp}", f"{_S[i % 10]} {_B[i % 12]}" == exp)
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)
