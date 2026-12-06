@@ -163,5 +163,75 @@
     ],
     "note": "Murthy adds: consider the birth chart and the transits over the dasha sign before concluding.",
     "replaces": "Four earlier draft rules that had no text source."
+  },
+  "upapada_bphs30": {
+    "source": "BPHS (Santhanam) chapter 30, slokas 1–43",
+    "status": "text-verified",
+    "definition": "The arudha (pada) of the house after the Lagna (30.1–6); translator, following commentaries on Jaimini: the 12th from an odd Lagna, the 2nd from an even Lagna. The library's jaimini definition (arudha of the 12th) is kept, with this as a school-choice variant.",
+    "marriage": [
+      {
+        "source": "30.1–6",
+        "rule": "Upapada joined or aspected by a benefic: full happiness from spouse and children; in a malefic sign or with malefics: a renunciate inclination or no marriage, unless a benefic aspects. An exalted or friendly-sign Sun is not counted as malefic here.",
+        "area": "marriage"
+      },
+      {
+        "source": "30.7–12",
+        "rule": "A benefic sign or influence on the 2nd from the upapada: the same good; an exalted planet there or aspected: several good partners; Gemini as the 2nd: more than one marriage (translator: Taurus as the upapada).",
+        "area": "marriage",
+        "level": "explicit"
+      },
+      {
+        "source": "30.13–15",
+        "rule": "The upapada lord or the 7th lord/Venus exalted: a partner from a distinguished family; debilitated: the reverse. A benefic link to the 2nd from the upapada: a beautiful, fortunate, virtuous partner.",
+        "area": "marriage"
+      },
+      {
+        "source": "30.17–22",
+        "rule": "The spouse's health from the 2nd from the upapada: Venus with Ketu — blood and reproductive trouble; Mercury with Ketu — fractures; Rahu, Saturn, Sun — bone trouble; Mercury and Rahu — a stout partner; Mars and Saturn in a sign of Mercury or Mars — nasal trouble; Jupiter and Saturn — ear or eye trouble; Mercury and Mars (not own signs) or Rahu with Jupiter — dental trouble; Saturn and Rahu in a Saturn sign — lameness or wind trouble. Cancelled by benefic aspect or conjunction.",
+        "area": "marriage",
+        "level": "explicit",
+        "illness_of_partner": true
+      },
+      {
+        "source": "30.23",
+        "rule": "Judge the same from the Lagna, the Lagna pada, the 7th from the upapada and their lords (Narada)."
+      }
+    ],
+    "children": {
+      "source": "30.25–30",
+      "rule": "In the 9th from those points: Saturn, Moon and Mercury — no son; Sun, Jupiter, Rahu — several strong, successful sons; the Moon — one son; mixed — delay; Mars and Saturn — none, or adoption (a brother's son). Odd signs many, even few; Virgo many daughters.",
+      "area": "children",
+      "not_used": "Sex of children is not predicted; reported only as 'children'."
+    },
+    "siblings": {
+      "source": "30.31–36",
+      "rule": "The 3rd and 11th from the Lagna pada show younger and elder siblings: Moon, Jupiter, Mercury, Mars there — many brave siblings; Ketu — joy from a sister; Venus there (or in the 8th from the Lagna or the arudha) — a pregnancy lost before the native's birth (explicit).",
+      "area": "siblings",
+      "not_predicted": "Rahu and Saturn, or Saturn and Mars, there 'destroy' siblings (reference-only)."
+    },
+    "lagna_pada": {
+      "source": "30.38–40, 42–43",
+      "rules": [
+        "Rahu in or aspecting the 7th or 12th from the Lagna pada: spiritual knowledge, fortune.",
+        "Mercury in the Lagna pada: rules a country; Jupiter: knows all things.",
+        "Benefics in the 2nd from the upapada or Lagna pada: every kind of wealth.",
+        "From the 7th lord of the upapada: Rahu in the 2nd — prominent teeth; Ketu — stammering; Saturn — plain looks."
+      ],
+      "omitted": "30.37 and 30.41: 'a thief' — verdicts (reference-only)."
+    }
+  },
+  "argala_bphs31": {
+    "source": "BPHS (Santhanam) chapter 31, slokas 1–18",
+    "status": "text-verified",
+    "formation": "Planets in the 4th, 2nd and 11th from a house or planet cause argala (intervention); planets in the 10th, 12th and 3rd obstruct them respectively. The 5th is also an argala place, obstructed by the 9th. Three or more malefics in the 3rd give vipareeta argala, which is favourable. For Rahu and Ketu count backward.",
+    "who_wins": "The stronger side wins, or the side with more planets. One planet gives limited effect, two medium, more than two excellent. Unobstructed argala bears fruit in the dashas of the sign or planet concerned.",
+    "quarters": "31.10: an argala planet in the first quarter (0–7°30′) of its sign is obstructed only by a planet in the last quarter of the obstructing sign; one in the second quarter only by one in the third quarter (translator's reading).",
+    "effects": {
+      "source": "31.11–18",
+      "rule": "Argala on the arudha pada, the Lagna and the 7th from both: fame and fortune. Unobstructed argala aspecting a house: 1 fame, 2 wealth and produce, 3 joy from siblings, 4 homes, livestock, relatives, 5 children and intelligence, 6 fear of rivals, 7 wealth and marital happiness, 8 difficulties, 9 fortune, 10 honours, 11 gains, 12 expenses. Benefic argala (shubhargala) gives happiness; malefic argala (papargala) mixed; both — mixed. Unobstructed argala on the Lagna, 5th and 9th: high position and fortune.",
+      "areas": [
+        "reputation"
+      ]
+    }
   }
 }

@@ -1,7 +1,7 @@
 {
   "report_use": "never",
   "why": "Death of a spouse, child or other family member is never predicted (levels.json).",
-  "title": "Loss of spouse, children and family members",
+  "title": "Loss of spouse, children and family members (Phaladeepika, BPHS)",
   "status": "text-verified",
   "source": "Phaladeepika (Sastri 1937)",
   "chapter_X": [
@@ -30,5 +30,11 @@
     "XVI.11 Lagna lord in the 4th or 4th lord in the Lagna aspected by the Moon: the native performs the mother's last rites; if the two are in mutual enemy or debilitation signs, or 6/8, unconnected: cannot.",
     "XVI.22 Mars or the Sun in the 9th with its lord in a dusthana or hemmed: the father's death soon after birth (translator: or in the Sun's or Mars's dasha).",
     "XVI.23 Sun (day birth) or Saturn (night birth) well placed and aspected by benefics with a strong 9th lord: the father lives long."
+  ],
+  "bphs_30": [
+    "30.7–12 A debilitated planet in the 2nd from the upapada, or with a debilitated or malefic planet: 'destruction of wife'; the 2nd lord from the upapada in the 2nd or in its other sign: the wife's death late (translator: protects).",
+    "30.13–15 7th lord or Venus in own sign: loss of wife only late.",
+    "30.16 Saturn and Rahu in the 2nd from the upapada: loss of the wife by calumny or death.",
+    "30.31, 34–35 Rahu and Saturn, or Saturn and Mars, in the 3rd/11th from the Lagna pada destroy younger/elder siblings; Saturn alone: the native spared, siblings die."
   ]
 }

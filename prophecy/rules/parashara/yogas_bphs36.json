@@ -1,0 +1,170 @@
+{
+  "title": "Further yogas (BPHS 36)",
+  "status": "text-verified",
+  "source": "BPHS (Santhanam) chapter 36, slokas 1–38",
+  "use": "Natal promise; results mainly in the dashas of the planets forming the yoga (yogas.json timing rule).",
+  "yogas": [
+    {
+      "name": "Shubha / Ashubha",
+      "source": "36.1–2",
+      "condition": "A benefic in the Lagna, or benefics in both the 12th and 2nd (shubha); malefics there (ashubha).",
+      "effect": "Shubha: eloquent, charming, virtuous. Ashubha: verdict omitted.",
+      "polarity": "+/-"
+    },
+    {
+      "name": "Gaja Kesari",
+      "source": "36.3–4",
+      "condition": "Jupiter in a kendra from the Lagna or Moon, joined or aspected by a benefic, not debilitated, combust or in an enemy sign.",
+      "effect": "Splendid, wealthy, intelligent, many virtues, favoured by authority. (Already in yogas.json; BPHS 36 adds the benefic-contact condition.)",
+      "polarity": "+"
+    },
+    {
+      "name": "Amala",
+      "source": "36.5–6",
+      "condition": "Only a benefic in the 10th from the Lagna or Moon.",
+      "effect": "Lasting fame, honoured by authority, abundant pleasures, charitable, fond of relatives, helpful, virtuous.",
+      "polarity": "+"
+    },
+    {
+      "name": "Parvata",
+      "source": "36.7–8",
+      "condition": "Benefics in kendras with the 7th and 8th empty or holding only benefics.",
+      "effect": "Wealthy, eloquent, charitable, learned, cheerful, famous, a civic leader.",
+      "polarity": "+"
+    },
+    {
+      "name": "Kahala",
+      "source": "36.9–10",
+      "condition": "4th lord and Jupiter in mutual kendras with a strong Lagna lord; or the 4th lord in own or exaltation sign with the 10th lord.",
+      "effect": "Energetic, adventurous, commands resources, leads a few towns.",
+      "polarity": "+"
+    },
+    {
+      "name": "Chamara",
+      "source": "36.11–12",
+      "condition": "Lagna lord exalted in a kendra aspected by Jupiter; or two benefics in the 1st, 9th, 10th or 7th.",
+      "effect": "High position or honoured by authority, scholarly, eloquent.",
+      "polarity": "+"
+    },
+    {
+      "name": "Sankha",
+      "source": "36.13–14",
+      "condition": "Strong Lagna lord with the 5th and 6th lords in mutual kendras; or the Lagna and 10th lords in a movable sign with a strong 9th lord.",
+      "effect": "Wealth, spouse and children, kind, intelligent, meritorious.",
+      "polarity": "+"
+    },
+    {
+      "name": "Bheri",
+      "source": "36.15–16",
+      "condition": "The 12th, 1st, 2nd and 7th occupied with a strong 9th lord; or Venus, Jupiter and the Lagna lord in kendras with a strong 9th lord.",
+      "effect": "Wealth, spouse and children, high position, fame, virtue, good conduct.",
+      "polarity": "+"
+    },
+    {
+      "name": "Mridanga",
+      "source": "36.17",
+      "condition": "Strong Lagna lord with the other planets in kendras, trikonas, own or exaltation signs.",
+      "effect": "Equal to a ruler, happy.",
+      "polarity": "+"
+    },
+    {
+      "name": "Srinatha",
+      "source": "36.18",
+      "condition": "7th lord in the 10th, 10th lord exalted and with the 9th lord.",
+      "effect": "The highest standing.",
+      "polarity": "+"
+    },
+    {
+      "name": "Sarada",
+      "source": "36.19–20",
+      "condition": "10th lord in the 5th, Mercury in a kendra, a strong Sun in Leo; or Jupiter or Mercury in a trine to the Moon with Mars in the 11th.",
+      "effect": "Wealth, spouse and children, happy, scholarly, favoured by authority, virtuous.",
+      "polarity": "+"
+    },
+    {
+      "name": "Matsya",
+      "source": "36.21–22",
+      "condition": "Benefics in the 9th and 1st, mixed planets in the 5th, malefics in the 4th and 8th (some texts: malefics in the 1st and 9th).",
+      "effect": "An astrologer, kind, virtuous, strong, beautiful, famous, learned.",
+      "polarity": "+"
+    },
+    {
+      "name": "Koorma",
+      "source": "36.23–24",
+      "condition": "Benefics in the 5th, 6th and 7th in own, exaltation or friendly signs, malefics in the 3rd, 11th and 1st in own or exaltation signs.",
+      "effect": "High position, courage, virtue, fame, helpful, happy, a leader.",
+      "polarity": "+"
+    },
+    {
+      "name": "Khadga",
+      "source": "36.25–26",
+      "condition": "2nd and 9th lords exchange signs with the Lagna lord in a kendra or trikona.",
+      "effect": "Wealth, fortune, happiness, learning, intelligence, strength, gratitude, skill.",
+      "polarity": "+"
+    },
+    {
+      "name": "Lakshmi",
+      "source": "36.27–28",
+      "condition": "9th lord in a kendra in its moolatrikona, own or exaltation sign, with a strong Lagna lord.",
+      "effect": "Charming, virtuous, high standing, many children, great wealth, fame.",
+      "polarity": "+"
+    },
+    {
+      "name": "Kusuma",
+      "source": "36.29–30",
+      "condition": "Fixed Lagna, Venus in a kendra, the Moon in a trine with a benefic, Saturn in the 10th.",
+      "effect": "Equal to a ruler, generous, enjoys life, foremost among his people.",
+      "polarity": "+"
+    },
+    {
+      "name": "Kalanidhi",
+      "source": "36.31–32",
+      "condition": "Jupiter in the 2nd or 5th aspected by Mercury and Venus.",
+      "effect": "Virtuous, honoured by authority, healthy, happy, wealthy, learned.",
+      "polarity": "+"
+    },
+    {
+      "name": "Kalpadruma (Parijata)",
+      "source": "36.33–34",
+      "condition": "The Lagna lord, its dispositor, that planet's dispositor and the navamsa dispositor of the last all in kendras or trikonas, or exalted.",
+      "effect": "Every kind of wealth, high position, pious, strong.",
+      "polarity": "+"
+    },
+    {
+      "name": "Hari",
+      "source": "36.35–36",
+      "condition": "Benefics in the 2nd, 12th and 8th from the 2nd lord.",
+      "effect": "Happy, learned, wealth and children.",
+      "polarity": "+"
+    },
+    {
+      "name": "Hara",
+      "source": "36.35–36",
+      "condition": "Benefics in the 4th, 9th and 8th from the 7th lord.",
+      "effect": "Happy, learned, wealth and children.",
+      "polarity": "+"
+    },
+    {
+      "name": "Brahma",
+      "source": "36.35–36",
+      "condition": "Benefics in the 4th, 10th and 11th from the Lagna lord.",
+      "effect": "Happy, learned, wealth and children.",
+      "polarity": "+"
+    },
+    {
+      "name": "Lagnadhi",
+      "source": "36.37",
+      "condition": "Benefics in the 7th and 8th from the Lagna, free of malefic contact (translator: 6th–8th, 4th empty, benefics not combust or debilitated).",
+      "effect": "A great person, learned, happy. (Already in yogas.json.)",
+      "polarity": "+"
+    },
+    {
+      "name": "Lagna lord in vaiseshikamsas",
+      "source": "36.38",
+      "condition": "The Lagna lord in parijata, vargottama, gopura, simhasana, paravata, devaloka or airavata amsa.",
+      "effect": "Happy; healthy; rich in wealth and produce; high position; scholarly; opulent with vehicles; famous and honoured.",
+      "polarity": "+"
+    }
+  ],
+  "variants": "The translator records variant definitions from other editions and texts (Jataka Parijata, Phaladeepika, Jatakadesa Marga) for Parvata, Kahala and Matsya; the library follows the Santhanam text."
+}

@@ -154,5 +154,22 @@
       "sumptuous food"
     ],
     "kriya_and_vela": "Kept with their verdict and death items in the reference-only library; not used by the engine."
+  },
+  "ishta_kashta": {
+    "source": "BPHS (Santhanam) chapter 28, slokas 1–20",
+    "status": "text-verified",
+    "uchcha_rasmi": "(planet − debilitation point, ≤ 6 signs) + 1 sign; the degrees × 2 read with the signs gives the exaltation rays.",
+    "cheshta_rasmi": "From the cheshta kendra in the same way (Sun: tropical Sun + 3 signs; Moon: Moon − sidereal Sun; Mars–Saturn: as in 27.24–25).",
+    "subha_asubha_rasmi": "Subha rays = (uchcha + cheshta rays) ÷ 2; asubha = 8 − subha.",
+    "ishta_kashta_phala": "As printed: subtract 1 from each of cheshta and uchcha rays, multiply by 10, add, halve: ishta phala; kashta = 60 − ishta.",
+    "note": "Many editions instead give ishta = √(uchcha bala × cheshta bala); the translation's rasmi form is recorded as printed.",
+    "subhanka": {
+      "rule": "Points by dignity in the rasi: exaltation, moolatrikona, own, great friend, friend, neutral, enemy, great enemy, debilitation (… 0); asubhanka = 60 − subhanka; halved in the other vargas.",
+      "note": "The scan keeps only the final 0; the other figures are not legible and are not used."
+    },
+    "good_places": "Auspicious in the first five dignities, neutral in the sixth, inauspicious in the last three (28.10).",
+    "strength_as_effect": "Each strength (dig bala, dina bala etc.) obtained is the measure of good from that source; 60 minus it, the measure of harm; whichever predominates colours that planet's dasha and houses (28.11–14).",
+    "bhava_effects": "28.15–20: combine bhava strength and its lord's strength; add benefic occupants, aspects, dignities and Ashtakavarga bindus to the good and subtract from the bad (the reverse for malefics); a bhava spanning two signs follows the sign with more bindus, or the average.",
+    "engine": "Stored; not used for the forecast (Vimshopaka decides strength)."
   }
 }

@@ -1,0 +1,251 @@
+{
+  "title": "Nabhasa yogas",
+  "status": "text-verified",
+  "source": "BPHS (Santhanam) chapter 35, slokas 1–50",
+  "use": "Background ('Your nature'); BPHS 35.50: their results are felt through all dashas.",
+  "classes": "3 asraya, 2 dala, 20 akriti, 7 sankhya = 32 (1800 varieties). 'All planets' means the seven planets Sun to Saturn.",
+  "priority": "A sankhya yoga does not operate if any other nabhasa yoga is present (35.16–17).",
+  "note": "The translation's list of akriti names (35.3–6) is incomplete in the scan; the definitions (35.9–15) give all twenty. Ardhachandra's definition is the standard one (seven houses from a panapara or apoklima), as the scan omits its sloka.",
+  "yogas": [
+    {
+      "name": "Rajju",
+      "class": "asraya",
+      "condition": "all planets in movable signs",
+      "effect": "fond of travel, charming, earns abroad",
+      "polarity": "0",
+      "character_verdict_omitted": true
+    },
+    {
+      "name": "Musala",
+      "class": "asraya",
+      "condition": "all planets in fixed signs",
+      "effect": "honour, wisdom, wealth, favour of authority, fame, several children, steady",
+      "polarity": "+"
+    },
+    {
+      "name": "Nala",
+      "class": "asraya",
+      "condition": "all planets in dual signs",
+      "effect": "skilful, saves money, helps relatives, charming",
+      "polarity": "+"
+    },
+    {
+      "name": "Maala",
+      "class": "dala",
+      "condition": "benefics in three kendras",
+      "effect": "always happy; vehicles, clothes, food, pleasures; splendour",
+      "polarity": "+"
+    },
+    {
+      "name": "Sarpa (Bhujanga)",
+      "class": "dala",
+      "condition": "malefics in three kendras",
+      "effect": "hardship and dependence on others",
+      "polarity": "-",
+      "character_verdict_omitted": true
+    },
+    {
+      "name": "Gada",
+      "class": "akriti",
+      "condition": "all planets in two successive kendras",
+      "effect": "works hard for wealth; rituals; learning and music; wealth, gold, gems",
+      "polarity": "+"
+    },
+    {
+      "name": "Sakata",
+      "class": "akriti",
+      "condition": "all planets in the 1st and 7th",
+      "effect": "health troubles and hardship; few friends",
+      "polarity": "-",
+      "character_verdict_omitted": true
+    },
+    {
+      "name": "Vihaga",
+      "class": "akriti",
+      "condition": "all planets in the 4th and 10th",
+      "effect": "fond of travel; a messenger",
+      "polarity": "0",
+      "character_verdict_omitted": true
+    },
+    {
+      "name": "Sringataka",
+      "class": "akriti",
+      "condition": "all planets in the 1st, 5th and 9th",
+      "effect": "happy, favoured by authority, a good spouse, rich; combative",
+      "polarity": "+"
+    },
+    {
+      "name": "Hala",
+      "class": "akriti",
+      "condition": "all planets in the 2nd, 6th, 10th; or 3rd, 7th, 11th; or 4th, 8th, 12th",
+      "effect": "farming; hardship; works for others",
+      "polarity": "-",
+      "character_verdict_omitted": true
+    },
+    {
+      "name": "Vajra",
+      "class": "akriti",
+      "condition": "all benefics in the 1st and 7th, or all malefics in the 4th and 10th",
+      "effect": "happy at the start and end of life; brave, charming",
+      "polarity": "0",
+      "character_verdict_omitted": true
+    },
+    {
+      "name": "Yava",
+      "class": "akriti",
+      "condition": "all benefics in the 4th and 10th, or all malefics in the 1st and 7th",
+      "effect": "religious discipline, good deeds; happiness, wealth and children in mid-life",
+      "polarity": "+"
+    },
+    {
+      "name": "Kamala",
+      "class": "akriti",
+      "condition": "all planets in the four kendras",
+      "effect": "rich, virtuous, very famous, many good deeds, high position",
+      "polarity": "+"
+    },
+    {
+      "name": "Vapi",
+      "class": "akriti",
+      "condition": "all planets in the panaparas or all in the apoklimas",
+      "effect": "accumulates lasting wealth, happiness, children, high position",
+      "polarity": "+"
+    },
+    {
+      "name": "Yupa",
+      "class": "akriti",
+      "condition": "all planets in the four houses from the 1st",
+      "effect": "spiritual knowledge, ritual, a spouse, strong, distinguished",
+      "polarity": "+"
+    },
+    {
+      "name": "Sara (Ishu)",
+      "class": "akriti",
+      "condition": "all planets in the four houses from the 4th",
+      "effect": "work with arrows, prisons or animals",
+      "polarity": "-",
+      "character_verdict_omitted": true
+    },
+    {
+      "name": "Sakti",
+      "class": "akriti",
+      "condition": "all planets in the four houses from the 7th",
+      "effect": "little wealth or success; skilled and firm in contest",
+      "polarity": "-",
+      "character_verdict_omitted": true
+    },
+    {
+      "name": "Danda",
+      "class": "akriti",
+      "condition": "all planets in the four houses from the 10th",
+      "effect": "hardship; separated from his people; serves others",
+      "polarity": "-",
+      "character_verdict_omitted": true
+    },
+    {
+      "name": "Nauka",
+      "class": "akriti",
+      "condition": "all planets in the seven houses from the 1st",
+      "effect": "livelihood through water; wealthy, famous",
+      "polarity": "0",
+      "character_verdict_omitted": true
+    },
+    {
+      "name": "Koota",
+      "class": "akriti",
+      "condition": "all planets in the seven houses from the 4th",
+      "effect": "lives in hills and forts; poor",
+      "polarity": "-",
+      "character_verdict_omitted": true
+    },
+    {
+      "name": "Chatra",
+      "class": "akriti",
+      "condition": "all planets in the seven houses from the 7th",
+      "effect": "helps his people, kind, favoured by many in power, very intelligent, happy early and late",
+      "polarity": "+"
+    },
+    {
+      "name": "Chapa (Dhanus)",
+      "class": "akriti",
+      "condition": "all planets in the seven houses from the 10th",
+      "effect": "guards secrets; fond of forests; happy late",
+      "polarity": "-",
+      "character_verdict_omitted": true
+    },
+    {
+      "name": "Ardhachandra",
+      "class": "akriti",
+      "condition": "all planets in seven continuous houses starting from a panapara or apoklima",
+      "effect": "leads others, splendid, favoured by authority, strong, gems and ornaments",
+      "polarity": "+"
+    },
+    {
+      "name": "Chakra",
+      "class": "akriti",
+      "condition": "all planets in six alternate signs from the 1st",
+      "effect": "the highest position",
+      "polarity": "+"
+    },
+    {
+      "name": "Samudra",
+      "class": "akriti",
+      "condition": "all planets in six alternate signs from the 2nd",
+      "effect": "many gems, abundant lasting wealth, pleasures, popular, good-natured",
+      "polarity": "+"
+    },
+    {
+      "name": "Veena (Vallaki)",
+      "class": "sankhya",
+      "condition": "all planets in seven signs",
+      "effect": "music and dance, skilful, happy, wealthy, a leader",
+      "polarity": "+"
+    },
+    {
+      "name": "Damini (Daama)",
+      "class": "sankhya",
+      "condition": "all planets in six signs",
+      "effect": "helpful, honestly earned wealth, very affluent, famous, children and gems, courageous",
+      "polarity": "+"
+    },
+    {
+      "name": "Pasa",
+      "class": "sankhya",
+      "condition": "all planets in five signs",
+      "effect": "skilful at work, talkative, many helpers",
+      "polarity": "-",
+      "character_verdict_omitted": true
+    },
+    {
+      "name": "Kedara",
+      "class": "sankhya",
+      "condition": "all planets in four signs",
+      "effect": "useful to many, a farmer, truthful, happy, wealthy, changeable",
+      "polarity": "+"
+    },
+    {
+      "name": "Soola",
+      "class": "sankhya",
+      "condition": "all planets in three signs",
+      "effect": "sharp, brave, famous through contest; little wealth",
+      "polarity": "-",
+      "character_verdict_omitted": true
+    },
+    {
+      "name": "Yuga",
+      "class": "sankhya",
+      "condition": "all planets in two signs",
+      "effect": "little wealth; rejected by others",
+      "polarity": "-",
+      "character_verdict_omitted": true
+    },
+    {
+      "name": "Gola",
+      "class": "sankhya",
+      "condition": "all planets in one sign",
+      "effect": "strong but little wealth or learning; sorrow",
+      "polarity": "-",
+      "character_verdict_omitted": true
+    }
+  ]
+}

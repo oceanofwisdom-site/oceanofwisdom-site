@@ -1,0 +1,81 @@
+{
+  "title": "Solar yogas, yogas for royal association, and combinations for poverty",
+  "status": "text-verified",
+  "sources": [
+    "BPHS (Santhanam) chapters 38, 40, 42"
+  ],
+  "solar_yogas": {
+    "source": "38.1–4",
+    "yogas": [
+      {
+        "name": "Vesi",
+        "condition": "A planet other than the Moon (Mars to Saturn) in the 2nd from the Sun",
+        "effect": "balanced outlook, truthful, tall, happy, modest means (also: slow to act)",
+        "polarity": "+"
+      },
+      {
+        "name": "Vosi",
+        "condition": "Such a planet in the 12th from the Sun",
+        "effect": "skilful, generous, fame, learning and strength",
+        "polarity": "+"
+      },
+      {
+        "name": "Ubhayachari",
+        "condition": "Planets in both the 2nd and 12th from the Sun",
+        "effect": "high standing, happy",
+        "polarity": "+"
+      }
+    ],
+    "rule": "Benefics forming them give these results; malefics the contrary."
+  },
+  "royal_association": {
+    "source": "40.1–15",
+    "use": "Career: positions in or close to government; read with the 10th house.",
+    "rules": [
+      "40.1 The 10th lord joined or aspected by the amatyakaraka or its dispositor: a senior position at court (a high government post).",
+      "40.2 10th and 11th free of malefics, the 11th aspected by its lord (and the 10th by its lord): a senior position.",
+      "40.3 Amatyakaraka with the atmakaraka's dispositor: great intelligence, a minister.",
+      "40.4 A strong amatyakaraka with a benefic, or in own or exaltation sign: a minister.",
+      "40.5 Amatyakaraka in the 1st, 5th or 9th: a famous minister.",
+      "40.6 Amatyakaraka (or its lord) in a kendra or trikona: patronage of those in power.",
+      "40.7 Malefics in the 3rd and 6th from the atmakaraka, arudha Lagna or Lagna: commands an army.",
+      "40.8 Atmakaraka in a kendra, trikona, own or exaltation sign aspected by the 9th lord: a minister.",
+      "40.9 The Moon-sign lord as atmakaraka in the Lagna with a benefic: a minister from birth.",
+      "40.10 Atmakaraka in the 5th, 7th, 9th or 10th with a benefic: wealth through patronage.",
+      "40.11 The arudha of the 9th as the Lagna, or the atmakaraka in the 9th: in circles of power.",
+      "40.12 11th lord in the 11th without malefic aspect, with a strong atmakaraka: gains through those in power.",
+      "40.13 10th and Lagna lords exchanging signs: closely associated with those in power.",
+      "40.14 Venus and the Moon in the 4th from the karakamsa: insignia of office.",
+      "40.15 Lagna lord or atmakaraka with the 5th lord in a kendra or trikona: a minister."
+    ],
+    "areas": [
+      "career",
+      "status"
+    ]
+  },
+  "poverty": {
+    "source": "42.1–18",
+    "level": "candid",
+    "rules": [
+      "42.2 Lagna lord in the 12th and 12th lord in the Lagna, with or aspected by a maraka lord.",
+      "42.3 Lagna lord in the 6th and 6th lord in the Lagna, with a maraka's contact.",
+      "42.4 Lagna or Moon with Ketu and the Lagna lord in the 8th.",
+      "42.5 Lagna lord with a malefic in the 6th, 8th or 12th and the 2nd lord in an enemy sign or debilitated: even the well-born lose wealth.",
+      "42.6 Lagna lord with a dusthana lord or Saturn without benefic aspect.",
+      "42.7 5th and 9th lords in the 6th and 12th aspected by marakas.",
+      "42.8 Malefics (other than the 9th and 10th lords) in the Lagna with maraka contact.",
+      "42.9 Dispositors of the 6th, 8th and 12th lords themselves in dusthanas with malefics: hardship and want.",
+      "42.10 The lord of the Moon's navamsa with a maraka or in a maraka house.",
+      "42.11 Lords of the rasi and navamsa Lagnas joined or aspected by marakas.",
+      "42.12 Benefics in bad houses and malefics in good houses: want, even with family wealth.",
+      "42.13 A planet with a dusthana lord, unaspected by a trikona lord, harms wealth in its dasha.",
+      "42.14 The 8th/12th from the atmakaraka or Lagna aspected by the atmakaraka's navamsa lord and the Lagna lord: loss of wealth.",
+      "42.15 The 12th from the atmakaraka aspected by its dispositor (or the 12th from the Lagna by its lord): a spendthrift.",
+      "42.16–18 Mars and Saturn together in the 2nd: wealth destroyed — but with Mercury's aspect, great wealth. The Sun in the 2nd aspected by Saturn (or Saturn there aspected by the Sun): want; the Sun there without Saturn's aspect: riches and fame."
+    ],
+    "areas": [
+      "money"
+    ],
+    "note": "'Maraka' here is used only to identify planets (lords of the 2nd and 7th); no death reading is made."
+  }
+}
