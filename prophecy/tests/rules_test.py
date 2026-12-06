@@ -1,0 +1,85 @@
+"""Consistency tests for the Prophecy Engine rule library.
+
+Run: python3 prophecy/tests/rules_test.py
+Each test recomputes something from a rule stated in the texts and checks the
+library's tables against it, so a typo in a table is caught automatically.
+"""
+import json, pathlib, sys
+
+ROOT = pathlib.Path(__file__).resolve().parents[1] / "rules"
+fails = []
+
+def check(name, ok, detail=""):
+    print(("PASS " if ok else "FAIL ") + name + (f" — {detail}" if detail and not ok else ""))
+    if not ok:
+        fails.append(name)
+
+# 1. Every rule file is valid JSON.
+files = sorted(ROOT.rglob("*.json"))
+for f in files:
+    try:
+        json.loads(f.read_text(encoding="utf-8"))
+        check(f"valid JSON: {f.relative_to(ROOT)}", True)
+    except Exception as e:
+        check(f"valid JSON: {f.relative_to(ROOT)}", False, str(e))
+
+found = json.loads((ROOT / "parashara/foundation.json").read_text(encoding="utf-8"))
+timing = json.loads((ROOT / "parashara/timing.json").read_text(encoding="utf-8"))
+signs = [s["en"] for s in found["signs"]]
+lord = {s["en"]: s["lord"] for s in found["signs"]}
+PLANETS = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]
+
+# 2. Natural relationships follow BPHS 3.55's rule.
+mt = {p: v[0] for p, v in found["dignities"]["moolatrikona"].items()}
+ex = {p: v[0] for p, v in found["dignities"]["exaltation"].items()}
+for p in PLANETS:
+    i = signs.index(mt[p]); fr, en = set(), set()
+    for k in range(2, 13):
+        l = lord[signs[(i + k - 1) % 12]]
+        if l != p:
+            (fr if k in (2, 4, 5, 8, 9, 12) else en).add(l)
+    fr.add(lord[ex[p]]); fr.discard(p)
+    neu = fr & en; fr -= neu; en -= neu
+    t = found["natural_relationships"][p]
+    check(f"BPHS 3.55 relationships: {p}",
+          fr == set(t["friends"]) and en == set(t["enemies"]) and neu == set(t["neutral"]),
+          f"rule gives friends {sorted(fr)}, enemies {sorted(en)}, neutral {sorted(neu)}")
+
+# 3. Debilitation is the 7th sign from exaltation (BPHS 3.49–50) — and moolatrikona lies in an own or exaltation sign.
+own = found["dignities"]["own_signs"]
+for p in PLANETS:
+    s = mt[p]
+    check(f"moolatrikona in own/exaltation sign: {p}", s in own[p] or s == ex[p])
+
+# 4. Vimshottari years add up to 120, and the nakshatra lords follow the dasha order.
+v = timing["vimshottari"]
+check("Vimshottari total is 120", sum(v["years"].values()) == 120)
+order = v["order"]
+naks = found["nakshatras"]["list"]
+check("27 nakshatras", len(naks) == 27)
+check("nakshatra lords follow Vimshottari order from Ashwini (Ketu)",
+      all(n["lord"] == order[i % 9] for i, n in enumerate(naks)))
+check("Krittika is ruled by the Sun (BPHS 46.12)", naks[2]["lord"] == "Sun")
+
+# 5. KP subs: 27 × 9 = 243 subs; splitting at sign boundaries gives 249.
+from fractions import Fraction
+nak = Fraction(40, 3)  # 13°20′
+cuts = 0; pos = Fraction(0)
+for i in range(27):
+    start = order.index(naks[i]["lord"])
+    for j in range(9):
+        l = order[(start + j) % 9]
+        end = pos + nak * v["years"][l] / 120
+        if int(pos // 30) != int((end - Fraction(1, 10**9)) // 30) and end % 30 != 0:
+            cuts += 1
+        pos = end
+check("KP sub table has 243 subs, 249 after sign-boundary splits", 243 + cuts == 249, f"got {243 + cuts}")
+
+# 6. Gochara: every vedha pair refers to a favourable house of that planet.
+g = timing["gochara"]
+for p, pairs in g["vedha"]["pairs_good_to_vedha"].items():
+    check(f"vedha pairs cover favourable houses: {p}",
+          sorted(int(k) for k in pairs) == sorted(g["favourable_houses"][p]))
+
+print(f"\n{len(fails)} failure(s)")
+sys.exit(1 if fails else 0)

@@ -6,8 +6,8 @@
     "Muhurta Chintamani (Daivajna Rama)"
   ],
   "vimshottari": {
-    "status": "standard",
-    "source": "BPHS, chapter on the Vimshottari dasha",
+    "status": "text-verified",
+    "source": "BPHS, R. Santhanam translation, chapter 46, slokas 12–16",
     "order": [
       "Ketu",
       "Venus",
@@ -31,8 +31,13 @@
       "Mercury": 17
     },
     "total_years": 120,
-    "start_rule": "The first dasha belongs to the lord of the nakshatra the Moon occupies at birth.",
-    "balance_rule": "Balance of the first dasha at birth = (portion of the Moon's nakshatra still to be travelled ÷ 13°20′) × that lord's years.",
+    "balance_rule": {
+      "status": "school-choice",
+      "bphs": "Sloka 16: expired part of the first dasha = dasha years × (time the Moon has already spent in the birth nakshatra ÷ total time the Moon spends in that nakshatra).",
+      "modern": "Most modern software uses arc instead of time: (degrees of the nakshatra already travelled ÷ 13°20′) × dasha years.",
+      "chosen": "BPHS time-based method (the engine finds the exact moments the Moon entered and will leave the birth nakshatra)",
+      "why": "It is Parashara's own rule. Because the Moon's speed varies, results can differ from other software by days to a few weeks; the report states which method is used."
+    },
     "antardasha_rule": "Each major period (mahadasha) divides into nine sub-periods (antardashas) in the same order, starting with the major lord itself. Sub-period length = major years × sub-lord years ÷ 120.",
     "pratyantardasha_rule": "Each sub-period divides again in the same proportions, starting with the sub-lord.",
     "year_length": {
@@ -54,7 +59,8 @@
         "The sub-period lord colours the major period: read both together, and their relationship (friends, enemies, and their positions from each other).",
         "Rahu and Ketu give the results of the sign lord they occupy and of the planets that join or aspect them."
       ]
-    }
+    },
+    "start_rule": "Sloka 12–14: counting from Krittika (Sun), the dasha lords run Sun, Moon, Mars, Rahu, Jupiter, Saturn, Mercury, Ketu, Venus; the lord for the birth nakshatra begins the sequence."
   },
   "gochara": {
     "status": "text-verified",
