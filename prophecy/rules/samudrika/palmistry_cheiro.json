@@ -1,0 +1,363 @@
+{
+  "title": "Palmistry: hand types, mounts and main lines (Cheiro)",
+  "status": "text-verified",
+  "source": "Cheiro (William John Warner), Cheiro's Language of the Hand, 1897 edition (public domain)",
+  "which_hand": {
+    "cheiro": "Examine both hands but rely on the right: 'The left is the hand we are born with; the right is the hand we make' (chapter on the right and left hands).",
+    "engine": "school-choice: the engine reads the hand Brihat Samhita prescribes (right for men, left for women), as the site owner asked; Cheiro's view is noted in the report."
+  },
+  "weighting": {
+    "source": "Cheiro, chapters on the line of fate and the line of sun",
+    "rule": "Fate and sun lines mean far less on philosophic, conic and psychic hands, where upright lines are naturally strong, than on square and spatulate hands, where even a short line is significant."
+  },
+  "timing": {
+    "source": "Cheiro, 'Time — the system of seven'",
+    "rule": "Lines are dated in seven-year stages; the fate line is divided at ages 21, 35 and 49 (rising from the wrist), scaled to the length of the palm. The life and fate lines are the main lines for dates.",
+    "engine_use": "Used only to place events in life stages (e.g. 'around 35–42'); never to date a death."
+  },
+  "hand_types": [
+    {
+      "type": "square",
+      "shape": "palm square at wrist and finger base; square fingers and nails",
+      "traits": "orderly, punctual, practical, respects authority and discipline"
+    },
+    {
+      "type": "spatulate",
+      "shape": "fingertips broad like a spatula; palm broad at the wrist or at the finger base",
+      "traits": "energy, originality, restlessness, invention, love of independence"
+    },
+    {
+      "type": "philosophic",
+      "shape": "long and angular, bony fingers, developed joints, long nails",
+      "traits": "a student of people and ideas; wisdom more than wealth"
+    },
+    {
+      "type": "conic",
+      "shape": "medium palm slightly tapering; fingers full at base and pointed at tips",
+      "traits": "impulse and instinct, artistic feeling, impressionable"
+    },
+    {
+      "type": "psychic",
+      "shape": "long, narrow hand with very long tapering fingers",
+      "traits": "idealistic, spiritual, dreamy; 'the most beautiful but the most unfortunate' type"
+    },
+    {
+      "type": "mixed",
+      "shape": "cannot be classed as one type; fingers of different types",
+      "traits": "versatile, adaptable, many interests"
+    }
+  ],
+  "hand_types_excluded": "Cheiro's 'elementary hand' description and his 'hands of nations' section are ethnic stereotypes and are not used.",
+  "mounts": [
+    {
+      "option": "Venus (base of thumb) well developed",
+      "polarity": "+",
+      "area": "health",
+      "result": "robust health; affection, sympathy, love of beauty and music"
+    },
+    {
+      "option": "Venus small",
+      "polarity": "-",
+      "area": "health",
+      "result": "weaker health and less passion"
+    },
+    {
+      "option": "Venus abnormally large",
+      "polarity": "-",
+      "area": "relationships",
+      "result": "very strong passions"
+    },
+    {
+      "option": "Jupiter (base of first finger) developed",
+      "polarity": "+",
+      "area": "status",
+      "result": "ambition, pride, enthusiasm, desire for power"
+    },
+    {
+      "option": "Saturn (base of second finger) developed",
+      "polarity": "+",
+      "area": "character",
+      "result": "love of solitude, prudence, earnest work, serious study"
+    },
+    {
+      "option": "Sun / Apollo (base of third finger) developed",
+      "polarity": "+",
+      "area": "learning",
+      "result": "love of beauty, art, poetry and literature"
+    },
+    {
+      "option": "Mercury (base of little finger) developed",
+      "polarity": "+",
+      "area": "career",
+      "result": "love of change and travel, wit, quick thought and expression"
+    },
+    {
+      "option": "upper Mars (beneath Jupiter, inside the life line) developed",
+      "polarity": "+",
+      "area": "character",
+      "result": "active courage and martial spirit"
+    },
+    {
+      "option": "upper Mars very large",
+      "polarity": "-",
+      "area": "character",
+      "result": "quarrelsome, combative"
+    },
+    {
+      "option": "lower Mars (between Mercury and Luna) developed",
+      "polarity": "+",
+      "area": "character",
+      "result": "passive courage, self-control, resistance to wrong"
+    },
+    {
+      "option": "Luna (outer palm, opposite Venus) developed",
+      "polarity": "+",
+      "area": "learning",
+      "result": "imagination, refinement, love of scenery, poetry and romance"
+    }
+  ],
+  "mounts_leaning": "When mounts lean toward each other, their qualities blend (e.g. Saturn leaning to Jupiter adds prudence to ambition).",
+  "lines": {
+    "life": {
+      "where": "rises under the Mount of Jupiter and curves round the Mount of Venus",
+      "options": [
+        {
+          "option": "long, narrow, deep and even",
+          "polarity": "+",
+          "area": "health",
+          "result": "good health and vitality"
+        },
+        {
+          "option": "starting from the Mount of Jupiter",
+          "polarity": "+",
+          "area": "status",
+          "result": "an ambitious life from the start"
+        },
+        {
+          "option": "joined to the head line at the start",
+          "polarity": "+",
+          "area": "character",
+          "result": "guided by reason; sensitive and cautious about personal matters"
+        },
+        {
+          "option": "a medium gap from the head line",
+          "polarity": "+",
+          "area": "character",
+          "result": "free to carry out plans; energetic, go-ahead"
+        },
+        {
+          "option": "a very wide gap from the head line",
+          "polarity": "-",
+          "area": "character",
+          "result": "over-confident, impulsive, hasty"
+        },
+        {
+          "option": "life, head and heart lines all joined at the start",
+          "polarity": "-",
+          "area": "character",
+          "result": "a tendency to rush blindly into danger"
+        },
+        {
+          "option": "a branch crossing to the Mount of Luna",
+          "polarity": "+",
+          "area": "travel",
+          "result": "restless; a strong wish to travel, which is fulfilled"
+        },
+        {
+          "option": "a square on the line",
+          "polarity": "+",
+          "area": "health",
+          "result": "protection: a mark of preservation"
+        },
+        {
+          "option": "lines rising beside and parallel to it",
+          "polarity": "+",
+          "area": "support",
+          "result": "favourable influences"
+        },
+        {
+          "option": "chained (made of links)",
+          "polarity": "-",
+          "area": "health",
+          "result": "delicate health while the chain lasts (health recovers where the line becomes even)"
+        },
+        {
+          "option": "an island on the line",
+          "polarity": "-",
+          "area": "health",
+          "result": "a period of illness while the island lasts"
+        },
+        {
+          "option": "cross-lines cutting the life line",
+          "polarity": "-",
+          "area": "relationships",
+          "result": "interference from relatives (in the home); reaching the fate line, opposition in work"
+        }
+      ],
+      "not_predicted": "Cheiro says the life line marks 'time, illness and death' and that a line broken in both hands 'generally signifies death'; these readings are never used."
+    },
+    "head": {
+      "where": "crosses the middle of the palm",
+      "options": [
+        {
+          "option": "rising from Jupiter and touching the life line",
+          "polarity": "+",
+          "area": "career",
+          "result": "talent, determination and boundless but reasoned ambition; leads others justly"
+        },
+        {
+          "option": "rising from Jupiter, slightly apart from the life line",
+          "polarity": "+",
+          "area": "career",
+          "result": "a leader in a crisis; hasty and impetuous"
+        },
+        {
+          "option": "joined to the life line at the start",
+          "polarity": "-",
+          "area": "character",
+          "result": "sensitive and over-cautious"
+        },
+        {
+          "option": "rising inside the life line from Mars",
+          "polarity": "-",
+          "area": "character",
+          "result": "fretful, worrying, inconstant and irritable"
+        },
+        {
+          "option": "straight, clear and even",
+          "polarity": "+",
+          "area": "career",
+          "result": "practical common sense"
+        },
+        {
+          "option": "straight, then sloping",
+          "polarity": "+",
+          "area": "learning",
+          "result": "balance between imagination and practicality"
+        },
+        {
+          "option": "gently sloping",
+          "polarity": "+",
+          "area": "learning",
+          "result": "imaginative gifts (music, painting, writing or invention)"
+        },
+        {
+          "option": "very sloping",
+          "polarity": "+",
+          "area": "learning",
+          "result": "romance, idealism, imaginative work"
+        },
+        {
+          "option": "sloping with a fine fork on Luna",
+          "polarity": "+",
+          "area": "learning",
+          "result": "literary talent"
+        },
+        {
+          "option": "very long and straight to the edge of the hand",
+          "polarity": "+",
+          "area": "learning",
+          "result": "unusual intellectual power (inclined to be used selfishly)"
+        }
+      ]
+    },
+    "heart": {
+      "where": "runs across the top of the palm under the finger mounts",
+      "options": [
+        {
+          "option": "rising from the centre of Jupiter",
+          "polarity": "+",
+          "area": "relationships",
+          "result": "the highest type of love: loyal, reliable and idealistic"
+        },
+        {
+          "option": "rising from the finger of Jupiter itself",
+          "polarity": "-",
+          "area": "relationships",
+          "result": "blind idealisation of the loved one; painful disappointment"
+        },
+        {
+          "option": "rising between the first and second fingers",
+          "polarity": "+",
+          "area": "relationships",
+          "result": "calm but deep affections"
+        },
+        {
+          "option": "rising from Saturn",
+          "polarity": "-",
+          "area": "relationships",
+          "result": "passionate but self-centred in love; less expressive at home"
+        }
+      ]
+    },
+    "fate": {
+      "where": "the upright line in the centre of the palm toward Saturn",
+      "options": [
+        {
+          "option": "rising from the life line and strong after",
+          "polarity": "+",
+          "area": "career",
+          "result": "success and wealth won by personal merit"
+        },
+        {
+          "option": "tied to the life line low near the wrist",
+          "polarity": "-",
+          "area": "career",
+          "result": "early life shaped by the wishes of parents or relatives"
+        },
+        {
+          "option": "joined by a branch from the Mount of Luna",
+          "polarity": "+",
+          "area": "career",
+          "result": "helped in career by the influence of another person"
+        },
+        {
+          "option": "rising to the Mount of Jupiter",
+          "polarity": "+",
+          "area": "status",
+          "result": "unusual distinction and power"
+        },
+        {
+          "option": "throwing a branch toward Jupiter",
+          "polarity": "+",
+          "area": "status",
+          "result": "more than usual success at that stage of life"
+        },
+        {
+          "option": "stopped abruptly by the heart line",
+          "polarity": "-",
+          "area": "career",
+          "result": "success harmed through the affections"
+        },
+        {
+          "option": "joining the heart line and rising to Jupiter",
+          "polarity": "+",
+          "area": "relationships",
+          "result": "highest ambitions fulfilled through love"
+        }
+      ]
+    },
+    "sun": {
+      "where": "upright line toward the third finger",
+      "options": [
+        {
+          "option": "present, with a good fate line",
+          "polarity": "+",
+          "area": "status",
+          "result": "adds fame and distinction to success"
+        },
+        {
+          "option": "present, with the rest of the hand not supporting it",
+          "polarity": "+",
+          "area": "learning",
+          "result": "appreciation of art without the means of expressing it"
+        }
+      ]
+    }
+  },
+  "levels": {
+    "reserved": "'+' readings only; '-' readings become 'an area to nurture'.",
+    "candid": "All readings in plain words.",
+    "explicit": "All readings with Cheiro's own words quoted (public domain), never including his death readings."
+  }
+}
