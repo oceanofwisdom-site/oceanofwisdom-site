@@ -1,0 +1,140 @@
+{
+  "title": "The rising sign (Lagna) and planetary dignity",
+  "status": "text-verified",
+  "source": "Phaladeepika (Sastri 1937) chapter IX, slokas 1–20",
+  "use": "Background layer: 'Your nature' and appearance. Needs the birth time.",
+  "signs": {
+    "Aries": {
+      "description": "round eyes; weak knees; spare eater; always on the move; restless",
+      "illness": [
+        "water"
+      ],
+      "character_verdict_omitted": true
+    },
+    "Taurus": {
+      "description": "full thighs and a broad face; farming; happier in middle and later life; generous, forgiving, enduring; livestock; marks or moles on back, face or sides",
+      "illness": [],
+      "character_verdict_omitted": true
+    },
+    "Gemini": {
+      "description": "dark eyes, curly hair, a prominent nose; reads others' thoughts; loves music and dance; a home-lover",
+      "illness": [],
+      "character_verdict_omitted": true
+    },
+    "Cancer": {
+      "description": "a fleshy neck; many friends and houses; rich; short; quick walker; intelligent; fond of water; few sons",
+      "illness": [],
+      "character_verdict_omitted": true
+    },
+    "Leo": {
+      "description": "reddish eyes, broad face and large chin; powerful; drawn to forests and hills; devoted to the mother; firm-minded; quick to anger",
+      "illness": [],
+      "character_verdict_omitted": true
+    },
+    "Virgo": {
+      "description": "sloping shoulders and arms; gains standing through others' homes and wealth; truthful, kindly spoken, modest; versed in learning; few children",
+      "illness": [],
+      "character_verdict_omitted": true
+    },
+    "Libra": {
+      "description": "slender build; few children; devout; travels; two names; tall; skilled in trade; brave; fair in argument",
+      "illness": [],
+      "character_verdict_omitted": true
+    },
+    "Scorpio": {
+      "description": "round thighs and knees, wide eyes and chest; honoured by those in power; lotus marks on hands and feet; early separation from parents and teachers",
+      "illness": [
+        "childhood illness"
+      ],
+      "character_verdict_omitted": true
+    },
+    "Sagittarius": {
+      "description": "long face and neck, large ears and nose; short; devoted to work; favoured by authority; eloquent; generous; overcomes rivals; won by kindness; very strong",
+      "illness": []
+    },
+    "Capricorn": {
+      "description": "weak lower limbs; great strength and courage; finishes what is begun; fortunate; always on the move; at times slow to act",
+      "illness": [
+        "wind disorders"
+      ],
+      "character_verdict_omitted": true
+    },
+    "Aquarius": {
+      "description": "a rounded body; endures long journeys; limited means, with ups and downs in money; fond of perfumes and flowers",
+      "illness": [],
+      "character_verdict_omitted": true
+    },
+    "Pisces": {
+      "description": "a well-proportioned, glowing body; devoted to the spouse; trade in sea produce; learned; grateful; overcomes rivals; fine eyes; fortunate",
+      "illness": []
+    }
+  },
+  "fear_of_water_note": "Aries (IX.1): 'afraid of water' — kept as a trait, not an illness.",
+  "moon_sign_too": {
+    "source": "IX.13",
+    "rule": "Judge from the nature, place, form and colour of the sign; the same effects apply to the sign the Moon occupies."
+  },
+  "dignity_in_dasha": {
+    "source": "IX.14–20",
+    "rules": [
+      {
+        "dignity": "exalted",
+        "polarity": "+",
+        "effect": "leadership, praise from those in power, treasures, excellent qualities; distinction in policy, fame, courage and generosity",
+        "source": "IX.14"
+      },
+      {
+        "dignity": "own sign",
+        "polarity": "+",
+        "effect": "in its dasha: power through a wealthy patron or one's own authority; settled at home; a new house and fertile land; honoured by one's people; recovery of lost things",
+        "source": "IX.15"
+      },
+      {
+        "dignity": "friend's sign",
+        "polarity": "+",
+        "effect": "success through friends, new friendships, good children and spouse, wealth and help from all",
+        "source": "IX.16"
+      },
+      {
+        "dignity": "neutral sign",
+        "polarity": "0",
+        "effect": "no marked effect",
+        "source": "IX.19"
+      },
+      {
+        "dignity": "enemy's sign",
+        "polarity": "-",
+        "effect": "in its dasha: dependence on others, shortage, trouble from rivals; even friends may turn hostile",
+        "source": "IX.17",
+        "character_verdict_omitted": true
+      },
+      {
+        "dignity": "debilitated",
+        "polarity": "-",
+        "effect": "in its dasha: loss of position, humiliation, debts, dependence on others, menial work, long tiring journeys, wasted effort",
+        "source": "IX.18",
+        "character_verdict_omitted": true
+      },
+      {
+        "dignity": "combust",
+        "polarity": "-",
+        "effect": "in its dasha: needless quarrels, others' ill-will, humiliation, loss of money",
+        "source": "IX.19",
+        "not_predicted": "The sloka also speaks of the native's end and the loss of spouse and children; never predicted."
+      },
+      {
+        "dignity": "retrograde",
+        "polarity": "+",
+        "effect": "acts as if exalted, even in an enemy or debilitation sign",
+        "source": "IX.20"
+      },
+      {
+        "dignity": "vargottama",
+        "polarity": "+",
+        "effect": "acts as if in its own sign",
+        "source": "IX.20"
+      }
+    ]
+  },
+  "safety": "Character and sexual verdicts in the slokas (falsehood, lust, cruelty, hypocrisy, covetousness, being 'henpecked') are omitted."
+}

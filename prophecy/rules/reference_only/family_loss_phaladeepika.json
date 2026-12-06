@@ -1,0 +1,27 @@
+{
+  "report_use": "never",
+  "why": "Death of a spouse, child or other family member is never predicted (levels.json).",
+  "title": "Loss of spouse, children and family members",
+  "status": "text-verified",
+  "source": "Phaladeepika (Sastri 1937)",
+  "chapter_X": [
+    "X.1 Malefics in the 12th, 4th or 8th from Venus, Venus hemmed by or joined to malefics: loss of wife.",
+    "X.2 7th lord in the 5th: loss of wife or no son; 5th or 8th lord in the 7th: loss of wife certain; weak Moon in the 5th with malefics in the 12th, 7th and 1st: without wife and children.",
+    "X.3 The wife dies: Venus in Scorpio as the 7th; Mercury in Taurus as the 7th; Jupiter debilitated in the 7th; Saturn or Mars in Pisces as the 7th.",
+    "X.4 7th or its lord with, aspected by or hemmed by malefics, debilitated, in an enemy sign or combust: loss of wife certain; Venus with a malefic in the 7th, 5th or 9th: without a wife or a disabled wife.",
+    "X.6 Of the women associated with, the number dying early equals the malefics in the 7th; benefics there, those surviving.",
+    "X.7 Malefics in or aspecting the 2nd and 7th: loss of wife (for husbands, the 7th and 8th in the wife's chart).",
+    "X.8 Debilitated or enemy-sign malefics in the 7th, 8th or 2nd: death of the wife or husband.",
+    "X.15 7th lord debilitated, in an enemy sign, combust or aspected by malefics, with the 7th afflicted: loss of wife."
+  ],
+  "chapter_XI": [
+    "XI.3 The 7th's sign and navamsa belonging to Mars, or Mars in the 7th: widowhood; malefics in the 8th: the husband's death; benefics in the 2nd: her own death first.",
+    "XI.5 Weak malefics in trikonas: barren, or children dying early.",
+    "XI.7 Moon in Cancer in a Saturn trimsamsa: 'kills her husband' (the text's words).",
+    "XI.9 A wife born in Jyeshta, Shatabhisha, Moola or Krittika: the husband's eldest brother, mother, father or youngest brother dies soon after the marriage; in Pushya (and the others) she may be barren, widowed, lose children, be abandoned or poor."
+  ],
+  "chapter_XII": [
+    "XII.6 Family extinction: (1) a malefic, Venus and the Moon in the 4th, 7th and 10th; (2) malefics in the 12th, 8th, 5th and 1st; (3) Venus and Mercury in the 7th, Jupiter in the 5th, malefics in the 4th; (4) the Moon in the 5th with malefics in the 8th, 12th and 1st.",
+    "XII.3, 9, 19 'Loss of children' combinations (see children_phaladeepika.json for the conditions)."
+  ]
+}

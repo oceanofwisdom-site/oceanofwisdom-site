@@ -1,0 +1,135 @@
+{
+  "title": "Children and the 5th house",
+  "status": "text-verified",
+  "source": "Phaladeepika (Sastri 1937) chapter XII, slokas 1–34",
+  "use": "Family and children area: natal promise and timing. Read with BPHS 16 (houses_detail.json).",
+  "promise": [
+    {
+      "source": "XII.1",
+      "polarity": "+",
+      "rule": "Jupiter and the 5th lords from Lagna and Moon well placed, and the 5th aspected by a benefic or a good-house lord; or the Lagna and 5th lords together, in mutual aspect or exchanged: children are assured."
+    },
+    {
+      "source": "XII.3",
+      "polarity": "+",
+      "rule": "A malefic 5th lord in the 5th: children; a malefic in the 5th: several children."
+    },
+    {
+      "source": "XII.10",
+      "polarity": "+",
+      "rule": "The 5th lord, Jupiter, Mars and the Sun in male navamsas: several children; their nature follows the 5th lord's strength."
+    },
+    {
+      "source": "XII.5",
+      "polarity": "0",
+      "rule": "The 5th in Cancer: Sun, Mars or Venus alone there — children possibly through a second marriage; Saturn — many children; Moon or Mercury — few; Jupiter — several daughters."
+    },
+    {
+      "source": "XII.2",
+      "polarity": "-",
+      "level": "candid",
+      "rule": "The 5th from the Lagna, Jupiter and the Moon joined or aspected only by malefics, hemmed between malefics, with their lords in dusthanas: children are very difficult."
+    },
+    {
+      "source": "XII.3",
+      "polarity": "-",
+      "level": "candid",
+      "rule": "Scorpio, Virgo or Leo as the 5th: few children, after a long interval. A benefic 5th lord in the 5th, or exalted there, is unfavourable for children (the text)."
+    },
+    {
+      "source": "XII.4",
+      "polarity": "0",
+      "level": "candid",
+      "rule": "Sun in a 'childless' 5th with Saturn in the 8th and Mars in the Lagna; Saturn, Jupiter and Mars in the 1st, 8th and 12th with a childless 5th; Moon in the 11th with a malefic in the 5th from Jupiter and many planets in the Lagna: a child late, after great effort."
+    },
+    {
+      "source": "XII.7",
+      "polarity": "-",
+      "level": "candid",
+      "rule": "A malefic in the Lagna, the Lagna lord in the 5th, the 5th lord in the 3rd and the Moon in an odd sign or navamsa in the 5th aspected by the Sun: trouble through children or none."
+    },
+    {
+      "source": "XII.8",
+      "polarity": "0",
+      "level": "explicit",
+      "rule": "5th in a sign of Saturn or Mercury joined or aspected by Mandi or Saturn; or a weak 5th lord unconnected with the 1st and 7th lords: a child by adoption."
+    },
+    {
+      "source": "XII.9, 19",
+      "polarity": "-",
+      "level": "candid",
+      "rule": "The 5th lord (or a planet in the 5th) debilitated, in an enemy sign, combust, in a dusthana, with the 6th, 8th or 12th lord, or alone in the 5th without benefic aspect: difficulty with children.",
+      "not_predicted": "The text calls this 'loss of children'; that reading is never stated."
+    }
+  ],
+  "fertility_checks": {
+    "source": "XII.14–15",
+    "level": "explicit",
+    "rules": [
+      "Female chart: Jupiter + Moon + Mars longitudes in an even sign and even navamsa — fertility strong; mixed — children after effort.",
+      "Male chart: Sun + Venus + Jupiter in an odd sign and odd navamsa — strong; mixed — mixed.",
+      "5 × Moon − 5 × Sun gives a tithi: an auspicious bright-half tithi promises children; a dark-half one does not; amavasya, the chhidra tithis (4, 6, 8, 9, 12, 14), Vishti or a fixed karana: none, unless remedied."
+    ],
+    "gender": "The first two apply by the visitor's chosen gender; skipped for 'another identity'."
+  },
+  "number": {
+    "source": "XII.13",
+    "rule": "Count the planets in the 5th or with its lord, noting which are in friendly, debilitated or enemy navamsas; check the same from Jupiter and from the Sun's navamsa sign."
+  },
+  "timing": [
+    {
+      "source": "XII.12",
+      "rule": "Conception when the Sun and Venus (male chart) or Mars and the Moon (female chart), strong, transit apachaya places (1, 2, 4, 5, 7, 8, 9, 12)."
+    },
+    {
+      "source": "XII.25",
+      "rule": "Dasha or bhukti of the Lagna lord, 7th lord, 5th lord, Jupiter, or a planet aspecting or in the 5th; or Jupiter transiting the sign or navamsa of the 5th lord or Yamakantaka."
+    },
+    {
+      "source": "XII.26",
+      "rule": "The Lagna lord transiting with the 5th lord, into its exaltation or own sign, into the 5th, or into the 5th lord's sign."
+    },
+    {
+      "source": "XII.27",
+      "rule": "Sum the longitudes of the 1st, 7th and 5th lords: in the dasha of that point's nakshatra lord and the bhukti of a planet in, aspecting or ruling the 5th."
+    },
+    {
+      "source": "XII.28",
+      "rule": "The dasha or bhukti of the strongest of the 5th lord, Jupiter and their sign and navamsa lords."
+    },
+    {
+      "source": "XII.29",
+      "rule": "Jupiter transiting a trine of the sign or navamsa of the 5th lord counted from Jupiter."
+    },
+    {
+      "source": "XII.30",
+      "rule": "Sum the longitudes of the Moon's nakshatra lord and the lord of the 5th star from it: Jupiter transiting that sign or its trines."
+    },
+    {
+      "source": "XII.31, 33",
+      "rule": "Sun in the 3rd from, or a trine of, the conception Lagna; delivery when the Moon reaches the sign counted from the conception Moon's dwadasamsa."
+    }
+  ],
+  "conception_chart": {
+    "source": "XII.32, 34",
+    "rule": "A birth Lagna 5th or 9th from the conception Lagna shows past merit; benefics on the conception Lagna: wealth and happiness. Charts for a query, adoption, sacred thread, marriage, first menses or conception are read like birth charts.",
+    "not_predicted": "XII.32's 'long life' is never stated."
+  },
+  "remedies": {
+    "source": "XII.16–18, 23–24",
+    "show_only_if": "show_remedies tick",
+    "rules": [
+      "By the tithi found in XII.15: Krishna with the Purusha Sukta; 6th tithi Subrahmanya; 4th the serpent king; 9th hear the Ramayana; 8th the Sravana fast; 14th Rudra; 12th feed others; new or full moon honour the ancestors; in the dark half, Nagaraja, Skanda or Hari by thirds.",
+      "Japa, gifts and good deeds for the planet concerned; a bath at Rameswaram, hearing the lives of the holy, worship of Shiva, Vishnu vows, gifts, rites for ancestors, installing the serpent deity."
+    ]
+  },
+  "not_used": {
+    "sex_of_children": "XII.11 (male or female signs and planets give sons or daughters) — the sex of children is not predicted.",
+    "causes": "XII.20–22 attribute childlessness to past wrongs and curses — moral verdicts, kept in the reference-only library.",
+    "family_line": "XII.6 four 'family extinction' combinations — kept in the reference-only library."
+  },
+  "gender": "Wording follows the visitor: 'children' (not 'sons'); XII.5's 'second wife' is shown as 'a second marriage'.",
+  "areas": [
+    "children"
+  ]
+}

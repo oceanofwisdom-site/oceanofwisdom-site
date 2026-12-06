@@ -1,0 +1,86 @@
+{
+  "title": "Marriage and the 7th house",
+  "status": "text-verified",
+  "source": "Phaladeepika (Sastri 1937) chapter X, slokas 1–15",
+  "use": "Relationships area, natal promise and timing. Read with BPHS 18 (houses_detail.json) and KP's marriage houses.",
+  "favourable": [
+    {
+      "source": "X.1",
+      "rule": "The 5th and 7th from the Lagna or Moon occupied or aspected by the 9th lord, benefics or their own lords: both houses bear fruit (marriage and children)."
+    },
+    {
+      "source": "X.3",
+      "rule": "Saturn and Mars in the 7th in Cancer: a fortunate, attractive and devoted spouse."
+    },
+    {
+      "source": "X.6",
+      "rule": "A strong benefic 7th lord: a good-natured partner and good children. Even a malefic 7th lord in the 7th helps the spouse. Benefics in the 7th help unless they rule the 6th, 8th or 12th."
+    },
+    {
+      "source": "X.7",
+      "rule": "Benefics in or aspecting the 2nd and 7th: a lucky couple with every comfort (for a woman's chart, the 7th and 8th)."
+    },
+    {
+      "source": "X.9",
+      "rule": "7th house an even sign, its lord and Venus in even signs, the 5th and 7th lords strong and not combust: spouse and children are assured."
+    },
+    {
+      "source": "X.10",
+      "rule": "Lords of the 2nd, 7th and 12th aspected by Jupiter in kendras or trikonas, or benefics in the 2nd, 7th and 11th from the 7th lord: a happy spouse blessed with children."
+    }
+  ],
+  "unfavourable": [
+    {
+      "source": "X.1, 4, 7, 15",
+      "rule": "Malefics in the 12th, 4th or 8th from Venus; Venus hemmed between or joined by malefics; the 7th or its lord afflicted, hemmed, debilitated, in an enemy sign or combust; malefics in or aspecting the 2nd and 7th: serious strain in marriage.",
+      "level": "candid",
+      "not_predicted": "The text calls these 'loss of wife'; the death reading is never stated (kept in the reference-only library)."
+    },
+    {
+      "source": "X.2",
+      "rule": "Sun and Rahu in the 7th: loss of money through relationships."
+    },
+    {
+      "source": "X.5",
+      "rule": "Venus and Moon opposite Mars and Saturn: marriage or children delayed or denied.",
+      "level": "candid"
+    },
+    {
+      "source": "X.8",
+      "rule": "Moon with Saturn in the 7th: delayed marriage or few children; in a woman's chart, a second marriage.",
+      "level": "explicit"
+    }
+  ],
+  "more_than_one_marriage": {
+    "source": "X.5–6",
+    "rule": "A neuter planet (Mercury or Saturn) in the 7th with two planets in the 11th, or the 7th lord and Venus each in a dual sign or navamsa: two marriages; the number of planets joined to the 7th lord and Venus suggests the number.",
+    "level": "explicit",
+    "engine": "Reported only as 'the texts indicate the possibility of more than one marriage'."
+  },
+  "the_spouse": {
+    "source": "X.11–12",
+    "rules": [
+      "The spouse's Moon sign: a sign in trine to the sign or navamsa of the 1st or 7th lord, or those lords' exaltation or debilitation sign, or the sign with most points in the native's Moon Ashtakavarga.",
+      "The spouse's home direction: the direction of the sign of the strongest of the 7th-house occupant, the 7th lord and Venus."
+    ]
+  },
+  "timing": [
+    {
+      "source": "X.12",
+      "rule": "Venus or the 7th lord transiting a trine of the sign or navamsa of the Lagna lord."
+    },
+    {
+      "source": "X.13",
+      "rule": "The dasha of a planet in, aspecting or ruling the 7th; or the Lagna lord transiting the 7th."
+    },
+    {
+      "source": "X.14",
+      "rule": "Take the stronger of (lord of the sign and lord of the navamsa occupied by the 7th lord) and the stronger of Venus and Moon; in that planet's dasha, when Jupiter transits a trine of the sign or navamsa of the 7th lord."
+    }
+  ],
+  "gender": "X.7–8 add readings for a woman's chart; under the gender policy they apply only to visitors who choose 'female', and 'partner' wording is used.",
+  "omitted": "X.4: Venus in a varga of Mars or Saturn — a sexual-conduct verdict (kept in the reference-only library).",
+  "areas": [
+    "marriage"
+  ]
+}

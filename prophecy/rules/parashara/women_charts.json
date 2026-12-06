@@ -1,0 +1,71 @@
+{
+  "title": "Charts of women (Phaladeepika XI)",
+  "status": "text-verified",
+  "source": "Phaladeepika (Sastri 1937) chapter XI, slokas 1–11",
+  "gender_scope": "female",
+  "gender_rule": "Applies only to visitors who choose 'female' (decisions.json, gender). XI.1 itself says all rules for men apply equally to women; this file only adds to them.",
+  "houses": {
+    "source": "XI.1",
+    "rule": "For a woman's chart, besides the usual readings: prosperity and happiness from the 8th (from the Lagna or Moon, whichever is stronger); children also from the 9th; appearance from the Lagna; the partner and her influence in marriage from the 7th; home life from the 4th. Benefics in these help; malefics harm unless they own the house."
+  },
+  "favourable": [
+    {
+      "source": "XI.2",
+      "rule": "Lagna and Moon in even signs aspected by benefics: good children, an excellent partner, prosperity and fine qualities."
+    },
+    {
+      "source": "XI.3, 5",
+      "rule": "7th house or the setting navamsa owned by a benefic: a partner who is distinguished, learned and wealthy; personal good fortune."
+    },
+    {
+      "source": "XI.5",
+      "rule": "Benefics in the trikonas: happiness, children, wealth and a good nature."
+    },
+    {
+      "source": "XI.10",
+      "rule": "Lords of the Lagna, the 9th and the Moon sign with benefics, well placed and not combust: esteemed by relatives, good deeds, prosperity, a happy marriage and good children; the length of that happy period follows the benefic strength of the 8th."
+    }
+  ],
+  "unfavourable": [
+    {
+      "source": "XI.3",
+      "rule": "7th or setting navamsa owned by a malefic: a difficult partner, money lost, the couple may live apart.",
+      "level": "candid"
+    },
+    {
+      "source": "XI.3",
+      "rule": "Mixed planets in the 7th: a second marriage.",
+      "level": "explicit"
+    },
+    {
+      "source": "XI.4",
+      "rule": "Moon in Scorpio, Virgo, Taurus or Leo in the 5th: few children.",
+      "level": "candid"
+    },
+    {
+      "source": "XI.4",
+      "rule": "7th or setting navamsa owned by Saturn, Mars or the Sun: a reproductive-health weakness.",
+      "illness": [
+        "reproductive health trouble"
+      ],
+      "level": "candid"
+    },
+    {
+      "source": "XI.5",
+      "rule": "Weak malefics in the trikonas: difficulty with children.",
+      "level": "candid",
+      "not_predicted": "The sloka also speaks of children dying early; never predicted."
+    }
+  ],
+  "conception_timing": {
+    "source": "XI.11",
+    "rule": "Menses beginning with the Moon in a non-upachaya place from her Moon sign, aspected by Mars, favour conception; conception is best attempted with the Moon in an upachaya (3, 6, 10, 11) aspected by Jupiter, at a sound Lagna, avoiding parva days.",
+    "level": "explicit"
+  },
+  "omitted": "XI.2 (odd signs with malefics), XI.4 (malefics in the 4th), XI.6–8 (Moon's trimsamsa readings) are chastity and character verdicts; XI.3 (widowhood, causing the husband's death, her own death) and XI.9 (the husband's relatives dying by the wife's birth star) are death predictions. All are kept in reference_only.",
+  "areas": [
+    "marriage",
+    "children",
+    "health"
+  ]
+}
