@@ -99,10 +99,33 @@
   },
   "karakamsa": {
     "status": "text-verified",
-    "source": "BPHS (Santhanam) chapter 33, slokas 1–11",
+    "source": "BPHS (Santhanam) chapter 33, slokas 1–99",
     "rule": "The karakamsa is the navamsa sign occupied by the Atmakaraka. Planets in it and in the angles and trines from it, taken in the birth chart, describe the person's calling.",
     "bphs_33_9_11": "Benefics alone in the karakamsa and in the lagna's navamsa, aspected by benefics, give high standing. Benefics free of malefics in the angles or trines from the karakamsa give wealth and learning; a mix of benefics and malefics gives mixed results.",
-    "not_used": "BPHS 33.2–8 links each karakamsa sign to dangers from animals, water, fire and the like; these are not used."
+    "full_bphs33": {
+      "karakamsa_sign": "33.2–8 Atmakaraka's navamsa: Aries — nuisance from rats and cats; Taurus — happiness from animals; Gemini — itching skin; Cancer — risk from water; Leo — risk from wild animals; Virgo — itching, weight gain, fire; Libra — trade, skill in making clothes; Scorpio — snakes, the mother's health; Sagittarius — falls from heights or vehicles; Capricorn — gains from water creatures, conch, pearl, coral; Aquarius — builds tanks and public works; Pisces — final liberation. Benefic aspect removes the harm; malefic aspect withholds the good.",
+      "planets_in_karakamsa": "33.13–18 Sun — royal service; full Moon — pleasures and scholarship (more with Venus); strong Mars — weapons, work with fire, chemistry; strong Mercury — arts, trade, intelligence, education; Jupiter — good deeds, spirituality, Vedic learning; Venus — public affairs (and the text's 100-year life, not used); Saturn — the family's traditional work; Rahu — archery, machinery, treating poisons; Ketu — dealing in elephants.",
+      "rahu_sun": "33.19–22 Rahu and Sun there: fear of snakes (none with benefic aspect); in benefic vargas — a doctor for poisons; Mars's aspect — fire risk to property (not with Mercury's aspect); in a malefic sign aspected by Jupiter — fire risk to neighbours (not with Venus's aspect).",
+      "gulika": "33.23–24 Gulika there aspected by the full Moon: loss to thieves; unaspected: poison risk (Mercury's aspect removes it).",
+      "ketu_aspects": "33.25–29 Ketu there aspected by a malefic: ear trouble; by Venus: religious initiation; by Mercury and Saturn: lack of strength; by Saturn: austerity or service; by Venus and the Sun: royal service.",
+      "houses_from_karakamsa": {
+        "2": "33.30–31 (sexual-conduct readings omitted); Rahu there destroys wealth",
+        "3": "33.32 a malefic — valour; a benefic — timidity",
+        "4": "33.33–35 Venus and Moon or an exalted planet — large buildings; Rahu and Saturn — a stone house; Mars and Ketu — brick; Jupiter — wood; the Sun — grass; the Moon — an unenclosed house",
+        "4_and_5_health": "33.36–40, 77–84 Rahu and Mars — lung trouble (certain with the Moon's aspect); Mars — boils and ulcers; Ketu — dysentery and water-borne illness; Rahu and Gulika — poison risk or a doctor for poisons; the Moon aspected by Venus — white skin patches, by Mars — blood and bile trouble, by Ketu — skin disease",
+        "5_callings": "33.36–40, 85–92 Mercury — a high ascetic; Sun — knife work; Mars — spear; Saturn — archery; Rahu — machinist; Ketu — watchmaker; Venus — poet and speaker; Moon and Jupiter — an author versed in all learning (Venus a lesser writer, Mercury less); Jupiter alone — knows everything, Vedas and Vedanta, but not a public speaker; Mars — logic or justice; Mercury — Mimamsa; Saturn — weak in assemblies; the Sun — Vedanta and music; the Moon — Sankhya, rhetoric, singing; Ketu or Rahu — mathematics and astrology (by inheritance if Jupiter is linked). The same from the 2nd, 3rd and the karakamsa itself.",
+        "6": "33.45–46 a malefic — farming; a benefic — indolence",
+        "7": "33.47–48 Moon and Jupiter — a very beautiful spouse; Venus — a sensual spouse; Mercury — a spouse skilled in arts; Sun — a home-loving spouse; Saturn — an older, pious or ailing spouse",
+        "9": "33.50–56 benefic — truthful, devoted to elders and to one's faith; malefic — faith in youth, falsehood later; Saturn and Rahu — betrays elders, rejects tradition; Jupiter and the Sun — disobedient to elders (the remaining readings are verdicts)",
+        "10": "33.57–60 benefic — steady wealth, wisdom, strength; malefic — harm to work and the father's support; Mercury and Venus — gains and great deeds; the luminaries with Jupiter — high position",
+        "11": "33.61–62 benefic — joy from siblings, gains in every undertaking; malefic — gains by questionable means, fame, valour",
+        "12": "33.63–72 benefic — good spending; malefic — bad spending; empty — good; Ketu in Aries or Sagittarius aspected by a benefic — liberation; Sun and Ketu — worship of Shiva; Moon and Ketu — Gauri; Venus and Ketu — Lakshmi, wealth; Mars and Ketu — Subrahmanya; Ketu alone — Subrahmanya or Ganesha; Rahu — Durga; (also from the 6th navamsa from the amatyakaraka)"
+      },
+      "mantra": "33.73–76 Two malefics in a trine from the karakamsa: knowledge of mantra and tantra — used for harm with malefic aspect, for public good with benefic aspect.",
+      "speech": "33.93 Ketu in the 2nd/3rd from the karakamsa: speech defects, worse with malefic aspect.",
+      "kemadruma": "33.94–99 Malefics in the karakamsa, the arudha Lagna and the 2nd and 8th from them: a Kemadruma condition (worse with the Moon's aspect), felt in the dashas of those signs or planets; also when the 2nd and 8th from the running dasha sign, or in the dasha-start chart, hold malefics.",
+      "reference_only": "33.12, 30–31, 50–56 (sexual-conduct verdicts), 33.17–18 and 33.29 (thief, born of a slave or remarried woman), 33.24 and 33.49 (death by poison; life span from the 8th), 33.48 (a widow as wife) are kept in the reference-only library."
+    }
   },
   "chara_dasha": {
     "status": "text-verified",
@@ -233,5 +256,51 @@
         "reputation"
       ]
     }
+  },
+  "arudha_bphs29": {
+    "source": "BPHS (Santhanam) chapter 29, slokas 1–37",
+    "status": "text-verified",
+    "names": {
+      "1": "Lagna pada",
+      "2": "Dhana",
+      "3": "Vikrama (siblings)",
+      "4": "Matru/Sukha",
+      "5": "Mantra/Putra",
+      "6": "Roga/Shatru",
+      "7": "Dara (spouse)",
+      "8": "Marana",
+      "9": "Pitru",
+      "10": "Karma",
+      "11": "Labha",
+      "12": "Vyaya"
+    },
+    "planet_padas": "29.6–7: count from a planet to its own sign and as many again; for two-sign lords or two-lord signs, the stronger.",
+    "finance": [
+      "29.8–11 A planet in or aspecting the 11th from the Lagna pada: happy and rich — by honest means if benefic, questionable if malefic, both if mixed; exalted or in own sign: great gains.",
+      "29.12 11th aspected and 12th unaspected: uninterrupted gains.",
+      "29.13–15 Gains grow with the number of planets there, with argala on it (benefic argala more, exalted more), with benefic aspect from the Lagna, 9th etc.; the 12th from the pada must be free of malefics.",
+      "29.18 Sun, Venus and Rahu in the 12th from the Lagna pada: losses through authority (more with the Moon's aspect).",
+      "29.19 Mercury in the 12th with benefics: spending on paternal relatives; with malefics: losses through disputes.",
+      "29.20 Jupiter there: spending on taxes and oneself.",
+      "29.21 Saturn with Mars there: spending through siblings.",
+      "29.22 The same planets in the 11th from the pada show gains from those sources."
+    ],
+    "seventh_and_second": [
+      "29.23 Rahu or Ketu in the 7th from the Lagna pada: digestive trouble.",
+      "29.24 Ketu with another malefic there: adventurous, early greying.",
+      "29.25 Jupiter, Venus or the Moon there: very wealthy.",
+      "29.26 An exalted planet there: affluent and famous.",
+      "29.27 Judge the 2nd from the pada the same way.",
+      "29.28 An exalted, strong Mercury, Jupiter or Venus in the 2nd from the pada: rich.",
+      "29.29 Apply these from the karakamsa too."
+    ],
+    "general": [
+      "29.30–37 Mercury in the 2nd from the arudha Lagna: rules a country; Venus there: a poet or speaker. The dara pada in a kendra or trikona from the Lagna pada, or strong planets on both: rich and famous; dara pada in the 6/8/12 from it: poverty. Strong planets in the Lagna pada and its 7th, kendras, trikonas or upachayas: harmony between partners; Lagna pada and dara pada mutually kendra or trikona: amity; 6/8/12: enmity. Judge children, gains etc. from the Lagna pada and the relevant house pada the same way; Lagna and dara padas in mutual kendra, 3/11 or trine: the highest standing."
+    ],
+    "omitted": "29.24 'a large male organ' is a sexual description (reference-only).",
+    "areas": [
+      "money",
+      "marriage"
+    ]
   }
 }

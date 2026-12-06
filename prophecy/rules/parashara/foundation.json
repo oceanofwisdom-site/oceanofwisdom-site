@@ -417,7 +417,16 @@
       "why": "A common Parashari practice; some schools give the nodes no special aspects.",
       "note": "BPHS chapter 26 gives no special aspects for Rahu and Ketu; this remains a school choice."
     },
-    "partial": "All planets also aspect the 3rd and 10th with ¼ strength, the 5th and 9th with ½, and the 4th and 8th with ¾. The special aspects of Saturn, Jupiter and Mars on those houses are full."
+    "partial": "All planets also aspect the 3rd and 10th with ¼ strength, the 5th and 9th with ½, and the 4th and 8th with ¾. The special aspects of Saturn, Jupiter and Mars on those houses are full.",
+    "bphs26_values": {
+      "source": "BPHS (Santhanam) chapter 26, slokas 2–12",
+      "status": "text-verified",
+      "general": "Let D = aspected − aspecting longitude (0–360°). Value in virupas (60 = full): D 30–60°: (D−30)/2; 60–90°: (D−60)+15; 90–120°: (120−D)/2+30; 120–150°: 150−D; 150–180°: (D−150)×2; 180–300°: (300−D)/2; below 30° or above 300°: 0.",
+      "saturn": "Saturn aspecting: 30–60°: (D−30)×2; 60–90°: 60 − (D−60)/2; 240–270°: (D−240)+30; 270–300°: (300−D)×2 (others as general).",
+      "mars": "Mars: 90–120° and 210–240°: 60 − degrees beyond the sign; 60–90°: degrees × 1.5 + 15; 180°: 60.",
+      "jupiter": "Jupiter: 90–120° and 210–240°: degrees/2 + 45; 120–150° and 240–270°: 60 − degrees (as printed).",
+      "note": "The scan's wording for the general rule ('deduct from 10 signs') is read with the standard sphuta-drishti formula above; the special rules are as printed. Used for drik bala (shadbala.json) and bhava bala."
+    }
   },
   "houses": {
     "status": "text-verified",
@@ -826,7 +835,11 @@
       "Venus": "potency",
       "Saturn": "grief"
     },
-    "note": "The per-planet lists above 'bphs_3_12' (career, comforts, etc.) are standard elaborations used for report wording; the verified core is BPHS 3.12–13 and 32.18–24."
+    "note": "The per-planet lists above 'bphs_3_12' (career, comforts, etc.) are standard elaborations used for report wording; the verified core is BPHS 3.12–13 and 32.18–24.",
+    "bphs32_25_37": {
+      "source": "BPHS 32.31–37",
+      "rule": "House significance: 1 self/soul, 2 family (and spouse), 3 younger siblings, 5 children, 7 spouse, 11 elder siblings; a planet in the 5th also signifies the spouse. The 11th, 3rd, 8th, 6th, 2nd and 12th are malefic houses — association with them harms; kendras and trikonas are auspicious — association with them turns even evil to good."
+    }
   },
   "nakshatras": {
     "status": "text-verified",
