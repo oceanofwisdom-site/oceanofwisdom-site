@@ -238,5 +238,85 @@
       "chosen": "Not used",
       "why": "Highly sensitive to the exact birth time; few visitors know their birth time to the minute."
     }
+  },
+  "natal_predictions": {
+    "status": "text-verified",
+    "source": "Ptolemy, Tetrabiblos, tr. J.M. Ashmand (1822), Book IV",
+    "wealth": {
+      "source": "IV.2",
+      "rule": "Wealth is judged from the Part of Fortune and the planets ruling it: strong rulers, with testimony from the luminaries, give much wealth.",
+      "by_planet": {
+        "Saturn": "through building, farming or shipping (property)",
+        "Jupiter": "through office, positions of trust or religious work",
+        "Mars": "through the armed forces and command",
+        "Venus": "through friends, a spouse's family or gifts",
+        "Mercury": "through learning and trade"
+      },
+      "inheritance": "Saturn ruling the Part of Fortune and configured with Jupiter (especially in angles, Jupiter in a dual sign receiving the Moon) gives inheritance, even from unrelated people.",
+      "part_of_fortune_school_choice": {
+        "Ptolemy": "the same formula by day and night (as far from the ascendant as the Moon is from the Sun)",
+        "Al-Biruni": "reversed at night",
+        "chosen": "Western readings use Ptolemy's; Arab readings use Al-Biruni's"
+      }
+    },
+    "rank": {
+      "source": "IV.3",
+      "rule": "Rank is judged from the luminaries and the planets attending them (doryphory): both luminaries in masculine signs and angles with attending planets also angular give the highest standing; one luminary in an angle gives leadership; attendants not angular give limited distinction (an official, a commander); neither luminary angular but attendants angular gives a leading part in civic affairs; neither luminary in a masculine sign, nor angular, nor attended by benefics gives obscurity. Benefic attendants make the standing greater and more secure."
+    },
+    "employment": {
+      "source": "IV.4",
+      "rule": "The lord of employment is the planet making its morning appearance nearest the Sun, or in the midheaven (especially receiving the Moon); if both, the stronger; if neither, the ruler of the midheaven (then only occasional work). The kind of work comes from Mercury, Venus and Mars and their signs.",
+      "Mercury": "writers, managers, accountants, teachers, merchants, bankers; with Saturn: managing others' affairs; with Jupiter: speakers, advocates, people in high circles",
+      "Venus": "perfumes, wines, colours, spices, medicines, textiles, fashion and decoration; with Jupiter: honour through women's interest",
+      "Mars": "work with fire and metal, the military and physical trades (as listed)",
+      "not_used": "Ptolemy's lists of ancient trades (soothsayers, jugglers, sorcerers) are modernised as broad fields."
+    },
+    "travel": {
+      "source": "IV.8",
+      "rule": "Travel is judged from the luminaries, especially the Moon: the Moon descending or cadent from the angles gives journeys and changes of home; Mars cadent and square or opposite the luminaries does the same. The Part of Fortune in travel-giving signs means a life spent abroad. Benefics there: honourable, profitable travel and an easy return; malefics: hard journeys. Luminaries in eastern quadrants: travel east or south; western: north or west. Dual signs: frequent travel; single signs: occasional."
+    },
+    "ages_of_life": {
+      "source": "IV.10",
+      "stages": [
+        {
+          "planet": "Moon",
+          "years": "0–4",
+          "theme": "infancy, growth"
+        },
+        {
+          "planet": "Mercury",
+          "years": "4–14",
+          "theme": "learning and reasoning begin"
+        },
+        {
+          "planet": "Venus",
+          "years": "14–22",
+          "theme": "romance and impulse"
+        },
+        {
+          "planet": "Sun",
+          "years": "22–41",
+          "theme": "career, authority, ambition for distinction"
+        },
+        {
+          "planet": "Mars",
+          "years": "41–56",
+          "theme": "effort, responsibility, worries"
+        },
+        {
+          "planet": "Jupiter",
+          "years": "56–68",
+          "theme": "less toil, prudence, respect"
+        },
+        {
+          "planet": "Saturn",
+          "years": "68 onward",
+          "theme": "slowing down, rest"
+        }
+      ],
+      "engine_use": "Background theme for the visitor's current life stage."
+    },
+    "gendered_rules": "Book IV.5 (marriage) judges men's marriages by the Moon and women's by the Sun; under the gender policy these are skipped for visitors who do not identify as male or female.",
+    "not_predicted": "Book III.11–15 (duration of life, prorogation) and IV.9 (quality of death) are never used."
   }
 }
