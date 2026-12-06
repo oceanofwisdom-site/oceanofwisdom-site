@@ -655,5 +655,41 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "source_page": "https://commons.wikimedia.org/wiki/File:Didgeridoo_player_001.jpg"
+  },
+  "assets/open-images/duduk-yerevan.jpg": {
+    "file": "assets/open-images/duduk-yerevan.jpg",
+    "title": "Vernissage,_Erevan,_Arménie_-_duduk.JPG",
+    "creator": "Benoît Prieur",
+    "credit": "",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Vernissage,_Erevan,_Arménie_-_duduk.JPG"
+  },
+  "assets/open-images/huun-huur-tu-igil.jpg": {
+    "file": "assets/open-images/huun-huur-tu-igil.jpg",
+    "title": "Хүн-Хүртү._Кайгал-оол_Ховалыг.jpg",
+    "creator": "Agilight",
+    "credit": "",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Хүн-Хүртү._Кайгал-оол_Ховалыг.jpg"
+  },
+  "assets/open-images/torres-guitar-barcelona.jpg": {
+    "file": "assets/open-images/torres-guitar-barcelona.jpg",
+    "title": "Guitarra_d'Antonio_de_Torres,_MDMB_626,_al_Museu_de_la_Música_de_Barcelona.jpg",
+    "creator": "sguastevi",
+    "credit": "",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Guitarra_d'Antonio_de_Torres,_MDMB_626,_al_Museu_de_la_Música_de_Barcelona.jpg"
+  },
+  "assets/open-images/kona-hawaiian-guitar.jpg": {
+    "file": "assets/open-images/kona-hawaiian-guitar.jpg",
+    "title": "Kona_Hawaiian_Guitar_(1920s),_Museum_of_Making_Music.jpg",
+    "creator": "doryfour (derivative work by Clusternote)",
+    "credit": "",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Kona_Hawaiian_Guitar_(1920s),_Museum_of_Making_Music.jpg"
   }
 }
