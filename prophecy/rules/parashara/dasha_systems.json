@@ -1,0 +1,382 @@
+{
+  "title": "Dasha systems (BPHS 46)",
+  "status": "text-verified",
+  "source": "BPHS (Santhanam) chapter 46, slokas 1–210",
+  "main_rule": {
+    "source": "46.2–14, note after 43",
+    "rule": "Vimshottari is the main system for everyone (timing.json); the others are for special cases. Parashara names Kalachakra the supreme among the rest and calls Chara, Sthira, Pachaka, Tara etc. 'not appropriate' in his view.",
+    "engine": "Only Vimshottari drives the forecast windows. Conditional systems are computed only when their condition holds and are shown as a cross-check; never as the main reading."
+  },
+  "counting": "'Count from star A to the birth star' is inclusive (A = 1); divide by the number of lords; remainder 0 means the last lord. Checked against the translation's examples (Panchottari, Shatabdika, Shattrimsa, Yogini). Balance at birth: years × elapsed part of the birth star ÷ its whole length (46.16).",
+  "nakshatra_systems": {
+    "ashtottari": {
+      "source": "46.17–23",
+      "condition": "Rahu not in the Lagna but in a kendra or trikona from the Lagna lord; advised for day births in the dark fortnight or night births in the bright fortnight.",
+      "start": "Ardra",
+      "stars_per_lord": "4, 3, 4, 3, 4, 3, 4, 3 in order (28 stars with Abhijit: the last quarter of Uttarashadha plus the first 1/15 of Shravana)",
+      "lords": [
+        "Sun",
+        "Moon",
+        "Mars",
+        "Mercury",
+        "Saturn",
+        "Jupiter",
+        "Rahu",
+        "Venus"
+      ],
+      "years": [
+        6,
+        15,
+        8,
+        17,
+        10,
+        19,
+        12,
+        21
+      ],
+      "total": 108,
+      "balance": "Each star of a lord gets its share (¼ of the years for a 4-star lord, ⅓ for a 3-star lord; the text says malefics ¼, benefics ⅓)."
+    },
+    "shodashottari": {
+      "source": "46.24–26",
+      "condition": "Lagna in the Moon's hora with a dark-fortnight birth, or in the Sun's hora with a bright-fortnight birth.",
+      "start": "Pushya",
+      "lords": [
+        "Sun",
+        "Mars",
+        "Jupiter",
+        "Saturn",
+        "Ketu",
+        "Moon",
+        "Mercury",
+        "Venus"
+      ],
+      "years": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "total": 116
+    },
+    "dwadashottari": {
+      "source": "46.27–28",
+      "condition": "Lagna in a navamsa of Venus.",
+      "start": "count from the birth star to Revati",
+      "lords": [
+        "Sun",
+        "Jupiter",
+        "Ketu",
+        "Mercury",
+        "Rahu",
+        "Mars",
+        "Saturn",
+        "Moon"
+      ],
+      "years": [
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21
+      ],
+      "total": 112
+    },
+    "panchottari": {
+      "source": "46.29–31",
+      "condition": "Cancer Lagna in a Cancer dwadashamsa.",
+      "start": "Anuradha",
+      "lords": [
+        "Sun",
+        "Mercury",
+        "Saturn",
+        "Mars",
+        "Venus",
+        "Moon",
+        "Jupiter"
+      ],
+      "years": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "total": 105
+    },
+    "shatabdika": {
+      "source": "46.32–34",
+      "condition": "Vargottama Lagna.",
+      "start": "Revati",
+      "lords": [
+        "Sun",
+        "Moon",
+        "Venus",
+        "Mercury",
+        "Jupiter",
+        "Mars",
+        "Saturn"
+      ],
+      "years": [
+        5,
+        5,
+        10,
+        10,
+        20,
+        20,
+        30
+      ],
+      "total": 100
+    },
+    "chaturashiti_sama": {
+      "source": "46.35–36",
+      "condition": "10th lord in the 10th.",
+      "start": "Swati",
+      "lords": [
+        "Sun",
+        "Moon",
+        "Mars",
+        "Mercury",
+        "Jupiter",
+        "Venus",
+        "Saturn"
+      ],
+      "years": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "total": 84,
+      "note": "The translation's example (Mrigasira → Mars) does not follow from the inclusive count, which gives Mercury; the rule as stated is used."
+    },
+    "dwisaptati_sama": {
+      "source": "46.37–39",
+      "condition": "Lagna lord in the Lagna or 7th.",
+      "start": "Moola",
+      "lords": [
+        "Sun",
+        "Moon",
+        "Mars",
+        "Mercury",
+        "Jupiter",
+        "Venus",
+        "Saturn",
+        "Rahu"
+      ],
+      "years": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "total": 72
+    },
+    "shashtihayani": {
+      "source": "46.40–41",
+      "condition": "Sun in the Lagna.",
+      "start": "Ashwini (28 stars with Abhijit)",
+      "stars_per_lord": "Jupiter 3, Sun 4, Mars 3, Moon 4, Mercury 3, Venus 4, Saturn 3, Rahu 4",
+      "lords": [
+        "Jupiter",
+        "Sun",
+        "Mars",
+        "Moon",
+        "Mercury",
+        "Venus",
+        "Saturn",
+        "Rahu"
+      ],
+      "years": [
+        10,
+        10,
+        10,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "total": 60,
+      "note": "The scan prints '13' for Jupiter, Sun and Mars; the worked example (Sun's dasha of 10 years over 4 stars of 2½ years) fixes 10."
+    },
+    "shattrimsa_sama": {
+      "source": "46.42–43",
+      "condition": "Day birth with the Lagna in the Sun's hora, or night birth with the Lagna in the Moon's hora.",
+      "start": "Shravana",
+      "lords": [
+        "Moon",
+        "Sun",
+        "Jupiter",
+        "Mars",
+        "Mercury",
+        "Saturn",
+        "Venus",
+        "Rahu"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "total": 36
+    },
+    "yogini": {
+      "source": "46.195–199",
+      "rule": "(Birth-star number + 3) ÷ 8; remainder 1–8 (0 = 8) gives the yogini.",
+      "yoginis": [
+        "Mangala",
+        "Pingala",
+        "Dhanya",
+        "Bhramari",
+        "Bhadrika",
+        "Ulka",
+        "Siddha",
+        "Sankata"
+      ],
+      "lords": [
+        "Moon",
+        "Sun",
+        "Jupiter",
+        "Mars",
+        "Mercury",
+        "Saturn",
+        "Venus",
+        "Rahu"
+      ],
+      "years": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "total": 36
+    },
+    "tara": {
+      "source": "46.207–209",
+      "rule": "Like Vimshottari, with the nine taras (janma, sampat …) standing for the planets in kendras; only when planets occupy kendras; the strongest of them gives the first dasha; years as in Vimshottari."
+    }
+  },
+  "time_and_sign_systems": {
+    "kala": {
+      "source": "46.44–49",
+      "rule": "Twilights: 5 ghatis either side of sunrise (khanda) and sunset (sudha); the 20 ghatis of night are purna, of day mugdha. Born in purna or mugdha: elapsed ghatis × 2 ÷ 15; in a twilight: × 4 ÷ 15; the result in years × 1, 2 … 9 gives the dashas of the Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn, Rahu, Ketu."
+    },
+    "chakra": {
+      "source": "46.50–51",
+      "rule": "Night birth: from the Lagna sign; day birth: from the sign of the Lagna lord; twilight: from the 2nd; 10 years per sign."
+    },
+    "kalachakra": {
+      "source": "46.52–154",
+      "rule": "Deha and jeeva signs of each nakshatra quarter in savya and apasavya chakras; years Sun 5, Moon 21, Mars 7, Mercury 9, Jupiter 10, Venus 16, Saturn 4; jumps (manduka: Virgo→Cancer, Leo→Gemini; markati: Leo→Cancer; simhavalokana: Pisces→Scorpio, Sagittarius→Aries) are unfavourable.",
+      "naming_note": "BPHS calls Ashwini's group 'savya'; Phaladeepika XXII calls it 'apasavya'. The sequences are the same (parashara/kalachakra.json).",
+      "house_effects": {
+        "source": "46.131–154",
+        "1": "health and comforts (a good sign in full; exalted or own-sign planet there: honour and wealth)",
+        "2": "good food, spouse and children, wealth, learning, good speech and company",
+        "3": "joy from siblings, courage, gold, clothes, recognition",
+        "4": "good relations with relatives, land, house, vehicles, health",
+        "5": "spouse and children, favour of authority, health, friends, fame, learning",
+        "6": "risk from authority, fire, weapons; diabetes, gulma, jaundice",
+        "7": "marriage, happiness, children, produce, recognition, fame",
+        "8": "damage to the home, distress, loss of money, rivals",
+        "9": "spouse, children, home, farming, good deeds, spiritual company",
+        "10": "high position, recognition, family happiness, success, good deeds",
+        "11": "family happiness, favours, money, clothes, good company",
+        "12": "failure, bodily pain, loss of position, poverty, needless spending",
+        "rule": "Benefic signs give the good in full, malefic signs reduce it (46.129–130)."
+      },
+      "deha_jeeva": {
+        "source": "46.123–128",
+        "rule": "Benefics (Mercury, Jupiter, Venus) in the deha or jeeva sign: wealth, comfort and health; a malefic in the deha sign: ill health; in the jeeva sign: timidity; mixed: mixed. Sun there: risk from fire; Moon: water; Mars: weapons; Mercury: wind trouble; Saturn: gulma; Rahu, Ketu: poison.",
+        "not_predicted": "Several malefics there are read as death; never used."
+      },
+      "directions": {
+        "source": "46.112–119",
+        "rule": "Jumps also decide good and bad directions for travel (e.g. Virgo→Cancer: east and north good, west and south bad; Leo→Gemini: avoid east, south-west good)."
+      },
+      "births": {
+        "source": "46.120–122",
+        "rule": "Leo amsa: respected by authority; Libra amsa: a minister or adviser.",
+        "omitted": "Aries amsa: a character verdict."
+      }
+    },
+    "chara": {
+      "source": "46.155–167",
+      "rule": "As in jaimini/core.json, with BPHS's own count: for odd 'padas' (groups of three signs from Aries) count forward from the sign to its lord, for even padas backward; Scorpio has lords Mars and Ketu, Aquarius Saturn and Rahu (both lords in own signs: 12 years; otherwise count to the stronger: a sign with planets, more planets, then dual > fixed > movable, then the higher count; an exalted planet's sign is taken and adds 1, a debilitated one subtracts 1). Start: forward if the 9th from the Lagna is in an odd pada, else backward."
+    },
+    "sthira": {
+      "source": "46.168–173",
+      "rule": "Movable 7, fixed 8, dual 9 years, starting from the Brahma graha's sign, forward from odd signs, backward from even.",
+      "brahma_graha": "The strongest of the lords of the 6th, 5th and 12th in the Lagna or 7th and in an odd sign within six signs; the 8th lord in the 8th also qualifies; among several, the one with most degrees (Rahu's degrees counted from 30)."
+    },
+    "yogardha": {
+      "source": "46.174",
+      "rule": "Each sign's years = (chara years + sthira years) ÷ 2, from the stronger of Lagna and 7th, forward if odd, backward if even."
+    },
+    "kendradi": {
+      "source": "46.175–177",
+      "rule": "From the stronger of Lagna and 7th (or of the atmakaraka and its 7th): kendras, then panaparas, then apoklimas, each by strength; forward from odd signs, backward from even; years as in chara dasha. Graha version: planets in those houses by strength, years counted from the planet to its own sign (the larger count for two-sign lords)."
+    },
+    "karaka": {
+      "source": "46.178",
+      "rule": "Dashas of the atmakaraka and then the other karakas in order; years = signs from the Lagna to the karaka."
+    },
+    "manduka": {
+      "source": "46.179–180",
+      "rule": "From the stronger of Lagna and 7th; the movable, fixed and dual signs in turn, jumping two signs each time (frog's leap); forward for odd, backward for even; years as in sthira."
+    },
+    "trikona": {
+      "source": "46.183–184",
+      "rule": "From the strongest of the Lagna, 5th and 9th signs; otherwise as chara dasha."
+    },
+    "driga": {
+      "source": "46.185–187",
+      "rule": "The 9th sign and the signs it aspects, then the 10th and its aspected signs, then the 11th and its aspected signs (from movable signs counted backward, fixed forward, dual by odd/even); years as in sthira."
+    },
+    "lagna_based": {
+      "source": "46.188–190",
+      "rule": "Elapsed part of the birth star × 12 added to the Lagna gives the first sign; twelve sign dashas, years as in sthira; balance = years × elapsed degrees ÷ 30."
+    },
+    "pancha_swara": {
+      "source": "46.191–194",
+      "rule": "From the vowel group of the first letter of the name; five swaras of 12 years each, each with five sub-periods.",
+      "engine": "Needs the visitor's name in Sanskrit syllables; not used."
+    },
+    "pinda_amsa_nisarga": {
+      "source": "46.200–203",
+      "rule": "Dashas with the spans of pindayu, amsayu and nisargayu; first the strongest of Lagna, Sun and Moon, then planets in kendras, panaparas, apoklimas; results follow Ashtakavarga strength.",
+      "reference": "The life-span calculations are in the reference-only library."
+    },
+    "sandhya_and_pachaka": {
+      "source": "46.204–206",
+      "rule": "Sandhya: each sign from the Lagna gets 1/12 of the full span (10 years of 120). Pachaka within each: × 6 ÷ 31 for the first part, half of that for the next three, a third for the remaining eight."
+    }
+  },
+  "reference_only": "The Shoola dasha (46.181–182, designed to time death), the kalachakra jump effects that name deaths (46.101–111) and the deha-jeeva death readings are kept in the reference-only library."
+}

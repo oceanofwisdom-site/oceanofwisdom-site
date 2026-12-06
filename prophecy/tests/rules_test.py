@@ -284,5 +284,11 @@ for p, rel in pdf["chapter_II"]["natural_relationships"].items():
             check(f"relationship BPHS = Phaladeepika II.21–22: {p} {kind}", set(rel[kind]) <= set(_nr[p][kind]) or set(rel[kind]) == set(_nr[p][kind]), f"Ph {rel[kind]} vs BPHS {_nr[p][kind]}")
 check("special aspects BPHS = Phaladeepika II.23", found["aspects"]["special"] == {"Mars": [4, 8], "Jupiter": [5, 9], "Saturn": [3, 10]})
 
+# 29. BPHS 46 dasha systems: years add up to each system's stated total; lords and years align.
+ds46 = json.loads((ROOT / "parashara/dasha_systems.json").read_text(encoding="utf-8"))["nakshatra_systems"]
+for k, v in ds46.items():
+    if "years" in v:
+        check(f"dasha system total: {k}", sum(v["years"]) == v["total"] and len(v["years"]) == len(v["lords"]), f"{sum(v['years'])} vs {v['total']}")
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)

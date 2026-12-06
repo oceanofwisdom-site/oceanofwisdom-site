@@ -1,0 +1,17 @@
+{
+  "report_use": "never",
+  "why": "Death timing is never applied (levels.json).",
+  "title": "Death-related dasha rules (BPHS 46)",
+  "status": "text-verified",
+  "source": "BPHS (Santhanam) chapter 46",
+  "rules": [
+    "46.181–182 Shoola dasha 'for the time of death': from the stronger of the 2nd and 8th, forward if odd, backward if even, sthira years; death in the dasha of the stronger maraka sign.",
+    "46.101–102 Manduka jump in the savya chakra: distress to relatives; Leo→Gemini: death of the mother or self, trouble from authority, brain fever.",
+    "46.103 Markati jump: loss of wealth and produce, death of the father or an elder.",
+    "46.104–105 Simhavalokana: injury from animals, drowning, falls, poison, weapons, disease, destruction of the home.",
+    "46.106–108 Apasavya jumps: distress to spouse, loss of children, fever, loss of position; danger from water, punishment, wandering; destruction of the home and death of the father.",
+    "46.109–111 Pisces→Scorpio fever; Virgo→Cancer loss of brothers; Leo→Gemini ill health of the wife; Leo→Cancer death; Sagittarius→Aries death of uncles.",
+    "46.116–118 Sagittarius→Aries: illness, imprisonment or death.",
+    "46.123–128 Sun, Mars, Saturn or Rahu with the deha or jeeva sign: death; three malefics: early death; four: certain death; both signs occupied by malefics: death."
+  ]
+}
