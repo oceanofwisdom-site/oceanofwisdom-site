@@ -130,5 +130,49 @@
       "XIII.9 The wealth yoga of benefics in upachayas overrides other bad yogas."
     ],
     "omitted": "XIII.6 Kemadruma: dirty, wicked, menial (verdict, reference-only); XIII.7 Venus: 'afflicted with sexual passion'."
+  },
+  "XIV_two_planets": {
+    "source": "XIV.1–6 and the commentator's notes",
+    "rule": "Varahamihira's 21 two-planet conjunctions are the same as Phaladeepika XVIII (conjunctions.json), which copies them.",
+    "commentator_saravali": {
+      "rule": "The commentator adds Saravali's readings for two- and three-planet combinations; verdict-free summaries:",
+      "two": {
+        "Sun-Jupiter": "earnest worker, favoured by authority, rich",
+        "Sun-Venus": "wealth through women, relatives and rivals",
+        "Moon-Mars": "bold, of a good family, virtuous, wealthy",
+        "Moon-Mercury": "generous, learned, excellent qualities",
+        "Moon-Jupiter": "protects the good, very intelligent",
+        "Mars-Mercury": "good speech, learned in medicine, arts and sciences",
+        "Mars-Jupiter": "excellent qualities, mathematics",
+        "Mercury-Jupiter": "good speech",
+        "Mercury-Venus": "rules over others",
+        "Jupiter-Venus": "bright, favoured by authority, very intelligent",
+        "Jupiter-Saturn": "sculptor"
+      },
+      "three": {
+        "Sun-Moon-Mars": "overcomes rivals' families, rich and just",
+        "Sun-Moon-Mercury": "like a ruler, learned, famous",
+        "Sun-Moon-Jupiter": "many good qualities, learned",
+        "Sun-Mars-Jupiter": "considerate; commands or judges",
+        "Sun-Mercury-Jupiter": "sound views, learned, wealthy, famous",
+        "Sun-Mercury-Venus": "learned, famous, comfortable",
+        "Sun-Jupiter-Venus": "good spouse and children, very intelligent, rich (eye trouble)",
+        "Sun-Jupiter-Saturn": "fearless, favoured by authority, calm",
+        "Moon-Mercury-Jupiter": "generous, learned, protects the good, eloquent",
+        "Moon-Mercury-Saturn": "generous, respected by authority",
+        "Moon-Jupiter-Venus": "intelligent, good children, skilled in arts",
+        "Moon-Venus-Saturn": "learned in the Vedas, adviser to authority",
+        "Mars-Mercury-Jupiter": "music, Vedas, literature, drama",
+        "Mars-Jupiter-Venus": "favoured by authority, good children, comfortable",
+        "Mercury-Jupiter-Venus": "overcomes rivals, wide fame",
+        "Mercury-Jupiter-Saturn": "great comfort, wealth, devoted to spouse"
+      },
+      "omitted": "The other combinations are character or sexual verdicts (reference-only)."
+    }
+  },
+  "XV_ascetic": {
+    "source": "XV.1–4",
+    "rule": "Four or more strong planets in one sign: renunciation of the class of the strongest (Mars Shakya, Mercury Ajivika, Jupiter Bhikshu, Moon Vriddhashravaka, Venus Chakra, Saturn Nirgrantha, Sun Vanyashana); defeated in war — returns to worldly life; combust — devotion without initiation; a defeated planet aspected by others — desire without initiation. Jupiter, Moon and Lagna aspected by Saturn with Jupiter in the 9th and a raja yoga: an author of a science; Saturn in the 9th unaspected with a raja yoga: both a ruler and a renunciate.",
+    "cross_check": "Agrees with BPHS 79 and Phaladeepika XXVII (bphs_75_79.json, yogas.json); the class names per planet differ slightly between the three texts (recorded)."
   }
 }
