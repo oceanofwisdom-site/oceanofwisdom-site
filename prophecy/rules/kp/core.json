@@ -1,13 +1,87 @@
 {
   "title": "KP (Krishnamurti Paddhati) core rules",
-  "texts": ["KP Reader I: Casting the Horoscope", "KP Reader II: Fundamental Principles", "KP Reader III: Predictive Stellar Astrology", "KP Reader IV: Marriage, Married Life and Children", "KP Reader V: Transit", "KP Reader VI: Horary Astrology"],
-  "availability_note": "The KP Readers are still under copyright and no free copy can be fetched from here. These rules come from general knowledge of KP and stay 'standard' until a practitioner or a copy of the Readers confirms them.",
+  "texts": [
+    "KP Reader I: Casting the Horoscope",
+    "KP Reader II: Fundamental Principles",
+    "KP Reader III: Predictive Stellar Astrology",
+    "KP Reader IV: Marriage, Married Life and Children",
+    "KP Reader V: Transit",
+    "KP Reader VI: Horary Astrology"
+  ],
+  "availability_note": "Checked against Krishnamurti Padhdhati Vol. I (the founder's first reader) and R. Gopalakrishna Row ('Meena'), Nadi Jyothisha or the Stellar System of Astrology (1931), the stellar work KP grew from. KP Readers III–VI and Advanced Stellar Astrology could not be read (one is not online; the other's scan is unreadable), so rules that only those books contain stay 'standard'.",
   "setup": {
-    "status": "standard",
-    "source": "KP Reader I",
-    "ayanamsa": "KP (Krishnamurti) ayanamsa, about 6 minutes of arc less than Lahiri",
-    "houses": "Placidus house cusps; each cusp's sign lord, star lord and sub-lord are noted",
-    "nodes": "Mean nodes (Rahu and Ketu)"
+    "status": "text-verified",
+    "source": "K.S. Krishnamurti, Krishnamurti Padhdhati Vol. I (Casting the Horoscope), chapters on houses and ayanamsa",
+    "houses": "Placidus ('semi-arc system', the method in common use), read from Raphael's Table of Houses; cusps of houses 4–9 are 180° from cusps 10–3. The book converts the tropical (Sayana) cusps to sidereal by deducting the ayanamsa.",
+    "ayanamsa": {
+      "name": "Krishnamurti (KP) ayanamsa",
+      "author_note": "Krishnamurti says the difference between his ayanamsa and Lahiri's is negligible, and asks followers to use the one in his book.",
+      "table_from_book": {
+        "1876": "22°02′",
+        "1877": "22°02′",
+        "1878": "22°03′",
+        "1879": "22°04′",
+        "1915": "22°35′",
+        "1916": "22°36′",
+        "1917": "22°37′",
+        "1918": "22°38′",
+        "1919": "22°38′",
+        "1955": "23°05′",
+        "1956": "23°09′",
+        "1957": "23°10′",
+        "1958": "23°10′",
+        "1959": "23°11′",
+        "1960": "23°12′",
+        "1961": "23°13′",
+        "1962": "23°14′",
+        "1963": "23°15′",
+        "1964": "23°15′",
+        "1965": "23°16′",
+        "1967": "23°18′",
+        "1968": "23°19′",
+        "1969": "23°20′",
+        "1970": "23°20′",
+        "1971": "23°21′",
+        "1972": "23°22′",
+        "1973": "23°25′",
+        "1974": "23°24′",
+        "1975": "23°25′",
+        "1976": "23°25′",
+        "1977": "23°26′",
+        "1978": "23°27′",
+        "1979": "23°28′",
+        "1980": "23°29′",
+        "1981": "23°30′",
+        "1982": "23°30′",
+        "1983": "23°31′",
+        "1984": "23°32′",
+        "1985": "23°33′",
+        "1986": "23°34′",
+        "1987": "23°35′",
+        "1988": "23°35′",
+        "1989": "23°36′",
+        "1990": "23°37′",
+        "1991": "23°38′",
+        "1992": "23°39′",
+        "1993": "23°40′",
+        "1994": "23°41′",
+        "1998": "23°44′",
+        "1999": "23°45′",
+        "2001": "23°47′"
+      },
+      "ocr_flags": [
+        "1955: printed 23°05′, off the straight line by -2.9′ — scan error suspected",
+        "1973: printed 23°25′, off the straight line by 2.0′ — scan error suspected"
+      ],
+      "engine_formula": "KP ayanamsa (arc-minutes) = -246.814 + 0.8362 × year, fitted to the book's table (all clean entries within 1.2′); about 50.2″ per year.",
+      "test": "The engine's test suite checks the formula against every clean table entry.",
+      "coefficients_arcmin": {
+        "intercept": -246.814,
+        "per_year": 0.8362
+      }
+    },
+    "nodes": "Mean nodes (Rahu and Ketu)",
+    "nodes_status": "standard"
   },
   "sub_division": {
     "status": "standard",
@@ -35,40 +109,207 @@
     "rule": "Whether a matter is promised is judged from the sub-lord of the relevant house cusp. If that sub-lord (through its star lord) signifies the houses favourable for the matter, the event is promised; if it signifies the negating houses, it is denied or delayed."
   },
   "event_house_groups": {
-    "status": "standard",
+    "status": "partly text-verified",
     "source": "KP Readers III and IV",
-    "note": "Houses that support an event, and houses that negate it (generally the 12th from each supporting house).",
-    "marriage": {"cusp":7,"favour":[2,7,11],"negate":[1,6,10]},
-    "job_or_service": {"cusp":10,"favour":[2,6,10,11],"negate":[1,5,9]},
-    "promotion_or_rise": {"cusp":10,"favour":[2,6,10,11],"negate":[5,8,12]},
-    "business": {"cusp":7,"favour":[7,10,11],"negate":[6,8,12]},
-    "money_gains": {"cusp":11,"favour":[2,6,11],"negate":[5,8,12]},
-    "education_success": {"cusp":4,"favour":[4,9,11],"negate":[3,8]},
-    "property_or_vehicle": {"cusp":4,"favour":[4,11,12],"negate":[3,5,10]},
-    "foreign_travel": {"cusp":12,"favour":[3,9,12],"negate":[2,8,11]},
-    "winning_a_dispute": {"cusp":6,"favour":[1,6,11],"negate":[5,7,12]},
-    "children": {"cusp":5,"favour":[2,5,11],"negate":[1,4,10],"safety_note":"Shown only as a general family-blessings theme; never as a pregnancy prediction."},
+    "note": "Groups without a 'text-verified' status (and all the negating houses) come from KP Readers III–IV, which could not be read; they stay 'standard'.",
+    "marriage": {
+      "cusp": 7,
+      "favour": [
+        2,
+        7,
+        11
+      ],
+      "negate": [
+        1,
+        6,
+        10
+      ],
+      "source": "K.S. Krishnamurti, Krishnamurti Padhdhati Vol. I (houses 2, 7 and 11 'indicate marriage' / the partner)",
+      "status": "text-verified"
+    },
+    "job_or_service": {
+      "cusp": 10,
+      "favour": [
+        2,
+        6,
+        10,
+        11
+      ],
+      "negate": [
+        1,
+        5,
+        9
+      ],
+      "source": "K.S. Krishnamurti, Krishnamurti Padhdhati Vol. I (lords of the 2nd, 6th and 10th show profession and service)",
+      "status": "text-verified"
+    },
+    "promotion_or_rise": {
+      "cusp": 10,
+      "favour": [
+        2,
+        6,
+        10,
+        11
+      ],
+      "negate": [
+        5,
+        8,
+        12
+      ]
+    },
+    "business": {
+      "cusp": 7,
+      "favour": [
+        7,
+        10,
+        11
+      ],
+      "negate": [
+        6,
+        8,
+        12
+      ]
+    },
+    "money_gains": {
+      "cusp": 11,
+      "favour": [
+        2,
+        6,
+        11
+      ],
+      "negate": [
+        5,
+        8,
+        12
+      ]
+    },
+    "education_success": {
+      "cusp": 4,
+      "favour": [
+        4,
+        9,
+        11
+      ],
+      "negate": [
+        3,
+        8
+      ]
+    },
+    "property_or_vehicle": {
+      "cusp": 4,
+      "favour": [
+        4,
+        11,
+        12
+      ],
+      "negate": [
+        3,
+        5,
+        10
+      ]
+    },
+    "foreign_travel": {
+      "cusp": 12,
+      "favour": [
+        3,
+        9,
+        12
+      ],
+      "negate": [
+        2,
+        8,
+        11
+      ]
+    },
+    "winning_a_dispute": {
+      "cusp": 6,
+      "favour": [
+        1,
+        6,
+        11
+      ],
+      "negate": [
+        5,
+        7,
+        12
+      ]
+    },
+    "children": {
+      "cusp": 5,
+      "favour": [
+        2,
+        5,
+        11
+      ],
+      "negate": [
+        1,
+        4,
+        10
+      ],
+      "safety_note": "Shown only as a general family-blessings theme; never as a pregnancy prediction.",
+      "source": "K.S. Krishnamurti, Krishnamurti Padhdhati Vol. I (houses 2, 5 and 11 indicate the birth of children)",
+      "status": "text-verified"
+    },
     "verification_note": "Negating groups differ slightly between KP authors; check against the Readers."
   },
   "timing": {
-    "status": "standard",
+    "status": "partly text-verified",
     "source": "KP Readers III and V",
     "rules": [
       "Vimshottari dasha is calculated from the Moon's position using the KP ayanamsa.",
       "An event happens in the joint period (dasha, bhukti and antara) of planets that signify the favourable houses.",
       "The event is fixed in time when the transiting Sun, Moon (and for longer spans Jupiter) pass through signs, stars and subs owned by those significators.",
       "Ruling planets at the moment of judgement must agree with the significators for the event to be confirmed."
-    ]
+    ],
+    "transit_rule": {
+      "status": "text-verified",
+      "source": "K.S. Krishnamurti, Krishnamurti Padhdhati Vol. I (example of Sun dasa, Venus bhukti)",
+      "rule": "An event promised in the joint period of two planets A and B happens when the transiting significators pass through: (a) a sign of A and a star of B, (b) a sign of B and a star of A, (c) a star of A and a sub of B, or (d) a star of B and a sub of A. 'Important events indicated by these two planets cannot happen on other dates.'"
+    }
   },
   "ruling_planets": {
     "status": "standard",
     "source": "KP Reader VI",
-    "list_strongest_first": ["lagna star lord", "lagna sign lord", "Moon star lord", "Moon sign lord", "day lord"],
+    "list_strongest_first": [
+      "lagna star lord",
+      "lagna sign lord",
+      "Moon star lord",
+      "Moon sign lord",
+      "day lord"
+    ],
     "rule": "Planets in the star of a node take the node's place; a ruling planet in the star of a retrograde planet is weakened. Used in the report to cross-check tomorrow's and this week's readings."
   },
   "day_lords": {
     "status": "standard",
-    "Sunday":"Sun","Monday":"Moon","Tuesday":"Mars","Wednesday":"Mercury","Thursday":"Jupiter","Friday":"Venus","Saturday":"Saturn",
+    "Sunday": "Sun",
+    "Monday": "Moon",
+    "Tuesday": "Mars",
+    "Wednesday": "Mercury",
+    "Thursday": "Jupiter",
+    "Friday": "Venus",
+    "Saturday": "Saturn",
     "note": "The Hindu day runs from sunrise to sunrise."
+  },
+  "star_lord_principle": {
+    "status": "text-verified",
+    "source": "Meena, Stellar System of Astrology (1931); K.S. Krishnamurti, Krishnamurti Padhdhati Vol. I",
+    "rule": "A planet's results are governed by the lord of the nakshatra (star) it occupies: a strong, well-placed star lord can cancel a planet's weakness (Meena's example: a debilitated Moon still gives siblings because its star lord Mercury is in its own sign). Krishnamurti extends this to the sub: a planet acts through its star lord and its sub-lord."
+  },
+  "nodes_rule": {
+    "status": "text-verified",
+    "source": "K.S. Krishnamurti, Krishnamurti Padhdhati Vol. I, chapter on Rahu and Ketu",
+    "rules": [
+      "Rahu and Ketu become benefic if joined with or aspected by the lords of favourable houses, or if they occupy the star or sub of such planets.",
+      "A node in the star of the lord of the 6th, 8th or 12th gives undesirable results even when placed in a good house.",
+      "The nodes are stronger than the planets joining or aspecting them: Rahu joined with Venus gives Venus's results more strongly than Venus itself, and becomes the stronger significator.",
+      "If the lord of the 2nd, 6th or 10th joins or aspects a node, the node shows the profession, and employment comes in the node's sub-period if its star lord is also a significator.",
+      "If the lord of the 2nd, 7th or 11th (or a planet in those houses) aspects a node, marriage comes in the node's sub-period, again if its star lord is a significator."
+    ],
+    "safety_excluded": "The same chapter's rules on badhaka and maraka (death) are never used."
+  },
+  "dasha": {
+    "status": "text-verified",
+    "source": "K.S. Krishnamurti, Krishnamurti Padhdhati Vol. I, chapter on subdivision of dasas",
+    "rule": "The dasha lord rules the first sub-period, followed by the other eight in Vimshottari order, each in proportion to its years (same as BPHS)."
   }
 }

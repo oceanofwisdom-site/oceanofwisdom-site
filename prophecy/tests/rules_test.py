@@ -81,5 +81,18 @@ for p, pairs in g["vedha"]["pairs_good_to_vedha"].items():
     check(f"vedha pairs cover favourable houses: {p}",
           sorted(int(k) for k in pairs) == sorted(g["favourable_houses"][p]))
 
+# 7. KP ayanamsa formula matches Krishnamurti's printed table (clean entries within 1.2′).
+import re as _re
+kp = json.loads((ROOT / "kp/core.json").read_text(encoding="utf-8"))
+ay = kp["setup"]["ayanamsa"]
+a, b = ay["coefficients_arcmin"]["intercept"], ay["coefficients_arcmin"]["per_year"]
+flagged = {f.split(":")[0] for f in ay["ocr_flags"]}
+worst = 0
+for y, v in ay["table_from_book"].items():
+    if y in flagged: continue
+    deg, mi = v.replace("′", "").split("°")
+    worst = max(worst, abs(int(deg) * 60 + int(mi) - (a + b * int(y))))
+check("KP ayanamsa formula within 1.2′ of every clean table entry", worst <= 1.2, f"worst {worst:.2f}′")
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)
