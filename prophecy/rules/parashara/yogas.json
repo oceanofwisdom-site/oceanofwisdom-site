@@ -378,5 +378,45 @@
     "status": "text-verified",
     "source": "BPHS 41.16–17; 39.3–5",
     "rule": "A yoga gives its results mainly during the dashas of the planets forming it, in full, half or quarter measure according to their strength."
+  },
+  "ascetic_yogas_phaladeepika": {
+    "source": "Phaladeepika (Sastri 1937) chapter XXVII, slokas 1–8",
+    "status": "text-verified",
+    "area": "spirituality",
+    "use": "'Your nature' (spiritual leaning); described as 'a strong inclination to spiritual life or renunciation', never as a prediction of leaving family.",
+    "rules": [
+      {
+        "source": "XXVII.1",
+        "rule": "The 10th lord with four other planets in a kendra or trikona (variant: four planets in kendras or trikonas); or the end of a benefic-owned sign rising with Jupiter in a kendra or trikona: liberation (moksha)."
+      },
+      {
+        "source": "XXVII.2",
+        "rule": "Four or more planets in one house: renunciation of the kind shown by the strongest of them (others: by the 10th lord if it is among them)."
+      },
+      {
+        "source": "XXVII.3",
+        "rule": "Moon in a Saturn drekkana aspected by Mars and Saturn; or Moon in a Mars navamsa aspected by Saturn: renunciation."
+      },
+      {
+        "source": "XXVII.4",
+        "rule": "The Moon-sign lord, unaspected by others, aspected by Saturn: renunciation of the kind shown by that lord."
+      },
+      {
+        "source": "XXVII.5",
+        "rule": "Kind of path by planet: Sun — a leader among contemplatives; Moon — a pilgrim; Jupiter — a learned Vedantin or eminent ascetic; Mars, Mercury, Venus, Saturn — less respected paths (the text's wording is a verdict, kept in the reference-only library)."
+      },
+      {
+        "source": "XXVII.6",
+        "rule": "A weak (waning) Moon aspected by the Lagna lord: a hard ascetic life with little support."
+      },
+      {
+        "source": "XXVII.7",
+        "rule": "With a raja yoga present as well: the difficulties vanish; a renunciate honoured by the powerful."
+      },
+      {
+        "source": "XXVII.8",
+        "rule": "Four planets with the 10th lord in a kendra or trikona, or three strong planets in a good house: a successful spiritual life; more benefics in good houses — an order respected by all; otherwise less respected."
+      }
+    ]
   }
 }

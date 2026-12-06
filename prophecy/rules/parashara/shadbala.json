@@ -1,0 +1,158 @@
+{
+  "title": "Shadbala (six-fold strength) and Bhava bala",
+  "status": "text-verified",
+  "sources": [
+    "BPHS (Santhanam) chapter 27, slokas 1–36",
+    "Phaladeepika (Sastri 1937) chapter IV, slokas 1–24 (cross-check)"
+  ],
+  "unit": "1 rupa = 60 virupas (shashtiamsas).",
+  "engine": "school-choice: the engine's 'strong/weak' stays Vimshopaka (definitions.json, BPHS 7.30–32 ties it to dasha results). Shadbala is stored complete and computed as a second opinion; where the two disagree on 'strong', the planet counts as 'medium'.",
+  "sthana_bala": {
+    "source": "BPHS 27.1–6",
+    "parts": {
+      "uchcha": "(planet − its deep debilitation point), taken as the shorter arc (≤180°), ÷ 3 = virupas (max 60).",
+      "saptavargaja": {
+        "rule": "In each of rasi, hora, drekkana, saptamsa, navamsa, dwadasamsa, trimsamsa: moolatrikona 45, own 30, great friend 20, friend 15, neutral 10, enemy 4, great enemy 2 virupas (compound relationships from the rasi chart; moolatrikona only in the rasi).",
+        "values": {
+          "moolatrikona": 45,
+          "own": 30,
+          "great_friend": 20,
+          "friend": 15,
+          "neutral": 10,
+          "enemy": 4,
+          "great_enemy": 2
+        }
+      },
+      "ojayugma": "Moon and Venus in even signs, others in odd: 15 virupas; the same again for the navamsa.",
+      "kendradi": {
+        "kendra": 60,
+        "panapara": 30,
+        "apoklima": 15
+      },
+      "drekkana": "Male planets (Sun, Mars, Jupiter) in the 1st decanate, female (Moon, Venus) in the 2nd, neuter (Mercury, Saturn) in the 3rd: 15 virupas."
+    }
+  },
+  "dig_bala": {
+    "source": "BPHS 27.7; Phaladeepika IV.2",
+    "rule": "Full (60) at the strong point, zero at the opposite: Sun and Mars strong at the 10th cusp, Moon and Venus at the 4th, Mercury and Jupiter at the Lagna, Saturn at the 7th. Virupas = arc from the zero point (≤180°) ÷ 3."
+  },
+  "kala_bala": {
+    "source": "BPHS 27.8–17",
+    "parts": {
+      "nathonnatha": "Moon, Mars, Saturn: 2 × the ghatis from midday toward midnight (nata) — strong at midnight; Sun, Jupiter, Venus: 60 minus that — strong at midday; Mercury always 60.",
+      "paksha": "Benefics: (Moon − Sun, ≤180°) ÷ 3; malefics: 60 minus that; the Moon's paksha bala is doubled. Mercury with malefics and the waning Moon count as malefic.",
+      "tribhaga": "Day thirds: Mercury, Sun, Saturn; night thirds: Moon, Venus, Mars — 60 virupas to the ruler of the birth third; Jupiter always 60.",
+      "abda_masa_dina_hora": "Lords of the year, month, weekday and hour: 15, 30, 45, 60 virupas (year and month lords from the ahargana: year — days ÷ 360, ×3, +1, mod 7; month — days ÷ 30, ×2, +1, mod 7; weekday sunrise to sunrise; hora by local mean time).",
+      "ayana": "Virupas = (23°27′ ± declination) × 1.2793 — plus for southern declination of Moon and Saturn, northern of Sun, Mars, Jupiter, Venus; Mercury always plus; the Sun's ayana bala is doubled.",
+      "yuddha": "In planetary war between Mars–Saturn, the difference of their shadbalas is added to the victor and taken from the loser (27.20)."
+    }
+  },
+  "cheshta_bala": {
+    "source": "BPHS 27.18, 21–25",
+    "rule": "Sun: its ayana bala; Moon: its paksha bala. Others: cheshta kendra = sighrochcha − (mean + true longitude)/2, ≤180°, ÷ 3. Alternative by motion: retrograde 60, entering the previous sign retrograde 30, stationary 15, slow 30, slower 15, normal-increasing 7.5, fast 45, very fast (entering the next sign) 30."
+  },
+  "naisargika_bala": {
+    "source": "BPHS 27.14; Phaladeepika IV.3",
+    "virupas": {
+      "Sun": 60.0,
+      "Moon": 51.43,
+      "Venus": 42.86,
+      "Jupiter": 34.29,
+      "Mercury": 25.71,
+      "Mars": 17.14,
+      "Saturn": 8.57
+    },
+    "rule": "60 ÷ 7 × 7, 6 … 1 in the order Sun, Moon, Venus, Jupiter, Mercury, Mars, Saturn; breaks ties between equal totals."
+  },
+  "drik_bala": {
+    "source": "BPHS 27.19",
+    "rule": "From the aspect values (drishti pinda, BPHS 26): add a quarter of benefic aspects received, subtract a quarter of malefic aspects; add Mercury's and Jupiter's aspects in full."
+  },
+  "required_totals": {
+    "source": "BPHS 27.32–33; Phaladeepika IV.22–23",
+    "virupas": {
+      "Sun": 390,
+      "Moon": 360,
+      "Mars": 300,
+      "Mercury": 420,
+      "Jupiter": 390,
+      "Venus": 330,
+      "Saturn": 300
+    },
+    "rupas_phaladeepika": {
+      "Sun": 6.5,
+      "Moon": 6,
+      "Mars": 5,
+      "Mercury": 7,
+      "Jupiter": 6.5,
+      "Venus": 5.5,
+      "Saturn": 5
+    },
+    "rule": "At or above: strong; well above: very strong; below: weak (Phaladeepika IV.23)."
+  },
+  "component_minimums": {
+    "source": "BPHS 27.34–36",
+    "rule": "Even with a short total, the planet is favourable if it reaches these minimums (sthana, dig, kala, cheshta, ayana):",
+    "Sun, Jupiter, Mercury": [
+      165,
+      35,
+      50,
+      112,
+      30
+    ],
+    "Moon, Venus": [
+      133,
+      50,
+      30,
+      100,
+      "40 (figure missing in the scan; 40 in standard editions — not used by the engine)"
+    ],
+    "Mars, Saturn": [
+      96,
+      30,
+      40,
+      67,
+      20
+    ]
+  },
+  "bhava_bala": {
+    "source": "BPHS 27.26–31; Phaladeepika IV.24",
+    "rule": "Bhava dig bala: subtract the 7th cusp if the bhava is in Virgo, Gemini, Libra, Aquarius or the first half of Sagittarius; the 4th cusp for Aries, Taurus, Leo, the first half of Capricorn or second half of Sagittarius; the Lagna for Cancer or Scorpio; the 10th for the second half of Capricorn or Pisces; arc ≤180° ÷ 3. Add a quarter for benefic aspects, subtract a quarter for malefic; add Jupiter's and Mercury's aspect; add the bhava lord's shadbala. +60 for a house holding Jupiter or Mercury; −60 for one holding Saturn, Mars or the Sun; +15 for sirshodaya signs by day, dual signs at twilight, prishtodaya signs by night."
+  },
+  "phaladeepika_rules": {
+    "source": "Phaladeepika IV",
+    "rules": [
+      "IV.1 Night-strong: Mars, Moon, Venus; Mercury always; others by day. Benefics strong in the bright fortnight, malefics in the dark.",
+      "IV.2 Cheshta: the Moon when full, the Sun in its northern course, others when retrograde. In planetary war the northern, brighter planet wins. Ayana: Mercury, Saturn, Moon strong in southern declination, the rest northern.",
+      "IV.3 Neuter planets strong in the middle of a sign, male at the beginning, female at the end.",
+      "IV.4 A retrograde or bright planet is strong even in debilitation or an enemy sign; an exalted or own-sign planet is weak if combust.",
+      "IV.5 All planets strong when exalted; the Moon with full paksha bala; the Sun with full dig bala; the others when retrograde. Rahu strong in Cancer, Taurus, Aries, Aquarius, Scorpio; Ketu in Pisces, Virgo, Taurus and the second half of Sagittarius.",
+      "IV.6 Lagna strength: a biped sign 1 rupa, Scorpio ½, others ¼; the Lagna is as strong as its lord, strongest when the lord is in an upachaya, or the Lagna is joined or aspected by its lord, Jupiter or Mercury, or holds Venus alone; day signs strong in day births, night signs at night.",
+      "IV.7 Positional strength: exalted 1 rupa, moolatrikona ¾, own ½, friend's ¼, enemy's very little, debilitated or combust nil.",
+      "IV.8 Kendra strength: 4th ¼, 10th ½, 7th ¾, 1st full.",
+      "IV.9 The 7th-house aspect is fully effective; some hold the special aspects of Mars, Jupiter and Saturn equally so.",
+      "IV.10 Natural friendship counts more than temporary friendship.",
+      "IV.11 Jupiter is the strongest protector; Mercury and Venus have ½ and ¼ of its power; the Moon's strength underlies all.",
+      "IV.21 Paksha bala matters most for the Moon, sthana bala for the others."
+    ]
+  },
+  "moon_states": {
+    "source": "Phaladeepika IV.12–20",
+    "rule": "Elapsed part of the Moon's nakshatra in vighatikas ÷ 60, ÷ 300 and ÷ 100 gives the Moon's kriya (60 states), avastha (12) and vela (36); used for births, muhurtas and queries.",
+    "avastha_effects": [
+      "absence from home",
+      "favour of an esteemed ruler",
+      "danger in another's service (not predicted)",
+      "qualities of a leader",
+      "merits befitting the family",
+      "illness",
+      "holding court",
+      "fear",
+      "hunger",
+      "marriage",
+      "desire for fine furnishings",
+      "sumptuous food"
+    ],
+    "kriya_and_vela": "Kept with their verdict and death items in the reference-only library; not used by the engine."
+  }
+}

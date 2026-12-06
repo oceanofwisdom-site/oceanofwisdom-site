@@ -264,5 +264,13 @@ for p in ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Saturn"]:
     fav = {int(k) for k, c in ge[p].items() if c["polarity"] == "+"}
     check(f"gochara effects agree with favourable houses: {p}", fav == set(g["favourable_houses"][p]), f"{sorted(fav)} vs {g['favourable_houses'][p]}")
 
+# 27. Shadbala: BPHS 27.32–33 required totals equal Phaladeepika IV.22–23 (×60); naisargika = 60/7 × rank.
+sb = json.loads((ROOT / "parashara/shadbala.json").read_text(encoding="utf-8"))
+for p in PLANETS:
+    check(f"shadbala requirement BPHS = Phaladeepika: {p}", sb["required_totals"]["virupas"][p] == sb["required_totals"]["rupas_phaladeepika"][p] * 60)
+_rank = ["Saturn", "Mars", "Mercury", "Jupiter", "Venus", "Moon", "Sun"]
+for i, p in enumerate(_rank):
+    check(f"naisargika bala: {p}", abs(sb["naisargika_bala"]["virupas"][p] - 60 / 7 * (i + 1)) < 0.01)
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)

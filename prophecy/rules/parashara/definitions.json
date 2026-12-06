@@ -115,7 +115,7 @@
       "above 15": "wholly favourable results"
     },
     "sun_distance": "A planet in the 7th from the Sun is fully effective; one at the Sun's longitude loses its good effects; in between, by proportion (7.28–29).",
-    "not_used": "Shadbala (chapter 27) is a further six-fold strength; it needs many additional calculations and is not used, since chapter 7 itself ties Vimshopaka strength to dasha results (7.30–32).",
+    "not_used": "Shadbala (BPHS 27, Phaladeepika IV) is now stored in shadbala.json and computed as a second opinion; Vimshopaka stays the main strength measure, since BPHS 7.30–32 ties it to dasha results.",
     "classification": "BPHS 7.30–32 grades dasha results by Vimshopaka strength (Poorna … Atiswalpa); the engine maps them onto the four bands above."
   },
   "combustion": {
