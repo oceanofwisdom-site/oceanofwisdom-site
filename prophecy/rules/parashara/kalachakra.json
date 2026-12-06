@@ -252,5 +252,31 @@
     },
     "remedies": "49.35: mantras and oblations for adverse dashas (shown only with the remedies tick).",
     "not_predicted": "The Scorpio navamsa of Aries and the Taurus navamsa of Aquarius are read as death; never stated."
+  },
+  "bphs64_antardasha_effects": {
+    "source": "BPHS (Santhanam) chapter 64, slokas 1–58",
+    "status": "text-verified",
+    "method": "Antardasha = dasha years × sub-sign's years ÷ the quarter's total (e.g. Aries in Aries amsa: 7 × 7 ÷ 100). Effects by the lord of the sub-period sign, in the dasha of each amsa (savya chakra):",
+    "effects": {
+      "Aries amsa": "Mars signs: wounds, fever; Mercury, Venus, Moon, Jupiter signs: every happiness; (rivals in another).",
+      "Taurus amsa": "Saturn signs: quarrels, illness; Jupiter: learning, physical comfort; Mars: leaving home, fevers; Venus, Mercury: clothes, pleasant company; Sun: risk from authority and animals.",
+      "Gemini amsa": "Venus: wealth, clothes; Mars: danger, fever, wounds, long journeys; Jupiter: intelligence, learning, prosperity, popularity; Saturn: journeys abroad, illness, loss; Mercury: learning, clothes, family happiness, respect.",
+      "Cancer amsa": "Moon: family happiness, wealth, popularity; Sun: rivals, animals, authority, worry; Mercury, Venus: family and friends, wealth, fame; Mars: poison, weapons, illness; Jupiter: wealth, comfort, honours; Saturn: rheumatism, snakes and scorpions, distress.",
+      "Leo amsa": "Mars: mouth trouble, bilious fever; Mercury, Venus: clothes, family happiness; Moon: risk of a fall, small gains; Sun: rivals, fevers, poor judgement; Jupiter: wealth and produce, favour, learning.",
+      "Virgo amsa": "Saturn: many troubles, long journeys, fevers, hunger; Jupiter: wealth through patronage, friends and relatives arrive, learning; Mars: bilious fever, long journeys; Mercury, Venus, Moon: gains through children and employees, enjoyment; Sun: travel abroad, illness, quarrels with relatives, risk of assault.",
+      "Libra amsa": "Venus: wisdom, comforts, family happiness; Mars: strain for the father, enmity with friends, forehead trouble, fevers; Jupiter: wealth, high position, rituals, honours; Saturn: long journeys, serious illness, farm losses, rivals; Mercury: a child, wealth, family happiness.",
+      "Scorpio amsa": "Moon, Mercury, Venus: wealth and produce, health, enjoyment; Sun: rivals, loss of money, strain for the father, wild animals; Mars: wind and bile, wounds, fire; Jupiter: wealth, gems, devotion, favour; Saturn: loss of money, separation from relatives, worry, rivals, illness.",
+      "Sagittarius amsa": "Mars: heartburn, fevers, colds, mouth trouble; Venus, Mercury, Moon: wealth, property, fortune, learning, rivals overcome; Sun: strain in marriage, loss of money, quarrels, authority, travel; Jupiter: charity, austerity, honours, religious feeling, happy marriage, wealth.",
+      "Capricorn amsa": "Saturn: displeasure of the respected and of authority, separation from relatives, leaving home; Venus, Mercury, Moon, Jupiter: devotion, austerity, honours; Mars: forehead trouble, hands and feet hurt, dysentery, blood and bile trouble.",
+      "Aquarius amsa": "Venus: much learning, property, family happiness, health, wealth; Mars: fevers, fire, rivals, worry; Saturn: wind, bile and phlegm, quarrels, travel abroad, lung trouble; Jupiter: health, happiness, honours; Mercury: family happiness, wealth, growing fortune.",
+      "Pisces amsa": "Moon: wisdom, learning, happy marriage, health, friends; Sun: quarrels with relatives, thieves, worry; Mercury, Venus: victory, a child, land and cattle, wealth; Mars: bile trouble, family discord, rivals; Jupiter: wealth and produce, happy marriage, honours, fame; Saturn: loss of money, worry, leaving home."
+    },
+    "apasavya": "64.56–58: in the apasavya chakra judge by the benefic or malefic nature of the sign lords; a sub-period lord friendly to the dasha lord gives good results, a benefic hostile to it does not.",
+    "not_predicted": "Deaths of parents, the spouse, kinsmen and the native named in several sub-periods are omitted (reference-only)."
+  },
+  "bphs65": {
+    "source": "BPHS (Santhanam) chapter 65",
+    "status": "text-verified",
+    "rule": "Repeats chapter 49's effects of the navamsa-sign dashas with small differences (e.g. Taurus amsa: Gemini — poison rather than livelihood obstacles; Cancer amsa: Capricorn — public disgrace, Aquarius — business loss; Leo amsa: Leo — happiness and sorrow; Libra amsa: Sagittarius — joy from brothers and uncles). Where the two chapters differ, both readings are shown as 'the text gives two readings'."
   }
 }
