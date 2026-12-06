@@ -174,5 +174,33 @@
     "source": "XV.1–4",
     "rule": "Four or more strong planets in one sign: renunciation of the class of the strongest (Mars Shakya, Mercury Ajivika, Jupiter Bhikshu, Moon Vriddhashravaka, Venus Chakra, Saturn Nirgrantha, Sun Vanyashana); defeated in war — returns to worldly life; combust — devotion without initiation; a defeated planet aspected by others — desire without initiation. Jupiter, Moon and Lagna aspected by Saturn with Jupiter in the 9th and a raja yoga: an author of a science; Saturn in the 9th unaspected with a raja yoga: both a ruler and a renunciate.",
     "cross_check": "Agrees with BPHS 79 and Phaladeepika XXVII (bphs_75_79.json, yogas.json); the class names per planet differ slightly between the three texts (recorded)."
+  },
+  "XIX_aspects_on_moon": {
+    "source": "XIX.1–8",
+    "rule": "The Moon in each sign aspected by each planet, and in each navamsa aspected by each planet — the source Phaladeepika XVIII.6–17 copies (conjunctions.json). Small differences, e.g. Moon in Aries aspected by Venus: BJ 'good conduct', Phaladeepika 'equal to a ruler'; Gemini–Venus: BJ 'fearful', Phaladeepika 'fearless'; Libra–Saturn/Sun/Mars: BJ 'a chief who works mischief'. The library keeps Phaladeepika's table and records BJ's readings as variants.",
+    "extra": [
+      "XIX.3 note: the Moon's sign readings apply to the rising sign too; the Moon aspecting any sign except Cancer is unfavourable when it is weak (commentator).",
+      "XIX.4 The Moon in a solar or lunar hora aspected by planets in the same kind of hora, or by the lord of its drekkana, or by planets in friendly signs: good effects; the sign table applies also to the Moon's dwadashamsa."
+    ]
+  },
+  "XXI_dignities_and_amsas": {
+    "source": "XXI.1–10",
+    "rules": [
+      "XXI.1 Planets in own signs: 1 — the family's average standing; 2 — an important family member; 3 — respected by relatives; 4 — rich; 5 — comfortable; 6 — luxury; 7 — high position. In friends' signs: 1 — dependent; 2 — helped by friends; 3 — by relatives; 4 — by siblings and cousins; 5 — leads many; 6 — a commander; 7 — high position.",
+      "XXI.2 One exalted planet aspected by a friend: high position; joined by a friend: very rich and respected; one planet in an enemy or debilitation sign: poverty; two: grief; three, four: hardship and illness (the higher counts are verdicts).",
+      "XXI.3 Satyacharya: Aquarius rising is not happy; the Yavanas: an Aquarius dwadashamsa rising — rejected by Vishnugupta (every sign contains one).",
+      "XXI.4–5 Malefics in the solar horas of odd signs: fame, important deeds, power, health, brightness; benefics in the lunar horas of even signs: gentle, bright, comfortable, liked, intelligent, sweet-spoken; partly met — moderate; not met — nothing (also Phaladeepika III.12).",
+      "XXI.6 The Moon in its own or a friend's drekkana: great beauty and known virtues; a bird drekkana: fond of travel.",
+      "XXI.7 Rising navamsa: Gemini — learned; Cancer — wealthy; Leo — high position; Libra — bold in contest; a vargottama rising navamsa makes one the leader of that kind; dwadashamsas likewise.",
+      "XXI.8–10 Planets in own trimsamsa: Mars — married, powerful, adorned, generous, bright, impulsive; Jupiter — rich, famous, happy, intelligent, respected, healthy, active, luxurious; Mercury — intelligent, fine arts, an author, clear speech, carpentry, bold projects; Venus — many children, comfortable, healthy, kind, rich, beautiful. Sun/Moon in trimsamsas of Mars — bold / slow at work; of Jupiter — good-natured / rich; of Mercury — comfortable / learned; of Venus — fine body / popular."
+    ],
+    "omitted": "XXI.2 higher counts (fool, disease, imprisonment, torturing others), XXI.6 serpent, weapon and quadruped drekkanas, XXI.7 other rising navamsas, XXI.8 Saturn's own trimsamsa (wife dies first) and the Sun/Moon in Saturn's trimsamsa are kept in the reference-only library."
+  },
+  "XXII_miscellaneous_yogas": {
+    "source": "XXII.1–4",
+    "rules": [
+      "XXII.1–3 Planets in own, exaltation or moolatrikona signs in kendras are karakas to one another; one in the 10th from another is its special karaka; to a planet in the Lagna, planets in the 10th or 4th are karakas (e.g. Cancer Lagna with the Moon and Mars, Saturn, Sun, Jupiter exalted).",
+      "XXII.4 A vargottama rising navamsa or a vargottama Moon; benefics in the 2nd from the Sun; or planets in all the kendras: happiness and prosperity."
+    ]
   }
 }
