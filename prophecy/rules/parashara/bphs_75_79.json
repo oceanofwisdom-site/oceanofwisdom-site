@@ -1,0 +1,72 @@
+{
+  "title": "Mahapurusha types, elements, gunas, lost horoscopy and ascetic yogas (BPHS 75–79)",
+  "status": "text-verified",
+  "sources": [
+    "BPHS (Santhanam) chapters 75–79"
+  ],
+  "mahapurusha_75": {
+    "source": "75.1–22",
+    "definition": "Mars, Mercury, Jupiter, Venus or Saturn in own or exaltation sign in a kendra from the Lagna: Ruchaka, Bhadra, Hamsa, Malavya, Sasa (also in yogas.json).",
+    "Ruchaka": "long face, very enthusiastic, clear lustre, powerful, fine brows, dark hair; fond of contests, dark red complexion, overcomes rivals, discerning, devout; marks of weapons and emblems on the hands; versed in occult learning.",
+    "Bhadra": "lion-like splendour, broad chest, elephant's gait, long strong arms, learned in all things, versed in yoga, sattvic, fine features; fond of comforts; marks of conch, discus, mace, arrow, flag and plough; independent, protects the family; friends share his wealth; a happy family life.",
+    "Hamsa, Malavya": "75.13–19 are missing from the scan.",
+    "Sasa": "small teeth and face but a sturdy body, brave, slender waist, wise, fond of forests and hills, sees rivals' weak points, lively; marks of garland, lute, drum and weapons; rules happily over regions.",
+    "omitted": "Ruchaka 'protector of thieves', 'cruel'; Sasa 'fond of women', 'usurps others' wealth' — verdicts; the heights, weights and regions are recorded only here.",
+    "not_predicted": "The ages and manner of death (Ruchaka 70 by fire or weapons; Bhadra 100; Sasa 70) are never stated."
+  },
+  "elements_76": {
+    "source": "76.1–18",
+    "rule": "Mars fire, Mercury earth, Jupiter ether, Venus water, Saturn air (the Sun fiery, the Moon watery); the strongest gives the temperament; equal strengths — mixed; each dasha brings its planet's element.",
+    "temperaments": {
+      "fire": "hungry, restless, lean, learned, eats much, sharp, fair, proud",
+      "earth": "fragrant, fond of comforts, lastingly happy, forgiving, a deep voice",
+      "ether": "skilled in language and diplomacy, brilliant, learned, open-faced, tall",
+      "water": "lustrous, bears burdens, soft-spoken, many friends, a leader",
+      "air": "generous, quick to anger, fond of travel, overcomes rivals, lean"
+    },
+    "in_dasha": {
+      "fire": "golden lustre, happy eyes, success, victory, gains",
+      "earth": "fragrance, clean nails, hair and teeth; happiness, wealth, religious feeling",
+      "ether": "a clever speaker, happy through learning",
+      "water": "a tender body, good health, good food, happiness",
+      "air": "neglect of grooming, poor judgement, rheumatism and sorrows"
+    },
+    "rules": "Full effect only with strength, reduced when weak; a debilitated planet or one in a bad house gives the opposite; a powerless one only imagined effects. With unknown birth data, identify the running dasha from these signs (76.18).",
+    "areas": [
+      "nature"
+    ]
+  },
+  "gunas_77": {
+    "source": "77.1–22",
+    "rule": "Sattvic planets (Sun, Moon, Jupiter) dominant: good character; rajasic (Mercury, Venus): intelligent; tamasic (Mars, Saturn): dull; equal: mixed. Types: uttama — self-control, simplicity, truthfulness, patience, contentment; madhyama — valour, splendour, patience, skill, protects the good; udaseena — farming, trade, cattle, mixed truth; adhama — verdict omitted.",
+    "relationships": "Partners or employer and employee of the same guna are stable; uttama with madhyama and adhama with udaseena are harmonious; better if the husband/employer has the higher qualities (77.11–13; gender-worded in the text, shown as 'partners').",
+    "birth_time": "77.14–15: qualities come from parents, the time of birth and company; time of birth and company outweigh parentage.",
+    "areas": [
+      "nature",
+      "relationships"
+    ],
+    "reference": "77.16–22 (classes created from the limbs of Kala) is kept in the reference-only library as a varna-style classification."
+  },
+  "lost_horoscopy_78": {
+    "source": "78.1–16",
+    "rule": "When birth data are unknown, a query (prashna) chart gives them: Jupiter's sign at birth = the sign of the dwadashamsa holding the query Lagna; first hora — uttarayana, second — dakshinayana; the season from the Lagna drekkana's lord (Saturn shishira, Sun/Mars grishma, Venus vasanta, Moon varsha, Mercury sharad, Jupiter hemanta; on contradiction substitute Mercury for Mars, Venus for the Moon, Saturn for Jupiter); the month from the drekkana half; the Sun's degree from the elapsed part; then the birth time from the Sun's motion. Jupiter's 12-year cycle is fixed by the apparent age.",
+    "engine": "Not used: the engine needs the visitor's own birth date; recorded for completeness."
+  },
+  "ascetic_yogas_79": {
+    "source": "79.1–15",
+    "rules": [
+      "79.2–3 Four or more strong planets in one house: renunciation of the kind of the strongest — Sun a tapasvi, Moon a kapali, Mars red-robed, Mercury a staff-bearer, Jupiter a yati, Venus a chakra-bearer, Saturn a naked renunciate.",
+      "79.4–5 Those planets combust: reverence for the path without initiation; others combust by the Sun: the Sun's path.",
+      "79.6–8 The Moon-sign lord unaspected aspecting Saturn; or weak and aspected only by Saturn; or the Moon in a Saturn drekkana or a Saturn/Mars navamsa aspected by Saturn: renunciation of Saturn's kind.",
+      "79.9–10 Planetary war (Mars to Saturn within a degree): Venus always wins; otherwise the northern one; the renunciation planet defeated in war: leaves the order.",
+      "79.12–13 All strong: several paths in turn, changing with the dashas.",
+      "79.14 Jupiter, Moon and Lagna aspected by Saturn with Jupiter in the 9th, with a raja yoga: founder of a school of thought.",
+      "79.15 Saturn in the 9th unaspected: with a raja yoga, renounces before rising to rule; without, a wandering renunciate."
+    ],
+    "use": "Reported only as 'a strong inclination to spiritual life'.",
+    "areas": [
+      "spirituality"
+    ],
+    "cross_check": "Agrees in substance with Phaladeepika XXVII (yogas.json)."
+  }
+}
