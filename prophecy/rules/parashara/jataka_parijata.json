@@ -2173,5 +2173,161 @@
       "rajas": "happiness, wealth, fame, looks and strength; distant from relatives",
       "tamas": "loses happiness by grasping"
     }
+  },
+  "X_ashtakavarga": {
+    "source": "Adhyaya X (several slokas illegible)",
+    "agreement": "Bindu tables, trikona and ekadhipatya reductions (X.37–43) and sign and planet multipliers (X.44–45) agree in substance with BPHS 66–69 (ashtakavarga.json).",
+    "kakshya_order_X_34": {
+      "order_south_to_north": [
+        "Lagna",
+        "Moon",
+        "Mercury",
+        "Venus",
+        "Sun",
+        "Mars",
+        "Jupiter",
+        "Saturn"
+      ],
+      "check": "The reverse of Phaladeepika XXIII.16–19's order from the outer kakshya (Saturn ... Lagna): the two books agree."
+    },
+    "bindus_and_results_X_5_11": "Few bindus (1–2) in the planet's own ashtakavarga in its sign bring hardship, worry and censure; 5 or more make it give good results even if debilitated or in an enemy sign; below the minimum even an exalted planet in a kendra disappoints. X.35: a debilitated, enemy-sign or combust planet troubles even with bindus.",
+    "planet_with_8_bindus_X_17_31": [
+      "Moon strong in a kendra, trikona or the 11th with 4 or more bindus advances that house; 2–3 bindus with a debilitated Moon there spoil it; with 8 bindus in a kendra: eminent in learning, fame, wealth and strength.",
+      "Mars exalted or in own sign in 1, 4, 9 or 10 with 8 bindus: great wealth; Mars rising in Sagittarius, Aries, Leo, Capricorn or Scorpio with 4 bindus: authority.",
+      "Mercury in a kendra or trikona with 8 bindus: eminent learning.",
+      "Venus in a kendra or trikona with 8 bindus: high command; with 7: wealth and lasting enjoyment; cancelled if Venus is debilitated or in 7, 8 or 12.",
+      "Saturn strong in the 1st with 5–6 bindus: early money troubles."
+    ],
+    "practical_uses_X_22_29": {
+      "study": "Begin serious study in the month (Sun's sign) with the most bindus in Mercury's ashtakavarga.",
+      "children": "The sign with the most bindus in Jupiter's ashtakavarga, as a lagna, favours conception; cattle, wealth and vehicles prosper in its direction.",
+      "bedroom": "The direction of the sign with the fewest bindus in Venus's ashtakavarga is advised for the bedroom (X.29)."
+    },
+    "lordship_X_62_66": [
+      "4th lord in the Lagna and lagna lord in the 4th, each sign with many bindus: leadership.",
+      "1st, 4th and 11th each with more than 30 sarvashtakavarga bindus: rise to power after the 10th year.",
+      "40 bindus in the Lagna with Jupiter in Sagittarius, Venus in Pisces, Mars exalted, Saturn in Aquarius: the highest standing."
+    ],
+    "sarva_timing_X_60": "Under a yoga for great prosperity, the gains come after as many years as the sarvashtakavarga bindus in the Lagna.",
+    "reference_only": "X.22 (relative's death when Saturn crosses Mercury's empty sign), X.30–31 (Saturn's empty sign; short life), X.46–61 (ashtakavarga longevity) and X.67–71 are in the reference library."
+  },
+  "XI_houses_1_2": {
+    "source": "Adhyaya XI (houses 1 and 2; the chapter continues in the next part of the text)",
+    "bhava_strength_XI_4_12": "A house prospers when its lord is strong in a kendra or trikona from the Lagna, aspected by benefics, or when benefics or its own lord are in a trine, the 4th, 7th or 10th from it; it suffers when its lord is in the 6th, 8th or 12th from it, combust, debilitated or in an enemy sign without benefic aspect. Planets in a house cannot help it when its lord is in a dusthana. XI.11: the house lord, its friends and its exaltation lord in the 11th, 2nd and 3rd from the house strengthen it. Agrees with bhava_judgment.json (BPHS 11).",
+    "first_house_XI_13_48": {
+      "signifies": "body, complexion, form, fame, qualities, happiness or unhappiness, life abroad, splendour, strength and weakness.",
+      "fame": [
+        "Lagna lord strong in a benefic's sign in a kendra or trikona with benefic aspect: lasting fame.",
+        "Lagna lord in a malefic's sign in 6, 8 or 12 with malefics: obscurity.",
+        "10th lord in the Lagna: fame; in the 2nd in good vargas: notable fame."
+      ],
+      "father_and_learning": "Lagna lord in the 6th or 9th, or with their lords in the Lagna: a well-known father. 2nd lord or Mercury in the Lagna, or the lagna lord in the 2nd, strong: famous for learning.",
+      "residence": "XI.22–26 Rules for staying in the birthplace or living abroad from the 12th from the lagna lord and the lagna's movability.",
+      "comfort_and_health": [
+        "XI.27 Strong lagna lord in a good sign: bodily comfort.",
+        "XI.29 Watery Lagna with benefics, or lagna lord with benefics in a watery sign: stout build.",
+        "XI.30 Lagna lord in the 8th in a dry sign: bodily suffering.",
+        "XI.32 Weak lagna lord in a kendra or trikona: often unwell; dispositor of the lagna lord in a dusthana: weak constitution.",
+        "XI.33 Lagna lord with a malefic in 6, 8 or 12: health suffers; with the 6th lord: unwell.",
+        "XI.34 Malefic in the Lagna with a weak lagna lord: sickly; lagna lord in a kendra or trikona: free of illness.",
+        "XI.35 Dispositor of the lagna lord in the 8th: weak.",
+        "XI.36 Rahu with Mars or Saturn: scrotal swelling; Mars in the Lagna: swelling of the navel, ankles or testicles."
+      ],
+      "happiness_by_age": [
+        "XI.38 Auspicious Lagna aspected by benefics with no malefic in it: happy from childhood; several malefics there: unhappy early.",
+        "XI.39 Venus in devalokamsa: happy in the middle and later life.",
+        "XI.41 Lagna lord in a benefic sign aspected by a benefic, or in gopuramsa: happy after the 16th year.",
+        "XI.42 Navamsa dispositor of the lagna lord in a kendra, trikona, exaltation or a strong 11th: happy after the 30th year."
+      ],
+      "aspects_on_lagna_XI_43_47": "Lagna aspected by its own lord: standing and wealth; by benefics: all goes well; by malefics: difficulties; by two or more benefics: happy.",
+      "XI_48": "Long-life sloka (repeats IV.83): reference only."
+    },
+    "second_house_XI_49_91": {
+      "wealth": [
+        "XI.53 A planet in the 2nd aspected by a malefic, unfriendly to the 2nd lord, debilitated or combust: money loss in its dasha.",
+        "XI.54 Many benefics in the 2nd with a strong dhana-karaka: steady income.",
+        "XI.56 2nd lord in the Lagna and lagna lord in the 2nd: wealth without effort; the house both lords occupy shows the source of wealth.",
+        "XI.57 Moon in the 2nd aspected by Venus: generous; Mercury there aspected by a benefic: money always at hand.",
+        "XI.59 2nd and 11th lords exchanging or in kendras: wealthy.",
+        "XI.62 Lords of 1, 11, 2 and 9 in deep-exaltation navamsas or vaiseshikamsas: great wealth.",
+        "XI.64 2nd lord combust, debilitated, in a malefic shashtyamsa: debt.",
+        "XI.75 Sun and Saturn in the 2nd: money troubles."
+      ],
+      "face_speech_eyes": [
+        "XI.69 2nd lord with or aspected by benefics, or in their navamsa: fine eyes.",
+        "XI.70–72 Benefic exalted in the 2nd, or the 2nd lord in a kendra: pleasant face; 2nd in a benefic's vargas: good speech.",
+        "XI.73 Malefics in the 2nd: harsh speech (a verdict; shown only as 'speech can be blunt')."
+      ],
+      "learning": [
+        "XI.77 2nd lord, Mercury and Jupiter in the 8th from the 2nd: learning is hard won; in kendras, trikonas or own signs: some branch of knowledge.",
+        "XI.79 2nd lord in a kendra or trikona from the 2nd with a benefic: eloquent.",
+        "XI.81–82 Mathematics: Jupiter in a kendra or trikona with Mercury (as 2nd lord) or Venus exalted; Mars in the 2nd with a benefic and Mercury's aspect.",
+        "XI.83 Sun or Mars as 2nd lord aspected by Jupiter and Venus, or in paravatamsa: logic and debate.",
+        "XI.84 Strong Jupiter as 2nd lord aspected by the Sun and Venus: grammar and language.",
+        "XI.85 Jupiter in a kendra or trikona aspected by Mercury and Venus, with Saturn in a good amsa: philosophy.",
+        "XI.86 Jupiter in a kendra, Venus in simhasanamsa: mastery of the six sciences."
+      ],
+      "family": "XI.87 2nd lord in gopuramsa and Venus in paravatamsa: supports many dependants. XI.90 2nd lord with Venus and the Moon in a kendra: eats from a silver plate (comfort).",
+      "reference_only": "XI.78 and XI.89 (a violent-end sloka and spouse loss) are kept only in the reference library."
+    },
+    "illness_combinations": [
+      {
+        "source": "XI.36",
+        "rule": "Rahu with Mars or with Saturn",
+        "illness": [
+          "hernia"
+        ]
+      },
+      {
+        "source": "XI.36",
+        "rule": "Mars in the Lagna",
+        "illness": [
+          "fluid retention"
+        ]
+      },
+      {
+        "source": "XI.71",
+        "rule": "Sun or Mars in the 1st, 7th, 2nd or 8th aspected by the other",
+        "illness": [
+          "poxes",
+          "injuries and wounds"
+        ]
+      },
+      {
+        "source": "XI.74",
+        "rule": "2nd lord with Rahu in a dusthana joined by Rahu's dispositor (in the 2nd lord's dasha)",
+        "illness": [
+          "dental trouble"
+        ]
+      },
+      {
+        "source": "XI.75",
+        "rule": "Rahu and the 2nd lord with the 3rd lord",
+        "illness": [
+          "throat trouble"
+        ]
+      },
+      {
+        "source": "XI.75",
+        "rule": "Mars and Saturn in the 2nd (rest illegible)",
+        "illness": [
+          "illness (not named)"
+        ]
+      },
+      {
+        "source": "XI.76, XI.79",
+        "rule": "2nd lord in the 8th from the 2nd with Jupiter (not when exalted or in own sign)",
+        "illness": [
+          "speech trouble"
+        ]
+      },
+      {
+        "source": "XI.78",
+        "rule": "Jupiter and the 2nd lord weak in the 2nd",
+        "illness": [
+          "wind disorders"
+        ]
+      }
+    ]
   }
 }
