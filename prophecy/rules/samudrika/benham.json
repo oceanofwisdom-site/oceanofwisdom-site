@@ -1,0 +1,400 @@
+{
+ "title": "Benham: the seven mount types, heart line, lines of affection and influence (for character and the marriage match)",
+ "status": "text-verified",
+ "source": "William G. Benham, The Laws of Scientific Hand Reading (1900), Part I ch. I, IV, XVIII-XXV; Part II ch. V, VIII, IX, XIII",
+ "use": "Adds to samudrika/palmistry_cheiro.json, which already has hand shapes, mounts and main lines. From Benham the engine takes (1) the person's dominant 'type' from the most developed mount, with its marriage habits and health tendencies, and (2) the affection, influence and heart-line rules, used in the marriage match as tendencies and risk factors only.",
+ "which_hand": {
+  "rule": "Read both hands: the left (passive) shows the natural make-up, the right (active) what has been done with it; reverse for a left-handed person (Part I ch. IV).",
+  "engine": "The engine keeps the site's rule (samudrika/core.json); Benham's two-hand comparison is shown as 'how you have developed' when both photos are supplied."
+ },
+ "camera_note": "Mount development and the heart line are readable from a palm photo. Lines of affection lie on the edge of the palm under the little finger and need a side photo; influence lines on the thumb mount need good light. When a feature cannot be seen the rule is skipped, never guessed.",
+ "types": {
+  "method": "The type is named by the most developed mount (judge apex, size and the finger above it; ch. XVIII). Most people are a blend: name the strongest type and a secondary one (e.g. Jupiterian-Venusian).",
+  "general": "Good, healthy, even-tempered types: Jupiterian, Apollonian, Venusian. Saturnian and Mercurian are 'bilious' types that can turn bad. The Martian is ardent and can become violent. The Lunarian is imaginative, cold and selfish (ch. I). Benham stresses that a person who wants to change can largely overcome a type's faults.",
+  "list": [
+   {
+    "type": "Jupiterian",
+    "mount": "Jupiter (base of index finger)",
+    "character": "ambition, leadership, pride, religion, honour, love of nature; warm-hearted, just, lucky because well liked",
+    "work": "leadership in any field; literary distinction (long first phalanx), business (second phalanx)",
+    "marriage": "predisposed to marry and marries young, choosing a partner to be proud of; can be disappointed when the partner does not shine",
+    "affection_lines": "an early affection line usually means marriage",
+    "illness": [
+     "indigestion",
+     "stomach trouble",
+     "vertigo",
+     "gout",
+     "cough and lung trouble"
+    ],
+    "health_note": "over-eating and rich living are the risk; Benham's apoplexy and 'sudden end' lines are not reproduced"
+   },
+   {
+    "type": "Saturnian",
+    "mount": "Saturn (base of middle finger)",
+    "character": "prudence, caution, seriousness, love of solitude and study; the 'balance wheel'; in excess gloomy, suspicious, stingy",
+    "work": "farming, horticulture, mining, chemistry, physics, laboratory work, occult study, serious music; poor where charm is needed",
+    "marriage": "does not care to marry; a pure Saturnian would not; marriage only when deeply impressed, around middle life",
+    "affection_lines": "an affection line must be very strong and well into middle life before it is read as marriage",
+    "illness": [
+     "liver trouble",
+     "nervous disorders",
+     "paralysis tendency",
+     "rheumatism",
+     "piles",
+     "swollen veins",
+     "dental trouble",
+     "ear trouble"
+    ],
+    "health_note": "weak legs; ear trouble shown by dots on the head line under Saturn"
+   },
+   {
+    "type": "Apollonian",
+    "mount": "Apollo (base of ring finger)",
+    "character": "brilliance, versatility, love of beauty and art, cheerful, quick but short-lived temper, adaptable; can be a jack-of-all-trades",
+    "work": "art (creative only with a fine mount, long finger and deep Apollo line), tasteful business, display",
+    "marriage": "predisposed to marry, young; very high ideal; wants a brilliant mate and is often disappointed, so marriages are often unhappy",
+    "affection_lines": "affection lines can safely be read as marriages",
+    "illness": [
+     "eye trouble",
+     "heatstroke",
+     "fevers",
+     "heart trouble"
+    ],
+    "health_note": "look for an island or dot on the heart line under Apollo"
+   },
+   {
+    "type": "Mercurian",
+    "mount": "Mercury (base of little finger)",
+    "character": "shrewd, quick, tactful, persuasive, a keen judge of people; devoted to family, loves children, a constant friend in the good type; in the bad type crafty",
+    "work": "business (strongest of all types), law, medicine, oratory, science",
+    "marriage": "a matchmaker; marries early, someone of the same age and often the same type; proud of a lively, well-dressed partner; a good spouse in the good type",
+    "affection_lines": "affection lines very often mean marriage",
+    "illness": [
+     "nervous disorders",
+     "bile disorders",
+     "liver trouble"
+    ],
+    "health_note": "liver trouble from nerves, which clears when the nerves settle"
+   },
+   {
+    "type": "Martian",
+    "mount": "the two Mounts of Mars and the Plain of Mars",
+    "character": "aggression (lower Mars) or resistance (upper Mars); courage, energy, strong passions, loves friends and admirers; a cross on the Plain of Mars shows uncontrollable temper",
+    "work": "outdoor, active and competitive work; the army; pushing any enterprise",
+    "marriage": "always predisposed to marry; an ardent, devoted spouse; prefers a gentle, feminine (Venusian) partner; when jealous, intense",
+    "affection_lines": "affection lines have full meaning",
+    "illness": [
+     "fevers",
+     "blood disorders",
+     "throat trouble",
+     "breathing trouble",
+     "intestinal inflammation"
+    ],
+    "health_note": "⚠ Benham's lines about violence when crossed in love are reference-only (a temper risk factor in a marriage match, never a verdict)"
+   },
+   {
+    "type": "Lunarian",
+    "mount": "Moon (outer edge of the palm, lower half)",
+    "character": "imagination, love of nature, water, travel and change; restless, dreamy, dislikes work; in excess fickle, cold and selfish",
+    "work": "creative imagination in writing or invention; weak in ordinary business unless the middle world is strong",
+    "marriage": "peculiar about marriage: sometimes despises it, sometimes makes an odd match (much older or younger partner); Benham: 'no type appears in greater abundance among those having marital unhappiness'",
+    "affection_lines": "an affection line must be very strong to be read as marriage",
+    "illness": [
+     "anaemia",
+     "heart trouble",
+     "urinary trouble",
+     "fluid retention (dropsy)",
+     "gynaecological trouble",
+     "mental anguish"
+    ],
+    "health_note": "cross lines on the lower Mount of the Moon show kidney, bladder and (in women) gynaecological delicacy, which Benham also uses as a pre-marriage fertility indication"
+   },
+   {
+    "type": "Venusian",
+    "mount": "Venus (base of the thumb)",
+    "character": "love, sympathy, generosity, gaiety, warmth, love of beauty and music; forgiving, hates quarrels; liable to temptation; needs a good head line and large thumb for self-control",
+    "work": "music, the stage, art that touches the heart; pursues pleasure over business, so seldom grows wealthy",
+    "marriage": "always marries, generally young; others will not let them stay single",
+    "affection_lines": "even a small line means marriage",
+    "illness": [],
+    "health_note": "a healthy type; a grilled mount increases passion"
+   }
+  ]
+ },
+ "heart_line": {
+  "source": "Part II ch. V",
+  "rules": [
+   {
+    "option": "heart line absent",
+    "polarity": "-",
+    "area": "relationships",
+    "result": "lack of sympathy; cool and self-seeking"
+   },
+   {
+    "option": "heart line rises to a mount",
+    "polarity": "0",
+    "area": "relationships",
+    "result": "drawn to the qualities and people of that mount's type"
+   },
+   {
+    "option": "ends under Apollo",
+    "polarity": "0",
+    "area": "relationships",
+    "result": "satisfied in marriage only with an Apollonian, beauty-loving partner"
+   },
+   {
+    "option": "begins under Jupiter and ends under Saturn",
+    "polarity": "-",
+    "area": "relationships",
+    "result": "warm affections that cool into reserve"
+   },
+   {
+    "option": "ends high on Mercury",
+    "polarity": "-",
+    "area": "relationships",
+    "result": "affections much influenced by money"
+   },
+   {
+    "option": "ends on upper Mars",
+    "polarity": "0",
+    "area": "relationships",
+    "result": "drawn to a Martian partner; loves ardently and bluntly"
+   },
+   {
+    "option": "drops steeply to the Mount of the Moon",
+    "polarity": "-",
+    "area": "relationships",
+    "result": "⚠ intense jealousy: imagination reads every act of the loved one as unfaithfulness (marriage-match risk factor)"
+   },
+   {
+    "option": "thin and small",
+    "polarity": "-",
+    "area": "relationships",
+    "result": "little real feeling for others; narrow and unsympathetic"
+   },
+   {
+    "option": "broad and shallow in a weak hand",
+    "polarity": "-",
+    "area": "relationships",
+    "result": "fickle affections"
+   },
+   {
+    "option": "many breaks, ends turning down",
+    "polarity": "-",
+    "area": "relationships",
+    "result": "repeated disappointments in love, with head overruling heart (if not a health sign)"
+   },
+   {
+    "option": "cross-bars, dots, islands or stars on the line",
+    "polarity": "-",
+    "area": "health",
+    "result": "check heart health (Benham reads these first as heart trouble, otherwise as shocks to the affections)",
+    "illness": [
+     "heart trouble"
+    ]
+   }
+  ],
+  "not_reproduced": "Benham's heart-line death and short-life readings (abrupt end, star, cross-bars at a break, Jupiter-to-Saturn line with health defects, line ending on the Plain of Mars) are not reproduced."
+ },
+ "lines_of_affection": {
+  "source": "Part II ch. IX",
+  "caution": "Benham: these are lines of deep affection, not legal marriages; never count marriages from them alone - read them with the type and the influence lines.",
+  "dating": "Age of an affection: from the heart line (start) to the top of the Mercury mount (70), the middle of the mount = 36. Duration: the length of the line.",
+  "rules": [
+   {
+    "option": "no affection lines",
+    "polarity": "0",
+    "area": "relationships",
+    "result": "not deeply impressed by anyone; undemonstrative"
+   },
+   {
+    "option": "many lines",
+    "polarity": "0",
+    "area": "relationships",
+    "result": "susceptible in affairs of the heart"
+   },
+   {
+    "option": "many thin lines, thin compared with the hand's other lines",
+    "polarity": "-",
+    "area": "relationships",
+    "result": "⚠ light affections, flirtatious (fidelity risk factor)"
+   },
+   {
+    "option": "one deep, well-cut line running clean to its end",
+    "polarity": "+",
+    "area": "relationships",
+    "result": "ardent, constant, reliable attachment for life"
+   },
+   {
+    "option": "line beginning with a fork",
+    "polarity": "+",
+    "area": "relationships",
+    "result": "an affection of unusual strength"
+   },
+   {
+    "option": "two equal lines side by side",
+    "polarity": "-",
+    "area": "relationships",
+    "result": "⚠ loved two people equally at the same time (fidelity risk factor)"
+   },
+   {
+    "option": "the marriage line thin with a stronger line just below it",
+    "polarity": "-",
+    "area": "relationships",
+    "result": "a marriage of convenience rather than of the strongest love"
+   },
+   {
+    "option": "starts deep and thins",
+    "polarity": "-",
+    "area": "relationships",
+    "result": "attachment gradually weakens"
+   },
+   {
+    "option": "starts thin and deepens",
+    "polarity": "+",
+    "area": "relationships",
+    "result": "attachment grows stronger"
+   },
+   {
+    "option": "island on the line",
+    "polarity": "-",
+    "area": "relationships",
+    "result": "a period of unhappiness in the relationship"
+   },
+   {
+    "option": "cross on the line",
+    "polarity": "-",
+    "area": "relationships",
+    "result": "a serious obstacle to the relationship"
+   },
+   {
+    "option": "ends in a star",
+    "polarity": "-",
+    "area": "relationships",
+    "result": "the affection ends in an explosion"
+   },
+   {
+    "option": "ends in a fork",
+    "polarity": "-",
+    "area": "relationships",
+    "result": "separation of the affections; interference in married life - a divorce risk factor, not always divorce; wider fork, more serious"
+   },
+   {
+    "option": "ends in a trident or tassel",
+    "polarity": "-",
+    "area": "relationships",
+    "result": "the affection scatters entirely"
+   },
+   {
+    "option": "branches drooping from the line",
+    "polarity": "-",
+    "area": "relationships",
+    "result": "married life full of disappointments"
+   },
+   {
+    "option": "branches rising from the line",
+    "polarity": "+",
+    "area": "relationships",
+    "result": "the relationship uplifts the person"
+   },
+   {
+    "option": "break in the line",
+    "polarity": "-",
+    "area": "relationships",
+    "result": "the relationship is interrupted"
+   },
+   {
+    "option": "break enclosed in a square",
+    "polarity": "+",
+    "area": "relationships",
+    "result": "the disturbed relationship is recovered"
+   },
+   {
+    "option": "line hooks down on the mount",
+    "polarity": "-",
+    "area": "relationships",
+    "result": "affection lost and not regained"
+   },
+   {
+    "option": "worry lines from the Venus mount cutting the affection line",
+    "polarity": "-",
+    "area": "relationships",
+    "result": "relatives interfere in the marriage; a line from a close influence line = a near relative"
+   },
+   {
+    "option": "branch to the Apollo mount ending in a star",
+    "polarity": "+",
+    "area": "relationships",
+    "result": "affection for someone brilliant or famous"
+   }
+  ]
+ },
+ "lines_of_influence": {
+  "source": "Part II ch. VIII",
+  "rule": "Lines inside the life line on the thumb mount are people who strongly influence the life, mostly family and the closest friends; the nearer the life line, the closer the person (mother, then father, then other relatives).",
+  "rules": [
+   {
+    "option": "a new influence line appearing between about 20 and 30",
+    "polarity": "0",
+    "area": "relationships",
+    "result": "usually the spouse; dominant if the marriage is happy, faint if it made only a passing impression"
+   },
+   {
+    "option": "that line joined to the life line by a fine line",
+    "polarity": "+",
+    "area": "relationships",
+    "result": "the partner's influence has merged into the person's life"
+   },
+   {
+    "option": "an influence line drawing away from the life line and thinning",
+    "polarity": "-",
+    "area": "relationships",
+    "result": "estrangement from someone close"
+   },
+   {
+    "option": "an influence line fading then reviving",
+    "polarity": "+",
+    "area": "relationships",
+    "result": "an influence that returns and strengthens"
+   },
+   {
+    "option": "a worry line from an influence line cutting a rising branch of the life line",
+    "polarity": "-",
+    "area": "career",
+    "result": "a check to the career caused by that person; often a legal difficulty"
+   },
+   {
+    "option": "that worry line also crossing to cut a forked affection line",
+    "polarity": "-",
+    "area": "relationships",
+    "result": "divorce indication (Benham: correct only with this confirmation)"
+   },
+   {
+    "option": "many influence lines forming a grille on Venus",
+    "polarity": "0",
+    "area": "relationships",
+    "result": "strong Venusian appetites"
+   },
+   {
+    "option": "few influence lines",
+    "polarity": "0",
+    "area": "relationships",
+    "result": "self-contained; few close friendships"
+   }
+  ],
+  "not_reproduced": "A star ending an influence line is read by Benham as the death of that relative; the engine does not report it."
+ },
+ "girdle_of_venus": {
+  "source": "Part II ch. XIII",
+  "rule": "A sign of heightened sensitivity and nervous intensity. Benham warns not to call a nervous, cold-handed person with a Girdle self-indulgent.",
+  "risk_factor": "Only in a sensual hand, when a deep Girdle cuts an affection line together with other defects, does Benham read excesses that harm married life - a marriage-match risk factor, worded as a tendency."
+ },
+ "match_use": {
+  "status": "engine-design",
+  "rules": [
+   "Type pairing from Benham's own statements: Martian with Venusian is natural; Mercurian with Mercurian or a lively partner of the same age; Apollonian needs a bright, cultured partner; Jupiterian wants a partner to be proud of; a pure Saturnian or a strong Lunarian is cautious about marriage - name this as a tendency.",
+   "Fidelity and divorce risk factors come only from the ⚠ rules above and the fork/influence-line combination, and are always worded as tendencies to talk about, never as verdicts.",
+   "Benham's line ages (affection lines, influence lines 20-30) may place a relationship event in a life stage; never a date of death or separation."
+  ]
+ }
+}

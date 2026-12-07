@@ -402,5 +402,18 @@ scj3 = json.loads((ROOT / "parashara/sarvartha_chintamani.json").read_text(encod
 for k_ in ("rahu_dasha_ch16", "ketu_dasha_ch16"):
     check(f"SC {k_} illness themes (reloaded)", all(i in themes for i in scj3["dashas_ch13_16"][k_]["illness"]))
 
+
+# 33. Benham (palmistry types and affection lines): complete options, Candid themes, no death wording.
+bh = json.loads((ROOT / "samudrika/benham.json").read_text(encoding="utf-8"))
+check("benham: seven types", len(bh["types"]["list"]) == 7)
+for ty in bh["types"]["list"]:
+    check(f"benham type candid themes: {ty['type']}", all(i in themes for i in ty["illness"]), str([i for i in ty["illness"] if i not in themes]))
+    check(f"benham type no death wording: {ty['type']}", not _re.search(r"\b(death|die|dies|died|murder)", (ty["marriage"] + ty["character"]).lower()))
+for sec in ("heart_line", "lines_of_affection", "lines_of_influence"):
+    for o in bh[sec]["rules"]:
+        check(f"benham option complete: {sec} / {o['option']}", o["polarity"] in ("+", "-", "0") and o["area"] and o["result"])
+        check(f"benham candid themes: {sec} / {o['option']}", all(i in themes for i in o.get("illness", [])))
+        check(f"benham no death wording: {sec} / {o['option']}", not _re.search(r"\b(death|die|dies|died|life span|shortens)\b", o["result"].lower()))
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)
