@@ -1,0 +1,2550 @@
+{
+ "title": "Nakshatra (Janma Nakshatra) library: the 27 stars - attributes, classical results, applied rules, padas, remedies",
+ "status": "text-verified",
+ "generated_from": "Nakshatra_Knowledge_Library/tools/nak_data.py (do not edit by hand; rebuild with tools/nak_json.py)",
+ "readable_version": "Nakshatra_Knowledge_Library/compiled_knowledge/ (00 master principles, 01-04 stars)",
+ "sources": {
+  "BJ": "Brihat Jataka XVI, tr. N. Chidambaram Iyer (1885) - quoted",
+  "BS": "Brihat Samhita XCVIII, XCIX, CI, tr. Sastri & Bhat (1946) - paraphrased",
+  "RK": "Raj Kumar, Role of Nakshatra in Astrology (2013) - paraphrased",
+  "NR": "N.V.R.A. Raja, Significance of Nakshatras (Stellar) in Jyothisha - paraphrased",
+  "DV": "Deepak Vishwanathan, Secrets of Nakshatras (2016) - paraphrased",
+  "MC": "Muhurta Chintamani VI (gana, yoni, nadi) - match/marriage_kuta.json"
+ },
+ "use": "SLOW 'Strength' and 'Low' (birth-star nature, pada, career signature, sensitive degrees), 'Opportunity' (activity class of transit stars), the marriage match (gana, yoni, nadi; verdicts only as risk factors) and remedies (opt-in).",
+ "policy": "No death, lifespan or family-loss predictions are reproduced. BJ moral and sexual verdicts (BJ_is_verdict) and NR pada traits marked with ! (has_verdict) are reference-only, or risk factors in a marriage match, never verdicts on a visitor.",
+ "guna_note": "guna_NR is Raja's fixed guna per star lord; for dasha judgment the engine uses Meena's planet-dependent table (nadi/meena_stellar.json).",
+ "stars": [
+  {
+   "n": 1,
+   "name": "Ashwini",
+   "start_deg": 0.0,
+   "end_deg": 13.3333,
+   "lord": "Ketu",
+   "deity_BS": "the Ashvins (divine physicians)",
+   "symbol": "horse's head",
+   "gana": "Deva",
+   "yoni": {
+    "animal": "Horse",
+    "sex": "male",
+    "hostile": "Buffalo"
+   },
+   "nadi": "Adi (Vata)",
+   "tatva_NR": "Prithvi (earth)",
+   "guna_NR": "Tamasic",
+   "dosha_RK": "Vata",
+   "activity_class_BS": "Kshipra / swift - trade, pleasures, study, ornaments, fine arts, skilled work, medical treatment, travel",
+   "vishaghati": {
+    "start_ghati": 51,
+    "ghatis": 4,
+    "start_deg": 11.1111,
+    "end_deg": 12.0,
+    "source": "Phaladeepika via RK; confirmed by Muhurta Chintamani I.48-49 (Kashyapa)"
+   },
+   "dignity": "Sun exalted (deep point 10 Aries, pada 4)",
+   "bs_ci_class": "Good",
+   "classical": {
+    "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Ashwini will be fond of ornaments, will be of fine appearance, will be popular, skilled in work and intelligent.",
+    "BJ_is_verdict": false,
+    "BS_CI": "fond of ornaments, lovely, liked by all, clever and intelligent (sl.1).",
+    "NR": "very active, tidy, quick; intelligent, learned, religious, ambitious, social.",
+    "DV": "Mars-like through Ketu: daring, impulsive starter; healing and fast travel; doctors and surgeons.",
+    "condition": "Full effect only when the Moon is strong (BJ XVI note)."
+   },
+   "applied_rules": [
+    "IF the Sun is in Ashwini (especially pada 4, its deep exaltation at 10 Aries) THEN it is exalted: authority, vitality and recognition rise (BJ I).",
+    "IF Mars, the Moon or Venus is in Ashwini THEN RK ch.2 §8.3 lists it as a strongly beneficial placement for that planet.",
+    "IF Ashwini is the Lagna or Moon star and the 10th lord links to it THEN the healing, speed and engineering careers below (RK ch.7).",
+    "IF the Moon is in pada 1 THEN it is gandanta (the Pisces-Aries junction): a sensitive birth point needing the chart's other supports (RK ch.1 §3.3). Classical family-hardship claims attached to this are not reproduced (project policy).",
+    "IF the transit Moon is in Ashwini THEN, as a swift star, it suits trade, study, medical treatment and travel (BS XCVIII.9)."
+   ],
+   "career_RK": "army, police, combat sports, physicians and surgeons, health services, drug manufacture, research, horses and transport, mechanical and metallurgical engineering, iron and copper, speed sports, coaching, music and dance, baking and cooking. Being the first star, the native tends to excel in whatever field is taken up.",
+   "remedies": {
+    "deity": "Worship of the Ashvins (divine physicians), especially when the Moon transits Ashwini (BS XCVIII-XCIX).",
+    "RK": [
+     "Mantra: 'Om Gam Ganapataye Namah' (Ganesha, for Ketu); the Moon stotra 'Dadhi-shankha-tusharabham ...'.",
+     "Charity: feed a black dog, a blind person, monkeys; give milk, rice, red lentils, sugar or a black-and-white blanket to a child or someone in need.",
+     "Gem (author's): cat's eye, 3 ratti, in gold, middle finger, Wednesday or Friday after sunset."
+    ],
+    "policy": "Shown only if the visitor opts in; gem advice always carries a caution."
+   },
+   "padas": [
+    {
+     "pada": 1,
+     "start_deg": 0.0,
+     "end_deg": 3.3333,
+     "navamsa": "Aries (Mars)",
+     "flags": [
+      "vargottama",
+      "gandanta junction (RK ch.1 §3.3)"
+     ],
+     "traits_NR": "restless mind, tale-bearing, ! enjoys at others' cost",
+     "has_verdict": true
+    },
+    {
+     "pada": 2,
+     "start_deg": 3.3333,
+     "end_deg": 6.6667,
+     "navamsa": "Taurus (Venus)",
+     "flags": [],
+     "traits_NR": "religious work, sizes people up, absorbs good qualities",
+     "has_verdict": false
+    },
+    {
+     "pada": 3,
+     "start_deg": 6.6667,
+     "end_deg": 10.0,
+     "navamsa": "Gemini (Mercury)",
+     "flags": [],
+     "traits_NR": "good counsellor, interest in astrology, jovial",
+     "has_verdict": false
+    },
+    {
+     "pada": 4,
+     "start_deg": 10.0,
+     "end_deg": 13.3333,
+     "navamsa": "Cancer (Moon)",
+     "flags": [],
+     "traits_NR": "truthful, clever, wealthy",
+     "has_verdict": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Bharani",
+   "start_deg": 13.3333,
+   "end_deg": 26.6667,
+   "lord": "Venus",
+   "deity_BS": "Yama",
+   "symbol": "yoni (DV) / triangle of three stars (NR)",
+   "gana": "Manushya",
+   "yoni": {
+    "animal": "Elephant",
+    "sex": "male",
+    "hostile": "Lion"
+   },
+   "nadi": "Madhya (Pitta)",
+   "tatva_NR": "Prithvi (earth)",
+   "guna_NR": "Rajasic",
+   "dosha_RK": "Pitta",
+   "activity_class_BS": "Ugra / fierce - confronting opponents, demolition, fire and weapons",
+   "vishaghati": {
+    "start_ghati": 25,
+    "ghatis": 4,
+    "start_deg": 18.6667,
+    "end_deg": 19.5556,
+    "source": "Phaladeepika via RK; confirmed by Muhurta Chintamani I.48-49 (Kashyapa)"
+   },
+   "dignity": "Saturn debilitated (deep point 20 Aries, start of pada 3)",
+   "bs_ci_class": "Good",
+   "classical": {
+    "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Bharani will be successful at work, truthful, free from diseases, able and free from grief.",
+    "BJ_is_verdict": false,
+    "BS_CI": "carries a purpose through to the end, truthful, free of illness, clever and happy (sl.1).",
+    "NR": "respects parents, comfortable, healthy, talented, keeps promises, appreciated; light sleeper; women career-minded leaders.",
+    "DV": "Mars sign, Venus star: passion and creativity under strain; heavy consequences for small mistakes; carers, counsellors, nurses.",
+    "condition": "Full effect only when the Moon is strong (BJ XVI note)."
+   },
+   "applied_rules": [
+    "IF Saturn is in Bharani (debilitation point 20 Aries, pada 3) THEN Saturn's results weaken: delays and frustration in Saturn's houses unless cancelled (BJ I).",
+    "IF Bharani is the birth star THEN BS CI counts it among the good birth stars for the Moon (Venus-ruled, a benefic).",
+    "IF Venus, Bharani's lord, is strong THEN the creative, administrative and hospitality careers listed below; IF weak THEN the 'many ups and downs, including money' warning applies (RK ch.7).",
+    "IF the transit Moon is in Bharani THEN, as a fierce star, it suits confronting opponents and demolition, not gentle beginnings (BS XCVIII.8); Kalaprakasika also avoids Bharani for travel (library)."
+   ],
+   "career_RK": "middle-level administration, agriculture, small industry or leather, automobiles, sport and recreation, acting, music, art, silk, jewellery, advertising, restaurants, tea, coffee or tobacco, criminal law, animal husbandry and veterinary work; for women also obstetrics, eye care and child welfare. Better success to the east. Many ups and downs, including in money.",
+   "remedies": {
+    "deity": "Worship of Yama, especially when the Moon transits Bharani (BS XCVIII-XCIX).",
+    "RK": [
+     "Worship Shiva, Mahakali or Yama; japa of 'Om Namah Shivaya'.",
+     "Feed a black cow with jowar or green fodder; respect brothers, sisters-in-law and young girls.",
+     "Gem (author's): red coral, 9 ratti, in silver, ring finger, Tuesday morning. The author notes these natives should be careful about accidents."
+    ],
+    "policy": "Shown only if the visitor opts in; gem advice always carries a caution."
+   },
+   "padas": [
+    {
+     "pada": 1,
+     "start_deg": 13.3333,
+     "end_deg": 16.6667,
+     "navamsa": "Leo (Sun)",
+     "flags": [],
+     "traits_NR": "wins over opponents, able body, easily provoked",
+     "has_verdict": false
+    },
+    {
+     "pada": 2,
+     "start_deg": 16.6667,
+     "end_deg": 20.0,
+     "navamsa": "Virgo (Mercury)",
+     "flags": [],
+     "traits_NR": "intelligent, respected, ! weakness for the opposite sex",
+     "has_verdict": true
+    },
+    {
+     "pada": 3,
+     "start_deg": 20.0,
+     "end_deg": 23.3333,
+     "navamsa": "Libra (Venus)",
+     "flags": [
+      "Pushkar navamsha (RK ch.6 §7.1: strongly benefic)"
+     ],
+     "traits_NR": "easily provoked, good stamina, haughty",
+     "has_verdict": false
+    },
+    {
+     "pada": 4,
+     "start_deg": 23.3333,
+     "end_deg": 26.6667,
+     "navamsa": "Scorpio (Mars)",
+     "flags": [],
+     "traits_NR": "easily provoked, strong, ! poor company",
+     "has_verdict": true
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Krittika",
+   "start_deg": 26.6667,
+   "end_deg": 40.0,
+   "lord": "Sun",
+   "deity_BS": "Agni (Fire)",
+   "symbol": "flame / razor; spear (DV)",
+   "gana": "Rakshasa",
+   "yoni": {
+    "animal": "Ram / sheep",
+    "sex": "female",
+    "hostile": "Monkey"
+   },
+   "nadi": "Antya (Kapha)",
+   "tatva_NR": "Prithvi (earth)",
+   "guna_NR": "Rajasic",
+   "dosha_RK": "Kapha",
+   "activity_class_BS": "Mishra / tender-sharp - mixed results",
+   "vishaghati": {
+    "start_ghati": 31,
+    "ghatis": 4,
+    "start_deg": 33.3333,
+    "end_deg": 34.2222,
+    "source": "Phaladeepika via RK; confirmed by Muhurta Chintamani I.48-49 (Kashyapa)"
+   },
+   "dignity": "Moon exalted (deep point 3 Taurus, pada 2)",
+   "bs_ci_class": "Good",
+   "classical": {
+    "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Krittika will be a glutton, fond of the wives of other men, of bright appearance and of wide-spread fame.",
+    "BJ_is_verdict": true,
+    "BS_CI": "eats much, drawn to others' spouses, brilliant in appearance, famous (sl.2).",
+    "NR": "clever in trade, honoured by government, wealth by fair means, educated, famous, devout, strong, good eater, helpful.",
+    "DV": "cutting, direct, critical; noble leader; in the Taurus part softer, artistic, a fine cook.",
+    "condition": "Full effect only when the Moon is strong (BJ XVI note)."
+   },
+   "applied_rules": [
+    "IF the Moon is in Krittika (exalted at 3 Taurus, pada 2) THEN the mind is steady and the BJ promise of 'bright appearance and wide fame' comes in full (BJ XVI note: full effect only with a strong Moon).",
+    "IF the Moon or Venus is in Krittika THEN RK §8.3 rates it a beneficial placement.",
+    "IF Krittika is in the Aries pada (1) THEN fiery, blunt and critical; IF in the Taurus padas (2-4) THEN softer, artistic, food-loving (DV).",
+    "IF the transit Moon is in Krittika THEN it is mixed (tender-sharp): good for furnace, fire and medicine work, poor for gentle rites (BS XCVIII.11)."
+   ],
+   "career_RK": "administration, criticism and review, surgery, engineering, drafting, army, police and security, orphanages and old-age homes, tailoring, metallurgy, mining, gold- and ironsmithing, fire and firearms, explosives, chemicals, handicrafts. Slow worker who must speed up; succeeds away from home or abroad.",
+   "remedies": {
+    "deity": "Worship of Agni (Fire), especially when the Moon transits Krittika (BS XCVIII-XCIX).",
+    "RK": [
+     "Pray to Hanuman; offer water with sugar and a pink flower to the Sun; Gayatri japa.",
+     "Wear orange, saffron, red or yellow; feed ants rice, sugar or sesame at sunset.",
+     "Gem (author's): ruby in gold, ring finger, Sunday morning."
+    ],
+    "policy": "Shown only if the visitor opts in; gem advice always carries a caution."
+   },
+   "padas": [
+    {
+     "pada": 1,
+     "start_deg": 26.6667,
+     "end_deg": 30.0,
+     "navamsa": "Sagittarius (Jupiter)",
+     "flags": [
+      "Pushkar navamsha (RK ch.6 §7.1: strongly benefic)"
+     ],
+     "traits_NR": "kind to animals, weak health, knowledgeable",
+     "has_verdict": false
+    },
+    {
+     "pada": 2,
+     "start_deg": 30.0,
+     "end_deg": 33.3333,
+     "navamsa": "Capricorn (Saturn)",
+     "flags": [],
+     "traits_NR": "loses self-control easily, indifferent to ritual, displeases others",
+     "has_verdict": false
+    },
+    {
+     "pada": 3,
+     "start_deg": 33.3333,
+     "end_deg": 36.6667,
+     "navamsa": "Aquarius (Saturn)",
+     "flags": [],
+     "traits_NR": "lazy, ! bad thoughts, short temper",
+     "has_verdict": true
+    },
+    {
+     "pada": 4,
+     "start_deg": 36.6667,
+     "end_deg": 40.0,
+     "navamsa": "Pisces (Jupiter)",
+     "flags": [
+      "Pushkar navamsha (RK ch.6 §7.1: strongly benefic)"
+     ],
+     "traits_NR": "pensive, quarrelsome yet humble",
+     "has_verdict": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Rohini",
+   "start_deg": 40.0,
+   "end_deg": 53.3333,
+   "lord": "Moon",
+   "deity_BS": "Prajapati / Brahma (the Creator)",
+   "symbol": "ox-cart or chariot wheel (DV)",
+   "gana": "Manushya",
+   "yoni": {
+    "animal": "Serpent",
+    "sex": "male",
+    "hostile": "Mongoose"
+   },
+   "nadi": "Antya (Kapha)",
+   "tatva_NR": "Prithvi (earth)",
+   "guna_NR": "Rajasic",
+   "dosha_RK": "Kapha",
+   "activity_class_BS": "Dhruva / fixed - coronations, planting, foundations, lasting works",
+   "vishaghati": {
+    "start_ghati": 41,
+    "ghatis": 4,
+    "start_deg": 48.8889,
+    "end_deg": 49.7778,
+    "source": "Phaladeepika via RK; confirmed by Muhurta Chintamani I.48-49 (Kashyapa)"
+   },
+   "dignity": "",
+   "bs_ci_class": "Good",
+   "classical": {
+    "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Rohini will be truthful, will not covet the property of other men, will be of cleanly habits, of sweet speech, of firm views, and of fine appearance.",
+    "BJ_is_verdict": false,
+    "BS_CI": "truthful, pure, sweet-tongued, settled mind, lovely (sl.2).",
+    "NR": "attractive eyes, soft-spoken, affectionate to spouse, famous, learned, hard-working, orthodox, charitable, wealthy; can become fault-finding.",
+    "DV": "Moon star in Venus sign: charm, fertility, growth, family; stubborn and luxury-loving (Rahu strong here).",
+    "condition": "Full effect only when the Moon is strong (BJ XVI note)."
+   },
+   "applied_rules": [
+    "IF the Moon is in Rohini (its own star, in its exaltation sign) THEN BJ's truthful, clean, sweet-spoken, firm and good-looking person appears in full.",
+    "IF Rohini is the birth star AND the native was born on a Friday THEN Yamaghanta yoga (an inauspicious weekday-star combination; RK ch.6).",
+    "IF the transit Moon is in Rohini THEN, as a fixed star, it is among the best for foundations, planting, marriage and anything meant to last (BS XCVIII.6).",
+    "IF the 10th or the Lagna-star lord links to Rohini THEN agriculture, food and drink, textiles, fashion, music and banking (RK ch.7)."
+   ],
+   "career_RK": "music, recreation and fashion; packaged food and drinks (milk, water), banking, textiles, automobiles, interior decoration, tourism and water transport; agriculture, gardening, floristry, botany and herbs.",
+   "remedies": {
+    "deity": "Worship of Prajapati / Brahma (the Creator), especially when the Moon transits Rohini (BS XCVIII-XCIX).",
+    "RK": [
+     "Serve and feed cows; serve artisans.",
+     "Japa for Shiva or the Moon; the Gayatri mantra.",
+     "Gem (author's): pearl, 6 ratti, in silver, Monday in the waxing Moon, before 6 am or after 7 pm."
+    ],
+    "policy": "Shown only if the visitor opts in; gem advice always carries a caution."
+   },
+   "padas": [
+    {
+     "pada": 1,
+     "start_deg": 40.0,
+     "end_deg": 43.3333,
+     "navamsa": "Aries (Mars)",
+     "flags": [],
+     "traits_NR": "good looks, roams, greedy",
+     "has_verdict": false
+    },
+    {
+     "pada": 2,
+     "start_deg": 43.3333,
+     "end_deg": 46.6667,
+     "navamsa": "Taurus (Venus)",
+     "flags": [
+      "vargottama",
+      "Pushkar navamsha (RK ch.6 §7.1: strongly benefic)"
+     ],
+     "traits_NR": "speaks well, honest, controls senses",
+     "has_verdict": false
+    },
+    {
+     "pada": 3,
+     "start_deg": 46.6667,
+     "end_deg": 50.0,
+     "navamsa": "Gemini (Mercury)",
+     "flags": [],
+     "traits_NR": "loves songs, likes magic, happy",
+     "has_verdict": false
+    },
+    {
+     "pada": 4,
+     "start_deg": 50.0,
+     "end_deg": 53.3333,
+     "navamsa": "Cancer (Moon)",
+     "flags": [],
+     "traits_NR": "grateful, pleasure-loving, widely known",
+     "has_verdict": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Mrigashira",
+   "start_deg": 53.3333,
+   "end_deg": 66.6667,
+   "lord": "Mars",
+   "deity_BS": "Soma (the Moon)",
+   "symbol": "deer's head",
+   "gana": "Deva",
+   "yoni": {
+    "animal": "Serpent",
+    "sex": "female",
+    "hostile": "Mongoose"
+   },
+   "nadi": "Madhya (Pitta)",
+   "tatva_NR": "Prithvi (earth)",
+   "guna_NR": "Tamasic",
+   "dosha_RK": "Pitta",
+   "activity_class_BS": "Mridu / tender - friendships, union, new clothes and ornaments, auspicious rites, music",
+   "vishaghati": {
+    "start_ghati": 15,
+    "ghatis": 4,
+    "start_deg": 56.4444,
+    "end_deg": 57.3333,
+    "source": "Phaladeepika via RK; confirmed by Muhurta Chintamani I.48-49 (Kashyapa)"
+   },
+   "dignity": "",
+   "bs_ci_class": "Good",
+   "classical": {
+    "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Mrigashira will be of no firm principles, will be able, timid, of good speech, of active habits, rich and will indulge in sexual pleasures.",
+    "BJ_is_verdict": true,
+    "BS_CI": "pages missing in the scan; the translator says the chapter repeats BJ XVI",
+    "NR": "strong body, sincere, quick learner, creative; music and drama, travel, timid, rich, healthy, hard-working, succeeds; can be cynical.",
+    "DV": "the searching deer: research, travel, sales, media; fast and restless, sharp in debate.",
+    "condition": "Full effect only when the Moon is strong (BJ XVI note)."
+   },
+   "applied_rules": [
+    "IF Mrigashira is the Lagna or Moon star THEN job changes until about 32 and no success in partnership business (RK ch.7): weigh this in business-match reports.",
+    "IF Mars, its lord, is strong THEN the able, active, rich side of BJ prevails; IF weak THEN the 'no firm principles, timid' side (BJ XVI).",
+    "IF the transit Moon is in Mrigashira THEN, as a tender star, it suits making friends, new clothes, music and auspicious rites (BS XCVIII.10); it is also among BS's ear-piercing and sacrament stars.",
+    "IF the native was born in daytime in pada 4 THEN RK's Din-Roga yoga flags health care (ch.6 §4.2)."
+   ],
+   "career_RK": "real estate, textiles, fashion, cosmetics, building or farm supplies, music and dance, languages and romantic writing, tourism, teaching (physics); can shine as scholar, teacher, philosopher - but not in partnership business. Changes jobs often until about 32.",
+   "remedies": {
+    "deity": "Worship of Soma (the Moon), especially when the Moon transits Mrigashira (BS XCVIII-XCIX).",
+    "RK": [
+     "Worship Parvati and Hanuman; the Moon mantra.",
+     "Feed monkeys; donate blood.",
+     "Gem (author's): red coral 5 or 7 ratti in gold."
+    ],
+    "policy": "Shown only if the visitor opts in; gem advice always carries a caution."
+   },
+   "padas": [
+    {
+     "pada": 1,
+     "start_deg": 53.3333,
+     "end_deg": 56.6667,
+     "navamsa": "Leo (Sun)",
+     "flags": [],
+     "traits_NR": "short temper, rich, defeats enemies",
+     "has_verdict": false
+    },
+    {
+     "pada": 2,
+     "start_deg": 56.6667,
+     "end_deg": 60.0,
+     "navamsa": "Virgo (Mercury)",
+     "flags": [],
+     "traits_NR": "! drawn to the opposite sex, mild, envious",
+     "has_verdict": true
+    },
+    {
+     "pada": 3,
+     "start_deg": 60.0,
+     "end_deg": 63.3333,
+     "navamsa": "Libra (Venus)",
+     "flags": [],
+     "traits_NR": "jovial, god-fearing, intelligent",
+     "has_verdict": false
+    },
+    {
+     "pada": 4,
+     "start_deg": 63.3333,
+     "end_deg": 66.6667,
+     "navamsa": "Scorpio (Mars)",
+     "flags": [],
+     "traits_NR": "clever, easily provoked, passionate",
+     "has_verdict": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "name": "Ardra",
+   "start_deg": 66.6667,
+   "end_deg": 80.0,
+   "lord": "Rahu",
+   "deity_BS": "Rudra",
+   "symbol": "teardrop (NR, DV)",
+   "gana": "Manushya",
+   "yoni": {
+    "animal": "Dog",
+    "sex": "female",
+    "hostile": "Deer"
+   },
+   "nadi": "Adi (Vata)",
+   "tatva_NR": "Jala (water)",
+   "guna_NR": "Tamasic",
+   "dosha_RK": "Vata",
+   "activity_class_BS": "Tikshna / sharp - harsh and forceful acts (classical list is of hostile acts)",
+   "vishaghati": {
+    "start_ghati": 22,
+    "ghatis": 4,
+    "start_deg": 71.3333,
+    "end_deg": 72.2222,
+    "source": "Phaladeepika via RK; confirmed by Muhurta Chintamani I.48-49 (Kashyapa)"
+   },
+   "dignity": "",
+   "bs_ci_class": "Bad",
+   "classical": {
+    "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Ardra will be insincere, of irascible temper, ungrateful, troublesome and addicted to wicked deeds.",
+    "BJ_is_verdict": true,
+    "BS_CI": "pages missing in the scan; the translator says the chapter repeats BJ XVI",
+    "NR": "calm in hardship, travel and foreign work, religious, responsible, artistic, brave, litigious, passionate; learned but can be harsh.",
+    "DV": "Rahu and Rudra: upheaval that clears the old; sharp, shrewd, material; sorrow that transforms.",
+    "condition": "Full effect only when the Moon is strong (BJ XVI note)."
+   },
+   "applied_rules": [
+    "IF the Moon is in Ardra THEN BS CI's translator classes it as bad for the Moon (a fiery Rudra star for a watery planet) EXCEPT for fiery planets (Sun, Mars), which do well here.",
+    "IF the mind-karaka (Moon) and a karaka of wrongdoing are linked AND one is in Ardra THEN RK ch.2 §1.2 warns of rule-breaking tendencies: a character risk factor, never a verdict.",
+    "IF the native was born on a Tuesday in Ardra THEN Yamaghanta yoga (RK ch.6).",
+    "IF Ardra is the 10th-cusp or Lagna star THEN technology, research, electronics, medicine (anaesthesia, neurology) and media (RK ch.7)."
+   ],
+   "career_RK": "electrical, electronic and computer engineering, atomic and space work, radar, mathematics and physics, research, foreign languages, philosophy and psychology, anaesthesia and neurology, surgery, lasers, cinema and video, food processing, chemicals, pharmacy, animal handling. Tries to do many things at once.",
+   "remedies": {
+    "deity": "Worship of Rudra, especially when the Moon transits Ardra (BS XCVIII-XCIX).",
+    "RK": [
+     "Worship Shiva and/or Durga; Rudrabhishekam or the Rudrashtakam.",
+     "Propitiate Mercury or the planet in the star.",
+     "On a Sunday evening release coconut, barley, coal (or a copper pair of snakes) into running water."
+    ],
+    "policy": "Shown only if the visitor opts in; gem advice always carries a caution."
+   },
+   "padas": [
+    {
+     "pada": 1,
+     "start_deg": 66.6667,
+     "end_deg": 70.0,
+     "navamsa": "Sagittarius (Jupiter)",
+     "flags": [],
+     "traits_NR": "good heart, ! attracted to the opposite sex, intelligent",
+     "has_verdict": true
+    },
+    {
+     "pada": 2,
+     "start_deg": 70.0,
+     "end_deg": 73.3333,
+     "navamsa": "Capricorn (Saturn)",
+     "flags": [],
+     "traits_NR": "tactful, talkative, frank",
+     "has_verdict": false
+    },
+    {
+     "pada": 3,
+     "start_deg": 73.3333,
+     "end_deg": 76.6667,
+     "navamsa": "Aquarius (Saturn)",
+     "flags": [],
+     "traits_NR": "poor health, tale-bearing, anger",
+     "has_verdict": false
+    },
+    {
+     "pada": 4,
+     "start_deg": 76.6667,
+     "end_deg": 80.0,
+     "navamsa": "Pisces (Jupiter)",
+     "flags": [
+      "Pushkar navamsha (RK ch.6 §7.1: strongly benefic)"
+     ],
+     "traits_NR": "! unclean habits, temper, ! bad mind",
+     "has_verdict": true
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "name": "Punarvasu",
+   "start_deg": 80.0,
+   "end_deg": 93.3333,
+   "lord": "Jupiter",
+   "deity_BS": "Aditi",
+   "symbol": "bow and quiver",
+   "gana": "Deva",
+   "yoni": {
+    "animal": "Cat",
+    "sex": "female",
+    "hostile": "Rat"
+   },
+   "nadi": "Adi (Vata)",
+   "tatva_NR": "Jala (water)",
+   "guna_NR": "Sattvic",
+   "dosha_RK": "Vata",
+   "activity_class_BS": "Chara / movable - short-term and moving things (travel, vehicles)",
+   "vishaghati": {
+    "start_ghati": 31,
+    "ghatis": 4,
+    "start_deg": 86.6667,
+    "end_deg": 87.5556,
+    "source": "Phaladeepika via RK; confirmed by Muhurta Chintamani I.48-49 (Kashyapa)"
+   },
+   "dignity": "",
+   "bs_ci_class": "Not very good",
+   "classical": {
+    "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Punarvasu will be devout and of patient habits, will live in comfort, will be good-natured, quiet, of wrong views, sickly, thirsty and pleased with trifles.",
+    "BJ_is_verdict": false,
+    "BS_CI": "pages missing in the scan; the translator says the chapter repeats BJ XVI",
+    "NR": "good-natured, cultured, helpful, alternating success and failure, truthful, contented, liked by relatives; frequent illness.",
+    "DV": "Jupiter and Aditi: return and renewal; optimistic teacher, lucky, resilient, wants little.",
+    "condition": "Full effect only when the Moon is strong (BJ XVI note)."
+   },
+   "applied_rules": [
+    "IF the Moon is in Punarvasu THEN BS CI classes it 'not very good' for finance, and BJ adds 'sickly' and 'thirsty': flag health and money care.",
+    "IF Jupiter, its lord, is strong THEN devout, patient, comfortable and good-natured (BJ XVI).",
+    "IF Punarvasu is the Lagna or Moon star THEN success in every field except partnership business (RK ch.7): a caution for business-match reports.",
+    "IF the transit Moon is in Punarvasu THEN, as a movable star, it suits travel and vehicles (BS XCVIII.11), and it is one of BS's 'male acts' stars."
+   ],
+   "career_RK": "business and foreign trade, travel and tourism, hotels, teaching literature, economics, philosophy, psychology, astrology, history, religion and mathematics, priesthood and temple trusts, charities, antiques, agriculture, acting, communication and transport. Shines in all fields except partnership business.",
+   "remedies": {
+    "deity": "Worship of Aditi, especially when the Moon transits Punarvasu (BS XCVIII-XCIX).",
+    "RK": [
+     "Worship Aditi, Durga, Lakshmi or Kali; propitiate Mercury and Jupiter.",
+     "Fast on Thursdays; wear yellow; avoid meat and alcohol; respect elders.",
+     "Gem (author's): yellow sapphire (pukhraj) 5 ratti in gold, index finger, Thursday between noon and 3 pm."
+    ],
+    "policy": "Shown only if the visitor opts in; gem advice always carries a caution."
+   },
+   "padas": [
+    {
+     "pada": 1,
+     "start_deg": 80.0,
+     "end_deg": 83.3333,
+     "navamsa": "Aries (Mars)",
+     "flags": [],
+     "traits_NR": "hard of hearing, pleasure-loving, quick temper",
+     "has_verdict": false
+    },
+    {
+     "pada": 2,
+     "start_deg": 83.3333,
+     "end_deg": 86.6667,
+     "navamsa": "Taurus (Venus)",
+     "flags": [
+      "Pushkar navamsha (RK ch.6 §7.1: strongly benefic)"
+     ],
+     "traits_NR": "pensive, religious, good manners",
+     "has_verdict": false
+    },
+    {
+     "pada": 3,
+     "start_deg": 86.6667,
+     "end_deg": 90.0,
+     "navamsa": "Gemini (Mercury)",
+     "flags": [
+      "vargottama"
+     ],
+     "traits_NR": "roams, long-lived, greedy",
+     "has_verdict": false
+    },
+    {
+     "pada": 4,
+     "start_deg": 90.0,
+     "end_deg": 93.3333,
+     "navamsa": "Cancer (Moon)",
+     "flags": [
+      "vargottama",
+      "Pushkar navamsha (RK ch.6 §7.1: strongly benefic)"
+     ],
+     "traits_NR": "good deeds, fair, speaks well",
+     "has_verdict": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "name": "Pushya",
+   "start_deg": 93.3333,
+   "end_deg": 106.6667,
+   "lord": "Saturn",
+   "deity_BS": "Brihaspati (Jupiter)",
+   "symbol": "cow's udder (DV); arrow (NR)",
+   "gana": "Deva",
+   "yoni": {
+    "animal": "Ram / sheep",
+    "sex": "male",
+    "hostile": "Monkey"
+   },
+   "nadi": "Madhya (Pitta)",
+   "tatva_NR": "Jala (water)",
+   "guna_NR": "Tamasic",
+   "dosha_RK": "Pitta",
+   "activity_class_BS": "Kshipra / swift - trade, pleasures, study, ornaments, fine arts, skilled work, medical treatment, travel",
+   "vishaghati": {
+    "start_ghati": 21,
+    "ghatis": 4,
+    "start_deg": 97.7778,
+    "end_deg": 98.6667,
+    "source": "Phaladeepika via RK; confirmed by Muhurta Chintamani I.48-49 (Kashyapa)"
+   },
+   "dignity": "Jupiter exalted (deep point 5 Cancer, pada 1)",
+   "bs_ci_class": "Good",
+   "classical": {
+    "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Pushya will have a control over his desires, will be generally liked, learned in the Sastras, rich and will be fond of acts of charity.",
+    "BJ_is_verdict": false,
+    "BS_CI": "pages missing in the scan; the translator says the chapter repeats BJ XVI",
+    "NR": "healthy, obedient to parents, affectionate, intelligent, popular, controls passions, learned, wealthy, charitable, meditative; can be litigious.",
+    "DV": "nourisher; Saturn's discipline with Jupiter exalted: early obstacles, steady rise to the top.",
+    "condition": "Full effect only when the Moon is strong (BJ XVI note)."
+   },
+   "applied_rules": [
+    "IF Jupiter is in Pushya (exaltation point 5 Cancer, pada 1) THEN Jupiter is exalted: wisdom, children and fortune strengthened (BJ I).",
+    "IF the Sun or Venus is well placed in Pushya THEN RK §8.3 rates it auspicious.",
+    "IF Pushya is the birth star THEN DV: early obstacles under Saturn, then a steady rise.",
+    "IF an activity begins with the Moon in Pushya THEN all auspicious works succeed EXCEPT marriage (RK ch.7 §4.9); BS XCVIII.9 counts it a swift star, and BS lists it for sacraments and ear-piercing.",
+    "Pada-dosha: RK ch.6 §6.2 attaches family-hardship claims to each pada of Pushya and Hasta; these are lifespan and family-loss claims and are not reproduced (project policy)."
+   ],
+   "career_RK": "farming, dairy, animal husbandry, food production and distribution, hotels, politics, religious teaching, night work, psychology and counselling, ministers, charities, event management, overseas business, fisheries, forest and mineral produce, mining and petroleum, share market and financial management. All auspicious works except marriage succeed when begun in Pushya.",
+   "remedies": {
+    "deity": "Worship of Brihaspati (Jupiter), especially when the Moon transits Pushya (BS XCVIII-XCIX).",
+    "RK": [
+     "Jupiter and Moon mantras; Maha Mrityunjaya japa.",
+     "Serve cows, teachers and priests; feed fish with flour balls.",
+     "Gem (as printed by the author): diamond 3 ratti in gold or platinum, ring finger, Friday 7-10 am - note this is Venus's stone, unusual for Saturn's star; check the chart before using."
+    ],
+    "policy": "Shown only if the visitor opts in; gem advice always carries a caution."
+   },
+   "padas": [
+    {
+     "pada": 1,
+     "start_deg": 93.3333,
+     "end_deg": 96.6667,
+     "navamsa": "Leo (Sun)",
+     "flags": [],
+     "traits_NR": "intelligent, charitable, likes solitude",
+     "has_verdict": false
+    },
+    {
+     "pada": 2,
+     "start_deg": 96.6667,
+     "end_deg": 100.0,
+     "navamsa": "Virgo (Mercury)",
+     "flags": [
+      "Pushkar navamsha (RK ch.6 §7.1: strongly benefic)"
+     ],
+     "traits_NR": "preaches, slow to act, rich",
+     "has_verdict": false
+    },
+    {
+     "pada": 3,
+     "start_deg": 100.0,
+     "end_deg": 103.3333,
+     "navamsa": "Libra (Venus)",
+     "flags": [],
+     "traits_NR": "clever, loved by kin, jovial",
+     "has_verdict": false
+    },
+    {
+     "pada": 4,
+     "start_deg": 103.3333,
+     "end_deg": 106.6667,
+     "navamsa": "Scorpio (Mars)",
+     "flags": [],
+     "traits_NR": "! drawn to the opposite sex, easily provoked, unsympathetic",
+     "has_verdict": true
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "name": "Ashlesha",
+   "start_deg": 106.6667,
+   "end_deg": 120.0,
+   "lord": "Mercury",
+   "deity_BS": "the Serpents (Sarpa)",
+   "symbol": "coiled serpent",
+   "gana": "Rakshasa",
+   "yoni": {
+    "animal": "Cat",
+    "sex": "male",
+    "hostile": "Rat"
+   },
+   "nadi": "Antya (Kapha)",
+   "tatva_NR": "Jala (water)",
+   "guna_NR": "Sattvic",
+   "dosha_RK": "Kapha",
+   "activity_class_BS": "Tikshna / sharp - harsh and forceful acts (classical list is of hostile acts)",
+   "vishaghati": {
+    "start_ghati": 33,
+    "ghatis": 4,
+    "start_deg": 113.7778,
+    "end_deg": 114.6667,
+    "source": "Phaladeepika via RK; confirmed by Muhurta Chintamani I.48-49 (Kashyapa)"
+   },
+   "dignity": "Mars debilitated (deep point 28 Cancer, pada 4)",
+   "bs_ci_class": "Bad",
+   "classical": {
+    "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Ashlesha will not be attentive to the work of other men, will be a promiscuous eater, will be sinful, ungrateful and skilled in cheating other men.",
+    "BJ_is_verdict": true,
+    "BS_CI": "pages missing in the scan; the translator says the chapter repeats BJ XVI",
+    "NR": "wanderer, limited resistance to disease, weight gain in middle age; music, adventure, good listener, melancholic, protects elders, fearless, conquers enemies; poor at adjusting.",
+    "DV": "serpent intensity: memory, intuition, persuasion and control; Mars debilitated here.",
+    "condition": "Full effect only when the Moon is strong (BJ XVI note)."
+   },
+   "applied_rules": [
+    "IF Mars is in Ashlesha (debilitation point 28 Cancer, pada 4) THEN Mars is debilitated: impulsive or misdirected energy unless cancelled (BJ I; DV).",
+    "IF the Moon is in pada 4 THEN gandanta (the Cancer-Leo junction, RK ch.1 §3.3): a sensitive point; BS CI's translator also calls the end of the 4th sign 'bad for the Moon'.",
+    "IF Ashlesha is the birth star THEN BJ's verdicts (ungrateful, deceitful) are kept reference-only; for the engine, read it as 'intense, guarded and persuasive', and use it only as a risk factor in marriage matching.",
+    "IF the transit Moon is in Ashlesha THEN a sharp star: avoid new auspicious beginnings and travel (BS XCVIII.7; Kalaprakasika)."
+   ],
+   "career_RK": "chemicals, pesticides, petroleum, liquids, tobacco, roots and fruits, diplomacy and confidential work, psychology, mathematics, hypnotism, stage magic, ayurvedic medicine, sales agents and trade counsellors, international trade, music, textiles, literature, art, sport, skilled crafts, stationery, tourism. (The author also lists illegal trades - omitted.)",
+   "remedies": {
+    "deity": "Worship of the Serpents (Sarpa), especially when the Moon transits Ashlesha (BS XCVIII-XCIX).",
+    "RK": [
+     "Offer milk to serpent shrines; worship Shiva, 'Om Namah Shivaya' or the Gayatri.",
+     "Feed green grass to cows, especially on Wednesdays; help poor students.",
+     "Gem (author's): emerald or pearl in silver, little finger, Wednesday morning."
+    ],
+    "policy": "Shown only if the visitor opts in; gem advice always carries a caution."
+   },
+   "padas": [
+    {
+     "pada": 1,
+     "start_deg": 106.6667,
+     "end_deg": 110.0,
+     "navamsa": "Sagittarius (Jupiter)",
+     "flags": [],
+     "traits_NR": "rich, jovial, well known",
+     "has_verdict": false
+    },
+    {
+     "pada": 2,
+     "start_deg": 110.0,
+     "end_deg": 113.3333,
+     "navamsa": "Capricorn (Saturn)",
+     "flags": [],
+     "traits_NR": "religious, fairly good-looking, uncharitable",
+     "has_verdict": false
+    },
+    {
+     "pada": 3,
+     "start_deg": 113.3333,
+     "end_deg": 116.6667,
+     "navamsa": "Aquarius (Saturn)",
+     "flags": [],
+     "traits_NR": "slow to act, provokes others, lethargic",
+     "has_verdict": false
+    },
+    {
+     "pada": 4,
+     "start_deg": 116.6667,
+     "end_deg": 120.0,
+     "navamsa": "Pisces (Jupiter)",
+     "flags": [
+      "gandanta junction (RK ch.1 §3.3)"
+     ],
+     "traits_NR": "! low company, weak health, little ability",
+     "has_verdict": true
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "name": "Magha",
+   "start_deg": 120.0,
+   "end_deg": 133.3333,
+   "lord": "Ketu",
+   "deity_BS": "the Pitris (Manes)",
+   "symbol": "royal throne (DV); plough form (NR)",
+   "gana": "Rakshasa",
+   "yoni": {
+    "animal": "Rat",
+    "sex": "male",
+    "hostile": "Cat"
+   },
+   "nadi": "Antya (Kapha)",
+   "tatva_NR": "Jala (water)",
+   "guna_NR": "Tamasic",
+   "dosha_RK": "Kapha",
+   "activity_class_BS": "Ugra / fierce - confronting opponents, demolition, fire and weapons",
+   "vishaghati": {
+    "start_ghati": 31,
+    "ghatis": 4,
+    "start_deg": 126.6667,
+    "end_deg": 127.5556,
+    "source": "Phaladeepika via RK; confirmed by Muhurta Chintamani I.48-49 (Kashyapa)"
+   },
+   "dignity": "",
+   "bs_ci_class": "Good",
+   "classical": {
+    "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Magha will have numerous servants, will worship the Devas and Pitris and will be engaged in important works.",
+    "BJ_is_verdict": false,
+    "BS_CI": "pages missing in the scan; the translator says the chapter repeats BJ XVI",
+    "NR": "friendly, proud of wealth, travels, has servants, patient, law-abiding, magnetic, healthy, charitable, pilgrimages, famous; poor at reckless business.",
+    "DV": "throne of the ancestors: authority, tradition, fame; inwardly humble under Ketu.",
+    "condition": "Full effect only when the Moon is strong (BJ XVI note)."
+   },
+   "applied_rules": [
+    "IF the Moon is in pada 1 THEN gandanta (the Cancer-Leo junction): a sensitive point (RK ch.1 §3.3).",
+    "IF the Sun is in Magha THEN RK ch.7 ties it to high office (example: two-term presidency).",
+    "IF Magha is the birth star THEN inherited property or knowledge, government recognition for hard work, and switching between job and business (RK ch.7).",
+    "IF born on a Sunday in Magha THEN Yamaghanta yoga (RK ch.6).",
+    "IF the transit Moon is in Magha THEN a fierce star: honour the ancestors, but avoid new beginnings and travel (BS XCVIII.8; Kalaprakasika)."
+   ],
+   "career_RK": "big business, politics, bureaucracy, sport, history, astrology, arts and drama, architecture, old and rare articles, heritage buildings. Inherits family property or knowledge; changes between job and business; rewarded by government for hard work.",
+   "remedies": {
+    "deity": "Worship of the Pitris (Manes), especially when the Moon transits Magha (BS XCVIII-XCIX).",
+    "RK": [
+     "Remember and honour the ancestors (Pitris) and elders; tarpana.",
+     "Gayatri; water to the Sun; 'Om Gam Ganapataye Namah' or 'Om Ghrinih Suryaya Namah'.",
+     "Gem (author's): cat's eye 3 ratti in gold, Thursday after sunset."
+    ],
+    "policy": "Shown only if the visitor opts in; gem advice always carries a caution."
+   },
+   "padas": [
+    {
+     "pada": 1,
+     "start_deg": 120.0,
+     "end_deg": 123.3333,
+     "navamsa": "Aries (Mars)",
+     "flags": [
+      "gandanta junction (RK ch.1 §3.3)"
+     ],
+     "traits_NR": "reads people, bloodshot eyes, eats well",
+     "has_verdict": false
+    },
+    {
+     "pada": 2,
+     "start_deg": 123.3333,
+     "end_deg": 126.6667,
+     "navamsa": "Taurus (Venus)",
+     "flags": [],
+     "traits_NR": "weak hearing, wastes money, ! liar",
+     "has_verdict": true
+    },
+    {
+     "pada": 3,
+     "start_deg": 126.6667,
+     "end_deg": 130.0,
+     "navamsa": "Gemini (Mercury)",
+     "flags": [],
+     "traits_NR": "! harsh temperament, ! covets others' wealth, strong",
+     "has_verdict": true
+    },
+    {
+     "pada": 4,
+     "start_deg": 130.0,
+     "end_deg": 133.3333,
+     "navamsa": "Cancer (Moon)",
+     "flags": [],
+     "traits_NR": "skin trouble, dominated by the opposite sex, sweet speech",
+     "has_verdict": false
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "name": "Purva Phalguni",
+   "start_deg": 133.3333,
+   "end_deg": 146.6667,
+   "lord": "Venus",
+   "deity_BS": "Bhaga",
+   "symbol": "front legs of a bed / hammock",
+   "gana": "Manushya",
+   "yoni": {
+    "animal": "Rat",
+    "sex": "female",
+    "hostile": "Cat"
+   },
+   "nadi": "Madhya (Pitta)",
+   "tatva_NR": "Jala (water)",
+   "guna_NR": "Rajasic",
+   "dosha_RK": "Pitta",
+   "activity_class_BS": "Ugra / fierce - confronting opponents, demolition, fire and weapons",
+   "vishaghati": {
+    "start_ghati": 21,
+    "ghatis": 4,
+    "start_deg": 137.7778,
+    "end_deg": 138.6667,
+    "source": "Phaladeepika via RK; confirmed by Muhurta Chintamani I.48-49 (Kashyapa)"
+   },
+   "dignity": "",
+   "bs_ci_class": "Good",
+   "classical": {
+    "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Purva Phalguni will be of sweet speech, will be liberal in his gifts, of wandering habits and will serve under kings.",
+    "BJ_is_verdict": false,
+    "BS_CI": "pages missing in the scan; the translator says the chapter repeats BJ XVI",
+    "NR": "attractive, pleasing manners, government links, skilled with instruments, sweet voice, politics, learned and wealthy, handicrafts; sometimes harsh speech.",
+    "DV": "Venus in Leo: performers, artists, charisma, enjoyment; risk of indulgence and arrogance.",
+    "condition": "Full effect only when the Moon is strong (BJ XVI note)."
+   },
+   "applied_rules": [
+    "IF Venus, its lord, is strong THEN BJ's sweet-spoken, generous person in royal service, and RK's arts, beauty and administration careers.",
+    "IF Purva Phalguni is the Lagna star AND the 7th is afflicted THEN read NR's pada-3 'oversexed' tag as a fidelity risk factor in marriage matching only, never as a verdict.",
+    "IF the transit Moon is in Purva Phalguni THEN a fierce star: avoid travel and new starts (BS XCVIII.8; Kalaprakasika)."
+   ],
+   "career_RK": "music, singing, acting, modelling, stage management, recreation, interior decoration, photography, cosmetics, ladies' wear, perfume, jewellery, advertising and gifts, senior administration, diplomacy, textiles, automobiles, cotton, honey or salt, tourism, gynaecology, nursing, secretarial and reception work, matrimonial agencies, zoology, beauty.",
+   "remedies": {
+    "deity": "Worship of Bhaga, especially when the Moon transits Purva Phalguni (BS XCVIII-XCIX).",
+    "RK": [
+     "Worship Shiva-Parvati; Gayatri and the Sun mantra.",
+     "Honour and help young women.",
+     "Gem (author's): diamond 3 ratti in gold, ring finger, Friday 7-10 am."
+    ],
+    "policy": "Shown only if the visitor opts in; gem advice always carries a caution."
+   },
+   "padas": [
+    {
+     "pada": 1,
+     "start_deg": 133.3333,
+     "end_deg": 136.6667,
+     "navamsa": "Leo (Sun)",
+     "flags": [
+      "vargottama"
+     ],
+     "traits_NR": "merchant, courageous, lazy",
+     "has_verdict": false
+    },
+    {
+     "pada": 2,
+     "start_deg": 136.6667,
+     "end_deg": 140.0,
+     "navamsa": "Virgo (Mercury)",
+     "flags": [],
+     "traits_NR": "loves plants, clean, unlucky",
+     "has_verdict": false
+    },
+    {
+     "pada": 3,
+     "start_deg": 140.0,
+     "end_deg": 143.3333,
+     "navamsa": "Libra (Venus)",
+     "flags": [
+      "Pushkar navamsha (RK ch.6 §7.1: strongly benefic)"
+     ],
+     "traits_NR": "respected, amiable, ! oversexed",
+     "has_verdict": true
+    },
+    {
+     "pada": 4,
+     "start_deg": 143.3333,
+     "end_deg": 146.6667,
+     "navamsa": "Scorpio (Mars)",
+     "flags": [],
+     "traits_NR": "mark on body, sad look, ! sinful",
+     "has_verdict": true
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "name": "Uttara Phalguni",
+   "start_deg": 146.6667,
+   "end_deg": 160.0,
+   "lord": "Sun",
+   "deity_BS": "Aryaman",
+   "symbol": "back legs of a bed",
+   "gana": "Manushya",
+   "yoni": {
+    "animal": "Cow",
+    "sex": "male",
+    "hostile": "Tiger"
+   },
+   "nadi": "Adi (Vata)",
+   "tatva_NR": "Tejas (fire)",
+   "guna_NR": "Rajasic",
+   "dosha_RK": "Vata",
+   "activity_class_BS": "Dhruva / fixed - coronations, planting, foundations, lasting works",
+   "vishaghati": {
+    "start_ghati": 19,
+    "ghatis": 4,
+    "start_deg": 150.6667,
+    "end_deg": 151.5556,
+    "source": "Phaladeepika via RK; confirmed by Muhurta Chintamani I.48-49 (Kashyapa)"
+   },
+   "dignity": "",
+   "bs_ci_class": "Good",
+   "classical": {
+    "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Uttara Phalguni will be generally liked, will earn money by his learning and will live in comfort.",
+    "BJ_is_verdict": false,
+    "BS_CI": "loved by all, earns by own learning, pleasure-loving and happy (sl.7).",
+    "NR": "charitable, kind, patient, famous, straightforward, strong, ambitious, princely, popular, earns by learning, healthy, devout.",
+    "DV": "Aryaman: friendship, loyalty, duty; government in the Leo part, analysis and healing in the Virgo part.",
+    "condition": "Full effect only when the Moon is strong (BJ XVI note)."
+   },
+   "applied_rules": [
+    "IF the Sun is in Uttara Phalguni THEN RK §8.3 rates it auspicious.",
+    "IF the Moon is here and strong THEN BJ's 'liked by all, earns by learning, lives in comfort' comes in full.",
+    "IF Uttara Phalguni is the 10th or Lagna star AND afflicted THEN RK warns of the dark side of public-facing work (deceit); unafflicted, it gives teaching, science, medicine and journalism.",
+    "IF the transit Moon is in Uttara Phalguni THEN a fixed star: best for marriage, foundations and lasting works (BS XCVIII.6; Kalaprakasika wedding list)."
+   ],
+   "career_RK": "teaching, scientific research, mathematics, engineering, medicine, publishing, journalism, art, music, entertainment, counselling, social work - any public-contact profession. Hard-working and thorough.",
+   "remedies": {
+    "deity": "Worship of Aryaman, especially when the Moon transits Uttara Phalguni (BS XCVIII-XCIX).",
+    "RK": [
+     "Offer water to the rising Sun; worship Durga or Mahakali.",
+     "Wear red, green, white or golden colours; avoid flashy or dull ones.",
+     "Gem (author's): emerald 7 ratti in gold, ring finger, Sunday or Wednesday after sunrise."
+    ],
+    "policy": "Shown only if the visitor opts in; gem advice always carries a caution."
+   },
+   "padas": [
+    {
+     "pada": 1,
+     "start_deg": 146.6667,
+     "end_deg": 150.0,
+     "navamsa": "Sagittarius (Jupiter)",
+     "flags": [
+      "Pushkar navamsha (RK ch.6 §7.1: strongly benefic)"
+     ],
+     "traits_NR": "pleasing talk, courageous, rich",
+     "has_verdict": false
+    },
+    {
+     "pada": 2,
+     "start_deg": 150.0,
+     "end_deg": 153.3333,
+     "navamsa": "Capricorn (Saturn)",
+     "flags": [],
+     "traits_NR": "meat-eater, not wealthy, unsteady mind",
+     "has_verdict": false
+    },
+    {
+     "pada": 3,
+     "start_deg": 153.3333,
+     "end_deg": 156.6667,
+     "navamsa": "Aquarius (Saturn)",
+     "flags": [],
+     "traits_NR": "loves animals, faithful, knowledgeable",
+     "has_verdict": false
+    },
+    {
+     "pada": 4,
+     "start_deg": 156.6667,
+     "end_deg": 160.0,
+     "navamsa": "Pisces (Jupiter)",
+     "flags": [
+      "Pushkar navamsha (RK ch.6 §7.1: strongly benefic)"
+     ],
+     "traits_NR": "(family-loss line not reproduced), ! ungrateful, ! sinful",
+     "has_verdict": true
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "name": "Hasta",
+   "start_deg": 160.0,
+   "end_deg": 173.3333,
+   "lord": "Moon",
+   "deity_BS": "Savitar",
+   "symbol": "hand / closed fist",
+   "gana": "Deva",
+   "yoni": {
+    "animal": "Buffalo",
+    "sex": "female",
+    "hostile": "Horse"
+   },
+   "nadi": "Adi (Vata)",
+   "tatva_NR": "Tejas (fire)",
+   "guna_NR": "Rajasic",
+   "dosha_RK": "Vata",
+   "activity_class_BS": "Kshipra / swift - trade, pleasures, study, ornaments, fine arts, skilled work, medical treatment, travel",
+   "vishaghati": {
+    "start_ghati": 22,
+    "ghatis": 4,
+    "start_deg": 164.6667,
+    "end_deg": 165.5556,
+    "source": "Phaladeepika via RK; confirmed by Muhurta Chintamani I.48-49 (Kashyapa)"
+   },
+   "dignity": "Mercury exalted (deep point 15 Virgo, pada 2)",
+   "bs_ci_class": "Bad",
+   "classical": {
+    "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Hasta will be of active habits, full of resources, shameless, merciless and a thief and a drunkard.",
+    "BJ_is_verdict": true,
+    "BS_CI": "industrious, impudent, fond of drink, merciless, thievish (sl.7).",
+    "NR": "famous, religious, wealthy; tall and thin; diplomatic, all-round knowledge without formal education, tactful, business mind; wealth comes late.",
+    "DV": "skilled hands, craft, hard work, wit and imagination.",
+    "condition": "Full effect only when the Moon is strong (BJ XVI note)."
+   },
+   "applied_rules": [
+    "IF Mercury is in Hasta (exaltation point 15 Virgo, pada 2) THEN Mercury is exalted: skill, trade and intellect (BJ I).",
+    "IF the Moon is in Hasta THEN BS CI's translator classes it bad (the middle of the 6th sign is bad for the Moon); BJ's moral verdicts are reference-only. For the engine: 'resourceful and skilled with the hands; guard against shortcuts'.",
+    "IF born on a Saturday in Hasta THEN Yamaghanta yoga (RK ch.6).",
+    "IF the transit Moon is in Hasta THEN a swift star: good for trade, medical treatment, crafts and travel; it is one of BS's sacrament stars (BS XCVIII.9, .16)."
+   ],
+   "career_RK": "handicrafts and skilled hand-work, toys, packaging, ceramics, printing and publishing, interior decoration, comedy, news-reading, textiles, farming, small or medium shops. Frequent ups and downs at work and in mood; can be let down by colleagues or family.",
+   "remedies": {
+    "deity": "Worship of Savitar, especially when the Moon transits Hasta (BS XCVIII-XCIX).",
+    "RK": [
+     "Sun and Moon mantras; water to the Sun at dawn; worship Vishnu in any form.",
+     "Wear white, sky-blue, light blue or green.",
+     "Gem (author's): emerald or pearl 7 ratti in silver, little finger, Monday evening or Wednesday morning."
+    ],
+    "policy": "Shown only if the visitor opts in; gem advice always carries a caution."
+   },
+   "padas": [
+    {
+     "pada": 1,
+     "start_deg": 160.0,
+     "end_deg": 163.3333,
+     "navamsa": "Aries (Mars)",
+     "flags": [],
+     "traits_NR": "fond of domestic animals, ! untruthful, short-tempered",
+     "has_verdict": true
+    },
+    {
+     "pada": 2,
+     "start_deg": 163.3333,
+     "end_deg": 166.6667,
+     "navamsa": "Taurus (Venus)",
+     "flags": [
+      "Pushkar navamsha (RK ch.6 §7.1: strongly benefic)"
+     ],
+     "traits_NR": "likes dance and song, good-natured",
+     "has_verdict": false
+    },
+    {
+     "pada": 3,
+     "start_deg": 166.6667,
+     "end_deg": 170.0,
+     "navamsa": "Gemini (Mercury)",
+     "flags": [],
+     "traits_NR": "not healthy, business, ! bad-minded",
+     "has_verdict": true
+    },
+    {
+     "pada": 4,
+     "start_deg": 170.0,
+     "end_deg": 173.3333,
+     "navamsa": "Cancer (Moon)",
+     "flags": [],
+     "traits_NR": "liked by mother, joyful, good status",
+     "has_verdict": false
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "name": "Chitra",
+   "start_deg": 173.3333,
+   "end_deg": 186.6667,
+   "lord": "Mars",
+   "deity_BS": "Tvashtar",
+   "symbol": "bright jewel / pearl",
+   "gana": "Rakshasa",
+   "yoni": {
+    "animal": "Tiger",
+    "sex": "female",
+    "hostile": "Cow"
+   },
+   "nadi": "Madhya (Pitta)",
+   "tatva_NR": "Tejas (fire)",
+   "guna_NR": "Tamasic",
+   "dosha_RK": "Pitta",
+   "activity_class_BS": "Mridu / tender - friendships, union, new clothes and ornaments, auspicious rites, music",
+   "vishaghati": {
+    "start_ghati": 21,
+    "ghatis": 4,
+    "start_deg": 177.7778,
+    "end_deg": 178.6667,
+    "source": "Phaladeepika via RK; confirmed by Muhurta Chintamani I.48-49 (Kashyapa)"
+   },
+   "dignity": "Venus debilitated (deep point 27 Virgo, pada 2)",
+   "bs_ci_class": "Good",
+   "classical": {
+    "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Chitra will wear cloths and flowers of various colors and will have beautiful eyes and limbs.",
+    "BJ_is_verdict": false,
+    "BS_CI": "wears beautiful garments and flowers; beautiful eyes and limbs (sl.8).",
+    "NR": "defeats enemies, politics, intelligent, healthy, looks younger; slow, hard-hearted, sleepless, thrifty, strong, learned, wealth by trade, easily cheated.",
+    "DV": "the divine architect: design, beauty, people-skills in the Libra part.",
+    "condition": "Full effect only when the Moon is strong (BJ XVI note)."
+   },
+   "applied_rules": [
+    "IF Venus is in Chitra (debilitation point 27 Virgo, pada 2) THEN Venus is debilitated: relationships and comforts need work unless cancelled (BJ I).",
+    "IF Chitra is the birth star THEN BS CI counts it good: beautiful eyes and limbs, colourful dress (BJ XVI).",
+    "IF the transit Moon is in Chitra THEN a tender star: good for friendship, garments and ornaments, music and rites (BS XCVIII.10; ear-piercing and sacrament lists)."
+   ],
+   "career_RK": "surgery and plastic surgery, herbal discovery, martial professions, fashion and cosmetics, architecture and vastu, construction, skilled craft, instruments and tools, story writing, printing and publishing, cinema and theatre, music, photography, logistics.",
+   "remedies": {
+    "deity": "Worship of Tvashtar, especially when the Moon transits Chitra (BS XCVIII-XCIX).",
+    "RK": [
+     "Worship Durga, Gauri, Mahakali or Hanuman; Durga Saptashati or Hanuman Chalisa.",
+     "Wear multicoloured clothes; serve artisans or soldiers.",
+     "Gem (author's): red coral 9 ratti in gold, ring finger, Tuesday about noon."
+    ],
+    "policy": "Shown only if the visitor opts in; gem advice always carries a caution."
+   },
+   "padas": [
+    {
+     "pada": 1,
+     "start_deg": 173.3333,
+     "end_deg": 176.6667,
+     "navamsa": "Leo (Sun)",
+     "flags": [],
+     "traits_NR": "roams, eye trouble, strong",
+     "has_verdict": false
+    },
+    {
+     "pada": 2,
+     "start_deg": 176.6667,
+     "end_deg": 180.0,
+     "navamsa": "Virgo (Mercury)",
+     "flags": [
+      "vargottama"
+     ],
+     "traits_NR": "unsteady mind, loves comfort, poor",
+     "has_verdict": false
+    },
+    {
+     "pada": 3,
+     "start_deg": 180.0,
+     "end_deg": 183.3333,
+     "navamsa": "Libra (Venus)",
+     "flags": [
+      "vargottama"
+     ],
+     "traits_NR": "courageous, educated, famous",
+     "has_verdict": false
+    },
+    {
+     "pada": 4,
+     "start_deg": 183.3333,
+     "end_deg": 186.6667,
+     "navamsa": "Scorpio (Mars)",
+     "flags": [],
+     "traits_NR": "brave, overcomes enemies, cunning",
+     "has_verdict": false
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "name": "Swati",
+   "start_deg": 186.6667,
+   "end_deg": 200.0,
+   "lord": "Rahu",
+   "deity_BS": "Vayu (Wind)",
+   "symbol": "young sprout swaying in the wind (grass shoot)",
+   "gana": "Deva",
+   "yoni": {
+    "animal": "Buffalo",
+    "sex": "male",
+    "hostile": "Horse"
+   },
+   "nadi": "Antya (Kapha)",
+   "tatva_NR": "Tejas (fire)",
+   "guna_NR": "Tamasic",
+   "dosha_RK": "Kapha",
+   "activity_class_BS": "Chara / movable - short-term and moving things (travel, vehicles)",
+   "vishaghati": {
+    "start_ghati": 15,
+    "ghatis": 4,
+    "start_deg": 189.7778,
+    "end_deg": 190.6667,
+    "source": "Phaladeepika via RK; confirmed by Muhurta Chintamani I.48-49 (Kashyapa)"
+   },
+   "dignity": "Saturn exalted (deep point 20 Libra, end of pada 4); Sun debilitated (deep point 10 Libra, pada 2)",
+   "bs_ci_class": "Good",
+   "classical": {
+    "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Swati will be of a mild and quiet nature, will control his passion, will be skilled in trade, will be merciful, unable to bear thirst, of sweet speech and disposed to do acts of charity.",
+    "BJ_is_verdict": false,
+    "BS_CI": "modest, clever in trade, compassionate, sweet in speech, virtuous (sl.8).",
+    "NR": "handsome, jolly, wealth from authority; cordial, trader, seeks fame, hard-working, devout, kind-spoken, learned, government links; strong wish for financial success.",
+    "DV": "wind and the sprout: independence, trade, flexibility; struggles early, then gains.",
+    "condition": "Full effect only when the Moon is strong (BJ XVI note)."
+   },
+   "applied_rules": [
+    "IF Saturn is in Swati (exaltation point 20 Libra) THEN Saturn is exalted: discipline and public standing. IF the Sun is in Swati (debilitation point 10 Libra, pada 2) THEN the Sun is debilitated: authority and confidence need building (BJ I).",
+    "IF Venus is in Swati THEN RK §8.3 rates it beneficial.",
+    "IF Swati is the Lagna or 10th star THEN struggle in the twenties for want of self-confidence, then success in trade, engineering and transport (RK ch.7).",
+    "IF the transit Moon is in Swati THEN BS XCVIII.11 calls it movable (good for travel and vehicles) and lists it for sacraments, but Kalaprakasika avoids Swati for travel (unless 14 ghatis have passed): the sources conflict, so the engine follows Kalaprakasika for travel."
+   ],
+   "career_RK": "big business, space, mechanical and aeronautical engineering, research, computers and electronics, pressurised-air or fast-moving instruments, transport, stage management, music (wind instruments), cinema, ready-made garments, reception, teaching and training, wrestling, self-employment, gold and jewellery, travel, cooking. Struggles in the twenties for want of confidence.",
+   "remedies": {
+    "deity": "Worship of Vayu (Wind), especially when the Moon transits Swati (BS XCVIII-XCIX).",
+    "RK": [
+     "Worship Saraswati on a bright-half Panchami: 'Om Aim Hrim Klim Sarasvatyai Namah'.",
+     "Help poor and needy students; propitiate Venus or the planet in the star; wear very light or white clothes, especially on Fridays.",
+     "Gem (author's): diamond 3 ratti in gold, ring finger, Friday 7-10 am."
+    ],
+    "policy": "Shown only if the visitor opts in; gem advice always carries a caution."
+   },
+   "padas": [
+    {
+     "pada": 1,
+     "start_deg": 186.6667,
+     "end_deg": 190.0,
+     "navamsa": "Sagittarius (Jupiter)",
+     "flags": [],
+     "traits_NR": "good speaker, courageous, scientific",
+     "has_verdict": false
+    },
+    {
+     "pada": 2,
+     "start_deg": 190.0,
+     "end_deg": 193.3333,
+     "navamsa": "Capricorn (Saturn)",
+     "flags": [],
+     "traits_NR": "pleasure-seeking, truthful, acts secretly",
+     "has_verdict": false
+    },
+    {
+     "pada": 3,
+     "start_deg": 193.3333,
+     "end_deg": 196.6667,
+     "navamsa": "Aquarius (Saturn)",
+     "flags": [],
+     "traits_NR": "famous, harsh, bad temper",
+     "has_verdict": false
+    },
+    {
+     "pada": 4,
+     "start_deg": 196.6667,
+     "end_deg": 200.0,
+     "navamsa": "Pisces (Jupiter)",
+     "flags": [
+      "Pushkar navamsha (RK ch.6 §7.1: strongly benefic)"
+     ],
+     "traits_NR": "intelligent, loves beautiful things, ! bad company",
+     "has_verdict": true
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "name": "Vishakha",
+   "start_deg": 200.0,
+   "end_deg": 213.3333,
+   "lord": "Jupiter",
+   "deity_BS": "Indra-Agni",
+   "symbol": "triumphal arch decked with leaves / potter's wheel",
+   "gana": "Rakshasa",
+   "yoni": {
+    "animal": "Tiger",
+    "sex": "male",
+    "hostile": "Cow"
+   },
+   "nadi": "Antya (Kapha)",
+   "tatva_NR": "Tejas (fire)",
+   "guna_NR": "Sattvic",
+   "dosha_RK": "Kapha",
+   "activity_class_BS": "Mishra / tender-sharp - mixed results",
+   "vishaghati": {
+    "start_ghati": 15,
+    "ghatis": 4,
+    "start_deg": 203.1111,
+    "end_deg": 204.0,
+    "source": "Phaladeepika via RK; confirmed by Muhurta Chintamani I.48-49 (Kashyapa)"
+   },
+   "dignity": "Moon debilitated (deep point 3 Scorpio, pada 4)",
+   "bs_ci_class": "Bad",
+   "classical": {
+    "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Vishakha will be jealous of another's prosperity, will be a niggard, of bright appearance, of distinct speech, skilled in earning money and disposed to bring about quarrels among men.",
+    "BJ_is_verdict": true,
+    "BS_CI": "envious, covetous, bright, a clever talker, quarrelsome (sl.9).",
+    "NR": "religious, ritual-minded, unstable, unfriendly; law-abiding, quarrelsome, talented, miserly yet wasteful, philosophical, convincing speaker; slow long-term gains.",
+    "DV": "goal-driven, diplomacy, judges; long-term gains.",
+    "condition": "Full effect only when the Moon is strong (BJ XVI note)."
+   },
+   "applied_rules": [
+    "IF the Moon is in Vishakha pada 4 (debilitation point 3 Scorpio) THEN the Moon is debilitated: emotional strain; BS CI's translator calls the whole of Scorpio bad for the Moon.",
+    "IF Vishakha is the birth star THEN BJ's envy and quarrel verdicts are reference-only; for the engine: 'driven, goal-fixed, competitive'.",
+    "IF born on a Monday in Vishakha THEN Yamaghanta yoga (RK ch.6).",
+    "IF the transit Moon is in Vishakha THEN mixed (tender-sharp, BS XCVIII.11); avoid travel (Kalaprakasika)."
+   ],
+   "career_RK": "big business, politics, high-responsibility posts, banking, oratory and preaching, mathematics, economics, teaching, labour leadership, revenue, excise and customs, art and scholarship, sport, construction, textiles, agriculture. Changes job or profession often.",
+   "remedies": {
+    "deity": "Worship of Indra-Agni, especially when the Moon transits Vishakha (BS XCVIII-XCIX).",
+    "RK": [
+     "Gayatri; worship the eight Vasus; Vishnu (for children) and Shiva (for self).",
+     "Respect elders, teachers and women.",
+     "Gem (author's): yellow sapphire 5 ratti in gold, Thursday noon-3 pm. Wear red, golden yellow or light blue."
+    ],
+    "policy": "Shown only if the visitor opts in; gem advice always carries a caution."
+   },
+   "padas": [
+    {
+     "pada": 1,
+     "start_deg": 200.0,
+     "end_deg": 203.3333,
+     "navamsa": "Aries (Mars)",
+     "flags": [],
+     "traits_NR": "! business cheats, envious",
+     "has_verdict": true
+    },
+    {
+     "pada": 2,
+     "start_deg": 203.3333,
+     "end_deg": 206.6667,
+     "navamsa": "Taurus (Venus)",
+     "flags": [
+      "Pushkar navamsha (RK ch.6 §7.1: strongly benefic)"
+     ],
+     "traits_NR": "mirthful, boastful, short",
+     "has_verdict": false
+    },
+    {
+     "pada": 3,
+     "start_deg": 206.6667,
+     "end_deg": 210.0,
+     "navamsa": "Gemini (Mercury)",
+     "flags": [],
+     "traits_NR": "! lacks morals, small frame, happy",
+     "has_verdict": true
+    },
+    {
+     "pada": 4,
+     "start_deg": 210.0,
+     "end_deg": 213.3333,
+     "navamsa": "Cancer (Moon)",
+     "flags": [
+      "Pushkar navamsha (RK ch.6 §7.1: strongly benefic)"
+     ],
+     "traits_NR": "good brain, rich, artistic",
+     "has_verdict": false
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "name": "Anuradha",
+   "start_deg": 213.3333,
+   "end_deg": 226.6667,
+   "lord": "Saturn",
+   "deity_BS": "Mitra",
+   "symbol": "lotus; triumphal arch (DV)",
+   "gana": "Deva",
+   "yoni": {
+    "animal": "Deer (Raman: hare)",
+    "sex": "female",
+    "hostile": "Dog"
+   },
+   "nadi": "Madhya (Pitta)",
+   "tatva_NR": "Tejas (fire)",
+   "guna_NR": "Tamasic",
+   "dosha_RK": "Pitta",
+   "activity_class_BS": "Mridu / tender - friendships, union, new clothes and ornaments, auspicious rites, music",
+   "vishaghati": {
+    "start_ghati": 11,
+    "ghatis": 4,
+    "start_deg": 215.5556,
+    "end_deg": 216.4444,
+    "source": "Phaladeepika via RK; confirmed by Muhurta Chintamani I.48-49 (Kashyapa)"
+   },
+   "dignity": "",
+   "bs_ci_class": "Bad",
+   "classical": {
+    "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Anuradha will be rich, will live in foreign lands, will be unable to bear hunger and disposed to wander from place to place.",
+    "BJ_is_verdict": false,
+    "BS_CI": "opulent, lives abroad, cannot endure hunger, roams (sl.9).",
+    "NR": "lustrous, famous, enthusiastic, defeats enemies, many arts; faces obstacles; travels abroad, good health, rich, thrifty, harsh speech, protects parents, keeps promises, acquires property.",
+    "DV": "Mitra: friendship, organisation, devotion under Saturn's discipline.",
+    "condition": "Full effect only when the Moon is strong (BJ XVI note)."
+   },
+   "applied_rules": [
+    "IF the Sun and Moon are closely conjunct in Anuradha (worse in the 2nd half) THEN Sarpa-shirsha: poor luck and health strain; RK's longevity claim is not reproduced (RK ch.2 §8.5).",
+    "IF Mars is in Anuradha THEN RK §8.3: great capacity to do good.",
+    "IF the Moon is in Anuradha THEN BS CI's translator classes it bad (Scorpio, the Moon's debilitation sign); BJ: rich, lives abroad, wanders.",
+    "IF Anuradha is in the 10th THEN goals are reached even with help from rivals; earns young (RK ch.7).",
+    "IF the transit Moon is in Anuradha THEN a tender star: friendship and rites (BS XCVIII.10); NR calls it the best star for auspicious functions."
+   ],
+   "career_RK": "business, judiciary, trade, management, mining, metal ores and petroleum, diplomacy, research and science, economics and statistics, psychology and counselling, astrology, intelligence services, criminology, music and cinema, tourism and pilgrimage. Starts earning young; in the 10th, reaches goals even with help from rivals.",
+   "remedies": {
+    "deity": "Worship of Mitra, especially when the Moon transits Anuradha (BS XCVIII-XCIX).",
+    "RK": [
+     "Water to the Sun and the Aditya Hridayam; worship Shiva; Gayatri or Mrityunjaya mantra.",
+     "A ring of horseshoe or boat-keel iron (a traditional Saturn remedy).",
+     "Gem (author's): red coral 11 ratti in copper or silver, ring finger, Tuesday about noon."
+    ],
+    "policy": "Shown only if the visitor opts in; gem advice always carries a caution."
+   },
+   "padas": [
+    {
+     "pada": 1,
+     "start_deg": 213.3333,
+     "end_deg": 216.6667,
+     "navamsa": "Leo (Sun)",
+     "flags": [],
+     "traits_NR": "truthful, scripture-minded, good deeds",
+     "has_verdict": false
+    },
+    {
+     "pada": 2,
+     "start_deg": 216.6667,
+     "end_deg": 220.0,
+     "navamsa": "Virgo (Mercury)",
+     "flags": [
+      "Pushkar navamsha (RK ch.6 §7.1: strongly benefic)"
+     ],
+     "traits_NR": "loves song, esteemed, lucky",
+     "has_verdict": false
+    },
+    {
+     "pada": 3,
+     "start_deg": 220.0,
+     "end_deg": 223.3333,
+     "navamsa": "Libra (Venus)",
+     "flags": [],
+     "traits_NR": "educated, good-looking, humorous",
+     "has_verdict": false
+    },
+    {
+     "pada": 4,
+     "start_deg": 223.3333,
+     "end_deg": 226.6667,
+     "navamsa": "Scorpio (Mars)",
+     "flags": [
+      "vargottama"
+     ],
+     "traits_NR": "timid, ! untruthful, mark on body",
+     "has_verdict": true
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "name": "Jyeshtha",
+   "start_deg": 226.6667,
+   "end_deg": 240.0,
+   "lord": "Mercury",
+   "deity_BS": "Indra",
+   "symbol": "circular amulet / earring / umbrella",
+   "gana": "Rakshasa",
+   "yoni": {
+    "animal": "Deer (Raman: hare)",
+    "sex": "male",
+    "hostile": "Dog"
+   },
+   "nadi": "Adi (Vata)",
+   "tatva_NR": "Vayu (air)",
+   "guna_NR": "Sattvic",
+   "dosha_RK": "Vata",
+   "activity_class_BS": "Tikshna / sharp - harsh and forceful acts (classical list is of hostile acts)",
+   "vishaghati": {
+    "start_ghati": 15,
+    "ghatis": 4,
+    "start_deg": 229.7778,
+    "end_deg": 230.6667,
+    "source": "Phaladeepika via RK; confirmed by Muhurta Chintamani I.48-49 (Kashyapa)"
+   },
+   "dignity": "",
+   "bs_ci_class": "Bad",
+   "classical": {
+    "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Jyeshtha will have few friends, will be very cheerful, virtuous, and of irascible temper.",
+    "BJ_is_verdict": false,
+    "BS_CI": "few friends, contented, virtuous, very irritable (sl.10).",
+    "NR": "lustrous, famous, rich, brave, good talker; hard-hearted, angry, few friends, arts and crafts, fearless speaker, organiser, content.",
+    "DV": "the eldest: protective authority, responsibility, intelligence.",
+    "condition": "Full effect only when the Moon is strong (BJ XVI note)."
+   },
+   "applied_rules": [
+    "IF the Moon is in pada 4 THEN gandanta (the Scorpio-Sagittarius junction, RK ch.1 §3.3): a sensitive point.",
+    "IF the Moon is in Jyeshtha THEN BS CI's translator classes it bad (Scorpio); BJ: few friends, cheerful, virtuous, irritable.",
+    "IF Jyeshtha is the Lagna or 10th star THEN authority, uniform services and administration, earned far from home (RK ch.7).",
+    "IF the transit Moon is in Jyeshtha THEN a sharp star: avoid new auspicious beginnings and travel (BS XCVIII.7; Kalaprakasika)."
+   ],
+   "career_RK": "politics, bureaucracy and government, administration and management, commerce bodies, armed forces and police, forests, merchant navy, communications, surgery, security and fire services, chemical and civil engineering, cinema and TV, sport, news-reading, prison administration. Earns by own effort, usually far from birthplace.",
+   "remedies": {
+    "deity": "Worship of Indra, especially when the Moon transits Jyeshtha (BS XCVIII-XCIX).",
+    "RK": [
+     "Worship Vishnu in any form; beeja 'Om Dham' or the Gayatri.",
+     "Feed cows green fodder.",
+     "Propitiate Mars or the planets in the 3rd/4th pada of the star."
+    ],
+    "policy": "Shown only if the visitor opts in; gem advice always carries a caution."
+   },
+   "padas": [
+    {
+     "pada": 1,
+     "start_deg": 226.6667,
+     "end_deg": 230.0,
+     "navamsa": "Sagittarius (Jupiter)",
+     "flags": [],
+     "traits_NR": "writer, arrogant, humorous",
+     "has_verdict": false
+    },
+    {
+     "pada": 2,
+     "start_deg": 230.0,
+     "end_deg": 233.3333,
+     "navamsa": "Capricorn (Saturn)",
+     "flags": [],
+     "traits_NR": "poor health, likes songs, clean",
+     "has_verdict": false
+    },
+    {
+     "pada": 3,
+     "start_deg": 233.3333,
+     "end_deg": 236.6667,
+     "navamsa": "Aquarius (Saturn)",
+     "flags": [],
+     "traits_NR": "rears animals, ! mean-minded, bad temper",
+     "has_verdict": true
+    },
+    {
+     "pada": 4,
+     "start_deg": 236.6667,
+     "end_deg": 240.0,
+     "navamsa": "Pisces (Jupiter)",
+     "flags": [
+      "gandanta junction (RK ch.1 §3.3)"
+     ],
+     "traits_NR": "! unkind, ! deceives, fights",
+     "has_verdict": true
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "name": "Mula",
+   "start_deg": 240.0,
+   "end_deg": 253.3333,
+   "lord": "Ketu",
+   "deity_BS": "Nirriti",
+   "symbol": "bunch of roots tied together",
+   "gana": "Rakshasa",
+   "yoni": {
+    "animal": "Dog",
+    "sex": "male",
+    "hostile": "Deer"
+   },
+   "nadi": "Adi (Vata)",
+   "tatva_NR": "Vayu (air)",
+   "guna_NR": "Tamasic",
+   "dosha_RK": "Vata",
+   "activity_class_BS": "Tikshna / sharp - harsh and forceful acts (classical list is of hostile acts)",
+   "vishaghati": {
+    "start_ghati": 57,
+    "ghatis": 4,
+    "start_deg": 252.4444,
+    "end_deg": 253.3333,
+    "source": "Phaladeepika via RK; confirmed by Muhurta Chintamani I.48-49 (Kashyapa)"
+   },
+   "dignity": "",
+   "bs_ci_class": "Good",
+   "classical": {
+    "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Mula will be haughty, rich, happy, not disposed to injure other men, of firm views and will live in luxury.",
+    "BJ_is_verdict": false,
+    "BS_CI": "proud, wealthy, happy, soft-natured, firm-minded, lives in luxury (sl.10).",
+    "NR": "financially successful, comfortable, philosophical, inquisitive; highly educated, loved, wealthy, sleeps much, selfish, slow and steady, independent, shelters others.",
+    "DV": "the root: investigation to the bottom, upheaval, research.",
+    "condition": "Full effect only when the Moon is strong (BJ XVI note)."
+   },
+   "applied_rules": [
+    "IF the Moon or Lagna is in pada 1 THEN gandanta (the Scorpio-Sagittarius junction). RK's own example: Sun and Moon together in Sagittarius lagna overrode it (ch.2 §8.4).",
+    "IF the Sun is in Mula THEN RK §8.3 rates it auspicious.",
+    "IF born on a Wednesday in Mula THEN Yamaghanta yoga (RK ch.6).",
+    "IF the transit Moon is in Mula THEN sharp (BS XCVIII.7), but a 'male acts' star (XCVIII.15) and good for weddings in the Kalaprakasika list: the schools differ, so use Kalaprakasika for weddings."
+   ],
+   "career_RK": "medicine and para-medicine, pharmacy, ayurveda, dentistry, flowers, roots, fruits, herbs and forest produce, psychology, police and army, research, bio-science, ministers, counselling, business, magistracy, wrestling. Frequent job changes; earns better abroad.",
+   "remedies": {
+    "deity": "Worship of Nirriti, especially when the Moon transits Mula (BS XCVIII-XCIX).",
+    "RK": [
+     "Worship Shiva or Mahakali; Maha Mrityunjaya and a Ganesha mantra.",
+     "Propitiate Jupiter or the planet in the star.",
+     "Gem (author's): cat's eye 3 ratti in gold, Thursday after sunset."
+    ],
+    "policy": "Shown only if the visitor opts in; gem advice always carries a caution."
+   },
+   "padas": [
+    {
+     "pada": 1,
+     "start_deg": 240.0,
+     "end_deg": 243.3333,
+     "navamsa": "Aries (Mars)",
+     "flags": [
+      "gandanta junction (RK ch.1 §3.3)"
+     ],
+     "traits_NR": "stomach trouble, dull, arrogant",
+     "has_verdict": false
+    },
+    {
+     "pada": 2,
+     "start_deg": 243.3333,
+     "end_deg": 246.6667,
+     "navamsa": "Taurus (Venus)",
+     "flags": [],
+     "traits_NR": "educated, ! untruthful, strong body",
+     "has_verdict": true
+    },
+    {
+     "pada": 3,
+     "start_deg": 246.6667,
+     "end_deg": 250.0,
+     "navamsa": "Gemini (Mercury)",
+     "flags": [],
+     "traits_NR": "inactive, magician, passionate",
+     "has_verdict": false
+    },
+    {
+     "pada": 4,
+     "start_deg": 250.0,
+     "end_deg": 253.3333,
+     "navamsa": "Cancer (Moon)",
+     "flags": [],
+     "traits_NR": "well built, conquers, clever",
+     "has_verdict": false
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "name": "Purva Ashadha",
+   "start_deg": 253.3333,
+   "end_deg": 266.6667,
+   "lord": "Venus",
+   "deity_BS": "Apah (the Waters)",
+   "symbol": "winnowing fan / elephant tusk",
+   "gana": "Manushya",
+   "yoni": {
+    "animal": "Monkey",
+    "sex": "male",
+    "hostile": "Ram / sheep"
+   },
+   "nadi": "Madhya (Pitta)",
+   "tatva_NR": "Vayu (air)",
+   "guna_NR": "Rajasic",
+   "dosha_RK": "Pitta",
+   "activity_class_BS": "Ugra / fierce - confronting opponents, demolition, fire and weapons",
+   "vishaghati": {
+    "start_ghati": 25,
+    "ghatis": 4,
+    "start_deg": 258.6667,
+    "end_deg": 259.5556,
+    "source": "Phaladeepika via RK; confirmed by Muhurta Chintamani I.48-49 (Kashyapa)"
+   },
+   "dignity": "",
+   "bs_ci_class": "Good",
+   "classical": {
+    "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Purva Ashadha will have an agreeable wife, will be proud and attached to friends.",
+    "BJ_is_verdict": false,
+    "BS_CI": "amiable spouse, proud, firm in friendship (sl.11).",
+    "NR": "intelligent, convincing, proud, influences the masses; princely life, liked by the opposite sex, truthful, loves learning, charitable, happy marriage, frank.",
+    "DV": "the invincible: conviction, persuasion, water and the sea.",
+    "condition": "Full effect only when the Moon is strong (BJ XVI note)."
+   },
+   "applied_rules": [
+    "IF Venus, its lord, is strong THEN BJ's 'agreeable spouse, proud, attached to friends' in full: a positive marriage indicator.",
+    "IF Purva Ashadha is the Lagna or Moon star THEN finds small decisions hard; suits navy, water, chemicals and medicine (RK ch.7).",
+    "IF the transit Moon is in Purva Ashadha THEN a fierce star: avoid travel and new beginnings (BS XCVIII.8; Kalaprakasika)."
+   ],
+   "career_RK": "navy and merchant navy, sailing, fisheries, water transport, weapons, refining of minerals, oils and chemicals, communication, social welfare, silk, cotton, rubber or sugar, packaging, civil aviation, overseas travel, management, counselling, teaching, stage and dance; also medicine and fine arts. Finds small decisions hard.",
+   "remedies": {
+    "deity": "Worship of Apah (the Waters), especially when the Moon transits Purva Ashadha (BS XCVIII-XCIX).",
+    "RK": [
+     "Worship Lakshmi or Tripura Sundari; Lakshmi Sahasranama or beeja 'Om Bam'.",
+     "Respect and help young women; water a peepal tree and tie a turmeric-dipped cotton thread around it.",
+     "Gem (author's): diamond 3 ratti in gold, Friday 7-10 am; light pink, blue or yellow clothes."
+    ],
+    "policy": "Shown only if the visitor opts in; gem advice always carries a caution."
+   },
+   "padas": [
+    {
+     "pada": 1,
+     "start_deg": 253.3333,
+     "end_deg": 256.6667,
+     "navamsa": "Leo (Sun)",
+     "flags": [],
+     "traits_NR": "esteemed, low fertility, brave",
+     "has_verdict": false
+    },
+    {
+     "pada": 2,
+     "start_deg": 256.6667,
+     "end_deg": 260.0,
+     "navamsa": "Virgo (Mercury)",
+     "flags": [],
+     "traits_NR": "narrow-minded, ! lacks morals, sickly",
+     "has_verdict": true
+    },
+    {
+     "pada": 3,
+     "start_deg": 260.0,
+     "end_deg": 263.3333,
+     "navamsa": "Libra (Venus)",
+     "flags": [
+      "Pushkar navamsha (RK ch.6 §7.1: strongly benefic)"
+     ],
+     "traits_NR": "rich, illness, clean",
+     "has_verdict": false
+    },
+    {
+     "pada": 4,
+     "start_deg": 263.3333,
+     "end_deg": 266.6667,
+     "navamsa": "Scorpio (Mars)",
+     "flags": [],
+     "traits_NR": "well built, brave, truthful",
+     "has_verdict": false
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "name": "Uttara Ashadha",
+   "start_deg": 266.6667,
+   "end_deg": 280.0,
+   "lord": "Sun",
+   "deity_BS": "the Vishvedevas",
+   "symbol": "elephant tusk / small bed",
+   "gana": "Manushya",
+   "yoni": {
+    "animal": "Mongoose (MC); cow (Kalaprakasika)",
+    "sex": "male",
+    "hostile": "Serpent"
+   },
+   "nadi": "Antya (Kapha)",
+   "tatva_NR": "Vayu (air)",
+   "guna_NR": "Rajasic",
+   "dosha_RK": "Kapha",
+   "activity_class_BS": "Dhruva / fixed - coronations, planting, foundations, lasting works",
+   "vishaghati": {
+    "start_ghati": 21,
+    "ghatis": 4,
+    "start_deg": 271.1111,
+    "end_deg": 272.0,
+    "source": "Phaladeepika via RK; confirmed by Muhurta Chintamani I.48-49 (Kashyapa)"
+   },
+   "dignity": "Jupiter debilitated (deep point 5 Capricorn, pada 3)",
+   "bs_ci_class": "Good",
+   "classical": {
+    "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Uttara Ashadha will be obedient, will be learned in the rules of virtue, will possess many friends, will be grateful and return favors received and will be generally liked.",
+    "BJ_is_verdict": false,
+    "BS_CI": "well-behaved, righteous, many friends, grateful, amiable (sl.11).",
+    "NR": "persistent worker when interested, slow to trust; good habits and character, many friends, famous, grateful, wealth by trade and service, law-respecting.",
+    "DV": "final victory: patient, career-minded, rises with alliances.",
+    "condition": "Full effect only when the Moon is strong (BJ XVI note)."
+   },
+   "applied_rules": [
+    "IF Jupiter is in Uttara Ashadha pada 3 (debilitation point 5 Capricorn) THEN Jupiter is debilitated: guidance and fortune weakened unless cancelled (BJ I).",
+    "IF Uttara Ashadha is the birth star THEN BJ: obedient, righteous, many friends, grateful, liked - one of the most favourable classical descriptions.",
+    "IF the transit Moon is in Uttara Ashadha THEN a fixed star: lasting works and marriage (BS XCVIII.6; Kalaprakasika).",
+    "Abhijit: the last quarter of Uttara Ashadha plus the start of Shravana forms the 28th star, Abhijit, used in muhurta (RK ch.1; BS XCVIII.9 counts Abhijit swift)."
+   ],
+   "career_RK": "engineering, bureaucracy, politics, military, business and revenue management, spiritual leadership, counselling and psychology, combat sports, animal training, law and judiciary, teaching, mining. Rises gradually and steadily.",
+   "remedies": {
+    "deity": "Worship of the Vishvedevas, especially when the Moon transits Uttara Ashadha (BS XCVIII-XCIX).",
+    "RK": [
+     "Worship Ganesha (stotra or mantra); beeja 'Om Bham'; Gayatri or the Sun mantra.",
+     "Wear orange, golden yellow, light blue or white.",
+     "Gem (author's): ruby 5 ratti in gold, ring finger, Sunday about 7 am."
+    ],
+    "policy": "Shown only if the visitor opts in; gem advice always carries a caution."
+   },
+   "padas": [
+    {
+     "pada": 1,
+     "start_deg": 266.6667,
+     "end_deg": 270.0,
+     "navamsa": "Sagittarius (Jupiter)",
+     "flags": [
+      "vargottama",
+      "Pushkar navamsha (RK ch.6 §7.1: strongly benefic)"
+     ],
+     "traits_NR": "charitable, clever, broad-minded",
+     "has_verdict": false
+    },
+    {
+     "pada": 2,
+     "start_deg": 270.0,
+     "end_deg": 273.3333,
+     "navamsa": "Capricorn (Saturn)",
+     "flags": [
+      "vargottama"
+     ],
+     "traits_NR": "thrifty, tactful, arrogant",
+     "has_verdict": false
+    },
+    {
+     "pada": 3,
+     "start_deg": 273.3333,
+     "end_deg": 276.6667,
+     "navamsa": "Aquarius (Saturn)",
+     "flags": [],
+     "traits_NR": "bulky, boastful, ! cruel",
+     "has_verdict": true
+    },
+    {
+     "pada": 4,
+     "start_deg": 276.6667,
+     "end_deg": 280.0,
+     "navamsa": "Pisces (Jupiter)",
+     "flags": [
+      "Pushkar navamsha (RK ch.6 §7.1: strongly benefic)"
+     ],
+     "traits_NR": "business, stamina, wealthy",
+     "has_verdict": false
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "name": "Shravana",
+   "start_deg": 280.0,
+   "end_deg": 293.3333,
+   "lord": "Moon",
+   "deity_BS": "Vishnu",
+   "symbol": "ear; three uneven footprints",
+   "gana": "Deva",
+   "yoni": {
+    "animal": "Monkey",
+    "sex": "female",
+    "hostile": "Ram / sheep"
+   },
+   "nadi": "Antya (Kapha)",
+   "tatva_NR": "Vayu (air)",
+   "guna_NR": "Rajasic",
+   "dosha_RK": "Kapha",
+   "activity_class_BS": "Chara / movable - short-term and moving things (travel, vehicles)",
+   "vishaghati": {
+    "start_ghati": 11,
+    "ghatis": 4,
+    "start_deg": 282.2222,
+    "end_deg": 283.1111,
+    "source": "Phaladeepika via RK; confirmed by Muhurta Chintamani I.48-49 (Kashyapa)"
+   },
+   "dignity": "",
+   "bs_ci_class": "Good",
+   "classical": {
+    "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Shravana will be prosperous and learned, will have a liberal-minded wife, will be rich and of wide-spread fame.",
+    "BJ_is_verdict": false,
+    "BS_CI": "learned, generous spouse, wealthy, famous (sl.12).",
+    "NR": "learned in scripture, many children and friends, defeats enemies; well educated, healthy, economical, philosophical, famous, loving partner, comfortable life.",
+    "DV": "listening and learning: scholars, historians, travel.",
+    "condition": "Full effect only when the Moon is strong (BJ XVI note)."
+   },
+   "applied_rules": [
+    "IF the Moon is in Shravana THEN BJ: prosperous, learned, liberal spouse, rich and famous; BS CI counts it good.",
+    "IF Shravana is the 10th or Lagna star THEN education, translation, travel and hospitality, sound and communication (RK ch.7).",
+    "IF the transit Moon is in Shravana THEN a movable star: travel (BS XCVIII.11; Kalaprakasika); also a 'male acts' and ear-piercing star."
+   ],
+   "career_RK": "hotels, restaurants and travel agencies; university teaching, research, translation and education; recording, telephones and sound systems; music instruments; stage management; mechanical and technical work; oil and petroleum; medicine and pharmacy; spiritual healing and preaching; social and charitable work.",
+   "remedies": {
+    "deity": "Worship of Vishnu, especially when the Moon transits Shravana (BS XCVIII-XCIX).",
+    "RK": [
+     "Moon or Vishnu mantras.",
+     "Look after young children and old or destitute people; white or light-blue clothes.",
+     "Gem (author's): pearl 6 ratti in silver, little finger, Monday before 6.30 am or after 7 pm."
+    ],
+    "policy": "Shown only if the visitor opts in; gem advice always carries a caution."
+   },
+   "padas": [
+    {
+     "pada": 1,
+     "start_deg": 280.0,
+     "end_deg": 283.3333,
+     "navamsa": "Aries (Mars)",
+     "flags": [],
+     "traits_NR": "big body, clever, virtuous",
+     "has_verdict": false
+    },
+    {
+     "pada": 2,
+     "start_deg": 283.3333,
+     "end_deg": 286.6667,
+     "navamsa": "Taurus (Venus)",
+     "flags": [
+      "Pushkar navamsha (RK ch.6 §7.1: strongly benefic)"
+     ],
+     "traits_NR": "thrifty, keeps apart, greedy",
+     "has_verdict": false
+    },
+    {
+     "pada": 3,
+     "start_deg": 286.6667,
+     "end_deg": 290.0,
+     "navamsa": "Gemini (Mercury)",
+     "flags": [],
+     "traits_NR": "rich, not healthy, passionate",
+     "has_verdict": false
+    },
+    {
+     "pada": 4,
+     "start_deg": 290.0,
+     "end_deg": 293.3333,
+     "navamsa": "Cancer (Moon)",
+     "flags": [],
+     "traits_NR": "spends for good causes, ! weak character, charitable",
+     "has_verdict": true
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "name": "Dhanishta",
+   "start_deg": 293.3333,
+   "end_deg": 306.6667,
+   "lord": "Mars",
+   "deity_BS": "the Vasus",
+   "symbol": "drum (mridanga) / flute",
+   "gana": "Rakshasa",
+   "yoni": {
+    "animal": "Lion",
+    "sex": "female",
+    "hostile": "Elephant"
+   },
+   "nadi": "Madhya (Pitta)",
+   "tatva_NR": "Akasha (ether)",
+   "guna_NR": "Tamasic",
+   "dosha_RK": "Pitta",
+   "activity_class_BS": "Chara / movable - short-term and moving things (travel, vehicles)",
+   "vishaghati": {
+    "start_ghati": 11,
+    "ghatis": 4,
+    "start_deg": 295.5556,
+    "end_deg": 296.4444,
+    "source": "Phaladeepika via RK; confirmed by Muhurta Chintamani I.48-49 (Kashyapa)"
+   },
+   "dignity": "Mars exalted (deep point 28 Capricorn, pada 2)",
+   "bs_ci_class": "Good",
+   "classical": {
+    "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Dhanishta will be liberal in gifts, rich, valiant, fond of music and will be a niggard.",
+    "BJ_is_verdict": false,
+    "BS_CI": "liberal, wealthy, courageous, fond of music, greedy (sl.12).",
+    "NR": "excellent behaviour, practical, rich, powerful, kind; lean and tall, good immunity; music and arts, bold, unsteady mind, promotions, philosophical reading.",
+    "DV": "rhythm and wealth: timing, music, real estate, acquisition.",
+    "condition": "Full effect only when the Moon is strong (BJ XVI note)."
+   },
+   "applied_rules": [
+    "IF Mars is in Dhanishta (exaltation point 28 Capricorn, pada 2) THEN Mars is exalted: courage, property and technical success; RK §8.3 agrees.",
+    "IF Dhanishta is the birth star THEN BJ: liberal, rich, valiant, musical - yet a niggard; RK adds possible relationship problems.",
+    "IF the transit Moon is in Dhanishta THEN a movable star: travel (BS XCVIII.11; Kalaprakasika)."
+   ],
+   "career_RK": "science, physics, computers and electronics, history, banking and finance, intelligence services, law, surgery, house construction and real estate, gold, silver and gems, music, dance and singing, musical instruments, stage, occult sciences, holistic healing, astrology. Relationship problems possible; if afflicted, misused energy.",
+   "remedies": {
+    "deity": "Worship of the Vasus, especially when the Moon transits Dhanishta (BS XCVIII-XCIX).",
+    "RK": [
+     "Worship Hanuman, Shiva, Durga or the eight Vasus; Durga Saptashati or Hanuman Chalisa.",
+     "Feed birds; pilgrimage to Shiva or Durga shrines.",
+     "Gem (author's): red coral 9 ratti in silver or copper, Tuesday about noon."
+    ],
+    "policy": "Shown only if the visitor opts in; gem advice always carries a caution."
+   },
+   "padas": [
+    {
+     "pada": 1,
+     "start_deg": 293.3333,
+     "end_deg": 296.6667,
+     "navamsa": "Leo (Sun)",
+     "flags": [],
+     "traits_NR": "bulky, ! unscrupulous, ! cruel",
+     "has_verdict": true
+    },
+    {
+     "pada": 2,
+     "start_deg": 296.6667,
+     "end_deg": 300.0,
+     "navamsa": "Virgo (Mercury)",
+     "flags": [],
+     "traits_NR": "not rich, ! bad mind, quarrels",
+     "has_verdict": true
+    },
+    {
+     "pada": 3,
+     "start_deg": 300.0,
+     "end_deg": 303.3333,
+     "navamsa": "Libra (Venus)",
+     "flags": [],
+     "traits_NR": "truthful, good figure, proud",
+     "has_verdict": false
+    },
+    {
+     "pada": 4,
+     "start_deg": 303.3333,
+     "end_deg": 306.6667,
+     "navamsa": "Scorpio (Mars)",
+     "flags": [],
+     "traits_NR": "! guilty conscience, rich, harsh",
+     "has_verdict": true
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "name": "Shatabhisha",
+   "start_deg": 306.6667,
+   "end_deg": 320.0,
+   "lord": "Rahu",
+   "deity_BS": "Varuna",
+   "symbol": "empty circle (a hundred physicians)",
+   "gana": "Rakshasa",
+   "yoni": {
+    "animal": "Horse",
+    "sex": "female",
+    "hostile": "Buffalo"
+   },
+   "nadi": "Adi (Vata)",
+   "tatva_NR": "Akasha (ether)",
+   "guna_NR": "Tamasic",
+   "dosha_RK": "Vata",
+   "activity_class_BS": "Chara / movable - short-term and moving things (travel, vehicles)",
+   "vishaghati": {
+    "start_ghati": 19,
+    "ghatis": 4,
+    "start_deg": 310.6667,
+    "end_deg": 311.5556,
+    "source": "Phaladeepika via RK; confirmed by Muhurta Chintamani I.48-49 (Kashyapa)"
+   },
+   "dignity": "",
+   "bs_ci_class": "Good",
+   "classical": {
+    "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Shatabhisha will be harsh in his speech, will be truthful, will suffer grief, will conquer his enemies, will thoughtlessly engage in work and will be of independent ways.",
+    "BJ_is_verdict": false,
+    "BS_CI": "truthful, unfortunate, conquers enemies, daring, hard to win over (sl.13).",
+    "NR": "brave, clever, defeats enemies; simple and principled; science and research; changeable; famous, learned, government links, family worries, loves family, charitable, acts without forethought.",
+    "DV": "a hundred healers: inventors, scientists, technology, secrecy.",
+    "condition": "Full effect only when the Moon is strong (BJ XVI note)."
+   },
+   "applied_rules": [
+    "IF Rahu, its lord, links to the 10th THEN technology, aeronautics, medicine and research (RK ch.7).",
+    "IF the Moon is in Shatabhisha THEN BJ: harsh-spoken but truthful, grief, conquers enemies, independent.",
+    "IF the transit Moon is in Shatabhisha THEN a movable star: travel and vehicles (BS XCVIII.11); also good for medical treatment (Kalaprakasika)."
+   ],
+   "career_RK": "electrical and electronic technology, radar, space and aeronautics, pilots, radio, nuclear physics, laser and robotic surgery, medicines and herbs, petroleum and plastics, waste and recycling, film, music, fashion and modelling, photography, research, invention, intelligence work, motor manufacture, mind games, meditation and yoga teaching.",
+   "remedies": {
+    "deity": "Worship of Varuna, especially when the Moon transits Shatabhisha (BS XCVIII-XCIX).",
+    "RK": [
+     "Worship Shiva, Durga and the serpent deities; 'Om Namah Shivaya' or the Saturn beeja.",
+     "Avoid meat and alcohol; respect physicians and foreigners; propitiate Saturn, Rahu or the planet in the star."
+    ],
+    "policy": "Shown only if the visitor opts in; gem advice always carries a caution."
+   },
+   "padas": [
+    {
+     "pada": 1,
+     "start_deg": 306.6667,
+     "end_deg": 310.0,
+     "navamsa": "Sagittarius (Jupiter)",
+     "flags": [],
+     "traits_NR": "beautiful, liberal, happy",
+     "has_verdict": false
+    },
+    {
+     "pada": 2,
+     "start_deg": 310.0,
+     "end_deg": 313.3333,
+     "navamsa": "Capricorn (Saturn)",
+     "flags": [],
+     "traits_NR": "short temper, easily provoked, ! sinful",
+     "has_verdict": true
+    },
+    {
+     "pada": 3,
+     "start_deg": 313.3333,
+     "end_deg": 316.6667,
+     "navamsa": "Aquarius (Saturn)",
+     "flags": [
+      "vargottama"
+     ],
+     "traits_NR": "liver trouble, noble acts, rich",
+     "has_verdict": false
+    },
+    {
+     "pada": 4,
+     "start_deg": 316.6667,
+     "end_deg": 320.0,
+     "navamsa": "Pisces (Jupiter)",
+     "flags": [
+      "Pushkar navamsha (RK ch.6 §7.1: strongly benefic)"
+     ],
+     "traits_NR": "good conduct, clever worker, happy",
+     "has_verdict": false
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "name": "Purva Bhadrapada",
+   "start_deg": 320.0,
+   "end_deg": 333.3333,
+   "lord": "Jupiter",
+   "deity_BS": "Aja Ekapad",
+   "symbol": "front legs of a funeral cot / two-faced man",
+   "gana": "Manushya",
+   "yoni": {
+    "animal": "Lion",
+    "sex": "male",
+    "hostile": "Elephant"
+   },
+   "nadi": "Adi (Vata)",
+   "tatva_NR": "Akasha (ether)",
+   "guna_NR": "Sattvic",
+   "dosha_RK": "Vata",
+   "activity_class_BS": "Ugra / fierce - confronting opponents, demolition, fire and weapons",
+   "vishaghati": {
+    "start_ghati": 17,
+    "ghatis": 4,
+    "start_deg": 323.5556,
+    "end_deg": 324.4444,
+    "source": "Phaladeepika via RK; confirmed by Muhurta Chintamani I.48-49 (Kashyapa)"
+   },
+   "dignity": "",
+   "bs_ci_class": "Good",
+   "classical": {
+    "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Purva Bhadrapada will suffer from grief, will place his wealth at the disposal of his wife, will be of distinct speech, will be skilled in earning money and will be a niggard.",
+    "BJ_is_verdict": false,
+    "BS_CI": "afflicted, ruled by the spouse, wealthy and clever, but miserly (sl.13).",
+    "NR": "controls senses, intelligent, artistic, defeats enemies, risk-taker, charming; good personality, law-related, healthy and wealthy, fine orator, dutiful to parents.",
+    "DV": "two-faced fire: idealism and extremes, transformation.",
+    "condition": "Full effect only when the Moon is strong (BJ XVI note)."
+   },
+   "applied_rules": [
+    "IF the Moon is in Purva Bhadrapada THEN BJ: grief, wealth at the spouse's disposal, clever earner, miserly. BS CI's translator: stars in Saturn's signs do not make the native generous.",
+    "IF Jupiter, its lord, is strong THEN NR's honoured, pious and joyous padas (2-3) prevail.",
+    "IF the transit Moon is in Purva Bhadrapada THEN a fierce star: avoid travel and new beginnings (BS XCVIII.8; Kalaprakasika)."
+   ],
+   "career_RK": "business, banking, government, revenue, teaching, music, acting, writing mysteries and thrillers, psychology, research, surgery, astrology, fire, leather and metal work, welding, forging, baking, gold- and ironsmithing. (The author's list also has violent trades - omitted.)",
+   "remedies": {
+    "deity": "Worship of Aja Ekapad, especially when the Moon transits Purva Bhadrapada (BS XCVIII-XCIX).",
+    "RK": [
+     "Shiva mantra and abhishekam; propitiate Jupiter and Saturn.",
+     "Respect elders; light yellow or blue clothes rather than dark ones.",
+     "Gem (author's): yellow sapphire 5 ratti in gold, index finger, Thursday morning."
+    ],
+    "policy": "Shown only if the visitor opts in; gem advice always carries a caution."
+   },
+   "padas": [
+    {
+     "pada": 1,
+     "start_deg": 320.0,
+     "end_deg": 323.3333,
+     "navamsa": "Aries (Mars)",
+     "flags": [],
+     "traits_NR": "loves spouse, healthy, envious",
+     "has_verdict": false
+    },
+    {
+     "pada": 2,
+     "start_deg": 323.3333,
+     "end_deg": 326.6667,
+     "navamsa": "Taurus (Venus)",
+     "flags": [
+      "Pushkar navamsha (RK ch.6 §7.1: strongly benefic)"
+     ],
+     "traits_NR": "happy, pious, strong-willed",
+     "has_verdict": false
+    },
+    {
+     "pada": 3,
+     "start_deg": 326.6667,
+     "end_deg": 330.0,
+     "navamsa": "Gemini (Mercury)",
+     "flags": [],
+     "traits_NR": "honoured, joyous, composes songs",
+     "has_verdict": false
+    },
+    {
+     "pada": 4,
+     "start_deg": 330.0,
+     "end_deg": 333.3333,
+     "navamsa": "Cancer (Moon)",
+     "flags": [
+      "Pushkar navamsha (RK ch.6 §7.1: strongly benefic)"
+     ],
+     "traits_NR": "beautiful, truthful, miserly",
+     "has_verdict": false
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "name": "Uttara Bhadrapada",
+   "start_deg": 333.3333,
+   "end_deg": 346.6667,
+   "lord": "Saturn",
+   "deity_BS": "Ahir Budhnya",
+   "symbol": "back legs of a cot / twins",
+   "gana": "Manushya",
+   "yoni": {
+    "animal": "Cow",
+    "sex": "female",
+    "hostile": "Tiger"
+   },
+   "nadi": "Madhya (Pitta)",
+   "tatva_NR": "Akasha (ether)",
+   "guna_NR": "Tamasic",
+   "dosha_RK": "Pitta",
+   "activity_class_BS": "Dhruva / fixed - coronations, planting, foundations, lasting works",
+   "vishaghati": {
+    "start_ghati": 25,
+    "ghatis": 4,
+    "start_deg": 338.6667,
+    "end_deg": 339.5556,
+    "source": "Phaladeepika via RK; confirmed by Muhurta Chintamani I.48-49 (Kashyapa)"
+   },
+   "dignity": "Mercury debilitated (deep point 15 Pisces, pada 4)",
+   "bs_ci_class": "Good",
+   "classical": {
+    "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Uttara Bhadrapada will be an able speaker, will be happy, will possess children and grand-children, will conquer his enemies and will be virtuous.",
+    "BJ_is_verdict": false,
+    "BS_CI": "clever speaker, happy, has children, overcomes enemies, virtuous (sl.14).",
+    "NR": "rich, famous, virtuous, values knowledge, loving and merciful, fortune far from birthplace, harmonious marriage, children a joy; disciplined, litigant, large family.",
+    "DV": "the deep serpent: hard-working Pisces, compassion, service.",
+    "condition": "Full effect only when the Moon is strong (BJ XVI note)."
+   },
+   "applied_rules": [
+    "IF Mercury is in Uttara Bhadrapada pada 4 (debilitation point 15 Pisces) THEN Mercury is debilitated: speech and calculation need care unless cancelled (BJ I).",
+    "IF the Moon is in Uttara Bhadrapada THEN BJ: able speaker, happy, children and grandchildren, conquers enemies, virtuous - strongly positive for family matters.",
+    "IF Uttara Bhadrapada is the 10th or Lagna star THEN the career changes sharply after marriage (RK ch.7): use as a timing cue.",
+    "IF the transit Moon is in Uttara Bhadrapada THEN a fixed star: marriage and lasting works (BS XCVIII.6; Kalaprakasika)."
+   ],
+   "career_RK": "fine arts, music and poetry, writing, social work, philosophy, research, charity, Vedic study and ritual, meditation, holistic medicine, history, archaeology. Career turns sharply after marriage; may travel far or renounce.",
+   "remedies": {
+    "deity": "Worship of Ahir Budhnya, especially when the Moon transits Uttara Bhadrapada (BS XCVIII-XCIX).",
+    "RK": [
+     "Worship Vishnu and Shiva; Vishnu Sahasranama; Durga Saptashati; pilgrimage.",
+     "Beeja 'Om Sham' to strengthen the star.",
+     "Gem (author's): blue sapphire 5 ratti in silver or panchadhatu, middle finger, Saturday afternoon - a strong stone; test before wearing."
+    ],
+    "policy": "Shown only if the visitor opts in; gem advice always carries a caution."
+   },
+   "padas": [
+    {
+     "pada": 1,
+     "start_deg": 333.3333,
+     "end_deg": 336.6667,
+     "navamsa": "Leo (Sun)",
+     "flags": [],
+     "traits_NR": "easily provoked, unsteady mind, popular",
+     "has_verdict": false
+    },
+    {
+     "pada": 2,
+     "start_deg": 336.6667,
+     "end_deg": 340.0,
+     "navamsa": "Virgo (Mercury)",
+     "flags": [
+      "Pushkar navamsha (RK ch.6 §7.1: strongly benefic)"
+     ],
+     "traits_NR": "clever, not rich, good qualities",
+     "has_verdict": false
+    },
+    {
+     "pada": 3,
+     "start_deg": 340.0,
+     "end_deg": 343.3333,
+     "navamsa": "Libra (Venus)",
+     "flags": [],
+     "traits_NR": "slow to grasp, anger, religious",
+     "has_verdict": false
+    },
+    {
+     "pada": 4,
+     "start_deg": 343.3333,
+     "end_deg": 346.6667,
+     "navamsa": "Scorpio (Mars)",
+     "flags": [],
+     "traits_NR": "short temper, likes songs, envious",
+     "has_verdict": false
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "name": "Revati",
+   "start_deg": 346.6667,
+   "end_deg": 360.0,
+   "lord": "Mercury",
+   "deity_BS": "Pushan",
+   "symbol": "fish (pair of fish)",
+   "gana": "Deva",
+   "yoni": {
+    "animal": "Elephant",
+    "sex": "female",
+    "hostile": "Lion"
+   },
+   "nadi": "Antya (Kapha)",
+   "tatva_NR": "Akasha (ether)",
+   "guna_NR": "Sattvic",
+   "dosha_RK": "Kapha",
+   "activity_class_BS": "Mridu / tender - friendships, union, new clothes and ornaments, auspicious rites, music",
+   "vishaghati": {
+    "start_ghati": 31,
+    "ghatis": 4,
+    "start_deg": 353.3333,
+    "end_deg": 354.2222,
+    "source": "Phaladeepika via RK; confirmed by Muhurta Chintamani I.48-49 (Kashyapa)"
+   },
+   "dignity": "Venus exalted (deep point 27 Pisces, pada 4)",
+   "bs_ci_class": "Good",
+   "classical": {
+    "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Revati will possess perfect limbs, will be liked by all the people, will be deeply learned, will never covet the property of other men and will be rich.",
+    "BJ_is_verdict": false,
+    "BS_CI": "symmetrical body, liked by all, courageous, clean, wealthy (sl.14).",
+    "NR": "amicable, controls senses, wealth by just means, sharp; short-tempered and firm in principle, very religious; famous, rich, brave, landed property, charitable, modest.",
+    "DV": "the nourisher: care, social work, journeys, forgiveness.",
+    "condition": "Full effect only when the Moon is strong (BJ XVI note)."
+   },
+   "applied_rules": [
+    "IF Venus is in Revati (exaltation point 27 Pisces, pada 4) THEN Venus is exalted: comfort, art and relationships strengthened (BJ I); RK §8.3 also rates the Sun and Venus here well.",
+    "IF the Moon is in pada 4 THEN gandanta (the Pisces-Aries junction): BS CI's translator says Revati, alone among the junction stars, stays good because it is in Jupiter's sign.",
+    "IF the transit Moon is in Revati THEN a tender star: friendship, rites, music, travel (BS XCVIII.10; Kalaprakasika); also an ear-piercing and sacrament star."
+   ],
+   "career_RK": "academic and scientific work, historical and religious research, literature, ancient culture, medicine, poetry, banking and revenue, teaching, acting and art, music, transport and communication, charities. Independent, rises by own effort, settles far away; does not stay long in one job.",
+   "remedies": {
+    "deity": "Worship of Pushan, especially when the Moon transits Revati (BS XCVIII-XCIX).",
+    "RK": [
+     "Worship Vishnu; Vishnu Sahasranama; pilgrimage.",
+     "Help poor and needy students; grass-green or sea-blue colours.",
+     "Gem (author's): emerald 7 ratti in gold, Wednesday after sunrise."
+    ],
+    "policy": "Shown only if the visitor opts in; gem advice always carries a caution."
+   },
+   "padas": [
+    {
+     "pada": 1,
+     "start_deg": 346.6667,
+     "end_deg": 350.0,
+     "navamsa": "Sagittarius (Jupiter)",
+     "flags": [],
+     "traits_NR": "joyous, arrogant, clever",
+     "has_verdict": false
+    },
+    {
+     "pada": 2,
+     "start_deg": 350.0,
+     "end_deg": 353.3333,
+     "navamsa": "Capricorn (Saturn)",
+     "flags": [],
+     "traits_NR": "short temper, slender, debts",
+     "has_verdict": false
+    },
+    {
+     "pada": 3,
+     "start_deg": 353.3333,
+     "end_deg": 356.6667,
+     "navamsa": "Aquarius (Saturn)",
+     "flags": [],
+     "traits_NR": "not rich, not clever, ! poor manners",
+     "has_verdict": true
+    },
+    {
+     "pada": 4,
+     "start_deg": 356.6667,
+     "end_deg": 360.0,
+     "navamsa": "Pisces (Jupiter)",
+     "flags": [
+      "vargottama",
+      "gandanta junction (RK ch.1 §3.3)"
+     ],
+     "traits_NR": "truthful, beats opponents, clean",
+     "has_verdict": false
+    }
+   ]
+  }
+ ]
+}

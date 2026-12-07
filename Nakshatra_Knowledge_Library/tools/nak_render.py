@@ -2,7 +2,6 @@ import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import nak_data as D
 
-OUT = sys.argv[1]
 SIGNS = ["Aries","Taurus","Gemini","Cancer","Leo","Virgo","Libra","Scorpio","Sagittarius","Capricorn","Aquarius","Pisces"]
 SIGN_LORD = ["Mars","Venus","Mercury","Moon","Sun","Mercury","Venus","Mars","Jupiter","Saturn","Saturn","Jupiter"]
 ELEM = ["fire","earth","air","water"]
@@ -132,7 +131,9 @@ Degrees are sidereal (nirayana). Each star spans 13°20′ and each pada 3°20�
 ---
 
 """
-for fn, s, e, rng in FILES:
-    body = HEAD.format(a=s+1, b=e, rng=rng) + "\n".join(section(i) for i in range(s, e))
-    open(os.path.join(OUT, fn), "w", encoding="utf-8").write(body)
-    print(fn, len(body))
+if __name__ == "__main__":
+    OUT = sys.argv[1]
+    for fn, s, e, rng in FILES:
+        body = HEAD.format(a=s+1, b=e, rng=rng) + "\n".join(section(i) for i in range(s, e))
+        open(os.path.join(OUT, fn), "w", encoding="utf-8").write(body)
+        print(fn, len(body))

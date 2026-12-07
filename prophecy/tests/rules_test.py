@@ -424,5 +424,20 @@ for sec in ("ascendant_sub_lord", "second_cusp_sub_lord"):
         check(f"kp3 candid themes: {sec} {r['houses']}", all(i in themes for i in r.get("illness", [])))
         check(f"kp3 no death wording: {sec} {r['houses']}", not _re.search(r"\b(death|die|dies|died|life span)\b", r["result"].lower()))
 
+
+# 35. Nakshatra library: 27 stars, 108 padas, contiguous spans, agrees with MC, no death predictions.
+nk = json.loads((ROOT / "nakshatra/core.json").read_text(encoding="utf-8"))
+check("nakshatra lib: 27 stars", len(nk["stars"]) == 27)
+check("nakshatra lib: 108 padas", sum(len(s["padas"]) for s in nk["stars"]) == 108)
+check("nakshatra lib: spans contiguous to 360", abs(nk["stars"][-1]["end_deg"] - 360) < 1e-3 and all(abs(a["end_deg"] - b["start_deg"]) < 1e-3 for a, b in zip(nk["stars"], nk["stars"][1:])))
+mk = json.loads((ROOT / "match/marriage_kuta.json").read_text(encoding="utf-8"))["ashtakoota_MC"]["kutas"]
+for st in nk["stars"]:
+    nm = st["name"]
+    check(f"nakshatra lib gana agrees with MC: {nm}", nm in mk["gana"]["groups"][st["gana"].lower()])
+    check(f"nakshatra lib nadi agrees with MC: {nm}", any(nm in v for k, v in mk["nadi"]["groups"].items() if k.split()[0] == st["nadi"].split()[0].lower()))
+    check(f"nakshatra lib vishaghati inside star: {nm}", st["start_deg"] <= st["vishaghati"]["start_deg"] < st["vishaghati"]["end_deg"] <= st["end_deg"] + 1e-6)
+    text = json.dumps(st["applied_rules"] + [p["traits_NR"] for p in st["padas"]] + [st["career_RK"]] + st["remedies"]["RK"]).lower()
+    check(f"nakshatra lib no death prediction: {nm}", not _re.search(r"\b(will die|dies|died|death of|short-lived|early death)\b", text))
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)
