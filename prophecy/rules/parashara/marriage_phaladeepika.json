@@ -258,5 +258,67 @@
       "neutral": true
     },
     "omitted": "St. 2 and 67 (dharma reasons for marriage), st. 20 (caste) and the death readings named above."
+  },
+  "jataka_desa_marga_13": {
+    "source": "Jataka Desa Marga (Putumana Somayaji), Hindi commentary 'Chandrika' by Gopesh Kumar Ojha (Motilal Banarsidass) - paraphrased from the Sanskrit and Hindi, chapter 13 (Bharya Vichara), slokas 1-30",
+    "status": "text-verified",
+    "agrees": "Most slokas repeat Phaladeepika X and Prasna Marga XX (stored above): the 7th, its lord and Venus strong with benefic and friendly links give a good spouse; the Sun and Rahu in the 7th - money spent on romance; Mars and Saturn in the 7th in Cancer - an attractive spouse; Venus hemmed or with malefics 4th and 8th - strain for the spouse; partner signs (7th lord's sign, navamsa, exaltation and debilitation signs, Venus's sign, trines to the Moon's dwadasamsa, highest-bindu signs) and direction and distance of the partner's home.",
+    "additions": [
+      {
+        "source": "st. 1",
+        "rule": "Full marital happiness needs the 7th, its lord and Venus all strong, joined and aspected by strong benefics and friends, and in benefic vargas; this rarely happens, so report happiness in proportion to how many of these hold.",
+        "neutral": true
+      },
+      {
+        "source": "st. 3",
+        "rule": "The Moon and Saturn together in the 7th: marriage late or not at all, or no children.",
+        "neutral": true
+      },
+      {
+        "source": "st. 4",
+        "rule": "Venus with the Sun or with Mars in the 5th, 7th or 9th: reduced marital happiness or a spouse with health problems. ⚠ A debilitated benefic or one in an enemy sign in the 7th: a spouse of difficult character, possible infidelity (marriage-match risk factor only).",
+        "neutral": true
+      },
+      {
+        "source": "st. 5",
+        "rule": "The 7th lord in the 12th with the Lagna lord and Moon-sign lord joined by a malefic in the 7th: neither spouse nor children likely (shown as delay).",
+        "neutral": true
+      },
+      {
+        "source": "st. 7",
+        "rule": "Venus in the 7th at the end of a water sign (Cancer, Scorpio, Pisces) with Saturn rising and no benefic link to the 5th: the spouse may not bear children (shown as delay in children). Malefics in the 1st, 7th and 12th with a waning Moon in the 5th: neither spouse nor child (delay).",
+        "neutral": true
+      },
+      {
+        "source": "st. 8",
+        "rule": "⚠ Venus in the 7th in a sign or navamsa of Mars or Saturn and aspected by them: risk of extramarital affairs. The Moon, Mars and Saturn in the Lagna in a varga of Mars or Saturn: the same risk. Marriage-match risk factors only.",
+        "neutral": true
+      },
+      {
+        "source": "st. 14 with Ojha's note",
+        "rule": "A strong 7th lord: marriage into a well-off family. Ojha (commentator): judge the in-laws' family from the 7th lord's strength and the spouse's looks from the planets in and aspecting the 7th.",
+        "neutral": true
+      },
+      {
+        "source": "st. 18",
+        "rule": "In a woman's chart, results the text words for the native's own career (e.g. gains from trade) may be read for the husband; the Lagna and Moon show her own body, the 7th the husband's physique.",
+        "neutral": false,
+        "engine": "Not used: the engine reads every chart for the visitor's own life regardless of gender.",
+        "not_predicted": "The 8th for the husband's death is never read."
+      }
+    ],
+    "woman_chart": {
+      "source": "st. 19-26",
+      "rule": "Repeats Brihat Jataka XXIV (women_charts.json): the Lagna and Moon in even signs - a gentle nature; in odd signs - a forceful nature. St. 24: Saturn and Mercury in the 7th - a partner with low vitality; a movable 7th - a husband who travels; the Sun in the 7th - risk of separation; Mars in the 7th - early marriage (Ojha: not if the husband is also manglik); Saturn in the 7th aspected by malefics - late marriage. ⚠ St. 25 affairs items: risk factors only.",
+      "not_predicted": "St. 25-26 widowhood and its timing by the 8th lord's navamsa dispositor are never predicted."
+    },
+    "multiple_marriages": {
+      "source": "st. 17",
+      "rule": "Number of marriages from the bindus left in the signs holding the 7th and 9th lords from Venus and the 9th lord from Lagna and Moon. Ojha: written for an age of polygamy and 'now useless'. Recorded, not used."
+    },
+    "timing": {
+      "source": "st. 27-30",
+      "rule": "Marriage in the dasha or bhukti of the 7th lord, Venus, planets in or aspecting the 7th, and their navamsa lords; triggered when Jupiter transits the 7th lord's sign or navamsa sign or their trines (same as Prasna Marga XX st. 65-66)."
+    }
   }
 }

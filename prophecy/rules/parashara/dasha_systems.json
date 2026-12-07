@@ -402,5 +402,38 @@
       "51.7–12 Movable dasha sign: twelve signs in order; fixed: every sixth sign; dual: the sign, its kendras, then kendras from its 5th and 9th. The dasha-holding sign is the paka rashi; the bhoga rashi is as far from it as it is from the dasha-giving sign. Malefics on paka and bhoga: bodily pain and worry; benefics: enjoyment.",
       "51.13–16 Pinda, amsa and nisarga dashas: sub-period shares — the dasha lord's conjunct planet 1/1, a planet in a trine ½, in the 4th or 8th ¼, in the 7th 1/7 (the translation also lists ⅓ for another place); only the strongest planet in a place counts; bring the fractions to a common denominator and divide the dasha in proportion."
     ]
+  },
+  "jataka_desa_marga_12": {
+    "source": "Jataka Desa Marga (Putumana Somayaji), Hindi commentary by G.K. Ojha, chapter 12 (Dashapaharacchidra), slokas 1-29 - paraphrased",
+    "status": "text-verified",
+    "agrees": "Vimshottari order, bhukti and pratyantar proportions (st. 1-4), the Kalachakra dasha with its star-pada sequences and the difficult jumps from Pisces to Scorpio, Virgo to Cancer, Leo to Gemini and Sagittarius to Aries (st. 13-24; kalachakra.json), and its sign-dasha sub-periods (st. 28-29).",
+    "additions": [
+      {
+        "source": "st. 5",
+        "rule": "A malefic bhukti in a malefic dasha is a hard period. The dashas of the lords of the 3rd (vipat), 5th (pratyari) and 7th (vadha) stars from the birth star are difficult when those lords are also badly placed by house and lordship.",
+        "wording": "Reported as a demanding period, never as danger to life."
+      },
+      {
+        "source": "st. 11",
+        "status": "school-choice, not used",
+        "rule": "When the Lagna is stronger than the Moon, Vimshottari may be started from the Lagna's star instead of the Moon's. The engine keeps the Moon-based Vimshottari (BPHS), and notes this variant."
+      },
+      {
+        "source": "st. 12",
+        "rule": "For a night birth with a strong Moon the star-based (udu) dasha is especially reliable; the planet whose navamsa holds the Moon, or that joins or aspects it, gives notable results in its period.",
+        "engine": "Adds weight to Vimshottari findings in the agreement count for night births with a strong Moon."
+      },
+      {
+        "source": "st. 25-26",
+        "rule": "Kalachakra deha (body) and jiva (life) lords: when transiting malefics join or aspect them, illness is likely, more so if the running dasha is also adverse.",
+        "wording": "Health-care window only."
+      },
+      {
+        "source": "st. 27",
+        "rule": "The dashas of debilitated or combust planets are troublesome, especially if the planet is again debilitated or combust by transit when its dasha runs.",
+        "not_predicted": "The text calls these dashas fatal; never predicted."
+      }
+    ],
+    "not_used": "St. 6-10 (niryana and pinda dashas: longevity and death timing)."
   }
 }

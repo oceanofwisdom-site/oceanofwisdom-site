@@ -615,5 +615,63 @@
       "level": "explicit"
     },
     "reference_only": "70.7–14, 21–23, 24–42 (Saturn's transits timing the death or distress of father, mother, siblings, spouse, children and the native) and chapter 71 (life span from rekhas) are kept in the reference-only library."
+  },
+  "jataka_desa_marga_9": {
+    "source": "Jataka Desa Marga (Putumana Somayaji), Hindi commentary by G.K. Ojha, chapter 9 (Ashtakavarga), slokas 1-44 - paraphrased",
+    "status": "text-verified",
+    "agrees": "The bindu tables (st. 1-11; Ojha refers to Phaladeepika for the method), transit results by bindu count (st. 12: 0-3 progressively bad, 4 ordinary, 5-8 progressively good), trikona and ekadhipatya reduction (st. 32), prastara and kakshya (st. 34-35), and the Sarvashtakavarga bands 30+, 25-30, under 25 (st. 38).",
+    "timing_by_planet": [
+      {
+        "source": "st. 15",
+        "planet": "Sun",
+        "rule": "Begin new undertakings in the solar month when the Sun transits the sign with the most bindus in its own Ashtakavarga."
+      },
+      {
+        "source": "st. 16-19",
+        "planet": "Moon",
+        "rule": "Start important work on days the Moon transits a sign with many bindus in the Moon's Ashtakavarga; avoid days it transits a sign with none or few."
+      },
+      {
+        "source": "st. 20-21",
+        "planet": "Mars",
+        "rule": "Buy land, property or gold when Mars transits a high-bindu sign of its Ashtakavarga; avoid Mars matters when it transits a low-bindu sign."
+      },
+      {
+        "source": "contents; st. 29",
+        "planet": "Jupiter",
+        "rule": "Study, initiation, learning scripture and building wealth when Jupiter transits a high-bindu sign of its Ashtakavarga."
+      },
+      {
+        "source": "st. 30",
+        "planet": "Venus",
+        "rule": "Furnishing the home, music study, marriage and pleasures when Venus transits a high-bindu sign of its Ashtakavarga."
+      },
+      {
+        "source": "st. 31",
+        "planet": "Saturn",
+        "rule": "Hiring staff and farming or land work when Saturn transits a high-bindu sign of its Ashtakavarga."
+      }
+    ],
+    "people_by_moon_sign": {
+      "source": "st. 16-19",
+      "rule": "People whose Moon sign carries many bindus in your Moon Ashtakavarga (spouse, employer, staff, teacher, student, friend) bring affection and prosperity; those whose Moon sign carries few or none bring friction.",
+      "use": "Marriage and business match: a bonus or caution factor, the same idea as Prasna Marga XXI's Moon Ashtakavarga item (match/marriage_kuta.json)."
+    },
+    "speech_mercury": {
+      "source": "st. 22-28",
+      "rule": "Bindus in the 2nd from Mercury in Mercury's Ashtakavarga: none - speech is hesitant; 1-3 - restless or unclear speech; 4 - a good speaker; 5-6 - able to summarise and argue others' points well; 7 - learned, poetic speech. Ojha: apply also to the 2nd from the Lagna in Mercury's chart (8 bindus there: unanswerable in debate). Bindus there from benefics: gracious speech; from malefics: boastful or harsh. The style follows the contributors: the Sun - instructive; the Moon (weak) - hesitant; Mars - quarrelsome; Mercury - charming; Jupiter - clear and reasoned; Venus - literary and cheerful; Saturn - evasive.",
+      "use": "SLOW 'Strength' (communication)."
+    },
+    "directions": {
+      "source": "st. 13-14, 19, 21",
+      "rule": "The direction (east: Aries, Leo, Sagittarius; south: earth signs; west: air signs; north: water signs) with the most bindus in a planet's Ashtakavarga favours that planet's matters (residence and service - Sun; water and worship of the goddess - Moon; land and courage - Mars).",
+      "status": "recorded; shown only as a minor note when the visitor opts into remedies"
+    },
+    "life_thirds": {
+      "source": "st. 40-41",
+      "rule": "Add the Sarvashtakavarga bindus in the four kendras (first third of life), the four panaparas (middle third) and the four apoklimas (last third): the largest total marks the easiest third. Read with JDM 17.5-6 (benefics and malefics by house group).",
+      "engine": "SLOW timeline: which third of life is easier; never a length of life."
+    },
+    "not_used": "St. 42-44 (danger years from bindu totals, snakebite and poison years from Rahu's sign)."
   }
 }

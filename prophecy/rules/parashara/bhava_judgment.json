@@ -99,5 +99,123 @@
     },
     "prosperity": "11.14–16: a house prospers when joined or aspected by a benefic, or when its lord is in the youthful (yuva), awake (prabuddha) or adolescent (kumara) state, or in the 10th. It declines when unaspected by its lord, its lord is with a malefic or a lord of the 3rd, 6th, 8th, 11th or 12th, defeated in planetary war, or in the old (vriddha), dead (mrita) or sleeping (supta) state (translator: vriddha 18–24° of an odd sign / 6–12° of an even sign; mrita the last 6° of an odd / first 6° of an even sign; supta debilitated or in an enemy sign).",
     "planetary_war_note": "Translator: planets at the same longitude (not the luminaries) are at war; per C. G. Rajan the one with the higher latitude wins (see definitions.json for the school choice)."
+  },
+  "jataka_desa_marga_10": {
+    "source": "Jataka Desa Marga (Putumana Somayaji), Hindi commentary 'Chandrika' by Gopesh Kumar Ojha (Motilal Banarsidass) - paraphrased from the Sanskrit and Hindi, chapter 10 (Bhava Vichara), slokas 1-42",
+    "status": "text-verified",
+    "agrees": "St. 1-7, 34-35 repeat Phaladeepika XV (nine factors: house, lord, karaka, occupants, aspecters, planets with and aspecting the lord and the karaka; read from Lagna and from the Moon; malefics on both sides, in the 4th and 8th or in trines from the house or the karaka destroy it; the 6th, 8th and 12th spoil what they touch, the 8th most).",
+    "additions": [
+      {
+        "source": "st. 3",
+        "rule": "A malefic is not harmful merely by nature nor a benefic helpful merely by nature: judge by strength (shadbala), dignity and house ownership."
+      },
+      {
+        "source": "st. 8",
+        "rule": "A strong malefic house lord in or aspecting its own house brings trouble through that house; a weak malefic lord there gives the house's matters only with effort.",
+        "conflict": "Phaladeepika XV.1 (stored above) says a malefic owner protects its house. Engine: Phaladeepika's rule is primary; JDM st. 8 is shown only as 'results come with friction' when the malefic lord is also strong and afflicts the house by aspect from a dusthana."
+      },
+      {
+        "source": "st. 9-10",
+        "rule": "A house linked with the Lagna or Lagna lord (conjunction, aspect, exchange, or the house lord in a kendra or trikona from the Lagna lord) is strongly felt in life; a house lord linked with the 6th, 8th or 12th lord is spoiled. Example: the Lagna lord in the 4th or the 4th lord in the Lagna - the 4th house matters stand out."
+      },
+      {
+        "source": "st. 32",
+        "rule": "When one planet promises opposite results of equal strength they cancel; otherwise the stronger prevails. One planet cannot cancel another planet's results: each gives its own in its own dasha."
+      },
+      {
+        "source": "st. 36-37",
+        "rule": "House lord and karaka strong and in good houses: the house is fully enjoyed; both weak and in the 6th, 8th or 12th: little enjoyment. Exalted or own sign but in the 8th or 12th: incomplete enjoyment; debilitated but in the 11th or another good house: partial enjoyment. The house position counts more than the sign dignity."
+      }
+    ],
+    "timing": [
+      {
+        "source": "st. 17",
+        "rule": "A house bears fruit when the Lagna lord, the house lord or the karaka transits the house, the sign or navamsa sign of the house lord, or trines to them."
+      },
+      {
+        "source": "st. 18",
+        "rule": "A house suffers when the 8th lord, the lord of Mandi's sign or malefics transit the sign of the house lord (or its 10th).",
+        "wording": "Reported as a testing period for that area, never a loss of a person."
+      },
+      {
+        "source": "st. 22-23",
+        "rule": "Add the longitudes of the Lagna, the house lord and the karaka: when Jupiter transits that point the house's good comes. Or: when Jupiter or the karaka transits the sign ruled by the lord of the Lagna lord's navamsa."
+      },
+      {
+        "source": "st. 24-27",
+        "rule": "A planet delivers its natal promise (good or bad) when it transits the Lagna; or when the Lagna lord transits the planet's natal sign or its trines; or when Jupiter, the Sun or the Moon transit there."
+      },
+      {
+        "source": "st. 28-31",
+        "rule": "A house fructifies in the dashas and bhuktis of the house lord, the karaka, strong planets in their signs or navamsas (the dispositors), malefics in the 3rd, 6th or 11th from the house, benefics in kendras or trikonas from it, and strong friends of the house lord. It suffers in the dashas of the lords of the 6th, 8th and 12th from the house when weak or placed there."
+      },
+      {
+        "source": "st. 33",
+        "rule": "When several transits point the same way and the running dasha and bhukti agree, the result is near-certain."
+      }
+    ],
+    "recorded_not_used": [
+      {
+        "source": "st. 14-15",
+        "rule": "The 'birth sign' of a house: the karaka's sign or navamsa, or the sum of the karaka and the Sun."
+      },
+      {
+        "source": "st. 38-42",
+        "rule": "Guna-pinda: a point from the Lagna lord and house lord (x3); falling in the vainashika (22nd) star, the 8th-house star, a samhara tara, gandanta, vishaghati, vishti karana, rikta tithi or vyatipata/vaidhriti spoils the house; falling in amrita ghatika, in a kendra or trikona, or with benefics helps it.",
+        "why": "Needs a panchanga point per house; the text's examples are partly illegible in the scan. Kept for a later engine version."
+      }
+    ]
+  },
+  "jataka_desa_marga_17": {
+    "source": "Jataka Desa Marga (Putumana Somayaji), Hindi commentary by G.K. Ojha, chapter 17 (Mishra), slokas 1-10 - paraphrased",
+    "status": "text-verified",
+    "rules": [
+      {
+        "area": "wealth",
+        "source": "st. 1-2",
+        "rule": "Wealth from planets exalted, in moolatrikona or own signs; more Sarvashtakavarga bindus in the 11th than in the 12th (income above expense); and the Sunapha-type wealth yogas."
+      },
+      {
+        "area": "happiness",
+        "source": "st. 2",
+        "rule": "Happiness and sorrow from the relative strength of Jupiter (wealth), Venus (enjoyment) and Saturn (sorrow)."
+      },
+      {
+        "area": "happiness_and_comfort",
+        "source": "st. 3-4",
+        "rule": "The Moon joined or aspected by benefics: a cheerful mind; by malefics: a troubled mind. Day birth with the Moon in its own or a friend's navamsa aspected by Jupiter, or night birth with the Moon so placed and aspected by Venus: contentment. Strong Lagna lord and Moon-sign lord: happy; weak: unhappy. The two lords friends: happy; enemies: inner conflict."
+      },
+      {
+        "area": "health",
+        "source": "st. 4-5",
+        "rule": "General health from the Lagna and the Moon-sign lord and the Moon's strength: a strong Moon - good health; a waning or weak Moon - a tendency to illness; benefic or malefic links to the Moon modify it."
+      },
+      {
+        "area": "general",
+        "source": "st. 5-6",
+        "rule": "Benefics in kendras: the first third of life is easier; in panaparas (2, 5, 8, 11): the middle third; in apoklimas (3, 6, 9, 12): the last third. Malefics there make that third harder. Cross-check with the Sarvashtakavarga bindus by third (JDM 9.40).",
+        "engine": "SLOW 'Opportunity' and 'Low' timeline: report which third of life looks easier, never a length of life."
+      },
+      {
+        "area": "general",
+        "source": "st. 7-8",
+        "rule": "Divine favour (good fortune): planets vargottama; a benefic in the 2nd from the Sun (vesi yoga); benefics in kendras and trikonas; kendras from Lagna or Moon held by karakas; Vasumati, Mahabhagya or Pancha Mahapurusha yogas; a strong 9th house with benefics in it."
+      },
+      {
+        "area": "general",
+        "source": "st. 9",
+        "rule": "The 9th lord strong or exalted in the 1st, 3rd or 9th: an outstanding, fortunate person (the 3rd works because it is an upachaya and aspects the 9th)."
+      },
+      {
+        "area": "character",
+        "source": "st. 10",
+        "rule": "The 9th joined or aspected by benefics: dutiful and religious; by malefics: careless of duty (reference-only as a character verdict)."
+      },
+      {
+        "area": "learning",
+        "source": "st. 10",
+        "rule": "Learning from strong Mercury, Jupiter and Venus and benefics in kendras."
+      }
+    ]
   }
 }
