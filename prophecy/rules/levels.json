@@ -164,6 +164,11 @@
     "reproductive health trouble": "reproductive health",
     "neck pain": "neck",
     "hernia": "abdomen",
-    "general weakness": "general strength"
+    "general weakness": "general strength",
+    "tumours": "growths",
+    "nasal trouble": "nose and sinuses",
+    "joint trouble": "joints",
+    "poxes": "infections with skin eruptions",
+    "worms": "digestion (parasites)"
   }
 }

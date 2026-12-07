@@ -1,0 +1,70 @@
+{
+  "report_use": "never",
+  "why": "Infant death, life span, manner of death and death of relatives are never predicted (levels.json). Kept only so the library is complete.",
+  "title": "Jataka Parijata III (part), IV, V and VA: early death, length of life and exit from the world",
+  "status": "text-verified",
+  "source": "Jataka Parijata of Vaidyanatha Dikshita (V. Subrahmanya Sastri translation, 1932)",
+  "III_reference": [
+    "III.14 Mars and Saturn 7th from the Sun or Moon afflict the husband or wife; in the 12th and 2nd from them, worse (spouse loss).",
+    "III.44 Unusually long gestations for certain navamsa positions (3 or 12 years) — given as tradition.",
+    "III.45–59 Birth without ceremonies and parentage verdicts: omitted (see omitted_verdicts)."
+  ],
+  "IV_balarishta": {
+    "periods_IV_3": "First 8 years: balarishta; to 20: yogarishta; then alpayus, madhyayus, purnayus (the text's bands).",
+    "rules": [
+      "IV.5 Moon in a nakshatra gandanta or in its mrityu degrees, with or aspected by a malefic.",
+      "IV.6–15 Rules for the death of mother, father, brother or the mother at delivery (malefics in 4th/10th from the Moon, Sun and Moon in the 4th with Saturn 7th, etc.).",
+      "IV.17 Lords of the ten months of pregnancy (Venus, Mars, Jupiter, Sun, Moon, Saturn, Mercury, Lagna lord, Moon, Sun); the weakest planet's month is a danger month.",
+      "IV.18 Benefics in the Lagna or with the Moon aspected by Jupiter, malefics in 3rd and 11th: safe delivery.",
+      "IV.19–68 Combinations for the child's death at stated ages: in a month (birth at a sandhya; Mars, Sun, Saturn in the 8th), 2 months (Ketu in Lagna), and year by year to the 20th and beyond (Saturn in particular navamsas aspected by various planets for years 10–17; lagna and 8th lords exchanging for the 18th).",
+      "IV.39 Undated arishta falls when the transit Moon reaches the strongest malefic's birth sign."
+    ],
+    "arishta_bhanga_IV_74_83": [
+      "Full Moon in exaltation, own sign or benefic varga aspected only by benefics.",
+      "Strong, bright Jupiter in a kendra removes many evils.",
+      "Rahu in 3rd, 6th or 11th aspected by benefics; Rahu rising in Aries, Taurus or Cancer.",
+      "Strong lagna lord in a kendra aspected by benefics."
+    ],
+    "long_life_IV_84_106": [
+      "IV.84 Weak lagna lord, Jupiter in kendra/trikona, malefic in 6/8/12: middle life.",
+      "IV.85–95 Full or long life combinations (benefics in kendras with the lagna lord; three planets exalted; malefics in 3/6/11; dual lagna with lord in kendra).",
+      "IV.96 Sun, Saturn, Mars in movable navamsas, Jupiter and Venus in fixed, the rest in dual: 100 years.",
+      "IV.98–106 Very long life and saintly combinations (Saturn and Jupiter in the same navamsa in the 9th or 10th, Sun in the Lagna; Cancer rising with Jupiter and Moon)."
+    ]
+  },
+  "V_ayurdaya": {
+    "naisargika_V_2": {
+      "Sun": 20,
+      "Moon": 1,
+      "Mars": 2,
+      "Mercury": 9,
+      "Jupiter": 18,
+      "Venus": 20,
+      "Saturn": 50,
+      "note": "OCR reads Saturn '30'; 50 is the standard value and the one in Phaladeepika."
+    },
+    "reductions_V_8_10": "Enemy sign: lose a third (except Mars); combust: half (except Venus, Saturn); malefics in 12th–7th backwards lose all, half, a third, a fourth, a fifth, a sixth (benefics half of that); in a house with several planets only the strongest loses.",
+    "lagnayus_V_11_16": "Lagna gives years by navamsas risen; when the Lagna's strength exceeds 6 rupas only the degrees are converted.",
+    "pindayus_V_19_25": "Treble in exaltation or retrogression, double in vargottama, own sign, own navamsa or drekkana; exaltation years for the seven planets as Phaladeepika (19, 25, 15, 12, 15, 21, 20; OCR of V.22 garbled). Satyacharya's method preferred.",
+    "nakshatra_dasayus_V_26_27": "Life from the untraversed portions of the nakshatra padas and navamsas.",
+    "choice_V_28_33": "Amsayus when the lagna lord is strongest, pindayus when the Sun is, naisargika when the Moon is; also the long-life yogas.",
+    "souryus_V_34": "Multiply by 360/365 to get solar years.",
+    "moral_V_35_39": "The stated life applies to the virtuous; premature or sudden death to the sinful (as the author holds).",
+    "animals_V_40_44": "Traditional maximum life of animals and birds (vultures, owls 1000; hawks, monkeys 300; horse 32 ...).",
+    "fatal_dashas_V_48_50": "6th dasha of Mars, 5th of Jupiter, 4th of Saturn, 7th of Rahu; 3rd, 5th or 7th dasha of a debilitated, inimical or combust planet; dasha of the 2nd or 7th lord from any bhava destroys that bhava.",
+    "transits_V_51_70": "Saturn or Jupiter transits over sensitive points made from the 8th drekkana lord, the chhidra grahas (8th lord, its occupant, its aspector, 22nd drekkana lord, 64th navamsa lord, etc.), and sums of Lagna, Mandi, Yamakantaka, Sun and Saturn longitudes (Prana, Deha, Mrityu).",
+    "khara_V_56_71": "Khara: the 22nd drekkana from the Lagna's; also the 64th navamsa from the Moon's.",
+    "cause_of_death_V_74_115": "Manner of death from the planet aspecting the 8th, the sign of the 8th and the lagna lord's navamsa (fevers, bile, water, falls, wounds, and others). Never applied.",
+    "after_death_V_118_123": "Jupiter in the Lagna at death: the abode of the gods; other placements and the liberation yoga (Cancer with a Sagittarius navamsa rising, Jupiter there, 3–4 planets in kendras)."
+  },
+  "VA_niryana": {
+    "rules": [
+      "VA.1–2 The 8th unoccupied but aspected: death through that planet's humour; the 8th's sign gives the body part.",
+      "VA.3 Saturn in Cancer with the Moon in Capricorn: dropsy.",
+      "VA.5–10 Violent ends from Sun/Mars in the 4th and Saturn in the 10th and similar.",
+      "VA.11 Otherwise the 22nd drekkana and its lord give the cause.",
+      "VA.12–15 Place, state of the body and the 'refuge' of the departed from the 6th and 8th drekkana lords."
+    ],
+    "note": "Brihat Jataka XXV and Phaladeepika XVII cover the same ground; all kept here only."
+  }
+}

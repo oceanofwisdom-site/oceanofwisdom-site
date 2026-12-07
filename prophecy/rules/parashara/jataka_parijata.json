@@ -1,0 +1,659 @@
+{
+  "title": "Jataka Parijata: rules not already in the library",
+  "status": "text-verified",
+  "source": "Jataka Parijata of Vaidyanatha Dikshita (V. Subrahmanya Sastri translation, 1932)",
+  "note": "Paraphrased. JP abridges Saravali; most of its basic tables agree with BPHS and Phaladeepika, which the library already holds. Only items that are new, or that confirm a library choice, are kept here. Lifespan, death and verdict slokas are in the reference-only library and are never reported.",
+  "I_signs": {
+    "source": "Adhyaya I",
+    "abodes_I_10_12": {
+      "Aries": "ground with gems and minerals",
+      "Taurus": "tablelands, farms, cow pens, forest",
+      "Gemini": "gambling houses, parks, pleasure gardens",
+      "Cancer": "lakes, ponds, sandbanks",
+      "Leo": "mountain caves, dense forest",
+      "Virgo": "pasture, a woman's room",
+      "Libra": "the bazaar of a city full of valuables",
+      "Scorpio": "flinty ground, holes of reptiles",
+      "Sagittarius": "camps with horses, chariots, elephants",
+      "Capricorn": "rivers and watery places",
+      "Aquarius": "water pots, store places in a house",
+      "Pisces": "rivers, the sea"
+    },
+    "lengths_I_13": {
+      "short": [
+        "Aries",
+        "Taurus",
+        "Aquarius"
+      ],
+      "even": [
+        "Capricorn",
+        "Gemini",
+        "Sagittarius",
+        "Pisces",
+        "Cancer"
+      ],
+      "long": [
+        "Scorpio",
+        "Virgo",
+        "Leo",
+        "Libra"
+      ],
+      "note": "The text lists Capricorn, Gemini, Sagittarius, Pisces, Cancer as even; it does not mention a twelfth sign separately."
+    },
+    "night_strong_I_14": [
+      "Taurus",
+      "Gemini",
+      "Cancer",
+      "Sagittarius",
+      "Aries",
+      "Capricorn"
+    ],
+    "water_classes_I_15": {
+      "watery": [
+        "Pisces",
+        "Scorpio",
+        "Cancer",
+        "Capricorn"
+      ],
+      "water_resorting": [
+        "Aquarius",
+        "Virgo",
+        "Gemini",
+        "Taurus"
+      ],
+      "dry": [
+        "Aries",
+        "Sagittarius",
+        "Libra",
+        "Leo"
+      ],
+      "planets": {
+        "watery": [
+          "Moon",
+          "Venus"
+        ],
+        "water_resorting": [
+          "Mercury",
+          "Jupiter"
+        ],
+        "dry": [
+          "Sun",
+          "Mars",
+          "Saturn"
+        ]
+      }
+    },
+    "kendra_strength_I_18": "Gemini, Aquarius, Libra and the first half of Sagittarius are strong as the Lagna; the latter half of Capricorn, Pisces and Cancer strong in the 4th; Scorpio strong in the 7th.",
+    "dhatu_mula_jiva_I_19": "From Aries in order: mineral, vegetable, animal, repeating.",
+    "blind_deaf_I_21_22": {
+      "blind_at_midnight": [
+        "Aries",
+        "Taurus",
+        "Leo"
+      ],
+      "blind_at_midday": [
+        "Cancer",
+        "Gemini",
+        "Virgo"
+      ],
+      "deaf_in_forenoon": [
+        "Libra",
+        "Scorpio"
+      ],
+      "deaf_in_afternoon": [
+        "Sagittarius",
+        "Capricorn"
+      ],
+      "lame": [
+        "Sagittarius",
+        "Capricorn"
+      ],
+      "use": "Muhurta and query work only; never a statement about the visitor's body."
+    },
+    "gandanta_I_22": "The ends of Cancer, Scorpio and Pisces are Rikshasandhi (gandanta).",
+    "colours_I_23": [
+      "red",
+      "white",
+      "parrot green",
+      "pink",
+      "pale white",
+      "piebald",
+      "black",
+      "golden yellow",
+      "brown",
+      "variegated",
+      "deep brown",
+      "white"
+    ],
+    "commodities_I_24": {
+      "Aries": "clothing",
+      "Taurus": "fine rice",
+      "Gemini": "forest produce",
+      "Cancer": "plantain",
+      "Leo": "best cereals",
+      "Virgo": "bamboo",
+      "Libra": "pulses and stored goods",
+      "Scorpio": "sesame, sugarcane",
+      "Sagittarius": "iron and metals",
+      "Capricorn": "weapons and horses",
+      "Aquarius": "gold and valuables",
+      "Pisces": "water flowers and water-born things",
+      "note": "The sign list in the translation runs the items together; the split here follows the order of the items."
+    },
+    "moolatrikona_I_26_28": "Agrees with BPHS: Sun Leo 0–20, Moon Taurus 3–30 (0–3 exaltation), Mars Aries 0–12, Mercury Virgo, Jupiter Sagittarius 0–10, Venus Libra 0–15, Saturn Aquarius 0–20 (the translation garbles the degrees after Mars; BPHS values kept).",
+    "vargottama_I_34": "First navamsa of a movable sign, middle of a fixed, last of a dual sign: a planet there does great good.",
+    "shodasamsa_I_36": "Lords Brahma, Vishnu, Hara, Surya repeating in odd signs; reversed (from Surya) in even signs.",
+    "vaiseshikamsa_I_44_46": {
+      "2": "Parijata",
+      "3": "Uttama",
+      "4": "Gopura",
+      "5": "Simhasana",
+      "6": "Paravatamsa",
+      "7": "Devaloka",
+      "8": "(text garbled; BPHS gives Brahmaloka)",
+      "9": "Airavata",
+      "rule": "Count the vargas of the ten (dasavarga) in which the planet is in moolatrikona, own sign, exaltation or vargottama."
+    },
+    "shadvarga_saptavarga_I_46_48": "Shadvarga: lagna, hora, drekkana, navamsa, dwadasamsa, trimsamsa (for auspicious undertakings); add saptamsa for saptavarga, the source of planetary strength.",
+    "house_names_I_49_52": {
+      "1": [
+        "Kalpa",
+        "Udaya",
+        "Adya",
+        "Tanu",
+        "Janma",
+        "Vilagna",
+        "Hora"
+      ],
+      "2": [
+        "Vak",
+        "Artha",
+        "Bhukti",
+        "Nayana",
+        "Sva",
+        "Kutumba"
+      ],
+      "3": [
+        "Duschikya",
+        "Vikrama",
+        "Sahodara",
+        "Virya",
+        "Dhairya",
+        "Karna"
+      ],
+      "4": [
+        "Patala",
+        "Vriddhi",
+        "Hibuka",
+        "Kshiti",
+        "Matru",
+        "Vidya",
+        "Yana",
+        "Ambu",
+        "Geha",
+        "Sukha",
+        "Bandhu",
+        "Chathushtaya"
+      ],
+      "5": [
+        "Dhi",
+        "Deva",
+        "Raja",
+        "Pitrunandana",
+        "Panchaka"
+      ],
+      "6": [
+        "Roga",
+        "Amsa",
+        "Sastra",
+        "Bhaya",
+        "Shashta",
+        "Ripu",
+        "Kshata"
+      ],
+      "7": [
+        "Jamitra",
+        "Kama",
+        "Gamana",
+        "Kalatra",
+        "Dyuna",
+        "Asta",
+        "Saptama"
+      ],
+      "8": [
+        "Randhra",
+        "Ayus",
+        "Ashta",
+        "Rana",
+        "Mrityu",
+        "Vinasa"
+      ],
+      "9": [
+        "Dharma",
+        "Guru",
+        "Subha",
+        "Tapas",
+        "Nava",
+        "Bhagya"
+      ],
+      "10": [
+        "Vyapara",
+        "Meshurana",
+        "Madhya",
+        "Mana",
+        "Jnana",
+        "Rajaspada",
+        "Karma"
+      ],
+      "11": [
+        "Ekadasa",
+        "Upantya",
+        "Bhava",
+        "Aya",
+        "Labha"
+      ],
+      "12": [
+        "Riphu",
+        "Vyaya",
+        "Dwadasa",
+        "Antya"
+      ]
+    },
+    "upachaya_I_55": [
+      3,
+      6,
+      10,
+      11
+    ],
+    "rising_measures_I_56": {
+      "Aries": 20,
+      "Taurus": 24,
+      "Gemini": 28,
+      "Cancer": 32,
+      "Leo": 36,
+      "Virgo": 40,
+      "rule": "Same figures in reverse for Libra to Pisces (vighatikas ×10 style units; the text gives the ratio only)."
+    },
+    "pushkara_degrees_moon_I_58": {
+      "Aries": 21,
+      "Taurus": 14,
+      "Gemini": 18,
+      "Cancer": 8,
+      "Leo": 19,
+      "Virgo": 9,
+      "Libra": 24,
+      "Scorpio": 11,
+      "Sagittarius": 23,
+      "Capricorn": 14,
+      "Aquarius": 19,
+      "Pisces": 9,
+      "use": "The Moon at these degrees is auspicious for a muhurta or birth."
+    },
+    "regions_I_59_60": [
+      "Patala",
+      "Karnata",
+      "Chera",
+      "Chola",
+      "Pandya",
+      "Kerala",
+      "Kollasa",
+      "Malaya",
+      "Saindhava",
+      "North Panchala",
+      "Yavana",
+      "Kosala"
+    ],
+    "abhijit_I_61": "The 4th house from the Sun is called Abhijit."
+  },
+  "II_planets": {
+    "source": "Adhyaya II",
+    "kalapurusha_II_1": {
+      "Sun": "soul",
+      "Moon": "mind",
+      "Mars": "strength",
+      "Mercury": "speech",
+      "Jupiter": "knowledge and happiness",
+      "Venus": "desire",
+      "Saturn": "sorrow"
+    },
+    "cabinet_II_2": {
+      "Sun": "king",
+      "Moon": "queen",
+      "Jupiter": "counsellor",
+      "Venus": "counsellor",
+      "Mercury": "prince",
+      "Mars": "commander",
+      "Saturn": "servant"
+    },
+    "upagrahas_II_6": [
+      "Kala",
+      "Paridhi",
+      "Dhuma",
+      "Ardhaprahara",
+      "Yamakantaka",
+      "Kodanda",
+      "Mandi",
+      "Pata",
+      "Upaketu"
+    ],
+    "moon_by_decad_II_10": "First ten days of the lunar month: moderate; second ten: very auspicious; third ten: weak.",
+    "rising_manner_II_11": {
+      "hind_first": [
+        "Sun",
+        "Mars",
+        "Rahu",
+        "Saturn"
+      ],
+      "head_first": [
+        "Venus",
+        "Moon",
+        "Mercury"
+      ],
+      "both": [
+        "Jupiter"
+      ]
+    },
+    "ages_II_14": {
+      "Mars": "child",
+      "Mercury": "boy",
+      "Venus": 16,
+      "Jupiter": 30,
+      "Sun": 50,
+      "Moon": 70,
+      "Saturn": "very old",
+      "Rahu": "very old",
+      "Ketu": "very old"
+    },
+    "avasthas_II_17_18": {
+      "blazing (dipta)": "exaltation or moolatrikona",
+      "confident (swastha)": "own sign",
+      "happy (mudita)": "friend's sign",
+      "calm (shanta)": "benefic varga",
+      "capable (shakta)": "bright, unclouded",
+      "tortured (pidita)": "defeated in war",
+      "dejected (dina)": "enemy's amsa",
+      "base (khala)": "malefic varga",
+      "afraid (bhita)": "debilitated",
+      "failing (vikala)": "combust"
+    },
+    "colours_II_19": {
+      "Sun": "red",
+      "Moon": "white",
+      "Mars": "reddish",
+      "Mercury": "green",
+      "Jupiter": "yellowish",
+      "Venus": "variegated",
+      "Saturn": "black"
+    },
+    "metals_II_20": {
+      "Sun": "copper",
+      "Moon": "gems",
+      "Mars": "gold",
+      "Mercury": "alloy",
+      "Jupiter": "silver",
+      "Venus": "pearls",
+      "Saturn": "iron"
+    },
+    "deities_II_20_21": {
+      "Sun": "Fire",
+      "Moon": "Water",
+      "Mars": "Kumara",
+      "Mercury": "Vishnu",
+      "Jupiter": "Indra",
+      "Venus": "Indrani",
+      "Saturn": "Brahma"
+    },
+    "apparel_II_22": {
+      "Sun": "thick cloth",
+      "Moon": "new fine robe",
+      "Mars": "cloth singed by fire",
+      "Mercury": "cloth washed in water",
+      "Jupiter": "ordinary garment",
+      "Venus": "durable mantle",
+      "Saturn": "a rag"
+    },
+    "directions_II_23": {
+      "East": "Sun",
+      "South-east": "Venus",
+      "South": "Mars",
+      "South-west": "Rahu",
+      "West": "Saturn",
+      "North-west": "Moon",
+      "North": "Mercury",
+      "North-east": "Jupiter"
+    },
+    "gunas_II_26": {
+      "sattva": [
+        "Sun",
+        "Jupiter",
+        "Moon"
+      ],
+      "rajas": [
+        "Venus",
+        "Mercury"
+      ],
+      "tamas": [
+        "Saturn",
+        "Mars"
+      ]
+    },
+    "aspect_fractions_II_30": {
+      "3_10": 0.25,
+      "5_9": 0.5,
+      "4_8": 0.75,
+      "7": 1,
+      "note": "Agrees with BPHS 26; special full aspects of Mars, Jupiter, Saturn as usual."
+    },
+    "glances_II_32": {
+      "upward": [
+        "Sun",
+        "Mars"
+      ],
+      "sideways": [
+        "Venus",
+        "Mercury"
+      ],
+      "even": [
+        "Moon",
+        "Jupiter"
+      ],
+      "downward": [
+        "Rahu",
+        "Saturn"
+      ]
+    },
+    "dig_bala_II_35": {
+      "East/1st": [
+        "Mercury",
+        "Jupiter"
+      ],
+      "North/4th": [
+        "Venus",
+        "Moon"
+      ],
+      "West/7th": [
+        "Saturn"
+      ],
+      "South/10th": [
+        "Sun",
+        "Mars"
+      ]
+    },
+    "kala_bala_II_36": "Moon, Saturn, Mars strong at night; others by day; each planet strong in its own hour, day, month and year; benefics in the bright half, malefics in the dark.",
+    "planetary_war_II_37": "Venus, Mercury, Mars, Jupiter, Saturn are victorious when retrograde or with the Moon; Sun and Moon strong in the northern course.",
+    "relationships_II_38_46": "Natural friendships agree with BPHS (Jupiter: friends Sun, Moon, Mars; enemies Venus, Mercury; neutral Saturn. Venus: friends Saturn, Mercury; enemies Sun, Moon. Saturn: friends Venus, Mercury; enemies Sun, Moon, Mars; neutral Jupiter). Five-fold compound rule as BPHS.",
+    "temperaments_II_47": {
+      "Sun": "steadfast",
+      "Moon": "wandering",
+      "Mars": "violent",
+      "Mercury": "mixed",
+      "Jupiter": "gentle",
+      "Venus": "light",
+      "Saturn": "harsh"
+    },
+    "significations_II_49_50": {
+      "Sun": "self, father, influence, health, vigour, fortune",
+      "Moon": "heart, understanding, royal favour, mother, affluence",
+      "Mars": "courage, disease, qualities, younger brother, lands, foes, paternal relations",
+      "Mercury": "learning, relatives, discrimination, maternal uncle, friends, speech, action",
+      "Jupiter": "genius, wealth, physical development, sons, knowledge",
+      "Venus": "spouse, vehicles, ornaments, love affairs, pleasures",
+      "Saturn": "livelihood, adversity and prosperity (its life-span and manner-of-death role is reference only)",
+      "Rahu": "paternal grandfather",
+      "Ketu": "maternal grandfather"
+    },
+    "bhava_karakas_II_51": {
+      "1": [
+        "Sun"
+      ],
+      "2": [
+        "Jupiter"
+      ],
+      "3": [
+        "Mars"
+      ],
+      "4": [
+        "Moon",
+        "Mercury"
+      ],
+      "5": [
+        "Jupiter"
+      ],
+      "6": [
+        "Saturn",
+        "Mars"
+      ],
+      "7": [
+        "Venus"
+      ],
+      "8": [
+        "Saturn"
+      ],
+      "9": [
+        "Sun",
+        "Jupiter"
+      ],
+      "10": [
+        "Jupiter",
+        "Sun",
+        "Mercury",
+        "Saturn"
+      ],
+      "11": [
+        "Jupiter"
+      ],
+      "12": [
+        "Saturn"
+      ],
+      "note": "Agrees with Phaladeepika XV.17 and the library's house karakas."
+    },
+    "strength_conditions_II_62_68": "Each planet is strong in its own signs, weekday, varga, at its proper time of day, in its proper direction of motion, and with benefic aspect (e.g. Moon strong in Cancer, Taurus, at night, in the 4th; Mercury in Virgo and Gemini, day and night; Jupiter in Pisces, Scorpio, Sagittarius, Cancer, at midday).",
+    "bhava_sandhi_II_69": "A planet in the opening (sandhi) portion of a bhava, by bhava-sphuta, loses the strength above.",
+    "prone_supine_II_70": "Planets in the six signs before the Sun are 'prone'; in the six behind the Sun 'supine', and give happiness and wealth.",
+    "evil_cancelling_order_II_73_74": {
+      "order": [
+        "Rahu",
+        "Mercury",
+        "Saturn",
+        "Mars",
+        "Venus",
+        "Jupiter",
+        "Moon",
+        "Sun"
+      ],
+      "rule": "Each strong planet in this order can cancel the evil of all those before it; the Sun cancels all seven, most of all in the northern course."
+    },
+    "illness_by_planet_II_75_83": {
+      "note": "Ailments each planet brings when malefic in the chart or period. The text also names spirits, curses and similar causes; these are not reported. Rahu's sloka also mentions self-harm; that part is never stored for reports.",
+      "planets": {
+        "Sun": {
+          "illness": [
+            "headaches",
+            "fevers",
+            "wasting illness",
+            "dysentery"
+          ]
+        },
+        "Moon": {
+          "illness": [
+            "anaemia",
+            "phlegm disorders",
+            "jaundice",
+            "nasal trouble"
+          ]
+        },
+        "Mars": {
+          "illness": [
+            "hernia",
+            "phlegm disorders",
+            "injuries and wounds",
+            "tumours",
+            "boils"
+          ]
+        },
+        "Mercury": {
+          "illness": [
+            "wind disorders",
+            "skin disease (leprosy)",
+            "indigestion",
+            "stomach pain",
+            "diarrhoea"
+          ]
+        },
+        "Jupiter": {
+          "illness": [
+            "spleen trouble"
+          ]
+        },
+        "Venus": {
+          "illness": [
+            "diabetes",
+            "illness of the private parts"
+          ]
+        },
+        "Saturn": {
+          "illness": [
+            "joint trouble"
+          ]
+        },
+        "Ketu": {
+          "illness": [
+            "skin trouble",
+            "poxes"
+          ]
+        },
+        "Rahu": {
+          "illness": [
+            "seizures (epilepsy)",
+            "poxes",
+            "worms",
+            "loss of appetite"
+          ]
+        }
+      }
+    },
+    "planet_states_II_84_85": {
+      "waking": "exaltation portion or own navamsa",
+      "dreaming": "friend's navamsa",
+      "sleeping": "debilitation or enemy's portion",
+      "note": "II.85 also gives the Sayanadi twelve-avastha formula (planet number × nakshatra number × degree, plus janma nakshatra, lagna number and ghatikas, remainder by 12); recorded for completeness, not used."
+    },
+    "timing_of_results_II_86": "A planet in a head-rising sign gives its results early in its period; in a hind-rising sign, late; in Pisces (both), throughout."
+  },
+  "III_conception_and_birth": {
+    "source": "Adhyaya III",
+    "report": "background",
+    "why": "These rules describe the birth itself (place, room, lamp, twins), which the visitor already knows. Kept for checking a stated birth time, not shown as predictions.",
+    "viyoni_III_1_10": "Strong malefics, weak benefics and an animal sign rising point to a non-human birth (used for animal and query charts); the quadruped body is Aries head to Pisces tail; III.9 assigns kinds of trees to planets (Sun strong-cored, Moon sappy, Mars thorny, Jupiter fruit-bearing, Mercury fruitless, Venus flowering, Saturn unsightly).",
+    "conception_III_11_13": "Conception is possible when the Moon is in an upachaya from the Lagna and aspected by Jupiter; Moon and Mars (for a woman) or Sun and Venus (for a man) in own signs or navamsas favour conception; Jupiter in the Lagna or a trine also.",
+    "parental_planets_III_15": "Day birth: Sun father, Venus mother; night: Saturn father, Moon mother; strong in odd/even signs respectively they favour the parent.",
+    "sex_of_child_III_21_22": "Lagna, Sun, Jupiter, Moon strong in odd signs and odd navamsas: a boy; in even: a girl; Saturn in an odd house (not the Lagna) also a boy.",
+    "twins_III_22_31": "Gemini/Pisces or Sagittarius/Virgo rising with the relevant planets; Moon and Venus in even signs with Mars, Mercury, Jupiter and Lagna in odd; and III.31 lagna lord with the 3rd lord in the Lagna. Illustration given for twin boys born 19 January 1932 in Madras.",
+    "cord_III_40_42": "Aries, Leo or Taurus rising with Saturn or Mars: born with the cord around the part of the body ruled by the rising sign.",
+    "absent_father_III_46": "Moon not aspecting the Lagna: father not present at the birth; with the Sun in a movable sign falling from the 9th or 8th, father abroad.",
+    "place_of_birth_III_61_69": "Full Moon in Cancer with Mercury in the Lagna and Jupiter in the 4th, or a watery Lagna with the Moon in the 7th: birth on water or near water; the stronger of Lagna and its navamsa gives the place: movable far from the father's home, fixed in the father's house, dual in an outhouse.",
+    "lamp_and_room_III_70_75": "Moon gives the oil in the lamp, the Lagna the wick, the Sun the kind of lamp; strongest kendra planet gives the direction of the door; Saturn strong: an old, repaired room.",
+    "appearance_III_76": "Appearance follows the lord of the rising navamsa or the strongest planet; complexion follows the lord of the Moon's navamsa.",
+    "body_marks_III_77_78": "Each house's three drekkanas map to head, trunk and lower body (as Brihat Jataka V). A malefic in a drekkana: a scar or wound on that part; a benefic: a mole or mark. In own sign or with Saturn the mark is from birth, otherwise it comes later; Saturn's from a stone or wind, Mars's from fire or weapon, Sun's from wood or a quadruped."
+  }
+}
