@@ -176,10 +176,11 @@ Done / in progress
 Approved by the owner on 2026-12-07. Each book is fetched alone; rules are paraphrased and no text is stored.
 
 40. Raman, How to Judge a Horoscope Vol I - done
-41. K.N. Rao, Astrology and Timing of Marriage - pending
+41. K.N. Rao, Astrology and Timing of Marriage - done
 42. Timing of Events: Crux of Vedic Astrology I and II, with K.N. Rao's Learn Successful Predictive Techniques - pending
 43. Raman, Graha and Bhava Balas - pending
 44. Jataka Chandrika (tr. Suryanarain Rao, 1900) - pending
 45. Raman, Three Hundred Important Combinations - pending
 
 - 40 Raman, How to Judge a Horoscope Vol I (houses 1-6; 11th ed. 1991): done - parashara/raman_how_to_judge_i.json: Raman's functional benefics, malefics and neutrals for each Lagna (cross-checked with BPHS 34: one contradiction, Mars for Aquarius, recorded; BPHS stays primary), yogakarakas and raja-yoga pairs, and for houses 1 to 6 the lord in the twelve houses, combinations, planets in the house and dasha results; also build and life phases (1st), sources of money and Arudha Lagna (2nd), courage and siblings (3rd), education fields, vehicles and the mother (4th), emotional nature by the 5th sign and children (5th), rivals, disease by planet and Raman's medical-astrology notes (6th). Not used: longevity, death of relatives or children, years of illness, imprisonment. Test section 42.
+- 41 Astrology and Timing of Marriage (K.N. Rao's research team, Vani 2008; scanned copy, OCR'd with Tesseract): done - parashara/marriage_timing_knrao.json: the eight dasha and transit parameters (including Rao's double transit and the Vivah Saham), the team's further observations with their success rates, the conditional dashas and when each applies, the results on 218 marriages (six or more parameters in 85.8%), the study's limits (married people only, no control years) and the engine's window scoring. The 50 case studies and 150 tabulated charts were not transcribed.

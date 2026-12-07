@@ -1,0 +1,95 @@
+{
+  "title": "Timing of marriage: K.N. Rao's eight parameters",
+  "status": "text-verified",
+  "source": "Astrology and Timing of Marriage (a Scientific Approach), research students of Bharatiya Vidya Bhavan guided by K.N. Rao, Vani Publications 2008 - paraphrased (in copyright; scanned copy OCR'd; text not stored)",
+  "use": "Relationships area and the marriage match: finding the windows when marriage is most likely, after the chart promises marriage (marriage_phaladeepika.json, raman_how_to_judge_ii.json). Each parameter is checked for a candidate date or window; the count of parameters met gives the strength of the window.",
+  "definitions": {
+    "PAC": "Position, aspect or conjunction (a planet in, aspecting or joined with the house or planet).",
+    "Vivah Saham (VS)": "Longitude of the Lagna lord + longitude of the 7th lord (expunge 360); the sign it falls in. Raman Vol II gives the same sum as a Jupiter-transit point for marriage.",
+    "DK, DKN, DP, UP": "Jaimini darakaraka (the planet with the lowest degrees), its navamsa sign, the dara pada (arudha of the 7th) and the upapada (arudha of the 12th); see jaimini/core.json."
+  },
+  "dasha_parameters": [
+    {
+      "id": "P1",
+      "rule": "The Vimshottari mahadasha and antardasha lords have PAC with the Lagna, the 7th house, the Lagna lord or the 7th lord - or the planets joined with them - in the rasi chart or the navamsa (always check the navamsa).",
+      "applied_in": "218 of 218 (100%)"
+    },
+    {
+      "id": "P2",
+      "rule": "The Jaimini chara antardasha sign is in the 1/7 axis with, or gives Jaimini aspect to, the DK, DKN, DP, UP or the 7th lord of the rasi or navamsa.",
+      "applied_in": "210 of 218 (96%)"
+    }
+  ],
+  "transit_parameters": [
+    {
+      "id": "P3",
+      "rule": "Transiting Jupiter aspects (or occupies) the Vivah Saham sign.",
+      "applied_in": "167 (77%)"
+    },
+    {
+      "id": "P4",
+      "rule": "Double transit: transiting Saturn and Jupiter both activate (by PAC) the Lagna, 7th house, Lagna lord or 7th lord. (K.N. Rao's double-transit principle, first published 1984.)",
+      "applied_in": "186 (85%)"
+    },
+    {
+      "id": "P5",
+      "rule": "The natal Lagna lord and 7th lord connect with each other in transit shortly before marriage.",
+      "applied_in": "214 (98%)"
+    },
+    {
+      "id": "P6",
+      "rule": "Transiting Jupiter activates natal Venus (in a man's chart) or natal Mars (in a woman's chart) shortly before marriage.",
+      "applied_in": "149 (68%; printed once as 88%)",
+      "gender": "For visitors who do not give male/female, check both Venus and Mars and count either."
+    },
+    {
+      "id": "P7",
+      "rule": "On the wedding day the Sun and/or most planets are around the Lagna or the 7th house.",
+      "applied_in": "153 (70%)",
+      "note": "A muhurta check for a chosen date, not a prediction window."
+    },
+    {
+      "id": "P8",
+      "rule": "The transiting Lagna lord is in or near the 7th house, or the transiting 7th lord in or near the Lagna, shortly before marriage.",
+      "applied_in": "128 (59%)"
+    }
+  ],
+  "observations": [
+    "O1: the Moon's transit showed no consistent role.",
+    "O2: transiting Saturn aspects (Jaimini aspect) or is 1/7 from the darakaraka just before marriage.",
+    "O3 (Naval Singh): a mahadasha, antardasha or pratyantar lord connects with the 5/11 axis of the navamsa.",
+    "B. Shobha (107 charts): the pratyantar lord has PAC with the Lagna, Lagna lord, 7th or 7th lord (rasi or navamsa) in transit in 70; within 2/12 or 6/8 of them in 20 more (84%).",
+    "Arti Malick: the star lord of the 7th lord forms PAC in transit with the Lagna, Lagna lord, 7th or 7th lord - 75% (rasi), 83% (navamsa); star lord of the Lagna lord 53%/56%; of the Vivah Saham 56%/64%.",
+    "G.K. Joshi (39 charts, from Phaladeepika): on the wedding day the transiting 7th lord or Venus is in the sign, or a trine of the sign, holding the natal Lagna lord (rasi or navamsa): exact in 22, just passed in 13.",
+    "Rishi Kapoor (40 charts): marriage in the dasha of planets aspected (Jaimini) by the upapada or its dispositor - 75%."
+  ],
+  "conditional_dashas": {
+    "rule": "Where a conditional dasha applies to the chart, check it as a second opinion ('a specialist confirming the general physician').",
+    "Dwisaptati Sama": "applies when the Lagna lord is in the 7th, the 7th lord in the Lagna, or both in their own houses; marriage in periods of planets connected with the 2nd house/lord and the 7th house/lord in rasi and navamsa (the 2nd house was involved in all 17 cases studied).",
+    "Chatursheeti Sama": "applies when the 10th lord is in the 10th; marriage in periods of planets connected with the 4th and 7th (rasi) and the 1/7 and 5/11 axes (navamsa).",
+    "Dwadashottari": "applies when the navamsa Lagna is Taurus or Libra.",
+    "Shodashottari": "applies when the Lagna is in the Moon's hora with a dark-fortnight birth, or the Sun's hora with a bright-fortnight birth (about half of all charts).",
+    "Shashti Hayani": "applies when the Sun is in the Lagna; the 2nd and 10th of the relevant divisional chart give events.",
+    "engine": "Recorded; the engine adds conditional dashas only after they are written into dasha_systems.json (Tier 2: Parashari Conditional Dasha)."
+  },
+  "results": {
+    "sample": "218 charts of married people (Hindu, Muslim, Christian, Sikh; India and abroad).",
+    "parameters_met": {
+      "8": "18.8%",
+      "7": "34.4%",
+      "6": "32.6%",
+      "5": "8.7%",
+      "4": "5.5%"
+    },
+    "summary": "Six or more parameters were met in 85.8% of marriages and five or more in 94.5%."
+  },
+  "caveats": [
+    "The study looked only at people who married and only at their marriage dates; it did not test how often the same parameters are met in years when no marriage happened, so the percentages show sensitivity, not accuracy.",
+    "The authors stress 'desh, kaal, paatra' (place, era, person): e.g. in a traditional setting a period showing childbirth may also show marriage; not elsewhere."
+  ],
+  "engine": {
+    "window_scoring": "For each 30-day slice of the 180- and 365-day windows: P1 and P2 (dashas) must hold for a 'marriage-likely' label; then count P3-P6 and P8 (P7 only for a chosen wedding date). 5 or more parameters: 'strong window'; 4: 'possible window'; fewer: not shown.",
+    "requires": "Jaimini chara dasha and karakas (jaimini/core.json) for P2 and the observations; without a reliable birth time, P1 uses the Moon chart and P2 is skipped.",
+    "wording": "Shown as 'a favourable period for marriage', never as a certainty; for visitors already married it is shown as a period of focus on partnership."
+  }
+}
