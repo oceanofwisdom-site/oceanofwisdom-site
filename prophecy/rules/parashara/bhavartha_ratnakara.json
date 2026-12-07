@@ -1,6 +1,6 @@
 {
  "title": "Bhavartha Ratnakara (tr. B.V. Raman, 1947): yogas for each lagna, wealth, learning, conveyances, the seventh house",
- "status": "text-verified (in progress: ch. I, II, IV, V, VI curated)",
+ "status": "text-verified (chapters I, II, IV, V, VI, VIII, IX, XI, XII, XIII curated; VII and X not used)",
  "source": "Bhavartha Ratnakara of Sri Ramanujacharya, tr. with notes by B.V. Raman (1947), archive.org in.ernet.dli.2015.134838 - rules restated in our words (the translation is in copyright)",
  "use": "SLOW: lagna-specific yoga and dhana-yoga checks (Strength, Opportunity), learning and speech (Strength), conveyances and fortune; marriage match: 7th-house rules as tendencies.",
  "note": "The author states rules for specific lagnas; Raman notes that several disagree with Parashara (e.g. Jupiter as maraka for Aries only when in the 10th). Maraka and death stanzas are not reproduced.",
@@ -151,5 +151,44 @@
   ],
   "use": "Marriage match: these are tendencies combined with the other marriage rules; Raman notes the combinations are traditional and must be weighed with the whole chart."
  },
- "pending": "Chapters VIII (fortunate combinations), IX (raja yogas), XI (dasha results), XII (ordinary combinations) and XIII-XIV (elements) to be curated; chapters VII (longevity) and X (death) are not used."
+ "fortunate_VIII": [
+  "Eight planets in four houses in pairs, or six in three houses in pairs: fortunate.",
+  "Four benefics aspected by malefics: some wealth but not great fortune.",
+  "Malefics in the 3rd, 6th and 11th: fortunate.",
+  "A bhava prospers when its karaka is in the 12th from the lagna (e.g. Venus in the 12th - fortunate in marriage; the Moon - through the mother; Mars - through siblings); the 9th lord in the 12th likewise.",
+  "9th lord in the 7th and 7th lord in the 9th: fortunate through the spouse, with self-earned wealth.",
+  "Mercury (with the 2nd lord) in the 6th: money through cousins.",
+  "Jupiter as 5th lord exalted: fortunate children.",
+  "Sun exalted: the father prospers; Sun and 9th lord in the 12th, or Sagittarius rising: fortune through the father.",
+  "Sun, Venus and Mercury in the 5th with Jupiter in the 11th: much wealth in Mercury dasha."
+ ],
+ "raja_yogas_IX": [
+  "Exchange of the 9th and 10th lords, or each in its own house: raja yoga and fame.",
+  "10th and 5th lords in their own houses: power and fame; 9th and 10th lords in the 7th and 1st: the same.",
+  "Lords of 6 (sic), 7 and 10 in kendras or trikonas: power and fame (as printed).",
+  "8th and 9th lords together or in mutual aspect: fame and power in the 8th lord's dasha or sub-period.",
+  "Jupiter in the 3rd, 8th or 9th: fame and prosperity.",
+  "Sun in Aries, Jupiter and Moon in Cancer, Saturn in Libra, Mars in Capricorn: raja yoga.",
+  "10th lord with Jupiter: deeply religious; lords of 5, 7, 9, 10 and Jupiter together in a watery sign: pilgrimages."
+ ],
+ "dasha_results_XI": [
+  "Venus with Jupiter in Scorpio: raja yoga in Venus dasha.",
+  "Sun and Mercury together or in mutual aspect: very favourable Mercury dasha.",
+  "Rahu in a kendra or trikona: raja yoga and fame in Rahu dasha; Rahu with the Sun and Saturn in the 3rd: courage and fortune; Mercury in the 3rd: timidity in Rahu dasha; of planets joined to or aspected by Rahu, the strongest gives its results.",
+  "Jupiter, Mercury and Venus together or in mutual aspect: very wealthy, famous and fortunate.",
+  "Venus joined or aspected by Mercury or Jupiter: Venus dasha gives wealth, Jupiter dasha loses it, Mercury dasha mixed.",
+  "The Sun joined with other planets: the Sun's dasha gives fame and wealth, the others ordinary results."
+ ],
+ "ordinary_combinations_XII": [
+  "Even Jupiter becomes troublesome by owning the 3rd, 6th or 8th, though as 8th lord he can still give fame and wealth.",
+  "Venus in the 6th or 11th: fame and affluence; Rahu in the 10th, 11th, 4th or 5th: fame and affluence.",
+  "Benefics owning kendras lose beneficence (kendradhipati dosha); malefics owning or occupying kendras can give raja yoga.",
+  "A house or its lord hemmed between malefics gives poor results.",
+  "11th and 12th lords together or in mutual aspect: good results."
+ ],
+ "malika_and_motion_XIII": [
+  "Graha malika: all planets in an unbroken run of 5, 6, 7, 8 or 9 houses (counted from the lagna, or from the Sun per some) - named by the number of houses.",
+  "Planets in even signs first give the results of their trinal lordship, then the other; in odd signs the reverse.",
+  "Planets 7th-8th from the Sun are retrograde, 9th-10th transverse, 11th-12th very swift (Raman: a traditional rule; swift benefics lose strength, retrograde malefics do good)."
+ ]
 }
