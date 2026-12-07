@@ -929,5 +929,133 @@
   "weight": "Meena says too much weight is given to it. It matters mainly if the Mars dasha (or the Ketu dasha) runs during married life with Mars malefic. If the Mars dasha passes in childhood, or Mars has a mild guna (a good star - nadi/meena_stellar.json), the dosha is not felt.",
   "cases": "Two of Meena's couples: in each, one partner had the dosha, the other did not, and no harm followed because the Mars dasha had passed or Mars was benign.",
   "engine": "Show Kuja dosha with Meena's softening when applicable: 'present by position, but its period has passed / Mars is mild, so its weight is low'."
+ },
+ "prasna_marga_XXI": {
+  "source": "Prasna Marga, ch. XXI 'Marriage Compatibility', tr. B.V. Raman (Part 2) - paraphrased (the translation is in copyright)",
+  "status": "text-verified",
+  "items": "Prasna Marga lists 23 sources of agreement: 4 from the Moon signs, 1 from their lords, love (sakti), age, and 16 from the birth stars - rasi, rasi lord, vasya, dina, mahendra, stree-deergha, varna, yoni (sex and animal), gana, gotra, bird, vedha, bhuta (element), rajju, age, Moon ashtakavarga and the gain/expense counts.",
+  "priority": {
+   "Sarvartha-siddhi (20 items)": "Janma rasi, rasi lord, vasya, mahendra, yoni most important",
+   "author (st. 66)": "Janma rasi, rasi lord, vasya, mahendra, gana, yoni, dina, stree-deergha",
+   "st. 69 (experience of many writers)": "at least five - vasya, mahendra, yoni, janma rasi, rasi lord - must agree",
+   "Raman's note": "all are star or sign based; the two charts must also show inherent compatibility (the engine's other match layers)"
+  },
+  "love_first": "St. 54-55: if the couple truly love each other they may marry even without other agreement - 'pure love is greater than any other virtue'. Engine: when both partners say they are already committed, the report presents the kutas as areas to look after, not as a verdict on the match.",
+  "rasi": [
+   "Groom's Moon sign 2nd-6th from the bride's: avoid (Sarvasiddhi); the same sign is fine if the stars differ. Madhava: 2nd - money loss, 5th - concern for children, 6th - illness and separation, 3rd - sorrow, 4th - quarrels.",
+   "6/8 (shashtashtaka): Brihaspati - harmful unless both signs share a lord or the lords are friends; acceptable with vasya and no vedha. Odd-sign bride: 6th and 8th optional; even-sign bride: 6th rejected, 8th accepted.",
+   "Groom 7th from the bride: very good even with enemy lords; mutually 7th: deep love.",
+   "2/12 near the end of Cancer, Scorpio or Pisces: money strain.",
+   "Muhurta Sangraha: groom 7th-12th from the bride: acceptable; 6th: ordinary; 4th: passable with other agreements."
+  ],
+  "same_star": "The same birth star is permissible except Jyeshtha, Mula, Purva Ashadha, Pushya, Ashlesha, Magha, Hasta, Rohini, Dhanishta, Shatabhisha, Ardra and Bharani; same sign but different star is good.",
+  "vasya": {
+   "Aries": [
+    "Leo",
+    "Scorpio"
+   ],
+   "Taurus": [
+    "Cancer",
+    "Libra"
+   ],
+   "Gemini": [
+    "Virgo"
+   ],
+   "Cancer": [
+    "Scorpio",
+    "Sagittarius"
+   ],
+   "Leo": [
+    "Libra"
+   ],
+   "Virgo": [
+    "Gemini",
+    "Pisces"
+   ],
+   "Libra": [
+    "Virgo",
+    "Capricorn"
+   ],
+   "Scorpio": [
+    "Cancer"
+   ],
+   "Sagittarius": [
+    "Pisces"
+   ],
+   "Capricorn": [
+    "Aries",
+    "Aquarius"
+   ],
+   "Aquarius": [
+    "Capricorn"
+   ],
+   "Pisces": [
+    "Capricorn"
+   ],
+   "rule": "Best when each Moon sign is vasya to the other: a loving life.",
+   "note": "Fills the 'full vashya table' pending in this file (South Indian list; MC's differs in places - both kept, engine uses the union as before)."
+  },
+  "rasi_lords": "Lords friends or the same: accept. Friendship by Satyacharya's rule (lords of the 2nd, 4th, 5th, 8th, 9th, 12th from the moolatrikona and the exaltation lord are friends).",
+  "dina": "Groom's star 3rd, 5th or 7th from the bride's: avoid (5th worst); 4th, 7th or 10th: well-being; the farther the better. The groom in the 88th navamsa (or the 108th) from the bride's Moon navamsa: avoid.",
+  "mahendra_streedeergha": "Bride 4th from the groom's star: Mahendra (wealth); 7th: Upendra (children). More than 15 stars from the bride's to the groom's: stree-deergha.",
+  "yoni_sex": "Bride in a female star and groom in a male star: happy; both female: money loss; both male: reject (two traditions of star sex are given; the engine shows these only where it matches the visitor's stated genders).",
+  "gana": "Same gana best; deva-manushya fair; the exceptions of st. 34 (lagna-star ganas agreeing, Moon-navamsa-lord stars agreeing, or stree-deergha) cancel a human-demonic objection. Raman's note that a rakshasa-gana partner tends to quarrel is a temperament note only.",
+  "bird_pakshi": {
+   "Ashwini-Mrigashira": "Bharandha",
+   "Ardra-Purva Phalguni": "Pingala",
+   "Uttara Phalguni-Anuradha": "crow",
+   "Jyeshtha-Shravana": "cock",
+   "Dhanishta-Revati": "peacock",
+   "rule": "Same bird: auspicious; friendly birds: passable; enemies: unfavourable."
+  },
+  "bhuta_element": {
+   "earth": [
+    "Ashwini",
+    "Bharani",
+    "Krittika",
+    "Rohini",
+    "Mrigashira"
+   ],
+   "water": [
+    "Ardra",
+    "Punarvasu",
+    "Pushya",
+    "Ashlesha",
+    "Magha",
+    "Purva Phalguni"
+   ],
+   "fire": [
+    "Uttara Phalguni",
+    "Hasta",
+    "Chitra",
+    "Swati",
+    "Vishakha"
+   ],
+   "air": [
+    "Anuradha",
+    "Jyeshtha",
+    "Mula",
+    "Purva Ashadha",
+    "Uttara Ashadha",
+    "Shravana"
+   ],
+   "ether": [
+    "Dhanishta",
+    "Shatabhisha",
+    "Purva Bhadrapada",
+    "Uttara Bhadrapada",
+    "Revati"
+   ],
+   "rule": "Same element good; air with fire good; earth with any good; ether with any passable; water with fire bad."
+  },
+  "gotra_and_varna": "Gotra by star (Marichi, Vasishta, Angirasa, Atri, Pulaha, Kratu groups) and the six-star varna scheme are recorded; the engine does not use caste or lineage-based items.",
+  "vedha_vargas": "Vedha pairs as in this file; the five-limb vargas (kantha, kati, pada, siro, kukshi) - couple's stars in the same limb: a serious strain in the area that limb signifies (the text's widowhood and death readings are not reproduced).",
+  "rajju": "Three groups of nine (the nadi groups); the same group: avoid - the middle group is the most serious (the text's death reading is not reproduced).",
+  "age": "Recorded (a much older groom preferred) - not used: the engine does not score age difference.",
+  "moon_ashtakavarga": "Groom's Moon sign with more bindus in the bride's Moon ashtakavarga, and vice versa: good. Also: the kaksha lord of the bride's Moon ruling the groom's Moon sign (and vice versa): good.",
+  "aya_vyaya": "Count bride's star to groom's, x5, divide by 7: remainder = expense; count groom's to bride's the same way: remainder = income; income greater: prosperity; expense greater: money strain.",
+  "debt_vargas_rinanukulya": "Both stars among Ardra, Hasta, Purva Ashadha, Uttara Ashadha: great progress; among Krittika, Rohini, Mrigashira, Magha, Purva Phalguni, Uttara Phalguni, Anuradha, Jyeshtha, Mula, Dhanishta, Shatabhisha, Purva Bhadrapada: prosperity; among the rest: expenses and debts.",
+  "results_of_agreement": "Dina - long life together; mahendra - children and grandchildren; stree-deergha - the husband's well-being; yoni - lasting prosperity; gana - growing attachment; age - amity.",
+  "not_used": "St. 58-59 counting formulas whose remainders include death of a partner are not used; St. 39 'tiger and serpent - death' and similar lines are not reproduced."
  }
 }
