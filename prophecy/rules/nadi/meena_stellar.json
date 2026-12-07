@@ -547,5 +547,183 @@
   ]
  },
  "navamsa_note": "Meena's pada rule (stars of Ketu, Jupiter and Moon begin their navamsas in Aries; of Mars, Saturn and Venus in Leo; of Rahu, Mercury and Sun in Sagittarius) is the standard navamsa sequence - consistent with the pada tables in the Nakshatra Knowledge Library.",
- "conflict_with_NR": "N.V.R.A. Raja (Meena school, 2nd generation) gives one fixed guna per star lord (e.g. Moon's stars rajasic, Mercury's sattvic, Saturn's tamasic). Meena's original rule depends on the occupying planet too (e.g. Saturn in Saturn's own stars is rajasic and bad; Venus in its own stars tamasic). The engine uses Meena's planet-dependent table, and Raja's fixed table only where Meena is silent."
+ "conflict_with_NR": "N.V.R.A. Raja (Meena school, 2nd generation) gives one fixed guna per star lord (e.g. Moon's stars rajasic, Mercury's sattvic, Saturn's tamasic). Meena's original rule depends on the occupying planet too (e.g. Saturn in Saturn's own stars is rajasic and bad; Venus in its own stars tamasic). The engine uses Meena's planet-dependent table, and Raja's fixed table only where Meena is silent.",
+ "part_two_results_by_star_lord": {
+  "source": "Meena, Nadi Jyothisha Part Two, ch. I 'Stellar effects of planets'",
+  "note": "Meena groups the Sun with the Moon, Mars with Ketu, Jupiter with Mercury, Venus with the Moon and Saturn with Rahu as behaving alike. Lines about deaths of relatives or the spouse are not reproduced (worded as 'family sorrow' at most). The general condition: the star lord must itself be benefic and strong for very good results.",
+  "Sun": {
+   "own stars": "not much good, but not as bad as in Saturn's or Rahu's",
+   "Moon's": "good: honours, children, success, reputation",
+   "Mars's": "ill health, restlessness, quarrels and lawsuits, sorrow among family or friends",
+   "Mercury's": "as in Jupiter's; if Mercury is benefic, learning and trade prosper",
+   "Jupiter's": "official success, children, family happiness, trade and wealth",
+   "Venus's": "early suffering, then modest good; displeasure of women; with 6/8/12 influence, care near water",
+   "Saturn's or Rahu's": "enmity, loss, obstruction, needless fears",
+   "Ketu's": "aimless wandering or pilgrimage; family sorrow"
+  },
+  "Mars": {
+   "a yogakaraka's stars with the right guna": "fame, victory in disputes, land",
+   "own stars": "ill health, poverty, trouble from authorities - worse if Mars is not a benefic",
+   "Mercury's": "as in Jupiter's, plus trade and art",
+   "Jupiter's": "difficulties first, then children, property, honour - without inner contentment",
+   "Venus's": "vain show, loss through women, ill health, enmity - milder if Venus is favourable",
+   "Saturn's or Rahu's": "forced change of residence, loss of livelihood, fear of theft; with 3/6/8 lordships, trouble from enemies",
+   "Ketu's": "good if unafflicted",
+   "Sun's": "courage and valour; good",
+   "Moon's": "loss in trade in white goods; outward show of happiness only"
+  },
+  "Jupiter": {
+   "own stars": "education, wealth, honour from superiors, a happy life",
+   "Venus's": "moderate good: marriages in the family, educational honours, vehicles",
+   "Saturn's or Rahu's": "ill health, poverty, fear; sorrowful family news",
+   "Mars's or Ketu's": "suffering: loss by fire, debts, restlessness, poor health, friction with friends, frequent moves",
+   "Sun's or Moon's": "very good: success in all attempts, many friends, family celebrations, honour, renown"
+  },
+  "Venus": {
+   "own stars (if benefic)": "marriage in the family, wealth through women, trade gains, honour",
+   "Saturn's or Ketu's": "unfavourable, unless Saturn or Ketu is a yogakaraka",
+   "Rahu's": "not very good, but some unexpected gain",
+   "Sun's": "with both benefic: raja yoga - wealth and honours",
+   "Moon's": "good at first, disappointing at the end; wealth from women, gains from unexpected sources, travel to cool places; ill health in the family",
+   "Mars's": "ill health, anxiety, financial loss - lessened if Mars is weak or aspected by benefics",
+   "Mercury's": "fame for learning, trade gains, art and literature",
+   "Jupiter's": "generally good: earnings, children, ceremonies, religious reading"
+  },
+  "Saturn": {
+   "a yogakaraka's stars with the right guna": "contentment, success, profit through black goods",
+   "own or Rahu's": "bad at first (health, quarrels with relatives, care with poisons), good in the end",
+   "Ketu's": "very good if Ketu is favourable",
+   "Sun's": "losses, trouble from authorities, overreaching ambition fails",
+   "Moon's": "as in the Sun's, plus phlegm complaints and worry; some pilgrimage and peace",
+   "Mars's": "always bad: loss through fire and enemies, family discord, injuries - worse with 6th or 8th lordship",
+   "Jupiter's or Mercury's": "good but modest; if Mercury or Jupiter is a yogakaraka, lost wealth recovered, profession and honour rise",
+   "Venus's": "family sorrow, trade losses and debts"
+  },
+  "illness_terms": [
+   "illness (not named)",
+   "phlegm disorders",
+   "injuries and wounds",
+   "heat troubles"
+  ],
+  "conflict_with_part_one": "Part One rates the Sun in its own stars sattvic-good and Saturn in Ketu's stars 'good', Venus in Moon's 'mixed'; Part Two agrees on Saturn and Venus but calls the Sun in its own stars 'not much good'. The engine takes Part One's table for good/bad and Part Two for the wording of results."
+ },
+ "body_parts_by_star_part_two": {
+  "Krittika": "head",
+  "Rohini": "forehead",
+  "Mrigashira": "eyebrows",
+  "Ardra": "eyes",
+  "Punarvasu": "nose",
+  "Pushya": "face",
+  "Ashlesha": "ears",
+  "Magha": "lips and chin",
+  "Purva Phalguni": "right hand",
+  "Uttara Phalguni": "left hand",
+  "Hasta": "fingers",
+  "Chitra": "neck",
+  "Swati": "chest",
+  "Vishakha": "breasts",
+  "Anuradha": "stomach",
+  "Jyeshtha": "right side",
+  "Mula": "left side",
+  "Purva Ashadha": "back",
+  "Uttara Ashadha": "waist",
+  "Shravana": "genitals",
+  "Dhanishta": "anus",
+  "Shatabhisha": "right thigh",
+  "Purva Bhadrapada": "left thigh",
+  "Uttara Bhadrapada": "shins",
+  "Revati": "ankles",
+  "Ashwini": "upper foot",
+  "Bharani": "sole",
+  "note": "Same list as N.V.R.A. Raja's table (Raja: Uttara Bhadrapada 'knee caps'). Used only to locate a health theme gently, never to diagnose."
+ },
+ "star_gender_part_two": {
+  "male": [
+   "Ashwini",
+   "Punarvasu",
+   "Pushya",
+   "Hasta",
+   "Anuradha",
+   "Shravana",
+   "Purva Bhadrapada",
+   "Uttara Bhadrapada"
+  ],
+  "female": [
+   "Bharani",
+   "Krittika",
+   "Rohini",
+   "Ardra",
+   "Ashlesha",
+   "Magha",
+   "Purva Phalguni",
+   "Uttara Phalguni",
+   "Chitra",
+   "Swati",
+   "Vishakha",
+   "Jyeshtha",
+   "Purva Ashadha",
+   "Uttara Ashadha",
+   "Dhanishta",
+   "Revati"
+  ],
+  "neuter": [
+   "Mrigashira",
+   "Mula",
+   "Shatabhisha"
+  ],
+  "note": "Differs from the yoni sexes (Raman) used in matching; this list is for horary and naming, not used in matching."
+ },
+ "timing_part_two_ch2": {
+  "sookshma_gochara": "Judge transits by the star a planet passes through, not by the house, and always under the running dasha and bhukti. A benefic for the lagna gives good results while transiting the lagna's benefic stars (more if strong at birth), less or bad in malefic stars; malefics are worst in malefic stars and softened in benefic ones. A malefic's aspect delays a good transit until it passes; a benefic's aspect holds off a bad one while it lasts.",
+  "pada_quarter_rule": {
+   "rule": "A dasha lord does not act uniformly. Divide its dasha into four equal quarters: the quarter whose number equals the pada of the dasha lord's star gives the results of the star lord; the other quarters give the planet's own results.",
+   "examples": "Jupiter in Pushya pada 4: own results for the first 12 years, Saturn's for the last 4. Jupiter in Pushya pada 1: Saturn's for the first 4 years. Moon in Magha pada 2: good, then a difficult second quarter (Ketu), then good again. Mercury in Ashlesha pada 3: illness in the third part of its bhukti.",
+   "shift": "The star lord's quarter can come earlier or later if the star lord is joined by other planets: their bhuktis then carry the star lord's effects (Meena's Jupiter-in-Pushya-pada-3 case: trouble began in the Mercury bhukti because Mercury was with Saturn)."
+  },
+  "guna_timing": "Rajasic planets give their results early in their period; sattvic ones in the first and second parts; tamasic ones in the third part. A planet whose star has a pada in its exaltation sign takes on a rajasic character (e.g. Jupiter in Rohini: rajasic whatever the pada).",
+  "compound_guna": "The Sun in Ketu's, Jupiter's or Moon's stars is rajasic, but of three grades: rajasa-rajasa (Moon's stars) best, sattvika-rajasa (Jupiter's) next, tamasa-rajasa (Ketu's) last - always modified by the star lord's house lordships (e.g. for Sagittarius lagna the Moon rules the 8th, so the Sun in Hasta is spoiled and Jupiter's stars are best).",
+  "event_date_rules": "Meena also dates events from the degree of the responsible planet (tithi and paksha from its degree in the sign, part of the day from its pada, solar date from its degree). Recorded; not used - it needs the 'responsible planet' chosen by hand.",
+  "not_reproduced": "Meena's example of a death in Ketu dasha Saturn bhukti during their joint transit of Ashwini is not reproduced."
+ },
+ "seventh_house_cases_part_three": {
+  "source": "Meena, Nadi Jyothisha Part Three, ch. III (the seventh bhava, with case charts)",
+  "status": "case-based: each rule is Meena's reading of one or two example charts",
+  "use": "Marriage match risk factors and timing notes, worded as tendencies.",
+  "rules": [
+   {
+    "if": "the 7th lord (or the lord of 2 and 7) is joined with the 6th lord",
+    "then": "marriage delayed or denied (Meena's unmarried man of 42)"
+   },
+   {
+    "if": "the 6th lord is in the 7th and the 7th lord is with Saturn",
+    "then": "late marriage (38); a partner who was married before"
+   },
+   {
+    "if": "several strong planets are connected with the 7th, and the 7th is under 6th or 8th lord influence",
+    "then": "⚠ more than one marriage (as many as the strong planets)"
+   },
+   {
+    "if": "the 7th lord is in the star of a planet joined to the 6th and 8th lords",
+    "then": "⚠ more than one marriage"
+   },
+   {
+    "if": "Saturn strongly aspects the 7th lord",
+    "then": "two marriages, or a sickly partner; Jupiter's aspect as well keeps the partner going despite ill health"
+   },
+   {
+    "if": "Venus as 7th lord is in Saturn's star (e.g. Anuradha), or Saturn as 7th lord is in Venus's star (e.g. Purva Ashadha)",
+    "then": "⚠ divorce risk factor - the Saturn-Venus star link 'is not conducive to a smooth married life'"
+   },
+   {
+    "if": "the 7th lord is in the star of a yogakaraka (e.g. Venus ruling the 5th)",
+    "then": "a well-off partner; 'whenever the 7th lord is connected with a yogakaraka, there is yoga for that bhava'"
+   }
+  ],
+  "not_reproduced": "Meena's case of a spouse's death by fire is not reproduced."
+ },
+ "dwadasamsa_topics_part_three": {
+  "rule": "Each house divided into twelve parts of 2°30′ gives twelve sub-topics; e.g. 7th house: family ties, travel, spouse, marriage, litigation, step-children, honours, influence, business, a second marriage, (longevity - not used), disagreement with children. Recorded; the engine does not time events by these parts.",
+  "status": "recorded, not used"
+ },
+ "dasha_bhukti_lists_part_three": "Meena prints short result lists for all 81 dasha-bhukti pairs; they agree in outline with Phaladeepika and BPHS (stored in parashara/antardasha_*.json) and are not stored again. Their death and 'danger to life' lines are not reproduced."
 }
