@@ -32,5 +32,60 @@
     ],
     "camera": "Only facial moles can be read from the camera; others need the visitor's own answer."
   },
-  "reference_only": "Chastity, widowhood and death readings (e.g. 81.68 white tongue, 81.75 raised eyes, 82.7 black nose mark, 82.13–14 whorls on stomach or back, 82.15 marriage prolonging a man's life) are kept in the reference-only library."
+  "reference_only": "Chastity, widowhood and death readings (e.g. 81.68 white tongue, 81.75 raised eyes, 82.7 black nose mark, 82.13–14 whorls on stomach or back, 82.15 marriage prolonging a man's life) are kept in the reference-only library.",
+  "brihat_samhita_LII": {
+    "source": "Brihat Samhita LII 'Characteristics of Pimples' (applied by st. 10 to moles, marks and hair-whorls), tr. Sastri & Bhat 1946 - paraphrased",
+    "status": "standard",
+    "authenticity": "The translators say the chapter is thought to be a later addition; it is kept as a secondary source after BPHS 82.",
+    "condition": "Glossy, clear marks only (st. 2).",
+    "by_location": {
+      "+": {
+        "crown of the head": "wealth",
+        "back of the head": "quick good fortune",
+        "between the brows": "meeting loved ones soon",
+        "eyes": "seeing friends",
+        "nose": "gains in goods",
+        "temples": "children",
+        "lips and lower chin": "good food",
+        "forehead": "money",
+        "jaw": "money",
+        "neck (front)": "comforts",
+        "ears": "learning, ornaments",
+        "heart or breast": "a child",
+        "chest": "wishes and friends",
+        "back": "troubles end",
+        "arms": "rivals overcome",
+        "near the arms": "comforts",
+        "hands": "wealth",
+        "fingers (of the hand)": "good fortune",
+        "navel": "good living",
+        "pelvis": "wealth",
+        "thighs": "vehicles and a partner",
+        "thumb": "respect from relatives"
+      },
+      "-": {
+        "eyebrows": "setbacks",
+        "eyelids": "grief",
+        "frontal bone": "withdrawal from worldly life",
+        "tear tracks": "worries",
+        "sides of the body": "grief",
+        "shoulders": "restless travel for work",
+        "armpits": "money losses",
+        "belly": "worries",
+        "below the navel": "loss through theft",
+        "knees": "loss through rivals",
+        "shins": "risk of injury",
+        "ankles": "tiring travel",
+        "buttocks": "money loss",
+        "feet": "much travel",
+        "wrists": "restriction"
+      }
+    },
+    "side_rule": {
+      "source": "st. 9",
+      "rule": "Twitching, swellings and boils on the right side are favourable for men and on the left for women (same as BPHS 82 for moles).",
+      "gender": "Gender-dependent: skipped for visitors who do not identify as male or female."
+    },
+    "not_used": "St. 1 (colour of marks by caste), the genital-area items and the 'blows' and 'imprisonment' readings as verdicts (neck joint, toes)."
+  }
 }

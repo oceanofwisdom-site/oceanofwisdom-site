@@ -84,5 +84,13 @@
   "conclusion_97": {
     "source": "97.1–25",
     "rule": "Teach this science only to the gentle, devoted, truthful and capable; only one who knows time and planetary positions can understand it, and only the knowledgeable and truthful can predict well; reading it brings strength and wealth."
+  },
+  "gem_quality_brihat_samhita_80_83": {
+    "source": "Brihat Samhita LXXX-LXXXIII (gems, pearls, rubies, emeralds), tr. Sastri & Bhat 1946 - paraphrased",
+    "status": "text-verified",
+    "show_only_if": "show_remedies tick",
+    "rule": "A gem helps only when it is sound: glossy, clear and unbroken. Stones with scratches, cracks, bubbles, inclusions, burns, discolouration, dull lustre or holes are counted as harmful to wear (LXXX.15-16, 18; the same idea for pearls, rubies and emeralds).",
+    "engine": "Every gem suggestion adds: 'only a flawless natural stone; and only if the planet is a functional benefic for your chart' (the second part is the engine's existing caution).",
+    "not_used": "Origins, prices, caste-colour assignments and the deities of diamond shapes; LXXX.17 (diamonds and wishes for a son)."
   }
 }
