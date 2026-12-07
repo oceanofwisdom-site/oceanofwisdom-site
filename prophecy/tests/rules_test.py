@@ -386,5 +386,14 @@ scj = json.loads((ROOT / "parashara/sarvartha_chintamani.json").read_text(encodi
 check("SC I–III illness themes", all(i in themes for i in scj["chapters_I_III"]["illness"]))
 check("SC: no explicit death wording in shown rules", not _re.search(r"\b(die|dies|died|kills|poison|hanging)\b", json.dumps(scj["seventh_house"]).lower()))
 
+
+for c_ in scj.get("second_house_ch3", {}).get("illness_combinations", []):
+    pass
+scj2 = json.loads((ROOT / "parashara/sarvartha_chintamani.json").read_text(encoding="utf-8"))
+for k_, v_ in scj2.items():
+    if isinstance(v_, dict) and "illness_combinations" in v_:
+        for c_ in v_["illness_combinations"]:
+            check(f"SC {k_} illness themes: {c_['source']}", all(i in themes for i in c_["illness"]), str([i for i in c_["illness"] if i not in themes]))
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)

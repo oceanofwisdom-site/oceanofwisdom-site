@@ -3,7 +3,7 @@
   "status": "text-verified",
   "sources": [
     "Sarvartha Chintamani, English translation of chapters I–III by B. Suryanarain Row (1899)",
-    "Sarvartha Chintamani with the Hindi commentary of Mahidhar Sharma (Sanskrit–Hindi), chapter on the 7th house (verses 1–98), read in the original"
+    "Sarvartha Chintamani with the Hindi commentary of Mahidhar Sharma (Sanskrit–Hindi), read in the original: chapter 3 (2nd house) and chapter 6 (7th house)"
   ],
   "use": "Marriage match: fidelity, partner's character, in-laws, remarriage and fortune after marriage, worded as tendencies the text names (decisions.json products.match). Explicit sexual descriptions in the chapter (verses 80–98: kinds of partners, practices, bodily descriptions) are omitted. Partner-death verses are kept in the reference library.",
   "chapters_I_III": {
@@ -98,5 +98,72 @@
     "family_status_v68_72": "Comparing the lagna lord's and the 7th lord's strength, the text judges whether the spouse comes from a higher, equal or lower social standing; equal strength: equal standing, a good-natured, devoted partner. Not used (social rank); only 'equal strength: well matched' is kept.",
     "partner_sign_v77_79": "The spouse's sign may be the sign holding the 7th lord, the 7th lord's own sign, or its exaltation or debilitation sign, or trines of these (three ways); used only to suggest a compatible Moon sign, never to prescribe one.",
     "omitted": "v11–13 and v17: partner-loss verses (kept only in the reference library); v80–98: partners' class and bodily and sexual descriptions."
+  },
+  "second_house_ch3": {
+    "source": "Sarvartha Chintamani chapter 3 (Hindi edition), 2nd house",
+    "agreement": "Speech, learning and wealth-source rules run parallel to Jataka Parijata XI (jataka_parijata.json XI_houses_1_2); only additions are listed.",
+    "eyes": [
+      "2nd lord with the 6th lord in a dusthana; 2nd lord with Venus and the Moon in the Lagna (night sight) — unless exalted or with benefics.",
+      "2nd lord, Sun, Venus and the lagna lord together, or in 6, 8, 12: serious eye trouble; Mars in the 12th: left eye; Saturn: right eye.",
+      "Many malefics in the 2nd aspected by Saturn: eye trouble.",
+      "2nd lord with the Sun or Mars: reddened eyes."
+    ],
+    "speech_and_learning": [
+      "2nd lord in a kendra aspected by benefics with a benefic in the 2nd: pleasant speech; 2nd lord in a kendra, exalted, friendly or own amsa, or the 2nd in gopuramsa: a bright, fortunate face.",
+      "2nd lord strong with benefics in vargottama: skilled speaker; with Mercury or in airavatamsa and exalted: very talkative.",
+      "Venus exalted in the 2nd: an excellent astrologer; Mercury or the 2nd lord exalted, or Mars with the Moon in the 2nd aspected by Mercury: mathematics; Jupiter strong as 2nd lord: logic; Jupiter in a kendra or trikona with Saturn in paravatamsa aspected by Mercury and Jupiter: philosophy (Vedanta); Venus rising in uttamamsa with the Moon in devalokamsa: mastery of philosophy; Jupiter in a kendra, Venus in simhasanamsa, the 2nd navamsa lord Mercury in gopuramsa: the six sciences."
+    ],
+    "wealth_sources": [
+      "By one's own effort: the 2nd lord a friend of the lagna lord in a kendra, trikona or own sign.",
+      "From a sibling: 2nd lord with or aspected by the 3rd lord and Mars in a vaiseshikamsa.",
+      "From the mother or land: 2nd lord with or aspected by the 4th lord, strong.",
+      "From children: with the 5th lord in a vaiseshikamsa; from rivals: with the 6th lord and Saturn, the lagna lord strong; from the spouse: with the 7th lord and Venus."
+    ],
+    "wealth_level": "Wealth grows as the 2nd, 11th, 9th and lagna lords reach vaiseshikamsas, exaltation or kendras with Jupiter's aspect (the verses give amounts in thousands, lakhs and crores of coins); the engine reads them as rising grades of wealth, not sums.",
+    "losses_and_debt": [
+      "2nd lord in a dusthana or debilitated: losses through official penalties; 2nd lord in the 8th, debilitated with a 'royal' karaka: the same.",
+      "The 10th lord afflicted in the 8th in a cruel shashtyamsa with the 2nd lord joined to the 11th lord: loss of reputation.",
+      "Malefics in the 2nd with an afflicted 2nd lord and an afflicted 11th lord: little money.",
+      "2nd lord in a kendra or trikona in a cruel shashtyamsa, debilitated or combust: modest means.",
+      "Lagna lord's navamsa dispositor aspected by Jupiter and Venus in a mild shashtyamsa: a lender; 2nd and 11th lords afflicted and debilitated in cruel shashtyamsas: heavy debt."
+    ],
+    "illness_combinations": [
+      {
+        "source": "SC 3.1–10",
+        "rule": "2nd lord with the 6th lord in a dusthana; 2nd lord with Sun, Venus and the lagna lord, or in 6, 8, 12; many malefics in the 2nd aspected by Saturn",
+        "illness": [
+          "eye trouble"
+        ]
+      },
+      {
+        "source": "SC 3.114",
+        "rule": "2nd lord in the navamsa joined to the 6th lord (in its dasha)",
+        "illness": [
+          "dental trouble"
+        ]
+      },
+      {
+        "source": "SC 3.115",
+        "rule": "Lagna lord with the 2nd lord and malefics",
+        "illness": [
+          "wind disorders",
+          "mental anguish"
+        ]
+      },
+      {
+        "source": "SC 3.116",
+        "rule": "2nd house and its lord afflicted (in the 2nd lord's dasha)",
+        "illness": [
+          "throat trouble"
+        ]
+      },
+      {
+        "source": "SC 3.118–119",
+        "rule": "6th and 2nd lords in the Lagna with Saturn and Mars in the 12th",
+        "illness": [
+          "ear trouble"
+        ]
+      }
+    ]
   }
 }
