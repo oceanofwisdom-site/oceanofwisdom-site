@@ -304,9 +304,11 @@ for n_, key in ((3, "three"), (4, "four"), (5, "five")):
     check(f"JP VIII {key}: no duplicate groups", len({frozenset(c_["planets"]) for c_ in _cj[key]}) == len(_cj[key]))
 for c_ in jpx["XI_houses_1_2"]["illness_combinations"]:
     check(f"JP XI illness themes: {c_['source']}", all(i in themes for i in c_["illness"]))
-for sec_ in ("XI_houses_3_4", "XII_houses_5_6"):
+for sec_ in ("XI_houses_3_4", "XII_houses_5_6", "XII_XV_houses_6_12"):
     for c_ in jpx[sec_]["illness_combinations"]:
         check(f"JP {sec_} illness themes: {c_['source']}", all(i in themes for i in c_["illness"]))
+check("JP XVII Sun deha/jeeva themes", all(i in themes for i in jpx["XVII_kalachakra"]["deha_jeeva_illness_XVII_37"]["Sun"]))
+check("JP XVI is female-scoped", jpx["XVI_women"]["gender_scope"] == "female")
 for h_ in _cj["planets_in_houses_VIII_56_99"]["health_additions"]:
     check(f"JP VIII house health themes: {h_['placement']}", all(i in themes for i in h_["illness"]))
 check("JP reportable file has no death wording", not _re.search(r"\b(die|dies|died|death of|will be dead|fatal)\b", json.dumps(jpx).lower()))

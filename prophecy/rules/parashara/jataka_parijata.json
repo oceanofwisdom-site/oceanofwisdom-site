@@ -2466,5 +2466,112 @@
         ]
       }
     ]
+  },
+  "XII_XV_houses_6_12": {
+    "source": "Adhyayas XII (end) to XV: 6th to 12th houses (many slokas partly illegible)",
+    "sixth_end_XII": "6th lord in gopuramsa or higher, aspected by the Sun, with a strong lagna lord: success over rivals (rest illegible).",
+    "seventh": {
+      "rules": [
+        "XII.15 Mercury in the 7th: the spouse has good children; Jupiter: a virtuous spouse with excellent children; strong Venus: (text continues on the spouse's good fortune).",
+        "XII.22 7th lord in a kendra aspected by a benefic, or in a benefic sign or navamsa: a devout spouse.",
+        "XII.30 The planet that brings marriage gives it early in its dasha if benefic and in a benefic house.",
+        "XII.35 A partner whose Moon sign belongs to a planet in or aspecting the 7th from one's Moon is especially fortunate for the marriage (gender-neutral reading of a sloka written for a man).",
+        "XII.40 The planet in the 4th shows where the couple prefer to spend time (Sun: a garden or forest retreat, Moon: a fine room at home ...).",
+        "XII.46–47 7th lord and karaka propitious; 7th lord in parijata or higher, benefic-placed, with Jupiter: good meals and comforts with the spouse."
+      ],
+      "report": "Marriage area, like marriage_phaladeepika.json. Spouse loss, barrenness, number of wives, sexual descriptions and adultery verdicts in XII.3–14, 18–20, 26, 41–44 are omitted or kept in the reference library."
+    },
+    "eighth": {
+      "health": "XII.57 8th lord in the 8th: illness in its dasha and bhukti.",
+      "reference": "XII.51–61 length of life and the dasha of death are in the reference library."
+    },
+    "ninth": {
+      "rules": [
+        "XIII.66 Malefic, hostile, debilitated or combust planets in the 9th: name, wealth and merit suffer; a malefic in own or exaltation sign there still helps.",
+        "XIII.71–72 Jupiter in the 9th aspected by the Sun and Saturn: moral, wise, owns property; by the Moon and Saturn: meritorious, expounds law abroad; by Mercury and Venus: (illegible).",
+        "XIII.75 Moon in the 9th aspected by Saturn, Mercury and Mars, or an exalted planet in the 9th aspected by friends: rise to authority.",
+        "XIII.76–77 Two in the 9th: Mars–Mercury learned in sacred books; Mars–Jupiter (illegible); Mercury–Venus wise, musical, learned.",
+        "XIII.79–87 Three or four in the 9th: Sun–Moon–Venus favoured but loses money in quarrels; Moon–Mars–Jupiter devout; Mars–Mercury–Jupiter governs a province; Mars–Mercury–Venus learned in sastras; Mercury–Jupiter–Venus famous for learning and virtue; Sun–Mars–Jupiter–Saturn wealth through daring.",
+        "XIII.89 9th lord in the 8th aspected by a debilitated or enemy planet, or itself debilitated or in a malefic amsa: fortune is weak.",
+        "XIII.91–92 9th lord in simhasanamsa aspected by the lagna and 10th lords: a great giver; a priest or the head of a charitable house.",
+        "XIII.93 Jupiter in the 9th in its own navamsa or benefic-aspected: devoted to the father.",
+        "XIII.94–95 9th in Jupiter's varga with a benefic, its lord in Jupiter's, Venus's or Mercury's amsa with benefic aspect: virtuous acts.",
+        "XIII.98 Any planet in own sign or exaltation in the 9th: abundant wealth.",
+        "XIII.101 Strong benefic 9th lord with Jupiter or Venus: prayer and contemplation."
+      ]
+    },
+    "tenth": {
+      "rules": [
+        "XIV.2 Weak 10th lord: unsteady and ill-behaved (shown as 'career direction can waver').",
+        "XIV.4 Clear Moon in the 10th: pilgrimage and holy bathing.",
+        "XIV.5 10th and lagna lords together or the same planet: performs good works.",
+        "XIV.9 Mercury exalted or in the 9th, free of the nodes, with the 10th lord in the 9th: religious works.",
+        "XIV.11 Benefics in the 9th or 10th with strong lords, Jupiter and lagna lord: faith and devotion.",
+        "XIV.14 Moon in the 3rd in a watery sign: public works such as repairing wells and tanks.",
+        "XIV.17 Three strong planets in the 10th in good vargas with a strong 10th lord: (fame; text continues).",
+        "XIV.52–53 Benefics in all four kendras: leading men, founders of families; malefics there: hardship (verdict part omitted).",
+        "XIV.55–58 Planets in the 10th from the Moon (Sun: succeeds in everything; Mercury, Jupiter, Venus good; Mars and Saturn mixed) and pairs there (Mars–Mercury: lives by science; Mars–Jupiter: leads others). Agrees with Brihat Jataka (profession.json).",
+        "XIV.61 10th lord with Saturn aspected by the 11th lord in a malefic navamsa: works under others' orders."
+      ],
+      "renunciation_XIV_15_42": "Four or more strong planets together in a kendra or trikona make the person take up the way of life of the strongest of them (Sun: a forest ascetic, Moon: an elder of an order, Mars: a mendicant of a sect, Mercury, Jupiter, Venus, Saturn as in Brihat Jataka XV); many 4-, 5- and 6-planet groups for kinds of ascetics; combust yoga planets give reverence for ascetics instead. Agrees with ascetic_yogas_phaladeepika (yogas.json) and Brihat Jataka XV; reported only as 'a strong pull towards spiritual life'.",
+      "livelihood_XIV_43_50": "Source of income from the lord of the navamsa of the 10th lord (as Brihat Jataka X, profession.json); Venus: gold, gems, livestock trade and similar."
+    },
+    "eleventh": {
+      "rules": [
+        "XV.67 Gains come through the 11th; a strong planet there gives wealth by its nature.",
+        "XV.68 Jupiter strong in the 11th: wealth through learning, rites and good children; Venus: (through arts and women's goods; text continues).",
+        "XV.70 2nd and 9th lords friendly to the lagna lord: wealth spent on good causes.",
+        "XV.71 11th lord Sun or Moon: wealth through service to those in power; Mars: (through land or arms; text continues)."
+      ]
+    },
+    "twelfth": {
+      "rules": [
+        "XV.73 The 12th, its lord and Saturn show travel far away, misfortune, liberality, bed comforts, dignity and expenses.",
+        "XV.77 Who consumes one's wealth follows the planets in the 12th.",
+        "XV.78 Benefic in the 12th: generous, virtuous, works the land; malefic: (spending; text continues).",
+        "XV.82 Venus, Saturn or the Moon in a trine from the 8th with Ketu: drawn to liberation.",
+        "XV.84 A malefic-house lord strong in a dusthana: that house's troubles fade (viparita idea); a weak 8th lord likewise."
+      ],
+      "omitted": "XV.83 'goes to hell' — a verdict; omitted."
+    },
+    "illness_combinations": [
+      {
+        "source": "XII.57",
+        "rule": "8th lord in the 8th (in its dasha and bhukti)",
+        "illness": [
+          "illness (not named)"
+        ]
+      }
+    ]
+  },
+  "XVI_women": {
+    "source": "Adhyaya XVI (female horoscopes)",
+    "gender_scope": "female",
+    "agreement": "Lagna/Moon sign with trimsamsa results (XVI.12–16) and the general rules agree with Phaladeepika XI and BPHS 80 (women_charts.json), which the library keeps. Those trimsamsa results are mostly character verdicts and stay omitted.",
+    "kept": [
+      "XVI.6 Houses: beauty and fortune from the Lagna, children from the 5th, married happiness from the 7th (widowhood from the 8th is never used).",
+      "XVI.7 Lagna and Moon in even signs: graceful; with benefics, good qualities.",
+      "XVI.38 Jupiter in the 5th, 9th or a kendra, or exalted: well-behaved, good children, happy.",
+      "XVI.40 Moon rising in Cancer with strong Venus, Mercury, Jupiter: deeply learned.",
+      "XVI.46 Strong male 3rd lord in a male sign in a kendra or trikona with benefic aspect: (good siblings; text continues).",
+      "XVI.49–53 The 7th house describes the husband: Sun in own navamsa there gentle and playful; Moon (text continues); a 7th-sign navamsa rising: soft-bodied, able, confident; 9th lord and Jupiter in dusthanas: an older husband, well placed: long-lived and wealthy; Jupiter in the 7th: wealthy and powerful."
+    ],
+    "report": "Applied only when the visitor chose 'female'; skipped for 'another identity'. Husband descriptions are shown as 'partner' descriptions.",
+    "omitted": "Widowhood, remarriage, chastity, 'wanton', 'cast away', barrenness and sexual descriptions (XVI.12–33) — omitted verdicts or reference material. XVI.45 a death sloka is in the reference library."
+  },
+  "XVII_kalachakra": {
+    "source": "Adhyaya XVII (Kalachakra dasha)",
+    "agreement": "Planet years (Sun 5, Moon 21, Mars 7, Mercury 9, Jupiter 10, Venus 16, Saturn 4), the savya/apasavya star triads and Deha/Jeeva signs agree with Phaladeepika XXII (kalachakra.json). The OCR of XVII.6 garbles some figures; Phaladeepika's are kept.",
+    "transitions_XVII_20_25": "Jumps between signs in the sequence (Kanya to Kataka, Simha to Mithuna, Meena to Vrischika, Dhanus to Mesha and the reverse) give named good or bad results; recorded, used only as a cross-check like the rest of Kalachakra.",
+    "deha_jeeva_illness_XVII_37": {
+      "Sun": [
+        "fevers",
+        "bile disorders",
+        "spleen trouble",
+        "diarrhoea",
+        "wasting illness"
+      ],
+      "note": "Sun in Deha or Jeeva: setbacks, money loss, illness, rivals, loss of position. Other planets' slokas mostly speak of death and are in the reference library."
+    }
   }
 }
