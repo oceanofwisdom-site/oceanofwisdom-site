@@ -1,322 +1,361 @@
 {
-  "title": "Western astrology core rules",
-  "texts": [
-    "Tetrabiblos (Ptolemy, 2nd century)",
-    "Christian Astrology (William Lilly, 1647)"
-  ],
-  "availability_note": "Checked against William Lilly, Christian Astrology (1647) (archive.org transcription) and Ptolemy, Tetrabiblos, tr. J.M. Ashmand (1822).",
-  "setup": {
-    "zodiac": {
-      "status": "text-verified",
-      "rule": "Tropical zodiac: 0° Aries is the March equinox point.",
-      "source": "Ptolemy, Tetrabiblos I (signs reckoned from the equinoxes); Lilly"
-    },
-    "houses": {
-      "status": "school-choice",
-      "options": [
-        "Placidus",
-        "Regiomontanus (Lilly)",
-        "Whole sign",
-        "Equal"
-      ],
-      "chosen": "Placidus",
-      "why": "The most widely used system today, so visitors can compare with other tools. Lilly used Regiomontanus."
-    },
-    "outer_planets": {
-      "status": "school-choice",
-      "chosen": "Include Uranus, Neptune and Pluto in transits only",
-      "why": "Ptolemy and Lilly didn't know these planets, but modern practitioners widely use their transits. The report labels them as modern."
-    }
-  },
-  "planets": {
-    "status": "standard",
-    "source": "Tetrabiblos, Book I; Christian Astrology, Book I",
-    "Sun": "vitality, identity, authority, father",
-    "Moon": "emotions, home, the public, mother",
-    "Mercury": "thinking, communication, trade, study",
-    "Venus": "love, beauty, pleasure, harmony",
-    "Mars": "drive, courage, conflict, competition",
-    "Jupiter": "growth, luck, wisdom, generosity (greater benefic)",
-    "Saturn": "discipline, limits, time, responsibility (greater malefic)"
-  },
-  "dignities": {
-    "status": "text-verified",
-    "source": "William Lilly, Christian Astrology (1647), Book I (planet chapters and the table of essential dignities)",
-    "domicile": {
-      "Sun": [
-        "Leo"
-      ],
-      "Moon": [
-        "Cancer"
-      ],
-      "Mercury": [
-        "Gemini",
-        "Virgo"
-      ],
-      "Venus": [
-        "Taurus",
-        "Libra"
-      ],
-      "Mars": [
-        "Aries",
-        "Scorpio"
-      ],
-      "Jupiter": [
-        "Sagittarius",
-        "Pisces"
-      ],
-      "Saturn": [
-        "Capricorn",
-        "Aquarius"
-      ]
-    },
-    "exaltation": {
-      "Sun": [
-        "Aries",
-        19
-      ],
-      "Moon": [
-        "Taurus",
-        3
-      ],
-      "Mercury": [
-        "Virgo",
-        15
-      ],
-      "Venus": [
-        "Pisces",
-        27
-      ],
-      "Mars": [
-        "Capricorn",
-        28
-      ],
-      "Jupiter": [
-        "Cancer",
-        15
-      ],
-      "Saturn": [
-        "Libra",
-        21
-      ]
-    },
-    "detriment_rule": "The sign opposite a planet's domicile.",
-    "fall_rule": "The sign opposite a planet's exaltation.",
-    "scores": {
-      "status": "text-verified",
-      "source": "William Lilly, Christian Astrology (1647), 'A ready table whereby to examine the fortitudes and debilities of the planets'",
-      "domicile_or_mutual_reception": 5,
-      "exaltation": 4,
-      "triplicity": 3,
-      "term": 2,
-      "face": 1,
-      "detriment": -5,
-      "fall": -4,
-      "accidental": {
-        "in the 10th or 1st house": 5,
-        "in the 7th, 4th or 11th": 4,
-        "in the 2nd or 5th": 3,
-        "in the 9th": 2,
-        "in the 3rd": 1,
-        "in the 12th": -5,
-        "in the 8th or 6th": -2,
-        "retrograde": -5,
-        "slow in motion": -2
-      },
-      "note": "Lilly's further accidental scores (combustion, aspects to malefics, etc.) are not legible in the scan and stay 'standard'."
-    },
-    "exaltation_check": "Lilly gives the Sun 19° Aries, the Moon 3° Taurus, Mercury 15° Virgo, Venus 27° Pisces and Mars 28° Capricorn; Jupiter in Cancer and Saturn in Libra (their degrees, 15° and 21°, are not legible in the scan and stay 'standard').",
-    "triplicities": {
-      "status": "text-verified",
-      "source": "William Lilly, Christian Astrology (1647)",
-      "fire": {
-        "day": "Sun",
-        "night": "Jupiter"
-      },
-      "earth": {
-        "day": "Venus",
-        "night": "Moon"
-      },
-      "air": {
-        "day": "Saturn",
-        "night": "Mercury"
-      },
-      "water": {
-        "day": "Mars",
-        "night": "Mars"
-      },
-      "note": "Lilly: Mars 'according to Ptolemy and Naibod, ruleth onely that Triplicity both day and night' (unlike the Dorothean scheme used by the Arab authors)."
-    },
-    "faces": {
-      "status": "text-verified",
-      "source": "William Lilly, Christian Astrology (1647)",
-      "rule": "Each sign's three 10° faces follow the Chaldean order (Saturn, Jupiter, Mars, Sun, Venus, Mercury, Moon), starting with Mars for 0°–10° Aries, then the Sun, then Venus."
-    },
-    "terms": {
-      "status": "standard",
-      "note": "Lilly uses Ptolemy's terms (e.g. Aries: Jupiter 0°–6°, Venus 6°–14°…); the full table is not legible in the scan."
-    }
-  },
-  "aspects": {
-    "status": "text-verified",
-    "source": "Ptolemy, Tetrabiblos, tr. J.M. Ashmand (1822), Book I, 'Mutual configurations of the signs'",
-    "list": [
-      {
-        "name": "conjunction",
-        "angle": 0,
-        "nature": "blends; intensifies"
-      },
-      {
-        "name": "sextile",
-        "angle": 60,
-        "nature": "opportunity, mild harmony"
-      },
-      {
-        "name": "square",
-        "angle": 90,
-        "nature": "tension, challenge, pressure to act"
-      },
-      {
-        "name": "trine",
-        "angle": 120,
-        "nature": "ease, flow, support"
-      },
-      {
-        "name": "opposition",
-        "angle": 180,
-        "nature": "polarity, relationships, confrontation"
-      }
-    ],
-    "natal_orbs": {
-      "status": "school-choice",
-      "chosen": "8° for the Sun and Moon, 6° for other planets",
-      "why": "A common modern simplification of Lilly's planetary orbs (moieties)."
-    },
-    "transit_orbs": {
-      "status": "school-choice",
-      "chosen": "1° for exact timing; 3° for 'building' and 'fading' windows"
-    },
-    "ptolemy": "Opposition (six signs, 180°), trine (four signs, 120°), square (three signs, 90°) and sextile (two signs, 60°); the conjunction is treated in later chapters."
+ "title": "Western astrology core rules",
+ "texts": [
+  "Tetrabiblos (Ptolemy, 2nd century)",
+  "Christian Astrology (William Lilly, 1647)"
+ ],
+ "availability_note": "Checked against William Lilly, Christian Astrology (1647) (archive.org transcription) and Ptolemy, Tetrabiblos, tr. J.M. Ashmand (1822).",
+ "setup": {
+  "zodiac": {
+   "status": "text-verified",
+   "rule": "Tropical zodiac: 0° Aries is the March equinox point.",
+   "source": "Ptolemy, Tetrabiblos I (signs reckoned from the equinoxes); Lilly"
   },
   "houses": {
-    "status": "text-verified",
-    "source": "William Lilly, Christian Astrology (1647), Book I, chapters on the twelve houses",
-    "1": "self, body, life direction",
-    "2": "money and possessions",
-    "3": "siblings, short trips, communication",
-    "4": "home, family, property, endings",
-    "5": "children, creativity, pleasure, romance",
-    "6": "work, routine, service, health habits",
-    "7": "marriage, partners, open rivals, contracts",
-    "8": "shared money, inheritance, transformation",
-    "9": "long journeys, higher learning, religion, philosophy",
-    "10": "career, reputation, honours",
-    "11": "friends, hopes, benefactors, gains",
-    "12": "hidden matters, retreat, sacrifice, institutions",
-    "safety_note": "The 8th house's traditional link with death is never used.",
-    "lilly_notes": "Lilly gives the 1st house 'the life of man, the stature, colour'; the 3rd brethren, sisters and kindred; the 4th 'parents, lands, tenements' and fathers in general (BPHS puts the father in the 9th and 10th); the 7th marriage and the spouse."
+   "status": "school-choice",
+   "options": [
+    "Placidus",
+    "Regiomontanus (Lilly)",
+    "Whole sign",
+    "Equal"
+   ],
+   "chosen": "Placidus",
+   "why": "The most widely used system today, so visitors can compare with other tools. Lilly used Regiomontanus."
   },
-  "predictive": {
-    "transits": {
-      "status": "text-verified",
-      "rule": "Transiting planets forming aspects to birth-chart planets and angles trigger matters of the houses involved. Slow planets (Saturn, Jupiter and the modern outer planets) mark months-long themes; Mars marks weeks; the Sun, Mercury and Venus mark days.",
-      "note": "Transits are the main modern timing method.",
-      "source": "Lilly, Christian Astrology, title page and Book III ('by Profections, Revolutions, Transits')"
-    },
-    "secondary_progressions": {
-      "status": "school-choice",
-      "rule": "Each day after birth corresponds to a year of life. Progressed Moon changing sign or house (about every 2½ years) marks a new emotional chapter.",
-      "why": "Widely used in modern practice; not in Ptolemy or Lilly."
-    },
-    "profections_and_revolutions": {
-      "status": "text-verified",
-      "source": "Lilly, Christian Astrology, Book III; Al-Biruni §517–521",
-      "rule": "Lilly used annual profections and solar revolutions (solar returns), as in the Arab tradition (see arab/core.json)."
-    },
-    "primary_directions": {
-      "status": "school-choice",
-      "chosen": "Not used",
-      "why": "Highly sensitive to the exact birth time; few visitors know their birth time to the minute."
-    }
-  },
-  "natal_predictions": {
-    "status": "text-verified",
-    "source": "Ptolemy, Tetrabiblos, tr. J.M. Ashmand (1822), Book IV",
-    "wealth": {
-      "source": "IV.2",
-      "rule": "Wealth is judged from the Part of Fortune and the planets ruling it: strong rulers, with testimony from the luminaries, give much wealth.",
-      "by_planet": {
-        "Saturn": "through building, farming or shipping (property)",
-        "Jupiter": "through office, positions of trust or religious work",
-        "Mars": "through the armed forces and command",
-        "Venus": "through friends, a spouse's family or gifts",
-        "Mercury": "through learning and trade"
-      },
-      "inheritance": "Saturn ruling the Part of Fortune and configured with Jupiter (especially in angles, Jupiter in a dual sign receiving the Moon) gives inheritance, even from unrelated people.",
-      "part_of_fortune_school_choice": {
-        "Ptolemy": "the same formula by day and night (as far from the ascendant as the Moon is from the Sun)",
-        "Al-Biruni": "reversed at night",
-        "chosen": "Western readings use Ptolemy's; Arab readings use Al-Biruni's"
-      }
-    },
-    "rank": {
-      "source": "IV.3",
-      "rule": "Rank is judged from the luminaries and the planets attending them (doryphory): both luminaries in masculine signs and angles with attending planets also angular give the highest standing; one luminary in an angle gives leadership; attendants not angular give limited distinction (an official, a commander); neither luminary angular but attendants angular gives a leading part in civic affairs; neither luminary in a masculine sign, nor angular, nor attended by benefics gives obscurity. Benefic attendants make the standing greater and more secure."
-    },
-    "employment": {
-      "source": "IV.4",
-      "rule": "The lord of employment is the planet making its morning appearance nearest the Sun, or in the midheaven (especially receiving the Moon); if both, the stronger; if neither, the ruler of the midheaven (then only occasional work). The kind of work comes from Mercury, Venus and Mars and their signs.",
-      "Mercury": "writers, managers, accountants, teachers, merchants, bankers; with Saturn: managing others' affairs; with Jupiter: speakers, advocates, people in high circles",
-      "Venus": "perfumes, wines, colours, spices, medicines, textiles, fashion and decoration; with Jupiter: honour through women's interest",
-      "Mars": "work with fire and metal, the military and physical trades (as listed)",
-      "not_used": "Ptolemy's lists of ancient trades (soothsayers, jugglers, sorcerers) are modernised as broad fields."
-    },
-    "travel": {
-      "source": "IV.8",
-      "rule": "Travel is judged from the luminaries, especially the Moon: the Moon descending or cadent from the angles gives journeys and changes of home; Mars cadent and square or opposite the luminaries does the same. The Part of Fortune in travel-giving signs means a life spent abroad. Benefics there: honourable, profitable travel and an easy return; malefics: hard journeys. Luminaries in eastern quadrants: travel east or south; western: north or west. Dual signs: frequent travel; single signs: occasional."
-    },
-    "ages_of_life": {
-      "source": "IV.10",
-      "stages": [
-        {
-          "planet": "Moon",
-          "years": "0–4",
-          "theme": "infancy, growth"
-        },
-        {
-          "planet": "Mercury",
-          "years": "4–14",
-          "theme": "learning and reasoning begin"
-        },
-        {
-          "planet": "Venus",
-          "years": "14–22",
-          "theme": "romance and impulse"
-        },
-        {
-          "planet": "Sun",
-          "years": "22–41",
-          "theme": "career, authority, ambition for distinction"
-        },
-        {
-          "planet": "Mars",
-          "years": "41–56",
-          "theme": "effort, responsibility, worries"
-        },
-        {
-          "planet": "Jupiter",
-          "years": "56–68",
-          "theme": "less toil, prudence, respect"
-        },
-        {
-          "planet": "Saturn",
-          "years": "68 onward",
-          "theme": "slowing down, rest"
-        }
-      ],
-      "engine_use": "Background theme for the visitor's current life stage."
-    },
-    "gendered_rules": "Book IV.5 (marriage) judges men's marriages by the Moon and women's by the Sun; under the gender policy these are skipped for visitors who do not identify as male or female.",
-    "not_predicted": "Book III.11–15 (duration of life, prorogation) and IV.9 (quality of death) are never used."
+  "outer_planets": {
+   "status": "school-choice",
+   "chosen": "Include Uranus, Neptune and Pluto in transits only",
+   "why": "Ptolemy and Lilly didn't know these planets, but modern practitioners widely use their transits. The report labels them as modern."
   }
+ },
+ "planets": {
+  "status": "standard",
+  "source": "Tetrabiblos, Book I; Christian Astrology, Book I",
+  "Sun": "vitality, identity, authority, father",
+  "Moon": "emotions, home, the public, mother",
+  "Mercury": "thinking, communication, trade, study",
+  "Venus": "love, beauty, pleasure, harmony",
+  "Mars": "drive, courage, conflict, competition",
+  "Jupiter": "growth, luck, wisdom, generosity (greater benefic)",
+  "Saturn": "discipline, limits, time, responsibility (greater malefic)"
+ },
+ "dignities": {
+  "status": "text-verified",
+  "source": "William Lilly, Christian Astrology (1647), Book I (planet chapters and the table of essential dignities)",
+  "domicile": {
+   "Sun": [
+    "Leo"
+   ],
+   "Moon": [
+    "Cancer"
+   ],
+   "Mercury": [
+    "Gemini",
+    "Virgo"
+   ],
+   "Venus": [
+    "Taurus",
+    "Libra"
+   ],
+   "Mars": [
+    "Aries",
+    "Scorpio"
+   ],
+   "Jupiter": [
+    "Sagittarius",
+    "Pisces"
+   ],
+   "Saturn": [
+    "Capricorn",
+    "Aquarius"
+   ]
+  },
+  "exaltation": {
+   "Sun": [
+    "Aries",
+    19
+   ],
+   "Moon": [
+    "Taurus",
+    3
+   ],
+   "Mercury": [
+    "Virgo",
+    15
+   ],
+   "Venus": [
+    "Pisces",
+    27
+   ],
+   "Mars": [
+    "Capricorn",
+    28
+   ],
+   "Jupiter": [
+    "Cancer",
+    15
+   ],
+   "Saturn": [
+    "Libra",
+    21
+   ]
+  },
+  "detriment_rule": "The sign opposite a planet's domicile.",
+  "fall_rule": "The sign opposite a planet's exaltation.",
+  "scores": {
+   "status": "text-verified",
+   "source": "William Lilly, Christian Astrology (1647), 'A ready table whereby to examine the fortitudes and debilities of the planets'",
+   "domicile_or_mutual_reception": 5,
+   "exaltation": 4,
+   "triplicity": 3,
+   "term": 2,
+   "face": 1,
+   "detriment": -5,
+   "fall": -4,
+   "accidental": {
+    "in the 10th or 1st house": 5,
+    "in the 7th, 4th or 11th": 4,
+    "in the 2nd or 5th": 3,
+    "in the 9th": 2,
+    "in the 3rd": 1,
+    "in the 12th": -5,
+    "in the 8th or 6th": -2,
+    "retrograde": -5,
+    "slow in motion": -2
+   },
+   "note": "Lilly's further accidental scores (combustion, aspects to malefics, etc.) are not legible in the scan and stay 'standard'."
+  },
+  "exaltation_check": "Lilly gives the Sun 19° Aries, the Moon 3° Taurus, Mercury 15° Virgo, Venus 27° Pisces and Mars 28° Capricorn; Jupiter in Cancer and Saturn in Libra (their degrees, 15° and 21°, are not legible in the scan and stay 'standard').",
+  "triplicities": {
+   "status": "text-verified",
+   "source": "William Lilly, Christian Astrology (1647)",
+   "fire": {
+    "day": "Sun",
+    "night": "Jupiter"
+   },
+   "earth": {
+    "day": "Venus",
+    "night": "Moon"
+   },
+   "air": {
+    "day": "Saturn",
+    "night": "Mercury"
+   },
+   "water": {
+    "day": "Mars",
+    "night": "Mars"
+   },
+   "note": "Lilly: Mars 'according to Ptolemy and Naibod, ruleth onely that Triplicity both day and night' (unlike the Dorothean scheme used by the Arab authors)."
+  },
+  "faces": {
+   "status": "text-verified",
+   "source": "William Lilly, Christian Astrology (1647)",
+   "rule": "Each sign's three 10° faces follow the Chaldean order (Saturn, Jupiter, Mars, Sun, Venus, Mercury, Moon), starting with Mars for 0°–10° Aries, then the Sun, then Venus."
+  },
+  "terms": {
+   "status": "standard",
+   "note": "Lilly uses Ptolemy's terms (e.g. Aries: Jupiter 0°–6°, Venus 6°–14°…); the full table is not legible in the scan."
+  }
+ },
+ "aspects": {
+  "status": "text-verified",
+  "source": "Ptolemy, Tetrabiblos, tr. J.M. Ashmand (1822), Book I, 'Mutual configurations of the signs'",
+  "list": [
+   {
+    "name": "conjunction",
+    "angle": 0,
+    "nature": "blends; intensifies"
+   },
+   {
+    "name": "sextile",
+    "angle": 60,
+    "nature": "opportunity, mild harmony"
+   },
+   {
+    "name": "square",
+    "angle": 90,
+    "nature": "tension, challenge, pressure to act"
+   },
+   {
+    "name": "trine",
+    "angle": 120,
+    "nature": "ease, flow, support"
+   },
+   {
+    "name": "opposition",
+    "angle": 180,
+    "nature": "polarity, relationships, confrontation"
+   }
+  ],
+  "natal_orbs": {
+   "status": "school-choice",
+   "chosen": "8° for the Sun and Moon, 6° for other planets",
+   "why": "A common modern simplification of Lilly's planetary orbs (moieties)."
+  },
+  "transit_orbs": {
+   "status": "school-choice",
+   "chosen": "1° for exact timing; 3° for 'building' and 'fading' windows"
+  },
+  "ptolemy": "Opposition (six signs, 180°), trine (four signs, 120°), square (three signs, 90°) and sextile (two signs, 60°); the conjunction is treated in later chapters."
+ },
+ "houses": {
+  "status": "text-verified",
+  "source": "William Lilly, Christian Astrology (1647), Book I, chapters on the twelve houses",
+  "1": "self, body, life direction",
+  "2": "money and possessions",
+  "3": "siblings, short trips, communication",
+  "4": "home, family, property, endings",
+  "5": "children, creativity, pleasure, romance",
+  "6": "work, routine, service, health habits",
+  "7": "marriage, partners, open rivals, contracts",
+  "8": "shared money, inheritance, transformation",
+  "9": "long journeys, higher learning, religion, philosophy",
+  "10": "career, reputation, honours",
+  "11": "friends, hopes, benefactors, gains",
+  "12": "hidden matters, retreat, sacrifice, institutions",
+  "safety_note": "The 8th house's traditional link with death is never used.",
+  "lilly_notes": "Lilly gives the 1st house 'the life of man, the stature, colour'; the 3rd brethren, sisters and kindred; the 4th 'parents, lands, tenements' and fathers in general (BPHS puts the father in the 9th and 10th); the 7th marriage and the spouse."
+ },
+ "predictive": {
+  "transits": {
+   "status": "text-verified",
+   "rule": "Transiting planets forming aspects to birth-chart planets and angles trigger matters of the houses involved. Slow planets (Saturn, Jupiter and the modern outer planets) mark months-long themes; Mars marks weeks; the Sun, Mercury and Venus mark days.",
+   "note": "Transits are the main modern timing method.",
+   "source": "Lilly, Christian Astrology, title page and Book III ('by Profections, Revolutions, Transits')"
+  },
+  "secondary_progressions": {
+   "status": "school-choice",
+   "rule": "Each day after birth corresponds to a year of life. Progressed Moon changing sign or house (about every 2½ years) marks a new emotional chapter.",
+   "why": "Widely used in modern practice; not in Ptolemy or Lilly."
+  },
+  "profections_and_revolutions": {
+   "status": "text-verified",
+   "source": "Lilly, Christian Astrology, Book III; Al-Biruni §517–521",
+   "rule": "Lilly used annual profections and solar revolutions (solar returns), as in the Arab tradition (see arab/core.json)."
+  },
+  "primary_directions": {
+   "status": "school-choice",
+   "chosen": "Not used",
+   "why": "Highly sensitive to the exact birth time; few visitors know their birth time to the minute."
+  }
+ },
+ "natal_predictions": {
+  "status": "text-verified",
+  "source": "Ptolemy, Tetrabiblos, tr. J.M. Ashmand (1822), Book IV",
+  "wealth": {
+   "source": "IV.2",
+   "rule": "Wealth is judged from the Part of Fortune and the planets ruling it: strong rulers, with testimony from the luminaries, give much wealth.",
+   "by_planet": {
+    "Saturn": "through building, farming or shipping (property)",
+    "Jupiter": "through office, positions of trust or religious work",
+    "Mars": "through the armed forces and command",
+    "Venus": "through friends, a spouse's family or gifts",
+    "Mercury": "through learning and trade"
+   },
+   "inheritance": "Saturn ruling the Part of Fortune and configured with Jupiter (especially in angles, Jupiter in a dual sign receiving the Moon) gives inheritance, even from unrelated people.",
+   "part_of_fortune_school_choice": {
+    "Ptolemy": "the same formula by day and night (as far from the ascendant as the Moon is from the Sun)",
+    "Al-Biruni": "reversed at night",
+    "chosen": "Western readings use Ptolemy's; Arab readings use Al-Biruni's"
+   }
+  },
+  "rank": {
+   "source": "IV.3",
+   "rule": "Rank is judged from the luminaries and the planets attending them (doryphory): both luminaries in masculine signs and angles with attending planets also angular give the highest standing; one luminary in an angle gives leadership; attendants not angular give limited distinction (an official, a commander); neither luminary angular but attendants angular gives a leading part in civic affairs; neither luminary in a masculine sign, nor angular, nor attended by benefics gives obscurity. Benefic attendants make the standing greater and more secure."
+  },
+  "employment": {
+   "source": "IV.4",
+   "rule": "The lord of employment is the planet making its morning appearance nearest the Sun, or in the midheaven (especially receiving the Moon); if both, the stronger; if neither, the ruler of the midheaven (then only occasional work). The kind of work comes from Mercury, Venus and Mars and their signs.",
+   "Mercury": "writers, managers, accountants, teachers, merchants, bankers; with Saturn: managing others' affairs; with Jupiter: speakers, advocates, people in high circles",
+   "Venus": "perfumes, wines, colours, spices, medicines, textiles, fashion and decoration; with Jupiter: honour through women's interest",
+   "Mars": "work with fire and metal, the military and physical trades (as listed)",
+   "not_used": "Ptolemy's lists of ancient trades (soothsayers, jugglers, sorcerers) are modernised as broad fields."
+  },
+  "travel": {
+   "source": "IV.8",
+   "rule": "Travel is judged from the luminaries, especially the Moon: the Moon descending or cadent from the angles gives journeys and changes of home; Mars cadent and square or opposite the luminaries does the same. The Part of Fortune in travel-giving signs means a life spent abroad. Benefics there: honourable, profitable travel and an easy return; malefics: hard journeys. Luminaries in eastern quadrants: travel east or south; western: north or west. Dual signs: frequent travel; single signs: occasional."
+  },
+  "ages_of_life": {
+   "source": "IV.10",
+   "stages": [
+    {
+     "planet": "Moon",
+     "years": "0–4",
+     "theme": "infancy, growth"
+    },
+    {
+     "planet": "Mercury",
+     "years": "4–14",
+     "theme": "learning and reasoning begin"
+    },
+    {
+     "planet": "Venus",
+     "years": "14–22",
+     "theme": "romance and impulse"
+    },
+    {
+     "planet": "Sun",
+     "years": "22–41",
+     "theme": "career, authority, ambition for distinction"
+    },
+    {
+     "planet": "Mars",
+     "years": "41–56",
+     "theme": "effort, responsibility, worries"
+    },
+    {
+     "planet": "Jupiter",
+     "years": "56–68",
+     "theme": "less toil, prudence, respect"
+    },
+    {
+     "planet": "Saturn",
+     "years": "68 onward",
+     "theme": "slowing down, rest"
+    }
+   ],
+   "engine_use": "Background theme for the visitor's current life stage."
+  },
+  "gendered_rules": "Book IV.5 (marriage) judges men's marriages by the Moon and women's by the Sun; under the gender policy these are skipped for visitors who do not identify as male or female.",
+  "not_predicted": "Book III.11–15 (duration of life, prorogation) and IV.9 (quality of death) are never used.",
+  "mind_III18": {
+   "source": "Tetrabiblos III.18",
+   "rule": "Mercury governs the reasoning mind; the Moon (and the planets she separates from or applies to) the feelings. Judge from the signs holding Mercury and the Moon, their configurations with the Sun and the angles, and the planet that rules them ('lord of the mind').",
+   "signs": {
+    "cardinal (tropical)": "drawn to public affairs, eager for distinction, inventive, inquisitive, fond of speculative studies",
+    "dual (bicorporeal)": "versatile, changeable, hard to read, musical, full of expedients, prone to second thoughts",
+    "fixed": "just, constant, firm, patient, industrious, slow to forgive, persevering, ambitious, stubborn"
+   },
+   "positions": {
+    "oriental / in the ascendant": "liberal, frank, self-confident, brave, quick",
+    "culminating (Midheaven)": "reflective, constant, good memory, firm, prudent, successful in aims",
+    "occidental": "unsteady, easily impressed, wavering, slow to act",
+    "lower heaven": "ingenious and sagacious, drawn to hidden subjects, mechanics and philosophy, less industrious"
+   },
+   "planets": {
+    "Saturn": {
+     "strong": "careful, deep and serious in opinion, austere, hard-working, thrifty",
+     "weak": "⚠ mean-spirited, fearful, solitary, complaining (reference-only)"
+    },
+    "Jupiter": {
+     "strong": "generous, gracious, devout, joyous, courteous, just, magnanimous, fond of learning, fit to lead",
+     "weak": "the same qualities debased: profusion for generosity, timidity for modesty, arrogance for nobility"
+    },
+    "Mars": {
+     "strong": "noble, commanding, quick-tempered, bold, powerful in intellect, self-confident, able in government",
+     "weak": "⚠ reckless, violent, extravagant (reference-only)"
+    },
+    "Mercury": {
+     "strong": "prudent, clever, learned, inventive, logical, skilled in argument, suited to science",
+     "weak": "hasty, forgetful, changeable, careless, error-prone"
+    },
+    "Venus": {
+     "note": "Venus's reading alone is not extractable from the scan; her combinations (e.g. with Jupiter, strong: refined, artistic, sincere in friendship, honourable) are used."
+    }
+   },
+   "combinations": "Ptolemy gives Saturn, Jupiter and others combined with one another, strong ('in glory') or weak. The strong forms are used as character strengths; the weak forms' verdicts (crime, sexual vice) are reference-only.",
+   "luminaries": "The Moon at her northern or southern limits: more varied, versatile; at her nodes: sharper, more practical; in the ascendant and waxing: more ingenious and firm. The Sun joined to the lord of the mind, well placed: integrity, industry, honour.",
+   "diseases_of_mind_III19": "Not used beyond 'the mind needs rest and support' when Mercury and the Moon are unconnected and afflicted (Candid theme: mind and stress)."
+  }
+ }
 }

@@ -1,108 +1,133 @@
 {
-  "title": "Comparing two charts (synastry) for marriage and business, and the 7th house in Western astrology",
-  "status": "text-verified",
-  "sources": [
-    "Alan Leo, How to Judge a Nativity (1928 edition; first ed. 1903), chapters XIV (the 7th house) and XVIII (indications of friendship or enmity in two horoscopes)",
-    "Sepharial, Astrology: How to Make and Read Your Own Horoscope (Project Gutenberg 46963), section III chapters VIII (marriage) and XI (friends and enemies)"
+ "title": "Comparing two charts (synastry) for marriage and business, and the 7th house in Western astrology",
+ "status": "text-verified",
+ "sources": [
+  "Alan Leo, How to Judge a Nativity (1928 edition; first ed. 1903), chapters XIV (the 7th house) and XVIII (indications of friendship or enmity in two horoscopes)",
+  "Sepharial, Astrology: How to Make and Read Your Own Horoscope (Project Gutenberg 46963), section III chapters VIII (marriage) and XI (friends and enemies)"
+ ],
+ "use": "Match report (both purposes). Inter-chart contacts are judged by the aspects in western/core.json (Ptolemaic) between one chart's planets and points and the other's. Leo also uses Uranus and Neptune; the engine includes them only as a labelled modern layer.",
+ "never": "Leo's statements of a partner's early or violent death (Mars or an afflicted Moon in the 7th) are never shown.",
+ "synastry": {
+  "best_marriage_testimony": "The Sun of one on the Moon of the other (luminaries interchanged), or a good aspect between the two charts' luminaries: the strongest sign of a harmonious union (XIV).",
+  "friendship_layers": [
+   "Luminaries in favourable accord: sympathy.",
+   "Ascendants in good aspect as well: a lasting, firm friendship.",
+   "Ruling planets of the two charts in favourable aspect: acquaintance ripens into friendship.",
+   "The ruler of one chart transiting the other's ascendant: the time a friendship begins (Saturn — older friends; Jupiter — through religious or social life; Mars and Venus — emotional, romantic when between sexes)."
   ],
-  "use": "Match report (both purposes). Inter-chart contacts are judged by the aspects in western/core.json (Ptolemaic) between one chart's planets and points and the other's. Leo also uses Uranus and Neptune; the engine includes them only as a labelled modern layer.",
-  "never": "Leo's statements of a partner's early or violent death (Mars or an afflicted Moon in the 7th) are never shown.",
-  "synastry": {
-    "best_marriage_testimony": "The Sun of one on the Moon of the other (luminaries interchanged), or a good aspect between the two charts' luminaries: the strongest sign of a harmonious union (XIV).",
-    "friendship_layers": [
-      "Luminaries in favourable accord: sympathy.",
-      "Ascendants in good aspect as well: a lasting, firm friendship.",
-      "Ruling planets of the two charts in favourable aspect: acquaintance ripens into friendship.",
-      "The ruler of one chart transiting the other's ascendant: the time a friendship begins (Saturn — older friends; Jupiter — through religious or social life; Mars and Venus — emotional, romantic when between sexes)."
-    ],
-    "benefic_malefic_overlays": "Benefics of one chart on the other's luminaries or ascendant: true friends; malefics there: opponents. Benefics in sympathy between the charts: affinity; malefics in adverse aspect between the charts: discord. True friendship is rare when Saturn of one is on the other's Sun or Venus, or Mars of one on the other's Moon or Jupiter.",
-    "venus_contacts": {
-      "rule": "Venus is the planet most affected in any union; read what the other chart places on one's Venus.",
-      "Mars on Venus": "magnetic, physical attraction (romantic or sexual between sexes)",
-      "Saturn on Venus": "a mental fascination; bonds through duty, sorrow or the past which may cool the affections",
-      "Jupiter on Venus": "social affinity, friendship through hospitality",
-      "Venus on Venus": "a happy, pleasant friendship",
-      "Mercury on Venus": "affinity in music, art or conversation",
-      "Uranus on Venus": "strange romantic attachments that need self-control",
-      "Neptune on Venus": "a strong affinity, best kept from excess",
-      "note": "Some planet symbols in the scan are lost; the pairs above are those legible."
-    },
-    "opposites_attract": "Each chart is drawn to its opposite: Mars to Venus, Saturn to Jupiter, Sun to Moon; a chart dominated by Mars and Jupiter is drawn to one dominated by Venus and Saturn — a general attraction that tends to last longer than a single planet contact.",
-    "partner_sign": "The partner is sometimes born under the sign on one's 11th cusp, or ruled by a planet in one's 11th (XIV).",
-    "engine": "Score: luminary interchange or good luminary aspects (strong +), ascendant and ruler aspects (+), benefic overlays on luminaries and ascendant (+), Venus–Mars and Venus–Jupiter contacts (+ attraction), malefic overlays and Saturn on Sun or Venus, Mars on Moon or Jupiter (−). For business, read the same overlays with the 10th and 2nd as well as the luminaries and ascendants; labelled 'engine design from Leo's rules'."
+  "benefic_malefic_overlays": "Benefics of one chart on the other's luminaries or ascendant: true friends; malefics there: opponents. Benefics in sympathy between the charts: affinity; malefics in adverse aspect between the charts: discord. True friendship is rare when Saturn of one is on the other's Sun or Venus, or Mars of one on the other's Moon or Jupiter.",
+  "venus_contacts": {
+   "rule": "Venus is the planet most affected in any union; read what the other chart places on one's Venus.",
+   "Mars on Venus": "magnetic, physical attraction (romantic or sexual between sexes)",
+   "Saturn on Venus": "a mental fascination; bonds through duty, sorrow or the past which may cool the affections",
+   "Jupiter on Venus": "social affinity, friendship through hospitality",
+   "Venus on Venus": "a happy, pleasant friendship",
+   "Mercury on Venus": "affinity in music, art or conversation",
+   "Uranus on Venus": "strange romantic attachments that need self-control",
+   "Neptune on Venus": "a strong affinity, best kept from excess",
+   "note": "Some planet symbols in the scan are lost; the pairs above are those legible."
   },
-  "seventh_house": {
-    "four_factors": "Sun, Moon, Mercury and Venus govern union. In a man's chart the planets to which the Moon, Mercury and the chart ruler first apply describe the partner; in a woman's chart use the Sun for the Moon (gender rule: for other visitors use both luminaries).",
-    "planets_in_7th": {
-      "Neptune": "unusual unions; hopes may fall through at the last moment; afflicted: marriage best avoided",
-      "Uranus": "romantic, hasty engagements; an original partner; afflicted: separation",
-      "Saturn": "a faithful, older or serious partner; duty-bound affection; afflicted: sorrow in marriage",
-      "Jupiter": "a good, faithful partner, gain and social standing through marriage; afflicted by Mars or Uranus: lawsuits",
-      "Mars": "quarrels when afflicted; a forceful partner; separation through temper",
-      "Sun": "a proud, honourable partner; progress through marriage; marriage in middle life",
-      "Venus": "a happy marriage, an attractive and fortunate partner; social and financial success after marriage",
-      "Mercury": "a quick-witted partner, often younger; afflicted: bickering, legal worries",
-      "Moon": "romance and changeable affection; early marriage; afflicted: grief (the harsher wording is never shown)"
-    },
-    "rules": [
-      "Lords of the 1st and 7th in good aspect: harmony; in square: discord.",
-      "A man's Moon in adverse aspect or parallel with Mars: struggles for mastery and quarrels; with Uranus: sudden estrangement and unfaithfulness — worse with these planets in the 7th or fiery signs (marriage match: tendency).",
-      "Moon (man) or Sun (woman) applying to Uranus: guard against a hasty marriage; may meet someone else afterwards.",
-      "Sun or Moon, Venus or the 7th lord in double-bodied signs (Gemini, Sagittarius, Pisces), or several applications: more than one union.",
-      "Venus afflicted by Saturn: delays and troubles in courtship; Mars in good aspect to Venus: hastens marriage.",
-      "A man's Moon or Venus in Aries, Leo, Virgo or Capricorn (and sometimes Gemini), cadent and afflicted by Saturn: marriage hard to bring about.",
-      "Early or late marriage, and a younger or older partner, from the Sun's (woman) or Moon's (man) quadrant (XIV)."
-    ],
-    "partner_by_moon_application": {
-      "Uranus": "little domestic comfort",
-      "Saturn": "grave, serious, industrious, careful, sometimes cold",
-      "Mars": "masterful, bold, proud, quarrelsome",
-      "Jupiter": "virtuous, peaceful, harmonious",
-      "Venus": "cheerful, good-looking, happy",
-      "Mercury": "clever, sensible, witty; quick tongue if afflicted"
-    },
-    "timing": "Marriage is best when Jupiter transits an angle; the time is seen when significators complete an aspect by progression, when the luminaries aspect Jupiter or Venus, or pass through the 7th; the progressed Moon through the 7th awakens attachment.",
-    "seventh_ruler_partnerships_and_law": {
-      "Neptune": "strange relations in marriage; plans that fall through",
-      "Uranus": "not good for partnerships; trouble through strangers and opponents",
-      "Saturn": "very bad for partnerships and litigation; persistent opponents",
-      "Jupiter": "success through partnerships and in legal matters",
-      "Mars": "very bad for disputes; quarrelsome behaviour brings trouble",
-      "Sun": "success in legal affairs; just opponents; settlement by arbitration",
-      "Venus": "very favourable for partnerships; success in litigation unless much afflicted",
-      "Mercury": "petty disputes and paperwork; avoid litigation unless Jupiter helps",
-      "Moon": "unfavourable for legal affairs; public opposition",
-      "use": "Business match: the 7th ruler (with the 7th-house occupants) of each partner's chart gives that person's fortune in partnerships."
-    },
-    "eleventh_link": "Aspects to the marriage significators from planets in the 11th act more strongly, for good or ill, than from anywhere except the 7th."
+  "opposites_attract": "Each chart is drawn to its opposite: Mars to Venus, Saturn to Jupiter, Sun to Moon; a chart dominated by Mars and Jupiter is drawn to one dominated by Venus and Saturn — a general attraction that tends to last longer than a single planet contact.",
+  "partner_sign": "The partner is sometimes born under the sign on one's 11th cusp, or ruled by a planet in one's 11th (XIV).",
+  "engine": "Score: luminary interchange or good luminary aspects (strong +), ascendant and ruler aspects (+), benefic overlays on luminaries and ascendant (+), Venus–Mars and Venus–Jupiter contacts (+ attraction), malefic overlays and Saturn on Sun or Venus, Mars on Moon or Jupiter (−). For business, read the same overlays with the 10th and 2nd as well as the luminaries and ascendants; labelled 'engine design from Leo's rules'."
+ },
+ "seventh_house": {
+  "four_factors": "Sun, Moon, Mercury and Venus govern union. In a man's chart the planets to which the Moon, Mercury and the chart ruler first apply describe the partner; in a woman's chart use the Sun for the Moon (gender rule: for other visitors use both luminaries).",
+  "planets_in_7th": {
+   "Neptune": "unusual unions; hopes may fall through at the last moment; afflicted: marriage best avoided",
+   "Uranus": "romantic, hasty engagements; an original partner; afflicted: separation",
+   "Saturn": "a faithful, older or serious partner; duty-bound affection; afflicted: sorrow in marriage",
+   "Jupiter": "a good, faithful partner, gain and social standing through marriage; afflicted by Mars or Uranus: lawsuits",
+   "Mars": "quarrels when afflicted; a forceful partner; separation through temper",
+   "Sun": "a proud, honourable partner; progress through marriage; marriage in middle life",
+   "Venus": "a happy marriage, an attractive and fortunate partner; social and financial success after marriage",
+   "Mercury": "a quick-witted partner, often younger; afflicted: bickering, legal worries",
+   "Moon": "romance and changeable affection; early marriage; afflicted: grief (the harsher wording is never shown)"
   },
-  "sepharial": {
-    "marriage_VIII": {
-      "significators": "A man's marriage from the Moon and Venus, a woman's from the Sun and Mars (other visitors: both pairs). The planet the luminary first applies to after birth describes the partner; a good aspect — a fortunate choice; an evil aspect — trouble after marriage; a good aspect to a benefic — happiness and fortune; an evil aspect to a malefic (Moon to the opposition of Saturn, Uranus or Mars) — frequent, lasting disagreement; mixed — mixed.",
-      "best_sign": "No better sign of marital harmony than a good aspect between the Sun and Moon.",
-      "partner_by_applied_planet": {
-        "Neptune": "a touch of genius or peculiarity",
-        "Uranus": "eccentric, wilful",
-        "Saturn": "steady and industrious, or jealous and cold",
-        "Jupiter": "good-natured, generous, honest; may overspend",
-        "Mars": "practical, industrious, strong-tempered, independent",
-        "Sun": "dignified and loyal, or proud",
-        "Venus": "peaceful, refined; or indifferent and careless",
-        "Mercury": "active and energetic; or meddling"
-      },
-      "more_than_one": "The luminary aspecting more than one planet in double-bodied signs, or itself in a double sign aspecting planets other than one in the 7th, or a double sign on the 7th with the luminary in a fruitful sign (Cancer, Scorpio, Pisces): more than one marriage; the 7th ruler shows the first partner, its dispositor the second.",
-      "separation_divorce": "The luminary applying to an ill aspect of a malefic, Venus afflicted, and Uranus in the 7th or afflicting the Moon or Venus (for a woman: the Sun and Mars): separation or divorce (marriage match: risk factor).",
-      "retrograde": "If the applied-to planet is retrograde: an attachment that breaks off; its dispositor then describes the partner.",
-      "partner_fortune": "The 7th ruler shows the partner's condition and fortunes; afflicted and weak: an ill-matched, dissatisfied marriage.",
-      "where_met": "From the house of the applied-to planet: 11th — through friends; 3rd — on a short journey or by correspondence; 5th — at a place of amusement; 10th — through work.",
-      "earlier_romance": "Love affairs from the 5th, and from Venus (man) or Mars (woman): afflicted by Saturn or Uranus — early disappointment; Uranus — romantic attachments; Neptune afflicting — entanglement; Mars afflicting Venus — ardour and impulse.",
-      "never": "The rules that a malefic in the 7th or an evil luminary aspect bring 'bereavement', and Mars–Saturn rules for marrying a widow(er), are not shown as predictions."
-    },
-    "friends_enemies_XI": {
-      "houses": "Friends from the 11th (a benefic there in good aspect to a luminary: many friends); open opponents from the 7th, hidden ones from the 12th (malefics there in evil aspect to the luminaries: many opponents; Saturn — long feuds; Uranus — litigation and creditors; Mars — violent hostility; Mercury — gossip and petty annoyances; Neptune afflicting a luminary — deceit).",
-      "birthday_rule": "Find the dates each year when the Sun reaches the longitudes of one's malefic planets: people born on or near those dates are to be avoided as partners, employers or spouses (e.g. Uranus at Leo 23 in the 7th — avoid partnership or marriage with someone born around 15 August). The Sun-dates of one's benefics and of one's Moon are the birthdays of people to cultivate; trines and sextiles of benefics and the Moon, squares and oppositions of malefics, work the same way more weakly.",
-      "benefactor_rule": "A patron's benefics fall on one's Sun, Moon, Midheaven or Ascendant; the unhappily matched will find squares and oppositions between their charts.",
-      "engine": "Used in the match: the partner's Sun position is checked against the visitor's malefic and benefic longitudes (and vice versa) — a simple, explainable test that works even when the partner's birth time is unknown."
-    }
+  "rules": [
+   "Lords of the 1st and 7th in good aspect: harmony; in square: discord.",
+   "A man's Moon in adverse aspect or parallel with Mars: struggles for mastery and quarrels; with Uranus: sudden estrangement and unfaithfulness — worse with these planets in the 7th or fiery signs (marriage match: tendency).",
+   "Moon (man) or Sun (woman) applying to Uranus: guard against a hasty marriage; may meet someone else afterwards.",
+   "Sun or Moon, Venus or the 7th lord in double-bodied signs (Gemini, Sagittarius, Pisces), or several applications: more than one union.",
+   "Venus afflicted by Saturn: delays and troubles in courtship; Mars in good aspect to Venus: hastens marriage.",
+   "A man's Moon or Venus in Aries, Leo, Virgo or Capricorn (and sometimes Gemini), cadent and afflicted by Saturn: marriage hard to bring about.",
+   "Early or late marriage, and a younger or older partner, from the Sun's (woman) or Moon's (man) quadrant (XIV)."
+  ],
+  "partner_by_moon_application": {
+   "Uranus": "little domestic comfort",
+   "Saturn": "grave, serious, industrious, careful, sometimes cold",
+   "Mars": "masterful, bold, proud, quarrelsome",
+   "Jupiter": "virtuous, peaceful, harmonious",
+   "Venus": "cheerful, good-looking, happy",
+   "Mercury": "clever, sensible, witty; quick tongue if afflicted"
+  },
+  "timing": "Marriage is best when Jupiter transits an angle; the time is seen when significators complete an aspect by progression, when the luminaries aspect Jupiter or Venus, or pass through the 7th; the progressed Moon through the 7th awakens attachment.",
+  "seventh_ruler_partnerships_and_law": {
+   "Neptune": "strange relations in marriage; plans that fall through",
+   "Uranus": "not good for partnerships; trouble through strangers and opponents",
+   "Saturn": "very bad for partnerships and litigation; persistent opponents",
+   "Jupiter": "success through partnerships and in legal matters",
+   "Mars": "very bad for disputes; quarrelsome behaviour brings trouble",
+   "Sun": "success in legal affairs; just opponents; settlement by arbitration",
+   "Venus": "very favourable for partnerships; success in litigation unless much afflicted",
+   "Mercury": "petty disputes and paperwork; avoid litigation unless Jupiter helps",
+   "Moon": "unfavourable for legal affairs; public opposition",
+   "use": "Business match: the 7th ruler (with the 7th-house occupants) of each partner's chart gives that person's fortune in partnerships."
+  },
+  "eleventh_link": "Aspects to the marriage significators from planets in the 11th act more strongly, for good or ill, than from anywhere except the 7th."
+ },
+ "sepharial": {
+  "marriage_VIII": {
+   "significators": "A man's marriage from the Moon and Venus, a woman's from the Sun and Mars (other visitors: both pairs). The planet the luminary first applies to after birth describes the partner; a good aspect — a fortunate choice; an evil aspect — trouble after marriage; a good aspect to a benefic — happiness and fortune; an evil aspect to a malefic (Moon to the opposition of Saturn, Uranus or Mars) — frequent, lasting disagreement; mixed — mixed.",
+   "best_sign": "No better sign of marital harmony than a good aspect between the Sun and Moon.",
+   "partner_by_applied_planet": {
+    "Neptune": "a touch of genius or peculiarity",
+    "Uranus": "eccentric, wilful",
+    "Saturn": "steady and industrious, or jealous and cold",
+    "Jupiter": "good-natured, generous, honest; may overspend",
+    "Mars": "practical, industrious, strong-tempered, independent",
+    "Sun": "dignified and loyal, or proud",
+    "Venus": "peaceful, refined; or indifferent and careless",
+    "Mercury": "active and energetic; or meddling"
+   },
+   "more_than_one": "The luminary aspecting more than one planet in double-bodied signs, or itself in a double sign aspecting planets other than one in the 7th, or a double sign on the 7th with the luminary in a fruitful sign (Cancer, Scorpio, Pisces): more than one marriage; the 7th ruler shows the first partner, its dispositor the second.",
+   "separation_divorce": "The luminary applying to an ill aspect of a malefic, Venus afflicted, and Uranus in the 7th or afflicting the Moon or Venus (for a woman: the Sun and Mars): separation or divorce (marriage match: risk factor).",
+   "retrograde": "If the applied-to planet is retrograde: an attachment that breaks off; its dispositor then describes the partner.",
+   "partner_fortune": "The 7th ruler shows the partner's condition and fortunes; afflicted and weak: an ill-matched, dissatisfied marriage.",
+   "where_met": "From the house of the applied-to planet: 11th — through friends; 3rd — on a short journey or by correspondence; 5th — at a place of amusement; 10th — through work.",
+   "earlier_romance": "Love affairs from the 5th, and from Venus (man) or Mars (woman): afflicted by Saturn or Uranus — early disappointment; Uranus — romantic attachments; Neptune afflicting — entanglement; Mars afflicting Venus — ardour and impulse.",
+   "never": "The rules that a malefic in the 7th or an evil luminary aspect bring 'bereavement', and Mars–Saturn rules for marrying a widow(er), are not shown as predictions."
+  },
+  "friends_enemies_XI": {
+   "houses": "Friends from the 11th (a benefic there in good aspect to a luminary: many friends); open opponents from the 7th, hidden ones from the 12th (malefics there in evil aspect to the luminaries: many opponents; Saturn — long feuds; Uranus — litigation and creditors; Mars — violent hostility; Mercury — gossip and petty annoyances; Neptune afflicting a luminary — deceit).",
+   "birthday_rule": "Find the dates each year when the Sun reaches the longitudes of one's malefic planets: people born on or near those dates are to be avoided as partners, employers or spouses (e.g. Uranus at Leo 23 in the 7th — avoid partnership or marriage with someone born around 15 August). The Sun-dates of one's benefics and of one's Moon are the birthdays of people to cultivate; trines and sextiles of benefics and the Moon, squares and oppositions of malefics, work the same way more weakly.",
+   "benefactor_rule": "A patron's benefics fall on one's Sun, Moon, Midheaven or Ascendant; the unhappily matched will find squares and oppositions between their charts.",
+   "engine": "Used in the match: the partner's Sun position is checked against the visitor's malefic and benefic longitudes (and vice versa) — a simple, explainable test that works even when the partner's birth time is unknown."
   }
+ },
+ "ptolemy": {
+  "source": "Ptolemy, Tetrabiblos, tr. J.M. Ashmand (1822), Book IV ch. 5 (marriage) and ch. 7 (friends and enemies)",
+  "status": "text-verified",
+  "friendship_IV7": {
+   "use": "Both match purposes (business and marriage): the oldest two-chart compatibility rule.",
+   "places": "Compare four places in both charts: the Sun, the Moon, the ascendant and the Part of Fortune.",
+   "lasting_bond": "All (or most) of the four in the same signs in both charts, or exchanged between the charts, and above all the two ascendants within 17° of each other: fixed, lasting friendship.",
+   "lasting_enmity": "The places in inconjunct (unrelated) signs or in opposition: great and lasting enmity (engine: 'a pairing that needs deliberate effort').",
+   "minor": "Merely configured by trine or sextile: lesser friendship; by square: lesser friction that flares when malefics transit the configuration and eases when benefics do.",
+   "three_kinds": {
+    "luminaries": "agreement between the Suns and Moons: friendship of free will - the best and most secure (and the worst enmity if they disagree)",
+    "Part of Fortune": "agreement here: a bond based on profit - the business tie",
+    "ascendants": "agreement here: a bond of mutual pleasure or pain - personal chemistry"
+   },
+   "planets": "Of the four places, the one with a planet elevated over it or adjacent (same or next sign) has the stronger say; benefics aspecting it strengthen friendship and soften enmity; malefics the reverse.",
+   "timing": "Casual friendships and quarrels are timed by transits and directions to the ruling places and by their lords' configurations."
+  },
+  "marriage_IV5": {
+   "couple_concord": "When the luminaries of the two charts agree - trine or sextile - the union usually lasts, more so by mutual reception, and most securely when one partner's Moon agrees with the other's Sun (Ptolemy: the husband's Moon with the wife's Sun; the engine checks both pairings for every couple). Luminaries inconjunct, square or opposed between the charts: the bond is loosened by small causes.",
+   "aspects_to_the_concord": "A concordant configuration aspected by benefics: a respectable, comfortable, advantageous union; by malefics: strife. A discordant one aspected by benefics: separations that are repaired; by malefics: a lasting breach. ⚠ With Mercury among the malefics: public blame; with Venus there as well: Ptolemy names adultery - a fidelity risk factor only.",
+   "venus_mars_saturn": "Venus with Saturn: a constant, happy union (profitable with Mercury; jealous and unsettled with Mars). Venus with Mars: strong mutual love. Mars oriental of Venus and Saturn: a younger partner; occidental: an older one; equal: partners of similar age.",
+   "individual": "The individual rules (a man's chart by the Moon, a woman's by the Sun: timing, number of marriages, the partner's nature) are the same as Lilly's (western/lilly_marriage.json) and follow the gender policy.",
+   "not_used": "Ptolemy's lines on marriages within the family and on sexual conduct are not used."
+  }
+ }
 }
