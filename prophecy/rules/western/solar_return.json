@@ -848,8 +848,8 @@
  "not_used": [
   "Aphorisms 28–29, 34, 46, 73, 78–79, 81, 83, 93–94, 96–97, 100–102, 104, 109, 115, 119, 124–125 and the eclipse rules: deaths of the native, parents, spouse, children or relatives, and suicide — never predicted.",
   "Aphorisms 94, 96, 125: sexual-conduct verdicts — left out.",
-  "Aphorisms 127–147 (Uranus and the planets' aspects to each other's places): they rest on Uranus, which the traditional Western layer (Ptolemy, Lilly) does not use, and on garbled planet symbols.",
-  "Planet-specific variants inside aphorisms 60–126 where the symbol cannot be read with certainty (e.g. 'if ¢ rule...')."
+  "Planet-specific variants inside aphorisms 60–126 where the symbol cannot be read with certainty (e.g. 'if ¢ rule...').",
+  "Aphorisms 127–184 are now stored (transits_127_184, symbols decoded from Simmonite's fixed order). The Uranus aphorisms (128–136, 145, 153, 162, 170) are school-choice: used only if the Western layer includes Uranus; Ptolemy and Lilly do not."
  ],
  "transits_127_184": {
   "source": "Simmonite, Prognostications on Revolutions, aphorisms 127-184",
@@ -1303,6 +1303,7 @@
     "illness": []
    }
   ],
-  "not_reproduced": "Deaths of relatives, servants and spouse, 'untimely death by treachery or poison', and the sexual-conduct verdicts are left out."
+  "not_reproduced": "Deaths of relatives, servants and spouse, 'untimely death by treachery or poison', and the sexual-conduct verdicts are left out.",
+  "uranus_note": "Uranus rules are school-choice (see not_used)."
  }
 }
