@@ -339,5 +339,21 @@ _sg = [x for g in _ak["varna"]["groups"].values() for x in g]
 check("match: varna groups cover the 12 signs", len(set(_sg)) == 12)
 check("match: no death wording in shown rules", not _re.search(r"\b(die|dies|died|will die)\b", json.dumps(mk).lower()))
 
+
+_dp = mk["dasa_porutham_Raman"]
+_ss = _dp["star_sex_Kalaprakasika"]
+check("match: Kalaprakasika star sexes cover the 27 once", sorted(_ss["female"] + _ss["neuter"] + _ss["male"]) == sorted(_N))
+_dn = _dp["dina"]
+_dall = _dn["best"] + _dn["moderate"] + _dn["bad"] + [12, 14, 16, 21, 23, 25]
+check("match: dina counts 1–27 classified once", sorted(_dall) == list(range(1, 28)))
+_same = _dn["same_star"]
+check("match: same-star lists are real, disjoint stars", len(set(_same["excellent"] + _same["moderate"] + _same["reject"])) == 22 and set(_same["excellent"] + _same["moderate"] + _same["reject"]) <= set(_N))
+check("match: mahendra counts", _dp["mahendra"]["good"] == [1, 4, 7, 10, 13, 16, 19, 22, 25])
+check("match: KP vasya covers 12 signs", len([k for k in _dp["vasya_KP"] if k not in ("source", "difference")]) == 12)
+kp4 = json.loads((ROOT / "kp/reader_iv_marriage.json").read_text(encoding="utf-8"))
+_pd = kp4["partner_description"]["table"]
+check("KP IV partner descriptions: 7 planets × 12 signs", len(_pd) == 7 and all(len(v) == 12 for v in _pd.values()))
+check("KP IV: no insulting words shown", not _re.search(r"\b(idiot|swindler|drunkard)\b", json.dumps(_pd).lower()))
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)

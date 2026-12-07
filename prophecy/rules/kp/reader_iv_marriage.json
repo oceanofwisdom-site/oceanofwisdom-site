@@ -1,0 +1,196 @@
+{
+  "title": "KP Reader IV: marriage, married life and partner description",
+  "status": "text-verified",
+  "source": "K.S. Krishnamurti, KP Reader IV: Marriage, Married Life and Children (KP IV)",
+  "use": "SLOW report (marriage area) and the marriage match. Character, affair and divorce tendencies are used only in the marriage match (decisions.json products.match).",
+  "promise": {
+    "rule": "Houses 2, 7, 11 show marriage. The sub-lord of the 7th cusp decides: if it signifies 2, 7 or 11, marriage comes; if it is in the star of a significator of 4, 6 or 10 (the 12th from 5, 7, 11), marriage is denied.",
+    "note": "Agrees with kp/core.json event_house_groups.marriage; this reader gives 4, 6, 10 for denial where core.json's correction reads 1, 6, 10 for negation — both recorded; denial uses 4, 6, 10 as printed here, separation uses 1, 6, 10, 12."
+  },
+  "significator_order": "Planets in the star of an occupant of the house (strongest); the occupant; planets in the star of the house lord; the house lord; planets joined to or aspecting these.",
+  "timing": "The dasha, bhukti and antara of significators of 2, 7, 11, confirmed by the ruling planets at the time of judgment.",
+  "early_marriage": [
+    "Moon and Venus in fruitful signs (Taurus, Cancer, Scorpio, Pisces, Sagittarius) or the 7th cusp in one.",
+    "Jupiter or Venus in the 2nd, 7th or 11th; Jupiter or Venus with the Moon in 1, 5, 10 or 11, the Moon and Venus stronger than Saturn and free of its aspect.",
+    "Lagna and 7th lords together in a good house, or in 3/11 or 5/9; benefics in 2, 7, 11 from Lagna and Moon; Venus own or exalted with a well-placed 7th lord; Mercury in the 7th with Venus joined to the 7th lord; 7th lord in the 11th with Venus in the 2nd; Venus rising with the lagna lord in the 7th; exchange of the 1st and 7th lords; Jupiter exalted in the 7th; strong Venus in the 7th; lagna lord in the 10th with the 2nd lord in the 11th; exchange of the 2nd and 11th lords; 2nd and 7th lords in the 11th."
+  ],
+  "late_marriage": [
+    "Saturn in 1, 3, 5, 7 or 10 from Lagna or Moon, not a good-house lord; Saturn in the 5th especially.",
+    "Malefics in the 7th afflicted; Mars in the 8th; Moon with Saturn in 1, 2 or 7; 7th lord and Venus aspected by Saturn; Moon and Venus squared by Jupiter or Uranus."
+  ],
+  "saturn_rule": "Saturn connected with 2, 7, 11 (occupying, owning, or in the star of a planet there) delays but does not deny; Saturn only aspecting them can deny.",
+  "punarphoo": "Saturn in the Moon's star and its own sub, or the Moon in Saturn's star and its own sub, with Saturn in 1, 3, 6, 7 or 10: obstacles, changed dates and failed proposals before marriage ('punarphoo').",
+  "married_life_happy": [
+    "Jupiter or Venus as 7th sub-lord signifying 2 or 11.",
+    "Mercury, Moon or Sun signifying 7 with good aspect from an 11th significator.",
+    "A luminary in the 7th well aspected by the other or by Jupiter or Venus, signifying 2 or 11.",
+    "Moon well aspected by Saturn, Venus and Jupiter.",
+    "7th from Lagna or Moon occupied or aspected by benefic lords.",
+    "Venus in 1, 2 or an upachaya, well aspected, not in the sub of a 6/10/12 significator."
+  ],
+  "married_life_unhappy": [
+    "Sun badly aspected by the Moon, either signifying 2, 7 or 11.",
+    "Malefics in the 7th badly aspected by significators of 6, 10, 12.",
+    "Mars in the 7th badly aspected by Uranus: violence, separation; with Saturn also afflicting: divorce.",
+    "Moon, Saturn, Uranus or Mars signifying 7 in mutual bad aspect or in an evil sub: enmity.",
+    "Moon in bad aspect to Jupiter: dissatisfaction.",
+    "Mars in the 8th in Jupiter's sub: an extravagant partner; Mars in the Moon's sub: a hasty, short-tempered partner.",
+    "Afflicted 7th and 11th cusps: lasting trouble; well-aspected: mostly pleasure."
+  ],
+  "separation_and_divorce": {
+    "rule": "Separation and divorce are judged from houses 1, 6 and 10 (with 12): when the significators of 2, 7 or 11 also signify 1, 6, 10 or 12, separation comes and may lead to divorce. Any planet whose sub-lord signifies 6, 10 or 12 can bring it; if it also signifies 2, 7 or 11, the separation is short and the couple reunite. Mars as that sub-lord: violent separation; Saturn: cold silence.",
+    "timing": "In the joint periods of the separating significators; marriage comes through the star lord, separation through the sub.",
+    "wife_leaves": "A significator of 7 that also signifies 6 and 9: the partner leaves for the parents' home."
+  },
+  "second_marriage": [
+    "7th sub-lord Mercury or any planet in a dual sign: more than one marriage.",
+    "Sub-lord of the 2nd cusp connected with the 7th: a second marriage; with the 11th: a second relationship kept outside marriage.",
+    "Lord of 1 or 7 weak; lord of 2 in the 9th with a malefic in the 7th; lord of 8 in 1 or 7; three or four malefics in the 7th; many planets in the 7th unaspected by the 2nd lord; lords of 1, 2 and 6 together with a malefic in the 7th.",
+    "The 2nd cusp describes the second partner as the 7th describes the first."
+  ],
+  "affair_tendencies": {
+    "use": "Marriage match only, worded as tendencies the texts mention, never as verdicts.",
+    "rules": [
+      "Venus and Uranus in bad aspect; the Moon in bad aspect to Venus; the Moon, Venus, Uranus and Neptune in 1, 2, 5, 7 or 11.",
+      "Saturn involved: kept secret; Mars and Mercury: open; Jupiter in good aspect: no complications, in bad aspect: legal and money trouble.",
+      "Mars, Venus and Saturn joined or aspecting one another anywhere.",
+      "Venus and Mercury in 7, 8 or 10; Mars and Venus in 7 or 10; Saturn 7th and Venus 10th from the Moon.",
+      "Lord of 6 in 6, 8 or 12; lords of 2, 7 and 10 in the 10th; lord of 2 in 3 or 4.",
+      "Lord of 7 in 1 or 7: limited; in 2 or 12, or exchange of the 1st and 7th lords: strong.",
+      "Strong Venus rising aspected by Mars: bold; Saturn aspecting Venus: hesitant."
+    ],
+    "omitted": "KP's descriptions of the other party (age, class, condition) and sexual-practice descriptions are not shown."
+  },
+  "fidelity_KP": "If the 7th sub-lord is not Mars, Venus or Saturn and is not in their stars or signs (and the three are unconnected with the Lagna and 7th), the text calls the partner faithful. Used only in the marriage match, worded as 'the texts see steady loyalty'.",
+  "age_difference": "Star and sub lords of the 7th cusp: Saturn — a much older partner; Jupiter, Venus, Sun — a suitable gap; Mars, Mercury, Moon — little difference.",
+  "intimacy_by_7th_star_lord": "Sun: little warmth; Moon: very pleasant; Mars: quarrels; Mercury: talkative; Jupiter: normal and dutiful; Venus: great delight; Saturn: dissatisfaction. Explicit level only.",
+  "partner_locality": "Lord of the significator's sub owning 4 or 10: from the same street or town; 3rd: a neighbour or relative a short journey away; 11th: through friends; 5th or 9th: a stranger, love marriage, from far or abroad.",
+  "partner_profession": "From significators of houses 4, 8 and 12 (the 10th, 2nd and 6th from the 7th); Mars among them in a man's chart: a working partner. A working partner when the 4th cusp sub-lord signifies 4, 8 or 12.",
+  "partner_description": {
+    "rule": "Describe the partner from the sign, star and sub lords of the 7th cusp (2nd cusp for a second partner); the sub-lord's planet and its sign give the picture. Rahu and Ketu: use the planet joined to them, else the aspecting planet, else their star lord.",
+    "table": {
+      "Sun": {
+        "Aries": "medium height, strong, bold, noble, socially successful",
+        "Taurus": "short, well set, athletic, a good debater",
+        "Gemini": "above average height, courteous, tactful, accommodating",
+        "Cancer": "short, plain, good-tempered, cheerful, fond of music and sport, easy-going",
+        "Leo": "strong, big-eyed, faithful, punctual, fair, ambitious",
+        "Virgo": "tall, slender, musical, smiling, pleasant",
+        "Libra": "tall, upright, attractive, talkative, not always steady",
+        "Scorpio": "square-built, ingenious, clever, ambitious, never accepts defeat",
+        "Sagittarius": "tall, well proportioned, austere, plans big things",
+        "Capricorn": "lean, wiry, pleasing manners, makes friends",
+        "Aquarius": "tall, round face, good disposition, sincere, proud",
+        "Pisces": "short, stout, round face, fond of pleasures, extravagant"
+      },
+      "Moon": {
+        "Aries": "plump, fair, assertive, ambitious, authoritative",
+        "Taurus": "well built, good-looking, polite, honest, helpful",
+        "Gemini": "tall, ingenious, indecisive",
+        "Cancer": "average height, rounded face, pleasant, peace-loving, fond of travel",
+        "Leo": "well built, big eyes, proud, independent",
+        "Virgo": "tall, clever, reserved, prone to low moods",
+        "Libra": "tall, attractive, humorous, witty, sociable",
+        "Scorpio": "short, stout, impulsive, irregular",
+        "Sagittarius": "attractive, honest, generous, passionate, lucky",
+        "Capricorn": "thin, delicate health, inactive, pessimistic",
+        "Aquarius": "well made, very intelligent, studious, courteous",
+        "Pisces": "short, plump, inactive, unsteady"
+      },
+      "Mars": {
+        "Aries": "strongly built, bold, rash, proud, quarrelsome",
+        "Taurus": "strong, coarse hair, self-indulgent, speculative",
+        "Gemini": "tall, restless, clever, often moves house, careless with debts",
+        "Cancer": "short, unreliable, unhealthy habits",
+        "Leo": "tall, active, sporty, likes police or army work",
+        "Virgo": "hasty, impulsive, proud, vindictive",
+        "Libra": "tall, attractive, cheerful, vain, dresses well",
+        "Scorpio": "stout, intelligent, proud, fond of disputes",
+        "Sagittarius": "tall, piercing eyes, jovial, quick, talkative",
+        "Capricorn": "short, lean, witty, intelligent, successful",
+        "Aquarius": "well built, buoyant, a good debater",
+        "Pisces": "below average height, idle, careless"
+      },
+      "Mercury": {
+        "Aries": "thin, quick thinker and speaker, inventive, studious, not orderly",
+        "Taurus": "stout, artistic, determined, diplomatic, saves money",
+        "Gemini": "tall, intelligent, an orator, lawyer or agent, resourceful",
+        "Cancer": "short, variable, tactful, faithful, sociable",
+        "Leo": "round face, quick-tempered but kind, organising, artistic",
+        "Virgo": "tall, lean, very intelligent, practical, a good writer",
+        "Libra": "tall, broad outlook, a good judge, mathematical, sociable",
+        "Scorpio": "short, stubborn, suspicious, critical",
+        "Sagittarius": "tall, sincere, independent, mentally active",
+        "Capricorn": "thin, discontented, painstaking, studious, interested in science or the occult",
+        "Aquarius": "attractive, original, humanitarian, research-minded",
+        "Pisces": "short, intuitive, versatile, good memory, caring"
+      },
+      "Jupiter": {
+        "Aries": "expressive eyes, generous, philosophical, fond of travel, fortunate",
+        "Taurus": "stout, steady, religious, gains through investment, dutiful",
+        "Gemini": "benevolent, trustworthy, restless, studious",
+        "Cancer": "short, charitable, imaginative, home-loving",
+        "Leo": "tall, handsome, noble, loyal, generous",
+        "Virgo": "handsome, intelligent, analytical, honest",
+        "Libra": "handsome, peaceful, charitable, happy marriage",
+        "Scorpio": "strong-willed, ambitious, research-minded",
+        "Sagittarius": "tall, courteous, generous, humanitarian, successful",
+        "Capricorn": "thin, capable, economical, ambitious, in public life",
+        "Aquarius": "good-humoured, sympathetic, spiritual, independent",
+        "Pisces": "plump, emotional, imaginative, simple, fond of nature"
+      },
+      "Venus": {
+        "Aries": "slim, artistic, affectionate, popular",
+        "Taurus": "attractive, faithful, careful with money, enjoys life",
+        "Gemini": "good-looking, versatile, several interests, unsteady in love",
+        "Cancer": "short, home-loving, kind, imaginative",
+        "Leo": "tall, kind, charitable, sincere, artistic",
+        "Virgo": "tall, intelligent, not easily satisfied in love",
+        "Libra": "tall, beautiful, pleasing, a devoted companion",
+        "Scorpio": "short, stout, extravagant, passionate",
+        "Sagittarius": "tall, refined, light-hearted, fond of travel",
+        "Capricorn": "pale, responsible, business-like, marriage may be delayed",
+        "Aquarius": "handsome, humanitarian, romantic, gains through friends",
+        "Pisces": "stout, very fair, compassionate, artistic"
+      },
+      "Saturn": {
+        "Aries": "thin, bony, determined, ambitious, analytical",
+        "Taurus": "stout, steady, quick-tempered, economical, reserved",
+        "Gemini": "tall, intelligent, scientific or mathematical",
+        "Cancer": "thin, delicate health, restless, discontented, industrious",
+        "Leo": "tall, broad face, stubborn, spiritual, overworks",
+        "Virgo": "tall, thin, cautious, frugal, worried, not always faithful",
+        "Libra": "tall, respected, scientific, disappointments in love, late marriage",
+        "Scorpio": "stout, passionate, jealous, unhappy at home",
+        "Sagittarius": "large frame, helpful, fearless, philosophical",
+        "Capricorn": "lean, serious, cautious, reserved, unhappy marriage",
+        "Aquarius": "tall, thoughtful, intellectual, faithful",
+        "Pisces": "big head, deceptions and disappointments, worried by romance"
+      }
+    },
+    "omitted": "Insulting words in the text (e.g. 'idiot', 'swindler', 'drunkard') are left out."
+  },
+  "western_temperament": {
+    "source": "KP IV pp.85ff. 'Marriage (Western)'",
+    "rule": "Both charts 'positive' (assertive): clashes; both 'negative': silent suffering; male positive with female negative: best; female positive with male negative: the dominant partner treats the other with contempt. KP judges 'positive' from the Lagna sub-lord, the Moon and Mars (e.g. Lagna in Mars's sub, Moon in Scorpio, Venus aspected by Mars).",
+    "gender": "For other pairs the engine compares assertiveness only: two very assertive charts clash, two very passive ones stagnate."
+  },
+  "children": {
+    "houses": "Children from houses 2, 5 and 11 (5th cusp sub-lord decides).",
+    "adoption": [
+      "5th cusp in a Saturn sign in rasi or navamsa.",
+      "Saturn, Moon and Mercury in the 5th; Saturn and Mars in the 5th; Saturn with the Moon in the 11th; the 7th is also judged."
+    ],
+    "note": "The sex of children is not predicted."
+  },
+  "prashna_marriage": {
+    "source": "KP IV pp.45–46 (number 1–249)",
+    "rules": [
+      "Moon in 3, 5, 7, 10 or 11 from the query Lagna aspected by Jupiter: the marriage will take place; aspected by Jupiter and Saturn: after delay; Jupiter retrograde: falls through.",
+      "Libra, Taurus or Cancer rising (number within 108) with the Moon and Venus connected to it: a partner will be found.",
+      "Waning Moon in an even house from the query Lagna: no marriage soon."
+    ],
+    "omitted": "Query rules predicting a husband's death or a girl's 'bad character' are not used."
+  },
+  "omens": "KP pp.46–51: omens (sakunam) and signs (nimitham) at the time of asking — recorded as tradition, not used by the engine."
+}

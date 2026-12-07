@@ -3,7 +3,8 @@
   "status": "text-verified where marked; pending items listed under 'pending'",
   "sources": [
     "Muhurta Chintamani (Daivajna Rama, 1600) VI.21–36 with the Piyushadhara commentary, Sanskrit edition 1954 (MC)",
-    "B.V. Raman, Muhurtha or Electional Astrology (1948), chapter IX 'Marriage' (Raman); pages 78–81 and 94–97 are missing from the scan"
+    "B.V. Raman, Muhurtha or Electional Astrology (1948), chapter IX 'Marriage' (Raman); pages 78–81 and 94–97 are missing from the scan",
+    "K.S. Krishnamurti, KP Reader IV: Marriage, Married Life and Children (KP IV) — pages 17–51 restate the ten poruthams after Kalaprakasika and Kasyapa, with Krishnamurti's own comments"
   ],
   "use": "Match report, purpose 'marriage' (decisions.json products.match). Kutas compare the two Moon nakshatras and signs; they are one part of the match, beside each chart's own marriage promise (Raman: judge longevity-free strength of the 7th house first — the library judges the 7th house and marriage indications, never longevity).",
   "never": "Outcomes the texts state as a partner's death (bhakoot 6/8, nadi in the middle group, Sira and Kantha rajju, Kuja dosha) are shown only as 'the texts' gravest mismatch for this factor'; death is never predicted (levels.json).",
@@ -441,7 +442,14 @@
           "Mrigashira"
         ]
       },
-      "rule": "The two stars should not fall in the same rajju. Same pada: much wandering; kati: money troubles; nabhi: trouble concerning children; kantha and siro: the gravest mismatch (stated as partner's death in the text; never shown so)."
+      "rule": "The two stars should not fall in the same rajju. Same pada: much wandering; kati: money troubles; nabhi: trouble concerning children; kantha and siro: the gravest mismatch (stated as partner's death in the text; never shown so).",
+      "aroha_avaroha_KP": {
+        "source": "KP IV pp.36–41",
+        "groups_agree": "KP's five rajjus contain the same stars as Raman's.",
+        "rule": "Stars 1–4 of each nine-star column are ascending (aroha), the 5th is siro, 6–9 descending (avaroha). Different rajjus, both ascending: excellent; different rajjus, one ascending one descending: fair; different rajjus, both descending: not satisfactory; same rajju but one ascending and one descending: fair.",
+        "exceptions": "Moon-sign lords friends, Moons 1/7, or the same Moon sign: the rajju fault is removed (KP notes this clears most cases).",
+        "KP_view": "Pada rajju means travel and short separations, kati money care, nabhi worry over children; only siro needs the individual charts checked."
+      }
     },
     "vedha": {
       "pairs": [
@@ -498,7 +506,12 @@
           "Dhanishta"
         ]
       ],
-      "rule": "Stars of the same pair afflict each other; no marriage between them."
+      "rule": "Stars of the same pair afflict each other; no marriage between them.",
+      "KP_list": {
+        "source": "KP IV p.41",
+        "pairs_printed": "Ashwini–Jyeshtha, Bharani–Pushya (sic), Krittika–Vishakha, Rohini–Swati, Ardra–Shravana, Punarvasu–Uttara Ashadha, Pushya–Purva Ashadha, Ashlesha–Mula, Magha–Revati, Mrigashira–Chitra; 'Purva Phalguni has no vedha'.",
+        "note": "KP pairs Mrigashira with Chitra where Raman pairs it with Dhanishta (the tradition treats Mrigashira, Chitra and Dhanishta as a mutual triple); KP's Bharani–Pushya is likely a print slip for Bharani–Anuradha. Engine: Raman's 13 pairs plus Mrigashira–Chitra and Chitra–Dhanishta (school choice)."
+      }
     },
     "special": [
       "Lack of Stree-Deergha may be ignored if rasi and graha maitri agree.",
@@ -506,7 +519,305 @@
       "Rajju need not be considered when graha maitri, rasi, dina and mahendra agree.",
       "Nadi fault may be ignored when rasi and rajju agree, or the same planet rules both Moon signs (the rest of the list is on missing pages)."
     ],
-    "pending": "Dina, Gana, Mahendra and Stree-Deergha rules (Raman pp.78–81) and the rest of the special considerations (pp.94–97) are missing from the scan; to be taken from Kalaprakasika (reading list 23)."
+    "pending": "Dina, Gana, Mahendra and Stree-Deergha rules (Raman pp.78–81) and the rest of the special considerations (pp.94–97) are missing from the scan; to be taken from Kalaprakasika (reading list 23).",
+    "title_note": "South Indian ten poruthams. Raman's missing pages are filled from KP IV, which quotes Kalaprakasika; to be checked again against Kalaprakasika itself (reading list 23).",
+    "dina": {
+      "source": "KP IV pp.20–28 (Kalaprakasika: count from the bride's star, 'sthree janma dharam arabhya')",
+      "count": "Count from the bride's star (1) to the groom's, inclusive; the 27 split into three rounds of nine (janma, anujanma, trijanma).",
+      "best": [
+        4,
+        6,
+        9,
+        13,
+        15,
+        18,
+        22,
+        24,
+        27
+      ],
+      "moderate": [
+        1,
+        2,
+        8,
+        10,
+        11,
+        17,
+        19,
+        20,
+        26
+      ],
+      "bad": [
+        3,
+        5,
+        7
+      ],
+      "partial": {
+        "12": "reject only if the groom is in the 1st pada",
+        "14": "reject only the 4th pada",
+        "16": "reject only the 3rd pada",
+        "21_23_25": "third round: reject the 4th pada (text unclear which star); the 25th is disputed — KP judges it by whether its lord is a benefic for the bride's Lagna"
+      },
+      "27th": "The 27th star agrees if both Moons are in the same sign, not if the groom's Moon sign is 12th from the bride's.",
+      "same_star": {
+        "excellent": [
+          "Rohini",
+          "Ardra",
+          "Magha",
+          "Hasta",
+          "Vishakha",
+          "Shravana",
+          "Uttara Bhadrapada",
+          "Revati"
+        ],
+        "moderate": [
+          "Ashwini",
+          "Krittika",
+          "Mrigashira",
+          "Pushya",
+          "Purva Ashadha",
+          "Uttara Ashadha"
+        ],
+        "reject": [
+          "Bharani",
+          "Ashlesha",
+          "Swati",
+          "Jyeshtha",
+          "Mula",
+          "Dhanishta",
+          "Shatabhisha",
+          "Purva Bhadrapada"
+        ],
+        "note": "KP says 'the next 11 stars are fair' but lists six; the remaining five are taken as moderate (not listed). Same star with Moons in different signs: acceptable when the bride's Moon sign is the earlier one, not the reverse."
+      },
+      "meaning": "Health and a long married life together (shown as 'health and companionship')."
+    },
+    "vadha_7th_star_Kasyapa": {
+      "source": "KP IV pp.24–26",
+      "rule": "The groom's star 7th from the bride's (vadha) is generally rejected; Kasyapa's special cases:",
+      "cases": [
+        {
+          "bride": [
+            "Krittika",
+            "Ashlesha",
+            "Chitra",
+            "Anuradha",
+            "Dhanishta",
+            "Shatabhisha"
+          ],
+          "result": "gravest mismatch (stated as a short married life)"
+        },
+        {
+          "bride": [
+            "Ardra",
+            "Purva Phalguni",
+            "Pushya"
+          ],
+          "result": "approved"
+        },
+        {
+          "bride": [
+            "Punarvasu"
+          ],
+          "result": "happiness and children"
+        },
+        {
+          "bride": [
+            "Jyeshtha"
+          ],
+          "result": "unhappy"
+        },
+        {
+          "bride": [
+            "Revati",
+            "Uttara Phalguni"
+          ],
+          "result": "no understanding, growing hatred, possible separation or divorce"
+        },
+        {
+          "bride": [
+            "Vishakha"
+          ],
+          "result": "aversion to the husband"
+        },
+        {
+          "bride": [
+            "Shravana"
+          ],
+          "result": "separation or divorce"
+        },
+        {
+          "bride": [
+            "Uttara Ashadha",
+            "Purva Ashadha"
+          ],
+          "result": "happy, growing affection"
+        },
+        {
+          "bride": [
+            "Rohini",
+            "Purva Bhadrapada"
+          ],
+          "result": "many children"
+        },
+        {
+          "bride": [
+            "Bharani"
+          ],
+          "result": "fortunate"
+        }
+      ],
+      "omitted": "Cases predicting a husband's early death (Mrigashira, Hasta, Uttara Bhadrapada brides) are kept as 'gravest mismatch'; cases about daughters only (Ashwini, Swati brides) are not shown (the sex of children is not predicted); Magha 'wicked children' is a verdict and omitted."
+    },
+    "gana": {
+      "source": "KP IV pp.28–29",
+      "groups": "as MC (ashtakoota_MC.kutas.gana.groups) — KP gives the same three lists",
+      "rule": "Same gana: agree. Groom deva, bride manushya: agree. Groom manushya, bride deva: passable. Rakshasa with manushya: no.",
+      "exceptions": [
+        "Bride rakshasa: count the bride's star from the groom's; beyond the 14th the fault is removed.",
+        "Same Moon sign, friendly Moon-sign lords, or Moons 1/7: the gana fault is ignored."
+      ]
+    },
+    "mahendra": {
+      "source": "KP IV pp.29–31",
+      "good": [
+        1,
+        4,
+        7,
+        10,
+        13,
+        16,
+        19,
+        22,
+        25
+      ],
+      "rule": "The groom's star counted from the bride's: these numbers give Mahendra (children and family growth). KP: if Kasyapa rejects a 7th-star case, Mahendra does not save it."
+    },
+    "stree_deergha": {
+      "source": "KP IV p.31",
+      "rule": "The groom's star 13th or beyond from the bride's (some sages: beyond the 7th) gives Stree-deergha (prosperity after marriage)."
+    },
+    "rasi": {
+      "source": "KP IV pp.33–34",
+      "rule": "Groom's Moon sign counted from the bride's: 2nd — long married life not assured; 3rd — unpleasant; 4th — squandering; 5th — gravest for the husband (removed if the bride's Moon is in Aries or Cancer); 6th — 'shashtashtaka' (stated as short life or few children, said to be sure only with Saturn, Rahu or Ketu in the Lagna or 5th).",
+      "exceptions": [
+        "A bride with the Moon in an odd sign has no 6/8 fault.",
+        "Taurus or Scorpio bride: the 6th is ruled by the same planet, so no 6/8 fault.",
+        "The groom's Moon 2nd from the bride's in Taurus, Cancer, Virgo, Scorpio, Capricorn or Pisces: the 2nd-sign fault is removed."
+      ],
+      "note": "KP notes Western astrologers regard the 5th as very good."
+    },
+    "rasyadhipati": {
+      "source": "KP IV pp.34–35 (after Kalaprakasika, Kala Vidhana, Brihat Jataka and Satyacharya)",
+      "rule": "Moon-sign lords the same: very good; friends: good; neutral: moderate; enemies: not desirable. The friendship table in the scan is mis-aligned; where legible it agrees with BPHS."
+    },
+    "vasya_KP": {
+      "source": "KP IV p.36 (bride's sign → groom's signs)",
+      "Aries": [
+        "Leo",
+        "Scorpio"
+      ],
+      "Taurus": [
+        "Cancer",
+        "Libra"
+      ],
+      "Gemini": [
+        "Virgo"
+      ],
+      "Cancer": [
+        "Scorpio",
+        "Sagittarius"
+      ],
+      "Leo": [
+        "Libra"
+      ],
+      "Virgo": [
+        "Gemini",
+        "Pisces"
+      ],
+      "Libra": [
+        "Capricorn"
+      ],
+      "Scorpio": [
+        "Cancer",
+        "Virgo"
+      ],
+      "Sagittarius": [
+        "Pisces"
+      ],
+      "Capricorn": [
+        "Aries",
+        "Aquarius"
+      ],
+      "Aquarius": [
+        "Aries"
+      ],
+      "Pisces": [
+        "Capricorn"
+      ],
+      "difference": "Raman gives Libra → Capricorn and Virgo, Scorpio → Cancer only; KP gives Libra → Capricorn, Scorpio → Cancer and Virgo. Both recorded; the engine counts vasya when either list has the pair (school choice: union)."
+    },
+    "exempt_stars": {
+      "source": "KP IV p.28",
+      "stars": [
+        "Mrigashira",
+        "Magha",
+        "Uttara Phalguni",
+        "Hasta",
+        "Swati",
+        "Anuradha",
+        "Uttara Ashadha",
+        "Uttara Bhadrapada"
+      ],
+      "rule": "If either partner's star is one of these, the dasa porutham need not be applied (the 7th-star rule still applies)."
+    },
+    "star_sex_Kalaprakasika": {
+      "source": "KP IV pp.42–43, quoting Kalaprakasika",
+      "female": [
+        "Ashlesha",
+        "Magha",
+        "Purva Phalguni",
+        "Uttara Phalguni",
+        "Ardra",
+        "Bharani",
+        "Chitra",
+        "Swati",
+        "Vishakha",
+        "Purva Ashadha",
+        "Uttara Ashadha",
+        "Jyeshtha",
+        "Dhanishta",
+        "Shravana"
+      ],
+      "neuter": [
+        "Mrigashira",
+        "Shatabhisha",
+        "Mula"
+      ],
+      "male": [
+        "Ashwini",
+        "Krittika",
+        "Rohini",
+        "Punarvasu",
+        "Pushya",
+        "Hasta",
+        "Anuradha",
+        "Purva Bhadrapada",
+        "Uttara Bhadrapada",
+        "Revati"
+      ],
+      "rule": "Groom male star, bride female: good; bride male, groom female: no; neuter with female or male: fair or moderate; both male or both female: acceptable.",
+      "gender": "For a pair that is not one man and one woman this factor is not used."
+    },
+    "nadi_parswa_KP": {
+      "source": "KP IV p.42",
+      "rule": "Same three nadi groups as MC (vama, dakshina, madhya parswa); both in the middle: gravest for the husband; both in the same side nadi: unfavourable for the bride."
+    },
+    "gotra_by_star_Kalaprakasika": {
+      "source": "KP IV p.43",
+      "rule": "The 28 stars (with Abhijit after Uttara Ashadha) are given to the seven sages in groups of four from Ashwini; two stars of the same sage's group: 'eka-gotra', not advised.",
+      "use": "Optional; shown as an extra traditional note only."
+    },
+    "KP_verdict": "Krishnamurti: the poruthams look only at the Moon; they suit people who know only their star. With a correct birth time, judge each chart (sub-lord of the 7th cusp, houses 2, 7, 11) first. The engine therefore weighs the chart-based rules above the kutas."
   },
   "kuja_dosha_Raman": {
     "source": "Raman pp.97–100, quoting the Kerala verse 'dhane vyaye cha patale jamitre chashtame kuje'",
@@ -535,5 +846,26 @@
       "Mars and Venus in the 7th: strong desire — best matched with a similar partner, not one with Mercury or Jupiter in the 7th (sexual compatibility; shown at Explicit only)."
     ],
     "pairing_rule": "Raman: when a chart has marital-unhappiness combinations, matching with a partner whose chart has similar ones mitigates them."
+  },
+  "kuja_dosha_KP": {
+    "source": "KP IV pp.51–64",
+    "houses": "Mars in the 1st, 2nd, 4th, 7th, 8th or 12th sign counted from the Lagna, the Moon and Venus (sign to sign, not by degree). Strength: from Venus strongest, then Moon, then Lagna. Some authors exempt the 2nd and 7th in a woman's chart and the 1st, 4th and 8th in a man's.",
+    "cancellations": [
+      "Mars in Aries, Scorpio, Capricorn or Cancer as the 4th or 7th: no dosha.",
+      "Mars in a movable sign (Aries, Cancer, Libra, Capricorn) in any of the six houses: no dosha.",
+      "Mars joined or aspected by Jupiter or Mercury: no dosha.",
+      "Mars in Leo or Cancer (signs of the luminaries), its own or exaltation sign, or a friend's sign: no dosha.",
+      "2nd: no dosha in Aries, Scorpio, Gemini, Virgo.",
+      "4th: no dosha in Libra, Taurus, Aries, Scorpio.",
+      "7th: no dosha in Aries, Cancer, Scorpio, Capricorn.",
+      "8th: no dosha in Sagittarius, Pisces, Cancer, Capricorn.",
+      "12th: no dosha in Virgo, Gemini, Taurus, Libra.",
+      "Mars joined by Saturn, Rahu or Ketu, or aspected by Saturn (some sages).",
+      "Mars within 8° of Jupiter; Mars with the Moon in one sign.",
+      "Both charts with Mars in the 12th: cancel."
+    ],
+    "matching": "Dosha without cancellation pairs with the same; dosha with cancellation pairs with the same; no dosha pairs with no dosha (KP compares it to matching blood groups).",
+    "difference_from_Raman": "KP adds the 1st house and many more cancellations; Raman's sign exceptions are a subset. The engine applies KP's fuller list and shows Raman's view that it is one factor among many.",
+    "never": "The verse's spouse-death wording is never shown."
   }
 }
