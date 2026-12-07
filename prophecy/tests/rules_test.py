@@ -555,5 +555,20 @@ _shown = {k: v for k, v in _jc["iranganti_manual"].items() if k not in ("not_use
 _shown["sutras"] = _jc["sutras_1_3_22_44"]["rules"]
 check("jaimini tier2 no death/imprisonment wording", not _re.search(r"\b(death|die|dies|died|dead|widow\w*|imprison\w*|longevity|life span)\b", json.dumps(_shown).lower()))
 
+# 45. Bhrigu Nandi Nadi: friendship table complete and consistent; 20 rules; 12-sign career tables; Jupiter-round ages; no death wording.
+_bn = json.loads((ROOT / "nadi/bhrigu_nandi_nadi.json").read_text(encoding="utf-8"))
+_P9 = ["Sun","Moon","Mars","Mercury","Jupiter","Venus","Saturn","Rahu","Ketu"]
+for _pl in _P9:
+    _fr = _bn["friendship_nadi"][_pl]
+    check(f"bnn friendship disjoint and valid: {_pl}", not set(_fr["friends"]) & set(_fr["enemies"]) and _pl not in _fr["friends"] + _fr["enemies"] and set(_fr["friends"] + _fr["enemies"]) <= set(_P9))
+check("bnn 20 rules (11-12 merged)", len(_bn["rules_rao"]) == 19)
+for _k in ("sign_fields", "saturn_in_sign"):
+    check(f"bnn career {_k} has 12 signs", list(_bn["career"][_k]) == _S)
+check("bnn planet fields cover 9 planets", set(_bn["career"]["planet_fields"]) == set(_P9))
+def _bn_age(jup, planet, rnd):
+    return 12 * (rnd - 1) + (_S.index(planet) - _S.index(jup)) % 12
+check("bnn Jupiter-round rule of thumb: Jupiter Capricorn, Venus Virgo, 3rd round = 32 (Rao: about 30; engine uses ephemeris)", _bn_age("Capricorn", "Virgo", 3) == 32)
+check("bnn no death wording", not _re.search(r"\b(death|die|dies|died|dead|widow\w*|longevity|life span)\b", json.dumps({k: v for k, v in _bn.items() if k != "not_used"}).lower()))
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)

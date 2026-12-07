@@ -195,20 +195,26 @@ Approved by the owner on 2026-12-07. Each book is fetched alone; rules are parap
 
 Approved by the owner on 2026-12-07 ("Continue with Tier 2, Jaimini books first"). Same rules as Section D: one book at a time, paraphrased, no text stored.
 
-46. Jaimini group: Iranganti Rangacharya, A Manual of Jaimini Astrology; B. Suryanarain Rao, Jaiminisutras (Adhyaya 1 Pada 3, sutras 22-44); K.N. Rao and Gary Gomes, chara dasha articles - done
-47. Bhrigu Nandi Nadi - pending
-48. Bhrigu Saral Paddhati - pending
-49. R.G. Rao, Essence of Nadi Astrology - pending
-50. Satya Jataka / Dhruva Nadi - pending
-51. Core of Nadi Astrology - pending
-52. Khullar, Key to KP - pending
-53. Kalamsa and Cuspal Interlinks - pending
-54. Baskaran (KP) - pending
-55. Khullar, KP rectification - pending
-56. Stri Jataka - pending
-57. Jataka Alankara - pending
-58. Sanketa Nidhi - pending
-59. Parashari Conditional Dashas - pending
-60. Encyclopedia of Vedic Astrology, dasha systems - pending
+Numbering follows the 63-book count agreed with the owner (Jaimini counted as four books).
 
-- 46 Jaimini group: done - jaimini/core.json. chara_dasha.variants: K.N. Rao's method without the exaltation/debilitation year (with Gomes's dual-lord tie-break by degree; Gomes's Pisces sequence slip noted), Iranganti's method 1 (identical to the stored BPHS 46 default; his worked example reproduces), method 2 (padakrama sequence, years counted from the lord) and the female-chart start from the 4th, all school-choice. iranganti_manual: the aspecting-planet orders (kevala, yogada), yogada and kevala character notes, drekkana-Lagna results, argala raja yogas (Poornargala, Tripadargala, Ardhargala, Padargala, nirabhasa), divya, tripravana and tara lagnas, karakamsa additions (2nd by degree, kind of home, 7th, 9th, 12th, authorship, health, law, police and astrology careers), arudha additions (income from the 11th of the AL by planet and sign, spending from the 12th, dhana and nirdhana yogas, the 7th-lord exception conflict with BPHS 29), upapada additions, female-chart significations, and the trikona, chara paryaya, sthira paryaya and tara dashas with their results. sutras_1_3_22_44: the arudha argala, multi-lagna raja yogas and lord-based yogas. narayana_dasha_status: still no calculation source (Rath's Upadesa Sutras in the repository is a 9-page preview). Not used: Iranganti ch. 7-8 (longevity, ayur dashas), death, widowhood, imprisonment, caste and adultery verdicts, sutras 1.3.42-43 as predictions. Test section 44 reproduces his chara dasha examples, six padakrama sequences and the tara Lagna example.
+46. Iranganti Rangacharya, A Manual of Jaimini Astrology - done
+47. B. Suryanarain Rao, Jaiminisutras complete (Adhyaya 1 Pada 3 sutras 22-44 added) - done
+48. K.N. Rao, chara dasha (article, with Gary Gomes's article from Rao's teaching) - done
+49. Sanjay Rath, Jaimini Maharishi's Upadesa Sutras - blocked: the repository copy is a 9-page preview
+50. R.G. Rao, Bhrigu Nandi Nadi - done
+51. Bhrigu Saral Paddhati - pending
+52. R.G. Rao, Essence of Nadi Astrology - pending
+53. Satya Jataka / Dhruva Nadi - pending
+54. Core of Nadi Astrology - pending
+55. S.P. Khullar, Key to KP Cuspal System - pending
+56. S.P. Khullar, Kalamsa and Cuspal Interlinks - pending
+57. Baskaran, Applications of Cuspal Interlinks - pending
+58. S.P. Khullar, Your True Horoscope (rectification) - pending
+59. Stri Jataka - pending
+60. Jataka Alankara - pending
+61. Sanketa Nidhi - pending
+62. Parashari Conditional Dashas - pending
+63. Encyclopedia of Vedic Astrology, dasha systems - pending
+
+- 46-48 Jaimini group: done - jaimini/core.json. chara_dasha.variants: K.N. Rao's method without the exaltation/debilitation year (with Gomes's dual-lord tie-break by degree; Gomes's Pisces sequence slip noted), Iranganti's method 1 (identical to the stored BPHS 46 default; his worked example reproduces), method 2 (padakrama sequence, years counted from the lord) and the female-chart start from the 4th, all school-choice. iranganti_manual: the aspecting-planet orders (kevala, yogada), yogada and kevala character notes, drekkana-Lagna results, argala raja yogas (Poornargala, Tripadargala, Ardhargala, Padargala, nirabhasa), divya, tripravana and tara lagnas, karakamsa additions (2nd by degree, kind of home, 7th, 9th, 12th, authorship, health, law, police and astrology careers), arudha additions (income from the 11th of the AL by planet and sign, spending from the 12th, dhana and nirdhana yogas, the 7th-lord exception conflict with BPHS 29), upapada additions, female-chart significations, and the trikona, chara paryaya, sthira paryaya and tara dashas with their results. sutras_1_3_22_44: the arudha argala, multi-lagna raja yogas and lord-based yogas. narayana_dasha_status: still no calculation source (Rath's Upadesa Sutras in the repository is a 9-page preview). Not used: Iranganti ch. 7-8 (longevity, ayur dashas), death, widowhood, imprisonment, caste and adultery verdicts, sutras 1.3.42-43 as predictions. Test section 44 reproduces his chara dasha examples, six padakrama sequences and the tara Lagna example.
+- 50 R.G. Rao, Bhrigu Nandi Nadi (text layer), with the IJCRME 2022 summary of Rao's rules: done - nadi/bhrigu_nandi_nadi.json, a school-choice 'Nadi view' layer. Karaka-centred reading (the planet's sign and lord, planets with it, in its 2nd, 12th, 7th and trines, exchanges), Rao's 20 rules (retrograde and exchange rules, flanking planets, the Rahu-Ketu divide), the Nadi friendship table (two printing slips corrected), Jupiter-round timing of events by the natal planets Jupiter meets (Rao's age rule of thumb is up to two years off his own examples, so the engine uses ephemeris ingress dates), sibling order from planets ahead of and behind Jupiter, Saturn as the karaka of work with planet, sign and Saturn-in-sign career tables. Gender-dependent karakas (Jupiter or Venus as the native, Mars as husband) are skipped for visitors who do not identify as male or female. Not used: death, longevity, widowhood and abortion timings, caste and name-guessing, verdicts on legitimacy and affairs. The ~500 chart readings were scanned for principles, not transcribed. Test section 45.

@@ -1,0 +1,252 @@
+{
+ "title": "Bhrigu Nandi Nadi (R.G. Rao's system)",
+ "source": "R.G. Rao, Bhrigu Nandi Nadi (text layer of the copy in the owner's repository, 327 pp.); A. Jagadeesan and K. Jothimani, 'A Study of the Basic Rules in Bhrigu Nandi Nadi', IJCRME 7(2), 2022 (open-access summary of Rao's rules and career tables). Paraphrased; no text stored.",
+ "status": "text-verified",
+ "engine_use": "school-choice reading layer ('Nadi view'), shown beside the Parashari reading, never merged into it. Timings are ages when Jupiter or Saturn reach a natal planet: shown as likely windows, not dates.",
+ "honesty_note": "Rao's book is about 500 chart readings attributed to the Nandi and Bhrigu Nadis, with the principles applied rather than set out. Only the principles he states and applies repeatedly are stored; the individual readings are not transcribed.",
+ "not_used": "Death, longevity, widowhood and abortion timings; caste, community and name-guessing; verdicts on legitimacy, seduction, affairs of parents and 'illegal ways'; poisonous-creature and drowning events; past-life stories.",
+ "principles": [
+  "The Lagna is not primary. Each area of life is read from its karaka planet, wherever it sits.",
+  "For a karaka, read: the sign it occupies and that sign's lord; planets with it; planets in the 2nd from it (ahead) and the 12th from it (behind); planets in the 7th from it; planets in the 5th and 9th from it; and any sign exchange it is part of.",
+  "Planets in trine (1st, 5th, 9th from each other - the same 'direction' or element) act as if joined.",
+  "The planet in the 7th from a karaka influences it most, then the planets in its 2nd and 12th.",
+  "Friendly planets around a karaka (2nd, 12th, 7th, trines) let it give its significations well; inimical ones spoil them; a mix gives mixed results (friendship by the Nadi table below, not the Parashari one).",
+  "Saturn is the karaka of work for every chart; Jupiter's transit 'gives the results of the sign he transits' and so times events; Saturn's transit times changes in work."
+ ],
+ "karakas": {
+  "Jupiter": "the native (jeeva) in a male chart; children (with Venus as the 'seed'); the enjoyment of results",
+  "Venus": "the native (jeeva) in a female chart; the wife in a male chart; marriage, comforts, vehicles (with the Moon)",
+  "Mars": "the husband in a female chart; brothers; land and property; courage",
+  "Sun": "father; government and the first government post; authority",
+  "Moon": "mother; mind; travel; liquids",
+  "Mercury": "education and intellect; trade; the father's trade when joined to the Sun",
+  "Saturn": "work and profession (karma) for all charts; servants; old property",
+  "Rahu": "obstacles, breaks and foreign or unconventional things; mouth",
+  "Ketu": "religion, temples, pilgrimage; the 'tail' or ending; Jupiter's transit over Ketu - religious travel, settling down",
+  "gender_note": "Jupiter-as-native and Venus-as-native, and Mars-as-husband, are gender-dependent: skipped for visitors who do not identify as male or female; for them the engine reads only the non-gendered karakas (Saturn for work, Mercury for education, Sun, Moon, Mars as siblings and property)."
+ },
+ "rules_rao": [
+  "1. A planet's significations work when it has planets in its 2nd, 12th, 7th, 5th or 9th; a planet with friendly planets on both sides works best.",
+  "2. Planets in the same direction (trine) work together: e.g. Saturn, Mercury and Jupiter in trine are read as one combination.",
+  "3. A friendly planet in the 7th from a karaka helps it; an inimical one harms it (e.g. Jupiter 7th from the Moon - support for the mother and gains through travel; Mars or Saturn 7th - friction among siblings, setbacks at work).",
+  "4. Friendly planets in the 2nd and 12th from a karaka - favourable; inimical - adverse; mixed - mixed (e.g. the Sun and Mars on either side of Saturn - frequent job changes and a restless workplace).",
+  "5. An exalted karaka flanked by inimical planets in its 2nd and 12th gives neither its full good nor much harm.",
+  "6. A retrograde planet in the 2nd from a karaka harms that karaka.",
+  "7. Strength of influence: the 7th from a karaka first, then the 2nd, then the 12th.",
+  "8. An exalted karaka with no planets in its 2nd, 12th, 7th, 5th or 9th stays neutral and does not give exalted results.",
+  "9. A debilitated karaka with friendly planets in its 2nd, 12th, 7th, 5th or 9th still gives its significations well; inimical planets there make it weaker.",
+  "10. The Rahu-Ketu axis divides the chart in two; karakas on opposite sides of the axis act in separate spheres (e.g. Jupiter and Saturn on opposite sides - work away from home).",
+  "11-12. A debilitated planet in sign exchange with a friend is read in its own sign; the debility is cancelled.",
+  "13. A combust planet in sign exchange is read in its own sign; the combustion is cancelled.",
+  "14. A retrograde karaka is also read as if in the 12th from its sign (it 'moves back').",
+  "15. Two debilitated planets exchanging signs both gain (e.g. Mars in Cancer and the Moon in Scorpio).",
+  "16. Through exchange a debilitated planet can even be read as exalted (e.g. Mercury in Pisces exchanging with Jupiter in Virgo).",
+  "17. In transit exchanges an exalted planet can be weakened by an inimical planet brought onto it.",
+  "18. A direct planet exchanging with a retrograde one is also read as retrograde.",
+  "19. A planet in the 12th from a karaka is moving towards it; if that planet is inimical but retrograde it moves away and does no harm.",
+  "20. A planet in the 2nd from a karaka has already passed it and does not harm it - unless it is retrograde, when it moves back onto the karaka and harms it."
+ ],
+ "friendship_nadi": {
+  "note": "Nadi friendship differs from the Parashari natural friendship table and is used only inside this layer. Two printing slips corrected: Venus listed as its own friend (dropped), and 'Tuesday' for Ketu read as Mars.",
+  "Sun": {
+   "friends": [
+    "Moon",
+    "Mars",
+    "Mercury",
+    "Jupiter"
+   ],
+   "enemies": [
+    "Venus",
+    "Saturn",
+    "Rahu",
+    "Ketu"
+   ]
+  },
+  "Moon": {
+   "friends": [
+    "Sun",
+    "Mars",
+    "Jupiter",
+    "Mercury"
+   ],
+   "enemies": [
+    "Venus",
+    "Ketu",
+    "Saturn",
+    "Rahu"
+   ]
+  },
+  "Mars": {
+   "friends": [
+    "Moon",
+    "Jupiter",
+    "Venus",
+    "Sun",
+    "Ketu"
+   ],
+   "enemies": [
+    "Mercury",
+    "Rahu",
+    "Saturn"
+   ]
+  },
+  "Mercury": {
+   "friends": [
+    "Saturn",
+    "Venus",
+    "Sun",
+    "Rahu"
+   ],
+   "enemies": [
+    "Mars",
+    "Moon",
+    "Jupiter",
+    "Ketu"
+   ]
+  },
+  "Jupiter": {
+   "friends": [
+    "Sun",
+    "Mars",
+    "Saturn",
+    "Rahu",
+    "Ketu",
+    "Moon"
+   ],
+   "enemies": [
+    "Mercury",
+    "Venus"
+   ]
+  },
+  "Venus": {
+   "friends": [
+    "Mars",
+    "Mercury",
+    "Saturn",
+    "Rahu"
+   ],
+   "enemies": [
+    "Sun",
+    "Moon",
+    "Ketu",
+    "Jupiter"
+   ]
+  },
+  "Saturn": {
+   "friends": [
+    "Mercury",
+    "Jupiter",
+    "Venus",
+    "Rahu"
+   ],
+   "enemies": [
+    "Sun",
+    "Mars",
+    "Moon",
+    "Ketu"
+   ]
+  },
+  "Rahu": {
+   "friends": [
+    "Mercury",
+    "Saturn",
+    "Venus",
+    "Jupiter"
+   ],
+   "enemies": [
+    "Moon",
+    "Mars",
+    "Sun"
+   ]
+  },
+  "Ketu": {
+   "friends": [
+    "Mars",
+    "Jupiter"
+   ],
+   "enemies": [
+    "Venus",
+    "Saturn",
+    "Mercury",
+    "Moon",
+    "Sun"
+   ]
+  }
+ },
+ "jupiter_transit_timing": {
+  "rule": "Jupiter takes about a year per sign and returns to its natal sign at about 12, 24, 36, 48, 60 and 72 ('rounds'). The age at which Jupiter reaches a natal planet is about 12 x (round - 1) + the number of signs from natal Jupiter to that planet. In that year Jupiter brings out the significations of the planet it meets, as modified by the planets around it. This is Rao's rule of thumb; his own worked ages differ from it by up to two years (e.g. Jupiter in Capricorn meeting Venus in Virgo in the third round: the formula gives 32, Rao says 'around 30'), so the engine takes the real dates of Jupiter's ingress into the planet's sign from the ephemeris and shows the year as a window.",
+  "contacts": {
+   "Venus": "marriage negotiations and marriage (male chart); comforts, a daughter",
+   "Mercury": "progress in education; documents; an old house or property (Rao's examples)",
+   "Saturn": "a change or step in work",
+   "Sun": "promotion, recognition from authority; matters of the father",
+   "Moon": "matters of the mother; travel; a move",
+   "Mars": "property, siblings; heavy expenses",
+   "Ketu": "religious travel or pilgrimage; settling down",
+   "Rahu": "a break or obstacle (e.g. studies interrupted), worries",
+   "natal_Jupiter": "return to its own sign (12, 24, 36 ...): name, promotion, a son or a new phase"
+  },
+  "siblings": "Planets Jupiter meets in its first round (ahead of it) are read as younger siblings (Mars, Sun, Saturn - brothers; Moon, Venus - sisters); planets behind Jupiter (in the 12th side, before it in the zodiac) as elder siblings. No planet behind Jupiter: the eldest child. Shown as tendencies.",
+  "saturn": "Saturn (about 2.5 years per sign, 30-year cycle) times work: its transit over or aspect from natal Jupiter, Venus or the Sun brings promotions or recognition; over Rahu or an inimical sign - setbacks; its return to its natal sign (about 30, 59) - a turn in career, often retirement at the second return.",
+  "venus_mercury": "Rao also follows Venus and Mercury in their 'rounds' for marriage and studies; the engine uses Jupiter and Saturn only."
+ },
+ "career": {
+  "method": [
+   "Saturn is the karaka of work for every chart.",
+   "Note Saturn's sign and its lord, and its direction (element).",
+   "Note planets in the 7th from Saturn and in its 2nd and 12th.",
+   "If Saturn is retrograde, also read the sign behind it (12th) and its planets.",
+   "Check sign exchanges involving Saturn.",
+   "Time with the slow planets: Saturn, Jupiter, Rahu, Ketu.",
+   "Gender-dependent step (skipped for visitors who do not identify as male or female): Jupiter's position in a male chart, Venus's in a female chart, as the jeeva karaka."
+  ],
+  "planet_fields": {
+   "Sun": "government, administration, politics, medicine and surgery, audit, electronics",
+   "Moon": "travel, shipping and navy, nursing and maternity care, dairy, textiles, catering, liquids, irrigation, laundry",
+   "Mars": "civil engineering, construction, land, military and uniformed services, police, electrical work, mining, driving, cooking, surveying, contracting",
+   "Mercury": "business, teaching, accounts and audit, writing, editing and publishing, insurance, postal work, law, brokerage, real estate, astrology",
+   "Jupiter": "teaching and universities, law and the judiciary, finance and treasury, revenue and tax, spiritual work, gold, traditional medicine, writing",
+   "Venus": "arts, music, dance, film, hotels and restaurants, cosmetics, jewellery, perfume, luxury goods, transport",
+   "Saturn": "agriculture, mining, oil, leather, labour-intensive and underground work, physiotherapy, electrical industry, astrology",
+   "Rahu": "media, radio and TV, film and photography, aviation and space, copying and printing, unusual or irregular trades",
+   "Ketu": "foreign trade, temple and religious service, yoga and meditation, hypnosis and healing, radiology, thread and rope work"
+  },
+  "sign_fields": {
+   "Aries": "surgery, pharmaceuticals, machinery, sport, police and civil service, engineering, factories, mining",
+   "Taurus": "luxury goods, cosmetics, jewellery, banking and finance, treasury and tax offices, film, music, hospitality",
+   "Gemini": "brokerage, law and counselling, journalism and communications, travel agencies, education, writing, mathematics",
+   "Cancer": "shipping and navy, import-export, catering and restaurants, liquids, irrigation, publishing spiritual texts",
+   "Leo": "government and management posts, politics, engineering, surgery, social service, hotels, cinemas, plantations",
+   "Virgo": "stockbroking, accounts, law, journalism, engineering, retail and groceries, agricultural supplies",
+   "Libra": "government office, law, pharmacy, electrical engineering, transport, arts and music, architecture, gems, finance",
+   "Scorpio": "chemicals, pharmaceuticals, insurance, research, military medicine, hazardous work, mining, metals, astrology",
+   "Sagittarius": "teaching, priesthood and religious work, banking, academia, publishing, law and justice, charities",
+   "Capricorn": "oil and fuel, irrigation and dams, cement, mining, leather, food trade, building, long contracts, hard physical work",
+   "Aquarius": "science and research, senior management, professors, consulting, aviation and aerospace, defence, customs, psychology",
+   "Pisces": "banking and accounts, music and film, medicine, academia, religion and temple work, maritime trade, charitable homes"
+  },
+  "saturn_in_sign": {
+   "Aries": "machinery, engineering, uniformed services, police",
+   "Taurus": "money business, banking, vehicles, software",
+   "Gemini": "writing, speaking, communications, sport, brokerage",
+   "Cancer": "care work and nursing, hostels, dairy, water-related work, clerical, groceries, agriculture",
+   "Leo": "government service, management with strict authority, medicine, electronics",
+   "Virgo": "real estate, stock market, brokerage, agro-industry, building materials",
+   "Libra": "law and the judiciary (Saturn exalted), fashion, interior design, engineering, arts, vehicles",
+   "Scorpio": "hard work in machinery, engineering, land, research into elements; occult work",
+   "Sagittarius": "law, teaching, professorships, bank management, treasury, accounts",
+   "Capricorn": "fertiliser and oil, mining, restaurants and food, machinery, agriculture, water management",
+   "Aquarius": "astrology, spirituality, teaching, psychology, research, management, science",
+   "Pisces": "law, medicine, history, religion, banking, teaching; status and respect"
+  }
+ },
+ "examples_of_reading": [
+  "Jupiter in the 2nd from Saturn: the seat of a teacher.",
+  "Venus in the 2nd from Mars: a sister.",
+  "Venus in the 12th from Mars: marriage delayed (a younger sibling may marry first).",
+  "The Sun with Mercury: the father educated or in trade.",
+  "Moon with Venus: vehicles.",
+  "The Sun with Rahu in its 2nd: hurdles in a first government post.",
+  "Jupiter with Ketu: born near a temple; devotional nature."
+ ]
+}
