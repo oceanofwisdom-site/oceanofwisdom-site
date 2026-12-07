@@ -1,515 +1,679 @@
 {
-  "title": "Chinese Four Pillars (BaZi) core rules",
-  "texts": [
-    "Yuan Hai Zi Ping (Xu Dasheng, Song dynasty)",
-    "Zi Ping Zhen Quan (Shen Xiaozhan, Qing dynasty)",
-    "Tong Shu almanac tradition"
+ "title": "Chinese Four Pillars (BaZi) core rules",
+ "texts": [
+  "Yuan Hai Zi Ping (Xu Dasheng, Song dynasty)",
+  "Zi Ping Zhen Quan (Shen Xiaozhan, Qing dynasty)",
+  "Tong Shu almanac tradition"
+ ],
+ "availability_note": "Checked against Joey Yap, BaZi: The Destiny Code (2005) — a modern guide, used because no classical BaZi text is available in English. The classical texts (Yuan Hai Zi Ping, Zi Ping Zhen Quan) exist online only as untranslated Chinese scans. Chapters 8 (wealth) and 9 (relationships) were added from the same book. The sequel, Joey Yap, BaZi: The Destiny Code Revealed (Book 2, 2018 printing), was found on archive.org and used for the branch and stem relationships.",
+ "elements": {
+  "status": "standard",
+  "generating": [
+   "Wood → Fire",
+   "Fire → Earth",
+   "Earth → Metal",
+   "Metal → Water",
+   "Water → Wood"
   ],
-  "availability_note": "Checked against Joey Yap, BaZi: The Destiny Code (2005) — a modern guide, used because no classical BaZi text is available in English. The classical texts (Yuan Hai Zi Ping, Zi Ping Zhen Quan) exist online only as untranslated Chinese scans.",
-  "elements": {
-    "status": "standard",
-    "generating": [
-      "Wood → Fire",
-      "Fire → Earth",
-      "Earth → Metal",
-      "Metal → Water",
-      "Water → Wood"
-    ],
-    "controlling": [
-      "Wood → Earth",
-      "Earth → Water",
-      "Water → Fire",
-      "Fire → Metal",
-      "Metal → Wood"
+  "controlling": [
+   "Wood → Earth",
+   "Earth → Water",
+   "Water → Fire",
+   "Fire → Metal",
+   "Metal → Wood"
+  ]
+ },
+ "stems": {
+  "status": "text-verified",
+  "list": [
+   {
+    "n": 1,
+    "zh": "甲",
+    "py": "Jia",
+    "element": "Wood",
+    "polarity": "Yang"
+   },
+   {
+    "n": 2,
+    "zh": "乙",
+    "py": "Yi",
+    "element": "Wood",
+    "polarity": "Yin"
+   },
+   {
+    "n": 3,
+    "zh": "丙",
+    "py": "Bing",
+    "element": "Fire",
+    "polarity": "Yang"
+   },
+   {
+    "n": 4,
+    "zh": "丁",
+    "py": "Ding",
+    "element": "Fire",
+    "polarity": "Yin"
+   },
+   {
+    "n": 5,
+    "zh": "戊",
+    "py": "Wu",
+    "element": "Earth",
+    "polarity": "Yang"
+   },
+   {
+    "n": 6,
+    "zh": "己",
+    "py": "Ji",
+    "element": "Earth",
+    "polarity": "Yin"
+   },
+   {
+    "n": 7,
+    "zh": "庚",
+    "py": "Geng",
+    "element": "Metal",
+    "polarity": "Yang"
+   },
+   {
+    "n": 8,
+    "zh": "辛",
+    "py": "Xin",
+    "element": "Metal",
+    "polarity": "Yin"
+   },
+   {
+    "n": 9,
+    "zh": "壬",
+    "py": "Ren",
+    "element": "Water",
+    "polarity": "Yang"
+   },
+   {
+    "n": 10,
+    "zh": "癸",
+    "py": "Gui",
+    "element": "Water",
+    "polarity": "Yin"
+   }
+  ],
+  "source": "Joey Yap, BaZi: The Destiny Code (stem names, elements and polarities in the text)"
+ },
+ "branches": {
+  "status": "standard",
+  "list": [
+   {
+    "n": 1,
+    "zh": "子",
+    "py": "Zi",
+    "animal": "Rat",
+    "element": "Water",
+    "hours": "23:00–01:00",
+    "hidden": [
+     "Gui"
     ]
-  },
-  "stems": {
-    "status": "text-verified",
-    "list": [
-      {
-        "n": 1,
-        "zh": "甲",
-        "py": "Jia",
-        "element": "Wood",
-        "polarity": "Yang"
-      },
-      {
-        "n": 2,
-        "zh": "乙",
-        "py": "Yi",
-        "element": "Wood",
-        "polarity": "Yin"
-      },
-      {
-        "n": 3,
-        "zh": "丙",
-        "py": "Bing",
-        "element": "Fire",
-        "polarity": "Yang"
-      },
-      {
-        "n": 4,
-        "zh": "丁",
-        "py": "Ding",
-        "element": "Fire",
-        "polarity": "Yin"
-      },
-      {
-        "n": 5,
-        "zh": "戊",
-        "py": "Wu",
-        "element": "Earth",
-        "polarity": "Yang"
-      },
-      {
-        "n": 6,
-        "zh": "己",
-        "py": "Ji",
-        "element": "Earth",
-        "polarity": "Yin"
-      },
-      {
-        "n": 7,
-        "zh": "庚",
-        "py": "Geng",
-        "element": "Metal",
-        "polarity": "Yang"
-      },
-      {
-        "n": 8,
-        "zh": "辛",
-        "py": "Xin",
-        "element": "Metal",
-        "polarity": "Yin"
-      },
-      {
-        "n": 9,
-        "zh": "壬",
-        "py": "Ren",
-        "element": "Water",
-        "polarity": "Yang"
-      },
-      {
-        "n": 10,
-        "zh": "癸",
-        "py": "Gui",
-        "element": "Water",
-        "polarity": "Yin"
-      }
-    ],
-    "source": "Joey Yap, BaZi: The Destiny Code (stem names, elements and polarities in the text)"
-  },
-  "branches": {
-    "status": "standard",
-    "list": [
-      {
-        "n": 1,
-        "zh": "子",
-        "py": "Zi",
-        "animal": "Rat",
-        "element": "Water",
-        "hours": "23:00–01:00",
-        "hidden": [
-          "Gui"
-        ]
-      },
-      {
-        "n": 2,
-        "zh": "丑",
-        "py": "Chou",
-        "animal": "Ox",
-        "element": "Earth",
-        "hours": "01:00–03:00",
-        "hidden": [
-          "Ji",
-          "Gui",
-          "Xin"
-        ]
-      },
-      {
-        "n": 3,
-        "zh": "寅",
-        "py": "Yin",
-        "animal": "Tiger",
-        "element": "Wood",
-        "hours": "03:00–05:00",
-        "hidden": [
-          "Jia",
-          "Bing",
-          "Wu"
-        ]
-      },
-      {
-        "n": 4,
-        "zh": "卯",
-        "py": "Mao",
-        "animal": "Rabbit",
-        "element": "Wood",
-        "hours": "05:00–07:00",
-        "hidden": [
-          "Yi"
-        ]
-      },
-      {
-        "n": 5,
-        "zh": "辰",
-        "py": "Chen",
-        "animal": "Dragon",
-        "element": "Earth",
-        "hours": "07:00–09:00",
-        "hidden": [
-          "Wu",
-          "Yi",
-          "Gui"
-        ]
-      },
-      {
-        "n": 6,
-        "zh": "巳",
-        "py": "Si",
-        "animal": "Snake",
-        "element": "Fire",
-        "hours": "09:00–11:00",
-        "hidden": [
-          "Bing",
-          "Wu",
-          "Geng"
-        ]
-      },
-      {
-        "n": 7,
-        "zh": "午",
-        "py": "Wu",
-        "animal": "Horse",
-        "element": "Fire",
-        "hours": "11:00–13:00",
-        "hidden": [
-          "Ding",
-          "Ji"
-        ]
-      },
-      {
-        "n": 8,
-        "zh": "未",
-        "py": "Wei",
-        "animal": "Goat",
-        "element": "Earth",
-        "hours": "13:00–15:00",
-        "hidden": [
-          "Ji",
-          "Ding",
-          "Yi"
-        ]
-      },
-      {
-        "n": 9,
-        "zh": "申",
-        "py": "Shen",
-        "animal": "Monkey",
-        "element": "Metal",
-        "hours": "15:00–17:00",
-        "hidden": [
-          "Geng",
-          "Ren",
-          "Wu"
-        ]
-      },
-      {
-        "n": 10,
-        "zh": "酉",
-        "py": "You",
-        "animal": "Rooster",
-        "element": "Metal",
-        "hours": "17:00–19:00",
-        "hidden": [
-          "Xin"
-        ]
-      },
-      {
-        "n": 11,
-        "zh": "戌",
-        "py": "Xu",
-        "animal": "Dog",
-        "element": "Earth",
-        "hours": "19:00–21:00",
-        "hidden": [
-          "Wu",
-          "Xin",
-          "Ding"
-        ]
-      },
-      {
-        "n": 12,
-        "zh": "亥",
-        "py": "Hai",
-        "animal": "Pig",
-        "element": "Water",
-        "hours": "21:00–23:00",
-        "hidden": [
-          "Ren",
-          "Jia"
-        ]
-      }
-    ],
-    "hidden_note": "The first hidden stem is the main qi. Hidden stems are used for the Ten Gods and for strength."
-  },
-  "pillars": {
-    "status": "text-verified",
-    "year": {
-      "rule": "The year pillar changes at Lichun (the Sun at 315° tropical longitude, about 4 February), not at Chinese New Year.",
-      "note": "The popular zodiac animal changes at Chinese New Year; the report explains the difference when a birthday falls between the two.",
-      "status": "text-verified",
-      "source": "Joey Yap, BaZi: The Destiny Code (2005) — a modern guide, used because no classical BaZi text is available in English: 'every year has a Li Chun… the start of every year in the Solar Calendar falls more or less on 4th of February'"
-    },
-    "month": {
-      "rule": "The month pillar changes at each of the 12 'jie' solar terms (the Sun at 315°, 345°, 15°, 45° … tropical). The Tiger month starts at Lichun.",
-      "stem_rule": "Five Tigers rule: Jia or Ji year → Bing Tiger month; Yi or Geng → Wu; Bing or Xin → Geng; Ding or Ren → Ren; Wu or Gui → Jia.",
-      "status": "text-verified",
-      "check": "1956 (Bing Shen year): first month Geng Yin, second Xin Mao — as the Five Tigers rule gives."
-    },
-    "day": {
-      "rule": "A continuous 60-day cycle. Index (0 = Jia Zi) = (Julian Day Number + 49) mod 60.",
-      "check": "1 January 2000 = Wu Wu (戊午), index 54.",
-      "status": "text-verified",
-      "source": "Joey Yap, BaZi: The Destiny Code (2005) — a modern guide, used because no classical BaZi text is available in English, Ten Thousand Year Calendar page for 1956",
-      "test": "12–14 Feb 1956 = Ji You, Geng Xu, Xin Hai; 12–14 Mar 1956 = Wu Yin, Ji Mao, Geng Chen; all reproduced by the formula (see the test suite)."
-    },
-    "hour": {
-      "rule": "Twelve two-hour branches, starting with Zi at 23:00 local solar time.",
-      "stem_rule": "Five Rats rule: Jia or Ji day → Jia Zi hour; Yi or Geng → Bing Zi; Bing or Xin → Wu Zi; Ding or Ren → Geng Zi; Wu or Gui → Ren Zi."
-    },
-    "day_boundary": {
-      "status": "school-choice",
-      "options": [
-        "day changes at 23:00 (start of Zi hour)",
-        "day changes at midnight"
-      ],
-      "chosen": "day changes at 23:00",
-      "why": "The classical Zi Ping convention."
-    },
-    "solar_time": {
-      "status": "school-choice",
-      "chosen": "Use local apparent solar time (clock time corrected for longitude and the equation of time)",
-      "why": "Classical practice uses the Sun's actual position."
-    }
-  },
-  "ten_gods": {
-    "status": "standard",
-    "source": "Yuan Hai Zi Ping",
-    "rule": "Every other stem is named by its relation to the Day Master (the day stem).",
-    "list": [
-      {
-        "relation": "same element, same polarity",
-        "name": "Friend (Bi Jian)",
-        "meaning": "peers, independence, competition"
-      },
-      {
-        "relation": "same element, opposite polarity",
-        "name": "Rob Wealth (Jie Cai)",
-        "meaning": "rivals, boldness, spending"
-      },
-      {
-        "relation": "element the Day Master produces, same polarity",
-        "name": "Eating God (Shi Shen)",
-        "meaning": "talent, enjoyment, expression"
-      },
-      {
-        "relation": "element the Day Master produces, opposite polarity",
-        "name": "Hurting Officer (Shang Guan)",
-        "meaning": "creativity, rebellion, outspokenness"
-      },
-      {
-        "relation": "element the Day Master controls, same polarity",
-        "name": "Indirect Wealth (Pian Cai)",
-        "meaning": "windfalls, business, opportunity"
-      },
-      {
-        "relation": "element the Day Master controls, opposite polarity",
-        "name": "Direct Wealth (Zheng Cai)",
-        "meaning": "steady income, savings; for men, the wife"
-      },
-      {
-        "relation": "element that controls the Day Master, same polarity",
-        "name": "Seven Killings (Qi Sha)",
-        "meaning": "pressure, ambition, authority won through challenge"
-      },
-      {
-        "relation": "element that controls the Day Master, opposite polarity",
-        "name": "Direct Officer (Zheng Guan)",
-        "meaning": "career, rank, discipline; for women, the husband"
-      },
-      {
-        "relation": "element that produces the Day Master, same polarity",
-        "name": "Indirect Resource (Pian Yin)",
-        "meaning": "unusual learning, intuition"
-      },
-      {
-        "relation": "element that produces the Day Master, opposite polarity",
-        "name": "Direct Resource (Zheng Yin)",
-        "meaning": "education, support, mother, protection"
-      }
+   },
+   {
+    "n": 2,
+    "zh": "丑",
+    "py": "Chou",
+    "animal": "Ox",
+    "element": "Earth",
+    "hours": "01:00–03:00",
+    "hidden": [
+     "Ji",
+     "Gui",
+     "Xin"
     ]
-  },
-  "strength_and_useful_god": {
-    "status": "school-choice",
-    "options": [
-      "Structure method (Zi Ping Zhen Quan: the chart's 'ge' from the month branch)",
-      "Strength-balance method"
-    ],
-    "chosen": "Strength-balance method, with the month branch weighted most",
-    "rule": "Count support for the Day Master (Resource and Companion elements, weighted most in the month branch) against what drains it (Output, Wealth and Officer elements). A strong Day Master benefits from draining elements; a weak one from supporting elements. The most helpful element is the Useful God (Yong Shen).",
-    "why": "It is the method most practitioners can reproduce consistently; structure analysis needs judgement the engine can't reliably automate.",
-    "verification_note": "Check the weighting against Zi Ping Zhen Quan's treatment of the month command."
-  },
-  "luck_pillars": {
-    "status": "text-verified",
-    "source": "Joey Yap, BaZi: The Destiny Code (2005) — a modern guide, used because no classical BaZi text is available in English",
-    "direction": "Forward for a Yang male or Yin female; reverse for a Yin male or Yang female.",
-    "start_age": {
-      "rule": "Count the days from birth to the nearest monthly transition date (the 'jie' solar term) in the direction of the cycle, and divide by 3.",
-      "rounding": {
-        "status": "school-choice",
-        "book": "Rounded to the nearest year (22 days → 7.3 → age 7)",
-        "chosen": "Exact: each day = 4 months, with the rounded age also shown",
-        "why": "Gives the visitor a more precise start date while matching the book's age."
-      }
-    },
-    "sequence": "Each luck pillar lasts 10 years and steps forward or backward from the month pillar through the 60-pair cycle.",
-    "reading": "A luck pillar or year pillar carrying the Useful God element is a favourable period; one that strengthens the unfavourable element is a harder period."
-  },
-  "interactions": {
-    "status": "standard",
-    "clashes": [
-      [
-        "Zi",
-        "Wu"
-      ],
-      [
-        "Chou",
-        "Wei"
-      ],
-      [
-        "Yin",
-        "Shen"
-      ],
-      [
-        "Mao",
-        "You"
-      ],
-      [
-        "Chen",
-        "Xu"
-      ],
-      [
-        "Si",
-        "Hai"
-      ]
-    ],
-    "six_combinations": [
-      [
-        "Zi",
-        "Chou"
-      ],
-      [
-        "Yin",
-        "Hai"
-      ],
-      [
-        "Mao",
-        "Xu"
-      ],
-      [
-        "Chen",
-        "You"
-      ],
-      [
-        "Si",
-        "Shen"
-      ],
-      [
-        "Wu",
-        "Wei"
-      ]
-    ],
-    "three_harmonies": {
-      "Water": [
-        "Shen",
-        "Zi",
-        "Chen"
-      ],
-      "Wood": [
-        "Hai",
-        "Mao",
-        "Wei"
-      ],
-      "Fire": [
-        "Yin",
-        "Wu",
-        "Xu"
-      ],
-      "Metal": [
-        "Si",
-        "You",
-        "Chou"
-      ]
-    },
-    "tai_sui": "A year whose branch matches the birth-year branch (Ben Ming Nian) or clashes with it is a year of change; the report words it as a year to move carefully.",
-    "reading": "A year or month branch that clashes with a natal branch brings movement or change to the area that pillar represents (year = family background, month = career and parents, day = self and spouse, hour = children and later life).",
-    "note": "The guide's tables of clashes and combinations are images lost in the scan; the standard lists stay 'standard'."
-  },
-  "tong_shu_day_officers": {
-    "status": "standard",
-    "source": "Tong Shu almanac tradition",
-    "rule": "The day whose branch equals the current month's branch is 'Establish'; the officers then follow in order, one per day.",
-    "order": [
-      {
-        "name": "Establish (Jian)",
-        "quality": "good for starting"
-      },
-      {
-        "name": "Remove (Chu)",
-        "quality": "good for clearing and cleaning"
-      },
-      {
-        "name": "Full (Man)",
-        "quality": "good for celebrations"
-      },
-      {
-        "name": "Balance (Ping)",
-        "quality": "neutral; routine work"
-      },
-      {
-        "name": "Stable (Ding)",
-        "quality": "good for agreements"
-      },
-      {
-        "name": "Initiate (Zhi)",
-        "quality": "good for setting things in motion"
-      },
-      {
-        "name": "Destruction (Po)",
-        "quality": "avoid major starts"
-      },
-      {
-        "name": "Danger (Wei)",
-        "quality": "take care; avoid risk"
-      },
-      {
-        "name": "Success (Cheng)",
-        "quality": "good for most things"
-      },
-      {
-        "name": "Receive (Shou)",
-        "quality": "good for collecting and receiving"
-      },
-      {
-        "name": "Open (Kai)",
-        "quality": "good for openings and new ventures"
-      },
-      {
-        "name": "Close (Bi)",
-        "quality": "good for finishing and rest"
-      }
+   },
+   {
+    "n": 3,
+    "zh": "寅",
+    "py": "Yin",
+    "animal": "Tiger",
+    "element": "Wood",
+    "hours": "03:00–05:00",
+    "hidden": [
+     "Jia",
+     "Bing",
+     "Wu"
     ]
+   },
+   {
+    "n": 4,
+    "zh": "卯",
+    "py": "Mao",
+    "animal": "Rabbit",
+    "element": "Wood",
+    "hours": "05:00–07:00",
+    "hidden": [
+     "Yi"
+    ]
+   },
+   {
+    "n": 5,
+    "zh": "辰",
+    "py": "Chen",
+    "animal": "Dragon",
+    "element": "Earth",
+    "hours": "07:00–09:00",
+    "hidden": [
+     "Wu",
+     "Yi",
+     "Gui"
+    ]
+   },
+   {
+    "n": 6,
+    "zh": "巳",
+    "py": "Si",
+    "animal": "Snake",
+    "element": "Fire",
+    "hours": "09:00–11:00",
+    "hidden": [
+     "Bing",
+     "Wu",
+     "Geng"
+    ]
+   },
+   {
+    "n": 7,
+    "zh": "午",
+    "py": "Wu",
+    "animal": "Horse",
+    "element": "Fire",
+    "hours": "11:00–13:00",
+    "hidden": [
+     "Ding",
+     "Ji"
+    ]
+   },
+   {
+    "n": 8,
+    "zh": "未",
+    "py": "Wei",
+    "animal": "Goat",
+    "element": "Earth",
+    "hours": "13:00–15:00",
+    "hidden": [
+     "Ji",
+     "Ding",
+     "Yi"
+    ]
+   },
+   {
+    "n": 9,
+    "zh": "申",
+    "py": "Shen",
+    "animal": "Monkey",
+    "element": "Metal",
+    "hours": "15:00–17:00",
+    "hidden": [
+     "Geng",
+     "Ren",
+     "Wu"
+    ]
+   },
+   {
+    "n": 10,
+    "zh": "酉",
+    "py": "You",
+    "animal": "Rooster",
+    "element": "Metal",
+    "hours": "17:00–19:00",
+    "hidden": [
+     "Xin"
+    ]
+   },
+   {
+    "n": 11,
+    "zh": "戌",
+    "py": "Xu",
+    "animal": "Dog",
+    "element": "Earth",
+    "hours": "19:00–21:00",
+    "hidden": [
+     "Wu",
+     "Xin",
+     "Ding"
+    ]
+   },
+   {
+    "n": 12,
+    "zh": "亥",
+    "py": "Hai",
+    "animal": "Pig",
+    "element": "Water",
+    "hours": "21:00–23:00",
+    "hidden": [
+     "Ren",
+     "Jia"
+    ]
+   }
+  ],
+  "hidden_note": "The first hidden stem is the main qi. Hidden stems are used for the Ten Gods and for strength."
+ },
+ "pillars": {
+  "status": "text-verified",
+  "year": {
+   "rule": "The year pillar changes at Lichun (the Sun at 315° tropical longitude, about 4 February), not at Chinese New Year.",
+   "note": "The popular zodiac animal changes at Chinese New Year; the report explains the difference when a birthday falls between the two.",
+   "status": "text-verified",
+   "source": "Joey Yap, BaZi: The Destiny Code (2005) — a modern guide, used because no classical BaZi text is available in English: 'every year has a Li Chun… the start of every year in the Solar Calendar falls more or less on 4th of February'"
+  },
+  "month": {
+   "rule": "The month pillar changes at each of the 12 'jie' solar terms (the Sun at 315°, 345°, 15°, 45° … tropical). The Tiger month starts at Lichun.",
+   "stem_rule": "Five Tigers rule: Jia or Ji year → Bing Tiger month; Yi or Geng → Wu; Bing or Xin → Geng; Ding or Ren → Ren; Wu or Gui → Jia.",
+   "status": "text-verified",
+   "check": "1956 (Bing Shen year): first month Geng Yin, second Xin Mao — as the Five Tigers rule gives."
+  },
+  "day": {
+   "rule": "A continuous 60-day cycle. Index (0 = Jia Zi) = (Julian Day Number + 49) mod 60.",
+   "check": "1 January 2000 = Wu Wu (戊午), index 54.",
+   "status": "text-verified",
+   "source": "Joey Yap, BaZi: The Destiny Code (2005) — a modern guide, used because no classical BaZi text is available in English, Ten Thousand Year Calendar page for 1956",
+   "test": "12–14 Feb 1956 = Ji You, Geng Xu, Xin Hai; 12–14 Mar 1956 = Wu Yin, Ji Mao, Geng Chen; all reproduced by the formula (see the test suite)."
+  },
+  "hour": {
+   "rule": "Twelve two-hour branches, starting with Zi at 23:00 local solar time.",
+   "stem_rule": "Five Rats rule: Jia or Ji day → Jia Zi hour; Yi or Geng → Bing Zi; Bing or Xin → Wu Zi; Ding or Ren → Geng Zi; Wu or Gui → Ren Zi."
+  },
+  "day_boundary": {
+   "status": "school-choice",
+   "options": [
+    "day changes at 23:00 (start of Zi hour)",
+    "day changes at midnight"
+   ],
+   "chosen": "day changes at 23:00",
+   "why": "The classical Zi Ping convention."
+  },
+  "solar_time": {
+   "status": "school-choice",
+   "chosen": "Use local apparent solar time (clock time corrected for longitude and the equation of time)",
+   "why": "Classical practice uses the Sun's actual position."
   }
+ },
+ "ten_gods": {
+  "status": "standard",
+  "source": "Yuan Hai Zi Ping",
+  "rule": "Every other stem is named by its relation to the Day Master (the day stem).",
+  "list": [
+   {
+    "relation": "same element, same polarity",
+    "name": "Friend (Bi Jian)",
+    "meaning": "peers, independence, competition"
+   },
+   {
+    "relation": "same element, opposite polarity",
+    "name": "Rob Wealth (Jie Cai)",
+    "meaning": "rivals, boldness, spending"
+   },
+   {
+    "relation": "element the Day Master produces, same polarity",
+    "name": "Eating God (Shi Shen)",
+    "meaning": "talent, enjoyment, expression"
+   },
+   {
+    "relation": "element the Day Master produces, opposite polarity",
+    "name": "Hurting Officer (Shang Guan)",
+    "meaning": "creativity, rebellion, outspokenness"
+   },
+   {
+    "relation": "element the Day Master controls, same polarity",
+    "name": "Indirect Wealth (Pian Cai)",
+    "meaning": "windfalls, business, opportunity"
+   },
+   {
+    "relation": "element the Day Master controls, opposite polarity",
+    "name": "Direct Wealth (Zheng Cai)",
+    "meaning": "steady income, savings; for men, the wife"
+   },
+   {
+    "relation": "element that controls the Day Master, same polarity",
+    "name": "Seven Killings (Qi Sha)",
+    "meaning": "pressure, ambition, authority won through challenge"
+   },
+   {
+    "relation": "element that controls the Day Master, opposite polarity",
+    "name": "Direct Officer (Zheng Guan)",
+    "meaning": "career, rank, discipline; for women, the husband"
+   },
+   {
+    "relation": "element that produces the Day Master, same polarity",
+    "name": "Indirect Resource (Pian Yin)",
+    "meaning": "unusual learning, intuition"
+   },
+   {
+    "relation": "element that produces the Day Master, opposite polarity",
+    "name": "Direct Resource (Zheng Yin)",
+    "meaning": "education, support, mother, protection"
+   }
+  ]
+ },
+ "strength_and_useful_god": {
+  "status": "school-choice",
+  "options": [
+   "Structure method (Zi Ping Zhen Quan: the chart's 'ge' from the month branch)",
+   "Strength-balance method"
+  ],
+  "chosen": "Strength-balance method, with the month branch weighted most",
+  "rule": "Count support for the Day Master (Resource and Companion elements, weighted most in the month branch) against what drains it (Output, Wealth and Officer elements). A strong Day Master benefits from draining elements; a weak one from supporting elements. The most helpful element is the Useful God (Yong Shen).",
+  "why": "It is the method most practitioners can reproduce consistently; structure analysis needs judgement the engine can't reliably automate.",
+  "verification_note": "Check the weighting against Zi Ping Zhen Quan's treatment of the month command."
+ },
+ "luck_pillars": {
+  "status": "text-verified",
+  "source": "Joey Yap, BaZi: The Destiny Code (2005) — a modern guide, used because no classical BaZi text is available in English",
+  "direction": "Forward for a Yang male or Yin female; reverse for a Yin male or Yang female.",
+  "start_age": {
+   "rule": "Count the days from birth to the nearest monthly transition date (the 'jie' solar term) in the direction of the cycle, and divide by 3.",
+   "rounding": {
+    "status": "school-choice",
+    "book": "Rounded to the nearest year (22 days → 7.3 → age 7)",
+    "chosen": "Exact: each day = 4 months, with the rounded age also shown",
+    "why": "Gives the visitor a more precise start date while matching the book's age."
+   }
+  },
+  "sequence": "Each luck pillar lasts 10 years and steps forward or backward from the month pillar through the 60-pair cycle.",
+  "reading": "A luck pillar or year pillar carrying the Useful God element is a favourable period; one that strengthens the unfavourable element is a harder period."
+ },
+ "interactions": {
+  "status": "standard",
+  "clashes": [
+   [
+    "Zi",
+    "Wu"
+   ],
+   [
+    "Chou",
+    "Wei"
+   ],
+   [
+    "Yin",
+    "Shen"
+   ],
+   [
+    "Mao",
+    "You"
+   ],
+   [
+    "Chen",
+    "Xu"
+   ],
+   [
+    "Si",
+    "Hai"
+   ]
+  ],
+  "six_combinations": [
+   [
+    "Zi",
+    "Chou"
+   ],
+   [
+    "Yin",
+    "Hai"
+   ],
+   [
+    "Mao",
+    "Xu"
+   ],
+   [
+    "Chen",
+    "You"
+   ],
+   [
+    "Si",
+    "Shen"
+   ],
+   [
+    "Wu",
+    "Wei"
+   ]
+  ],
+  "three_harmonies": {
+   "Water": [
+    "Shen",
+    "Zi",
+    "Chen"
+   ],
+   "Wood": [
+    "Hai",
+    "Mao",
+    "Wei"
+   ],
+   "Fire": [
+    "Yin",
+    "Wu",
+    "Xu"
+   ],
+   "Metal": [
+    "Si",
+    "You",
+    "Chou"
+   ]
+  },
+  "tai_sui": "A year whose branch matches the birth-year branch (Ben Ming Nian) or clashes with it is a year of change; the report words it as a year to move carefully.",
+  "reading": "A year or month branch that clashes with a natal branch brings movement or change to the area that pillar represents (year = family background, month = career and parents, day = self and spouse, hour = children and later life).",
+  "note": "The guide's tables of clashes and combinations are images lost in the scan; the standard lists stay 'standard'."
+ },
+ "tong_shu_day_officers": {
+  "status": "standard",
+  "source": "Tong Shu almanac tradition",
+  "rule": "The day whose branch equals the current month's branch is 'Establish'; the officers then follow in order, one per day.",
+  "order": [
+   {
+    "name": "Establish (Jian)",
+    "quality": "good for starting"
+   },
+   {
+    "name": "Remove (Chu)",
+    "quality": "good for clearing and cleaning"
+   },
+   {
+    "name": "Full (Man)",
+    "quality": "good for celebrations"
+   },
+   {
+    "name": "Balance (Ping)",
+    "quality": "neutral; routine work"
+   },
+   {
+    "name": "Stable (Ding)",
+    "quality": "good for agreements"
+   },
+   {
+    "name": "Initiate (Zhi)",
+    "quality": "good for setting things in motion"
+   },
+   {
+    "name": "Destruction (Po)",
+    "quality": "avoid major starts"
+   },
+   {
+    "name": "Danger (Wei)",
+    "quality": "take care; avoid risk"
+   },
+   {
+    "name": "Success (Cheng)",
+    "quality": "good for most things"
+   },
+   {
+    "name": "Receive (Shou)",
+    "quality": "good for collecting and receiving"
+   },
+   {
+    "name": "Open (Kai)",
+    "quality": "good for openings and new ventures"
+   },
+   {
+    "name": "Close (Bi)",
+    "quality": "good for finishing and rest"
+   }
+  ]
+ },
+ "relationships_ch9": {
+  "source": "Joey Yap, BaZi: The Destiny Code (2005), ch. 9 'Prince Charming and Ms Right' - paraphrased (in copyright)",
+  "status": "text-verified (modern guide)",
+  "peach_blossom": {
+   "rule": "The Peach Blossom ('attraction') branch is found from the day branch: Tiger, Horse or Dog → Rabbit; Snake, Rooster or Ox → Horse; Monkey, Rat or Dragon → Rooster; Pig, Rabbit or Goat → Rat.",
+   "in_chart": "Present among the eight characters: charisma, public appeal, ease in relationships (not necessarily romance).",
+   "in_luck_or_year": "A 10-year luck pillar or a year of one's Peach Blossom branch raises attraction; for a single person, a likely year to meet someone.",
+   "excess": "⚠ Several Peach Blossom branches (e.g. all four) unsettle relationships - a stability risk factor only."
+  },
+  "spouse_palace": {
+   "rule": "The day branch (directly under the Day Master) is the Spouse Palace.",
+   "favourable": "A favourable element (per the useful-god analysis) in the Spouse Palace: a satisfying, committed relationship that needs less effort.",
+   "unfavourable": "An unfavourable element there: the marriage can still happen and last, but feels less satisfying; it needs more conscious work.",
+   "clash": "A clash to the Spouse Palace (one of the six clashes) signals relationship strain; a clash from the 10-year luck pillar is major, from a single year minor; both at once (luck pillar and year) mark a turbulent period. A clash within the natal chart involving the spouse star and the Spouse Palace is a stronger signal."
+  },
+  "spouse_star": {
+   "rule": "Traditionally, for a man the Wealth element (what the Day Master controls) stands for the wife; for a woman the Influence (Officer) element (what controls the Day Master) stands for the husband.",
+   "quality": "Spouse star favourable and well supported: good marriage luck; unfavourable: difficulty enjoying the marriage until a luck pillar brings a remedying favourable element. The Day Master combining with the spouse star (a stem combination): strong mutual affection.",
+   "gender_policy": "For visitors who do not identify as male or female, the engine reads both the Wealth and the Influence element as 'partner' stars and says so."
+  },
+  "stability": "No clashes, punishments, harms or destructions in the chart: emotional steadiness that supports a lasting marriage; self-punishment and destruction in the branches: emotional ups and downs (risk factor).",
+  "not_used": "The book's 'ideal marriage' description (seeing grandchildren married before one dies) is a cultural ideal and is not used."
+ },
+ "wealth_ch8": {
+  "source": "Joey Yap, BaZi: The Destiny Code (2005), ch. 8 'Will I Be Rich?' - paraphrased",
+  "status": "text-verified (modern guide)",
+  "steps": [
+   "Find the Wealth element (what the Day Master controls).",
+   "Is it present? Absent: starts at a disadvantage with money.",
+   "Is it strong or weak? Quality (strength, appearing in a heavenly stem - 'penetrating') matters, not the count of Wealth characters.",
+   "Can the Day Master control it? A weak Day Master cannot hold strong wealth; a weak Day Master with weak wealth: unlikely to become wealthy.",
+   "Luck pillars: wealth potential is realised in good luck periods, best in Wealth luck periods.",
+   "Guard against imbalance: a clash that 'clashes away' the Wealth element (e.g. Rat holding the Wealth Water clashed by Horse) marks a risk to money in that period."
+  ],
+  "use": "SLOW 'Opportunity' (money periods) and the business match (each partner's wealth capacity and timing)."
+ },
+ "interactions_extended": {
+  "source": "Joey Yap, BaZi: The Destiny Code Revealed (Book 2), ch. 4-9 - paraphrased (in copyright)",
+  "status": "meanings text-verified; the branch lists are standard (the book's tables are images lost in the scan; every example in the text agrees with them)",
+  "stem_combinations": {
+   "pairs": [
+    [
+     "Jia",
+     "Ji"
+    ],
+    [
+     "Yi",
+     "Geng"
+    ],
+    [
+     "Bing",
+     "Xin"
+    ],
+    [
+     "Ding",
+     "Ren"
+    ],
+    [
+     "Wu",
+     "Gui"
+    ]
+   ],
+   "meanings_from_book": {
+    "Jia-Ji": "the combination of benevolence",
+    "Yi-Geng": "loyalty and altruism - close, brother-like friendships; a Geng man with this combination puts his wife first once married",
+    "Wu-Gui": "(book 1 example) the Day Master combining with the spouse star: strong affection between partners"
+   },
+   "rule": "A combination is a union; it may transform into a new element. What the combined or produced element represents shows the area affected (e.g. Wealth involved and favourable: making money; the element of health affected: health)."
+  },
+  "directional_combinations": {
+   "Wood (East)": [
+    "Yin",
+    "Mao",
+    "Chen"
+   ],
+   "Fire (South)": [
+    "Si",
+    "Wu",
+    "Wei"
+   ],
+   "Metal (West)": [
+    "Shen",
+    "You",
+    "Xu"
+   ],
+   "Water (North)": [
+    "Hai",
+    "Zi",
+    "Chou"
+   ],
+   "note": "Three branches of one season; a luck pillar or year can complete a combination."
+  },
+  "three_harmony_meaning": "A three-harmony combination shows a strong network or special relationships; if the element it forms is unfavourable to the chart: tangled, troublesome associations. It can be activated when a luck pillar or year supplies the missing branch.",
+  "punishments": {
+   "Ungrateful (Yin-Si-Shen)": "help given returns as trouble or betrayal; feeling short-changed",
+   "Bullying (Chou-Xu-Wei)": "helpless situations brought on by one's own carelessness - 'payback' for past slips; mild if only two branches",
+   "Uncivilised (Zi-Mao)": "(standard) friction from rudeness or impropriety",
+   "Self-punishment (Chen-Chen, Wu-Wu, You-You, Hai-Hai)": "(standard) self-inflicted worry and setbacks",
+   "rule": "Mostly psychological. A full punishment needs all three branches; two of three is minor. Internal (in the natal chart) or external (brought by a luck pillar or year). Manageable once identified."
+  },
+  "harms": {
+   "pairs": [
+    [
+     "Zi",
+     "Wei"
+    ],
+    [
+     "Chou",
+     "Wu"
+    ],
+    [
+     "Yin",
+     "Si"
+    ],
+    [
+     "Mao",
+     "Chen"
+    ],
+    [
+     "Shen",
+     "Hai"
+    ],
+    [
+     "You",
+     "Xu"
+    ]
+   ],
+   "meaning": "Hidden damage or mental strain, like a collaborator taking credit for a shared idea - quieter than a clash. Book example: a Zi-Wei harm involving a man's Wealth (wife) star and Peach Blossom left him fearful of marriage."
+  },
+  "destructions": {
+   "pairs": [
+    [
+     "Zi",
+     "You"
+    ],
+    [
+     "Chou",
+     "Chen"
+    ],
+    [
+     "Yin",
+     "Hai"
+    ],
+    [
+     "Mao",
+     "Wu"
+    ],
+    [
+     "Si",
+     "Shen"
+    ],
+    [
+     "Xu",
+     "Wei"
+    ]
+   ],
+   "meaning": "Damaging habits (smoking, drinking), constant dissatisfaction, or relationships that wear one down; weigh its strength before judging.",
+   "rule": "Counts only between adjacent pillars in the chart (static), or between a natal branch and the year or luck-pillar branch (dynamic). Involving the day branch: the Spouse Palace."
+  },
+  "pair_matching": {
+   "status": "engine-design",
+   "rule": "Business and marriage match: compare the two people's day branches (and year branches). Six combination or three harmony: natural affinity; clash: friction and movement; harm: hidden strain; punishment: recurring difficult patterns; destruction: wear and dissatisfaction. Also check whether each person's favourable element is supplied by the other's chart (from the useful-god analysis). Labelled as an application of the book's single-chart rules to a pair."
+  }
+ }
 }
