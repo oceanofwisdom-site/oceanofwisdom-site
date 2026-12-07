@@ -74,5 +74,77 @@
   },
   "lagna_and_houses": "XVIII.20: the sign effects given for the Moon apply also to the rising sign; strong houses with strong lords give their matters (a strong Lagna and lord — strong physique; a strong 2nd and lord — wealth).",
   "omitted": "Character, sexual and caste verdicts (e.g. Sun in Taurus, Cancer, Libra, Capricorn, Aquarius; Mars in Aries, Taurus, Aquarius; Mercury in Aries, Scorpio, Gemini, Leo; Venus in Aries, Scorpio, Capricorn, Aquarius, Cancer; Saturn in Aries, Gemini, Taurus, Leo, Capricorn), and the commentator's extracts from Satyacharya on rising signs (which include manner of death), are kept in the reference-only library.",
-  "not_predicted": "Saturn in Sagittarius or Pisces: 'an excellent death' — never stated."
+  "not_predicted": "Saturn in Sagittarius or Pisces: 'an excellent death' — never stated.",
+  "dignity_saravali_45": {
+    "source": "Saravali (Kalyana Varma) chapter 45 'Planetary Dignities', English translation (R. Santhanam) - paraphrased",
+    "status": "text-verified",
+    "agrees": "Exaltation results and the counts of exalted, own-sign and friend-sign planets agree with Jataka Parijata VIII.100-117 and Brihat Jataka XXI (stored). Saravali adds per-planet results for moolatrikona, own, friendly, debilitated and enemy signs.",
+    "per_planet": {
+      "moolatrikona": {
+        "Sun": "wealthy, intelligent, skilled",
+        "Moon": "comforts and virtue",
+        "Mars": "bold and hard-driving",
+        "Mercury": "witty and successful",
+        "Jupiter": "helpful, prominent, fair-minded",
+        "Venus": "locally prominent, wealthy, fortunate",
+        "Saturn": "good family, wealthy, brave"
+      },
+      "own": {
+        "Sun": "forceful, achieves great things",
+        "Moon": "principled, intelligent, attractive",
+        "Mars": "well off, impetuous, firm",
+        "Mercury": "sweet-spoken, learned",
+        "Jupiter": "learned, rich, achieves much",
+        "Venus": "prosperous (farming, land)",
+        "Saturn": "respected and content"
+      },
+      "friendly": {
+        "Sun": "loyal friend, generous",
+        "Moon": "happy and respected",
+        "Mars": "guards friends' interests",
+        "Mercury": "skilled, witty, well off",
+        "Jupiter": "respected, known for good works",
+        "Venus": "sociable, well off, adventurous",
+        "Saturn": "depends on others"
+      },
+      "debilitated": {
+        "Sun": "subordinate roles, slights from own people",
+        "Moon": "health and luck need care",
+        "Mars": "stress and setbacks",
+        "Mercury": "friction with relatives",
+        "Jupiter": "loss of standing and money",
+        "Venus": "subordinate roles; strain in marriage",
+        "Saturn": "adversity and money hardship"
+      },
+      "enemy": {
+        "Sun": "money strain",
+        "Moon": "heart strain",
+        "Mars": "setbacks from rivals, money strain",
+        "Mercury": "many worries, money strain",
+        "Jupiter": "loss of standing and money",
+        "Venus": "subordinate work, wrong methods",
+        "Saturn": "illness and hardship"
+      }
+    },
+    "illness": {
+      "Moon in an enemy sign": [
+        "heart trouble"
+      ],
+      "Saturn in an enemy sign": [
+        "illness (not named)"
+      ],
+      "Moon debilitated": [
+        "illness (not named)"
+      ]
+    },
+    "navamsa": "45.22: exalted navamsa - full good; own navamsa - as own sign; friendly - moderate; enemy or debilitated - little good (agrees with JP VIII.115).",
+    "counts": {
+      "moolatrikona": "2: respected householder; 3: wealth and leadership; 4: wealth and honours; 5-7: high command and fame",
+      "own": "2: honoured in the family; 3: children, wealth, position; 4: fame and leadership; 5-7: very high standing",
+      "friendly": "2: good friends; 3: supports relatives; 4: skilled and famous; 5-7: service to authority, wealth, many comforts",
+      "debilitated": "2: irritable; 3+: hardship, subordinate work, money strain (each extra planet worse)",
+      "enemy": "2: quarrels and slights; 3+: expenses and losses despite hard work"
+    },
+    "omitted": "Character and sexual verdicts in 45.1-21 (e.g. Mars in moolatrikona, Jupiter in an enemy sign) and the extreme readings for six or seven debilitated planets."
+  }
 }

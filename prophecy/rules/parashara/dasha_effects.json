@@ -379,6 +379,70 @@
     "difficult": "43.1: a malefic's bhukti within a malefic's dasha brings doubts and trouble from rivals.",
     "antidote": "44.1-3: at the start of a dasha, if even one planet stands in a benefic's or a close friend's varga aspected by a benefic, or in its exaltation, moolatrikona or own sign joined or aspected by a benefic, the dasha's evil is largely removed - fully when that planet is stronger than the dasha lord.",
     "engine": "Compute the chart for the moment each dasha begins; if the antidote holds, the dasha's negative readings are softened one level.",
-    "not_predicted": "43.2-4 (Mars dasha-Saturn bhukti, malefics in the 6th or 8th, and the dasha of the Lagna lord's enemy as times of death) are never used."
+    "not_predicted": "43.2-4 (Mars dasha-Saturn bhukti, malefics in the 6th or 8th, and the dasha of the Lagna lord's enemy as times of death) are never used.",
+    "bhukti_polarity_saravali_42": {
+      "source": "Saravali 42.12-53 (sub-periods within the Moola dasha) - paraphrased",
+      "polarity": {
+        "Sun": {
+          "Moon": "+",
+          "Mars": "+",
+          "Mercury": "-",
+          "Jupiter": "+",
+          "Venus": "-",
+          "Saturn": "-"
+        },
+        "Moon": {
+          "Sun": "0",
+          "Mars": "-",
+          "Mercury": "+",
+          "Jupiter": "+",
+          "Venus": "+",
+          "Saturn": "-"
+        },
+        "Mars": {
+          "Sun": "+",
+          "Moon": "+",
+          "Mercury": "-",
+          "Jupiter": "+",
+          "Venus": "-",
+          "Saturn": "-"
+        },
+        "Mercury": {
+          "Sun": "+",
+          "Moon": "-",
+          "Mars": "-",
+          "Jupiter": "+",
+          "Venus": "+",
+          "Saturn": "-"
+        },
+        "Jupiter": {
+          "Sun": "+",
+          "Moon": "+",
+          "Mars": "+",
+          "Mercury": "+",
+          "Venus": "-",
+          "Saturn": "-"
+        },
+        "Venus": {
+          "Sun": "-",
+          "Moon": "-",
+          "Mars": "0",
+          "Mercury": "+",
+          "Jupiter": "+",
+          "Saturn": "+"
+        },
+        "Saturn": {
+          "Sun": "-",
+          "Moon": "-",
+          "Mars": "-",
+          "Mercury": "+",
+          "Jupiter": "+",
+          "Venus": "+"
+        }
+      },
+      "crosscheck": "Compared with Phaladeepika XXI (antardasha_phaladeepika.json): 40 of 42 agree or one side is neutral; 2 conflict: Sun-Mars, Jupiter-Venus. Engine: Phaladeepika's table is primary for Vimshottari; Saravali's polarity is shown as a second opinion and lowers confidence where they conflict.",
+      "rules": "42.1-5: in the Moola dasha, planets joined with the dasha lord rule half the period, those 3rd/9th from it a third, 7th a seventh, 4th/8th a quarter (agrees with Brihat Jataka VIII). 42.54-57: results scale with the bhukti lord's dignity; benefic bhukti in a benefic dasha brings income and happiness; a combust planet's period - loss of energy and money; the dasha of the Lagna lord's or Moon-sign lord's enemy - setbacks and dependence. 42.58: the planet nearest the 10th cusp (else the strongest planet) gives rank.",
+      "not_predicted": "42.8-10 (the spouse's or native's death, imprisonment) and the death-of-relatives items in the bhukti list are never used."
+    }
   }
 }
