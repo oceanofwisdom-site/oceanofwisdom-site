@@ -1,0 +1,71 @@
+{
+ "title": "Lilly, Christian Astrology (1647): marriage in the birth chart (men and women), agreement of the couple, and horary marriage and partnership",
+ "status": "text-verified",
+ "source": "William Lilly, Christian Astrology (1647), Book III ch. CXXIX-CXXXVII (seventh house, natal) and Book II (horary questions of marriage and partnership); archive.org transcription",
+ "use": "Marriage match, Western layer: each partner's own promise of marriage, timing, number of marriages, the partner's nature, and the couple's agreement. Worded as tendencies; ⚠ items are risk factors only.",
+ "significators": {
+  "man": "the Moon and Venus, then the 7th house, its lord and planets in it",
+  "woman": "the Sun and Mars, then the 7th house, its lord and planets in it (Sun in place of Moon, Mars in place of Venus)"
+ },
+ "natal_men": {
+  "marriage_or_not": [
+   "Moon and Venus both in barren signs (Gemini, Leo, Virgo) and in cadent houses (or the 8th), with the other significators agreeing: a single life or a disinclination to marry.",
+   "Moon or Venus weak and joined to a strong Saturn with no helping aspect: no wish to marry - but only if Saturn is stronger than both; Saturn elevated above Moon and Venus with no help counts the same.",
+   "Saturn is 'the author of solitariness': strong affliction of Moon or Venus by Saturn removes the desire for marriage.",
+   "Promises marriage: a fruitful sign on the 7th, its lord fortunate, a benefic in the 7th, Moon and Venus in fruitful signs and in the 1st, 5th, 7th, 10th or 11th; the 1st lord applying to the 7th lord with mutual reception."
+  ],
+  "ease": [
+   "Most significators fortunate and strong: marries easily; weak or ruled by malefics: with labour and difficulty; all weak: courts many, is often disappointed.",
+   "Venus not well aspected to Mars: many inconveniences in love.",
+   "Lilly's observation: Saturn and Mars opposed across the 1st and 7th, Saturn near the 7th cusp, or Venus in Cancer or Scorpio unaspected by Jupiter, or Venus in Aries, Virgo or Scorpio in the 7th - great difficulty finding a wife, then a sudden marriage (⚠ he adds a strong roving tendency - fidelity risk factor)."
+  ],
+  "secret_affairs": "⚠ Venus aspecting Saturn and Mars, all peregrine or weak, with no good aspect from the Sun or Moon: hidden attachments (fidelity risk factor, marriage match only).",
+  "timing": [
+   "Most significators, chiefly the Moon, oriental of the Sun and in the oriental quarters (houses 10-12, 4-6): marries young (or later, a young partner). Occidental and in houses 7-9, 1-3: marries late, or young to an older partner.",
+   "Significators direct and swift: early marriage; retrograde, slow or stationary: delayed.",
+   "Precise timing (directions of the Midheaven or Sun to aspects of Venus or Jupiter, etc.) needs primary directions - not used; the engine uses the solar-arc and transit rules already stored."
+  ],
+  "number": [
+   "Significators in watery (fruitful) signs: more than one marriage; in Leo, Virgo or Gemini: fewer.",
+   "Moon in the 7th, any sign: more than one marriage unless badly afflicted by Saturn or the Sun (⚠ Lilly adds 'or other attachments' - risk factor).",
+   "Moon joined to one planet only: one marriage. Moon in a double-bodied sign applying to several planets: more than one (Ptolemy).",
+   "Lilly's preferred rule: count the planets in the Moon's sign that she applies to; if none, planets with dignity in her sign that aspect her partilly.",
+   "Moon applying to a planet in a common sign: two marriages; in a fruitful sign applying to one in a fruitful or double-bodied sign: three - certain if the 7th sign is fruitful and its lord in a common or fruitful sign.",
+   "Weak significators show courtships rather than marriages."
+  ],
+  "where_from": "Significators in the 9th or 3rd, or peregrine: a partner from another region; 7th lord in the 9th or 9th lord in the 7th: from far away (yet often a religious, rich, virtuous partner if the significator is benefic and strong); Venus ruling the 9th in the 1st or 10th: from another country; Moon in the 3rd: not from the birthplace.",
+  "partner_appearance": "From the sign of the 7th, the main significator and planets the Moon applies to. Signs of beauty: Gemini, Virgo, Libra, first part of Sagittarius (Aquarius middling); plainer: Aries, Taurus, Cancer, Leo's latter part, Capricorn's latter part, Pisces. Saturn afflicting the significators: plainer looks; Venus with Saturn or in Saturn's terms, or Saturn and Mars in the 7th: an older partner. Jupiter, Venus and Moon well configured: a handsome partner. Saturn in the 7th, weak: a partner previously married.",
+  "partner_nature": {
+   "Moon applying to Saturn": "well placed - quiet, serious, prudent, thrifty, hard-working; afflicted - difficult, sullen, suspicious, stubborn, envious, idle",
+   "Moon applying to Jupiter": "well placed - devout, mild, honest, a good home-maker; afflicted - the same virtues but hidden by some flaw",
+   "Moon applying to Mars": "well placed - spirited, independent, will not be dominated, quick to anger; afflicted - quarrelsome, extravagant, restless",
+   "Moon applying to Venus": "well placed - attractive, pleasant, courteous, affable; afflicted - proud, wasteful, talkative, extravagant (⚠ Lilly's 'perhaps not too honest' - risk factor)",
+   "Moon with or applying to Mercury": "strong - clever, careful, well-spoken, provident; weak - a gossip, unreliable, stirring discord",
+   "note": "The Sun and Moon themselves say nothing about the partner's character here."
+  },
+  "agreement": [
+   "Sun and Moon in good aspect, both in human signs, with a benefic aspecting one or both: the couple agree well.",
+   "Sun and Moon in bad aspect with a malefic square or opposite one or both: constant disagreement.",
+   "⚠ The Moon waning and joined to Mars in a movable sign: the partner's heart was elsewhere (fidelity risk factor).",
+   "The Moon ruling the 7th, waning and in the 8th: little happiness in marriage.",
+   "Venus with Saturn in the 12th: ⚠ the native treats the partner badly (risk factor)."
+  ]
+ },
+ "natal_women": {
+  "marriage_or_not": "Fruitful, strong significators in good houses with benefic aspects: marriage; barren, weak, afflicted, in bad houses: no marriage. Venus occidental in the 7th with Saturn in the 4th: little wish to marry. Sun and Mars in masculine signs, or in one masculine sign or quarter: an independent woman little drawn to marriage, hard to manage as a wife (Lilly's wording softened).",
+  "ease": "Significators applying by good aspects, or benefic in themselves: marries without difficulty; the contrary: with difficulty.",
+  "timing": "Sun in oriental quadrants: marries young (to a young or older man), or later to a young man; occidental: late, to an older man.",
+  "number": "Sun in a single-bodied sign or aspecting one morning planet: one marriage; in a many-shaped sign or aspecting several: more. Sign of the 7th, its lord and the Sun in common signs: two marriages; Sun or Mars in a double-bodied sign: two. Count planets joined to the Sun in his sign, or with dignity there aspecting him.",
+  "where_from": "Peregrine significators, or Mars in the 3rd: a husband from elsewhere.",
+  "husband": "The 7th sign shows his body; its lord, with its aspects and those of the Sun, his character, described by that planet's nature (Lilly calls this 'the most certain way').",
+  "his_wealth": "Lilly (against the ancients): the 8th house, its lord and planets there - strong and free of malefic aspects, a well-off husband; 8th lord in its own sign and angular: never fear his estate.",
+  "agreement": "Significators in mutual reception, or in kendras to one another, or well aspected by benefics: harmony; contrary aspects, or significators in the 6th, 8th or 12th: discord."
+ },
+ "horary_recorded_not_used": {
+  "note": "These need a chart for the moment a question is asked; the engine does not use question charts (like KP Reader VI). Recorded for a possible future 'ask a question' feature.",
+  "marriage": "Querent: 1st lord, Moon, the planet the Moon separates from (+Sun for a man, Venus for a woman); quesited: 7th lord, the planet the Moon applies to, planets in the 7th. 1st lord or Moon applying to the 7th lord: achieved by the querent's effort; 7th lord applying to the 1st lord or in the 1st: easily, with the other's goodwill; translation of light: through friends. Squares and oppositions: with much ado; trines and sextiles: easily; with reception: best. The planet that frustrates the application shows who or what blocks it (2nd lord money, 3rd relatives, 4th parents, 7th a rival or former partner, 9th religion or a journey, 10th a parent or authority, 11th friends, 12th hidden dealing and slander). Timing by degrees to perfection: movable signs days, common months, fixed years. Who loves more: the significator that applies, or the 7th lord in the 1st (the quesited) / 1st lord in the 7th (the querent). 7th lord in its own sign in the 7th: the other is not in love. Agreement after marriage: 1st and 7th lords in trine or sextile.",
+  "partnership": "Querent: 1st lord; partner: 7th lord or the planet in the 7th that best describes them; the Moon co-signifies; 10th: the credit it brings; 4th, its lord and the planet the Moon applies to: how it ends. Significators in movable signs without reception: quarrels and reconciliations, mistrust, little good; fixed: a long partnership, little profit without reception, slow-moving stock; common: profitable and faithful. Malefics aspecting both: neither deals fairly; a malefic in the 1st - the querent is unreliable, in the 7th - the partner. Moon from benefic to benefic: begins and ends well; from benefic to malefic: ends in strife; from malefic to malefic: grumbling start, jealous middle, lawsuits at the end. Benefic in the 10th: reputation and enjoyment of the partnership. Benefic in the 2nd: best for the querent, in the 8th... in the 7th for the partner; malefic in the 2nd: the querent is cheated or left with bad debts. 4th lord applying to the 11th lord by sextile or trine, a benefic in the 4th, or benefics aspecting both lords: a good end. 7th or 8th lord squaring or opposing the Part of Fortune: the partner may misuse the common stock.",
+  "engine_adaptation": "school-choice: for the business match the engine may read the partnership rules between the two natal charts (A's 1st lord as 'querent', A's 7th lord compared with B's 1st lord). This is an adaptation, not Lilly's method, and is labelled as such."
+ },
+ "not_reproduced": "Ch. CXXXVI ('whether the native or his wife shall die first') and the horary lines on death before marriage are not reproduced."
+}
