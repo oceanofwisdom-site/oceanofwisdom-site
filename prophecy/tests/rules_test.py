@@ -439,5 +439,11 @@ for st in nk["stars"]:
     text = json.dumps(st["applied_rules"] + [p["traits_NR"] for p in st["padas"]] + [st["career_RK"]] + st["remedies"]["RK"]).lower()
     check(f"nakshatra lib no death prediction: {nm}", not _re.search(r"\b(will die|dies|died|death of|short-lived|early death)\b", text))
 
+
+# 36. Cheiro numbers health: every illness has a Candid theme.
+nm = json.loads((ROOT / "numerology/core.json").read_text(encoding="utf-8"))["indian"]["cheiro_additions"]["health_ch28"]["by_number"]
+for k, v in nm.items():
+    check(f"cheiro number health candid themes: {k}", all(i in themes for i in v["illness"]), str([i for i in v["illness"] if i not in themes]))
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)
