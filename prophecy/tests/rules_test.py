@@ -516,5 +516,44 @@ for _pl, _tot in _rb["totals_virupas_printed"].items():
     _sum = sum(_rb["components_virupas"][k][_pl] for k in _rb["components_virupas"])
     check(f"raman shadbala total: {_pl}", abs(_sum - _tot) <= (1.0 if _pl == "Sun" else 0.1), f"{_sum} vs {_tot}")
 
+# 44. Jaimini Tier 2 (Iranganti, sutras 1.3.22-44, K.N. Rao): worked examples reproduce; illness themes valid; no death/imprisonment wording in shown rules.
+_jc = json.loads((ROOT / "jaimini/core.json").read_text(encoding="utf-8"))
+_S = ["Aries","Taurus","Gemini","Cancer","Leo","Virgo","Libra","Scorpio","Sagittarius","Capricorn","Aquarius","Pisces"]
+_OJA = {"Aries","Taurus","Gemini","Libra","Scorpio","Sagittarius"}
+_LORD = {"Aries":"Mars","Taurus":"Venus","Gemini":"Mercury","Cancer":"Moon","Leo":"Sun","Virgo":"Mercury","Libra":"Venus","Scorpio":"Mars","Sagittarius":"Jupiter","Capricorn":"Saturn","Aquarius":"Saturn","Pisces":"Jupiter"}
+def _m1_years(sign, pos):
+    i, j = _S.index(sign), _S.index(pos[_LORD[sign]])
+    if i == j: return 12
+    n = ((j - i) % 12 if sign in _OJA else (i - j) % 12) + 1
+    return n - 1
+_pos = {"Mars":"Gemini","Venus":"Gemini","Mercury":"Taurus"}
+check("iranganti m1: Scorpio 7, Libra 8, Virgo 4", [_m1_years(s, _pos) for s in ("Scorpio","Libra","Virgo")] == [7, 8, 4])
+def _m2_years(sign, lord_sign):
+    i, j = _S.index(sign), _S.index(lord_sign)
+    if i == j: return 12
+    return ((i - j) % 12 if j % 2 == 0 else (j - i) % 12) + 1
+check("iranganti m2: Aries with Mars in Taurus 2, Gemini 11", (_m2_years("Aries","Taurus"), _m2_years("Aries","Gemini")) == (2, 11))
+check("iranganti m2 chart-1: Scorpio 6 (Mars in Gemini), Gemini 12 (Mercury in Taurus)", (_m2_years("Scorpio","Gemini"), _m2_years("Gemini","Taurus")) == (6, 12))
+def _m2_seq(lag):
+    i = _S.index(lag); odd = i % 2 == 0; d = 1 if odd else -1
+    if i % 3 == 0: return [_S[(i + d*k) % 12] for k in range(12)]
+    if i % 3 == 1: return [_S[(i + d*5*k) % 12] for k in range(12)]
+    return [_S[(i + d*(k % 3)*4 + d*(k // 3)) % 12] for k in range(12)]
+_book = {"Taurus": "Taurus Sagittarius Cancer Aquarius Virgo Aries Scorpio Gemini Capricorn Leo Pisces Libra",
+         "Gemini": "Gemini Libra Aquarius Cancer Scorpio Pisces Leo Sagittarius Aries Virgo Capricorn Taurus",
+         "Leo": "Leo Capricorn Gemini Scorpio Aries Virgo Aquarius Cancer Sagittarius Taurus Libra Pisces",
+         "Scorpio": "Scorpio Gemini Capricorn Leo Pisces Libra Taurus Sagittarius Cancer Aquarius Virgo Aries",
+         "Sagittarius": "Sagittarius Aries Leo Capricorn Taurus Virgo Aquarius Gemini Libra Pisces Cancer Scorpio",
+         "Pisces": "Pisces Scorpio Cancer Aquarius Libra Gemini Capricorn Virgo Taurus Sagittarius Leo Aries"}
+for _l, _seq in _book.items():
+    check(f"iranganti padakrama sequence: {_l}", _m2_seq(_l) == _seq.split(), str(_m2_seq(_l)))
+check("tara lagna example: 72 months / 17 -> 5th from Scorpio = Pisces", _S[(_S.index("Scorpio") + 72 // 17) % 12] == "Pisces")
+check("chara direction: Pisces lagna runs forward (9th is Scorpio, oja)", _S[(_S.index("Pisces") + 8) % 12] in _OJA)
+for _k, _v in _jc["iranganti_manual"]["illness"].items():
+    check(f"iranganti themes: {_k}", all(i in themes for i in _v), str(_v))
+_shown = {k: v for k, v in _jc["iranganti_manual"].items() if k not in ("not_used", "illness")}
+_shown["sutras"] = _jc["sutras_1_3_22_44"]["rules"]
+check("jaimini tier2 no death/imprisonment wording", not _re.search(r"\b(death|die|dies|died|dead|widow\w*|imprison\w*|longevity|life span)\b", json.dumps(_shown).lower()))
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)

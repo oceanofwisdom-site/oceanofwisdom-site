@@ -190,3 +190,25 @@ Approved by the owner on 2026-12-07. Each book is fetched alone; rules are parap
 - 45 Raman, Three Hundred Important Combinations: done - yogas.json raman_300_combinations: Raman's yoga-interpretation method (unit scoring of the yoga planets, shadbala decides which planet delivers in its dasha, residential strength decides how much), his full 12-Lagna functional-nature matrix (compared with his own How to Judge Vol I table and BPHS 34), and the yogas the library lacked: Budha-Aditya and Chandra-Mangala (labelled 'popular yoga'), with Kemadruma cancellation confirmed. The ~300 yoga definitions come from classical texts already stored; they were parsed (162 readable entries in the OCR layer) and checked, not re-transcribed.
 
 **Tier 1 complete (books 40-45).**
+
+## 9. Section E - Tier 2 books from the owner's repository
+
+Approved by the owner on 2026-12-07 ("Continue with Tier 2, Jaimini books first"). Same rules as Section D: one book at a time, paraphrased, no text stored.
+
+46. Jaimini group: Iranganti Rangacharya, A Manual of Jaimini Astrology; B. Suryanarain Rao, Jaiminisutras (Adhyaya 1 Pada 3, sutras 22-44); K.N. Rao and Gary Gomes, chara dasha articles - done
+47. Bhrigu Nandi Nadi - pending
+48. Bhrigu Saral Paddhati - pending
+49. R.G. Rao, Essence of Nadi Astrology - pending
+50. Satya Jataka / Dhruva Nadi - pending
+51. Core of Nadi Astrology - pending
+52. Khullar, Key to KP - pending
+53. Kalamsa and Cuspal Interlinks - pending
+54. Baskaran (KP) - pending
+55. Khullar, KP rectification - pending
+56. Stri Jataka - pending
+57. Jataka Alankara - pending
+58. Sanketa Nidhi - pending
+59. Parashari Conditional Dashas - pending
+60. Encyclopedia of Vedic Astrology, dasha systems - pending
+
+- 46 Jaimini group: done - jaimini/core.json. chara_dasha.variants: K.N. Rao's method without the exaltation/debilitation year (with Gomes's dual-lord tie-break by degree; Gomes's Pisces sequence slip noted), Iranganti's method 1 (identical to the stored BPHS 46 default; his worked example reproduces), method 2 (padakrama sequence, years counted from the lord) and the female-chart start from the 4th, all school-choice. iranganti_manual: the aspecting-planet orders (kevala, yogada), yogada and kevala character notes, drekkana-Lagna results, argala raja yogas (Poornargala, Tripadargala, Ardhargala, Padargala, nirabhasa), divya, tripravana and tara lagnas, karakamsa additions (2nd by degree, kind of home, 7th, 9th, 12th, authorship, health, law, police and astrology careers), arudha additions (income from the 11th of the AL by planet and sign, spending from the 12th, dhana and nirdhana yogas, the 7th-lord exception conflict with BPHS 29), upapada additions, female-chart significations, and the trikona, chara paryaya, sthira paryaya and tara dashas with their results. sutras_1_3_22_44: the arudha argala, multi-lagna raja yogas and lord-based yogas. narayana_dasha_status: still no calculation source (Rath's Upadesa Sutras in the repository is a 9-page preview). Not used: Iranganti ch. 7-8 (longevity, ayur dashas), death, widowhood, imprisonment, caste and adultery verdicts, sutras 1.3.42-43 as predictions. Test section 44 reproduces his chara dasha examples, six padakrama sequences and the tara Lagna example.
