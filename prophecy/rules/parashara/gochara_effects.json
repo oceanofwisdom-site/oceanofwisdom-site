@@ -850,5 +850,79 @@
     "show_only_if": "show_remedies tick",
     "rule": "For planets badly placed in dasha, bhukti, Ashtakavarga or transit: prayers and mantras of those planets, propitiatory rites, good deeds, vows, gifts and worship. Planets favour those who are harmless, self-controlled, honestly earning and disciplined."
   },
-  "reference_only": "XXVI.26–29 (vedha of the birth star by the Sun's star, the dangerous stars 1, 3, 5, 7, 10, 19, 23 under malefic transit, transits and eclipses on the birth stars) and the death readings of the sarvatobhadra extract are kept in the reference-only library."
+  "reference_only": "XXVI.26–29 (vedha of the birth star by the Sun's star, the dangerous stars 1, 3, 5, 7, 10, 19, 23 under malefic transit, transits and eclipses on the birth stars) and the death readings of the sarvatobhadra extract are kept in the reference-only library.",
+  "prasna_marga_XXII": {
+    "source": "Prasna Marga XXII (tr. B.V. Raman), stanzas 1-43; it summarises Brihat Samhita and Sreepathi - paraphrased",
+    "status": "text-verified",
+    "crosscheck": "House-by-house polarity from the natal Moon agrees with Phaladeepika XXVI (effects_by_house) for all seven planets except the 10th house: Mars in the 10th gives profit in PM (Phaladeepika: unfavourable), and Saturn in the 10th is mixed in PM (loss of standing, yet work bears fruit). The engine keeps Phaladeepika's polarity and adds PM's wording as a softener for those two cases.",
+    "extra_wording": {
+      "Sun": {
+        "4": "strain in the marriage, stomach trouble",
+        "7": "tiring journeys, stomach trouble",
+        "9": "a break in work, low spirits"
+      },
+      "Moon": {
+        "1": "good food and comfort",
+        "8": "risk from fire (caution)",
+        "9": "stomach trouble, fear of restriction",
+        "10": "favour from authorities"
+      },
+      "Mars": {
+        "8": "risk of injury and blood-pressure trouble",
+        "11": "a position of authority locally",
+        "12": "heat ailments, blood pressure, eye trouble, waste of money"
+      },
+      "Mercury": {
+        "1": "disputes with relatives, trouble from careless words or writing",
+        "8": "learning grows, peace of mind",
+        "11": "good speech, closer family ties"
+      },
+      "Jupiter": {
+        "3": "a change in work",
+        "6": "unhappy despite comforts",
+        "8": "grief, fatigue, loss of freedom",
+        "10": "setback in position"
+      },
+      "Venus": {
+        "7": "trouble through relationships",
+        "10": "rivalry and loss of face"
+      },
+      "Saturn": {
+        "1": "estrangement from relatives and friends, distant travel, money disputes",
+        "4": "a clouded mind, distance from spouse",
+        "5": "worries about children",
+        "7": "distant journeys",
+        "9": "hostility, restriction, heart strain",
+        "11": "large gains, more authority"
+      }
+    },
+    "illness_wording": "Illness items in these stanzas map to the levels.json candid themes already used by effects_by_house (eye trouble, stomach trouble, fever, blood-pressure trouble).",
+    "timing_in_sign": {
+      "source": "st. 26",
+      "rule": "Same as Phaladeepika XXVI.25 (Sun and Mars early in the sign, Jupiter and Venus in the middle, Moon and Saturn at the end, Mercury throughout).",
+      "agrees": true
+    },
+    "dasha_link": {
+      "source": "Raman's note to st. 26",
+      "rule": "A transiting major planet conjoining or aspecting the running dasha or bhukti lord strengthens or delays its results by its nature. Example: Saturn transiting over the bhukti lord of a yogakaraka can delay the raja yoga."
+    },
+    "vedha": {
+      "source": "st. 34-43 (Sreepathi)",
+      "rule": "Gochara (favourable places from the Moon, checked against the Ashtakavarga), vedha (another planet in the obstructing place cancels the good) and vipareeta vedha (a planet in an unfavourable place is itself obstructed, so the harm shrinks).",
+      "agrees_with": "timing.json vedha pairs (Sun 3-9, 6-12, 10-4, 11-5; Moon 1-5, 3-9, 6-12, 7-2, 10-4, 11-8; Mars and Saturn 3-12, 6-9, 11-5; Venus 1-8, 2-7, 3-1, 4-10, 5-9, 8-5, 9-11, 11-3, 12-6) and the father-son exceptions (Saturn-Sun, Mercury-Moon).",
+      "scan_conflicts": "St. 36 gives Mars as favourable in 1, 3, 6, 7, 10 but st. 39 gives 3, 6, 11: the engine uses 3, 6, 11. St. 40 prints Mercury's last vedha place as 11 (for the 11th) where the standard table has 12; st. 41 prints Jupiter's good place 7 as 8 (its vedha 3 matches 7). Both look like misprints; the engine keeps the standard tables in timing.json."
+    },
+    "remedies": {
+      "source": "st. 25, 27-33",
+      "show_only_if": "show_remedies tick",
+      "rules": [
+        "Worship the planet with flowers of its colour, wear its colour (Sun and Mars red; Moon and Venus white; Saturn dark; Jupiter yellow; Mercury green), recite its mantra, perform homa.",
+        "Gems (st. 29): Sun ruby, Moon pearl, Mars coral, Mercury emerald, Jupiter yellow sapphire, Venus diamond, Saturn blue sapphire, Rahu hessonite, Ketu cat's-eye. Always shown with the caution that a gem strengthens its planet, which harms if that planet is a functional malefic.",
+        "Gifts (st. 30, modernised as charity of the planet's kind): Sun a cow, Moon a conch, Mars a red bull, Mercury gold, Jupiter yellow silk, Venus silver, Saturn a black cow, Rahu iron, Ketu a gift to an animal sanctuary.",
+        "Conduct (st. 31-32): respect elders, listen to scripture, keep the mind pure, daily and ritual baths.",
+        "Caution (st. 33): during bad transits avoid late-night roaming, risky ventures and dangerous travel."
+      ]
+    },
+    "omitted": "St. 20 (fear of poison) and st. 22 (death of children) are not reproduced; the Saturn items above use softened wording."
+  }
 }

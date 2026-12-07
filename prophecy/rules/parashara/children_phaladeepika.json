@@ -131,5 +131,94 @@
   "gender": "Wording follows the visitor: 'children' (not 'sons'); XII.5's 'second wife' is shown as 'a second marriage'.",
   "areas": [
     "children"
-  ]
+  ],
+  "prasna_marga_XIX": {
+    "source": "Prasna Marga XIX (tr. B.V. Raman), stanzas 1-89 - paraphrased",
+    "status": "text-verified",
+    "beeja_kshetra": {
+      "source": "st. 3-14",
+      "status": "school-choice",
+      "rule": "Fertility strength. Beeja (a man's chart): the Sun and Venus strong in odd signs and odd navamsas. Kshetra (a woman's chart): Mars and the Moon strong in even signs and even navamsas. Mixed strength: children after remedies (st. 14).",
+      "sphuta_variant": "PM st. 5 computes the sphutas from the elapsed part of each planet's nakshatra (ghatis / 5) for Jupiter, the Sun and Venus (beeja) and Jupiter, Mars and the Moon (kshetra); the usual method adds the planets' longitudes. The engine uses the usual method and treats PM's as a variant.",
+      "gender": "Gender-dependent: skipped for visitors who do not identify as male or female.",
+      "wording": "Shown only as 'children may come later or after effort', never as infertility."
+    },
+    "promise": [
+      {
+        "source": "st. 54-58",
+        "polarity": "+",
+        "rule": "A strong 2nd lord in the 5th aspected by Jupiter; the Lagna and 5th lords in kendras with benefics and a strong 2nd lord; the 5th lord's navamsa dispositor a benefic or benefic-linked; the 5th from Lagna or Moon strong with benefic links (early children); the 5th lord and Jupiter strong and free of the 6th, 8th and 12th lords and of combustion: children."
+      },
+      {
+        "source": "st. 64-65, 71",
+        "polarity": "+",
+        "rule": "The Lagna and 5th lords exchanged, joined or in mutual aspect; Jupiter and the 5th cusp in Jupiter's vargas with Jupiter aspecting the 5th; the 5th owned, occupied or aspected by benefics: children."
+      },
+      {
+        "source": "st. 53",
+        "polarity": "+",
+        "rule": "A planet in its own sign in the 5th, or two malefics in the 5th: several children."
+      },
+      {
+        "source": "st. 46",
+        "polarity": "mixed",
+        "rule": "A strong benefic in the 5th not aspected by the 5th lord: children through adoption is possible."
+      }
+    ],
+    "delay": [
+      {
+        "source": "st. 27-30",
+        "polarity": "-",
+        "rule": "The Lagna, 5th, 7th lords and Jupiter all very weak; the 5th lords from Lagna and Moon and Jupiter without benefic aspect; malefics in the 5th with a debilitated, unaspected 5th lord; Mars in the 7th with the Moon and Venus together; a waning Moon in the 5th with malefics in the 1st, 7th and 12th: children delayed or difficult (shown as a tendency).",
+        "not_predicted": "St. 22-25 (the line ending), st. 19, 40-42, 48 and 74-75 (children not surviving) are never predicted."
+      },
+      {
+        "source": "st. 26, 32",
+        "rule": "Mixed indications: children after effort or remedies (opt-in)."
+      },
+      {
+        "source": "st. 63",
+        "polarity": "-",
+        "rule": "The 5th lord and Jupiter joined or aspected by malefics: a child's health needs care."
+      }
+    ],
+    "parent_child": [
+      {
+        "source": "st. 66",
+        "rule": "Lagna and 5th lords friends: a warm parent-child bond; enemies: friction; neutral: indifference."
+      },
+      {
+        "source": "st. 67-68",
+        "rule": "The Lagna and 5th lords in mutual aspect or exchange, or either occupying or aspecting the other's house: a dutiful child."
+      },
+      {
+        "source": "st. 69",
+        "rule": "The 5th lord, Mars and Rahu aspecting the 5th from Moon or Lagna: a quarrelsome child."
+      },
+      {
+        "source": "st. 72",
+        "rule": "Benefics in the 5th from Lagna, Moon or Jupiter: the parent gains through the child."
+      }
+    ],
+    "timing": [
+      {
+        "source": "st. 82",
+        "rule": "The 5th lord near the 5th or the Lagna lord: a child early in life; the 5th lord in a kendra, panapara or apoklima: children in youth, middle or later years."
+      },
+      {
+        "source": "st. 83",
+        "rule": "Dashas and bhuktis of the Lagna lord, 5th lord, Jupiter, the navamsa lords of the 5th lord and of Jupiter, the 7th lord, and planets in or aspecting the 5th."
+      },
+      {
+        "source": "st. 84-85",
+        "rule": "Jupiter transiting the sign or navamsa sign of the 5th lord (or trines to them); Jupiter, the 5th lord, the Lagna lord or the 5th lord from the Moon transiting the 5th or the 5th lord's sign or their trines."
+      }
+    ],
+    "number": {
+      "source": "st. 73-81",
+      "status": "recorded, not used",
+      "rule": "Count methods (navamsas crossed by the 5th lord, bindus in the 5th from Jupiter in his Ashtakavarga, rasmis of Jupiter and the 5th lord); PM st. 81 itself says to take the largest when the 5th lord is strong and the smallest when weak. The engine does not give a number of children."
+    },
+    "not_used": "St. 16 (spirits and curses), st. 49-52 (the sex of children), st. 61-62 (children's character from conception moods) and st. 89 (debt to ancestors). Death of children is never predicted."
+  }
 }

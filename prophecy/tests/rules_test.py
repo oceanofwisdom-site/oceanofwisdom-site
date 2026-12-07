@@ -458,5 +458,16 @@ lh = json.loads((ROOT / "western/lilly_natal.json").read_text(encoding="utf-8"))
 for k, v in lh.items():
     check(f"lilly health candid themes: {k}", all(i in themes for i in v["illness"]))
 
+# 39. Prasna Marga XX and XXII: rule texts carry no death wording (those lines live in not_predicted / omitted).
+_pm = json.loads((ROOT / "parashara/marriage_phaladeepika.json").read_text(encoding="utf-8"))["prasna_marga_XX"]
+_pm_texts = [r["rule"] for k in ("favourable", "unfavourable") for r in _pm[k]]
+_pm_texts += _pm["more_than_one_marriage"]["rules"] + _pm["partner_signs_for_match"]["rules"] + _pm["timing"]["rules"]
+_pm_texts += [_pm["woman_chart"]["rule"], _pm["ashtakavarga_items"]["rule"]]
+_g22 = json.loads((ROOT / "parashara/gochara_effects.json").read_text(encoding="utf-8"))["prasna_marga_XXII"]
+_pm_texts += [t for pl in _g22["extra_wording"].values() for t in pl.values()]
+for i, t in enumerate(_pm_texts):
+    check(f"pm no death wording #{i}", not _re.search(r"\b(death|die|dies|died|widow\w*|life span|poison\w*)\b", t.lower()))
+check("pm XX gender note present", "gender" in _pm and all("neutral" in r for k in ("favourable", "unfavourable") for r in _pm[k]))
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)

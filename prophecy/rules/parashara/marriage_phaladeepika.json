@@ -82,5 +82,181 @@
   "omitted": "X.4: Venus in a varga of Mars or Saturn — a sexual-conduct verdict (kept in the reference-only library).",
   "areas": [
     "marriage"
-  ]
+  ],
+  "prasna_marga_XX": {
+    "source": "Prasna Marga XX (tr. B.V. Raman), stanzas 1-67 - paraphrased",
+    "status": "text-verified",
+    "use": "Relationships area (natal promise, the spouse's nature, timing) and the marriage match as risk factors. St. 54: the same rules are read in a woman's chart for the husband; st. 57 adds the 8th house and Saturn for the husband in a woman's chart.",
+    "gender": "Written for the husband's chart. Read for a woman's chart by st. 54. For visitors who do not identify as male or female, use only the gender-neutral items (marked neutral: true).",
+    "sources_of_judgement": {
+      "source": "st. 3, 21",
+      "rule": "Judge the spouse from the 7th house, its lord, planets aspecting or in the 7th, and Venus. The strongest of Venus, the 7th lord and the occupant of the 7th describes the spouse's colour and nature.",
+      "neutral": true
+    },
+    "seventh_sign_spouse_tastes": {
+      "source": "st. 5",
+      "rule": "Spouse's leaning by the sign on the 7th (gender-neutral in the engine):",
+      "Aries": "fond of temples",
+      "Taurus": "generous with food",
+      "Gemini": "neat; keeps the house orderly",
+      "Cancer": "fond of bathing and water",
+      "Leo": "religious-minded",
+      "Virgo": "collects fine vessels and perfumes",
+      "Libra": "clever in speech",
+      "Scorpio": "a skilled cook",
+      "Sagittarius": "fond of sacred stories",
+      "Capricorn": "loves comfort and light clothes",
+      "Aquarius": "stores provisions",
+      "Pisces": "collects metal ware, sweet-spoken, skilled in the arts",
+      "neutral": true
+    },
+    "favourable": [
+      {
+        "source": "st. 22",
+        "rule": "A benefic 9th from Venus with a strong 9th lord: a spiritual, lucky spouse; children likely.",
+        "neutral": true
+      },
+      {
+        "source": "st. 23",
+        "rule": "A benefic 7th lord joined or aspected by benefics, or strong planets 5th, 7th, 9th and 11th from the 7th lord: the spouse is loved by partner and children (the reverse: a spouse prone to illness; childlessness is shown only as a tendency).",
+        "neutral": true
+      },
+      {
+        "source": "st. 24, 26, 28",
+        "rule": "The 7th occupied or aspected by its lord or benefics and strong; the 7th lord and Venus well placed; the 7th lord hemmed by benefics; or the 7th, its lord or Venus strong and aspected by Jupiter: a good, devoted spouse.",
+        "neutral": true
+      },
+      {
+        "source": "st. 25",
+        "rule": "A very strong 7th lord: a spouse from a well-off family; a weak one: from a modest family.",
+        "neutral": true
+      },
+      {
+        "source": "st. 27",
+        "rule": "The 7th lord or Venus in a benefic sign or navamsa and a strong 10th lord: a spouse of good qualities.",
+        "neutral": true
+      },
+      {
+        "source": "st. 29-30",
+        "rule": "⚠ The 7th lord or the Sun aspected by Venus or Mercury with the 7th lord joined by Jupiter; or the 7th lord in a kendra in a benefic sign or navamsa aspected by benefics: a faithful, virtuous spouse (fidelity reading: marriage-match factor only).",
+        "neutral": true
+      },
+      {
+        "source": "st. 34",
+        "rule": "Lagna lord and 7th lord friends: the in-laws are friendly; enemies: friction with the spouse's family.",
+        "neutral": true
+      },
+      {
+        "source": "st. 35-36",
+        "rule": "A strong Lagna lord and a dignified 7th lord: marriage into a higher-standing family; both weak and afflicted: into a family of lower standing.",
+        "neutral": true
+      },
+      {
+        "source": "st. 59, 63",
+        "rule": "Venus and the 7th lord (and the 2nd lord) in upachayas (3, 6, 10, 11) with the Lagna lord aspected by benefics: fortunes rise after marriage.",
+        "neutral": true
+      },
+      {
+        "source": "st. 33",
+        "rule": "Strong benefics in the 7th: devoted to one's own spouse.",
+        "neutral": true
+      }
+    ],
+    "unfavourable": [
+      {
+        "source": "st. 6",
+        "rule": "The 7th weak and afflicted with no benefic link, or the 7th lord, Lagna lord and Venus debilitated, combust, in enemy navamsas, malefic-joined or in the 6th, 8th or 12th: marriage delayed or denied; if it happens, the spouse's health is a concern.",
+        "not_predicted": "The stanza says the spouse will not live long; never predicted.",
+        "neutral": true
+      },
+      {
+        "source": "st. 7-8",
+        "rule": "Mars in the 7th: separation from the spouse is a risk (Saturn's aspect without benefic help increases it). The Sun and Venus together in the 5th, 7th or 9th: a physical weakness in the spouse.",
+        "not_predicted": "St. 7-8 list several placements (Jupiter in the 7th in Capricorn, Venus in the 7th in Scorpio, Mercury in the 7th in Taurus, Saturn in the 7th in Pisces, Jupiter in the 7th in Virgo, a strong malefic in the 4th, the 5th or 8th lord in the 7th) as signs of the spouse's death; never predicted.",
+        "neutral": true
+      },
+      {
+        "source": "st. 9",
+        "rule": "Venus hemmed by malefics without benefic help, or malefics 4th and 8th from Venus: strain and accident-proneness through or for the spouse. Sun and Rahu in the 7th: money spent on romantic pursuits.",
+        "not_predicted": "The stanza adds danger to life; never predicted.",
+        "neutral": true
+      },
+      {
+        "source": "st. 10-12",
+        "rule": "⚠ Venus in a movable sign hemmed by malefics and with Saturn: the spouse loses social standing. Venus in a sign or navamsa of Mars or with Mars: drawn to a harsh partner. Venus in Saturn's sign or navamsa, with Saturn, or debilitated: a spouse of humble background (character readings: reference-only, or marriage-match risk factors).",
+        "neutral": true
+      },
+      {
+        "source": "st. 17-18",
+        "rule": "Venus with the Sun: spouse of a good family but troubled; with the Moon: more cultured than the partner; with Mercury: educated, good-natured, handsome; with Jupiter: virtuous. ⚠ With Mars: risk of an outside affair; with Saturn: low company and deceptive habits; with Rahu or Ketu: low company. (Spirit-possession items are not used.)",
+        "neutral": true,
+        "not_predicted": "St. 18 (Venus with Gulika or Ardhaprahara: the spouse's sudden or illness-caused end); never predicted."
+      },
+      {
+        "source": "st. 31-32",
+        "rule": "⚠ The 7th lord or the Sun in a malefic sign and navamsa or with malefics: a spouse inclined to vice. Rahu or Ketu in the 7th, malefic aspect on the 7th, or the 7th in a malefic navamsa: a quarrelsome spouse with a poor reputation. Risk factors only.",
+        "neutral": true,
+        "not_reproduced": "A line accusing the spouse of harming the partner."
+      },
+      {
+        "source": "st. 33",
+        "rule": "⚠ Venus in the 7th: a passionate nature. Mars in the 7th: drawn to many partners; Saturn: to low company; the Sun: to others' spouses. Extramarital-affair risk factors in the marriage match only.",
+        "neutral": false
+      },
+      {
+        "source": "st. 64",
+        "rule": "The 7th, 2nd and Lagna lords and Venus badly placed, combust, debilitated or in enemy navamsas: misfortunes follow marriage.",
+        "neutral": true
+      }
+    ],
+    "more_than_one_marriage": {
+      "source": "st. 37-46 and Raman's note to st. 39",
+      "note": "Raman: in a monogamous society these combinations mean a second marriage after divorce or a spouse's death, or an unofficial relationship. The engine reports only 'more than one significant relationship or a remarriage is possible' and never the spouse's death.",
+      "rules": [
+        "St. 37: Lagna, Moon and 7th lord in common signs (or their navamsas), two planets in the 11th and neuter planets in the 7th: remarriage possible. The Sun and Mars in the 7th (or in their own navamsas there): one lasting marriage.",
+        "St. 38-39: the 7th lords from Lagna and Moon and Venus all strong: up to three marriages; two strong: two; one: one. The 7th lord or Venus exalted, or more than two planets in the 7th: several. (The number of navamsas the 7th lord has crossed is the source's count; recorded, not used.)",
+        "St. 40 (from Sarvartha Chintamani): the 7th and 2nd afflicted with weak lords: remarriage.",
+        "St. 41: a malefic in the 7th or 8th, Mars in the 12th and no help from the 7th lord: remarriage.",
+        "St. 42: the 7th lord's navamsa dispositor combust, debilitated, in an enemy sign, malefic-aspected or hemmed: more than one marriage.",
+        "St. 43-44: several malefics in the 2nd or 7th with malefic aspect on their lords; or a malefic in the 1st, 2nd or 7th with a combust 7th lord: up to three marriages.",
+        "St. 45-46: the 7th lord in a kendra or trikona, dignified and joined by the 10th lord; or the 7th and 11th lords in mutual aspect, strong or in trikonas: several relationships."
+      ],
+      "conflict": "St. 39 (a strong 7th gives a second marriage) contradicts st. 24 (a strong 7th gives a good spouse). The engine reads a strong 7th as a good marriage and reports a second relationship only when st. 37-46 factors add up (two or more)."
+    },
+    "partner_signs_for_match": {
+      "source": "st. 47-53",
+      "status": "standard",
+      "rules": [
+        "St. 47: harmony if the partner's Moon sign is the sign or navamsa of the 7th lord, its exaltation or debilitation sign, the sign or navamsa of Venus, or the 5th or 9th from these.",
+        "St. 48: happiness if the partner's Lagna or Moon sign is the sign holding the lord of the Moon's kakshya (3°45' divisions) or the sign holding the Lagna lord.",
+        "St. 49: the partner's star is likely one of three: the star of (Venus + Lagna lord), of (Lagna + 7th cusp), or of (7th lord + the planet aspecting the 7th), longitudes summed.",
+        "St. 50-51: favourable direction of the partner's home from the planets and signs tied to the 7th and Venus (sign directions: fire signs east, earth south, air west, water north).",
+        "St. 52: the 7th lord, Venus and their navamsas all movable: a partner from far away; fixed: from nearby; common: from a middle distance.",
+        "St. 53: the more of these indications coincide, the happier the match."
+      ],
+      "use": "Marriage match: a bonus factor when the partner's Moon sign or Lagna falls in the st. 47-48 signs. Direction and distance are shown as tendencies."
+    },
+    "timing": {
+      "source": "st. 58-62, 65-66",
+      "rules": [
+        "St. 59-61: early marriage when a strong benefic 7th lord joins the Lagna lord, a strong Venus joins the Lagna lord, Venus and the 7th lord are in kendras, or benefics occupy the 1st, 2nd and 7th. Late marriage (after early youth) when the 7th lord is far from the 1st and 7th.",
+        "St. 62: the 7th lord in parvatamsa, a strong 2nd lord and the Lagna lord in the 46th shashtyamsa (mridwamsa): very early marriage (recorded; shashtyamsa needs an exact birth time).",
+        "St. 65: marriage comes in the dasha or bhukti of a planet in or aspecting the 7th, the 7th lord, its sign and navamsa dispositors, Venus, the Moon or the Lagna's navamsa lord; some teachers add Rahu (Raman: classical authorities accept Rahu).",
+        "St. 66: triggered when Venus, the Lagna lord, the Moon-sign lord or the 7th lord transits the 7th, the sign of the 7th lord, or trines to them; or when Jupiter transits the sign or navamsa sign of the 7th lord or trines to them."
+      ]
+    },
+    "woman_chart": {
+      "source": "st. 55, 57",
+      "rule": "St. 57: in a woman's chart the 8th house and Saturn also describe the husband (with the 7th and Venus by st. 54). A strong benefic in the 9th protects the marriage.",
+      "not_predicted": "St. 55 reads the 8th and 2nd houses for which partner dies first and for widowhood; never predicted.",
+      "neutral": false
+    },
+    "ashtakavarga_items": {
+      "source": "st. 13, 19",
+      "rule": "Venus Ashtakavarga: the planet contributing a bindu to the 7th (Raman: the 7th from Lagna) colours the bond - Sun: a beloved partner; Moon: agreeable; Mars: dutiful; Mercury: faithful; Jupiter: children; Venus: pleasure-loving; Saturn: serving.",
+      "not_predicted": "St. 13-16 and 18 (the spouse's early death, its cause by fire, snake, water, animals or accident) are not reproduced.",
+      "neutral": true
+    },
+    "omitted": "St. 2 and 67 (dharma reasons for marriage), st. 20 (caste) and the death readings named above."
+  }
 }

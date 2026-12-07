@@ -185,7 +185,17 @@
         "BaZi hour pillar",
         "Vimshottari balance is kept only if the Moon's nakshatra is the same all day"
       ],
-      "used_instead": "Houses are counted from the Moon's sign (Chandra lagna) for Parashara transits, as the texts themselves do for Gochara; Western readings use planets in signs only."
+      "used_instead": "Houses are counted from the Moon's sign (Chandra lagna) for Parashara transits, as the texts themselves do for Gochara; Western readings use planets in signs only.",
+      "nashta_jataka_considered": {
+        "sources": "Prasna Marga XXX (tr. Raman) stanzas 1-33; Brihat Jataka XXVI (parashara/brihat_jataka.json)",
+        "methods": [
+          "Number rules on the query chart: sign factors (Aries 12, Taurus 5, Gemini 10, Cancer 3, Leo 8, Virgo 1, Libra 6, Scorpio 11, Sagittarius 4, Capricorn 2, Aquarius 9, Pisces 7) subtracted from 49 (42 Jupiter, 35 Lagna, 28 Sun), x7, remainder of /27 counted from Ashwini gives the birth star (st. 2-3); the Moon's elapsed ghatis in its navamsa x9 /27 (st. 4); Arudha-to-Lagna count x2 - weekday + query star (st. 12); persons present x3 /27 (st. 13).",
+          "Sign rules: the birth Moon is the strongest of the query Lagna and its trines (st. 10) or follows the strongest planet aspecting the Arudha (st. 11); half and fifth of the query Lagna degree give the ayana and the birth Lagna (st. 15-17); drekkana counts to the Sun (st. 25) and Jupiter from the rising drekkana or dwadasamsa (st. 26-28).",
+          "Omens and the querist: objects or sounds seen at the query (goat for Aries ... fish for Pisces, st. 6-9), the body part touched (head Krittika ... feet Bharani, st. 29-33), and posture (st. 23)."
+        ],
+        "raman_note": "The methods often disagree; the astrologer combines them with omens, the person's looks and approximate age.",
+        "decision": "Not used. These methods need an astrologer present at the moment of the question to observe omens, posture and gestures, and Raman himself says they disagree. An online visitor with an unknown birth time gets the Moon-based reading above, not a reconstructed chart."
+      }
     }
   },
   "gender": {
