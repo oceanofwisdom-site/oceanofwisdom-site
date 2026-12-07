@@ -146,5 +146,811 @@
       "enemy": "2: quarrels and slights; 3+: expenses and losses despite hard work"
     },
     "omitted": "Character and sexual verdicts in 45.1-21 (e.g. Mars in moolatrikona, Jupiter in an enemy sign) and the extreme readings for six or seven debilitated planets."
+  },
+  "saravali_22_29": {
+    "source": "Saravali (Kalyana Varma) chapters 22 and 25-29, English translation (R. Santhanam) - paraphrased",
+    "status": "text-verified",
+    "use": "Second source beside Brihat Jataka XVIII for each planet's sign (fuller wording), plus Saravali's results for a planet in a sign aspected by each other planet - BJ gives these only for the Moon. Format: [polarity, result, illness]; aspect entries begin with the polarity sign.",
+    "moon": "Chapters 23-24 (the Moon in signs and navamsas, with aspects) repeat Brihat Jataka XVII-XVIII and Jataka Parijata VIII.48-55, which are stored (moon_nakshatra_sign.json, jataka_parijata.json).",
+    "planets": {
+      "Sun": {
+        "signs": {
+          "Aries": {
+            "polarity": "+",
+            "result": "learned, skilled, bold, dutiful, energetic and strong; rises to authority",
+            "illness": [
+              "heat troubles"
+            ]
+          },
+          "Taurus": {
+            "polarity": "0",
+            "result": "patient, refined, wise; enjoys comforts, music and dance; few children",
+            "illness": [
+              "eye trouble"
+            ]
+          },
+          "Gemini": {
+            "polarity": "+",
+            "result": "scholarly, sweet-spoken, well-mannered, wealthy, generous, skilled",
+            "illness": []
+          },
+          "Cancer": {
+            "polarity": "0",
+            "result": "good-looking, principled, eloquent, interest in science; changeable aims, hard work",
+            "illness": [
+              "phlegm disorders"
+            ]
+          },
+          "Leo": {
+            "polarity": "+",
+            "result": "overcomes rivals, enterprising, brave, strong, wealthy, well known; quick-tempered",
+            "illness": []
+          },
+          "Virgo": {
+            "polarity": "+",
+            "result": "scholarly, a skilled writer, musical, gentle-spoken, good with machinery",
+            "illness": []
+          },
+          "Libra": {
+            "polarity": "-",
+            "result": "frustration, heavy expenses, living away under strain, trouble with authority",
+            "illness": []
+          },
+          "Scorpio": {
+            "polarity": "-",
+            "result": "combative, rash, quarrels, money tight; risk of injury",
+            "illness": [
+              "injuries and wounds"
+            ]
+          },
+          "Sagittarius": {
+            "polarity": "+",
+            "result": "wealthy, learned, respected, skilled trainer, peaceful, helps relatives",
+            "illness": []
+          },
+          "Capricorn": {
+            "polarity": "-",
+            "result": "restless, timid, friction with relatives, losses",
+            "illness": []
+          },
+          "Aquarius": {
+            "polarity": "-",
+            "result": "strong-willed but unsettled, little wealth, unsteady friendships",
+            "illness": [
+              "heart trouble"
+            ]
+          },
+          "Pisces": {
+            "polarity": "+",
+            "result": "friendly, learned, wealthy, good family, trade by water; many siblings",
+            "illness": []
+          }
+        },
+        "aspected": {
+          "Mars signs (Aries, Scorpio)": {
+            "Moon": "+ generous, charming, many helpers",
+            "Mars": "+ brave and strong",
+            "Mercury": "- subordinate work, little money, worries",
+            "Jupiter": "+ wealth, high office, fair judgement",
+            "Venus": "- rivals, money hardship, skin trouble",
+            "Saturn": "- illness and strain"
+          },
+          "Venus signs (Taurus, Libra)": {
+            "Moon": "0 gentle, earns through water",
+            "Mars": "+ wealth and fame through courage",
+            "Mercury": "+ writing, poetry, music, a good build",
+            "Jupiter": "+ high office, many friends and rivals",
+            "Venus": "+ authority, family, wealth and pleasure",
+            "Saturn": "- illness and low drive"
+          },
+          "Mercury signs (Gemini, Virgo)": {
+            "Moon": "- trouble from rivals and relatives, stressful travel",
+            "Mars": "- quarrels, losses, money strain",
+            "Mercury": "+ fame, family support, no rivals; eye trouble",
+            "Jupiter": "+ learned, represents authority abroad",
+            "Venus": "+ wealth, family, health, contentment",
+            "Saturn": "0 many staff, supports relatives, anxious"
+          },
+          "Cancer": {
+            "Moon": "+ high standing, wealth from water trade",
+            "Mars": "- lung trouble, family friction",
+            "Mercury": "+ learning, honour, favour",
+            "Jupiter": "+ eminent, high office, famous",
+            "Venus": "+ money through the spouse, helpful, sweet-spoken",
+            "Saturn": "- phlegm and wind troubles"
+          },
+          "Leo": {
+            "Moon": "+ scholarly, good spouse, favoured",
+            "Mars": "+ bold leader",
+            "Mercury": "0 writer and scholar, restless",
+            "Jupiter": "+ builds public works, highly intelligent",
+            "Venus": "- poor reputation, skin trouble",
+            "Saturn": "- obstructive"
+          },
+          "Jupiter signs (Sagittarius, Pisces)": {
+            "Moon": "+ eloquent, wise, wealthy, children",
+            "Mars": "+ fame through courage, money, happiness",
+            "Mercury": "+ sweet speech, writing, arts, travel",
+            "Jupiter": "+ high standing, wealth, love of learning",
+            "Venus": "+ refined comforts, peace",
+            "Saturn": "- low company, animal husbandry"
+          },
+          "Saturn signs (Capricorn, Aquarius)": {
+            "Moon": "- losses through relationships",
+            "Mars": "- illness, rivals, injury",
+            "Mercury": "- low strength",
+            "Jupiter": "+ good works, wise, widely known",
+            "Venus": "+ trade in gems and coral, wealth, happiness",
+            "Saturn": "+ rivals overcome, honours"
+          }
+        },
+        "aspect_illness": {},
+        "omitted": "Character, sexual and parent verdicts in 22.10-67 (e.g. Libra, Scorpio, Capricorn, Aquarius) are not reproduced."
+      },
+      "Mars": {
+        "signs": {
+          "Aries": {
+            "polarity": "+",
+            "result": "bold, truthful, generous, a leader of a group or locality, well provided",
+            "illness": []
+          },
+          "Taurus": {
+            "polarity": "-",
+            "result": "little wealth, few children, harsh speech, friction with relatives; fond of music",
+            "illness": []
+          },
+          "Gemini": {
+            "polarity": "+",
+            "result": "enduring, learned, skilled in many arts, travels, intelligent, good to children and friends",
+            "illness": []
+          },
+          "Cancer": {
+            "polarity": "-",
+            "result": "illness, repeated worries; wealth through farming or water",
+            "illness": [
+              "illness (not named)"
+            ]
+          },
+          "Leo": {
+            "polarity": "0",
+            "result": "brave, active, impatient; few children",
+            "illness": []
+          },
+          "Virgo": {
+            "polarity": "0",
+            "result": "respected, learned, artistic, gentle-spoken; many expenses, wary of rivals",
+            "illness": []
+          },
+          "Libra": {
+            "polarity": "-",
+            "result": "restless, risky business, wins and loses; a physical weakness",
+            "illness": [
+              "limb trouble"
+            ]
+          },
+          "Scorpio": {
+            "polarity": "0",
+            "result": "skilled, commercial, competitive; land and family; risk of injury",
+            "illness": [
+              "injuries and wounds"
+            ]
+          },
+          "Sagittarius": {
+            "polarity": "0",
+            "result": "a hard-working fighter; anger costs money and happiness; injuries",
+            "illness": [
+              "injuries and wounds"
+            ]
+          },
+          "Capricorn": {
+            "polarity": "+",
+            "result": "wealthy, happy, famous, a leader, good spouse, independent and protective",
+            "illness": []
+          },
+          "Aquarius": {
+            "polarity": "-",
+            "result": "money lost, unhappy work, poor speech",
+            "illness": []
+          },
+          "Pisces": {
+            "polarity": "-",
+            "result": "illness, living abroad, slights from relatives, money lost; yet some fame",
+            "illness": [
+              "illness (not named)"
+            ]
+          }
+        },
+        "aspected": {
+          "own signs (Aries, Scorpio)": {
+            "Sun": "+ wealth, family, high office",
+            "Moon": "- strained family ties, injuries",
+            "Mercury": "- dishonest dealings (verdict softened)",
+            "Jupiter": "+ learned, sweet-spoken, very prosperous",
+            "Venus": "- money lost through relationships",
+            "Saturn": "0 protective but alone"
+          },
+          "Venus signs (Taurus, Libra)": {
+            "Sun": "0 courageous, many rivals",
+            "Moon": "0 popular, avoids conflict",
+            "Mercury": "0 argumentative, learned, little wealth",
+            "Jupiter": "+ musical, fortunate, liked by family",
+            "Venus": "+ high office, command, fame",
+            "Saturn": "+ wealthy, famous, learned, a leader"
+          },
+          "Mercury signs (Gemini, Virgo)": {
+            "Sun": "+ learning, wealth, courage",
+            "Moon": "+ wealthy, manages a household of note",
+            "Mercury": "0 writing and mathematics, an envoy; hardships",
+            "Jupiter": "+ a representative abroad, capable leader",
+            "Venus": "+ fortunate, comforts",
+            "Saturn": "- hard outdoor work, money hardship"
+          },
+          "Cancer": {
+            "Sun": "+ a judge, bold; bile trouble",
+            "Moon": "- illness and unhappiness",
+            "Mercury": "- rejected by own people",
+            "Jupiter": "+ high office, learned, wealthy, generous",
+            "Venus": "- losses through relationships",
+            "Saturn": "+ wealth through water travel, high standing"
+          },
+          "Leo": {
+            "Sun": "+ humble, helps friends, supported",
+            "Moon": "+ intelligent, famous, money through women",
+            "Mercury": "0 skilled in arts, miserly",
+            "Jupiter": "+ close to authority, learned, commands",
+            "Venus": "0 a lucky marriage",
+            "Saturn": "- poverty, dependence"
+          },
+          "Jupiter signs (Sagittarius, Pisces)": {
+            "Sun": "+ honoured, fortunate",
+            "Moon": "- conflict with authority",
+            "Mercury": "+ scholarly, skilled in arts",
+            "Jupiter": "0 wealthy and safe from rivals; strain in marriage",
+            "Venus": "+ generous and fortunate",
+            "Saturn": "- restless, unhappy, a physical weakness"
+          },
+          "Saturn signs (Capricorn, Aquarius)": {
+            "Sun": "+ courageous, sharp, family and wealth",
+            "Moon": "0 generous and rich, unsteady",
+            "Mercury": "- no steady work, little wealth",
+            "Jupiter": "+ handsome, leader-like, completes undertakings",
+            "Venus": "0 pleasure-loving, combative",
+            "Saturn": "0 wealthy, learned, many children; little happiness"
+          }
+        },
+        "aspect_illness": {},
+        "omitted": "Character, crime, sexual and death verdicts in 25.3-24 (e.g. Taurus, Leo, Scorpio, Aquarius) are not reproduced."
+      },
+      "Mercury": {
+        "signs": {
+          "Aries": {
+            "polarity": "-",
+            "result": "learned, writes, fond of music; money earned is lost, debts, changeable",
+            "illness": []
+          },
+          "Taurus": {
+            "polarity": "+",
+            "result": "skilled, generous, well known, learned, steady, honest earnings, gentle speech",
+            "illness": []
+          },
+          "Gemini": {
+            "polarity": "+",
+            "result": "pleasant, eloquent, wealthy, respected, learned, a poet, independent, generous, many friends",
+            "illness": []
+          },
+          "Cancer": {
+            "polarity": "0",
+            "result": "learned, a good poet, lives abroad, many interests; changeable, friction with relatives",
+            "illness": []
+          },
+          "Leo": {
+            "polarity": "-",
+            "result": "known but unsteady; weak memory; little support",
+            "illness": []
+          },
+          "Virgo": {
+            "polarity": "+",
+            "result": "virtuous, eloquent, skilled writer and craftsman, modest, famous, generous",
+            "illness": []
+          },
+          "Libra": {
+            "polarity": "0",
+            "result": "artistic, a good speaker, wide business, spends freely; changeable moods",
+            "illness": []
+          },
+          "Scorpio": {
+            "polarity": "-",
+            "result": "troubles and worries, debts, poor company",
+            "illness": []
+          },
+          "Sagittarius": {
+            "polarity": "+",
+            "result": "famous, generous, learned, a leader or adviser, wealthy, skilled speaker and writer",
+            "illness": []
+          },
+          "Capricorn": {
+            "polarity": "-",
+            "result": "subordinate work, worries, restless",
+            "illness": []
+          },
+          "Aquarius": {
+            "polarity": "-",
+            "result": "religious but unsettled, little luck",
+            "illness": []
+          },
+          "Pisces": {
+            "polarity": "0",
+            "result": "upright, lives abroad, skilled with hands; little wealth",
+            "illness": []
+          }
+        },
+        "aspected": {
+          "Mars signs (Aries, Scorpio)": {
+            "Sun": "+ truthful, happy, honoured, patient",
+            "Moon": "- subordinate work",
+            "Mars": "+ learned, affluent, favoured, argumentative",
+            "Jupiter": "+ rich, commanding",
+            "Venus": "+ public service, a leading citizen, persuasive",
+            "Saturn": "- hardship, isolation"
+          },
+          "Venus signs (Taurus, Libra)": {
+            "Sun": "- money hardship, illness, subordinate work",
+            "Moon": "+ trustworthy, affluent, healthy, an adviser",
+            "Mars": "- illness and rivals, loss of standing",
+            "Jupiter": "+ learned, a leader, famous",
+            "Venus": "+ fortunate, gentle, happy",
+            "Saturn": "- illness, family worries"
+          },
+          "own signs (Gemini, Virgo)": {
+            "Sun": "+ truthful, favoured, liked by all",
+            "Moon": "+ sweet-natured, studious, successful",
+            "Mars": "0 gifted, serves authority; injuries",
+            "Jupiter": "+ an adviser, wealthy, generous, brave",
+            "Venus": "+ learned, public post, envoy",
+            "Saturn": "+ progressive, modest, successful, well off"
+          },
+          "Cancer": {
+            "Sun": "0 practical trades (gardening, building, gem work)",
+            "Moon": "- losses through relationships",
+            "Mars": "- little learning, untruthful",
+            "Jupiter": "+ great scholar, popular, favoured",
+            "Venus": "+ attractive, musical, fortunate",
+            "Saturn": "- vanity, family friction, restriction"
+          },
+          "Leo": {
+            "Sun": "0 rich but unsteady",
+            "Moon": "+ skilled in poetry, arts and music; wealthy",
+            "Mars": "- injuries, low skill",
+            "Jupiter": "+ learned, eloquent, famous",
+            "Venus": "+ attractive, gentle, brave, an adviser",
+            "Saturn": "- low vitality"
+          },
+          "Jupiter signs (Sagittarius, Pisces)": {
+            "Sun": "0 calm; urinary or nervous trouble",
+            "Moon": "+ a writer, affluent, trustworthy, happy",
+            "Mars": "0 a local leader, a known writer",
+            "Jupiter": "+ excellent memory, an adviser or treasurer, a writer",
+            "Venus": "+ teaches, wealthy, gentle, brave",
+            "Saturn": "- undertakings fail"
+          },
+          "Saturn signs (Capricorn, Aquarius)": {
+            "Sun": "0 strong, sweet-spoken, well known",
+            "Moon": "0 earns through water, flowers or produce",
+            "Mars": "+ calm, modest, happy",
+            "Jupiter": "+ wealthy, honoured locally, famous",
+            "Venus": "- unhappy marriage, many children",
+            "Saturn": "- poverty and misery"
+          }
+        },
+        "aspect_illness": {
+          "Jupiter signs (Sagittarius, Pisces) - Sun": [
+            "urinary trouble",
+            "seizures (epilepsy)"
+          ]
+        },
+        "omitted": "Character, sexual and crime verdicts in 26.1-24 (e.g. Leo, Scorpio, Capricorn, Aquarius) are not reproduced."
+      },
+      "Jupiter": {
+        "signs": {
+          "Aries": {
+            "polarity": "0",
+            "result": "earns gems and ornaments by effort, strong, family and wealth, a known profession; many rivals and expenses",
+            "illness": [
+              "injuries and wounds"
+            ]
+          },
+          "Taurus": {
+            "polarity": "+",
+            "result": "fortunate, religious, a good marriage, wealth, sound judgement, skill in medicine or experiments",
+            "illness": []
+          },
+          "Gemini": {
+            "polarity": "+",
+            "result": "affluent, scholarly, eloquent, courteous, dutiful, a poet",
+            "illness": []
+          },
+          "Cancer": {
+            "polarity": "+",
+            "result": "learned, generous, strong, famous, rich, respected, a distinguished career, loyal to friends",
+            "illness": []
+          },
+          "Leo": {
+            "polarity": "+",
+            "result": "strong, brave, learned, rich, eminent family, a leader who stands out",
+            "illness": []
+          },
+          "Virgo": {
+            "polarity": "+",
+            "result": "learned, skilled, gains firmly, artistic, affluent, generous",
+            "illness": []
+          },
+          "Libra": {
+            "polarity": "+",
+            "result": "learned, many children, work abroad, affluent, a leading business person, devout",
+            "illness": []
+          },
+          "Scorpio": {
+            "polarity": "0",
+            "result": "a learned commentator, builds; illness and difficulties",
+            "illness": [
+              "illness (not named)"
+            ]
+          },
+          "Sagittarius": {
+            "polarity": "+",
+            "result": "a teacher or priest, lasting wealth, generous, helps others, a leader or adviser, travels",
+            "illness": []
+          },
+          "Capricorn": {
+            "polarity": "-",
+            "result": "hardships, money strain, subordinate work, low spirits, lives abroad",
+            "illness": []
+          },
+          "Aquarius": {
+            "polarity": "-",
+            "result": "illness, losses through own words",
+            "illness": [
+              "illness (not named)"
+            ]
+          },
+          "Pisces": {
+            "polarity": "+",
+            "result": "learned, honoured, a senior official, rich, fearless, firm, skilled in policy, famous, calm",
+            "illness": []
+          }
+        },
+        "aspected": {
+          "Mars signs (Aries, Scorpio)": {
+            "Sun": "+ generous, truthful, fortunate, notable children",
+            "Moon": "+ a writer, gems, learned, high standing",
+            "Mars": "+ brave, politically skilled, affluent; household friction",
+            "Mercury": "- subordinate, untruthful (verdict softened)",
+            "Venus": "+ home comforts and a good marriage",
+            "Saturn": "0 sharp, famous; unsteady friendships"
+          },
+          "Venus signs (Taurus, Libra)": {
+            "Sun": "+ an adviser, learned, many helpers",
+            "Moon": "+ very rich, calm, close to family",
+            "Mars": "+ learned, brave, affluent, happy",
+            "Mercury": "+ learned, skilled, fortunate, rich",
+            "Venus": "+ attractive, affluent, kind, comforts",
+            "Saturn": "0 learned and rich; marriage strain"
+          },
+          "Mercury signs (Gemini, Virgo)": {
+            "Sun": "+ respected householder, family and money",
+            "Moon": "+ affluent, fortunate, family",
+            "Mars": "+ easy success, popular",
+            "Mercury": "+ skilled astrologer or teacher, eloquent",
+            "Venus": "0 builds temples; romantic",
+            "Saturn": "+ heads a group or locality"
+          },
+          "Cancer": {
+            "Sun": "+ famous; happiness, wealth and marriage come later",
+            "Moon": "+ very rich, high standing, good family",
+            "Mars": "0 early marriage, wealth, learned, brave; injuries",
+            "Mercury": "+ family, wealth, an adviser, trustworthy",
+            "Venus": "+ great riches, happy, fortunate",
+            "Saturn": "+ prominent and affluent; pleasures in old age"
+          },
+          "Leo": {
+            "Sun": "+ famous, rich, virtuous",
+            "Moon": "+ attractive, rich through the spouse, self-controlled",
+            "Mars": "+ respects elders, distinguished, skilled",
+            "Mercury": "+ building and civil works, an adviser, learned",
+            "Venus": "+ fortunate, honoured, strong",
+            "Saturn": "- eloquent but unhappy family life"
+          },
+          "own signs (Sagittarius, Pisces)": {
+            "Sun": "- conflict with authority, money and family strain",
+            "Moon": "+ many kinds of happiness, good marriage, wealth",
+            "Mars": "- conflict and injury; children's welfare a concern",
+            "Mercury": "+ an adviser, wealth, children, delight",
+            "Venus": "+ happy, learned, long well-being, very fortunate",
+            "Saturn": "- fear, neglect, unhappiness"
+          },
+          "Saturn signs (Capricorn, Aquarius)": {
+            "Sun": "+ learned, rich, brave",
+            "Moon": "+ devoted to parents, learned, rich, generous",
+            "Mars": "+ a commander, honoured, famous",
+            "Mercury": "+ prominent, wealthy, many friends",
+            "Venus": "+ comforts, wealth, a good marriage",
+            "Saturn": "+ great learning, high standing, wealth"
+          }
+        },
+        "aspect_illness": {
+          "Cancer - Mars": [
+            "injuries and wounds"
+          ],
+          "own signs (Sagittarius, Pisces) - Mars": [
+            "injuries and wounds"
+          ]
+        },
+        "omitted": "Character and sexual verdicts in 27.1-24 (e.g. Capricorn, Aquarius) and Capricorn's 'bad end' are not reproduced."
+      },
+      "Venus": {
+        "signs": {
+          "Aries": {
+            "polarity": "-",
+            "result": "hard-natured, unreliable relationships, restless; yet can lead a group",
+            "illness": [
+              "eye trouble"
+            ]
+          },
+          "Taurus": {
+            "polarity": "+",
+            "result": "wealthy, generous, supports family, attractive, learned, a leading person; farming or livestock",
+            "illness": []
+          },
+          "Gemini": {
+            "polarity": "+",
+            "result": "known in sciences, attractive, writer and poet, earns through music and dance, many loyal friends",
+            "illness": []
+          },
+          "Cancer": {
+            "polarity": "0",
+            "result": "wise, principled, learned, strong, gentle, a leader; family troubles",
+            "illness": []
+          },
+          "Leo": {
+            "polarity": "0",
+            "result": "wealth and comforts, helpful, liked by relatives; inner discontent",
+            "illness": []
+          },
+          "Virgo": {
+            "polarity": "0",
+            "result": "gentle, skilled, helpful, sweet-spoken, many income sources; little contentment",
+            "illness": []
+          },
+          "Libra": {
+            "polarity": "+",
+            "result": "hard-won wealth, brave, works abroad, protects own people, famous, learned, fortunate",
+            "illness": []
+          },
+          "Scorpio": {
+            "polarity": "-",
+            "result": "argumentative, rivals, debts, money hardship",
+            "illness": [
+              "illness of the private parts"
+            ]
+          },
+          "Sagittarius": {
+            "polarity": "+",
+            "result": "principled, prosperous, popular, excellent, shines in the family, an adviser, respected",
+            "illness": []
+          },
+          "Capricorn": {
+            "polarity": "-",
+            "result": "heavy expenses, worries, careful with money",
+            "illness": [
+              "heart trouble"
+            ]
+          },
+          "Aquarius": {
+            "polarity": "-",
+            "result": "anxiety, undertakings fail, family friction",
+            "illness": []
+          },
+          "Pisces": {
+            "polarity": "+",
+            "result": "courteous, generous, wealthy, overcomes rivals, famous, wise, keeps promises, supports family",
+            "illness": []
+          }
+        },
+        "aspected": {
+          "Mars signs (Aries, Scorpio)": {
+            "Sun": "0 learned and influential; losses through relationships",
+            "Moon": "- restriction, unsettled marriage",
+            "Mars": "- loss of money and standing, subordinate work",
+            "Mercury": "- friction with relatives",
+            "Jupiter": "+ a kind spouse, many children",
+            "Saturn": "- restless, subordinate work"
+          },
+          "own signs (Taurus, Libra)": {
+            "Sun": "+ a good spouse, great wealth, stature",
+            "Moon": "+ happiness, wealth, respect, children",
+            "Mars": "- losses through relationships",
+            "Mercury": "+ fortunate, happy, bold, wise",
+            "Jupiter": "+ family, home, vehicles, wishes fulfilled",
+            "Saturn": "- little happiness or wealth, illness"
+          },
+          "Mercury signs (Gemini, Virgo)": {
+            "Sun": "+ learned and rich, good family ties",
+            "Moon": "+ attractive, comforts, fortunate",
+            "Mars": "0 fortunate; money lost through romance",
+            "Mercury": "+ learned, wealthy, children, a leader",
+            "Jupiter": "+ happy, radiant, learned, a teacher",
+            "Saturn": "- unhappy, slighted, envious"
+          },
+          "Cancer": {
+            "Sun": "+ a dutiful spouse from a good family, wealth",
+            "Moon": "+ happy, fortunate, children",
+            "Mars": "+ artistic, rich, helps relatives; romantic troubles",
+            "Mercury": "0 a learned spouse, wealth; family worries, travel",
+            "Jupiter": "+ many helpers, children, friends, favour",
+            "Saturn": "- poverty, unhappiness"
+          },
+          "Leo": {
+            "Sun": "0 money through partners, jealous",
+            "Moon": "0 rich; emotional ups and downs",
+            "Mars": "+ high standing, famous, affluent",
+            "Mercury": "0 always earning, careful with money",
+            "Jupiter": "+ wealth, helpers, an adviser",
+            "Saturn": "0 high standing and wealth; unhappy marriage"
+          },
+          "Jupiter signs (Sagittarius, Pisces)": {
+            "Sun": "+ learned, wealthy, popular, travels abroad; short temper",
+            "Moon": "+ famous, distinguished, strong",
+            "Mars": "0 rich; mixed happiness",
+            "Mercury": "+ wealth, comforts, family, very happy",
+            "Saturn": "+ steady gains, happiness, fortune"
+          },
+          "Saturn signs (Capricorn, Aquarius)": {
+            "Sun": "+ steady, wealthy, happy, truthful, brave",
+            "Moon": "+ splendid, brave, affluent, fortunate",
+            "Mars": "- illness and difficulties, happiness later; marriage strain",
+            "Mercury": "+ learned, rich, truthful, happy",
+            "Jupiter": "+ artistic, musical, good spouse",
+            "Saturn": "+ helpers, vehicles, wealth"
+          }
+        },
+        "aspect_illness": {},
+        "omitted": "Sexual, character and crime verdicts in 28.1-22 (e.g. Aries, Scorpio, Capricorn, Aquarius) are not reproduced."
+      },
+      "Saturn": {
+        "signs": {
+          "Aries": {
+            "polarity": "-",
+            "result": "hard labour, poverty, friction with relatives, ill-tempered",
+            "illness": []
+          },
+          "Taurus": {
+            "polarity": "-",
+            "result": "little wealth, subordinate work, many duties",
+            "illness": []
+          },
+          "Gemini": {
+            "polarity": "-",
+            "result": "debts, toil, restlessness",
+            "illness": []
+          },
+          "Cancer": {
+            "polarity": "0",
+            "result": "a loved spouse, learned, soft-spoken, distinguished work; early hardship and illness, rising in mid-life",
+            "illness": [
+              "illness (not named)"
+            ]
+          },
+          "Leo": {
+            "polarity": "-",
+            "result": "reading and writing skills but hard toil, subordinate work, little support",
+            "illness": []
+          },
+          "Virgo": {
+            "polarity": "0",
+            "result": "careful, helpful, children and wealth; dependent, few friends",
+            "illness": []
+          },
+          "Libra": {
+            "polarity": "+",
+            "result": "rich, gentle-spoken, money and honours from abroad, senior, eloquent in public",
+            "illness": []
+          },
+          "Scorpio": {
+            "polarity": "-",
+            "result": "hostile, ill-tempered, illness and misfortune; risk from poison or weapons",
+            "illness": [
+              "illness (not named)"
+            ]
+          },
+          "Sagittarius": {
+            "polarity": "+",
+            "result": "skilled teacher, learned, known through children and family work, affluent in old age, gentle",
+            "illness": []
+          },
+          "Capricorn": {
+            "polarity": "+",
+            "result": "learned, artistic, respected in community, famous, courageous, polite; lives abroad",
+            "illness": []
+          },
+          "Aquarius": {
+            "polarity": "-",
+            "result": "harsh speech, poor friendships, many undertakings",
+            "illness": []
+          },
+          "Pisces": {
+            "polarity": "+",
+            "result": "artistic, leads relatives and friends, calm, growing wealth, policy skill, later authority",
+            "illness": []
+          }
+        },
+        "aspected": {
+          "Mars signs (Aries, Scorpio)": {
+            "Sun": "+ farming, livestock, affluent, industrious",
+            "Moon": "- unhappy, little wealth",
+            "Mars": "- harsh company (verdict softened)",
+            "Mercury": "- little happiness or riches",
+            "Jupiter": "+ happiness, wealth, an adviser, a leader",
+            "Venus": "- unsteady, few pleasures"
+          },
+          "Venus signs (Taurus, Libra)": {
+            "Sun": "- learned but loses money, weak constitution",
+            "Moon": "+ gains through women, honoured, family",
+            "Mars": "+ wealth and family, talkative",
+            "Mercury": "- low standing",
+            "Jupiter": "+ popular, generous, industrious",
+            "Venus": "+ strong, gems, favour"
+          },
+          "Mercury signs (Gemini, Virgo)": {
+            "Sun": "0 virtuous and brave; little wealth",
+            "Moon": "+ high standing, wealth and honour through women",
+            "Mars": "- hard labour",
+            "Mercury": "+ rich; dance, music and the arts",
+            "Jupiter": "+ trusted by authority, earns by merit",
+            "Venus": "+ beauty work, a yoga teacher"
+          },
+          "Cancer": {
+            "Sun": "- money and family hardship",
+            "Moon": "0 wealthy; sibling troubles",
+            "Mars": "0 wealth and gems; a physical weakness; family friction",
+            "Mercury": "+ overcomes rivals, noble acts",
+            "Jupiter": "+ land, houses, friends, children, wealth, a spouse",
+            "Venus": "- good family but little happiness"
+          },
+          "Leo": {
+            "Sun": "- poverty, subordinate work, unhappiness",
+            "Moon": "+ wealth, gems, fame, favour",
+            "Mars": "- restless, family hardship",
+            "Mercury": "- lazy, poor",
+            "Jupiter": "+ a local leader, rich, children, trusted",
+            "Venus": "+ splendid, happy, rich, a good end"
+          },
+          "Jupiter signs (Sagittarius, Pisces)": {
+            "Sun": "+ wealth and fame through others' children (teaching or fostering)",
+            "Moon": "+ spouse, children, wealth",
+            "Mars": "- wind troubles, dislikes people",
+            "Mercury": "+ a teacher, honoured, rich, fortunate",
+            "Jupiter": "+ high office, free from danger",
+            "Venus": "0 unsteady; many assignments"
+          },
+          "own signs (Capricorn, Aquarius)": {
+            "Sun": "- illness, hard work, restless",
+            "Moon": "- rich but restless and sorrowful",
+            "Mars": "+ brave, famous, sharp",
+            "Mercury": "0 learned, fortunate; hard work, modest means",
+            "Jupiter": "+ famous for good qualities, healthy, long well-being",
+            "Venus": "+ rich, fortunate, happy"
+          }
+        },
+        "aspect_illness": {
+          "Jupiter signs (Sagittarius, Pisces) - Mars": [
+            "wind disorders"
+          ],
+          "own signs (Capricorn, Aquarius) - Sun": [
+            "illness (not named)"
+          ]
+        },
+        "omitted": "Crime, sexual and family-loss verdicts in 29.1-24 (e.g. Aries, Taurus, Gemini, Virgo, Scorpio, Aquarius) are not reproduced."
+      }
+    }
   }
 }

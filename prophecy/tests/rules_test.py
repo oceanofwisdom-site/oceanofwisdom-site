@@ -469,5 +469,23 @@ for i, t in enumerate(_pm_texts):
     check(f"pm no death wording #{i}", not _re.search(r"\b(death|die|dies|died|widow\w*|life span|poison\w*)\b", t.lower()))
 check("pm XX gender note present", "gender" in _pm and all("neutral" in r for k in ("favourable", "unfavourable") for r in _pm[k]))
 
+# 40. Saravali sign tables: 6 planets x 12 signs, valid polarity, Candid illness themes; conjunction fill groups are new.
+_ss = json.loads((ROOT / "parashara/planets_in_signs.json").read_text(encoding="utf-8"))["saravali_22_29"]["planets"]
+for _pl, _v in _ss.items():
+    check(f"saravali signs complete: {_pl}", len(_v["signs"]) == 12)
+    for _sg, _e in _v["signs"].items():
+        check(f"saravali sign polarity: {_pl} {_sg}", _e["polarity"] in ("+", "-", "0"))
+        check(f"saravali sign themes: {_pl} {_sg}", all(i in themes for i in _e["illness"]))
+    for _grp, _asp in _v["aspected"].items():
+        for _a, _t in _asp.items():
+            check(f"saravali aspect polarity: {_pl} {_grp} {_a}", _t[:1] in "+-0")
+_cj = json.loads((ROOT / "parashara/conjunctions.json").read_text(encoding="utf-8"))["saravali_16_19_fill"]
+_jp = json.loads((ROOT / "parashara/jataka_parijata.json").read_text(encoding="utf-8"))["VIII_conjunctions_and_placements"]
+_have = {frozenset(x["planets"]) for k in ("three", "four", "five") for x in _jp.get(k, [])}
+for _k in ("three", "four", "five", "six"):
+    for _e in _cj[_k]:
+        check(f"saravali conj fills a gap: {_e['planets']}", frozenset(_e["planets"]) not in _have)
+        check(f"saravali conj themes: {_e['planets']}", all(i in themes for i in _e["illness"]))
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)
