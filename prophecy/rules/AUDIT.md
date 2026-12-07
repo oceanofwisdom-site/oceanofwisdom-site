@@ -2,7 +2,7 @@
 
 Status of the core rule library before the questionnaire is designed.
 
-**Reading list status (2026-12-08):** all 39 books on the list are done (100%). Book 31 (Raman, How to Judge a Horoscope Vol II) was supplied by the owner as a PDF.
+**Reading list status (2026-12-07):** all 39 books on the list are done (100%). Book 31 (Raman, How to Judge a Horoscope Vol II) was supplied by the owner as a PDF.
 
 ## 1. Rules not yet checked against a book
 
