@@ -1,0 +1,254 @@
+{
+  "title": "KP Reader VI (horary): rules that carry over to birth charts and to the match",
+  "status": "text-verified",
+  "source": "K.S. Krishnamurti, KP Reader VI: Horary Astrology (KP VI)",
+  "use": "The engine casts birth charts, not question charts, so KP VI's query method (a number 1–249 giving the Lagna) is not used. Its house and sub-lord rules are the same rules KP applies to birth charts, and are used in the SLOW report and the match.",
+  "business_partnership": {
+    "have_a_partner": "Sub-lord of the 8th cusp in the star of a significator of 6 and 11: a partner is found; in the star of a significator of 5 and 12: no partner.",
+    "continue_or_break": "Sub-lord of the 7th cusp signifying 5 and 11 (or in the star of a planet in 5): the partnership continues even through strain; signifying 6: the partner breaks it; signifying 12: one leaves oneself; a retrograde sub-lord: a break is attempted but does not happen.",
+    "manner_of_parting_by_sub_lord": {
+      "Venus": "smoothly, as friends",
+      "Mars": "with conflict",
+      "Jupiter": "by compromise or through the courts",
+      "Mercury": "by notice, with the share paid in instalments"
+    },
+    "timing": "In the periods of the significators concerned.",
+    "partners_money": "A 7th significator in the sub of 5: the partner earns; in the sub of an 8th significator that also signifies 5: the partner gains. The sub of 8 with 1 and 7 is a death rule and is never used."
+  },
+  "seventh_significator_by_sub": {
+    "2 or 11": "gain, reunion, marriage",
+    "12": "separation or the partner's ill health",
+    "6": "the partner goes away",
+    "5": "the partner earns, friendship and pleasure",
+    "never": "Subs of 1 and 2, or of 8 with 1 and 7 (stated as the partner's death) are never used."
+  },
+  "love_affairs": "Sub-lord of the 5th cusp in the star of a significator of 7 and 11: the love affair leads to marriage; of 6: the other person withdraws; of 12: one withdraws oneself.",
+  "second_marriage": "Both needed: the 7th sub-lord is Mercury, or in a dual sign, or in the star of a planet in or owning a dual sign; and it also signifies 2 or 11. Otherwise no second marriage.",
+  "fidelity": "7th sub-lord (or its star lord) neither Mercury nor in a dual sign, and the 11th sub-lord in the star of a 7th significator: faithful; 11th sub-lord in the star of a 6th significator: the other party keeps limits. Marriage match only, worded as a tendency.",
+  "reunion": "Reunion with a partner and a settled home: significators of 2, 7 and 11 in their periods.",
+  "loans_from_whom": "Lending and borrowing are read from the 6th (the one we deal with is the 7th); a partner lends: 6th.",
+  "hindu_prasna_verses": {
+    "source": "KP VI section II, translated slokas (Prasna Gyana and others)",
+    "marriage": [
+      "Moon in 3, 6, 7, 10 or 11 aspected by Jupiter: a marriage partner comes; aspected by malefics: not.",
+      "Moon in 3, 5, 6, 7 or 11 aspected by Jupiter, Sun or Mercury: marriage.",
+      "Benefics in 1, 4, 5, 7, 9 or 10: marriage; a benefic 7th lord: a partner of good standing and looks; a malefic 7th lord: of lesser standing."
+    ],
+    "settlement": "Benefics in Virgo, Libra, the first half of Sagittarius or Aquarius (as the Lagna, 11th or 12th): a compromise or agreement is reached; malefics there: none.",
+    "note": "Query-chart rules; recorded, used only as a cross-check of the birth-chart reading."
+  },
+  "cusp_by_sign_tables": {
+    "rule": "For each cusp, take the sign occupied by the planet in whose star the cusp's sub-lord lies (KP VI section IV).",
+    "appearance_lagna": {
+      "Aries": "middle height, lean, muscular, ruddy, long face",
+      "Taurus": "middle height, plump, broad forehead, thick neck, bright eyes",
+      "Gemini": "tall, upright, long arms, thin legs, sharp eyes",
+      "Cancer": "heavy upper body, wide nose, pale",
+      "Leo": "tall, broad shoulders, majestic",
+      "Virgo": "slender, tall, dark hair, quick walk",
+      "Libra": "tall, well proportioned, graceful, sweet smile",
+      "Scorpio": "average height, broad face, commanding, muscular",
+      "Sagittarius": "well developed, charming, fair",
+      "Capricorn": "lean, wiry, slow growth, deep-set eyes",
+      "Aquarius": "tall, oval face, fair, handsome",
+      "Pisces": "short, plump, large eyes, soft hair"
+    },
+    "character_lagna": {
+      "Aries": "active, ambitious, bold, impulsive, enterprising, dislikes subordination, hasty",
+      "Taurus": "patient, persevering, steady, conservative, stubborn, loyal",
+      "Gemini": "versatile, restless, adaptable, intelligent, indecisive, quick to learn",
+      "Cancer": "imaginative, emotional, sensitive, tenacious memory, diplomatic, impatient",
+      "Leo": "noble, large-hearted, generous, dignified, enthusiastic",
+      "Virgo": "methodical, practical, critical, prudent, orderly, interested in health and food",
+      "Libra": "balanced, fair-minded, refined, helpful, persuasive, popular",
+      "Scorpio": "clever, hardworking, determined, intense, resourceful, blunt",
+      "Sagittarius": "bold, ambitious, optimistic, energetic, honest",
+      "Capricorn": "economical, practical, methodical, persevering, reserved, reliable",
+      "Aquarius": "intelligent, thoughtful, broad outlook, humane, research-minded, stubborn",
+      "Pisces": "philosophical, dreamy, honest, forgiving, very generous, sweet-tempered",
+      "omitted": "Verdict words in the text (e.g. 'criminal', 'very selfish') are not shown."
+    },
+    "health_6th": {
+      "Aries": {
+        "constitution": "good health, good immunity",
+        "illness": [
+          "headaches",
+          "injuries and wounds",
+          "heat troubles",
+          "nervous disorders",
+          "fevers",
+          "stomach pain",
+          "skin trouble",
+          "sleep trouble",
+          "poxes",
+          "blood disorders"
+        ]
+      },
+      "Taurus": {
+        "constitution": "robust, slow recovery",
+        "illness": [
+          "throat trouble",
+          "dental trouble",
+          "nasal trouble",
+          "indigestion",
+          "skin trouble",
+          "eye trouble"
+        ]
+      },
+      "Gemini": {
+        "constitution": "delicate, overstrain",
+        "illness": [
+          "cough and lung trouble",
+          "breathing trouble",
+          "nasal trouble",
+          "pain in the arms"
+        ]
+      },
+      "Cancer": {
+        "constitution": "fragile lungs",
+        "illness": [
+          "cough and lung trouble",
+          "breathing trouble",
+          "indigestion",
+          "wind disorders",
+          "fluid retention",
+          "nervous disorders",
+          "jaundice",
+          "bile disorders",
+          "boils"
+        ]
+      },
+      "Leo": {
+        "constitution": "good constitution, quick recovery",
+        "illness": [
+          "heart disease",
+          "fainting",
+          "giddiness",
+          "heatstroke",
+          "seizures (epilepsy)",
+          "rheumatic fever"
+        ]
+      },
+      "Virgo": {
+        "constitution": "good health, careful with diet",
+        "illness": [
+          "stomach trouble",
+          "fevers",
+          "worms"
+        ]
+      },
+      "Libra": {
+        "constitution": "normal health, prone to infections",
+        "illness": [
+          "urinary trouble",
+          "back pain",
+          "reproductive health trouble",
+          "appendicitis",
+          "hernia"
+        ]
+      },
+      "Scorpio": {
+        "constitution": "good health, quick recovery",
+        "illness": [
+          "illness of the private parts",
+          "urinary trouble",
+          "reproductive health trouble",
+          "nasal trouble",
+          "piles"
+        ]
+      },
+      "Sagittarius": {
+        "constitution": "good health, quick recovery",
+        "illness": [
+          "leg trouble",
+          "rheumatism",
+          "bone trouble",
+          "gout",
+          "diabetes",
+          "cough and lung trouble",
+          "breathing trouble"
+        ]
+      },
+      "Capricorn": {
+        "constitution": "—",
+        "illness": [
+          "skin disease (leprosy)",
+          "skin trouble",
+          "rheumatism",
+          "gout",
+          "indigestion",
+          "nasal trouble",
+          "mental anguish",
+          "nervous disorders",
+          "bone trouble"
+        ]
+      },
+      "Aquarius": {
+        "constitution": "below normal health",
+        "illness": [
+          "dental trouble",
+          "throat trouble",
+          "heart trouble",
+          "rheumatism",
+          "skin trouble",
+          "eye trouble",
+          "blood pressure",
+          "sleep trouble"
+        ]
+      },
+      "Pisces": {
+        "constitution": "moderate health",
+        "illness": [
+          "leg trouble",
+          "fluid retention",
+          "swollen veins",
+          "stomach trouble",
+          "fevers",
+          "piles",
+          "cough and lung trouble",
+          "hernia",
+          "ear trouble"
+        ]
+      }
+    },
+    "money_2nd": {
+      "Aries": "earns and spends much, impulsive purchases",
+      "Taurus": "saves steadily, cautious, invests in land",
+      "Gemini": "ups and downs, family disputes over money",
+      "Cancer": "trade, shops, catering, nursing; prudent saver",
+      "Leo": "high position, big dealings, overspends, speculates",
+      "Virgo": "commercial sense, careful, self-made",
+      "Libra": "business with partners, sales, advisory work; spends freely",
+      "Scorpio": "makes large money and spends much; fortune favours",
+      "Sagittarius": "earns fairly, satisfactory income; speculation not useful",
+      "Capricorn": "conservative, industrious, saves, invests in lasting assets",
+      "Aquarius": "earns through invention and research; neither thrifty nor lavish",
+      "Pisces": "helpful, artistic interests, good business ability, steady service"
+    },
+    "romance_5th_and_partner_style_7th": {
+      "Aries": "frank, enthusiastic, adventurous, lasting affection but dominant",
+      "Taurus": "loyal, true, steady, lucky",
+      "Gemini": "quick friendships, critical, likes variety, hard to understand",
+      "Cancer": "lives for love, loyal and affectionate yet changeable",
+      "Leo": "romantic, deep love, passionate, keeps the partner cheerful",
+      "Virgo": "high ideals, slow to choose, shy, values intellect",
+      "Libra": "most lovable, warm, a good conversationalist",
+      "Scorpio": "complex moods, energetic, expects appreciation",
+      "Sagittarius": "quick temper, social, values freedom, principled",
+      "Capricorn": "affectionate but reserved, cautious, faithful",
+      "Aquarius": "prefers an educated partner, strong lasting attachment, sociable",
+      "Pisces": "prefers a beautiful and intelligent partner, artistic, suspicious, dreamy",
+      "note": "KP VI: the same table applies to the 7th cusp for the partner's style in marriage."
+    }
+  },
+  "western_section": "Section III reproduces Simmonite's 'Horary Astrology' (ed. Grant); Simmonite is on the reading list separately (item 16).",
+  "other_rules": [
+    "Marriage with a particular person: 7th sub-lord direct but its star lord retrograde — not with that person; 7th sub-lord retrograde and in a retrograde planet's star — marriage very unlikely.",
+    "Trade and exchange: periods of significators of 2, 6, 11 bring profit; of 5, 8, 12 loss. Sub-lord of the 6th cusp in the star of a 6th or 11th significator: gain; of 5 or 12: loss.",
+    "Appeals and negotiations: sub-lord of the 3rd cusp in the star of a significator of 6 and 11: success; of 5 and 12: failure.",
+    "Starting construction: sub-lord of the 4th cusp in the star of an 11th significator, not of 5 and 12.",
+    "Going abroad for training: sub-lord of the 6th cusp in the star of a significator of 9 and 12.",
+    "Passport or permission: sub-lord of the 11th cusp in the star of a significator of 3, 9 and 11.",
+    "Twins: sub-lord of the 11th cusp in the star of Mercury or of a planet in a dual sign (Gemini, Sagittarius, Pisces)."
+  ]
+}

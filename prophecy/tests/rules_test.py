@@ -355,5 +355,13 @@ _pd = kp4["partner_description"]["table"]
 check("KP IV partner descriptions: 7 planets × 12 signs", len(_pd) == 7 and all(len(v) == 12 for v in _pd.values()))
 check("KP IV: no insulting words shown", not _re.search(r"\b(idiot|swindler|drunkard)\b", json.dumps(_pd).lower()))
 
+
+kp6 = json.loads((ROOT / "kp/reader_vi_horary.json").read_text(encoding="utf-8"))
+_ct = kp6["cusp_by_sign_tables"]
+for t_ in ("appearance_lagna", "money_2nd", "romance_5th_and_partner_style_7th", "health_6th"):
+    check(f"KP VI table has 12 signs: {t_}", len([k for k in _ct[t_] if k not in ("omitted", "note")]) == 12)
+for sg_, v_ in _ct["health_6th"].items():
+    check(f"KP VI 6th-cusp illness themes: {sg_}", all(i in themes for i in v_["illness"]), str([i for i in v_["illness"] if i not in themes]))
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)

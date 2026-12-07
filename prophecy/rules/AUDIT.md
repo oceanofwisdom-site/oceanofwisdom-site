@@ -132,3 +132,4 @@ Done / in progress
 - 1 Muhurta Chintamani: marriage-matching verses VI.21–36 done (match/marriage_kuta.json); the other chapters (muhurta proper) still to read.
 - 2 Raman, Muhurtha: chapter IX (marriage) done; pages 78–81 and 94–97 are missing from the scan (filled from KP IV); other chapters still to read.
 - 3 KP Reader IV: done — marriage rules, Kuja dosha, partner description, divorce, second marriage, affair tendencies (kp/reader_iv_marriage.json; poruthams in match/marriage_kuta.json); children rules extracted; worked examples not stored.
+- 4 KP Reader VI: done — business partnership (have a partner, continue or break, manner of parting), love affairs, second marriage, fidelity, cusp-by-sign tables for appearance, character, health, money and romance (kp/reader_vi_horary.json); the question-chart method itself is not used.

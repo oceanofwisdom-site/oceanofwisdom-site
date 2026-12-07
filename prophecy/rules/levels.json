@@ -170,6 +170,9 @@
     "joint trouble": "joints",
     "poxes": "infections with skin eruptions",
     "worms": "digestion (parasites)",
-    "chest pain": "chest"
+    "chest pain": "chest",
+    "sleep trouble": "sleep",
+    "back pain": "back",
+    "blood pressure": "circulation"
   }
 }
