@@ -188,5 +188,36 @@
     "effects": "73.8–18: the total rays of all planets grade the person's standing — from 'poor and unhappy even in an eminent family' (1–5) through 'modest means' and 'wealthy, supports several families' to leadership roles supporting 50, then 100–1000 people, and the highest positions for the largest totals (the exact boundaries are partly lost in the scan).",
     "adapt": "73.19–20: judge the result against the person's own circumstances. 73.21: planets moving from debilitation toward exaltation give full effects; from exaltation toward debilitation, less.",
     "engine": "Stored; the rays total may be shown as a general 'strength of the chart' note, not used in the forecast."
+  },
+  "saravali_36_rays": {
+    "source": "Saravali (Kalyana Varma) chapter 36 'Planetary Rays', English translation (R. Santhanam) - paraphrased",
+    "status": "school-choice",
+    "maximum_at_exaltation": {
+      "Manindha/Maya/Badarayana": {
+        "Sun": 10,
+        "Moon": 9,
+        "Mars": 5,
+        "Mercury": 5,
+        "Jupiter": 7,
+        "Venus": 8,
+        "Saturn": 5
+      },
+      "majority": "7 for every planet",
+      "engine": "7 each (36.3-4: 'the majority lean towards equal distribution'); zero at deep debilitation in both views."
+    },
+    "computation": "36.6: (planet - deep debilitation point), reduced to six signs or less, x maximum rays / 6. Facing rising (abhimukha) when moving from debilitation toward exaltation, falling (paranmukha) the other way.",
+    "corrections": "36.7-9: friend's dwadasamsa x2; own dwadasamsa, own sign, exaltation or retrograde x3; enemy's dwadasamsa or debilitation lose 1/16; combust planets (except Venus and Saturn) lose all; just turned retrograde x2; just turned direct lose 1/8.",
+    "differs_from_BPHS": "BPHS 27 (uchcha_rasmi and cheshta_rasmi above) uses a different formula; the engine keeps BPHS rasmi for strength and uses Saravali's total only for the bands below (school-choice).",
+    "bands_total_rays": {
+      "0-5": "hardship and dependence",
+      "6-10": "subordinate work, moves away from birthplace for a living",
+      "11-15": "learned, principled, good family merit",
+      "16-20": "leading in one's circle, wealth and reputation",
+      "21-25": "honour, fortune, courage, scholarship, authority",
+      "26": "all-round success",
+      "27-32": "rising through service to authority into senior administrative roles",
+      "33+": "very high standing (the text's kingdom sizes are not used)"
+    },
+    "modifier": "36.28-29: rising rays increase the good, falling rays reduce it."
   }
 }

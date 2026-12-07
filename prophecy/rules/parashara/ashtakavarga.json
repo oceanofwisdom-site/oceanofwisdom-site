@@ -673,5 +673,118 @@
       "engine": "SLOW timeline: which third of life is easier; never a length of life."
     },
     "not_used": "St. 42-44 (danger years from bindu totals, snakebite and poison years from Rahu's sign)."
+  },
+  "saravali_53_crosscheck": {
+    "source": "Saravali (Kalyana Varma) chapter 53, English translation (R. Santhanam)",
+    "result": "54 of the 56 contributor rows match favourable_places exactly. Two rows in the translation each lack one place: Venus's chart from Mars (no 3rd) and Saturn's chart from the Lagna (no 6th). With them the totals would be 51 and 38, against the standard 52 and 39 that BPHS, Phaladeepika and Jataka Parijata give; the stored tables stand and the two gaps are treated as translation slips.",
+    "transit_rule": "53.9-10: planets transiting signs with more points give good results (same as Phaladeepika XXIII)."
+  },
+  "saravali_54_natal_bindus": {
+    "source": "Saravali (Kalyana Varma) chapter 54, English translation (R. Santhanam) - paraphrased",
+    "status": "text-verified",
+    "rule": "Bindus in the sign a planet occupies, in that planet's own Ashtakavarga, colour the planet's natal promise. General (54.2): 8 - outstanding rise; 7 - wishes fulfilled; 6 - fame and gains; 5 - happiness and friendship; 4 - ordinary; 3 - money loss; 2 - worries; 1 - low vitality; 0 - many troubles.",
+    "per_planet": {
+      "Sun": {
+        "8": "wealth from authority",
+        "7": "attractiveness, happiness, riches",
+        "6": "courage and fame",
+        "5": "money comes in",
+        "4": "neutral",
+        "3": "tiring travel",
+        "2": "health worries",
+        "1": "difficulties",
+        "0": "severe difficulties"
+      },
+      "Moon": {
+        "8": "affluence and pleasures",
+        "7": "gains in clothes, food, fine goods",
+        "6": "good company",
+        "5": "courage and intelligence through the learned",
+        "4": "joy and grief balanced",
+        "3": "friction with relatives",
+        "2": "distance from family, money loss",
+        "1": "troubles",
+        "0": "stress and difficulties"
+      },
+      "Mars": {
+        "8": "wealth, land, rivals overcome",
+        "7": "fortune grows",
+        "6": "favour from authority",
+        "5": "fame grows",
+        "4": "gains and setbacks balanced",
+        "3": "strain with siblings and spouse",
+        "2": "trouble from authority; bile and heat",
+        "1": "stomach trouble",
+        "0": "eye trouble and serious difficulty"
+      },
+      "Mercury": {
+        "8": "honour from authority",
+        "7": "wealth, knowledge, happiness",
+        "6": "success in all undertakings",
+        "5": "new connections",
+        "4": "work interrupted",
+        "3": "money worries",
+        "2": "friction at home and with friends",
+        "1": "many troubles",
+        "0": "serious difficulty"
+      },
+      "Jupiter": {
+        "8": "spotless fame, happiness, wealth",
+        "7": "fortune and happiness",
+        "6": "fine possessions",
+        "5": "rivals overcome, success",
+        "4": "neither loss nor gain",
+        "3": "weak senses and vitality",
+        "2": "displeasure of authority",
+        "1": "illness",
+        "0": "family and money hardship"
+      },
+      "Venus": {
+        "8": "every comfort and a good marriage",
+        "7": "ornaments and luxury",
+        "6": "the partner of one's choice",
+        "5": "friendships",
+        "4": "mixed",
+        "3": "friction in the community",
+        "2": "displacement",
+        "1": "phlegm trouble",
+        "0": "many troubles"
+      },
+      "Saturn": {
+        "8": "leadership over places and people",
+        "7": "many helpers",
+        "6": "gains from tough dealings",
+        "5": "wealth, grain, happiness",
+        "4": "happiness through others",
+        "3": "family and money strain",
+        "2": "restriction and illness",
+        "1": "loss of wealth",
+        "0": "loss of wealth"
+      }
+    },
+    "illness": {
+      "Mars 2": [
+        "heat troubles"
+      ],
+      "Mars 1": [
+        "stomach trouble"
+      ],
+      "Mars 0": [
+        "eye trouble"
+      ],
+      "Venus 1": [
+        "phlegm disorders"
+      ],
+      "Saturn 2": [
+        "illness (not named)"
+      ],
+      "Jupiter 1": [
+        "illness (not named)"
+      ],
+      "Sun 2": [
+        "illness (not named)"
+      ]
+    },
+    "not_predicted": "The text's 'death' for 0 bindus (Sun, Mercury) and the loss of children and spouse (Jupiter 0, Saturn 3) are never stated; they are reported as 'serious difficulty' or 'family strain'."
   }
 }

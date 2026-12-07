@@ -701,5 +701,28 @@
       "39.22: Venus in its debilitation navamsa."
     ],
     "not_used": "39.11-12 (meteors, earthquakes, comets or a particular star rising at birth: not observable for a visitor)."
+  },
+  "raja_yogas_saravali_35": {
+    "source": "Saravali (Kalyana Varma) chapter 35 'Raja Yogas', English translation (R. Santhanam) - paraphrased",
+    "status": "text-verified",
+    "report_wording": "'King' is reported as rise to authority and recognition in one's field (same policy as Jataka Parijata VII).",
+    "general_rules": [
+      "35.2: 3-4 strong planets in exaltation or moolatrikona - high authority; 5-6 - high authority even from modest beginnings; 1-2 - wealth and standing.",
+      "35.3: only malefics exalted - bold and respected, heads a region (Kalyana Varma's own view).",
+      "35.5: three or four of the Sun, Mars, Saturn and Jupiter exalted with one of them in the Lagna (16 yogas); or one or two of them exalted, one in the Lagna, with the Moon in Cancer (16 more).",
+      "35.6: the Lagna or Moon vargottama and aspected by five or six planets.",
+      "35.20-21: Chandradhi yoga - benefics in the 6th, 7th and 8th from the Moon, without the Sun and free of malefic aspect (agrees with BPHS adhi yoga in this file).",
+      "35.27: a full Moon aspected by Venus, Jupiter and Mercury, a strong Lagna lord and a vargottama dual-sign Lagna.",
+      "35.28-29: three or four benefics vargottama in kendras, strong and free of malefics; or one strong vargottama benefic aspected by a friend.",
+      "35.31: the Moon's dispositor in the 3rd, 6th, 10th or 11th from the Moon, malefics weak and benefics in kendras in benefic signs or navamsas.",
+      "35.34, 42: the Lagna lord and Moon-sign lord together in a kendra, strong, aspected by benefic friends and not by malefics.",
+      "35.35: a planet exalted in the Lagna sign aspected by a benefic from a kendra, itself in its own, friendly or exaltation navamsa.",
+      "35.38: the Lagna lord in a kendra aspected by a friend with a benefic in the Lagna.",
+      "35.40, 43: all planets in own or friendly divisions aspected by friends with a full Moon.",
+      "35.41: a full, exalted, vargottama Moon aspected by a benefic, no strong malefic in a kendra - rises in that benefic's dasha.",
+      "35.47: a full Moon aspected by all planets - protects against Kemadruma and similar yogas."
+    ],
+    "specific_patterns": "35.7-19, 22-26, 30, 32-33, 36-37, 39, 44-46, 48-51 and the rest of the chapter list single-chart placements (named signs for each planet). They are not transcribed; Jataka Parijata VII and BPHS 39-41 (stored) cover the computable raja-yoga families.",
+    "cancellation": "Read with raja_yoga_obstructions_saravali_39 above."
   }
 }
