@@ -124,6 +124,19 @@ A planet's star "aspects" other stars counted from it (the star itself = 1):
 
 Status: school-choice (Meena / Nadi). Recorded for study; not used by the engine until a second source confirms it.
 
+### 2c. The nature a planet takes from its star (Meena, *Nadi Jyothisha* Part One ch. III)
+
+A planet becomes sattvic, rajasic or tamasic according to the **lord of the star it occupies**, and the result depends on the planet as well. Highlights:
+- **Sun, Moon, Jupiter:** good in the stars of the Sun, Moon, Jupiter and Mercury. In the stars of Mars, Ketu, Saturn and Rahu they turn tamasic and give bad results, **even when exalted**. Meena's cases include Jupiter exalted in a Ketu star or in Pushya, the Moon in Ashwini, and Venus exalted in U. Bhadrapada.
+- **Mercury:** best in Jupiter's, its own and the Moon's stars; mixed in Venus's; bad in the stars of Rahu, Saturn, Mars and Ketu.
+- **Venus:** good in the stars of Mercury, the Sun and Rahu; mixed in Jupiter's and the Moon's; bad in Saturn's, its own and Mars's.
+- **Saturn:** good in Ketu's stars, fair in Jupiter's, mixed in the Moon's, Mercury's and the Sun's; bad in its own, Mars's and Venus's.
+- **Mars:** best in the Sun's stars, then Mercury's, then Rahu's.
+
+The full table, with Meena's good placements for each lagna, is in `prophecy/rules/nadi/meena_stellar.json`.
+
+**Conflict.** Raja (NR) gives each star one fixed guna by its lord; that is the "Guna" row in files 01–04. Meena's original rule depends on the planet as well. The engine uses Meena's table and falls back to NR only where Meena is silent.
+
 ---
 
 ## 3. Tara Bala (Navatara)
@@ -346,5 +359,6 @@ The per-star prescriptions are in files 01–04.
 | 8 | NR star aspects | Meena school only; one OCR doubt |
 | 9 | Symbols | modern compilations differ (e.g. Pushya: udder or arrow; Magha: throne or plough); both are recorded |
 | 10 | Tatva | NR's earth→ether bands are one scheme among several; school-choice |
+| 10b | Star guna | NR's fixed guna per star lord versus Meena's planet-dependent table (§2c); the engine uses Meena |
 | 11 | RK's Pushya gem (diamond) | looks like a misprint for Saturn's star |
 | 12 | Vishaghati start times | **Resolved.** Raman's *Muhurtha* (1948) differs for Mula, P. Ashadha, P. Bhadrapada and U. Bhadrapada. *Muhurta Chintamani* I.48–49, with Kashyapa's verse in its commentary, gives the Phaladeepika values used here (56, 24, 16, 24), so Raman's are a variant or misprint. MC I.49 also scales the span by the star's actual duration, as the degree figures in files 01–04 already do. |

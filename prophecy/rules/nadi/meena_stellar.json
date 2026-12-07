@@ -1,0 +1,551 @@
+{
+ "title": "Meena (R. Gopalakrishna Row), Nadi Jyothisha or the Stellar System: the nature a planet takes from its star, and good star placements for each lagna",
+ "status": "text-verified",
+ "source": "R. Gopalakrishna Row ('Meena'), Nadi Jyothisha or the Stellar System of Astrology, Part One, ch. III ('When the planets give results', 'Some typical stellar effects', 'Natures of planets when they remain in different constellations', 'Situation of planets for good results to different lagnas')",
+ "use": "SLOW: decides whether a dasha lord's period is likely good, mixed or difficult, beyond sign dignity. Also used in the Nakshatra Knowledge Library (00_Master §2c).",
+ "principle": {
+  "rule": "A planet takes a nature (sattvic, rajasic or tamasic) from the lord of the star it occupies. Sattvic and rajasic planets give good results while they keep a sattvic or rajasic nature (a sattvic planet becoming rajasic or the reverse does little harm); they must not become tamasic. Tamasic planets must not become rajasic - 'extremely bad results'.",
+  "dignity_override": "Exaltation is not enough: Jupiter exalted in Cancer in Hasta (Moon's star, rajasic) gave good results; exalted in Cancer in a Ketu star (tamasic) gave bad ones. Meena's examples: Moon in Ashwini - debts, lawsuits and loss in its dasha; Jupiter exalted in Pushya (Saturn's star) - long unemployment in its dasha; Venus exalted in U. Bhadrapada or in Pushya (Saturn's stars) - setbacks in its dasha.",
+  "mixing": "A planet in a good star whose lord is joined to or aspected by a malefic gives mixed results; the balance depends on the relative strength of the star lord and the afflicting planet."
+ },
+ "star_groups": {
+  "Sun": [
+   "Krittika",
+   "Uttara Phalguni",
+   "Uttara Ashadha"
+  ],
+  "Moon": [
+   "Rohini",
+   "Hasta",
+   "Shravana"
+  ],
+  "Mars": [
+   "Mrigashira",
+   "Chitra",
+   "Dhanishta"
+  ],
+  "Rahu": [
+   "Ardra",
+   "Swati",
+   "Shatabhisha"
+  ],
+  "Jupiter": [
+   "Punarvasu",
+   "Vishakha",
+   "Purva Bhadrapada"
+  ],
+  "Saturn": [
+   "Pushya",
+   "Anuradha",
+   "Uttara Bhadrapada"
+  ],
+  "Mercury": [
+   "Ashlesha",
+   "Jyeshtha",
+   "Revati"
+  ],
+  "Ketu": [
+   "Ashwini",
+   "Magha",
+   "Mula"
+  ],
+  "Venus": [
+   "Bharani",
+   "Purva Phalguni",
+   "Purva Ashadha"
+  ]
+ },
+ "nature_by_planet_and_star_lord": {
+  "Sun": {
+   "Moon": "rajasic - good",
+   "Jupiter": "rajasic - good",
+   "Sun": "sattvic - good",
+   "Mercury": "sattvic - good",
+   "Mars": "tamasic - bad",
+   "Ketu": "tamasic - bad",
+   "Saturn": "tamasic - bad",
+   "Rahu": "tamasic - bad"
+  },
+  "Moon": {
+   "Moon": "rajasic - very good",
+   "Jupiter": "rajasic - very good",
+   "Sun": "sattvic - good",
+   "Mercury": "sattvic - good",
+   "Mars": "tamasic - bad",
+   "Ketu": "tamasic - bad",
+   "Saturn": "tamasic - bad",
+   "Rahu": "tamasic - bad"
+  },
+  "Jupiter": {
+   "Sun": "sattvic - good",
+   "Mercury": "sattvic - good",
+   "Moon": "rajasic - good",
+   "Jupiter": "rajasic - good",
+   "Rahu": "'tamasa-sattvic' - not good",
+   "Mars": "tamasic - bad",
+   "Ketu": "tamasic - bad",
+   "Saturn": "tamasic - bad"
+  },
+  "Mars": {
+   "Sun": "rajasic - best",
+   "Mercury": "rajasic - better",
+   "Rahu": "rajasic - good"
+  },
+  "Mercury": {
+   "Jupiter": "sattvic - good (first rank)",
+   "Mercury": "sattvic - good (second rank)",
+   "Moon": "sattvic - good (third rank)",
+   "Venus": "rajasic - mixed",
+   "Rahu": "tamasic - bad",
+   "Saturn": "tamasic - bad",
+   "Mars": "tamasic - bad",
+   "Ketu": "tamasic - bad"
+  },
+  "Venus": {
+   "Mercury": "rajasic - good (first rate)",
+   "Sun": "rajasic - good (second rate)",
+   "Rahu": "rajasic - good (third rate)",
+   "Jupiter": "sattvic - mixed",
+   "Moon": "sattvic - mixed",
+   "Saturn": "tamasic - bad",
+   "Venus": "tamasic - bad",
+   "Mars": "tamasic - bad"
+  },
+  "Saturn": {
+   "Ketu": "tamasic - good",
+   "Jupiter": "tamasic - fair",
+   "Moon": "tamasic - mixed",
+   "Mercury": "sattvic - mixed",
+   "Sun": "sattvic - mixed",
+   "Saturn": "rajasic - bad",
+   "Mars": "rajasic - bad",
+   "Venus": "rajasic - bad"
+  },
+  "gaps": "Meena gives no list for Mars in Moon, Jupiter, Ketu, Saturn, Venus or its own stars, nor for Jupiter in Venus's stars; these are 'not judged' by this rule."
+ },
+ "good_placements_by_lagna": {
+  "Aries": [
+   {
+    "planets": [
+     "Sun",
+     "Moon",
+     "Jupiter"
+    ],
+    "star_lords": [
+     "Sun",
+     "Jupiter",
+     "Moon"
+    ],
+    "result": "good in their periods"
+   },
+   {
+    "planets": [
+     "Venus"
+    ],
+    "star_lords": [
+     "Moon"
+    ],
+    "result": "showy but shallow"
+   },
+   {
+    "planets": [
+     "Venus"
+    ],
+    "star_lords": [
+     "Sun",
+     "Jupiter"
+    ],
+    "result": "good after a struggle"
+   }
+  ],
+  "Taurus": [
+   {
+    "planets": [
+     "Saturn",
+     "Rahu",
+     "Mercury"
+    ],
+    "star_lords": [
+     "Mercury"
+    ],
+    "result": "good"
+   },
+   {
+    "planets": [
+     "Saturn",
+     "Rahu"
+    ],
+    "star_lords": [
+     "Ketu",
+     "Rahu"
+    ],
+    "result": "good"
+   },
+   {
+    "planets": [
+     "Sun"
+    ],
+    "star_lords": [
+     "Mercury"
+    ],
+    "result": "good"
+   },
+   {
+    "planets": [
+     "Venus"
+    ],
+    "star_lords": [
+     "Sun",
+     "Mercury"
+    ],
+    "result": "good"
+   }
+  ],
+  "Gemini": [
+   {
+    "planets": [
+     "Mercury"
+    ],
+    "star_lords": [
+     "Venus",
+     "Jupiter",
+     "Mercury"
+    ],
+    "result": "happy"
+   },
+   {
+    "planets": [
+     "Mercury"
+    ],
+    "star_lords": [
+     "Moon"
+    ],
+    "result": "showy"
+   },
+   {
+    "planets": [
+     "Venus",
+     "Moon"
+    ],
+    "star_lords": [
+     "Mercury",
+     "Jupiter"
+    ],
+    "result": "good"
+   },
+   {
+    "planets": [
+     "Saturn",
+     "Rahu"
+    ],
+    "star_lords": [
+     "Mercury",
+     "Jupiter"
+    ],
+    "result": "mixed"
+   }
+  ],
+  "Cancer": [
+   {
+    "planets": [
+     "Moon",
+     "Sun"
+    ],
+    "star_lords": [
+     "Jupiter",
+     "Moon",
+     "Sun"
+    ],
+    "result": "good"
+   },
+   {
+    "planets": [
+     "Jupiter"
+    ],
+    "star_lords": [
+     "Moon"
+    ],
+    "result": "best"
+   },
+   {
+    "planets": [
+     "Venus"
+    ],
+    "star_lords": [
+     "Jupiter"
+    ],
+    "result": "good"
+   }
+  ],
+  "Leo": [
+   {
+    "planets": [
+     "Jupiter",
+     "Sun",
+     "Moon"
+    ],
+    "star_lords": [
+     "Jupiter",
+     "Sun"
+    ],
+    "result": "good"
+   },
+   {
+    "planets": [
+     "Mercury"
+    ],
+    "star_lords": [
+     "Jupiter"
+    ],
+    "result": "good"
+   }
+  ],
+  "Virgo": [
+   {
+    "planets": [
+     "Mercury"
+    ],
+    "star_lords": [
+     "Venus"
+    ],
+    "result": "good"
+   },
+   {
+    "planets": [
+     "Venus"
+    ],
+    "star_lords": [
+     "Mercury"
+    ],
+    "result": "good"
+   },
+   {
+    "planets": [
+     "Mercury",
+     "Venus"
+    ],
+    "star_lords": [
+     "Jupiter"
+    ],
+    "result": "good"
+   },
+   {
+    "planets": [
+     "Saturn"
+    ],
+    "star_lords": [
+     "Jupiter"
+    ],
+    "result": "some good"
+   },
+   {
+    "planets": [
+     "Mars"
+    ],
+    "star_lords": [
+     "Mercury"
+    ],
+    "result": "some good"
+   }
+  ],
+  "Libra": [
+   {
+    "planets": [
+     "Mercury",
+     "Mars"
+    ],
+    "star_lords": [
+     "Mercury"
+    ],
+    "result": "good"
+   },
+   {
+    "planets": [
+     "Moon"
+    ],
+    "star_lords": [
+     "Moon"
+    ],
+    "result": "good"
+   }
+  ],
+  "Scorpio": [
+   {
+    "planets": [
+     "Sun",
+     "Moon",
+     "Jupiter"
+    ],
+    "star_lords": [
+     "Sun",
+     "Moon",
+     "Jupiter"
+    ],
+    "result": "beneficial"
+   },
+   {
+    "planets": [
+     "Venus"
+    ],
+    "star_lords": [
+     "Sun",
+     "Jupiter"
+    ],
+    "result": "good"
+   },
+   {
+    "planets": [
+     "Moon"
+    ],
+    "star_lords": [
+     "Mercury"
+    ],
+    "result": "Meena's example: Moon in Jyeshtha is bad for Scorpio unless Mercury is joined by a strong Jupiter"
+   }
+  ],
+  "Sagittarius": [
+   {
+    "planets": [
+     "Sun",
+     "Jupiter"
+    ],
+    "star_lords": [
+     "Sun",
+     "Jupiter"
+    ],
+    "result": "good"
+   },
+   {
+    "planets": [
+     "Mercury"
+    ],
+    "star_lords": [
+     "Jupiter",
+     "Sun"
+    ],
+    "result": "good"
+   },
+   {
+    "planets": [
+     "Sun"
+    ],
+    "star_lords": [
+     "Mercury"
+    ],
+    "result": "good"
+   },
+   {
+    "planets": [
+     "Mars"
+    ],
+    "star_lords": [
+     "Sun",
+     "Mercury"
+    ],
+    "result": "good"
+   }
+  ],
+  "Capricorn": [
+   {
+    "planets": [
+     "Venus"
+    ],
+    "star_lords": [
+     "Mercury"
+    ],
+    "result": "good"
+   },
+   {
+    "planets": [
+     "Mercury"
+    ],
+    "star_lords": [
+     "Venus"
+    ],
+    "result": "good"
+   },
+   {
+    "planets": [
+     "Saturn"
+    ],
+    "star_lords": [
+     "Ketu"
+    ],
+    "result": "good"
+   },
+   {
+    "planets": [
+     "Mars",
+     "Saturn"
+    ],
+    "star_lords": [
+     "Mercury"
+    ],
+    "result": "good"
+   }
+  ],
+  "Aquarius": [
+   {
+    "planets": [
+     "Mercury"
+    ],
+    "star_lords": [
+     "Venus"
+    ],
+    "result": "good"
+   },
+   {
+    "planets": [
+     "Venus"
+    ],
+    "star_lords": [
+     "Mercury"
+    ],
+    "result": "good"
+   },
+   {
+    "planets": [
+     "Saturn"
+    ],
+    "star_lords": [
+     "Mercury",
+     "Ketu"
+    ],
+    "result": "good"
+   },
+   {
+    "planets": [
+     "Sun"
+    ],
+    "star_lords": [
+     "Mercury"
+    ],
+    "result": "good"
+   }
+  ],
+  "Pisces": [
+   {
+    "planets": [
+     "Moon",
+     "Jupiter"
+    ],
+    "star_lords": [
+     "Moon",
+     "Jupiter"
+    ],
+    "result": "good"
+   },
+   {
+    "planets": [
+     "Mercury"
+    ],
+    "star_lords": [
+     "Jupiter"
+    ],
+    "result": "happy"
+   }
+  ]
+ },
+ "navamsa_note": "Meena's pada rule (stars of Ketu, Jupiter and Moon begin their navamsas in Aries; of Mars, Saturn and Venus in Leo; of Rahu, Mercury and Sun in Sagittarius) is the standard navamsa sequence - consistent with the pada tables in the Nakshatra Knowledge Library.",
+ "conflict_with_NR": "N.V.R.A. Raja (Meena school, 2nd generation) gives one fixed guna per star lord (e.g. Moon's stars rajasic, Mercury's sattvic, Saturn's tamasic). Meena's original rule depends on the occupying planet too (e.g. Saturn in Saturn's own stars is rajasic and bad; Venus in its own stars tamasic). The engine uses Meena's planet-dependent table, and Raja's fixed table only where Meena is silent."
+}
