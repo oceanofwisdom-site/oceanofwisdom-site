@@ -883,7 +883,73 @@
       "Mars joined by Jupiter or the Moon: counteracted."
     ],
     "weight": "Raman: only one factor among many; 'much importance need not be given' — the engine shows it as a caution with its cancellations, never as a verdict.",
-    "never": "The verse's wording (death of the spouse) is never shown."
+    "never": "The verse's wording (death of the spouse) is never shown.",
+    "dosha_units_HTJ2": {
+      "source": "Raman, How to Judge a Horoscope Vol. II, ch. XI (7th house) - paraphrased",
+      "rule": "Count dosha from Bhavas (house cusps), not signs. Malefics in the 2nd, 12th, 4th, 7th or 8th (dosha rises in that order) score units by planet and dignity; Mars is worst, Saturn, Rahu and Ketu less, the Sun least; debilitation scores highest and exaltation lowest.",
+      "table_as_printed": {
+        "columns": [
+          "8th and 7th: Mars",
+          "8th and 7th: Saturn/Rahu/Ketu",
+          "8th and 7th: Sun",
+          "4th, 12th and 2nd: Mars",
+          "4th, 12th and 2nd: Saturn/Rahu/Ketu",
+          "4th, 12th and 2nd: Sun"
+        ],
+        "debilitated": [
+          100,
+          75,
+          50,
+          50,
+          37.5,
+          25
+        ],
+        "enemy": [
+          90,
+          67.5,
+          45,
+          45,
+          33.75,
+          22.5
+        ],
+        "neutral": [
+          80,
+          60,
+          40,
+          40,
+          30,
+          20
+        ],
+        "friendly": [
+          70,
+          52.5,
+          35,
+          35,
+          26.25,
+          17.5
+        ],
+        "own": [
+          60,
+          45,
+          30,
+          30,
+          22.5,
+          15
+        ],
+        "exalted": [
+          50,
+          37.5,
+          25,
+          25,
+          18.75,
+          12.5
+        ]
+      },
+      "table_note": "The scan's column headings are garbled; the six columns read as two house groups (7th/8th, and 4th/12th/2nd) x three planet groups, consistent with the values halving between groups. The 4th is placed in the second group by the printed layout (school-choice).",
+      "matching": "Totals equal or nearly equal in both charts: good. The groom's total up to 25% higher than the bride's: passable. More than that, or the bride's total higher: not matched.",
+      "engine": "Shown as a caution score for both partners with the cancellations above; never as a verdict, and never with the classical 'death of the spouse' wording. For couples outside the male/female pairing the 25% rule is not applied; only 'balanced' or 'unbalanced' is shown.",
+      "exceptions": "Same as cancellations above (sign exceptions; Mars in Leo or Aquarius; Mars with Jupiter or the Moon)."
+    }
   },
   "marriage_harmony_in_each_chart_Raman": {
     "source": "Raman pp.75–77 (from classical works)",
@@ -1107,5 +1173,21 @@
       "status": "recorded, not used",
       "rule": "Groom's star number + bride's star number + 13, minus 32, divided by 5: remainder 1 - children prosper; 3 - wealth; 4 - illness; other remainders include a partner's death, so the formula is not used."
     }
+  },
+  "cross_chart_harmony_Raman_HTJ2": {
+    "source": "Raman, How to Judge a Horoscope Vol. II, ch. XI 'Some General Observations' and 'Mars and Venus in Marriage' - paraphrased",
+    "status": "text-verified",
+    "rules": [
+      "+ Venus, Mars and Jupiter in one chart falling in trine or 3/11 positions to the same planets in the other: favourable.",
+      "+ The two Suns and the two Moons in harmonious positions (anything but 2/12): strong attachment.",
+      "- Suns and Moons harmonious but one partner's Mars 12th from the other's Venus: attachment without ease in private life.",
+      "0 One partner's Venus in the sign of the other's Saturn: a serious, industrious partner.",
+      "+ One partner's Moon sign is the other's Lagna, or one partner's Lagna is the 7th from the other's 7th lord: a stable, affectionate marriage.",
+      "Mars in the 7th without benefic aspect: quarrels. Saturn in the 8th aspected by Mars: little understanding. Saturn in the 7th: stability but coolness. A strong malefic in the 4th: less happiness unless a benefic aspects it.",
+      "Venus-Mars conjunction or opposition: strong attraction; needs Jupiter's (or Saturn's) steadying influence or the stars of Jupiter, Mercury or Venus for lasting harmony; Rahu or Ketu involved: scandal risk unless the 10th house is strong.",
+      "Matching charts with similar afflictions mitigates them.",
+      "Raman: more than kuta points, the overall structure of both charts matters."
+    ],
+    "use": "Marriage and business match: added to the agreement count as Raman's cross-chart factors."
   }
 }

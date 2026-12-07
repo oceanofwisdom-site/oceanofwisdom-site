@@ -487,5 +487,16 @@ for _k in ("three", "four", "five", "six"):
         check(f"saravali conj fills a gap: {_e['planets']}", frozenset(_e["planets"]) not in _have)
         check(f"saravali conj themes: {_e['planets']}", all(i in themes for i in _e["illness"]))
 
+# 41. Raman HTJ Vol II: every house section complete; result strings carry no death or widowhood wording; Candid themes.
+_r2 = json.loads((ROOT / "parashara/raman_how_to_judge_ii.json").read_text(encoding="utf-8"))
+for _h in ("seventh_house", "eighth_house", "ninth_house", "tenth_house", "eleventh_house", "twelfth_house"):
+    _sec = _r2[_h]
+    check(f"htj2 lord in 12 houses: {_h}", len(_sec["lord_in_houses"]) == 12)
+    _txts = list(_sec["lord_in_houses"].values()) + [v for k in ("planets_in_7th", "planets_in_8th", "planets_in_9th", "planets_in_10th", "planets_in_11th", "planets_in_12th") for v in _sec.get(k, {}).values()]
+    for _i, _t in enumerate(_txts):
+        check(f"htj2 no death wording: {_h} #{_i}", not _re.search(r"\b(death|die|dies|died|dead|widow\w*|short-lived|longevity of the (spouse|wife|husband))\b", _t.lower()))
+    for _k, _v in _sec.get("illness", {}).items():
+        check(f"htj2 themes: {_h} {_k}", all(i in themes for i in _v))
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)

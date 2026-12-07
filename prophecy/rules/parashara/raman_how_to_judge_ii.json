@@ -1,0 +1,377 @@
+{
+  "title": "Raman, How to Judge a Horoscope Vol. II: houses 7 to 12",
+  "status": "text-verified",
+  "source": "B.V. Raman (with Gayatri Devi Vasudev), How to Judge a Horoscope, Vol. II (houses 7-12), Motilal Banarsidass, 4th ed. 1992 / reprint 2003 - paraphrased (in copyright; the text itself is not stored)",
+  "use": "SLOW areas (relationships, career, money, travel, spirituality) and the marriage match (risk factors only). Every rule is a tendency; Raman repeats that no combination may be applied literally without weighing the whole chart, the Navamsa and the Lagna, Moon and 10th house.",
+  "policy": "Lifespan, death, the death of relatives or of the spouse, widowhood, crime, imprisonment and sexual verdicts in the book are not reproduced, except as ⚠ marriage-match risk factors with neutral wording. Chapter XII (8th house) is mostly longevity and death and is used only for its non-death items.",
+  "timing_rule": "For every house (ch. XI-XVI, 'Time of fructification'): the house's results come in the dashas and bhuktis of (a) its lord, (b) planets aspecting it, (c) planets in it, (d) planets aspecting its lord, (e) planets with its lord, (f) its lord counted from the Moon and (g) its karaka. A bhukti of such a planet inside a dasha of such a planet gives the strongest results; when only one of the two is connected the results are partial.",
+  "seventh_house": {
+    "area": "relationships",
+    "factors": "House, lord, Venus (karaka), occupants, planets with the 7th lord; also the 7th from the Moon.",
+    "lord_in_houses": {
+      "1": "a partner known from early life; a stable, mature spouse; afflicted: much travel ⚠ restlessness in relationships",
+      "2": "money through marriage or the spouse; a dual sign afflicted: more than one marriage possible",
+      "3": "fortunate siblings, possibly abroad; afflicted: strain with siblings",
+      "4": "a lucky, contented marriage, children and comforts; good education and vehicles; afflicted: domestic friction",
+      "5": "early marriage to a partner from a well-off family; weak lord: children delayed",
+      "6": "possibly two marriages or marriage to a relative; afflicted with weak Venus: health strain for the couple",
+      "7": "a charming personality, a respected partner from a good family; weak and afflicted: a lonely life, failed marriage talks",
+      "8": "marriage to a relative or a wealthy partner; afflicted: the partner's health and estrangement are concerns",
+      "9": "fortune abroad, an accomplished partner who supports a principled life; afflicted: the partner pulls away from duty",
+      "10": "a career abroad or with travel; a devoted partner who may also work or help the career; afflicted: an over-ambitious partner",
+      "11": "possibly more than one marriage; a partner from a rich family",
+      "12": "possibly a second marriage; afflicted: separation risk; both lord and Venus weak: marriage may not happen"
+    },
+    "combinations": [
+      "+ The 7th from Lagna or Moon occupied or aspected by the 9th lord, its own lord or benefics: a happy marriage and a loving, fortunate spouse.",
+      "+ The 2nd, 7th and 12th lords in kendras or trikonas aspected by Jupiter: a happy marriage and children.",
+      "+ Benefics 2nd, 7th and 11th from the 7th lord: happiness through the spouse and children.",
+      "+ The 7th lord and Venus in even signs, the 7th an even sign, the 5th and 7th lords strong: a good spouse and children.",
+      "+ Jupiter in the 7th: devoted to the spouse. Venus exalted or in own vargas: a good, attractive spouse. A strong Moon in the 7th: a good spouse.",
+      "- Malefics 4th, 8th and 12th from Venus, Venus hemmed by malefics, or malefics 7th from Venus: an unhappy or strained marriage.",
+      "- The 7th lord in the 5th or the 5th lord in the 7th: marriage or children delayed.",
+      "- Malefics in the 12th, 7th and 1st with a weak Moon in the 5th; the Moon and Venus opposite Mars and Saturn: marriage delayed or denied.",
+      "- The Sun and Rahu in the 7th: money lost through relationships.",
+      "⚠ The 7th lord or Venus with Rahu or Ketu and aspected by a malefic; Venus in a navamsa of Mars or Saturn aspected by them; Saturn or Mars aspecting Venus in the 7th: infidelity risk factors (match only).",
+      "One marriage: the 2nd and 7th lords debilitated with benefics in kendras and trikonas; Jupiter and Mercury in navamsas of the Sun or Mars; Mercury in the 7th in a Jupiter navamsa.",
+      "More than one marriage: the 7th lord and Venus in dual signs or navamsas; Mercury or Saturn in the 7th with two planets in the 11th; three or more malefics in the 7th; the 8th lord in the 1st or 7th; the strong 7th and 11th lords together or in mutual aspect."
+    ],
+    "planets_in_7th": {
+      "Sun": "- few friends, marriage delayed and troubled, friction with authority",
+      "Moon": "0 passionate, sociable, energetic, successful; jealousy (waxing Moon: good family)",
+      "Mars": "- clashes in marriage, rashness, stubbornness",
+      "Mercury": "+ courteous, skilled in law, business and writing; early marriage to a well-off partner",
+      "Jupiter": "+ a virtuous, good-looking partner; good education; gains through marriage",
+      "Venus": "+ (Raman's experience overrides the classical karako-bhava-nasaya rule) affection between the couple, charm, success in partnerships; risk of excesses",
+      "Saturn": "0 a stable marriage, possibly to an older partner or after a delay; success abroad; coldness",
+      "Rahu": "- unconventional relationships, partner's health",
+      "Ketu": "- an unhappy marriage, partner's health"
+    },
+    "raman_experience": [
+      "Venus with Mars and Mercury: a stable marriage with both partners successful.",
+      "Venus with Saturn: patience and stability in marriage; talent for dance and drama.",
+      "Venus with Jupiter: good children and a healthy, happy spouse.",
+      "Venus afflicted by the Sun: little physical attraction. Saturn afflicted by the Sun: marriage stability threatened.",
+      "Jupiter aspecting Saturn in the 7th: a stable marriage with inner resentment.",
+      "Saturn strong in its own star: the partner grows devoted. Mercury well placed with Saturn: a highly educated partner."
+    ],
+    "dasha": "7th lord's dasha well placed: pleasures with the spouse, new possessions, celebrations, travel abroad; ill-placed: separation and relationship trouble. 7th lord with the Lagna lord in the 7th: travel abroad brings luck, possibly settling there. 7th lord with the 9th lord in the 9th: fortune through marriage, charity, property. 7th lord with a strong 10th lord: fame abroad. 7th and 11th lords: trade and partnerships prosper.",
+    "marriage_timing": [
+      "Dashas that can give marriage, in this order of preference: the lords of the sign and navamsa holding the 7th lord; Venus; the Moon; the lord of the sign holding the 2nd lord (or its navamsa dispositor); the 10th and 9th lords; the 7th lord or a planet in the 7th. The strongest of these gives marriage.",
+      "Transit: Jupiter over (Lagna lord + 7th lord) longitude or its trines; or over (Moon + 7th lord) or its trines.",
+      "Delay: Saturn aspecting the 7th, its lord and Venus (from Lagna and Moon) unless the dasha lord is very strong; the 6th, 8th or 12th lord linked to the 7th, its lord or Venus.",
+      "Raman: judge 'early' or 'late' by the society and era the person lives in."
+    ],
+    "unconventional_marriages": "Raman's examples: Ketu in the 7th, Rahu afflicting Venus and a papakartari 8th from the Moon; the 9th lord influencing Venus and the 8th lord with afflictions in water signs (marriage across religion or nationality). Shown only as 'an unconventional choice of partner is likely', never as a judgement.",
+    "venus_mars": "Venus-Mars conjunction or opposition brings strong physical attraction; it needs Jupiter's (or Saturn's) steadying influence, or the stars of Jupiter, Mercury or Venus, for lasting harmony. With Rahu or Ketu: scandal risk unless the 10th house is strong. Venus in Rohini expresses its finer side; in Krittika it gives stubbornness. Mars in a trine or kendra from Lagna or Moon is preferable."
+  },
+  "eighth_house": {
+    "area": "general",
+    "factors": "House, lord, occupants, karaka (Saturn). Raman's chapter is mostly about longevity and death, which the engine never uses.",
+    "lord_in_houses": {
+      "1": "money strain and setbacks; weak constitution; trouble with superiors (milder if the 8th lord is in a dusthana in Navamsa)",
+      "2": "eye and dental trouble, poor food, domestic friction",
+      "3": "strain with siblings, ear trouble, worries, debts; with the 6th or 12th lord: a windfall through writing or a sibling",
+      "4": "loss of peace at home, concern for the mother's health, property and vehicle problems",
+      "5": "worries about children, friction with the father, nervous strain",
+      "6": "a raja yoga (viparita): wealth and fame, rivals overcome; health needs care; afflicted: theft and legal trouble",
+      "7": "concern for the spouse's health; strong lords: foreign missions with distinction",
+      "8": "strong: good longevity, lands and position earned by past merit; afflicted: undertakings fail",
+      "9": "friction with the father, paternal property at risk; with benefics: inheritance",
+      "10": "slow career progress and obstacles; sometimes unexpected gains through superiors",
+      "11": "strain with friends and an elder sibling; business losses",
+      "12": "a raja yoga (viparita); with a well-placed 12th lord: religious learning and authority; afflicted: secret wrongdoing"
+    },
+    "planets_in_8th": {
+      "Sun": "0 exalted: long well-being and eloquence; afflicted: sores on the face or head, weak eyes, money strain; with the 8th or 11th lord: sudden gains",
+      "Moon": "- anxious, changeable, weak eyesight; gains through inheritance",
+      "Mars": "- domestic quarrels, few children, blood trouble (piles); yet authority over many",
+      "Mercury": "+ courteous, learned, famous, inherits and earns wealth; a weak constitution",
+      "Jupiter": "0 generous; speech difficulty; colitis",
+      "Venus": "+ wealth and comforts; early emotional disappointments, later piety",
+      "Saturn": "0 good longevity but heavy duties met by perseverance; weak eyes, few children, lung or asthma tendency",
+      "Rahu": "- public censure, many ailments",
+      "Ketu": "0 aspected by a benefic: wealth; afflicted: excretory trouble"
+    },
+    "illness": {
+      "Sun": [
+        "eye trouble"
+      ],
+      "Moon": [
+        "eye trouble",
+        "mental anguish"
+      ],
+      "Mars": [
+        "piles"
+      ],
+      "Jupiter": [
+        "intestinal inflammation"
+      ],
+      "Saturn": [
+        "eye trouble",
+        "cough and lung trouble"
+      ],
+      "Rahu": [
+        "illness (not named)"
+      ]
+    },
+    "not_used": "Balarishta, alpayu, madhyayu, purnayu, longevity calculations (pindayu, amsayu), death-inflicting transits, nature, place and time of death, unnatural death."
+  },
+  "ninth_house": {
+    "area": "general",
+    "factors": "House, lord, occupants, the Sun (karaka of the father); fortune, father, long travel, religion.",
+    "lord_in_houses": {
+      "1": "a self-made person; with the Lagna lord and a benefic: fortune and happiness",
+      "2": "a well-off father; wealth from the father; malefics: paternal property at risk",
+      "3": "fortune through writing and speaking; help from siblings",
+      "4": "land and fine houses, gains from real estate; a well-off mother; paternal property",
+      "5": "a prosperous father; fortunate, successful children",
+      "6": "a father with health problems; litigation about the father's affairs",
+      "7": "fortune abroad; a noble, lucky spouse; spiritual guidance abroad",
+      "8": "responsibilities come early in life; benefics: inheritance; afflicted: a break with family traditions",
+      "9": "a prosperous father; religious, charitable; travel abroad with distinction",
+      "10": "fame, authority, wealth and comfort; an honest livelihood",
+      "11": "great wealth, influential friends, a well-known father",
+      "12": "a modest background, hard work, religious but often in want"
+    },
+    "rule": "A very strong 9th lord gives fortune even from a bad house; a well-disposed 9th house reduces the harm of an afflicted 9th lord.",
+    "combinations": [
+      "+ A benefic in the 9th: lucky. Venus or Jupiter in or aspecting the 9th or its lord: a fortunate life. The Lagna and 9th lords exchanged: every kind of fortune.",
+      "+ The 11th lord in the 9th influenced by the 10th lord, or the 9th lord in the 2nd aspected by the 10th lord: lucky wherever one goes. The 2nd lord in the 11th, the 11th lord in the 9th and the 9th lord in the 2nd: very fortunate.",
+      "+ The 3rd and 9th lords together or well placed: fortune through a sibling. The 5th and 9th lords together: prosperity through children.",
+      "+ Jupiter, the Sun and Mercury in the 9th: learned and wealthy.",
+      "- The 9th lord in a malefic shashtyamsa, debilitated, weak, or malefics in the 9th: little luck (an exalted or own-sign malefic there gives the opposite).",
+      "Parent-child: the native's Lagna equal to the father's 10th house: a dutiful child; the two Lagnas 6/8 apart: friction; Jupiter in the 9th in its own navamsa: strong sense of duty to the father; the 5th lord and the Sun well disposed: the child brings the father happiness."
+    ],
+    "planets_in_9th": {
+      "Sun": "0 dutiful to the father if unafflicted; ambitious; little patrimony",
+      "Moon": "+ fortunate, many children and friends, principled, generous; property and foreign travel",
+      "Mars": "+ authority, wealth, children, fame; with Jupiter or Mercury: religious learning",
+      "Mercury": "+ education, wealth, scholarship, interest in metaphysics; with Jupiter: invited to lecture abroad",
+      "Jupiter": "+ law or philosophy, property; with Saturn: austerity and spiritual striving; lecturing abroad",
+      "Venus": "+ fame, learning, children, a good spouse, happiness; with Saturn: diplomatic work",
+      "Saturn": "0 a solitary life, courage; with Mercury: wealthy but secretive",
+      "Rahu": "0 fame and wealth despite friction at home",
+      "Ketu": "0 eloquent, valorous, frugal; a good spouse and children"
+    },
+    "foreign_travel": [
+      "Movable and dual signs give foreign journeys more than fixed signs; water signs matter.",
+      "The 12th lord from the sign holding the Lagna lord weak, debilitated or in an enemy sign: goes abroad; that lord strong in a kendra or trikona in a friendly, own or exaltation sign: goes to prosperous countries; that planet well placed: prospers at home.",
+      "The Lagna lord in a movable sign aspected by planets in movable signs: travel and success abroad.",
+      "Dashas of planets in or aspecting the 9th, of the 9th lord and of the 12th house give foreign travel. The 3rd rules short journeys, the 7th foreign travel, the 12th long residence abroad.",
+      "Reason for going: 4th and 9th lords linked - study or teaching; 9th and 10th lords - career; with the 6th lord - an employer's assignment; Mercury - education, research or writing."
+    ],
+    "pilgrimage": [
+      "Jupiter joined or aspected by the 10th lord: acts of piety. The 9th and 10th lords combined: a long pilgrimage. Jupiter aspecting the 9th: bathing in sacred rivers. Benefics aspecting the 9th with the 9th lord in a kendra, trikona or the 11th: a major pilgrimage. The 9th lord from the Moon in a kendra: many holy places. The 4th lord's dasha: pilgrimages."
+    ],
+    "not_used": "Combinations for the father's death, posthumous birth, captivity of the father, abandonment and adoption verdicts."
+  },
+  "tenth_house": {
+    "area": "career",
+    "lord_in_houses": {
+      "1": "rises by perseverance; self-employed; with the Lagna lord: famous, a pioneer, founds institutions",
+      "2": "fortunate, makes money, develops the family business; good in catering",
+      "3": "much short travel; a known speaker or writer; siblings help the career",
+      "4": "learned, generous, respected; agriculture or property; with the 4th and 9th lords: high political authority",
+      "5": "broking and speculation; with benefics: a simple, devout life",
+      "6": "work in law, prisons or hospitals; benefic aspect: authority and esteem; Saturn's aspect: low-paid work",
+      "7": "a capable partner who helps the work; diplomatic travel; profits through partnerships",
+      "8": "breaks in career; fortified: high office for a short time; Jupiter's influence: a spiritual teacher",
+      "9": "a spiritual or hereditary calling: preacher, teacher or healer; strong influence of the father",
+      "10": "strong: great professional success and respect; weak: dependence on others",
+      "11": "great wealth, employs many, many friends",
+      "12": "work far from home, few comforts; well disposed: a spiritual seeker"
+    },
+    "method": [
+      "Before the profession, judge ability: the Sun (mind/intellect strength), the Moon, the Lagna and Mercury; the Moon or Mercury badly afflicted by Rahu and Saturn: unsuited to high-pressure responsibility.",
+      "Raman's study of 50 charts: the 10th lord and 10th house clearly showed the profession in only 15; the strongest planet in the chart also matters.",
+      "Determinant: 10th house empty - the 10th lord (primary) and the lord of the 10th's navamsa (secondary), the stronger decides; one planet in the 10th - the strongest of the 10th lord, the occupant and the 10th lord's navamsa dispositor; several planets - the strongest (if conjoined, the stronger of their navamsa lords); near-equal strengths - more than one occupation.",
+      "Count the 10th from the Lagna, the Moon and the Sun; the strongest of the three is the best guide. A planet in a bhava-sandhi cannot give the 10th's results.",
+      "Planet groups: Jupiter and Mercury - intellectual work (Jupiter philosophy, Mercury science); Venus - arts and aesthetics; the Sun, Moon and Mars - economic and administrative work; Mercury - trade; Saturn - hard physical work; Rahu and Ketu - routine work. The Sun or Mars added: state service.",
+      "Writing: Mercury in the 10th is the best sign of an author (else in a kendra, preferably the 7th); Jupiter and Venus on Mercury in the 10th: a poet; Mercury with Jupiter: spiritual or literary writing."
+    ],
+    "navamsa_lord_of_10th_lord": {
+      "Sun": "medicine, grain, gold, diplomacy, mediation",
+      "Moon": "shipping, marine products, agriculture, horticulture, clothing, cartooning",
+      "Mars": "metals, minerals, building, fire-related work, the military, driving, pharmacy, medicine",
+      "Mercury": "mathematics, poetry, art, writing, journalism, astrology, priesthood",
+      "Jupiter": "law, teaching, counselling, banking, ministry, preaching",
+      "Venus": "gold and gems, textiles, beauty, perfume, vehicles, hotels, film, dance, theatre",
+      "Saturn": "crafts, farming, factory and manual labour, mining, prison work"
+    },
+    "sign_on_10th": {
+      "fire": "engineering, steel and iron, engines",
+      "air": "intellectual work: philosophy, writing, science, research",
+      "earth": "practical work: administration, economics, construction, mining, agriculture, estate agency",
+      "water": "liquids: chemistry, biology, dairy, beverages, shipping, water technology",
+      "movable": "push and enterprise: sales, pioneering, marketing",
+      "fixed": "perseverance: research",
+      "dual": "both, depending on planets"
+    },
+    "strong_sign_careers": {
+      "Aries": "soldiers, police, engineers, surgeons, dentists, mechanics, metal technologists; with Mercury and Jupiter: writers or lawyers fighting for a cause",
+      "Taurus": "banking, finance, cosmetics, jewellery, fashion, advertising, singing",
+      "Gemini": "communication: languages, interpreting, sales, reporting, writing, research, accounting, mathematics",
+      "Cancer": "biology, marine life, dairy, hotels, nursing, gentle medicine, catering",
+      "Leo": "authority and administration, investment, jewellery, film direction, medicine and drugs; Sun and Mars: politics",
+      "Virgo": "detail work: teaching, secretarial, accounts, translation, libraries, editing, psychology, healing, detective work",
+      "Libra": "law, judging, diplomacy, consulting, public relations, performing arts, design, hospitality",
+      "Scorpio": "research of hidden things: occult, detective work, nursing, chemistry, medicine, surgery, navigation, insurance",
+      "Sagittarius": "sports, horses, preaching, advocacy, organising, finance; Jupiter and Mercury: teaching and theology",
+      "Capricorn": "agriculture, mining, forestry, geology, organising, patient executive work",
+      "Aquarius": "advisers; innovative fields: electricity, computers, aviation, television, invention, neurology",
+      "Pisces": "medicine, nursing, institutions, imaginative work: film, music, poetry, social work, travel, oil"
+    },
+    "atmakaraka_karakamsa": "Sun with the Atmakaraka: statesman or diplomat; aspected by Jupiter: temple work; by Rahu: works for foreign concerns; with Venus: serves prominent women; with Mars: local administration; with Mercury: the judiciary. Full Moon or Venus with the Atmakaraka: journalist, writer, poet, dramatist. Sun and Rahu in the karakamsa aspected by benefics: pharmacy or anaesthesia. Mars in the karakamsa: electrical and mechanical work; Jupiter: religious learning.",
+    "planets_in_10th": {
+      "Sun": "+ success, strength, fame, government service; with Mercury: scientific knowledge",
+      "Moon": "+ religious, wealthy, bold, successful, artistic, helpful; with Jupiter: ancient learning and astrology",
+      "Mars": "+ bold, wealthy; with Mercury: a skilled scientist or technician; with Venus: trade abroad",
+      "Mercury": "+ scholarly, successful, mathematics and astronomy; with Saturn: clerical toil",
+      "Jupiter": "+ a senior official, rich, principled; aspected by Mars: heads research or educational institutions",
+      "Venus": "+ earns through buildings, influential, popular; with Saturn: cosmetics, healing, trade",
+      "Saturn": "+ authority, agriculture, judgement, works for the poor; sudden rises and falls",
+      "Rahu": "0 artistic and literary flair, travel, business, fame",
+      "Ketu": "0 bold and clever but many obstacles; well disposed: scriptural learning and pilgrimage"
+    },
+    "dasha_results": {
+      "Sun": "wealth, learning, high position, founding institutions, political success",
+      "Moon": "trusteeship, charity, friends, comforts",
+      "Mars": "wealth and fame, agriculture and business profits",
+      "Mercury": "academic distinction, trade, spiritual growth",
+      "Jupiter": "wealth, vehicles, children, agriculture",
+      "Venus": "name and money through law or social life",
+      "Saturn": "pilgrimage, sudden success, foreign travel; a hard period if malefic by lordship",
+      "Rahu": "creative writing or art, general prosperity",
+      "Ketu": "intelligent work, service of the poor, wide travel"
+    },
+    "combinations": [
+      "+ Benefics in the 9th or 10th with their lords and Jupiter well placed: noble deeds and a principled career.",
+      "+ All four kendras held by benefics: great intellect, fame, wealth and recognition. Benefics in the 10th from Lagna or Moon: noble-minded.",
+      "- The 10th lord exalted but in the 6th, 8th or 12th: good work is left unfinished.",
+      "Renunciation: three strong planets in the 10th with a strong 10th lord; four planets in the 10th; five planets including the 10th lord in a kendra or trikona (unless the Sun combusts them); the Moon in a Saturn decanate or Mars/Saturn navamsa aspected by Saturn; Saturn and a weak Lagna lord in mutual aspect; the Moon alone in the 9th.",
+      "The 2nd, 9th and 11th houses complete the career picture (income, luck, gains); raja, dhana and Mahapurusha yogas show the height reached."
+    ],
+    "raja_yogas": [
+      "Three or more planets exalted or in own signs in kendras: high standing; five or more: very high. Two or more with directional strength (four or more: very high).",
+      "Brihat Jataka's 32 raja yogas (four, three, two or one of Mars, Saturn, Jupiter and the Sun exalted with one in the Lagna; the two- and one-planet cases need the Moon in Cancer).",
+      "The Lagna or Moon vargottama aspected by four to six planets.",
+      "The Lagna lord vargottama in a kendra or the 9th, with the 9th lord exalted, in own sign or vargottama.",
+      "Brihat Jataka: power comes in the dasha or bhukti of the planet in the Lagna, the planet in the 10th or the strongest planet; it is lost in the period of a planet in an enemy sign or in the 7th from its own sign."
+    ],
+    "neechabhanga": [
+      "Benefics in the 10th, 11th and 3rd.",
+      "A debilitated planet whose sign lord or exaltation lord is in a kendra from the Moon or Lagna.",
+      "Debilitated in the rasi but exalted in the navamsa.",
+      "Jupiter in the 12th and Saturn in the 11th.",
+      "Weak dusthana lords (6th, 8th, 12th) produce raja yoga."
+    ]
+  },
+  "eleventh_house": {
+    "area": "money",
+    "factors": "House, lord, karaka (Jupiter for gains; Mars for elder siblings), occupants; gains, elder siblings, friends, good news; read with the 2nd house.",
+    "lord_in_houses": {
+      "1": "born into a well-off family in proportion to the lord's strength; earns much",
+      "2": "earns through commerce and banking; business with friends (malefics: losses through friends)",
+      "3": "earns through music or performance; gains through siblings; helpful friends",
+      "4": "profits from land and property; a cultured mother; learning; a devoted spouse",
+      "5": "successful children; gains from speculation (afflicted: gambling losses)",
+      "6": "gains through maternal relatives, legal matters or health-care businesses",
+      "7": "prosperity abroad; strong: one marriage to a wealthy partner",
+      "8": "early wealth may be lost to cheats and swindlers",
+      "9": "a large inheritance, very lucky, many houses and vehicles, charitable",
+      "10": "business prospers, help from an elder sibling, awards for original work",
+      "11": "many friends and helpful elder siblings; a happy home life",
+      "12": "business losses, expenses for an elder sibling's health, fines"
+    },
+    "combinations": [
+      "Satyacharya: the 11th lord in the 3rd, 5th or 7th star from the Moon's star: money hardship.",
+      "Benefics in the 11th: honest earnings; malefics: questionable methods; both: mixed.",
+      "Source of gains by the planet in the 11th - Sun: inheritance; Moon: mother, marine products, dairy, orchards; Mars: factories, litigation, land and rent, own effort; Mercury: teaching, writing, friends; Jupiter: knowledge and children; Venus: arts, film, music; Saturn: industry, labour, agriculture.",
+      "The Lagna, 2nd and 11th lords friendly: earnings used honourably; the 2nd and 11th lords afflicted and hostile to the Lagna lord: money squandered.",
+      "The 11th lord in a kendra or trikona, or strong malefics in the 11th: great wealth.",
+      "The Lagna, 2nd and 11th lords in their own signs, or together in a kendra or trikona; the 2nd and 11th lords exchanged; the Lagna lord in the 2nd and the 2nd lord in the 11th; the 11th lord in the Lagna: much wealth and property.",
+      "The navamsa lord of the Lagna lord in a kendra, trikona or exaltation, or a strong 11th: happiness after the 30th year.",
+      "Malefics aspecting the 11th, 5th, 9th and 3rd without benefic aspect: ear trouble."
+    ],
+    "planets_in_11th": {
+      "Sun": "+ wealth, family, government favour, easy success",
+      "Moon": "+ generous, rich, a good family, business profits, land",
+      "Mars": "+ forceful speaker, rich, property, influence",
+      "Mercury": "+ learned, sharp, wealthy, truthful, engineering ventures",
+      "Jupiter": "+ bold, wealthy, sharp intellect, renowned, many friends",
+      "Venus": "+ great profits and comforts, popular, travels",
+      "Saturn": "+ employs many, earnings through government, politics, respected",
+      "Rahu": "+ distinction in the services, wealth abroad; ear trouble",
+      "Ketu": "+ windfalls through speculation, generous, succeeds in ventures"
+    },
+    "dasha": "Gains come in the periods of planets in or aspecting the 11th or the 2nd, their lords, the 2nd and 5th or 2nd and 11th lords in exchange, and the 5th and 9th lords in each other's houses; afflicted, combust or debilitated ones bring losses instead. The 11th lord with the 12th lord: losses in their periods. The 5th lord in the 8th or the 8th lord in the 5th: losses.",
+    "illness": {
+      "combination 8": [
+        "ear trouble"
+      ],
+      "Rahu": [
+        "ear trouble"
+      ]
+    }
+  },
+  "twelfth_house": {
+    "area": "money",
+    "factors": "House, lord, occupants, karaka (Saturn); expenses, losses, bed comforts, left eye, feet, foreign residence, spirituality, liberation.",
+    "lord_in_houses": {
+      "1": "a delicate constitution, much travel (dual sign), possibly living abroad",
+      "2": "money losses, debts, irregular meals, weak eyesight; a dignified benefic lord removes most of this",
+      "3": "spending on younger siblings, modest earnings, ear trouble if afflicted",
+      "4": "restlessness, living abroad, an ordinary home; mitigated if the lord is well placed",
+      "5": "children delayed or a source of worry; religious, pilgrimages",
+      "6": "a viparita yoga: happy, prosperous, healthy, overcomes rivals, wins litigation",
+      "7": "a partner from a modest family; strain in marriage; later turns to spiritual life",
+      "8": "rich and celebrated, luxurious life, legacies, interest in the occult, devout",
+      "9": "residence and property abroad, prosperous, generous",
+      "10": "hard work with tiring travel; medicine, prisons or cemeteries; agriculture profits",
+      "11": "business with little profit, few friends; gems trade profits",
+      "12": "spends on religion and good causes; good eyesight and bed comforts; afflicted: restless roaming"
+    },
+    "general": "A benefic 12th lord in the 12th is favourable. A movable 12th with the Moon or Mercury: much travel; benefic aspect: residence abroad and good fortune.",
+    "combinations": [
+      "The 12th lord in benefic vargas: money spent honourably; with malefics or debilitated planets: spent on vices. Benefics in or aspecting the 12th: well provided; malefics: earnings dissipated.",
+      "The 12th lord exalted or in a friend's sign: generous. A benefic in the 12th: thrifty. Jupiter in the 12th: pays taxes honestly.",
+      "Charity: the 12th lord aspected by Jupiter with the 9th lord in the 4th and the 10th lord in a kendra; the Lagna and 9th lords exchanged; the 9th lord in the 12th; exalted Mercury in a kendra or the 11th aspected by the 9th lord.",
+      "Bed comforts: the 12th and Venus well disposed; denied when the Lagna lord is in a dusthana, debilitated or with Saturn, Mandi or Rahu, or the 12th lord is afflicted.",
+      "Channel of spending by the planet in the 12th - afflicted Sun: fines or confiscation; Mars: litigation, cheats; Mercury: reckless investment, family litigation; Venus: scandal; Saturn with Mars: siblings; Saturn with Rahu: calamities; the Moon with the Lagna lord: medical bills and sureties. The afflicted 12th lord with the 4th, 6th, 3rd, 5th, 7th or 10th lord: losses through the mother, rivals, siblings, children, spouse or father.",
+      "Debts: the Lagna lord with the 2nd or 7th lord debilitated or in an enemy sign in a dusthana without benefic aspect on the 9th lord; the 2nd lord eclipsed with a malefic in the 2nd or 8th; the 2nd lord combust and debilitated. Cleared when the navamsa lords of the drekkana lords of the 2nd and 11th are in vaiseshikamsa in a kendra or trikona.",
+      "Money hardship (shown as a tendency): Jupiter in the 12th, 6th or 8th from the Moon with the Moon weak; a malefic 2nd, 4th or 5th from Jupiter; benefics in the 10th with malefics in the 2nd; the 9th lord in the 12th, the 12th lord in the 2nd and malefics in the 3rd.",
+      "Eyes: the Sun, Moon and Venus rule the eyes; the Moon and Venus in a dusthana: night blindness; a waning Moon aspected by Saturn: weak vision; Mars in the 12th: right eye; the Moon and Venus or Venus with a malefic in the 12th: left eye. Raman: defective vision is easily corrected today and of little consequence.",
+      "Bhavartha Ratnakara dictum: a house prospers when its karaka is in the 12th (the Sun in the 12th - the father's matters; the Moon - the mother's; Venus - marriage; Jupiter - wealth, children, career, gains; Mars - siblings; Saturn - longevity, rivals, losses)."
+    ],
+    "planets_in_12th": {
+      "Sun": "- feels neglected, weak eyesight; energetic, has children",
+      "Moon": "- prefers solitude, weak eyesight",
+      "Mars": "- heat ailments, deception and money loss",
+      "Mercury": "- restless, money hardship",
+      "Jupiter": "0 anxious about possessions; reforms later in life",
+      "Venus": "- comforts sought but not found, weak eyesight (exalted: the reverse)",
+      "Saturn": "- money lost, losses in trade, pessimism",
+      "Rahu": "0 prosperous and helpful; eye trouble",
+      "Ketu": "0 restless; leaves the birth country; inherited property at risk"
+    },
+    "illness": {
+      "Sun": [
+        "eye trouble"
+      ],
+      "Moon": [
+        "eye trouble"
+      ],
+      "Mars": [
+        "heat troubles"
+      ],
+      "Venus": [
+        "eye trouble"
+      ],
+      "Rahu": [
+        "eye trouble"
+      ]
+    },
+    "not_used": "Imprisonment combinations, criminal proceedings, birth blindness, after-death destinations (heaven, hell, liberation) and the father's early death."
+  }
+}
