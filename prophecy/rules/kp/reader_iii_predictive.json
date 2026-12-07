@@ -1,0 +1,288 @@
+{
+ "title": "KP Reader III (Predictive Stellar Astrology): benefic and malefic by star and sub, ascendant and 2nd-cusp sub-lord readings, finance, debts, career changes and study",
+ "status": "text-verified",
+ "source": "K.S. Krishnamurti, Reader III: Predictive Stellar Astrology (archive.org kp-readers), theoretical chapters 7-8 and practical chapters on finance, borrowing, debts, house, conveyance, education, profession, promotion, transfer, gifts",
+ "use": "SLOW Strength/Low/Opportunity (character, money style, study, career moves) and the business match (money style and debt risk of each partner). Adds to kp/core.json, whose event_house_groups already hold marriage, job, business, education, property, vehicle, foreign travel, disputes and children.",
+ "source_result_rule": {
+  "rule": "The planet is the source; its star lord shows the nature of the result (the houses that lord owns and occupies); the sub lord decides whether that result is favourable. A planet in a benefic star but a malefic sub gives the result spoiled; in a malefic star but a benefic sub, temporary relief during the sub-lord's periods.",
+  "example": "Scorpio lagna: a planet in Punarvasu (Jupiter, lord of 2 and 5) in the sub of the 11th lord gives a child; in the sub of the 12th lord, none in that period (engine: 'family blessings' theme only)."
+ },
+ "benefic_for_a_house": {
+  "rule": "A house's significator works as a benefic for that house unless it sits in the star and sub of significators of the 6th, 8th or 12th counted from that house, or is joined to their lords. For health: the significator of the lagna must not signify 6, 8 or 12.",
+  "note": "No planet is wholly benefic or malefic - 'a rose with thorns'. A house matters according to the person's aims (a publisher wants a strong 3rd)."
+ },
+ "ascendant_sub_lord": {
+  "rule": "Read the houses the ascendant's sub lord signifies together with the 1st.",
+  "readings": [
+   {
+    "houses": [
+     1
+    ],
+    "result": "health and resistance, success in efforts depend on how the 1st itself is placed"
+   },
+   {
+    "houses": [
+     1,
+     2
+    ],
+    "result": "gains money; service or steady growth of savings through industry"
+   },
+   {
+    "houses": [
+     1,
+     3
+    ],
+    "result": "good mental development; learns through short journeys; helped by siblings and neighbours"
+   },
+   {
+    "houses": [
+     1,
+     4
+    ],
+    "result": "studious, good education; gains from property, land, mines; ancestral property; interest in occult study"
+   },
+   {
+    "houses": [
+     1,
+     5
+    ],
+    "result": "delight in sport, speculation and pleasures; attached to children"
+   },
+   {
+    "houses": [
+     1,
+     6
+    ],
+    "result": "weak resistance and slow recovery, careless about hygiene; keeps pets; wins disputes and elections",
+    "illness": [
+     "illness (not named)"
+    ]
+   },
+   {
+    "houses": [
+     1,
+     7
+    ],
+    "result": "partnership, union, marital happiness; benefit through spouse or partner; opponents fade ⚠ likes always to be among the opposite sex (fidelity risk factor only)"
+   },
+   {
+    "houses": [
+     1,
+     8
+    ],
+    "result": "accident-prone; legacy, insurance, gratuity, arrears; handles others' money; occult experiences",
+    "illness": [
+     "injuries and wounds"
+    ]
+   },
+   {
+    "houses": [
+     1,
+     9
+    ],
+    "result": "religious and philosophical, research and science, long journeys, doctorate for graduates, prophetic dreams; gains through in-laws"
+   },
+   {
+    "houses": [
+     1,
+     10
+    ],
+    "result": "honour, awards, prestige, public rise; very good for business and public life"
+   },
+   {
+    "houses": [
+     1,
+     11
+    ],
+    "result": "large profits, many benefactors, wishes fulfilled, quick recovery from illness"
+   },
+   {
+    "houses": [
+     1,
+     12
+    ],
+    "result": "hindrances, hidden opposition, risk of being cheated, prefers isolation, occult and yoga; prefers investing to saving; legal entanglement possible (Krishnamurti's 'imprisonment' worded so)"
+   }
+  ]
+ },
+ "second_cusp_sub_lord": {
+  "rule": "How one makes money: the houses signified by the sub lord of the 2nd cusp.",
+  "readings": [
+   {
+    "houses": [
+     1,
+     2
+    ],
+    "result": "money by personal effort, service or business"
+   },
+   {
+    "houses": [
+     1,
+     2,
+     6
+    ],
+    "result": "service (or signifying 10 without 7)"
+   },
+   {
+    "houses": [
+     1,
+     7,
+     10
+    ],
+    "result": "own business"
+   },
+   {
+    "houses": [
+     1,
+     2,
+     12
+    ],
+    "result": "eye trouble if linked to Sun, Moon or Venus; teeth if Saturn; gums if Saturn and Moon",
+    "illness": [
+     "eye trouble",
+     "dental trouble",
+     "bleeding gums"
+    ]
+   },
+   {
+    "houses": [
+     2,
+     3
+    ],
+    "result": "gain through writing, publicity, publishing, journalism, agencies, commission, sales and touring"
+   },
+   {
+    "houses": [
+     2,
+     4
+    ],
+    "result": "inheritance; property, land, vehicles; success in one's own place"
+   },
+   {
+    "houses": [
+     2,
+     5
+    ],
+    "result": "gain through music, cinema, entertainment, sport, the young"
+   },
+   {
+    "houses": [
+     2,
+     6
+    ],
+    "result": "profit in transactions, credit facilities, elections; pets, poultry, health services, labour"
+   },
+   {
+    "houses": [
+     2,
+     7
+    ],
+    "result": "gain through a business partner or marriage; contracts; litigation"
+   },
+   {
+    "houses": [
+     2,
+     8
+    ],
+    "result": "legacy, insurance, gratuity, a will; with 9 as well - loss through a failing bank; with 11 - sure gain"
+   },
+   {
+    "houses": [
+     2,
+     9
+    ],
+    "result": "export and import, publishing, long journeys, foreign contacts, patents; religion and science"
+   },
+   {
+    "houses": [
+     2,
+     10
+    ],
+    "result": "steady progress, government service or business, honours, success in undertakings"
+   },
+   {
+    "houses": [
+     2,
+     11
+    ],
+    "result": "easy money, speculation and lottery-type luck, help from friends"
+   },
+   {
+    "houses": [
+     2,
+     12
+    ],
+    "result": "money through hospitals, asylums, prisons, circus, occult work"
+   }
+  ]
+ },
+ "finance_and_debt": {
+  "wealth": "Planets in the stars of the occupants of the 2nd, 6th, 10th or 11th are the strongest givers of wealth. Self-acquisition: houses 2, 6, 10. Receipt of money: 2, 6, 10, 11.",
+  "borrowing": "The 6th shows why, when and how much one borrows; 6, 8 and 12 together show commitments, expenses, losses and the need to borrow. If the 8th sub lord signifies 5, 6, 8 and 12, 'difficulties come as a battalion' and one borrows from everyone.",
+  "repayment": "Discharge of debts: houses 4, 5, 8, 12; benefics in or ruling these clear debts in their dasha, bhukti and antara. Money lent comes back in the lender's periods of significators of 2, 6, 10, 11, or the borrower's periods of significators of 2, 6, 10, 11 counted from the 7th.",
+  "causes": [
+   "sub lord of 6 also signifying 12, with 6, 8 or 12: ill health, a partner's expenses, sudden loss or investment",
+   "significator of 4 and the Moon with 6, 8 or 12: debt through the mother, or for buying property or animals",
+   "significator of 5 and Jupiter with 6, 8 or 12: debt for children's needs or education",
+   "significator of 7 and lords of 2 and 10 with 6, 8 or 12: debt due to a business partner",
+   "significator of 8 with 1, 8 or 12 and a malefic aspect: debt from disputes, illness or difficulties",
+   "significator of 10 and the Sun with 6, 8 or 12: borrowing to clear the father's or the business's debts"
+  ],
+  "pledges": "Redeeming pledged property: 4, 10, 11; 8 and 12 show it is finally sold.",
+  "gifts": "Receiving: 2, 3, 6, 11; giving: 5, 8, 9, 12.",
+  "friends": "If the 11th lord is in the star and sub of significators of 4, 5, 7, 8, 9 or 12, loss through a friend."
+ },
+ "career_changes": {
+  "promotion_or_reinstatement": [
+   2,
+   6,
+   10,
+   11
+  ],
+  "suspension_or_loss_of_post": [
+   1,
+   5,
+   9
+  ],
+  "transfer_or_change_of_residence": [
+   3,
+   9,
+   12
+  ],
+  "regaining_position": [
+   10,
+   11
+  ],
+  "political_success": "Jupiter, Mercury, Mars and Saturn signifying 1, 6, 9, 10, 11",
+  "farming": "Mars, Venus, Moon and Jupiter connected with 2, 6, 10",
+  "business_dealings": "6 and 7 show those one buys from; 7 and 12 those one sells to"
+ },
+ "study": {
+  "classroom_study": [
+   4,
+   11
+  ],
+  "research_or_study_away_from_home": "9 and 12, with the 11th significator also signifying 9 or 12",
+  "fees_paid": "8 and 12 linked with 4",
+  "scholarship": "4 and 6 (or 4, 6, 11) - Krishnamurti asks students to verify"
+ },
+ "house_and_vehicle": {
+  "own_building": [
+   4,
+   11,
+   12
+  ],
+  "vehicle_use": [
+   4,
+   9,
+   10,
+   11
+  ],
+  "disposal_of_property": "lord of 4 linked with 3, 8 or 12"
+ },
+ "lagna_star_table": {
+  "rule": "Reader III ch. 3 lists, for each lagna, the houses each star brings: always the houses owned by that star's lord for that lagna (e.g. Virgo lagna: Mrigashira, Chitra, Dhanishta bring houses 3 and 8, Mars's houses). The engine computes this from the star-lord rule rather than storing 108 entries.",
+  "note": "Krishnamurti: a planet gives its star lord's houses 'and not the results of the sign it occupies'."
+ },
+ "not_reproduced": "Reader III's chapters on longevity, mode and place of death and danger to relatives are not reproduced; the lagna-sub reading for 1 alone mentions 'danger to the lives' of relatives, which is omitted."
+}

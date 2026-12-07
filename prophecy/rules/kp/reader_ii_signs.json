@@ -1,0 +1,41 @@
+{
+ "title": "KP Reader II (Fundamental Principles): love and marriage temperament by rising sign",
+ "status": "text-verified (partial)",
+ "source": "K.S. Krishnamurti, Reader II: Fundamental Principles of Astrology (archive.org kp-readers), ch. 16 'What the twelve signs signify' - 'Romance and Marriage' paragraphs",
+ "use": "Marriage match: a short 'how each of you loves' line from each partner's lagna (fallback: Moon sign). Tendencies only; ⚠ lines are risk factors, never verdicts. Krishnamurti's own rule overrides these sketches: the partner is described by the significators of 2, 7 and 11 (kp/reader_iv_marriage.json).",
+ "by_sign": {
+  "Aries": {
+   "love": "frank, enthusiastic, practical; wants freedom, adventure and lasting affection; must curb impatience and dominance",
+   "partner_notes": "⚠ pride and jealousy when the sign is afflicted; an Aries woman overpowers a mild partner. Aries men are 'very desirable partners'.",
+   "stated_pairings": "Leo and Sagittarius cope best; Libra calms the fire"
+  },
+  "Taurus": {
+   "love": "slow to choose, then loyal and steady; good providers and home-makers; dislike sudden new ideas from partners (in business too: let the idea settle, and they will adopt it as their own)"
+  },
+  "Gemini": {
+   "love": "befriend fast and find fault fast; hard to understand",
+   "partner_notes": "⚠ prefers variety and dislikes being tied to one person (fidelity risk factor)"
+  },
+  "Cancer": {
+   "love": "loyal, affectionate, home-centred; seen as changeable but actually stubborn; can be fussy and critical at home; women devoted and sometimes moody"
+  },
+  "Scorpio": {
+   "love": "intense and energetic; lives on appreciation, crushed by criticism; gives the partner every comfort but expects open shows of affection",
+   "stated_pairings": "Pisces or Cancer smooth; agrees with Virgo or Capricorn"
+  },
+  "Sagittarius": {
+   "love": "quick but short-lived temper; outside interests (sport, clubs) can make home look secondary; integrity; matures late",
+   "partner_notes": "a Sagittarius wife is called a great blessing: helpful, tactful, does not interfere"
+  },
+  "Capricorn": {
+   "love": "undemonstrative and cautious; slow to approach and to choose; the partner's nature follows the strongest of Saturn (2nd lord), Moon (7th) and Mars (11th) in the chart"
+  },
+  "Aquarius": {
+   "love": "wants an educated, intelligent partner; attachment strong but unexpressed, can seem cold; quietly withdraws from someone below their standard",
+   "partner_notes": "⚠ an Aquarian wife who finds the partner below standard may change partners (risk factor)",
+   "stated_pairings": "Gemini and Libra suit best"
+  }
+ },
+ "not_found": "The Leo, Virgo, Libra and Pisces paragraphs are not separable in the OCR text; for these the engine uses lagna_signs.json and the 2-7-11 significators.",
+ "other_chapters": "Sign classifications, house and planet significations (ch. 15, 17, 18) repeat material already stored (lagna_signs.json, houses_detail.json, planets); lucky numbers, colours and stones per sign and planet are recorded in the book and not used (no classical basis)."
+}

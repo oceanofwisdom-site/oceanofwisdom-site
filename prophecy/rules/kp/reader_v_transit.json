@@ -1,0 +1,164 @@
+{
+ "title": "KP Reader V (Transit): how transits trigger dasha promises, and KP personal elections by house groups",
+ "status": "text-verified",
+ "source": "K.S. Krishnamurti, Stellar Astrological Reader No. V, Transit (Gocharapala Nirnayam) (archive.org kp-readers). PDF pages 36-185 repeat Reader III and are not re-read.",
+ "use": "SLOW 'Opportunity' and 'Low' timing within a dasha; personal good days (with a birth chart) for the business match and named activities. Complements the general muhurta rules (muhurta/raman_muhurtha.json, kalaprakasika.json), which need no birth chart.",
+ "principles": [
+  "Dasha first: transits act only within what the running dasha and bhukti promise. 'If dasa is a day, bhukti is an hour, antara a minute, transit a second.' Good dasha and good transit: desire fulfilled; both bad: hardship.",
+  "The event happens when the dasha, bhukti and antara lords - or the Sun, Moon and the rising degree - transit the zone of the zodiac ruled by those same lords as sign, star and sub lords (e.g. Venus dasha, Mars bhukti: Venus star Mars sub, Mars star Venus sub, Venus sign Mars star, Mars sign Venus star).",
+  "A transiting planet gives the results of the lord of the star it transits (houses owned and occupied by that lord in the birth chart), whatever the transiting planet's own nature; the transiting planet shows the source; the sub transited shows whether the result is favourable.",
+  "Transiting a node's star: the planet gives the results of the node's sign lord and star lord (and of planets conjunct or aspecting the node).",
+  "Sub after sub: as a slow planet moves through a significator's star, each sub it enters marks a stage of the matter (Krishnamurti's litigation and wedding-preparation examples).",
+  "The Moon as a rehearsal: note how days go when the Moon transits a given star and sub; when Jupiter or Saturn later transit that sub, expect the same kind of result, on a larger scale.",
+  "The Moon spends about 12 minutes per Vimshottari year in each sub (Sun sub 6 x 12 = 72 minutes, Rahu sub 18 x 12 minutes, etc.) - the basis for picking hours."
+ ],
+ "source_of_income_by_transiting_significator": {
+  "3": "by post, writing, short trips",
+  "4": "rent, land yield, through the mother",
+  "5": "music, cinema, speculation, children",
+  "12": "service or borrowing (as an income source)",
+  "note": "What happens is shown by the star lord; the source by the transiting planet's houses; whether it materialises by the sub lord."
+ },
+ "relationship_timing": "Love affairs go well when the significator of 7 transits the sub of an 11th-house significator; separation while it transits the sub of a 6th-house significator, until it reaches an 11th-house sub (the Sun passes quickly - short; Ketu and Jupiter - long).",
+ "personal_elections": {
+  "method": "With the birth chart: pick a day when the Moon transits the star (and ideally sub) of a significator of the favourable houses; within it, the minutes when the rising sign, star and sub are also ruled by such significators. Avoid days whose star lord signifies the negating houses.",
+  "rules": [
+   {
+    "activity": "signing a contract for work as an artist or performer",
+    "favour": [
+     5,
+     6,
+     10,
+     11
+    ]
+   },
+   {
+    "activity": "submitting a tender or signing a supply or building contract",
+    "favour": [
+     3,
+     6,
+     9,
+     11
+    ]
+   },
+   {
+    "activity": "starting a job or first performance",
+    "favour": [
+     6,
+     10,
+     11
+    ]
+   },
+   {
+    "activity": "releasing a product or film",
+    "favour": [
+     2,
+     6,
+     11
+    ],
+    "avoid": [
+     8,
+     12
+    ]
+   },
+   {
+    "activity": "business gain or profit day",
+    "favour": [
+     2,
+     3,
+     6,
+     11
+    ],
+    "avoid": [
+     8,
+     12
+    ]
+   },
+   {
+    "activity": "competition, interview for gain",
+    "favour": [
+     6,
+     11
+    ],
+    "avoid": [
+     8,
+     12
+    ]
+   },
+   {
+    "activity": "interview or negotiation with others",
+    "favour": [
+     3,
+     9,
+     11
+    ],
+    "better": [
+     3,
+     5,
+     9,
+     11
+    ]
+   },
+   {
+    "activity": "romantic meeting or proposal",
+    "favour": [
+     1,
+     5,
+     7,
+     11
+    ],
+    "avoid": [
+     4,
+     6,
+     10
+    ]
+   },
+   {
+    "activity": "occupying a new house",
+    "favour": [
+     2,
+     4,
+     11
+    ],
+    "avoid": [
+     5,
+     8,
+     12
+    ]
+   },
+   {
+    "activity": "taking delivery of a vehicle",
+    "favour": [
+     4,
+     11
+    ],
+    "sub_favour": [
+     2,
+     4,
+     11
+    ],
+    "avoid_sub": "significators of 3 and 10; the 9th (damage), 12th (loss), 3 and 12 (theft)"
+   },
+   {
+    "activity": "college application or admission",
+    "favour": [
+     4,
+     9,
+     11
+    ]
+   },
+   {
+    "activity": "starting medical treatment",
+    "favour": "the Moon in the star and sub of the dasha and bhukti lords when these signify 1, 5 and 11"
+   },
+   {
+    "activity": "starting a spiritual practice",
+    "favour": [
+     10,
+     11
+    ]
+   }
+  ]
+ },
+ "not_used": "Krishnamurti's own race-course and card-playing timing, treasure digging and arrest examples are recorded in the book; the engine does not give gambling timing. The Western and Hindu transit chapters (Sun to the nodes) repeat standard gochara already stored (parashara/gochara_effects.json, timing.json)."
+}

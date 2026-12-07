@@ -415,5 +415,14 @@ for sec in ("heart_line", "lines_of_affection", "lines_of_influence"):
         check(f"benham candid themes: {sec} / {o['option']}", all(i in themes for i in o.get("illness", [])))
         check(f"benham no death wording: {sec} / {o['option']}", not _re.search(r"\b(death|die|dies|died|life span|shortens)\b", o["result"].lower()))
 
+
+# 34. KP Reader III: readings complete, Candid themes, no death wording.
+k3 = json.loads((ROOT / "kp/reader_iii_predictive.json").read_text(encoding="utf-8"))
+for sec in ("ascendant_sub_lord", "second_cusp_sub_lord"):
+    for r in k3[sec]["readings"]:
+        check(f"kp3 reading complete: {sec} {r['houses']}", r["houses"] and r["result"])
+        check(f"kp3 candid themes: {sec} {r['houses']}", all(i in themes for i in r.get("illness", [])))
+        check(f"kp3 no death wording: {sec} {r['houses']}", not _re.search(r"\b(death|die|dies|died|life span)\b", r["result"].lower()))
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)
