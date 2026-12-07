@@ -578,5 +578,14 @@ _tb = _bsp["specific_ages"]["table"]
 check("bsp table: 30 rules in age order", len(_tb) == 30 and [r["age"] for r in _tb] == sorted(r["age"] for r in _tb))
 check("bsp table: valid planets and houses", all(r["from"] in _P9 and all(1 <= h <= 12 for h in r["houses"]) for r in _tb))
 
+# 47. Essence of Nadi Astrology: four directions partition the zodiac by element; enmity table valid; named yogas are 4-planet sets; no death wording.
+_en = json.loads((ROOT / "nadi/essence_of_nadi.json").read_text(encoding="utf-8"))
+_dirs = [_en["directions"][k] for k in ("East", "South", "West", "North")]
+check("essence: directions partition the 12 signs", sorted(sum(_dirs, [])) == sorted(_S))
+check("essence: each direction is a trine", all(len({_S.index(s) % 4 for s in g}) == 1 for g in _dirs))
+check("essence: enmity table valid", all(p in _P9 and set(v) <= set(_P9) and p not in v for p, v in _en["enmity_rao"].items() if p != "note"))
+check("essence: named yogas are four distinct planets", all(len(set(y["planets"])) == 4 for y in _en["named_four_planet_yogas"]["list"]))
+check("essence: no death wording", not _re.search(r"\b(death|die|dies|died|dead|widow\w*|longevity|life span)\b", json.dumps({k: v for k, v in _en.items() if k != "not_used"}).lower()))
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)

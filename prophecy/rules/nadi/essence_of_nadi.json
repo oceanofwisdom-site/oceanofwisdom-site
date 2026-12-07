@@ -1,0 +1,275 @@
+{
+ "title": "Essence of Nadi Astrology (R.G. Rao, 2007) - directional combinations",
+ "source": "R.G. Rao with K.A. Shastry, Essence of Nadi Astrology, Including Permutation Combinations with Yogas (Research Institute of Nadi Astrology, Bangalore, Jan 2007; English text layer of the copy in the owner's repository). Paraphrased; no text stored.",
+ "status": "text-verified",
+ "engine_use": "Part of the school-choice 'Nadi view' with nadi/bhrigu_nandi_nadi.json. The combination engine below gives short readings by joining the keywords of planets in the same direction; it never outputs ages.",
+ "not_used": "The book's ~250 combination entries are mostly year-by-year life timelines for one sample chart each (marriage, troubles, remedies by year) and most end with an age of death; they are chart-specific and are not reproduced. Also omitted: verdicts on caste, a wife 'running away', affairs, 'untimely death' of the father, and its remedy recommendations (remedies come only from the opted-in remedy library).",
+ "directions": {
+  "rule": "The signs are grouped by element into four 'directions'; planets in signs of the same direction (trines: 1st, 5th, 9th from each other) form one combination, read as if conjoined.",
+  "East": [
+   "Aries",
+   "Leo",
+   "Sagittarius"
+  ],
+  "South": [
+   "Taurus",
+   "Virgo",
+   "Capricorn"
+  ],
+  "West": [
+   "Gemini",
+   "Libra",
+   "Aquarius"
+  ],
+  "North": [
+   "Cancer",
+   "Scorpio",
+   "Pisces"
+  ]
+ },
+ "aspects": "A planet receives the influence of planets in the 3rd, 7th and 11th from it (Rahu and Ketu excepted), and the planets in the 2nd from it join its combination in some readings. A retrograde planet's aspect falls on the sign behind it. Predicting from the chart uses the trines (1-5-9) and the signs that aspect them (2-7-3/11).",
+ "notation": "Planets are numbered Sun 1, Moon 2, Mars 3, Mercury 4, Jupiter 5, Venus 6, Saturn 7, Rahu 8, Ketu 9; a combination is written in zodiacal order from the karaka (e.g. Saturn + Venus + Rahu = 7+6+8). The order changes the reading slightly: the planet that comes first after the karaka colours it most.",
+ "karakas": {
+  "father": "Sun",
+  "mother": "Moon",
+  "siblings": "Saturn (eldest), Mars (second), Mercury (youngest)",
+  "profession": "Saturn",
+  "wife": "Venus (a second partner: Mercury)",
+  "home, wealth, comforts": "Venus",
+  "land": "Mercury",
+  "machinery, power, electricity": "Mars",
+  "life of a male native": "Jupiter",
+  "life of a female native": "Venus",
+  "husband": "Mars",
+  "paternal grandfather": "Rahu",
+  "maternal grandmother": "Ketu",
+  "gender_note": "Jupiter or Venus as 'the native', Venus as wife and Mars as husband are gender-dependent and skipped for visitors who do not identify as male or female."
+ },
+ "keywords": {
+  "Sun": "father, government, authority, honour, son, soul",
+  "Moon": "mother, movement and travel, water, mind, friend, spending, decoration, women, changeability, blame",
+  "Mars": "energy and power, machinery, a brother, the husband, fire, police, teeth, hardness, anger, ego",
+  "Mercury": "intelligence, education, friends, the youngest sibling, land, leaves and paper, relatives, trade, speech; male with the Sun, otherwise female",
+  "Jupiter": "life (the male native), guide, mentor, teacher, honour, promotion, success in disputes; the one planet that wards off difficulties",
+  "Venus": "female planet (the female native's life), finance, houses, wife, beauty, wealth, an elder sister or daughter",
+  "Saturn": "profession and deeds (karma), the eldest brother, religious duties, slowness, past-life karma",
+  "Rahu": "vastness ('huge'), shadow, mouth, head, doorways, wheels, illusion, deceit, confinement",
+  "Ketu": "tail, rope, net, chains, threads, obstacles and disputes, liberation, the ascetic, narrow lanes, roots and grasses, intuition ('wireless')"
+ },
+ "enmity_rao": {
+  "note": "Rao's own short enemy table in this book (the planets not listed are helpful or neutral as circumstances allow). It is narrower than the IJCRME friendship table stored in bhrigu_nandi_nadi.json; where they differ this book (Rao's own) is used.",
+  "Sun": [
+   "Saturn",
+   "Rahu",
+   "Venus"
+  ],
+  "Moon": [
+   "Rahu",
+   "Venus"
+  ],
+  "Mars": [
+   "Rahu",
+   "Saturn",
+   "Mercury"
+  ],
+  "Mercury": [
+   "Mars",
+   "Ketu"
+  ],
+  "Jupiter": [
+   "Rahu"
+  ],
+  "Venus": [
+   "Sun",
+   "Moon"
+  ],
+  "Saturn": [
+   "Mars",
+   "Ketu"
+  ],
+  "Rahu": [
+   "Mars",
+   "Moon",
+   "Sun"
+  ],
+  "Ketu": [
+   "Saturn",
+   "Mercury"
+  ]
+ },
+ "method": [
+  "Pick the karaka of the question (e.g. the Sun for the father).",
+  "List the planets in the same direction (trines) and in its 2nd, 7th, 12th, 3rd and 11th.",
+  "Note whether they are friends or enemies of the karaka (enmity_rao), any sign exchange, retrograde planets (except the nodes), and exaltation or debility.",
+  "Join the keywords: the reading is the sum of the meanings (e.g. Venus 'finance' + Saturn 'work' + Rahu 'huge' = large wealth through work).",
+  "Time with transits: Jupiter over a natal combination brings out its good side; Rahu or Ketu over it brings confusion, disputes or breaks; Saturn over natal Jupiter brings gains in work."
+ ],
+ "combination_examples": [
+  "Sun + Jupiter: a strong, dignified personality ('the living soul').",
+  "Jupiter + Ketu: an ascetic or spiritual bent.",
+  "Jupiter + Saturn: an honourable, dignified profession.",
+  "Sun + Jupiter + Saturn: a government or administrative post with authority.",
+  "Saturn + Mars + Ketu: disputes and breaks in work.",
+  "Venus + Jupiter: a devout, attractive partner (gendered: male chart).",
+  "Venus + Saturn + Rahu: chances of large wealth.",
+  "Mercury + Jupiter: distinguished learning.",
+  "Venus + Mercury + Moon: pleasure-loving.",
+  "Saturn + Mars + Venus + Rahu: computers and technology.",
+  "Saturn + Jupiter + Ketu: astrology, teaching, medicine or a post in a religious institution.",
+  "Sun + Ketu + Jupiter: a father drawn to spirituality, respected in public life.",
+  "Mercury + Ketu: intuition; with an exalted Mercury, exceptional intelligence.",
+  "Moon + Ketu: sacred waters, pilgrimage."
+ ],
+ "jupiter_support_rule": "Jupiter in the 2nd, 5th, 7th or 9th from a combination of three or four planets (or brought there by an exchange) gives administrative power, honour, prosperity and contentment in the second half of life; Rao names 30, 35, 41, 51 and 54 as typical rising years even after a hard start. Example: Saturn + Sun + Moon with Jupiter in its 5th, 7th or 9th - authority and fewer setbacks; Saturn transiting natal Jupiter brings the rise.",
+ "saturn_for_work": "Work is read from Saturn: planets in its 1st, 3rd, 5th, 7th, 9th and 11th (sometimes the 2nd) name the field by their keywords. Saturn + Sun in Leo: government work. A retrograde Saturn can show two different professions.",
+ "named_four_planet_yogas": {
+  "note": "Names Rao gives to some four-planet combinations (Venus with three others in one direction); the year-by-year readings attached to them are not reproduced. Shown as the name and the keyword reading only.",
+  "list": [
+   {
+    "planets": [
+     "Venus",
+     "Sun",
+     "Moon",
+     "Mercury"
+    ],
+    "name": "Kalaa Karaka yoga",
+    "reading": "artistic talent"
+   },
+   {
+    "planets": [
+     "Venus",
+     "Sun",
+     "Moon",
+     "Jupiter"
+    ],
+    "name": "Guru Tara yoga",
+    "reading": "guidance, respect"
+   },
+   {
+    "planets": [
+     "Venus",
+     "Sun",
+     "Moon",
+     "Saturn"
+    ],
+    "name": "Bhruru Kala Kara Keerthi yoga",
+    "reading": "fame through work in the arts"
+   },
+   {
+    "planets": [
+     "Venus",
+     "Sun",
+     "Moon",
+     "Rahu"
+    ],
+    "name": "Chaya Kirana Vaibhava yoga",
+    "reading": "prosperity with illusion or media"
+   },
+   {
+    "planets": [
+     "Venus",
+     "Sun",
+     "Moon",
+     "Ketu"
+    ],
+    "name": "Moksha Aatma Gnana yoga",
+    "reading": "self-knowledge, spiritual leaning"
+   },
+   {
+    "planets": [
+     "Venus",
+     "Mercury",
+     "Sun",
+     "Mars"
+    ],
+    "name": "Darpa Raja yoga",
+    "reading": "assertive authority"
+   },
+   {
+    "planets": [
+     "Venus",
+     "Mercury",
+     "Sun",
+     "Jupiter"
+    ],
+    "name": "Buddhi Guru Vaibhava Raja yoga",
+    "reading": "prosperity through intellect and learning"
+   },
+   {
+    "planets": [
+     "Venus",
+     "Mercury",
+     "Sun",
+     "Saturn"
+    ],
+    "name": "Siddhi Dravya Vaibhava Keerthi Karma yoga",
+    "reading": "wealth and fame through work"
+   },
+   {
+    "planets": [
+     "Venus",
+     "Mercury",
+     "Sun",
+     "Rahu"
+    ],
+    "name": "Siddhi Dravya Dhoortamsha yoga",
+    "reading": "wealth with risk of sharp dealing"
+   },
+   {
+    "planets": [
+     "Venus",
+     "Mercury",
+     "Sun",
+     "Ketu"
+    ],
+    "name": "Riddhi Vaibhava Dhwaja Keerthi yoga",
+    "reading": "prosperity and a raised name"
+   },
+   {
+    "planets": [
+     "Venus",
+     "Mercury",
+     "Moon",
+     "Mars"
+    ],
+    "name": "Shakti Chalana Vaibhava Vanijya yoga",
+    "reading": "prosperity through active trade"
+   },
+   {
+    "planets": [
+     "Venus",
+     "Mercury",
+     "Moon",
+     "Jupiter"
+    ],
+    "name": "Buddhi Kala Guru Vaibhava yoga",
+    "reading": "prosperity through learning and the arts"
+   },
+   {
+    "planets": [
+     "Venus",
+     "Mercury",
+     "Moon",
+     "Rahu"
+    ],
+    "name": "Chaya Kala Vanijya Vaibhava yoga",
+    "reading": "prosperity through trade in media or images"
+   },
+   {
+    "planets": [
+     "Venus",
+     "Mercury",
+     "Moon",
+     "Ketu"
+    ],
+    "name": "Buddhi Kala Moksha yoga",
+    "reading": "learning and arts turning to spirituality"
+   }
+  ],
+  "other_named": "Also named in the contents: Shudra Karma yoga (practical skill outranks formal study; a steady rise through machinery, land and water works), Vanijya-Vaishya yoga (trade) and Raja yoga Durandura (their pages are chart timelines, not definitions). Kodanda yoga: Rahu and Ketu with Mars between them, read as a drawn bow - martial distinction."
+ },
+ "kaala_sarpa_rao": {
+  "rule": "All planets on one side of the Rahu-Ketu axis. Because the nodes move backward, the node 'reaches' the planets one by one; those it meets first are the most strained, and the karakas they rule (education for Mercury, marriage for Venus, and so on) are where delay or worry shows. An exalted planet in the group is protected.",
+  "engine": "Shown as a tendency layer only, never as a verdict ('no marriage', 'no happiness' and similar absolute wordings in Rao's examples are not used). Not present elsewhere in the library; this is its first definition."
+ }
+}
