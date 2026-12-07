@@ -227,5 +227,50 @@
   "translator_caution": "XIV.11 note: 'great care should be used in making predictions; common sense and experience are to be the guide.'",
   "areas": [
     "health"
-  ]
+  ],
+  "constitution_saravali_38": {
+    "source": "Saravali (Kalyana Varma) chapter 38 'Guna Tatva Phala', English translation (R. Santhanam) - paraphrased",
+    "status": "text-verified",
+    "use": "SLOW 'Strength' and 'Wellness': a body-type and temperament note (never a diagnosis).",
+    "element": {
+      "source": "38.5-10",
+      "rule": "The strongest of Jupiter (ether), Venus (water), Saturn (air), Mars (fire) and Mercury (earth) gives the dominant element; several strong planets give a mix.",
+      "ether": "articulate, fair-minded, knowledgeable, tall, a broad face",
+      "water": "charming, enduring, sweet-spoken, many friends; courage not lasting",
+      "air": "lean, quick to anger, absorbed in work, restless, generous",
+      "fire": "bold, sharp, learned, lean, big appetite, tall",
+      "earth": "steady, strong-voiced, capable, enjoys life"
+    },
+    "temperament": {
+      "source": "38.5, 16-21",
+      "rule": "The strongest planet's humour (planet natures in bphs_background.json: Sun and Mars bilious; Saturn windy; the Moon and Venus windy-phlegmatic; Jupiter phlegmatic; Mercury mixed) gives the dominant temperament.",
+      "windy (vata)": {
+        "traits": "feels the cold, talks and walks fast, lean, restless, rough hair; prone to illness and money swings",
+        "illness": [
+          "sensitivity to heat and cold"
+        ]
+      },
+      "bilious (pitta)": {
+        "traits": "very intelligent, easily satisfied, large eyes and hands, fearless, affectionate, big appetite, likes cool things; suffers from heat",
+        "illness": [
+          "sensitivity to heat and cold"
+        ]
+      },
+      "phlegmatic (kapha)": {
+        "traits": "strong, steady joints, bright appearance, deep voice, enduring, grateful, friendly, respects elders, likes sweet drinks",
+        "illness": [
+          "phlegm disorders"
+        ]
+      }
+    },
+    "gunas": {
+      "source": "38.2-4",
+      "rule": "Sattva: kind, steady, truthful, forgiving. Rajas: bold, artistic, showy, spirited, fond of music. Tamas: the verse is a list of faults; shown only as 'needs discipline and routine'."
+    },
+    "note": {
+      "source": "38.22",
+      "rule": "A Pancha Mahapurusha yoga with a weak Sun and Moon gives children and wealth in that planet's dasha rather than high rank."
+    },
+    "not_used": "38.11-15 ('reflections' of the elements at birth) - the verses give no rule for computing them."
+  }
 }

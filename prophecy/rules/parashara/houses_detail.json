@@ -645,5 +645,390 @@
     "21.5–7, 21.16–17, 23.13: moral verdicts ('bad deeds', 'sinful earnings')",
     "15.8–14 and 16.24 onward: livestock, vehicles in childhood, numbers of sons (not meaningful today)",
     "12.8–10: circumstances of birth"
-  ]
+  ],
+  "saravali_34": {
+    "source": "Saravali (Kalyana Varma) chapter 34 'Different Houses and Worldly Affairs', English translation (R. Santhanam) - paraphrased",
+    "status": "text-verified",
+    "rules": [
+      {
+        "source": "Saravali 34.1-7",
+        "condition": "the Sun aspects the Lagna",
+        "effect": "courage, gains from the father's side, work under authority; a short temper",
+        "area": "character",
+        "polarity": "0",
+        "level": "plain"
+      },
+      {
+        "source": "Saravali 34.1-7",
+        "condition": "the Moon aspects the Lagna",
+        "effect": "courteous, gentle, fortunate, gains through water-related trade",
+        "area": "character",
+        "polarity": "+",
+        "level": "plain"
+      },
+      {
+        "source": "Saravali 34.1-7",
+        "condition": "Mars aspects the Lagna",
+        "effect": "bold and combative, principled, quick-tempered",
+        "area": "character",
+        "polarity": "0",
+        "level": "plain"
+      },
+      {
+        "source": "Saravali 34.1-7",
+        "condition": "Mercury aspects the Lagna",
+        "effect": "skilled in the arts and earns by them; intelligent and respected",
+        "area": "learning",
+        "polarity": "+",
+        "level": "plain"
+      },
+      {
+        "source": "Saravali 34.1-7",
+        "condition": "Jupiter aspects the Lagna",
+        "effect": "religious-minded, honoured, well known, keeps good company",
+        "area": "reputation",
+        "polarity": "+",
+        "level": "plain"
+      },
+      {
+        "source": "Saravali 34.1-7",
+        "condition": "Venus aspects the Lagna",
+        "effect": "youthful, attractive, wealth and pleasures",
+        "area": "happiness_and_comfort",
+        "polarity": "+",
+        "level": "plain",
+        "note": "a sexual verdict in the verse is omitted"
+      },
+      {
+        "source": "Saravali 34.1-7",
+        "condition": "Saturn aspects the Lagna",
+        "effect": "heavy burdens, much travel, illness, little contentment",
+        "area": "health",
+        "polarity": "-",
+        "level": "candid",
+        "illness": [
+          "illness (not named)"
+        ],
+        "note": "character verdicts omitted"
+      },
+      {
+        "source": "Saravali 34.8",
+        "condition": "a planet aspects the Lagna that it owns",
+        "effect": "happiness, wealth, closeness to authority; otherwise a benefic aspect helps and a malefic aspect harms",
+        "area": "general",
+        "polarity": "+",
+        "level": "plain"
+      },
+      {
+        "source": "Saravali 34.9",
+        "condition": "no planet aspects the Lagna",
+        "effect": "the person shows the plain nature of the rising sign",
+        "area": "character",
+        "polarity": "0",
+        "level": "plain"
+      },
+      {
+        "source": "Saravali 34.10-11",
+        "condition": "two or more planets aspect the Lagna; or one benefic",
+        "effect": "happiness and wealth (a lone malefic aspect: the reverse)",
+        "area": "general",
+        "polarity": "+",
+        "level": "plain"
+      },
+      {
+        "source": "Saravali 34.12",
+        "condition": "three planets in the Lagna",
+        "effect": "free of hardship and influential; if all three are malefics: worry and little regard",
+        "area": "general",
+        "polarity": "mixed",
+        "level": "plain"
+      },
+      {
+        "source": "Saravali 34.13",
+        "condition": "only benefics in the 6th, 7th and 8th from the Lagna (Lagnadhi)",
+        "effect": "leadership, good health, a virtuous and happy life",
+        "area": "career",
+        "polarity": "+",
+        "level": "plain"
+      },
+      {
+        "source": "Saravali 34.15-17",
+        "condition": "Mars, Saturn and the Sun in the 2nd, worse with a weak Moon aspecting",
+        "effect": "money loss; the Sun and Mars there also skin trouble",
+        "area": "money",
+        "polarity": "-",
+        "level": "candid",
+        "illness": [
+          "skin trouble"
+        ]
+      },
+      {
+        "source": "Saravali 34.17-18",
+        "condition": "Saturn alone in the 2nd aspected by Mercury",
+        "effect": "great wealth",
+        "area": "money",
+        "polarity": "+",
+        "level": "plain"
+      },
+      {
+        "source": "Saravali 34.18",
+        "condition": "the Sun in the 2nd aspected only by Saturn",
+        "effect": "money hardship",
+        "area": "money",
+        "polarity": "-",
+        "level": "candid"
+      },
+      {
+        "source": "Saravali 34.18-20",
+        "condition": "benefics in the 2nd; or Venus or Jupiter aspecting the 2nd from the Moon",
+        "effect": "money through many channels",
+        "area": "money",
+        "polarity": "+",
+        "level": "plain"
+      },
+      {
+        "source": "Saravali 34.19",
+        "condition": "Jupiter in the 2nd aspected by Mercury, or Mercury there aspected by the Moon; a weak Moon there aspected by Mercury",
+        "effect": "earnings or inherited property slip away",
+        "area": "money",
+        "polarity": "-",
+        "level": "candid"
+      },
+      {
+        "source": "Saravali 34.21, 42",
+        "condition": "malefics own and occupy the 3rd",
+        "effect": "strain with siblings; little wealth and support; Mars there - hardship, Saturn - illness",
+        "area": "family_and_children",
+        "polarity": "-",
+        "level": "candid",
+        "illness": [
+          "illness (not named)"
+        ],
+        "note": "the text's loss-of-siblings wording is not used"
+      },
+      {
+        "source": "Saravali 34.21, 42",
+        "condition": "benefics own or occupy the 3rd (Mercury, Jupiter, Venus)",
+        "effect": "happy sibling ties, wealth and contentment",
+        "area": "family_and_children",
+        "polarity": "+",
+        "level": "plain"
+      },
+      {
+        "source": "Saravali 34.25-26",
+        "condition": "a benefic in or aspecting the 5th, or a benefic sign there; Jupiter's vargas in the 5th from the stronger of Lagna and Moon",
+        "effect": "children",
+        "area": "family_and_children",
+        "polarity": "+",
+        "level": "plain"
+      },
+      {
+        "source": "Saravali 34.37, 40",
+        "condition": "malefic sign on the 5th occupied by strong malefics without benefic aspect; or the Moon 10th, Venus 7th and malefics 4th",
+        "effect": "children delayed or difficult (shown as a tendency)",
+        "area": "family_and_children",
+        "polarity": "-",
+        "level": "candid",
+        "note": "the text's 'line ends' and child-loss readings (34.41) are never predicted"
+      },
+      {
+        "source": "Saravali 34.43-44",
+        "condition": "Mars in the 6th aspected by Saturn",
+        "effect": "trouble from rivals (benefics in or aspecting the 6th remove it); the number of planets there is the number of serious rivals",
+        "area": "rivals_and_disputes",
+        "polarity": "-",
+        "level": "candid"
+      },
+      {
+        "source": "Saravali 34.45, 57",
+        "condition": "Jupiter, the Moon, Venus or Mercury in or aspecting the 7th; the Moon with any of them in the 7th",
+        "effect": "a spouse of that planet's nature; with the Moon, prosperity",
+        "area": "relationships",
+        "polarity": "+",
+        "level": "plain"
+      },
+      {
+        "source": "Saravali 34.46, 50-51",
+        "condition": "malefics in the 7th or malefic vargas there",
+        "effect": "strain for the spouse; Mars there - risk of separation",
+        "area": "relationships",
+        "polarity": "-",
+        "level": "candid",
+        "note": "the text's 'wife will pass away' (Mars aspected by Saturn) is never predicted"
+      },
+      {
+        "source": "Saravali 34.56",
+        "condition": "Mercury and Venus in the 7th",
+        "effect": "marriage and children delayed; benefic aspect: marriage later in life",
+        "area": "relationships",
+        "polarity": "-",
+        "level": "candid"
+      },
+      {
+        "source": "Saravali 34.58-64",
+        "condition": "the planet in, aspecting or ruling the 11th",
+        "effect": "source of gains - Sun: authority, forests, livestock; Moon: women, trade (more with a waxing Moon); Mars: gold, gems, travel, fire, weapons; Mercury: writing, arts, debate; Jupiter: leadership, grace of authority, religious work; Venus: travel, pearls, silver; Saturn: towns, lasting works, iron, livestock",
+        "area": "money",
+        "polarity": "+",
+        "level": "plain",
+        "note": "Venus's 'prostitutes' item is not used"
+      },
+      {
+        "source": "Saravali 34.65-67",
+        "condition": "the 11th aspected by benefics; by all planets",
+        "effect": "gains increase (malefic aspect reduces them); gains from many directions, the strongest planet leading. Dignity scales the result: exalted full, own or friend's sign half, enemy's sign a quarter, combust very little",
+        "area": "money",
+        "polarity": "+",
+        "level": "plain"
+      },
+      {
+        "source": "Saravali 34.69-70",
+        "condition": "the Sun or a weak Moon in the 12th; Mars in the 12th aspected by Mercury",
+        "effect": "money lost to authorities or in many ways",
+        "area": "money",
+        "polarity": "-",
+        "level": "candid"
+      },
+      {
+        "source": "Saravali 34.69-70",
+        "condition": "Jupiter, a waxing Moon or Venus in the 12th without Mars's aspect",
+        "effect": "wealth grows",
+        "area": "money",
+        "polarity": "+",
+        "level": "plain"
+      },
+      {
+        "source": "Saravali 34.74",
+        "condition": "the Moon hemmed by malefics with Saturn in the 7th",
+        "effect": "lung and spleen trouble",
+        "area": "health",
+        "polarity": "-",
+        "level": "candid",
+        "illness": [
+          "cough and lung trouble",
+          "spleen trouble"
+        ]
+      },
+      {
+        "source": "Saravali 34.75",
+        "condition": "the Sun and Moon exchange navamsas; or are in the same degree",
+        "effect": "phlegm trouble; or a thin build",
+        "area": "health",
+        "polarity": "-",
+        "level": "candid",
+        "illness": [
+          "phlegm disorders"
+        ]
+      },
+      {
+        "source": "Saravali 34.76",
+        "condition": "the Sun 8th, Moon 2nd, Mars 6th and Saturn 12th",
+        "effect": "eye trouble",
+        "area": "health",
+        "polarity": "-",
+        "level": "candid",
+        "illness": [
+          "eye trouble"
+        ]
+      },
+      {
+        "source": "Saravali 34.77",
+        "condition": "malefics in the 6th, 11th, 3rd and 5th without benefic aspect; malefics unaspected in the 7th",
+        "effect": "ear trouble; dental trouble",
+        "area": "health",
+        "polarity": "-",
+        "level": "candid",
+        "illness": [
+          "ear trouble",
+          "dental trouble"
+        ]
+      },
+      {
+        "source": "Saravali 34.78",
+        "condition": "Saturn in the Lagna with Mars in the 5th or 9th, or with a waning Moon",
+        "effect": "mental strain",
+        "area": "health",
+        "polarity": "-",
+        "level": "candid",
+        "illness": [
+          "mental anguish"
+        ]
+      }
+    ],
+    "not_used": "34.22-24 and 47 (counting siblings and spouses by navamsas), 34.28-36 and 38-39 (irregular or adopted progeny, the sex of children), 34.49 (caste of spouse), 34.52-55 (one-eyed couples, barrenness, immorality verdicts), 34.71-73."
+  },
+  "saravali_32_ninth_house": {
+    "source": "Saravali (Kalyana Varma) chapter 32 'Ninth House', English translation (R. Santhanam) - paraphrased",
+    "status": "text-verified",
+    "area": "general",
+    "rules": [
+      "32.2-3: fortune is read from the 9th counted from the stronger of the Lagna and the Moon, its lord's house and the 9th's occupants; their strength sets the level of fortune.",
+      "32.4: the 9th occupied or aspected by its own lord - fortune made in one's own country; by other planets - fortune comes elsewhere.",
+      "32.5: a strong planet fully aspecting the 9th from the 3rd, 5th or Lagna - very fortunate.",
+      "32.6-7: Jupiter in the 9th - an adviser's position; aspected by the Sun - high rank; the Moon - comforts; Mars - gold; Mercury - wealth; Venus - vehicles and wealth; Saturn - land and property. (32.8-22 give pairs of aspecting planets; 32.23: valid only when no other planet aspects.)",
+      "32.23-24: Jupiter in the 9th aspected by the 9th lord, or by all planets - outstanding fortune.",
+      "32.25-27: a strong benefic in the 9th - wealth, principles, long well-being; a debilitated, combust or malefic planet there without benefic aspect - low fortune and standing, unless the malefic owns the 9th.",
+      "32.29: an exalted planet in the 9th - wealth; with benefic aspect - rivals overcome and great fame."
+    ],
+    "pairs_in_ninth": {
+      "source": "32.30-50",
+      "note": "Results by pair; family-loss, lifespan and character verdicts are omitted.",
+      "Sun-Moon": "-: eye trouble and quarrels, yet wealth",
+      "Sun-Mars": "0: hardships and quarrels, but brave, skilled, favoured by authority",
+      "Sun-Mercury": "-: skilled but many rivals and health troubles",
+      "Sun-Jupiter": "+: wealth, family inheritance, courage, worth",
+      "Sun-Venus": "0: fine possessions, some health trouble",
+      "Sun-Saturn": "0: wealth, eye trouble, quarrels",
+      "Moon-Mars": "0: wealth; injuries or skin trouble",
+      "Moon-Mercury": "+: learned, articulate, well known",
+      "Moon-Jupiter": "+: distinguished, fortunate, rich, happy, brave",
+      "Moon-Venus": "0: well off, serves a prominent person; health trouble",
+      "Moon-Saturn": "-: weak principles (verdict omitted)",
+      "Mars-Mercury": "+: a leader, fortunate, learned, emotional",
+      "Mars-Jupiter": "+: wealth and honour; injuries and illness",
+      "Mars-Venus": "0: lives abroad; argumentative",
+      "Mars-Saturn": "-: loss of wealth and comfort, away from own people",
+      "Mercury-Jupiter": "+: learned, wealthy, sweet-spoken, skilled",
+      "Mercury-Venus": "+: famous, learned, fortunate, eloquent, musical",
+      "Mercury-Saturn": "0: rich and skilled, but illness and envy",
+      "Jupiter-Venus": "+: a leader, eloquent, long well-being, wealth",
+      "Jupiter-Saturn": "0: wealth and honour; illness; distance from own people",
+      "Venus-Saturn": "+: children, favour and fame; some illness"
+    },
+    "triples_in_ninth": {
+      "source": "32.52-81",
+      "polarity": {
+        "Sun-Moon-Mars": "-",
+        "Sun-Moon-Mercury": "-",
+        "Sun-Moon-Jupiter": "+",
+        "Sun-Moon-Venus": "0",
+        "Sun-Moon-Saturn": "-",
+        "Sun-Mars-Mercury": "-",
+        "Sun-Mars-Jupiter": "+",
+        "Sun-Mars-Venus": "-",
+        "Sun-Mars-Saturn": "-",
+        "Sun-Mercury-Jupiter": "+",
+        "Sun-Mercury-Venus": "+",
+        "Sun-Mercury-Saturn": "-",
+        "Sun-Jupiter-Venus": "+",
+        "Sun-Jupiter-Saturn": "+",
+        "Sun-Venus-Saturn": "-",
+        "Moon-Mars-Mercury": "0",
+        "Moon-Mars-Jupiter": "+",
+        "Moon-Mars-Venus": "-",
+        "Moon-Mars-Saturn": "-",
+        "Moon-Mercury-Jupiter": "+",
+        "Moon-Mercury-Venus": "+",
+        "Moon-Mercury-Saturn": "-",
+        "Moon-Jupiter-Venus": "+",
+        "Moon-Jupiter-Saturn": "+",
+        "Moon-Venus-Saturn": "+",
+        "Mars-Mercury-Jupiter": "+",
+        "Mars-Mercury-Venus": "+",
+        "Mars-Mercury-Saturn": "-",
+        "Mercury-Jupiter-Venus": "+"
+      },
+      "note": "Polarity only; the text's wording is mostly verdicts on character and family. Groups not listed: combine the pairs."
+    }
+  }
 }
