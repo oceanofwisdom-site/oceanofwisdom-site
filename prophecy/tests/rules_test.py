@@ -445,5 +445,12 @@ nm = json.loads((ROOT / "numerology/core.json").read_text(encoding="utf-8"))["in
 for k, v in nm.items():
     check(f"cheiro number health candid themes: {k}", all(i in themes for i in v["illness"]), str([i for i in v["illness"] if i not in themes]))
 
+
+# 37. Cheiro nails: health options have Candid themes and no death wording.
+fp = json.loads((ROOT / "samudrika/palmistry_cheiro.json").read_text(encoding="utf-8"))["fingers_palm_nails"]
+for o in fp["nails_health"]:
+    check(f"cheiro nails candid themes: {o['option']}", all(i in themes for i in o.get("illness", [])) and o["polarity"] in ("+", "-", "0"))
+    check(f"cheiro nails no death wording: {o['option']}", not _re.search(r"\b(death|die|dies|died)\b", o["result"].lower()))
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)
