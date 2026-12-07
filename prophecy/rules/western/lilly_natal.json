@@ -1,0 +1,89 @@
+{
+ "title": "Lilly, Christian Astrology (1647), Book III: manners (character), riches and profession",
+ "status": "text-verified",
+ "source": "William Lilly, Christian Astrology (1647), Book III ch. CVII-CVIII (manners), CXVI-CXVII (riches), CXLVIII-CL (profession)",
+ "use": "SLOW, Western layer: 'Strength' (character, money style, calling) and 'Low' (the weak side of the same planet). Combined with the Vedic readings; the Western layer is shown as a second view.",
+ "manners": {
+  "significator": [
+   "A planet in the ascending sign (or intercepted there) is the main significator of manners, shared with the planet that has dignity where it stands.",
+   "Several planets in the ascendant: varied manners; the strongest gives the most lasting traits.",
+   "None in the ascendant: the planet joined to the Moon or Mercury. Joined to both: mixed manners, the strongest lasting longest.",
+   "Otherwise the lord of the ascendant (with its dispositor); otherwise the planet in partile aspect to the Moon and Mercury; otherwise the planet with most dignity where the Moon and Mercury are.",
+   "The luminaries in the ascendant matter little unless very strong."
+  ],
+  "quality_rule": "A strong benefic (or a planet in a benefic's aspect) gives commendable manners of its nature; a weak, afflicted malefic gives that planet's faults. A benefic but weak: good in appearance, unclear underneath. A strong malefic: good qualities with 'a tincture of poison'. Mercury takes the nature of the planet it joins, or of its dispositor.",
+  "planets": {
+   "Saturn strong": "grave, austere, deep-thinking, reserved, solitary, hard-working, patient, thrifty, careful of their own interest, mistrustful",
+   "Saturn weak": "low self-esteem, complaining, careless, fearful, solitary, gloomy, envious, suspicious, ⚠ slanderous, deceitful (reference-only)",
+   "Jupiter strong": "honest, religious, just, generous, magnanimous, fit to lead, sober, prudent, orderly",
+   "Jupiter weak": "the same but cloudier: proud, scornful, superstitious, dissembling, careless, wasteful",
+   "Mars strong": "generous, valiant, spirited, quick to anger, outspoken, fearless, fit to command, resents injury and servitude",
+   "Mars weak": "⚠ quarrelsome, tyrannical, headstrong, boastful, brave in words but not in deeds (reference-only)",
+   "Venus strong": "pleasant, cheerful, well-dressed, kind, generous, fond of pleasure and pastimes, elegant, poetic",
+   "Venus weak": "⚠ fearful, idle, pleasure-chasing, careless of reputation (fidelity risk factor only)",
+   "Mercury strong": "sharp, studious, quick to learn, inventive",
+   "Mercury weak": "⚠ inconstant, gossiping, deceitful, meddling (reference-only)"
+  },
+  "mixtures": [
+   "Saturn with Jupiter (Jupiter fairly strong): prudent, wise, quiet, of good counsel.",
+   "Saturn with Mars (Mars strong): starts much, finishes little; boastful, restless (⚠ Lilly's harsher words reference-only)."
+  ],
+  "luminaries": "The Moon with the significator, waxing: the manners show early and plainly; combust or dark: they stay hidden. The Sun with a strong significator: gravity with grace; weak: less grace. The dispositors of the luminaries matter more than the luminaries themselves.",
+  "fixed_stars": "Lilly lists fixed stars conjunct the significator (e.g. Regulus - magnanimous, wants to rule; Spica - gentle, gifted in arts and sciences; Antares - rash, obstinate). ⚠ His Caput Medusae and Oculus Taurus lines (violence) are reference-only. Positions are 1647 tropical and must be precessed before use.",
+  "signs_of_the_significator": {
+   "Aries": "witty, ingenious",
+   "Taurus": "hard-working",
+   "Gemini": "witty, a lover of arts and learning (Lilly: also deceitful)",
+   "Cancer": "changeable, unsettled",
+   "Leo": "grave, sober, a little harsh",
+   "Virgo": "loves learning; can be covetous",
+   "Libra": "inconstant, crafty, self-satisfied",
+   "Scorpio": "bold, sharp-witted, covetous, arrogant",
+   "Sagittarius": "valiant, fearless",
+   "Capricorn": "⚠ inconstant in love (risk factor)",
+   "Aquarius": "humane, affable, sober speech, steady in faith",
+   "Pisces": "⚠ outwardly pious, inwardly insincere (reference-only)"
+  },
+  "temperaments": {
+   "sanguine": "cheerful, generous, faithful, affable, peace-making, open-hearted, modest",
+   "choleric": "angry, quarrelsome, ambitious, bold, rash, quick to change opinion, often clever",
+   "melancholic": "slow to decide, close, prudent, severe, careful with money, suspicious, slow to forgive",
+   "phlegmatic": "timid, changeable, cannot keep secrets, slow at work"
+  }
+ },
+ "riches": {
+  "fair_or_foul_means": "Benefic significators of wealth (or malefics placed in benefics' dignities) without malefic aspects: wealth by lawful means. Malefics with no link to benefics, or significators retrograde, combust, peregrine or afflicted: the contrary. Mixed cases (benefic in a malefic's dignity, or combust/retrograde): both kinds of means. Judge by the majority of testimonies.",
+  "who_harms": "A malefic aspecting the significator from another house shows who causes loss (e.g. Saturn opposing from the 6th: losses through paternal relatives or employees), timed by directions or a solar-return chart putting that malefic in the 2nd.",
+  "durability": "A strong benefic in the 2nd: lasting wealth. A weak planet there: wealth gained and lost again. A strong malefic: kept with difficulty, more lost than saved; a weak malefic: wealth does not last. Several planets in the 2nd: the strongest decides. None: the 2nd lord and the dispositor of the Part of Fortune.",
+  "timing_by_quarter": "The strongest wealth significators between the ascendant and the Midheaven (houses 12-10): wealth in youth; in houses 9-7: in prime (about 25-40); in 6-4: after 40 to about 55; in 3-1: late in life. Oriental of the Sun or swift and direct: sooner; occidental or retrograde: later.",
+  "other": "Saturn as significator of wealth: careful, even miserly with it. The luminaries applying to planets in angles: keeps the inheritance as received; in cadent houses: diminishes it. The 2nd lord combust and the Part of Fortune afflicted, or the significator and an aspecting malefic both retrograde, cadent and peregrine: long-standing money hardship (worded as 'money needs careful management')."
+ },
+ "profession": {
+  "significators": [
+   "Mercury (the mind), Mars (bodily strength) and Venus (delight). One of them in the 10th, 1st or 7th, in its own dignities and not combust, shows the calling.",
+   "Otherwise one of them ruling the Midheaven and dignified; otherwise the one in partile aspect to the Moon (the strongest if several); otherwise the one aspecting the Sun closely; otherwise the one rising before the Sun.",
+   "Callings found only by the later rules tend to be humbler or loosely pursued.",
+   "Lilly's own practice: the sign on the 10th and the sign and house of the 10th lord. Ptolemy: the planet rising before the Sun and the 10th lord or a planet in the 10th aspecting the Moon."
+  ],
+  "mixing": "A significator alone gives a calling of its own nature; joined strongly to another, the natures mix. Jupiter helps, Saturn hinders, the Sun gives favour with authorities, the Moon credit with the public.",
+  "Mercury": {
+   "alone": "work of the mind: letters, numbers, writing, teaching, eloquence, accounting, astrology, philosophy, trade, poetry, mechanical invention - secretaries, mathematicians, merchants (profits only with a good aspect to Jupiter)",
+   "with Saturn": "menial or church-related service; by square or opposition speech may be hampered",
+   "with Mars": "farming, sailing, herding, tailoring, stone-carving, dream-reading",
+   "with Jupiter": "orators, judges, lawyers, divines, bankers; friends of the powerful",
+   "with the Sun (cazimi or dignified)": "officials, treasurers, auditors, councillors",
+   "with the Moon": "understanding sharpened; drawn to foreseeing the future - astrologers if in Gemini or Virgo"
+  },
+  "Venus": {
+   "alone": "pleasure and delicacy: apothecaries, grocers, perfumers, vintners, caterers, painters, jewellers, dressmakers, musicians",
+   "with Mercury": "trade in luxury goods (⚠ ill placed: pretenders and tricksters)",
+   "with Jupiter": "divines, physicians, mercers, drapers, silk merchants; advancement through women or religion",
+   "in the heart of the Sun": "great wealth from the art; in the Sun's dignities, fame and sure profit"
+  },
+  "Mars": {
+   "alone": "hard work with the body and fire; at night, military honour. Strong: soldiers, officers, commanders, horsemen. Moderate: smiths, engineers, toolmakers, physicians, surgeons, carpenters, architects. Weak: cooks, labourers (⚠ Lilly's 'pirates, thieves' - reference-only)"
+  },
+  "Saturn_heavily_involved": "farmers, sailors, porters, carriers, shepherds, church caretakers"
+ },
+ "pending": "Book III's diseases chapter (ch. CXXV-CXXX) is still to be read."
+}
