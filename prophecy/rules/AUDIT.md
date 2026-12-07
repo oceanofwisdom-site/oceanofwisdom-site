@@ -2,6 +2,8 @@
 
 Status of the core rule library before the questionnaire is designed.
 
+**Reading list status (2026-12-07):** all 39 books on the list are done except book 31 (Raman, How to Judge a Horoscope Vol II), which is not available on archive.org: 38 of 39 books (97%), and 38 of the 38 available books (100%).
+
 ## 1. Rules not yet checked against a book
 
 | Item | Status | Why |
@@ -16,16 +18,16 @@ Status of the core rule library before the questionnaire is designed.
 
 ## 2. Books downloaded but not yet used
 
-Update: Brihat Jataka and Jataka Parijata have now been used to cross-check the yogas, dashas and Ashtakavarga (see section 6).
+None. Every downloaded book has now been read for the products (see section 7 for each book's entry):
 
-| Book | What it could add |
+| Book | Where it is used |
 |---|---|
-| Brihat Jataka (Iyer 1885; Suryanarain Rao 1919) | Cross-checks for yogas, dasha effects and planet natures. |
-| Jataka Parijata (1932) | Further yogas and dasha rules. |
-| "What the Stars Foretell: Transits, Gochara and Ashtakavarga" | Ashtakavarga transit method. |
-| Simmonite, Prognostications on Revolutions (solar returns) | **Used** — western/solar_return.json. |
-| Cheiro, Palmistry for All | Duplicates Language of the Hand. |
-| Ptolemy's Tetrabiblos (beyond aspects) | Planet natures, terms, timing. |
+| Brihat Jataka (Iyer 1885; Suryanarain Rao 1919) | parashara/brihat_jataka.json and cross-checks throughout |
+| Jataka Parijata (1932) | parashara/jataka_parijata.json |
+| "What the Stars Foretell: Transits, Gochara and Ashtakavarga" | Ashtakavarga table check (parashara/ashtakavarga.json); its transit chapter compiles Brihat Samhita, Phaladeepika and Brihat Jataka, all stored |
+| Simmonite, Prognostications on Revolutions | western/solar_return.json |
+| Cheiro, Palmistry for All | read with Language of the Hand (samudrika/palmistry_cheiro.json) |
+| Ptolemy's Tetrabiblos | western/core.json and western/synastry.json |
 
 ## 3. BPHS chapters referenced by the rules but not yet written into the library
 
@@ -40,7 +42,7 @@ Many verified rules depend on terms the library does not yet define. Without the
 | "defeated in planetary war" | BPHS 27.20 and translator's note | **done** (school choice) |
 | Ashtakavarga transit strength | BPHS ch. 66–72, Brihat Jataka IX | **done** — parashara/ashtakavarga.json |
 
-## 4. Design gaps (no book covers these; they are engine decisions)
+## 4. Design gaps (no book covers these; they are engine decisions) - all decided
 
 Update: all seven are now decided in decisions.json (life areas, time windows, synthesis, birth-time certainty, gender policy, high latitudes, time and place).
 
