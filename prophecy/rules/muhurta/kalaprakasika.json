@@ -1,0 +1,396 @@
+{
+  "title": "Kalaprakasika: electional rules (good and bad times) and personal day and month indicators",
+  "status": "text-verified (1917 translation; OCR gaps noted)",
+  "source": "Kalaprakasika, tr. N.P. Subramania Iyer (1917)",
+  "use": "SLOW 'Opportunity' and 'Low': good and difficult days for the visitor (tara from the birth star, chandrashtama, the daily bad periods, weekday–star yogas, the monthly signification) and good days for named activities. Death wording in these rules is never shown.",
+  "tara_paryaya_XXXIII": {
+    "names": [
+      "Janma",
+      "Sampat",
+      "Vipat",
+      "Kshema",
+      "Pratyari",
+      "Sadhaka",
+      "Vadha",
+      "Maitra",
+      "Parama Maitra"
+    ],
+    "effects": {
+      "Janma": "failure of health and business",
+      "Sampat": "fortune",
+      "Vipat": "danger",
+      "Kshema": "well-being",
+      "Pratyari": "obstacles",
+      "Sadhaka": "help towards a hard aim",
+      "Vadha": "the worst of the nine (shown as 'a day to avoid new starts')",
+      "Maitra": "joy",
+      "Parama Maitra": "easy success"
+    },
+    "rounds": "Stars 1–9, 10–18, 19–27 from the birth star repeat the nine. The 10th has half the Janma effect and the 19th half of that; in the second round only the 1st quarter of the 3rd, the 4th quarter of the 5th and the 3rd quarter of the 7th are avoided; the third round has no faults.",
+    "vainasika": "The 22nd star from the birth star (vainasika): avoid."
+  },
+  "chandrashtama": "The transiting Moon in the 8th sign from the birth Moon sign: avoid new starts.",
+  "unfavourable_tithis": "Chaturthi, Navami, Chaturdasi (rikta) and the new moon (with Ashtami and others in particular chapters).",
+  "tithi_groups": {
+    "nanda": [
+      1,
+      6,
+      11
+    ],
+    "bhadra": [
+      2,
+      7,
+      12
+    ],
+    "jaya": [
+      3,
+      8,
+      13
+    ],
+    "rikta": [
+      4,
+      9,
+      14
+    ],
+    "purna": [
+      5,
+      10,
+      15
+    ],
+    "paksha_chhidra": [
+      4,
+      6,
+      8,
+      9,
+      12,
+      14
+    ]
+  },
+  "star_faces": {
+    "urdhva_mukha (upward, for raising and lasting works)": "Pushya, Uttara Phalguni ... Revati (list partly illegible)",
+    "adho_mukha (downward, for digging and wells)": "Bharani, Krittika, Ashlesha, Magha ... (partly illegible)",
+    "note": "A sign occupied by the Sun is adho-mukha; the next sign tiryak-mukha."
+  },
+  "daily_periods": {
+    "rule": "Day and night are each split into eight periods of 1½ hours (for a 6 a.m. sunrise; scale to the real day). Avoid Rahu kalam, Yamaganda, Ardhaprahara and Kala; Gulika is listed but 'not considered inauspicious' here.",
+    "day_period_number": {
+      "Rahu kalam": {
+        "Sunday": 8,
+        "Monday": 2,
+        "Tuesday": 7,
+        "Wednesday": 5,
+        "Thursday": 6,
+        "Friday": 4,
+        "Saturday": 3
+      },
+      "Yamaganda": {
+        "Sunday": 5,
+        "Monday": 4,
+        "Tuesday": 3,
+        "Wednesday": 2,
+        "Thursday": 1,
+        "Friday": 7,
+        "Saturday": 6
+      },
+      "Ardhaprahara": {
+        "Sunday": 4,
+        "Monday": 3,
+        "Tuesday": 2,
+        "Wednesday": 1,
+        "Thursday": 7,
+        "Friday": 6,
+        "Saturday": 5
+      },
+      "Kala": {
+        "Sunday": 1,
+        "Monday": 7,
+        "Tuesday": 6,
+        "Wednesday": 5,
+        "Thursday": 4,
+        "Friday": 3,
+        "Saturday": 2
+      },
+      "Gulika": {
+        "Sunday": 7,
+        "Monday": 6,
+        "Tuesday": 5,
+        "Wednesday": 4,
+        "Thursday": 3,
+        "Friday": 2,
+        "Saturday": 1
+      }
+    },
+    "check": "These numbers reproduce the book's clock-time table for a 6 a.m. sunrise (e.g. Sunday Yamaganda 12–1:30, Gulika 3–4:30, Rahu kalam 4:30–6)."
+  },
+  "hora": "The first hora of a day belongs to the day's lord; each following hora to the planet sixth from the previous one in weekday order (i.e. Saturn, Jupiter, Mars, Sun, Venus, Mercury, Moon descending).",
+  "weekday_star_yogas_XXXV": {
+    "note": "The scan's lists overlap in places (e.g. Bharani under two Friday headings); used only to flag clearly good or clearly bad days.",
+    "destructive": {
+      "Sunday": [
+        "Ashwini",
+        "Magha",
+        "Vishakha",
+        "Anuradha",
+        "Jyeshtha"
+      ],
+      "Monday": [
+        "Uttara Phalguni",
+        "Uttara Ashadha",
+        "Uttara Bhadrapada",
+        "Vishakha",
+        "Chitra",
+        "Purva Ashadha"
+      ],
+      "Tuesday": [
+        "Dhanishta",
+        "Shatabhisha",
+        "Purva Bhadrapada",
+        "Ardra",
+        "Uttara Ashadha",
+        "Vishakha"
+      ],
+      "Wednesday": [
+        "Dhanishta",
+        "Mula",
+        "Bharani",
+        "Revati",
+        "Ashwini"
+      ],
+      "Thursday": [
+        "Krittika",
+        "Rohini",
+        "Mrigashira",
+        "Ardra",
+        "Uttara Phalguni",
+        "Shatabhisha"
+      ],
+      "Friday": [
+        "Rohini",
+        "Pushya",
+        "Ashlesha",
+        "Magha",
+        "Vishakha",
+        "Jyeshtha"
+      ],
+      "Saturday": [
+        "Punarvasu",
+        "Ashlesha",
+        "Purva Phalguni",
+        "Hasta",
+        "Chitra",
+        "Purva Ashadha",
+        "Uttara Ashadha",
+        "Revati"
+      ]
+    },
+    "best": {
+      "Sunday": [
+        "Uttara Phalguni",
+        "Uttara Ashadha",
+        "Uttara Bhadrapada",
+        "Hasta",
+        "Revati",
+        "Shravana",
+        "Mula"
+      ],
+      "Monday": [
+        "Rohini",
+        "Mrigashira",
+        "Swati",
+        "Shravana",
+        "Punarvasu"
+      ],
+      "Tuesday": [
+        "Ashwini",
+        "Uttara Phalguni",
+        "Uttara Bhadrapada",
+        "Revati",
+        "Punarvasu",
+        "Pushya",
+        "Ashlesha",
+        "Magha",
+        "Purva Phalguni",
+        "Mrigashira",
+        "Hasta",
+        "Chitra",
+        "Swati"
+      ],
+      "Wednesday": [
+        "Anuradha",
+        "Krittika",
+        "Uttara Phalguni",
+        "Uttara Ashadha",
+        "Ardra",
+        "Punarvasu",
+        "Pushya",
+        "Ashlesha",
+        "Magha",
+        "Hasta",
+        "Chitra",
+        "Swati",
+        "Vishakha",
+        "Shravana"
+      ],
+      "Thursday": [
+        "Ashwini",
+        "Punarvasu",
+        "Pushya",
+        "Magha",
+        "Swati"
+      ],
+      "Friday": [
+        "Ashwini",
+        "Purva Phalguni",
+        "Revati",
+        "Anuradha",
+        "Uttara Phalguni",
+        "Hasta",
+        "Chitra",
+        "Swati",
+        "Purva Ashadha"
+      ],
+      "Saturday": [
+        "Krittika",
+        "Rohini",
+        "Shatabhisha",
+        "Swati"
+      ]
+    },
+    "use": "A day under a good weekday–star yoga is good for starting lasting work, journeys, study and marriage."
+  },
+  "personal_signification_XXXIX": {
+    "month": "Count from the birth star to the star in which the Sun enters the month's sign; ×7, divide by 8: remainder 1 illness, 2 gain, 3 travel, 4 loss of independence, 5 fortune, 6 wealth, 7 loss of property, 0 the gravest month (text: fear of untimely death — shown as 'a month for extra care').",
+    "day_a": "Count from the birth star to the day's star, add the tithi number, the weekday number (Sunday 1) and the rising sign number (Aries 1); divide by 8: remainder as for the month.",
+    "day_b": "Count from the birth star to the day's star, add the tithi and weekday numbers, ×4, divide by 9: 1 unease, 2 splendour, 3 trouble, 4 gain, 5 plenty, 6 agitation, 7 wandering, 8 the gravest (shown as 'take care'), 0 unease.",
+    "birth_weekday": "Birth star falling on Sunday to Saturday: travel, good meals, indolence, culture, clothes, good fortune, trouble.",
+    "annual_income": "A yearly 'income and expenditure' sum using special dasha years (Sun 6, Moon 17, Mars 8, Mercury 17, Jupiter 19, Venus 21, Saturn 10) — recorded, not used.",
+    "use": "Optional daily and monthly indicators in the SLOW report, labelled as a traditional almanac method."
+  },
+  "activities": {
+    "naming_ear_and_child_rites_III_V": "Chapters III–V (jewels for a child, ear-boring on the 12th or 16th day or 6th–10th month with Mrigashira, Ardra, Punarvasu, Pushya, Hasta, Chitra, Shravana, Dhanishta, Revati; tonsure in the 3rd, 5th or 7th year) — religious rites; recorded, not used.",
+    "learning_VI_VIII": {
+      "alphabet": "Fifth year, Sun's northern course (not Aquarius); stars Ashwini, Ardra, Punarvasu, Hasta, Chitra, Swati, Anuradha, Shravana, Revati; Wednesday–Friday best.",
+      "education": "Best stars Mrigashira, Ardra, Punarvasu, Pushya, Hasta, Chitra, Swati, Shravana, Dhanishta, Shatabhisha; neutral Ashwini, Rohini, Uttara Phalguni, Uttara Ashadha, Uttara Bhadrapada, Revati."
+    },
+    "vedic_rites_VII_IX_XII": "Upanayana, upakarma, mantra initiation, Veda study, samavartana — religious rites; recorded, not used.",
+    "wedding_date_XIV": {
+      "best_stars": [
+        "Rohini",
+        "Mrigashira",
+        "Magha",
+        "Uttara Phalguni",
+        "Hasta",
+        "Swati",
+        "Anuradha",
+        "Mula",
+        "Uttara Ashadha",
+        "Uttara Bhadrapada",
+        "Revati"
+      ],
+      "best_tithis": [
+        2,
+        3,
+        5,
+        7,
+        10,
+        11,
+        13
+      ],
+      "middling_tithis": "dark-half Pratipada, Shashti, Ashtami, Dwadasi, Purnima",
+      "avoid": "dark-half tithis after Ashtami; Saturday, Sunday, Tuesday; Aries, Capricorn, Scorpio, Pisces rising; months Ashadha, Bhadrapada, Margasira, Magha; end of a paksha, season, ayana or year; rikta tithis; waning Moon; the birth star and the 3rd, 5th, 7th, 10th, 19th stars from it; stars just left, occupied or about to be entered by a malefic; eclipses; Venus or Jupiter just rising or about to set.",
+      "best_rising": "Gemini, Virgo, Libra",
+      "lagna_rules": "No planet in the 7th of the wedding chart; Jupiter, Venus or Mercury strong in the Lagna remove many faults; ten named good wedding yogas (Mahendra: Jupiter rising, Venus 8th, Sun 11th; Jaya: Venus with Jupiter rising; Vijaya: Mercury, Jupiter, Venus rising, and others).",
+      "use": "Possible future 'choose a wedding date' feature; the text's statements that a wedding chart causes widowhood, death or the bride's bad character are never shown.",
+      "note": "The book also gives the 'right age' for a bride's marriage (5th–7th year) — historical; never used."
+    },
+    "puberty_XV": "A girl's character and destiny from the moment of first menstruation — not used (date not collected; mostly verdicts); kept in the reference library.",
+    "nishekam_XVI": {
+      "best_stars": [
+        "Rohini",
+        "Uttara Phalguni",
+        "Hasta",
+        "Swati",
+        "Anuradha",
+        "Mula",
+        "Uttara Ashadha",
+        "Shravana",
+        "Shatabhisha",
+        "Uttara Bhadrapada",
+        "Revati"
+      ],
+      "middling": [
+        "Ashwini",
+        "Mrigashira",
+        "Punarvasu",
+        "Pushya",
+        "Chitra",
+        "Dhanishta"
+      ],
+      "days": "Monday, Wednesday, Thursday, Friday",
+      "use": "Not used (private)."
+    },
+    "farming_XIX_XXII": {
+      "start": "Bharani, Ardra, Pushya, Magha, Uttara Phalguni, Chitra, Swati, Anuradha, Uttara Ashadha, Uttara Bhadrapada; odd tithis except Navami; Monday–Thursday.",
+      "reaping": "Bharani, Rohini, Mrigashira, Ardra, Pushya, Magha, Uttara Phalguni, Hasta, Vishakha, Anuradha, Uttara Ashadha, Shravana, Uttara Bhadrapada, Revati.",
+      "storing_wealth": "Mrigashira, Ardra, Pushya, Uttara Phalguni, Hasta, Anuradha, Uttara Ashadha, Shravana, Dhanishta, Shatabhisha, Uttara Bhadrapada; not rikta tithis or the full or new moon; fixed signs best; no planet in the 8th."
+    },
+    "new_clothes_and_jewels_XXIII_XXIV": {
+      "jewels": "Ashwini, Rohini, Mrigashira, Punarvasu, Pushya, Magha, Uttara Phalguni, Hasta, Chitra, Swati, Anuradha, Uttara Ashadha, Shravana, Uttara Bhadrapada, Revati; tithis 1, 5, 6, 10, 11, 15; Monday, Wednesday, Thursday, Friday; Taurus, Gemini, Virgo, Sagittarius, Pisces rising."
+    },
+    "building_XXV_XXVI": {
+      "foundation": "Pairs of stars for the four directions: Ashlesha and Krittika, Chitra and Vishakha, Pushya and Magha, Uttara Ashadha and Shravana; the direction to begin depends on the birth Lagna.",
+      "house_warming": "Bright half or the first ten tithis of the dark half, forenoon or noon; stars Rohini, Mrigashira, Punarvasu, Pushya, Uttara Phalguni, Hasta, Anuradha, Uttara Ashadha, Shravana, Shatabhisha, Uttara Bhadrapada, Revati; a fixed sign rising."
+    },
+    "crowning_and_deities_XXVII_XXVIII": "Coronation and installing a deity — recorded, not used.",
+    "travel_XXIX": {
+      "avoid": "Sun in Pisces, Cancer or Scorpio; Mars, Venus or Mercury retrograde or combust; the dark half.",
+      "best_stars": [
+        "Mrigashira",
+        "Pushya",
+        "Hasta",
+        "Anuradha",
+        "Dhanishta",
+        "Shravana",
+        "Revati",
+        "Ashwini"
+      ],
+      "middling": [
+        "Rohini",
+        "Punarvasu",
+        "Uttara Phalguni",
+        "Chitra",
+        "Mula",
+        "Uttara Ashadha",
+        "Shatabhisha"
+      ],
+      "avoid_stars": "Bharani, Krittika, Ardra, Ashlesha, Magha, Purva Phalguni, Swati, Vishakha, Jyeshtha, Purva Ashadha, Purva Bhadrapada and one's birth star — except after these ghatikas of the star: Krittika 13, Bharani 7, Magha 14, the three Purvas 16, Swati, Ashlesha, Vishakha, Ardra, Jyeshtha and the birth star 14.",
+      "note": "The rest of chapter XXIX (directions, weekday quarters, omens) is recorded as tradition."
+    },
+    "illness_start_XXX": "The star under which a fever begins and the days to recovery (Ashwini 9, Bharani 5, Krittika 7, Rohini 21 ...) — not used (needs the date an illness began); the danger statements are in the reference library.",
+    "medical_treatment_XXXI": {
+      "best_stars": [
+        "Ashwini",
+        "Rohini",
+        "Mrigashira",
+        "Punarvasu",
+        "Pushya",
+        "Uttara Phalguni",
+        "Uttara Ashadha",
+        "Uttara Bhadrapada",
+        "Hasta",
+        "Chitra",
+        "Swati",
+        "Anuradha",
+        "Shravana",
+        "Dhanishta",
+        "Shatabhisha",
+        "Revati"
+      ],
+      "days": "Monday, Wednesday, Thursday, Friday; best with Hasta, Ashwini, Chitra or Punarvasu.",
+      "note": "Shown only as 'a traditionally favoured day to begin treatment', always with 'follow your doctor'."
+    },
+    "paying_debts_XXXII": "Pay creditors under Anuradha or Ashwini with the Moon rising (Maitra muhurta); avoid Vishti karana on Sunday, Tuesday or Saturday with Chaturthi, Navami or Chaturdasi."
+  },
+  "doshas_XXXIII_XXXIV": "Ekargala, Shadashitimukha, blind/deaf/lame signs and tithis, Sakata and Kartari yogas, Soonya stars and signs by month and tithi, Sula, Mala and Visha months, Samsarpa, Sthoola and Kantaka points, Dhwajadanda (9th from Jupiter etc.), the 30 ghatikas around a sankranti — recorded as electional faults; XXXIV gives the cancelling combinations.",
+  "mundane_XL_XLV": "Solar ingresses, the king of the year, festival days — not used."
+}

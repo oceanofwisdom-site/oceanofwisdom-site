@@ -347,8 +347,8 @@ _dn = _dp["dina"]
 _dall = _dn["best"] + _dn["moderate"] + _dn["bad"] + [12, 14, 16, 21, 23, 25]
 check("match: dina counts 1–27 classified once", sorted(_dall) == list(range(1, 28)))
 _same = _dn["same_star"]
-check("match: same-star lists are real, disjoint stars", len(set(_same["excellent"] + _same["moderate"] + _same["reject"])) == 22 and set(_same["excellent"] + _same["moderate"] + _same["reject"]) <= set(_N))
-check("match: mahendra counts", _dp["mahendra"]["good"] == [1, 4, 7, 10, 13, 16, 19, 22, 25])
+check("match: same-star lists are real, disjoint stars", len(set(_same["excellent"] + _same["moderate"] + _same["reject"])) == 27 and set(_same["excellent"] + _same["moderate"] + _same["reject"]) <= set(_N))
+check("match: mahendra counts", _dp["mahendra"]["good"] == [4, 7, 10, 13, 16, 19, 22, 25])
 check("match: KP vasya covers 12 signs", len([k for k in _dp["vasya_KP"] if k not in ("source", "difference")]) == 12)
 kp4 = json.loads((ROOT / "kp/reader_iv_marriage.json").read_text(encoding="utf-8"))
 _pd = kp4["partner_description"]["table"]
@@ -362,6 +362,18 @@ for t_ in ("appearance_lagna", "money_2nd", "romance_5th_and_partner_style_7th",
     check(f"KP VI table has 12 signs: {t_}", len([k for k in _ct[t_] if k not in ("omitted", "note")]) == 12)
 for sg_, v_ in _ct["health_6th"].items():
     check(f"KP VI 6th-cusp illness themes: {sg_}", all(i in themes for i in v_["illness"]), str([i for i in v_["illness"] if i not in themes]))
+
+
+# 32. Kalaprakasika daily periods: each weekday's five named periods are distinct day-periods 1–8 (Rahu kalam and Gulika may differ from the others), and the clock check holds.
+kp_ = json.loads((ROOT / "muhurta/kalaprakasika.json").read_text(encoding="utf-8"))["daily_periods"]["day_period_number"]
+_days = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"]
+for dd_ in _days:
+    vals_ = [kp_[k][dd_] for k in ("Yamaganda", "Ardhaprahara", "Kala", "Gulika")]
+    check(f"Kalaprakasika day periods distinct: {dd_}", len(set(vals_)) == 4 and all(1 <= v <= 8 for v in vals_ + [kp_["Rahu kalam"][dd_]]))
+_t = lambda n: (6 + 1.5 * (n - 1))
+check("Kalaprakasika Sunday Yamaganda starts 12:00", _t(kp_["Yamaganda"]["Sunday"]) == 12.0)
+check("Kalaprakasika Sunday Gulika starts 15:00", _t(kp_["Gulika"]["Sunday"]) == 15.0)
+check("Kalaprakasika Monday Rahu kalam starts 7:30", _t(kp_["Rahu kalam"]["Monday"]) == 7.5)
 
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)

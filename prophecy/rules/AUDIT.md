@@ -124,6 +124,7 @@ B. New
 31. Raman, How to Judge a Horoscope Vol II — M, B
 32. Alan Leo, How to Judge a Nativity — M, B
 33. Sepharial, New Manual of Astrology — M, B
+(Added: B. Suryanarain Rao, Stri Jataka or Female Horoscopy, 1931 — M)
 34. Sepharial, The Kabala of Numbers — M, B
 35. Benham, The Laws of Scientific Hand Reading — M, S
 36. Joey Yap, BaZi: The Destiny Code Revealed (if available) — M, B
@@ -133,3 +134,4 @@ Done / in progress
 - 2 Raman, Muhurtha: chapter IX (marriage) done; pages 78–81 and 94–97 are missing from the scan (filled from KP IV); other chapters still to read.
 - 3 KP Reader IV: done — marriage rules, Kuja dosha, partner description, divorce, second marriage, affair tendencies (kp/reader_iv_marriage.json; poruthams in match/marriage_kuta.json); children rules extracted; worked examples not stored.
 - 4 KP Reader VI: done — business partnership (have a partner, continue or break, manner of parting), love affairs, second marriage, fidelity, cusp-by-sign tables for appearance, character, health, money and romance (kp/reader_vi_horary.json); the question-chart method itself is not used.
+- 23 Kalaprakasika (1917): done — chapter XIII poruthams checked against KP and Raman (match/marriage_kuta.json kalaprakasika_check); electional rules, daily bad periods, weekday–star yogas, personal month and day indicators, activity star lists and wedding-date rules (muhurta/kalaprakasika.json); XV (puberty) and wedding-chart verdicts kept as omitted verdicts.
