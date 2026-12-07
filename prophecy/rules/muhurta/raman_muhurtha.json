@@ -39,7 +39,7 @@
     "Uttara Bhadrapada": 30,
     "Revati": 30
    },
-   "conflict": "Phaladeepika (as quoted by Raj Kumar; Nakshatra_Knowledge_Library) differs for Mula (56), Purva Ashadha (24), Purva Bhadrapada (16) and Uttara Bhadrapada (24). The other 23 agree. Engine: avoid both spans for these four stars (school-choice)."
+   "conflict": "Resolved: Muhurta Chintamani I.48-49 with Kashyapa's verse in the commentary gives Mula 56, Purva Ashadha 24, Purva Bhadrapada 16, Uttara Bhadrapada 24 - the same as Phaladeepika. Raman's four figures (20, 20, 10, 30) are a variant or misprint; the engine uses MC/Kashyapa. MC also confirms Bharani 24 and Uttara Phalguni 18 (Raman's OCR). MC I.49: the starting ghati and the 4-ghati span are scaled by the star's actual duration (value x duration in ghatis / 60)."
   }
  },
  "star_classes_IV": {

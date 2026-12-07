@@ -347,4 +347,4 @@ The per-star prescriptions are in files 01–04.
 | 9 | Symbols | modern compilations differ (e.g. Pushya: udder or arrow; Magha: throne or plough); both are recorded |
 | 10 | Tatva | NR's earth→ether bands are one scheme among several; school-choice |
 | 11 | RK's Pushya gem (diamond) | looks like a misprint for Saturn's star |
-| 12 | Vishaghati start times | Raman's *Muhurtha* (1948) agrees with Phaladeepika for 23 stars, but gives Mula 20 (PD 56), P. Ashadha 20 (PD 24), P. Bhadrapada 10 (PD 16) and U. Bhadrapada 30 (PD 24) ghatis. The engine avoids both spans for these four stars (`prophecy/rules/muhurta/raman_muhurtha.json`). |
+| 12 | Vishaghati start times | **Resolved.** Raman's *Muhurtha* (1948) differs for Mula, P. Ashadha, P. Bhadrapada and U. Bhadrapada. *Muhurta Chintamani* I.48–49, with Kashyapa's verse in its commentary, gives the Phaladeepika values used here (56, 24, 16, 24), so Raman's are a variant or misprint. MC I.49 also scales the span by the star's actual duration, as the degree figures in files 01–04 already do. |
