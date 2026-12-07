@@ -677,5 +677,29 @@
       }
     ],
     "wording": "Illness yogas are shown as tendencies in the Candid level only."
+  },
+  "raja_yoga_obstructions_saravali_39": {
+    "source": "Saravali (Kalyana Varma) chapter 39 'Obstructions to Raja Yogas', English translation (R. Santhanam) - paraphrased",
+    "status": "text-verified",
+    "use": "Applied after raja yogas are found: if an obstruction holds, the raja yoga is reported as reduced (better standing or comfort in its dasha) rather than high rank. St. 23: when both a raja yoga and an obstruction are present, the stronger prevails.",
+    "rules": [
+      "39.2: two or more of Mars, Saturn, Jupiter and the Sun debilitated, one of them in the Lagna, with the Moon in Scorpio.",
+      "39.3: a weak, unaspected Moon in the last navamsa of a movable sign, the 8th navamsa of a fixed sign or the 1st navamsa of a dual sign.",
+      "39.4: all malefics in kendras in debilitation or enemy signs while benefics are in the 6th, 8th or 12th.",
+      "39.5: a vargottama Lagna aspected by no planet.",
+      "39.6: Aquarius rising with three planets debilitated.",
+      "39.7: no benefic in a kendra or with the Moon, and four planets debilitated, combust or in enemy signs.",
+      "39.8: the Sun in its own navamsa and the Moon combust and aspected only by malefics: rank gained, then lost.",
+      "39.9: the Moon aspecting the Lagna lord with enmity, the Sun 3rd, Mars 6th, Saturn 7th, and benefics combust and out of kendras.",
+      "39.10, 20: three or more (39.20), or five (39.10), planets debilitated.",
+      "39.13: the raja-yoga planets in planetary war, dim, or losing strength.",
+      "39.14: a weak Moon at deep debilitation (3° Scorpio).",
+      "39.15-17: the Sun at deep debilitation (10° Libra), even if other planets are dignified.",
+      "39.18: Jupiter in a Capricorn Lagna while the Moon is not in Cancer.",
+      "39.19: kemadruma with the Moon unaspected (agrees with Jataka Parijata VII.82).",
+      "39.21: five planets in enemy signs or combust, with neither luminary exalted.",
+      "39.22: Venus in its debilitation navamsa."
+    ],
+    "not_used": "39.11-12 (meteors, earthquakes, comets or a particular star rising at birth: not observable for a visitor)."
   }
 }

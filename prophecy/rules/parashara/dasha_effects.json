@@ -372,5 +372,13 @@
     "result": "Agrees with BPHS 47.5–6: a dasha is prosperous when, at its start, the dasha lord or a friend of it is in the lagna, a benefic is in that lagna, or the dasha lord is in an upachaya house from it; and when the lord owns the divisions (saptavarga) of that lagna.",
     "addition": "Jataka Parijata judges these from the chart cast for the moment the dasha begins (dasha-pravesha); the engine computes that chart for each dasha and sub-period start.",
     "brihat_jataka_note": "Brihat Jataka VIII uses a different natal dasha (periods of the strongest of the lagna, Sun and Moon); it is recorded as studied but not used, since the engine follows Vimshottari as the site owner chose."
+  },
+  "saravali_43_44": {
+    "source": "Saravali (Kalyana Varma) chapters 43-44, English translation (R. Santhanam) - paraphrased",
+    "status": "text-verified",
+    "difficult": "43.1: a malefic's bhukti within a malefic's dasha brings doubts and trouble from rivals.",
+    "antidote": "44.1-3: at the start of a dasha, if even one planet stands in a benefic's or a close friend's varga aspected by a benefic, or in its exaltation, moolatrikona or own sign joined or aspected by a benefic, the dasha's evil is largely removed - fully when that planet is stronger than the dasha lord.",
+    "engine": "Compute the chart for the moment each dasha begins; if the antidote holds, the dasha's negative readings are softened one level.",
+    "not_predicted": "43.2-4 (Mars dasha-Saturn bhukti, malefics in the 6th or 8th, and the dasha of the Lagna lord's enemy as times of death) are never used."
   }
 }

@@ -1140,5 +1140,155 @@
       }
     ],
     "general": "Saravali 19.8: five or six planets together usually bring money strain and worry; aspects among them act alike (Kandala's view)."
+  },
+  "saravali_31_pairs_in_kendras": {
+    "source": "Saravali (Kalyana Varma) chapter 31 'Two Planets in Angles', English translation (R. Santhanam) - paraphrased",
+    "status": "text-verified",
+    "use": "Refines a pair's result (conjunctions.json pairs) when the pair stands in the 1st, 4th, 7th or 10th. Polarity per house; character, sexual, lifespan and family-loss wording in the verses is not reproduced.",
+    "polarity": {
+      "Sun-Moon": {
+        "1": "-",
+        "4": "-",
+        "7": "-",
+        "10": "+"
+      },
+      "Sun-Mars": {
+        "1": "0",
+        "4": "-",
+        "7": "-",
+        "10": "-"
+      },
+      "Sun-Mercury": {
+        "1": "+",
+        "4": "+",
+        "7": "-",
+        "10": "+"
+      },
+      "Sun-Jupiter": {
+        "1": "+",
+        "4": "+",
+        "7": "0",
+        "10": "+"
+      },
+      "Sun-Venus": {
+        "1": "-",
+        "4": "-",
+        "7": "-",
+        "10": "+"
+      },
+      "Sun-Saturn": {
+        "1": "-",
+        "4": "-",
+        "7": "-",
+        "10": "-"
+      },
+      "Moon-Mars": {
+        "1": "0",
+        "4": "-",
+        "7": "-",
+        "10": "+"
+      },
+      "Moon-Mercury": {
+        "1": "+",
+        "4": "+",
+        "7": "+",
+        "10": "+"
+      },
+      "Moon-Jupiter": {
+        "1": "+",
+        "4": "+",
+        "7": "+",
+        "10": "+"
+      },
+      "Moon-Venus": {
+        "1": "0",
+        "4": "+",
+        "7": "0",
+        "10": "+"
+      },
+      "Moon-Saturn": {
+        "1": "-",
+        "4": "+",
+        "7": "0",
+        "10": "+"
+      },
+      "Mars-Mercury": {
+        "1": "0",
+        "4": "0",
+        "7": "-",
+        "10": "+"
+      },
+      "Mars-Jupiter": {
+        "1": "+",
+        "4": "+",
+        "7": "0",
+        "10": "+"
+      },
+      "Mars-Venus": {
+        "1": "-",
+        "4": "-",
+        "7": "-",
+        "10": "+"
+      },
+      "Mars-Saturn": {
+        "1": "-",
+        "4": "-",
+        "7": "-",
+        "10": "-"
+      },
+      "Mercury-Jupiter": {
+        "1": "+",
+        "4": "+",
+        "7": "+",
+        "10": "+"
+      },
+      "Mercury-Venus": {
+        "1": "+",
+        "4": "+",
+        "7": "+",
+        "10": "+"
+      },
+      "Mercury-Saturn": {
+        "1": "-",
+        "4": "-",
+        "7": "-",
+        "10": "+"
+      },
+      "Jupiter-Venus": {
+        "1": "+",
+        "4": "+",
+        "7": "+",
+        "10": "+"
+      },
+      "Jupiter-Saturn": {
+        "1": "0",
+        "4": "+",
+        "7": "-",
+        "10": "+"
+      },
+      "Venus-Saturn": {
+        "1": "0",
+        "4": "+",
+        "7": "0",
+        "10": "+"
+      }
+    },
+    "pattern": "The 10th is the best kendra for almost every pair (31.46: even the Moon with Mars or Saturn gives command there); the 7th is the hardest (marriage strain). Benefic pairs (Moon, Mercury, Jupiter, Venus together) are good in every kendra; Sun-Saturn and Mars-Saturn are hard in every kendra.",
+    "notes": {
+      "Sun-Mercury 10th": "fame only if neither is debilitated (31.13)",
+      "Moon-Mercury 10th": "honour and wealth; loneliness late in life",
+      "Moon-Saturn 4th": "earnings through water, pearls, boats or mining",
+      "Mars-Mercury 1st": "work with fire, metals or minerals; envoy or messenger",
+      "Moon-Mars 1st": "blood and bile trouble; well off but harsh",
+      "Venus-Saturn 10th": "steady through ups and downs; a respected adviser"
+    },
+    "illness": {
+      "Moon-Mars 1st": [
+        "illness (not named)"
+      ],
+      "Sun-Mars 1st": [
+        "limb trouble"
+      ]
+    }
   }
 }
