@@ -1,0 +1,486 @@
+{
+ "title": "B.V. Raman, Muhurtha or Electional Astrology (1948): general rules, the 21 faults and their antidotes, siddha yogas, and elections for business, money, property, study, travel, medicine and public matters",
+ "status": "text-verified",
+ "source": "B.V. Raman, Muhurtha or Electional Astrology, Bangalore 1948 (archive.org in.ernet.dli.2015.128092); chapters II-VI, X-XVII. Chapter III (tara and chandra bala) is in parashara/timing.json; chapter IX (marriage) in match/marriage_kuta.json.",
+ "use": "SLOW 'Opportunity': good days for the visitor's named activities. Business match: a starting date for the partnership, contract, purchase or business trip. Always combined with the visitor's tara bala and chandra bala (timing.json) and the Kalaprakasika lists (muhurta/kalaprakasika.json).",
+ "principles_II": {
+  "birth_chart_first": "An election should agree with the birth chart; a badly afflicted birth chart is not rescued by a good muhurta, and a strong one can still fail to use it. Without a birth time, use the name star (nama nakshatra) and transits.",
+  "panchanga": "The five limbs: tithi, vara, nakshatra, yoga, karana; the first three matter most. Strengthen the lagna, its lord and the Moon in every election, plus the house of the matter.",
+  "general_avoid": "Tuesday and Saturday for all auspicious work; the 4th, 8th, 12th and 14th tithis of both halves.",
+  "lagna_tyajya": "Reject the first half-ghati (12 min) of Aries, Taurus, Sagittarius and Virgo; the last half-ghati of Pisces, Capricorn, Cancer and Scorpio; the middle half-ghati of Gemini, Libra, Leo and Aquarius. These apply only on certain weekdays: first navamsa - Wednesday, Saturday; middle - Monday, Friday; last - Tuesday, Thursday, Sunday.",
+  "nakshatra_tyajya": {
+   "rule": "Each star has a 4-ghati negative period beginning this many ghatis after the star starts.",
+   "Raman": {
+    "Ashwini": 50,
+    "Bharani": "4 (OCR; probably 24)",
+    "Krittika": 30,
+    "Rohini": 40,
+    "Mrigashira": 14,
+    "Ardra": 21,
+    "Punarvasu": 30,
+    "Pushya": 20,
+    "Ashlesha": 32,
+    "Magha": 30,
+    "Purva Phalguni": 20,
+    "Uttara Phalguni": "1 (OCR; probably 18)",
+    "Hasta": 21,
+    "Chitra": 20,
+    "Swati": 14,
+    "Vishakha": 14,
+    "Anuradha": 10,
+    "Jyeshtha": 14,
+    "Mula": 20,
+    "Purva Ashadha": 20,
+    "Uttara Ashadha": 20,
+    "Shravana": 10,
+    "Dhanishta": 10,
+    "Shatabhisha": 18,
+    "Purva Bhadrapada": 10,
+    "Uttara Bhadrapada": 30,
+    "Revati": 30
+   },
+   "conflict": "Phaladeepika (as quoted by Raj Kumar; Nakshatra_Knowledge_Library) differs for Mula (56), Purva Ashadha (24), Purva Bhadrapada (16) and Uttara Bhadrapada (24). The other 23 agree. Engine: avoid both spans for these four stars (school-choice)."
+  }
+ },
+ "star_classes_IV": {
+  "source": "ch. IV (after Brihat Samhita)",
+  "fixed": [
+   "Rohini",
+   "Uttara Phalguni",
+   "Uttara Ashadha",
+   "Uttara Bhadrapada"
+  ],
+  "soft": [
+   "Chitra",
+   "Anuradha",
+   "Mrigashira",
+   "Revati"
+  ],
+  "light": [
+   "Ashwini",
+   "Pushya",
+   "Hasta",
+   "Abhijit"
+  ],
+  "sharp": [
+   "Mula",
+   "Jyeshtha",
+   "Ardra",
+   "Ashlesha"
+  ],
+  "movable": [
+   "Shravana",
+   "Dhanishta",
+   "Shatabhisha",
+   "Punarvasu",
+   "Swati"
+  ],
+  "dreadful": [
+   "Purva Phalguni",
+   "Purva Ashadha",
+   "Purva Bhadrapada",
+   "Bharani",
+   "Magha"
+  ],
+  "mixed": [
+   "Krittika",
+   "Vishakha"
+  ],
+  "light_adds": "Raman adds 'starting industries' to the light stars.",
+  "panchaka": "From the 3rd quarter of Dhanishta to the end of Revati: avoid journeys south, house repairs, collecting fuel and fodder, and buying beds.",
+  "pushya": "The best of all stars: it neutralises most faults, even an adverse Moon - except for marriage, for which it is unsuitable."
+ },
+ "maha_doshas_V": {
+  "rule": "Seek 'an excess of good and a minimum of evil' (gunabahulya, doshaswalpa). In emergencies (visiting the seriously ill) ignore the rules.",
+  "list": [
+   "1 Panchanga shuddhi: avoid tithis 4, 6, 8, 12, 14, full and new Moon; Thursday and Friday good for all work, Tuesday generally avoided; Bharani and Krittika avoided for all auspicious work; the last parts of Ashlesha, Jyeshtha and Revati avoided; yogas 6 (Atiganda), 9 (Shula), 10 (Ganda), 17 (Vyatipata), 27 (Vaidhriti) avoided; Bava karana for lasting works, Taitila for marriage, Vishti (Bhadra) for no good work",
+   "2 Solar ingress: 16 ghatis (6 h 24 min) before and after the Sun enters a sign",
+   "3 Kartari: malefics on both sides of the lagna (especially marriage)",
+   "4 Moon in the 6th, 8th or 12th from the election lagna",
+   "5 Moon conjunct any planet (especially marriage)",
+   "6 Weak lagna and 7th (udayasta shuddhi)",
+   "7 Bad muhurtas (48-minute periods): by day the 1st, 2nd, 4th, 10th, 11th, 12th and 15th; by night the 1st, 2nd, 6th and 7th; plus weekday-specific ones (Sunday 14th; Monday 8th and 12th; Tuesday 4th and 11th; Wednesday Abhijit; Thursday 12th and 13th; Friday 4th and 8th; Saturday 1st and 2nd)",
+   "8 Gandanta: last 2 ghatis of tithis 5, 10, 15 and first 2 of 6, 11, 1; last 2 degrees of Cancer, Scorpio, Pisces and first 2 of Leo, Sagittarius, Aries; the end of Ashlesha, Jyeshtha, Mula, Revati and Ashwini and the first 4 ghatis of Magha",
+   "9 Malefics strong in the shadvargas",
+   "10 Venus in the 6th (bhrigu shatka) - especially marriage",
+   "11 Mars in the 8th (kujashtama)",
+   "12 For marriage, a lagna 8th from either partner's birth lagna",
+   "13 Lagna tyajya periods",
+   "14 Lagna in a malefic's navamsa",
+   "15 Weekday unsuited to the activity",
+   "16 The eclipse star (for marriage, avoid it six months)",
+   "17 Ekargala (daytime; minor)",
+   "18 The Sun's star and the stars either side of it (avoid for marriage)",
+   "19 Unseasonal rain and thunder",
+   "20 Vyatipata (mahapata)",
+   "21 Vaidhriti"
+  ],
+  "antidotes": [
+   "Lagna tyajya applies only on its weekdays (see principles_II)",
+   "Chandrashtama is harmless when the Moon is waxing in a benefic sign and navamsa, or when the Moon and the 8th lord are friends",
+   "Tuesday is not evil after midday; Vyatipata and Vaidhriti lose force after midday",
+   "No weekday is faulty if its lord is strong in the election chart",
+   "Venus, Mercury or Jupiter in the lagna destroys other adverse influences",
+   "Jupiter dispels faults of lagna, navamsa and malefic aspect",
+   "The Moon or the Sun in the 11th is an antidote to other evils",
+   "Well-fortified kendras counter evil influences",
+   "An exalted planet in the lagna nullifies other faults",
+   "Jupiter or Venus in a kendra with malefics in 3, 6, 11 removes faults of weekday, star, tithi and yoga"
+  ],
+  "key": "The most important thing in muhurta is the strength of the lagna and its lord."
+ },
+ "siddha_yogas_VI": {
+  "weekday_tithi_star": {
+   "Sunday": {
+    "tithis": [
+     1,
+     4,
+     6,
+     7,
+     12
+    ],
+    "stars": [
+     "Pushya",
+     "Hasta",
+     "Uttara Phalguni",
+     "Uttara Ashadha",
+     "Mula",
+     "Shravana",
+     "Uttara Bhadrapada"
+    ]
+   },
+   "Monday": {
+    "tithis": [
+     2,
+     7,
+     12
+    ],
+    "stars": [
+     "Rohini",
+     "Mrigashira",
+     "Punarvasu",
+     "Chitra",
+     "Shravana",
+     "Shatabhisha",
+     "Dhanishta",
+     "Purva Bhadrapada"
+    ]
+   },
+   "Tuesday": {
+    "stars": [
+     "Ashwini",
+     "Mrigashira",
+     "Chitra",
+     "Anuradha",
+     "Mula",
+     "Uttara Phalguni",
+     "Dhanishta",
+     "Purva Bhadrapada"
+    ]
+   },
+   "Wednesday": {
+    "tithis": "Bhadra (2, 7, 12) and Jaya (3, 8, 13)",
+    "stars": [
+     "Rohini",
+     "Mrigashira",
+     "Ardra",
+     "Uttara Phalguni",
+     "Uttara Ashadha",
+     "Anuradha"
+    ]
+   },
+   "Thursday": {
+    "tithis": [
+     4,
+     5,
+     7,
+     9,
+     13,
+     14
+    ],
+    "stars": [
+     "Magha",
+     "Pushya",
+     "Punarvasu",
+     "Swati",
+     "Purva Ashadha",
+     "Purva Bhadrapada",
+     "Revati",
+     "Ashwini"
+    ]
+   },
+   "Friday": {
+    "tithis": "Nanda (1, 6, 11) and Bhadra",
+    "stars": [
+     "Ashwini",
+     "Bharani",
+     "Ardra",
+     "Uttara Phalguni",
+     "Chitra",
+     "Swati",
+     "Purva Ashadha",
+     "Revati"
+    ]
+   },
+   "Saturday": {
+    "tithis": "Bhadra and Rikta (4, 9, 14)",
+    "stars": [
+     "Swati",
+     "Rohini",
+     "Vishakha",
+     "Anuradha",
+     "Dhanishta",
+     "Shatabhisha"
+    ]
+   }
+  },
+  "weekday_tithi": "Friday-Nanda, Wednesday-Bhadra, Tuesday-Jaya, Saturday-Rikta, Thursday-Purna (5, 10, 15)",
+  "amrita_siddha": {
+   "Sunday": "Hasta",
+   "Monday": "Shravana",
+   "Tuesday": "Ashwini",
+   "Wednesday": "Anuradha",
+   "Thursday": "Pushya",
+   "Friday": "Revati",
+   "Saturday": "Rohini"
+  },
+  "note": "Siddha yogas strengthen a day; with a strong lagna they give the best chance of success. The OCR places the weekday-tithi groups loosely in places; the star lists are clear."
+ },
+ "elections": {
+  "buying_for_business_X": {
+   "best": "Thursday, the 10th tithi, Pushya",
+   "avoid": "Tuesday (Saturday passable)",
+   "chart": "Strengthen Mercury, the 2nd house and its lord; avoid Mercury afflicted by Mars (stock destroyed, wrangling); Mercury and Jupiter conjunct in the lagna or in mutual aspect - highly favourable"
+  },
+  "selling_for_profit_X": {
+   "best": "Monday, Wednesday, Thursday; Saturday middling; Friday unfavourable; avoid Tuesday",
+   "chart": "Moon and Mercury free of Mars; Moon in Taurus, Cancer or Pisces; Mercury in a kendra or aspecting Jupiter"
+  },
+  "lending_money_X": {
+   "avoid_stars": [
+    "Krittika",
+    "Magha",
+    "Mula",
+    "Shatabhisha",
+    "Uttara Phalguni",
+    "Punarvasu",
+    "one's birth star"
+   ],
+   "note": "Good days to receive money. Avoid Tuesday and Friday and a Saturday new Moon. Lagna and 7th lords in harmony; Moon in Scorpio bad for the lender."
+  },
+  "borrowing_money_X": {
+   "avoid_stars": [
+    "Krittika",
+    "Mula",
+    "Punarvasu",
+    "Dhanishta",
+    "one's birth star"
+   ],
+   "chart": "Avoid the Moon with Mars or Saturn (quarrels, litigation). For business use, the Moon well placed to Mercury and the lagna lord."
+  },
+  "recovering_money_X": "Strong lagna lord; election lagna not 8th or 9th from the birth lagna; lagna and 2nd lords well placed.",
+  "pledging_X": "Articles pledged under Vishakha, Krittika, Bharani, Magha, Purva Phalguni, Purva Ashadha, Purva Bhadrapada, Ardra, Ashlesha, Jyeshtha or Mula do not come back.",
+  "employing_staff_X": "Avoid Tuesday and Saturday; strong 11th lord; Saturn in the 11th free of Mars and Rahu; 6th lord in the 11th; a fixed sign; Mercury unafflicted (else theft).",
+  "making_a_will_X": "Moon, lagna and its lord in fixed signs; Pushya best; Wednesday or Thursday; avoid Tuesday and Friday; for the heir, a lagna of Jupiter or Venus; Mars and Saturn in the 3rd or 11th. (Raman's line about the testator is not reproduced.)",
+  "new_clothes_and_jewellery_X": {
+   "stars": [
+    "Ashwini",
+    "Rohini",
+    "Punarvasu",
+    "Pushya",
+    "Uttara Phalguni",
+    "Hasta",
+    "Chitra",
+    "Swati",
+    "Vishakha",
+    "Dhanishta",
+    "Revati"
+   ],
+   "days": "Monday, Wednesday, Thursday, Friday; Sunday middling",
+   "avoid": "Tuesday, Saturday, tithis 4, 9, 14 and new Moon; for jewellery the Sun and Moon well placed"
+  },
+  "moving_house_X": "In an emergency avoid the birth star; Anuradha, Mrigashira and Hasta best; avoid the 9th tithi; tara and chandra bala; Moon and lagna in fixed signs; Jupiter or Venus in a kendra (lagna or 10th).",
+  "business_journey_XIV": "For meeting an influential person, a lagna that is the 10th of the birth chart; no malefics in the lagna or 9th; Mercury in the lagna, 10th or 11th, unaspected by malefics (especially Saturn); Moon in good aspect to Mercury, not in the 8th or 12th; 2nd lord unafflicted; no mutual aspects of Mars, Saturn and Rahu (hitches).",
+  "travel_XIV": {
+   "tithis": [
+    2,
+    3,
+    5,
+    7,
+    10,
+    11,
+    13
+   ],
+   "avoid_tithis": "14th, full and new Moon",
+   "stars": [
+    "Mrigashira",
+    "Ashwini",
+    "Pushya",
+    "Punarvasu",
+    "Hasta",
+    "Anuradha",
+    "Shravana",
+    "Mula",
+    "Dhanishta",
+    "Revati"
+   ],
+   "avoid_stars": [
+    "Krittika",
+    "Bharani",
+    "Ashlesha",
+    "Vishakha",
+    "Purva Phalguni",
+    "Purva Bhadrapada",
+    "Ardra"
+   ],
+   "quarters": "Start in the 2nd, 3rd or 4th quarter of the star; avoid the 1st.",
+   "directions": "Not east on Saturday or Monday, south on Thursday, west on Sunday or Friday, north on Tuesday or Wednesday - unless starting after 22 ghatis (Thursday), 12 (Tuesday, Wednesday), 15 (Friday, Sunday), 8 (Saturday, Monday).",
+   "lagna": "Aries, Taurus, Cancer, Leo, Libra, Sagittarius; the birth Moon sign is excellent; never the birth lagna or its 5th, 7th or 9th",
+   "combinations": "Moon strong; Moon in 3, 6, 9 or 12 with Jupiter in a kendra; Moon in the lagna with Jupiter or Venus in a kendra; Jupiter strong in the lagna with the Moon not in the 8th; Mercury in the 4th with Jupiter in the 2nd or 7th; benefics in kendras or trikonas; no Mars in the 8th."
+  },
+  "education_XI": {
+   "stars": [
+    "Mrigashira",
+    "Ardra",
+    "Punarvasu",
+    "Pushya",
+    "Hasta",
+    "Chitra",
+    "Swati",
+    "Shravana",
+    "Dhanishta",
+    "Shatabhisha"
+   ],
+   "neutral": [
+    "Rohini",
+    "Uttara Phalguni",
+    "Uttara Ashadha",
+    "Revati"
+   ],
+   "days": "avoid Tuesday, Saturday and Sunday; Wednesday morning best",
+   "tithis": "1st of the dark half, 2, 3, 5, 6, 10, 11; avoid 4, 8, 9, 14, full and new Moon",
+   "lagna": "common signs best, movable ordinary, not fixed",
+   "yogas": "Saraswati yoga (e.g. Wednesday with Hasta, Gemini or Virgo rising); Vidya yoga (e.g. Friday, Pisces rising with Venus at 27°)",
+   "subjects": "Vedas: Pushya, Dhanishta, Shravana; astrology: Ashwini, Punarvasu, Pushya, Hasta, Swati, Mula, Revati; medicine: Dhanishta; music and dance: Hasta, Pushya, Dhanishta, Anuradha, Jyeshtha, Revati, Shatabhisha, Uttara Ashadha, Uttara Bhadrapada"
+  },
+  "land_purchase_XII": {
+   "stars": [
+    "Ashwini",
+    "Rohini",
+    "Mrigashira",
+    "Punarvasu",
+    "Pushya",
+    "Uttara Phalguni",
+    "Hasta",
+    "Swati",
+    "Anuradha",
+    "Uttara Ashadha",
+    "Shravana",
+    "Dhanishta",
+    "Shatabhisha",
+    "Uttara Bhadrapada"
+   ],
+   "days": "Monday, Wednesday, Thursday, Saturday (Raman rejects Tuesday)",
+   "avoid": "rikta tithis",
+   "chart": "fixed lagna; Jupiter in a kendra or trikona; Mars in the 11th, not the lagna; lagna and 7th lords in harmony; 11th lord not in the 12th"
+  },
+  "house_entry_XII": {
+   "stars": [
+    "Rohini",
+    "Mrigashira",
+    "Uttara Phalguni",
+    "Uttara Ashadha",
+    "Chitra",
+    "Uttara Bhadrapada"
+   ],
+   "permissible": [
+    "Anuradha",
+    "Revati"
+   ],
+   "days": "Monday, Wednesday, Thursday, Friday",
+   "tithis": "1st of the dark half; 2, 3, 5, 7, 10, 11, 13 of the bright half",
+   "months": "Vaishakha, Jyeshtha, Magha, Phalguna best",
+   "lagna": "fixed (common ordinary; movable only with Taurus navamsa); 8th empty; malefics in upachayas; benefics in kendras",
+   "personal": "Entry in one's birth Moon sign, birth star or birth lagna is highly favourable. Sun in uttarayana; Jupiter and Venus strong."
+  },
+  "foundation_XII": {
+   "stars": [
+    "Rohini",
+    "Mrigashira",
+    "Chitra",
+    "Hasta",
+    "Jyeshtha",
+    "Uttara Phalguni",
+    "Uttara Ashadha",
+    "Shravana"
+   ],
+   "tithis": "odd tithis except the 9th"
+  },
+  "competitions_XVII": {
+   "stars": [
+    "Ashwini",
+    "Bharani",
+    "Punarvasu",
+    "Pushya",
+    "Hasta",
+    "Chitra",
+    "Vishakha",
+    "Purva Ashadha",
+    "Revati"
+   ],
+   "tithis": [
+    2,
+    3,
+    5,
+    6,
+    11,
+    13
+   ],
+   "note": "Raman: success depends mainly on the birth chart's 2nd house and dashas; the election adds little."
+  },
+  "lawsuits_XVII": {
+   "stars": [
+    "Ashwini",
+    "Rohini",
+    "Mrigashira",
+    "Pushya",
+    "Uttara Phalguni",
+    "Hasta",
+    "Chitra",
+    "Anuradha",
+    "Dhanishta",
+    "Revati"
+   ],
+   "avoid": "Tuesday and Saturday",
+   "chart": "Jupiter in a trikona; no malefic in the 6th; lagna and 6th lords far apart; lagna or navamsa Aries; benefics in kendras - settlement"
+  },
+  "medical_XV": {
+   "policy": "Never advise delaying treatment. Used only when the visitor asks for an elective date (e.g. a planned operation).",
+   "chronic_treatment_stars": [
+    "Ashwini",
+    "Rohini",
+    "Mrigashira",
+    "Punarvasu",
+    "Pushya",
+    "Uttara Phalguni",
+    "Uttara Ashadha",
+    "Uttara Bhadrapada",
+    "Hasta",
+    "Chitra",
+    "Swati",
+    "Anuradha",
+    "Shravana",
+    "Dhanishta",
+    "Shatabhisha",
+    "Revati"
+   ],
+   "surgery": "in the waxing Moon, not at the exact full Moon; Moon not in the birth Moon sign; not on the body part ruled by the Moon's transit sign; 8th house empty; Mars strong; avoid Mars-Saturn aspects; strengthen the house of the body part",
+   "illness_onset": "An illness beginning in the birth star or the 3rd, 5th or 7th from it is more troublesome (a reason to get care promptly)."
+  },
+  "public_XVI": "Ships, towns, heads of state, coronation, deity installation - recorded; not used by the products."
+ },
+ "engine": {
+  "status": "engine-design",
+  "rule": "For a requested activity: (1) remove days failing tara or chandra bala for the visitor (and, for a partnership, for both partners); (2) remove the activity's 'avoid' days, stars and tithis and the general faults; (3) score the rest by the activity's best stars, siddha and amrita-siddha yogas and Pushya; (4) with a birth time and place, check the lagna rules and antidotes. Show the best two or three dates with plain reasons."
+ }
+}
