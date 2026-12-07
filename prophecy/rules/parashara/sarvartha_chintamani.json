@@ -3,7 +3,7 @@
   "status": "text-verified",
   "sources": [
     "Sarvartha Chintamani, English translation of chapters I–III by B. Suryanarain Row (1899)",
-    "Sarvartha Chintamani with the Hindi commentary of Mahidhar Sharma (Sanskrit–Hindi), read in the original: chapters 3 (2nd house), 4 (3rd and 4th houses), 5 (5th and 6th houses) and 6 (7th house) and 7 (8th and 9th houses)"
+    "Sarvartha Chintamani with the Hindi commentary of Mahidhar Sharma (Sanskrit–Hindi), read in the original: chapters 3 (2nd house), 4 (3rd and 4th houses), 5 (5th and 6th houses) and 6 (7th house) , 7 (8th and 9th houses) and 8 (10th to 12th houses)"
   ],
   "use": "Marriage match: fidelity, partner's character, in-laws, remarriage and fortune after marriage, worded as tendencies the text names (decisions.json products.match). Explicit sexual descriptions in the chapter (verses 80–98: kinds of partners, practices, bodily descriptions) are omitted. Partner-death verses are kept in the reference library.",
   "chapters_I_III": {
@@ -382,6 +382,64 @@
         "rule": "Waning Moon with Mars, Rahu or Saturn in the 8th or another dusthana; joined to the 8th lord in cruel amsas",
         "illness": [
           "fevers"
+        ]
+      }
+    ]
+  },
+  "tenth_to_twelfth_ch8": {
+    "source": "Sarvartha Chintamani chapter 8 (Hindi edition)",
+    "tenth": {
+      "good_works": "Jupiter and Mercury strong (with the 10th): performs rites; Jupiter with Venus in the 10th or exalted in the 10th or 2nd: pilgrimage and holy bathing; Mercury in the 12th exalted, or a watery-sign Moon in the 3rd: merit; 10th with Jupiter or Mars: builds halls and public buildings; 10th lord in gopuramsa or mild amsas with benefics and the 9th lord, free of nodes and malefics: rites.",
+      "authority": "Sun or Mars in the 10th with the 10th lord in a kendra: one who gives orders (official); in cruel amsas: harsh orders; with benefics in a good shashtyamsa: gentle authority; Rahu or Ketu in the 10th or 8th with a debilitated 9th lord: authority with difficulty.",
+      "fame": [
+        "Moon in Cancer with Jupiter aspected by Venus in paravatamsa; the Moon's dispositor with benefics or hemmed by benefics; a benefic 10th lord exalted or friendly in a benefic shashtyamsa; the 10th lord in devalokamsa or the 9th-house navamsa with a strong lagna lord: good name.",
+        "10th lord afflicted in cruel shashtyamsas, or the Sun or Saturn in the 10th afflicted or hemmed: ill repute."
+      ],
+      "steadiness": "10th connected with benefics, or the 10th lord exalted: honoured and steadfast; Jupiter or Venus in the 10th connected to benefics: reads others' intentions.",
+      "staff": "6th lord in the 10th with the 10th lord joined to Saturn; 10th lord's navamsa lord linked to Saturn and the 6th lord: many employees.",
+      "renunciation": "Four planets in one house whose lord is not in a kendra or trikona, or four in a kendra, aspected only by Saturn (or Saturn aspected by the lagna lord): renunciation; that house's lord weak or with Gulika in cruel amsas: an unsteady renunciation (as Brihat Jataka XV)."
+    },
+    "eleventh": {
+      "gains": [
+        "2nd lord in the 11th and 11th lord in the 2nd, or both in kendras: gains.",
+        "11th hemmed by benefics or its lord so, in benefic amsas: gains; the 11th lord's dispositor or navamsa or drekkana lord a benefic aspected by the 2nd lord: gains.",
+        "11th lord linked to malefics: losses."
+      ],
+      "direction": "Gains come from the direction of the 11th sign or of the 11th lord.",
+      "ornaments": "Benefic 11th lord strong: many ornaments; linked to malefics: their loss.",
+      "ears": "11th (right ear) and 3rd (left ear) lords benefic: good hearing; malefic links: ear trouble."
+    },
+    "twelfth": {
+      "spending": [
+        "Malefics in the 12th and an afflicted 12th lord: heavy spending; with Saturn, Ketu, Rahu or in cruel amsas: spending on wrong things.",
+        "12th lord's navamsa lord a benefic, in a benefic amsa, hemmed by benefics: spending on good causes.",
+        "12th lord in a kendra or trikona, in exaltation, friendly or own sign or navamsa: spending on duty.",
+        "Weak 12th lord with the 6th lord's aspect: spending through rivals; with a weak 7th lord: through the spouse; with Mars: through siblings; with a weak 5th lord: through children; with the 10th lord and the Sun: through the father; with the 4th lord: through the mother."
+      ],
+      "comforts": "Jupiter, Venus or Mercury in the 12th: vehicles and bed comforts; 12th lord exalted in benefic amsas with benefic aspect: fine beds; malefics linked to the 12th: little rest.",
+      "worship": "The planet in or aspecting the 5th shows the deity one turns to (Sun — the Sun; Moon — a yakshini; Mars — Skanda or Bhairava; Mercury — Sarasvati; Jupiter — Vishnu's forms; Venus — Chamunda); recorded, not used.",
+      "omitted": "Afterlife (heaven or hell) verses — not used."
+    },
+    "illness_combinations": [
+      {
+        "source": "SC 8.(12th).15–16",
+        "rule": "Weak 12th lord in cruel signs or amsas, or debilitated; many malefics in the 12th with the 12th lord joined to Saturn, Ketu or Rahu",
+        "illness": [
+          "limb trouble"
+        ]
+      },
+      {
+        "source": "SC 8.(12th).25",
+        "rule": "12th lord with malefics in a bad shashtyamsa",
+        "illness": [
+          "eye trouble"
+        ]
+      },
+      {
+        "source": "SC 8.(11th).13",
+        "rule": "11th or 3rd lord linked to malefics",
+        "illness": [
+          "ear trouble"
         ]
       }
     ]
