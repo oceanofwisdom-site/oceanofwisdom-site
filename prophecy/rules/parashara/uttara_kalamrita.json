@@ -1340,5 +1340,145 @@
       "reference": "The statements that malefics in these arudhas show 'wives lost' are death rules, kept in the reference library."
     },
     "siblings": "Count the navamsas elapsed in the 3rd house backwards from the Lagna for elder siblings, those yet to come forwards for younger siblings (counts are not predicted)."
-  }
+  },
+  "VI_dashas": {
+    "source": "Uttara Kalamrita chapter VI",
+    "agreement": "Vimshottari order and years, the dasha balance and antardasha arithmetic (years × years; units digit × 3 = days) agree with BPHS 46 and Jataka Parijata XVIII.",
+    "mahadasha_effects": {
+      "Sun": {
+        "good": "children, intelligence, wisdom, authority, knowledge, wealth, fame, happiness",
+        "bad": "suffering, fruitless effort, money loss, ill health, worries, rivals, displeasure of authorities, worry over the father",
+        "illness": [
+          "illness (not named)"
+        ]
+      },
+      "Moon": {
+        "good": "the mother's well-being, land, gardens, house, blessings, wealth, auspicious events, comfort",
+        "bad": "want, misery, loss of pleasure and money, ill health, irritability",
+        "illness": [
+          "illness (not named)"
+        ]
+      },
+      "Mars": {
+        "good": "land, desired objects, clear mind, valour, money, rivals defeated, younger siblings",
+        "bad": "trouble for younger siblings, quarrels, land and fire troubles, wounds, eye trouble, trouble from authorities",
+        "illness": [
+          "injuries and wounds",
+          "eye trouble"
+        ]
+      },
+      "Mercury": {
+        "good": "good clothes, great wealth, grain, prosperity, home, relatives, success",
+        "bad": "travel abroad, irritability, loss of relatives, weaker judgment, worries from traders, quarrels, loss of land",
+        "illness": []
+      },
+      "Jupiter": {
+        "good": "clothing, wealth, grain, status, happiness, house, relatives, success, comforts",
+        "bad": "displeasure of authorities, anxiety, illness, loss of courage, want of money, the father's anger",
+        "illness": [
+          "illness (not named)",
+          "wasting illness"
+        ]
+      },
+      "Venus": {
+        "good": "happiness, prosperity, high position, the eight kinds of wealth, a mind turned to duty, gold, gardens, music and festivals",
+        "bad": "loss of money and serious mistakes (the text's 'wicked, thievish' are verdicts, omitted); illness from many liaisons (marriage match only)",
+        "illness": [
+          "illness of the private parts"
+        ]
+      },
+      "Saturn": {
+        "good": "prosperity, good intelligence, rites, success in trade and many activities, enthusiasm",
+        "bad": "loss of wealth, physical ailments, anger of authorities, confinement (Explicit only), lameness",
+        "illness": [
+          "illness (not named)",
+          "limb trouble"
+        ]
+      },
+      "Rahu": {
+        "good": "full prosperity, high authority, duty, wealth, scriptural knowledge, pilgrimages, influence",
+        "bad": "fear of snakes and poison, ailments of the whole body, danger from weapons and fire, enmity of low people, falls",
+        "illness": [
+          "bodily distress",
+          "risk of poisoning",
+          "injuries and wounds"
+        ]
+      },
+      "Ketu": {
+        "good": "success, wealth after hard or harsh work, favour from foreign rulers, poetry, rivals defeated",
+        "bad": "great difficulties, failures, useless work, loss of job, ulcers, fevers, tremors",
+        "illness": [
+          "ulcers",
+          "fevers",
+          "nervous disorders"
+        ]
+      }
+    },
+    "benefic_or_malefic": "Judge whether the dasha lord is favourable for the chart (functional nature by Lagna, placement) before reading the effects; a natural benefic can be a functional malefic (e.g. Jupiter for Taurus, Cancer, Libra Lagnas).",
+    "rahu_ketu": {
+      "dual_signs": "Rahu and Ketu in dual signs, or with lords of kendras and trikonas, give wealth and power in their periods; in bad houses they give little (some say happiness); with benefics in a malefic house — benefit. (The author adds a rule about the maternal side; death part kept in the reference library.)",
+      "with_yogakarakas": "With powerful yogakarakas: children, authority, fine vehicles.",
+      "as_agents": "Strong in a house, or related to its lord by conjunction, aspect or exchange, they act independently and take on the strength of that sign's lord; the house and its lord modify their results.",
+      "dignities": {
+        "author": "Rahu exalted in Taurus, own Aquarius, moolatrikona Gemini, enemy Leo, friendly Libra; Ketu exalted in Scorpio, own Scorpio, moolatrikona Virgo, enemy Cancer, friendly Capricorn; neutral Aries, Sagittarius, Pisces.",
+        "Phaladeepika": "benefic signs for Rahu Taurus, Cancer, Aries, Scorpio, Aquarius; for Ketu Pisces, Virgo, Taurus, second half of Sagittarius.",
+        "translator": "Sastri prefers Rahu exalted in Gemini (moolatrikona Taurus); Jupiter with Rahu is 'chandala yoga'; Jupiter with Ketu gives wisdom and liberation in a good place.",
+        "library": "The library follows BPHS 3 for node dignities (bphs_background.json); these are stored as variants."
+      },
+      "reference": "Rahu or Ketu in the 2nd or 7th, or with maraka lords, as death-timing rules — reference library."
+    },
+    "sub_periods": [
+      "Take the mahadasha lord's sign as Lagna and count to the antardasha lord: not 6/8 from each other — good; 6/8 — bad; 6, 8, 12 from the dasha lord — the sub-lord acts as its enemy; in kendras/trikonas from it, with it, or 7th from it — good.",
+      "Dashas and sub-periods of kendra and trikona lords are auspicious; of 6, 8, 12 lords troublesome.",
+      "Malefic dasha lord with a benefic sub-lord not joined to it: bad; joined: mixed.",
+      "A yogakaraka dasha lord gives the yoga first; a fully auspicious yogakaraka period can postpone the harm of a malefic sub-period.",
+      "The dasha lord's own sub-period is not expected to be its best."
+    ],
+    "mutual_periods": [
+      {
+        "pair": [
+          "Jupiter",
+          "Venus"
+        ],
+        "good": "strong, in good houses with benefic aspect: wealth, happiness with spouse and children, rites, births and marriages",
+        "bad": "6/8 or 2/12 from each other, or joined to or aspected by the lords of those houses and malefics, weak in sthana bala: separation from spouse and children, trouble through liaisons, fear of authorities (marriage match: a timing caution for separation)"
+      },
+      {
+        "pair": [
+          "Venus",
+          "Saturn"
+        ],
+        "rule": "Both exalted, own or vargottama and strong: their mutual periods can bring a great fall ('even a king becomes a beggar'); one strong, one weak: the weaker's result; both weak and 6/8/12 from each other, or owning such houses: good results — a paradox the translator says needs care (not reliable in his experience)."
+      },
+      {
+        "pair": [
+          "Sun",
+          "Saturn"
+        ],
+        "rule": "In own or exaltation signs or navamsas, in or owning kendras and trikonas: favour, wealth, happiness in each other's sub-periods; as malefics: losses."
+      },
+      {
+        "pair": [
+          "Mars",
+          "Jupiter"
+        ],
+        "rule": "Strong, well placed, benefic-aspected: luxuries, good children, marriages; otherwise the opposite (translator doubts it)."
+      },
+      {
+        "pair": [
+          "Mercury",
+          "Jupiter"
+        ],
+        "rule": "Strong: good deeds, learning, trade skill, spouse, children; the same pattern for Jupiter–Venus, Jupiter–Moon, Moon–Venus, Jupiter–Sun, Sun–Mars, Sun–Mercury."
+      }
+    ],
+    "annual_return": "Varsha phala: the chart for the Sun's return to its natal degree; the year's dasha starts from the planet indexed by counting from the birth star to the Moon's star at the return (author's simplified method; Tajaka methods differ) — recorded, not used (the library's solar return uses Simmonite and Abu Ma'shar)."
+  },
+  "I_II_basics": "Chapters I–II (birth-time rectification, Mandi and Gulika, saptavarga strengths, shadbala and aspects) agree with BPHS and Phaladeepika as already stored; not repeated.",
+  "III_longevity": "Chapter III (amsa ayurdaya and life-span yogas) — reference only; not stored for reports.",
+  "VII_prashna": [
+    "Chapter VII: casting a lost horoscope from a number and Jupiter's sign, and question charts (number → Lagna and navamsa, arudha of the querist's position, badhaka signs: 11th from movable, 9th from fixed, 7th from dual; applying aspects within 12° between the lagna lord and the matter's lord; a planet between them with an applying aspect — help through a middleman) — recorded, not used (the engine uses birth data)."
+  ],
+  "VIII_rites_and_muhurta": "Chapter VIII: nisheka, rites for births in gandanta stars (Ashlesha–Magha, Jyeshtha–Mula, Revati–Ashwini), puberty, eclipse effects, amrita ghatikas for medicine, adoption ceremonies and marriage preliminaries (invitations, the pandal, the Moon on the wedding day) — electional and ritual; recorded, not used.",
+  "second_kanda": "Second Kanda: electional rules and Dharma-shastra customs (kinship and gotra prohibitions, the author's objection to marrying a maternal uncle's daughter, inheritance and adoption law). Social and legal custom, not astrology; not used — civil law governs marriage eligibility."
 }

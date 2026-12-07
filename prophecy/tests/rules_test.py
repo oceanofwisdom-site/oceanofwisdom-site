@@ -375,5 +375,11 @@ check("Kalaprakasika Sunday Yamaganda starts 12:00", _t(kp_["Yamaganda"]["Sunday
 check("Kalaprakasika Sunday Gulika starts 15:00", _t(kp_["Gulika"]["Sunday"]) == 15.0)
 check("Kalaprakasika Monday Rahu kalam starts 7:30", _t(kp_["Rahu kalam"]["Monday"]) == 7.5)
 
+
+ukd = json.loads((ROOT / "parashara/uttara_kalamrita.json").read_text(encoding="utf-8"))
+for p_, v_ in ukd["VI_dashas"]["mahadasha_effects"].items():
+    check(f"UK VI dasha illness themes: {p_}", all(i in themes for i in v_["illness"]), str([i for i in v_["illness"] if i not in themes]))
+check("UK V: 12 houses and 9 planets parsed", len(ukd["karakatvas_V"]["houses"]) == 12 and len(ukd["karakatvas_V"]["planets"]) == 9)
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)
