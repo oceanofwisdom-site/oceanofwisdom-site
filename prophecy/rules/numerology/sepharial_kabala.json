@@ -1,0 +1,133 @@
+{
+ "title": "Sepharial, The Kabala of Numbers (1920) - birth-date kabala and number harmony",
+ "status": "school-choice",
+ "source": "Sepharial (W. Gorn Old), The Kabala of Numbers, Part I, 1920 edition (archive.org text layer)",
+ "use": "Match report (business and marriage): an optional, low-weight 'number harmony' note. SLOW report: a short 'your number' character line. Always labelled as Western occult numerology (early 20th century), not Jyotish.",
+ "planet_numbers": {
+  "status": "text-verified",
+  "source": "ch. I (after John Heydon, Holy Guide) and ch. VIII (planetary hours)",
+  "positive_negative": {
+   "Sun": [
+    1,
+    4
+   ],
+   "Moon": [
+    7,
+    2
+   ],
+   "Saturn": [
+    8,
+    1
+   ],
+   "Jupiter": [
+    3,
+    6
+   ],
+   "Mars": [
+    9,
+    5
+   ],
+   "Venus": [
+    6,
+    3
+   ],
+   "Mercury": [
+    5,
+    9
+   ]
+  },
+  "note": "Chapter I gives Saturn 8, Jupiter 3, Mars 9, Venus 6, Mercury 5, Sun 1 (positive) / 4 (negative), Moon 7 (increasing) / 2 (decreasing). Chapter VIII adds a negative value for every planet; each planet's two values sum to a unit value of 5 or 9."
+ },
+ "astronomical_date": {
+  "status": "text-verified",
+  "source": "ch. IV",
+  "rule": "Use the date at the noon before birth. A morning birth (before noon) takes the previous civil date; an afternoon birth keeps the civil date. Old-style dates are converted to new style first."
+ },
+ "square_of_three": {
+  "status": "text-verified",
+  "source": "ch. IV ('the Table of Saturn or Fulfilment')",
+  "magic_square": [
+   [
+    4,
+    9,
+    2
+   ],
+   [
+    3,
+    5,
+    7
+   ],
+   [
+    8,
+    1,
+    6
+   ]
+  ],
+  "planetary_square": [
+   [
+    3,
+    1,
+    9
+   ],
+   [
+    6,
+    7,
+    5
+   ],
+   [
+    2,
+    8,
+    4
+   ]
+  ],
+  "rows": {
+   "top (spiritual: freedom, expansion, individuality)": "Jupiter 3, Sun 1, Mars 9",
+   "middle (mental: Venus and Mercury united, the positive Moon)": "Venus 6, Moon 7, Mercury 5",
+   "bottom (physical: vital, astral, mortality)": "Moon 2, Saturn 8, Sun 4"
+  },
+  "method": "Take the day, month and last two digits of the year (century digits are not used). Mark each digit in the planetary square. Year digits describe the generation, the month digit is more specific, and the day digits are the most personal; the final day digit 'gives the personal touch'. Two planets marked in adjacent cells are read as a 'conjunction' (e.g. Moon 2 with Venus 6: art, music, refinement; Mars 9 with Mercury 5: keenness, acumen, some opportunism). The sum of all the digits, reduced, is the 'sum of the nativity'.",
+  "example": "25 June 1899, 10 a.m. -> astronomical date 25/6/99 -> digits 2, 5, 6, 9, 9; double 9 (Mars) belongs to the generation; sum 31 = 4 (a practical, realising character).",
+  "digit_meanings": {
+   "1": "Sun: individuality, rulership, self-assertion",
+   "2": "Moon (decreasing): flexibility, change, instability, travel",
+   "3": "Jupiter: expansion, increase, growth, wealth",
+   "4": "Sun (negative): realisation, practical results, materiality, pride",
+   "5": "Mercury: intellect, learning, activity, commerce, language, science",
+   "6": "Venus: art, poetry, music, social grace, affection, love, sympathy",
+   "7": "Moon (increasing): psychic force, influence, popularity, voyages, adaptability",
+   "8": "Saturn: privation, obstruction, decay, loss (the source's harsher words are not used)",
+   "9": "Mars: freedom, energy, keenness, zeal, penetration, fever"
+  },
+  "meanings_note": "As printed, the list runs 1-10 with the 'realisation' line repeated for 4 and 5, which shifts every later meaning down by one. Read against the planet numbers (Mercury 5 = commerce, Venus 6 = art, Saturn 8 = privation, Mars 9 = zeal), the duplicate is a printing error; the corrected list is used here.",
+  "fortunate_dates": "A date whose digits reduce to the person's own nativity number is fortunate. A date reducing to the number opposed to it is unfortunate. Sepharial's example: nativity 4 (Sun) - dates of 8 (Saturn) are unfortunate, Saturn opposing both Sun and Moon."
+ },
+ "key_number": {
+  "status": "text-verified",
+  "source": "ch. XIV ('Success and Failure')",
+  "by_date": "Add the day, month and year of birth and reduce to one digit. The year is generic, the month specific, the day individual.",
+  "by_planetary_time": "More exact, when the birth time is known: the planet ruling the weekday, the planetary hour (sunrise to sunset divided into 12; morning hours positive, afternoon hours negative), and the planet ruling the minute (each planetary hour divided into 7 successive parts). Add their numbers (negative values in negative hours) and reduce.",
+  "time_example": "Tuesday 26 April 1910, 4.05 p.m.: Mars (day), Venus (hour), Moon (minute); all negative: 5 + 3 + 2 = 10 = 1.",
+  "fallback": "When the birth time is unknown, compare two people by the Table of Three (square of three). Always compare both people by the same method."
+ },
+ "harmony": {
+  "status": "text-verified (partial)",
+  "source": "ch. XIV; ch. IV",
+  "rule": "A person prospers with associates whose key number is the same or sympathetic, and is held back by those whose number is opposed. Use it to choose a spouse, partners, a house (by its number or name value) and the day, hour and part of the hour for business.",
+  "stated_pairs": {
+   "3-3": "in tune ('syntonic')",
+   "3-6": "sympathetic",
+   "3-5": "discordant (Sepharial's reading: 3 theological, 5 commercial)",
+   "3-8": "opposed: mutually destructive (increase against privation)",
+   "4-8": "opposed (Sun against Saturn, ch. IV)",
+   "same number": "reinforcing"
+  },
+  "contradiction": "9-5: on one page Sepharial says 9 (executive) and 5 (commercial) are in sympathy 'as our kabala informs us'; a few lines later he says a Mars-9 person 'would blight his prospects by alliance with' a Mercury-5 person. The engine does not score 9-5.",
+  "missing_table": "Sepharial promises 'a single tabular statement of the sympathies and antipathies' but none is printed in this edition. Pairs not listed above are left unscored ('not judged')."
+ },
+ "engine": {
+  "status": "engine-design",
+  "match": "Compute each person's key number by date (and by planetary time when both birth times are known). Same or a stated sympathetic pair: a short positive line. A stated opposed or discordant pair: 'your numbers pull in different directions; agree roles clearly'. Otherwise no line. Weight: lowest of all match factors; it never changes a verdict.",
+  "wording": "Number 8 is described as 'restriction and effort', never with Sepharial's death or ruin words."
+ },
+ "studied_not_used": "Name kabala (Hebrew, Greek and Tarot letter values, Temurah, name-times-letter-position methods; ch. II-IV) needs the name in Hebrew letters - not used. Chapters on pi, cosmic symbolism, and 'law of values' (market cycles) - not relevant to the products."
+}
