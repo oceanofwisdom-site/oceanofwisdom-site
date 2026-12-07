@@ -3,7 +3,7 @@
   "status": "text-verified",
   "sources": [
     "Sarvartha Chintamani, English translation of chapters I–III by B. Suryanarain Row (1899)",
-    "Sarvartha Chintamani with the Hindi commentary of Mahidhar Sharma (Sanskrit–Hindi), read in the original: chapter 3 (2nd house) and chapter 6 (7th house)"
+    "Sarvartha Chintamani with the Hindi commentary of Mahidhar Sharma (Sanskrit–Hindi), read in the original: chapters 3 (2nd house), 5 (5th and 6th houses) and 6 (7th house)"
   ],
   "use": "Marriage match: fidelity, partner's character, in-laws, remarriage and fortune after marriage, worded as tendencies the text names (decisions.json products.match). Explicit sexual descriptions in the chapter (verses 80–98: kinds of partners, practices, bodily descriptions) are omitted. Partner-death verses are kept in the reference library.",
   "chapters_I_III": {
@@ -162,6 +162,130 @@
         "rule": "6th and 2nd lords in the Lagna with Saturn and Mars in the 12th",
         "illness": [
           "ear trouble"
+        ]
+      }
+    ]
+  },
+  "fifth_sixth_ch5": {
+    "source": "Sarvartha Chintamani chapter 5 (Hindi edition)",
+    "children": {
+      "rules": [
+        "Lagna and 5th lords in a kendra with benefics and a strong 2nd lord: children are assured; the 5th lord's navamsa dispositor with or aspected by benefics: likewise; lagna lord in the 7th, 9th lord in the 7th, 2nd lord rising: likewise.",
+        "5th lord in a cruel navamsa, debilitated, combust, malefic-aspected or in a dusthana; the 9th, 5th and 7th lords' navamsa lords with malefics in malefic navamsas: children are hard to have (shown only at Explicit, as 'children may come late or after effort').",
+        "5th lord in mild amsas or gopuramsa and above, the 9th lord likewise, the lagna lord with benefics: children come.",
+        "Saturn rising, Jupiter in the 8th, Mars in the 12th: a child late in life.",
+        "5th lord a male planet: the first child a son (the sex of children is not predicted).",
+        "Lagna and 5th lords friends: child and parent on good terms; the 5th lord aspecting or in the Lagna: a dutiful child."
+      ],
+      "omitted": "'Ending the family line' verses (v23–28) are kept as reference; sex-of-child verses are not used."
+    },
+    "intelligence": [
+      "5th lord a benefic with benefic aspect or in a benefic sign: sharp intelligence; 5th lord's navamsa dispositor aspected by benefics or in a vaiseshikamsa: likewise; the 5th hemmed by benefics with Mercury as 5th lord and Jupiter in the 5th: clever, persuasive mind.",
+      "5th lord and karaka in mild amsas with benefic aspect, or in gopuramsa: strong memory; karaka's dispositor in a kendra or trikona aspected by the karaka: reads others' minds.",
+      "Malefics in the 5th with an afflicted 5th lord or a cruel shashtyamsa: judgment suffers; Saturn in the 5th aspecting the lagna lord with an afflicted 5th lord: a slow mind.",
+      "Mercury in the 5th aspected by Jupiter and Venus, the 5th lord likewise: guides others' thinking; 5th lord in gopuramsa: able in reasoning; a strong Jupiter with the karaka's dispositor aspecting the Lagna: adviser to those in power, generous; karaka or 5th lord in a kendra or trikona or gopuramsa: a far-sighted adviser."
+    ],
+    "father": "The father from the 5th, 9th and the Sun; Sun in the 4th: the father's wealth.",
+    "heart": "5th lord in the 12th with the 12th lord, or debilitated, in an enemy sign or combust: heart trouble (v67).",
+    "sixth_house": {
+      "enemies": [
+        "6th lord in a dusthana debilitated, combust or in an enemy sign with a strong lagna lord: rivals are defeated.",
+        "6th lord with benefics in a benefic sign: rivals become friends; 6th lord weaker than the lagna lord with benefic aspect: friendship with rivals.",
+        "6th lord in a kendra aspected by malefics, or many malefics in the 6th: trouble from rivals.",
+        "9th lord in the 6th aspected by the 6th lord, which is joined to Saturn and Mars: trouble from thieves and fire."
+      ],
+      "community": "Strong 6th lord in gopuramsa aspected by the Sun with a strong lagna lord: helps one's community; afflicted 6th lord in cruel amsas: the community declines; lagna lord in paravatamsa with a weak 4th lord: rises within one's community.",
+      "tastes": "Mercury or a benefic in the 6th: fond of savoury food; Jupiter or Venus as 6th lord in gopuramsa: fond of sweets; Venus with Mercury in the 6th: fond of sour things (trivia, not reported).",
+      "captivity": "6th and lagna lords with Saturn in a kendra or trikona, or with Rahu or Ketu: confinement (Explicit only; as Jataka Parijata VI).",
+      "reference": "v18–31: manners of untimely death (sudden death, cholera, poison, hanging, battle) — kept in the reference library.",
+      "omitted": "v11–12: self-mutilation and the spouse's condition — omitted verdicts; Rahu or Ketu with the 6th: 'spirits' as a cause — not reported."
+    },
+    "illness_combinations": [
+      {
+        "source": "SC 5.(6th).1",
+        "rule": "6th lord with a malefic in the Lagna or 8th (in the 10th aspected by malefics: lasting scars)",
+        "illness": [
+          "boils",
+          "ulcers"
+        ]
+      },
+      {
+        "source": "SC 5.(6th).6",
+        "rule": "Ketu with the 6th lord in the 6th (benefic aspect lessens it)",
+        "illness": [
+          "skin disease (leprosy)"
+        ]
+      },
+      {
+        "source": "SC 5.(6th).10",
+        "rule": "Lagna and 6th lords with the Sun / Moon / Saturn",
+        "illness": [
+          "fevers",
+          "boils",
+          "wind disorders"
+        ]
+      },
+      {
+        "source": "SC 5.(6th).32–35",
+        "rule": "Sun in the 6th with an afflicted 6th lord (bile ulcer near the navel); likewise the Moon (wind), Mercury (phlegm and wind), Jupiter (abscess), Venus (diarrhoea), Saturn (abdominal swelling)",
+        "illness": [
+          "ulcers",
+          "bile disorders",
+          "wind disorders",
+          "phlegm disorders",
+          "boils",
+          "diarrhoea",
+          "abdominal swelling (gulma)"
+        ]
+      },
+      {
+        "source": "SC 5.(6th).36",
+        "rule": "Moon with Mars in the 6th; with the Sun too",
+        "illness": [
+          "giddiness",
+          "anaemia",
+          "stomach pain"
+        ]
+      },
+      {
+        "source": "SC 5.(6th).37",
+        "rule": "Moon with Mercury in the 6th aspected by Venus and the Moon, in a cruel amsa",
+        "illness": [
+          "wasting illness"
+        ]
+      },
+      {
+        "source": "SC 5.(6th).38–39",
+        "rule": "Saturn and Mars in the 6th aspected by the Sun and Rahu with a weak lagna lord; without benefic aspect",
+        "illness": [
+          "chronic illness",
+          "breathing trouble",
+          "cough and lung trouble",
+          "wasting illness"
+        ]
+      },
+      {
+        "source": "SC 5.(6th).41",
+        "rule": "(condition partly illegible)",
+        "illness": [
+          "nasal trouble"
+        ]
+      },
+      {
+        "source": "SC 5.(6th).42",
+        "rule": "Weak 6th lord, or the 6th lord rising, or Mars rising",
+        "illness": [
+          "headaches",
+          "abdominal swelling (gulma)",
+          "urinary trouble",
+          "ulcers"
+        ]
+      },
+      {
+        "source": "SC 5.67",
+        "rule": "5th lord in the 12th with the 12th lord, or debilitated, in an enemy sign or combust",
+        "illness": [
+          "heart trouble"
         ]
       }
     ]
