@@ -1,169 +1,181 @@
 {
-  "title": "Charts of women (Phaladeepika XI)",
-  "status": "text-verified",
-  "source": "Phaladeepika (Sastri 1937) chapter XI, slokas 1–11",
-  "gender_scope": "female",
-  "gender_rule": "Applies only to visitors who choose 'female' (decisions.json, gender). XI.1 itself says all rules for men apply equally to women; this file only adds to them.",
-  "houses": {
-    "source": "XI.1",
-    "rule": "For a woman's chart, besides the usual readings: prosperity and happiness from the 8th (from the Lagna or Moon, whichever is stronger); children also from the 9th; appearance from the Lagna; the partner and her influence in marriage from the 7th; home life from the 4th. Benefics in these help; malefics harm unless they own the house."
+ "title": "Charts of women (Phaladeepika XI)",
+ "status": "text-verified",
+ "source": "Phaladeepika (Sastri 1937) chapter XI, slokas 1–11",
+ "gender_scope": "female",
+ "gender_rule": "Applies only to visitors who choose 'female' (decisions.json, gender). XI.1 itself says all rules for men apply equally to women; this file only adds to them.",
+ "houses": {
+  "source": "XI.1",
+  "rule": "For a woman's chart, besides the usual readings: prosperity and happiness from the 8th (from the Lagna or Moon, whichever is stronger); children also from the 9th; appearance from the Lagna; the partner and her influence in marriage from the 7th; home life from the 4th. Benefics in these help; malefics harm unless they own the house."
+ },
+ "favourable": [
+  {
+   "source": "XI.2",
+   "rule": "Lagna and Moon in even signs aspected by benefics: good children, an excellent partner, prosperity and fine qualities."
   },
-  "favourable": [
-    {
-      "source": "XI.2",
-      "rule": "Lagna and Moon in even signs aspected by benefics: good children, an excellent partner, prosperity and fine qualities."
-    },
-    {
-      "source": "XI.3, 5",
-      "rule": "7th house or the setting navamsa owned by a benefic: a partner who is distinguished, learned and wealthy; personal good fortune."
-    },
-    {
-      "source": "XI.5",
-      "rule": "Benefics in the trikonas: happiness, children, wealth and a good nature."
-    },
-    {
-      "source": "XI.10",
-      "rule": "Lords of the Lagna, the 9th and the Moon sign with benefics, well placed and not combust: esteemed by relatives, good deeds, prosperity, a happy marriage and good children; the length of that happy period follows the benefic strength of the 8th."
-    }
-  ],
-  "unfavourable": [
-    {
-      "source": "XI.3",
-      "rule": "7th or setting navamsa owned by a malefic: a difficult partner, money lost, the couple may live apart.",
-      "level": "candid"
-    },
-    {
-      "source": "XI.3",
-      "rule": "Mixed planets in the 7th: a second marriage.",
-      "level": "explicit"
-    },
-    {
-      "source": "XI.4",
-      "rule": "Moon in Scorpio, Virgo, Taurus or Leo in the 5th: few children.",
-      "level": "candid"
-    },
-    {
-      "source": "XI.4",
-      "rule": "7th or setting navamsa owned by Saturn, Mars or the Sun: a reproductive-health weakness.",
-      "illness": [
-        "reproductive health trouble"
-      ],
-      "level": "candid"
-    },
-    {
-      "source": "XI.5",
-      "rule": "Weak malefics in the trikonas: difficulty with children.",
-      "level": "candid",
-      "not_predicted": "The sloka also speaks of children dying early; never predicted."
-    }
-  ],
-  "conception_timing": {
-    "source": "XI.11",
-    "rule": "Menses beginning with the Moon in a non-upachaya place from her Moon sign, aspected by Mars, favour conception; conception is best attempted with the Moon in an upachaya (3, 6, 10, 11) aspected by Jupiter, at a sound Lagna, avoiding parva days.",
-    "level": "explicit"
+  {
+   "source": "XI.3, 5",
+   "rule": "7th house or the setting navamsa owned by a benefic: a partner who is distinguished, learned and wealthy; personal good fortune."
   },
-  "omitted": "XI.2 (odd signs with malefics), XI.4 (malefics in the 4th), XI.6–8 (Moon's trimsamsa readings) are chastity and character verdicts; XI.3 (widowhood, causing the husband's death, her own death) and XI.9 (the husband's relatives dying by the wife's birth star) are death predictions. All are kept in reference_only.",
-  "areas": [
-    "marriage",
-    "children",
-    "health"
-  ],
-  "bphs_80": {
-    "source": "BPHS (Santhanam) chapter 80, slokas 1–55",
-    "status": "text-verified",
-    "gender_scope": "female",
-    "houses": "80.2–4: as for men, plus: appearance from the Lagna, children from the 5th, the partner's fortune from the 7th (the 8th's widowhood reading is never used).",
-    "reportable": [
-      {
-        "source": "80.5",
-        "rule": "Lagna and Moon in even signs: fine qualities, steadfast, attractive, healthy.",
-        "polarity": "+"
-      },
-      {
-        "source": "80.7",
-        "rule": "One in an odd and one in an even sign: qualities of both, by the stronger.",
-        "polarity": "0"
-      },
-      {
-        "source": "80.17–21",
-        "rule": "A benefic in the 7th: a happy, faithful marriage; benefics and malefics there: mixed; a movable 7th: a partner often away.",
-        "polarity": "0",
-        "area": "marriage"
-      },
-      {
-        "source": "80.22–25",
-        "rule": "The 7th or setting navamsa of Mercury: a learned, clever partner; Jupiter: a meritorious, self-controlled partner; Venus: a fortunate, good-looking partner; Leo: a gentle, hard-working partner; the Moon: an affectionate, gentle partner; mixed signs: mixed.",
-        "area": "marriage"
-      },
-      {
-        "source": "80.34, 38–41",
-        "rule": "Moon and Venus with Saturn or Mars and the 5th afflicted; Sun and Moon in a Leo or Cancer 8th; Moon and Venus in an Aries, Scorpio, Capricorn or Aquarius Lagna aspected by malefics; Jupiter and Venus with Mars, or Mars with Saturn, in the 8th: difficulty conceiving.",
-        "level": "candid",
-        "area": "children",
-        "illness": [
-          "reproductive health trouble"
-        ]
-      },
-      {
-        "source": "80.36",
-        "rule": "Venus and the Moon in a Gemini or Virgo Lagna: happy and comfortable in the parental home.",
-        "polarity": "+"
-      },
-      {
-        "source": "80.37",
-        "rule": "Moon, Mercury and Venus in the Lagna: many good qualities and happiness; Jupiter there: happiness, wealth and children.",
-        "polarity": "+"
-      },
-      {
-        "source": "80.46",
-        "rule": "The 7th lord or a benefic in the 7th from the Lagna or Moon cancels the 'visha kanya' combination (80.43–45, a verdict).",
-        "polarity": "+"
-      },
-      {
-        "source": "80.52",
-        "rule": "Jupiter, Mars, Mercury and Venus strong with an even Lagna: learned in the sciences, a teacher of philosophy.",
-        "polarity": "+",
-        "area": "learning"
-      },
-      {
-        "source": "80.53",
-        "rule": "A malefic in the 7th and a planet in the 8th: a renunciate inclination.",
-        "area": "spirituality"
-      },
-      {
-        "source": "80.48–49",
-        "rule": "The combination for losing a partner applies to men as well; when two people with it marry each other, it ceases to act (recorded; the loss itself is never predicted).",
-        "level": "explicit"
-      }
-    ],
-    "omitted": "80.6, 9–16, 17–21 (partner verdicts), 26–33, 35, 42–45, 50–51 (character, sexual and chastity verdicts by trimsamsa and 8th-house planets) and 80.40, 47, 54–55 (still-birth, widowhood, dying before or with the husband) are kept in the reference-only library."
+  {
+   "source": "XI.5",
+   "rule": "Benefics in the trikonas: happiness, children, wealth and a good nature."
   },
-  "saravali_45": {
-    "source": "Saravali (Kalyanavarma), chapter 45 'Stri-jataka', Sanskrit text (1907 edition), verses 1–32 — read in the original",
-    "agreement": "Closely parallels Brihat Jataka XXIV and Phaladeepika XI (already stored); additions below.",
-    "houses_v2": "Widowhood from the 8th (never used), body from the Lagna (or Moon), husband and married fortune from the 7th, children from the 5th.",
-    "lagna_moon_v3_4": "Lagna and Moon in even signs aspected by benefics: good conduct, looks, ornaments and qualities; in odd signs with malefic aspect: a forceful temperament, less ease (the verse's harsher words omitted).",
-    "trimsamsa_v5_13": "Results by the trimsamsa of Mars, Venus, Mercury, Jupiter, Saturn in each lord's signs — positive items kept for the marriage match (Mercury's: skilled in arts, knowledgeable; Jupiter's: virtuous, many good qualities; Venus's in some signs: renowned qualities); the chastity and conduct verdicts are omitted (omitted_verdicts.json).",
-    "husband_from_7th_navamsa_v20_24": {
-      "Saturn": "an older, less refined partner",
-      "Mars": "passionate, quick-tempered",
-      "Venus": "very attractive and fortunate",
-      "Mercury": "skilled and knowledgeable",
-      "Moon": "loving and gentle",
-      "Jupiter": "virtuous, self-controlled",
-      "Sun": "hard-working, very sharp",
-      "note": "By the sign or navamsa in the 7th; planets in the 7th always strengthen these (v24). Used for the partner description in the match."
-    },
-    "seventh_occupants_v15_17": [
-      "7th empty and weak without benefic aspect: a weak partner; a movable sign there: a partner often away; Mercury and Saturn there: a partner of low vitality.",
-      "Sun in the 7th: the partner may leave (harsher wording reference only); Saturn in the 7th with malefic aspect: late marriage.",
-      "Weak, combust malefics in the 7th aspected by malefics: separation (the remainder is reference only)."
-    ],
-    "affair_tendency_v18": "Venus and Mars in each other's navamsa: attraction outside marriage (marriage match only, as a tendency); Venus and Saturn mutually linked in a Taurus or Libra navamsa rising: strong desire (Explicit only).",
-    "lagna_combinations_v25_26": "Moon and Venus rising: jealous but fond of comfort; Moon and Mercury rising: happy, skilled in arts, gracious; Venus and Mercury rising: attractive, fortunate, skilled, comfortable — with malefics the reverse.",
-    "children_v28": "Moon in Virgo, Scorpio, Taurus or Leo: fewer children (Explicit only, as 'children may be few').",
-    "spiritual_v30_31": "A malefic in the 7th with a planet in the 9th: an ascetic path; Mercury, Jupiter, Venus and the Moon strong in an even Lagna: learned, a teacher of philosophy.",
-    "use_at_marriage_v32": "The same rules may be read at birth, at the wedding, and when choosing a partner; Saravali says they apply equally to the husband's chart.",
-    "reference": "v16–17, v27: widowhood and the husband's death — reference library."
+  {
+   "source": "XI.10",
+   "rule": "Lords of the Lagna, the 9th and the Moon sign with benefics, well placed and not combust: esteemed by relatives, good deeds, prosperity, a happy marriage and good children; the length of that happy period follows the benefic strength of the 8th."
   }
+ ],
+ "unfavourable": [
+  {
+   "source": "XI.3",
+   "rule": "7th or setting navamsa owned by a malefic: a difficult partner, money lost, the couple may live apart.",
+   "level": "candid"
+  },
+  {
+   "source": "XI.3",
+   "rule": "Mixed planets in the 7th: a second marriage.",
+   "level": "explicit"
+  },
+  {
+   "source": "XI.4",
+   "rule": "Moon in Scorpio, Virgo, Taurus or Leo in the 5th: few children.",
+   "level": "candid"
+  },
+  {
+   "source": "XI.4",
+   "rule": "7th or setting navamsa owned by Saturn, Mars or the Sun: a reproductive-health weakness.",
+   "illness": [
+    "reproductive health trouble"
+   ],
+   "level": "candid"
+  },
+  {
+   "source": "XI.5",
+   "rule": "Weak malefics in the trikonas: difficulty with children.",
+   "level": "candid",
+   "not_predicted": "The sloka also speaks of children dying early; never predicted."
+  }
+ ],
+ "conception_timing": {
+  "source": "XI.11",
+  "rule": "Menses beginning with the Moon in a non-upachaya place from her Moon sign, aspected by Mars, favour conception; conception is best attempted with the Moon in an upachaya (3, 6, 10, 11) aspected by Jupiter, at a sound Lagna, avoiding parva days.",
+  "level": "explicit"
+ },
+ "omitted": "XI.2 (odd signs with malefics), XI.4 (malefics in the 4th), XI.6–8 (Moon's trimsamsa readings) are chastity and character verdicts; XI.3 (widowhood, causing the husband's death, her own death) and XI.9 (the husband's relatives dying by the wife's birth star) are death predictions. All are kept in reference_only.",
+ "areas": [
+  "marriage",
+  "children",
+  "health"
+ ],
+ "bphs_80": {
+  "source": "BPHS (Santhanam) chapter 80, slokas 1–55",
+  "status": "text-verified",
+  "gender_scope": "female",
+  "houses": "80.2–4: as for men, plus: appearance from the Lagna, children from the 5th, the partner's fortune from the 7th (the 8th's widowhood reading is never used).",
+  "reportable": [
+   {
+    "source": "80.5",
+    "rule": "Lagna and Moon in even signs: fine qualities, steadfast, attractive, healthy.",
+    "polarity": "+"
+   },
+   {
+    "source": "80.7",
+    "rule": "One in an odd and one in an even sign: qualities of both, by the stronger.",
+    "polarity": "0"
+   },
+   {
+    "source": "80.17–21",
+    "rule": "A benefic in the 7th: a happy, faithful marriage; benefics and malefics there: mixed; a movable 7th: a partner often away.",
+    "polarity": "0",
+    "area": "marriage"
+   },
+   {
+    "source": "80.22–25",
+    "rule": "The 7th or setting navamsa of Mercury: a learned, clever partner; Jupiter: a meritorious, self-controlled partner; Venus: a fortunate, good-looking partner; Leo: a gentle, hard-working partner; the Moon: an affectionate, gentle partner; mixed signs: mixed.",
+    "area": "marriage"
+   },
+   {
+    "source": "80.34, 38–41",
+    "rule": "Moon and Venus with Saturn or Mars and the 5th afflicted; Sun and Moon in a Leo or Cancer 8th; Moon and Venus in an Aries, Scorpio, Capricorn or Aquarius Lagna aspected by malefics; Jupiter and Venus with Mars, or Mars with Saturn, in the 8th: difficulty conceiving.",
+    "level": "candid",
+    "area": "children",
+    "illness": [
+     "reproductive health trouble"
+    ]
+   },
+   {
+    "source": "80.36",
+    "rule": "Venus and the Moon in a Gemini or Virgo Lagna: happy and comfortable in the parental home.",
+    "polarity": "+"
+   },
+   {
+    "source": "80.37",
+    "rule": "Moon, Mercury and Venus in the Lagna: many good qualities and happiness; Jupiter there: happiness, wealth and children.",
+    "polarity": "+"
+   },
+   {
+    "source": "80.46",
+    "rule": "The 7th lord or a benefic in the 7th from the Lagna or Moon cancels the 'visha kanya' combination (80.43–45, a verdict).",
+    "polarity": "+"
+   },
+   {
+    "source": "80.52",
+    "rule": "Jupiter, Mars, Mercury and Venus strong with an even Lagna: learned in the sciences, a teacher of philosophy.",
+    "polarity": "+",
+    "area": "learning"
+   },
+   {
+    "source": "80.53",
+    "rule": "A malefic in the 7th and a planet in the 8th: a renunciate inclination.",
+    "area": "spirituality"
+   },
+   {
+    "source": "80.48–49",
+    "rule": "The combination for losing a partner applies to men as well; when two people with it marry each other, it ceases to act (recorded; the loss itself is never predicted).",
+    "level": "explicit"
+   }
+  ],
+  "omitted": "80.6, 9–16, 17–21 (partner verdicts), 26–33, 35, 42–45, 50–51 (character, sexual and chastity verdicts by trimsamsa and 8th-house planets) and 80.40, 47, 54–55 (still-birth, widowhood, dying before or with the husband) are kept in the reference-only library."
+ },
+ "saravali_45": {
+  "source": "Saravali (Kalyanavarma), chapter 45 'Stri-jataka', Sanskrit text (1907 edition), verses 1–32 — read in the original",
+  "agreement": "Closely parallels Brihat Jataka XXIV and Phaladeepika XI (already stored); additions below.",
+  "houses_v2": "Widowhood from the 8th (never used), body from the Lagna (or Moon), husband and married fortune from the 7th, children from the 5th.",
+  "lagna_moon_v3_4": "Lagna and Moon in even signs aspected by benefics: good conduct, looks, ornaments and qualities; in odd signs with malefic aspect: a forceful temperament, less ease (the verse's harsher words omitted).",
+  "trimsamsa_v5_13": "Results by the trimsamsa of Mars, Venus, Mercury, Jupiter, Saturn in each lord's signs — positive items kept for the marriage match (Mercury's: skilled in arts, knowledgeable; Jupiter's: virtuous, many good qualities; Venus's in some signs: renowned qualities); the chastity and conduct verdicts are omitted (omitted_verdicts.json).",
+  "husband_from_7th_navamsa_v20_24": {
+   "Saturn": "an older, less refined partner",
+   "Mars": "passionate, quick-tempered",
+   "Venus": "very attractive and fortunate",
+   "Mercury": "skilled and knowledgeable",
+   "Moon": "loving and gentle",
+   "Jupiter": "virtuous, self-controlled",
+   "Sun": "hard-working, very sharp",
+   "note": "By the sign or navamsa in the 7th; planets in the 7th always strengthen these (v24). Used for the partner description in the match."
+  },
+  "seventh_occupants_v15_17": [
+   "7th empty and weak without benefic aspect: a weak partner; a movable sign there: a partner often away; Mercury and Saturn there: a partner of low vitality.",
+   "Sun in the 7th: the partner may leave (harsher wording reference only); Saturn in the 7th with malefic aspect: late marriage.",
+   "Weak, combust malefics in the 7th aspected by malefics: separation (the remainder is reference only)."
+  ],
+  "affair_tendency_v18": "Venus and Mars in each other's navamsa: attraction outside marriage (marriage match only, as a tendency); Venus and Saturn mutually linked in a Taurus or Libra navamsa rising: strong desire (Explicit only).",
+  "lagna_combinations_v25_26": "Moon and Venus rising: jealous but fond of comfort; Moon and Mercury rising: happy, skilled in arts, gracious; Venus and Mercury rising: attractive, fortunate, skilled, comfortable — with malefics the reverse.",
+  "children_v28": "Moon in Virgo, Scorpio, Taurus or Leo: fewer children (Explicit only, as 'children may be few').",
+  "spiritual_v30_31": "A malefic in the 7th with a planet in the 9th: an ascetic path; Mercury, Jupiter, Venus and the Moon strong in an even Lagna: learned, a teacher of philosophy.",
+  "use_at_marriage_v32": "The same rules may be read at birth, at the wedding, and when choosing a partner; Saravali says they apply equally to the husband's chart.",
+  "reference": "v16–17, v27: widowhood and the husband's death — reference library."
+ },
+ "hora_sara_25": {
+  "source": "Hora Sara of Prithuyasas, Adhyaya XXV, tr. V. Subrahmanya Sastri (1949)",
+  "status": "text-verified",
+  "agreement": "The trimsamsa readings and most 7th-house rules restate Brihat Jataka and Saravali (stored above); their moral verdicts stay in the reference library.",
+  "additions": [
+   "A planet in its own sign and navamsa in the 7th describes the partner: Sun - gentle and pleasure-loving; Moon - gentle and easily led; Mars - ⚠ restless with others and short of money (risk factor); Mercury - learned and happy; Jupiter - virtuous and self-controlled; Venus - handsome and pleasure-loving; Saturn - older and slow.",
+   "A movable sign on the 7th with its lord in a movable sign or navamsa: the partner is often away from home; a fixed sign: a home-staying partner.",
+   "Benefic sign on the 7th aspected by benefics, and the 7th navamsa benefic and aspected by benefics: a lovely person, the partner's favourite."
+  ],
+  "gender_policy": "Applied as 'partner' rules for anyone whose chart is read with women's rules; skipped where the gender policy says so.",
+  "not_reproduced": "Husband's-death and widowhood lines (sl. 2, 28-30) are not reproduced."
+ }
 }

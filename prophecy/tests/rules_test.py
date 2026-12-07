@@ -436,7 +436,7 @@ for st in nk["stars"]:
     check(f"nakshatra lib gana agrees with MC: {nm}", nm in mk["gana"]["groups"][st["gana"].lower()])
     check(f"nakshatra lib nadi agrees with MC: {nm}", any(nm in v for k, v in mk["nadi"]["groups"].items() if k.split()[0] == st["nadi"].split()[0].lower()))
     check(f"nakshatra lib vishaghati inside star: {nm}", st["start_deg"] <= st["vishaghati"]["start_deg"] < st["vishaghati"]["end_deg"] <= st["end_deg"] + 1e-6)
-    text = json.dumps(st["applied_rules"] + [p["traits_NR"] for p in st["padas"]] + [st["career_RK"]] + st["remedies"]["RK"]).lower()
+    text = json.dumps(st["applied_rules"] + [p["traits_NR"] for p in st["padas"]] + [st["career_RK"], st["classical"]["HS_XXVIII"]] + st["remedies"]["RK"]).lower()
     check(f"nakshatra lib no death prediction: {nm}", not _re.search(r"\b(will die|dies|died|death of|short-lived|early death)\b", text))
 
 

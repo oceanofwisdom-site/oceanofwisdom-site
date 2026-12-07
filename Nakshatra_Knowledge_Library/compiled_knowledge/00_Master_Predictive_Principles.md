@@ -16,6 +16,7 @@ The Nakshatra Knowledge Library for the Ocean of Wisdom Prophecy Engine. Read th
 |---|---|---|---|---|
 | **BJ** | Varahamihira, *Brihat Jataka*, ch. XVI (Rikshasila: the Moon in the stars) and ch. I (exaltation points) | N. Chidambaram Iyer, Madras 1885 (archive.org `brihatjatakavar00iyergoog`) | public domain | quoted verbatim |
 | **BS** | Varahamihira, *Brihat Samhita*, Adh. XCVIII (functions and properties of the asterisms), XCIX, CI (birth in the asterisms) | V. Subrahmanya Sastri & M. Ramakrishna Bhat, Bangalore 1946 (archive.org `Brihatsamhita`) | treated as in copyright | paraphrased |
+| **HS** | Prithuyasas, *Hora Sara*, Adhyaya XXVIII (Nakshatra Seela) | V. Subrahmanya Sastri, 1949 (archive.org `horasara-of-prithuyasas-by-v.-subrahmanya-sastri`) | treated as in copyright | paraphrased; added after the first build. Some star names are lost in the scan, so slokas are assigned by their order (1 = Ashwini). Slokas 29–30 (death and family-loss claims) are not reproduced. |
 | **RK** | Raj Kumar, *Role of Nakshatra in Astrology* | 2013 | in copyright | paraphrased, cited by chapter and section |
 | **NR** | Dr N.V.R.A. Raja, *Significance of Nakshatras (Stellar) in Jyothisha* (Meena / Nadi school) | archive.org `astrology-book-collection` | in copyright | paraphrased |
 | **DV** | Deepak Vishwanathan, *Secrets of Nakshatras* | 2016 | in copyright | paraphrased; DV has no pada material |

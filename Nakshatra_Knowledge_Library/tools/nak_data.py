@@ -420,3 +420,36 @@ APPLIED = {
  "IF Venus is in Revati (exaltation point 27 Pisces, pada 4) THEN Venus is exalted: comfort, art and relationships strengthened (BJ I); RK §8.3 also rates the Sun and Venus here well.",
  "IF the Moon is in pada 4 THEN gandanta (the Pisces-Aries junction): BS CI's translator says Revati, alone among the junction stars, stays good because it is in Jupiter's sign.",
  "IF the transit Moon is in Revati THEN a tender star: friendship, rites, music, travel (BS XCVIII.10; Kalaprakasika); also an ear-piercing and sacrament star."]}
+
+# Hora Sara (Prithuyasas), Adhyaya XXVIII 'Nakshatra Seela', tr. V. Subrahmanya Sastri (1949) - paraphrased.
+# The scan drops some star names; slokas are in order 1-27 (Ashwini-Revati) and assigned by number.
+# '!' marks a moral/sexual verdict (reference-only). Death and family-loss lines are omitted.
+HS = {
+"Ashwini":"learned, resolute, skilful, dutiful, important in the family, self-respecting, eats sparingly, highly respected, of moderate means (sl.1)",
+"Bharani":"loved by siblings, proud, energetic, helpful to friends; few children (sl.2; partly illegible)",
+"Krittika":"sound judgment, strong body, changeable, eats anything, brilliant appearance, truthful, owns houses, talkative (sl.3)",
+"Rohini":"many attendants, rich and learned; ! the text adds deceit and friction with the mother (sl.4; name lost in the scan)",
+"Mrigashira":"wavering, broad-bodied, troubles and ill health in early years, persevering, many rivals (sl.5)",
+"Ardra":"changeable, ! crafty in speech, boastful and proud, few children, long-lived, gains from government (sl.6)",
+"Punarvasu":"generous, happy, gentle, content with little, sickly and thirsty (sl.7) - agrees with BJ",
+"Pushya":"quick-tempered, intelligent, courageous, talkative, learned in many subjects, helps relatives, wealthy (sl.8)",
+"Ashlesha":"eloquent, a leader, intelligent, earns in many ways through constant effort, few children (! deceitful) (sl.9)",
+"Magha":"learned, well-behaved, praised by good people, many servants, wealthy, devoted to gods and ancestors (sl.10)",
+"Purva Phalguni":"sweet-spoken, heavy expenses, obedient staff, famous, favoured by authority; timid in conflict (sl.11)",
+"Uttara Phalguni":"amiable, a leader, learned, earns through authority, noble-minded, talkative (! several partners) (sl.12)",
+"Hasta":"clever, eloquent, rich, travels abroad, fights rivals well (! lustful, thievish) (sl.13)",
+"Chitra":"beautiful clothes, lives abroad, happy (! quarrelsome, poor company) (sl.14; name lost)",
+"Swati":"mild, happy, compassionate, sweet-spoken, virtuous, does well abroad; debts; few children; distant from relatives (sl.15; name lost)",
+"Vishakha":"learned, devoted, lives with family, wealthy; not generous; eye care needed (! unpleasant manner, talkative) (sl.16)",
+"Anuradha":"compassionate, virtuous, wandering, lives abroad; hunger and thirst (sl.17)",
+"Jyeshtha":"contented, virtuous, many children and friends, head of the family; worries through relatives; angry temper (sl.18)",
+"Mula":"learned, happy, wealthy, attractive, the eldest; prone to illness; unsettled mind (! thievish) (sl.19)",
+"Purva Ashadha":"firm in friendship, gentle, many children, leader of the clan, intelligent, enjoys life with the spouse, favoured by authority (sl.20)",
+"Uttara Ashadha":"cheerful, well-behaved, superior intellect, merciful, travels; many rivals and some distress (! several partners) (sl.21)",
+"Shravana":"learned in sacred knowledge, lives abroad, excellent spouse, wealthy and famous, heavy expenses, few children (sl.22)",
+"Dhanishta":"generous, courageous, travels abroad, talkative, fond of dance and song (the text's spouse-loss line omitted) (sl.23)",
+"Shatabhisha":"talkative, rich but changeable, defeats rivals (! deceitful, miserly; the text's family-loss line omitted) (sl.24)",
+"Purva Bhadrapada":"restless, hard to win over, wealth through authority, dutiful, long-lived, miserly (! drawn to pleasures) (sl.25)",
+"Uttara Bhadrapada":"clever speaker, happy, has children, virtuous; many rivals; timid and hoarding (sl.26; partly illegible)",
+"Revati":"liked by all, self-respecting, proud, spirited and energetic; dominated by the spouse (sl.27)"}
+HS_NOTE = "Hora Sara XXVIII.28: the birth-star results come in full when the star is joined or aspected by benefics. Slokas 29-30 (stars 'to be avoided' for girls, and parents' stars) carry death and family-loss claims and are not reproduced."

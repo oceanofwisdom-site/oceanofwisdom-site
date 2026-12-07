@@ -5,6 +5,7 @@ Part of the Nakshatra Knowledge Library. Read `00_Master_Predictive_Principles.m
 **Source key.**
 - **BJ** – Brihat Jataka, tr. Chidambaram Iyer (1885)
 - **BS** – Brihat Samhita, tr. Sastri & Bhat (1946)
+- **HS** – Hora Sara of Prithuyasas, tr. Sastri (1949)
 - **MC** – Muhurta Chintamani (via `prophecy/rules/match/marriage_kuta.json`)
 - **RK** – Raj Kumar, *Role of Nakshatra in Astrology* (2013)
 - **NR** – N.V.R.A. Raja, *Significance of Nakshatras*
@@ -42,6 +43,7 @@ Degrees are sidereal (nirayana). Each star spans 13°20′ and each pada 3°20�
 
 - **Brihat Jataka XVI** (Iyer 1885, quoted): "A person born when the Moon passes through the asterism of Swati will be of a mild and quiet nature, will control his passion, will be skilled in trade, will be merciful, unable to bear thirst, of sweet speech and disposed to do acts of charity."
 - **Brihat Samhita CI** (Sastri & Bhat 1946, paraphrased): modest, clever in trade, compassionate, sweet in speech, virtuous (sl.8).
+- **Hora Sara XXVIII** (Prithuyasas, tr. Sastri 1949, paraphrased): mild, happy, compassionate, sweet-spoken, virtuous, does well abroad; debts; few children; distant from relatives (sl.15; name lost)
 - **N.V.R.A. Raja** (modern, paraphrased): handsome, jolly, wealth from authority; cordial, trader, seeks fame, hard-working, devout, kind-spoken, learned, government links; strong wish for financial success.
 - **Deepak Vishwanathan** (2016, paraphrased): wind and the sprout: independence, trade, flexibility; struggles early, then gains.
 - **Condition** (BJ XVI closing note): these effects come in full only when the Moon is strong (waxing, well placed, aspected by benefics). A weak Moon gives a partial version.
@@ -106,6 +108,7 @@ Degrees are sidereal (nirayana). Each star spans 13°20′ and each pada 3°20�
 
 - **Brihat Jataka XVI** (Iyer 1885, quoted): "A person born when the Moon passes through the asterism of Vishakha will be jealous of another's prosperity, will be a niggard, of bright appearance, of distinct speech, skilled in earning money and disposed to bring about quarrels among men."  ⚠ *Moral or sexual verdict: the engine keeps this reference-only and never shows it to a visitor as a judgement.*
 - **Brihat Samhita CI** (Sastri & Bhat 1946, paraphrased): envious, covetous, bright, a clever talker, quarrelsome (sl.9).
+- **Hora Sara XXVIII** (Prithuyasas, tr. Sastri 1949, paraphrased): learned, devoted, lives with family, wealthy; not generous; eye care needed (⚠ unpleasant manner, talkative) (sl.16)
 - **N.V.R.A. Raja** (modern, paraphrased): religious, ritual-minded, unstable, unfriendly; law-abiding, quarrelsome, talented, miserly yet wasteful, philosophical, convincing speaker; slow long-term gains.
 - **Deepak Vishwanathan** (2016, paraphrased): goal-driven, diplomacy, judges; long-term gains.
 - **Condition** (BJ XVI closing note): these effects come in full only when the Moon is strong (waxing, well placed, aspected by benefics). A weak Moon gives a partial version.
@@ -169,6 +172,7 @@ Degrees are sidereal (nirayana). Each star spans 13°20′ and each pada 3°20�
 
 - **Brihat Jataka XVI** (Iyer 1885, quoted): "A person born when the Moon passes through the asterism of Anuradha will be rich, will live in foreign lands, will be unable to bear hunger and disposed to wander from place to place."
 - **Brihat Samhita CI** (Sastri & Bhat 1946, paraphrased): opulent, lives abroad, cannot endure hunger, roams (sl.9).
+- **Hora Sara XXVIII** (Prithuyasas, tr. Sastri 1949, paraphrased): compassionate, virtuous, wandering, lives abroad; hunger and thirst (sl.17)
 - **N.V.R.A. Raja** (modern, paraphrased): lustrous, famous, enthusiastic, defeats enemies, many arts; faces obstacles; travels abroad, good health, rich, thrifty, harsh speech, protects parents, keeps promises, acquires property.
 - **Deepak Vishwanathan** (2016, paraphrased): Mitra: friendship, organisation, devotion under Saturn's discipline.
 - **Condition** (BJ XVI closing note): these effects come in full only when the Moon is strong (waxing, well placed, aspected by benefics). A weak Moon gives a partial version.
@@ -232,6 +236,7 @@ Degrees are sidereal (nirayana). Each star spans 13°20′ and each pada 3°20�
 
 - **Brihat Jataka XVI** (Iyer 1885, quoted): "A person born when the Moon passes through the asterism of Jyeshtha will have few friends, will be very cheerful, virtuous, and of irascible temper."
 - **Brihat Samhita CI** (Sastri & Bhat 1946, paraphrased): few friends, contented, virtuous, very irritable (sl.10).
+- **Hora Sara XXVIII** (Prithuyasas, tr. Sastri 1949, paraphrased): contented, virtuous, many children and friends, head of the family; worries through relatives; angry temper (sl.18)
 - **N.V.R.A. Raja** (modern, paraphrased): lustrous, famous, rich, brave, good talker; hard-hearted, angry, few friends, arts and crafts, fearless speaker, organiser, content.
 - **Deepak Vishwanathan** (2016, paraphrased): the eldest: protective authority, responsibility, intelligence.
 - **Condition** (BJ XVI closing note): these effects come in full only when the Moon is strong (waxing, well placed, aspected by benefics). A weak Moon gives a partial version.
@@ -294,6 +299,7 @@ Degrees are sidereal (nirayana). Each star spans 13°20′ and each pada 3°20�
 
 - **Brihat Jataka XVI** (Iyer 1885, quoted): "A person born when the Moon passes through the asterism of Mula will be haughty, rich, happy, not disposed to injure other men, of firm views and will live in luxury."
 - **Brihat Samhita CI** (Sastri & Bhat 1946, paraphrased): proud, wealthy, happy, soft-natured, firm-minded, lives in luxury (sl.10).
+- **Hora Sara XXVIII** (Prithuyasas, tr. Sastri 1949, paraphrased): learned, happy, wealthy, attractive, the eldest; prone to illness; unsettled mind (⚠ thievish) (sl.19)
 - **N.V.R.A. Raja** (modern, paraphrased): financially successful, comfortable, philosophical, inquisitive; highly educated, loved, wealthy, sleeps much, selfish, slow and steady, independent, shelters others.
 - **Deepak Vishwanathan** (2016, paraphrased): the root: investigation to the bottom, upheaval, research.
 - **Condition** (BJ XVI closing note): these effects come in full only when the Moon is strong (waxing, well placed, aspected by benefics). A weak Moon gives a partial version.
@@ -357,6 +363,7 @@ Degrees are sidereal (nirayana). Each star spans 13°20′ and each pada 3°20�
 
 - **Brihat Jataka XVI** (Iyer 1885, quoted): "A person born when the Moon passes through the asterism of Purva Ashadha will have an agreeable wife, will be proud and attached to friends."
 - **Brihat Samhita CI** (Sastri & Bhat 1946, paraphrased): amiable spouse, proud, firm in friendship (sl.11).
+- **Hora Sara XXVIII** (Prithuyasas, tr. Sastri 1949, paraphrased): firm in friendship, gentle, many children, leader of the clan, intelligent, enjoys life with the spouse, favoured by authority (sl.20)
 - **N.V.R.A. Raja** (modern, paraphrased): intelligent, convincing, proud, influences the masses; princely life, liked by the opposite sex, truthful, loves learning, charitable, happy marriage, frank.
 - **Deepak Vishwanathan** (2016, paraphrased): the invincible: conviction, persuasion, water and the sea.
 - **Condition** (BJ XVI closing note): these effects come in full only when the Moon is strong (waxing, well placed, aspected by benefics). A weak Moon gives a partial version.
@@ -419,6 +426,7 @@ Degrees are sidereal (nirayana). Each star spans 13°20′ and each pada 3°20�
 
 - **Brihat Jataka XVI** (Iyer 1885, quoted): "A person born when the Moon passes through the asterism of Uttara Ashadha will be obedient, will be learned in the rules of virtue, will possess many friends, will be grateful and return favors received and will be generally liked."
 - **Brihat Samhita CI** (Sastri & Bhat 1946, paraphrased): well-behaved, righteous, many friends, grateful, amiable (sl.11).
+- **Hora Sara XXVIII** (Prithuyasas, tr. Sastri 1949, paraphrased): cheerful, well-behaved, superior intellect, merciful, travels; many rivals and some distress (⚠ several partners) (sl.21)
 - **N.V.R.A. Raja** (modern, paraphrased): persistent worker when interested, slow to trust; good habits and character, many friends, famous, grateful, wealth by trade and service, law-respecting.
 - **Deepak Vishwanathan** (2016, paraphrased): final victory: patient, career-minded, rises with alliances.
 - **Condition** (BJ XVI closing note): these effects come in full only when the Moon is strong (waxing, well placed, aspected by benefics). A weak Moon gives a partial version.

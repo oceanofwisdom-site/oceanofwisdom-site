@@ -5,6 +5,7 @@ Part of the Nakshatra Knowledge Library. Read `00_Master_Predictive_Principles.m
 **Source key.**
 - **BJ** – Brihat Jataka, tr. Chidambaram Iyer (1885)
 - **BS** – Brihat Samhita, tr. Sastri & Bhat (1946)
+- **HS** – Hora Sara of Prithuyasas, tr. Sastri (1949)
 - **MC** – Muhurta Chintamani (via `prophecy/rules/match/marriage_kuta.json`)
 - **RK** – Raj Kumar, *Role of Nakshatra in Astrology* (2013)
 - **NR** – N.V.R.A. Raja, *Significance of Nakshatras*
@@ -42,6 +43,7 @@ Degrees are sidereal (nirayana). Each star spans 13°20′ and each pada 3°20�
 
 - **Brihat Jataka XVI** (Iyer 1885, quoted): "A person born when the Moon passes through the asterism of Shravana will be prosperous and learned, will have a liberal-minded wife, will be rich and of wide-spread fame."
 - **Brihat Samhita CI** (Sastri & Bhat 1946, paraphrased): learned, generous spouse, wealthy, famous (sl.12).
+- **Hora Sara XXVIII** (Prithuyasas, tr. Sastri 1949, paraphrased): learned in sacred knowledge, lives abroad, excellent spouse, wealthy and famous, heavy expenses, few children (sl.22)
 - **N.V.R.A. Raja** (modern, paraphrased): learned in scripture, many children and friends, defeats enemies; well educated, healthy, economical, philosophical, famous, loving partner, comfortable life.
 - **Deepak Vishwanathan** (2016, paraphrased): listening and learning: scholars, historians, travel.
 - **Condition** (BJ XVI closing note): these effects come in full only when the Moon is strong (waxing, well placed, aspected by benefics). A weak Moon gives a partial version.
@@ -104,6 +106,7 @@ Degrees are sidereal (nirayana). Each star spans 13°20′ and each pada 3°20�
 
 - **Brihat Jataka XVI** (Iyer 1885, quoted): "A person born when the Moon passes through the asterism of Dhanishta will be liberal in gifts, rich, valiant, fond of music and will be a niggard."
 - **Brihat Samhita CI** (Sastri & Bhat 1946, paraphrased): liberal, wealthy, courageous, fond of music, greedy (sl.12).
+- **Hora Sara XXVIII** (Prithuyasas, tr. Sastri 1949, paraphrased): generous, courageous, travels abroad, talkative, fond of dance and song (the text's spouse-loss line omitted) (sl.23)
 - **N.V.R.A. Raja** (modern, paraphrased): excellent behaviour, practical, rich, powerful, kind; lean and tall, good immunity; music and arts, bold, unsteady mind, promotions, philosophical reading.
 - **Deepak Vishwanathan** (2016, paraphrased): rhythm and wealth: timing, music, real estate, acquisition.
 - **Condition** (BJ XVI closing note): these effects come in full only when the Moon is strong (waxing, well placed, aspected by benefics). A weak Moon gives a partial version.
@@ -165,6 +168,7 @@ Degrees are sidereal (nirayana). Each star spans 13°20′ and each pada 3°20�
 
 - **Brihat Jataka XVI** (Iyer 1885, quoted): "A person born when the Moon passes through the asterism of Shatabhisha will be harsh in his speech, will be truthful, will suffer grief, will conquer his enemies, will thoughtlessly engage in work and will be of independent ways."
 - **Brihat Samhita CI** (Sastri & Bhat 1946, paraphrased): truthful, unfortunate, conquers enemies, daring, hard to win over (sl.13).
+- **Hora Sara XXVIII** (Prithuyasas, tr. Sastri 1949, paraphrased): talkative, rich but changeable, defeats rivals (⚠ deceitful, miserly; the text's family-loss line omitted) (sl.24)
 - **N.V.R.A. Raja** (modern, paraphrased): brave, clever, defeats enemies; simple and principled; science and research; changeable; famous, learned, government links, family worries, loves family, charitable, acts without forethought.
 - **Deepak Vishwanathan** (2016, paraphrased): a hundred healers: inventors, scientists, technology, secrecy.
 - **Condition** (BJ XVI closing note): these effects come in full only when the Moon is strong (waxing, well placed, aspected by benefics). A weak Moon gives a partial version.
@@ -226,6 +230,7 @@ Degrees are sidereal (nirayana). Each star spans 13°20′ and each pada 3°20�
 
 - **Brihat Jataka XVI** (Iyer 1885, quoted): "A person born when the Moon passes through the asterism of Purva Bhadrapada will suffer from grief, will place his wealth at the disposal of his wife, will be of distinct speech, will be skilled in earning money and will be a niggard."
 - **Brihat Samhita CI** (Sastri & Bhat 1946, paraphrased): afflicted, ruled by the spouse, wealthy and clever, but miserly (sl.13).
+- **Hora Sara XXVIII** (Prithuyasas, tr. Sastri 1949, paraphrased): restless, hard to win over, wealth through authority, dutiful, long-lived, miserly (⚠ drawn to pleasures) (sl.25)
 - **N.V.R.A. Raja** (modern, paraphrased): controls senses, intelligent, artistic, defeats enemies, risk-taker, charming; good personality, law-related, healthy and wealthy, fine orator, dutiful to parents.
 - **Deepak Vishwanathan** (2016, paraphrased): two-faced fire: idealism and extremes, transformation.
 - **Condition** (BJ XVI closing note): these effects come in full only when the Moon is strong (waxing, well placed, aspected by benefics). A weak Moon gives a partial version.
@@ -289,6 +294,7 @@ Degrees are sidereal (nirayana). Each star spans 13°20′ and each pada 3°20�
 
 - **Brihat Jataka XVI** (Iyer 1885, quoted): "A person born when the Moon passes through the asterism of Uttara Bhadrapada will be an able speaker, will be happy, will possess children and grand-children, will conquer his enemies and will be virtuous."
 - **Brihat Samhita CI** (Sastri & Bhat 1946, paraphrased): clever speaker, happy, has children, overcomes enemies, virtuous (sl.14).
+- **Hora Sara XXVIII** (Prithuyasas, tr. Sastri 1949, paraphrased): clever speaker, happy, has children, virtuous; many rivals; timid and hoarding (sl.26; partly illegible)
 - **N.V.R.A. Raja** (modern, paraphrased): rich, famous, virtuous, values knowledge, loving and merciful, fortune far from birthplace, harmonious marriage, children a joy; disciplined, litigant, large family.
 - **Deepak Vishwanathan** (2016, paraphrased): the deep serpent: hard-working Pisces, compassion, service.
 - **Condition** (BJ XVI closing note): these effects come in full only when the Moon is strong (waxing, well placed, aspected by benefics). A weak Moon gives a partial version.
@@ -352,6 +358,7 @@ Degrees are sidereal (nirayana). Each star spans 13°20′ and each pada 3°20�
 
 - **Brihat Jataka XVI** (Iyer 1885, quoted): "A person born when the Moon passes through the asterism of Revati will possess perfect limbs, will be liked by all the people, will be deeply learned, will never covet the property of other men and will be rich."
 - **Brihat Samhita CI** (Sastri & Bhat 1946, paraphrased): symmetrical body, liked by all, courageous, clean, wealthy (sl.14).
+- **Hora Sara XXVIII** (Prithuyasas, tr. Sastri 1949, paraphrased): liked by all, self-respecting, proud, spirited and energetic; dominated by the spouse (sl.27)
 - **N.V.R.A. Raja** (modern, paraphrased): amicable, controls senses, wealth by just means, sharp; short-tempered and firm in principle, very religious; famous, rich, brave, landed property, charitable, modest.
 - **Deepak Vishwanathan** (2016, paraphrased): the nourisher: care, social work, journeys, forgiveness.
 - **Condition** (BJ XVI closing note): these effects come in full only when the Moon is strong (waxing, well placed, aspected by benefics). A weak Moon gives a partial version.

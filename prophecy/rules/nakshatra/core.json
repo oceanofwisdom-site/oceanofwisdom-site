@@ -7,6 +7,7 @@
   "BJ": "Brihat Jataka XVI, tr. N. Chidambaram Iyer (1885) - quoted",
   "BS": "Brihat Samhita XCVIII, XCIX, CI, tr. Sastri & Bhat (1946) - paraphrased",
   "RK": "Raj Kumar, Role of Nakshatra in Astrology (2013) - paraphrased",
+  "HS": "Hora Sara of Prithuyasas XXVIII, tr. V. Subrahmanya Sastri (1949) - paraphrased; Hora Sara XXVIII.28: the birth-star results come in full when the star is joined or aspected by benefics. Slokas 29-30 (stars 'to be avoided' for girls, and parents' stars) carry death and family-loss claims and are not reproduced.",
   "NR": "N.V.R.A. Raja, Significance of Nakshatras (Stellar) in Jyothisha - paraphrased",
   "DV": "Deepak Vishwanathan, Secrets of Nakshatras (2016) - paraphrased",
   "MC": "Muhurta Chintamani VI (gana, yoni, nadi) - match/marriage_kuta.json"
@@ -47,6 +48,8 @@
     "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Ashwini will be fond of ornaments, will be of fine appearance, will be popular, skilled in work and intelligent.",
     "BJ_is_verdict": false,
     "BS_CI": "fond of ornaments, lovely, liked by all, clever and intelligent (sl.1).",
+    "HS_XXVIII": "learned, resolute, skilful, dutiful, important in the family, self-respecting, eats sparingly, highly respected, of moderate means (sl.1)",
+    "HS_has_verdict": false,
     "NR": "very active, tidy, quick; intelligent, learned, religious, ambitious, social.",
     "DV": "Mars-like through Ketu: daring, impulsive starter; healing and fast travel; doctors and surgeons.",
     "condition": "Full effect only when the Moon is strong (BJ XVI note)."
@@ -142,6 +145,8 @@
     "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Bharani will be successful at work, truthful, free from diseases, able and free from grief.",
     "BJ_is_verdict": false,
     "BS_CI": "carries a purpose through to the end, truthful, free of illness, clever and happy (sl.1).",
+    "HS_XXVIII": "loved by siblings, proud, energetic, helpful to friends; few children (sl.2; partly illegible)",
+    "HS_has_verdict": false,
     "NR": "respects parents, comfortable, healthy, talented, keeps promises, appreciated; light sleeper; women career-minded leaders.",
     "DV": "Mars sign, Venus star: passion and creativity under strain; heavy consequences for small mistakes; carers, counsellors, nurses.",
     "condition": "Full effect only when the Moon is strong (BJ XVI note)."
@@ -235,6 +240,8 @@
     "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Krittika will be a glutton, fond of the wives of other men, of bright appearance and of wide-spread fame.",
     "BJ_is_verdict": true,
     "BS_CI": "eats much, drawn to others' spouses, brilliant in appearance, famous (sl.2).",
+    "HS_XXVIII": "sound judgment, strong body, changeable, eats anything, brilliant appearance, truthful, owns houses, talkative (sl.3)",
+    "HS_has_verdict": false,
     "NR": "clever in trade, honoured by government, wealth by fair means, educated, famous, devout, strong, good eater, helpful.",
     "DV": "cutting, direct, critical; noble leader; in the Taurus part softer, artistic, a fine cook.",
     "condition": "Full effect only when the Moon is strong (BJ XVI note)."
@@ -330,6 +337,8 @@
     "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Rohini will be truthful, will not covet the property of other men, will be of cleanly habits, of sweet speech, of firm views, and of fine appearance.",
     "BJ_is_verdict": false,
     "BS_CI": "truthful, pure, sweet-tongued, settled mind, lovely (sl.2).",
+    "HS_XXVIII": "many attendants, rich and learned; ! the text adds deceit and friction with the mother (sl.4; name lost in the scan)",
+    "HS_has_verdict": true,
     "NR": "attractive eyes, soft-spoken, affectionate to spouse, famous, learned, hard-working, orthodox, charitable, wealthy; can become fault-finding.",
     "DV": "Moon star in Venus sign: charm, fertility, growth, family; stubborn and luxury-loving (Rahu strong here).",
     "condition": "Full effect only when the Moon is strong (BJ XVI note)."
@@ -424,6 +433,8 @@
     "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Mrigashira will be of no firm principles, will be able, timid, of good speech, of active habits, rich and will indulge in sexual pleasures.",
     "BJ_is_verdict": true,
     "BS_CI": "pages missing in the scan; the translator says the chapter repeats BJ XVI",
+    "HS_XXVIII": "wavering, broad-bodied, troubles and ill health in early years, persevering, many rivals (sl.5)",
+    "HS_has_verdict": false,
     "NR": "strong body, sincere, quick learner, creative; music and drama, travel, timid, rich, healthy, hard-working, succeeds; can be cynical.",
     "DV": "the searching deer: research, travel, sales, media; fast and restless, sharp in debate.",
     "condition": "Full effect only when the Moon is strong (BJ XVI note)."
@@ -515,6 +526,8 @@
     "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Ardra will be insincere, of irascible temper, ungrateful, troublesome and addicted to wicked deeds.",
     "BJ_is_verdict": true,
     "BS_CI": "pages missing in the scan; the translator says the chapter repeats BJ XVI",
+    "HS_XXVIII": "changeable, ! crafty in speech, boastful and proud, few children, long-lived, gains from government (sl.6)",
+    "HS_has_verdict": true,
     "NR": "calm in hardship, travel and foreign work, religious, responsible, artistic, brave, litigious, passionate; learned but can be harsh.",
     "DV": "Rahu and Rudra: upheaval that clears the old; sharp, shrewd, material; sorrow that transforms.",
     "condition": "Full effect only when the Moon is strong (BJ XVI note)."
@@ -608,6 +621,8 @@
     "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Punarvasu will be devout and of patient habits, will live in comfort, will be good-natured, quiet, of wrong views, sickly, thirsty and pleased with trifles.",
     "BJ_is_verdict": false,
     "BS_CI": "pages missing in the scan; the translator says the chapter repeats BJ XVI",
+    "HS_XXVIII": "generous, happy, gentle, content with little, sickly and thirsty (sl.7) - agrees with BJ",
+    "HS_has_verdict": false,
     "NR": "good-natured, cultured, helpful, alternating success and failure, truthful, contented, liked by relatives; frequent illness.",
     "DV": "Jupiter and Aditi: return and renewal; optimistic teacher, lucky, resilient, wants little.",
     "condition": "Full effect only when the Moon is strong (BJ XVI note)."
@@ -706,6 +721,8 @@
     "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Pushya will have a control over his desires, will be generally liked, learned in the Sastras, rich and will be fond of acts of charity.",
     "BJ_is_verdict": false,
     "BS_CI": "pages missing in the scan; the translator says the chapter repeats BJ XVI",
+    "HS_XXVIII": "quick-tempered, intelligent, courageous, talkative, learned in many subjects, helps relatives, wealthy (sl.8)",
+    "HS_has_verdict": false,
     "NR": "healthy, obedient to parents, affectionate, intelligent, popular, controls passions, learned, wealthy, charitable, meditative; can be litigious.",
     "DV": "nourisher; Saturn's discipline with Jupiter exalted: early obstacles, steady rise to the top.",
     "condition": "Full effect only when the Moon is strong (BJ XVI note)."
@@ -800,6 +817,8 @@
     "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Ashlesha will not be attentive to the work of other men, will be a promiscuous eater, will be sinful, ungrateful and skilled in cheating other men.",
     "BJ_is_verdict": true,
     "BS_CI": "pages missing in the scan; the translator says the chapter repeats BJ XVI",
+    "HS_XXVIII": "eloquent, a leader, intelligent, earns in many ways through constant effort, few children (! deceitful) (sl.9)",
+    "HS_has_verdict": true,
     "NR": "wanderer, limited resistance to disease, weight gain in middle age; music, adventure, good listener, melancholic, protects elders, fearless, conquers enemies; poor at adjusting.",
     "DV": "serpent intensity: memory, intuition, persuasion and control; Mars debilitated here.",
     "condition": "Full effect only when the Moon is strong (BJ XVI note)."
@@ -893,6 +912,8 @@
     "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Magha will have numerous servants, will worship the Devas and Pitris and will be engaged in important works.",
     "BJ_is_verdict": false,
     "BS_CI": "pages missing in the scan; the translator says the chapter repeats BJ XVI",
+    "HS_XXVIII": "learned, well-behaved, praised by good people, many servants, wealthy, devoted to gods and ancestors (sl.10)",
+    "HS_has_verdict": false,
     "NR": "friendly, proud of wealth, travels, has servants, patient, law-abiding, magnetic, healthy, charitable, pilgrimages, famous; poor at reckless business.",
     "DV": "throne of the ancestors: authority, tradition, fame; inwardly humble under Ketu.",
     "condition": "Full effect only when the Moon is strong (BJ XVI note)."
@@ -987,6 +1008,8 @@
     "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Purva Phalguni will be of sweet speech, will be liberal in his gifts, of wandering habits and will serve under kings.",
     "BJ_is_verdict": false,
     "BS_CI": "pages missing in the scan; the translator says the chapter repeats BJ XVI",
+    "HS_XXVIII": "sweet-spoken, heavy expenses, obedient staff, famous, favoured by authority; timid in conflict (sl.11)",
+    "HS_has_verdict": false,
     "NR": "attractive, pleasing manners, government links, skilled with instruments, sweet voice, politics, learned and wealthy, handicrafts; sometimes harsh speech.",
     "DV": "Venus in Leo: performers, artists, charisma, enjoyment; risk of indulgence and arrogance.",
     "condition": "Full effect only when the Moon is strong (BJ XVI note)."
@@ -1081,6 +1104,8 @@
     "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Uttara Phalguni will be generally liked, will earn money by his learning and will live in comfort.",
     "BJ_is_verdict": false,
     "BS_CI": "loved by all, earns by own learning, pleasure-loving and happy (sl.7).",
+    "HS_XXVIII": "amiable, a leader, learned, earns through authority, noble-minded, talkative (! several partners) (sl.12)",
+    "HS_has_verdict": true,
     "NR": "charitable, kind, patient, famous, straightforward, strong, ambitious, princely, popular, earns by learning, healthy, devout.",
     "DV": "Aryaman: friendship, loyalty, duty; government in the Leo part, analysis and healing in the Virgo part.",
     "condition": "Full effect only when the Moon is strong (BJ XVI note)."
@@ -1176,6 +1201,8 @@
     "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Hasta will be of active habits, full of resources, shameless, merciless and a thief and a drunkard.",
     "BJ_is_verdict": true,
     "BS_CI": "industrious, impudent, fond of drink, merciless, thievish (sl.7).",
+    "HS_XXVIII": "clever, eloquent, rich, travels abroad, fights rivals well (! lustful, thievish) (sl.13)",
+    "HS_has_verdict": true,
     "NR": "famous, religious, wealthy; tall and thin; diplomatic, all-round knowledge without formal education, tactful, business mind; wealth comes late.",
     "DV": "skilled hands, craft, hard work, wit and imagination.",
     "condition": "Full effect only when the Moon is strong (BJ XVI note)."
@@ -1269,6 +1296,8 @@
     "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Chitra will wear cloths and flowers of various colors and will have beautiful eyes and limbs.",
     "BJ_is_verdict": false,
     "BS_CI": "wears beautiful garments and flowers; beautiful eyes and limbs (sl.8).",
+    "HS_XXVIII": "beautiful clothes, lives abroad, happy (! quarrelsome, poor company) (sl.14; name lost)",
+    "HS_has_verdict": true,
     "NR": "defeats enemies, politics, intelligent, healthy, looks younger; slow, hard-hearted, sleepless, thrifty, strong, learned, wealth by trade, easily cheated.",
     "DV": "the divine architect: design, beauty, people-skills in the Libra part.",
     "condition": "Full effect only when the Moon is strong (BJ XVI note)."
@@ -1363,6 +1392,8 @@
     "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Swati will be of a mild and quiet nature, will control his passion, will be skilled in trade, will be merciful, unable to bear thirst, of sweet speech and disposed to do acts of charity.",
     "BJ_is_verdict": false,
     "BS_CI": "modest, clever in trade, compassionate, sweet in speech, virtuous (sl.8).",
+    "HS_XXVIII": "mild, happy, compassionate, sweet-spoken, virtuous, does well abroad; debts; few children; distant from relatives (sl.15; name lost)",
+    "HS_has_verdict": false,
     "NR": "handsome, jolly, wealth from authority; cordial, trader, seeks fame, hard-working, devout, kind-spoken, learned, government links; strong wish for financial success.",
     "DV": "wind and the sprout: independence, trade, flexibility; struggles early, then gains.",
     "condition": "Full effect only when the Moon is strong (BJ XVI note)."
@@ -1456,6 +1487,8 @@
     "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Vishakha will be jealous of another's prosperity, will be a niggard, of bright appearance, of distinct speech, skilled in earning money and disposed to bring about quarrels among men.",
     "BJ_is_verdict": true,
     "BS_CI": "envious, covetous, bright, a clever talker, quarrelsome (sl.9).",
+    "HS_XXVIII": "learned, devoted, lives with family, wealthy; not generous; eye care needed (! unpleasant manner, talkative) (sl.16)",
+    "HS_has_verdict": true,
     "NR": "religious, ritual-minded, unstable, unfriendly; law-abiding, quarrelsome, talented, miserly yet wasteful, philosophical, convincing speaker; slow long-term gains.",
     "DV": "goal-driven, diplomacy, judges; long-term gains.",
     "condition": "Full effect only when the Moon is strong (BJ XVI note)."
@@ -1551,6 +1584,8 @@
     "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Anuradha will be rich, will live in foreign lands, will be unable to bear hunger and disposed to wander from place to place.",
     "BJ_is_verdict": false,
     "BS_CI": "opulent, lives abroad, cannot endure hunger, roams (sl.9).",
+    "HS_XXVIII": "compassionate, virtuous, wandering, lives abroad; hunger and thirst (sl.17)",
+    "HS_has_verdict": false,
     "NR": "lustrous, famous, enthusiastic, defeats enemies, many arts; faces obstacles; travels abroad, good health, rich, thrifty, harsh speech, protects parents, keeps promises, acquires property.",
     "DV": "Mitra: friendship, organisation, devotion under Saturn's discipline.",
     "condition": "Full effect only when the Moon is strong (BJ XVI note)."
@@ -1647,6 +1682,8 @@
     "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Jyeshtha will have few friends, will be very cheerful, virtuous, and of irascible temper.",
     "BJ_is_verdict": false,
     "BS_CI": "few friends, contented, virtuous, very irritable (sl.10).",
+    "HS_XXVIII": "contented, virtuous, many children and friends, head of the family; worries through relatives; angry temper (sl.18)",
+    "HS_has_verdict": false,
     "NR": "lustrous, famous, rich, brave, good talker; hard-hearted, angry, few friends, arts and crafts, fearless speaker, organiser, content.",
     "DV": "the eldest: protective authority, responsibility, intelligence.",
     "condition": "Full effect only when the Moon is strong (BJ XVI note)."
@@ -1740,6 +1777,8 @@
     "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Mula will be haughty, rich, happy, not disposed to injure other men, of firm views and will live in luxury.",
     "BJ_is_verdict": false,
     "BS_CI": "proud, wealthy, happy, soft-natured, firm-minded, lives in luxury (sl.10).",
+    "HS_XXVIII": "learned, happy, wealthy, attractive, the eldest; prone to illness; unsettled mind (! thievish) (sl.19)",
+    "HS_has_verdict": true,
     "NR": "financially successful, comfortable, philosophical, inquisitive; highly educated, loved, wealthy, sleeps much, selfish, slow and steady, independent, shelters others.",
     "DV": "the root: investigation to the bottom, upheaval, research.",
     "condition": "Full effect only when the Moon is strong (BJ XVI note)."
@@ -1833,6 +1872,8 @@
     "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Purva Ashadha will have an agreeable wife, will be proud and attached to friends.",
     "BJ_is_verdict": false,
     "BS_CI": "amiable spouse, proud, firm in friendship (sl.11).",
+    "HS_XXVIII": "firm in friendship, gentle, many children, leader of the clan, intelligent, enjoys life with the spouse, favoured by authority (sl.20)",
+    "HS_has_verdict": false,
     "NR": "intelligent, convincing, proud, influences the masses; princely life, liked by the opposite sex, truthful, loves learning, charitable, happy marriage, frank.",
     "DV": "the invincible: conviction, persuasion, water and the sea.",
     "condition": "Full effect only when the Moon is strong (BJ XVI note)."
@@ -1925,6 +1966,8 @@
     "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Uttara Ashadha will be obedient, will be learned in the rules of virtue, will possess many friends, will be grateful and return favors received and will be generally liked.",
     "BJ_is_verdict": false,
     "BS_CI": "well-behaved, righteous, many friends, grateful, amiable (sl.11).",
+    "HS_XXVIII": "cheerful, well-behaved, superior intellect, merciful, travels; many rivals and some distress (! several partners) (sl.21)",
+    "HS_has_verdict": true,
     "NR": "persistent worker when interested, slow to trust; good habits and character, many friends, famous, grateful, wealth by trade and service, law-respecting.",
     "DV": "final victory: patient, career-minded, rises with alliances.",
     "condition": "Full effect only when the Moon is strong (BJ XVI note)."
@@ -2023,6 +2066,8 @@
     "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Shravana will be prosperous and learned, will have a liberal-minded wife, will be rich and of wide-spread fame.",
     "BJ_is_verdict": false,
     "BS_CI": "learned, generous spouse, wealthy, famous (sl.12).",
+    "HS_XXVIII": "learned in sacred knowledge, lives abroad, excellent spouse, wealthy and famous, heavy expenses, few children (sl.22)",
+    "HS_has_verdict": false,
     "NR": "learned in scripture, many children and friends, defeats enemies; well educated, healthy, economical, philosophical, famous, loving partner, comfortable life.",
     "DV": "listening and learning: scholars, historians, travel.",
     "condition": "Full effect only when the Moon is strong (BJ XVI note)."
@@ -2115,6 +2160,8 @@
     "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Dhanishta will be liberal in gifts, rich, valiant, fond of music and will be a niggard.",
     "BJ_is_verdict": false,
     "BS_CI": "liberal, wealthy, courageous, fond of music, greedy (sl.12).",
+    "HS_XXVIII": "generous, courageous, travels abroad, talkative, fond of dance and song (the text's spouse-loss line omitted) (sl.23)",
+    "HS_has_verdict": false,
     "NR": "excellent behaviour, practical, rich, powerful, kind; lean and tall, good immunity; music and arts, bold, unsteady mind, promotions, philosophical reading.",
     "DV": "rhythm and wealth: timing, music, real estate, acquisition.",
     "condition": "Full effect only when the Moon is strong (BJ XVI note)."
@@ -2205,6 +2252,8 @@
     "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Shatabhisha will be harsh in his speech, will be truthful, will suffer grief, will conquer his enemies, will thoughtlessly engage in work and will be of independent ways.",
     "BJ_is_verdict": false,
     "BS_CI": "truthful, unfortunate, conquers enemies, daring, hard to win over (sl.13).",
+    "HS_XXVIII": "talkative, rich but changeable, defeats rivals (! deceitful, miserly; the text's family-loss line omitted) (sl.24)",
+    "HS_has_verdict": true,
     "NR": "brave, clever, defeats enemies; simple and principled; science and research; changeable; famous, learned, government links, family worries, loves family, charitable, acts without forethought.",
     "DV": "a hundred healers: inventors, scientists, technology, secrecy.",
     "condition": "Full effect only when the Moon is strong (BJ XVI note)."
@@ -2298,6 +2347,8 @@
     "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Purva Bhadrapada will suffer from grief, will place his wealth at the disposal of his wife, will be of distinct speech, will be skilled in earning money and will be a niggard.",
     "BJ_is_verdict": false,
     "BS_CI": "afflicted, ruled by the spouse, wealthy and clever, but miserly (sl.13).",
+    "HS_XXVIII": "restless, hard to win over, wealth through authority, dutiful, long-lived, miserly (! drawn to pleasures) (sl.25)",
+    "HS_has_verdict": true,
     "NR": "controls senses, intelligent, artistic, defeats enemies, risk-taker, charming; good personality, law-related, healthy and wealthy, fine orator, dutiful to parents.",
     "DV": "two-faced fire: idealism and extremes, transformation.",
     "condition": "Full effect only when the Moon is strong (BJ XVI note)."
@@ -2392,6 +2443,8 @@
     "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Uttara Bhadrapada will be an able speaker, will be happy, will possess children and grand-children, will conquer his enemies and will be virtuous.",
     "BJ_is_verdict": false,
     "BS_CI": "clever speaker, happy, has children, overcomes enemies, virtuous (sl.14).",
+    "HS_XXVIII": "clever speaker, happy, has children, virtuous; many rivals; timid and hoarding (sl.26; partly illegible)",
+    "HS_has_verdict": false,
     "NR": "rich, famous, virtuous, values knowledge, loving and merciful, fortune far from birthplace, harmonious marriage, children a joy; disciplined, litigant, large family.",
     "DV": "the deep serpent: hard-working Pisces, compassion, service.",
     "condition": "Full effect only when the Moon is strong (BJ XVI note)."
@@ -2485,6 +2538,8 @@
     "BJ_XVI_Iyer_1885": "A person born when the Moon passes through the asterism of Revati will possess perfect limbs, will be liked by all the people, will be deeply learned, will never covet the property of other men and will be rich.",
     "BJ_is_verdict": false,
     "BS_CI": "symmetrical body, liked by all, courageous, clean, wealthy (sl.14).",
+    "HS_XXVIII": "liked by all, self-respecting, proud, spirited and energetic; dominated by the spouse (sl.27)",
+    "HS_has_verdict": false,
     "NR": "amicable, controls senses, wealth by just means, sharp; short-tempered and firm in principle, very religious; famous, rich, brave, landed property, charitable, modest.",
     "DV": "the nourisher: care, social work, journeys, forgiveness.",
     "condition": "Full effect only when the Moon is strong (BJ XVI note)."

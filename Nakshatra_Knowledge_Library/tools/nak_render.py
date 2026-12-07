@@ -82,6 +82,7 @@ def section(i):
         L.append(f"- **Brihat Samhita CI** (Sastri & Bhat 1946, paraphrased): {D.BS[name]}")
     else:
         L.append("- **Brihat Samhita CI**: the pages for this star are missing from the scan. The translator states that the chapter repeats BJ XVI, so the BJ wording stands.")
+    L.append(f"- **Hora Sara XXVIII** (Prithuyasas, tr. Sastri 1949, paraphrased): {D.HS[name].replace('! ', '⚠ ')}")
     L.append(f"- **N.V.R.A. Raja** (modern, paraphrased): {D.NR[name][0]}")
     L.append(f"- **Deepak Vishwanathan** (2016, paraphrased): {D.DV[name]}")
     L.append("- **Condition** (BJ XVI closing note): these effects come in full only when the Moon is strong (waxing, well placed, aspected by benefics). A weak Moon gives a partial version.\n")
@@ -119,6 +120,7 @@ Part of the Nakshatra Knowledge Library. Read `00_Master_Predictive_Principles.m
 **Source key.**
 - **BJ** – Brihat Jataka, tr. Chidambaram Iyer (1885)
 - **BS** – Brihat Samhita, tr. Sastri & Bhat (1946)
+- **HS** – Hora Sara of Prithuyasas, tr. Sastri (1949)
 - **MC** – Muhurta Chintamani (via `prophecy/rules/match/marriage_kuta.json`)
 - **RK** – Raj Kumar, *Role of Nakshatra in Astrology* (2013)
 - **NR** – N.V.R.A. Raja, *Significance of Nakshatras*
