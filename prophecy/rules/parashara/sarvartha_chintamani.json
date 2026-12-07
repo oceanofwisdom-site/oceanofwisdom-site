@@ -3,7 +3,7 @@
   "status": "text-verified",
   "sources": [
     "Sarvartha Chintamani, English translation of chapters I–III by B. Suryanarain Row (1899)",
-    "Sarvartha Chintamani with the Hindi commentary of Mahidhar Sharma (Sanskrit–Hindi), read in the original: chapters 3 (2nd house), 5 (5th and 6th houses) and 6 (7th house)"
+    "Sarvartha Chintamani with the Hindi commentary of Mahidhar Sharma (Sanskrit–Hindi), read in the original: chapters 3 (2nd house), 4 (3rd and 4th houses), 5 (5th and 6th houses) and 6 (7th house) and 7 (8th and 9th houses)"
   ],
   "use": "Marriage match: fidelity, partner's character, in-laws, remarriage and fortune after marriage, worded as tendencies the text names (decisions.json products.match). Explicit sexual descriptions in the chapter (verses 80–98: kinds of partners, practices, bodily descriptions) are omitted. Partner-death verses are kept in the reference library.",
   "chapters_I_III": {
@@ -286,6 +286,102 @@
         "rule": "5th lord in the 12th with the 12th lord, or debilitated, in an enemy sign or combust",
         "illness": [
           "heart trouble"
+        ]
+      }
+    ]
+  },
+  "third_fourth_ch4": {
+    "source": "Sarvartha Chintamani chapter 4 (Hindi edition)",
+    "agreement": "Sibling, courage, home, land, vehicle and mother rules run parallel to Jataka Parijata XI (3rd and 4th houses); additions:",
+    "siblings": "Strong 3rd lord, or the 3rd and its karaka (Mars) with benefics, in kendras, trikonas, exaltation or own amsas: siblings prosper; 3rd lord in gopuramsa or simhasanamsa with benefics: distinguished siblings; lagna and 3rd lords friends: on good terms with siblings. (Sibling-loss verses: reference library.)",
+    "courage": "3rd lord exalted and strong in a kendra or trikona with benefic aspect, or in own or friendly sign or a vaiseshikamsa: steady and brave; the karaka in benefic vargas: valour.",
+    "home_land_vehicles": [
+      "Strong 4th lord with benefics: several homes; malefics on an afflicted 4th lord: loss of the house; 4th lord in the 12th: a home abroad apart from the father's.",
+      "4th lord friendly with the karaka and with benefics: much farming land; afflicted in fearsome amsas: farming losses.",
+      "Moon, Jupiter or Venus with the Lagna or the vehicle lord, not debilitated or combust: several vehicles; the 9th, lagna and 4th lords in the 10th: many vehicles; Venus in deep exaltation with the 10th lord in own sign: fine vehicles."
+    ],
+    "mother": "4th lord 12th from the lagna lord or 12th from the Lagna: friction with the mother; lagna and 4th lords enemies: likewise. (The mother's life span: reference library.)",
+    "illness_combinations": [
+      {
+        "source": "SC 4.44",
+        "rule": "3rd lord with Mercury (as Jataka Parijata XI.45)",
+        "illness": [
+          "throat trouble"
+        ]
+      },
+      {
+        "source": "SC 4.47–48",
+        "rule": "3rd house with malefics, its lord in malefic signs or cruel shashtyamsas",
+        "illness": [
+          "ear trouble"
+        ]
+      },
+      {
+        "source": "SC 4.47",
+        "rule": "Saturn in the 3rd in a cruel amsa without benefic aspect",
+        "illness": [
+          "wind disorders"
+        ]
+      },
+      {
+        "source": "SC 4.(4th)",
+        "rule": "4th house and its lord with malefics and no benefics",
+        "illness": [
+          "heart trouble"
+        ]
+      }
+    ]
+  },
+  "eighth_ninth_ch7": {
+    "source": "Sarvartha Chintamani chapter 7 (Hindi edition)",
+    "eighth": {
+      "reference": "Length of life, manner of death, the parents' and relatives' deaths (most of the 8th-house verses) — reference library only.",
+      "kept": [
+        "Many malefics in the 8th: trouble of the private parts, unless benefics aspect.",
+        "Benefics in or aspecting the 8th: no humiliation; the 8th lord afflicted, hemmed by malefics or in a malefic sign: humiliation.",
+        "Sun and Moon in the 12th and 8th with malefics and no benefic aspect: eye trouble (one eye when split)."
+      ]
+    },
+    "ninth": {
+      "dharma": [
+        "9th lord and 9th-house amsa with benefics, in vaiseshikamsas, free of cruel shashtyamsas: firm in duty.",
+        "Jupiter or Venus in the 9th in a friend's amsa with a strong 9th lord: devoted to duty.",
+        "Malefics in the 9th, the 9th lord afflicted or hemmed: suffers for wrongs; Rahu and Saturn in the 9th aspected by malefics with the 9th lord in cruel amsas: harsh deeds (verdict; shown only as 'a hard streak' in the marriage match)."
+      ],
+      "father": "9th lord and the Sun (karaka) with benefics, in paravatamsa, exaltation or friendly amsas, hemmed by Jupiter and Venus: the father is happy and the relationship good; afflicted: the father's troubles.",
+      "born_relative_to_father": "Born with the Moon in the 10th sign from the father's: takes after the father; in the father's 2nd: lives on the father's wealth; in the 8th or 12th from the father's: causes the father grief, moves far away.",
+      "fortune": [
+        "9th lord in a kendra or trikona with benefics in paravatamsa: wealthy; aspected by the lagna lord too: very fortunate.",
+        "4th and 9th lords exchanging with the 4th karaka: fortune; 9th lord in the 12th, debilitated, or aspected by debilitated planets in cruel amsas: little fortune; many malefics in the 9th with a weak 9th or lagna lord: little fortune — later recovery when benefic aspect joins.",
+        "10th lord's dispositor strong and connected with the 9th lord; 9th or 10th lord in devalokamsa or paravatamsa with benefic aspect: spiritual attainment."
+      ],
+      "charity": [
+        "9th lord exalted with benefic aspect and a benefic in the 9th: generous; the 9th lord in simhasanamsa aspected by the lagna and 10th lords: great gifts.",
+        "Lagna lord in the 11th with a strong 10th lord aspected by the 7th lord: receives gifts; 9th lord aspected by the 10th lord in a kendra or trikona: receives gifts."
+      ],
+      "devotion": "9th with benefics, Jupiter connected, its dispositor in a benefic house: devoted to teachers.",
+      "omitted": "v3–5: the 9th-house 'teacher's wife' verdicts — omitted."
+    },
+    "illness_combinations": [
+      {
+        "source": "SC 7.(8th).57",
+        "rule": "Many malefics in the 8th without benefic aspect",
+        "illness": [
+          "illness of the private parts"
+        ]
+      },
+      {
+        "source": "SC 7.(8th).47",
+        "rule": "Sun and Moon in the 12th and 8th with malefics, no benefic aspect",
+        "illness": [
+          "eye trouble"
+        ]
+      },
+      {
+        "source": "SC 7.(8th).36–37",
+        "rule": "Waning Moon with Mars, Rahu or Saturn in the 8th or another dusthana; joined to the 8th lord in cruel amsas",
+        "illness": [
+          "fevers"
         ]
       }
     ]
