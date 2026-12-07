@@ -2329,5 +2329,142 @@
         ]
       }
     ]
+  },
+  "XI_houses_3_4": {
+    "source": "Adhyaya XI (continued: XI.95–96 end of the 2nd house; the 3rd and 4th houses, numbered afresh in the text)",
+    "food_XI_95_96": "Food lord (2nd lord) in a good house, exalted, benefic-aspected, in a mild shashtyamsa: eats sparingly and well. 2nd lord as or with Saturn: often eats at memorial rites.",
+    "third_house": {
+      "signifies": "elder and younger siblings' welfare, enterprise, daring, voice, ears, ornaments, food, courage.",
+      "sibling_welfare": [
+        "Benefics in the 3rd: siblings do well; benefics in a kendra or trikona from the 3rd: the next younger sibling prospers.",
+        "3rd and 4th lords with Mars: a younger sibling comes; with others, perhaps none.",
+        "XI.17–18 Count of siblings: planets in the 11th and 12th for elder, in the 3rd and 2nd for younger; also planets joined to the 3rd lord and Mars.",
+        "XI.20 Count from bindus in the 3rd from Mars in Mars's ashtakavarga, less enemy or debilitated contributors.",
+        "XI.22 3rd in a female hora or occupied by a female planet: the next sibling is a sister.",
+        "XI.23 The karaka, lord, aspector and occupant of the 3rd give results for siblings in their dashas.",
+        "XI.25 The 7th from the 3rd shows a sibling's spouse.",
+        "XI.27 Weak, mutually inimical lagna and 3rd lords, or a weak 3rd occupant and karaka in a dusthana: friction with siblings.",
+        "XI.28 Venus in the 3rd aspected by Jupiter: devoted to siblings; Mercury there aspected by the Sun: drifts from them."
+      ],
+      "courage": [
+        "XI.35–37 3rd lord with the Sun: valiant; with the Moon: firm-minded; with Mercury, Jupiter, Venus: good qualities (with Mars: a verdict, not shown).",
+        "XI.39 The planet with Mars strongest: courage, strength, love of music.",
+        "XI.41 3rd lord strong in good vargas: virtuous; debilitated or combust: rash.",
+        "XI.51 3rd lord in an auspicious navamsa, with benefics or in a vaiseshikamsa: courageous.",
+        "XI.52–53 3rd lord in a dusthana with malefics, or in a malefic sign with Mars: lacks courage; strong in a kendra or trikona with Venus: courageous."
+      ],
+      "voice_and_ears": [
+        "XI.46 Strong 3rd occupied or aspected by Mercury and Jupiter, or those two in kendras from it: a very fine voice.",
+        "XI.47–49 Benefic in and aspecting the 3rd with its lord joined a benefic: ear ornaments; Venus pearl, Jupiter a leaf-shaped piece, Sun a red stone, Mercury dark green, Mars's sign variegated."
+      ],
+      "food": "XI.54 A benefic other than Venus and the Moon in the 3rd in a benefic navamsa: good food. XI.57–58 2nd lord with Jupiter and Venus, or exalted benefic in the 2nd aspected by a benefic: feeds others.",
+      "XI.66": "Venus in the 3rd or 6th brings sorrow and illness unless it is ahead of the Sun (an evening star)."
+    },
+    "fourth_house": {
+      "signifies": "learning, mother's welfare, happiness, scents, cattle, relatives, mind, vehicles, lands and houses.",
+      "mind_and_conduct": [
+        "XI.81 Mercury aspecting the 4th, benefics on both sides of it, or the 4th in a Jupiter navamsa: drawn to good works.",
+        "XI.95 Strong 4th lord, or in a vaiseshikamsa or a mild shashtyamsa: calm and pure-minded.",
+        "XI.91–92 Benefic 4th lord aspected by a benefic with a strong karaka: esteemed by relatives; 4th lord in a kendra, trikona or the 11th in a vaiseshikamsa: helps relatives."
+      ],
+      "happiness": [
+        "XI.85 Planet in, aspector of and karaka of the 4th all strong: great happiness; debilitated or combust: little.",
+        "XI.86 9th lord strong in the 4th with Venus: long comfort and opulence.",
+        "XI.88 4th lord in a benefic sign with Venus and free of enemy aspect: pleasures."
+      ],
+      "clothes_XI_89": "Strong Moon: good clothes; Moon with Jupiter: silk; with Venus: fine; with Rahu or Ketu: worn.",
+      "vehicles": [
+        "XI.93, 100–102 Moon in the Lagna with the 4th lord, or the 4th lord in the Lagna with its lord and the Moon or Venus: a vehicle; Venus and full Moon strong in kendras or trikonas: fine transport.",
+        "XI.113 4th lord debilitated in a dusthana aspected by the 9th lord: a vehicle that is unreliable.",
+        "XI.115 Jupiter or the 4th lord with a benefic in a benefic 9th: travels in style.",
+        "XI.117 4th and 9th lords in the 11th or aspecting the 4th: many vehicles and comforts."
+      ],
+      "learning_wealth": "XI.107 Mercury exalted or in own sign in a kendra or trikona: much knowledge and wealth. XI.108–112 The 4th and 9th lords from the lagna lord and their occupants strong in good vargas: gems, ornaments and comforts, more as more of them are strong.",
+      "property": [
+        "XI.105 4th lord in the 11th or 4th with Mars in own sign or the 11th: property and authority.",
+        "XI.120–122 4th lord (Jupiter or Venus) strong in the 9th, 9th lord in a kendra or trikona: lands and gains.",
+        "XI.121 Many lords joined to the 5th lord: lands with mines (resources).",
+        "XI.134 4th a benefic sign, its lord and karaka with benefics: much land and wealth.",
+        "XI.135 4th lord debilitated in a malefic shashtyamsa (Kalagni, Sula, Kala) with malefics: loss of land.",
+        "XI.136 Lagna lord's dispositor an enemy: loss of land or house in its dasha.",
+        "XI.137 2nd and 4th lords with a benefic in a benefic 9th: a find of buried wealth.",
+        "XI.138 2nd, 12th and 4th lords in the 8th with malefics: the home declines.",
+        "XI.139–141 Malefic or Rahu in the 4th aspected by a malefic: little domestic comfort; 4th lord in the 12th: lives in others' houses abroad; in the 8th: no home of one's own.",
+        "XI.146 4th lord in the 12th: an old house; strong in a kendra or trikona: a fine house."
+      ],
+      "authority_XI_127_133": "10th, 1st and 4th lords in the 10th, the 4th lord linked to the Lagna: authority, most in the 4th lord's own sub-period of its dasha; XI.132 6th lord in the 9th strong: authority may be given up for a time in the 4th lord's dasha."
+    },
+    "illness_combinations": [
+      {
+        "source": "XI.43",
+        "rule": "A malefic with Mandi or a similar point in the 3rd",
+        "illness": [
+          "throat trouble"
+        ]
+      },
+      {
+        "source": "XI.45",
+        "rule": "3rd lord with Mercury",
+        "illness": [
+          "throat trouble"
+        ]
+      },
+      {
+        "source": "XI.66",
+        "rule": "Venus in the 3rd or 6th, not as an evening star",
+        "illness": [
+          "illness (not named)"
+        ]
+      }
+    ]
+  },
+  "XII_houses_5_6": {
+    "source": "Adhyaya XII (5th and the start of the 6th house; continues in the next part)",
+    "worship_XII_2": "5th occupied or aspected by a male planet: worships a male deity; an even 5th with the Moon or Venus: a goddess.",
+    "children": {
+      "rules": [
+        "XII.8 5th or 7th from Lagna or Moon occupied or aspected by a benefic or its own lord: children and family; otherwise fewer.",
+        "XII.11 7th from the 5th in a benefic's sign and navamsa, or its lord in a kendra or trikona with a benefic: grandchildren.",
+        "XII.17–18 Lagna lord in the 6th with a strong 6th lord and a strong Jupiter; or a strong Jupiter in the 6th aspected by the lagna lord: a child is assured.",
+        "XII.45 Saturn in the Lagna, Jupiter 8th, Mars 12th, weak 5th: a child late in life.",
+        "XII.48 Jupiter's transit over the sum of the 5th and lagna lords' longitudes and its trines: a time for a child."
+      ],
+      "delay_or_difficulty": "XII.16, 24–28 weak 5th and 2nd lords with malefic aspect on the 5th; Jupiter and the lords of 1, 7, 5 all weak; malefic in the 5th with its lord debilitated; malefics 6th from Jupiter, Lagna and Moon; Jupiter hemmed by malefics with a weak 5th lord.",
+      "report": "As children_phaladeepika.json: at Explicit only, worded as 'children may come late or after effort'; never 'no children'.",
+      "number_XII_46_47": "Counts of children (5th), siblings (3rd), spouses (7th), helpers (4th) and friends (2nd) from navamsas elapsed and aspect virupas — recorded, not used (the library does not predict exact counts).",
+      "omitted": "XII.12 'family extinction', XII.22 family extinction, XII.32–33 curses as causes, XII.39–42 sons by other means — moral or parentage verdicts (omitted_verdicts.json)."
+    },
+    "father_XII_52_56": "Benefic 5th lord with a well-placed karaka: the father is happy; 5th lord and karaka in malefic or debilitated amsas with Saturn, Mandi or Rahu: the father is unhappy. XII.56: a person born with the father's 10th house rising takes after the father; with the father's 3rd rising, dutiful to him.",
+    "intelligence_XII_67": "5th lord in a dusthana or below the horizon: slower understanding; with Mercury or Jupiter in a kendra or trikona: sharp.",
+    "sixth_house": {
+      "XII.74": "6th occupant or lord debilitated, in an enemy sign, retrograde or combust: many paternal relatives; skin sores.",
+      "XII.75_76": "6th lord, occupant and aspector all malefic and weak: loss of cattle, illness and rivals; two of them strongly benefic in a kendra, trikona or the 11th remove these quickly.",
+      "XII.77": "A malefic with the 6th lord in a house wounds or ulcers the person signified by that house: Lagna self, 5th children, 4th mother, 7th spouse, 9th maternal uncle — shown only for the visitor (Lagna).",
+      "XII.80_81": "Weak 6th lord aspected by or hemmed by malefics: trouble from rivals; 6th lord debilitated or combust in a dusthana with a strong lagna lord: rivals are defeated."
+    },
+    "illness_combinations": [
+      {
+        "source": "XII.74",
+        "rule": "6th occupant or lord debilitated, in an enemy sign, retrograde or combust",
+        "illness": [
+          "skin trouble"
+        ]
+      },
+      {
+        "source": "XII.75",
+        "rule": "6th lord, occupant and aspector all malefic and weak",
+        "illness": [
+          "illness (not named)"
+        ]
+      },
+      {
+        "source": "XII.77",
+        "rule": "A malefic with the 6th lord in the Lagna",
+        "illness": [
+          "ulcers",
+          "injuries and wounds"
+        ]
+      }
+    ]
   }
 }
