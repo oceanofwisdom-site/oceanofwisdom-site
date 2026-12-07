@@ -597,5 +597,14 @@ check("satya: Revati (27th) from Ashwini is Parama Maitra", _sj["tara_quality"][
 check("satya node themes valid", all(i in themes for v in _sj["nodes"]["illness"].values() for i in v))
 check("satya: no death wording", not _re.search(r"\b(death|die|dies|died|dead|funeral|widow\w*|longevity|life span)\b", json.dumps({k: v for k, v in _sj.items() if k != "not_used"}).lower()))
 
+# 49. Core of Nadi: partner tables keyed by valid planets (Venus table excludes Venus, Mars table excludes Mars); themes valid; no death or verdict wording.
+_cn = json.loads((ROOT / "nadi/core_of_nadi.json").read_text(encoding="utf-8"))
+for _tb, _self in (("wife_from_venus_male_chart", "Venus"), ("husband_from_mars_female_chart", "Mars")):
+    for _k in _cn[_tb]:
+        _ps = _k.split("+")
+        check(f"core nadi key valid: {_tb} {_k}", all(p in _P9 and p != _self for p in _ps) and len(set(_ps)) == len(_ps))
+check("core nadi themes valid", all(i in themes for v in _cn["illness"].values() for i in v))
+check("core nadi: no death or verdict wording", not _re.search(r"\b(death|die|dies|died|dead|widow\w*|concubine|adulter\w*|evil spirit|not advisable)\b", json.dumps({k: v for k, v in _cn.items() if k not in ("not_used", "marriage_strain_both")}).lower()))
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)
