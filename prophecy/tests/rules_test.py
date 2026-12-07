@@ -317,5 +317,27 @@ for h_ in _cj["planets_in_houses_VIII_56_99"]["health_additions"]:
     check(f"JP VIII house health themes: {h_['placement']}", all(i in themes for i in h_["illness"]))
 check("JP reportable file has no death wording", not _re.search(r"\b(die|dies|died|death of|will be dead|fatal)\b", json.dumps(jpx).lower()))
 
+
+# 31. Marriage matching: every nakshatra grouping is a partition of the 27; points add to 36; no death wording in report text.
+mk = json.loads((ROOT / "match/marriage_kuta.json").read_text(encoding="utf-8"))
+_N = mk["nakshatras"]
+check("match: 27 nakshatras", len(_N) == 27 and len(set(_N)) == 27)
+_ak = mk["ashtakoota_MC"]["kutas"]
+check("match: ashtakoota maxima add to 36", sum(v["max"] for v in _ak.values()) == 36)
+for name_, groups_ in (("gana", _ak["gana"]["groups"]), ("nadi", _ak["nadi"]["groups"]), ("rajju", mk["dasa_porutham_Raman"]["rajju"]["groups"])):
+    flat_ = [x for g in groups_.values() for x in g]
+    check(f"match: {name_} groups partition the 27", sorted(flat_) == sorted(_N), str(set(_N) ^ set(flat_)))
+_y = [x for g in _ak["yoni"]["animals"].values() for x in g if x != "Abhijit"]
+check("match: yoni animals cover the 27 once", sorted(_y) == sorted(_N))
+_ys = _ak["yoni"]["variant_Raman"]["sex"]
+check("match: Raman yoni sexes cover the 27 once", sorted(_ys["male"] + _ys["female"] + _ys["either"]) == sorted(_N))
+_ga = set(_ak["yoni"]["animals"])
+check("match: great-enemy pairs use known animals, each animal once", all(a in _ga and b in _ga for a, b in _ak["yoni"]["great_enemies"]) and len({x for p_ in _ak["yoni"]["great_enemies"] for x in p_}) == 14)
+_vp = [x for p_ in mk["dasa_porutham_Raman"]["vedha"]["pairs"] for x in p_]
+check("match: vedha pairs are 13 disjoint pairs of real stars", len(_vp) == 26 and len(set(_vp)) == 26 and set(_vp) <= set(_N))
+_sg = [x for g in _ak["varna"]["groups"].values() for x in g]
+check("match: varna groups cover the 12 signs", len(set(_sg)) == 12)
+check("match: no death wording in shown rules", not _re.search(r"\b(die|dies|died|will die)\b", json.dumps(mk).lower()))
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)

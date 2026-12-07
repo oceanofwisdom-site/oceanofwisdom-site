@@ -220,5 +220,28 @@
     "KP": "Krishnamurti (from his printed table)",
     "Western and Arab": "tropical (no ayanamsa)",
     "Chinese": "solar terms from the Sun's tropical longitude"
+  },
+  "products": {
+    "decided": "Agreed with the site owner (2026-12-07).",
+    "slow_report": {
+      "name": "SLOW",
+      "parts": {
+        "S": "Strength",
+        "L": "Low (difficult periods)",
+        "O": "Opportunity",
+        "W": "Wellness"
+      },
+      "for": "one visitor wanting a general prediction"
+    },
+    "match": {
+      "inputs": "birth details of two people and the purpose of the match",
+      "purposes": {
+        "marriage": "life-partner compatibility: classical matching (kutas/poruthams, dosha checks), each chart's marriage promise and timing, and both charts' character, divorce and extramarital-affair indications",
+        "business": "partnership compatibility: 7th/10th/11th houses, mutual planetary relations, KP and horary partnership rules, numbers and BaZi partner rules"
+      },
+      "character_and_affairs": "For the marriage match only, the character, moral, divorce and affair indications that the library elsewhere keeps as omitted verdicts may be used, worded as tendencies and risk factors from the classical texts, never as verdicts about a person. They are never used in the SLOW report or a business match.",
+      "never": "A partner's or family member's death or life span is never predicted (levels.json never_at_any_level still applies).",
+      "consent": "The match form should ask the visitor to confirm that the second person agreed to have their chart checked."
+    }
   }
 }

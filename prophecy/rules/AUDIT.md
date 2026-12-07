@@ -87,6 +87,46 @@ Recorded in the files with both versions and the reason: ayanamsa per system; wh
   - Differences stored with both versions: Parvata yoga (JP: 6th and 8th empty; BPHS: 7th and 8th), Kahala (JP uses the 9th lord), Harihara Brahma (JP names the planets), Sarada and Kalanidhi (JP adds a second form). The library keeps BPHS.
   - The 1932 scan is poor in places; illegible slokas are listed as such and nothing was filled in from memory except standard values flagged in the file (e.g. naisargika Saturn 50).
 
-## 9. Still to read (other downloaded books)
+## 9. Reading list to reach a complete library (agreed 2026-12-07)
 
-Muhurta Chintamani, Raman, Lilly, Ptolemy, Al-Biruni, Cheiro, Brihat Samhita, the Gochara–Ashtakavarga book, KP readers, Jaimini texts, Simmonite 127 onward and the BaZi book: their remaining chapters are being checked against the library in the same way.
+Scope: the SLOW report and the two-person match (marriage and business; decisions.json `products`). S = SLOW, M = marriage, B = business. Status is updated as each book is finished.
+
+A. Downloaded, to finish
+1. Muhurta Chintamani (1954) — M, B, S
+2. Raman, Muhurtha (1948) — M, B
+3. KP Reader IV (marriage) — M
+4. KP Reader VI (horary) — M, B
+5–8. KP Vol I (Reader I), Readers II, III, V — S
+9. Gaud, Nakshatra Jyotish (Hindi, KP) — S
+10. Meena, Nadi Jyothisha (2 files) — S
+11. Jaimini Sutras (1911, 1949) — S, M
+12. Murthy, Introduction to Jaimini — S
+13. Lilly, Christian Astrology — M, B, S
+14. Ptolemy, Tetrabiblos — M, S
+15. Al-Biruni, Book of Instruction — M, S
+16. Simmonite, aphorisms 127 onward — S
+17. Brihat Samhita, remaining chapters — S, M
+18. Cheiro, Language of the Hand — M, S
+19. Cheiro, Palmistry for All — M, S
+20. Cheiro, Book of Numbers — M, B
+21. Sariraka Sastra — S, M
+22. BaZi: The Destiny Code — M, B, S
+
+B. New
+23. Kalaprakasika — M
+24. Saravali — M, S
+25. Uttara Kalamrita — M, S
+26. Sarvartha Chintamani — M, S
+27. Jataka Desha Marga — M, S
+28. Prasna Marga — M, B
+29. Hora Sara — S, M
+30. Bhavartha Ratnakara — S, M
+31. Raman, How to Judge a Horoscope Vol II — M, B
+32. Alan Leo, How to Judge a Nativity — M, B
+33. Sepharial, New Manual of Astrology — M, B
+34. Sepharial, The Kabala of Numbers — M, B
+35. Benham, The Laws of Scientific Hand Reading — M, S
+36. Joey Yap, BaZi: The Destiny Code Revealed (if available) — M, B
+
+Done
+- (none yet)

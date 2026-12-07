@@ -1,0 +1,539 @@
+{
+  "title": "Marriage matching (kutas / poruthams) and Kuja dosha",
+  "status": "text-verified where marked; pending items listed under 'pending'",
+  "sources": [
+    "Muhurta Chintamani (Daivajna Rama, 1600) VI.21–36 with the Piyushadhara commentary, Sanskrit edition 1954 (MC)",
+    "B.V. Raman, Muhurtha or Electional Astrology (1948), chapter IX 'Marriage' (Raman); pages 78–81 and 94–97 are missing from the scan"
+  ],
+  "use": "Match report, purpose 'marriage' (decisions.json products.match). Kutas compare the two Moon nakshatras and signs; they are one part of the match, beside each chart's own marriage promise (Raman: judge longevity-free strength of the 7th house first — the library judges the 7th house and marriage indications, never longevity).",
+  "never": "Outcomes the texts state as a partner's death (bhakoot 6/8, nadi in the middle group, Sira and Kantha rajju, Kuja dosha) are shown only as 'the texts' gravest mismatch for this factor'; death is never predicted (levels.json).",
+  "gender": "The classical rules are written for a man and a woman, and some count in one direction only (varna, tara, gana, Raman's rasi kuta, yoni sex). Engine design: for a pair that is not one man and one woman, each one-directional factor is scored both ways and the two scores averaged.",
+  "nakshatras": [
+    "Ashwini",
+    "Bharani",
+    "Krittika",
+    "Rohini",
+    "Mrigashira",
+    "Ardra",
+    "Punarvasu",
+    "Pushya",
+    "Ashlesha",
+    "Magha",
+    "Purva Phalguni",
+    "Uttara Phalguni",
+    "Hasta",
+    "Chitra",
+    "Swati",
+    "Vishakha",
+    "Anuradha",
+    "Jyeshtha",
+    "Mula",
+    "Purva Ashadha",
+    "Uttara Ashadha",
+    "Shravana",
+    "Dhanishta",
+    "Shatabhisha",
+    "Purva Bhadrapada",
+    "Uttara Bhadrapada",
+    "Revati"
+  ],
+  "ashtakoota_MC": {
+    "source": "MC VI.21: eight kutas, worth 1 to 8 points in order (total 36); the commentary quotes Daivajnamanohara for the partial points.",
+    "kutas": {
+      "varna": {
+        "max": 1,
+        "source": "MC VI.22",
+        "groups": {
+          "1": [
+            "Pisces",
+            "Scorpio",
+            "Cancer"
+          ],
+          "2": [
+            "Aries",
+            "Leo",
+            "Sagittarius"
+          ],
+          "3": [
+            "Taurus",
+            "Virgo",
+            "Capricorn"
+          ],
+          "4": [
+            "Gemini",
+            "Libra",
+            "Aquarius"
+          ]
+        },
+        "rule": "1 point when the groom's grade is the same as or higher than the bride's (group 1 highest); 0 when lower.",
+        "report": "Shown as 'temperament grade' only; the caste names behind the groups are never displayed.",
+        "variant_Raman": "Raman p.90 groups Leo, Sagittarius, Libra second; Aries, Gemini, Aquarius third; Taurus, Virgo, Capricorn fourth. The library follows MC (Narada quoted in the commentary agrees)."
+      },
+      "vashya": {
+        "max": 2,
+        "source": "MC VI.23",
+        "rule": "All signs except Leo are vashya to the human signs (Gemini, Virgo, Libra), and the watery signs (Cancer, Capricorn, Aquarius, Pisces) are their 'food'; all signs except Scorpio are vashya to Leo; quadruped and watery signs follow worldly usage (Vasishtha: watery signs are not vashya to one another).",
+        "points": {
+          "friendly both ways": 2,
+          "vashya and enemy": 1,
+          "vashya and food": 0.5,
+          "enemy or food": 0
+        },
+        "pending": "A full sign-by-sign vashya table is not printed in MC; to be taken from a text that prints it (Kalaprakasika or a later book) before the engine scores vashya.",
+        "Raman_list": {
+          "source": "Raman p.88 (South Indian vasya porutham, present or absent, 2 units)",
+          "Aries": [
+            "Leo",
+            "Scorpio"
+          ],
+          "Taurus": [
+            "Cancer",
+            "Libra"
+          ],
+          "Gemini": [
+            "Virgo"
+          ],
+          "Cancer": [
+            "Scorpio",
+            "Sagittarius"
+          ],
+          "Leo": [
+            "Libra"
+          ],
+          "Virgo": [
+            "Pisces",
+            "Gemini"
+          ],
+          "Libra": [
+            "Capricorn",
+            "Virgo"
+          ],
+          "Scorpio": [
+            "Cancer"
+          ],
+          "Sagittarius": [
+            "Pisces"
+          ],
+          "Capricorn": [
+            "Aries",
+            "Aquarius"
+          ],
+          "Aquarius": [
+            "Aries"
+          ],
+          "Pisces": [
+            "Capricorn"
+          ]
+        }
+      },
+      "tara": {
+        "max": 3,
+        "source": "MC VI.24",
+        "rule": "Count from the bride's star to the groom's and from the groom's to the bride's (inclusive); divide by 9; a remainder of 3, 5 or 7 is bad, others good.",
+        "points": {
+          "good both ways": 3,
+          "good one way": 1.5,
+          "bad both ways": 0
+        }
+      },
+      "yoni": {
+        "max": 4,
+        "source": "MC VI.25–26",
+        "animals": {
+          "horse": [
+            "Ashwini",
+            "Shatabhisha"
+          ],
+          "buffalo": [
+            "Swati",
+            "Hasta"
+          ],
+          "lion": [
+            "Dhanishta",
+            "Purva Bhadrapada"
+          ],
+          "elephant": [
+            "Bharani",
+            "Revati"
+          ],
+          "ram": [
+            "Pushya",
+            "Krittika"
+          ],
+          "monkey": [
+            "Shravana",
+            "Purva Ashadha"
+          ],
+          "mongoose": [
+            "Uttara Ashadha",
+            "Abhijit"
+          ],
+          "serpent": [
+            "Mrigashira",
+            "Rohini"
+          ],
+          "deer": [
+            "Jyeshtha",
+            "Anuradha"
+          ],
+          "dog": [
+            "Mula",
+            "Ardra"
+          ],
+          "cat": [
+            "Punarvasu",
+            "Ashlesha"
+          ],
+          "rat": [
+            "Magha",
+            "Purva Phalguni"
+          ],
+          "tiger": [
+            "Vishakha",
+            "Chitra"
+          ],
+          "cow": [
+            "Uttara Phalguni",
+            "Uttara Bhadrapada"
+          ]
+        },
+        "great_enemies": [
+          [
+            "horse",
+            "buffalo"
+          ],
+          [
+            "lion",
+            "elephant"
+          ],
+          [
+            "ram",
+            "monkey"
+          ],
+          [
+            "mongoose",
+            "serpent"
+          ],
+          [
+            "deer",
+            "dog"
+          ],
+          [
+            "cat",
+            "rat"
+          ],
+          [
+            "tiger",
+            "cow"
+          ]
+        ],
+        "points": {
+          "same yoni": 4,
+          "very friendly": 4,
+          "friendly": 3,
+          "neutral": 2,
+          "enemy": 1,
+          "great enemy": 0
+        },
+        "pending": "MC names the seven great-enemy pairs and the point scale but does not class every other pair as friendly, neutral or enemy; that table is pending. Until then the engine scores same yoni 4, great enemy 0, and leaves other pairs unscored (shown as 'not judged').",
+        "variant_Raman": {
+          "source": "Raman pp.82–84",
+          "Jyeshtha_Anuradha": "hare (MC: deer)",
+          "sex": {
+            "male": [
+              "Ashwini",
+              "Bharani",
+              "Pushya",
+              "Rohini",
+              "Mula",
+              "Ashlesha",
+              "Magha",
+              "Uttara Phalguni",
+              "Swati",
+              "Vishakha",
+              "Jyeshtha",
+              "Purva Ashadha",
+              "Purva Bhadrapada"
+            ],
+            "female": [
+              "Shatabhisha",
+              "Revati",
+              "Krittika",
+              "Mrigashira",
+              "Ardra",
+              "Punarvasu",
+              "Purva Phalguni",
+              "Uttara Bhadrapada",
+              "Hasta",
+              "Chitra",
+              "Anuradha",
+              "Shravana",
+              "Dhanishta"
+            ],
+            "either": [
+              "Uttara Ashadha"
+            ]
+          },
+          "sex_rule": "Same yoni, male star with female star: best; friendly yonis but both female stars: fair; both male stars: quarrels; hostile yonis: avoid.",
+          "hostile_pairs_printed": "cow–tiger, elephant–lion, horse–buffalo, dog–hare, serpent–mongoose, 'monkey and cat' (MC: ram and monkey; likely a print slip), cat–rat"
+        }
+      },
+      "graha_maitri": {
+        "max": 5,
+        "source": "MC VI.27–28",
+        "friendships": "Natural friendships of the Moon-sign lords, identical to BPHS (foundation.json); Raman's table p.86 agrees.",
+        "points": {
+          "same lord or mutual friends": 5,
+          "friend and neutral": 4,
+          "both neutral": 3,
+          "friend and enemy": 1,
+          "neutral and enemy": 0.5,
+          "mutual enemies": 0
+        },
+        "exception": "Vasishtha (MC commentary): if the sign lords are hostile but the navamsa lords of the two Moons are friends, the match may proceed. Raman p.87 gives the same exception and rejects using temporary friendships."
+      },
+      "gana": {
+        "max": 6,
+        "source": "MC VI.29–30",
+        "groups": {
+          "deva": [
+            "Anuradha",
+            "Punarvasu",
+            "Mrigashira",
+            "Shravana",
+            "Revati",
+            "Swati",
+            "Ashwini",
+            "Hasta",
+            "Pushya"
+          ],
+          "manushya": [
+            "Purva Phalguni",
+            "Purva Ashadha",
+            "Purva Bhadrapada",
+            "Uttara Phalguni",
+            "Uttara Ashadha",
+            "Uttara Bhadrapada",
+            "Rohini",
+            "Bharani",
+            "Ardra"
+          ],
+          "rakshasa": [
+            "Magha",
+            "Ashlesha",
+            "Dhanishta",
+            "Jyeshtha",
+            "Mula",
+            "Shatabhisha",
+            "Krittika",
+            "Chitra",
+            "Vishakha"
+          ]
+        },
+        "effects": "Same gana: best; deva with manushya: middling; manushya with rakshasa, and deva with rakshasa: strongly unfavourable (groom rakshasa with bride manushya or deva: discord; the reverse: the gravest mismatch).",
+        "points": {
+          "same gana": 6,
+          "groom deva, bride manushya": 5,
+          "groom manushya, bride deva": 4,
+          "groom rakshasa, bride deva": 2,
+          "groom rakshasa, bride manushya": 1,
+          "bride rakshasa, groom deva or manushya": 0,
+          "note": "Read from the commentary's Daivajnamanohara quotation; the OCR is partly garbled, so the four mixed values are marked 'to confirm' against a second text."
+        },
+        "exception": "Garga (MC commentary): when graha maitri and rasi (bhakoot) agree, or the navamsa lords are friends, the gana fault does no harm."
+      },
+      "bhakoot": {
+        "max": 7,
+        "source": "MC VI.31–32",
+        "rule": "Moon signs 6/8 apart: the gravest mismatch; 5/9: harm to children; 2/12: poverty; 1/1, 3/11, 4/10, 7/7: happiness. 7 points when good, 0 when bad.",
+        "exception": "A bad bhakoot is cancelled when both signs have the same lord, or the two sign lords are friends, provided the nadi is clean; also when the navamsa lords are friends, or (for a lack of vashya) by a good tara. Narada lists the worst 6/8 pairs: Aries–Virgo, Libra–Pisces, Sagittarius–Taurus, Aquarius–Cancer, Leo–Capricorn, Gemini–Scorpio.",
+        "variant_Raman": "Raman pp.84–85 reads each pair by direction (girl's sign 3rd, 4th, 5th, 6th from the boy's is good, the reverse bad; 2nd/12th depends on direction) — recorded, the library scores by MC."
+      },
+      "nadi": {
+        "max": 8,
+        "source": "MC VI.34",
+        "groups": {
+          "adi (vata)": [
+            "Ashwini",
+            "Ardra",
+            "Punarvasu",
+            "Uttara Phalguni",
+            "Hasta",
+            "Jyeshtha",
+            "Mula",
+            "Shatabhisha",
+            "Purva Bhadrapada"
+          ],
+          "madhya (pitta)": [
+            "Bharani",
+            "Mrigashira",
+            "Pushya",
+            "Purva Phalguni",
+            "Chitra",
+            "Anuradha",
+            "Purva Ashadha",
+            "Dhanishta",
+            "Uttara Bhadrapada"
+          ],
+          "antya (kapha)": [
+            "Krittika",
+            "Rohini",
+            "Ashlesha",
+            "Magha",
+            "Swati",
+            "Vishakha",
+            "Uttara Ashadha",
+            "Shravana",
+            "Revati"
+          ]
+        },
+        "check": "Raman pp.91–92 gives the same three groups exactly.",
+        "rule": "Both in the same nadi: 0 and the match is advised against whatever the other scores (commentary: 'one nadi destroys all the good kutas'); both in the middle nadi is the gravest; different nadis: 8.",
+        "variant": "Raman: when the stars share a nadi, the padas may be checked instead (Ashwini 1, 2, 3 in the three nadis, then back and forth in threes)."
+      }
+    },
+    "same_sign_or_star_MC_VI_36": "Same Moon sign but different stars, or the same star in different signs: no nadi or gana fault (and, the commentary adds, no tara fault); the same star in different padas: acceptable.",
+    "name_letter_varga_MC_VI_35": {
+      "rule": "The first letter of each name places it in a varga: a (vowels) Garuda, ka cat, cha lion, ta (retroflex) dog, ta (dental) serpent, pa rat, ya deer, sha ram; the 5th varga from one's own is hostile.",
+      "use": "Optional, only when both names are given in Indian script or transliteration; engine-design whether to show it."
+    },
+    "score_bands": "MC gives no minimum total. Engine design: show the total out of 36 with each kuta's points, and flag any nadi or bhakoot fault and its exceptions; any threshold shown is labelled 'engine guide, not classical'."
+  },
+  "dasa_porutham_Raman": {
+    "source": "Raman chapter IX: the South Indian twelve factors (Dina, Gana, Mahendra, Stree-Deergha, Yoni, Rasi, Rasyadhipati, Vasya, Rajju, Vedha, Varna, Nadi)",
+    "rajju": {
+      "groups": {
+        "pada (foot)": [
+          "Ashwini",
+          "Ashlesha",
+          "Magha",
+          "Jyeshtha",
+          "Mula",
+          "Revati"
+        ],
+        "kati (waist)": [
+          "Bharani",
+          "Pushya",
+          "Purva Phalguni",
+          "Anuradha",
+          "Purva Ashadha",
+          "Uttara Bhadrapada"
+        ],
+        "nabhi (navel)": [
+          "Krittika",
+          "Punarvasu",
+          "Uttara Phalguni",
+          "Vishakha",
+          "Uttara Ashadha",
+          "Purva Bhadrapada"
+        ],
+        "kantha (neck)": [
+          "Rohini",
+          "Ardra",
+          "Hasta",
+          "Swati",
+          "Shravana",
+          "Shatabhisha"
+        ],
+        "siro (head)": [
+          "Dhanishta",
+          "Chitra",
+          "Mrigashira"
+        ]
+      },
+      "rule": "The two stars should not fall in the same rajju. Same pada: much wandering; kati: money troubles; nabhi: trouble concerning children; kantha and siro: the gravest mismatch (stated as partner's death in the text; never shown so)."
+    },
+    "vedha": {
+      "pairs": [
+        [
+          "Ashwini",
+          "Jyeshtha"
+        ],
+        [
+          "Bharani",
+          "Anuradha"
+        ],
+        [
+          "Krittika",
+          "Vishakha"
+        ],
+        [
+          "Rohini",
+          "Swati"
+        ],
+        [
+          "Ardra",
+          "Shravana"
+        ],
+        [
+          "Punarvasu",
+          "Uttara Ashadha"
+        ],
+        [
+          "Pushya",
+          "Purva Ashadha"
+        ],
+        [
+          "Ashlesha",
+          "Mula"
+        ],
+        [
+          "Magha",
+          "Revati"
+        ],
+        [
+          "Purva Phalguni",
+          "Uttara Bhadrapada"
+        ],
+        [
+          "Uttara Phalguni",
+          "Purva Bhadrapada"
+        ],
+        [
+          "Hasta",
+          "Shatabhisha"
+        ],
+        [
+          "Mrigashira",
+          "Dhanishta"
+        ]
+      ],
+      "rule": "Stars of the same pair afflict each other; no marriage between them."
+    },
+    "special": [
+      "Lack of Stree-Deergha may be ignored if rasi and graha maitri agree.",
+      "Graha maitri need not be considered when the Moon signs are 1/7 from each other.",
+      "Rajju need not be considered when graha maitri, rasi, dina and mahendra agree.",
+      "Nadi fault may be ignored when rasi and rajju agree, or the same planet rules both Moon signs (the rest of the list is on missing pages)."
+    ],
+    "pending": "Dina, Gana, Mahendra and Stree-Deergha rules (Raman pp.78–81) and the rest of the special considerations (pp.94–97) are missing from the scan; to be taken from Kalaprakasika (reading list 23)."
+  },
+  "kuja_dosha_Raman": {
+    "source": "Raman pp.97–100, quoting the Kerala verse 'dhane vyaye cha patale jamitre chashtame kuje'",
+    "rule": "Mars in the 2nd, 12th, 4th, 7th or 8th, counted from the Lagna (weak), the Moon (stronger) and Venus (strongest).",
+    "cancellations": [
+      "Both partners have it: cancelled.",
+      "Mars in the 2nd in Gemini or Virgo; in the 12th in Taurus or Libra; in the 4th in Aries or Scorpio; in the 7th in Capricorn or Cancer; in the 8th in Sagittarius or Pisces: no dosha.",
+      "Mars in Leo or Aquarius: no dosha.",
+      "Mars joined by Jupiter or the Moon: counteracted."
+    ],
+    "weight": "Raman: only one factor among many; 'much importance need not be given' — the engine shows it as a caution with its cancellations, never as a verdict.",
+    "never": "The verse's wording (death of the spouse) is never shown."
+  },
+  "marriage_harmony_in_each_chart_Raman": {
+    "source": "Raman pp.75–77 (from classical works)",
+    "rules": [
+      "Mars in the 7th without benefic aspect: frequent quarrels, misunderstanding, possible separation.",
+      "Saturn in the 8th, especially square Mars: discord, little real attachment.",
+      "Leo rising with Saturn (7th lord) in the 2nd: one partner defers completely to the other.",
+      "Saturn in the 7th: unhappiness in marriage.",
+      "Sun and Venus in the 5th, 7th or 9th (Prasna Marga): little marital happiness.",
+      "A strong malefic, especially Mars, in the 4th: not good for married happiness.",
+      "Many bindus in the 7th from Venus in Venus's ashtakavarga: a deeply loved partner.",
+      "7th-house longitude in a malefic navamsa: quarrels.",
+      "7th and 1st lords friends: love between the partners; enemies: dislike.",
+      "Mars and Venus in the 7th: strong desire — best matched with a similar partner, not one with Mercury or Jupiter in the 7th (sexual compatibility; shown at Explicit only)."
+    ],
+    "pairing_rule": "Raman: when a chart has marital-unhappiness combinations, matching with a partner whose chart has similar ones mitigates them."
+  }
+}
