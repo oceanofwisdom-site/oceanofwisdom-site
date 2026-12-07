@@ -1068,5 +1068,895 @@
       "Harihara_Brahma_VII_162": "JP names the planets: benefics 2nd, 12th, 8th from the 2nd lord; Jupiter, Moon, Mercury 4th, 9th, 8th from the 7th lord; Sun, Venus, Mars 4th, 10th, 11th from the lagna lord. BPHS 36.35 says 'benefics' throughout; library keeps BPHS."
     },
     "nabhasa_VII_164_180": "The 32 nabhasa yogas (Asraya, Dala, Akriti, Sankhya) with effects; agrees with BPHS 35 (nabhasa_yogas.json). JP VII.167 notes some authors fold Asraya into Akriti yogas. Gola's 'short-lived' effect is never reported."
+  },
+  "VIII_conjunctions_and_placements": {
+    "source": "Adhyaya VIII",
+    "use": "Background layer like conjunctions.json: three, four and five planets in one house. Phaladeepika XVIII.5 says only 'combine the pairs'; JP gives each group. When JP has an entry the engine uses it; otherwise it combines pairs. Character, crime and sexual verdicts are omitted ('omitted'). Groups whose text is illegible in the scan are not listed.",
+    "two_planets_VIII_1_5": "Two-planet results agree in substance with Phaladeepika XVIII (conjunctions.json); not repeated.",
+    "three": [
+      {
+        "planets": [
+          "Sun",
+          "Moon",
+          "Mars"
+        ],
+        "polarity": "+",
+        "result": "overcomes rivals; wealthy and politic",
+        "illness": []
+      },
+      {
+        "planets": [
+          "Sun",
+          "Moon",
+          "Mercury"
+        ],
+        "polarity": "+",
+        "result": "learned; stands near those in power",
+        "illness": []
+      },
+      {
+        "planets": [
+          "Sun",
+          "Moon",
+          "Jupiter"
+        ],
+        "polarity": "+",
+        "result": "many good qualities, learned, liked by superiors",
+        "illness": []
+      },
+      {
+        "planets": [
+          "Sun",
+          "Moon",
+          "Venus"
+        ],
+        "polarity": "0",
+        "result": "wealthy but wary of rivals",
+        "illness": [],
+        "omitted": "character_verdict_omitted"
+      },
+      {
+        "planets": [
+          "Sun",
+          "Moon",
+          "Saturn"
+        ],
+        "polarity": "-",
+        "result": "fond of foreign places",
+        "illness": [],
+        "omitted": "character_verdict_omitted"
+      },
+      {
+        "planets": [
+          "Sun",
+          "Mars",
+          "Mercury"
+        ],
+        "polarity": "0",
+        "result": "children, money and spouse, yet little ease",
+        "illness": []
+      },
+      {
+        "planets": [
+          "Sun",
+          "Mars",
+          "Jupiter"
+        ],
+        "polarity": "+",
+        "result": "leading official or commander",
+        "illness": []
+      },
+      {
+        "planets": [
+          "Sun",
+          "Mars",
+          "Venus"
+        ],
+        "polarity": "0",
+        "result": "of good family and wealthy",
+        "illness": [
+          "eye trouble"
+        ],
+        "omitted": "character_verdict_omitted"
+      },
+      {
+        "planets": [
+          "Sun",
+          "Mars",
+          "Saturn"
+        ],
+        "polarity": "-",
+        "result": "wealthy but distant from kin; health needs care",
+        "illness": [
+          "illness (not named)"
+        ]
+      },
+      {
+        "planets": [
+          "Sun",
+          "Mercury",
+          "Jupiter"
+        ],
+        "polarity": "+",
+        "result": "sharp-witted, known for learning, wealthy",
+        "illness": []
+      },
+      {
+        "planets": [
+          "Sun",
+          "Mercury",
+          "Venus"
+        ],
+        "polarity": "+",
+        "result": "refined, known for learning, happy",
+        "illness": []
+      },
+      {
+        "planets": [
+          "Sun",
+          "Mercury",
+          "Saturn"
+        ],
+        "polarity": "-",
+        "result": "few friends, money is tight",
+        "illness": [],
+        "omitted": "character_verdict_omitted"
+      },
+      {
+        "planets": [
+          "Sun",
+          "Jupiter",
+          "Venus"
+        ],
+        "polarity": "+",
+        "result": "spouse and children, intelligent, wealthy",
+        "illness": [
+          "eye trouble"
+        ]
+      },
+      {
+        "planets": [
+          "Sun",
+          "Jupiter",
+          "Saturn"
+        ],
+        "polarity": "+",
+        "result": "fearless, favoured by superiors, clean-minded",
+        "illness": []
+      },
+      {
+        "planets": [
+          "Sun",
+          "Venus",
+          "Saturn"
+        ],
+        "polarity": "-",
+        "result": "proud and opinionated",
+        "illness": [],
+        "omitted": "character_verdict_omitted"
+      },
+      {
+        "planets": [
+          "Moon",
+          "Mars",
+          "Mercury"
+        ],
+        "polarity": "-",
+        "result": "fond of food",
+        "illness": [],
+        "omitted": "character_verdict_omitted"
+      },
+      {
+        "planets": [
+          "Moon",
+          "Mars",
+          "Jupiter"
+        ],
+        "polarity": "0",
+        "result": "impatient in speech, romantic, handsome",
+        "illness": []
+      },
+      {
+        "planets": [
+          "Moon",
+          "Mars",
+          "Venus"
+        ],
+        "polarity": "-",
+        "result": "restless, travels; children can be difficult",
+        "illness": []
+      },
+      {
+        "planets": [
+          "Moon",
+          "Mars",
+          "Saturn"
+        ],
+        "polarity": "-",
+        "result": "fickle-minded",
+        "illness": [],
+        "omitted": "character_verdict_omitted"
+      },
+      {
+        "planets": [
+          "Moon",
+          "Mercury",
+          "Jupiter"
+        ],
+        "polarity": "+",
+        "result": "very rich and renowned",
+        "illness": []
+      },
+      {
+        "planets": [
+          "Moon",
+          "Mercury",
+          "Saturn"
+        ],
+        "polarity": "+",
+        "result": "liberal, honoured by superiors, worthy (reading partly illegible)",
+        "illness": []
+      },
+      {
+        "planets": [
+          "Moon",
+          "Jupiter",
+          "Venus"
+        ],
+        "polarity": "+",
+        "result": "wise, good children, skilled in the arts",
+        "illness": []
+      },
+      {
+        "planets": [
+          "Moon",
+          "Jupiter",
+          "Saturn"
+        ],
+        "polarity": "+",
+        "result": "learned in sacred sciences; lives in style",
+        "illness": [],
+        "omitted": "character_verdict_omitted"
+      },
+      {
+        "planets": [
+          "Moon",
+          "Venus",
+          "Saturn"
+        ],
+        "polarity": "+",
+        "result": "learned teacher or adviser, well liked",
+        "illness": []
+      },
+      {
+        "planets": [
+          "Mars",
+          "Mercury",
+          "Jupiter"
+        ],
+        "polarity": "+",
+        "result": "devoted to music, poetry and drama",
+        "illness": []
+      },
+      {
+        "planets": [
+          "Mars",
+          "Mercury",
+          "Venus"
+        ],
+        "polarity": "-",
+        "result": "fickle-minded",
+        "illness": [
+          "limb trouble"
+        ],
+        "omitted": "character_verdict_omitted"
+      },
+      {
+        "planets": [
+          "Mars",
+          "Mercury",
+          "Saturn"
+        ],
+        "polarity": "-",
+        "result": "works in service, moves about",
+        "illness": [
+          "eye trouble"
+        ]
+      },
+      {
+        "planets": [
+          "Mars",
+          "Jupiter",
+          "Venus"
+        ],
+        "polarity": "+",
+        "result": "liked by superiors, good children, happy",
+        "illness": []
+      },
+      {
+        "planets": [
+          "Mars",
+          "Jupiter",
+          "Saturn"
+        ],
+        "polarity": "-",
+        "result": "self-conceited; bodily pain",
+        "illness": [
+          "bodily pain"
+        ],
+        "omitted": "character_verdict_omitted"
+      },
+      {
+        "planets": [
+          "Mars",
+          "Venus",
+          "Saturn"
+        ],
+        "polarity": "-",
+        "result": "may live abroad; children can be difficult",
+        "illness": []
+      },
+      {
+        "planets": [
+          "Mercury",
+          "Jupiter",
+          "Venus"
+        ],
+        "polarity": "+",
+        "result": "overcomes rivals, gains fame and power",
+        "illness": []
+      },
+      {
+        "planets": [
+          "Mercury",
+          "Jupiter",
+          "Saturn"
+        ],
+        "polarity": "+",
+        "result": "great comfort and prosperity, devoted to spouse",
+        "illness": []
+      },
+      {
+        "planets": [
+          "Mercury",
+          "Venus",
+          "Saturn"
+        ],
+        "polarity": "-",
+        "result": "",
+        "illness": [],
+        "omitted": "character_verdict_omitted"
+      },
+      {
+        "planets": [
+          "Jupiter",
+          "Venus",
+          "Saturn"
+        ],
+        "polarity": "+",
+        "result": "clear intellect, famous, happy",
+        "illness": []
+      }
+    ],
+    "four": [
+      {
+        "planets": [
+          "Sun",
+          "Moon",
+          "Mars",
+          "Mercury"
+        ],
+        "polarity": "0",
+        "result": "skilled at illusion or writing; health needs care",
+        "illness": [
+          "illness (not named)"
+        ]
+      },
+      {
+        "planets": [
+          "Sun",
+          "Moon",
+          "Mars",
+          "Jupiter"
+        ],
+        "polarity": "+",
+        "result": "rich, famous, talented, loyal, free of sorrow and sickness",
+        "illness": []
+      },
+      {
+        "planets": [
+          "Sun",
+          "Moon",
+          "Mars",
+          "Venus"
+        ],
+        "polarity": "+",
+        "result": "spouse and children, learned, temperate, kind",
+        "illness": []
+      },
+      {
+        "planets": [
+          "Sun",
+          "Moon",
+          "Mars",
+          "Saturn"
+        ],
+        "polarity": "-",
+        "result": "restless, wandering, money is tight",
+        "illness": [],
+        "omitted": "character_verdict_omitted"
+      },
+      {
+        "planets": [
+          "Sun",
+          "Moon",
+          "Mercury",
+          "Jupiter"
+        ],
+        "polarity": "+",
+        "result": "fond of family, wealthy, virtuous, famous, generous",
+        "illness": []
+      },
+      {
+        "planets": [
+          "Sun",
+          "Moon",
+          "Mercury",
+          "Venus"
+        ],
+        "polarity": "0",
+        "result": "eloquent",
+        "illness": [
+          "limb trouble"
+        ]
+      },
+      {
+        "planets": [
+          "Sun",
+          "Moon",
+          "Mercury",
+          "Saturn"
+        ],
+        "polarity": "-",
+        "result": "short of money",
+        "illness": []
+      },
+      {
+        "planets": [
+          "Sun",
+          "Moon",
+          "Jupiter",
+          "Venus"
+        ],
+        "polarity": "+",
+        "result": "works on water or in forests, esteemed by superiors, many pleasures",
+        "illness": []
+      },
+      {
+        "planets": [
+          "Sun",
+          "Moon",
+          "Jupiter",
+          "Saturn"
+        ],
+        "polarity": "0",
+        "result": "much wealth and many children",
+        "illness": [],
+        "omitted": "character_verdict_omitted"
+      },
+      {
+        "planets": [
+          "Sun",
+          "Moon",
+          "Venus",
+          "Saturn"
+        ],
+        "polarity": "-",
+        "result": "timid; money depends on family",
+        "illness": [],
+        "omitted": "character_verdict_omitted"
+      },
+      {
+        "planets": [
+          "Sun",
+          "Mars",
+          "Mercury",
+          "Jupiter"
+        ],
+        "polarity": "0",
+        "result": "strong, spouse and wealth, but setbacks; restless",
+        "illness": [
+          "eye trouble"
+        ]
+      },
+      {
+        "planets": [
+          "Sun",
+          "Mars",
+          "Mercury",
+          "Venus"
+        ],
+        "polarity": "-",
+        "result": "odd looks and dress",
+        "illness": [],
+        "omitted": "character_verdict_omitted"
+      },
+      {
+        "planets": [
+          "Sun",
+          "Mars",
+          "Mercury",
+          "Saturn"
+        ],
+        "polarity": "0",
+        "result": "high command or adviser",
+        "illness": [],
+        "omitted": "character_verdict_omitted"
+      },
+      {
+        "planets": [
+          "Sun",
+          "Mars",
+          "Jupiter",
+          "Venus"
+        ],
+        "polarity": "+",
+        "result": "standing like a ruler's, esteemed, wealthy",
+        "illness": []
+      },
+      {
+        "planets": [
+          "Sun",
+          "Jupiter",
+          "Venus",
+          "Saturn"
+        ],
+        "polarity": "+",
+        "result": "skilled in the arts, leads ordinary people, daring",
+        "illness": []
+      },
+      {
+        "planets": [
+          "Moon",
+          "Mars",
+          "Mercury",
+          "Jupiter"
+        ],
+        "polarity": "+",
+        "result": "devoted to superiors, wise adviser, rises to authority",
+        "illness": []
+      },
+      {
+        "planets": [
+          "Moon",
+          "Mars",
+          "Mercury",
+          "Venus"
+        ],
+        "polarity": "+",
+        "result": "good spouse and children, wise, happy",
+        "illness": [
+          "limb trouble"
+        ]
+      },
+      {
+        "planets": [
+          "Moon",
+          "Mars",
+          "Jupiter",
+          "Venus"
+        ],
+        "polarity": "-",
+        "result": "sleepy, eager for money",
+        "illness": [],
+        "omitted": "character_verdict_omitted"
+      },
+      {
+        "planets": [
+          "Moon",
+          "Mars",
+          "Jupiter",
+          "Saturn"
+        ],
+        "polarity": "+",
+        "result": "firm-minded, brave, comfortable, learned",
+        "illness": []
+      },
+      {
+        "planets": [
+          "Moon",
+          "Mercury",
+          "Jupiter",
+          "Venus"
+        ],
+        "polarity": "+",
+        "result": "learned and famous",
+        "illness": [
+          "ear trouble"
+        ]
+      }
+    ],
+    "five": [
+      {
+        "planets": [
+          "Sun",
+          "Moon",
+          "Mars",
+          "Mercury",
+          "Jupiter"
+        ],
+        "polarity": "0",
+        "result": "good fighter; clever informer",
+        "illness": []
+      },
+      {
+        "planets": [
+          "Sun",
+          "Moon",
+          "Mars",
+          "Mercury",
+          "Venus"
+        ],
+        "polarity": "0",
+        "result": "faithful to duties, busy with others' affairs, few friends",
+        "illness": []
+      },
+      {
+        "planets": [
+          "Sun",
+          "Moon",
+          "Mars",
+          "Jupiter",
+          "Saturn"
+        ],
+        "polarity": "0",
+        "result": "hopeful; separations (reading partly illegible)",
+        "illness": []
+      },
+      {
+        "planets": [
+          "Sun",
+          "Moon",
+          "Mars",
+          "Jupiter",
+          "Venus"
+        ],
+        "polarity": "-",
+        "result": "estranged from family",
+        "illness": [
+          "eye trouble"
+        ],
+        "omitted": "character_verdict_omitted"
+      },
+      {
+        "planets": [
+          "Sun",
+          "Moon",
+          "Mars",
+          "Venus",
+          "Saturn"
+        ],
+        "polarity": "0",
+        "result": "uses position and wealth cleverly",
+        "illness": [],
+        "omitted": "character_verdict_omitted"
+      },
+      {
+        "planets": [
+          "Sun",
+          "Moon",
+          "Mercury",
+          "Jupiter",
+          "Venus"
+        ],
+        "polarity": "+",
+        "result": "wealthy adviser with authority and fame",
+        "illness": []
+      },
+      {
+        "planets": [
+          "Sun",
+          "Moon",
+          "Mercury",
+          "Jupiter",
+          "Saturn"
+        ],
+        "polarity": "-",
+        "result": "depends on others for food",
+        "illness": [],
+        "omitted": "character_verdict_omitted"
+      },
+      {
+        "planets": [
+          "Sun",
+          "Moon",
+          "Mercury",
+          "Venus",
+          "Saturn"
+        ],
+        "polarity": "-",
+        "result": "short of money; tall; health needs care",
+        "illness": [
+          "illness (not named)"
+        ]
+      },
+      {
+        "planets": [
+          "Sun",
+          "Moon",
+          "Jupiter",
+          "Venus",
+          "Saturn"
+        ],
+        "polarity": "0",
+        "result": "married, eloquent, skilful, fearless, but has rivals",
+        "illness": []
+      },
+      {
+        "planets": [
+          "Sun",
+          "Mars",
+          "Mercury",
+          "Jupiter",
+          "Venus"
+        ],
+        "polarity": "+",
+        "result": "free of care, high command",
+        "illness": [],
+        "omitted": "character_verdict_omitted"
+      },
+      {
+        "planets": [
+          "Sun",
+          "Mars",
+          "Mercury",
+          "Jupiter",
+          "Saturn"
+        ],
+        "polarity": "-",
+        "result": "poverty, poor clothing",
+        "illness": []
+      },
+      {
+        "planets": [
+          "Sun",
+          "Mercury",
+          "Jupiter",
+          "Venus",
+          "Saturn"
+        ],
+        "polarity": "+",
+        "result": "wise, learned in sacred books, virtuous",
+        "illness": []
+      },
+      {
+        "planets": [
+          "Moon",
+          "Mars",
+          "Mercury",
+          "Jupiter",
+          "Venus"
+        ],
+        "polarity": "+",
+        "result": "virtuous, happy, very wealthy, powerful, learned",
+        "illness": []
+      },
+      {
+        "planets": [
+          "Moon",
+          "Mars",
+          "Jupiter",
+          "Venus",
+          "Saturn"
+        ],
+        "polarity": "-",
+        "result": "service work, little money",
+        "illness": [],
+        "omitted": "character_verdict_omitted"
+      },
+      {
+        "planets": [
+          "Moon",
+          "Mercury",
+          "Jupiter",
+          "Venus",
+          "Saturn"
+        ],
+        "polarity": "+",
+        "result": "honoured everywhere",
+        "illness": [
+          "eye trouble"
+        ]
+      },
+      {
+        "planets": [
+          "Mars",
+          "Mercury",
+          "Jupiter",
+          "Venus",
+          "Saturn"
+        ],
+        "polarity": "+",
+        "result": "honourable, skilled in the arts, works in law enforcement",
+        "illness": []
+      }
+    ],
+    "illegible": "Moon-Mars-Mercury-Saturn, Mars-Mercury-Jupiter-Venus and some other four-planet groups, the six-planet groups (VIII.36–38) and VIII.15, 18, 22, 24–25 are partly lost in the scan.",
+    "moon_with_malefics_VIII_14": "The Moon with malefics reduces comfort and happiness; with benefics increases it.",
+    "planets_in_signs_VIII_39_45": "Short lists by sign for each planet (Sun in Aries little wealth, Leo... ); they agree in direction with Brihat Jataka XVIII (planets_in_signs.json). Mercury in a sign of Mars: poor; of Venus: learned; Gemini: happy; Cancer: spends. Library keeps Brihat Jataka.",
+    "moon_aspected_VIII_48_55": "Moon in each sign aspected by each planet; agrees with Phaladeepika XVIII and Brihat Jataka (conjunctions.json moon_sign_aspected). JP VIII.55: the same holds for the Moon's navamsa.",
+    "aspect_general_VIII_46_47": "A planet aspected by a malefic loses its good results; aspected by a benefic it gives children, wealth, looks and honour.",
+    "planets_in_houses_VIII_56_99": {
+      "note": "Agrees in direction with Phaladeepika VIII (planets_in_houses.json), including Rahu and Ketu. Health points JP adds, for use at Candid and Explicit only alongside other indications:",
+      "health_additions": [
+        {
+          "placement": "Sun-1",
+          "illness": [
+            "eye trouble"
+          ],
+          "text": "VIII.56 defective vision (not when exalted)"
+        },
+        {
+          "placement": "Moon-1",
+          "illness": [
+            "ear trouble",
+            "limb trouble"
+          ],
+          "text": "VIII.57 waning Moon in the Lagna (the rest of the sloka speaks of vitality and is never used)"
+        },
+        {
+          "placement": "Mars-1",
+          "illness": [
+            "illness (not named)"
+          ],
+          "text": "VIII.58 sickly"
+        },
+        {
+          "placement": "Saturn-1",
+          "illness": [
+            "nasal trouble",
+            "abdominal and anal complaints",
+            "limb trouble"
+          ],
+          "text": "VIII.59 not when exalted"
+        },
+        {
+          "placement": "Rahu-1",
+          "illness": [
+            "illness (not named)"
+          ],
+          "text": "VIII.60 unless aspected by a benefic"
+        },
+        {
+          "placement": "Ketu-1",
+          "illness": [
+            "illness (not named)"
+          ],
+          "text": "VIII.60 unless aspected by a benefic"
+        },
+        {
+          "placement": "Sun-4",
+          "illness": [
+            "heart disease"
+          ],
+          "text": "VIII.68"
+        },
+        {
+          "placement": "Sun-12",
+          "illness": [
+            "limb trouble"
+          ],
+          "text": "VIII.97"
+        }
+      ]
+    },
+    "dignity_counts_VIII_100_117": {
+      "exaltation": "Sun: wealth and command; Moon: good food, clothes, ornaments; Mars, Mercury, Jupiter similar good results; Venus: music and dance; Saturn: authority over a village or district; Rahu's verdict omitted.",
+      "count_exalted_VIII_103_106": "One exalted planet in strength: plenty; two: a local leader; three or more: higher and higher standing — 'as a net grows with its meshes'.",
+      "friendly_signs_VIII_107_110": "Each planet in a friend's sign: firm friends, comfort; one planet in a friend's sign lives on others' means, two on friends' wealth, three on own earnings, four gives freely, five or more: leadership.",
+      "VIII_111_113": "Three exalted: a leader; three in own signs: an adviser; three combust: service to others; three debilitated: hardship; five or more in enemy signs: mixed to unhappy.",
+      "VIII_115": "Full result in exaltation; own navamsa = moolatrikona; friendly navamsa = own sign; debilitated or combust navamsa gives little.",
+      "VIII_117": "Benefics give good results in kendras and trikonas when strong; malefics in the 3rd, 6th and 11th."
+    }
   }
 }

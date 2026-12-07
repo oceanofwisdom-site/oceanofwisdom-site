@@ -290,5 +290,21 @@ for k, v in ds46.items():
     if "years" in v:
         check(f"dasha system total: {k}", sum(v["years"]) == v["total"] and len(v["years"]) == len(v["lords"]), f"{sum(v['years'])} vs {v['total']}")
 
+
+# 30. Jataka Parijata: every illness term has a Candid theme; conjunction groups have the right sizes; no death wording in reportable text.
+jpx = json.loads((ROOT / "parashara/jataka_parijata.json").read_text(encoding="utf-8"))
+for p_, v in jpx["II_planets"]["illness_by_planet_II_75_83"]["planets"].items():
+    check(f"JP II illness themes: {p_}", all(i in themes for i in v["illness"]), str([i for i in v["illness"] if i not in themes]))
+for c_ in jpx["VI_arishta_yogas"]["illness_combinations"]:
+    check(f"JP VI illness themes: {c_['source']}", all(i in themes for i in c_["illness"]), str([i for i in c_["illness"] if i not in themes]))
+_cj = jpx["VIII_conjunctions_and_placements"]
+for n_, key in ((3, "three"), (4, "four"), (5, "five")):
+    for c_ in _cj[key]:
+        check(f"JP VIII {key}: {'-'.join(c_['planets'])}", len(set(c_["planets"])) == n_ and all(i in themes for i in c_["illness"]))
+    check(f"JP VIII {key}: no duplicate groups", len({frozenset(c_["planets"]) for c_ in _cj[key]}) == len(_cj[key]))
+for h_ in _cj["planets_in_houses_VIII_56_99"]["health_additions"]:
+    check(f"JP VIII house health themes: {h_['placement']}", all(i in themes for i in h_["illness"]))
+check("JP reportable file has no death wording", not _re.search(r"\b(die|dies|died|death of|will be dead|fatal)\b", json.dumps(jpx).lower()))
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)
