@@ -175,6 +175,24 @@
         }
       },
       "not_predicted": "The 'killer' (maraka) designations in each sloka are handled only by maraka.json's level rules; deaths are never predicted."
+    },
+    "laghu_parashari_jataka_chandrika": {
+      "source": "Jataka Chandrika (Laghu Parashari of Venkatesa), tr. with notes B. Suryanarain Rao, 2nd ed. Madras 1900 (public domain; scanned copy OCR'd) - paraphrased",
+      "status": "text-verified",
+      "agrees": "Verses 4-16 and 40-72 restate BPHS 34 (stored above): aspects (all planets the 7th; Saturn also 3rd and 10th, Jupiter 5th and 9th, Mars 4th and 8th), benefic kendra lords losing their good and malefic kendra lords gaining it, trine lords always good, 3rd/6th/11th lords always bad, kendra-trikona lords together giving raja yoga, the 9th and 10th lords the strongest pair, and the per-Lagna lists of benefics, malefics and yogakarakas.",
+      "additions": [
+        "St. 13-14: the kendra and trikona lords together give good results even when otherwise weak, best when no other house lord joins them; their strength sets how much.",
+        "St. 15: the 9th and 10th lords together, in each other's houses, or each in its own house (Suryanarain Rao: also by mutual aspect or in the same star): raja yoga.",
+        "St. 16: a kendra lord between or with trikona lords: raja yoga.",
+        "St. 17: a malefic whose dasha falls between the dashas of two yogakarakas gives good results in its bhuktis within them, or in the dasha of any strong planet.",
+        "St. 18: lords of the 3rd, 6th, 8th, 11th and 12th joined with raja-yoga planets give good results in their own bhuktis, scaled by their strength.",
+        "St. 19: Rahu or Ketu in a kendra or trikona with the lord of a trikona or kendra: good results.",
+        "St. 21: the 9th and 10th lords joined by the 8th or 11th lord: the raja yoga is spoiled (raja-bhanga).",
+        "St. 30, 33: a benefic joined with a maraka lord gives success in its bhukti; strong planets give good bhuktis even without that link (the verses' death readings are not used).",
+        "St. 39: Venus and Saturn give their results inversely in each other's dasha and bhukti - when one is strong and favourable, the other's sub-period within it can bring the reverse (agrees with K.N. Rao's caution on Saturn-Venus periods, timing_rath_knrao.json)."
+      ],
+      "variant": "Cancer (st. 50): the printed text calls Jupiter and Mars 'also evil'; the translator shows this is a corrupt reading (Mars is the yogakaraka and Jupiter rules the 9th) - BPHS 34 stands.",
+      "not_used": "Verses 22-29 and the per-Lagna 'who kills' lines (marakas and death)."
     }
   },
   "association_rule": {
