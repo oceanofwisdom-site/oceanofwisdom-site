@@ -741,5 +741,404 @@
     "source": "XVIII.17",
     "rule": "Good effects are full, middling or small as the Moon is vargottama, in its own navamsa, or in another's; bad effects the reverse. If the lord of the Moon's navamsa is strong, the sign table is set aside and only the navamsa table applies."
   },
-  "safety": "Crime, character and sexual verdicts ('thief', 'cheat', 'sinner', 'fond of killing', adultery, and the verse on the native's mother) are never stated; the cell keeps its polarity so the engine still knows the combination is adverse."
+  "safety": "Crime, character and sexual verdicts ('thief', 'cheat', 'sinner', 'fond of killing', adultery, and the verse on the native's mother) are never stated; the cell keeps its polarity so the engine still knows the combination is adverse.",
+  "saravali_16_19_fill": {
+    "source": "Saravali (Kalyana Varma), chapters 16-19, English translation (R. Santhanam; archive.org KalyanaVarmasSaravali_201707) - paraphrased",
+    "status": "text-verified",
+    "use": "Fills the groups of three to six planets that are illegible in the Jataka Parijata scan (jataka_parijata.json VIII). Order of use: Jataka Parijata's entry, then this one, then combining the pairs. Character, sexual and family-loss verdicts are omitted.",
+    "numbering_note": "The translation's planet names slip in places; where an item duplicates another its place in Saravali's fixed order decides the group (as with the Hora Sara star list). Chapter 18 has 22 items for 21 groups: items 7 and 8 both read Sun-Moon-Mercury-Jupiter-Saturn (item 7 is taken as Sun-Moon-Mercury-Jupiter-Venus by order) and items 13 and 20 both read Moon-Mars-Mercury-Venus-Saturn (both kept).",
+    "three": [
+      {
+        "planets": [
+          "Moon",
+          "Mercury",
+          "Venus"
+        ],
+        "polarity": "0",
+        "result": "learned and cultured, but careful with money",
+        "illness": [],
+        "omitted": "character_verdict_omitted",
+        "saravali": "16.21"
+      }
+    ],
+    "four": [
+      {
+        "planets": [
+          "Sun",
+          "Mars",
+          "Jupiter",
+          "Saturn"
+        ],
+        "polarity": "+",
+        "result": "bold, a leader in his circle, wishes fulfilled, supported by family and friends, liked by those in power",
+        "illness": [],
+        "saravali": "17.15"
+      },
+      {
+        "planets": [
+          "Sun",
+          "Mars",
+          "Venus",
+          "Saturn"
+        ],
+        "polarity": "-",
+        "result": "a physical weakness, distance from relatives, often slighted",
+        "illness": [
+          "limb trouble"
+        ],
+        "omitted": "character_verdict_omitted",
+        "saravali": "17.16"
+      },
+      {
+        "planets": [
+          "Sun",
+          "Mercury",
+          "Jupiter",
+          "Venus"
+        ],
+        "polarity": "+",
+        "result": "wealthy, contented, a leader, wishes fulfilled, good family",
+        "illness": [],
+        "saravali": "17.17"
+      },
+      {
+        "planets": [
+          "Sun",
+          "Mercury",
+          "Jupiter",
+          "Saturn"
+        ],
+        "polarity": "0",
+        "result": "respected but argumentative, close siblings, low drive",
+        "illness": [],
+        "omitted": "character_verdict_omitted",
+        "saravali": "17.18"
+      },
+      {
+        "planets": [
+          "Sun",
+          "Mercury",
+          "Venus",
+          "Saturn"
+        ],
+        "polarity": "+",
+        "result": "fortunate, learned, energetic, wealthy, bold, helps friends (sharp-tongued at times)",
+        "illness": [],
+        "saravali": "17.19"
+      },
+      {
+        "planets": [
+          "Moon",
+          "Mars",
+          "Mercury",
+          "Saturn"
+        ],
+        "polarity": "0",
+        "result": "bold, many friends and children, good conduct",
+        "illness": [],
+        "omitted": "family_loss_and_marriage_count_omitted",
+        "saravali": "17.23"
+      },
+      {
+        "planets": [
+          "Moon",
+          "Mars",
+          "Venus",
+          "Saturn"
+        ],
+        "polarity": "-",
+        "result": "proud and highly emotional",
+        "illness": [],
+        "omitted": "partner_fidelity_verdict_omitted",
+        "saravali": "17.26"
+      },
+      {
+        "planets": [
+          "Moon",
+          "Mercury",
+          "Jupiter",
+          "Saturn"
+        ],
+        "polarity": "+",
+        "result": "virtuous, well known, wise, devoted to family, an adviser to people in power, gifted with words",
+        "illness": [],
+        "saravali": "17.28"
+      },
+      {
+        "planets": [
+          "Moon",
+          "Mercury",
+          "Venus",
+          "Saturn"
+        ],
+        "polarity": "-",
+        "result": "learned but distant from relatives and people",
+        "illness": [],
+        "omitted": "sexual_verdict_omitted",
+        "saravali": "17.29"
+      },
+      {
+        "planets": [
+          "Moon",
+          "Jupiter",
+          "Venus",
+          "Saturn"
+        ],
+        "polarity": "0",
+        "result": "lucky, truthful, travels much, knows many languages; times of sorrow",
+        "illness": [
+          "skin trouble"
+        ],
+        "omitted": "family_loss_omitted",
+        "saravali": "17.30"
+      },
+      {
+        "planets": [
+          "Mars",
+          "Mercury",
+          "Jupiter",
+          "Venus"
+        ],
+        "polarity": "+",
+        "result": "wealthy, respected, good qualities, healthy; quarrels with the spouse",
+        "illness": [],
+        "saravali": "17.31"
+      },
+      {
+        "planets": [
+          "Mars",
+          "Mercury",
+          "Jupiter",
+          "Saturn"
+        ],
+        "polarity": "+",
+        "result": "brave, learned, a good speaker and debater, truthful, intelligent; modest means",
+        "illness": [],
+        "saravali": "17.32"
+      },
+      {
+        "planets": [
+          "Mars",
+          "Mercury",
+          "Venus",
+          "Saturn"
+        ],
+        "polarity": "0",
+        "result": "a fighter by temperament, well known, physically tough; depends on others",
+        "illness": [],
+        "saravali": "17.33"
+      },
+      {
+        "planets": [
+          "Mars",
+          "Jupiter",
+          "Venus",
+          "Saturn"
+        ],
+        "polarity": "0",
+        "result": "impressive, wealthy, brave, changeable",
+        "illness": [],
+        "omitted": "sexual_verdict_omitted",
+        "saravali": "17.34"
+      },
+      {
+        "planets": [
+          "Mercury",
+          "Jupiter",
+          "Venus",
+          "Saturn"
+        ],
+        "polarity": "0",
+        "result": "intelligent, drawn to study; works under others",
+        "illness": [],
+        "omitted": "sexual_verdict_omitted",
+        "saravali": "17.35"
+      }
+    ],
+    "five": [
+      {
+        "planets": [
+          "Sun",
+          "Moon",
+          "Mars",
+          "Mercury",
+          "Saturn"
+        ],
+        "polarity": "-",
+        "result": "few comforts; strain in money and family life; risk of restriction",
+        "illness": [],
+        "omitted": "lifespan_line_omitted",
+        "saravali": "18.3"
+      },
+      {
+        "planets": [
+          "Sun",
+          "Mars",
+          "Mercury",
+          "Venus",
+          "Saturn"
+        ],
+        "polarity": "-",
+        "result": "trouble from illness and rivals, loss of position, much worry and restless travel",
+        "illness": [
+          "illness (not named)"
+        ],
+        "saravali": "18.14"
+      },
+      {
+        "planets": [
+          "Sun",
+          "Mars",
+          "Jupiter",
+          "Venus",
+          "Saturn"
+        ],
+        "polarity": "+",
+        "result": "skill with water works, minerals, chemicals and machinery; some fame in that line",
+        "illness": [],
+        "saravali": "18.16"
+      },
+      {
+        "planets": [
+          "Moon",
+          "Mars",
+          "Mercury",
+          "Jupiter",
+          "Saturn"
+        ],
+        "polarity": "-",
+        "result": "money hardship, dependence on others, low spirits",
+        "illness": [
+          "eye trouble"
+        ],
+        "saravali": "18.19"
+      },
+      {
+        "planets": [
+          "Moon",
+          "Mars",
+          "Mercury",
+          "Venus",
+          "Saturn"
+        ],
+        "polarity": "mixed",
+        "result": "item 13: injuries and illness, poverty, yet learned and honoured; item 20: many rivals and many friends, helpful, highly regarded",
+        "illness": [
+          "illness (not named)"
+        ],
+        "omitted": "character_verdict_omitted",
+        "saravali": "18.13 and 18.20"
+      }
+    ],
+    "six": [
+      {
+        "planets": [
+          "Sun",
+          "Moon",
+          "Mars",
+          "Mercury",
+          "Jupiter",
+          "Venus"
+        ],
+        "polarity": "+",
+        "result": "learned, virtuous, knows many languages, distinguished knowledge; a slight build",
+        "illness": [],
+        "saravali": "19.1"
+      },
+      {
+        "planets": [
+          "Sun",
+          "Moon",
+          "Mars",
+          "Mercury",
+          "Jupiter",
+          "Saturn"
+        ],
+        "polarity": "+",
+        "result": "generous, helpful, of a calm (sattvic) nature but changeable",
+        "illness": [],
+        "omitted": "sexual_verdict_omitted",
+        "saravali": "19.2"
+      },
+      {
+        "planets": [
+          "Sun",
+          "Moon",
+          "Mars",
+          "Mercury",
+          "Venus",
+          "Saturn"
+        ],
+        "polarity": "-",
+        "result": "loss of position, estrangement from own people, children delayed",
+        "illness": [
+          "skin disease (leprosy)"
+        ],
+        "omitted": "character_and_sexual_verdicts_omitted",
+        "saravali": "19.3"
+      },
+      {
+        "planets": [
+          "Sun",
+          "Moon",
+          "Mars",
+          "Jupiter",
+          "Venus",
+          "Saturn"
+        ],
+        "polarity": "-",
+        "result": "works for others, blamed by relatives, respiratory weakness",
+        "illness": [
+          "wasting illness"
+        ],
+        "omitted": "character_verdict_omitted",
+        "saravali": "19.4"
+      },
+      {
+        "planets": [
+          "Sun",
+          "Moon",
+          "Mercury",
+          "Jupiter",
+          "Venus",
+          "Saturn"
+        ],
+        "polarity": "0",
+        "result": "an adviser to people in power, fortunate and patient, yet times of sorrow and money strain",
+        "illness": [],
+        "omitted": "marriage_line_omitted",
+        "saravali": "19.5"
+      },
+      {
+        "planets": [
+          "Sun",
+          "Mars",
+          "Mercury",
+          "Jupiter",
+          "Venus",
+          "Saturn"
+        ],
+        "polarity": "0",
+        "result": "drawn to pilgrimage and life in nature; children and wealth come late",
+        "illness": [],
+        "saravali": "19.6"
+      },
+      {
+        "planets": [
+          "Moon",
+          "Mars",
+          "Mercury",
+          "Jupiter",
+          "Venus",
+          "Saturn"
+        ],
+        "polarity": "+",
+        "result": "upright, brave, liked by authority, an adviser, with wealth, children and happiness",
+        "illness": [],
+        "omitted": "sexual_verdict_omitted",
+        "saravali": "19.7"
+      }
+    ],
+    "general": "Saravali 19.8: five or six planets together usually bring money strain and worry; aspects among them act alike (Kandala's view)."
+  }
 }

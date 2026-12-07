@@ -76,5 +76,142 @@
     "rule": "The yoga planet (the planet in the 10th, or the navamsa lord) in a friend's sign: money through a friend; in an enemy's sign: through a rival; in its own sign: from home. The Sun exalted as the yoga planet: by one's own effort. Strong benefics in the 11th, 1st or 2nd: money in many ways.",
     "timing": "These effects come in the dasha or antardasha of that planet (Brihat Jataka X.4; VIII.20: 'in the antardasha of a planet the occupation will be that given for it').",
     "area": "money"
+  },
+  "saravali_33": {
+    "source": "Saravali (Kalyana Varma) chapter 33 'Tenth House', English translation (R. Santhanam) - paraphrased",
+    "status": "text-verified",
+    "reference": "St. 2, 65: judge work from the 10th counted from the stronger of the Lagna and the Moon; the stronger of the two 10th lords shows the livelihood. A strong 10th lord: work prospers; weak: it declines.",
+    "tenth_from_moon_single": {
+      "source": "st. 8-13",
+      "Sun": {
+        "polarity": "+",
+        "result": "success in undertakings, wealth, strength, authority, supports others"
+      },
+      "Mars": {
+        "polarity": "0",
+        "result": "bold ventures, work abroad",
+        "omitted": "character_verdict_omitted"
+      },
+      "Mercury": {
+        "polarity": "+",
+        "result": "learned, well off, skilled in many arts, liked by authority"
+      },
+      "Jupiter": {
+        "polarity": "+",
+        "result": "aims achieved, principled, prosperous, adviser to those in power, well known"
+      },
+      "Venus": {
+        "polarity": "+",
+        "result": "fortunate, well known, successful, well off, honoured"
+      },
+      "Saturn": {
+        "polarity": "-",
+        "result": "health strain, money worries, low spirits",
+        "illness": [
+          "illness (not named)"
+        ]
+      }
+    },
+    "tenth_from_moon_pairs": {
+      "source": "st. 14-28",
+      "Sun-Mars": {
+        "polarity": "0",
+        "result": "hard physical work; skill in reading signs, logic or astrology",
+        "illness": [
+          "wasting illness"
+        ]
+      },
+      "Sun-Mercury": {
+        "polarity": "+",
+        "result": "trade, fine clothes and ornaments, water-related business"
+      },
+      "Sun-Jupiter": {
+        "polarity": "+",
+        "result": "success, honour from authority, courage, fame"
+      },
+      "Sun-Venus": {
+        "polarity": "+",
+        "result": "supports own people, fortunate, gains through the spouse or women"
+      },
+      "Sun-Saturn": {
+        "polarity": "-",
+        "result": "subordinate work, money loss, risk of restriction or theft"
+      },
+      "Mars-Mercury": {
+        "polarity": "0",
+        "result": "many rivals, skill with weapons or sport, very brave"
+      },
+      "Mars-Jupiter": {
+        "polarity": "+",
+        "result": "a strong leader, wealth through friends"
+      },
+      "Mars-Venus": {
+        "polarity": "+",
+        "result": "work abroad; trade in gold or gems; progress through women"
+      },
+      "Mars-Saturn": {
+        "polarity": "-",
+        "result": "adventurous; health needs care",
+        "illness": [
+          "illness (not named)"
+        ],
+        "omitted": "character_verdict_omitted"
+      },
+      "Mercury-Jupiter": {
+        "polarity": "+",
+        "result": "wealth, honour, principled leadership, fame"
+      },
+      "Mercury-Venus": {
+        "polarity": "+",
+        "result": "friends, learning, family, wealth; an adviser or administrator"
+      },
+      "Mercury-Saturn": {
+        "polarity": "+",
+        "result": "craft work (pottery), teaching, writing books, renown"
+      },
+      "Jupiter-Venus": {
+        "polarity": "+",
+        "result": "serves a high authority, leads scholars, teaches, skilled"
+      },
+      "Jupiter-Saturn": {
+        "polarity": "0",
+        "result": "settled home, undertakings begun well; mature manner",
+        "omitted": "character_verdict_omitted"
+      },
+      "Venus-Saturn": {
+        "polarity": "+",
+        "result": "art, perfumes, medicine or trade in minerals and chemicals"
+      }
+    },
+    "tenth_from_moon_groups": {
+      "source": "st. 29-61",
+      "rule": "Three- and four-planet groups in the 10th from the Moon are listed in the text with mostly professional results (e.g. Sun-Mercury-Venus: fame and fortune; Mars-Mercury-Venus: fine arts and jewellery; Mercury-Jupiter-Saturn: writing and literature; Mercury-Venus-Jupiter: all wishes fulfilled in Taurus or Libra, health strain elsewhere). The engine combines the pairs above when no single or pair applies.",
+      "status": "recorded"
+    },
+    "malefics": {
+      "source": "st. 62-64",
+      "rule": "Malefics in the 10th from the Moon aspected by benefics: a doctor, priest or astrologer (or a manipulator). Benefic aspect on the 10th from the Moon brings out the good; malefic aspect spoils it. Malefics are good in the 3rd and 6th from Lagna or Moon; bad in the 8th, 12th and especially the 1st."
+    },
+    "sign_on_tenth": {
+      "source": "st. 66-80",
+      "rule": "The sign on the 10th (or holding most of the 10th's divisions) shows the field of work (modern wording):",
+      "Aries": "gardens, service, agriculture, liquids and chemicals, envoys",
+      "Taurus": "vehicles, livestock, animals, grain",
+      "Gemini": "water trade, gems, utensils, writing and accounts",
+      "Cancer": "weapons, gold ornaments, hunting",
+      "Leo": "gems, gold, building stone, agriculture, cattle, grain",
+      "Virgo": "vehicles, gems, gold, perfumes, music, arts, writing",
+      "Libra": "teaching, gold, many kinds of trade, water products, grain, fruit, agriculture, arts",
+      "Scorpio": "agriculture, government service, medicine and physical therapy, metalwork, grain",
+      "Sagittarius": "high administration, security, cattle and horses, fuel, machinery, mathematics, medicine",
+      "Capricorn": "furniture, gardening, chemicals, water-borne goods",
+      "Aquarius": "weapons, fire work, manual labour and stamina",
+      "Pisces": "weapons, water-borne goods, trade in animals",
+      "omitted": "Thieving and 'sinful acts' listed for Scorpio and Aquarius are not used."
+    },
+    "source_of_gain": {
+      "source": "st. 81-82",
+      "rule": "A planet in the 10th: gains through the father (Sun), mother (Moon), rivals (Mars), friends (Mercury), siblings (Jupiter), women (Venus) or servants and staff (Saturn); agrees with Phaladeepika V and Brihat Jataka X. Strong planets in the 1st, 2nd and 11th: gains in many ways."
+    }
   }
 }
