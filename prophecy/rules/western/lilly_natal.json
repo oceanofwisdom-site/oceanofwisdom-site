@@ -85,5 +85,101 @@
   },
   "Saturn_heavily_involved": "farmers, sailors, porters, carriers, shepherds, church caretakers"
  },
- "pending": "Book III's diseases chapter (ch. CXXV-CXXX) is still to be read."
+ "health": {
+  "source": "Lilly, Christian Astrology Book III ch. CXXV-CXXX",
+  "significators": "The ascendant and its lord (life and temperament), the Sun and Moon (the Moon rules the humours, the Sun the vital spirit), the 6th house and its lord, planets in the 6th, and the 7th and its lord.",
+  "rule": "Most significators strong, free of the malefics' hard aspects and of malefic fixed stars: a sound, strong body, seldom ill. Most weak, afflicted, peregrine, combust, or in the 6th, 8th or 12th: a body prone to more and harder-to-cure illness. Saturn and Mars can both signify and cause illness; other planets signify only. A significator weak and afflicted together: stronger effects; one of the two: milder.",
+  "kind": "The kind of illness comes from the afflicted significator's nature, its sign, the afflicting malefic and that malefic's sign. Significators above the earth: illness in visible parts; below: in hidden parts.",
+  "aphorisms": [
+   "Ascendant and its lord afflicted, or the ascendant lord in the 6th or 12th: a delicate constitution.",
+   "Ascendant and all planets in one element: illnesses of that element's humour (water - phlegm, earth - melancholy, fire - choler and skin eruptions, air - blood).",
+   "The ascendant lord applying to the 6th lord: careless of one's own health.",
+   "The Sun in the 1st or 10th, especially in Leo: robust vitality.",
+   "The Sun and Moon opposed: Lilly notes poor colour and lingering, hard-to-diagnose complaints.",
+   "Mars in the 6th: sudden illnesses that recur; in the 12th: sudden weakness.",
+   "A malefic rising before the Sun (matutine): sudden illness or falls; setting after it (vespertine): long illnesses.",
+   "Mars in the ascendant: marks or scars on the face; Saturn in the Midheaven: sudden falls (and setbacks in position)."
+  ],
+  "planet_body": {
+   "Saturn": {
+    "illness": [
+     "bone trouble",
+     "dental trouble",
+     "ear trouble",
+     "chronic illness",
+     "skin trouble",
+     "phlegm disorders"
+    ]
+   },
+   "Jupiter": {
+    "illness": [
+     "cough and lung trouble",
+     "liver trouble",
+     "heart trouble",
+     "blood disorders"
+    ]
+   },
+   "Mars": {
+    "illness": [
+     "fevers",
+     "bile disorders",
+     "urinary trouble",
+     "injuries and wounds",
+     "skin trouble"
+    ]
+   },
+   "Sun": {
+    "illness": [
+     "heart trouble",
+     "eye trouble",
+     "fevers",
+     "stomach trouble"
+    ]
+   },
+   "Venus": {
+    "illness": [
+     "illness of the private parts",
+     "stomach trouble",
+     "liver trouble"
+    ]
+   },
+   "Mercury": {
+    "illness": [
+     "mental anguish",
+     "nervous disorders",
+     "throat trouble"
+    ]
+   },
+   "Moon": {
+    "illness": [
+     "stomach trouble",
+     "phlegm disorders",
+     "eye trouble",
+     "urinary trouble"
+    ]
+   }
+  },
+  "planet_body_note": "Planet lists summarised from Lilly's table (Saturn: right ear, spleen, bladder, bones, teeth - chills, catarrh, joint pain; Jupiter: lungs, ribs, liver, blood - breathing, cramps, palpitation; Mars: gall, kidneys, veins - acute fevers, jaundice, eruptive illness, wounds; Sun: heart, brain, eyes - faintness, eye inflammation; Venus: womb, kidneys, reproductive organs - weak stomach and liver; Mercury: brain, memory, tongue, hands - nervous and speech troubles; Moon: brain, stomach, bowels, left eye of a man / right of a woman - colic, phlegm, bladder). Mapped to Candid themes.",
+  "sign_body": {
+   "Aries": "head, face, eyes, ears, teeth",
+   "Taurus": "neck, throat, voice",
+   "Gemini": "shoulders, arms, hands",
+   "Cancer": "chest, lungs, ribs, stomach",
+   "Leo": "heart, back, sides",
+   "Virgo": "belly, bowels",
+   "Libra": "loins, kidneys, bladder",
+   "Scorpio": "reproductive organs, bladder",
+   "Sagittarius": "thighs, hips",
+   "Capricorn": "knees",
+   "Aquarius": "legs, ankles",
+   "Pisces": "feet"
+  },
+  "eyes_ears_speech_teeth": [
+   "Sun or Moon conjunct or opposed to Mars or Saturn in angles: the eyes need care; luminaries with nebulous stars (Pleiades, Praesepe, etc.) and afflicted: eye weakness.",
+   "Saturn in Mercury's sign or terms, in the 6th or 8th, or Mercury ruling the 6th afflicted in the 1st with Saturn's square or opposition: hearing weakness.",
+   "Mercury combust in the ascendant in a mute (watery) sign, or Saturn and Mars with the Sun occidental in an angle unaided by Jupiter or Venus: speech hesitancy.",
+   "Saturn in the ascendant (not in Capricorn or Aquarius) or in the 7th: tooth trouble; Saturn combust in a watery sign: severe toothache."
+  ],
+  "policy": "Health tendencies only, at Candid level as body themes; never diagnoses. Lilly's lines on madness and blindness are worded as 'the mind needs rest' and 'the eyes need care'."
+ }
 }

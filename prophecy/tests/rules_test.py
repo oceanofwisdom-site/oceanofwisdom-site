@@ -452,5 +452,11 @@ for o in fp["nails_health"]:
     check(f"cheiro nails candid themes: {o['option']}", all(i in themes for i in o.get("illness", [])) and o["polarity"] in ("+", "-", "0"))
     check(f"cheiro nails no death wording: {o['option']}", not _re.search(r"\b(death|die|dies|died)\b", o["result"].lower()))
 
+
+# 38. Lilly natal health: planet illnesses have Candid themes.
+lh = json.loads((ROOT / "western/lilly_natal.json").read_text(encoding="utf-8"))["health"]["planet_body"]
+for k, v in lh.items():
+    check(f"lilly health candid themes: {k}", all(i in themes for i in v["illness"]))
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)
