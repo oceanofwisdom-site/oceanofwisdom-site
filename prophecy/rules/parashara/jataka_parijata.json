@@ -655,5 +655,418 @@
     "lamp_and_room_III_70_75": "Moon gives the oil in the lamp, the Lagna the wick, the Sun the kind of lamp; strongest kendra planet gives the direction of the door; Saturn strong: an old, repaired room.",
     "appearance_III_76": "Appearance follows the lord of the rising navamsa or the strongest planet; complexion follows the lord of the Moon's navamsa.",
     "body_marks_III_77_78": "Each house's three drekkanas map to head, trunk and lower body (as Brihat Jataka V). A malefic in a drekkana: a scar or wound on that part; a benefic: a mole or mark. In own sign or with Saturn the mark is from birth, otherwise it comes later; Saturn's from a stone or wind, Mars's from fire or weapon, Sun's from wood or a quadruped."
+  },
+  "VI_arishta_yogas": {
+    "source": "Adhyaya VI",
+    "note": "Yogas that spoil fortune (Reka, Daridra, Preshya) and illness combinations. Character verdicts in this chapter (adultery, drink, cruelty, infanticide, self-mutilation) are omitted; spirits, magic and curses as causes are not reported; birth deformities belong to the conception chart and are not reported; imprisonment (VI.74 lagna and 6th lords with Rahu or Ketu in a kendra or trikona; VI.76 the same lords with Saturn in a kendra or trikona) is Explicit only.",
+    "reka_VI_21_27": {
+      "rules": [
+        "Weak lagna lord aspected by the 8th lord, with Jupiter combust.",
+        "Lagna lord with a malefic, Venus and Jupiter combust, and the 4th lord with a malefic and combust.",
+        "The 9th lord combust (with further conditions in VI.23).",
+        "Three planets debilitated or combust and the lagna lord weak or in 6/8/12."
+      ],
+      "effect": "Reka (emptying): little learning or money, a troubled mind, living on others' help; the text's list of faults is a character verdict and is not shown.",
+      "report": "Candid and Explicit as 'a pattern for financial hardship and a troubled mind'; Reserved shows only 'money needs care'."
+    },
+    "daridra_VI_28_38": {
+      "rules": [
+        "Jupiter as 8th or lagna lord stronger than the 9th lord, while a weak 11th lord outside kendras is combust.",
+        "Jupiter, Mars, Saturn or Mercury debilitated and combust in certain houses (VI.29).",
+        "Jupiter, Mercury, Venus, Saturn, Mars in the 8th, 6th, 12th, 5th, 10th in any order and a debilitated, combust 12th lord stronger than the lagna lord: a beggar (VI.30).",
+        "Venus, Jupiter, Moon, Mars debilitated in four of 1, 10, 11, 9, 7, 5 (VI.31).",
+        "Fixed lagna, malefics in kendras and trikonas, benefics outside kendras: lives on others' support (VI.33).",
+        "Movable lagna at night, weak benefics in kendras and trikonas, malefics outside kendras (VI.34)."
+      ],
+      "effect": "Poverty and dependence on others.",
+      "report": "As Reka."
+    },
+    "neecha_bhanga_navamsa_VI_35": "A planet exalted in rasi but in its debilitation navamsa gives debilitation results; debilitated in rasi but in its exaltation navamsa gives exaltation results.",
+    "preshya_VI_39_45": {
+      "rules": [
+        "VI.44 Jupiter in Capricorn in the 6th, 8th or 12th with the Moon in the 4th: works at another's bidding."
+      ],
+      "effect": "Service and dependence on others' orders.",
+      "report": "As Reka, worded as 'a pattern for working under others'."
+    },
+    "good_fortune_VI_101": "Jupiter in a good varga (e.g. vargottama) in the Lagna or 4th, or otherwise very strong, other planets in the 2nd, 11th and other good houses, and a strong lagna lord: the person does well and is happy.",
+    "illness_combinations": [
+      {
+        "source": "VI.46",
+        "rule": "Aries, Taurus or Sagittarius rising aspected by a malefic",
+        "illness": [
+          "dental trouble"
+        ]
+      },
+      {
+        "source": "VI.46–47",
+        "rule": "Saturn in the 7th with Mars joined Rahu or weak; or Moon 10th, Mars 7th, Sun 2nd",
+        "illness": [
+          "limb trouble"
+        ]
+      },
+      {
+        "source": "VI.48",
+        "rule": "Moon in Taurus with malefics at the gandanta sign-ends (speech may come later if the Moon has benefic aspect)",
+        "illness": [
+          "speech trouble"
+        ]
+      },
+      {
+        "source": "VI.53",
+        "rule": "Sun exalted rising in Aries: moderate eyesight; Sun rising in Leo, Libra or Cancer",
+        "illness": [
+          "eye trouble"
+        ]
+      },
+      {
+        "source": "VI.55–61",
+        "rule": "Sun in the 1st or 7th with or aspected by Saturn; malefics in 6, 8, 12 with Sun and Moon in the 12th; Moon 6th, Sun 8th, Saturn 12th, Mars 2nd; 2nd lord with the lagna lord in a dusthana; 2nd lord with Venus and Moon in the Lagna (night sight); Rahu rising, Gulika in a trine, Mars with Saturn in the 8th",
+        "illness": [
+          "eye trouble"
+        ]
+      },
+      {
+        "source": "VI.59",
+        "rule": "Exception: the 2nd lord exalted or with a benefic — no eye trouble",
+        "illness": []
+      },
+      {
+        "source": "VI.62",
+        "rule": "Sun rising aspected by Mars",
+        "illness": [
+          "stomach pain",
+          "wasting illness",
+          "breathing trouble"
+        ]
+      },
+      {
+        "source": "VI.62",
+        "rule": "Mars rising aspected by Saturn and the Sun",
+        "illness": [
+          "poxes"
+        ]
+      },
+      {
+        "source": "VI.64",
+        "rule": "3rd lord with Mercury",
+        "illness": [
+          "throat trouble"
+        ]
+      },
+      {
+        "source": "VI.67, VI.107",
+        "rule": "Malefic in the 3rd aspected by a malefic; 3rd lord in a malefic shashtyamsa; unaspected malefics in 3, 5, 9, 11 (3rd right ear, 11th left)",
+        "illness": [
+          "ear trouble"
+        ]
+      },
+      {
+        "source": "VI.107",
+        "rule": "Unaspected malefics in the 7th",
+        "illness": [
+          "dental trouble"
+        ]
+      },
+      {
+        "source": "VI.68",
+        "rule": "Sun with and aspected by malefics in the 6th; or Sun 8th, weak Mars, malefic in the 2nd",
+        "illness": [
+          "bile disorders"
+        ]
+      },
+      {
+        "source": "VI.70",
+        "rule": "6th lord with a malefic in the 1st or 8th (in the 10th: scars)",
+        "illness": [
+          "ulcers"
+        ]
+      },
+      {
+        "source": "VI.71",
+        "rule": "Lagna lord, Mars and Mercury together in a bad house aspecting the 6th",
+        "illness": [
+          "abdominal and anal complaints"
+        ]
+      },
+      {
+        "source": "VI.73",
+        "rule": "Lagna and 6th lords with Mercury: bile; with Jupiter: freedom from disease; with debilitated Saturn: wind",
+        "illness": [
+          "bile disorders",
+          "wind disorders"
+        ]
+      },
+      {
+        "source": "VI.75, VI.82, VI.87",
+        "rule": "6th lord with Mars unaspected by benefics; Moon in a Cancer, Aquarius or Scorpio navamsa with Saturn; Moon with a malefic in the 8th lord's sign aspected by Rahu; three or four malefics in the 6th (a benefic in the 8th prevents it)",
+        "illness": [
+          "illness of the private parts"
+        ]
+      },
+      {
+        "source": "VI.78",
+        "rule": "Sun and Moon in Leo or Cancer (the rest of the condition is lost in the scan; use only with other indications)",
+        "illness": [
+          "wasting illness"
+        ]
+      },
+      {
+        "source": "VI.79, VI.81, VI.83",
+        "rule": "Sun in the 1st and Mars in the 7th; Saturn rising with Mars in the 7th or a trine; Mercury and Moon in a kendra without benefic navamsas; Moon with a malefic and Rahu in the 12th, 5th or 8th",
+        "illness": [
+          "mental illness"
+        ]
+      },
+      {
+        "source": "VI.84",
+        "rule": "Moon or Rahu in the 12th, Saturn in a trine, Sun in the 7th or 8th",
+        "illness": [
+          "dental trouble",
+          "eye trouble"
+        ]
+      },
+      {
+        "source": "VI.85",
+        "rule": "Malefics in the 5th and 4th and the Moon in 6, 8 or 12 without benefic aspect",
+        "illness": [
+          "eye trouble"
+        ]
+      },
+      {
+        "source": "VI.86",
+        "rule": "Malefics other than the lagna lord in the Lagna (Saturn, Sun, Mars give different kinds); Moon with Saturn or Mars in a Cancer, Pisces or Capricorn navamsa without benefic aspect",
+        "illness": [
+          "skin disease (leprosy)"
+        ]
+      },
+      {
+        "source": "VI.88",
+        "rule": "Moon in a water-resorting sign whose lord is in the 6th aspected by planets in watery signs",
+        "illness": [
+          "urinary trouble"
+        ]
+      },
+      {
+        "source": "VI.88",
+        "rule": "Moon in the 6th or 8th aspected by Mars, Saturn in the Lagna",
+        "illness": [
+          "piles"
+        ]
+      },
+      {
+        "source": "VI.89",
+        "rule": "Waning Moon with malefics in a Saturn lagna or the 8th or 6th; Moon hemmed by malefics with Saturn in the 7th",
+        "illness": [
+          "wind disorders",
+          "spleen trouble",
+          "boils",
+          "wasting illness"
+        ]
+      },
+      {
+        "source": "VI.90",
+        "rule": "Mars rising with a weak 6th lord",
+        "illness": [
+          "indigestion",
+          "spleen trouble",
+          "stomach pain"
+        ]
+      },
+      {
+        "source": "VI.90",
+        "rule": "Rahu or a malefic in the Lagna with Saturn in the 8th",
+        "illness": [
+          "stomach trouble"
+        ]
+      },
+      {
+        "source": "VI.91",
+        "rule": "Rahu in the 4th with a weak, malefic-aspected lagna lord",
+        "illness": [
+          "chest pain"
+        ]
+      },
+      {
+        "source": "VI.91",
+        "rule": "Lagna lord debilitated in an enemy sign, Mars in the 4th, Saturn aspected by a malefic",
+        "illness": [
+          "stomach pain"
+        ]
+      },
+      {
+        "source": "VI.92",
+        "rule": "Weak 8th lord, Lagna aspected by a malefic, Saturn in or aspecting the 8th",
+        "illness": [
+          "loss of appetite"
+        ]
+      },
+      {
+        "source": "VI.92",
+        "rule": "Moon with Mars in the 6th",
+        "illness": [
+          "jaundice",
+          "vomiting",
+          "delirium"
+        ]
+      },
+      {
+        "source": "VI.92",
+        "rule": "Sun, Moon and Mars together in the 6th",
+        "illness": [
+          "stomach pain",
+          "skin trouble"
+        ]
+      },
+      {
+        "source": "VI.95",
+        "rule": "Moon with a malefic and aspected by a malefic in the 6th",
+        "illness": [
+          "wind disorders"
+        ]
+      },
+      {
+        "source": "VI.95",
+        "rule": "As above with Mars in the 7th: bleeding from blood and bile; Mercury: wind and phlegm; Venus: dysentery; Saturn: colic",
+        "illness": [
+          "blood and bile disorders",
+          "phlegm disorders",
+          "dysentery",
+          "stomach pain"
+        ]
+      },
+      {
+        "source": "VI.96",
+        "rule": "Saturn with Mandi in the 5th aspected by Sun, Mars, Rahu and no benefic",
+        "illness": [
+          "cough and lung trouble",
+          "breathing trouble",
+          "wasting illness"
+        ]
+      },
+      {
+        "source": "VI.96",
+        "rule": "Malefic in the 12th, Moon 6th, Saturn 8th, lagna lord in a malefic navamsa",
+        "illness": [
+          "nasal trouble"
+        ]
+      },
+      {
+        "source": "VI.97",
+        "rule": "Saturn in Cancer with the Moon in Capricorn",
+        "illness": [
+          "fluid retention"
+        ]
+      },
+      {
+        "source": "VI.97",
+        "rule": "Saturn with Mars in the 6th aspected by Sun and Rahu, weak lagna lord",
+        "illness": [
+          "chronic illness"
+        ]
+      }
+    ]
+  },
+  "VII_raja_and_other_yogas": {
+    "source": "Adhyaya VII (181 slokas; several slokas between VII.38 and VII.50 and between VII.106 and VII.120 are illegible in the scan)",
+    "report_wording": "'King' or 'ruler' in the text is reported in modern terms as 'rise to authority, standing and recognition in one's field'. Lifespan figures attached to yogas (e.g. Ruchaka 70 years) are never shown.",
+    "raja_yogas_VII_1_57": [
+      "VII.1 All planets in Virgo, Cancer(?), Gemini, Taurus, Leo, Sagittarius, Aquarius: a famous ruler; in Libra, Aries, Taurus, Pisces: an emperor; in Taurus, Sagittarius, Pisces and kendras: wide fame (the sign lists are condensed in the text).",
+      "VII.2 Planets in Virgo, Aries, Libra, Leo, Aquarius: a ruler; planets in the 3rd, 5th and 4th: rich lands; one planet each in 3, 4, 5, 2, 9, 1, 7: a just ruler.",
+      "VII.3 Planets in the Moon's hora; benefics in 9 and 11 with malefics in 6 and 10.",
+      "VII.4 Strong benefics in 1, 10, 7, 4 with Mars and Saturn in 9 and 11.",
+      "VII.5 Moon or Lagna vargottama aspected by planets in the 4th, 10th and 7th: a leader of men.",
+      "VII.6 Venus rising in Aswini aspected by all planets: senior in the family, overcomes rivals; three or more planets in own navamsas (not debilitation navamsas) with one in the Lagna: a wealthy ruler.",
+      "VII.8 Venus rising in Pisces in a Pisces navamsa.",
+      "VII.9 Full Moon in the 9th in own, exaltation or friendly sign with Saturn in the 10th and Mars in the 2nd; full strong Moon in a kendra other than the Lagna aspected by Venus and Jupiter: a generous giver of land.",
+      "VII.10 A planet at deep exaltation aspected by a great friend; Venus strong in the 11th (or 12th); two or three planets exalted with the Moon in Cancer and a strong Lagna.",
+      "VII.12 Mars rising in Sagittarius, Aries or Leo aspected by a friend: rises by own effort.",
+      "VII.14 The navamsa dispositor of a debilitated planet in a kendra or trikona, with a movable Lagna or the lagna lord in a movable navamsa (neecha bhanga form).",
+      "VII.15 10th lord in the 8th in its exaltation, own or friendly navamsa, or in paravatamsa.",
+      "VII.18 Moon in the Lagna, Jupiter 4th, Venus 10th, Saturn exalted or in own sign.",
+      "VII.19 Saturn strong in uttama varga, Jupiter not in its debilitation navamsa, Sun in a benefic navamsa aspected by benefics: in the favour of the powerful; Rahu in the 10th, Saturn in the 11th aspected by the 9th lord, lagna lord free of debilitated planets.",
+      "VII.21 Wealth: 9th and 10th lords together with the 2nd lord; 5th and 6th lords exchanging with the 2nd lord; 7th and 6th lords in mutual kendras with the 2nd lord.",
+      "VII.22 Six planets exalted: the highest rank; five exalted with Jupiter rising.",
+      "VII.29 Full Moon with a planet other than the lagna lord aspected by Venus, Mercury and Jupiter; Jupiter, Venus, Mars vargottama with no malefic in kendras.",
+      "VII.30 All planets in head-rising signs with the Moon in Cancer aspected by benefics.",
+      "VII.31 Sun in the first half of Sagittarius with the Moon there, a strong Saturn rising and Mars exalted.",
+      "VII.32 Lagna lord in an upachaya from the Moon, benefics in kendras in benefic navamsas, malefics without strength.",
+      "VII.33 Sun nearing its exaltation, Moon in own sign, Jupiter in Cancer.",
+      "VII.35 Sun, Moon, Mercury, Venus in the 10th in friendly navamsas, not combust or debilitated.",
+      "VII.36 Mars exalted and strong aspected by the Sun, Moon and Jupiter: rises from humble origins.",
+      "VII.37 Mercury rising, Jupiter 7th, bright Moon in Cancer as the 4th, Venus 10th.",
+      "VII.51 Malefics in 3, 11, 6 with the lagna lord aspected by benefics.",
+      "VII.54 Lagna lord in an upachaya, Moon 9th, strong benefics in benefic vargas in kendras; Jupiter and Moon in Taurus with the lagna lord in a trine free of Saturn's and Mars's aspect.",
+      "VII.55 Sun in Pisces and Moon in Cancer. All these fail when the yoga planets are aspected by enemies or debilitated planets.",
+      "VII.56 A single planet at deep exaltation aspected by friends gives standing; with another friend, great wealth. Planets in enemy or debilitation signs bring the opposite in degrees: want of money, comfort, sense, health, then worse (the last items — captivity and crimes — are verdicts; captivity is Explicit only, crimes are omitted).",
+      "VII.57 Saturn rising in Sagittarius, Pisces, Libra, Aries, Capricorn or Aquarius: leader of a town or group, handsome, intelligent."
+    ],
+    "dignity_scale_VII_58": {
+      "exaltation": 1.0,
+      "moolatrikona": 0.75,
+      "own": 0.5,
+      "friend": 0.25,
+      "enemy": "minimal",
+      "debilitated_or_combust": 0,
+      "note": "Share of a planet's good effect it can give. Close to the library's vimshopaka-led strength; recorded as a cross-check."
+    },
+    "mahapurusha_VII_59_66": "Mars, Mercury, Jupiter, Venus, Saturn strongest and in a kendra in moolatrikona, own or exaltation sign: Ruchaka, Bhadra, Hamsa, Malavya, Sasa. Agrees with BPHS 75 (yogas.json). JP adds 'strongest of all planets' as a condition — recorded as a school choice, not applied.",
+    "VII_61": "Of the 9th, 11th and 2nd lords one alone in a kendra from the Moon, with Jupiter as 11th lord: rule over a great domain.",
+    "VII_68": "Mars 3rd from the Moon, Saturn 7th from Mars, Venus 7th from Saturn, Jupiter 7th from Venus (yoga name illegible): celebrated, eloquent, wealthy.",
+    "budha_yoga_VII_70": "Jupiter rising, Moon in a kendra from Jupiter, Rahu 2nd from the Moon, Sun and Mars 3rd from the Moon: majestic, learned, skilled in trade.",
+    "kemadruma_VII_71_85": "Moon in the 1st or 7th without Jupiter's aspect; no planet other than the Sun in the 2nd or 12th from the Moon; very few ashtakavarga points in planets' signs also act as kemadruma. VII.82 kemadruma cancels raja yogas; VII.83 some cancel it when a kendra from Lagna or Moon is occupied. Agrees with yogas.json (BPHS 37.11–13).",
+    "poverty_from_moon_VII_74_79": [
+      "Moon with the Sun in a malefic navamsa aspected by a debilitated planet; night birth with a malefic in or aspecting the 8th from the waning Moon.",
+      "Moon eclipsed by Rahu or Ketu and aspected by a malefic; a malefic in the 4th from the Lagna or the Moon.",
+      "Moon in a kendra or trikona in its debilitation or enemy varga with Jupiter 6, 8 or 12 from it."
+    ],
+    "sunapha_anapha_VII_86_105": {
+      "planet_in_2nd_from_moon": {
+        "Mars": "forceful, wealthy, brave, irritable",
+        "Mercury": "learned, eloquent",
+        "Jupiter": "learned in all branches, prosperous, favoured by those in power, famous",
+        "Venus": "brave, married, wealthy, owns land and cattle",
+        "Saturn": "esteemed, clever, wealthy"
+      },
+      "planet_in_12th_from_moon": {
+        "Mars": "bold, quarrelsome leader",
+        "Mercury": "eloquent, handsome, learned, honoured"
+      },
+      "moon_between": {
+        "Mercury-Venus": "music and dance, pleasant speech, intelligent",
+        "Mercury-Jupiter": "pious, learned, eloquent, famous",
+        "Jupiter-Venus": "princely, prosperous, politic, famous",
+        "Saturn-Jupiter": "comfortable, humble, learned, wealthy",
+        "Saturn-Mercury": "travels between countries, moderate learning and wealth, distant from kin",
+        "Mars-Venus": "athletic, handsome",
+        "Mars-Saturn": "many rivals but unharmed; the rest is a verdict",
+        "Mercury-Mars": "capable but the rest is a verdict",
+        "Venus-Saturn": "important in a traditional community; the rest is a verdict"
+      },
+      "note": "Agrees in substance with BPHS 37 (yogas.json). Verdict phrases omitted."
+    },
+    "sakata_VII_109": "Sakata: hardship and fatigue even in a good family. Agrees with BPHS 36 (library: Jupiter 6th/8th from the Moon).",
+    "lagnadhi_VII_114_115": "Benefics in the 6th, 7th, 8th from the Lagna unafflicted: author of works, philosophical, high command, generous. Agrees with BPHS 36.37.",
+    "gajakesari_VII_116_117": "Already cited in yogas.json.",
+    "amala_VII_118_120": "Benefic in the 10th from Lagna or Moon: lasting fame, honoured, generous. Agrees with BPHS 36.5–6.",
+    "vesi_vosi_ubhayachari_VII_121_124": "Planets (not the Moon) in the 2nd, 12th or both from the Sun; in own, friendly or exaltation signs they give wealth and comfort; with benefics princely and kind; with malefics, illness, service to others, want. Agrees with BPHS 38 (yogas_bphs_38_40_42.json).",
+    "subha_asubha_kartari_VII_125_127": "Benefics or malefics in the Lagna, or hemming it: Subha gives eloquence, looks, wealth and strength; Asubha the opposite. Agrees with BPHS 36.",
+    "comparison_with_bphs36": {
+      "Parvata_VII_128": "JP: benefics in kendras with the 6th and 8th empty or holding benefics; BPHS 36.7: the 7th and 8th. Both stored; the library keeps BPHS. Second form: lagna and 12th lords in mutual kendras aspected by friends.",
+      "Kahala_VII_130": "Agrees with BPHS 36.9 except JP uses the 9th and 4th lords in mutual kendras (BPHS: 4th lord and Jupiter).",
+      "Malika_VII_132_136": "Seven planets in seven consecutive houses; from the 1st: ruler; 2nd: wealthy, devoted to parents; 3rd: heroic, wealthy but often unwell; 4th: liberal, governs widely; others follow (illegible).",
+      "Bheri_Mridanga_etc_VII_137_143": "Mostly illegible; BPHS 36 versions kept.",
+      "Sarada_VII_144": "Adds a second form: Jupiter 11th from Mercury with the other conditions; Mars in a trine from Mercury. BPHS form kept.",
+      "Matsya_VII_146": "Malefic in the 9th, mixed planets in the 5th, malefics in the 4th and 8th — matches the 'some texts' variant in yogas_bphs36.json.",
+      "Koorma_VII_148": "Agrees with BPHS 36.23.",
+      "Khadga_VII_150": "Agrees with BPHS 36.25.",
+      "Lakshmi_VII_152": "Agrees with BPHS 36.27 (9th lord in kendra in moolatrikona; lagna lord exalted and strong).",
+      "Kusuma_VII_154": "Venus in a kendra in a fixed sign, the Moon in a trine, Saturn in the 10th. Agrees with BPHS 36.29 in substance.",
+      "Parijata_VII_156": "Agrees with BPHS 36.33 (Kalpadruma); JP adds happiness in the middle and later life.",
+      "Kalanidhi_VII_158": "Adds: Jupiter in the 2nd or 5th in a sign of Mercury or Venus also counts.",
+      "Amsavatara_VII_160_161": "New: Venus and Jupiter in kendras, exalted Saturn in a kendra, movable Lagna: dignity, good name, pilgrimages, fine arts, philosophy.",
+      "Harihara_Brahma_VII_162": "JP names the planets: benefics 2nd, 12th, 8th from the 2nd lord; Jupiter, Moon, Mercury 4th, 9th, 8th from the 7th lord; Sun, Venus, Mars 4th, 10th, 11th from the lagna lord. BPHS 36.35 says 'benefics' throughout; library keeps BPHS."
+    },
+    "nabhasa_VII_164_180": "The 32 nabhasa yogas (Asraya, Dala, Akriti, Sankhya) with effects; agrees with BPHS 35 (nabhasa_yogas.json). JP VII.167 notes some authors fold Asraya into Akriti yogas. Gola's 'short-lived' effect is never reported."
   }
 }
