@@ -137,5 +137,33 @@
       }
     ],
     "omitted": "80.6, 9–16, 17–21 (partner verdicts), 26–33, 35, 42–45, 50–51 (character, sexual and chastity verdicts by trimsamsa and 8th-house planets) and 80.40, 47, 54–55 (still-birth, widowhood, dying before or with the husband) are kept in the reference-only library."
+  },
+  "saravali_45": {
+    "source": "Saravali (Kalyanavarma), chapter 45 'Stri-jataka', Sanskrit text (1907 edition), verses 1–32 — read in the original",
+    "agreement": "Closely parallels Brihat Jataka XXIV and Phaladeepika XI (already stored); additions below.",
+    "houses_v2": "Widowhood from the 8th (never used), body from the Lagna (or Moon), husband and married fortune from the 7th, children from the 5th.",
+    "lagna_moon_v3_4": "Lagna and Moon in even signs aspected by benefics: good conduct, looks, ornaments and qualities; in odd signs with malefic aspect: a forceful temperament, less ease (the verse's harsher words omitted).",
+    "trimsamsa_v5_13": "Results by the trimsamsa of Mars, Venus, Mercury, Jupiter, Saturn in each lord's signs — positive items kept for the marriage match (Mercury's: skilled in arts, knowledgeable; Jupiter's: virtuous, many good qualities; Venus's in some signs: renowned qualities); the chastity and conduct verdicts are omitted (omitted_verdicts.json).",
+    "husband_from_7th_navamsa_v20_24": {
+      "Saturn": "an older, less refined partner",
+      "Mars": "passionate, quick-tempered",
+      "Venus": "very attractive and fortunate",
+      "Mercury": "skilled and knowledgeable",
+      "Moon": "loving and gentle",
+      "Jupiter": "virtuous, self-controlled",
+      "Sun": "hard-working, very sharp",
+      "note": "By the sign or navamsa in the 7th; planets in the 7th always strengthen these (v24). Used for the partner description in the match."
+    },
+    "seventh_occupants_v15_17": [
+      "7th empty and weak without benefic aspect: a weak partner; a movable sign there: a partner often away; Mercury and Saturn there: a partner of low vitality.",
+      "Sun in the 7th: the partner may leave (harsher wording reference only); Saturn in the 7th with malefic aspect: late marriage.",
+      "Weak, combust malefics in the 7th aspected by malefics: separation (the remainder is reference only)."
+    ],
+    "affair_tendency_v18": "Venus and Mars in each other's navamsa: attraction outside marriage (marriage match only, as a tendency); Venus and Saturn mutually linked in a Taurus or Libra navamsa rising: strong desire (Explicit only).",
+    "lagna_combinations_v25_26": "Moon and Venus rising: jealous but fond of comfort; Moon and Mercury rising: happy, skilled in arts, gracious; Venus and Mercury rising: attractive, fortunate, skilled, comfortable — with malefics the reverse.",
+    "children_v28": "Moon in Virgo, Scorpio, Taurus or Leo: fewer children (Explicit only, as 'children may be few').",
+    "spiritual_v30_31": "A malefic in the 7th with a planet in the 9th: an ascetic path; Mercury, Jupiter, Venus and the Moon strong in an even Lagna: learned, a teacher of philosophy.",
+    "use_at_marriage_v32": "The same rules may be read at birth, at the wedding, and when choosing a partner; Saravali says they apply equally to the husband's chart.",
+    "reference": "v16–17, v27: widowhood and the husband's death — reference library."
   }
 }

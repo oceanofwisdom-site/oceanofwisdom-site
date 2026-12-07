@@ -1384,5 +1384,19 @@
       "For Mars, Mercury, Venus and Saturn in most houses, Brihat Jataka simply refers to the Sun's or Jupiter's readings; Phaladeepika's separate readings are used."
     ],
     "engine": "Where the two texts point in opposite directions, the placement counts as 'mixed' (0) in the agreement count and both readings are shown."
+  },
+  "cross_check_saravali_30": {
+    "source": "Saravali chapter 30 (bhavadhyaya), Sanskrit 1907 edition, verses 1–87 — read in the original",
+    "result": "Agrees in direction with Phaladeepika VIII for all seven planets in all twelve houses (Saravali has no node verses). The 7th-house verses, used by the marriage match:",
+    "seventh": {
+      "Sun": "little prosperity, slighted, health troubles, trouble from authorities, dislikes the opposite sex (Saravali 30.8)",
+      "Moon": "gentle, attractive, comfortable, desirous; waning: worn by hardship (30.20)",
+      "Mars": "illness, wrong ways, grief, thin, unprosperous (the spouse-loss phrase is reference only) (30.32)",
+      "Mercury": "a clever, not very high-born, wealthy spouse; standing (30.44)",
+      "Jupiter": "attractive, generous, eloquent, a poet, distinguished, surpasses the father (30.56)",
+      "Venus": "a very attractive spouse, many pleasures, no quarrels, fortunate (30.68)",
+      "Saturn": "constant ill health, poor, unkempt (the spouse-loss phrase is reference only) (30.80)"
+    },
+    "general_v86_87": "Malefics harm the houses they occupy and benefics nourish them, except in the 6th, 8th and 12th where the results reverse; strength, benefic and friendly aspect, and exaltation modify all of this."
   }
 }

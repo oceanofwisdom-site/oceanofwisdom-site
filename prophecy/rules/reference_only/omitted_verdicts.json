@@ -48,5 +48,10 @@
     "XIV": "Wedding-chart statements about the bride becoming a widow, 'prostitute' or adulterous by the rising sign or 7th-house planets.",
     "XV": "A girl's character and destiny from the moment of first menstruation (month, day, star, tithi, sign, planets) — widowhood, chastity, 'prostitution' and similar verdicts.",
     "XIII": "Kalaprakasika's caste of signs (only the grouping is used, as a 1-point temperament factor)."
+  },
+  "saravali": {
+    "45.5-13": "Trimsamsa chastity and conduct verdicts for women.",
+    "45.18-19": "Venus–Mars navamsa exchange stated as unchastity (used only as a tendency in the match); Moon and Venus rising in a Mars or Saturn sign stated as mother and daughter both unchaste.",
+    "45.29": "Weak Mercury, Moon, Venus with Saturn: 'with masculine traits, wanders' — omitted."
   }
 }
