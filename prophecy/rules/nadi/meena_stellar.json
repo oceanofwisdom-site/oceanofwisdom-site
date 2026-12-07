@@ -725,5 +725,12 @@
   "rule": "Each house divided into twelve parts of 2°30′ gives twelve sub-topics; e.g. 7th house: family ties, travel, spouse, marriage, litigation, step-children, honours, influence, business, a second marriage, (longevity - not used), disagreement with children. Recorded; the engine does not time events by these parts.",
   "status": "recorded, not used"
  },
- "dasha_bhukti_lists_part_three": "Meena prints short result lists for all 81 dasha-bhukti pairs; they agree in outline with Phaladeepika and BPHS (stored in parashara/antardasha_*.json) and are not stored again. Their death and 'danger to life' lines are not reproduced."
+ "dasha_bhukti_lists_part_three": "Meena prints short result lists for all 81 dasha-bhukti pairs; they agree in outline with Phaladeepika and BPHS (stored in parashara/antardasha_*.json) and are not stored again. Their death and 'danger to life' lines are not reproduced.",
+ "stellar_yogas_part_two": {
+  "source": "Meena, Nadi Jyothisha Part Two, yoga chapters (Graha Parivarthana and others)",
+  "stellar_exchange": "A parivartana (exchange) also exists when each of two planets sits in the other's star (a node's star counts as that of the node's dispositor, e.g. Rahu like Saturn). It is 'the most powerful yoga': excellent between functional benefics, adverse between functional malefics; between a benefic and a malefic, each checks the other - the malefic's harm starts but is held back.",
+  "yoga_spoiled_by_star": "Planets forming a classical raja yoga (e.g. yogakarakas in trikonas with a 5-9 exchange) give little if they all sit in the star of the 8th (and 11th) lord - Meena's 'ordinary clerk' case: the yoga becomes a duryoga. The engine discounts a yoga whose planets are mostly in stars of the 6th, 8th or 12th lord.",
+  "other": "Meena's gaja kesari, chamara, chandra-mangala, raja and vargottama chapters restate the classical definitions already stored (parashara/yogas.json, yogas_bphs36.json) and apply this same star test to them.",
+  "not_reproduced": "Meena's example of a mother's near-fatal illness is summarised only as 'the malefic's harm held back'."
+ }
 }
