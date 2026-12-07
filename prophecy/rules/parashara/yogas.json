@@ -587,5 +587,95 @@
       "money",
       "intelligence"
     ]
+  },
+  "jataka_desa_marga_8": {
+    "source": "Jataka Desa Marga (Putumana Somayaji), Hindi commentary by G.K. Ojha, chapter 8 (Yoga), slokas 1-79 - paraphrased",
+    "status": "text-verified",
+    "agrees": "Pancha Mahapurusha, Sunapha/Anapha/Durudhara/Kemadruma, Adhi, the Moon's kendra/panapara/apoklima from the Sun, Amala, Vesi/Vasi/Ubhayachari, kartari, Kesari, Parvata, the Nabhasa number and shape yogas, Chamara, own- and friend-sign counts (BJ XXI.1), exalted planets aspected by friends (BJ XXI.2) and the ascetic yogas repeat Brihat Jataka, Jataka Parijata and Phaladeepika as stored in this folder.",
+    "additions": [
+      {
+        "source": "st. 57-58",
+        "name": "Pushkala",
+        "rule": "The Moon-sign lord joined with the Lagna lord, the Moon-sign lord strong in a kendra in a great friend's sign and aspecting the Lagna: high authority and respect.",
+        "areas": [
+          "career",
+          "reputation"
+        ]
+      },
+      {
+        "source": "st. 65-66",
+        "name": "Shankha (JDM)",
+        "rule": "All planets in kendras and trikonas only, with at least one exalted: wealth and comforts of a high order and generosity. (BPHS has a different Shankha yoga; both are listed by name with their source.)",
+        "areas": [
+          "money",
+          "reputation"
+        ]
+      },
+      {
+        "source": "st. 67-69",
+        "name": "Lakshmi (JDM variants)",
+        "rule": "(1) The 9th lord at deep exaltation in a kendra aspected by a benefic, with a strong Lagna lord (possible only for Aries, Cancer, Virgo and Scorpio rising, Ojha notes). (2) Venus vargottama in the 9th with another benefic there and an exalted planet in the 3rd (Taurus, Leo or Scorpio rising). Result: learning, fame, many lands, a large family.",
+        "areas": [
+          "money",
+          "reputation",
+          "learning"
+        ]
+      },
+      {
+        "source": "st. 73",
+        "rule": "A Tuesday or Saturday birth with the Sun and Moon together in the 1st, 5th or 9th and Jupiter in the 3rd or a kendra: restless, impulsive temperament.",
+        "areas": [
+          "character"
+        ]
+      },
+      {
+        "source": "st. 74",
+        "name": "Paishacha",
+        "rule": "Mercury and the Moon in kendras, unjoined and unaspected by other planets: a tendency to mental strain.",
+        "areas": [
+          "health"
+        ],
+        "illness": [
+          "mental anguish"
+        ]
+      },
+      {
+        "source": "st. 75",
+        "name": "Mahagada",
+        "rule": "Venus and the Moon in kendras, or in the 8th or 5th, with malefics: a tendency to seizures.",
+        "areas": [
+          "health"
+        ],
+        "illness": [
+          "seizures (epilepsy)"
+        ]
+      },
+      {
+        "source": "st. 76",
+        "name": "Chandala (JDM)",
+        "rule": "The Moon, Mercury and Venus together in a kendra with Rahu in the Lagna: breaks with family custom (reference-only as a character verdict).",
+        "areas": [
+          "character"
+        ]
+      },
+      {
+        "source": "st. 77",
+        "rule": "Mars and Saturn in the Lagna, the Lagna lord in the 2nd, 8th or 12th and no benefic in a kendra: a tendency to long-standing illness.",
+        "areas": [
+          "health"
+        ],
+        "illness": [
+          "chronic illness"
+        ]
+      },
+      {
+        "source": "st. 78",
+        "rule": "A very strong waxing Moon aspecting a weak Lagna lord: drawn to austerity, with hardship in wealth and company.",
+        "areas": [
+          "spirituality"
+        ]
+      }
+    ],
+    "wording": "Illness yogas are shown as tendencies in the Candid level only."
   }
 }

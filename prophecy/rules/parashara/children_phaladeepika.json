@@ -220,5 +220,29 @@
       "rule": "Count methods (navamsas crossed by the 5th lord, bindus in the 5th from Jupiter in his Ashtakavarga, rasmis of Jupiter and the 5th lord); PM st. 81 itself says to take the largest when the 5th lord is strong and the smallest when weak. The engine does not give a number of children."
     },
     "not_used": "St. 16 (spirits and curses), st. 49-52 (the sex of children), st. 61-62 (children's character from conception moods) and st. 89 (debt to ancestors). Death of children is never predicted."
+  },
+  "jataka_desa_marga_15_16": {
+    "source": "Jataka Desa Marga (Putumana Somayaji), Hindi commentary by G.K. Ojha, chapters 15 (Putra Chinta) and 16 (Santana Chinta) - paraphrased",
+    "status": "text-verified",
+    "agrees": "Prasna Marga XIX (stored above) follows these chapters closely: beeja/kshetra strength, children's timing by the 5th lord's distance from the 5th and the Lagna lord and by kendra/panapara/apoklima, dashas and Jupiter transits, and the parent-child bond.",
+    "confirms": "Ch. 16 st. 15-16 gives the usual sphuta: beeja = Sun + Venus + Jupiter (man's chart), kshetra = Moon + Mars + Jupiter (woman's chart); odd sign and navamsa for beeja, even for kshetra. This is the method the engine uses (prasna_marga_XIX.beeja_kshetra).",
+    "additions": [
+      {
+        "source": "ch. 15 st. 6",
+        "polarity": "-",
+        "rule": "Taurus, Leo, Virgo or Scorpio as the 5th from the Lagna or Moon, especially when empty: few children (shown as 'a small family is likely')."
+      },
+      {
+        "source": "ch. 15 st. 7",
+        "polarity": "-",
+        "rule": "Saturn in the 1st, Jupiter in the 8th and Mars in the 12th with one of those signs on the 5th: few children; further placements in the stanza: children come late."
+      },
+      {
+        "source": "ch. 15 st. 9",
+        "polarity": "+",
+        "rule": "Strong benefics in the 1st, 5th and 9th, or the 5th and 9th lords exchanged or aspecting each other, or benefics in kendras joined or aspected by Jupiter: children and grandchildren."
+      }
+    ],
+    "not_used": "Ch. 15 st. 1-5 (the sex of children), st. 8 (the line ending; never predicted), ch. 16 santana-tithi and santana-jiva points and the tithi-based remedies (st. 22-28)."
   }
 }
