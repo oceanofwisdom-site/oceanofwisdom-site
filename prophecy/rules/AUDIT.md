@@ -78,8 +78,15 @@ Recorded in the files with both versions and the reason: ayanamsa per system; wh
 - Phaladeepika XVII ('Exit from the World', 28 slokas): entirely transits that time death; studied, never used.
 - How to judge a house: `parashara/bhava_judgment.json` from Phaladeepika XV (strengthening and weakening conditions, difficult dashas, dual lordship, bhava sandhi, karakas, bhavat-bhavam). The house karakas already in foundation.json match XV.17 exactly (now tested).
 
-## 8. Still unread (lower value; for the site owner to decide)
+## 8. Whole books now read chapter by chapter
 
-- Phaladeepika IX (Lagna signs: mostly appearance and character verdicts), X (7th house) and XII (children) — would cross-check BPHS 18 and 16, already in the library; XIV (diseases) and XIII (longevity) — XIII is never predicted; XVI (general house effects), XXIII–XXIV (Ashtakavarga effects), XXV (upagrahas), XXVII (ascetic yogas).
-- Phaladeepika XI (women's horoscopes): gender-based; skipped under the gender policy unless the site owner wants it for visitors who choose 'female'.
-- Brihat Jataka chapters beyond those cross-checked (e.g. XII Nabhasa yogas, XVI–XIX nakshatra and sign effects).
+- **BPHS**, **Phaladeepika** and **Brihat Jataka**: every chapter is now in the library. Life span, death, the death of relatives and verdict slokas are kept in `reference_only/` (`report_use: never`) so the library is complete; they are never reported (tests 22 and 30).
+- **Jataka Parijata** (all 18 adhyayas): `parashara/jataka_parijata.json` holds what is new and records agreement or difference with the books already stored; `reference_only/jataka_parijata_longevity.json` holds IV (early death), V (length of life), VA (exit from the world) and the death slokas of other chapters; verdicts are added to `reference_only/omitted_verdicts.json`.
+  - New to the library: illnesses by planet (II.75–83); illness combinations (VI, XI, XII); 3-, 4- and 5-planet conjunctions (VIII; Phaladeepika only says 'combine the pairs'); birth-time traits from year, season, month, tithi, weekday, nitya yoga, karana and vela (IX); ashtakavarga uses for study, children and the home (X); house rules for houses 1–12 (XI–XV); Amsavatara yoga; a third opinion on 48 Vimshottari bhuktis (XVIII).
+  - Cross-checks that agree: sign and planet basics, aspects, dig bala, friendships, house karakas (II.51 = Phaladeepika XV.17), the kakshya order (X.34 is Phaladeepika XXIII's order read the other way), Kalachakra years, mahapurusha, lunar and nabhasa yogas, Vimshottari order and years.
+  - Differences stored with both versions: Parvata yoga (JP: 6th and 8th empty; BPHS: 7th and 8th), Kahala (JP uses the 9th lord), Harihara Brahma (JP names the planets), Sarada and Kalanidhi (JP adds a second form). The library keeps BPHS.
+  - The 1932 scan is poor in places; illegible slokas are listed as such and nothing was filled in from memory except standard values flagged in the file (e.g. naisargika Saturn 50).
+
+## 9. Still to read (other downloaded books)
+
+Muhurta Chintamani, Raman, Lilly, Ptolemy, Al-Biruni, Cheiro, Brihat Samhita, the Gochara–Ashtakavarga book, KP readers, Jaimini texts, Simmonite 127 onward and the BaZi book: their remaining chapters are being checked against the library in the same way.

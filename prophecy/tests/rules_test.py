@@ -308,6 +308,10 @@ for sec_ in ("XI_houses_3_4", "XII_houses_5_6", "XII_XV_houses_6_12"):
     for c_ in jpx[sec_]["illness_combinations"]:
         check(f"JP {sec_} illness themes: {c_['source']}", all(i in themes for i in c_["illness"]))
 check("JP XVII Sun deha/jeeva themes", all(i in themes for i in jpx["XVII_kalachakra"]["deha_jeeva_illness_XVII_37"]["Sun"]))
+_jpl = ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"]
+for k_, v_ in jpx["XVIII_dashas"]["bhuktis"].items():
+    a_, b_ = k_.split("-")
+    check(f"JP XVIII bhukti: {k_}", a_ in _jpl and b_ in _jpl and all(i in themes for i in v_["illness"]))
 check("JP XVI is female-scoped", jpx["XVI_women"]["gender_scope"] == "female")
 for h_ in _cj["planets_in_houses_VIII_56_99"]["health_additions"]:
     check(f"JP VIII house health themes: {h_['placement']}", all(i in themes for i in h_["illness"]))

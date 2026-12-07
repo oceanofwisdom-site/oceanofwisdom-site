@@ -1,5 +1,5 @@
 {
-  "title": "Jataka Parijata: rules not already in the library",
+  "title": "Jataka Parijata (all 18 adhyayas): rules not already in the library, and cross-checks",
   "status": "text-verified",
   "source": "Jataka Parijata of Vaidyanatha Dikshita (V. Subrahmanya Sastri translation, 1932)",
   "note": "Paraphrased. JP abridges Saravali; most of its basic tables agree with BPHS and Phaladeepika, which the library already holds. Only items that are new, or that confirm a library choice, are kept here. Lifespan, death and verdict slokas are in the reference-only library and are never reported.",
@@ -2573,5 +2573,302 @@
       ],
       "note": "Sun in Deha or Jeeva: setbacks, money loss, illness, rivals, loss of position. Other planets' slokas mostly speak of death and are in the reference library."
     }
+  },
+  "XVIII_dashas": {
+    "source": "Adhyaya XVIII (Vimshottari dasha; about a third of the bhukti slokas are illegible in the scan)",
+    "agreement": "Dasha order from Krittika (Sun, Moon, Mars, Rahu, Jupiter, Saturn, Mercury, Ketu, Venus) and years agree with BPHS 46 (dasha_systems.json); the antardasha formula (XVIII.61: years × years, the last digit ×3 as days) gives the standard Vimshottari sub-periods.",
+    "use": "Third opinion beside BPHS (antardasha/*.json) and Phaladeepika XXI (antardasha_phaladeepika.json). Used to confirm a bhukti's direction; never on its own.",
+    "general_rules": [
+      "XVIII.4–7 A planet gives good results in its dasha when strong, moving towards exaltation, with above-average bindus, in the 10th, 11th or 1st, or in good vargas; the Moon helps when in a friend's or the exaltation sign of the dasha lord, or in the 7th, a trine or an upachaya from it.",
+      "XVIII.10–11 Weigh the dasha lord's ishta against kashta (shadbala.json ishta_kashta): ishta far greater — good; kashta greater — hard; equal — mixed.",
+      "XVIII.12 A dasha brings the substances and callings of its planet (Brihat Jataka II and X).",
+      "XVIII.16 Friendly, strong dasha and bhukti lords: prosperity; inimical and weak: trouble.",
+      "XVIII.17 A planet affects the house it occupies in its dasha: benefic for good, malefic for ill.",
+      "XVIII.20–22 A planet with an enemy: rivals and failures; a planet's karaka matters succeed in its dasha; the karaka or lord of authority (Jupiter, 10th lord) brings favour from superiors; a planet's deity is worshipped in its dasha.",
+      "XVIII.24 Head-rising sign: results early in the dasha; hind-rising: late; Pisces: throughout (as II.86).",
+      "XVIII.27 A planet at a gandanta sign-junction: sorrow and illness in its dasha.",
+      "XVIII.28 A debilitated planet and its associates cannot give good results; with Rahu it may harm.",
+      "XVIII.29 A planet very hostile to a house lord, in a sign without bindus, spoils that house in its dasha.",
+      "XVIII.30 Dasha of a dusthana lord and its associates: illness and distress; of a planet in a kendra from a dusthana: sorrow and travel.",
+      "XVIII.31 Results by the dasha lord's avastha (II.17–18): dipta brings eminence, swastha tradition and duty, and so on down.",
+      "XVIII.33–34 The dasha may also be started from the strongest of the Lagna's star, the Moon's star, the name star and the query Moon's star, or from the Utpanna star.",
+      "XVIII.170 A dasha is 'full' when its lord is strong or exalted, 'empty' when weak; debilitated or enemy navamsa: poor.",
+      "XVIII.172 Strong benefics in trines, the 2nd and 11th: much happiness in their dashas and antardashas."
+    ],
+    "house_lord_dashas_XVIII_42_53": [
+      "2nd lord malefic, or a malefic in the 2nd: money loss in the bhuktis of Saturn, Mars, Rahu, Sun; a malefic in the 2nd in its own bhukti: displeasure of authorities, loss of honour and money (imprisonment: Explicit only), friends turn cold.",
+      "3rd lord malefic with a malefic: trouble through siblings.",
+      "4th lord's dasha, malefic, in a malefic bhukti: loss of place, quarrels with relatives, losses in farming, cattle and wealth.",
+      "5th lord's dasha with a malefic bhukti: trouble from authorities, a child unwell; benefic bhukti: wealth, children, favour.",
+      "8th lord's dasha with a malefic bhukti: risk from rivals, loss of money and standing, wandering (the harsher phrase in the sloka is never used).",
+      "10th lord's dasha in the khala state with malefic bhuktis: illness of loved ones, removal from office, loss of comfort and money.",
+      "12th lord's dasha in the bhuktis of the Sun, Saturn or Mars: discord at home, loss of strength, honour and money."
+    ],
+    "exaltation_navamsa_rules": "XVIII.72, 95, 120, 132, 168–169: a planet exalted in rasi but in its debilitation navamsa gives poor results in its dasha (losses, ill-repute); debilitated in rasi but in its exaltation navamsa gives success (e.g. Venus: farming, trade and money). Agrees with VI.35.",
+    "rahu_by_sign_XVIII_106_108": {
+      "Cancer, Taurus, Aries": "wealth, grain, learning, pleasure, honour from superiors, a happy household",
+      "Virgo, Pisces, Sagittarius": "family, land and a carriage, which may go at the end of the dasha",
+      "Leo, Virgo, Cancer": "authority and high standing, generosity, wealth, devoted to family"
+    },
+    "mahadasha_general": {
+      "Moon": "sacred learning, attraction, wealth, land, flowers, clothes, ornaments and comforts (XVIII.73)",
+      "Mars": "humiliation and money loss early; risk from authorities, fire and thieves mid and late (XVIII.94)",
+      "Rahu": "loss of comfort, money and status, separation from family, much illness, life abroad, quarrels (XVIII.96)",
+      "Jupiter": "rank, wealth, vehicles, favour, purity, power, knowledge, family (XVIII.110)",
+      "Saturn": "livestock and coarse goods, earnings from running a guild or village, authority over a group (XVIII.121)",
+      "Ketu": "distress, poor judgment, various illnesses, physical strain; small comforts (XVIII.145); with a benefic: happiness; aspected by a benefic: much wealth; with malefics: illness and waste (XVIII.155–156)",
+      "Venus": "spouse, children, wealth, great comfort, garlands, clothes, vehicles, fame (XVIII.158)"
+    },
+    "bhuktis": {
+      "Sun-Jupiter": {
+        "effects": "wealth through a worthy child, devotion, good company and conversation",
+        "illness": []
+      },
+      "Moon-Jupiter": {
+        "effects": "vehicles, clothes and ornaments; achieves aims",
+        "illness": []
+      },
+      "Moon-Saturn": {
+        "effects": "worry over the mother's health, harsh words and arguments",
+        "illness": [
+          "wind disorders",
+          "bile disorders"
+        ]
+      },
+      "Moon-Mercury": {
+        "effects": "money from the mother's family, learned company, clothes and ornaments",
+        "illness": []
+      },
+      "Moon-Ketu": {
+        "effects": "spouse unwell, loss of property",
+        "illness": [
+          "stomach trouble"
+        ],
+        "not_predicted": "The sloka also speaks of a death in the family; never predicted."
+      },
+      "Moon-Venus": {
+        "effects": "gifts through the spouse, comforts from land, cattle and water products",
+        "illness": [
+          "illness (not named)"
+        ]
+      },
+      "Mars-Sun": {
+        "effects": "near-regal power, freedom from illness, rivals decline, happiness",
+        "illness": []
+      },
+      "Mars-Jupiter": {
+        "effects": "wealth and land, freedom from illness, esteem, ascendancy",
+        "illness": []
+      },
+      "Mars-Mercury": {
+        "effects": "money from traders, houses, cattle and grain; trouble from rivals and worry",
+        "illness": []
+      },
+      "Mars-Venus": {
+        "effects": "jewellery for the spouse, clothes, money from relatives",
+        "illness": []
+      },
+      "Mars-Moon": {
+        "effects": "comforts of wealth, clothes, pearls, gems, ornaments, deep sleep",
+        "illness": []
+      },
+      "Rahu-Rahu": {
+        "effects": "spouse unwell, controversy, poor judgment, money loss, far travel, distress",
+        "illness": [
+          "illness (not named)"
+        ]
+      },
+      "Rahu-Mercury": {
+        "effects": "friends, relatives and family, wealth and favour",
+        "illness": []
+      },
+      "Rahu-Venus": {
+        "effects": "vehicles and wealth from abroad, but illness and rivals",
+        "illness": [
+          "illness (not named)"
+        ]
+      },
+      "Rahu-Mars": {
+        "effects": "many troubles, confusion in work, poor memory",
+        "illness": []
+      },
+      "Jupiter-Saturn": {
+        "effects": "aversion, worry, money spent through children, business setbacks",
+        "illness": []
+      },
+      "Jupiter-Ketu": {
+        "effects": "pearl and coral ornaments, pilgrimage, more wealth, hardship for elders' sake",
+        "illness": []
+      },
+      "Jupiter-Sun": {
+        "effects": "rivals flee, victory, ease, diligence, money, favour, sound health",
+        "illness": []
+      },
+      "Jupiter-Mars": {
+        "effects": "business failure, wandering, risk, money loss, low spirits",
+        "illness": [
+          "fevers"
+        ]
+      },
+      "Jupiter-Rahu": {
+        "effects": "every kind of trouble and illness, loss of income",
+        "illness": [
+          "illness (not named)"
+        ]
+      },
+      "Saturn-Saturn": {
+        "effects": "opposition, displeasure of officials, worry for cattle; family suffers",
+        "illness": [
+          "fevers",
+          "wind disorders",
+          "phlegm disorders",
+          "stomach pain"
+        ]
+      },
+      "Saturn-Mercury": {
+        "effects": "happiness, wealth, fame, piety, farming and trade",
+        "illness": []
+      },
+      "Saturn-Ketu": {
+        "effects": "quarrels with difficult people, bad dreams",
+        "illness": [
+          "wind disorders",
+          "bile disorders"
+        ]
+      },
+      "Saturn-Sun": {
+        "effects": "trouble from officials or thieves, low heart",
+        "illness": [],
+        "not_predicted": "The sloka also speaks of a death in the family; never predicted."
+      },
+      "Saturn-Moon": {
+        "effects": "sorrow, friction with relatives, money comes in",
+        "illness": [
+          "wind disorders"
+        ],
+        "not_predicted": "The sloka also speaks of a death in the family; never predicted."
+      },
+      "Saturn-Rahu": {
+        "effects": "losses through thieves, rivals and officials",
+        "illness": [
+          "bodily pain"
+        ]
+      },
+      "Saturn-Jupiter": {
+        "effects": "devotion, favour, great happiness, rank",
+        "illness": []
+      },
+      "Mercury-Mercury": {
+        "effects": "fine houses and clothes, money through relatives, success",
+        "illness": []
+      },
+      "Mercury-Ketu": {
+        "effects": "trouble from relatives, worry, loss of comfort, fear of a rival, business setbacks",
+        "illness": []
+      },
+      "Mercury-Venus": {
+        "effects": "gifts to elders, duty, wealth, clothes, ornaments",
+        "illness": []
+      },
+      "Mercury-Mars": {
+        "effects": "dangers from illness and rivals pass; fame from charity; favour",
+        "illness": []
+      },
+      "Mercury-Rahu": {
+        "effects": "wealth from friends and relatives, happiness, learning, favour",
+        "illness": []
+      },
+      "Mercury-Jupiter": {
+        "effects": "friction with friends and elders; more wealth and children",
+        "illness": [
+          "illness (not named)"
+        ]
+      },
+      "Mercury-Saturn": {
+        "effects": "charity, wealth, comforts through local leaders; farming losses",
+        "illness": []
+      },
+      "Ketu-Ketu": {
+        "effects": "loss of happiness and money, trouble from rivals",
+        "illness": [],
+        "not_predicted": "The sloka also speaks of a death in the family; never predicted."
+      },
+      "Ketu-Venus": {
+        "effects": "family unwell, quarrels, friends drift",
+        "illness": [
+          "fevers",
+          "dysentery"
+        ]
+      },
+      "Ketu-Sun": {
+        "effects": "disappointment, physical pain, exile, obstacles",
+        "illness": [
+          "bodily pain"
+        ]
+      },
+      "Ketu-Moon": {
+        "effects": "weariness at home, loss of wealth and grain, distress of mind",
+        "illness": []
+      },
+      "Ketu-Mars": {
+        "effects": "friction with children, spouse and siblings; trouble from rivals and officials",
+        "illness": [
+          "illness (not named)"
+        ],
+        "not_predicted": "The sloka also speaks of a death in the family; never predicted."
+      },
+      "Ketu-Jupiter": {
+        "effects": "approval of elders, favour, freedom from illness, land and children",
+        "illness": []
+      },
+      "Ketu-Saturn": {
+        "effects": "misgiving, worry, differences with kin, leaving one's home country",
+        "illness": []
+      },
+      "Venus-Venus": {
+        "effects": "spouse, wealth and fine things, fame, rivals vanish",
+        "illness": []
+      },
+      "Venus-Sun": {
+        "effects": "farming, cattle and property suffer; officials displeased",
+        "illness": [
+          "headaches",
+          "stomach trouble",
+          "eye trouble"
+        ]
+      },
+      "Venus-Moon": {
+        "effects": "passions run high",
+        "illness": [
+          "nervous disorders"
+        ]
+      },
+      "Venus-Mars": {
+        "effects": "hard work, money, property",
+        "illness": [
+          "bile disorders",
+          "eye trouble"
+        ]
+      },
+      "Venus-Rahu": {
+        "effects": "valuable dark goods, dislike of relatives, harm from friends, risk of fire",
+        "illness": [
+          "injuries and wounds"
+        ]
+      },
+      "Venus-Jupiter": {
+        "effects": "wealth, clothes, ornaments, religious duty; family may be unwell",
+        "illness": []
+      },
+      "Venus-Saturn": {
+        "effects": "houses, land and wealth; rivals vanish",
+        "illness": []
+      },
+      "Venus-Mercury": {
+        "effects": "comfort of children and friends, wealth, favour, prosperity, sound health",
+        "illness": []
+      }
+    },
+    "illegible": "Sun's own and most Sun bhuktis, Moon-Moon, Moon-Sun, Moon-Mars, Moon-Rahu, Mars-Mars, Mars-Rahu, Mars-Saturn, Mars-Ketu, Rahu-Jupiter, Rahu-Saturn, Rahu-Ketu, Rahu-Sun, Rahu-Moon, Jupiter-Jupiter, Jupiter-Mercury, Jupiter-Venus, Jupiter-Moon, Saturn-Venus, Saturn-Mars, Mercury-Sun, Mercury-Moon, Ketu-Rahu, Ketu-Mercury, Venus-Ketu."
   }
 }
