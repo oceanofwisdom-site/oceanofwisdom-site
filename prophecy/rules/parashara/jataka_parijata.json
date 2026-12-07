@@ -2176,7 +2176,7 @@
   },
   "X_ashtakavarga": {
     "source": "Adhyaya X (several slokas illegible)",
-    "agreement": "Bindu tables, trikona and ekadhipatya reductions (X.37–43) and sign and planet multipliers (X.44–45) agree in substance with BPHS 66–69 (ashtakavarga.json).",
+    "agreement": "The bindu-table slokas (X.1–4) are illegible in the scan, so the tables were not checked cell by cell. The trikona and ekadhipatya reductions (X.37–43) and the sign and planet multipliers (X.44–45) agree in substance with BPHS 66–69 (ashtakavarga.json).",
     "kakshya_order_X_34": {
       "order_south_to_north": [
         "Lagna",
