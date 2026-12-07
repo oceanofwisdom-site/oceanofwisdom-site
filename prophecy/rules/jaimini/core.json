@@ -1,306 +1,350 @@
 {
-  "title": "Jaimini core rules",
-  "texts": [
-    "Jaimini Upadesa Sutras",
-    "Predicting Through Jaimini's Chara Dasha (K.N. Rao)",
-    "Brihat Parashara Hora Shastra, Jaimini chapters"
+ "title": "Jaimini core rules",
+ "texts": [
+  "Jaimini Upadesa Sutras",
+  "Predicting Through Jaimini's Chara Dasha (K.N. Rao)",
+  "Brihat Parashara Hora Shastra, Jaimini chapters"
+ ],
+ "availability_note": "The scanned 1949 translation of the Jaimini Sutras is unreadable (bad text recognition), and the '1911 edition' on the Internet Archive turned out to be the Purva Mimamsa Sutras, a different work. Rules are checked against BPHS's Jaimini chapters and Murthy's introduction; K.N. Rao's book is not available. Update: a readable English translation was found - B. Suryanarain Rao, Jaiminisutras, 5th revised edition 1955 (archive.org Jaiminisutras1955EditionByBSRao), Adhyayas 1-2.",
+ "chara_karakas": {
+  "status": "school-choice",
+  "source": "BPHS (Santhanam) chapter 32, slokas 1–17; G.V. Prabhakara Murthy, Introduction to Jaimini Astrology (citing Jaimini Sutras 1.1.11)",
+  "rule": "Rank the seven planets Sun to Saturn by the degrees, then minutes, then seconds they have travelled within their signs (ignoring the sign; ignore retrogression). The highest is the Atmakaraka, the lowest the Darakaraka. (BPHS 32.3–8; Murthy)",
+  "order": [
+   {
+    "rank": 1,
+    "name": "Atmakaraka",
+    "signifies": "the self, the soul's main lesson"
+   },
+   {
+    "rank": 2,
+    "name": "Amatyakaraka",
+    "signifies": "career, advisers, profession"
+   },
+   {
+    "rank": 3,
+    "name": "Bhratrikaraka",
+    "signifies": "siblings, courage, teachers in some schools"
+   },
+   {
+    "rank": 4,
+    "name": "Matrikaraka",
+    "signifies": "mother, home, education"
+   },
+   {
+    "rank": 5,
+    "name": "Putrakaraka",
+    "signifies": "children, creativity, followers"
+   },
+   {
+    "rank": 6,
+    "name": "Gnatikaraka",
+    "signifies": "rivals, obstacles, illness (used only as 'challenges')"
+   },
+   {
+    "rank": 7,
+    "name": "Darakaraka",
+    "signifies": "spouse and partners"
+   }
   ],
-  "availability_note": "The scanned 1949 translation of the Jaimini Sutras is unreadable (bad text recognition), and the '1911 edition' on the Internet Archive turned out to be the Purva Mimamsa Sutras, a different work. Rules are checked against BPHS's Jaimini chapters and Murthy's introduction; K.N. Rao's book is not available.",
-  "chara_karakas": {
-    "status": "school-choice",
-    "source": "BPHS (Santhanam) chapter 32, slokas 1–17; G.V. Prabhakara Murthy, Introduction to Jaimini Astrology (citing Jaimini Sutras 1.1.11)",
-    "rule": "Rank the seven planets Sun to Saturn by the degrees, then minutes, then seconds they have travelled within their signs (ignoring the sign; ignore retrogression). The highest is the Atmakaraka, the lowest the Darakaraka. (BPHS 32.3–8; Murthy)",
-    "order": [
-      {
-        "rank": 1,
-        "name": "Atmakaraka",
-        "signifies": "the self, the soul's main lesson"
-      },
-      {
-        "rank": 2,
-        "name": "Amatyakaraka",
-        "signifies": "career, advisers, profession"
-      },
-      {
-        "rank": 3,
-        "name": "Bhratrikaraka",
-        "signifies": "siblings, courage, teachers in some schools"
-      },
-      {
-        "rank": 4,
-        "name": "Matrikaraka",
-        "signifies": "mother, home, education"
-      },
-      {
-        "rank": 5,
-        "name": "Putrakaraka",
-        "signifies": "children, creativity, followers"
-      },
-      {
-        "rank": 6,
-        "name": "Gnatikaraka",
-        "signifies": "rivals, obstacles, illness (used only as 'challenges')"
-      },
-      {
-        "rank": 7,
-        "name": "Darakaraka",
-        "signifies": "spouse and partners"
-      }
-    ],
-    "options": [
-      "Jaimini 7-karaka scheme (chosen): Atma, Amatya, Bhratri, Matri, Putra, Gnati, Dara — follows the order of the houses (Murthy, citing Jaimini; K.N. Rao)",
-      "BPHS 8-karaka scheme: Atma, Amatya, Bhratri, Matri, Pitri, Putra, Gnati, Dara (Stree), with Rahu included and his degrees counted backward from 30° (BPHS 32.3–17)",
-      "BPHS 7-planet variant: 'some consider Matru karaka and Putra karaka as identical' (BPHS 32.13–17)"
-    ],
-    "chosen": "7 karakas",
-    "why": "The Jaimini parts of the engine follow the Jaimini commentators and K.N. Rao, who use 7 karakas without Pitri. BPHS's 8-karaka scheme is recorded as the alternative.",
-    "vacancy_rule": {
-      "status": "text-verified",
-      "source": "BPHS 32.13–17; Murthy",
-      "rule": "If two planets have exactly the same longitude in their signs, both hold the same karaka and one karaka is left vacant. Rahu (degrees counted backward from 30°) fills the next vacancy, but never the Atmakaraka in the 7-karaka scheme; any further vacancy is filled by the natural significator (e.g. Venus for spouse, Jupiter for children)."
-    },
-    "atmakaraka_rule": {
-      "status": "text-verified",
-      "source": "BPHS 32.9–12",
-      "rule": "The Atmakaraka is the most important planet: if it is afflicted, other karakas cannot give their good effects fully; if it is favourable, other karakas cannot impose their bad effects fully."
-    }
+  "options": [
+   "Jaimini 7-karaka scheme (chosen): Atma, Amatya, Bhratri, Matri, Putra, Gnati, Dara — follows the order of the houses (Murthy, citing Jaimini; K.N. Rao)",
+   "BPHS 8-karaka scheme: Atma, Amatya, Bhratri, Matri, Pitri, Putra, Gnati, Dara (Stree), with Rahu included and his degrees counted backward from 30° (BPHS 32.3–17)",
+   "BPHS 7-planet variant: 'some consider Matru karaka and Putra karaka as identical' (BPHS 32.13–17)"
+  ],
+  "chosen": "7 karakas",
+  "why": "The Jaimini parts of the engine follow the Jaimini commentators and K.N. Rao, who use 7 karakas without Pitri. BPHS's 8-karaka scheme is recorded as the alternative.",
+  "vacancy_rule": {
+   "status": "text-verified",
+   "source": "BPHS 32.13–17; Murthy",
+   "rule": "If two planets have exactly the same longitude in their signs, both hold the same karaka and one karaka is left vacant. Rahu (degrees counted backward from 30°) fills the next vacancy, but never the Atmakaraka in the 7-karaka scheme; any further vacancy is filled by the natural significator (e.g. Venus for spouse, Jupiter for children)."
   },
-  "rashi_drishti": {
-    "status": "text-verified",
-    "source": "BPHS (Santhanam) chapter 8, slokas 1–3; Jaimini Sutras as summarised by Murthy",
-    "rule": "Signs aspect signs, and planets aspect through the sign they occupy. Movable signs aspect all fixed signs except the one next to them. Fixed signs aspect all movable signs except the one next to them. Dual signs aspect the other three dual signs.",
-    "movable": [
-      "Aries",
-      "Cancer",
-      "Libra",
-      "Capricorn"
-    ],
-    "fixed": [
-      "Taurus",
-      "Leo",
-      "Scorpio",
-      "Aquarius"
-    ],
-    "dual": [
-      "Gemini",
-      "Virgo",
-      "Sagittarius",
-      "Pisces"
-    ]
-  },
-  "arudha": {
-    "status": "text-verified",
-    "source": "BPHS (Santhanam) chapter 29, slokas 1–7",
-    "rule": "Count from a house to its lord; count the same number of signs again from the lord. The sign reached is that house's arudha (pada).",
-    "exception": "If the count lands on the house itself (lord in its own house), take the 10th sign from it; if it lands on the 7th from the house (lord in the 7th), take the 4th sign from the original house. A lord in the 4th from its house gives that 4th sign itself (BPHS 29.4–5).",
-    "arudha_lagna": "The arudha of the 1st house: how the world sees the person; their image and status.",
-    "upapada": "The arudha of the 12th house: used for marriage and partnership.",
-    "dual_lords": "For a sign with two lords (Scorpio: Mars and Ketu; Aquarius: Saturn and Rahu), use the stronger (BPHS 29.6–7)."
-  },
-  "karakamsa": {
-    "status": "text-verified",
-    "source": "BPHS (Santhanam) chapter 33, slokas 1–99",
-    "rule": "The karakamsa is the navamsa sign occupied by the Atmakaraka. Planets in it and in the angles and trines from it, taken in the birth chart, describe the person's calling.",
-    "bphs_33_9_11": "Benefics alone in the karakamsa and in the lagna's navamsa, aspected by benefics, give high standing. Benefics free of malefics in the angles or trines from the karakamsa give wealth and learning; a mix of benefics and malefics gives mixed results.",
-    "full_bphs33": {
-      "karakamsa_sign": "33.2–8 Atmakaraka's navamsa: Aries — nuisance from rats and cats; Taurus — happiness from animals; Gemini — itching skin; Cancer — risk from water; Leo — risk from wild animals; Virgo — itching, weight gain, fire; Libra — trade, skill in making clothes; Scorpio — snakes, the mother's health; Sagittarius — falls from heights or vehicles; Capricorn — gains from water creatures, conch, pearl, coral; Aquarius — builds tanks and public works; Pisces — final liberation. Benefic aspect removes the harm; malefic aspect withholds the good.",
-      "planets_in_karakamsa": "33.13–18 Sun — royal service; full Moon — pleasures and scholarship (more with Venus); strong Mars — weapons, work with fire, chemistry; strong Mercury — arts, trade, intelligence, education; Jupiter — good deeds, spirituality, Vedic learning; Venus — public affairs (and the text's 100-year life, not used); Saturn — the family's traditional work; Rahu — archery, machinery, treating poisons; Ketu — dealing in elephants.",
-      "rahu_sun": "33.19–22 Rahu and Sun there: fear of snakes (none with benefic aspect); in benefic vargas — a doctor for poisons; Mars's aspect — fire risk to property (not with Mercury's aspect); in a malefic sign aspected by Jupiter — fire risk to neighbours (not with Venus's aspect).",
-      "gulika": "33.23–24 Gulika there aspected by the full Moon: loss to thieves; unaspected: poison risk (Mercury's aspect removes it).",
-      "ketu_aspects": "33.25–29 Ketu there aspected by a malefic: ear trouble; by Venus: religious initiation; by Mercury and Saturn: lack of strength; by Saturn: austerity or service; by Venus and the Sun: royal service.",
-      "houses_from_karakamsa": {
-        "2": "33.30–31 (sexual-conduct readings omitted); Rahu there destroys wealth",
-        "3": "33.32 a malefic — valour; a benefic — timidity",
-        "4": "33.33–35 Venus and Moon or an exalted planet — large buildings; Rahu and Saturn — a stone house; Mars and Ketu — brick; Jupiter — wood; the Sun — grass; the Moon — an unenclosed house",
-        "4_and_5_health": "33.36–40, 77–84 Rahu and Mars — lung trouble (certain with the Moon's aspect); Mars — boils and ulcers; Ketu — dysentery and water-borne illness; Rahu and Gulika — poison risk or a doctor for poisons; the Moon aspected by Venus — white skin patches, by Mars — blood and bile trouble, by Ketu — skin disease",
-        "5_callings": "33.36–40, 85–92 Mercury — a high ascetic; Sun — knife work; Mars — spear; Saturn — archery; Rahu — machinist; Ketu — watchmaker; Venus — poet and speaker; Moon and Jupiter — an author versed in all learning (Venus a lesser writer, Mercury less); Jupiter alone — knows everything, Vedas and Vedanta, but not a public speaker; Mars — logic or justice; Mercury — Mimamsa; Saturn — weak in assemblies; the Sun — Vedanta and music; the Moon — Sankhya, rhetoric, singing; Ketu or Rahu — mathematics and astrology (by inheritance if Jupiter is linked). The same from the 2nd, 3rd and the karakamsa itself.",
-        "6": "33.45–46 a malefic — farming; a benefic — indolence",
-        "7": "33.47–48 Moon and Jupiter — a very beautiful spouse; Venus — a sensual spouse; Mercury — a spouse skilled in arts; Sun — a home-loving spouse; Saturn — an older, pious or ailing spouse",
-        "9": "33.50–56 benefic — truthful, devoted to elders and to one's faith; malefic — faith in youth, falsehood later; Saturn and Rahu — betrays elders, rejects tradition; Jupiter and the Sun — disobedient to elders (the remaining readings are verdicts)",
-        "10": "33.57–60 benefic — steady wealth, wisdom, strength; malefic — harm to work and the father's support; Mercury and Venus — gains and great deeds; the luminaries with Jupiter — high position",
-        "11": "33.61–62 benefic — joy from siblings, gains in every undertaking; malefic — gains by questionable means, fame, valour",
-        "12": "33.63–72 benefic — good spending; malefic — bad spending; empty — good; Ketu in Aries or Sagittarius aspected by a benefic — liberation; Sun and Ketu — worship of Shiva; Moon and Ketu — Gauri; Venus and Ketu — Lakshmi, wealth; Mars and Ketu — Subrahmanya; Ketu alone — Subrahmanya or Ganesha; Rahu — Durga; (also from the 6th navamsa from the amatyakaraka)"
-      },
-      "mantra": "33.73–76 Two malefics in a trine from the karakamsa: knowledge of mantra and tantra — used for harm with malefic aspect, for public good with benefic aspect.",
-      "speech": "33.93 Ketu in the 2nd/3rd from the karakamsa: speech defects, worse with malefic aspect.",
-      "kemadruma": "33.94–99 Malefics in the karakamsa, the arudha Lagna and the 2nd and 8th from them: a Kemadruma condition (worse with the Moon's aspect), felt in the dashas of those signs or planets; also when the 2nd and 8th from the running dasha sign, or in the dasha-start chart, hold malefics.",
-      "reference_only": "33.12, 30–31, 50–56 (sexual-conduct verdicts), 33.17–18 and 33.29 (thief, born of a slave or remarried woman), 33.24 and 33.49 (death by poison; life span from the 8th), 33.48 (a widow as wife) are kept in the reference-only library."
-    }
-  },
-  "chara_dasha": {
-    "status": "text-verified",
-    "source": "BPHS (Santhanam) chapter 46, slokas 155–167; G.V. Prabhakara Murthy, Introduction to Jaimini Astrology (chara dasa, Parasara method)",
-    "chosen": "Parashara method as given in BPHS 46 and set out by Murthy (the same rules K.N. Rao's book teaches)",
-    "first_sign": "The dashas always start from the lagna.",
-    "direction": "If the 9th sign from the lagna is oja, the dashas run forward through the zodiac; if yugma, backward (BPHS 46.167).",
-    "length": "Years = the number of signs from the dasha sign to the sign of its lord, not counting the dasha sign itself (e.g. Aries with Mars in Gemini: 3 − 1 = 2 years). Count forward for oja signs and backward for yugma signs (BPHS 46.155–156; Murthy).",
-    "adjustments": "Lord in its own sign: 12 years. Lord exalted: +1 year; debilitated: −1 year. Never more than 12 or less than 1 (Murthy).",
-    "dual_lords": "Scorpio (Mars, Ketu) and Aquarius (Saturn, Rahu): if both lords are in their own sign, 12 years; if one is in its own sign and the other elsewhere, count to the other; otherwise count to the stronger: (1) Mars or Saturn is stronger if it is the Atmakaraka (Murthy); (2) the lord joined by more planets; (3) the lord in the stronger sign (dual > fixed > movable); (4) the lord giving more years. A lord with an exalted planet decides the count (BPHS 46.158–166; Murthy).",
-    "sub_periods": "Each sign's dasha divides into 12 equal sub-periods (an 8-year dasha gives 8-month sub-periods). The FIRST sub-period is the second sign from the dasha sign; the direction is forward if the 9th sign from the dasha sign is oja, backward if yugma (Murthy).",
-    "groups": {
-      "oja / savya (counted forward)": [
-        "Aries",
-        "Taurus",
-        "Gemini",
-        "Libra",
-        "Scorpio",
-        "Sagittarius"
-      ],
-      "yugma / apasavya (counted backward)": [
-        "Cancer",
-        "Leo",
-        "Virgo",
-        "Capricorn",
-        "Aquarius",
-        "Pisces"
-      ],
-      "note": "BPHS calls these the odd and even 'padas' of three signs each."
-    },
-    "repeat": "After the first cycle the sign periods repeat in the same order (Murthy).",
-    "corrections": [
-      "The draft started the sub-periods from the dasha sign itself and ran them in the main direction; both corrected from Murthy."
-    ]
-  },
-  "reading_rules": {
-    "status": "text-verified",
-    "source": "G.V. Prabhakara Murthy, Introduction to Jaimini Astrology, chapter on chara dasa results (summarising BPHS chapter 50, 'Effects of the Chara etc. dasha')",
-    "rules": [
-      "A sign's dasha gives full, medium or poor results according to the strength of its lord.",
-      "A dasha sign ruled by a benefic, or holding a benefic, gives auspicious results. Benefic signs: Taurus, Libra, Sagittarius, Pisces, Gemini, Virgo.",
-      "Auspicious sign with a malefic in it: good first, then difficult. Inauspicious sign with a benefic: difficult first, then good. Auspicious sign with both: difficult first, then good. Inauspicious sign with a malefic: difficult throughout.",
-      "Benefics in the 2nd and 5th from the dasha sign: success and favour from authorities; malefics there: unfavourable.",
-      "Malefics in the 3rd and 6th: success and victory; benefics there: troubles and failure.",
-      "Any planet in the 11th: success and gains; benefics in the 11th: all-round success; malefics in the 11th: obstacles.",
-      "Benefics in the 5th and 8th: happiness and good health; malefics in the 5th, 8th and 9th: troubles.",
-      "Benefics in the 9th: religious inclination; malefics: the opposite; both: mixed.",
-      "Malefics in the 4th: loss or change of home; in the 10th: loss of status.",
-      "Benefics in the kendras from the dasha sign: all-round success and wealth.",
-      "Benefic in the dasha sign and in the sign before it: auspicious; malefics in both: inauspicious.",
-      "Benefics in the 5th, 8th and 12th: favourable; malefics there: unfavourable.",
-      "An exalted or own-sign planet in the dasha sign: favourable; an empty dasha sign: unfavourable.",
-      "Venus in the 2nd from the dasha sign: unusual wealth; with the Moon: land, vehicles and property.",
-      "Rahu in the 2nd: disputes over family property, with some benefit."
-    ],
-    "explicit_only": [
-      "Malefics in the 7th: health worries for the spouse; in the 5th: worries about a child; in the 9th: worries about the father (Candid and Explicit only)."
-    ],
-    "note": "Murthy adds: consider the birth chart and the transits over the dasha sign before concluding.",
-    "replaces": "Four earlier draft rules that had no text source."
-  },
-  "upapada_bphs30": {
-    "source": "BPHS (Santhanam) chapter 30, slokas 1–43",
-    "status": "text-verified",
-    "definition": "The arudha (pada) of the house after the Lagna (30.1–6); translator, following commentaries on Jaimini: the 12th from an odd Lagna, the 2nd from an even Lagna. The library's jaimini definition (arudha of the 12th) is kept, with this as a school-choice variant.",
-    "marriage": [
-      {
-        "source": "30.1–6",
-        "rule": "Upapada joined or aspected by a benefic: full happiness from spouse and children; in a malefic sign or with malefics: a renunciate inclination or no marriage, unless a benefic aspects. An exalted or friendly-sign Sun is not counted as malefic here.",
-        "area": "marriage"
-      },
-      {
-        "source": "30.7–12",
-        "rule": "A benefic sign or influence on the 2nd from the upapada: the same good; an exalted planet there or aspected: several good partners; Gemini as the 2nd: more than one marriage (translator: Taurus as the upapada).",
-        "area": "marriage",
-        "level": "explicit"
-      },
-      {
-        "source": "30.13–15",
-        "rule": "The upapada lord or the 7th lord/Venus exalted: a partner from a distinguished family; debilitated: the reverse. A benefic link to the 2nd from the upapada: a beautiful, fortunate, virtuous partner.",
-        "area": "marriage"
-      },
-      {
-        "source": "30.17–22",
-        "rule": "The spouse's health from the 2nd from the upapada: Venus with Ketu — blood and reproductive trouble; Mercury with Ketu — fractures; Rahu, Saturn, Sun — bone trouble; Mercury and Rahu — a stout partner; Mars and Saturn in a sign of Mercury or Mars — nasal trouble; Jupiter and Saturn — ear or eye trouble; Mercury and Mars (not own signs) or Rahu with Jupiter — dental trouble; Saturn and Rahu in a Saturn sign — lameness or wind trouble. Cancelled by benefic aspect or conjunction.",
-        "area": "marriage",
-        "level": "explicit",
-        "illness_of_partner": true
-      },
-      {
-        "source": "30.23",
-        "rule": "Judge the same from the Lagna, the Lagna pada, the 7th from the upapada and their lords (Narada)."
-      }
-    ],
-    "children": {
-      "source": "30.25–30",
-      "rule": "In the 9th from those points: Saturn, Moon and Mercury — no son; Sun, Jupiter, Rahu — several strong, successful sons; the Moon — one son; mixed — delay; Mars and Saturn — none, or adoption (a brother's son). Odd signs many, even few; Virgo many daughters.",
-      "area": "children",
-      "not_used": "Sex of children is not predicted; reported only as 'children'."
-    },
-    "siblings": {
-      "source": "30.31–36",
-      "rule": "The 3rd and 11th from the Lagna pada show younger and elder siblings: Moon, Jupiter, Mercury, Mars there — many brave siblings; Ketu — joy from a sister; Venus there (or in the 8th from the Lagna or the arudha) — a pregnancy lost before the native's birth (explicit).",
-      "area": "siblings",
-      "not_predicted": "Rahu and Saturn, or Saturn and Mars, there 'destroy' siblings (reference-only)."
-    },
-    "lagna_pada": {
-      "source": "30.38–40, 42–43",
-      "rules": [
-        "Rahu in or aspecting the 7th or 12th from the Lagna pada: spiritual knowledge, fortune.",
-        "Mercury in the Lagna pada: rules a country; Jupiter: knows all things.",
-        "Benefics in the 2nd from the upapada or Lagna pada: every kind of wealth.",
-        "From the 7th lord of the upapada: Rahu in the 2nd — prominent teeth; Ketu — stammering; Saturn — plain looks."
-      ],
-      "omitted": "30.37 and 30.41: 'a thief' — verdicts (reference-only)."
-    }
-  },
-  "argala_bphs31": {
-    "source": "BPHS (Santhanam) chapter 31, slokas 1–18",
-    "status": "text-verified",
-    "formation": "Planets in the 4th, 2nd and 11th from a house or planet cause argala (intervention); planets in the 10th, 12th and 3rd obstruct them respectively. The 5th is also an argala place, obstructed by the 9th. Three or more malefics in the 3rd give vipareeta argala, which is favourable. For Rahu and Ketu count backward.",
-    "who_wins": "The stronger side wins, or the side with more planets. One planet gives limited effect, two medium, more than two excellent. Unobstructed argala bears fruit in the dashas of the sign or planet concerned.",
-    "quarters": "31.10: an argala planet in the first quarter (0–7°30′) of its sign is obstructed only by a planet in the last quarter of the obstructing sign; one in the second quarter only by one in the third quarter (translator's reading).",
-    "effects": {
-      "source": "31.11–18",
-      "rule": "Argala on the arudha pada, the Lagna and the 7th from both: fame and fortune. Unobstructed argala aspecting a house: 1 fame, 2 wealth and produce, 3 joy from siblings, 4 homes, livestock, relatives, 5 children and intelligence, 6 fear of rivals, 7 wealth and marital happiness, 8 difficulties, 9 fortune, 10 honours, 11 gains, 12 expenses. Benefic argala (shubhargala) gives happiness; malefic argala (papargala) mixed; both — mixed. Unobstructed argala on the Lagna, 5th and 9th: high position and fortune.",
-      "areas": [
-        "reputation"
-      ]
-    }
-  },
-  "arudha_bphs29": {
-    "source": "BPHS (Santhanam) chapter 29, slokas 1–37",
-    "status": "text-verified",
-    "names": {
-      "1": "Lagna pada",
-      "2": "Dhana",
-      "3": "Vikrama (siblings)",
-      "4": "Matru/Sukha",
-      "5": "Mantra/Putra",
-      "6": "Roga/Shatru",
-      "7": "Dara (spouse)",
-      "8": "Marana",
-      "9": "Pitru",
-      "10": "Karma",
-      "11": "Labha",
-      "12": "Vyaya"
-    },
-    "planet_padas": "29.6–7: count from a planet to its own sign and as many again; for two-sign lords or two-lord signs, the stronger.",
-    "finance": [
-      "29.8–11 A planet in or aspecting the 11th from the Lagna pada: happy and rich — by honest means if benefic, questionable if malefic, both if mixed; exalted or in own sign: great gains.",
-      "29.12 11th aspected and 12th unaspected: uninterrupted gains.",
-      "29.13–15 Gains grow with the number of planets there, with argala on it (benefic argala more, exalted more), with benefic aspect from the Lagna, 9th etc.; the 12th from the pada must be free of malefics.",
-      "29.18 Sun, Venus and Rahu in the 12th from the Lagna pada: losses through authority (more with the Moon's aspect).",
-      "29.19 Mercury in the 12th with benefics: spending on paternal relatives; with malefics: losses through disputes.",
-      "29.20 Jupiter there: spending on taxes and oneself.",
-      "29.21 Saturn with Mars there: spending through siblings.",
-      "29.22 The same planets in the 11th from the pada show gains from those sources."
-    ],
-    "seventh_and_second": [
-      "29.23 Rahu or Ketu in the 7th from the Lagna pada: digestive trouble.",
-      "29.24 Ketu with another malefic there: adventurous, early greying.",
-      "29.25 Jupiter, Venus or the Moon there: very wealthy.",
-      "29.26 An exalted planet there: affluent and famous.",
-      "29.27 Judge the 2nd from the pada the same way.",
-      "29.28 An exalted, strong Mercury, Jupiter or Venus in the 2nd from the pada: rich.",
-      "29.29 Apply these from the karakamsa too."
-    ],
-    "general": [
-      "29.30–37 Mercury in the 2nd from the arudha Lagna: rules a country; Venus there: a poet or speaker. The dara pada in a kendra or trikona from the Lagna pada, or strong planets on both: rich and famous; dara pada in the 6/8/12 from it: poverty. Strong planets in the Lagna pada and its 7th, kendras, trikonas or upachayas: harmony between partners; Lagna pada and dara pada mutually kendra or trikona: amity; 6/8/12: enmity. Judge children, gains etc. from the Lagna pada and the relevant house pada the same way; Lagna and dara padas in mutual kendra, 3/11 or trine: the highest standing."
-    ],
-    "omitted": "29.24 'a large male organ' is a sexual description (reference-only).",
-    "areas": [
-      "money",
-      "marriage"
-    ]
+  "atmakaraka_rule": {
+   "status": "text-verified",
+   "source": "BPHS 32.9–12",
+   "rule": "The Atmakaraka is the most important planet: if it is afflicted, other karakas cannot give their good effects fully; if it is favourable, other karakas cannot impose their bad effects fully."
   }
+ },
+ "rashi_drishti": {
+  "status": "text-verified",
+  "source": "BPHS (Santhanam) chapter 8, slokas 1–3; Jaimini Sutras as summarised by Murthy",
+  "rule": "Signs aspect signs, and planets aspect through the sign they occupy. Movable signs aspect all fixed signs except the one next to them. Fixed signs aspect all movable signs except the one next to them. Dual signs aspect the other three dual signs.",
+  "movable": [
+   "Aries",
+   "Cancer",
+   "Libra",
+   "Capricorn"
+  ],
+  "fixed": [
+   "Taurus",
+   "Leo",
+   "Scorpio",
+   "Aquarius"
+  ],
+  "dual": [
+   "Gemini",
+   "Virgo",
+   "Sagittarius",
+   "Pisces"
+  ]
+ },
+ "arudha": {
+  "status": "text-verified",
+  "source": "BPHS (Santhanam) chapter 29, slokas 1–7",
+  "rule": "Count from a house to its lord; count the same number of signs again from the lord. The sign reached is that house's arudha (pada).",
+  "exception": "If the count lands on the house itself (lord in its own house), take the 10th sign from it; if it lands on the 7th from the house (lord in the 7th), take the 4th sign from the original house. A lord in the 4th from its house gives that 4th sign itself (BPHS 29.4–5).",
+  "arudha_lagna": "The arudha of the 1st house: how the world sees the person; their image and status.",
+  "upapada": "The arudha of the 12th house: used for marriage and partnership.",
+  "dual_lords": "For a sign with two lords (Scorpio: Mars and Ketu; Aquarius: Saturn and Rahu), use the stronger (BPHS 29.6–7)."
+ },
+ "karakamsa": {
+  "status": "text-verified",
+  "source": "BPHS (Santhanam) chapter 33, slokas 1–99",
+  "rule": "The karakamsa is the navamsa sign occupied by the Atmakaraka. Planets in it and in the angles and trines from it, taken in the birth chart, describe the person's calling.",
+  "bphs_33_9_11": "Benefics alone in the karakamsa and in the lagna's navamsa, aspected by benefics, give high standing. Benefics free of malefics in the angles or trines from the karakamsa give wealth and learning; a mix of benefics and malefics gives mixed results.",
+  "full_bphs33": {
+   "karakamsa_sign": "33.2–8 Atmakaraka's navamsa: Aries — nuisance from rats and cats; Taurus — happiness from animals; Gemini — itching skin; Cancer — risk from water; Leo — risk from wild animals; Virgo — itching, weight gain, fire; Libra — trade, skill in making clothes; Scorpio — snakes, the mother's health; Sagittarius — falls from heights or vehicles; Capricorn — gains from water creatures, conch, pearl, coral; Aquarius — builds tanks and public works; Pisces — final liberation. Benefic aspect removes the harm; malefic aspect withholds the good.",
+   "planets_in_karakamsa": "33.13–18 Sun — royal service; full Moon — pleasures and scholarship (more with Venus); strong Mars — weapons, work with fire, chemistry; strong Mercury — arts, trade, intelligence, education; Jupiter — good deeds, spirituality, Vedic learning; Venus — public affairs (and the text's 100-year life, not used); Saturn — the family's traditional work; Rahu — archery, machinery, treating poisons; Ketu — dealing in elephants.",
+   "rahu_sun": "33.19–22 Rahu and Sun there: fear of snakes (none with benefic aspect); in benefic vargas — a doctor for poisons; Mars's aspect — fire risk to property (not with Mercury's aspect); in a malefic sign aspected by Jupiter — fire risk to neighbours (not with Venus's aspect).",
+   "gulika": "33.23–24 Gulika there aspected by the full Moon: loss to thieves; unaspected: poison risk (Mercury's aspect removes it).",
+   "ketu_aspects": "33.25–29 Ketu there aspected by a malefic: ear trouble; by Venus: religious initiation; by Mercury and Saturn: lack of strength; by Saturn: austerity or service; by Venus and the Sun: royal service.",
+   "houses_from_karakamsa": {
+    "2": "33.30–31 (sexual-conduct readings omitted); Rahu there destroys wealth",
+    "3": "33.32 a malefic — valour; a benefic — timidity",
+    "4": "33.33–35 Venus and Moon or an exalted planet — large buildings; Rahu and Saturn — a stone house; Mars and Ketu — brick; Jupiter — wood; the Sun — grass; the Moon — an unenclosed house",
+    "4_and_5_health": "33.36–40, 77–84 Rahu and Mars — lung trouble (certain with the Moon's aspect); Mars — boils and ulcers; Ketu — dysentery and water-borne illness; Rahu and Gulika — poison risk or a doctor for poisons; the Moon aspected by Venus — white skin patches, by Mars — blood and bile trouble, by Ketu — skin disease",
+    "5_callings": "33.36–40, 85–92 Mercury — a high ascetic; Sun — knife work; Mars — spear; Saturn — archery; Rahu — machinist; Ketu — watchmaker; Venus — poet and speaker; Moon and Jupiter — an author versed in all learning (Venus a lesser writer, Mercury less); Jupiter alone — knows everything, Vedas and Vedanta, but not a public speaker; Mars — logic or justice; Mercury — Mimamsa; Saturn — weak in assemblies; the Sun — Vedanta and music; the Moon — Sankhya, rhetoric, singing; Ketu or Rahu — mathematics and astrology (by inheritance if Jupiter is linked). The same from the 2nd, 3rd and the karakamsa itself.",
+    "6": "33.45–46 a malefic — farming; a benefic — indolence",
+    "7": "33.47–48 Moon and Jupiter — a very beautiful spouse; Venus — a sensual spouse; Mercury — a spouse skilled in arts; Sun — a home-loving spouse; Saturn — an older, pious or ailing spouse",
+    "9": "33.50–56 benefic — truthful, devoted to elders and to one's faith; malefic — faith in youth, falsehood later; Saturn and Rahu — betrays elders, rejects tradition; Jupiter and the Sun — disobedient to elders (the remaining readings are verdicts)",
+    "10": "33.57–60 benefic — steady wealth, wisdom, strength; malefic — harm to work and the father's support; Mercury and Venus — gains and great deeds; the luminaries with Jupiter — high position",
+    "11": "33.61–62 benefic — joy from siblings, gains in every undertaking; malefic — gains by questionable means, fame, valour",
+    "12": "33.63–72 benefic — good spending; malefic — bad spending; empty — good; Ketu in Aries or Sagittarius aspected by a benefic — liberation; Sun and Ketu — worship of Shiva; Moon and Ketu — Gauri; Venus and Ketu — Lakshmi, wealth; Mars and Ketu — Subrahmanya; Ketu alone — Subrahmanya or Ganesha; Rahu — Durga; (also from the 6th navamsa from the amatyakaraka)"
+   },
+   "mantra": "33.73–76 Two malefics in a trine from the karakamsa: knowledge of mantra and tantra — used for harm with malefic aspect, for public good with benefic aspect.",
+   "speech": "33.93 Ketu in the 2nd/3rd from the karakamsa: speech defects, worse with malefic aspect.",
+   "kemadruma": "33.94–99 Malefics in the karakamsa, the arudha Lagna and the 2nd and 8th from them: a Kemadruma condition (worse with the Moon's aspect), felt in the dashas of those signs or planets; also when the 2nd and 8th from the running dasha sign, or in the dasha-start chart, hold malefics.",
+   "reference_only": "33.12, 30–31, 50–56 (sexual-conduct verdicts), 33.17–18 and 33.29 (thief, born of a slave or remarried woman), 33.24 and 33.49 (death by poison; life span from the 8th), 33.48 (a widow as wife) are kept in the reference-only library."
+  }
+ },
+ "chara_dasha": {
+  "status": "text-verified",
+  "source": "BPHS (Santhanam) chapter 46, slokas 155–167; G.V. Prabhakara Murthy, Introduction to Jaimini Astrology (chara dasa, Parasara method)",
+  "chosen": "Parashara method as given in BPHS 46 and set out by Murthy (the same rules K.N. Rao's book teaches)",
+  "first_sign": "The dashas always start from the lagna.",
+  "direction": "If the 9th sign from the lagna is oja, the dashas run forward through the zodiac; if yugma, backward (BPHS 46.167).",
+  "length": "Years = the number of signs from the dasha sign to the sign of its lord, not counting the dasha sign itself (e.g. Aries with Mars in Gemini: 3 − 1 = 2 years). Count forward for oja signs and backward for yugma signs (BPHS 46.155–156; Murthy).",
+  "adjustments": "Lord in its own sign: 12 years. Lord exalted: +1 year; debilitated: −1 year. Never more than 12 or less than 1 (Murthy).",
+  "dual_lords": "Scorpio (Mars, Ketu) and Aquarius (Saturn, Rahu): if both lords are in their own sign, 12 years; if one is in its own sign and the other elsewhere, count to the other; otherwise count to the stronger: (1) Mars or Saturn is stronger if it is the Atmakaraka (Murthy); (2) the lord joined by more planets; (3) the lord in the stronger sign (dual > fixed > movable); (4) the lord giving more years. A lord with an exalted planet decides the count (BPHS 46.158–166; Murthy).",
+  "sub_periods": "Each sign's dasha divides into 12 equal sub-periods (an 8-year dasha gives 8-month sub-periods). The FIRST sub-period is the second sign from the dasha sign; the direction is forward if the 9th sign from the dasha sign is oja, backward if yugma (Murthy).",
+  "groups": {
+   "oja / savya (counted forward)": [
+    "Aries",
+    "Taurus",
+    "Gemini",
+    "Libra",
+    "Scorpio",
+    "Sagittarius"
+   ],
+   "yugma / apasavya (counted backward)": [
+    "Cancer",
+    "Leo",
+    "Virgo",
+    "Capricorn",
+    "Aquarius",
+    "Pisces"
+   ],
+   "note": "BPHS calls these the odd and even 'padas' of three signs each."
+  },
+  "repeat": "After the first cycle the sign periods repeat in the same order (Murthy).",
+  "corrections": [
+   "The draft started the sub-periods from the dasha sign itself and ran them in the main direction; both corrected from Murthy."
+  ]
+ },
+ "reading_rules": {
+  "status": "text-verified",
+  "source": "G.V. Prabhakara Murthy, Introduction to Jaimini Astrology, chapter on chara dasa results (summarising BPHS chapter 50, 'Effects of the Chara etc. dasha')",
+  "rules": [
+   "A sign's dasha gives full, medium or poor results according to the strength of its lord.",
+   "A dasha sign ruled by a benefic, or holding a benefic, gives auspicious results. Benefic signs: Taurus, Libra, Sagittarius, Pisces, Gemini, Virgo.",
+   "Auspicious sign with a malefic in it: good first, then difficult. Inauspicious sign with a benefic: difficult first, then good. Auspicious sign with both: difficult first, then good. Inauspicious sign with a malefic: difficult throughout.",
+   "Benefics in the 2nd and 5th from the dasha sign: success and favour from authorities; malefics there: unfavourable.",
+   "Malefics in the 3rd and 6th: success and victory; benefics there: troubles and failure.",
+   "Any planet in the 11th: success and gains; benefics in the 11th: all-round success; malefics in the 11th: obstacles.",
+   "Benefics in the 5th and 8th: happiness and good health; malefics in the 5th, 8th and 9th: troubles.",
+   "Benefics in the 9th: religious inclination; malefics: the opposite; both: mixed.",
+   "Malefics in the 4th: loss or change of home; in the 10th: loss of status.",
+   "Benefics in the kendras from the dasha sign: all-round success and wealth.",
+   "Benefic in the dasha sign and in the sign before it: auspicious; malefics in both: inauspicious.",
+   "Benefics in the 5th, 8th and 12th: favourable; malefics there: unfavourable.",
+   "An exalted or own-sign planet in the dasha sign: favourable; an empty dasha sign: unfavourable.",
+   "Venus in the 2nd from the dasha sign: unusual wealth; with the Moon: land, vehicles and property.",
+   "Rahu in the 2nd: disputes over family property, with some benefit."
+  ],
+  "explicit_only": [
+   "Malefics in the 7th: health worries for the spouse; in the 5th: worries about a child; in the 9th: worries about the father (Candid and Explicit only)."
+  ],
+  "note": "Murthy adds: consider the birth chart and the transits over the dasha sign before concluding.",
+  "replaces": "Four earlier draft rules that had no text source."
+ },
+ "upapada_bphs30": {
+  "source": "BPHS (Santhanam) chapter 30, slokas 1–43",
+  "status": "text-verified",
+  "definition": "The arudha (pada) of the house after the Lagna (30.1–6); translator, following commentaries on Jaimini: the 12th from an odd Lagna, the 2nd from an even Lagna. The library's jaimini definition (arudha of the 12th) is kept, with this as a school-choice variant.",
+  "marriage": [
+   {
+    "source": "30.1–6",
+    "rule": "Upapada joined or aspected by a benefic: full happiness from spouse and children; in a malefic sign or with malefics: a renunciate inclination or no marriage, unless a benefic aspects. An exalted or friendly-sign Sun is not counted as malefic here.",
+    "area": "marriage"
+   },
+   {
+    "source": "30.7–12",
+    "rule": "A benefic sign or influence on the 2nd from the upapada: the same good; an exalted planet there or aspected: several good partners; Gemini as the 2nd: more than one marriage (translator: Taurus as the upapada).",
+    "area": "marriage",
+    "level": "explicit"
+   },
+   {
+    "source": "30.13–15",
+    "rule": "The upapada lord or the 7th lord/Venus exalted: a partner from a distinguished family; debilitated: the reverse. A benefic link to the 2nd from the upapada: a beautiful, fortunate, virtuous partner.",
+    "area": "marriage"
+   },
+   {
+    "source": "30.17–22",
+    "rule": "The spouse's health from the 2nd from the upapada: Venus with Ketu — blood and reproductive trouble; Mercury with Ketu — fractures; Rahu, Saturn, Sun — bone trouble; Mercury and Rahu — a stout partner; Mars and Saturn in a sign of Mercury or Mars — nasal trouble; Jupiter and Saturn — ear or eye trouble; Mercury and Mars (not own signs) or Rahu with Jupiter — dental trouble; Saturn and Rahu in a Saturn sign — lameness or wind trouble. Cancelled by benefic aspect or conjunction.",
+    "area": "marriage",
+    "level": "explicit",
+    "illness_of_partner": true
+   },
+   {
+    "source": "30.23",
+    "rule": "Judge the same from the Lagna, the Lagna pada, the 7th from the upapada and their lords (Narada)."
+   }
+  ],
+  "children": {
+   "source": "30.25–30",
+   "rule": "In the 9th from those points: Saturn, Moon and Mercury — no son; Sun, Jupiter, Rahu — several strong, successful sons; the Moon — one son; mixed — delay; Mars and Saturn — none, or adoption (a brother's son). Odd signs many, even few; Virgo many daughters.",
+   "area": "children",
+   "not_used": "Sex of children is not predicted; reported only as 'children'."
+  },
+  "siblings": {
+   "source": "30.31–36",
+   "rule": "The 3rd and 11th from the Lagna pada show younger and elder siblings: Moon, Jupiter, Mercury, Mars there — many brave siblings; Ketu — joy from a sister; Venus there (or in the 8th from the Lagna or the arudha) — a pregnancy lost before the native's birth (explicit).",
+   "area": "siblings",
+   "not_predicted": "Rahu and Saturn, or Saturn and Mars, there 'destroy' siblings (reference-only)."
+  },
+  "lagna_pada": {
+   "source": "30.38–40, 42–43",
+   "rules": [
+    "Rahu in or aspecting the 7th or 12th from the Lagna pada: spiritual knowledge, fortune.",
+    "Mercury in the Lagna pada: rules a country; Jupiter: knows all things.",
+    "Benefics in the 2nd from the upapada or Lagna pada: every kind of wealth.",
+    "From the 7th lord of the upapada: Rahu in the 2nd — prominent teeth; Ketu — stammering; Saturn — plain looks."
+   ],
+   "omitted": "30.37 and 30.41: 'a thief' — verdicts (reference-only)."
+  }
+ },
+ "argala_bphs31": {
+  "source": "BPHS (Santhanam) chapter 31, slokas 1–18",
+  "status": "text-verified",
+  "formation": "Planets in the 4th, 2nd and 11th from a house or planet cause argala (intervention); planets in the 10th, 12th and 3rd obstruct them respectively. The 5th is also an argala place, obstructed by the 9th. Three or more malefics in the 3rd give vipareeta argala, which is favourable. For Rahu and Ketu count backward.",
+  "who_wins": "The stronger side wins, or the side with more planets. One planet gives limited effect, two medium, more than two excellent. Unobstructed argala bears fruit in the dashas of the sign or planet concerned.",
+  "quarters": "31.10: an argala planet in the first quarter (0–7°30′) of its sign is obstructed only by a planet in the last quarter of the obstructing sign; one in the second quarter only by one in the third quarter (translator's reading).",
+  "effects": {
+   "source": "31.11–18",
+   "rule": "Argala on the arudha pada, the Lagna and the 7th from both: fame and fortune. Unobstructed argala aspecting a house: 1 fame, 2 wealth and produce, 3 joy from siblings, 4 homes, livestock, relatives, 5 children and intelligence, 6 fear of rivals, 7 wealth and marital happiness, 8 difficulties, 9 fortune, 10 honours, 11 gains, 12 expenses. Benefic argala (shubhargala) gives happiness; malefic argala (papargala) mixed; both — mixed. Unobstructed argala on the Lagna, 5th and 9th: high position and fortune.",
+   "areas": [
+    "reputation"
+   ]
+  }
+ },
+ "arudha_bphs29": {
+  "source": "BPHS (Santhanam) chapter 29, slokas 1–37",
+  "status": "text-verified",
+  "names": {
+   "1": "Lagna pada",
+   "2": "Dhana",
+   "3": "Vikrama (siblings)",
+   "4": "Matru/Sukha",
+   "5": "Mantra/Putra",
+   "6": "Roga/Shatru",
+   "7": "Dara (spouse)",
+   "8": "Marana",
+   "9": "Pitru",
+   "10": "Karma",
+   "11": "Labha",
+   "12": "Vyaya"
+  },
+  "planet_padas": "29.6–7: count from a planet to its own sign and as many again; for two-sign lords or two-lord signs, the stronger.",
+  "finance": [
+   "29.8–11 A planet in or aspecting the 11th from the Lagna pada: happy and rich — by honest means if benefic, questionable if malefic, both if mixed; exalted or in own sign: great gains.",
+   "29.12 11th aspected and 12th unaspected: uninterrupted gains.",
+   "29.13–15 Gains grow with the number of planets there, with argala on it (benefic argala more, exalted more), with benefic aspect from the Lagna, 9th etc.; the 12th from the pada must be free of malefics.",
+   "29.18 Sun, Venus and Rahu in the 12th from the Lagna pada: losses through authority (more with the Moon's aspect).",
+   "29.19 Mercury in the 12th with benefics: spending on paternal relatives; with malefics: losses through disputes.",
+   "29.20 Jupiter there: spending on taxes and oneself.",
+   "29.21 Saturn with Mars there: spending through siblings.",
+   "29.22 The same planets in the 11th from the pada show gains from those sources."
+  ],
+  "seventh_and_second": [
+   "29.23 Rahu or Ketu in the 7th from the Lagna pada: digestive trouble.",
+   "29.24 Ketu with another malefic there: adventurous, early greying.",
+   "29.25 Jupiter, Venus or the Moon there: very wealthy.",
+   "29.26 An exalted planet there: affluent and famous.",
+   "29.27 Judge the 2nd from the pada the same way.",
+   "29.28 An exalted, strong Mercury, Jupiter or Venus in the 2nd from the pada: rich.",
+   "29.29 Apply these from the karakamsa too."
+  ],
+  "general": [
+   "29.30–37 Mercury in the 2nd from the arudha Lagna: rules a country; Venus there: a poet or speaker. The dara pada in a kendra or trikona from the Lagna pada, or strong planets on both: rich and famous; dara pada in the 6/8/12 from it: poverty. Strong planets in the Lagna pada and its 7th, kendras, trikonas or upachayas: harmony between partners; Lagna pada and dara pada mutually kendra or trikona: amity; 6/8/12: enmity. Judge children, gains etc. from the Lagna pada and the relevant house pada the same way; Lagna and dara padas in mutual kendra, 3/11 or trine: the highest standing."
+  ],
+  "omitted": "29.24 'a large male organ' is a sexual description (reference-only).",
+  "areas": [
+   "money",
+   "marriage"
+  ]
+ },
+ "sutras_check_1955": {
+  "source": "Jaiminisutras, tr. B. Suryanarain Rao (1955), Adhyaya 1 Padas 1-4 (Adhyaya 2 is longevity, death and shoola dashas - not used)",
+  "status": "text-verified",
+  "result": "The karakas, arudha, karakamsa (1.2) and upapada (1.4) rules stored from BPHS chapters 29-33 agree with the sutras. Differences and additions:",
+  "items": [
+   "Upapada (1.4.1 'upapadam padam pitranucharat'): the arudha of the 12th house - the library's default. Rao adds a commentators' variant ('upapadam labhaditi', read by katapayadi as the 7th): the arudha of the 7th house. He leaves the choice open; the engine keeps the 12th and shows the 7th-house variant as school-choice.",
+   "2nd from the upapada joined by the Atmakaraka or by the lord of that 2nd sign: no spouse in the later part of life (separation risk factor; the wording never implies death).",
+   "2nd from the upapada in Gemini, or holding an exalted planet / in an exalted navamsa: more than one marriage (agrees with BPHS 30).",
+   "7th from the karakamsa: Moon and Jupiter - handsome, loving spouse; Mercury - spouse skilled in music and arts; Sun - spouse well protected by the family; Mars - a spouse with some physical defect (BPHS version stored has Saturn - older or ailing spouse).",
+   "⚠ 9th from the karakamsa with Mars and Venus: a lasting habit of illicit affairs - fidelity risk factor in the marriage match only (BPHS 33.50-56 stored it among omitted verdicts).",
+   "Saturn and Rahu in the 2nd from the upapada: spouse lost or rejected through scandal - a separation risk factor; worded without death."
+  ],
+  "not_reproduced": "Sutras on the death of the spouse, 'born of adultery', and all of Adhyaya 2 (longevity, deaths in shoola dashas, imprisonment) are not reproduced."
+ },
+ "raman_studies": {
+  "source": "B.V. Raman, Studies in Jaimini Astrology (archive.org studies-in-jaimini-astrology-by-b-v-raman-127930441), ch. VII-VIII",
+  "status": "text-verified",
+  "marriage_additions": [
+   "Judge from the upapada, its 2nd and 7th and their lords, and the darakaraka.",
+   "Moon in the 7th from the karakamsa: marriage to someone from another country or far away.",
+   "Saturn in the 7th from the karakamsa: an older partner.",
+   "Rahu in the 7th from the karakamsa: a partner who was married before (Raman: 'a widow' - worded neutrally).",
+   "Mars or the Sun in the 7th from the karakamsa: a partner with some physical defect (Suryanarain Rao reads the Sun as protective - conflict recorded; the engine uses Mars only).",
+   "The Sun in the 2nd from the upapada, or Leo as that 2nd: the partner is protected; benefic aspects lessen every evil combination there.",
+   "The 2nd from the upapada holding the Atmakaraka or its own lord: separation late in life (Raman: 'death of wife late in life' - not reproduced as such)."
+  ],
+  "character": [
+   "Lagna aspected by Mars: quick, passionate temperament.",
+   "Karakamsa in Pisces: inspired and righteous.",
+   "⚠ Ketu in the karakamsa: hypocrisy (verdict - reference-only).",
+   "10th from the karakamsa aspected by benefics (not Mercury), unoccupied by Mercury: firm-minded.",
+   "Malefics in the 3rd from the karakamsa: brave.",
+   "Malefics in the 5th and 9th from the karakamsa aspected by benefics: generous.",
+   "Saturn in or 5th from the karakamsa: nervous in public speaking.",
+   "5th lord aspecting the lagna or the Atmakaraka: highly intelligent; 4th lord doing so: a happy life; 12th lord doing so: a spendthrift.",
+   "Moon and Rahu in or aspecting the 5th: depressive moods (health theme 'mind and stress', gently)."
+  ],
+  "chara_dasha_results": {
+   "rule": "A sign's dasha gives the results of the house it is from the karakamsa or the arudha lagna; signs holding exalted planets or their own lords give good results; malefics on both sides, in the 8th or in the sign itself give a difficult period; Jupiter in a kendra from it helps. Moon and Venus in the 3rd from the dasha sign: wealth; in the 12th: loss; Rahu in the 12th: fevers; Rahu in the sign: foreign travel.",
+   "sign_order": "Raman (after Vanchanatheeya): Libra, Cancer, Taurus, Aries, Sagittarius, Virgo, Gemini give good dashas in that order; Leo, Aries, Aquarius, Scorpio, Capricorn evil in increasing order. Aries appears in both lists (likely a misprint in one); the engine leaves Aries neutral.",
+   "combinations": "A combination fructifies in the dashas of the signs involved in forming it (Jaimini 1.2 last sutra): e.g. Moon and Venus in the 4th from the karakamsa - property in the dasha of that 4th sign."
+  },
+  "not_used": "Raman's death-timing rules (shoola dashas for parents, spouse and self) and longevity chapter are not reproduced."
+ }
 }
