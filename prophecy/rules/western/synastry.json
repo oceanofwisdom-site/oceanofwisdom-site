@@ -2,7 +2,8 @@
   "title": "Comparing two charts (synastry) for marriage and business, and the 7th house in Western astrology",
   "status": "text-verified",
   "sources": [
-    "Alan Leo, How to Judge a Nativity (1928 edition; first ed. 1903), chapters XIV (the 7th house) and XVIII (indications of friendship or enmity in two horoscopes)"
+    "Alan Leo, How to Judge a Nativity (1928 edition; first ed. 1903), chapters XIV (the 7th house) and XVIII (indications of friendship or enmity in two horoscopes)",
+    "Sepharial, Astrology: How to Make and Read Your Own Horoscope (Project Gutenberg 46963), section III chapters VIII (marriage) and XI (friends and enemies)"
   ],
   "use": "Match report (both purposes). Inter-chart contacts are judged by the aspects in western/core.json (Ptolemaic) between one chart's planets and points and the other's. Leo also uses Uranus and Neptune; the engine includes them only as a labelled modern layer.",
   "never": "Leo's statements of a partner's early or violent death (Mars or an afflicted Moon in the 7th) are never shown.",
@@ -74,5 +75,34 @@
       "use": "Business match: the 7th ruler (with the 7th-house occupants) of each partner's chart gives that person's fortune in partnerships."
     },
     "eleventh_link": "Aspects to the marriage significators from planets in the 11th act more strongly, for good or ill, than from anywhere except the 7th."
+  },
+  "sepharial": {
+    "marriage_VIII": {
+      "significators": "A man's marriage from the Moon and Venus, a woman's from the Sun and Mars (other visitors: both pairs). The planet the luminary first applies to after birth describes the partner; a good aspect — a fortunate choice; an evil aspect — trouble after marriage; a good aspect to a benefic — happiness and fortune; an evil aspect to a malefic (Moon to the opposition of Saturn, Uranus or Mars) — frequent, lasting disagreement; mixed — mixed.",
+      "best_sign": "No better sign of marital harmony than a good aspect between the Sun and Moon.",
+      "partner_by_applied_planet": {
+        "Neptune": "a touch of genius or peculiarity",
+        "Uranus": "eccentric, wilful",
+        "Saturn": "steady and industrious, or jealous and cold",
+        "Jupiter": "good-natured, generous, honest; may overspend",
+        "Mars": "practical, industrious, strong-tempered, independent",
+        "Sun": "dignified and loyal, or proud",
+        "Venus": "peaceful, refined; or indifferent and careless",
+        "Mercury": "active and energetic; or meddling"
+      },
+      "more_than_one": "The luminary aspecting more than one planet in double-bodied signs, or itself in a double sign aspecting planets other than one in the 7th, or a double sign on the 7th with the luminary in a fruitful sign (Cancer, Scorpio, Pisces): more than one marriage; the 7th ruler shows the first partner, its dispositor the second.",
+      "separation_divorce": "The luminary applying to an ill aspect of a malefic, Venus afflicted, and Uranus in the 7th or afflicting the Moon or Venus (for a woman: the Sun and Mars): separation or divorce (marriage match: risk factor).",
+      "retrograde": "If the applied-to planet is retrograde: an attachment that breaks off; its dispositor then describes the partner.",
+      "partner_fortune": "The 7th ruler shows the partner's condition and fortunes; afflicted and weak: an ill-matched, dissatisfied marriage.",
+      "where_met": "From the house of the applied-to planet: 11th — through friends; 3rd — on a short journey or by correspondence; 5th — at a place of amusement; 10th — through work.",
+      "earlier_romance": "Love affairs from the 5th, and from Venus (man) or Mars (woman): afflicted by Saturn or Uranus — early disappointment; Uranus — romantic attachments; Neptune afflicting — entanglement; Mars afflicting Venus — ardour and impulse.",
+      "never": "The rules that a malefic in the 7th or an evil luminary aspect bring 'bereavement', and Mars–Saturn rules for marrying a widow(er), are not shown as predictions."
+    },
+    "friends_enemies_XI": {
+      "houses": "Friends from the 11th (a benefic there in good aspect to a luminary: many friends); open opponents from the 7th, hidden ones from the 12th (malefics there in evil aspect to the luminaries: many opponents; Saturn — long feuds; Uranus — litigation and creditors; Mars — violent hostility; Mercury — gossip and petty annoyances; Neptune afflicting a luminary — deceit).",
+      "birthday_rule": "Find the dates each year when the Sun reaches the longitudes of one's malefic planets: people born on or near those dates are to be avoided as partners, employers or spouses (e.g. Uranus at Leo 23 in the 7th — avoid partnership or marriage with someone born around 15 August). The Sun-dates of one's benefics and of one's Moon are the birthdays of people to cultivate; trines and sextiles of benefics and the Moon, squares and oppositions of malefics, work the same way more weakly.",
+      "benefactor_rule": "A patron's benefics fall on one's Sun, Moon, Midheaven or Ascendant; the unhappily matched will find squares and oppositions between their charts.",
+      "engine": "Used in the match: the partner's Sun position is checked against the visitor's malefic and benefic longitudes (and vice versa) — a simple, explainable test that works even when the partner's birth time is unknown."
+    }
   }
 }
