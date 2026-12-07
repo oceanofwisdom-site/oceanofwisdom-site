@@ -570,5 +570,13 @@ def _bn_age(jup, planet, rnd):
 check("bnn Jupiter-round rule of thumb: Jupiter Capricorn, Venus Virgo, 3rd round = 32 (Rao: about 30; engine uses ephemeris)", _bn_age("Capricorn", "Virgo", 3) == 32)
 check("bnn no death wording", not _re.search(r"\b(death|die|dies|died|dead|widow\w*|longevity|life span)\b", json.dumps({k: v for k, v in _bn.items() if k != "not_used"}).lower()))
 
+# 46. Bhrigu Saral Paddhati: house-age cycle examples; specific-age table well formed.
+_bsp = json.loads((ROOT / "nadi/bhrigu_saral_paddhati.json").read_text(encoding="utf-8"))
+_bsp_house = lambda age: age % 12 or 12
+check("bsp cycle: 17 -> 5th, 28 -> 4th, 12 -> 12th, 1 -> 1st", [_bsp_house(a) for a in (17, 28, 12, 1)] == [5, 4, 12, 1])
+_tb = _bsp["specific_ages"]["table"]
+check("bsp table: 30 rules in age order", len(_tb) == 30 and [r["age"] for r in _tb] == sorted(r["age"] for r in _tb))
+check("bsp table: valid planets and houses", all(r["from"] in _P9 and all(1 <= h <= 12 for h in r["houses"]) for r in _tb))
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)
