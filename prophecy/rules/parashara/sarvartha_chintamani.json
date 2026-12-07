@@ -1,0 +1,102 @@
+{
+  "title": "Sarvartha Chintamani (Venkatesa Daivajna): marriage and the 7th house; chapters I–III",
+  "status": "text-verified",
+  "sources": [
+    "Sarvartha Chintamani, English translation of chapters I–III by B. Suryanarain Row (1899)",
+    "Sarvartha Chintamani with the Hindi commentary of Mahidhar Sharma (Sanskrit–Hindi), chapter on the 7th house (verses 1–98), read in the original"
+  ],
+  "use": "Marriage match: fidelity, partner's character, in-laws, remarriage and fortune after marriage, worded as tendencies the text names (decisions.json products.match). Explicit sexual descriptions in the chapter (verses 80–98: kinds of partners, practices, bodily descriptions) are omitted. Partner-death verses are kept in the reference library.",
+  "chapters_I_III": {
+    "summary": "Signs, vargas, strengths, friendships, aspects and shadbala agree with BPHS and Brihat Jataka; profession by the navamsa lord of the 10th lord agrees with Brihat Jataka X (profession.json).",
+    "distinct": [
+      "Six age states: bala, kumara, taruna, vriddha, alasa, mrita — a planet gives results in its dasha according to its state.",
+      "Mandi: multiply the day length (ghatikas) by 26, 22, 18, 14, 10, 6, 2 for Sunday to Saturday and divide by 30 — the ghatika at which Mandi rises (as Phaladeepika XXV, upagrahas.json).",
+      "Signs gain strength by type in kendras: human signs in the 1st, watery in the 4th, insect (Scorpio) in the 7th, quadrupeds in the 10th; human signs strong by day, quadrupeds by night, insect and watery at twilight.",
+      "Lagna strength: a human sign rising adds one rupa, a quadruped half, Scorpio none.",
+      "Vedhaka planet: when friendly it brings danger from thieves, fire, rivals and rulers, travel, loss; when unfriendly the reverse (as printed).",
+      "Dasha rule: planets 6, 8, 12 from the dasha lord act as its enemies; those in the 11th, its own or exaltation sign, and the 5th, 4th, 9th, 10th from it favour it.",
+      "House-lord dashas: an evil 2nd lord in the 2nd — loss of money, fines, disgrace (imprisonment and exile at Explicit only); a good planet in the 2nd with a benefic 2nd lord — prosperity in its dasha; evil sub-periods in the 4th lord's dasha — leaving one's country, losses among relatives; evil sub-periods in an evil 6th lord's dasha — litigation, theft, fire, rivals, illness (jaundice, asthma, wasting, spleen or liver trouble); an evil 7th lord's dasha — quarrels with women, displeasure of authorities, separation from home (the spouse-death phrase is reference only); evil sub-periods in the 10th lord's dasha — many troubles, bad dreams, loss of reputation."
+    ],
+    "illness": [
+      "jaundice",
+      "breathing trouble",
+      "wasting illness",
+      "spleen trouble",
+      "liver trouble"
+    ]
+  },
+  "seventh_house": {
+    "signifies_v1": "Marriage, spouse, travel, desire, the bladder, and wealth lost to theft.",
+    "occupants_v2_3": {
+      "Venus": "very passionate",
+      "Mercury": "inclined to affairs",
+      "Jupiter": "devoted to one's own spouse",
+      "Saturn": "unsuitable or unhappy unions",
+      "Mars": "many relationships, including unsuitable ones",
+      "Sun": "a large household; attached to more than one partner",
+      "benefic_7th_lord": "a good spouse"
+    },
+    "affair_tendencies_v3_10": [
+      "Lords of the 2nd, 7th, 5th and 6th joined to Venus and malefics.",
+      "Lagna lord in the 6th with a malefic, or the 2nd lord afflicted; Saturn in the 7th with malefics.",
+      "Rahu or Ketu in the 2nd with the 7th lord aspected by malefics.",
+      "The 10th, 2nd and 7th lords in the 10th; any one of the 10th, 2nd, 7th lords in the 4th.",
+      "Waning Moon with a malefic in the 7th; the 7th lord with a malefic in the 12th.",
+      "Rahu or Ketu in the 7th: the partner drawn elsewhere; with malefic aspect, stronger (v58)."
+    ],
+    "children_v7_9": "Strong 5th and 7th lords aspected or joined by the 6th lord: few or no children; the 9th and 5th lords with the 7th lord weak in dusthanas without benefic aspect on the 5th: childlessness even with several marriages. (Verses on children 'by another man' are parentage verdicts and omitted.)",
+    "number_of_marriages": {
+      "one": "2nd lord and 7th lord each in own sign: one spouse (v13).",
+      "count": "The number of planets with the 2nd and 7th lords, and with the dispositor of the 7th lord, shows the number of spouses (v14).",
+      "more_than_one": [
+        "7th lord exalted, retrograde or otherwise very strong, or in the 12th: several (v15).",
+        "7th lord in the 12th with malefics in the 7th and 2nd: two (v16).",
+        "7th lord in an enemy or debilitation sign aspected by a benefic, with a malefic in the 7th: two (v18).",
+        "The 7th karaka (Venus, or the strongest of Moon, Mercury, Jupiter, Venus) joined to malefics, debilitated in sign or navamsa, aspected by malefics: two (v19–20).",
+        "Malefic aspect on the 7th or 2nd with a weak lord; malefics in the 7th and 8th with Mars in the 12th and the 7th unaspected by its lord: a second marriage (v21–22).",
+        "Many malefics in the 2nd, the 7th likewise, its lord malefic-aspected; malefics in the 1st, 2nd or 7th with the 7th lord debilitated or combust: three (v23–24).",
+        "7th lord or its navamsa lord debilitated, combust, in an enemy sign or a cruel shashtyamsa: another marriage (v25–26).",
+        "Mercury strong 10th from the lagna lord with the Moon 3rd from the 7th lord; 2nd and 12th lords in the 3rd aspected by Jupiter or the 9th lord; 7th lord in a kendra or trikona exalted, friendly or own varga, or with the 10th lord; 7th and 11th lords together or in mutual aspect: many relationships (v28–32)."
+      ],
+      "omitted": "The verses giving tens and hundreds of wives (v33–36) belong to royal polygamy; not used."
+    },
+    "partner_character": {
+      "good": [
+        "7th lord strong with or aspected by Jupiter, and the karaka likewise: a devoted partner (v43).",
+        "7th lord in a kendra aspected by benefics, or in a benefic's sign or navamsa: devoted (v45).",
+        "7th lord or the Sun strong, with benefics, in a benefic sign or navamsa, or a friend of the lagna lord: devoted (v47).",
+        "Moon, the 7th lord and Venus in benefic signs or navamsas, friendly or exalted, in a mild shashtyamsa: virtuous, of good conduct (v49).",
+        "Benefic 7th lord strong in friendly or exalted vargas or gopuramsa: good children, happiness, devout (v53).",
+        "Venus as 7th lord strong in good vargas: articulate, with children, capable (v55).",
+        "Saturn as 7th lord strong aspected by benefics, especially Jupiter: helpful, devout, learned, of good conduct (v57).",
+        "Venus exalted, friendly, own varga or gopuramsa, in a mild shashtyamsa: a good partner (v42)."
+      ],
+      "difficult": [
+        "7th lord or the Sun in a malefic sign or navamsa with or aspected by malefics: a difficult partner (v46).",
+        "7th lord or the Moon with or aspected by malefics, in malefic navamsas, hemmed by malefics: wayward and harsh (v48).",
+        "7th lord weak, Mars in a cruel shashtyamsa, or the 7th lord debilitated, in an enemy sign or combust: harsh, or drawn to others (v50).",
+        "Moon as 7th lord with malefics, debilitated or combust, hemmed by malefics: the gravest discord (the verse's harsher wording is never shown) (v52).",
+        "Venus as 7th lord afflicted, debilitated or combust, in a cruel shashtyamsa: harsh and unreliable (v54).",
+        "Saturn as 7th lord afflicted in debilitation or enemy signs: a very difficult, fault-finding partner (v56)."
+      ],
+      "softened": "7th lord in friendly or exalted vargas with benefic aspect and paravatamsa: even a harsh partner follows the spouse's way (v51).",
+      "looks_and_qualities": "Of the 7th lord, the 7th sign and the 7th karaka take the strongest: aspected by Jupiter or Venus — good qualities and looks; with or aspected by malefics — plain and of poor qualities (v75–76)."
+    },
+    "timing_of_marriage": {
+      "early": [
+        "7th lord close to the lagna lord in degree, or benefics near the Lagna in the 7th sign (v59).",
+        "The 1st, 2nd and 7th with benefics in benefic vargas, their lords aspected by benefics (v60).",
+        "7th lord in paravatamsa or higher, a strong 2nd lord, the lagna lord in a mild amsa (v61)."
+      ]
+    },
+    "fortune_and_marriage": {
+      "rises_after": "Venus in the 7th, in an upachaya, in the 2nd or in the Lagna, with a benefic: fortune rises after marriage (v62).",
+      "falls_after": "The 7th karaka, 7th lord, 2nd lord and lagna lord in dusthanas, debilitated, in enemy signs or combust with malefics: fortune declines after marriage (v63); in cruel shashtyamsas but with benefic aspect: declines and then recovers (v64).",
+      "late_rise": "A malefic with the 7th lord in a trine, or the karaka afflicted in the 2nd or 10th; the 7th lord afflicted in the 10th, 2nd or 9th with a malefic in the 7th: fortune rises long after marriage (v65–66)."
+    },
+    "in_laws_v73_74": "Lagna lord and 7th lord enemies: the spouse's family is unfriendly; friends: the spouse's family is friendly (judged both ways).",
+    "family_status_v68_72": "Comparing the lagna lord's and the 7th lord's strength, the text judges whether the spouse comes from a higher, equal or lower social standing; equal strength: equal standing, a good-natured, devoted partner. Not used (social rank); only 'equal strength: well matched' is kept.",
+    "partner_sign_v77_79": "The spouse's sign may be the sign holding the 7th lord, the 7th lord's own sign, or its exaltation or debilitation sign, or trines of these (three ways); used only to suggest a compatible Moon sign, never to prescribe one.",
+    "omitted": "v11–13 and v17: partner-loss verses (kept only in the reference library); v80–98: partners' class and bodily and sexual descriptions."
+  }
+}

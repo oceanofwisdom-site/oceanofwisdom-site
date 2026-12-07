@@ -381,5 +381,10 @@ for p_, v_ in ukd["VI_dashas"]["mahadasha_effects"].items():
     check(f"UK VI dasha illness themes: {p_}", all(i in themes for i in v_["illness"]), str([i for i in v_["illness"] if i not in themes]))
 check("UK V: 12 houses and 9 planets parsed", len(ukd["karakatvas_V"]["houses"]) == 12 and len(ukd["karakatvas_V"]["planets"]) == 9)
 
+
+scj = json.loads((ROOT / "parashara/sarvartha_chintamani.json").read_text(encoding="utf-8"))
+check("SC I–III illness themes", all(i in themes for i in scj["chapters_I_III"]["illness"]))
+check("SC: no explicit death wording in shown rules", not _re.search(r"\b(die|dies|died|kills|poison|hanging)\b", json.dumps(scj["seventh_house"]).lower()))
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)
