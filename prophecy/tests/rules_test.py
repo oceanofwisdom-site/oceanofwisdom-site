@@ -587,5 +587,15 @@ check("essence: enmity table valid", all(p in _P9 and set(v) <= set(_P9) and p n
 check("essence: named yogas are four distinct planets", all(len(set(y["planets"])) == 4 for y in _en["named_four_planet_yogas"]["list"]))
 check("essence: no death wording", not _re.search(r"\b(death|die|dies|died|dead|widow\w*|longevity|life span)\b", json.dumps({k: v for k, v in _en.items() if k != "not_used"}).lower()))
 
+# 48. Satya Jatakam: nine taras graded; worked tara example; node illness themes valid; no death wording.
+_sj = json.loads((ROOT / "nadi/satya_jatakam.json").read_text(encoding="utf-8"))
+_NK = ["Ashwini","Bharani","Krittika","Rohini","Mrigashira","Ardra","Punarvasu","Pushya","Ashlesha","Magha","Purva Phalguni","Uttara Phalguni","Hasta","Chitra","Swati","Vishakha","Anuradha","Jyeshtha","Mula","Purva Ashadha","Uttara Ashadha","Shravana","Dhanishta","Shatabhisha","Purva Bhadrapada","Uttara Bhadrapada","Revati"]
+_tara = lambda birth, star: (_NK.index(star) - _NK.index(birth)) % 9 + 1
+check("satya: nine tara names", len(_sj["tara_quality"]["names"]) == 9)
+check("satya example: Rohini is Vipat (3rd) from Bharani", _sj["tara_quality"]["names"][_tara("Bharani", "Rohini") - 1] == "Vipat")
+check("satya: Revati (27th) from Ashwini is Parama Maitra", _sj["tara_quality"]["names"][_tara("Ashwini", "Revati") - 1] == "Parama Maitra")
+check("satya node themes valid", all(i in themes for v in _sj["nodes"]["illness"].values() for i in v))
+check("satya: no death wording", not _re.search(r"\b(death|die|dies|died|dead|funeral|widow\w*|longevity|life span)\b", json.dumps({k: v for k, v in _sj.items() if k != "not_used"}).lower()))
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)

@@ -1,0 +1,75 @@
+{
+ "title": "Satya Jatakam - the basis of Dhruva Nadi (Satyacharya)",
+ "source": "Satyacharya, Satya Jatakam (Basis of Dhruva Nadi), English version (Ranjan Publications, New Delhi; OCR text layer of the copy in the owner's repository), Adhyayas I-V; with the 12-page 'Satya Jataka' summary in the same repository (Classics books). Paraphrased; no text stored.",
+ "status": "text-verified (OCR, partly garbled; rules kept only where readable)",
+ "engine_use": "School-choice 'Dhruva Nadi' options. The stellar rules (tara quality of planets and dasha lords) are added to the dasha reading as a quality factor. The Lagna-star dasha start is offered as an option and never replaces the Moon-star Vimshottari default.",
+ "not_used": "Longevity, 'funeral ceremonies' and death items, caste and immorality verdicts (e.g. the Lagna lord in the 7th), the 8th-house 'death' signification. The 144 house-lord placements (ch. III) are not transcribed: the library's BPHS placements stay primary. The Moon-sign transit table (ch. V) agrees in substance with the stored gochara rules and is not repeated.",
+ "birth_star": {
+  "rule": "In this text the 'birth star' (janma nakshatra) is the star of whichever is stronger at birth, the Lagna or the Moon (by shadbala; roughly, by own sign, exaltation or vargottama). A minority view compares the Lagna lord with the Moon instead.",
+  "dasha_start": "The first Vimshottari dasha is ruled by the lord of that star: if the Lagna is stronger, the dasha starts from the Lagna's star. The text itself notes this departs from usual practice. Engine: option 'Satya Jatakam dasha start', off by default; when on, the balance is computed from the Lagna's position in its star.",
+  "example": "Sagittarius Lagna, Leo navamsa Lagna, the Moon vargottama in Uttarashadha: the Moon is stronger, so the birth star is Uttarashadha and the first dasha is the Sun's."
+ },
+ "four_determinants": {
+  "rule": "A life's fortune is judged from (1) the Lagna lord, (2) the navamsa Lagna lord, (3) the birth-star lord (as above) and (4) the lords of the signs occupied by those three. All strong: very powerful and prosperous; mostly of medium strength: moderate fortune; two at full strength: a middling position; one: ordinary luck; none: hardship throughout.",
+  "strength": "Strength by Sripati's shadbala; a planet hemmed between benefics (subha kartari) or in its own sign, vargottama or with a dignified dispositor is counted strong."
+ },
+ "bhava_rules": [
+  "Judge every house from both the Lagna and the Moon sign and combine the two readings.",
+  "A house is strong when its lord and its lord's dispositor are both strong: both strong - its good results come fully; one - ordinary; neither - weak results.",
+  "A house thrives when its lord and its karaka are exalted, in moolatrikona or own sign; when its lord is hemmed between benefic planets or benefic stars; when its lord is in a kendra or trine, or within the first six houses counted from the house itself; when its lord is moving towards exaltation, is vargottama, has many good vargas, is with benefics, or has 6-8 ashtakavarga bindus.",
+  "A house declines when its lord is in the 6th, 8th or 12th, in the 3rd, 5th or 7th star from the birth star (vipat, pratyari, vadha), hemmed between malefics, combust, set or debilitated.",
+  "The house itself thrives when occupied, aspected or hemmed by benefics, and suffers when occupied, aspected or hemmed by malefics.",
+  "'Subha yoga' is a technical term here: a planet in the sign, navamsa or star of a benefic, hemmed by benefics or aspected by them."
+ ],
+ "pancha_siddhanta": "Satyacharya's five criteria for judging any factor: the planet's nature (graha seela), its significations (karakatva), its star (nakshatra), its vargas (rasi, hora, drekkana, navamsa, dasamsa, dwadasamsa, trimsamsa) and its lordship. The planet descriptions in Adhyaya II agree with the stored Phaladeepika and Jataka Parijata ones.",
+ "varga_strength": "With two to five good vargas: exalted - full strength; moolatrikona - three quarters; own sign - half; friend's sign - a quarter; enemy's sign - less than a quarter; debilitated or set - none.",
+ "tara_quality": {
+  "names": [
+   "Janma",
+   "Sampat",
+   "Vipat",
+   "Kshema",
+   "Pratyari",
+   "Sadhaka",
+   "Vadha",
+   "Maitra",
+   "Parama Maitra"
+  ],
+  "rule": "Count the stars from the birth star (1-27, in three rounds of nine). Planets, and dasha lords, are graded by the tara of the star they occupy (for the dasha, the tara of the dasha lord's star).",
+  "good": "Sampat (2), Kshema (4), Sadhaka (6), Maitra (8) - best (uttama); Janma (1) and Parama Maitra (9) - moderate (madhyama); Vipat (3), Pratyari (5), Vadha (7) - worst (adhama). A planet in Parama Maitra gives excellent results.",
+  "planets": [
+   "A planet in stars 1, 2, 4, 6, 8, 9 from the birth star gives good results, more so when it rules good houses, sits in a trine and is with a benefic; a benefic there with good transits gives very good results.",
+   "A benefic in stars 3, 5, 7 gives only ordinary results; a malefic there gives its full harm, worst when it rules the 6th, 8th or 12th, sits in a bad house or is with malefics.",
+   "A malefic in a good star does little harm."
+  ],
+  "signs_from_stars": "Planets in signs trine to the sign of a good star do best in their periods, in kendras moderately, in the 6th, 8th or 12th badly; for the vipat, pratyari and vadha stars it reverses: planets in trines to them do worst, in kendras moderately, in the 6th, 8th, 12th from them well (sub-periods only).",
+  "dasha_judgement": "A period's quality is judged from the planet's natural nature, its lordship, its tara and its sign position from the stars; three factors for the dasha, four for the bhukti. Three or four good factors: a good period; three or four bad: a difficult one.",
+  "friendship": "A planet in the star of a friend fares well (e.g. the Moon in Jupiter's stars); in an enemy's stars it suffers. The text's natural friendship table is identical to BPHS 3 (stored); temporal friendship from the 2nd, 3rd, 4th, 10th, 11th and 12th."
+ },
+ "nodes": {
+  "rule": "Rahu and Ketu have no results of their own: they give the results of the planets joined with them or aspecting them, and of the lords of their sign and navamsa; with benefics good, with malefics difficult. They weaken the Sun and Moon when joined.",
+  "rahu_in_houses": "Rahu: in kendras and trines - difficult; 2nd - expenses and family strain; 3rd - strain for siblings, ear trouble, low courage; 4th - concern for the mother, unrest; 5th - worries about children; 6th - fear of rivals, theft or wind complaints; 7th - strain for the partner, losses abroad; 8th - serious illness; 9th - friction with elders or the father; 10th (afflicted) - lowly work, but pilgrimage; 11th - interrupted gains; 12th - many expenses. Ketu similar, by its sign.",
+  "illness": {
+   "rahu_3rd": [
+    "ear trouble"
+   ],
+   "rahu_6th": [
+    "wind disorders"
+   ],
+   "rahu_8th": [
+    "serious illness"
+   ]
+  }
+ },
+ "transits": {
+  "stellar": "The Sun is good transiting stars 1, 2, 4, 6, 8, 9 from the birth star and bad in 3, 5, 7; the other planets likewise. Lordship modifies: a 6th, 8th or 12th lord's bad-star transit can even help.",
+  "jupiter_trines": "Jupiter transiting the trines of its own natal sign - children, wealth, religious events; trines of natal Venus - a happy time; of natal Saturn - promotion, money, favour; of natal Mars - success in disputes, family functions; of natal Mercury - success in study. Strongest when Jupiter is strong and in good stars from the birth star; when weak and in bad stars the promise stays talk.",
+  "saturn_over_rahu": "If Rahu is in a bad star (3, 5, 7 and their repeats from the birth star), Saturn's transit over the trines of natal Rahu brings trouble from authorities, rivals, theft or illness; with Saturn too in a bad star, joint malefic periods are difficult.",
+  "kakshya": "Each sign is divided into eight kakshyas (Saturn, Jupiter, Mars, Sun, Venus, Mercury, Moon, Lagna); a transiting planet gives results in a kakshya where its ashtakavarga has a bindu. Agrees with the stored ashtakavarga rules."
+ },
+ "raja_yogas_ch3": [
+  "Lagna in a movable sign, the navamsa Lagna ruled by a benefic, and the movable-sign lords in kendras, trines or benefic signs in both rasi and navamsa: high status and wealth.",
+  "Lagna lord in a kendra or trine, in a benefic's sign in rasi and navamsa and in a benefic's star: a great position, friend of the powerful.",
+  "The Lagna lord strong with subha yoga gives the matters of the house it occupies: 2nd - wealth; 3rd - fame through siblings, music or astrology; 4th - land, vehicles, the mother's property; 5th - favour of the powerful; 6th - high rank in the forces or medicine; 9th - charity, a respected father, paternal property; 10th - name and fame (raja yoga if strong); 11th - gains in all ventures; 12th - charitable, contented life, wealth spent well. Good houses are strengthened by the Lagna lord, evil houses mitigated."
+ ]
+}
