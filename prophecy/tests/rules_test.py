@@ -395,5 +395,12 @@ for k_, v_ in scj2.items():
         for c_ in v_["illness_combinations"]:
             check(f"SC {k_} illness themes: {c_['source']}", all(i in themes for i in c_["illness"]), str([i for i in c_["illness"] if i not in themes]))
 
+
+for k_ in ("rahu_dasha_ch16", "ketu_dasha_ch16"):
+    check(f"SC {k_} illness themes", all(i in themes for i in scj2.get(k_, {}).get("illness", [])) if k_ in scj2 else True)
+scj3 = json.loads((ROOT / "parashara/sarvartha_chintamani.json").read_text(encoding="utf-8"))
+for k_ in ("rahu_dasha_ch16", "ketu_dasha_ch16"):
+    check(f"SC {k_} illness themes (reloaded)", all(i in themes for i in scj3["dashas_ch13_16"][k_]["illness"]))
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)

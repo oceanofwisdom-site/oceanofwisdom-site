@@ -443,5 +443,91 @@
         ]
       }
     ]
+  },
+  "dashas_ch13_16": {
+    "source": "Sarvartha Chintamani chapters 13–16 (Hindi edition): dasha results by the planet's state, placement and strength",
+    "nine_states_ch13": {
+      "definitions": {
+        "dipta": "exalted",
+        "swastha": "own sign",
+        "mudita": "friend's sign",
+        "shanta": "benefic sign with benefics",
+        "hina": "debilitated",
+        "duhkhita": "enemy's sign",
+        "vikala": "with malefics",
+        "khala": "defeated in planetary war",
+        "kopi": "combust"
+      },
+      "results": {
+        "dipta": "authority, enthusiasm, courage, wealth, vehicles, spouse and children, honour, learning",
+        "swastha": "health, favour, comfort, learning, rites, joy, standing, family, land, children, duty",
+        "mudita": "clothes, land, fragrances, children, wealth, courage, sacred learning, music, gifts, vehicles, ornaments",
+        "shanta": "happiness, steadiness, land, children, spouse, vehicles, learning, duty, many aims fulfilled, honour",
+        "hina": "loss of position, friction with relatives, poor livelihood, abandoned, illness",
+        "duhkhita": "many troubles, life abroad, away from kin, fear of thieves and authorities",
+        "vikala": "agitation of mind, losses, trouble from thieves",
+        "khala": "quarrels, separation from one's people, the father's absence",
+        "kopi": "wrongdoing, loss of learning, reputation, spouse, wealth and land"
+      },
+      "note": "Compare Jataka Parijata II.17–18 (similar ten states)."
+    },
+    "per_planet_ch13_15": {
+      "summary": "For each planet the text then gives results for: deep exaltation, ascending or descending motion towards exaltation, debilitation, moolatrikona, own, very friendly, friendly, neutral, enemy and great-enemy signs; joined or aspected by debilitated, exalted, benefic or malefic planets; kendra, trikona and each of the twelve houses; exalted or debilitated navamsa; each of the six strengths high or low; cruel or mild shashtyamsas and vaiseshikamsas. The pattern is uniform: dignity, benefic company, kendra/trikona/11th placement and strength bring that planet's good significations; debilitation, enemy signs, malefic company, dusthanas and weakness bring its bad ones.",
+      "example_Sun": [
+        "Deep exaltation: land, wealth, spouse, fame; descending from exaltation: farming and money losses, quarrels, fear of thieves; debilitated: losses through authorities; deep debilitation: calamities, leaving home, life abroad.",
+        "Own sign: comfort with kin, farming, wealth, fame, learning; friend's sign: honour from employers and family; great friend's: great happiness; enemy's: troubles everywhere; great enemy's: loss of wealth, grief.",
+        "Kendra (as printed): trouble from authorities, separations; trikona: (mixed; partly illegible).",
+        "By house: 2nd — children come and go; 7th — the spouse's health (harsher wording reference only); 10th — authority, wealth, courage, success; 11th — gains, good works, family happiness; 12th — expenses.",
+        "Strong in position, direction, motion: farming, wealth, cattle, vehicles; weak: losses; cruel shashtyamsa: loss of position, fear of authorities and thieves, headaches; mild or paravatamsa: fame, family growth, wealth, good friends and spouse."
+      ],
+      "engine": "The engine applies the uniform pattern to every planet's dasha (it is the same logic as BPHS 47 and the library's dasha_effects.json), using the nine-state table above; the planet-by-planet sentences are a fourth opinion beside BPHS, Phaladeepika and Jataka Parijata and are not transcribed line by line."
+    },
+    "rahu_dasha_ch16": {
+      "by_house": {
+        "1": "poor judgment, fear of poison and weapons, unwelcome service, anger",
+        "3": "(gains and courage; partly illegible)",
+        "5": "worry over children (harsher wording reference only), loss of judgment",
+        "6": "fear of thieves, fire and authorities, loss of gains, bile and skin trouble",
+        "7": "(troubles in partnership; partly illegible)",
+        "8": "the gravest period (reference only); loss of wealth",
+        "10": "work and position, more so in a benefic sign; in a malefic sign with malefics: blame, family troubles",
+        "11": "honour, money, a spouse, house, farming",
+        "12": "leaving one's land, mental distress, a scattered family, losses"
+      },
+      "signs": "Rahu in Virgo, Pisces or Sagittarius: children and comforts.",
+      "aspects": "Aspected by benefics: success, honour, wealth, family growth; with an exalted planet: authority.",
+      "phases": "Start of the dasha: hardship; middle: happiness and fame; end: loss of position.",
+      "illness": [
+        "bile disorders",
+        "skin trouble",
+        "mental anguish"
+      ]
+    },
+    "ketu_dasha_ch16": {
+      "general": "Trouble from authorities, hardship, interrupted studies, travel abroad, illness.",
+      "by_house": {
+        "kendra": "efforts wasted, losses",
+        "2": "money loss, harsh speech, poor food, mental distress",
+        "3": "great happiness but friction with siblings",
+        "4": "loss of comfort",
+        "5": "worry over children (reference), harm to judgment and faith, fear of thieves, fire, poison",
+        "7": "fear, losses in family and wealth, urinary trouble",
+        "8": "great fear (reference), cough, dysentery, wasting illness",
+        "10": "some happiness, loss of honour, mental agitation, travel, trouble from authorities, eye trouble",
+        "12": "(spending and travel; partly illegible)"
+      },
+      "phases": "Start: happiness; middle: great fear; end: fear of authorities, lethargy.",
+      "illness": [
+        "urinary trouble",
+        "cough and lung trouble",
+        "dysentery",
+        "wasting illness",
+        "eye trouble",
+        "skin trouble"
+      ]
+    },
+    "raja_yogas_ch9": "Chapter 9 (raja yogas) runs parallel to BPHS 39–41 and Jataka Parijata VII (kendra–trikona lords, exalted planets in kendras, vaiseshikamsa-based yogas); read and recorded as agreement.",
+    "longevity_ch10_12": "Chapters 10–12 (arishta, arishta-bhanga, medium life) — reference library only.",
+    "misc_ch17": "Chapter 17 (miscellaneous bhava results) — read; repeats earlier chapters."
   }
 }
