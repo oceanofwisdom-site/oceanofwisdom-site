@@ -1,7 +1,7 @@
 {
   "report_use": "never",
   "why": "Infant death and life-span calculations are never applied (levels.json).",
-  "title": "Brihat Jataka VI–VII (early death and length of life)",
+  "title": "Brihat Jataka VI, VII, XXV (early death, length of life, death)",
   "status": "text-verified",
   "source": "Brihat Jataka (Iyer 1885) chapters VI–VII",
   "VI_balarishta": [
@@ -28,5 +28,15 @@
     "critique": "VII.7–8: pindayu (Vishnugupta, Devaswami, Siddhasena) never gives under 20 years after balarishta; some astrologers call its maximum combination a raja yoga — the commentator defends both.",
     "jeevasarma_satya": "VII.9: Jeevasarma — each planet at most 1/7 of 120y 5d; Satyacharya — years equal to navamsas traversed from Aries (max 12), supported by many (amsayu).",
     "note": "The remainder of chapter VII (other methods, the Lagna's share, which method to use) agrees with Phaladeepika XXII and BPHS 43 (ayurdaya_phaladeepika.json, longevity_bphs.json)."
-  }
+  },
+  "XXV_death": [
+    "XXV.1–3 Saturn in Cancer and the Moon in Capricorn: dropsy; the Moon hemmed by malefics in Aries or Scorpio — weapons or fire; in Virgo — blood disorder; in Capricorn or Aquarius — hanging, fire or a fall (the first stanzas, including death from the 8th house's occupant and sign, are illegible in the scan).",
+    "XXV.4 Two unaspected malefics in the 5th or 9th, or a serpent or fetter drekkana in the 8th: death in confinement; a Virgo 7th with the Moon and a benefic, Venus in Aries, the Sun in the Lagna: at home, through a woman.",
+    "XXV.5–10 Combinations of Sun, Mars, Saturn and a waning Moon in the kendras and other houses: death by a spear, a blow of wood, a club, smoke, fire, confinement, weapons, authority, a fall from a vehicle, machinery, disease of the private parts, birds, a fall from a height, lightning or a falling wall.",
+    "XXV.11 Otherwise the 22nd drekkana's lord (or its sign lord, if stronger) gives the cause.",
+    "XXV.12 Place of death from the sign of the rising navamsa's lord or of planets with or aspecting it; unconsciousness before death equals the oblique ascension of the unrisen part of the Lagna (doubled if its lord aspects, trebled with benefics).",
+    "XXV.13 The 22nd drekkana fiery — cremation; watery — water; mixed — dried; a serpent drekkana in the 8th — eaten by animals.",
+    "XXV.14 Past life: the lord of the drekkana of the stronger luminary — Jupiter, from Devaloka; Moon or Venus, Pitriloka; Sun or Mars, the animal world; Saturn or Mercury, hell; exalted — an exalted life, debilitated — a low one.",
+    "XXV.15 Next world: the strongest drekkana lord of the empty 6th and 8th, or a planet in the 6th, 7th or 8th (Jupiter in a kendra, the 6th or 8th in exaltation — liberation)."
+  ]
 }

@@ -333,5 +333,23 @@
     "source": "XXIV",
     "rule": "The same as Phaladeepika XI (women_charts.json), which follows it: the woman's appearance from the Lagna and Moon, her fortune and partner from the 7th; even Lagna and Moon aspected by benefics — virtuous and well adorned; the trimsamsa tables (verdicts, reference-only).",
     "note": "XXIV.1: suitable effects apply to the woman and the rest to her husband (some: all to the husband) — the engine applies every rule to the visitor's own life and uses 'partner'."
+  },
+  "XXV_death": {
+    "source": "XXV.1–15",
+    "rule": "Manner, place and circumstances of death, and past and future worlds — entirely in the reference-only library (brihat_jataka_longevity.json)."
+  },
+  "XXVI_lost_horoscopy": {
+    "source": "XXVI.1–17",
+    "rule": "Recovering unknown birth data from a query chart: the half of the rising sign gives the ayana; the rising drekkana gives Jupiter's birth sign (1st — the query Lagna; 2nd — its 5th; 3rd — its 9th); the season from the drekkana lord (alternates Moon/Venus, Mercury/Mars, Jupiter/Saturn when it contradicts the ayana); the Sun's degrees give the tithi; day signs mean a night birth and night signs a day birth; the Moon's sign is the query Lagna or its 5th/9th; the birth Lagna from the lord of the rising navamsa, from the querent's posture (seated — 7th, lying — 4th …), from shadow lengths and number rules (×10, 8, 7, 5 ± 9, ÷ 27 etc.), or from the syllables of the name (XXVI.15).",
+    "engine": "Not used (the engine needs the visitor's own birth date); agrees in method with BPHS 78."
+  },
+  "XXVII_drekkanas": {
+    "source": "XXVII.1–36",
+    "rule": "Images of the 36 drekkanas (e.g. Aries 1: an armed man with an axe; Taurus 2: a skilled farmer and artisan with a bullock's neck; Gemini 3: an armed man learned in all arts; Libra 1: a man with a balance; Sagittarius 2: a golden woman on a throne picking gems), each classed as human, female, quadruped, bird, armed, serpent, fire-bearing etc. The classes feed the armed, serpent, noose, fetter, bird and quadruped drekkanas used elsewhere (Phaladeepika III.13–14, phaladeepika_definitions.json).",
+    "use": "The rising drekkana's image may be shown as descriptive colour in 'Your nature'; its verdicts (e.g. 'of a wicked nature') are omitted."
+  },
+  "XXVIII_conclusion": {
+    "source": "XXVIII",
+    "rule": "The author's conclusion: the work summarises earlier masters; intelligent students should study it carefully."
   }
 }
