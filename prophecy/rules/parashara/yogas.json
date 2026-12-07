@@ -742,5 +742,167 @@
     ],
     "specific_patterns": "35.7-19, 22-26, 30, 32-33, 36-37, 39, 44-46, 48-51 and the rest of the chapter list single-chart placements (named signs for each planet). They are not transcribed; Jataka Parijata VII and BPHS 39-41 (stored) cover the computable raja-yoga families.",
     "cancellation": "Read with raja_yoga_obstructions_saravali_39 above."
+  },
+  "raman_300_combinations": {
+    "source": "B.V. Raman, Three Hundred Important Combinations - paraphrased (in copyright; text not stored)",
+    "status": "text-verified",
+    "scope": "Raman compiles about 300 yogas from BPHS, Phaladeepika, Jataka Parijata, Saravali, Sarvartha Chintamani, Bhavartha Ratnakara and others; their definitions are already in this folder under those sources, and the engine detects yogas from the classical definitions. Stored here: Raman's interpretation method, his functional-nature matrix and the yogas the library did not yet hold.",
+    "functional_matrix": {
+      "rule": "Benefic, neutral or malefic lord for each planet and Lagna, taking both lordships into account (a trine lordship overrides a 12th; the Sun or Moon as 2nd, 8th or 12th lord is neutral).",
+      "table": {
+        "Aries": {
+          "Sun": "benefic",
+          "Moon": "malefic",
+          "Mars": "benefic",
+          "Mercury": "malefic",
+          "Jupiter": "benefic",
+          "Venus": "malefic",
+          "Saturn": "malefic"
+        },
+        "Taurus": {
+          "Sun": "benefic",
+          "Moon": "malefic",
+          "Mars": "benefic",
+          "Mercury": "benefic",
+          "Jupiter": "malefic",
+          "Venus": "neutral",
+          "Saturn": "benefic"
+        },
+        "Gemini": {
+          "Sun": "malefic",
+          "Moon": "neutral",
+          "Mars": "malefic",
+          "Mercury": "neutral",
+          "Jupiter": "malefic",
+          "Venus": "benefic",
+          "Saturn": "malefic"
+        },
+        "Cancer": {
+          "Sun": "neutral",
+          "Moon": "benefic",
+          "Mars": "benefic",
+          "Mercury": "malefic",
+          "Jupiter": "benefic",
+          "Venus": "malefic",
+          "Saturn": "neutral"
+        },
+        "Leo": {
+          "Sun": "benefic",
+          "Moon": "neutral",
+          "Mars": "benefic",
+          "Mercury": "malefic",
+          "Jupiter": "neutral",
+          "Venus": "malefic",
+          "Saturn": "neutral"
+        },
+        "Virgo": {
+          "Sun": "neutral",
+          "Moon": "malefic",
+          "Mars": "malefic",
+          "Mercury": "neutral",
+          "Jupiter": "malefic",
+          "Venus": "benefic",
+          "Saturn": "neutral"
+        },
+        "Libra": {
+          "Sun": "malefic",
+          "Moon": "malefic",
+          "Mars": "benefic",
+          "Mercury": "benefic",
+          "Jupiter": "malefic",
+          "Venus": "benefic",
+          "Saturn": "benefic"
+        },
+        "Scorpio": {
+          "Sun": "benefic",
+          "Moon": "benefic",
+          "Mars": "neutral",
+          "Mercury": "malefic",
+          "Jupiter": "benefic",
+          "Venus": "malefic",
+          "Saturn": "neutral"
+        },
+        "Sagittarius": {
+          "Sun": "benefic",
+          "Moon": "neutral",
+          "Mars": "benefic",
+          "Mercury": "malefic",
+          "Jupiter": "neutral",
+          "Venus": "malefic",
+          "Saturn": "malefic"
+        },
+        "Capricorn": {
+          "Sun": "neutral",
+          "Moon": "malefic",
+          "Mars": "malefic",
+          "Mercury": "benefic",
+          "Jupiter": "malefic",
+          "Venus": "benefic",
+          "Saturn": "benefic"
+        },
+        "Aquarius": {
+          "Sun": "benefic",
+          "Moon": "malefic",
+          "Mars": "benefic",
+          "Mercury": "neutral",
+          "Jupiter": "malefic",
+          "Venus": "benefic",
+          "Saturn": "benefic"
+        },
+        "Pisces": {
+          "Sun": "malefic",
+          "Moon": "benefic",
+          "Mars": "benefic",
+          "Mercury": "malefic",
+          "Jupiter": "neutral",
+          "Venus": "malefic",
+          "Saturn": "malefic"
+        }
+      },
+      "vs_how_to_judge_vol_I": "No direct benefic/malefic contradictions.",
+      "vs_bphs34": [
+        "Libra Mars: 300 Combinations benefic, BPHS malefic",
+        "Aquarius Mars: 300 Combinations benefic, BPHS malefic"
+      ],
+      "engine": "BPHS 34 stays primary; Raman's neutrals fill planets BPHS leaves unclassified."
+    },
+    "interpretation_method": {
+      "steps": [
+        "Find the functional benefic, neutral and malefic lords (matrix above).",
+        "Inherent strength: shadbala (accurate) or saptavargaja bala (approximate, only if shadbala cannot be computed; shadbala wins if they disagree).",
+        "Residential strength: the percentage of a house's results a planet can give from its place between the house junctions (shadbala.json raman_graha_bhava_balas).",
+        "Score each yoga-forming planet: +1 if a benefic lord, +1 for each benefic lord joining or aspecting it, +1 if exalted or in a friend's sign; -1 for each of the opposites. Positive total: the yoga's good results come; negative total: they are blocked (no harm from a good yoga).",
+        "Of the two yoga planets, the one with greater shadbala delivers most of the yoga in its own dasha; the weaker delivers its part as bhukti lord. The house in which the yoga forms (or which it concerns) sets the area; residential strength sets how much."
+      ],
+      "engine": "Yoga output carries this score and a 'share delivered' per dasha and bhukti."
+    },
+    "additions": [
+      {
+        "name": "Budha-Aditya",
+        "rule": "Mercury joined with the Sun.",
+        "result": "intelligent, skilful, good reputation, comfort.",
+        "status": "modern-compiled (Raman); not found in BPHS, Phaladeepika, Brihat Jataka or Jataka Parijata (AUDIT section 6)",
+        "engine": "Shown with the label 'popular yoga'; weakened when Mercury is combust (very close to the Sun).",
+        "areas": [
+          "learning",
+          "reputation"
+        ]
+      },
+      {
+        "name": "Chandra-Mangala",
+        "rule": "The Moon joined with Mars; Raman adds mutual aspect (e.g. Moon in Taurus with Mars in Scorpio, Moon in Cancer with Mars in Capricorn).",
+        "result": "Raman: a strong factor for financial worth; with both planets well disposed the earnings come through approved means; good in the 2nd, 9th, 10th or 11th. The classical character verdicts are not used.",
+        "status": "modern-compiled (Raman)",
+        "areas": [
+          "money"
+        ]
+      },
+      {
+        "name": "Kemadruma cancellation",
+        "rule": "Kemadruma (no planets 2nd or 12th from the Moon) is cancelled when a planet is in a kendra from the Lagna or the Moon, or the Moon is joined by a planet.",
+        "agrees": "Jataka Parijata VII.82-83 and BPHS 37 (stored)."
+      }
+    ],
+    "not_used": "Disease, death-of-parent, mutilation and character-verdict yogas in the book; the engine keeps the classical versions where they are stored (with the library's safety rules)."
   }
 }
