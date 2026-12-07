@@ -498,5 +498,17 @@ for _h in ("seventh_house", "eighth_house", "ninth_house", "tenth_house", "eleve
     for _k, _v in _sec.get("illness", {}).items():
         check(f"htj2 themes: {_h} {_k}", all(i in themes for i in _v))
 
+# 42. Raman HTJ Vol I: houses 1-6 complete, 12 Lagnas in the functional table, no death wording, Candid themes.
+_r1 = json.loads((ROOT / "parashara/raman_how_to_judge_i.json").read_text(encoding="utf-8"))
+check("htj1 functional table has 12 lagnas", len(_r1["functional_nature_raman"]["table"]) == 12)
+for _h in ("first_house", "second_house", "third_house", "fourth_house", "fifth_house", "sixth_house"):
+    _sec = _r1[_h]
+    check(f"htj1 lord in 12 houses: {_h}", len(_sec["lord_in_houses"]) == 12)
+    _txts = list(_sec["lord_in_houses"].values()) + [v for k, d2 in _sec.items() if k.startswith("planets_in_") for v in d2.values()]
+    for _i, _t in enumerate(_txts):
+        check(f"htj1 no death wording: {_h} #{_i}", not _re.search(r"\b(death|die|dies|died|dead|widow\w*|short-lived)\b", _t.lower()))
+    for _k, _v in _sec.get("illness", {}).items():
+        check(f"htj1 themes: {_h} {_k}", all(i in themes for i in _v))
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)

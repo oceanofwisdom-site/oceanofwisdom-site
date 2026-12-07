@@ -1,0 +1,543 @@
+{
+  "title": "Raman, How to Judge a Horoscope Vol. I: houses 1 to 6, functional benefics by Lagna, yogakarakas",
+  "status": "text-verified",
+  "source": "B.V. Raman, How to Judge a Horoscope, Vol. I (houses 1-6), Motilal Banarsidass, 11th ed. 1991 - paraphrased (in copyright; the text itself is not stored)",
+  "use": "SLOW areas (health and body, wealth, siblings and courage, home, mother, education, vehicles, children and emotions, rivals, debts and illness); companion to raman_how_to_judge_ii.json. Every rule is a tendency to be weighed against the whole chart, the Navamsa, the Moon chart and the dashas.",
+  "policy": "Longevity (ch. 3 is deferred by Raman to Vol. II), death, the death of relatives or children, crime, imprisonment and sexual verdicts are not reproduced.",
+  "judging_a_house": [
+    "Weigh: the lord's strength, aspects, conjunctions and place; the house's own strength; the natures of the house, its lord and planets in or aspecting it; yogas touching it; exaltation and debilitation of the lords; the lord's dispositor in the Navamsa; the person's age, status and sex; the lagna's own friends and enemies.",
+    "A badly placed lord with a well-supported house: do not predict evil.",
+    "Use the Bhava (house cusp), not only the sign; apply every rule to the Rasi, Bhava and Navamsa charts.",
+    "Dasha rule (as in Vol. II): a bhukti of a planet connected to the house inside a dasha of another connected planet gives that house's results most fully; a connected bhukti in an unconnected dasha gives them weakly."
+  ],
+  "functional_nature_raman": {
+    "note": "Raman's table of functional benefics, malefics and neutrals for each Lagna (ch. 2), with his general rules: benefic lords - the Lagna lord (except the Moon), the 5th and 9th lords (9th stronger), natural malefics owning the 4th, 7th or 10th (10th strongest, 4th weakest); malefic lords - the 3rd, 6th and 11th lords (11th worst, then 6th, then 3rd) and natural benefics owning kendras; neutrals - the Moon as Lagna lord, the Sun or Moon as 8th, 2nd or 12th lord. A kendra-owning benefic stops being malefic when it sits in its own kendra; a kendra-owning malefic stops being benefic there.",
+    "table": {
+      "Aries": {
+        "benefic": [
+          "Jupiter",
+          "Sun",
+          "Mars"
+        ],
+        "malefic": [
+          "Saturn",
+          "Mercury",
+          "Venus"
+        ],
+        "neutral": [],
+        "notes": "Jupiter best; Mercury worst (3rd and 6th lord)"
+      },
+      "Taurus": {
+        "benefic": [
+          "Saturn",
+          "Mercury",
+          "Mars",
+          "Sun"
+        ],
+        "malefic": [
+          "Jupiter",
+          "Moon"
+        ],
+        "neutral": [
+          "Venus"
+        ],
+        "notes": "Saturn best (9th and 10th); Venus neutral as Lagna lord"
+      },
+      "Gemini": {
+        "benefic": [
+          "Venus"
+        ],
+        "malefic": [
+          "Mars",
+          "Jupiter",
+          "Sun"
+        ],
+        "neutral": [
+          "Moon",
+          "Mercury"
+        ],
+        "notes": "Mars worst (6th and 11th)"
+      },
+      "Cancer": {
+        "benefic": [
+          "Mars",
+          "Jupiter"
+        ],
+        "malefic": [
+          "Venus",
+          "Mercury"
+        ],
+        "neutral": [
+          "Saturn",
+          "Moon",
+          "Sun"
+        ],
+        "notes": "Mars better (5th and 10th)"
+      },
+      "Leo": {
+        "benefic": [
+          "Mars",
+          "Sun"
+        ],
+        "malefic": [
+          "Mercury",
+          "Venus"
+        ],
+        "neutral": [
+          "Jupiter",
+          "Moon",
+          "Saturn"
+        ],
+        "notes": "Mars most auspicious"
+      },
+      "Virgo": {
+        "benefic": [
+          "Venus"
+        ],
+        "malefic": [
+          "Moon",
+          "Mars",
+          "Jupiter"
+        ],
+        "neutral": [
+          "Saturn",
+          "Sun",
+          "Mercury"
+        ],
+        "notes": ""
+      },
+      "Libra": {
+        "benefic": [
+          "Saturn",
+          "Mercury",
+          "Venus"
+        ],
+        "malefic": [
+          "Sun",
+          "Jupiter",
+          "Moon"
+        ],
+        "neutral": [],
+        "notes": "Saturn best; Mars a feeble benefic"
+      },
+      "Scorpio": {
+        "benefic": [
+          "Moon",
+          "Jupiter",
+          "Sun"
+        ],
+        "malefic": [
+          "Mercury",
+          "Venus"
+        ],
+        "neutral": [
+          "Mars",
+          "Saturn"
+        ],
+        "notes": "the Moon best"
+      },
+      "Sagittarius": {
+        "benefic": [
+          "Mars",
+          "Sun"
+        ],
+        "malefic": [
+          "Venus",
+          "Saturn",
+          "Mercury"
+        ],
+        "neutral": [
+          "Jupiter",
+          "Moon"
+        ],
+        "notes": ""
+      },
+      "Capricorn": {
+        "benefic": [
+          "Venus",
+          "Mercury",
+          "Saturn"
+        ],
+        "malefic": [
+          "Mars",
+          "Jupiter",
+          "Moon"
+        ],
+        "neutral": [
+          "Sun"
+        ],
+        "notes": "Venus most powerful; Mars worst; the Sun neutral though 8th lord"
+      },
+      "Aquarius": {
+        "benefic": [
+          "Venus",
+          "Sun",
+          "Mars"
+        ],
+        "malefic": [
+          "Jupiter",
+          "Moon"
+        ],
+        "neutral": [
+          "Mercury"
+        ],
+        "notes": ""
+      },
+      "Pisces": {
+        "benefic": [
+          "Moon",
+          "Mars"
+        ],
+        "malefic": [
+          "Saturn",
+          "Sun",
+          "Venus",
+          "Mercury"
+        ],
+        "neutral": [
+          "Jupiter"
+        ],
+        "notes": ""
+      }
+    },
+    "crosscheck_bphs34": [
+      "Aquarius: Mars benefic in Raman, malefic in BPHS"
+    ],
+    "engine": "BPHS 34 stays primary; where Raman calls a planet neutral that BPHS leaves unclassified, the engine uses Raman's neutral."
+  },
+  "yogakarakas": [
+    "A planet owning a kendra and a trikona: Mars for Cancer and Leo, Saturn for Taurus and Libra, Venus for Capricorn and Aquarius.",
+    "A kendra lord joined with a trikona lord gives raja yoga; of the two, the one not blemished by 3rd/6th/8th/11th ownership acts as yogakaraka. The 9th and 10th lords together are the strongest; 4th-5th, 5th-7th, 5th-10th, 4th-9th, 7th-9th pairs are strong enough to override small blemishes.",
+    "The 9th and 10th lords exchanged, either in the other's house, or in full mutual aspect: raja yoga.",
+    "Jupiter and the Moon in mutual aspect or mutual kendras: fame and dignity.",
+    "A yoga has real effect only when its planets are within 12 degrees; judge from the stronger of the Lagna and the Moon."
+  ],
+  "first_house": {
+    "area": "health",
+    "lord_in_houses": {
+      "1": "self-made, independent; well placed: known in the community",
+      "2": "gains, good character, ambitious, supports family",
+      "3": "courageous, fortunate; rise through siblings; music or mathematics",
+      "4": "happy with parents; land, especially from the mother's side; vehicles",
+      "5": "fewer children; fortified: favour of authority, diplomatic or trade service",
+      "6": "debts cleared in the Lagna lord's dasha; fortified: the armed forces or medicine and surgery",
+      "7": "much travel and time abroad; marriage strain; later detachment",
+      "8": "learned, interested in the occult; strong: helpful and religious",
+      "9": "fortunate, protective, religious, a good speaker; family happiness; ancestral property",
+      "10": "professional success, honours, research or specialisation",
+      "11": "steady gains in business, help from an elder sibling",
+      "12": "losses, pilgrimages, little business success; spends on good causes"
+    },
+    "combinations": [
+      "+ All planets aspecting the Lagna: strong and wealthy. A strong Lagna lord with benefics in kendras and no malefic aspect on the Lagna: physical well-being.",
+      "+ Jupiter or Venus in a kendra or trikona: favourable. The Lagna lord in a movable sign aspected by its dispositor: good health and fortune.",
+      "+ The Lagna lord vargottama, exalted or in a friendly drekkana with benefics: happy all life. The Lagna, its lord or the Navamsa Lagna in movable signs: profitable travel.",
+      "- The Lagna lord with the 6th, 8th or 12th lord or with malefics: health suffers (not if benefics aspect). The Lagna lord in the 8th: a weak constitution (unless well aspected).",
+      "- Many malefics in the Lagna: unhappiness. The Lagna or its lord hemmed by malefics (especially Saturn and Rahu): trouble from thieves.",
+      "Build: a dry planet (Sun, Mars, Saturn) in the Lagna or the Lagna in their signs - lean; Cancer, Scorpio or Pisces rising with benefics, a strong watery Lagna lord, or Jupiter in or aspecting the Lagna from water - stout.",
+      "Health: the Sun in the Lagna aspected by Mars - lung or asthma tendency; Mars in the Lagna aspected by the Sun or Saturn - injuries.",
+      "Life phases: the Lagna lord, its navamsa dispositor or the 11th lord in the 2nd - happier after 20; in kendras - after 30; the Lagna lord in the 9th - after 16. Planets 2/12 from each other weaken the chart.",
+      "Raman: a weak Lagna lord in the 3rd, 5th or 7th star from the birth star intensifies its harm; a strong one there gives less good."
+    ],
+    "planets_in_1st": {
+      "Sun": "+ moral, ambitious, healthy, cheerful, popular",
+      "Moon": "0 imaginative, restless, a traveller; success with the public",
+      "Mars": "0 courageous, enterprising, independent; rash, accident-prone",
+      "Mercury": "+ witty, ingenious, well-read, adaptable",
+      "Jupiter": "+ magnetic, optimistic, an influential leader; overeating",
+      "Venus": "+ charming, artistic, attractive; early marriage; fortunate",
+      "Saturn": "0 calm, serious, slow but sure progress; delicate build, early setbacks",
+      "Rahu": "- health needs care, eccentric",
+      "Ketu": "- delicate constitution, restless"
+    },
+    "illness": {
+      "Sun": [
+        "eye trouble",
+        "fevers"
+      ],
+      "Mars": [
+        "injuries and wounds"
+      ],
+      "Rahu": [
+        "illness (not named)"
+      ],
+      "Ketu": [
+        "general weakness"
+      ],
+      "combination 6": [
+        "cough and lung trouble",
+        "injuries and wounds"
+      ]
+    },
+    "dasha_results": {
+      "Sun": "heat ailments, restless travel",
+      "Moon": "health, comforts, fame",
+      "Mars": "worry, minor ailments",
+      "Mercury": "health, fame, education",
+      "Jupiter": "riches, good health",
+      "Venus": "health, happiness",
+      "Saturn": "loss of position, nervous strain",
+      "Rahu": "restless travel, friction",
+      "Ketu": "fevers, unease"
+    },
+    "lagna_lord_dasha": "The Lagna lord's dasha brings the matters of the house it occupies with that house's lord: wealth (2nd), siblings (3rd), vehicles and property (4th), favour from authority and a child (5th), service or illness (6th), travel or marriage (7th), hardship (8th), the father's happiness (9th), a good post (10th), trade gains (11th); the results reverse if the Lagna lord is 6th, 8th or 12th from that lord in the Navamsa.",
+    "rising_signs": "Raman's mental, physical and general tendencies for the twelve rising signs agree in substance with Phaladeepika IX (lagna_signs.json); not repeated."
+  },
+  "second_house": {
+    "area": "money",
+    "lord_in_houses": {
+      "1": "earns by own effort or learning; inheritance if the 9th lord or the Sun joins",
+      "2": "fortified: considerable fortune through business; afflicted: poor food, family illness",
+      "3": "benefit from sisters and the fine arts; thrifty later",
+      "4": "frugal; vehicles, agriculture, land or commission business; help from the mother's side",
+      "5": "unexpected gains through lotteries or favour of authority",
+      "6": "earnings through disputes; afflicted: legal trouble",
+      "7": "money from abroad and foreign trade",
+      "8": "little earning; inherited wealth may dwindle",
+      "9": "wealth; inheritance if the 9th lord is in the Lagna",
+      "10": "respect, learning, earnings by own exertion in several fields",
+      "11": "earns as a lender, banker or by running lodgings",
+      "12": "a respectable government or institutional job"
+    },
+    "combinations": [
+      "+ Jupiter as 2nd lord or unafflicted in the 2nd: much wealth. The Sun in the 2nd not aspected by Saturn: steady fortune. The Moon in the 2nd aspected by Mercury: earns by own effort.",
+      "+ The 2nd and 11th lords exchanged, or both in kendras with Mercury or Jupiter: quite rich. The Lagna lord in the 2nd, the 2nd lord in the 11th, or the 11th lord in the Lagna: great wealth.",
+      "+ The 2nd lord exalted in a kendra with a strong Lagna lord and its dispositor in a kendra: a princely fortune. Jupiter, Venus or Mercury exalted in the 2nd: supports many people.",
+      "+ The 2nd lord with the 10th lord aspected by the Lagna lord's navamsa dispositor: wealth while young. The 2nd and 11th lords with the Lagna lord in a kendra with temporal strength: wealth in middle life.",
+      "+ Mars in the 2nd with the Moon or aspected by Mercury: mathematics. The Sun or Moon aspected by Jupiter or Venus: an able debater.",
+      "- The 2nd lord in the 2nd with malefics: poverty. The 2nd and 3rd lords in the 6th with malefics: poverty. Malefics in the 2nd with the Lagna lord in the 12th aspected by the 10th or 11th lord: chronic debt.",
+      "- The 2nd and 12th lords exchanged: money lost to penalties. The 2nd lord in the 6th, 8th or 12th, or with Saturn, Mars or Gulika: eye trouble; the Sun and Moon in the 2nd: night blindness.",
+      "Source of money by the 2nd lord's house: 1 own effort; 2 without effort (if exchanged with the Lagna lord); 3 travel; 4 mother, inheritance; 5 ancestral property, speculation; 6 brokerage; 7 after marriage; 8 legacies; 9 father, shipping; 10 profession, government favour; 11 many sources; 12 subordinates.",
+      "Arudha Lagna (Raman: as important as the Lagna for finances): malefics in the 11th from it - questionable earnings, benefics - honest; the Arudha in the 11th, 4th, 5th or 7th from the Lagna - wealth; in the 6th, 8th or 12th - hardship."
+    ],
+    "planets_in_2nd": {
+      "Sun": "- money through hard work; friction with authority",
+      "Moon": "+ a large family, money through women, variable finances",
+      "Mars": "0 good earning power, thrifty, argumentative",
+      "Mercury": "+ learned, earns by lecturing and business, thrifty, charitable",
+      "Jupiter": "+ a writer, scholar or scientist; accumulates fortune; good family",
+      "Venus": "+ money through favours, good food, vehicles, a good spouse",
+      "Saturn": "- earning is an uphill struggle unless the 2nd is Libra, Capricorn or Aquarius; gains from metals, mines, labour",
+      "Rahu": "- uncertain finances unless Jupiter aspects",
+      "Ketu": "- losses through fraud; success in spiritual or medical work"
+    },
+    "illness": {
+      "Rahu": [
+        "eye trouble"
+      ],
+      "combination 7": [
+        "eye trouble"
+      ]
+    }
+  },
+  "third_house": {
+    "area": "family_and_children",
+    "lord_in_houses": {
+      "1": "self-made, brave; fortified: dance, music or acting",
+      "2": "unfavourable unless other support",
+      "3": "brave, many friends, contented; several younger siblings",
+      "4": "happy, rich, learned",
+      "5": "financially well off; help from siblings; agriculture or government service",
+      "6": "friction with siblings; fortified: a sibling in the forces or medicine; with the 6th lord: sport",
+      "7": "many ups and downs; fortified: good sibling ties, a sibling abroad",
+      "8": "serious illness or false accusations are risks",
+      "9": "fortune after marriage, long journeys; siblings inherit",
+      "10": "siblings prosper and help; gains from work travel",
+      "11": "earnings with effort, frequent illness",
+      "12": "ups and downs, seclusion"
+    },
+    "combinations": [
+      "+ The 3rd lord and Mars well placed, not in the 6th, 8th or 11th, with benefics: many prosperous siblings. Mars and the 3rd lord in odd signs aspected by male planets: brothers; in even signs aspected by female planets: sisters.",
+      "Courage by the planet with the 3rd lord - Sun: headstrong; Moon: bold mind; Mars: brave; Mercury: cautious; Jupiter: shrewd; Venus: quarrels over romance; Saturn: dull; Rahu or Ketu: bold outside, timid within. The 3rd lord debilitated with malefics: timid.",
+      "Malefics in the 3rd: throat and ear trouble; Mercury with the 3rd lord: throat trouble. Jupiter in the 11th: worry about an elder sibling.",
+      "The number of siblings by navamsas of the 3rd lord, Mars or planets in the 3rd: recorded, not used."
+    ],
+    "planets_in_3rd": {
+      "Sun": "+ courageous, resourceful, successful",
+      "Moon": "0 changes of occupation, travel, active mind",
+      "Mars": "- brave but reckless; strain with siblings; travel risks",
+      "Mercury": "+ sharp, persistent, diplomatic, trade",
+      "Jupiter": "0 optimistic and philosophical; few close friends",
+      "Venus": "0 artistic; low vitality",
+      "Saturn": "0 brave, honoured, success after setbacks; gloom eases with age",
+      "Rahu": "0 bold appearance, sudden news",
+      "Ketu": "0 adventurous, restless"
+    },
+    "illness": {
+      "Mars": [
+        "ear trouble"
+      ],
+      "combination 3": [
+        "ear trouble",
+        "dental trouble"
+      ]
+    }
+  },
+  "fourth_house": {
+    "area": "home_and_property",
+    "lord_in_houses": {
+      "1": "learned; born into a family whose wealth matches the lord's strength",
+      "2": "fortunate, courageous; property from the maternal grandfather",
+      "3": "generous, self-made",
+      "4": "religious, traditional, rich, respected",
+      "5": "loved, self-made; vehicles",
+      "6": "restless, ill-natured tendencies",
+      "7": "generally happy; houses and lands; work near home (fixed 7th) or far (movable)",
+      "8": "property disputes or loss",
+      "9": "fortune in father and property",
+      "10": "political success; skill in chemistry",
+      "11": "self-made, generous; trade in land and livestock",
+      "12": "property and comfort hard to keep"
+    },
+    "combinations": [
+      "+ The 4th lord in the Lagna with strong Venus in the 4th: vehicles, jewels, wealth. The 2nd, 4th and 12th lords in kendras or trikonas: smooth property matters. The 4th lord in the Lagna or 7th: a house without difficulty. The 4th and 10th lords exchanged: land.",
+      "+ Jupiter in the 4th with the 4th lord among benefics: good friends; Jupiter in or aspecting the 4th: a clean heart. The strong 4th and 9th lords aspected by Jupiter in kendras or trikonas: favour from authority. The 4th lord with Mars well placed: a commission in the forces.",
+      "- The 4th lord in a dusthana, or Mars or Saturn in the 4th: property and wealth lost. The 4th or its lord hemmed by malefics: bad company.",
+      "Mother: the Lagna and 4th lords friendly and well placed - a warm bond; the 4th lord 8th from the Lagna or its lord - friction."
+    ],
+    "education": [
+      "Learning from the 4th house and Jupiter (and the 5th for intelligence). The planet most linked to the 4th shows the field: Venus - music; Mercury - astrology; the Sun and Moon - politics, psychology, metaphysics; Sun-Mercury - mathematics; Venus with Mercury or the Sun - poetry; the Sun and Mars with Mercury - logic; Jupiter - scripture.",
+      "Raman's experience: music - Venus in or aspecting the 4th, 5th or 9th (interest: Venus 4th from the Moon); astrology - Mercury in the 4th, the Sun in the 5th, or Sun-Mercury in the 2nd; scripture - Sun-Mercury in the 5th, or Jupiter exalted or in the 2nd, 5th, 9th or 10th; Rahu in the 4th or 5th - diplomacy, reading others' minds."
+    ],
+    "vehicles": [
+      "The 4th and 9th lords together in the Lagna or 7th; Venus in the 4th with the 4th lord or in the 11th; the 4th lord with the Moon or Venus in the 9th, 10th or 11th; Jupiter in or aspecting the 4th with Venus in the 7th (a fine vehicle). The grade depends on strength."
+    ],
+    "planets_in_4th": {
+      "Sun": "0 restless, some inheritance, occult interests; politics hard",
+      "Moon": "+ home, happy family, contented, a leader",
+      "Mars": "- domestic friction; owns property but little peace; politics",
+      "Mercury": "+ education or diplomacy, respected, a good vehicle, music, travel",
+      "Jupiter": "+ learned, happy, favoured, peaceful home, spiritual growth",
+      "Venus": "+ music, refinement, close to the mother, vehicles and houses, domestic harmony",
+      "Saturn": "- sickly early life, little inheritance, wants seclusion (better as Lagna lord)",
+      "Rahu": "- few friends, fraud risk",
+      "Ketu": "- lives away from home, sudden changes"
+    },
+    "illness": {
+      "Saturn": [
+        "wind disorders",
+        "phlegm disorders"
+      ]
+    }
+  },
+  "fifth_house": {
+    "area": "family_and_children",
+    "emotional_nature": {
+      "fire": "serious, independent, generous, energetic (Leo: foresight)",
+      "earth": "retentive memory, deep feeling, private (Taurus optimistic, Capricorn pessimistic, Virgo a blend)",
+      "air": "practical, philosophical, calm, respects tradition (Libra most practical, Aquarius most serious)",
+      "water": "balanced, tolerant, persistent (Scorpio exacting and shrewd, Pisces imaginative and proud)"
+    },
+    "lord_in_houses": {
+      "1": "fortified: authority, a judge or adviser; few children",
+      "2": "a good family, gains from authority, learning, astrology",
+      "3": "fortified: good children and siblings",
+      "4": "a few children; an adviser to those in power",
+      "5": "fortified: success in one's field, mathematics or a religious post",
+      "6": "fortified: a well-known maternal uncle; children delayed",
+      "7": "a child does well abroad; renowned, learned, charming",
+      "8": "paternal property strained by debts; lung tendency",
+      "9": "a teacher; restores temples; a child becomes an orator or author",
+      "10": "a raja yoga: property, favour, a distinguished child",
+      "11": "gains through children, many undertakings succeed, an author",
+      "12": "spiritual quest, non-attachment"
+    },
+    "combinations": [
+      "+ Benefics on the 5th: children. The Lagna lord in the 5th with a strong 5th lord, or the 1st and 5th lords exchanged: children. Strong Jupiter as 5th lord aspected by the Lagna lord: many children.",
+      "+ The 5th lord aspecting or in the Lagna with the Lagna lord likewise toward the 5th, or the two lords in mutual aspect: an obedient child. Jupiter in the 5th: intellect and memory.",
+      "- The 5th lord afflicted and seen by Mars or Rahu: a difficult child. Rahu and Saturn in the 5th: dullness. Aries or Scorpio Lagna with the Sun 5th and Saturn 8th under benefic influence: children late.",
+      "Child-loss and 'family extinction' combinations in the chapter are never predicted; they lower the children score only."
+    ],
+    "planets_in_5th": {
+      "Sun": "- children and comforts limited; heart strain",
+      "Moon": "+ clear mind, happiness from children, land and gems, serves the state, speculation",
+      "Mars": "- restless mind, trouble through children, colic",
+      "Mercury": "+ learned, children, an adviser, intelligent",
+      "Jupiter": "+ law and logic, an adviser, many children, good friends",
+      "Venus": "+ poetic, friends, beautiful children, wealth, speculation succeeds",
+      "Saturn": "- sorrows through children, unsteady fortune",
+      "Rahu": "- colic, heart strain",
+      "Ketu": "- stomach trouble; later spirituality"
+    },
+    "illness": {
+      "Sun": [
+        "heart trouble"
+      ],
+      "Mars": [
+        "stomach trouble"
+      ],
+      "Rahu": [
+        "stomach trouble",
+        "heart trouble"
+      ],
+      "Ketu": [
+        "stomach trouble"
+      ]
+    }
+  },
+  "sixth_house": {
+    "area": "rivals_and_disputes",
+    "lord_in_houses": {
+      "1": "well aspected: the forces, defence or prisons",
+      "2": "family sorrow, money lost to rivals, eye, teeth or speech trouble",
+      "3": "friction with siblings",
+      "4": "breaks in education, home troubles",
+      "5": "sickly children; good fortune through the maternal uncle",
+      "6": "many cousins; with a weak Lagna lord: chronic illness",
+      "7": "marriage within the family; marriage strain",
+      "8": "debts and illness if afflicted",
+      "9": "benefits from cousins; friction with the father",
+      "10": "sinful tendencies; weak: dismissal",
+      "11": "an elder sibling in law or judgement",
+      "12": "hardship"
+    },
+    "combinations": [
+      "Malefics in or aspecting the 6th: few rivals; benefics: more rivals. The 6th lord in a kendra aspected by malefics, or many malefics in the 6th: trouble from rivals. The 6th lord in a benefic's sign aspected by benefics: many friends.",
+      "Disease by the planet joining the 6th lord in the Lagna - Sun: high fevers; Moon: water retention; Mars: glandular swellings or ulcers; Mercury: bile; Jupiter: wasting illness; Venus: sexual-health trouble; Saturn: nerves.",
+      "The 6th and 8th lords in the 7th and 8th: piles. The Moon with Mars in the 6th: jaundice. Saturn or Mars in the 6th aspected by Rahu or the Sun with a weak Lagna lord: lingering illness. Saturn with Mandi in the 6th aspected by the Sun, Mars or Rahu: heart or lung trouble.",
+      "The Lagna lord in the 6th aspected by the 6th lord, or both in the Lagna or 4th: trouble from relatives."
+    ],
+    "planets_in_6th": {
+      "Sun": "+ a successful administrator, few rivals (afflicted by Saturn: heart strain)",
+      "Moon": "0 success in subordinate posts; health needs care in childhood",
+      "Mars": "+ victorious; worries from relatives",
+      "Mercury": "0 respected but quarrelsome; education interrupted",
+      "Jupiter": "0 feared by rivals, good health, digestion weak",
+      "Venus": "0 no rivals; favours from women",
+      "Saturn": "+ courageous, few rivals; gains through contracts or mining",
+      "Rahu": "0 long-lived and wealthy but troubled by rivals",
+      "Ketu": "+ the best place for Ketu: fame, authority, no rivals"
+    },
+    "illness": {
+      "Sun": [
+        "heart trouble"
+      ],
+      "Moon": [
+        "stomach trouble"
+      ],
+      "Jupiter": [
+        "indigestion"
+      ],
+      "combination 2": [
+        "fevers",
+        "fluid retention (dropsy)",
+        "bile and wind disorders",
+        "wasting illness",
+        "nervous disorders"
+      ],
+      "combination 3": [
+        "piles",
+        "jaundice",
+        "chronic illness",
+        "heart trouble",
+        "cough and lung trouble"
+      ]
+    },
+    "medical_astrology": [
+      "The Moon (mind) is the first factor, Mercury (nerves) the second; health stays sound when the Sun and Moon are strong even if the Lagna is weak.",
+      "The Moon with Saturn and no benefic aspect: stubbornness and melancholy; with Adhi or Gajakesari yoga: a balanced mind and good memory; Mars in close contact: emotional and erratic; Rahu (Chandra-Chandala): unhealthy obsessions.",
+      "The strongest planet shows the constitution - Sun: balanced health, weak eyes; Mars: sanguine, inflammation, injuries; Mercury: nerves, liver, digestion; Jupiter: overindulgence; Venus: generative organs; Saturn: varicose veins, worry, spine."
+    ],
+    "not_used": "Years of illness by combination (e.g. 'leprosy in the 20th year'), imprisonment and tragic or violent death readings."
+  }
+}
