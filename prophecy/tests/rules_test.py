@@ -510,5 +510,11 @@ for _h in ("first_house", "second_house", "third_house", "fourth_house", "fifth_
     for _k, _v in _sec.get("illness", {}).items():
         check(f"htj1 themes: {_h} {_k}", all(i in themes for i in _v))
 
+# 43. Raman's Standard Horoscope shadbala: printed totals equal the sum of components (Mercury to Saturn exactly; Sun within 1).
+_rb = json.loads((ROOT / "parashara/shadbala.json").read_text(encoding="utf-8"))["raman_graha_bhava_balas"]["test_chart"]
+for _pl, _tot in _rb["totals_virupas_printed"].items():
+    _sum = sum(_rb["components_virupas"][k][_pl] for k in _rb["components_virupas"])
+    check(f"raman shadbala total: {_pl}", abs(_sum - _tot) <= (1.0 if _pl == "Sun" else 0.1), f"{_sum} vs {_tot}")
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)
