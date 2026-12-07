@@ -482,5 +482,57 @@
  "engine": {
   "status": "engine-design",
   "rule": "For a requested activity: (1) remove days failing tara or chandra bala for the visitor (and, for a partnership, for both partners); (2) remove the activity's 'avoid' days, stars and tithis and the general faults; (3) score the rest by the activity's best stars, siddha and amrita-siddha yogas and Pushya; (4) with a birth time and place, check the lagna rules and antidotes. Show the best two or three dates with plain reasons."
+ },
+ "mc_crosscheck": {
+  "source": "Muhurta Chintamani with Piyushadhara commentary (1954 Sanskrit edition), II.24, II.27, II.56-57",
+  "buying_II56": {
+   "stars": [
+    "Revati",
+    "Shatabhisha",
+    "Ashwini",
+    "Swati",
+    "Shravana",
+    "Chitra"
+   ],
+   "rule": "Good for buying, forbidden for selling (Dipika: and the reverse for the selling stars). Other stars are middling for both."
+  },
+  "selling_II57": {
+   "stars": [
+    "Purva Phalguni",
+    "Purva Ashadha",
+    "Purva Bhadrapada",
+    "Vishakha",
+    "Krittika",
+    "Ashlesha",
+    "Bharani"
+   ],
+   "chart": "benefics in kendras and trikonas, malefics in 3, 6, 11, Aquarius not rising, a good tithi"
+  },
+  "opening_shop_II57": {
+   "stars": "the tender, fixed and swift stars (commentary: Anuradha, Mrigashira, Revati, Rohini, the three Uttaras, Ashwini, Pushya, Hasta)",
+   "avoid": "rikta tithis (4, 9, 14), Tuesday, Aquarius lagna",
+   "chart": "Moon or Venus in the lagna; malefics not in the 8th or 12th; benefics in the 2nd, 10th and 11th"
+  },
+  "money_not_recovered_II24": "Money lent, deposited or entrusted under the sharp (Mula, Jyeshtha, Ardra, Ashlesha), mixed (Krittika, Vishakha), fixed (Rohini, the three Uttaras) or fierce (the three Purvas, Bharani, Magha) stars, or in Vishti karana or Vyatipata, is not recovered.",
+  "lending_II27": {
+   "stars": [
+    "Swati",
+    "Punarvasu",
+    "Chitra",
+    "Anuradha",
+    "Mrigashira",
+    "Revati",
+    "Vishakha",
+    "Pushya",
+    "Shravana",
+    "Dhanishta",
+    "Shatabhisha",
+    "Ashwini"
+   ],
+   "note": "Vishakha is allowed for lending despite being 'mixed' (commentary).",
+   "chart": "a movable lagna; benefics in the 9th and 5th, no malefics there; the 8th empty"
+  },
+  "loan_days_II27": "Do not take a loan on Tuesday; do not lend on Wednesday; repay debt on Tuesday; save on Wednesday (Jyotisha Prakasha, quoted). Do not borrow at a solar ingress, in Vriddhi yoga or on a Sunday with Hasta - the debt then passes down the family.",
+  "conflicts_with_raman": "Raman forbids lending in Punarvasu and Shatabhisha (and Uttara Phalguni, which MC also forbids as a fixed star); MC lists Punarvasu and Shatabhisha as good. Raman's buying-for-business star is Pushya; MC's buying stars do not include Pushya but it is a swift star good for opening a shop. Engine: follow MC for buy, sell and lend (the classical source), treat Punarvasu and Shatabhisha as 'neutral' for lending, and keep Pushya for starting a business."
  }
 }
