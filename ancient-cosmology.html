@@ -24,6 +24,29 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Ocean of Wisdom">
 <meta name="mobile-web-app-capable" content="yes">
+<style>
+.zd{margin:22px 0;padding:20px 22px;border-radius:16px;background:linear-gradient(160deg,#0e4d55,#0b2f36);border:1px solid rgba(216,173,67,.45)}
+.zd h3{margin:0 0 12px;color:#f0d58d;font-size:19px}
+.zd-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.zd-stat{background:rgba(7,37,41,.55);border:1px solid rgba(111,224,212,.22);border-radius:12px;padding:12px 14px}
+.zd-stat small{display:block;color:#6fe0d4;font:700 11px/1.3 'Noto Sans',sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.zd-stat b{display:block;margin-top:5px;color:#f0d58d;font-size:22px;line-height:1.2}
+.zd-stat span{display:block;margin-top:3px;color:#c6d3e4;font-size:13.5px;line-height:1.45}
+.zd-slide{margin-top:18px}
+.zd-slide label{display:block;color:#e6edf3;font-weight:600;margin-bottom:6px}
+.zd-slide input{width:100%;accent-color:#d8ad43}
+.zd-bar{position:relative;height:16px;margin-top:10px;border-radius:999px;background:rgba(255,255,255,.08);overflow:hidden}
+.zd-bar i{position:absolute;left:0;top:0;bottom:0;background:linear-gradient(90deg,#6fe0d4,#d8ad43);border-radius:999px}
+.zd-out{margin-top:8px;color:#c6d3e4;font-size:14.5px;line-height:1.55}
+.zd-out strong{color:#f0d58d}
+.zd-cta{margin:14px 0 0}
+.zd-cta a{display:inline-block;padding:10px 18px;border-radius:999px;background:#f0d58d;color:#0b2d33;font-weight:800;text-decoration:none}
+.zd-cta a:hover{background:#f6e2a6}
+.yuga-table{width:100%;border-collapse:collapse;margin:12px 0 4px;font-size:14.5px}
+.yuga-table th,.yuga-table td{padding:8px 10px;border-bottom:1px solid rgba(255,255,255,.1);text-align:left}
+.yuga-table th{color:#6fe0d4;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.yuga-table td:last-child,.yuga-table th:last-child{text-align:right}
+</style>
 </head>
 <body>
 <main id="oow-page-content" class="oow-article">
@@ -38,6 +61,7 @@
 <div class="kf"><dt>Astronomy</dt><dd>Recorded, modelled motions of the sky</dd></div>
 <div class="kf"><dt>Traditions compared</dt><dd>India · Mesopotamia · Egypt · Greece · China</dd></div>
 <div class="kf"><dt>Time</dt><dd>Linear, cyclical or layered — depending on the source</dd></div>
+<div class="kf"><dt>Two zodiacs</dt><dd>Why Jyotish signs differ from Western ones, live</dd></div>
 <div class="kf"><dt>Approach</dt><dd>Evidence first; interpretation flagged as such</dd></div>
 </dl>
 
@@ -53,6 +77,40 @@
 <h2>India: questions about origins and cycles of time</h2>
 <p>Indian traditions preserve more than one way of speaking about the cosmos. The Vedic corpus is not a single doctrine, and it is certainly not modern astrophysics in disguise. The famous creation hymn of the Rigveda, the <strong>Nasadiya Sukta</strong> (10.129), reflects on the origin of existence through a chain of questions. Its closing movement is remarkable for its restraint: rather than offering a mechanical account of creation, it wonders whether even the highest overseer in the highest heaven truly knows how it all arose. It is poetry and philosophy — a meditation on the limits of knowledge — not a scientific hypothesis.</p>
 <p>Later Hindu traditions developed elaborate accounts of <strong>cosmic time</strong>, with vast cycles of creation, preservation and dissolution measured in yugas and kalpas. These ideas vary across texts and schools. Jain cosmology and the Buddhist cosmological systems have their own structures, realms and accounts of time; they should not be folded into a single "Indian model." Such texts are valuable evidence for philosophical imagination, religious practice and historical ideas about time — but their symbolic and theological claims are not measurements in contemporary physics.</p>
+
+<h2 id="two-zodiacs">Two zodiacs: from the sky's slow turning to the birth chart</h2>
+<p>The Earth's axis wobbles like a slowing top, so the point where the Sun crosses the equator in spring, the <strong>equinox</strong>, slides backwards against the stars by about one degree every 72 years: a full circle takes roughly 25,800 years. The Greek astronomer Hipparchus noticed this shift in the second century BCE. The <em>Surya Siddhanta</em> (3.9–12) describes the equinox swinging back and forth by up to 27 degrees instead, a model of oscillation that modern astronomy does not support; the shift is continuous.</p>
+<p>This is why there are two zodiacs. The <strong>tropical</strong> zodiac of Western astrology starts Aries at the equinox, so it moves with the seasons. The <strong>sidereal</strong> zodiac of Jyotish starts Aries at a fixed point among the stars. The gap between them is the <strong>ayanamsa</strong>. The two zodiacs lined up in the early centuries CE and have been drifting apart since, so most people's Sun sign in Jyotish is one sign earlier than in a Western horoscope. The Prophecy Engine uses the sidereal zodiac with the Lahiri ayanamsa, the standard adopted by India's Calendar Reform Committee in the 1950s.</p>
+
+<div class="zd" id="zd" aria-live="polite">
+<h3>The two zodiacs today, worked out in your browser</h3>
+<div class="zd-grid">
+  <div class="zd-stat"><small>Ayanamsa today (Lahiri)</small><b id="zd-ay">…</b><span>The gap between the two zodiacs.</span></div>
+  <div class="zd-stat"><small>The Sun today</small><b id="zd-sun">…</b><span id="zd-sun-note">Tropical and sidereal signs.</span></div>
+  <div class="zd-stat"><small>Kali Yuga, by the Surya Siddhanta</small><b id="zd-kali">…</b><span>Years since it began, at midnight in Ujjain, 17–18 February 3102 BCE.</span></div>
+</div>
+<div class="zd-slide">
+  <label for="zd-year">Move through time: <span id="zd-year-out">2026</span></label>
+  <input type="range" id="zd-year" min="-1000" max="4000" step="1" value="2026">
+  <div class="zd-bar" aria-hidden="true"><i id="zd-bar"></i></div>
+  <p class="zd-out" id="zd-text">…</p>
+</div>
+<p class="zd-cta"><a href="/prophecy/">See your chart in the sidereal zodiac →</a></p>
+</div>
+
+<h3>Cosmic time in the Surya Siddhanta</h3>
+<p>The <em>Surya Siddhanta</em> (1.15–21) builds its calendar on a great cycle, the <strong>mahayuga</strong> of 4,320,000 years, divided into four ages in the ratio 4 : 3 : 2 : 1. A thousand mahayugas make a <strong>kalpa</strong>, one day of Brahma. These numbers let the astronomers count whole revolutions of every planet from a single starting point. They are a framework for calculation, not a measurement of the universe's age, though a kalpa of 4.32 billion years happens to be close in size to the age of the Earth (about 4.5 billion years).</p>
+<table class="yuga-table">
+<thead><tr><th>Age</th><th>Share</th><th>Years</th></tr></thead>
+<tbody>
+<tr><td>Krita (Satya) Yuga</td><td>4</td><td>1,728,000</td></tr>
+<tr><td>Treta Yuga</td><td>3</td><td>1,296,000</td></tr>
+<tr><td>Dvapara Yuga</td><td>2</td><td>864,000</td></tr>
+<tr><td>Kali Yuga</td><td>1</td><td>432,000</td></tr>
+<tr><td><strong>Mahayuga</strong></td><td>10</td><td><strong>4,320,000</strong></td></tr>
+</tbody>
+</table>
+<p>For the calendar you can use today, see the <a href="/calendar/">Surya Siddhanta Calendar</a>; for what Jyotish reads in the sky, see the <a href="/jyotish/">Jyotish Reference Guide</a>.</p>
 
 <h2>Mesopotamia: creation narratives and the observed sky</h2>
 <p>Mesopotamian cosmological thought is reconstructed from Sumerian and Akkadian compositions, hymns, god-lists, ritual texts, celestial omens and astronomical records. The creation epic commonly called <em>Enūma Eliš</em> presents one account of divine conflict and cosmic ordering, in which the ordered world is shaped from the body of a primeval being. Other texts preserve different genealogies and images of the earliest universe, so scholars avoid assuming that every Mesopotamian community held one uniform cosmology.</p>
@@ -91,6 +149,41 @@
 </main>
 
 <section class="oow-topic-tags" aria-labelledby="oow-tags-title"><h2 id="oow-tags-title">Explore related topics</h2><nav aria-label="Related topics"><a class="oow-topic-tag" href="/calendar/">Surya Siddhanta Calendar</a><a class="oow-topic-tag" href="/world-ancient-languages.html">Ancient Languages</a><a class="oow-topic-tag" href="/hinduism.html">Hinduism</a><a class="oow-topic-tag" href="/world-civilisations.html">World Civilisations</a></nav></section>
+<script src="/assets/sky/astronomy.browser.min.js" defer></script>
+<script src="/prophecy/js/calc.js" defer></script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var yIn = document.getElementById('zd-year'); if (yIn) yIn.value = new Date().getFullYear();
+  var C = window.OOWCalc, A = window.Astronomy, $ = function (id) { return document.getElementById(id); };
+  if (!C || !A || !$('zd')) { var z = $('zd'); if (z) z.querySelector('.zd-grid').innerHTML = '<p class="zd-out">The live figures could not be worked out in this browser.</p>'; return; }
+  var J2000 = 2451545.0, dms = function (d) { var deg = Math.floor(d), m = Math.round((d - deg) * 60); if (m === 60) { deg++; m = 0; } return deg + '\u00b0 ' + (m < 10 ? '0' : '') + m + '\u2032'; };
+  var jdNow = Date.now() / 86400000 + 2440587.5, ayNow = C.lahiri(jdNow);
+  $('zd-ay').textContent = dms(ayNow);
+  var sid = C.siderealPositions(A.MakeTime(new Date())).lon.Sun, trop = (sid + ayNow) % 360;
+  var tSign = C.SIGNS[Math.floor(trop / 30)], sSign = C.SIGNS[Math.floor(sid / 30)];
+  $('zd-sun').textContent = tSign === sSign ? tSign : tSign + ' \u2192 ' + sSign;
+  $('zd-sun-note').textContent = tSign === sSign ? 'Today both zodiacs place the Sun in ' + tSign + '.' : 'Western (tropical) ' + tSign + '; Jyotish (sidereal) ' + sSign + '.';
+  // Kali epoch: midnight at Ujjain, 17/18 February 3102 BCE (JD 588465.5); the Surya Siddhanta's sidereal year.
+  var kali = (jdNow - 588465.5) / 365.258756;
+  $('zd-kali').textContent = Math.floor(kali).toLocaleString('en-IN') + ' years';
+  // The year when the two zodiacs coincided, by Lahiri's definition.
+  var lo = -2000, hi = 2000, jdY = function (y) { return J2000 + (y - 2000) * 365.25; };
+  for (var i = 0; i < 60; i++) { var mid = (lo + hi) / 2; if (C.lahiri(jdY(mid)) > 0) hi = mid; else lo = mid; }
+  var zero = Math.round(lo);
+  var yr = function (y) { return y <= 0 ? (1 - y) + ' BCE' : y + ' CE'; };
+  function show() {
+    var y = +$('zd-year').value, ay = C.lahiri(y === new Date().getFullYear() ? jdNow : jdY(y));
+    $('zd-year-out').textContent = yr(y);
+    $('zd-bar').style.width = Math.min(100, Math.abs(ay) / 30 * 100) + '%';
+    var txt;
+    if (Math.abs(y - zero) < 15) txt = 'Around <strong>' + yr(zero) + '</strong> the two zodiacs lined up: the tropical and sidereal signs were the same.';
+    else if (ay > 0) txt = 'In ' + yr(y) + ' the gap is <strong>' + dms(ay) + '</strong>, so the sidereal sign of a birth date is ' + (ay < 30 ? 'often one sign behind' : 'one or two signs behind') + ' the tropical one. The zodiacs matched around ' + yr(zero) + '.';
+    else txt = 'In ' + yr(y) + ' the gap is <strong>' + dms(-ay) + '</strong> the other way: the zodiacs had not yet lined up; they would do so around ' + yr(zero) + '.';
+    $('zd-text').innerHTML = txt;
+  }
+  $('zd-year').addEventListener('input', show); show();
+});
+</script>
 <script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});}</script>
 <script src="/owl-guide.js" defer></script>
 </body></html>
