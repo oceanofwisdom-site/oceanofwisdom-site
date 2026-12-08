@@ -206,7 +206,7 @@ Numbering follows the 63-book count agreed with the owner (Jaimini counted as fo
 52. R.G. Rao, Essence of Nadi Astrology - done
 53. Satya Jataka / Dhruva Nadi - done
 54. Core of Nadi Astrology - done
-55. S.P. Khullar, Key to KP Cuspal System - pending
+55. S.P. Khullar, Key to KP Cuspal System - done
 56. S.P. Khullar, Kalamsa and Cuspal Interlinks - pending
 57. Baskaran, Applications of Cuspal Interlinks - pending
 58. S.P. Khullar, Your True Horoscope (rectification) - pending
@@ -224,3 +224,4 @@ Numbering follows the 63-book count agreed with the owner (Jaimini counted as fo
 - 54 R.G. Rao, Core of Nadi Astrology (text layer): done - nadi/core_of_nadi.json, used by the marriage match and the 'Nadi view'. Stored: extra Nadi karakas, the partner method (Venus for the wife in a male chart, Mars for the husband in a female chart; planets joined, in trine and in the 7th, the 2nd minor), 60 Venus combinations and 62 Mars combinations as softened partner tendencies (fidelity, rift and late-marriage items marked as marriage-match risk factors only), four combinations Rao flags for marriage strain in any chart, and two temperament notes. Gender-dependent tables are skipped for visitors who do not identify as male or female and are not applied to same-sex couples. Not used: the ~100 single-chart case readings, past-life and spirit items, death and danger items, body-shaming and caste remarks, 'marriage not advisable' verdicts and remedy suggestions. Test section 49.
 
 **Nadi group complete (books 50-54).**
+- 55 S.P. Khullar with R.S. Gaunt, Key to Learn Sub Sub & Cuspal Interlinks Theory (text layer): done - kp/khullar_kcil.json, a school-choice 'KP - Khullar (KCIL)' mode offered only for exact or rectified birth times. Stored: Khullar ayanamsa formula (reproduces the four ayanamsa values printed on the book's charts to 1 arc-second; about 5' more than the stored KP fit), sub and sub-sub division, positional and stellar status, the nodes acting as their sign and star lords, the sub-lord rules ('star proposes, sub disposes'; involvement and commitment), the sub-sub lord as end result, cusp promise from the cusp sub-sub lord in three steps, Appendix B's primary and supporting cusps (70 event rows), dasha-level and transit-chain rules, and the rectification conditions (the sex-of-native arc check kept as an optional, gender-dependent aid). Not used: suicide, death, zero-longevity and death-time-chart rules, and the rape, criminality and imprisonment rows. Test section 50.

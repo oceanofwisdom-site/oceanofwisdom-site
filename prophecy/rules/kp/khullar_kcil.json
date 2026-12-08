@@ -1,0 +1,437 @@
+{
+ "title": "Khullar Cuspal Interlinks (KCIL) - sub-sub theory",
+ "status": "text-verified",
+ "engine_use": "School-choice 'KP - Khullar (KCIL)' mode beside the stored KP Reader rules. KCIL needs birth time to the second (cusp sub-sub lords change every few seconds of time), so the engine offers it only for rectified or exact birth times and labels results 'requires an exact birth time'. Death, suicide, 'zero longevity' and rape/criminality queries are never computed.",
+ "sources": {
+  "key": "S.P. Khullar with R.S. Gaunt, Key to Learn Sub Sub & Cuspal Interlinks Theory (workshop lessons 1-15 and appendices; text layer of the copy in the owner's repository)"
+ },
+ "not_used": "Lesson 9's suicide-promise rules, the father's-death and 'twin deaths' case studies, Appendix A (zero longevity and death-time charts, Moon's star on the day of death), the death and maraka/badhaka conditions in lessons 10-11, and the rape, criminality, imprisonment and 'unnatural death' rows of Appendix B.",
+ "setup": {
+  "houses": "Placidus cusps (as the stored KP rules).",
+  "ayanamsa_khullar": {
+   "formula": "Khullar ayanamsa (degrees) = (50.2388475 / 3600) x (YR - 292 + 261/365 + ((MN - 1) x 30 + DY) / 365) - the pre-2003 'KP New/Refined' formula; later software calls it Khullar ayanamsa.",
+   "difference": "About 5 arc-minutes larger than the stored KP (Krishnamurti) ayanamsa fit (2000: 23 deg 50.7' against 23 deg 45.6'). The engine uses the Khullar value only in KCIL mode.",
+   "check": "Reproduces the ayanamsa printed on the book's example charts to within 1 arc-second: 21-03-1941 - 23 deg 01' 31\"; 07-09-1972 - 23 deg 27' 51\"; 12-02-1976 - 23 deg 30' 43\"; 26-12-1999 - 23 deg 50' 42\".",
+   "test_vectors": [
+    [
+     1941,
+     3,
+     21,
+     "23-01-31"
+    ],
+    [
+     1972,
+     9,
+     7,
+     "23-27-51"
+    ],
+    [
+     1976,
+     2,
+     12,
+     "23-30-43"
+    ],
+    [
+     1999,
+     12,
+     26,
+     "23-50-42"
+    ]
+   ]
+  },
+  "divisions": "Each star (13 deg 20') is divided into 9 subs in Vimshottari proportion starting from the star's own lord, and each sub into 9 sub-subs in the same proportion starting from the sub's lord (Appendix C tables). The four co-rulers of any point are its sign, star, sub and sub-sub lords.",
+  "outer_planets": "Uranus, Neptune and Pluto rule no star and have no dasha; they always have positional status and act for the houses they occupy and appear in."
+ },
+ "planet_houses": {
+  "positional_status": "A planet has positional status (PS) when (1) no planet is in its star, (2) it is in its own star, (3) it exchanges stars with another planet, or (4) it is in a node's star and the node represents it.",
+  "ps_houses": "A planet with PS gives the houses it occupies (Placidus bhava) and the houses whose cusps it co-rules as sign, star, sub or sub-sub lord.",
+  "stellar_status": "Every planet always gives the houses of its star lord: the house the star lord occupies and the cusps it co-rules. A planet without PS gives only these.",
+  "nodes": "Rahu and Ketu act three ways: as themselves (PS and stellar status), as their sign lord and as their star lord ('Rahu represents' those planets). A planet in a node's star is also read as in the star of each planet the node represents; likewise for a node as sub or sub-sub lord.",
+  "sub_lord": "The planet's sub lord qualifies the houses its star lord offers. Rule 1 - 'star proposes, sub disposes': from each house the planet offers, the sub lord's cuspal positions in the 1st, 3rd, 5th, 9th or 11th from it are favourable, the 2nd, 6th, 10th neutral, the 4th, 7th, 8th, 12th unfavourable. Rule 2 - 'star shows involvement, sub commitment': if the sub lord appears in a cusp that takes part in the event, the event can happen even when that cusp is unfavourable from the star-lord house (e.g. 5th involved, 11th committed: a child or romance, though the 11th is 7th from the 5th).",
+  "sub_sub_lord": "The sub-sub lord gives the end result of what the sub lord has qualified (e.g. a planet promising marriage through its star and sub, with its sub-sub lord only in the 6th and 12th, may see the proposal fall through).",
+  "worked_example": "In the book's chart 1, Mars has PS (no planet in its star): it occupies the 2nd and co-rules cusps 1, 6, 5 and 8, so it gives houses 1, 2, 5, 6, 8; through its star lord the Sun (in the 4th, co-ruling cusps 3, 7, 10) it adds 3, 4, 7, 10."
+ },
+ "cusp_promise": {
+  "rule": "What a house promises is read from the sub-sub lord (SSL) of its cusp: the SSL's star lord (or the SSL itself if it has PS) shows the houses it links to, and the SSL's sub lord qualifies them. An event not promised by the relevant cusp's SSL does not happen, whatever the dashas; a promise is a possibility, not a guarantee.",
+  "steps": [
+   "1. The Ascendant's SSL must link to the event's primary cusp, directly (its star lord in that cusp, or PS) or indirectly (star lord in the 11th, sub lord in the primary cusp).",
+   "2. Fix the primary and supporting cusps for the event (table below).",
+   "3. The primary cusp's SSL must link to the supporting cusps; its sub lord in the 4th, 7th, 8th or 12th from the primary cusp shows delay or difficulty, in the 3rd from it (multiplication) or the 11th, ease."
+  ],
+  "nodes_as_ssl": "When Rahu or Ketu is a cusp's SSL, read the promise three times - as the node, as its sign lord and as its star lord - and add them; if they conflict the promise is weak and the node's own reading takes precedence."
+ },
+ "primary_supporting_cusps": {
+  "note": "Khullar's Appendix B (adapted from his horary tables). Supporting cusps in brackets weigh more in judging the promise.",
+  "rows": [
+   [
+    "Proneness to illness",
+    "1",
+    "6, 8, 12"
+   ],
+   [
+    "Success through own effort",
+    "1",
+    "11 (6)"
+   ],
+   [
+    "Status and respect",
+    "1",
+    "10, 11"
+   ],
+   [
+    "Financial status",
+    "2",
+    "6, 11"
+   ],
+   [
+    "Obtaining a loan",
+    "2",
+    "11 (6)"
+   ],
+   [
+    "Jewellery",
+    "2",
+    "11"
+   ],
+   [
+    "Speech or vision difficulty",
+    "2",
+    "12, 8"
+   ],
+   [
+    "Insurance claim",
+    "2",
+    "8, 11"
+   ],
+   [
+    "Medical claim",
+    "2",
+    "6, 8, 11"
+   ],
+   [
+    "Signing a contract",
+    "3",
+    "6, 9, 11"
+   ],
+   [
+    "Filing a court case",
+    "3",
+    "6, 11"
+   ],
+   [
+    "Passport, visa, green card",
+    "3",
+    "9, 11, 12"
+   ],
+   [
+    "Starting a journey",
+    "3",
+    "5, 9, 11"
+   ],
+   [
+    "Change of place, transfer",
+    "3",
+    "10, 11, 12"
+   ],
+   [
+    "Publishing or programming as profession",
+    "3",
+    "2, 11 (10)"
+   ],
+   [
+    "Basic education",
+    "4",
+    "11"
+   ],
+   [
+    "Buying property, vehicle, furniture",
+    "4",
+    "9, 11, 12"
+   ],
+   [
+    "Selling property",
+    "4",
+    "3, 5, 10"
+   ],
+   [
+    "Moving into a new home",
+    "4",
+    "11"
+   ],
+   [
+    "Mother's proneness to illness",
+    "4",
+    "9, 11, 3"
+   ],
+   [
+    "Engineering as study",
+    "4",
+    "10"
+   ],
+   [
+    "Medicine as study",
+    "4",
+    "6"
+   ],
+   [
+    "Law as study",
+    "4",
+    "6 or 9"
+   ],
+   [
+    "Fine arts as study",
+    "4",
+    "5"
+   ],
+   [
+    "Child birth, pregnancy",
+    "5",
+    "2, 11"
+   ],
+   [
+    "Love marriage",
+    "5",
+    "7, 11"
+   ],
+   [
+    "Success in sports",
+    "5",
+    "6, 11"
+   ],
+   [
+    "Sports, arts, film or speculation as profession",
+    "5",
+    "2, 11 (10)"
+   ],
+   [
+    "Caesarean birth",
+    "5",
+    "2, 8"
+   ],
+   [
+    "Getting a loan",
+    "6",
+    "2, 11"
+   ],
+   [
+    "Success in competition or litigation",
+    "6",
+    "1, 11"
+   ],
+   [
+    "Recovery from illness",
+    "6",
+    "5, 11"
+   ],
+   [
+    "Medical practice",
+    "6",
+    "2, 11 (10)"
+   ],
+   [
+    "Marriage",
+    "7",
+    "5, 11"
+   ],
+   [
+    "Second child",
+    "7",
+    "2, 11"
+   ],
+   [
+    "Partnership",
+    "7",
+    "5, 11"
+   ],
+   [
+    "Engagement",
+    "7",
+    "3, 9, 11"
+   ],
+   [
+    "Theft",
+    "7",
+    "2, 12"
+   ],
+   [
+    "Unexpected gains",
+    "8",
+    "2, 11"
+   ],
+   [
+    "Unexpected loss",
+    "8",
+    "5, 12"
+   ],
+   [
+    "Gifts",
+    "8",
+    "6, 11"
+   ],
+   [
+    "Inheritance of money",
+    "8",
+    "2, 11"
+   ],
+   [
+    "Inheritance of property",
+    "8",
+    "4, 11"
+   ],
+   [
+    "Depression",
+    "8",
+    "1, 3, 12"
+   ],
+   [
+    "Surgery as profession",
+    "8",
+    "2, 11 (10)"
+   ],
+   [
+    "Long journeys",
+    "9",
+    "3, 12"
+   ],
+   [
+    "Higher education",
+    "9",
+    "11 (4)"
+   ],
+   [
+    "Second marriage",
+    "9",
+    "7, 11"
+   ],
+   [
+    "Third child",
+    "9",
+    "2, 11"
+   ],
+   [
+    "Father's proneness to illness",
+    "9",
+    "2, 4, 8"
+   ],
+   [
+    "Spiritual progress",
+    "9",
+    "6, 11"
+   ],
+   [
+    "Service or business",
+    "10",
+    "6, 7"
+   ],
+   [
+    "Commission business",
+    "10",
+    "3, 11"
+   ],
+   [
+    "Name and fame",
+    "10",
+    "1, 11"
+   ],
+   [
+    "Promotion",
+    "10",
+    "2, 6, 11"
+   ],
+   [
+    "Retirement, break in service",
+    "10",
+    "5, 9"
+   ],
+   [
+    "Problems at work",
+    "10",
+    "5, 8"
+   ],
+   [
+    "Suspension or removal",
+    "10",
+    "5, 6, 9 (8)"
+   ],
+   [
+    "Export business",
+    "10",
+    "2, 6, 11 (12)"
+   ],
+   [
+    "Teaching as profession",
+    "10",
+    "2, 6, 11 (4, 9)"
+   ],
+   [
+    "Law or politics as profession",
+    "10",
+    "2, 6, 11 (9)"
+   ],
+   [
+    "Success in love",
+    "11",
+    "5, 7"
+   ],
+   [
+    "Fulfilment of desires",
+    "11",
+    "1"
+   ],
+   [
+    "Repaying a loan",
+    "12",
+    "5, 8"
+   ],
+   [
+    "Recovering a lost article",
+    "12",
+    "2, 6, 11"
+   ],
+   [
+    "Gain from investment",
+    "12",
+    "2, 6, 11"
+   ],
+   [
+    "Loss in investment",
+    "12",
+    "5, 8"
+   ],
+   [
+    "Success in research",
+    "12",
+    "6, 11"
+   ],
+   [
+    "Export",
+    "12",
+    "2, 11 (10)"
+   ]
+  ]
+ },
+ "dasha": {
+  "rule": "Vimshottari from the Moon's star (dasha), sub (bhukti), sub-sub (antara) and finer levels. An event happens in the joint period of fruitful significators of its cusps, provided it is promised and transit agrees.",
+  "levels": "The dasha lord must link to the primary cusp (by its star lord, PS, or by involving the 12th from the primary cusp and committing to it); the bhukti can only give what the dasha allows and must itself signify the primary cusp; the antara likewise; the sookshma and prana lords must be strongly linked to the primary and supporting cusps. A dasha lord can give its main events in its own bhukti (Khullar rejects the view that it cannot).",
+  "nodes": "A node as a period lord acts as itself and as each planet it represents."
+ },
+ "transit": {
+  "rule": "At the event, each period lord's transit is tested in order: the sign lord of its transit sign must signify the event's cusps in the birth chart (if not, the star and sub do not matter); then its star lord, then its sub lord, then its sub-sub lord must also signify them.",
+  "jupiter": "Transit Jupiter marks the year of a major event and must satisfy the same chain; transit Sun and Moon fix the month and day and must satisfy it too."
+ },
+ "rectification": {
+  "conditions": [
+   "The planets co-ruling the Ascendant (sign, star, sub, sub-sub lords) link to houses 1, 7 or 10 (the 5th, 11th and 2nd from the father's 9th: birth as an addition to the father's family).",
+   "The Ascendant's sub-sub lord signifies 1, 7 and 10, and at least the 10th directly.",
+   "The Ascendant's sub-sub lord relates to the Moon's star lord at birth.",
+   "The co-rulers of the Moon (sign, star, sub, sub-sub) appear in or signify 1, 7 or 10.",
+   "The prana lord at birth signifies at least two of 10, 1, 7, or appears in those cusps.",
+   "Each relative's cusp SSL (father 9th, mother 4th, siblings 3rd and 11th, children 5th) relates to that relative's Moon star lord when known.",
+   "Past events must fall in the joint periods of fruitful significators, with transits agreeing; adjust the time (seconds matter) until they do."
+  ],
+  "sex_check": {
+   "rule": "Khullar also fixes the time by the native's sex: in a male chart the Ascendant should fall in the first half of its sub-sub arc when the Ascendant sign is male (odd), second half when female (even); reversed for a female chart; the sign of the sub-sub lord of the Ascendant's SSL decides when all planets' sub-sub lords are in signs of one gender.",
+   "engine": "Gender-dependent: used only as an optional rectification aid for visitors who identify as male or female, never as a test of a person's identity; skipped for others."
+  }
+ }
+}

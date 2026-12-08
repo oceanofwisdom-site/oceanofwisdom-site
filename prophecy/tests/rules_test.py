@@ -606,5 +606,20 @@ for _tb, _self in (("wife_from_venus_male_chart", "Venus"), ("husband_from_mars_
 check("core nadi themes valid", all(i in themes for v in _cn["illness"].values() for i in v))
 check("core nadi: no death or verdict wording", not _re.search(r"\b(death|die|dies|died|dead|widow\w*|concubine|adulter\w*|evil spirit|not advisable)\b", json.dumps({k: v for k, v in _cn.items() if k not in ("not_used", "marriage_strain_both")}).lower()))
 
+# 50. Khullar KCIL: ayanamsa formula reproduces the book's printed values; sub-sub spans follow Vimshottari; cusp table well formed; no death queries.
+_kc = json.loads((ROOT / "kp/khullar_kcil.json").read_text(encoding="utf-8"))
+def _kh_ayan(y, m, d):
+    return (50.2388475 / 3600) * ((y - 292) + 261 / 365 + ((m - 1) * 30 + d) / 365)
+for _y, _m, _d, _s in _kc["setup"]["ayanamsa_khullar"]["test_vectors"]:
+    _dd, _mm, _ss = (int(x) for x in _s.split("-"))
+    check(f"khullar ayanamsa {_y}-{_m}-{_d}", abs(_kh_ayan(_y, _m, _d) - (_dd + _mm / 60 + _ss / 3600)) * 3600 <= 1.5)
+_VY = {"Ketu": 7, "Venus": 20, "Sun": 6, "Moon": 10, "Mars": 7, "Rahu": 18, "Jupiter": 16, "Saturn": 19, "Mercury": 17}
+_sub_ketu = 800 / 9 * 7 / 120 * 9   # arc-minutes of the Ketu sub in a Ketu star (46' 40")
+check("kcil: Ketu sub spans 46' 40\"", abs(_sub_ketu * 60 - (46 * 60 + 40)) < 1)
+check("kcil: Venus sub-sub in Ketu sub spans 7' 47\" (Appendix C)", abs(_sub_ketu * 20 / 120 * 60 - (7 * 60 + 47)) < 1)
+check("kcil: Ketu sub-sub in Ketu sub spans 2' 43\" (Appendix C)", abs(_sub_ketu * 7 / 120 * 60 - (2 * 60 + 43)) < 1)
+check("kcil cusp table rows valid", all(1 <= int(r[1].split()[0]) <= 12 for r in _kc["primary_supporting_cusps"]["rows"]))
+check("kcil: no death/suicide queries in shown rules", not _re.search(r"\b(death|die|dies|died|suicide|rape|longevity)\b", json.dumps({k: v for k, v in _kc.items() if k not in ("not_used", "engine_use")}).lower()))
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)
