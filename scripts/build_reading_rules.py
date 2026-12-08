@@ -345,6 +345,12 @@ def main():
     out['gochara'] = {'source': tm['source'], 'good': tm['favourable_houses'], 'vedha': tm['vedha']['pairs_good_to_vedha'],
                       'saturn': tm['saturn_periods']}
 
+    # Verdicts on a real person's character, fidelity, health or looks, dropped from the partner descriptions
+    PARTNER_DROP = {'careless', 'careless with debts', 'coarse hair', 'deceptions and disappointments', 'delicate health', 'disappointments in love',
+        'discontented', 'extravagant', 'fond of disputes', 'idle', 'inactive', 'irregular', 'jealous', 'not always faithful', 'not always steady',
+        'not easily satisfied in love', 'not orderly', 'pessimistic', 'plain', 'prone to low moods', 'quarrelsome', 'rash', 'self-indulgent', 'suspicious',
+        'unhappy at home', 'unhappy marriage', 'unhealthy habits', 'unreliable', 'unsteady', 'unsteady in love', 'vain', 'vindictive', 'worried',
+        'worried by romance', 'bony', 'big head'}
     # KP (Krishnamurti Paddhati): event house groups, the 1st and 2nd cusp sub-lord readings, ayanamsa
     kp = rd('kp', 'core.json'); k3 = rd('kp', 'reader_iii_predictive.json')
     def kp_text(t):
@@ -362,7 +368,7 @@ def main():
         'ruling': kp['ruling_planets']['list'], 'ruling_source': kp['ruling_planets']['source'], 'ruling_strength': kp['ruling_planets']['strength'],
         'source_result': k3['source_result_rule']['rule'], 'reader3': k3['source'],
         # Partner descriptions (Reader IV): unkind words about a real person are dropped, the rest kept
-        'partner': {pl: {sg: ', '.join(w for w in txt.split(', ') if not re.search(r'\b(plain|quarrelsome|vain|jealous)\b', w))
+        'partner': {pl: {sg: ', '.join(w for w in txt.split(', ') if w not in PARTNER_DROP)
                          for sg, txt in tbl.items()} for pl, tbl in rd('kp', 'reader_iv_marriage.json')['partner_description']['table'].items()},
         'asc': [{'houses': r['houses'], 'text': kp_text(r['result']), 'illness': r.get('illness', [])} for r in k3['ascendant_sub_lord']['readings']],
         'second': [{'houses': r['houses'], 'text': kp_text(r['result']), 'illness': r.get('illness', [])} for r in k3['second_cusp_sub_lord']['readings']],

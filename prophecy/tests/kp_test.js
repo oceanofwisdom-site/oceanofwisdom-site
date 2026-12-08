@@ -42,7 +42,7 @@ const rsv = KP.promises(kp, R, 'reserved');
 ok(rsv.every(p => !/denial/.test(p.text)), 'Reserved: no "denial" wording');
 const cr = KP.cuspReadings(kp, R, 'reserved');
 ok(cr.asc.every(r => !r.health) && cr.second.every(r => !r.health), 'Reserved: no health readings from the cusp sub-lords');
-ok(!/opposite sex|fidelity|careless/i.test(JSON.stringify(R.kp)), 'no fidelity remarks or verdicts on character in the KP texts');
+ok(!/opposite sex|fidelity|careless|not always faithful|unreliable|vindictive|delicate health/i.test(JSON.stringify(R.kp)), 'no fidelity remarks, verdicts on character or partner-health remarks in the KP texts');
 ok(!/\b(death|die|longevity|maraka|badhaka)\b/i.test(JSON.stringify(R.kp.asc.concat(R.kp.second))), 'no death, maraka or badhaka readings');
 const rp = KP.rulingPlanets(Date.UTC(2026, 11, 8, 6, 0), 8.4855, 76.9492, 'Asia/Kolkata', R);
 ok(rp.length === 5 && rp.every(x => C.GRAHAS.includes(x.planet)), 'five ruling planets at the moment of judgement');

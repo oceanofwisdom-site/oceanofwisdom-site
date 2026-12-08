@@ -346,7 +346,9 @@ body .pe h1,body .pe h2,body .pe .pe-display{font-family:'Cinzel','Noto Sans','N
   .pe-card,.pe-evidence,.pe-key,.pe-antar div,.pe-rd-item,.pe-gcard,.pe-well>div{break-inside:avoid}
   .pe-timeline{break-after:avoid;page-break-after:avoid}
   .pe-reading{break-inside:auto}
-  .pe-why summary,.pe-slow{display:none}
+  .pe-why summary,.pe-slow,.pe-lq-nav{display:none}
+  /* In print, timing windows and body-area boxes keep their source line; the month-by-month reasons stay on screen */
+  .pe-transit .pe-why ul,.pe-well .pe-why ul{display:none}
   .pe-gimg img{animation:none!important;transform:none!important}
   .pe-grid-2{grid-template-columns:1fr 1fr}
   .pe{zoom:.86}
