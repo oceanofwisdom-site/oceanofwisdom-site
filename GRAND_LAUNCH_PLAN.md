@@ -82,7 +82,7 @@ Home, Search, About, Contact, Image Credits, the offline page and the search-con
 | A. Foundations | 1-2 | Scaled back-test report (done: `prophecy/backtest/REPORT_V2.md`); this map (done); design direction for the engine and the new menu and homepage | in progress |
 | B. The guide | 3-5 | The remaining topic pages; key points for all 60+ books | started (5 topic pages, 9 books) |
 | C. The engine | 6-14 | Questionnaire; chart calculations in the browser, checked against the Python harness on 100+ charts; rules; the traditions' votes; SLOW report at three levels; PDF; owl help mode; Match report | not started |
-| D. Makeover | 15-18 | Menu, homepage, the two wings, renames and order; depth and tone of the minister pages; links up to the king; languages; ads groundwork (privacy policy, consent, ads.txt) | not started |
+| D. Makeover | 15-18 | Menu, homepage, the two wings, renames and order; depth and tone of the minister pages; links up to the king; languages; ads groundwork (privacy policy, consent, ads.txt); add the nine Navagraha temples to the Pilgrimage Atlas (the Remedies page will link to them) | not started |
 | E. Test and launch | 19-20 | Every page on phone and desktop, in all languages, accessibility and speed; merge to main; launch | not started |
 
 ## Done so far on the work branch
