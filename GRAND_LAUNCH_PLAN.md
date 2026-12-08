@@ -18,6 +18,15 @@ Agreed with the site owner on 2026-12-08. This file is the working plan; update 
 - Charts are computed in the visitor's browser; nothing about them is sent or stored.
 - Reports say what the classical texts say, and state honestly what our back-tests found.
 
+## Design rules (owner, 2026-12-08)
+
+- **Grand, not merely satisfactory.** Every engine and minister page gets infographics and animation wherever they help understanding, with one consistent colour scheme (deep sea-teal, gold, teal; Cinzel headings, Noto Sans and the Noto Indian-script fonts for text).
+- **The chart.** The visitor chooses South Indian, North Indian or East Indian style. The Lagna house glows; house numbers sit in gold badges.
+- **Planets as real bodies, not words.** Each planet is drawn in its true colours (Saturn with its rings, Jupiter's bands, the Sun's glow, the Moon's craters). Sizes keep the true order (Moon < Mercury < Mars < Venus < Saturn < Jupiter < Sun) on a compressed scale, since true scale would make Mercury invisible beside Jupiter. Each planet circles at a pace set by its real mean daily motion on a compressed (cube-root) scale: the Moon fastest, Saturn slowest, Rahu and Ketu backwards.
+- **Motion is optional.** Visitors who ask their device for reduced motion get still images; nothing flashes.
+- **The Hindu calendar.** The birth date is converted from the Gregorian calendar to the panchanga (weekday, tithi, nakshatra, yoga, karana, lunar and solar month, Shaka, Vikram and Kollam years), shown in English, Hindi, Tamil and Malayalam as on the Surya Siddhanta Calendar, using the same astronomy library.
+- **The Sri Yantra** marks the engine as sacred. Its nine interlocking triangles are drawn only from a documented traditional construction, with every meeting point checked numerically; until then only its outer enclosure is shown.
+
 ## Ads (AdSense) - proposed placement rules
 
 - Ads may appear on Gurukul pages, guide pages and Court pages other than the engine itself.
