@@ -6,11 +6,17 @@ MONTHS = {m: i for i, m in enumerate(["January", "February", "March", "April", "
                                        "September", "October", "November", "December"], 1)}
 
 
+def _dms(deg, rest):
+    """Degrees plus a packed minutes[seconds] string: '05' -> 5', '0546' -> 5' 46"."""
+    mins = int(rest[:2]) if rest else 0
+    secs = int(rest[2:4]) if len(rest) >= 4 else 0
+    return int(deg) + mins / 60 + secs / 3600
+
+
 def _coord(s):
-    m = re.match(r"(\d+)([nsew])(\d+)", s.strip())
-    deg, hemi, minute = int(m.group(1)), m.group(2), int(m.group(3))
-    v = deg + minute / 60
-    return -v if hemi in "sw" else v
+    m = re.match(r"(\d+)([nsew])(\d*)", s.strip())
+    v = _dms(m.group(1), m.group(3))
+    return -v if m.group(2) in "sw" else v
 
 
 def _offset(tz):
@@ -19,9 +25,9 @@ def _offset(tz):
     if m:
         v = int(m.group(1)) + (int(m.group(3)) / 60 if m.group(3) else 0)
         return v if m.group(2) == "e" else -v
-    m = re.search(r"\bm(\d+)([ew])(\d*)", tz)  # local mean time given as longitude
+    m = re.search(r"\bm(\d+)([ew])(\d*)", tz)  # local mean time given as the meridian's longitude
     if m:
-        lon = int(m.group(1)) + (int(m.group(3)) / 60 if m.group(3) else 0)
+        lon = _dms(m.group(1), m.group(3))
         return (lon if m.group(2) == "e" else -lon) / 15.0
     raise ValueError("unknown zone: " + tz)
 
@@ -47,3 +53,15 @@ def parse(text):
         "zone": tz.group(1).strip(),
         "rodden": rr.group(1),
     }
+
+
+def _selftest():
+    assert abs(_coord("34n0546") - (34 + 5 / 60 + 46 / 3600)) < 1e-9
+    assert abs(_coord("118w1740") + (118 + 17 / 60 + 40 / 3600)) < 1e-9
+    assert abs(_coord("25n27") - 25.45) < 1e-9
+    assert _offset("IST h5e30 (is standard time)") == 5.5
+    assert _offset("PDT h7w (is daylight saving time)") == -7
+    assert abs(_offset("MMT m80e1730 (is standard time)") - (80 + 17 / 60 + 30 / 3600) / 15) < 1e-9
+
+
+_selftest()
