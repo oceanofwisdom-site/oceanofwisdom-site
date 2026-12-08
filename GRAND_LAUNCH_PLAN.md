@@ -27,6 +27,9 @@ Agreed with the site owner on 2026-12-08. This file is the working plan; update 
 - **The Hindu calendar.** The birth date is converted from the Gregorian calendar to the panchanga (weekday, tithi, nakshatra, yoga, karana, lunar and solar month, Shaka, Vikram and Kollam years), shown in English, Hindi, Tamil and Malayalam as on the Surya Siddhanta Calendar, using the same astronomy library.
 - **The Sri Yantra** marks the engine as sacred. Its nine interlocking triangles are drawn only from a documented traditional construction, with every meeting point checked numerically; until then only its outer enclosure is shown.
 
+- **Visible names.** In menus and headings the Court is called **Sacred Wisdom** and the pupils' wing **Gurukul**; "Court", "ministers" and "advisors" are our internal plan only.
+- **A pause before the reading.** Before the report opens, a quiet screen: the Sri Yantra revealed from its centre outwards, "तमसो मा ज्योतिर्गमय" (Brihadaranyaka Upanishad 1.3.28), an optional intention kept on the device, and an "I am ready" button that becomes active after about nine seconds.
+
 ## Ads (AdSense) - proposed placement rules
 
 - Ads may appear on Gurukul pages, guide pages and Court pages other than the engine itself.
