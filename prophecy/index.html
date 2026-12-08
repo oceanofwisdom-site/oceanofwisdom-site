@@ -140,12 +140,33 @@
 <div class="pe-card pe-result-head">
 <img src="/images/prophecy/sri-yantra.jpg" alt="" aria-hidden="true">
 <div><p style="margin:0;color:#6fe0d4;font-size:13px;letter-spacing:.14em;text-transform:uppercase" id="pe-r-level"></p><h2 id="pe-r-name" style="font-size:clamp(24px,3vw,34px)"></h2><p class="pe-meta" id="pe-r-meta"></p><p class="pe-meta" id="pe-r-intention" hidden></p></div>
-<div class="pe-head-actions"><button type="button" class="pe-btn" id="pe-pdf"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 4v11m0 0l-5-5m5 5l5-5M5 20h14"/></svg>Download PDF</button><button type="button" class="pe-btn ghost" id="pe-edit">Change details</button></div>
+<div class="pe-head-actions"><button type="button" class="pe-btn" id="pe-pdf" aria-expanded="false" aria-controls="pe-pdf-pick"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 4v11m0 0l-5-5m5 5l5-5M5 20h14"/></svg>Download PDF</button><button type="button" class="pe-btn ghost" id="pe-edit">Change details</button></div>
+</div>
+<div class="pe-card pe-pdf-pick" id="pe-pdf-pick" hidden>
+<h3 style="margin:0 0 8px">Download your report as a PDF</h3>
+<div class="pe-pills n2" role="radiogroup" aria-label="What to include">
+<label class="pe-pill"><input type="radio" name="pdfwhat" value="full" checked><b>The full report</b><span>Everything on this page, about 20 pages.</span></label>
+<label class="pe-pill"><input type="radio" name="pdfwhat" value="pick"><b>Only the parts I choose</b><span>Tick the sections below.</span></label>
+</div>
+<fieldset class="pe-pdf-parts" id="pe-pdf-parts" disabled><legend class="sr-only">Sections</legend>
+<label><input type="checkbox" value="chart" checked> Birth chart and Hindu calendar</label>
+<label><input type="checkbox" value="grahas" checked> Your nine grahas</label>
+<label><input type="checkbox" value="dasha"> Dasha periods</label>
+<label><input type="checkbox" value="life" checked> Life questions</label>
+<label><input type="checkbox" value="coming" checked> The next two years</label>
+<label><input type="checkbox" value="slow" checked> The SLOW reading</label>
+<label><input type="checkbox" value="areas"> Life, house by house</label>
+<label><input type="checkbox" value="kp"> The KP view</label>
+<label><input type="checkbox" value="jaimini"> The Jaimini view</label>
+<label><input type="checkbox" value="nadi"> The Nadi view</label>
+<label id="pe-pdf-rem-row"><input type="checkbox" value="remedies"> Traditional remedies</label>
+</fieldset>
+<div class="pe-actions" style="justify-content:flex-end"><button type="button" class="pe-btn ghost" id="pe-pdf-cancel">Cancel</button><button type="button" class="pe-btn" id="pe-pdf-go">Create the PDF</button></div>
 </div>
 <div class="pe-evidence"><strong style="color:#6fe0d4">What this is.</strong> Your chart and calendar are calculated exactly, on your device. What the classical texts say about it is a tradition to understand, not a proven forecast: in our own tests on 138 documented lives, the texts' timing rules did no better than chance. <a href="/jyotish/#evidence">See the evidence</a>.</div>
 <div class="pe-evidence" id="pe-r-uncertain" hidden></div>
 
-<div class="pe-grid-2 pe-section">
+<div class="pe-grid-2 pe-section" data-pdf="chart">
 <div class="pe-card pe-flex">
 <div class="pe-card-head"><h2>Your birth chart</h2><p id="pe-r-ayan"></p></div>
 <div class="pe-toggle n3" role="group" aria-label="Chart style"><button type="button" data-style="south" aria-pressed="true">South Indian</button><button type="button" data-style="north" aria-pressed="false">North Indian</button><button type="button" data-style="east" aria-pressed="false">East Indian</button></div>
@@ -164,14 +185,14 @@
 </div>
 </div>
 
-<div class="pe-card pe-section">
+<div class="pe-card pe-section" data-pdf="grahas">
 <div class="pe-card-head"><h2>Your nine grahas</h2><p>Where each one stood at your birth</p></div>
 <div class="pe-gallery" id="pe-gallery"></div>
 <div class="pe-card-head" style="margin-top:22px"><h3>In detail</h3><p>Sidereal positions, Lahiri ayanamsa</p></div>
 <div class="pe-table-wrap"><table class="pe-table"><thead><tr><th scope="col">Graha</th><th scope="col">Sign</th><th scope="col">Degree</th><th scope="col">Nakshatra · pada</th><th scope="col">House</th><th scope="col">Dignity</th><th scope="col">State</th></tr></thead><tbody id="pe-planets"></tbody></table></div>
 </div>
 
-<div class="pe-card pe-section">
+<div class="pe-card pe-section" data-pdf="dasha">
 <div class="pe-card-head"><h2>Your dasha periods</h2><p id="pe-d-sub"></p></div>
 <div class="pe-life" id="pe-life"></div>
 <div class="pe-life-scale" id="pe-life-scale"></div>
@@ -188,9 +209,18 @@
 <div id="pe-rd-loading" class="pe-rd-loading">Reading the texts…</div>
 <div id="pe-rd-body" hidden>
 <nav class="pe-lq-nav" id="pe-lq-nav" aria-label="Life questions"></nav>
+<div data-pdf="life">
 <h3 class="pe-rd-h" id="rd-life"><span class="pe-letter">✦</span>Life questions</h3>
 <p class="pe-rd-note">The questions people most often bring to an astrologer, answered by all four traditions together. Every timing below comes from the same rules our back-test checked on 138 documented lives, where none of them did better than chance (closest: the Nadi rule for marriage, p = 0.06, and Jaimini's chara dasha for children, p = 0.056). Read the years as what the texts point to, not as dates that will come true.</p>
 <div class="pe-lq" id="pe-lq"></div>
+</div>
+<div data-pdf="coming">
+<h3 class="pe-rd-h" id="rd-coming"><span class="pe-letter">⟳</span>The next two years, three months at a time</h3>
+<p class="pe-rd-note">For each stretch of three months: the sub-sub-periods running (BPHS 61), the transits from your Moon sign (Phaladeepika XXVI), and how KP, Jaimini and the Nadi way lean. Click a stretch on the strip to jump to it.</p>
+<div class="pe-strip" id="pe-strip"></div>
+<div class="pe-rd-grid two" id="pe-coming"></div>
+</div>
+<div data-pdf="slow">
 <h3 class="pe-rd-h" id="rd-nature">Your nature</h3>
 <div class="pe-rd-grid" id="pe-rd-nature"></div>
 <h3 class="pe-rd-h" id="rd-strength"><span class="pe-letter">S</span>Strength: yogas and strong grahas</h3>
@@ -206,9 +236,12 @@
 <div class="pe-rd-grid three" id="pe-rd-transits"></div>
 <h3 class="pe-rd-h" id="rd-well"><span class="pe-letter">W</span>Wellness</h3>
 <div id="pe-rd-well"></div>
+</div>
+<div data-pdf="areas">
 <h3 class="pe-rd-h" id="rd-areas">Your life, house by house</h3>
 <div class="pe-rd-grid three" id="pe-rd-areas"></div>
-<section class="pe-kp" id="rd-kp" aria-labelledby="pe-kp-title">
+</div>
+<section class="pe-kp" data-pdf="kp" id="rd-kp" aria-labelledby="pe-kp-title">
 <h3 class="pe-rd-h" id="pe-kp-title"><span class="pe-letter">K</span>The KP view (Krishnamurti Paddhati)</h3>
 <p class="pe-rd-note" id="pe-kp-intro">KP reads the same sky differently: Placidus house cusps, Krishnamurti's own ayanamsa, and the sub-lord of each cusp as the deciding voice. How KP leans on each period is shown on the period cards above, beside the other traditions.</p>
 <div id="pe-kp-body">
@@ -220,17 +253,17 @@
 <details class="pe-method pe-kp-tables"><summary>KP tables: cusps, planets and significators</summary><div class="pe-rd-grid two" id="pe-kp-tables"></div></details>
 </div>
 </section>
-<section class="pe-kp" id="rd-jaimini" aria-labelledby="pe-jm-title">
+<section class="pe-kp" data-pdf="jaimini" id="rd-jaimini" aria-labelledby="pe-jm-title">
 <h3 class="pe-rd-h" id="pe-jm-title"><span class="pe-letter">J</span>The Jaimini view</h3>
 <p class="pe-rd-note">Jaimini reads the chart through the chara karakas (planets ranked by their degrees), the arudhas (how the world sees you) and a dasha of signs rather than planets.</p>
 <div id="pe-jm-body"></div>
 </section>
-<section class="pe-kp" id="rd-nadi" aria-labelledby="pe-nd-title">
+<section class="pe-kp" data-pdf="nadi" id="rd-nadi" aria-labelledby="pe-nd-title">
 <h3 class="pe-rd-h" id="pe-nd-title"><span class="pe-letter">N</span>The Nadi view</h3>
 <p class="pe-rd-note">The Nadi way (Bhrigu Nandi Nadi, as R.G. Rao applies it) puts the Lagna aside: each part of life is read from its karaka planet and the planets around it, and events are timed by when Jupiter and Saturn reach your natal planets.</p>
 <div id="pe-nd-body"></div>
 </section>
-<div id="pe-rd-remedies-wrap" hidden><h3 class="pe-rd-h" id="rd-remedies">Traditional remedies</h3><p class="pe-rd-note">You asked to see them. They are what the classical texts prescribe, as practices of devotion and conduct; the texts promise nothing, and neither do we.</p><div class="pe-rd-grid two" id="pe-rd-remedies"></div></div>
+<div id="pe-rd-remedies-wrap" data-pdf="remedies" hidden><h3 class="pe-rd-h" id="rd-remedies">Traditional remedies</h3><p class="pe-rd-note">You asked to see them. They are what the classical texts prescribe, as practices of devotion and conduct; the texts promise nothing, and neither do we.</p><div class="pe-rd-grid two" id="pe-rd-remedies"></div></div>
 <details class="pe-method"><summary>How this reading was made</summary><ul id="pe-rd-method"></ul><p>This version reads four traditions: Parashara, Krishnamurti Paddhati (KP), Jaimini and the Nadi way. Each gives its own lean for every period; where they disagree, both sides are shown and nothing is averaged away. How each tradition’s lean is worked out from its rules is an engine choice, described on each card.</p></details>
 </div>
 </section>
@@ -257,6 +290,7 @@
 <script src="/prophecy/js/jaimini.js" defer></script>
 <script src="/prophecy/js/nadi.js" defer></script>
 <script src="/prophecy/js/lifeq.js" defer></script>
+<script src="/prophecy/js/coming.js" defer></script>
 <script src="/prophecy/js/app.js" defer></script>
 <script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});}</script>
 <script src="/owl-guide.js" defer></script>

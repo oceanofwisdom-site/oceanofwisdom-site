@@ -328,6 +328,7 @@
       paintKP(kp, R, v);
       paintJaimini(state.jm, v);
       paintNadi(state.nd, state.ndEvents, v);
+      try { paintComing(window.OOWComing.all({ chart: state.chart, R: R, level: v.level, now: Date.now(), kp: kp, KP: window.OOWKP, jm: state.jm, Jm: window.OOWJaimini, ndEvents: state.ndEvents }), v); } catch (e) { $('pe-coming').innerHTML = ''; $('pe-coming').appendChild(empty('The coming months could not be worked out for this chart.')); }
       try { paintLife(window.OOWLife.all({ chart: state.chart, kp: kp, jm: state.jm, nd: state.nd, ndApi: window.OOWNadi, ndEvents: state.ndEvents, gender: v.gender, R: R, rd: rd, level: v.level, status: v.status, now: Date.now() }), v); } catch (e) { $('pe-lq').innerHTML = ''; $('pe-lq').appendChild(empty('The life questions could not be worked out for this chart.')); }
       $('pe-rd-loading').hidden = true; $('pe-rd-body').hidden = false;
     }).catch(function () { $('pe-rd-loading').textContent = 'The reading could not be loaded. Please check your connection and try again.'; });
@@ -461,6 +462,53 @@
   window.addEventListener('beforeprint', function () { var pd = $('pe-print-date'); if (pd) pd.textContent = 'Printed ' + new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) + '.'; openedForPrint = [].slice.call(document.querySelectorAll('.pe-why:not([open]), .pe-method:not([open]):not(.pe-kp-tables)')); openedForPrint.forEach(function (d) { d.open = true; }); });
   window.addEventListener('afterprint', function () { openedForPrint.forEach(function (d) { d.open = false; }); openedForPrint = []; });
 
+  /* ---------- The next two years ---------- */
+  function paintComing(W, v) {
+    var strip = $('pe-strip'), grid = $('pe-coming'); strip.innerHTML = ''; grid.innerHTML = '';
+    var TONE = { good: 'Favourable', 'lean-good': 'Leaning favourable', bad: 'Difficult', 'lean-bad': 'Leaning difficult', mixed: 'Mixed', quiet: 'Quiet' };
+    W.forEach(function (w) {
+      var a = h('a', w.tone); a.href = '#cm-' + w.k; a.appendChild(document.createTextNode(w.from + '–' + w.to + ' m')); a.appendChild(h('small', null, TONE[w.tone])); strip.appendChild(a);
+      var c = card(w.tone, 'Months ' + w.from + '–' + w.to, monthYear(w.start) + ' – ' + monthYear(w.end)); c.id = 'cm-' + w.k;
+      c.appendChild(h('span', 'pe-badge-big ' + ({ good: 'good', 'lean-good': 'good', bad: 'bad', 'lean-bad': 'bad', mixed: 'mixed' }[w.tone] || ''), w.summary));
+      c.appendChild(h('p', 'pe-cm-sub', 'Periods running'));
+      var ul = h('ul', 'pe-cm-list');
+      w.periods.forEach(function (p) { ul.appendChild(h('li', p.pol === '+' ? 'p' : p.pol === '-' ? 'm' : '', p.maha + '–' + p.antar + '–' + p.praty + ' (from ' + new Date(p.start).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }) + '): ' + p.text)); });
+      c.appendChild(ul);
+      c.appendChild(h('p', 'pe-cm-sub', 'The sky, from your Moon sign'));
+      var ul2 = h('ul', 'pe-cm-list'), mars = w.transits.filter(function (t) { return t.planet === 'Mars'; });
+      w.transits.filter(function (t) { return t.planet !== 'Mars'; }).forEach(function (t) {
+        ul2.appendChild(h('li', t.good ? 'p' : t.blocked.length ? '' : 'm', t.planet + ' in ' + C.SIGNS[t.sign] + ' (' + t.house + (t.house === 1 ? 'st' : t.house === 2 ? 'nd' : t.house === 3 ? 'rd' : 'th') + ')' + (t.blocked.length ? ', obstructed by ' + t.blocked.join(' and ') : '') + (t.text ? ': ' + t.text : '')));
+      });
+      if (mars.length) ul2.appendChild(h('li', mars.some(function (t) { return t.good; }) ? 'p' : '', 'Mars passes ' + mars.map(function (t) { return C.SIGNS[t.sign] + ' (' + t.house + ')' + (t.good ? ' +' : ''); }).join(' → ') + (mars[0].text ? '; in ' + C.SIGNS[mars[0].sign] + ': ' + mars[0].text : '')));
+      c.appendChild(ul2);
+      c.appendChild(voteRows(w.votes));
+      if (w.health) c.appendChild(h('p', w.health.kind === 'care' ? 'care' : 'health', w.health.kind === 'care' ? w.health.text : (w.health.kind === 'themes' ? 'Body areas the texts link to these months: ' : 'Illness tendencies the texts name for these months: ') + w.health.list.join(', ') + '. ' + w.health.text));
+      c.appendChild(why(['Sub-sub-periods: ' + RULES.pratyantar.rule, 'Transits are counted from the Moon sign; a favourable transit is cancelled when another planet stands in its obstruction (vedha) house. ' + RULES.gochara_fx.when,
+        'The traditions\' leans are worked out as on the period cards; each tradition gives one vote.'], RULES.pratyantar.source + '; Phaladeepika XXVI', '/jyotish/transits.html'));
+      grid.appendChild(c);
+    });
+  }
+
+  /* ---------- PDF: the full report, or only the parts the visitor chooses ---------- */
+  function setupPdf() {
+    var pick = $('pe-pdf-pick'), parts = $('pe-pdf-parts');
+    $('pe-pdf').addEventListener('click', function () { pick.hidden = !pick.hidden; this.setAttribute('aria-expanded', String(!pick.hidden)); $('pe-pdf-rem-row').hidden = !(state.input && state.input.remedies); if (!pick.hidden) pick.scrollIntoView({ block: 'nearest' }); });
+    $('pe-pdf-cancel').addEventListener('click', function () { pick.hidden = true; $('pe-pdf').setAttribute('aria-expanded', 'false'); });
+    [].forEach.call(document.querySelectorAll('input[name="pdfwhat"]'), function (r) { r.addEventListener('change', function () { parts.disabled = this.value !== 'pick'; }); });
+    $('pe-pdf-go').addEventListener('click', function () {
+      var mode = (document.querySelector('input[name="pdfwhat"]:checked') || {}).value;
+      if (mode === 'pick') {
+        var on = [].filter.call(parts.querySelectorAll('input:checked'), function (x) { return !x.closest('[hidden]'); }).map(function (x) { return x.value; });
+        if (!on.length) { alert('Please tick at least one section.'); return; }
+        document.body.classList.add('pe-pdf-picking');
+        [].forEach.call(document.querySelectorAll('[data-pdf]'), function (el) { el.classList.toggle('pe-pdf-on', on.indexOf(el.getAttribute('data-pdf')) >= 0); });
+      }
+      pick.hidden = true; $('pe-pdf').setAttribute('aria-expanded', 'false');
+      setTimeout(function () { window.print(); }, 50);
+    });
+    window.addEventListener('afterprint', function () { document.body.classList.remove('pe-pdf-picking'); [].forEach.call(document.querySelectorAll('.pe-pdf-on'), function (el) { el.classList.remove('pe-pdf-on'); }); });
+  }
+
   /* ---------- Life questions ---------- */
   function voteRows(votes) {
     var box = h('div', 'pe-trad');
@@ -556,7 +604,7 @@
     }
     if (state.jm) {
       var jv = window.OOWJaimini.vote(state.jm, p.start, p.end);
-      if (jv) { rows.push(['Jaimini', jv.vote, 'chara period of ' + C.SIGNS[jv.mahaSign] + ', sub-period ' + C.SIGNS[jv.antarSign] + ': ' + (jv.maha.why.concat(jv.antar.why).slice(0, 2).map(function (w) { return w.text; }).join('; ') || 'no rule applies')]); votes.push(jv.vote); }
+      if (jv) { rows.push(['Jaimini', jv.vote, 'chara period of ' + C.SIGNS[jv.mahaSign] + ', sub-period ' + C.SIGNS[jv.antarSign] + ': ' + (jv.maha.why.concat(jv.antar.why).slice(0, 3).map(function (w) { return (w.dir === '·' ? '' : w.dir + ' ') + w.text; }).join('; ') || 'no rule applies')]); votes.push(jv.vote); }
     }
     if (state.nd) {
       var nv = window.OOWNadi.vote(state.ndEvents, p.start, p.end);
@@ -761,7 +809,7 @@
     });
     $('pe-back').addEventListener('click', function () { go(state.step - 1); });
     $('pe-edit').addEventListener('click', function () { skyNow(); $('pe-result').hidden = true; $('pe-hero').hidden = false; $('pe-form-wrap').hidden = false; go(1); window.scrollTo({ top: 0 }); });
-    $('pe-pdf').addEventListener('click', function () { window.print(); });
+    setupPdf();
     document.querySelectorAll('[data-style]').forEach(function (b) {
       b.addEventListener('click', function () { state.style = b.dataset.style; document.querySelectorAll('[data-style]').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); }); drawChart(); });
     });

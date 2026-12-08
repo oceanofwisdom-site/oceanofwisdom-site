@@ -194,6 +194,24 @@ body .pe h1,body .pe h2,body .pe .pe-display{font-family:'Cinzel','Noto Sans','N
 .pe-turn b.big{font-family:'Cinzel',serif;font-size:48px;line-height:1;color:#f0d58d;text-shadow:0 0 18px rgba(240,213,141,.5)}
 @media (max-width:900px){.pe-lq-nav{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:600px){.pe-lq{grid-template-columns:1fr}.pe-lq-nav{grid-template-columns:repeat(2,minmax(0,1fr))}.pe-turn b.big{font-size:38px}}
+.pe-strip{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px;margin:6px 0 14px}
+.pe-strip a{display:grid;gap:2px;padding:8px 4px;border-radius:10px;text-align:center;text-decoration:none;color:#0b2d33;font-size:12px;font-weight:700;background:#8aa0b0}
+.pe-strip a small{font-weight:600;font-size:11px;opacity:.85}
+.pe-strip a.good{background:#6fe0a0}.pe-strip a.lean-good{background:#a6ecc4}.pe-strip a.bad{background:#f08a7a}.pe-strip a.lean-bad{background:#f5b3a8}.pe-strip a.mixed{background:#f0c36d}
+.pe-rd-item.lean-good{border-top-color:#a6ecc4}.pe-rd-item.lean-bad{border-top-color:#f5b3a8}.pe-rd-item.quiet{border-top-color:#8aa0b0}
+.pe-cm-list{list-style:none;margin:0;padding:0;display:grid;gap:4px;font-size:14px}
+.pe-cm-list li{display:grid;grid-template-columns:14px 1fr;gap:8px;align-items:start}
+.pe-cm-list li::before{content:'';width:10px;height:10px;border-radius:50%;margin-top:6px;background:#8aa0b0}
+.pe-cm-list li.p::before{background:#6fe0a0}.pe-cm-list li.m::before{background:#f08a7a}
+.pe-cm-sub{margin:6px 0 2px;font-weight:700;color:#6fe0d4;font-size:13px}
+.pe-pdf-pick{margin-top:14px}
+.pe-pills.n2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.pe-pdf-parts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px 14px;margin:12px 0;border:1px solid rgba(240,213,141,.25);border-radius:12px;padding:12px 14px}
+.pe-pdf-parts[disabled]{opacity:.45}
+.pe-pdf-parts label{display:flex;gap:8px;align-items:center;font-size:14px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (max-width:900px){.pe-strip{grid-template-columns:repeat(4,minmax(0,1fr))}.pe-pdf-parts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.pe-pills.n2,.pe-pdf-parts{grid-template-columns:1fr}}
 .pe-kp-h{margin:20px 0 10px;color:#f0d58d;font-size:16px}
 .pe-kp-line{padding:8px 10px;border-radius:10px;background:rgba(111,224,212,.08);border:1px solid rgba(111,224,212,.3);font-size:14px}
 .pe-agree{display:inline-block;margin-left:6px;padding:1px 9px;border-radius:999px;font-size:12px;font-weight:700;vertical-align:1px}
@@ -349,6 +367,8 @@ body .pe h1,body .pe h2,body .pe .pe-display{font-family:'Cinzel','Noto Sans','N
   .pe-why summary,.pe-slow,.pe-lq-nav{display:none}
   /* In print, timing windows and body-area boxes keep their source line; the month-by-month reasons stay on screen */
   .pe-transit .pe-why ul,.pe-well .pe-why ul{display:none}
+  .pe-pdf-pick{display:none!important}
+  body.pe-pdf-picking [data-pdf]:not(.pe-pdf-on){display:none!important}
   .pe-gimg img{animation:none!important;transform:none!important}
   .pe-grid-2{grid-template-columns:1fr 1fr}
   .pe{zoom:.86}

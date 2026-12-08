@@ -395,10 +395,27 @@ def main():
         'partner_source': con['source'],
     }
 
+    # The coming months: pratyantar effects (BPHS 61) and transit effects by house from the Moon (Phaladeepika XXVI)
+    pr = rd('parashara', 'pratyantar.json'); gf = rd('parashara', 'gochara_effects.json')
+    # Imprisonment and captivity are never predicted (as with the Jaimini sutras' bandhana yogas)
+    def no_captivity(t):
+        t = re.sub(r'the text speaks of imprisonment and risk of injury', 'risk of injury; take care', t)
+        t = re.sub(r'the text speaks of captivity by rivals;?\s*', 'pressure from rivals; ', t)
+        return t.strip(' ;')
+    out['pratyantar'] = {'source': pr['source'], 'rule': pr['general_rule']['rule'],
+        'pairs': {k: {'pol': v.get('polarity'), 'text': no_captivity(drop_verdicts(v['effects'])), 'illness': (v.get('explicit') or {}).get('illness', [])} for k, v in pr['pairs'].items()}}
+    out['gochara_fx'] = {'source': gf['effects_by_house']['source'] if 'source' in gf['effects_by_house'] else gf['source'],
+        'planets': {pl: {h: {'pol': x.get('polarity'), 'text': drop_verdicts(x['effect']), 'illness': [i for i in x.get('illness', []) if i != 'illness (not named)']}
+                         for h, x in hs.items()} for pl, hs in gf['effects_by_house']['planets'].items()},
+        'when': gf['when_in_the_sign']['rule'], 'modifiers': [m['rule'] for m in gf['modifiers']]}
+
     # Every remaining illness name must have a Candid theme, or it cannot be shown at Candid level.
     names = set()
     for m in out['antar'].values():
         for s in m.values(): names.update(s['illness'])
+    for v in out['pratyantar']['pairs'].values(): names.update(v['illness'])
+    for hs in out['gochara_fx']['planets'].values():
+        for v in hs.values(): names.update(v['illness'])
     for v in out['disease']['byPlanet'].values(): names.update(v)
     missing = sorted(n for n in names if n not in out['themes'])
 
