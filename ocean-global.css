@@ -290,15 +290,17 @@ html body{top:0!important}
 
 /* ===== Global site footer (injected by ocean-global.js) ===== */
 .oow-footer{position:relative;z-index:1;margin-top:clamp(48px,7vw,86px);background:linear-gradient(180deg,#0a2f36,#06232a);border-top:1px solid rgba(216,173,67,.32);color:#b9cbd6;font-family:'Noto Sans',system-ui,-apple-system,sans-serif}
-.oow-footer-inner{max-width:1120px;margin:0 auto;padding:clamp(34px,5vw,56px) clamp(18px,4vw,32px) 12px;display:grid;grid-template-columns:1.25fr 2fr;gap:clamp(26px,4vw,52px)}
+.oow-footer-inner{max-width:1120px;margin:0 auto;padding:clamp(34px,5vw,56px) clamp(18px,4vw,32px) 12px;display:grid;grid-template-columns:.95fr 3fr;gap:clamp(26px,4vw,48px)}
 .oow-footer-logo{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:#f0d58d;font:700 clamp(18px,2vw,22px)/1 'Noto Serif',Georgia,serif}
 .oow-footer-logo img{border-radius:50%;display:block;box-shadow:0 2px 10px rgba(0,0,0,.4)}
 .oow-footer-brand>p{margin:14px 0 18px;font-size:14px;line-height:1.65;max-width:370px;color:#a7bac6}
 .oow-footer-social{display:flex;gap:10px;flex-wrap:wrap}
 .oow-footer-social a{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:rgba(111,224,212,.08);border:1px solid rgba(111,224,212,.28);color:#cfe6e2;transition:background .16s ease,border-color .16s ease,color .16s ease,transform .16s ease}
 .oow-footer-social a:hover,.oow-footer-social a:focus-visible{background:#d8ad43;border-color:#d8ad43;color:#07272e;transform:translateY(-3px);outline:none}
-.oow-footer-cols{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
-.oow-footer-cols h4{color:#6fe0d4;font:700 12px/1 'Noto Sans',sans-serif;letter-spacing:.12em;text-transform:uppercase;margin:0 0 12px}
+.oow-footer-cols{display:grid;grid-template-columns:repeat(5,1fr);gap:22px}
+@media(max-width:1060px){.oow-footer-inner{grid-template-columns:1fr}.oow-footer-brand>p{max-width:560px}}
+@media(max-width:760px){.oow-footer-cols{grid-template-columns:repeat(3,1fr)}}
+.oow-footer-cols h4{color:#6fe0d4;font:700 12px/1.3 'Noto Sans',sans-serif;letter-spacing:.12em;text-transform:uppercase;margin:0 0 12px}
 .oow-footer-cols a{display:block;color:#b9cbd6;text-decoration:none;font-size:14px;line-height:1.2;padding:8px 0;transition:color .14s ease}
 .oow-footer-cols a:hover,.oow-footer-cols a:focus-visible{color:#f0d58d;outline:none}
 .oow-footer-base{max-width:1120px;margin:14px auto 0;padding:16px clamp(18px,4vw,32px) 32px;border-top:1px solid rgba(255,255,255,.08);display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between;font-size:13px;color:#89a1ae}
@@ -328,3 +330,42 @@ html body{top:0!important}
 .oow-connect a{display:inline-flex;align-items:center;gap:9px;padding:12px 20px;border-radius:999px;background:rgba(23,43,73,.5);border:1px solid rgba(216,173,67,.4);color:#f0d58d;text-decoration:none;font:600 14px/1 'Noto Sans',sans-serif;min-height:46px;transition:background .16s ease,border-color .16s ease,color .16s ease,transform .16s ease}
 .oow-connect a:hover,.oow-connect a:focus-visible{background:rgba(85,213,226,.14);border-color:#6fe0d4;color:#fff;transform:translateY(-2px);outline:none}
 .oow-connect a svg{flex:0 0 auto}
+
+/* ============================================================
+   The new menu: the king, then two wings (Sacred Wisdom, Gurukul) as large panels
+   ============================================================ */
+.oow-nav>a.oow-nav-king{background:linear-gradient(135deg,#f0d58d,#d8ad43);color:#0a3339;font-weight:800;box-shadow:0 0 14px rgba(240,213,141,.3)}
+.oow-nav>a.oow-nav-king:hover,.oow-nav>a.oow-nav-king:focus-visible{background:#f6e2a6;color:#072529}
+@media(min-width:861px){
+ .oow-nav-megadd{position:static}
+ .oow-nav-ddmenu.oow-mega{left:50%;right:auto;transform:translateX(-50%);top:calc(100% - 2px);width:min(1080px,96vw);padding:18px;gap:18px}
+ .oow-nav-dd.open .oow-nav-ddmenu.oow-mega{display:grid}
+ .oow-mega-sw{grid-template-columns:1.05fr 1fr 1.15fr}
+ .oow-mega-gk{grid-template-columns:repeat(3,1fr)}
+}
+@media(min-width:861px) and (hover:hover){.oow-nav-megadd:hover .oow-nav-ddmenu.oow-mega{display:grid}}
+.oow-mega-col{display:flex;flex-direction:column;gap:1px;min-width:0}
+.oow-mega-col h5{margin:2px 0 6px;padding:0 12px;color:#6fe0d4;font:700 12px/1 'Noto Sans',sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.oow-mega a b{display:block;font-weight:600;color:#eef4f7}
+.oow-mega a small{display:block;margin-top:2px;color:#a9c3cf;font-size:12.5px;font-weight:400;line-height:1.3}
+.oow-mega a:hover b,.oow-mega a:focus-visible b,.oow-mega a:hover small,.oow-mega a:focus-visible small{color:#0a3339}
+.oow-mega .oow-mega-chips{display:flex;flex-wrap:wrap;gap:5px;margin:2px 0 8px;padding:0 10px}
+.oow-mega .oow-mega-chips a{padding:4px 10px;border-radius:999px;border:1px solid rgba(111,224,212,.35);font-size:12.5px;color:#cfe3ea}
+.oow-mega-king{display:flex;flex-direction:column;gap:6px;padding:16px;border-radius:14px;background:radial-gradient(circle at 80% 10%,rgba(240,213,141,.22),transparent 55%),linear-gradient(160deg,#0e4d55,#072529);border:1px solid rgba(240,213,141,.5)}
+.oow-mega-king small{color:#6fe0d4;font:700 11px/1 'Noto Sans',sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.oow-mega-king b{font-family:'Cinzel',serif;color:#f0d58d;font-size:22px}
+.oow-mega-king span{color:#cfe3ea;font-size:13.5px;line-height:1.45}
+.oow-mega .oow-mega-king a.oow-mega-cta{align-self:flex-start;margin-top:6px;padding:10px 18px;border-radius:999px;background:#f0d58d;color:#0a3339;font-weight:800}
+.oow-mega .oow-mega-king a.oow-mega-cta:hover{background:#f6e2a6}
+.oow-mega .oow-mega-king a.oow-mega-sub{padding:6px 0;color:#6fe0d4;font-weight:600}
+.oow-mega .oow-mega-king a.oow-mega-sub:hover{background:none;color:#f0d58d;text-decoration:underline}
+.oow-mega a.oow-mega-all b{color:#f0d58d}
+.oow-mega a.oow-mega-all:hover b{color:#0a3339}
+@media(max-width:860px){
+ .oow-nav>a.oow-nav-king{justify-content:center;margin:4px 0 6px}
+ .oow-nav-ddmenu.oow-mega{gap:10px;padding:8px 6px 8px 10px}
+ .oow-mega-king{padding:12px}
+ .oow-mega-king b{font-size:18px}
+ .oow-mega a small{display:none}
+ .oow-mega .oow-mega-king span{display:block}
+}
