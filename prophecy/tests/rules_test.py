@@ -621,5 +621,12 @@ check("kcil: Ketu sub-sub in Ketu sub spans 2' 43\" (Appendix C)", abs(_sub_ketu
 check("kcil cusp table rows valid", all(1 <= int(r[1].split()[0]) <= 12 for r in _kc["primary_supporting_cusps"]["rows"]))
 check("kcil: no death/suicide queries in shown rules", not _re.search(r"\b(death|die|dies|died|suicide|rape|longevity)\b", json.dumps({k: v for k, v in _kc.items() if k not in ("not_used", "engine_use")}).lower()))
 
+# 51. Jataka Alankara: Candid themes valid; exchanges for houses 2-12; no death, life-span or verdict wording in shown rules.
+_ja = json.loads((ROOT / "parashara/jataka_alankara.json").read_text(encoding="utf-8"))
+check("jataka alankara 6th-lord themes valid", all(i in themes for v in _ja["sixth_lord_body"]["illness"].values() for i in v))
+check("jataka alankara health themes valid", all(i in themes for it in _ja["health_ch3"]["items"] for i in it["themes"]))
+check("jataka alankara exchanges 2-12", all(str(h) in _ja["lagna_lord_exchanges_ch6"] for h in range(2, 13)))
+check("jataka alankara: no death or verdict wording", not _re.search(r"\b(death|die|dies|died|dead|short-lived|long-lived|widow\w*|visha|eunuch|cuckold|thief|leprosy patient)\b", json.dumps({k: v for k, v in _ja.items() if k != "not_used"}).lower()))
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)

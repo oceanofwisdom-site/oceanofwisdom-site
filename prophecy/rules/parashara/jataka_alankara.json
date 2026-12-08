@@ -1,0 +1,163 @@
+{
+ "title": "Jataka Alankara (Ganesha, 1613)",
+ "source": "Ganesha Daivajna, Jatakalankara (1613 AD), English translation (Word document in the owner's repository, 'Classics books/Jataka Alankara.doc', about 110 verses in 7 chapters). Paraphrased; no text stored.",
+ "status": "text-verified",
+ "engine_use": "Adds house-lord and exchange rules to the Parashari reading; health items go to the Candid health themes as tendencies only.",
+ "not_used": "Ch. 4 Visha Kanya (a stigmatising label for girls by star, weekday and tithi - never used; its remedy note, the 7th lord in the 7th, is kept below as a plain marriage-strength rule), ch. 5 Ayurdaya (life span) and every short-life, death-in-battle and accident-death verse in ch. 2, the legitimacy, caste and 'cuckold' verdicts and the eunuch combinations of ch. 3, the counts of sons and daughters, imprisonment and 'thief' verdicts, and ch. 7 (the author's family).",
+ "houses_ch2": [
+  "Lagna lord in the 6th, 8th or 12th with a malefic: health needs care (the same reading applies to any relative's house lord counted from its house).",
+  "Lagna lord in the Lagna with Mercury, Jupiter or Venus, or in a kendra, exalted or in a friend's sign: good health and standing.",
+  "2nd lord in its own sign with Jupiter: wealth of all kinds; the 2nd lord in a dusthana: money comes with strain.",
+  "3rd lord in its own sign aspected by a benefic: supportive siblings; with benefics - contentment; with malefics - the reverse.",
+  "4th lord in its own sign with a benefic or the 9th lord: landed standing; 4th lord in the Lagna aspected by Jupiter: honoured by authorities; 4th lord in the 11th aspecting the 4th: many vehicles; 4th lord with the Lagna lord in its own sign: sudden acquisition of a house; 4th lord with Venus: comfortable travel.",
+  "Unaspected planets in the 4th: as many vehicles lost or replaced.",
+  "5th lord alone or with Jupiter and Mercury in the 9th, its own sign or a kendra: learned; in a dusthana: studies need effort; planets in infancy or old age (first or last degrees): slower understanding, removed when in own sign.",
+  "Lagna, 5th and 9th lords with benefics: children, after some delay; malefics in the 5th without benefic aspect: delay of a year per malefic (shown as 'some delay'); Rahu or Ketu in an Aries, Taurus or Cancer 5th: no delay.",
+  "9th lord in the Lagna aspected by Jupiter: respected by those in power; 4th lord in the Lagna and 9th lord both aspecting their own houses: abundant prosperity; 9th lord in the 11th: respected and principled; 4th lord in the 8th: luck and vehicles uneven.",
+  "Jupiter or Venus with the 4th lord in a kendra or trine, or the 9th lord with Jupiter or Venus in the 4th or 9th: prosperity in the dasha of the strongest of them (yogas fructify in the dasha or antardasha of the planet that forms them).",
+  "10th lord weak: little drive in work; 10th lord in its own sign with a benefic: respected.",
+  "8th lord in the 11th: a hard youth and a happier later life.",
+  "Venus, Jupiter and Mercury in the 8th or in fixed signs: demanding duties and a hardened manner."
+ ],
+ "marriage_ch2": [
+  "⚠ The number of planets in the 7th, or aspected by the 7th lord, is read classically as the number of marital relationships - shown only as a marriage-match risk factor for more than one relationship, never as a count.",
+  "Planets ruling the 7th placed in kendras or trines, or the 2nd and 7th lords in their own signs: one lasting marriage.",
+  "The 7th lord in the 7th (from the Lagna or the Moon): a strong marriage and children (ch. 4's protective line, kept as a plain rule).",
+  "⚠ The Sun and Saturn in the 7th with the Moon in the 10th unaspected by Jupiter, or Mars and Saturn in a watery 6th: difficulty in conceiving for the couple - a fertility caution, not a verdict."
+ ],
+ "sixth_lord_body": {
+  "rule": "The 6th lord with a malefic in the 1st or 8th: a wound or eruption at the body part of that lord - Sun: head; Moon: face; Mars: neck; Mercury: chest; Jupiter: navel area; Venus: eyes or back; Saturn: feet; Rahu or Ketu: lips or teeth.",
+  "illness": {
+   "Sun": [
+    "headaches",
+    "injuries and wounds"
+   ],
+   "Moon": [
+    "injuries and wounds"
+   ],
+   "Mars": [
+    "neck pain"
+   ],
+   "Mercury": [
+    "chest pain"
+   ],
+   "Jupiter": [
+    "stomach trouble"
+   ],
+   "Venus": [
+    "eye trouble",
+    "back pain"
+   ],
+   "Saturn": [
+    "leg trouble"
+   ],
+   "Rahu": [
+    "dental trouble"
+   ],
+   "Ketu": [
+    "dental trouble"
+   ]
+  }
+ },
+ "health_ch3": {
+  "note": "Shown as Candid tendencies; the text's certainty ('will be blind', 'will lose his sight') is not used.",
+  "items": [
+   {
+    "rule": "Lagna lord with the Sun in a dusthana: neck swellings from heat; with the Moon: the same; with Mars: swellings or surgery; with Jupiter: digestive trouble; with Venus: wasting illness.",
+    "themes": [
+     "neck pain",
+     "indigestion",
+     "wasting illness",
+     "injuries and wounds"
+    ]
+   },
+   {
+    "rule": "The Sun as 6th lord with a malefic in the 4th, or Mars, Saturn and Jupiter in the 4th: heart trouble.",
+    "themes": [
+     "heart trouble"
+    ]
+   },
+   {
+    "rule": "Saturn or Jupiter as 6th lord with a malefic in the 4th: bile complaints and trembling.",
+    "themes": [
+     "bile disorders",
+     "nervous disorders"
+    ]
+   },
+   {
+    "rule": "The Moon as 6th, 7th or 1st lord aspected only by malefics, or Saturn in the Lagna: spleen trouble.",
+    "themes": [
+     "spleen trouble"
+    ]
+   },
+   {
+    "rule": "Jupiter in the 12th: anal complaints; Mars and Saturn in the 6th or 12th: ulcers.",
+    "themes": [
+     "anal pain",
+     "ulcers"
+    ]
+   },
+   {
+    "rule": "Venus with the Moon in a dusthana, the waning Moon aspected by Saturn without Venus, Venus in the 1st or 8th aspected by a malefic, Mars and the Moon in the same degree: eye complaints.",
+    "themes": [
+     "eye trouble"
+    ]
+   },
+   {
+    "rule": "The Moon with Mars and Saturn in Aries or Taurus, the Lagna lord or Mars-Moon with the nodes, or malefics in all of Cancer, Scorpio and Pisces: skin disease.",
+    "themes": [
+     "skin trouble",
+     "skin disease (leprosy)"
+    ]
+   },
+   {
+    "rule": "Malefics in the kendras unaspected by benefics, or the Moon with a malefic in the 6th, or the Moon afflicted in the Lagna: frequent illness.",
+    "themes": [
+     "illness (not named)"
+    ]
+   },
+   {
+    "rule": "Saturn and the Moon with a malefic in a movable 9th, or the 8th and 9th lords with a malefic placed in the 4th from a malefic: leg or hip difficulty.",
+    "themes": [
+     "leg trouble",
+     "limb trouble"
+    ]
+   },
+   {
+    "rule": "Venus with Mars in the 8th: swelling of the scrotum or hernia tendency (wind).",
+    "themes": [
+     "hernia"
+    ]
+   }
+  ]
+ },
+ "temperament_ch3": [
+  "The weak Moon-sign lord in the 5th or 9th: quick to anger.",
+  "Mars aspecting the Lagna from its own sign, or Saturn in the 10th by night: timid.",
+  "Mars in the Lagna: friction among relatives.",
+  "Mars in the 7th outside its own vargas: strong build, martial and fiery.",
+  "Mars and Mercury in mutual aspect: tall.",
+  "The Moon aspected by Saturn, the Sun and Mars: sluggish.",
+  "Mercury in the Lagna aspecting Jupiter, or Mars and Mercury in the 9th: humorous.",
+  "Mars and Mercury in or aspected by Saturn's sign: skilled at pleasing authorities and the learned.",
+  "The Moon in the Lagna with a strong Saturn in the 10th aspected by Mercury: highly intelligent.",
+  "Mars, Mercury and the Moon aspected by a strong planet: eloquent.",
+  "Saturn in Capricorn: a person of few words."
+ ],
+ "preoccupations_ch2": "What occupies the mind: Mars in the 10th - land and farming; Mars in a dusthana - personal comfort; Jupiter in a dusthana - vehicles, clothes and ornaments; the Moon or Venus in a dusthana - status symbols; Jupiter in the 7th - children and livestock; Mercury in the 8th - learning more; the Sun in the 11th or a trine - the father; Venus in the 6th, 7th or 9th - travel; Jupiter in the 5th or 9th - children's welfare.",
+ "lagna_lord_exchanges_ch6": {
+  "note": "Exchange (parivartana) of the Lagna lord with each house lord. Same reading for relatives by taking their house as the Lagna.",
+  "2": "wealthy, intelligent, well-behaved, meritorious",
+  "3": "a lighter constitution, good relatives, honoured",
+  "4": "forgiving, devoted to the father, comfortable",
+  "5": "high-minded, learned, well known among kin",
+  "6": "robust health; a combative streak",
+  "7": "devoted to the father, ardent; close to the partner's family",
+  "8": "bold, a risk-taker (the text's harsher words omitted)",
+  "9": "lives away from home, charitable, devout",
+  "10": "renowned, prosperous, respectful of elders",
+  "11": "principled, owns land, long success",
+  "12": "careful with money, unsettled; needs to cultivate goodwill",
+  "venus_lagna_lord": "Venus with the Lagna lord outside the dusthanas: respected by those in power."
+ }
+}

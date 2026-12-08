@@ -211,7 +211,7 @@ Numbering follows the 63-book count agreed with the owner (Jaimini counted as fo
 57. Baskaran, Applications of Cuspal Interlinks - done
 58. S.P. Khullar, Your True Horoscope (rectification) - done
 59. Stri Jataka - done
-60. Jataka Alankara - pending
+60. Jataka Alankara - done
 61. Sanketa Nidhi - pending
 62. Parashari Conditional Dashas - pending
 63. Encyclopedia of Vedic Astrology, dasha systems - pending
@@ -231,3 +231,4 @@ Numbering follows the 63-book count agreed with the owner (Jaimini counted as fo
 
 **KP group complete (books 55-58).**
 - 59 B. Suryanarain Rao, Stri Jataka or Female Horoscopy (readable text edition, 63 pp.): done - parashara/women_charts.json stri_jataka_rao (female charts only). Chapters I-IX restate Brihat Jataka XXIV, Phaladeepika XI, Saravali 45 and BPHS 80, all stored. Added: 15 status yogas from ch. X (read as the visitor's own standing, not as 'wife of a king'), five saubhagya yogas for a long and happy marriage, and the sahacharya yogas as character tendencies. Not used: chastity and adultery verdicts, widowhood combinations, first-menses (Arthava Lagna) predictions and the 'change of sex' discussion. Supersedes the earlier 'scan unusable' note.
+- 60 Ganesha, Jatakalankara (1613; English translation, Word document): done - parashara/jataka_alankara.json. Stored: house-lord rules of ch. 2 (health, wealth, siblings, home and vehicles, learning, children's timing, 9th-house fortune, yogas fruiting in the forming planet's dasha), marriage rules (one lasting marriage; the 'number of marriages' count kept only as a risk factor; a fertility caution), the 6th lord's body-part map with Candid themes, ten health tendencies and eleven temperament items from ch. 3, the 'preoccupations of the mind' list, and the Lagna lord's exchanges with each house (ch. 6). Not used: Visha Kanya (never used as a label), life span (ch. 5) and every death verse, legitimacy, caste, eunuch and 'cuckold' verdicts, counts of sons and daughters, imprisonment. Test section 51.
