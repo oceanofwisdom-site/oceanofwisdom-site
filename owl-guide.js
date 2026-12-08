@@ -23,6 +23,11 @@
   var PAGES = [
     { t: "Surya Siddhanta Calendar", u: "/calendar/", d: "Panchanga, nakshatras, planetary positions and astronomical cycles.", k: "calendar panchanga panchang nakshatra tithi astronomy planets sun moon festival date पंचांग नक्षत्र तिथि ज्योतिष पञ्चाङ्ग പഞ്ചാംഗം നക്ഷത്രം பஞ்சாங்கம் நட்சத்திரம் పంచాంగం ಪಂಚಾಂಗ পঞ্জিকা" },
     { t: "Surya Siddhanta Engine", u: "/surya-siddhanta.html", d: "Sun, Moon and tithi by the classical method, beside modern astronomy.", k: "surya siddhanta sun moon tithi classical astronomy सूर्य सिद्धांत सिद्धान्त सूर्य സൂര്യസിദ്ധാന്തം சூரிய சித்தாந்தம்" },
+    { t: "Jyotish Reference Guide", u: "/jyotish/", d: "Classical Indian astrology explained topic by topic, in our own words, with references and our back-test findings.", k: "jyotish jyotisha astrology vedic horoscope kundli kundali chart birth chart dasha yoga reference guide books ज्योतिष कुंडली जन्मकुंडली ज्योतिष्य ജ്യോതിഷം ജാതകം ஜோதிடம் ஜாதகம் జ్యోతిష్యం జాతకం ಜ್ಯೋತಿಷ್ಯ ಜಾತಕ জ্যোতিষ কোষ্ঠী જ્યોતિષ ਜੋਤਿਸ਼" },
+    { t: "Dashas: timing systems", u: "/jyotish/dashas.html", d: "Vimshottari and the other dasha systems: how periods are built and judged.", k: "dasha dashas mahadasha antardasha vimshottari timing period chara kalachakra yogini दशा महादशा अंतर्दशा विंशोत्तरी ദശ മഹാദശ தசை திசை புக்தி దశ ಮಹಾದಶೆ দশা" },
+    { t: "Yogas: planetary combinations", u: "/jyotish/yogas.html", d: "Raja, dhana, Mahapurusha, lunar and Nabhasa yogas, cancellations, and when yogas give results.", k: "yoga yogas raja dhana mahapurusha gajakesari neecha bhanga viparita combination योग राजयोग धनयोग യോഗം ராஜயோகம் யோகம் యోగం ಯೋಗ যোগ" },
+    { t: "Longevity & maraka (education only)", u: "/jyotish/longevity-maraka.html", d: "What the classical texts teach about longevity and maraka, for study only: nothing here is applied to anyone's chart.", k: "longevity ayurdaya maraka balarishta lifespan आयु मारक बालारिष्ट ആയുസ്സ് மாரகம் ஆயுள் ఆయుర్దాయం ಆಯುಷ್ಯ" },
+    { t: "Jyotish sources", u: "/jyotish/sources.html", d: "The books and articles behind the guide, grouped by tradition.", k: "sources bibliography books references bphs saravali phaladeepika jataka parijata jaimini kp nadi ग्रंथ स्रोत ഗ്രന്ഥങ്ങൾ நூல்கள் గ్రంథాలు" },
     { t: "All tools", u: "/tools.html", d: "Land, construction, electricity, solar, water, carbon and ancient maths tools in one place.", k: "tools tool calculator converter land gaj cent bigha acre construction bricks cement electricity bill solar carbon water trees fuel trip amount words lakh crore abacus soroban टूल कैलकुलेटर गज बीघा बिजली सोलर ഉപകരണങ്ങൾ கருவிகள் ఉపకరణాలు" },
     { t: "Aryabhata's Kuttaka Solver", u: "/tools/aryabhatas-kuttaka.html", d: "Solve a·x ≡ b (mod m), with every solution verified.", k: "kuttaka aryabhata number theory congruence modulo maths math आर्यभट कुट्टक गणित ആര്യഭട ஆரியபட்டா గణితం" },
     { t: "Śulbasūtra Geometry", u: "/tools/sulbasutra-geometry.html", d: "Right-triangle altar geometry: diagonal, area, perimeter.", k: "sulbasutra shulba sulba geometry triangle altar pythagoras शुल्बसूत्र ज्यामिति ज्यामितीय ജ്യാമിതി வடிவியல் రేఖాగణితం" },
@@ -82,12 +87,18 @@
     pt: { n: "Português", b: "pt-BR", greet: "Olá! Sou o guia do Ocean of Wisdom. Pergunte qualquer coisa sobre este site, escrevendo ou falando.", found: "Veja o que encontrei:", none: "Ainda não encontrei isso aqui. Experimente as ferramentas, o Atlas de peregrinação ou as Grandes perguntas.", about: "O Ocean of Wisdom é um site gratuito sobre ciência antiga, tradições sagradas e culturas do mundo.", thanks: "De nada! Boa exploração." },
     ru: { n: "Русский", b: "ru-RU", greet: "Здравствуйте! Я гид сайта Ocean of Wisdom. Спрашивайте о сайте что угодно, текстом или голосом.", found: "Вот что я нашёл:", none: "Пока не нашёл этого здесь. Загляните в инструменты, атлас паломничества или Великие вопросы.", about: "Ocean of Wisdom — бесплатный сайт о древней науке, священных традициях и культурах мира.", thanks: "Пожалуйста! Приятного изучения." },
     zh: { n: "中文", b: "zh-CN", greet: "你好！我是 Ocean of Wisdom 的向导。关于本站的任何问题，都可以打字或说话问我。", found: "我找到了这些：", none: "这里暂时没有找到。可以看看工具、朝圣地图或伟大的问题。", about: "Ocean of Wisdom 是一个免费网站，介绍古代科学、神圣传统和世界文化。", thanks: "不客气！祝你探索愉快。" },
-    ja: { n: "日本語", b: "ja-JP", greet: "こんにちは！Ocean of Wisdom の案内役です。このサイトについて、文字でも声でも何でも聞いてください。", found: "見つかったものはこちらです：", none: "ここではまだ見つかりませんでした。ツール、巡礼アトラス、大いなる問いをご覧ください。", about: "Ocean of Wisdom は古代の科学、聖なる伝統、世界の文化を紹介する無料のサイトです。", thanks: "どういたしまして！探索をお楽しみください。" }
+    ja: { n: "日本語", b: "ja-JP", greet: "こんにちは！Ocean of Wisdom の案内役です。このサイトについて、文字でも声でも何でも聞いてください。", found: "見つかったものはこちらです：", none: "ここではまだ見つかりませんでした。ツール、巡礼アトラス、大いなる問いをご覧ください。", about: "Ocean of Wisdom は古代の科学、聖なる伝統、世界の文化を紹介する無料のサイトです。", thanks: "どういたしまして！探索をお楽しみください。" },
+    it: { n: "Italiano", b: "it-IT", greet: "Ciao! Sono la guida di Ocean of Wisdom. Chiedimi qualsiasi cosa su questo sito, scrivendo o parlando.", found: "Ecco cosa ho trovato:", none: "Non l'ho ancora trovato qui. Prova gli strumenti, l'Atlante dei pellegrinaggi o le Grandi domande.", about: "Ocean of Wisdom è un sito gratuito su scienza antica, tradizioni sacre e culture del mondo, con strumenti, un atlante e saggi.", thanks: "Prego! Buona esplorazione." },
+    fa: { n: "فارسی", b: "fa-IR", rtl: 1, greet: "سلام! من راهنمای اوشن آف ویزدم هستم. هر پرسشی درباره این سایت دارید، بنویسید یا بگویید.", found: "این را برایتان پیدا کردم:", none: "هنوز این را اینجا پیدا نکردم. ابزارها، اطلس زیارت یا پرسش‌های بزرگ را ببینید.", about: "اوشن آف ویزدم سایتی رایگان درباره دانش باستان، سنت‌های مقدس و فرهنگ‌های جهان است، با ابزارها، یک اطلس و مقاله‌ها.", thanks: "خواهش می‌کنم! کاوش خوش بگذرد." },
+    ko: { n: "한국어", b: "ko-KR", greet: "안녕하세요! 저는 Ocean of Wisdom 안내자입니다. 이 사이트에 대해 무엇이든 글이나 말로 물어보세요.", found: "찾은 내용입니다:", none: "아직 여기서 찾지 못했어요. 도구, 순례 지도 또는 위대한 질문을 둘러보세요.", about: "Ocean of Wisdom은 고대 과학, 성스러운 전통, 세계 문화를 다루는 무료 사이트로, 도구와 지도와 글이 있습니다.", thanks: "천만에요! 즐겁게 둘러보세요." },
+    th: { n: "ไทย", b: "th-TH", greet: "สวัสดี! ฉันเป็นผู้นำทางของ Ocean of Wisdom ถามอะไรเกี่ยวกับเว็บไซต์นี้ก็ได้ ด้วยการพิมพ์หรือพูด", found: "นี่คือสิ่งที่ฉันพบ:", none: "ยังไม่พบเรื่องนี้ที่นี่ ลองดูเครื่องมือ แผนที่แสวงบุญ หรือคำถามยิ่งใหญ่", about: "Ocean of Wisdom เป็นเว็บไซต์ฟรีเกี่ยวกับวิทยาศาสตร์โบราณ ประเพณีศักดิ์สิทธิ์ และวัฒนธรรมทั่วโลก มีทั้งเครื่องมือ แผนที่ และบทความ", thanks: "ยินดี! ขอให้สนุกกับการสำรวจ" },
+    id: { n: "Bahasa Indonesia", b: "id-ID", greet: "Halo! Saya pemandu Ocean of Wisdom. Tanyakan apa saja tentang situs ini, dengan mengetik atau berbicara.", found: "Ini yang saya temukan:", none: "Saya belum menemukannya di sini. Coba alat-alat, Atlas Ziarah, atau Pertanyaan Besar.", about: "Ocean of Wisdom adalah situs gratis tentang ilmu kuno, tradisi suci, dan budaya dunia, dengan alat, atlas, dan esai.", thanks: "Sama-sama! Selamat menjelajah." },
+    nl: { n: "Nederlands", b: "nl-NL", greet: "Hallo! Ik ben de gids van Ocean of Wisdom. Vraag me alles over deze site, typend of pratend.", found: "Dit heb ik gevonden:", none: "Dat heb ik hier nog niet gevonden. Probeer de hulpmiddelen, de Pelgrimsatlas of de Grote vragen.", about: "Ocean of Wisdom is een gratis site over oude wetenschap, heilige tradities en culturen van de wereld, met hulpmiddelen, een atlas en essays.", thanks: "Graag gedaan! Veel plezier met ontdekken." }
   };
 
-  var THANKS = /\b(thanks|thank you|thx|gracias|merci|danke|obrigad[oa]|spasibo)\b|धन्यवाद|शुक्रिया|നന്ദി|நன்றி|ధన్యవాదాలు|ಧನ್ಯವಾದ|ধন্যবাদ|ਧੰਨਵਾਦ|شکریہ|شكرا|спасибо|谢谢|ありがとう/i;
-  var ABOUT = /\b(who are you|what is this (site|website)|about (this|the) (site|website)|what can you do)\b|तुम कौन|आप कौन|ये साइट|यह साइट|നീ ആരാണ്|നിങ്ങൾ ആരാണ്|நீ யார்|நீங்கள் யார்|మీరు ఎవరు|ನೀವು ಯಾರು|আপনি কে|آپ کون|من أنت|кто ты|你是谁|あなたは誰/i;
-  var HELLO = /^\s*(hi|hello|hey|namaste|namaskar|vanakkam|hola|bonjour|hallo|olá|ola|привет|здравствуйте|你好|こんにちは)\b|^\s*(नमस्ते|नमस्कार|നമസ്കാരം|ഹലോ|வணக்கம்|నమస్కారం|ನಮಸ್ಕಾರ|নমস্কার|ਸਤ ਸ੍ਰੀ ਅਕਾਲ|سلام|آداب|مرحبا)/i;
+  var THANKS = /\b(thanks|thank you|thx|gracias|merci|danke|obrigad[oa]|spasibo|grazie|bedankt|dank je( wel)?|dankjewel|terima kasih|makasih)\b|감사|고마워|ขอบคุณ|ممنون|مرسی|سپاس|धन्यवाद|शुक्रिया|നന്ദി|நன்றி|ధన్యవాదాలు|ಧನ್ಯವಾದ|ধন্যবাদ|ਧੰਨਵਾਦ|شکریہ|شكرا|спасибо|谢谢|ありがとう/i;
+  var ABOUT = /\b(who are you|what is this (site|website)|about (this|the) (site|website)|what can you do|chi sei|wie ben je|siapa kamu|siapa anda)\b|تو کی هستی|شما کی هستید|누구세요|누구야|คุณคือใคร|คุณเป็นใคร|तुम कौन|आप कौन|ये साइट|यह साइट|നീ ആരാണ്|നിങ്ങൾ ആരാണ്|நீ யார்|நீங்கள் யார்|మీరు ఎవరు|ನೀವು ಯಾರು|আপনি কে|آپ کون|من أنت|кто ты|你是谁|あなたは誰/i;
+  var HELLO = /^\s*(hi|hello|hey|namaste|namaskar|vanakkam|hola|bonjour|hallo|olá|ola|привет|здравствуйте|你好|こんにちは|ciao|salve|hoi|halo|selamat (pagi|siang|sore|malam))\b|^\s*(안녕|สวัสดี|درود|नमस्ते|नमस्कार|നമസ്കാരം|ഹലോ|வணக்கம்|నమస్కారం|ನಮಸ್ಕಾರ|নমস্কার|ਸਤ ਸ੍ਰੀ ਅਕਾਲ|سلام|آداب|مرحبا)/i;
   var STOP = { the:1, a:1, an:1, is:1, are:1, what:1, how:1, me:1, about:1, tell:1, show:1, of:1, and:1, in:1, to:1, i:1, you:1, where:1, can:1, do:1, my:1, for:1, on:1, please:1, find:1, want:1, know:1, some:1, any:1, there:1, this:1, that:1, site:1, page:1, website:1 };
 
 
@@ -111,12 +122,51 @@
     pt: ["Veja o que o site diz:", "Esta parte do site está em inglês:", "Vou te mostrar o site.", "Próximo", "Fim do passeio. Pergunte o que quiser!", "Nesta página:", "Conhecer o site", "Nesta página"],
     ru: ["Вот что говорится на сайте:", "Эта часть сайта на английском:", "Давайте я покажу вам сайт.", "Далее", "Экскурсия окончена. Спрашивайте что угодно!", "На этой странице:", "Экскурсия по сайту", "На этой странице"],
     zh: ["网站上是这样写的：", "这部分内容是英文的：", "我带你逛逛这个网站。", "下一步", "导览结束了。有问题尽管问我！", "本页内容：", "网站导览", "本页内容"],
-    ja: ["サイトにはこう書かれています：", "この部分は英語です：", "サイトをご案内します。", "次へ", "案内はここまでです。何でも聞いてください！", "このページの内容：", "サイトを案内", "このページ"]
+    ja: ["サイトにはこう書かれています：", "この部分は英語です：", "サイトをご案内します。", "次へ", "案内はここまでです。何でも聞いてください！", "このページの内容：", "サイトを案内", "このページ"],
+    it: ["Ecco cosa dice il sito:", "Questa parte del sito è in inglese:", "Ti mostro il sito.", "Avanti", "Il giro è finito. Chiedimi quello che vuoi!", "In questa pagina:", "Visita il sito", "In questa pagina"],
+    fa: ["سایت این را می‌گوید:", "این بخش از سایت به انگلیسی است:", "بیایید سایت را با هم بگردیم.", "بعدی", "گردش تمام شد. هر چه می‌خواهید بپرسید!", "در این صفحه:", "گردش در سایت", "در این صفحه"],
+    ko: ["사이트에는 이렇게 나와 있어요:", "이 부분은 영어로 되어 있어요:", "사이트를 안내해 드릴게요.", "다음", "안내가 끝났어요. 무엇이든 물어보세요!", "이 페이지에는:", "사이트 둘러보기", "이 페이지"],
+    th: ["เว็บไซต์เขียนไว้ว่า:", "ส่วนนี้ของเว็บไซต์เป็นภาษาอังกฤษ:", "มาเที่ยวชมเว็บไซต์กัน", "ถัดไป", "ชมครบแล้ว ถามอะไรก็ได้เลย!", "ในหน้านี้:", "ชมเว็บไซต์", "ในหน้านี้"],
+    id: ["Ini kata situsnya:", "Bagian situs ini berbahasa Inggris:", "Mari saya tunjukkan isi situs ini.", "Berikutnya", "Tur selesai. Tanyakan apa saja!", "Di halaman ini:", "Jelajahi situs", "Di halaman ini"],
+    nl: ["Dit staat er op de site:", "Dit deel van de site is in het Engels:", "Ik laat je de site zien.", "Volgende", "Dat was de rondleiding. Vraag me alles!", "Op deze pagina:", "Rondleiding", "Op deze pagina"]
   };
   Object.keys(L2).forEach(function (c) {
     var s = L2[c], o = L[c];
     o.read = s[0]; o.enOnly = s[1]; o.tour = s[2]; o.next = s[3]; o.end = s[4]; o.here = s[5]; o.tourBtn = s[6]; o.pageBtn = s[7];
   });
+
+  /* The owl's screen text and notes, in every language:
+     subtitle, input placeholder, tip, reading progress ({n} = pages), no voice for the language ({v} = language name),
+     browser cannot speak, tap to allow sound, sound did not play, microphone blocked, no voice input, "Auto" */
+  var L3 = {
+    en: ["Ask in any language", "Type or speak…", "Ask me anything 🦉", "Reading the site… {n} pages so far", "This device has no {v} voice, so I'll type my answers. You can add one in your device's speech settings.", "This browser can't speak aloud, so I'll type. Chrome, Edge or Safari can speak.", "Tap the owl once so it can speak.", "I couldn't play sound here. Check the volume, or open the site in Chrome or Safari.", "Microphone is blocked. You can still type.", "Voice input isn't available here. You can still type.", "Auto"],
+    hi: ["किसी भी भाषा में पूछिए", "लिखिए या बोलिए…", "कुछ भी पूछिए 🦉", "साइट पढ़ रहा हूँ… अब तक {n} पृष्ठ", "इस डिवाइस में {v} आवाज़ नहीं है, इसलिए मैं लिखकर जवाब दूँगा। आप डिवाइस की स्पीच सेटिंग में इसे जोड़ सकते हैं।", "यह ब्राउज़र बोल नहीं सकता, इसलिए मैं लिखूँगा। Chrome, Edge या Safari बोल सकते हैं।", "उल्लू को एक बार छुएँ ताकि वह बोल सके।", "यहाँ आवाज़ नहीं चल पाई। वॉल्यूम जाँचें या साइट Chrome या Safari में खोलें।", "माइक्रोफ़ोन बंद है। आप लिख सकते हैं।", "यहाँ बोलकर पूछना उपलब्ध नहीं है। आप लिख सकते हैं।", "स्वतः"],
+    ml: ["ഏത് ഭാഷയിലും ചോദിക്കാം", "ടൈപ്പ് ചെയ്യൂ അല്ലെങ്കിൽ സംസാരിക്കൂ…", "എന്തും ചോദിക്കൂ 🦉", "സൈറ്റ് വായിക്കുന്നു… ഇതുവരെ {n} പേജുകൾ", "ഈ ഉപകരണത്തിൽ {v} ശബ്ദമില്ല, അതിനാൽ ഞാൻ എഴുതി മറുപടി നൽകാം. ഉപകരണത്തിന്റെ സ്പീച്ച് സെറ്റിംഗ്സിൽ ഇത് ചേർക്കാം.", "ഈ ബ്രൗസറിന് സംസാരിക്കാനാവില്ല, അതിനാൽ ഞാൻ എഴുതാം. Chrome, Edge, Safari എന്നിവയ്ക്ക് സംസാരിക്കാനാകും.", "സംസാരിക്കാൻ മൂങ്ങയെ ഒരിക്കൽ തൊടൂ.", "ഇവിടെ ശബ്ദം പ്ലേ ചെയ്യാനായില്ല. ശബ്ദനില പരിശോധിക്കൂ, അല്ലെങ്കിൽ സൈറ്റ് Chrome-ലോ Safari-യിലോ തുറക്കൂ.", "മൈക്രോഫോൺ തടഞ്ഞിരിക്കുന്നു. ടൈപ്പ് ചെയ്യാം.", "ഇവിടെ ശബ്ദത്തിലൂടെ ചോദിക്കാനാവില്ല. ടൈപ്പ് ചെയ്യാം.", "സ്വയം"],
+    ta: ["எந்த மொழியிலும் கேளுங்கள்", "தட்டச்சு செய்யுங்கள் அல்லது பேசுங்கள்…", "எதையும் கேளுங்கள் 🦉", "தளத்தைப் படிக்கிறேன்… இதுவரை {n} பக்கங்கள்", "இந்தச் சாதனத்தில் {v} குரல் இல்லை, அதனால் எழுத்தில் பதில் தருகிறேன். சாதனத்தின் பேச்சு அமைப்புகளில் அதைச் சேர்க்கலாம்.", "இந்த உலாவியால் பேச முடியாது, அதனால் எழுதுகிறேன். Chrome, Edge அல்லது Safari பேசும்.", "பேசுவதற்கு ஆந்தையை ஒருமுறை தொடுங்கள்.", "இங்கே ஒலியை இயக்க முடியவில்லை. ஒலியளவைச் சரிபாருங்கள், அல்லது தளத்தை Chrome அல்லது Safari-யில் திறங்கள்.", "மைக்ரோஃபோன் தடுக்கப்பட்டுள்ளது. தட்டச்சு செய்யலாம்.", "இங்கே குரல் உள்ளீடு இல்லை. தட்டச்சு செய்யலாம்.", "தானியங்கி"],
+    te: ["ఏ భాషలోనైనా అడగండి", "టైప్ చేయండి లేదా మాట్లాడండి…", "ఏదైనా అడగండి 🦉", "సైట్ చదువుతున్నాను… ఇప్పటివరకు {n} పేజీలు", "ఈ పరికరంలో {v} స్వరం లేదు, కాబట్టి నేను రాసి సమాధానం ఇస్తాను. పరికరం స్పీచ్ సెట్టింగ్‌లలో దాన్ని జోడించవచ్చు.", "ఈ బ్రౌజర్ మాట్లాడలేదు, కాబట్టి నేను రాస్తాను. Chrome, Edge లేదా Safari మాట్లాడగలవు.", "మాట్లాడటానికి గుడ్లగూబను ఒకసారి తాకండి.", "ఇక్కడ శబ్దం వినిపించలేకపోయాను. వాల్యూమ్ చూడండి, లేదా సైట్‌ను Chrome లేదా Safariలో తెరవండి.", "మైక్రోఫోన్ నిరోధించబడింది. మీరు టైప్ చేయవచ్చు.", "ఇక్కడ వాయిస్ ఇన్‌పుట్ లేదు. మీరు టైప్ చేయవచ్చు.", "ఆటో"],
+    kn: ["ಯಾವುದೇ ಭಾಷೆಯಲ್ಲಿ ಕೇಳಿ", "ಟೈಪ್ ಮಾಡಿ ಅಥವಾ ಮಾತನಾಡಿ…", "ಏನನ್ನಾದರೂ ಕೇಳಿ 🦉", "ಸೈಟ್ ಓದುತ್ತಿದ್ದೇನೆ… ಇಲ್ಲಿಯವರೆಗೆ {n} ಪುಟಗಳು", "ಈ ಸಾಧನದಲ್ಲಿ {v} ಧ್ವನಿ ಇಲ್ಲ, ಆದ್ದರಿಂದ ನಾನು ಬರೆದು ಉತ್ತರಿಸುತ್ತೇನೆ. ಸಾಧನದ ಸ್ಪೀಚ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಅದನ್ನು ಸೇರಿಸಬಹುದು.", "ಈ ಬ್ರೌಸರ್ ಮಾತನಾಡಲಾರದು, ಆದ್ದರಿಂದ ನಾನು ಬರೆಯುತ್ತೇನೆ. Chrome, Edge ಅಥವಾ Safari ಮಾತನಾಡಬಲ್ಲವು.", "ಮಾತನಾಡಲು ಗೂಬೆಯನ್ನು ಒಮ್ಮೆ ಸ್ಪರ್ಶಿಸಿ.", "ಇಲ್ಲಿ ಧ್ವನಿ ಪ್ಲೇ ಆಗಲಿಲ್ಲ. ವಾಲ್ಯೂಮ್ ಪರಿಶೀಲಿಸಿ, ಅಥವಾ ಸೈಟ್ ಅನ್ನು Chrome ಅಥವಾ Safari ನಲ್ಲಿ ತೆರೆಯಿರಿ.", "ಮೈಕ್ರೊಫೋನ್ ನಿರ್ಬಂಧಿಸಲಾಗಿದೆ. ನೀವು ಟೈಪ್ ಮಾಡಬಹುದು.", "ಇಲ್ಲಿ ಧ್ವನಿ ಇನ್‌ಪುಟ್ ಲಭ್ಯವಿಲ್ಲ. ನೀವು ಟೈಪ್ ಮಾಡಬಹುದು.", "ಸ್ವಯಂ"],
+    bn: ["যেকোনো ভাষায় জিজ্ঞেস করুন", "লিখুন বা বলুন…", "যা খুশি জিজ্ঞেস করুন 🦉", "সাইট পড়ছি… এ পর্যন্ত {n}টি পাতা", "এই ডিভাইসে {v} কণ্ঠ নেই, তাই আমি লিখে উত্তর দেব। ডিভাইসের স্পিচ সেটিংসে এটি যোগ করতে পারেন।", "এই ব্রাউজার কথা বলতে পারে না, তাই আমি লিখব। Chrome, Edge বা Safari কথা বলতে পারে।", "কথা বলার জন্য পেঁচাটিকে একবার ছুঁয়ে দিন।", "এখানে শব্দ চালাতে পারিনি। ভলিউম দেখুন, অথবা সাইটটি Chrome বা Safari-তে খুলুন।", "মাইক্রোফোন বন্ধ আছে। আপনি লিখতে পারেন।", "এখানে বলে জিজ্ঞেস করা যায় না। আপনি লিখতে পারেন।", "স্বয়ংক্রিয়"],
+    mr: ["कोणत्याही भाषेत विचारा", "लिहा किंवा बोला…", "काहीही विचारा 🦉", "साइट वाचत आहे… आतापर्यंत {n} पाने", "या उपकरणात {v} आवाज नाही, म्हणून मी लिहून उत्तर देईन. उपकरणाच्या स्पीच सेटिंग्जमध्ये तो जोडता येईल.", "हा ब्राउझर बोलू शकत नाही, म्हणून मी लिहीन. Chrome, Edge किंवा Safari बोलू शकतात.", "बोलण्यासाठी घुबडाला एकदा स्पर्श करा.", "इथे आवाज वाजवता आला नाही. आवाज तपासा, किंवा साइट Chrome किंवा Safari मध्ये उघडा.", "मायक्रोफोन बंद आहे. तुम्ही लिहू शकता.", "इथे बोलून विचारता येत नाही. तुम्ही लिहू शकता.", "स्वयं"],
+    gu: ["કોઈ પણ ભાષામાં પૂછો", "લખો અથવા બોલો…", "કંઈ પણ પૂછો 🦉", "સાઇટ વાંચી રહ્યો છું… અત્યાર સુધી {n} પાનાં", "આ ઉપકરણમાં {v} અવાજ નથી, તેથી હું લખીને જવાબ આપીશ. ઉપકરણની સ્પીચ સેટિંગ્સમાં તે ઉમેરી શકાય.", "આ બ્રાઉઝર બોલી શકતું નથી, તેથી હું લખીશ. Chrome, Edge અથવા Safari બોલી શકે છે.", "બોલવા માટે ઘુવડને એક વાર સ્પર્શ કરો.", "અહીં અવાજ વાગી શક્યો નહીં. વોલ્યુમ તપાસો, અથવા સાઇટ Chrome કે Safari માં ખોલો.", "માઇક્રોફોન બંધ છે. તમે લખી શકો છો.", "અહીં બોલીને પૂછવાની સુવિધા નથી. તમે લખી શકો છો.", "આપોઆપ"],
+    pa: ["ਕਿਸੇ ਵੀ ਭਾਸ਼ਾ ਵਿੱਚ ਪੁੱਛੋ", "ਲਿਖੋ ਜਾਂ ਬੋਲੋ…", "ਕੁਝ ਵੀ ਪੁੱਛੋ 🦉", "ਸਾਈਟ ਪੜ੍ਹ ਰਿਹਾ ਹਾਂ… ਹੁਣ ਤੱਕ {n} ਪੰਨੇ", "ਇਸ ਡਿਵਾਈਸ ਵਿੱਚ {v} ਆਵਾਜ਼ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਮੈਂ ਲਿਖ ਕੇ ਜਵਾਬ ਦਿਆਂਗਾ। ਡਿਵਾਈਸ ਦੀਆਂ ਸਪੀਚ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਇਹ ਜੋੜੀ ਜਾ ਸਕਦੀ ਹੈ।", "ਇਹ ਬ੍ਰਾਊਜ਼ਰ ਬੋਲ ਨਹੀਂ ਸਕਦਾ, ਇਸ ਲਈ ਮੈਂ ਲਿਖਾਂਗਾ। Chrome, Edge ਜਾਂ Safari ਬੋਲ ਸਕਦੇ ਹਨ।", "ਬੋਲਣ ਲਈ ਉੱਲੂ ਨੂੰ ਇੱਕ ਵਾਰ ਛੂਹੋ।", "ਇੱਥੇ ਆਵਾਜ਼ ਨਹੀਂ ਚੱਲ ਸਕੀ। ਆਵਾਜ਼ ਦੀ ਜਾਂਚ ਕਰੋ, ਜਾਂ ਸਾਈਟ Chrome ਜਾਂ Safari ਵਿੱਚ ਖੋਲ੍ਹੋ।", "ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਬੰਦ ਹੈ। ਤੁਸੀਂ ਲਿਖ ਸਕਦੇ ਹੋ।", "ਇੱਥੇ ਬੋਲ ਕੇ ਪੁੱਛਣ ਦੀ ਸਹੂਲਤ ਨਹੀਂ ਹੈ। ਤੁਸੀਂ ਲਿਖ ਸਕਦੇ ਹੋ।", "ਆਪਣੇ-ਆਪ"],
+    ur: ["کسی بھی زبان میں پوچھیں", "لکھیں یا بولیں…", "کچھ بھی پوچھیں 🦉", "سائٹ پڑھ رہا ہوں… اب تک {n} صفحات", "اس آلے میں {v} آواز نہیں ہے، اس لیے میں لکھ کر جواب دوں گا۔ آپ آلے کی اسپیچ سیٹنگز میں اسے شامل کر سکتے ہیں۔", "یہ براؤزر بول نہیں سکتا، اس لیے میں لکھوں گا۔ Chrome، Edge یا Safari بول سکتے ہیں۔", "بولنے کے لیے اُلّو کو ایک بار چھوئیں۔", "یہاں آواز نہیں چل سکی۔ والیوم چیک کریں، یا سائٹ Chrome یا Safari میں کھولیں۔", "مائیکروفون بند ہے۔ آپ لکھ سکتے ہیں۔", "یہاں بول کر پوچھنے کی سہولت نہیں ہے۔ آپ لکھ سکتے ہیں۔", "خودکار"],
+    ar: ["اسأل بأي لغة", "اكتب أو تحدّث…", "اسألني أي شيء 🦉", "أقرأ الموقع… {n} صفحة حتى الآن", "لا يوجد صوت {v} على هذا الجهاز، لذا سأكتب إجاباتي. يمكنك إضافته من إعدادات النطق في جهازك.", "هذا المتصفح لا يستطيع النطق، لذا سأكتب. يستطيع Chrome أو Edge أو Safari النطق.", "المس البومة مرة واحدة لتتمكن من الكلام.", "تعذّر تشغيل الصوت هنا. تحقّق من مستوى الصوت، أو افتح الموقع في Chrome أو Safari.", "الميكروفون محظور. يمكنك الكتابة.", "الإدخال الصوتي غير متاح هنا. يمكنك الكتابة.", "تلقائي"],
+    es: ["Pregunta en cualquier idioma", "Escribe o habla…", "Pregúntame lo que quieras 🦉", "Leyendo el sitio… {n} páginas hasta ahora", "Este dispositivo no tiene una voz en {v}, así que escribiré mis respuestas. Puedes añadir una en los ajustes de voz del dispositivo.", "Este navegador no puede hablar, así que escribiré. Chrome, Edge o Safari sí pueden.", "Toca el búho una vez para que pueda hablar.", "No pude reproducir sonido aquí. Revisa el volumen o abre el sitio en Chrome o Safari.", "El micrófono está bloqueado. Puedes escribir.", "La entrada de voz no está disponible aquí. Puedes escribir.", "Auto"],
+    fr: ["Posez vos questions dans n'importe quelle langue", "Écrivez ou parlez…", "Posez-moi une question 🦉", "Lecture du site… {n} pages pour l'instant", "Cet appareil n'a pas de voix {v}, je vais donc écrire mes réponses. Vous pouvez en ajouter une dans les réglages vocaux de l'appareil.", "Ce navigateur ne peut pas parler, je vais donc écrire. Chrome, Edge ou Safari le peuvent.", "Touchez la chouette une fois pour qu'elle puisse parler.", "Impossible de jouer le son ici. Vérifiez le volume, ou ouvrez le site dans Chrome ou Safari.", "Le micro est bloqué. Vous pouvez écrire.", "La saisie vocale n'est pas disponible ici. Vous pouvez écrire.", "Auto"],
+    de: ["Frag in jeder Sprache", "Schreib oder sprich…", "Frag mich alles 🦉", "Lese die Seite… bisher {n} Seiten", "Dieses Gerät hat keine Stimme für {v}, darum schreibe ich meine Antworten. Du kannst eine in den Spracheinstellungen des Geräts hinzufügen.", "Dieser Browser kann nicht sprechen, darum schreibe ich. Chrome, Edge oder Safari können sprechen.", "Tippe einmal auf die Eule, damit sie sprechen kann.", "Ich konnte hier keinen Ton abspielen. Prüfe die Lautstärke oder öffne die Seite in Chrome oder Safari.", "Das Mikrofon ist blockiert. Du kannst trotzdem schreiben.", "Spracheingabe ist hier nicht verfügbar. Du kannst schreiben.", "Auto"],
+    pt: ["Pergunte em qualquer idioma", "Escreva ou fale…", "Pergunte o que quiser 🦉", "Lendo o site… {n} páginas até agora", "Este aparelho não tem voz em {v}, então vou escrever as respostas. Você pode adicionar uma nas configurações de fala do aparelho.", "Este navegador não consegue falar, então vou escrever. Chrome, Edge ou Safari conseguem.", "Toque na coruja uma vez para ela poder falar.", "Não consegui tocar som aqui. Verifique o volume ou abra o site no Chrome ou Safari.", "O microfone está bloqueado. Você ainda pode escrever.", "A entrada de voz não está disponível aqui. Você pode escrever.", "Auto"],
+    ru: ["Спрашивайте на любом языке", "Напишите или скажите…", "Спросите меня о чём угодно 🦉", "Читаю сайт… уже {n} стр.", "На этом устройстве нет голоса для языка «{v}», поэтому я буду отвечать текстом. Голос можно добавить в настройках речи устройства.", "Этот браузер не умеет говорить вслух, поэтому я буду писать. Chrome, Edge или Safari умеют.", "Коснитесь совы один раз, чтобы она могла говорить.", "Не удалось воспроизвести звук. Проверьте громкость или откройте сайт в Chrome или Safari.", "Микрофон заблокирован. Можно писать.", "Голосовой ввод здесь недоступен. Можно писать.", "Авто"],
+    zh: ["用任何语言提问", "输入或说话…", "有问题尽管问 🦉", "正在阅读网站… 已读 {n} 页", "此设备没有{v}语音，所以我会用文字回答。你可以在设备的语音设置中添加。", "此浏览器无法朗读，所以我会用文字回答。Chrome、Edge 或 Safari 可以朗读。", "请点一下猫头鹰，让它能够说话。", "这里无法播放声音。请检查音量，或在 Chrome 或 Safari 中打开本站。", "麦克风已被阻止。你仍然可以输入文字。", "这里无法使用语音输入。你可以输入文字。", "自动"],
+    ja: ["どの言語でも質問できます", "入力するか話しかけてください…", "何でも聞いてください 🦉", "サイトを読んでいます… これまでに {n} ページ", "この端末には{v}の音声がないため、文字でお答えします。端末の読み上げ設定で追加できます。", "このブラウザは読み上げができないため、文字でお答えします。Chrome、Edge、Safari なら話せます。", "話せるように、フクロウを一度タップしてください。", "ここでは音を再生できませんでした。音量を確認するか、Chrome または Safari で開いてください。", "マイクがブロックされています。文字入力はできます。", "ここでは音声入力が使えません。文字で入力してください。", "自動"],
+    it: ["Chiedi in qualsiasi lingua", "Scrivi o parla…", "Chiedimi qualsiasi cosa 🦉", "Sto leggendo il sito… finora {n} pagine", "Questo dispositivo non ha una voce in {v}, quindi scriverò le risposte. Puoi aggiungerne una nelle impostazioni vocali del dispositivo.", "Questo browser non può parlare, quindi scriverò. Chrome, Edge o Safari possono parlare.", "Tocca il gufo una volta per farlo parlare.", "Non sono riuscito a riprodurre l'audio qui. Controlla il volume o apri il sito in Chrome o Safari.", "Il microfono è bloccato. Puoi comunque scrivere.", "L'input vocale non è disponibile qui. Puoi scrivere.", "Auto"],
+    fa: ["به هر زبانی بپرسید", "بنویسید یا بگویید…", "هر چه می‌خواهید بپرسید 🦉", "در حال خواندن سایت… تاکنون {n} صفحه", "این دستگاه صدای {v} ندارد، پس پاسخ‌ها را می‌نویسم. می‌توانید آن را در تنظیمات گفتار دستگاه اضافه کنید.", "این مرورگر نمی‌تواند سخن بگوید، پس می‌نویسم. Chrome، Edge یا Safari می‌توانند.", "یک بار روی جغد بزنید تا بتواند حرف بزند.", "نتوانستم اینجا صدا پخش کنم. بلندی صدا را بررسی کنید یا سایت را در Chrome یا Safari باز کنید.", "میکروفون مسدود است. می‌توانید بنویسید.", "ورودی صوتی اینجا در دسترس نیست. می‌توانید بنویسید.", "خودکار"],
+    ko: ["어떤 언어로든 물어보세요", "입력하거나 말하세요…", "무엇이든 물어보세요 🦉", "사이트를 읽는 중… 지금까지 {n}페이지", "이 기기에는 {v} 음성이 없어서 글로 답할게요. 기기의 음성 설정에서 추가할 수 있어요.", "이 브라우저는 소리 내어 읽을 수 없어서 글로 답할게요. Chrome, Edge, Safari는 읽을 수 있어요.", "말할 수 있도록 부엉이를 한 번 눌러 주세요.", "여기서는 소리를 재생하지 못했어요. 볼륨을 확인하거나 Chrome 또는 Safari에서 열어 보세요.", "마이크가 차단되어 있어요. 글로 입력할 수 있어요.", "여기서는 음성 입력을 쓸 수 없어요. 글로 입력해 주세요.", "자동"],
+    th: ["ถามได้ทุกภาษา", "พิมพ์หรือพูด…", "ถามอะไรก็ได้ 🦉", "กำลังอ่านเว็บไซต์… อ่านแล้ว {n} หน้า", "อุปกรณ์นี้ไม่มีเสียงภาษา{v} จึงจะตอบเป็นข้อความ คุณเพิ่มเสียงได้ในการตั้งค่าเสียงพูดของอุปกรณ์", "เบราว์เซอร์นี้พูดออกเสียงไม่ได้ จึงจะตอบเป็นข้อความ Chrome, Edge หรือ Safari พูดได้", "แตะนกฮูกหนึ่งครั้งเพื่อให้พูดได้", "เล่นเสียงที่นี่ไม่ได้ ตรวจสอบระดับเสียง หรือเปิดเว็บไซต์ใน Chrome หรือ Safari", "ไมโครโฟนถูกบล็อก คุณยังพิมพ์ได้", "ที่นี่ใช้การพูดสั่งไม่ได้ คุณพิมพ์ได้", "อัตโนมัติ"],
+    id: ["Tanyakan dalam bahasa apa pun", "Ketik atau bicara…", "Tanyakan apa saja 🦉", "Membaca situs… sejauh ini {n} halaman", "Perangkat ini tidak punya suara {v}, jadi saya akan menjawab dengan tulisan. Anda bisa menambahkannya di pengaturan suara perangkat.", "Peramban ini tidak bisa berbicara, jadi saya akan menulis. Chrome, Edge, atau Safari bisa berbicara.", "Ketuk burung hantu sekali agar bisa berbicara.", "Suara tidak bisa diputar di sini. Periksa volume, atau buka situs di Chrome atau Safari.", "Mikrofon diblokir. Anda tetap bisa mengetik.", "Input suara tidak tersedia di sini. Anda bisa mengetik.", "Otomatis"],
+    nl: ["Vraag in elke taal", "Typ of spreek…", "Vraag me alles 🦉", "De site lezen… tot nu toe {n} pagina's", "Dit apparaat heeft geen {v} stem, dus ik typ mijn antwoorden. Je kunt er een toevoegen in de spraakinstellingen van je apparaat.", "Deze browser kan niet hardop spreken, dus ik typ. Chrome, Edge of Safari kunnen dat wel.", "Tik één keer op de uil zodat hij kan praten.", "Ik kon hier geen geluid afspelen. Controleer het volume of open de site in Chrome of Safari.", "De microfoon is geblokkeerd. Je kunt nog steeds typen.", "Spraakinvoer is hier niet beschikbaar. Je kunt typen.", "Auto"]
+  };
+  var UKEYS = ["sub", "ph", "tip", "reading", "noVoice", "noSpeech", "tap", "noSound", "micBlocked", "noMic", "auto"];
+  Object.keys(L3).forEach(function (c) { UKEYS.forEach(function (k, i) { L[c][k] = L3[c][i]; }); });
 
   /* The guided tour: the site's main sections, in order */
   var TOUR = [
@@ -136,11 +186,186 @@
       d: { en: "Today's sky and the sacred days and festivals coming up.", hi: "आज का आकाश और आने वाले पवित्र दिन व त्योहार।", ml: "ഇന്നത്തെ ആകാശവും വരാനിരിക്കുന്ന പുണ്യദിനങ്ങളും ഉത്സവങ്ങളും.", ta: "இன்றைய வானமும் வரவிருக்கும் புனித நாட்களும் திருவிழாக்களும்." } }
   ];
 
+  /* The tour in every language: [title, description] for each stop, in TOUR order.
+     Hindi, Malayalam and Tamil descriptions are written in TOUR itself; their titles are here. */
+  var TOUR_I18N = {
+    hi: [["इंटरैक्टिव टूल"], ["तीर्थ एटलस"], ["परंपराएँ"], ["महान प्रश्न"], ["गहन अध्ययन"], ["विश्व की संस्कृतियाँ"], ["पवित्र पंचांग"]],
+    ml: [["ഇന്ററാക്ടീവ് ടൂളുകൾ"], ["തീർത്ഥാടന അറ്റ്ലസ്"], ["പാരമ്പര്യങ്ങൾ"], ["മഹാചോദ്യങ്ങൾ"], ["ആഴത്തിലുള്ള പഠനങ്ങൾ"], ["ലോകസംസ്കാരങ്ങൾ"], ["പുണ്യ കലണ്ടർ"]],
+    ta: [["ஊடாடும் கருவிகள்"], ["புனிதப் பயண அட்லஸ்"], ["மரபுகள்"], ["பெரும் கேள்விகள்"], ["ஆழ்ந்த ஆய்வுகள்"], ["உலகப் பண்பாடுகள்"], ["புனித நாட்காட்டி"]],
+    te: [["ఇంటరాక్టివ్ ఉపకరణాలు", "ప్రాచీన భారతం మరియు ప్రపంచం నుండి, మీ బ్రౌజర్‌లోనే లెక్కించే పనిచేసే నమూనాలు."],
+         ["తీర్థయాత్ర అట్లాస్", "కాశ్మీర్ నుండి కన్యాకుమారి వరకు ఏడు సంప్రదాయాల పవిత్ర స్థలాల పటం, అక్కడికి ఎలా చేరాలో కూడా."],
+         ["సంప్రదాయాలు", "హిందూ, బౌద్ధ, జైన, సిక్కు, ఇస్లాం, క్రైస్తవ, జొరాస్ట్రియన్ సంప్రదాయాలు, వాటి పవిత్ర స్థలాలతో."],
+         ["మహా ప్రశ్నలు", "నేను ఎవరు, సత్యం ఏమిటి, ఆనందం ఏమిటి: పెద్ద ప్రశ్నలు, సంప్రదాయాల వారీగా పక్కపక్కనే."],
+         ["లోతైన అధ్యయనాలు", "జల ఇంజనీరింగ్, వాస్తుశిల్పం, విశ్వశాస్త్రం, ప్రాచీన వాణిజ్యంపై ఆధారాలతో కూడిన పరిశోధన."],
+         ["ప్రపంచ సంస్కృతులు", "ప్రపంచ దేశాలు: రాజధానులు, భాషలు, ఆహారాలు, జీవించే సంప్రదాయాలు."],
+         ["పవిత్ర క్యాలెండర్", "నేటి ఆకాశం మరియు రాబోయే పవిత్ర దినాలు, పండుగలు."]],
+    kn: [["ಸಂವಾದಾತ್ಮಕ ಉಪಕರಣಗಳು", "ಪ್ರಾಚೀನ ಭಾರತ ಮತ್ತು ಜಗತ್ತಿನ, ನಿಮ್ಮ ಬ್ರೌಸರ್‌ನಲ್ಲೇ ಲೆಕ್ಕ ಹಾಕುವ ಕಾರ್ಯನಿರತ ಮಾದರಿಗಳು."],
+         ["ತೀರ್ಥಯಾತ್ರೆ ಅಟ್ಲಾಸ್", "ಕಾಶ್ಮೀರದಿಂದ ಕನ್ಯಾಕುಮಾರಿವರೆಗೆ ಏಳು ಸಂಪ್ರದಾಯಗಳ ಪವಿತ್ರ ಸ್ಥಳಗಳ ನಕ್ಷೆ, ಅಲ್ಲಿಗೆ ತಲುಪುವ ಮಾರ್ಗದೊಂದಿಗೆ."],
+         ["ಸಂಪ್ರದಾಯಗಳು", "ಹಿಂದೂ, ಬೌದ್ಧ, ಜೈನ, ಸಿಖ್, ಇಸ್ಲಾಂ, ಕ್ರೈಸ್ತ ಮತ್ತು ಪಾರ್ಸಿ ಸಂಪ್ರದಾಯಗಳು, ಅವುಗಳ ಪವಿತ್ರ ಸ್ಥಳಗಳೊಂದಿಗೆ."],
+         ["ಮಹಾ ಪ್ರಶ್ನೆಗಳು", "ನಾನು ಯಾರು, ಸತ್ಯ ಎಂದರೇನು, ಆನಂದ ಎಂದರೇನು: ದೊಡ್ಡ ಪ್ರಶ್ನೆಗಳು, ಸಂಪ್ರದಾಯಗಳಾದ್ಯಂತ ಪಕ್ಕಪಕ್ಕದಲ್ಲಿ."],
+         ["ಆಳವಾದ ಅಧ್ಯಯನಗಳು", "ಜಲ ತಂತ್ರಜ್ಞಾನ, ವಾಸ್ತುಶಿಲ್ಪ, ವಿಶ್ವವಿಜ್ಞಾನ ಮತ್ತು ಪ್ರಾಚೀನ ವ್ಯಾಪಾರದ ಕುರಿತು ಪುರಾವೆ ಆಧಾರಿತ ಸಂಶೋಧನೆ."],
+         ["ವಿಶ್ವದ ಸಂಸ್ಕೃತಿಗಳು", "ಪ್ರಪಂಚದ ದೇಶಗಳು: ರಾಜಧಾನಿಗಳು, ಭಾಷೆಗಳು, ಆಹಾರಗಳು ಮತ್ತು ಜೀವಂತ ಸಂಪ್ರದಾಯಗಳು."],
+         ["ಪವಿತ್ರ ಪಂಚಾಂಗ", "ಇಂದಿನ ಆಕಾಶ ಮತ್ತು ಮುಂಬರುವ ಪವಿತ್ರ ದಿನಗಳು, ಹಬ್ಬಗಳು."]],
+    bn: [["ইন্টারঅ্যাক্টিভ টুলস", "প্রাচীন ভারত ও বিশ্বের কার্যকর মডেল, যা আপনার ব্রাউজারেই গণনা করে।"],
+         ["তীর্থ অ্যাটলাস", "কাশ্মীর থেকে কন্যাকুমারী পর্যন্ত সাতটি ঐতিহ্যের পবিত্র স্থানের মানচিত্র, সেখানে পৌঁছানোর উপায়সহ।"],
+         ["ঐতিহ্য", "হিন্দু, বৌদ্ধ, জৈন, শিখ, ইসলাম, খ্রিস্টান ও পারসি ঐতিহ্য, তাদের পবিত্র স্থানসহ।"],
+         ["মহান প্রশ্ন", "আমি কে, সত্য কী, আনন্দ কী: বড় প্রশ্নগুলি, বিভিন্ন ঐতিহ্যে পাশাপাশি।"],
+         ["গভীর অনুসন্ধান", "জল প্রকৌশল, স্থাপত্য, সৃষ্টিতত্ত্ব ও প্রাচীন বাণিজ্য নিয়ে প্রমাণভিত্তিক গবেষণা।"],
+         ["বিশ্বের সংস্কৃতি", "বিশ্বের দেশ: রাজধানী, ভাষা, খাবার ও জীবন্ত ঐতিহ্য।"],
+         ["পবিত্র পঞ্জিকা", "আজকের আকাশ এবং আসন্ন পবিত্র দিন ও উৎসব।"]],
+    mr: [["परस्परसंवादी साधने", "प्राचीन भारत आणि जगातील कार्यरत प्रतिकृती, ज्या तुमच्या ब्राउझरमध्येच गणना करतात."],
+         ["तीर्थक्षेत्र नकाशा", "काश्मीरपासून कन्याकुमारीपर्यंत सात परंपरांची पवित्र स्थळे नकाशावर, तिथे कसे पोहोचायचे यासह."],
+         ["परंपरा", "हिंदू, बौद्ध, जैन, शीख, इस्लाम, ख्रिस्ती आणि पारशी परंपरा, त्यांच्या पवित्र स्थळांसह."],
+         ["महान प्रश्न", "मी कोण आहे, सत्य काय आहे, आनंद काय आहे: मोठे प्रश्न, विविध परंपरांमध्ये शेजारी-शेजारी."],
+         ["सखोल अभ्यास", "जल अभियांत्रिकी, स्थापत्य, विश्वरचनाशास्त्र आणि प्राचीन व्यापार यांवर पुराव्यांवर आधारित संशोधन."],
+         ["जगातील संस्कृती", "जगातील देश: राजधान्या, भाषा, खाद्यपदार्थ आणि जिवंत परंपरा."],
+         ["पवित्र पंचांग", "आजचे आकाश आणि येणारे पवित्र दिवस व सण."]],
+    gu: [["ઇન્ટરેક્ટિવ સાધનો", "પ્રાચીન ભારત અને વિશ્વના કાર્યરત મોડેલ, જે તમારા બ્રાઉઝરમાં જ ગણતરી કરે છે."],
+         ["તીર્થ એટલાસ", "કાશ્મીરથી કન્યાકુમારી સુધી સાત પરંપરાઓનાં પવિત્ર સ્થળોનો નકશો, ત્યાં કેવી રીતે પહોંચવું તે સાથે."],
+         ["પરંપરાઓ", "હિન્દુ, બૌદ્ધ, જૈન, શીખ, ઇસ્લામ, ખ્રિસ્તી અને પારસી પરંપરાઓ, તેમનાં પવિત્ર સ્થળો સાથે."],
+         ["મહાન પ્રશ્નો", "હું કોણ છું, સત્ય શું છે, આનંદ શું છે: મોટા પ્રશ્નો, વિવિધ પરંપરાઓમાં સાથે-સાથે."],
+         ["ઊંડા અભ્યાસ", "જળ ઇજનેરી, સ્થાપત્ય, બ્રહ્માંડવિજ્ઞાન અને પ્રાચીન વેપાર પર પુરાવા આધારિત સંશોધન."],
+         ["વિશ્વની સંસ્કૃતિઓ", "વિશ્વના દેશો: રાજધાનીઓ, ભાષાઓ, ખોરાક અને જીવંત પરંપરાઓ."],
+         ["પવિત્ર પંચાંગ", "આજનું આકાશ અને આવનારા પવિત્ર દિવસો તથા તહેવારો."]],
+    pa: [["ਇੰਟਰਐਕਟਿਵ ਸੰਦ", "ਪ੍ਰਾਚੀਨ ਭਾਰਤ ਅਤੇ ਦੁਨੀਆ ਦੇ ਕੰਮ ਕਰਦੇ ਮਾਡਲ, ਜੋ ਤੁਹਾਡੇ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਹੀ ਗਿਣਤੀ ਕਰਦੇ ਹਨ।"],
+         ["ਤੀਰਥ ਐਟਲਸ", "ਕਸ਼ਮੀਰ ਤੋਂ ਕੰਨਿਆਕੁਮਾਰੀ ਤੱਕ ਸੱਤ ਪਰੰਪਰਾਵਾਂ ਦੇ ਪਵਿੱਤਰ ਸਥਾਨਾਂ ਦਾ ਨਕਸ਼ਾ, ਉੱਥੇ ਪਹੁੰਚਣ ਦੇ ਤਰੀਕੇ ਸਮੇਤ।"],
+         ["ਪਰੰਪਰਾਵਾਂ", "ਹਿੰਦੂ, ਬੁੱਧ, ਜੈਨ, ਸਿੱਖ, ਇਸਲਾਮ, ਈਸਾਈ ਅਤੇ ਪਾਰਸੀ ਪਰੰਪਰਾਵਾਂ, ਆਪਣੇ ਪਵਿੱਤਰ ਸਥਾਨਾਂ ਸਮੇਤ।"],
+         ["ਮਹਾਨ ਸਵਾਲ", "ਮੈਂ ਕੌਣ ਹਾਂ, ਸੱਚ ਕੀ ਹੈ, ਅਨੰਦ ਕੀ ਹੈ: ਵੱਡੇ ਸਵਾਲ, ਵੱਖ-ਵੱਖ ਪਰੰਪਰਾਵਾਂ ਵਿੱਚ ਨਾਲ-ਨਾਲ।"],
+         ["ਡੂੰਘੇ ਅਧਿਐਨ", "ਜਲ ਇੰਜੀਨੀਅਰਿੰਗ, ਭਵਨ ਨਿਰਮਾਣ, ਬ੍ਰਹਿਮੰਡ ਵਿਗਿਆਨ ਅਤੇ ਪ੍ਰਾਚੀਨ ਵਪਾਰ ਬਾਰੇ ਸਬੂਤਾਂ ਉੱਤੇ ਅਧਾਰਿਤ ਖੋਜ।"],
+         ["ਦੁਨੀਆ ਦੀਆਂ ਸੰਸਕ੍ਰਿਤੀਆਂ", "ਦੁਨੀਆ ਦੇ ਦੇਸ਼: ਰਾਜਧਾਨੀਆਂ, ਭਾਸ਼ਾਵਾਂ, ਖਾਣੇ ਅਤੇ ਜਿਉਂਦੀਆਂ ਪਰੰਪਰਾਵਾਂ।"],
+         ["ਪਵਿੱਤਰ ਕੈਲੰਡਰ", "ਅੱਜ ਦਾ ਅਸਮਾਨ ਅਤੇ ਆਉਣ ਵਾਲੇ ਪਵਿੱਤਰ ਦਿਨ ਤੇ ਤਿਉਹਾਰ।"]],
+    ur: [["انٹرایکٹو ٹولز", "قدیم ہندوستان اور دنیا کے کام کرنے والے ماڈل، جو آپ کے براؤزر میں ہی حساب لگاتے ہیں۔"],
+         ["زیارت اٹلس", "کشمیر سے کنیاکماری تک سات روایات کے مقدس مقامات کا نقشہ، وہاں پہنچنے کے طریقے کے ساتھ۔"],
+         ["روایات", "ہندو، بدھ، جین، سکھ، اسلام، مسیحی اور پارسی روایات، اپنے مقدس مقامات کے ساتھ۔"],
+         ["عظیم سوالات", "میں کون ہوں، سچ کیا ہے، سرور کیا ہے: بڑے سوالات، مختلف روایات میں ساتھ ساتھ۔"],
+         ["گہرے مطالعے", "آبی انجینئرنگ، فنِ تعمیر، کائنات کے تصورات اور قدیم تجارت پر شواہد پر مبنی تحقیق۔"],
+         ["دنیا کی ثقافتیں", "دنیا کے ممالک: دارالحکومت، زبانیں، کھانے اور زندہ روایات۔"],
+         ["مقدس کیلنڈر", "آج کا آسمان اور آنے والے مقدس دن اور تہوار۔"]],
+    ar: [["أدوات تفاعلية", "نماذج عاملة تحسب مباشرة في متصفحك، من الهند القديمة والعالم الأوسع."],
+         ["أطلس الحج", "مواقع مقدسة لسبعة تقاليد على خريطة من كشمير إلى كانياكوماري، مع طرق الوصول إليها."],
+         ["التقاليد", "الهندوسية والبوذية والجاينية والسيخية والإسلام والمسيحية والزرادشتية، كلٌّ مع أماكنه المقدسة."],
+         ["الأسئلة الكبرى", "من أنا، وما الحقيقة، وما النعيم: الأسئلة الكبرى، جنبًا إلى جنب عبر التقاليد."],
+         ["دراسات معمّقة", "أبحاث قائمة على الأدلة في هندسة المياه والعمارة وعلم الكون والتجارة القديمة."],
+         ["ثقافات العالم", "بلدان العالم: العواصم واللغات والأطعمة والتقاليد الحية."],
+         ["التقويم المقدس", "سماء اليوم والأيام المقدسة والأعياد القادمة."]],
+    es: [["Herramientas interactivas", "Modelos que calculan en vivo en tu navegador, de la India antigua y del resto del mundo."],
+         ["Atlas de peregrinación", "Lugares sagrados de siete tradiciones en un mapa de Cachemira a Kanyakumari, con cómo llegar."],
+         ["Tradiciones", "Hinduismo, budismo, jainismo, sijismo, islam, cristianismo y zoroastrismo, cada uno con sus lugares sagrados."],
+         ["Grandes preguntas", "Quién soy, qué es la verdad, qué es la dicha: las grandes preguntas, lado a lado en las tradiciones."],
+         ["A fondo", "Investigación basada en evidencias sobre ingeniería hidráulica, arquitectura, cosmología y comercio antiguo."],
+         ["Culturas del mundo", "Países del mundo: capitales, idiomas, comidas y tradiciones vivas."],
+         ["Calendario sagrado", "El cielo de hoy y los próximos días sagrados y fiestas."]],
+    fr: [["Outils interactifs", "Des modèles qui calculent en direct dans votre navigateur, de l'Inde ancienne et du reste du monde."],
+         ["Atlas des pèlerinages", "Les lieux sacrés de sept traditions, du Cachemire à Kanyakumari, avec comment s'y rendre."],
+         ["Traditions", "Hindouisme, bouddhisme, jaïnisme, sikhisme, islam, christianisme et zoroastrisme, chacun avec ses lieux sacrés."],
+         ["Grandes questions", "Qui suis-je, qu'est-ce que la vérité, qu'est-ce que la béatitude : les grandes questions, côte à côte dans les traditions."],
+         ["Dossiers", "Des recherches fondées sur les preuves : ingénierie de l'eau, architecture, cosmologie et commerce ancien."],
+         ["Cultures du monde", "Les pays du monde : capitales, langues, cuisines et traditions vivantes."],
+         ["Calendrier sacré", "Le ciel du jour et les prochains jours sacrés et fêtes."]],
+    de: [["Interaktive Werkzeuge", "Funktionierende Modelle aus dem alten Indien und der ganzen Welt, die live in deinem Browser rechnen."],
+         ["Pilgeratlas", "Heilige Stätten von sieben Traditionen auf einer Karte von Kaschmir bis Kanyakumari, mit Anreise."],
+         ["Traditionen", "Hinduismus, Buddhismus, Jainismus, Sikhismus, Islam, Christentum und Zoroastrismus, jeweils mit ihren heiligen Orten."],
+         ["Große Fragen", "Wer bin ich, was ist Wahrheit, was ist Glückseligkeit: die großen Fragen, nebeneinander in den Traditionen."],
+         ["Vertiefungen", "Belegte Forschung zu Wasserbau, Architektur, Kosmologie und antikem Handel."],
+         ["Kulturen der Welt", "Die Länder der Welt: Hauptstädte, Sprachen, Speisen und lebendige Traditionen."],
+         ["Heiliger Kalender", "Der Himmel von heute und die kommenden heiligen Tage und Feste."]],
+    pt: [["Ferramentas interativas", "Modelos que calculam ao vivo no seu navegador, da Índia antiga e do resto do mundo."],
+         ["Atlas de peregrinação", "Lugares sagrados de sete tradições num mapa da Caxemira a Kanyakumari, com como chegar."],
+         ["Tradições", "Hinduísmo, budismo, jainismo, siquismo, islã, cristianismo e zoroastrismo, cada um com seus lugares sagrados."],
+         ["Grandes perguntas", "Quem sou eu, o que é a verdade, o que é a bem-aventurança: as grandes perguntas, lado a lado nas tradições."],
+         ["Aprofundamentos", "Pesquisa baseada em evidências sobre engenharia hidráulica, arquitetura, cosmologia e comércio antigo."],
+         ["Culturas do mundo", "Países do mundo: capitais, idiomas, comidas e tradições vivas."],
+         ["Calendário sagrado", "O céu de hoje e os próximos dias sagrados e festas."]],
+    ru: [["Интерактивные инструменты", "Работающие модели из Древней Индии и всего мира, которые считают прямо в вашем браузере."],
+         ["Атлас паломничества", "Святые места семи традиций на карте от Кашмира до Каньякумари, с тем, как туда добраться."],
+         ["Традиции", "Индуизм, буддизм, джайнизм, сикхизм, ислам, христианство и зороастризм — каждый со своими святыми местами."],
+         ["Великие вопросы", "Кто я, что есть истина, что есть блаженство: великие вопросы, бок о бок в разных традициях."],
+         ["Подробно", "Исследования, основанные на фактах: гидротехника, архитектура, космология и древняя торговля."],
+         ["Культуры мира", "Страны мира: столицы, языки, кухня и живые традиции."],
+         ["Священный календарь", "Сегодняшнее небо и ближайшие священные дни и праздники."]],
+    zh: [["互动工具", "来自古印度和世界各地的可运行模型，直接在你的浏览器中计算。"],
+         ["朝圣地图", "从克什米尔到坎亚库马里，七大传统的圣地地图，并附到达方式。"],
+         ["宗教传统", "印度教、佛教、耆那教、锡克教、伊斯兰教、基督教和琐罗亚斯德教，以及各自的圣地。"],
+         ["伟大的问题", "我是谁，什么是真理，什么是至乐：这些大问题，在各传统中并列探讨。"],
+         ["深度专题", "关于水利工程、建筑、宇宙观和古代贸易的循证研究。"],
+         ["世界文化", "世界各国：首都、语言、饮食和活的传统。"],
+         ["神圣历法", "今天的天空，以及即将到来的圣日和节日。"]],
+    ja: [["インタラクティブツール", "古代インドと世界のしくみを、ブラウザの中でそのまま計算する動くモデルです。"],
+         ["巡礼アトラス", "カシミールからカンニャークマリまで、七つの伝統の聖地を地図にまとめ、行き方も紹介します。"],
+         ["宗教と伝統", "ヒンドゥー教、仏教、ジャイナ教、シク教、イスラム教、キリスト教、ゾロアスター教と、それぞれの聖地。"],
+         ["大いなる問い", "私は誰か、真理とは何か、至福とは何か。大きな問いを、伝統ごとに並べて考えます。"],
+         ["深掘り", "水利技術、建築、宇宙観、古代交易についての、根拠に基づく調査。"],
+         ["世界の文化", "世界の国々：首都、言語、食べ物、生きた伝統。"],
+         ["聖なる暦", "今日の空と、これからの聖なる日や祭り。"]],
+    it: [["Strumenti interattivi", "Modelli funzionanti che calcolano dal vivo nel tuo browser, dall'India antica e dal resto del mondo."],
+         ["Atlante dei pellegrinaggi", "I luoghi sacri di sette tradizioni su una mappa dal Kashmir a Kanyakumari, con come raggiungerli."],
+         ["Tradizioni", "Induismo, buddhismo, giainismo, sikhismo, islam, cristianesimo e zoroastrismo, ciascuno con i suoi luoghi sacri."],
+         ["Grandi domande", "Chi sono, che cos'è la verità, che cos'è la beatitudine: le grandi domande, fianco a fianco tra le tradizioni."],
+         ["Approfondimenti", "Ricerche basate sulle prove su ingegneria idraulica, architettura, cosmologia e commercio antico."],
+         ["Culture del mondo", "I paesi del mondo: capitali, lingue, cibi e tradizioni vive."],
+         ["Calendario sacro", "Il cielo di oggi e i prossimi giorni sacri e feste."]],
+    fa: [["ابزارهای تعاملی", "مدل‌های کارآمد از هند باستان و سراسر جهان که مستقیماً در مرورگر شما محاسبه می‌کنند."],
+         ["اطلس زیارت", "مکان‌های مقدس هفت سنت روی نقشه، از کشمیر تا کانیاکوماری، همراه با راه رسیدن به آن‌ها."],
+         ["سنت‌ها", "هندوئیسم، بودیسم، جینیسم، آیین سیک، اسلام، مسیحیت و زرتشتی، هر یک با مکان‌های مقدسش."],
+         ["پرسش‌های بزرگ", "من کیستم، حقیقت چیست، سعادت چیست: پرسش‌های بزرگ، در کنار هم در سنت‌های گوناگون."],
+         ["پژوهش‌های عمیق", "پژوهش‌های مبتنی بر شواهد درباره مهندسی آب، معماری، کیهان‌شناسی و تجارت باستان."],
+         ["فرهنگ‌های جهان", "کشورهای جهان: پایتخت‌ها، زبان‌ها، خوراک‌ها و سنت‌های زنده."],
+         ["تقویم مقدس", "آسمان امروز و روزهای مقدس و جشن‌های پیش رو."]],
+    ko: [["인터랙티브 도구", "고대 인도와 세계 곳곳의 원리를 브라우저에서 바로 계산하는 작동 모델입니다."],
+         ["순례 지도", "카슈미르에서 칸야쿠마리까지 일곱 전통의 성지를 지도에 담고, 가는 방법도 알려 드립니다."],
+         ["전통", "힌두교, 불교, 자이나교, 시크교, 이슬람교, 기독교, 조로아스터교와 각 전통의 성지."],
+         ["위대한 질문", "나는 누구인가, 진리란 무엇인가, 지복이란 무엇인가: 큰 질문들을 여러 전통에서 나란히 살펴봅니다."],
+         ["심층 탐구", "수리 공학, 건축, 우주론, 고대 무역에 관한 근거 중심의 연구."],
+         ["세계의 문화", "세계의 나라들: 수도, 언어, 음식, 살아 있는 전통."],
+         ["성스러운 달력", "오늘의 하늘과 다가오는 성스러운 날과 축제."]],
+    th: [["เครื่องมือแบบโต้ตอบ", "แบบจำลองที่คำนวณได้จริงในเบราว์เซอร์ของคุณ จากอินเดียโบราณและทั่วโลก"],
+         ["แผนที่แสวงบุญ", "สถานที่ศักดิ์สิทธิ์ของเจ็ดศาสนาบนแผนที่ ตั้งแต่แคชเมียร์ถึงกันยากุมารี พร้อมวิธีเดินทาง"],
+         ["ศาสนาและประเพณี", "ฮินดู พุทธ เชน ซิกข์ อิสลาม คริสต์ และโซโรอัสเตอร์ พร้อมสถานที่ศักดิ์สิทธิ์ของแต่ละศาสนา"],
+         ["คำถามยิ่งใหญ่", "ฉันคือใคร ความจริงคืออะไร บรมสุขคืออะไร: คำถามใหญ่ที่สำรวจเคียงกันในแต่ละประเพณี"],
+         ["เจาะลึก", "งานค้นคว้าที่อิงหลักฐาน เรื่องวิศวกรรมน้ำ สถาปัตยกรรม จักรวาลวิทยา และการค้าโบราณ"],
+         ["วัฒนธรรมทั่วโลก", "ประเทศทั่วโลก: เมืองหลวง ภาษา อาหาร และประเพณีที่ยังมีชีวิต"],
+         ["ปฏิทินศักดิ์สิทธิ์", "ท้องฟ้าวันนี้ และวันศักดิ์สิทธิ์กับเทศกาลที่กำลังจะมาถึง"]],
+    id: [["Alat interaktif", "Model yang bekerja dan menghitung langsung di peramban Anda, dari India kuno dan seluruh dunia."],
+         ["Atlas Ziarah", "Tempat suci tujuh tradisi dalam peta dari Kashmir hingga Kanyakumari, lengkap dengan cara ke sana."],
+         ["Tradisi", "Hindu, Buddha, Jain, Sikh, Islam, Kristen, dan Zoroaster, masing-masing dengan tempat sucinya."],
+         ["Pertanyaan Besar", "Siapa aku, apa itu kebenaran, apa itu kebahagiaan sejati: pertanyaan besar, berdampingan lintas tradisi."],
+         ["Kajian Mendalam", "Riset berbasis bukti tentang teknik pengairan, arsitektur, kosmologi, dan perdagangan kuno."],
+         ["Budaya Dunia", "Negara-negara di dunia: ibu kota, bahasa, makanan, dan tradisi yang hidup."],
+         ["Kalender Suci", "Langit hari ini serta hari suci dan perayaan yang akan datang."]],
+    nl: [["Interactieve hulpmiddelen", "Werkende modellen uit het oude India en de rest van de wereld, die live in je browser rekenen."],
+         ["Pelgrimsatlas", "Heilige plaatsen van zeven tradities op een kaart van Kasjmir tot Kanyakumari, met hoe je er komt."],
+         ["Tradities", "Hindoeïsme, boeddhisme, jaïnisme, sikhisme, islam, christendom en zoroastrisme, elk met zijn heilige plaatsen."],
+         ["Grote vragen", "Wie ben ik, wat is waarheid, wat is gelukzaligheid: de grote vragen, naast elkaar in de tradities."],
+         ["Verdieping", "Onderzoek op basis van bewijs over waterbouw, architectuur, kosmologie en oude handel."],
+         ["Culturen van de wereld", "Landen van de wereld: hoofdsteden, talen, gerechten en levende tradities."],
+         ["Heilige kalender", "De hemel van vandaag en de komende heilige dagen en feesten."]]
+  };
+  TOUR.forEach(function (s, i) {
+    s.tt = { en: s.t };
+    Object.keys(TOUR_I18N).forEach(function (c) {
+      var r = TOUR_I18N[c][i];
+      s.tt[c] = r[0];
+      if (r[1] && !s.d[c]) s.d[c] = r[1];
+    });
+  });
+
   /* ---------- State ---------- */
   var CFG = window.OwlGuideConfig || {};
   var store = { get: function (k) { try { return localStorage.getItem("owlGuide." + k); } catch (e) { return null; } },
                 set: function (k, v) { try { localStorage.setItem("owlGuide." + k, v); } catch (e) {} } };
   function baseLang(code) { return String(code || "en").toLowerCase().split(/[-_]/)[0]; }
+  /* The language chosen in the site's own 文A menu (Google's "googtrans" cookie, e.g. "/en/hi"), or null for English */
+  function siteLangCode() {
+    var m = document.cookie.match(/(?:^|;\s*)googtrans=([^;]*)/);
+    if (!m) return null;
+    var c = baseLang(decodeURIComponent(m[1]).split("/").pop());
+    return c && c !== "en" && c !== "auto" ? c : null;
+  }
+  /* True while the page itself has been translated into the owl's language by the site's 文A menu */
+  function siteTranslating() {
+    var h = document.documentElement.classList;
+    return (h.contains("translated-ltr") || h.contains("translated-rtl")) && siteLangCode() === lang;
+  }
   var lang = store.get("lang") || (L[baseLang(navigator.language)] ? baseLang(navigator.language) : "en");
   var langLocked = !!store.get("lang");
   var muted = store.get("muted") === "1";
@@ -225,22 +450,21 @@
   document.head.appendChild(style);
 
   var root = document.createElement("div");
-  root.className = "owlg notranslate";
-  root.setAttribute("translate", "no");
+  root.className = "owlg";
   root.innerHTML =
     '<div class="owlg-panel" role="dialog" aria-label="Ocean of Wisdom guide">' +
-      '<div class="owlg-head"><div class="owlg-title">Ocean of Wisdom<small>Ask in any language</small></div>' +
+      '<div class="owlg-head notranslate" translate="no"><div class="owlg-title">Ocean of Wisdom<small>Ask in any language</small></div>' +
       '<select class="owlg-lang" aria-label="Language"></select>' +
       '<button class="owlg-mute" type="button" aria-label="Voice on or off"></button>' +
       '<button class="owlg-x" type="button" aria-label="Close">✕</button></div>' +
       '<div class="owlg-log" aria-live="polite"></div>' +
-      '<div class="owlg-chips"><button type="button" class="owlg-tour"></button><button type="button" class="owlg-page"></button></div>' +
-      '<div class="owlg-note"></div>' +
-      '<form class="owlg-form"><input type="text" autocomplete="off" aria-label="Your question" placeholder="Type or speak…">' +
+      '<div class="owlg-chips notranslate" translate="no"><button type="button" class="owlg-tour"></button><button type="button" class="owlg-page"></button></div>' +
+      '<div class="owlg-note notranslate" translate="no"></div>' +
+      '<form class="owlg-form notranslate" translate="no"><input type="text" autocomplete="off" aria-label="Your question" placeholder="Type or speak…">' +
       '<button class="mic" type="button" aria-label="Speak">🎤</button><button type="submit" aria-label="Send">➤</button></form>' +
     '</div>' +
-    '<div class="owlg-tip">Ask me anything 🦉</div>' +
-    '<button class="owlg-btn" type="button" aria-label="Open the Ocean of Wisdom guide">' + OWL_SVG + '</button>';
+    '<div class="owlg-tip notranslate" translate="no">Ask me anything 🦉</div>' +
+    '<button class="owlg-btn notranslate" translate="no" type="button" aria-label="Open the Ocean of Wisdom guide">' + OWL_SVG + '</button>';
   (document.body || document.documentElement).appendChild(root);
 
   var $ = function (s) { return root.querySelector(s); };
@@ -259,20 +483,36 @@
   if (store.get("seen")) tip.style.display = "none";
 
   function paintMute() { muteBtn.textContent = muted ? "🔇" : "🔊"; muteBtn.setAttribute("aria-pressed", muted ? "false" : "true"); }
-  function paintChips() { tourBtn.textContent = "🧭 " + L[lang].tourBtn; pageBtn.textContent = "📄 " + L[lang].pageBtn; }
+  function paintChips() {
+    var T = L[lang];
+    tourBtn.textContent = "🧭 " + T.tourBtn; pageBtn.textContent = "📄 " + T.pageBtn;
+    $(".owlg-title small").textContent = T.sub;
+    input.placeholder = T.ph;
+    input.dir = T.rtl ? "rtl" : "auto";
+    tip.textContent = T.tip;
+    autoOpt.textContent = T.auto;
+    root.lang = T.b;
+  }
   paintMute(); paintChips();
 
   /* ---------- Messages ---------- */
+  /* Keep the page translator (the site's 文A menu) off the owl's own words; they are already in the visitor's language. */
+  function nt(el) { el.classList.add("notranslate"); el.setAttribute("translate", "no"); return el; }
   function addMsg(who, text, links, quote) {
     var m = document.createElement("div");
     m.className = "owlg-m " + who;
     if (L[lang] && L[lang].rtl && who === "o") m.dir = "rtl";
-    m.appendChild(document.createTextNode(text));
+    var gt = who === "o" && siteTranslating();
+    var own = nt(document.createElement("span"));
+    own.textContent = text;
+    m.appendChild(own);
+    if (who === "u") nt(m);
     if (quote) {
       var bq = document.createElement("blockquote");
       bq.textContent = quote.text;
-      if (quote.lang) bq.lang = quote.lang;
+      if (quote.lang && !quote.gt) bq.lang = quote.lang;
       if (quote.lang === "en") bq.dir = "ltr";
+      if (!quote.gt) nt(bq);
       m.appendChild(bq);
     }
     if (links && links.length) {
@@ -280,6 +520,7 @@
       links.forEach(function (p) {
         var li = document.createElement("li"), a = document.createElement("a");
         a.href = href(p.u); a.textContent = p.t;
+        if (!gt) nt(li);
         a.addEventListener("click", function (e) { if (jumpLocal(p.u)) e.preventDefault(); });
         li.appendChild(a);
         if (p.d) { var s = document.createElement("span"); s.textContent = p.d; li.appendChild(s); }
@@ -331,11 +572,11 @@
     if (muted) { beak(true, Math.min(est, 1800)); return; }
     var st = voiceStatus();
     if (st.why === "nospeech") {
-      note.textContent = "This browser can't speak aloud, so I'll type. Chrome, Edge or Safari can speak.";
+      note.textContent = L[lang].noSpeech;
       beak(true, Math.min(est, 1800)); return;
     }
     if (st.why === "nolang") {
-      note.textContent = "This device has no " + L[lang].n + " voice, so I'll type my answers.";
+      note.textContent = L[lang].noVoice.replace("{v}", L[lang].n);
       beak(true, Math.min(est, 1800)); return;
     }
     note.textContent = "";
@@ -353,18 +594,30 @@
         u.onerror = function (e) {
           beak(false);
           var why = e && e.error;
-          if (why === "not-allowed") note.textContent = "Tap the owl once so it can speak.";
-          else if (why === "language-unavailable" || why === "voice-unavailable") note.textContent = "This device has no " + L[lang].n + " voice, so I'll type my answers.";
+          if (why === "not-allowed") note.textContent = L[lang].tap;
+          else if (why === "language-unavailable" || why === "voice-unavailable") note.textContent = L[lang].noVoice.replace("{v}", L[lang].n);
         };
         if (i === parts.length - 1) u.onend = function () { beak(false); };
         synth.speak(u);
       });
       beak(true, est + 1500);
       setTimeout(function () {
-        if (id === speakId && !started && !synth.speaking) note.textContent = "I couldn't play sound here. Check the volume, or open the site in Chrome or Safari.";
+        if (id === speakId && !started && !synth.speaking) note.textContent = L[lang].noSound;
       }, 3000);
     }
     if (synth.speaking || synth.pending) { synth.cancel(); setTimeout(go, 80); } else go();
+  }
+  /* Speak a passage once the site's page translator has put it into the visitor's language; if it hasn't within 3 s, say the fallback */
+  function speakTranslated(el, orig, prefix, fallback) {
+    var t0 = Date.now(), last = orig, since = 0;
+    (function check() {
+      var now = (el.textContent || "").trim();
+      if (now && now !== orig.trim()) {
+        if (now !== last) { last = now; since = Date.now(); }
+        if (Date.now() - since > 500) return speak(prefix + " " + firstSentences(now, 2));
+      } else if (Date.now() - t0 > 3000) return speak(fallback);
+      setTimeout(check, 150);
+    })();
   }
   function firstSentences(t, n) {
     var s = t.match(/[^.!?।۔。！？]+[.!?।۔。！？]?/g) || [t];
@@ -372,15 +625,21 @@
   }
 
   /* ---------- Built-in browser AI (used only where the browser already has it) ---------- */
-  var detector = null, translators = {}, llm = null, llmTried = false;
+  var detector = null, detectorTried = false, translators = {}, llm = null, llmTried = false;
+  /* Chrome's built-in AI can stall (for example while a language pack is missing or downloading), so every call
+     to it has a time limit; past it the owl carries on without it. */
+  function within(p, ms) {
+    return Promise.race([Promise.resolve(p), new Promise(function (_, no) { setTimeout(function () { no(new Error("timeout")); }, ms); })]);
+  }
   async function detectLang(text) {
     try {
-      if (!detector && window.LanguageDetector) {
-        var a = await LanguageDetector.availability();
-        if (a === "available") detector = await LanguageDetector.create();
+      if (!detectorTried && window.LanguageDetector) {
+        detectorTried = true;
+        var a = await within(LanguageDetector.availability(), 1500);
+        if (a === "available") detector = await within(LanguageDetector.create(), 3000);
       }
       if (detector) {
-        var r = await detector.detect(text);
+        var r = await within(detector.detect(text), 1500);
         if (r && r[0] && r[0].confidence > 0.6 && L[baseLang(r[0].detectedLanguage)]) return baseLang(r[0].detectedLanguage);
       }
     } catch (e) {}
@@ -389,13 +648,16 @@
   function scriptLang(t) {
     var tests = [[/[ഀ-ൿ]/, "ml"], [/[஀-௿]/, "ta"], [/[ఀ-౿]/, "te"], [/[ಀ-೿]/, "kn"],
       [/[ঀ-৿]/, "bn"], [/[઀-૿]/, "gu"], [/[਀-੿]/, "pa"], [/[぀-ヿ]/, "ja"],
-      [/[一-鿿]/, "zh"], [/[Ѐ-ӿ]/, "ru"]];
+      [/[一-鿿]/, "zh"], [/[Ѐ-ӿ]/, "ru"], [/[가-힯ᄀ-ᇿ]/, "ko"], [/[฀-๿]/, "th"]];
     for (var i = 0; i < tests.length; i++) if (tests[i][0].test(t)) return tests[i][1];
-    if (/[؀-ۿ]/.test(t)) return /[ٹڈڑںےۓ]/.test(t) || lang === "ur" ? "ur" : "ar";
+    if (/[؀-ۿ]/.test(t)) {
+      if (/[ٹڈڑںےۓ]/.test(t) || lang === "ur") return "ur";
+      return /[پچژگکی]/.test(t) || lang === "fa" ? "fa" : "ar";
+    }
     if (/[ऀ-ॿ]/.test(t)) return lang === "mr" ? "mr" : "hi";
-    var latin = ["en", "es", "fr", "de", "pt"];
+    var latin = ["en", "es", "fr", "de", "pt", "it", "nl", "id"];
     var words = " " + t.toLowerCase().replace(/[^a-zà-ÿ]+/g, " ") + " ", best = null, top = 0;
-    var hints = { en: " the is are what who how where you me tell show about please ", es: " el los las qué que dónde donde cómo como es por quiero hay ", fr: " le les est quoi qui comment où je vous des une ", de: " der die das ist was wer wie wo ich und nicht ", pt: " o os as que onde como você é sobre quero " };
+    var hints = { en: " the is are what who how where you me tell show about please hi hello hey thanks ", es: " el los las qué que dónde donde cómo como es por quiero hay hola gracias ", fr: " le les est quoi qui comment où je vous des une bonjour salut merci ", de: " der die das ist was wer wie wo ich und nicht hallo danke ", pt: " o os as que onde como você é sobre quero olá ola obrigado obrigada ", it: " il lo gli che cosa chi come dove sono di per voglio questo ciao salve grazie ", nl: " de het een wat wie hoe waar ik je jij is van niet over hoi bedankt dank ", id: " apa siapa bagaimana mana dimana saya anda yang ini itu tentang dan ingin halo terima kasih selamat " };
     Object.keys(hints).forEach(function (c) {
       var n = 0; hints[c].trim().split(" ").forEach(function (h) { if (words.indexOf(" " + h + " ") >= 0) n++; });
       if (n > top) { top = n; best = c; }
@@ -410,24 +672,25 @@
   async function translate(text, from, to) {
     if (!text || from === to || !window.Translator) return null;
     var key = from + ">" + to;
+    if (translators[key] === false) return null;
     try {
       if (!translators[key]) {
-        var a = await Translator.availability({ sourceLanguage: from, targetLanguage: to });
-        if (a !== "available") return null;
-        translators[key] = await Translator.create({ sourceLanguage: from, targetLanguage: to });
+        var a = await within(Translator.availability({ sourceLanguage: from, targetLanguage: to }), 2000);
+        if (a !== "available") { translators[key] = false; return null; }
+        translators[key] = await within(Translator.create({ sourceLanguage: from, targetLanguage: to }), 5000);
       }
-      return await translators[key].translate(text);
-    } catch (e) { return null; }
+      return await within(translators[key].translate(text), 6000);
+    } catch (e) { translators[key] = false; return null; }
   }
   async function getLLM() {
     if (llmTried) return llm;
     llmTried = true;
     try {
-      if (window.LanguageModel && (await LanguageModel.availability()) === "available") {
-        llm = await LanguageModel.create({ initialPrompts: [{ role: "system", content:
+      if (window.LanguageModel && (await within(LanguageModel.availability(), 2000)) === "available") {
+        llm = await within(LanguageModel.create({ initialPrompts: [{ role: "system", content:
           "You are the friendly owl guide of Ocean of Wisdom, a free website about ancient science, sacred traditions and world cultures. " +
           "Answer in the visitor's language in at most 3 short sentences, using only the passages from the site that you are given. " +
-          "If the passages don't answer the question, say so briefly. Never invent facts or pages." }] });
+          "If the passages don't answer the question, say so briefly. Never invent facts or pages." }] }), 8000);
       }
     } catch (e) { llm = null; }
     return llm;
@@ -535,9 +798,10 @@
   function showProgress() {
     if (!root.classList.contains("open") || note.dataset.voice) return;
     var n = Object.keys(KB.pages).length, left = crawl.queue.length + crawl.running;
-    note.textContent = left ? "Reading the site… " + n + " pages so far" : "";
+    note.textContent = left ? L[lang].reading.replace("{n}", n) : "";
+    if (left) note.dataset.reading = "1"; else delete note.dataset.reading;
     clearTimeout(progTimer);
-    if (!left) progTimer = setTimeout(function () { if (/^Reading/.test(note.textContent)) note.textContent = ""; }, 1500);
+    if (!left) progTimer = setTimeout(function () { if (note.dataset.reading) { note.textContent = ""; delete note.dataset.reading; } }, 1500);
   }
   function waitFor(us, ms) {
     return new Promise(function (res) {
@@ -782,16 +1046,17 @@
   async function tourStep(i) {
     var T = L[lang], s = TOUR[i];
     if (!s) { addMsg("o", T.end); speak(T.end); return; }
+    var t = s.tt[lang] || s.t;
     var d = s.d[lang] || (await translate(s.d.en, "en", lang)) || s.d.en;
     var spoken = s.d[lang] || lang === "en" || d !== s.d.en;
-    var m = addMsg("o", (i + 1) + "/" + TOUR.length + " · " + s.t + "\n" + d, [{ t: s.t + " →", u: s.u, d: "" }]);
+    var m = addMsg("o", (i + 1) + "/" + TOUR.length + " · " + t + "\n" + d, [{ t: t + " →", u: s.u, d: "" }]);
     var nb = document.createElement("button");
-    nb.type = "button"; nb.className = "owlg-next"; nb.textContent = i + 1 < TOUR.length ? T.next + " ›" : "✓";
+    nb.type = "button"; nb.className = "owlg-next notranslate"; nb.setAttribute("translate", "no"); nb.textContent = i + 1 < TOUR.length ? T.next + " ›" : "✓";
     nb.addEventListener("click", function () { nb.disabled = true; tourStep(i + 1); });
     m.appendChild(document.createElement("br")); m.appendChild(nb);
     log.scrollTop = log.scrollHeight;
     if ((ON_SITE && normPath(location.href) === "/") || CFG.demoHome) flash(findHeading(s.h));
-    speak(spoken ? s.t + ". " + d : s.t);
+    speak(spoken ? t + ". " + d : t);
   }
   function startTour() { addMsg("o", L[lang].tour); speak(L[lang].tour); setTimeout(function () { tourStep(0); }, 300); }
 
@@ -847,6 +1112,10 @@
         var ex = excerpt(top.x, qEn);
         var tx = lang === "en" ? ex : await translate(ex, "en", lang);
         if (tx) { addMsg("o", T.read, links, { text: tx }); speak(T.read + " " + firstSentences(tx, 2)); }
+        else if (siteTranslating()) {
+          var mq = addMsg("o", T.read, links, { text: ex, lang: "en", gt: true });
+          speakTranslated(mq.querySelector("blockquote"), ex, T.read, T.found + " " + top.p);
+        }
         else { addMsg("o", T.enOnly, links, { text: ex, lang: "en" }); speak(T.found + " " + top.p); }
       }
       else if (links.length) { addMsg("o", T.found, links); speak(T.found + " " + links.map(function (l) { return l.t; }).join(", ")); }
@@ -869,14 +1138,14 @@
       rec.onend = function () { listening = false; root.classList.remove("listen"); };
       rec.onerror = function (e) {
         listening = false; root.classList.remove("listen");
-        if (e && (e.error === "not-allowed" || e.error === "service-not-allowed")) note.textContent = "Microphone is blocked. You can still type.";
+        if (e && (e.error === "not-allowed" || e.error === "service-not-allowed")) note.textContent = L[lang].micBlocked;
       };
       rec.onresult = function (e) {
         var said = e.results[0][0].transcript;
         if (said) { addMsg("u", said); answer(said); }
       };
       rec.start();
-    } catch (e) { note.textContent = "Voice input isn't available here. You can still type."; }
+    } catch (e) { note.textContent = L[lang].noMic; }
   }
 
   /* ---------- Wiring ---------- */
@@ -899,8 +1168,8 @@
     if (a && /#owlg-sec-/.test(a.getAttribute("href") || "") && jumpLocalAny(a.getAttribute("href"))) e.preventDefault();
   });
   sel.addEventListener("change", function () {
-    if (sel.value === "auto") { langLocked = false; store.set("lang", ""); }
-    else { lang = sel.value; langLocked = true; store.set("lang", lang); paintChips(); addMsg("o", L[lang].greet); speak(L[lang].greet); }
+    if (sel.value === "auto") { langLocked = false; store.set("lang", ""); store.set("langFrom", ""); }
+    else { lang = sel.value; langLocked = true; store.set("lang", lang); store.set("langFrom", "owl"); paintChips(); addMsg("o", L[lang].greet); speak(L[lang].greet); }
   });
   $(".owlg-form").addEventListener("submit", function (e) {
     e.preventDefault();
@@ -912,6 +1181,33 @@
   });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape" && root.classList.contains("open")) closePanel(); });
   if (!store.get("seen")) setTimeout(function () { tip.style.display = ""; }, 2500);
+  /* ---------- Following the site's language menu (文A) ----------
+     The site translates pages with Google's website translator, which keeps the visitor's chosen language in the
+     "googtrans" cookie. When the visitor picks a language there, the owl switches to it as well and keeps it on
+     every page. A language picked in the owl's own menu wins when a page loads; "English (original)" sets the owl
+     back to automatic. */
+  function syncSiteLang() {
+    var c = siteLangCode();
+    if (c === lastSite) return;
+    var live = lastSite !== undefined;
+    lastSite = c;
+    if (!c) {
+      if (store.get("langFrom") === "site") {
+        store.set("lang", ""); store.set("langFrom", ""); langLocked = false; sel.value = "auto";
+        lang = L[baseLang(navigator.language)] ? baseLang(navigator.language) : "en";
+        paintChips();
+      }
+      return;
+    }
+    if (!L[c] || (!live && store.get("langFrom") === "owl")) return;
+    var changed = c !== lang;
+    lang = c; langLocked = true; store.set("lang", c); store.set("langFrom", "site"); sel.value = c; paintChips();
+    if (live && changed && root.classList.contains("open")) { addMsg("o", L[lang].greet); speak(L[lang].greet); }
+  }
+  var lastSite;
+  syncSiteLang();
+  setInterval(syncSiteLang, 1500);
+
   window.OwlGuide = {
     open: openPanel,
     ask: function (q) { openPanel(); addMsg("u", q); answer(q); },
