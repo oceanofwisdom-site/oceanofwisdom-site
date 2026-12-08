@@ -306,7 +306,41 @@ def nadi_directions():
             'that is in trine to one another, are read as a single combination, as if joined (Essence of Nadi Astrology).</figcaption></figure>')
 
 
-FIGS = {"zodiac": zodiac_wheel, "vimshottari": vimshottari_ring, "houses-kinds": house_kinds, "aspects": aspect_wheels, "house-names": house_names, "rashi-drishti": rashi_drishti, "kp-subs": kp_subs, "nadi-directions": nadi_directions}
+def kalapurusha():
+    """BPHS 4.4: the twelve signs laid on the body, head to feet."""
+    parts = [("Aries", "head", 52), ("Taurus", "face", 84), ("Gemini", "arms", 128), ("Cancer", "heart", 158),
+             ("Leo", "belly", 196), ("Virgo", "hips", 228), ("Libra", "below the navel", 250), ("Scorpio", "private parts", 276),
+             ("Sagittarius", "thighs", 318), ("Capricorn", "knees", 368), ("Aquarius", "ankles", 422), ("Pisces", "feet", 446)]
+    cx = 260
+    o = ['<svg viewBox="0 0 520 470" role="img" aria-labelledby="kp2-t kp2-d" font-family="Noto Sans, sans-serif">',
+         '<title id="kp2-t">Kalapurusha: the signs on the body</title>',
+         '<desc id="kp2-d">Aries the head, Taurus the face, Gemini the arms, Cancer the heart, Leo the belly, Virgo the hips, Libra below the navel, '
+         'Scorpio the private parts, Sagittarius the thighs, Capricorn the knees, Aquarius the ankles, Pisces the feet (BPHS 4.4).</desc>',
+         f'<g fill="#0e4d55" stroke="{GOLD}" stroke-width="2">'
+         f'<circle cx="{cx}" cy="52" r="30"/>'
+         f'<path d="M{cx - 46} 110 Q{cx} 92 {cx + 46} 110 L{cx + 40} 238 Q{cx} 252 {cx - 40} 238 Z"/>'
+         f'<path d="M{cx - 46} 112 L{cx - 78} 214 L{cx - 64} 218 L{cx - 38} 136 Z"/>'
+         f'<path d="M{cx + 46} 112 L{cx + 78} 214 L{cx + 64} 218 L{cx + 38} 136 Z"/>'
+         f'<path d="M{cx - 40} 238 L{cx - 32} 440 L{cx - 10} 440 L{cx - 2} 262 Z"/>'
+         f'<path d="M{cx + 40} 238 L{cx + 32} 440 L{cx + 10} 440 L{cx + 2} 262 Z"/>'
+         f'<path d="M{cx - 34} 440 L{cx - 50} 454 L{cx - 6} 454 L{cx - 10} 440 Z"/>'
+         f'<path d="M{cx + 34} 440 L{cx + 50} 454 L{cx + 6} 454 L{cx + 10} 440 Z"/></g>']
+    for i, (sign, limb, y) in enumerate(parts):
+        left = i % 2 == 0
+        lx = 150 if left else 370
+        bx = cx - 20 if left else cx + 20
+        o.append(f'<line x1="{lx + (6 if left else -6)}" y1="{y}" x2="{bx}" y2="{y}" stroke="{TEAL}" stroke-width="1" stroke-dasharray="3 3"/>')
+        o.append(f'<circle cx="{bx}" cy="{y}" r="3.5" fill="{TEAL}"/>')
+        anchor = "end" if left else "start"
+        o.append(f'<text x="{lx}" y="{y - 3}" text-anchor="{anchor}" font-size="14" font-weight="700" fill="{GOLD}">{i + 1} · {sign}</text>')
+        o.append(f'<text x="{lx}" y="{y + 13}" text-anchor="{anchor}" font-size="12" fill="{SOFT}">{limb}</text>')
+    o.append("</svg>")
+    return ('<figure class="jy-fig">' + "".join(o) +
+            '<figcaption>Kalapurusha, the "Time Person": the twelve signs from Aries at the head to Pisces at the feet (BPHS 4.4). '
+            'In a birth chart the map starts from the rising sign.</figcaption></figure>')
+
+
+FIGS = {"zodiac": zodiac_wheel, "vimshottari": vimshottari_ring, "houses-kinds": house_kinds, "aspects": aspect_wheels, "house-names": house_names, "rashi-drishti": rashi_drishti, "kp-subs": kp_subs, "nadi-directions": nadi_directions, "kalapurusha": kalapurusha}
 
 if __name__ == "__main__":
     for page in sorted(ROOT.glob("*.html")):
