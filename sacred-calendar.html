@@ -28,6 +28,18 @@
 .fest p{margin:5px 0 0;color:#c6d3e4;font-size:13px;line-height:1.5}
 .fest a{color:#6fe0d4;text-decoration:none}.fest a:hover{text-decoration:underline}
 @media(max-width:620px){.sc-events,.fest-grid{grid-template-columns:1fr}}
+.sa-intro{max-width:900px;margin:0 auto;color:#c6d3e4;font-size:14.5px;line-height:1.6}
+.sa-intro a{color:#6fe0d4}
+.sa-list{max-width:900px;margin:16px auto 0;display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.sc-ev.sa-ingress{border-color:#d8ad4366}
+.sc-ev.sa-eclipse{background:#0b2f36}
+.sc-ev .sa-tag{display:inline-block;margin-top:8px;padding:2px 9px;border-radius:999px;font:700 11.5px/1.5 'Noto Sans',sans-serif;background:rgba(111,224,212,.14);color:#6fe0d4}
+.sc-ev .sa-tag.off{background:rgba(255,255,255,.07);color:#a9bccb}
+.sc-ev p a{color:#6fe0d4}
+.sa-cta{max-width:900px;margin:16px auto 0;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;justify-content:center}
+.sa-cta a.sa-btn{padding:11px 20px;border-radius:999px;background:#f0d58d;color:#0b2d33;font-weight:800;text-decoration:none}
+.sa-cta a.sa-btn:hover{background:#f6e2a6}
+@media(max-width:620px){.sa-list{grid-template-columns:1fr}}
 </style>
 <script src="/ocean-global.js" defer></script>
 
@@ -59,10 +71,17 @@
 <div class="sc-events" id="sc-events">
   <div class="sc-ev"><div class="sc-when">Loading…</div><h3>Computing the sky…</h3></div>
 </div>
-<p class="sc-note">Computed offline from astronomical formulas; times are to the day (UTC). For the full panchanga of any date, use the <a href="/surya-siddhanta.html">Surya Siddhanta engine</a>.</p>
+<p class="sc-note">Computed offline from astronomical formulas; times are to the day (UTC). For the full panchanga of any date, use the <a href="/calendar/">Surya Siddhanta Calendar</a>.</p>
+
+<h2 id="sky-ahead">The sky ahead in Jyotish</h2>
+<p class="sa-intro">Jyotish watches the slow movers most closely: Jupiter changes sign about once a year, Saturn about every two and a half years, and Rahu and Ketu, always opposite each other, about every eighteen months, moving backwards through the signs. Eclipses happen when the Sun and Moon meet near Rahu or Ketu. Below are the coming sign changes and eclipses for the next two years, worked out in your browser by the Prophecy Engine's own method (sidereal signs, Lahiri ayanamsa). Times are Indian Standard Time. What a change means for a person depends on their own chart, above all the Moon sign: see <a href="/jyotish/transits.html">how transits are read</a>.</p>
+<div class="sa-list" id="sa-list">
+  <div class="sc-ev"><div class="sc-when">Working it out…</div><h3>Reading the sky…</h3></div>
+</div>
+<div class="sa-cta"><a class="sa-btn" href="/prophecy/">See what they mean for your chart →</a><a href="/sacred-india-pilgrimage-map.html#navagraha-temples" style="color:#6fe0d4;font-weight:600">The Navagraha temples</a></div>
 
 <h2>India's great festivals</h2>
-<p style="max-width:900px;margin:0 auto;color:#c6d3e4;font-size:14.5px;line-height:1.6">Most Hindu festivals fall on a particular tithi (lunar day) of a particular lunar month, so their Gregorian date shifts each year. The definitions below are fixed; for the exact date in any given year, compute the tithi in the <a href="/surya-siddhanta.html" style="color:#6fe0d4">engine</a>.</p>
+<p style="max-width:900px;margin:0 auto;color:#c6d3e4;font-size:14.5px;line-height:1.6">Most Hindu festivals fall on a particular tithi (lunar day) of a particular lunar month, so their Gregorian date shifts each year. The definitions below are fixed; for the exact date in any given year, compute the tithi in the <a href="/calendar/" style="color:#6fe0d4">engine</a>.</p>
 <div class="fest-grid">
   <div class="fest"><h4>Makar Sankranti</h4><div class="fwhen">Sun enters Capricorn · ~14 January</div><p>Harvest and the sun's northward turn. Draws bathers to <a href="/sacred-india-pilgrimage-map.html#site-prayagraj">Prayagraj</a> and the Ganga.</p></div>
   <div class="fest"><h4>Maha Shivaratri</h4><div class="fwhen">Phalguna, Krishna Chaturdashi · Feb–Mar</div><p>The great night of Shiva. Honoured above all at <a href="/sacred-india-pilgrimage-map.html#site-varanasi">Varanasi</a> and <a href="/sacred-india-pilgrimage-map.html#site-ujjain">Ujjain</a>.</p></div>
@@ -87,7 +106,7 @@
 <p class="sc-note">Pilgrimage dates and access rules change year to year and some sites need permits — always check current official information before travelling.</p>
 </main>
 
-<nav class="oow-related" aria-label="Related"><h2>Keep exploring</h2><p><a href="/surya-siddhanta.html">Surya Siddhanta engine</a> · <a href="/sacred-india-pilgrimage-map.html">Pilgrimage Atlas</a> · <a href="/hinduism.html">Hinduism</a> · <a href="/tools.html">Tools</a></p></nav>
+<nav class="oow-related" aria-label="Related"><h2>Keep exploring</h2><p><a href="/calendar/">Surya Siddhanta Calendar</a> · <a href="/prophecy/">Prophecy Engine</a> · <a href="/sacred-india-pilgrimage-map.html">Pilgrimage Atlas</a> · <a href="/hinduism.html">Hinduism</a> · <a href="/tools.html">Tools</a></p></nav>
 <nav class="oow-pagenav" aria-label="Page navigation"><a href="/">⌂ Home</a><a href="/sacred-india-pilgrimage-map.html">Pilgrimage Atlas</a></nav>
 
 <script>
@@ -124,6 +143,54 @@
   }).join('');
   document.getElementById('sc-events').innerHTML=html;
 })();
+</script>
+<script src="/assets/sky/astronomy.browser.min.js" defer></script>
+<script src="/prophecy/js/calc.js" defer></script>
+<script src="/prophecy/js/sky-ahead.js" defer></script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var box = document.getElementById('sa-list');
+  if (!box) return;
+  if (!window.OOWSkyAhead || !window.Astronomy) { box.innerHTML = '<div class="sc-ev"><h3>The sky could not be worked out here</h3><p>Your browser blocked the calculation. The Surya Siddhanta Calendar has the same sky.</p></div>'; return; }
+  setTimeout(function () {
+    var list;
+    try { list = window.OOWSkyAhead.ahead(Date.now(), 24); } catch (e) { box.innerHTML = '<div class="sc-ev"><h3>The sky could not be worked out here</h3></div>'; return; }
+    var fmt = function (ms) {
+      try { return new Date(ms).toLocaleString('en-IN', { timeZone: 'Asia/Kolkata', day: 'numeric', month: 'long', year: 'numeric', hour: 'numeric', minute: '2-digit' }); }
+      catch (e) { return new Date(ms).toUTCString(); }
+    };
+    var days = function (ms) { var d = Math.round((ms - Date.now()) / 86400000); return d <= 0 ? 'now' : d === 1 ? 'tomorrow' : 'in ' + d + ' days'; };
+    var NAV = { Jupiter: ['Alangudi', 'navagraha-alangudi'], Saturn: ['Thirunallar', 'navagraha-thirunallar'] };
+    var WHAT = {
+      Jupiter: 'Guru peyarchi: Jupiter\u2019s yearly change of sign. Jyotish reads it from each person\u2019s Moon sign; the classical texts count some houses from the Moon as good for Jupiter and others as hard.',
+      Saturn: 'Shani peyarchi: Saturn\u2019s change of sign, once in about two and a half years. It starts or ends the seven-and-a-half-year \u201csade sati\u201d for three Moon signs at a time.'
+    };
+    var html = list.map(function (x) {
+      var h, p, tag = '', cls = 'sc-ev';
+      if (x.kind === 'ingress') {
+        cls += ' sa-ingress';
+        if (x.body === 'Rahu') {
+          h = 'Rahu enters ' + x.toName + ', Ketu enters ' + x.ketuToName;
+          p = 'The nodes change sign together, about every eighteen months. Pilgrims mark it at <a href="/sacred-india-pilgrimage-map.html#site-navagraha-thirunageswaram">Thirunageswaram</a> and <a href="/sacred-india-pilgrimage-map.html#site-navagraha-keezhperumpallam">Keezhperumpallam</a>.';
+        } else {
+          h = x.body + ' enters ' + x.toName + (x.backward ? ' (moving backwards)' : '');
+          p = x.backward ? x.body + ' turns back for a while and slips into ' + x.toName + ' again before moving on.'
+            : WHAT[x.body] + ' Crowds gather at <a href="/sacred-india-pilgrimage-map.html#site-' + NAV[x.body][1] + '">' + NAV[x.body][0] + '</a>.';
+        }
+      } else {
+        cls += ' sa-eclipse';
+        var type = { total: 'Total', partial: 'Partial', annular: 'Annular', penumbral: 'Penumbral', hybrid: 'Hybrid' }[x.type] || '';
+        h = type + ' ' + (x.kind === 'lunar' ? 'lunar' : 'solar') + ' eclipse';
+        p = x.kind === 'lunar' ? 'The full Moon passes through the Earth\u2019s shadow, near Rahu or Ketu.' : 'The new Moon passes in front of the Sun, near Rahu or Ketu.';
+        if (x.type === 'penumbral') p += ' The Moon only dims slightly; many people will not notice it.';
+        if (x.india) p += ' Many temples close during an eclipse seen in their town and reopen after a ritual bath.';
+        tag = '<span class="sa-tag' + (x.india ? '' : ' off') + '">' + (!x.india ? 'Not seen from India' : (x.kind === 'solar' && x.indiaType && x.indiaType !== x.type) ? 'Seen from India as a ' + x.indiaType + ' eclipse' : 'Can be seen from India') + '</span>';
+      }
+      return '<div class="' + cls + '"><div class="sc-when">' + days(x.at) + '</div><h3>' + h + '</h3><div class="sc-date">' + fmt(x.at) + '</div><p>' + p + '</p>' + tag + '</div>';
+    }).join('');
+    box.innerHTML = html || '<div class="sc-ev"><h3>No sign changes or eclipses in the next two years</h3></div>';
+  }, 30);
+});
 </script>
 <script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});}</script>
 <script src="/owl-guide.js" defer></script>
