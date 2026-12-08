@@ -5,86 +5,110 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0e4d55">
 <meta name="color-scheme" content="dark">
-<title>Ocean of Wisdom — Working Tools & a Pilgrimage Atlas of the Ancient World</title>
-<meta name="description" content="Interactive, offline-computing tools and a living pilgrimage atlas for exploring the ancient world — built on evidence, honest about what is known. Astronomy, mathematics, water engineering and sacred places across faiths.">
+<title>Ocean of Wisdom — The Prophecy Engine, Sacred Wisdom and the Gurukul</title>
+<meta name="description" content="Free and private: the Prophecy Engine reads your birth chart from more than 60 classical books of Parashari, KP, Jaimini and Nadi astrology, with every line traced to its source. Plus the Jyotish guide, the Surya Siddhanta calendar, sacred traditions and working tools from the ancient world.">
 <link rel="canonical" href="https://www.oceanofwisdom.site/">
 <link rel="icon" href="/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Noto+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Noto+Sans:wght@400;600;700&family=Noto+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/ocean-global.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.oceanofwisdom.site/#org","name":"Ocean of Wisdom","url":"https://www.oceanofwisdom.site/","logo":{"@type":"ImageObject","url":"https://www.oceanofwisdom.site/logo.png","width":400,"height":400},"founder":{"@type":"Person","name":"Prashob Rajamohan"}},{"@type":"WebSite","@id":"https://www.oceanofwisdom.site/#website","name":"Ocean of Wisdom","url":"https://www.oceanofwisdom.site/","description":"Interactive, offline-computing tools and a living pilgrimage atlas for exploring the ancient world — built on evidence.","publisher":{"@id":"https://www.oceanofwisdom.site/#org"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://www.oceanofwisdom.site/search.html?q={search_term_string}"},"query-input":"required name=search_term_string"}}]}</script>
 <style>
-:root{--navy:#0e4d55;--navy2:#0e3d45;--gold:#f0d58d;--gold2:#d8ad43;--teal:#6fe0d4;--ink:#e8edf5;--muted:#9fb2c8}
-.home-wrap{position:relative;z-index:1;max-width:1120px;margin:0 auto;padding:0 clamp(16px,4vw,32px);color:var(--ink);font-family:'Noto Sans',system-ui,sans-serif}
-.home-h1{text-align:center;max-width:880px;margin:clamp(18px,3vw,32px) auto 0;color:var(--gold);font:700 clamp(27px,4.3vw,46px)/1.12 'Noto Serif',serif;display:flex;flex-direction:column;gap:clamp(10px,1.4vw,15px)}
-.home-h1 .home-h1-sub{color:#d3deec;font:400 clamp(15px,1.6vw,18px)/1.55 'Noto Sans',sans-serif;max-width:700px;margin:0 auto}
-.home-intro{text-align:center;max-width:720px;margin:clamp(22px,4vw,40px) auto 0}
-.home-intro p{font-size:clamp(16px,1.5vw,19px);line-height:1.6;color:#d3deec;margin:0 0 20px}
-.home-cta{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-bottom:8px}
-.home-cta a{display:inline-flex;align-items:center;gap:8px;padding:14px 26px;border-radius:999px;font:700 15px/1 'Noto Sans',sans-serif;text-decoration:none;min-height:50px;box-sizing:border-box}
-.home-cta .cta-primary{background:var(--gold2);color:var(--navy)}
-.home-cta .cta-primary:hover,.home-cta .cta-primary:focus-visible{background:var(--gold);outline:none}
-.home-cta .cta-ghost{background:rgba(23,43,73,.7);color:var(--gold);border:1px solid var(--gold2)}
-.home-cta .cta-ghost:hover,.home-cta .cta-ghost:focus-visible{background:rgba(85,213,226,.14);border-color:var(--teal);color:#fff;outline:none}
+:root{--navy:#0e4d55;--navy2:#0e3d45;--gold:#f0d58d;--gold2:#d8ad43;--teal:#6fe0d4;--ink:#e8edf5;--muted:#a9c3cf;--soft:#c6d3e4}
+.home-wrap{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,32px);color:var(--ink);font-family:'Noto Sans',system-ui,sans-serif}
+.home-wrap h1,.home-wrap h2{font-family:'Cinzel','Noto Serif',Georgia,serif}
+.hk-eyebrow{margin:0 0 10px;color:var(--teal);font:600 13.5px/1.3 'Noto Sans',sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.hk-sub{margin:0 0 26px;color:var(--soft);max-width:760px;font-size:16px;line-height:1.6}
+.hk-btn,.hk-btn-ghost{display:inline-flex;align-items:center;justify-content:center;min-height:50px;box-sizing:border-box;padding:14px 28px;border-radius:999px;font:700 16.5px/1 'Noto Sans',sans-serif;text-decoration:none;cursor:pointer}
+.hk-btn{background:var(--gold);color:#0b2d33;border:0;box-shadow:0 6px 22px rgba(240,213,141,.25)}
+.hk-btn:hover,.hk-btn:focus-visible{background:#f6e2a6;outline:none}
+.hk-btn-ghost{background:transparent;color:var(--gold);border:1px solid rgba(240,213,141,.6);font-weight:600}
+.hk-btn-ghost:hover,.hk-btn-ghost:focus-visible{background:rgba(240,213,141,.12);color:#fff;outline:none}
 
-.home-today{max-width:760px;margin:30px auto 0;background:linear-gradient(135deg,#12505a,#13243d);border:1px solid rgba(85,213,226,.3);border-radius:16px;padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;justify-content:center;text-align:center}
-.home-today .ht-label{color:var(--teal);font:700 11px/1 'Noto Sans';letter-spacing:.12em;text-transform:uppercase;width:100%}
-.home-today .ht-item{font-size:15px}.home-today .ht-item strong{color:var(--gold);display:block;font-size:17px;margin-top:2px}
-.home-today a{color:var(--teal);text-decoration:none;font-weight:600}.home-today a:hover{text-decoration:underline}
+/* the king: the Prophecy Engine */
+.hk-hero{display:flex;flex-wrap:wrap;align-items:center;gap:clamp(28px,5vw,56px);padding:clamp(26px,5vw,56px) 0 clamp(36px,5vw,56px)}
+.hk-copy{flex:1 1 520px;min-width:0}
+.hk-hero h1{margin:0;color:var(--gold);font-size:clamp(38px,6vw,64px);line-height:1.08;font-weight:700}
+.hk-lede{margin:20px 0 0;font-size:clamp(17px,1.9vw,21px);line-height:1.55;color:var(--ink);max-width:620px}
+.hk-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.hk-ticks{list-style:none;margin:30px 0 0;padding:0;display:flex;flex-direction:column;gap:10px;color:var(--soft);font-size:15px}
+.hk-ticks li{position:relative;padding-left:28px;line-height:1.45}
+.hk-ticks li::before{content:"";position:absolute;left:2px;top:3px;width:12px;height:7px;border-left:2px solid var(--teal);border-bottom:2px solid var(--teal);transform:rotate(-45deg)}
+.hk-also{margin:22px 0 0;color:var(--muted);font-size:15px}
+.hk-also a{color:var(--teal);font-weight:600;text-decoration:none}
+.hk-also a:hover{color:var(--gold);text-decoration:underline}
+.hk-chart{flex:0 1 420px;display:block;max-width:420px;width:100%;margin:0 auto;border-radius:6px;filter:drop-shadow(0 0 28px rgba(240,213,141,.18));transition:transform .25s ease,filter .25s ease}
+.hk-chart:hover,.hk-chart:focus-visible{transform:scale(1.015);filter:drop-shadow(0 0 36px rgba(240,213,141,.32));outline:none}
+.hk-chart svg{display:block;width:100%;height:auto}
 
-.home-section{margin:clamp(42px,6vw,66px) auto 0}
-.home-section>h2{text-align:center;color:var(--gold);font:700 clamp(23px,3.2vw,34px)/1.2 'Noto Serif',serif;margin:0 0 6px}
-.home-section>.hs-sub{text-align:center;color:var(--muted);max-width:620px;margin:0 auto 26px;font-size:15px;line-height:1.55}
-.card-grid{display:grid;gap:18px}
-.grid-4{grid-template-columns:repeat(4,1fr)}
-.grid-2{grid-template-columns:repeat(2,1fr)}
-.ocard{display:flex;flex-direction:column;background:var(--navy2);border:1px solid rgba(216,173,67,.26);border-radius:16px;padding:20px 18px;text-decoration:none;color:var(--ink);transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease}
-.ocard:hover,.ocard:focus-visible{transform:translateY(-4px);box-shadow:0 12px 30px rgba(0,0,0,.4);border-color:rgba(85,213,226,.5);outline:none}
-.ocard .ic{font-size:26px;line-height:1;margin-bottom:10px}
-.ocard h3{color:var(--gold);font:700 clamp(16px,1.6vw,18px)/1.25 'Noto Sans';margin:0 0 6px}
-.ocard p{margin:0;color:#c6d3e4;font-size:13.5px;line-height:1.5}
-.ocard .ic-tag{color:var(--teal);font:700 10.5px/1 'Noto Sans';letter-spacing:.07em;text-transform:uppercase;margin-bottom:7px}
-.group-head{grid-column:1/-1;color:var(--teal);font:700 12px/1 'Noto Sans';letter-spacing:.14em;text-transform:uppercase;margin:6px 2px -4px}
+/* how a reading works */
+.hk-band{margin:0 calc(-1*clamp(16px,4vw,32px));padding:clamp(36px,5vw,56px) clamp(16px,4vw,32px);background:#0b3a41;border-top:1px solid rgba(240,213,141,.25);border-bottom:1px solid rgba(240,213,141,.25);border-radius:18px}
+.hk-band h2,.hk-sec h2{margin:0 0 8px;color:var(--gold);font-size:clamp(26px,3.4vw,34px);line-height:1.2}
+.hk-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.hk-steps li{background:var(--navy2);border:1px solid rgba(95,211,200,.25);border-radius:16px;padding:22px}
+.hk-steps b{display:block;font:700 28px/1 'Cinzel',serif;color:var(--gold)}
+.hk-steps h3{margin:10px 0 6px;font-size:18px;color:#eef4f7}
+.hk-steps p{margin:0;color:var(--soft);font-size:15px;line-height:1.55}
+.hk-band-cta{margin:26px 0 0}
 
-.atlas-feature{margin:clamp(42px,6vw,66px) auto 0;background:linear-gradient(135deg,#12505a 0%,#0e3d45 60%,#124a54 100%);border:1px solid rgba(216,173,67,.35);border-radius:20px;padding:clamp(24px,4vw,40px);display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center}
-.atlas-feature .af-text h2{color:var(--gold);font:700 clamp(22px,3vw,32px)/1.2 'Noto Serif',serif;margin:0 0 12px}
-.atlas-feature .af-text p{color:#d3deec;font-size:15.5px;line-height:1.65;margin:0 0 18px}
-.atlas-feature .af-text a{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:999px;background:var(--gold2);color:var(--navy);text-decoration:none;font-weight:700;min-height:48px}
-.atlas-feature .af-text a:hover{background:var(--gold)}
-.atlas-feature .af-art{font-size:clamp(90px,16vw,150px);text-align:center;line-height:1;filter:drop-shadow(0 8px 24px rgba(0,0,0,.4))}
+/* Sacred Wisdom and Gurukul */
+.hk-sec{padding:clamp(44px,6vw,64px) 0 0}
+.hk-tier{margin:0 0 14px;font:700 14px/1.2 'Noto Sans',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.hk-grid+.hk-tier{margin-top:34px}
+.hk-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.hk-grid-wide{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.hk-card{display:block;background:var(--navy2);border:1px solid rgba(240,213,141,.28);border-radius:16px;padding:20px 22px;text-decoration:none;color:var(--ink);transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease}
+.hk-card:hover,.hk-card:focus-visible{transform:translateY(-3px);box-shadow:0 12px 30px rgba(0,0,0,.35);border-color:rgba(111,224,212,.55);outline:none}
+.hk-card h4{margin:0 0 6px;color:var(--gold);font:700 18px/1.3 'Noto Sans',sans-serif}
+.hk-card p{margin:0;color:var(--soft);font-size:14.5px;line-height:1.55}
+.hk-group{background:#0b3a41;border:1px solid rgba(95,211,200,.25);border-radius:16px;padding:22px}
+.hk-group h4{margin:0 0 10px;color:var(--gold);font:700 18px/1.3 'Noto Sans',sans-serif}
+.hk-group ul{margin:0;padding-left:18px;color:var(--soft);font-size:15px;line-height:1.5}
+.hk-group li{padding:3px 0}
+.hk-group a{color:#dbe8ee;text-decoration:none}
+.hk-group a:hover,.hk-group a:focus-visible{color:var(--gold);text-decoration:underline;outline:none}
+.hk-all{display:inline-block;margin-top:10px;color:var(--gold);font-weight:700;text-decoration:none}
+.hk-all:hover{text-decoration:underline}
 
-.trust-strip{margin:clamp(42px,6vw,66px) auto 0;text-align:center;padding:26px 20px;border-top:1px solid rgba(85,213,226,.2);border-bottom:1px solid rgba(85,213,226,.2)}
-.trust-strip p{font:400 clamp(16px,1.8vw,20px)/1.5 'Noto Serif',serif;color:var(--gold);margin:0 0 12px}
-.trust-strip .ts-links a{color:var(--teal);text-decoration:none;font-size:14px;font-weight:600;margin:0 8px}
-.trust-strip .ts-links a:hover{text-decoration:underline}
-
-.home-footer{position:relative;z-index:1;margin-top:clamp(42px,6vw,64px);background:#072529;border-top:1px solid rgba(216,173,67,.3);padding:34px clamp(16px,4vw,32px) 28px;color:var(--muted)}
-.home-footer .hf-cols{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
-.home-footer h4{color:var(--gold);font:700 13px/1 'Noto Sans';letter-spacing:.06em;text-transform:uppercase;margin:0 0 12px}
-.home-footer a{display:block;color:#c6d3e4;text-decoration:none;font-size:14px;padding:4px 0}
-.home-footer a:hover{color:var(--teal)}
-.home-footer .hf-base{max-width:1120px;margin:24px auto 0;padding-top:18px;border-top:1px solid rgba(255,255,255,.08);text-align:center;font-size:13px;line-height:1.6}
-
-@media(max-width:900px){.grid-4{grid-template-columns:repeat(2,1fr)}.atlas-feature{grid-template-columns:1fr;text-align:center}.atlas-feature .af-art{order:-1}.home-footer .hf-cols{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:560px){.grid-4,.grid-2{grid-template-columns:1fr}.home-footer .hf-cols{grid-template-columns:1fr 1fr}}
-.home-fact{display:block;width:100%;max-width:820px;margin:24px auto 0;background:linear-gradient(135deg,#12505a,#0e3d45);border:1px solid #d8ad4355;border-radius:14px;padding:16px 20px;text-align:left;cursor:pointer;color:#eaf3fb;font:inherit;transition:border-color .2s,transform .2s}
+/* today, did you know */
+.hk-today-row{display:grid;grid-template-columns:1.2fr 1fr;gap:18px;align-items:stretch;padding-top:clamp(44px,6vw,60px)}
+.home-fact{display:block;width:100%;background:linear-gradient(135deg,#12505a,#0e3d45);border:1px solid #d8ad4355;border-radius:16px;padding:18px 22px;text-align:left;cursor:pointer;color:#eaf3fb;font:inherit;transition:border-color .2s,transform .2s}
 .home-fact:hover,.home-fact:focus-visible{border-color:#5fd3c8;outline:none;transform:translateY(-1px)}
 .hf-badge{display:inline-block;color:#0a3339;background:#d8ad43;border-radius:999px;padding:3px 11px;font:700 11px/1 'Noto Sans',sans-serif;letter-spacing:.06em;text-transform:uppercase;vertical-align:middle}
 .hf-text{display:block;margin:11px 0 7px;color:#eef5fb;font-size:clamp(15px,1.9vw,17px);line-height:1.56}
 .hf-more{color:#6fe0d4;font-size:12px;letter-spacing:.03em}
+.home-today{background:linear-gradient(135deg,#12505a,#13243d);border:1px solid rgba(85,213,226,.3);border-radius:16px;padding:16px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;justify-content:center;text-align:center}
+.home-today .ht-label{color:var(--teal);font:700 11px/1 'Noto Sans',sans-serif;letter-spacing:.12em;text-transform:uppercase;width:100%}
+.home-today .ht-item{font-size:15px}.home-today .ht-item strong{color:var(--gold);display:block;font-size:17px;margin-top:2px}
+.home-today a{color:var(--teal);text-decoration:none;font-weight:600}.home-today a:hover{text-decoration:underline}
+
+/* the owl */
+.hk-owl{margin-top:clamp(44px,6vw,60px);display:flex;flex-wrap:wrap;align-items:center;gap:24px 28px;background:#0b3a41;border:1px solid rgba(240,213,141,.25);border-radius:18px;padding:clamp(22px,4vw,36px)}
+.hk-owl svg{flex:0 0 auto}
+.hk-owl-text{flex:1 1 380px;min-width:0}
+.hk-owl h2{margin:0 0 6px;color:var(--gold);font-size:clamp(22px,2.6vw,28px)}
+.hk-owl p{margin:0;color:var(--soft);line-height:1.6}
+
+.trust-strip{margin:clamp(42px,6vw,60px) auto 0;text-align:center;padding:26px 20px;border-top:1px solid rgba(85,213,226,.2);border-bottom:1px solid rgba(85,213,226,.2)}
+.trust-strip p{font:400 clamp(16px,1.8vw,20px)/1.5 'Noto Serif',serif;color:var(--gold);margin:0 0 12px}
+.trust-strip .ts-links a{color:var(--teal);text-decoration:none;font-size:14px;font-weight:600;margin:0 8px}
+.trust-strip .ts-links a:hover{text-decoration:underline}
+
+@media(max-width:860px){.hk-today-row{grid-template-columns:1fr}.hk-chart{max-width:340px}}
+@media(max-width:560px){.hk-cta .hk-btn,.hk-cta .hk-btn-ghost,.hk-band-cta .hk-btn{width:100%}.hk-grid,.hk-grid-wide{grid-template-columns:1fr}.hk-owl{text-align:center;justify-content:center}.hk-owl .hk-btn-ghost{width:100%}}
 </style>
 <script src="/ocean-global.js" defer></script>
 
 <!-- Social / SEO preview tags -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ocean of Wisdom">
-<meta property="og:title" content="Ocean of Wisdom — Working Tools &amp; a Pilgrimage Atlas of the Ancient World">
-<meta property="og:description" content="Interactive, offline-computing tools and a living pilgrimage atlas for exploring the ancient world — built on evidence, honest about what is known. Astronomy, mathematics, water engineering and sacred places across faiths.">
+<meta property="og:title" content="Ocean of Wisdom — The Prophecy Engine, Sacred Wisdom and the Gurukul">
+<meta property="og:description" content="Free and private: the Prophecy Engine reads your birth chart from more than 60 classical books of Parashari, KP, Jaimini and Nadi astrology, with every line traced to its source. Plus the Jyotish guide, the Surya Siddhanta calendar, sacred traditions and working tools from the ancient world.">
 <meta property="og:url" content="https://www.oceanofwisdom.site/">
 <meta property="og:image" content="https://www.oceanofwisdom.site/banner.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Ocean of Wisdom — Working Tools &amp; a Pilgrimage Atlas of the Ancient World">
-<meta name="twitter:description" content="Interactive, offline-computing tools and a living pilgrimage atlas for exploring the ancient world — built on evidence, honest about what is known. Astronomy, mathematics, water engineering and sacred places across faiths.">
+<meta name="twitter:title" content="Ocean of Wisdom — The Prophecy Engine, Sacred Wisdom and the Gurukul">
+<meta name="twitter:description" content="Free and private: the Prophecy Engine reads your birth chart from more than 60 classical books of Parashari, KP, Jaimini and Nadi astrology, with every line traced to its source. Plus the Jyotish guide, the Surya Siddhanta calendar, sacred traditions and working tools from the ancient world.">
 <meta name="twitter:image" content="https://www.oceanofwisdom.site/banner.png">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
@@ -96,111 +120,125 @@
 <body>
 <div class="home-wrap" id="oow-page-content">
 
-  <h1 class="home-h1">Ocean of Wisdom<span class="home-h1-sub">Ancient science, sacred traditions and a living pilgrimage atlas — explored through working tools and honest evidence.</span></h1>
-
-  <button class="home-fact" id="home-fact" type="button" aria-label="An interesting fact — tap for another">
-    <span class="hf-badge">Did you know?</span>
-    <span class="hf-text" id="hf-text">…</span>
-    <span class="hf-more">tap for another ↻</span>
-  </button>
-
-  <div class="home-today" id="home-today" aria-live="polite">
-    <span class="ht-label">Today in the sky</span>
-    <span class="ht-item">Date<strong id="ht-date">—</strong></span>
-    <span class="ht-item">Day<strong id="ht-day">—</strong></span>
-    <span class="ht-item">Moon (approx.)<strong id="ht-moon">—</strong></span>
-    <span class="ht-item"><a href="/sacred-calendar.html">What's coming →</a></span>
-  </div>
-
-
-  
-
-  
-
-  
-
-  <section class="home-section">
-    <h2>Interactive Tools</h2>
-    <p class="hs-sub">Working models that compute live in your browser — no internet needed. From ancient India and the wider world.</p>
-    <div class="card-grid grid-4">
-      <div class="group-head">Ancient India</div>
-      <a class="ocard" href="/calendar/"><div class="ic">🌙</div><span class="ic-tag">Astronomy</span><h3>Surya Siddhanta Calendar</h3><p>Explore Panchanga, Nakshatras, planetary positions and astronomical cycles.</p></a>
-      <a class="ocard" href="/tools/aryabhatas-kuttaka.html"><div class="ic">🔢</div><span class="ic-tag">Number theory</span><h3>Kuttaka Solver</h3><p>Solve a·x ≡ b (mod m), with every solution verified.</p></a>
-      <a class="ocard" href="/tools/sulbasutra-geometry.html"><div class="ic">📐</div><span class="ic-tag">Geometry</span><h3>Śulbasūtra Geometry</h3><p>Right-triangle altar geometry — diagonal, area, perimeter.</p></a>
-      <a class="ocard" href="/tools/rainwater-harvesting.html"><div class="ic">💧</div><span class="ic-tag">Water</span><h3>Rainwater Harvesting</h3><p>Model runoff, storage and days of demand covered.</p></a>
-      <div class="group-head">The wider ancient world</div>
-      <a class="ocard" href="/tools/babylonian-base-60.html"><div class="ic">🧮</div><span class="ic-tag">Mesopotamia</span><h3>Babylonian Base-60</h3><p>Convert to and from the sexagesimal system.</p></a>
-      <a class="ocard" href="/tools/maya-long-count.html"><div class="ic">🗿</div><span class="ic-tag">Mesoamerica</span><h3>Maya Long Count</h3><p>Gregorian dates ↔ the Maya Long Count.</p></a>
-      <a class="ocard" href="/tools/julian-gregorian-calendar.html"><div class="ic">📅</div><span class="ic-tag">Calendars</span><h3>Julian ↔ Gregorian</h3><p>Watch the calendar gap grow across centuries.</p></a>
-      <a class="ocard" href="/tools/archimedes-lever.html"><div class="ic">⚖</div><span class="ic-tag">Greek mechanics</span><h3>Archimedes' Lever</h3><p>Balance a load by the law of the lever.</p></a>
+  <section class="hk-hero" aria-labelledby="hk-title">
+    <div class="hk-copy">
+      <p class="hk-eyebrow">Free forever · Private · In 25 languages</p>
+      <h1 id="hk-title">The Prophecy Engine</h1>
+      <p class="hk-lede">What the classical texts say about your birth chart, read from more than 60 books of Parashari, KP, Jaimini and Nadi astrology, with every line traced to its book and verse.</p>
+      <div class="hk-cta">
+        <a class="hk-btn" href="/prophecy/">Begin your reading</a>
+        <a class="hk-btn-ghost" href="#how">How it works</a>
+      </div>
+      <ul class="hk-ticks">
+        <li>Calculated on your own device; nothing about you is stored or sent</li>
+        <li>Every statement has a “Why?” link to its source</li>
+        <li>Honest about what our own tests found</li>
+      </ul>
+      <p class="hk-also">Two people? <a href="/prophecy/match.html">Match two charts →</a></p>
     </div>
-    <div class="group-head">New global engines</div>
-      <a class="ocard" href="/world-economic-power.html"><div class="ic">🌐</div><span class="ic-tag">Global history & economics</span><h3>World Economic Power &amp; Development Explorer</h3><p>Compare economic change across regions and centuries, with transparent sources and scenario tools.</p></a>
-      <a class="ocard" href="/world-ancient-languages.html"><div class="ic">📜</div><span class="ic-tag">Languages & scripts</span><h3>World Ancient Languages &amp; Living Scripts</h3><p>Explore language families, writing systems and living script traditions across the world.</p></a>
-      <a class="ocard" href="/millennial-building-simulator.html"><div class="ic">🏛️</div><span class="ic-tag">Sustainable architecture</span><h3>Millennial Sustainable Building Simulator</h3><p>Compare building materials, climate, roof strategies and long-term maintenance scenarios.</p></a>
-      <a class="ocard" href="/environmental-industrial-microbiology.html"><div class="ic">🧫</div><span class="ic-tag">Microbiology &amp; environment</span><h3>Environmental Studies &amp; Industrial Microbiology Through Time</h3><p>From ancient fermentation to synthetic biology—explore the eras and run a mini bioprocess lab.</p></a>
-      <a class="ocard" href="/metallurgy-minerals.html"><div class="ic">⚒️</div><span class="ic-tag">Metals &amp; minerals</span><h3>Metallurgy &amp; Minerals Through Time</h3><p>Gold, silver, copper, iron, aluminium, lithium and more — how metals are won from rock, refined and alloyed, with India's metal heritage and interactive labs.</p></a>
-      <a class="ocard" href="/healing-traditions.html"><div class="ic">🌿</div><span class="ic-tag">Medicine &amp; healing</span><h3>Healing Traditions of the World</h3><p>From Ayurveda, Siddha and Unani to Chinese, Tibetan and modern medicine — how each tradition understands the body, and what the evidence says.</p></a>
-      <a class="ocard" href="/world-music-scales.html"><div class="ic">🎹</div><span class="ic-tag">Music &amp; sound</span><h3>World Music Lab</h3><p>Play a live harmonium tuned to ten traditions — from Sa Re Ga Ma and Tamil Pann to Chinese, Greek, Arab, Persian and gamelan scales.</p></a>
-    <p class="hs-sub" style="margin-top:20px"><a class="cta-primary" href="/tools.html">⚙ Explore all tools →</a></p>
+    <a class="hk-chart" href="/prophecy/" aria-label="Begin your reading">
+      <svg viewBox="0 0 400 400" role="img" aria-label="A birth chart drawn in gold">
+        <rect x="20" y="20" width="360" height="360" fill="#0e3d45" stroke="#f0d58d" stroke-width="3"/>
+        <path d="M20 20L380 380M380 20L20 380M200 20L380 200L200 380L20 200Z" stroke="#f0d58d" stroke-width="2" fill="none"/>
+        <g font-family="Noto Sans, sans-serif" font-size="15" fill="#c6d3e4" text-anchor="middle">
+          <text x="200" y="120" font-family="Cinzel, Noto Serif, serif" font-size="22" fill="#f0d58d">Asc</text>
+          <text x="200" y="150" fill="#6fe0d4">Ju</text>
+          <text x="110" y="62">Mo</text>
+          <text x="300" y="200">Su Me</text>
+          <text x="100" y="200">Sa</text>
+          <text x="200" y="290">Ve Ma</text>
+          <text x="300" y="345">Ra</text>
+          <text x="100" y="345">Ke</text>
+        </g>
+      </svg>
+    </a>
   </section>
 
-  <section class="atlas-feature">
-    <div class="af-text">
-      <h2>The Pilgrimage Atlas</h2>
-      <p>Sacred sites across faiths — Hindu, Buddhist, Jain, Sikh, Christian, Muslim and Parsi — mapped from Kashmir to Kanyakumari, with how to reach them, their rituals, and the stories told about them.</p>
-      <a href="/sacred-india-pilgrimage-map.html">Open the Atlas →</a>
-    </div>
-    <div class="af-art" aria-hidden="true">🗺️</div>
+  <section class="hk-band" id="how" aria-labelledby="how-title">
+    <h2 id="how-title">How a reading works</h2>
+    <p class="hk-sub">Four steps, about five minutes. The owl can help at any step, in your own language.</p>
+    <ol class="hk-steps">
+      <li><b>1</b><h3>Your birth details</h3><p>Date, time, how sure you are of the time, and the place.</p></li>
+      <li><b>2</b><h3>Your choices</h3><p>Reserved, Candid or Explicit wording; remedies only if you ask for them.</p></li>
+      <li><b>3</b><h3>Read from the books</h3><p>Your chart is calculated on your device and read by each tradition in turn.</p></li>
+      <li><b>4</b><h3>Your SLOW report</h3><p>Strength, Low periods, Opportunity, Wellness, then life questions and the coming two years, ready to save as a PDF.</p></li>
+    </ol>
+    <p class="hk-band-cta"><a class="hk-btn" href="/prophecy/">Begin your reading</a></p>
   </section>
 
-  <div class="home-intro"><p>Interactive, <strong>working</strong> tools and a living pilgrimage atlas for exploring the ancient world — built on evidence, not embellishment.</p></div>
-
-  <section class="home-section">
-    <h2>Traditions</h2>
-    <p class="hs-sub">Each faith told through its living sacred landscape — linked to its places on the map.</p>
-    <div class="card-grid grid-4">
-      <a class="ocard" href="/hinduism.html"><div class="ic">🕉️</div><h3>Hinduism</h3><p>Sanatana Dharma — rishis, Vedas, darśanas and sacred geography.</p></a>
-      <a class="ocard" href="/buddhism.html"><div class="ic">☸️</div><h3>Buddhism</h3><p>The Buddha, the path, and the places of awakening.</p></a>
-      <a class="ocard" href="/jainism.html"><div class="ic">🤲</div><h3>Jainism</h3><p>The Jinas, ahimsa, and the hill-temple pilgrimages.</p></a>
-      <a class="ocard" href="/sikhism.html"><div class="ic">🪯</div><h3>Sikhism</h3><p>The Gurus, the Granth, and the great gurdwaras.</p></a>
-      <a class="ocard" href="/islam.html"><div class="ic">☪️</div><h3>Islam</h3><p>The Prophet, the Qur'an, and India's dargahs and mosques.</p></a>
-      <a class="ocard" href="/christianity.html"><div class="ic">✝️</div><h3>Christianity</h3><p>Jesus, the Gospels, and India's ancient churches.</p></a>
-      <a class="ocard" href="/zoroastrianism.html"><div class="ic">🔥</div><h3>Zoroastrianism</h3><p>Zarathustra, Ahura Mazda, and the Parsi fire temples.</p></a>
-      <a class="ocard" href="/sacred-india-pilgrimage-map.html"><div class="ic">🧭</div><h3>All on the map →</h3><p>See every tradition's sites together in the Atlas.</p></a>
+  <section class="hk-sec" aria-labelledby="sw-title">
+    <p class="hk-eyebrow">Sacred Wisdom</p>
+    <h2 id="sw-title">Sky, time and the self</h2>
+    <p class="hk-sub">The knowledge behind every reading, and the wisdom around it.</p>
+    <h3 class="hk-tier">Ministers</h3>
+    <div class="hk-grid hk-grid-wide">
+      <a class="hk-card" href="/jyotish/"><h4>Jyotish Reference Guide</h4><p>Dashas, yogas, houses, transits and more, explained across 60+ books, with Books at a Glance.</p></a>
+      <a class="hk-card" href="/calendar/"><h4>Surya Siddhanta Calendar</h4><p>Today's sky and panchanga, by the classical method beside modern astronomy.</p></a>
+      <a class="hk-card" href="/sacred-calendar.html"><h4>Sacred Calendar</h4><p>Sacred days, sky events and festivals coming up.</p></a>
+      <a class="hk-card" href="/ancient-cosmology.html"><h4>Ancient Cosmology</h4><p>Cosmic time and how the old civilisations mapped the sky.</p></a>
+      <a class="hk-card" href="/tools.html"><h4>Sky and Time Tools</h4><p>Aryabhata's Kuttaka, Base-60, Julian–Gregorian, Maya Long Count, Śulbasūtra.</p></a>
+      <a class="hk-card" href="/surya-siddhanta.html"><h4>Surya Siddhanta Engine</h4><p>Planet positions worked out by the classical rules, step by step.</p></a>
+    </div>
+    <h3 class="hk-tier">Advisors</h3>
+    <div class="hk-grid">
+      <a class="hk-card" href="/who-am-i.html"><h4>Great Questions</h4><p>Who am I? What is truth? What is bliss?</p></a>
+      <a class="hk-card" href="/sanatana-dharma.html"><h4>Traditions</h4><p>Seven paths, from Sanatana Dharma to Zoroastrianism.</p></a>
+      <a class="hk-card" href="/sacred-india-pilgrimage-map.html"><h4>Pilgrimage Atlas</h4><p>Sacred places across India and its faiths, with how to reach them.</p></a>
+      <a class="hk-card" href="/healing-traditions.html"><h4>Healing Traditions</h4><p>Ayurveda and the world's medicine, through time.</p></a>
     </div>
   </section>
 
-  <section class="home-section">
-    <h2>Great Questions</h2>
-    <p class="hs-sub">The questions every tradition returns to — the self, truth, reality, joy and connection — explored side by side across Vedanta, Buddhism and the Abrahamic faiths. Follow one, and it leads to the next.</p>
-    <div class="card-grid grid-4">
-      <a class="ocard" href="/who-am-i.html"><div class="ic">🪞</div><span class="ic-tag">The Self</span><h3>Who Am I?</h3><p>Aham Brahmasmi, the Ruh, Imago Dei — the self behind every thought.</p></a>
-      <a class="ocard" href="/what-is-truth.html"><div class="ic">🔆</div><span class="ic-tag">Truth</span><h3>What is Truth?</h3><p>Sat, Al-Haqq, Aletheia, Emet, Asha — the real and the apparent.</p></a>
-      <a class="ocard" href="/what-is-bliss.html"><div class="ic">🌼</div><span class="ic-tag">Joy</span><h3>What is Bliss?</h3><p>Ananda, Sukha, beatitude — the joy that is the soul’s own nature.</p></a>
-      <a class="ocard" href="/what-is-all-this.html"><div class="ic">🌌</div><span class="ic-tag">Reality</span><h3>What is All This?</h3><p>Brahman, the Tao, Ein Sof, Sunyata — the one reality behind all.</p></a>
-      <a class="ocard" href="/am-i-connected.html"><div class="ic">🔗</div><span class="ic-tag">Unity</span><h3>Am I Connected?</h3><p>Tat Tvam Asi, dependent origination — the self, others and the whole.</p></a>
-      <a class="ocard" href="/i-am-that.html"><div class="ic">☀️</div><span class="ic-tag">Non-duality</span><h3>I Am That</h3><p>Tat Tvam Asi — the identity of the self and the absolute.</p></a>
+  <section class="hk-sec" aria-labelledby="gk-title">
+    <p class="hk-eyebrow">Gurukul</p>
+    <h2 id="gk-title">The house of learning</h2>
+    <p class="hk-sub">Science, languages and working tools from the ancient world to today.</p>
+    <div class="hk-grid hk-grid-wide">
+      <div class="hk-group"><h4>Science and engineering</h4><ul>
+        <li><a href="/ancient-water-engineering.html">Ancient Water Engineering</a></li>
+        <li><a href="/architectural-marvels.html">Architectural Marvels</a></li>
+        <li><a href="/metallurgy-minerals.html">Metallurgy and Minerals</a></li>
+        <li><a href="/environmental-industrial-microbiology.html">Environmental Microbiology</a></li>
+        <li><a href="/millennial-building-simulator.html">Building Simulator</a></li>
+        <li><a href="/lapis-lazuli.html">Lapis Lazuli and Ancient Trade</a></li>
+        <li><a href="/world-economic-power.html">World Economic Power</a></li>
+      </ul></div>
+      <div class="hk-group"><h4>Languages, cultures and the arts</h4><ul>
+        <li><a href="/world-ancient-languages.html">World Ancient Languages</a></li>
+        <li><a href="/classical-languages.html">Bharata Bhasha: Classical Languages</a></li>
+        <li><a href="/classical-languages/translator.html">11-Language Translator</a></li>
+        <li><a href="/cultures-of-the-world.html">Cultures of the World</a></li>
+        <li><a href="/world-music-scales.html">World Music Lab</a></li>
+      </ul></div>
+      <div class="hk-group"><h4>Everyday tools</h4><ul>
+        <li><a href="/tools/land-unit-converter.html">Land Unit Converter</a></li>
+        <li><a href="/tools/construction-material-estimator.html">Construction Estimator</a></li>
+        <li><a href="/tools/electricity-bill-calculator.html">Electricity Bill</a></li>
+        <li><a href="/tools/rooftop-solar-sizing.html">Rooftop Solar</a></li>
+        <li><a href="/tools/rainwater-harvesting.html">Rainwater Harvesting</a></li>
+        <li><a href="/tools/carbon-footprint-estimator.html">Carbon Footprint</a></li>
+      </ul><a class="hk-all" href="/tools.html">All tools →</a></div>
     </div>
   </section>
 
-  <section class="home-section">
-    <h2>Deep Dives</h2>
-    <p class="hs-sub">Evidence-led research, each wired to a tool you can use.</p>
-    <div class="card-grid grid-2">
-      <a class="ocard" href="/ancient-water-engineering.html"><div class="ic">🏞️</div><h3>Ancient Water Engineering</h3><p>Dholavira, stepwells and reservoirs — paired with the rainwater tool.</p></a>
-      <a class="ocard" href="/architectural-marvels.html"><div class="ic">🏛️</div><h3>Architectural Marvels</h3><p>Temples and monuments — the geometry and mechanics behind them.</p></a>
-      <a class="ocard" href="/ancient-cosmology.html"><div class="ic">🌌</div><h3>Ancient Cosmology</h3><p>How civilisations mapped the cosmos — paired with the calendar.</p></a>
-      <a class="ocard" href="/lapis-lazuli.html"><div class="ic">💎</div><h3>Lapis Lazuli & Ancient Trade</h3><p>The blue stone that linked Badakhshan to Egypt and Sumer.</p></a>
+  <section class="hk-today-row" aria-label="Today">
+    <button class="home-fact" id="home-fact" type="button" aria-label="An interesting fact — tap for another">
+      <span class="hf-badge">Did you know?</span>
+      <span class="hf-text" id="hf-text">…</span>
+      <span class="hf-more">tap for another ↻</span>
+    </button>
+    <div class="home-today" id="home-today" aria-live="polite">
+      <span class="ht-label">Today in the sky</span>
+      <span class="ht-item">Date<strong id="ht-date">—</strong></span>
+      <span class="ht-item">Day<strong id="ht-day">—</strong></span>
+      <span class="ht-item">Moon (approx.)<strong id="ht-moon">—</strong></span>
+      <span class="ht-item"><a href="/sacred-calendar.html">What's coming →</a></span>
     </div>
   </section>
 
-  <section class="home-section">
-    <h2>Cultures of the World</h2>
-    <p class="hs-sub">Wander among the nations — capital and cities, languages, the national animal, what people commonly eat and drink, and a note on living tradition. A growing, hand-checked browsing resource.</p>
-    <div style="text-align:center">
-      <a class="cta-ghost" href="/cultures-of-the-world.html">🌍 Browse cultures of the world</a>
-    </div>
+  <section class="hk-owl" aria-labelledby="owl-title">
+    <svg viewBox="0 0 100 110" width="92" height="101" aria-hidden="true"><circle cx="50" cy="52" r="46" fill="none" stroke="#f0d58d" stroke-width="3"/><ellipse cx="50" cy="74" rx="27" ry="25" fill="#f7f1e8"/><ellipse cx="50" cy="40" rx="33" ry="29" fill="#f3ece1"/><path d="M50 22C40 13 21 17 22 38C23 55 38 63 50 67C62 63 77 55 78 38C79 17 60 13 50 22Z" fill="#fffdf9" stroke="#e6d8c2" stroke-width="1.5"/><circle cx="38" cy="40" r="8" fill="#c8803a"/><circle cx="62" cy="40" r="8" fill="#c8803a"/><circle cx="38" cy="40" r="6" fill="#2b1a10"/><circle cx="62" cy="40" r="6" fill="#2b1a10"/><circle cx="40" cy="38" r="2" fill="#fff"/><circle cx="64" cy="38" r="2" fill="#fff"/><path d="M50 46L46 52L50 56L54 52Z" fill="#e2a23b"/></svg>
+    <div class="hk-owl-text"><h2 id="owl-title">Stuck? Ask the owl.</h2><p>It explains every term, helps you fill in your details, and answers “why does my report say this?” in 25 languages, by typing or speaking.</p></div>
+    <button type="button" class="hk-btn-ghost" id="hk-owl-btn">Talk to the owl</button>
   </section>
 
   <div class="trust-strip">
@@ -210,15 +248,6 @@
 
 </div>
 
-<footer class="home-footer">
-  <div class="hf-cols">
-    <div><h4>Tools</h4><a href="/tools.html">All tools</a><a href="/calendar/">Surya Siddhanta Calendar</a></div>
-    <div><h4>Atlas &amp; Culture</h4><a href="/sacred-india-pilgrimage-map.html">Pilgrimage Atlas</a><a href="/cultures-of-the-world.html">Cultures of the World</a></div>
-    <div><h4>Traditions</h4><a href="/hinduism.html">Hinduism</a><a href="/buddhism.html">Buddhism</a><a href="/sikhism.html">Sikhism</a><a href="/zoroastrianism.html">Zoroastrianism</a></div>
-    <div><h4>About</h4><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/image-credits.html">Image Credits</a></div>
-  </div>
-  <div class="hf-base">© 2026 Ocean of Wisdom · Original explanations and research, with respect for other authors and traditions.<br>Founded and curated by Prashob Rajamohan.</div>
-</footer>
 
 <script>
 (function(){
@@ -300,6 +329,15 @@
 })();
 </script>
 <script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});}</script>
+<script>
+(function(){
+  var b=document.getElementById('hk-owl-btn'); if(!b) return;
+  b.addEventListener('click',function(){
+    if(window.OwlGuide&&window.OwlGuide.open){window.OwlGuide.open();return;}
+    var o=document.querySelector('.owlg button, .owlg'); if(o&&o.click) o.click();
+  });
+})();
+</script>
 <script src="/owl-guide.js" defer></script>
 </body>
 </html>
