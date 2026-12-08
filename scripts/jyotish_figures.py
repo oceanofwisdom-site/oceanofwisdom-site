@@ -203,7 +203,45 @@ def house_names():
             'Gold marks the four angles (kendras).</figcaption></figure>')
 
 
-FIGS = {"zodiac": zodiac_wheel, "vimshottari": vimshottari_ring, "houses-kinds": house_kinds, "aspects": aspect_wheels, "house-names": house_names}
+def rashi_drishti():
+    """Jaimini sign aspects: movable signs aspect the fixed signs except the adjacent one (and vice versa);
+    dual signs aspect each other (BPHS 8.1-3)."""
+    cx = cy = 260
+    MOV, FIX, DUAL = [0, 3, 6, 9], [1, 4, 7, 10], [2, 5, 8, 11]
+    def pt(i, r):
+        return pol(cx, cy, r, i * 30 + 15)
+    o = ['<svg viewBox="0 0 520 520" role="img" aria-labelledby="rd-t rd-d" font-family="Noto Sans, sans-serif">',
+         '<title id="rd-t">Jaimini sign aspects (rashi drishti)</title>',
+         '<desc id="rd-d">Each movable sign aspects the three fixed signs that are not next to it, and each fixed sign the three movable signs '
+         'not next to it; each dual sign aspects the other three dual signs. For example Aries aspects Leo, Scorpio and Aquarius.</desc>']
+    lines = set()
+    for m in MOV:
+        for f in FIX:
+            if (f - m) % 12 not in (1, 11):
+                lines.add((min(m, f), max(m, f), TEAL))
+    for a in DUAL:
+        for b in DUAL:
+            if a < b:
+                lines.add((a, b, GOLD))
+    for a, b, col in sorted(lines):
+        x1, y1 = pt(a, 178); x2, y2 = pt(b, 178)
+        o.append(f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{col}" stroke-width="1.6" stroke-opacity=".75"/>')
+    kind_col = {**{i: "#6fe0d4" for i in MOV}, **{i: "#9fb2c8" for i in FIX}, **{i: GOLD for i in DUAL}}
+    for i, (sa, en) in enumerate(SIGNS):
+        x, y = pt(i, 205)
+        o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="38" fill="#0e3d45" stroke="{kind_col[i]}" stroke-width="2"/>')
+        o.append(f'<text x="{x:.1f}" y="{y - 5:.1f}" text-anchor="middle" font-size="12.5" font-weight="700" fill="{INK}">{en}</text>')
+        k = "movable" if i in MOV else "fixed" if i in FIX else "dual"
+        o.append(f'<text x="{x:.1f}" y="{y + 12:.1f}" text-anchor="middle" font-size="10.5" fill="{kind_col[i]}">{k}</text>')
+    o.append("</svg>")
+    legend = ('<ul class="jy-legend"><li><span class="jy-swatch" style="background:#6fe0d4"></span>Movable and fixed signs aspect each other, except neighbours</li>'
+              '<li><span class="jy-swatch" style="background:#f0d58d"></span>Dual signs aspect one another</li></ul>')
+    return ('<figure class="jy-fig">' + "".join(o) + legend +
+            '<figcaption>In Jaimini astrology signs aspect signs, and a graha aspects through the sign it occupies (BPHS 8.1–3). '
+            'Aries, for example, aspects Leo, Scorpio and Aquarius but not its neighbour Taurus.</figcaption></figure>')
+
+
+FIGS = {"zodiac": zodiac_wheel, "vimshottari": vimshottari_ring, "houses-kinds": house_kinds, "aspects": aspect_wheels, "house-names": house_names, "rashi-drishti": rashi_drishti}
 
 if __name__ == "__main__":
     for page in sorted(ROOT.glob("*.html")):
