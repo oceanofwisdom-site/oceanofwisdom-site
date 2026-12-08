@@ -35,7 +35,9 @@ ok(pa.weekday === 1 && !pa.beforeSunrise, 'weekday Monday (birth after sunrise)'
 ok(pa.paksha === 'Krishna' && pa.tithi === 'Ekadashi', 'tithi Krishna Ekadashi');
 ok(pa.nakshatra.name === 'Uttara Ashadha' && pa.yoga === 'Parigha' && pa.karana === 'Bava', 'nakshatra, yoga and karana');
 ok(pa.lunarMonth === 'Phalguna' && pa.shaka === 1909 && pa.vikram === 2044 && pa.kollam === 1163, 'month Phalguna (amanta); Shaka 1909, Vikram 2044, Kollam 1163');
-ok(c.dasha.firstLord === 'Sun' && Math.abs(c.dasha.balanceYears - 2.72) < 0.02, 'Vimshottari starts in the Sun period with 2.72 years left');
+ok(c.dasha.firstLord === 'Sun' && c.dasha.method === 'time' && Math.abs(c.dasha.balanceYears - 2.70) < 0.01, 'Vimshottari starts in the Sun period with 2.70 years left (BPHS 46.16, by time)');
+const arc = C.chart({ y: 1988, m: 3, d: 14, hh: 6, mi: 45, lat: 8.49, lon: 76.95, tz: 'Asia/Kolkata', dashaMethod: 'arc' });
+ok(Math.abs(arc.dasha.balanceYears - 2.72) < 0.01 && Math.abs(arc.dasha.balanceYears - c.dasha.balanceYears) < 0.05, 'the modern arc method gives 2.72 years; the two differ by days, not months');
 
 // 3. Historical time zones come from the browser's database.
 ok(C.zoneOffsetMinutes(Date.UTC(1943, 5, 1), 'Asia/Kolkata') === 390, 'India war time 1943: +6:30');

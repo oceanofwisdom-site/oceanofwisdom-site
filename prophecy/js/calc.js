@@ -97,8 +97,27 @@
     return "neutral's sign";
   }
 
-  function vimshottari(birthMs, moonLon, untilYears) {
-    var nak = Math.floor(moonLon / NAK), frac = (moonLon % NAK) / NAK;
+  /* Sidereal Moon at an instant (ms). */
+  function moonSid(ms) { var t = A.MakeTime(new Date(ms)); return mod(tropical('Moon', t) - lahiri(jdOf(t)), 360); }
+  /* The instant the Moon crosses sidereal longitude `target`, searched between lo and hi (ms). */
+  function moonCross(target, lo, hi) {
+    for (var k = 0; k < 40; k++) {
+      var mid = (lo + hi) / 2, d = mod(moonSid(mid) - target + 180, 360) - 180;
+      if (d < 0) lo = mid; else hi = mid;
+    }
+    return (lo + hi) / 2;
+  }
+  /* Part of the birth nakshatra already passed. BPHS 46.16 measures it by time (the engine's chosen method,
+     timing.json balance_rule); 'arc' gives the modern degrees-based fraction. */
+  function nakFraction(birthMs, moonLon, method) {
+    var nak = Math.floor(moonLon / NAK);
+    if (method === 'arc' || !A) return (moonLon % NAK) / NAK;
+    var start = moonCross(nak * NAK, birthMs - 2 * DAY, birthMs), end = moonCross(mod((nak + 1) * NAK, 360), birthMs, birthMs + 2 * DAY);
+    return Math.min(1, Math.max(0, (birthMs - start) / (end - start)));
+  }
+
+  function vimshottari(birthMs, moonLon, untilYears, method) {
+    var nak = Math.floor(moonLon / NAK), frac = nakFraction(birthMs, moonLon, method);
     var first = DASHA_ORDER[nak % 9];
     var t = birthMs - frac * DASHA_YEARS[first] * YEAR_DAYS * DAY;
     var i = DASHA_ORDER.indexOf(first), out = [], end = birthMs + (untilYears || 120) * YEAR_DAYS * DAY;
@@ -111,7 +130,7 @@
       out.push({ lord: maha, start: t, end: t + mdMs, antar: subs });
       t += mdMs; i++;
     }
-    return { firstLord: first, balanceYears: (1 - frac) * DASHA_YEARS[first], periods: out };
+    return { firstLord: first, balanceYears: (1 - frac) * DASHA_YEARS[first], method: method === 'arc' ? 'arc' : 'time', periods: out };
   }
 
   /* Panchanga at a moment, for a place: weekday counted from local sunrise. */
@@ -187,7 +206,7 @@
     return {
       utcMs: utcMs, offsetMinutes: input.offsetMinutes != null ? input.offsetMinutes : zoneOffsetMinutes(utcMs, input.tz),
       ayanamsa: sp.ayanamsa, ascendant: { lon: asc, sign: lagna, signName: SIGNS[lagna], deg: asc % 30, nakshatra: nakshatraOf(asc), lord: SIGN_LORD[lagna] },
-      planets: planets, dasha: vimshottari(utcMs, P.Moon, 120),
+      planets: planets, dasha: vimshottari(utcMs, P.Moon, 120, input.dashaMethod),
       panchanga: panchanga(utcMs, input.lat, input.lon, zone)
     };
   }

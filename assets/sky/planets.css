@@ -5,22 +5,67 @@
    Motion: wrap a body in <span class="pl-orbit" style="--d:22s"><span class="pl-counter">…</span></span>;
    the duration comes from the planet's mean daily motion on a cube-root scale (see --pl-dur below). */
 
+/* Each body turns on its own axis: surface layers (spots, craters, bands, clouds) roll sideways
+   across the disc while the light and shade stay fixed (::before), so the globe seems to rotate.
+   Layers: 1 and 2 are the rolling surface, the last is the fixed base colour.
+   Spin speeds keep the real order: Jupiter and Saturn fastest, then Mars; the Sun, Moon and Mercury slow;
+   Venus turns backwards, as it does in the sky. */
 .pl{display:inline-block;position:relative;vertical-align:middle;border-radius:50%;flex:0 0 auto;
-  width:var(--pl-size,18px);height:var(--pl-size,18px);box-shadow:inset -3px -3px 6px rgba(0,0,0,.35)}
-.pl-sun{--pl-size:28px;--pl-dur:7.1s;background:radial-gradient(circle at 40% 38%,#fffbe0,#ffd04a 40%,#f39a1e 75%,#c4520f);
-  box-shadow:0 0 10px 3px rgba(255,190,70,.6);animation:pl-glow 4s ease-in-out infinite}
-.pl-moon{--pl-size:14px;--pl-dur:3s;background:radial-gradient(circle at 62% 60%,rgba(120,126,138,.55) 0 12%,transparent 13%),
-  radial-gradient(circle at 34% 68%,rgba(120,126,138,.5) 0 9%,transparent 10%),radial-gradient(circle at 35% 35%,#fff,#d9dce3 55%,#949baa)}
-.pl-mars{--pl-size:17px;--pl-dur:8.8s;background:radial-gradient(circle at 35% 35%,#ffb898,#d4572d 55%,#86270f)}
-.pl-mercury{--pl-size:15px;--pl-dur:6.4s;background:radial-gradient(circle at 35% 35%,#e2ddd8,#9d958f 60%,#5a544f)}
-.pl-jupiter{--pl-size:25px;--pl-dur:16.2s;background:radial-gradient(circle at 34% 30%,rgba(255,255,255,.45),transparent 52%),
-  repeating-linear-gradient(180deg,#efdcbd 0 3px,#c99a6b 3px 5px,#f5e6cd 5px 7px,#b0754a 7px 8px);animation:pl-bands 9s linear infinite}
-.pl-venus{--pl-size:20px;--pl-dur:6.7s;background:radial-gradient(circle at 35% 35%,#fffaea,#f2dca6 55%,#c49c58)}
-.pl-saturn{--pl-size:21px;--pl-dur:22s;background:radial-gradient(circle at 35% 35%,#fff2cc,#e2c07c 55%,#a9843f)}
+  width:var(--pl-size,18px);height:var(--pl-size,18px);
+  background-size:calc(var(--pl-size,18px) * 2) 100%,calc(var(--pl-size,18px) * 2) 100%,100% 100%;
+  background-repeat:repeat-x,repeat-x,no-repeat;
+  animation:pl-spin var(--pl-spin,12s) linear infinite}
+.pl::before{content:"";position:absolute;inset:0;border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle at 32% 30%,rgba(255,255,255,.42),rgba(255,255,255,0) 42%),
+    linear-gradient(105deg,rgba(0,0,0,0) 52%,rgba(4,8,20,.42) 100%),
+    radial-gradient(circle at 50% 50%,rgba(0,0,0,0) 58%,rgba(0,0,0,.38) 100%)}
+.pl-sun{--pl-size:28px;--pl-dur:7.1s;--pl-spin:16s;
+  background-image:radial-gradient(circle at 20% 40%,rgba(255,120,20,.55) 0 6%,transparent 8%),
+    radial-gradient(circle at 70% 65%,rgba(255,140,30,.5) 0 5%,transparent 7%),
+    radial-gradient(circle at 40% 38%,#fffbe0,#ffd04a 40%,#f39a1e 75%,#c4520f);
+  box-shadow:0 0 10px 3px rgba(255,190,70,.6);animation:pl-spin var(--pl-spin) linear infinite,pl-glow 4s ease-in-out infinite}
+.pl-sun::before{background:radial-gradient(circle at 50% 50%,rgba(255,255,255,0) 62%,rgba(190,70,0,.35) 100%)}
+.pl-sun::after{content:"";position:absolute;inset:-34%;border-radius:50%;z-index:-1;pointer-events:none;
+  background:repeating-conic-gradient(rgba(255,200,90,.38) 0 7deg,rgba(255,200,90,0) 7deg 22deg);
+  -webkit-mask:radial-gradient(circle,transparent 46%,#000 50%,transparent 72%);mask:radial-gradient(circle,transparent 46%,#000 50%,transparent 72%);
+  animation:pl-rays 30s linear infinite}
+.pl-moon{--pl-size:14px;--pl-dur:3s;--pl-spin:20s;
+  background-image:radial-gradient(circle at 25% 60%,rgba(110,116,128,.6) 0 11%,transparent 13%),
+    radial-gradient(circle at 70% 35%,rgba(110,116,128,.55) 0 8%,transparent 10%),
+    radial-gradient(circle at 35% 35%,#fff,#d9dce3 55%,#a3a9b6)}
+.pl-mars{--pl-size:17px;--pl-dur:8.8s;--pl-spin:9s}
+.pl-mars{background-image:radial-gradient(ellipse 22% 14% at 30% 55%,rgba(110,35,15,.7),transparent 100%),
+    radial-gradient(ellipse 16% 10% at 75% 40%,rgba(110,35,15,.6),transparent 100%),
+    radial-gradient(ellipse 34% 12% at 50% 2%,rgba(255,255,255,.9) 0 55%,transparent 100%),
+    radial-gradient(circle at 35% 35%,#ffb898,#d4572d 55%,#86270f);
+  background-size:calc(var(--pl-size) * 2) 100%,calc(var(--pl-size) * 2) 100%,100% 100%,100% 100%;
+  background-repeat:repeat-x,repeat-x,no-repeat,no-repeat;animation-name:pl-spin4}
+.pl-mercury{--pl-size:15px;--pl-dur:6.4s;--pl-spin:22s;
+  background-image:radial-gradient(circle at 22% 38%,rgba(70,64,60,.55) 0 9%,transparent 11%),
+    radial-gradient(circle at 68% 66%,rgba(70,64,60,.5) 0 12%,transparent 14%),
+    radial-gradient(circle at 35% 35%,#e2ddd8,#9d958f 60%,#5a544f)}
+.pl-jupiter{--pl-size:25px;--pl-dur:16.2s;--pl-spin:6s;
+  background-image:radial-gradient(ellipse 13% 9% at 30% 64%,#c2543a 0 55%,rgba(194,84,58,0) 100%),
+    repeating-linear-gradient(176deg,rgba(255,255,255,0) 0 2px,rgba(150,95,55,.35) 2px 3px,rgba(255,255,255,0) 3px 6px),
+    repeating-linear-gradient(180deg,#efdcbd 0 3px,#c99a6b 3px 5px,#f5e6cd 5px 7px,#b0754a 7px 8px)}
+.pl-venus{--pl-size:20px;--pl-dur:6.7s;--pl-spin:26s;animation-direction:reverse;
+  background-image:radial-gradient(ellipse 30% 12% at 30% 40%,rgba(255,255,255,.55),transparent 100%),
+    radial-gradient(ellipse 26% 10% at 72% 66%,rgba(200,160,90,.45),transparent 100%),
+    radial-gradient(circle at 35% 35%,#fffaea,#f2dca6 55%,#c49c58)}
+.pl-saturn{--pl-size:21px;--pl-dur:22s;--pl-spin:7s;
+  background-image:repeating-linear-gradient(178deg,rgba(255,255,255,0) 0 3px,rgba(160,120,60,.35) 3px 4px,rgba(255,255,255,0) 4px 6px),
+    radial-gradient(ellipse 12% 8% at 60% 30%,rgba(255,250,230,.55),transparent 100%),
+    radial-gradient(circle at 35% 35%,#fff2cc,#e2c07c 55%,#a9843f)}
 .pl-saturn::after{content:"";position:absolute;left:50%;top:50%;width:180%;height:48%;border:2.5px solid rgba(232,206,150,.9);
-  border-radius:50%;transform:translate(-50%,-50%) rotate(-16deg);box-sizing:border-box}
-.pl-rahu{--pl-size:16px;--pl-dur:19s;background:radial-gradient(circle,#14141f 58%,#4a3d7a);box-shadow:0 0 0 2px rgba(160,140,220,.45)}
-.pl-ketu{--pl-size:16px;--pl-dur:19s;background:radial-gradient(circle,#1f1610 58%,#8a4b25);box-shadow:0 0 0 2px rgba(230,150,90,.4)}
+  border-radius:50%;transform:translate(-50%,-50%) rotate(-16deg);box-sizing:border-box;
+  border-top-color:rgba(232,206,150,.35)}
+.pl-rahu{--pl-size:16px;--pl-dur:19s;--pl-spin:12s;
+  background-image:none,none,radial-gradient(circle,#14141f 58%,#4a3d7a);box-shadow:0 0 0 2px rgba(160,140,220,.45);animation:none}
+.pl-ketu{--pl-size:16px;--pl-dur:19s;--pl-spin:12s;
+  background-image:none,none,radial-gradient(circle,#1f1610 58%,#8a4b25);box-shadow:0 0 0 2px rgba(230,150,90,.4);animation:none}
+.pl-rahu::before,.pl-ketu::before{inset:8%;background:conic-gradient(from 0deg,rgba(255,255,255,0),rgba(190,170,255,.45) 25%,rgba(255,255,255,0) 50%,rgba(190,170,255,.3) 75%,rgba(255,255,255,0));
+  -webkit-mask:radial-gradient(circle,transparent 30%,#000 34%);mask:radial-gradient(circle,transparent 30%,#000 34%);animation:pl-rays var(--pl-spin) linear infinite reverse}
+.pl-ketu::before{background:conic-gradient(from 0deg,rgba(255,255,255,0),rgba(255,180,120,.45) 25%,rgba(255,255,255,0) 50%,rgba(255,180,120,.3) 75%,rgba(255,255,255,0))}
 .pl-sm{transform:scale(.8)}
 
 /* Gentle orbit inside a chart house. Rahu and Ketu move backwards. */
@@ -31,5 +76,7 @@
 @keyframes pl-orb{from{transform:rotate(0)}to{transform:rotate(360deg)}}
 @keyframes pl-unorb{from{transform:translateX(5px) rotate(0)}to{transform:translateX(5px) rotate(-360deg)}}
 @keyframes pl-glow{0%,100%{box-shadow:0 0 10px 3px rgba(255,190,70,.6)}50%{box-shadow:0 0 18px 7px rgba(255,170,50,.85)}}
-@keyframes pl-bands{from{background-position:0 0,0 0}to{background-position:0 0,40px 0}}
-@media (prefers-reduced-motion:reduce){.pl,.pl-orbit,.pl-counter{animation:none!important}}
+@keyframes pl-spin{from{background-position:0 0,0 0,0 0}to{background-position:calc(var(--pl-size,18px) * -2) 0,calc(var(--pl-size,18px) * -2) 0,0 0}}
+@keyframes pl-spin4{from{background-position:0 0,0 0,0 0,0 0}to{background-position:calc(var(--pl-size,18px) * -2) 0,calc(var(--pl-size,18px) * -2) 0,0 0,0 0}}
+@keyframes pl-rays{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.pl,.pl::before,.pl::after,.pl-orbit,.pl-counter{animation:none!important}}
