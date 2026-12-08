@@ -127,17 +127,18 @@
   function compute(v) {
     var p = v.date.split('-'), t = v.time.split(':');
     var input = { y: +p[0], m: +p[1], d: +p[2], hh: +t[0], mi: +t[1], lat: v.place.lat, lon: v.place.lon, tz: v.place.tz };
-    var ch = C.chart(input), notes = [];
+    var ch = C.chart(input), notes = [], lagnaStable = v.acc !== 'unknown';
     if (v.acc === '15' || v.acc === '60' || v.acc === '120') {
       var span = +v.acc * 60000, lo = shifted(input, -span), hi = shifted(input, span);
       var lagSet = uniq([lo.ascendant.signName, ch.ascendant.signName, hi.ascendant.signName]);
       var nakSet = uniq([lo.planets[1].nakshatra.name, ch.planets[1].nakshatra.name, hi.planets[1].nakshatra.name]);
+      if (lagSet.length > 1) lagnaStable = false;
       notes.push(lagSet.length > 1 ? 'Your Lagna could be ' + lagSet.join(' or ') + ' within the time range you gave, so the houses may shift; everything else below is unaffected.' : 'Your Lagna stays ' + ch.ascendant.signName + ' across the whole time range you gave.');
       if (nakSet.length > 1) notes.push('The Moon changes nakshatra within your time range (' + nakSet.join(' / ') + '), which also changes the starting dasha.');
     }
     if (v.acc === 'unknown') notes.push('Without a birth time the Lagna and houses cannot be known, so the chart uses the Moon\'s sign as the first house (Chandra Lagna), a classical alternative. The planets\' signs are certain unless one changed sign on that day; the Moon moves about 13° a day.');
     if (v.acc === 'unknown') ch = moonChart(ch);
-    return { chart: ch, notes: notes };
+    return { chart: ch, notes: notes, lagnaStable: lagnaStable };
   }
   function shifted(input, ms) {
     var utc = C.localToUtc(input.y, input.m, input.d, input.hh, input.mi, input.tz) + ms;
@@ -164,6 +165,7 @@
     $('pe-r-uncertain').hidden = !res.notes.length; $('pe-r-uncertain').textContent = res.notes.join(' ');
     $('pe-r-ayan').textContent = 'Lahiri ayanamsa ' + V.dm(ch.ayanamsa);
     drawChart(); drawPanchanga(); drawKeys(); drawPlanets(); drawDasha();
+    drawReading(v, res);
     document.title = 'Prophecy Engine · ' + (v.name || 'Your chart');
     void wd;
   }
@@ -280,6 +282,171 @@
   }
   function yr(ms) { return new Date(ms).getUTCFullYear(); }
   function mon(ms) { return new Date(ms).toLocaleDateString('en-GB', { month: 'short', year: 'numeric', timeZone: 'UTC' }); }
+
+  /* ---------- The reading ---------- */
+  var RULES = null;
+  function loadRules() {
+    if (RULES) return Promise.resolve(RULES);
+    return fetch('/prophecy/data/reading.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (d) { RULES = d; return d; });
+  }
+  function h(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  function monthYear(ms) { return new Date(ms).toLocaleDateString('en-GB', { month: 'short', year: 'numeric', timeZone: 'UTC' }); }
+  function why(lines, source, link) {
+    var d = h('details', 'pe-why'); d.appendChild(h('summary', null, 'Why?'));
+    var ul = h('ul'); (lines || []).forEach(function (l) { ul.appendChild(h('li', null, l)); }); if (ul.children.length) d.appendChild(ul);
+    var src = h('span', 'src', 'Source: ' + source + '. ');
+    if (link) { var a = h('a', null, 'Learn more'); a.href = link; src.appendChild(a); }
+    d.appendChild(src); return d;
+  }
+  function item(cls, title, when, body) {
+    var c = h('article', 'pe-rd-item ' + (cls || '')); c.appendChild(h('h4', null, title));
+    if (when) c.appendChild(h('span', 'when', when));
+    var g = h('div', 'grow'); (body || []).forEach(function (b) { if (b) g.appendChild(typeof b === 'string' ? h('p', null, b) : b); }); c.appendChild(g);
+    return c;
+  }
+  function list(arr) { var ul = h('ul'); arr.forEach(function (x) { ul.appendChild(h('li', null, cap(x))); }); return ul; }
+  function cap(t) { return t ? t.charAt(0).toUpperCase() + t.slice(1) : t; }
+  function empty(text) { return h('p', 'pe-empty', text); }
+  var VERDICT = { good: 'Favourable', bad: 'Difficult', mixed: 'Mixed', neutral: 'Quiet' };
+
+  function drawReading(v, res) {
+    $('pe-rd-loading').hidden = false; $('pe-rd-body').hidden = true;
+    $('pe-rd-sub').textContent = LEVEL[v.level] + ' level' + (v.remedies ? ' · remedies shown' : '');
+    loadRules().then(function (R) {
+      var rd = window.OOWReading.read(state.chart, R, { level: v.level, remedies: v.remedies, lagnaStable: res.lagnaStable, now: Date.now() });
+      var tr = window.OOWReading.transits(R, state.chart.planets[1].sign, Date.now(), function (ms) { return C.siderealPositions(window.Astronomy.MakeTime(new Date(ms))).lon; });
+      state.reading = rd;
+      paintReading(rd, tr, v);
+      $('pe-rd-loading').hidden = true; $('pe-rd-body').hidden = false;
+    }).catch(function () { $('pe-rd-loading').textContent = 'The reading could not be loaded. Please check your connection and try again.'; });
+  }
+
+  function paintReading(rd, tr, v) {
+    var lagNote = rd.lagnaKnown ? '' : ' Rules that need the Lagna are left out, because your birth time does not fix it.';
+    // SLOW at a glance
+    var goodT = tr.filter(function (t) { return t.good; }).length;
+    var slow = [['S', 'Strength', rd.yogas.length + ' yoga' + (rd.yogas.length === 1 ? '' : 's') + ', ' + rd.strengths.length + ' strong graha' + (rd.strengths.length === 1 ? '' : 's'), 'rd-strength'],
+      ['L', 'Low', rd.low.length + ' period' + (rd.low.length === 1 ? '' : 's') + ' asking for care', 'rd-low'],
+      ['O', 'Opportunity', rd.opportunity.length + ' period' + (rd.opportunity.length === 1 ? '' : 's') + ', ' + goodT + ' helpful transit' + (goodT === 1 ? '' : 's'), 'rd-opp'],
+      ['W', 'Wellness', v.level === 'reserved' ? rd.wellness.care.length + ' take-care period' + (rd.wellness.care.length === 1 ? '' : 's') : rd.wellness.themes.length + ' area' + (rd.wellness.themes.length === 1 ? '' : 's') + ' to look after', 'rd-well']];
+    var nav = $('pe-slow'); nav.innerHTML = '';
+    slow.forEach(function (x) { var a = h('a'); a.href = '#' + x[3]; a.appendChild(h('b', null, x[0])); a.appendChild(h('span', null, x[1])); a.appendChild(h('small', null, x[2])); nav.appendChild(a); });
+
+    // Your nature
+    var box = $('pe-rd-nature'); box.innerHTML = ''; box.style.setProperty('--cols', rd.nature.length);
+    rd.nature.forEach(function (n) { var c = item('', n.title, null, [cap(n.text) + '.']); c.appendChild(why(['A background reading: it describes you and never times an event.'], n.source, n.link)); box.appendChild(c); });
+
+    // Strength
+    box = $('pe-rd-strength'); box.innerHTML = '';
+    rd.yogas.forEach(function (y) { var c = item('good', y.name, null, ['The texts expect: ' + y.meaning + '.']); c.appendChild(why([y.why], y.source, y.link)); box.appendChild(c); });
+    rd.strengths.forEach(function (st) { var c = item('good', st.title, null, [st.text || 'A graha in its own dignity gives its good results more fully (Brihat Jataka XX.11).']); c.appendChild(why(['Dignity from the exaltation, moolatrikona and own signs of BPHS 3.'], st.source, st.link)); box.appendChild(c); });
+    if (!box.children.length) box.appendChild(empty('No yoga from the texts the engine checks is formed in your chart, and no graha is in its own or exaltation sign.' + lagNote));
+    if (box.children.length % 2) { box.lastChild.style.gridColumn = '1 / -1'; }
+
+    // Timeline of periods
+    var tl = $('pe-rd-timeline'); tl.innerHTML = '';
+    var t0 = rd.periods.length ? rd.periods[0].start : 0, t1 = rd.periods.length ? rd.periods[rd.periods.length - 1].end : 1;
+    rd.periods.forEach(function (p, i) {
+      var a = h('a', p.verdict + (p.now ? ' now' : '')); a.href = '#per-' + i; a.style.flex = '0 0 ' + ((p.end - p.start) / (t1 - t0) * 100).toFixed(3) + '%';
+      a.title = p.maha + '–' + p.antar + ': ' + monthYear(p.start) + ' – ' + monthYear(p.end) + ' · ' + VERDICT[p.verdict];
+      a.textContent = (p.end - p.start) / (t1 - t0) > 0.09 ? p.antar : p.antar.slice(0, 2); tl.appendChild(a);
+    });
+
+    function periodCard(p, i, side) {
+      var body = [];
+      if (side === 'low') {
+        if (p.bad.length) body.push(list(p.bad));
+        if (p.gentle) body.push(p.gentle);
+        if (p.health) { var hb = h('p', p.health.kind === 'care' ? 'care' : 'health', p.health.kind === 'care' ? p.health.text : (p.health.kind === 'themes' ? 'Body areas the text links to this period: ' : 'Illness tendencies the text names for this period: ') + (p.health.list ? p.health.list.join(', ') + '. ' : '') + (p.health.kind === 'care' ? '' : p.health.text)); body.push(hb); }
+        if (p.maraka) body.push(h('p', 'care', p.maraka));
+      } else {
+        if (p.good.length) body.push(list(p.good));
+        if (p.dhana) body.push(p.dhana);
+      }
+      if (p.notes.length) body.push('The verse adds: ' + p.notes.join('; ') + '.');
+      if (p.remedies.length && side === 'low') body.push('Remedies the text gives for this period: ' + p.remedies.join('; ') + '.');
+      var c = item(p.verdict, p.maha + ' – ' + p.antar + (p.now ? ' (running now)' : ''), monthYear(p.start) + ' – ' + monthYear(p.end) + ' · ' + VERDICT[p.verdict], body);
+      c.id = side === 'low' || !document.getElementById('per-' + i) ? 'per-' + i : '';
+      var lines = p.why.map(function (w) { return (w.dir === '+' ? 'Favourable: ' : 'Unfavourable: ') + p.antar + ' is ' + w.text + (w.src ? ' (' + w.src + ')' : '') + '.'; });
+      if (p.unknown && !rd.lagnaKnown) lines.push(p.unknown + ' condition' + (p.unknown === 1 ? '' : 's') + ' could not be checked without a fixed Lagna.');
+      c.appendChild(why(lines, p.source + ' (' + p.maha + ' period, ' + p.antar + ' sub-period)', p.link));
+      return c;
+    }
+    var low = $('pe-rd-low'), opp = $('pe-rd-opp'); low.innerHTML = ''; opp.innerHTML = '';
+    rd.periods.forEach(function (p, i) {
+      if (p.verdict === 'bad' || p.verdict === 'mixed') low.appendChild(periodCard(p, i, 'low'));
+      if (p.verdict === 'good' || p.verdict === 'mixed' || p.dhana) opp.appendChild(periodCard(p, i, 'opp'));
+      if (p.verdict === 'neutral' && !p.dhana) opp.appendChild(periodCard(p, i, 'opp'));
+    });
+    if (!low.children.length) low.appendChild(empty('None of the periods in the next ten years is judged difficult by the verses.'));
+    if (!opp.children.length) opp.appendChild(empty('None of the periods in the next ten years is judged favourable by the verses.'));
+    [low, opp].forEach(function (g) { if (g.children.length % 2 && g.children.length > 1) g.lastChild.style.gridColumn = '1 / -1'; });
+
+    // Transits: one card per planet, its stays over the next twelve months
+    var tb = $('pe-rd-transits'); tb.innerHTML = '';
+    ['Jupiter', 'Saturn', 'Rahu'].forEach(function (pl) {
+      var segs = tr.filter(function (t) { return t.planet === pl; }), ul = h('ul', 'pe-transit'), pops = [];
+      segs.forEach(function (t) {
+        var li = h('li', t.good ? 'good' : t.blocked.length ? 'mixed' : 'neutral');
+        li.appendChild(h('b', null, monthYear(t.start) + ' – ' + monthYear(t.end)));
+        li.appendChild(h('span', null, C.SIGNS[t.sign] + ', ' + t.house + (t.house === 1 ? 'st' : t.house === 2 ? 'nd' : t.house === 3 ? 'rd' : 'th') + ' from your Moon: ' +
+          (t.good ? 'favourable' : t.blocked.length ? 'favourable by house, but obstructed by ' + t.blocked.join(' and ') : 'not one of its favourable houses')));
+        ul.appendChild(li);
+        if (t.popular && pops.indexOf(t.popular) < 0) pops.push(t.popular);
+      });
+      var body = [ul];
+      pops.forEach(function (x) { body.push(h('p', 'care', x + ' (a widely used name; the classical texts treat it as an ordinary Saturn transit).')); });
+      var c = item(segs.some(function (t) { return t.good; }) ? 'good' : 'neutral', pl, 'Counted from your Moon sign, ' + C.SIGNS[state.chart.planets[1].sign], body);
+      c.appendChild(why([pl + ' is favourable in the ' + RULES.gochara.good[pl].join(', ') + ' from the Moon sign; another slow planet in the matching obstruction (vedha) house cancels the good result.'], segs.length ? segs[0].source : 'Phaladeepika XXVI', '/jyotish/transits.html'));
+      tb.appendChild(c);
+    });
+
+    // Wellness
+    var w = $('pe-rd-well'); w.innerHTML = '';
+    if (v.level === 'reserved') {
+      w.appendChild(h('p', 'pe-rd-note', 'At the Reserved level, health appears only as periods to take good care of yourself.'));
+      var g = h('div', 'pe-rd-grid two');
+      rd.wellness.care.forEach(function (c) { g.appendChild(item('mixed', c.maha + ' – ' + c.antar, monthYear(c.start) + ' – ' + monthYear(c.end), ['Take good care of your health in this period.'])); });
+      if (!g.children.length) g.appendChild(empty('No period in the next ten years carries a health caution in the verses.'));
+      w.appendChild(g);
+    } else {
+      w.appendChild(h('p', 'pe-rd-note', rd.wellness.note));
+      var g2 = h('div', 'pe-well');
+      rd.wellness.themes.forEach(function (t) {
+        var d = h('div'); d.appendChild(h('b', null, cap(t.theme)));
+        d.appendChild(h('small', null, t.from.length + ' separate indications' + (t.names.length ? '; tendencies the texts name: ' + t.names.join(', ') : '')));
+        d.appendChild(why(t.from, 'Phaladeepika XIV and the BPHS antardasha verses', rd.wellness.link)); g2.appendChild(d);
+      });
+      if (!g2.children.length) w.appendChild(empty('No body area is pointed to by two or more separate indications in your chart.')); else w.appendChild(g2);
+    }
+
+    // Life areas
+    var ar = $('pe-rd-areas'); ar.innerHTML = '';
+    if (!rd.areas.length) ar.appendChild(empty('The houses are counted from the Lagna, which your birth time does not fix, so this part is left out.'));
+    rd.areas.forEach(function (a) {
+      var c = item(a.tone === '+' ? 'good' : a.tone === '−' ? 'bad' : a.tone === 'mixed' ? 'mixed' : 'neutral', a.house + '. ' + a.name, a.sign, a.items.map(function (x) { return x.text; }));
+      c.appendChild(why(a.items.map(function (x) { return x.source; }), 'Phaladeepika VIII and the house-lord verses of BPHS', a.link)); ar.appendChild(c);
+    });
+
+    // Remedies
+    $('pe-rd-remedies-wrap').hidden = !v.remedies;
+    var rm = $('pe-rd-remedies'); rm.innerHTML = '';
+    if (v.remedies) {
+      rd.remedies.forEach(function (r) {
+        var body = ['Worship of ' + r.planet + ', pictured as BPHS 84 describes: ' + r.form + '.', 'An image of ' + r.metal + ', and a homa with ' + r.homa + ' wood: ' + r.count + '.'];
+        if (r.period.length) body.push('For the period itself, the text gives: ' + r.period.join('; ') + '.');
+        var c = item('', 'For ' + r.planet, null, body); c.appendChild(why(['Offered for the periods of ' + r.planet + ' that the verses judge difficult.'], r.source, r.link)); rm.appendChild(c);
+      });
+      if (!rm.children.length) rm.appendChild(empty('No difficult period lies ahead in the next ten years, so no remedy is called for.'));
+    }
+
+    var m = $('pe-rd-method'); m.innerHTML = ''; rd.method.forEach(function (x) { m.appendChild(h('li', null, x)); });
+  }
+
+  // The PDF carries every source: open all the 'Why?' notes while printing, then put them back.
+  var openedForPrint = [];
+  window.addEventListener('beforeprint', function () { openedForPrint = [].slice.call(document.querySelectorAll('.pe-why:not([open]), .pe-method:not([open])')); openedForPrint.forEach(function (d) { d.open = true; }); });
+  window.addEventListener('afterprint', function () { openedForPrint.forEach(function (d) { d.open = false; }); openedForPrint = []; });
 
   /* ---------- The sky band: fills the starry pause under the site banner (this page only) ---------- */
   var SKY_ORDER = ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn', 'Rahu', 'Ketu'];

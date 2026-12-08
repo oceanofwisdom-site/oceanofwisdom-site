@@ -1,0 +1,411 @@
+/* Ocean of Wisdom · Prophecy Engine · the reading (Parashari layer).
+   Reads the compiled rule library (/prophecy/data/reading.json, built by scripts/build_reading_rules.py)
+   and the calculated chart, and returns what the classical texts say, with the rule behind every line.
+
+   Safety, at every level: no prediction of death, life span or a family member's death (the library holds
+   none; scripts/build_reading_rules.py and the tests check it); illness only as tendencies, by level;
+   remedies only when the visitor asked for them.
+
+   Conditions are checked three-valued: true, false, or unknown (null) when a rule needs the Lagna and the
+   birth time is not known well enough to fix it. Unknown never counts as a match. */
+(function (root, factory) {
+  if (typeof module === 'object' && module.exports) module.exports = factory(require('./calc.js'));
+  else root.OOWReading = factory(root.OOWCalc);
+})(typeof self !== 'undefined' ? self : this, function (C) {
+  'use strict';
+  var KENDRA = [1, 4, 7, 10], TRINE = [1, 5, 9], DUSTHANA = [6, 8, 12];
+  var HOUSE_NAMES = ['', 'Self, body and vitality', 'Wealth, speech and family', 'Courage, effort and siblings', 'Home, mother and comforts',
+    'Children, intelligence and merit', 'Rivals, debts and health', 'Partner and partnerships', 'Obstacles and hidden matters',
+    'Fortune, father and dharma', 'Career, status and deeds', 'Gains, friends and hopes', 'Expenses, distant lands and release'];
+  var LINK = { nature: '/jyotish/houses.html', moon: '/jyotish/index.html', planets: '/jyotish/planets.html', yogas: '/jyotish/yogas.html',
+    dasha: '/jyotish/dashas.html', transit: '/jyotish/transits.html', health: '/jyotish/health.html', remedies: '/jyotish/remedies.html', houses: '/jyotish/houses.html' };
+  var DOCTOR = 'This is what a classical text says, not a medical diagnosis. If you have any health concern, see a doctor.';
+
+  function mod(a, n) { return ((a % n) + n) % n; }
+  function has(list, x) { return list.indexOf(x) >= 0; }
+  function uniq(a) { return a.filter(function (x, i) { return a.indexOf(x) === i; }); }
+
+  /* ---------- The chart, as the rules see it ---------- */
+  function Ctx(chart, opts) {
+    var self = this;
+    this.chart = chart; this.opts = opts || {};
+    this.lagnaKnown = !chart.ascendant.chandra && opts.lagnaStable !== false;
+    this.lag = chart.ascendant.sign;
+    this.P = {}; chart.planets.forEach(function (p) { self.P[p.name] = p; });
+    this.waxing = chart.panchanga.paksha === 'Shukla';
+  }
+  Ctx.prototype.sign = function (n) { return this.P[n].sign; };
+  Ctx.prototype.houseOf = function (n) { return mod(this.P[n].sign - this.lag, 12) + 1; };
+  Ctx.prototype.lordOf = function (h) { return C.SIGN_LORD[mod(this.lag + h - 1, 12)]; };
+  Ctx.prototype.owns = function (n) {               // houses a planet rules, counted from the Lagna
+    var out = []; for (var h = 1; h <= 12; h++) if (this.lordOf(h) === n) out.push(h); return out;
+  };
+  Ctx.prototype.isYK = function (n) {
+    var o = this.owns(n); return o.some(function (h) { return has([4, 7, 10], h); }) && o.some(function (h) { return has([5, 9], h); });
+  };
+  Ctx.prototype.benefic = function (n) {             // BPHS 34.8-10: natural nature; the Moon by phase; Mercury by company
+    if (n === 'Jupiter' || n === 'Venus') return true;
+    if (n === 'Moon') return this.waxing;
+    if (n === 'Mercury') { var s = this.sign('Mercury'), self = this; return !['Sun', 'Mars', 'Saturn', 'Rahu', 'Ketu'].some(function (m) { return self.sign(m) === s; }) && !(this.sign('Moon') === s && !this.waxing); }
+    return false;
+  };
+  Ctx.prototype.aspects = function (a, b) {          // does a aspect b (full aspects, BPHS 26; nodes 5/7/9, school choice)
+    var h = mod(this.sign(b) - this.sign(a), 12) + 1;
+    if (h === 7) return true;
+    var sp = { Mars: [4, 8], Jupiter: [5, 9], Saturn: [3, 10], Rahu: [5, 9], Ketu: [5, 9] }[a];
+    return !!sp && has(sp, h);
+  };
+  Ctx.prototype.dig = function (n) {
+    var d = this.P[n].dignity;
+    return { exalted: 'exalted', moolatrikona: 'mt', 'own sign': 'own', "friend's sign": 'friend', "enemy's sign": 'enemy', "neutral's sign": 'neutral', debilitated: 'debilitated' }[d] || 'none';
+  };
+  Ctx.prototype.navSign = function (n) { return Math.floor(this.P[n].lon / (30 / 9)) % 12; };
+  // Engine design (decisions.json): 'strong' and 'weak' as the dasha verses use them, from dignity, combustion and house.
+  Ctx.prototype.strong = function (n) {
+    var d = this.dig(n), p = this.P[n];
+    if (p.combust || d === 'debilitated') return false;
+    if (has(['exalted', 'mt', 'own'], d)) return true;
+    if (d === 'friend') { if (!this.lagnaKnown) return null; return has(KENDRA.concat(TRINE), this.houseOf(n)); }
+    return false;
+  };
+  Ctx.prototype.weak = function (n) {
+    var d = this.dig(n);
+    if (this.P[n].combust || d === 'debilitated' || d === 'enemy') return true;
+    if (has(['exalted', 'mt', 'own'], d)) return false;
+    if (!this.lagnaKnown) return null;
+    return has(DUSTHANA, this.houseOf(n));
+  };
+
+  /* ---------- Targets ("malefics", "the 9th lord", "Saturn or Rahu") ---------- */
+  Ctx.prototype.targetSet = function (T, P, M) {
+    var self = this, names = C.GRAHAS.filter(function (n) { return n !== P; });
+    if (T.anyOf) {
+      var parts = T.anyOf.map(function (t) { return self.targetSet(t, P, M); });
+      if (parts.some(function (x) { return x === null; })) return null;
+      return { list: uniq([].concat.apply([], parts.map(function (x) { return x.list; }))), all: false };
+    }
+    if (T.planets) return { list: T.planets.filter(function (n) { return n !== P; }), all: !!T.all };
+    if (T.lords) { if (!this.lagnaKnown) return null; return { list: uniq(T.lords.map(function (h) { return self.lordOf(h); })).filter(function (n) { return n !== P; }), all: !!T.all }; }
+    var k = T.kind, f;
+    if (k === 'malefic') f = function (n) { return !self.benefic(n); };
+    else if (k === 'benefic') f = function (n) { return self.benefic(n); };
+    else if (k === 'dasha') f = function (n) { return n === M; };
+    else if (k === 'friendly') f = function (n) { return (C.FRIENDS[P] || []).indexOf(n) >= 0; };
+    else if (k === 'combust') f = function (n) { return self.P[n].combust; };
+    else if (k === 'debilitated') f = function (n) { return self.dig(n) === 'debilitated'; };
+    else {
+      if (!this.lagnaKnown) return null;
+      if (k === 'yk') f = function (n) { return self.isYK(n); };
+      else if (k === 'ykExalted') f = function (n) { return self.isYK(n) && self.dig(n) === 'exalted'; };
+      else if (k === 'maraka') f = function (n) { return has(self.owns(n), 2) || has(self.owns(n), 7); };
+      else if (k === 'kendraLord') f = function (n) { return self.owns(n).some(function (h) { return has(KENDRA, h); }); };
+      else return null;
+    }
+    return { list: names.filter(f), all: false };
+  };
+
+  /* ---------- Conditions ---------- */
+  function or3(vals) { if (vals.some(function (v) { return v === true; })) return true; return vals.some(function (v) { return v === null; }) ? null : false; }
+  function and3(vals) { if (vals.some(function (v) { return v === false; })) return false; return vals.some(function (v) { return v === null; }) ? null : true; }
+
+  Ctx.prototype.test = function (c, P, M) {
+    var self = this;
+    if (c.or) return or3(c.or.map(function (x) { return self.test(x, P, M); }));
+    if (c.and) return and3(c.and.map(function (x) { return self.test(x, P, M); }));
+    if (c.not) { var v = this.test(c.not, P, M); return v === null ? null : !v; }
+    if (c.dig) return has(c.dig, this.dig(P));
+    if (c.h) {
+      return or3(c.from.map(function (ref) {
+        var base;
+        if (ref === 'lagna') { if (!self.lagnaKnown) return null; base = self.lag; }
+        else base = self.sign(ref === 'dasha' ? M : ref);
+        return has(c.h, mod(self.sign(P) - base, 12) + 1);
+      }));
+    }
+    if (c.with || c.asp || c.exch) {
+      var T = this.targetSet(c.with || c.asp || c.exch, P, M);
+      if (T === null) return null;
+      if (!T.list.length) return false;
+      var hit = function (n) {
+        if (c.with) return self.sign(n) === self.sign(P);
+        if (c.asp) return self.aspects(n, P);
+        return C.SIGN_LORD[self.sign(P)] === n && C.SIGN_LORD[self.sign(n)] === P;   // exchange of signs
+      };
+      return T.all ? T.list.every(hit) : T.list.some(hit);
+    }
+    if (c.nav) {
+      if (P === 'Rahu' || P === 'Ketu') return null;
+      var ns = this.navSign(P), lord = C.SIGN_LORD[ns];
+      return c.nav.some(function (k) {
+        if (k === 'own') return lord === P;
+        if (k === 'exalted') return C.EXALT[P][0] === ns;
+        if (k === 'debilitated') return mod(C.EXALT[P][0] + 6, 12) === ns;
+        if (k === 'benefic') return has(['Jupiter', 'Venus', 'Mercury', 'Moon'], lord);
+        if (k === 'malefic') return has(['Sun', 'Mars', 'Saturn'], lord);
+        if (k === 'friend') return (C.FRIENDS[P] || []).indexOf(lord) >= 0;
+        return false;
+      });
+    }
+    if (c.sign) return has(c.sign, this.sign(P));
+    if (c.benSign) return has(['Jupiter', 'Venus', 'Mercury', 'Moon'], C.SIGN_LORD[this.sign(P)]);
+    if (c.malSign) return has(['Sun', 'Mars', 'Saturn'], C.SIGN_LORD[this.sign(P)]);
+    if (c.comb) return !!this.P[P].combust;
+    if (c.waxing) return this.waxing;
+    if (c.waning) return !this.waxing;
+    if (c.strong) return this.strong(P);
+    if (c.weak) return this.weak(P);
+    if (!this.lagnaKnown && (c.digbala || c.lordOf || c.yk || c.benInFrom)) return null;
+    if (c.digbala) return this.houseOf(P) === { Sun: 10, Mars: 10, Moon: 4, Venus: 4, Mercury: 1, Jupiter: 1, Saturn: 7 }[P];
+    if (c.lordOf) return this.owns(P).some(function (h) { return has(c.lordOf, h); });
+    if (c.yk) return this.isYK(P);
+    if (c.benInFrom) return C.GRAHAS.some(function (n) { return n !== P && self.benefic(n) && has(c.benInFrom, mod(self.sign(n) - self.sign(M), 12) + 1); });
+    return null;
+  };
+
+  /* ---------- Periods ---------- */
+  // BPHS 47.5-6 when no specific verse decides: favourable in the Lagna, exalted, own or a friend's sign;
+  // unfavourable in the 6th, 8th or 12th, debilitated or in an enemy's sign.
+  Ctx.prototype.general = function (P) {
+    var d = this.dig(P), h = this.lagnaKnown ? this.houseOf(P) : null;
+    var good = has(['exalted', 'mt', 'own', 'friend'], d) || h === 1, bad = d === 'debilitated' || d === 'enemy' || (h !== null && has(DUSTHANA, h));
+    return { good: good, bad: bad };
+  };
+  Ctx.prototype.judge = function (rule, P, M) {
+    var self = this, why = [], good = false, bad = false, notes = [], unknown = 0;
+    rule.goodWhen.forEach(function (c) { var v = self.test(c.if, P, M); if (v === true) { good = true; why.push({ dir: '+', text: c.text }); if (c.note) notes.push(c.note); } else if (v === null) unknown++; });
+    rule.badWhen.forEach(function (c) { var v = self.test(c.if, P, M); if (v === true) { bad = true; why.push({ dir: '−', text: c.text }); if (c.note) notes.push(c.note); } else if (v === null) unknown++; });
+    var general = false;
+    if (!good && !bad) {
+      var g = this.general(P); general = true;
+      if (g.good) { good = true; why.push({ dir: '+', text: 'no specific verse applies; by the general rule the lord is ' + describe(self, P), src: 'BPHS 47.5–6' }); }
+      if (g.bad) { bad = true; why.push({ dir: '−', text: 'no specific verse applies; by the general rule the lord is ' + describe(self, P), src: 'BPHS 47.5–6' }); }
+    }
+    return { verdict: good && bad ? 'mixed' : good ? 'good' : bad ? 'bad' : 'neutral', why: why, notes: notes, general: general, unknown: unknown };
+  };
+  function describe(ctx, P) {
+    var d = ctx.P[P].dignity, parts = [];
+    if (d) parts.push('in ' + (d === 'exalted' || d === 'debilitated' ? d : d === 'moolatrikona' ? 'its moolatrikona' : 'a' + (d[0] === 'e' ? 'n ' : ' ') + d));
+    if (ctx.lagnaKnown) parts.push('in the ' + ord(ctx.houseOf(P)) + ' house');
+    if (ctx.P[P].combust) parts.push('combust');
+    return parts.join(', ') || 'without special dignity';
+  }
+  function ord(n) { return n + (n % 10 === 1 && n !== 11 ? 'st' : n % 10 === 2 && n !== 12 ? 'nd' : n % 10 === 3 && n !== 13 ? 'rd' : 'th'); }
+
+  /* ---------- Health, by level ---------- */
+  function themesOf(names, R) { return uniq([].concat.apply([], names.map(function (n) { var t = R.themes[n]; return t ? (R.areas[t] || [t]) : []; }))); }
+
+  /* ---------- Yogas ---------- */
+  function yogas(ctx, R, level) {
+    var out = [], P = ctx.P, L = ctx.lagnaKnown;
+    function add(id, why) { var y = R.yogas[id]; if (y) out.push({ id: id, name: y.name, meaning: y.meaning, source: y.source, why: why, link: LINK.yogas }); }
+    var dig = function (n) { return ctx.dig(n); }, kendraFrom = function (n, base) { return has(KENDRA, mod(ctx.sign(n) - base, 12) + 1); };
+    if (L) {
+      [['ruchaka', 'Mars'], ['bhadra', 'Mercury'], ['hamsa', 'Jupiter'], ['malavya', 'Venus'], ['sasa', 'Saturn']].forEach(function (x) {
+        if (has(['exalted', 'own', 'mt'], dig(x[1])) && has(KENDRA, ctx.houseOf(x[1]))) add(x[0], x[1] + ' is ' + describe(ctx, x[1]) + '.');
+      });
+      // Raja yoga: an angle lord related to a trine lord (exchange, mutual aspect or conjunction), or a yoga karaka
+      var kl = uniq([1, 4, 7, 10].map(function (h) { return ctx.lordOf(h); })), tl = uniq([5, 9].map(function (h) { return ctx.lordOf(h); }));
+      var pairs = [];
+      kl.forEach(function (a) { tl.forEach(function (b) {
+        if (a === b) return;
+        var rel = ctx.sign(a) === ctx.sign(b) ? 'are together in ' + C.SIGNS[ctx.sign(a)] : (C.SIGN_LORD[ctx.sign(a)] === b && C.SIGN_LORD[ctx.sign(b)] === a) ? 'have exchanged signs' : (ctx.aspects(a, b) && ctx.aspects(b, a)) ? 'aspect each other' : null;
+        if (rel) pairs.push(a + ' (lord of the ' + ctx.owns(a).map(ord).join(' and ') + ') and ' + b + ' (lord of the ' + ctx.owns(b).map(ord).join(' and ') + ') ' + rel + '.');
+      }); });
+      var yk = C.GRAHAS.filter(function (n) { return ctx.isYK(n); });
+      yk.forEach(function (n) { pairs.push(n + ' rules both an angle and a trine (the ' + ctx.owns(n).map(ord).join(' and ') + '): a yoga karaka.'); });
+      if (pairs.length) add('raja', pairs.join(' '));
+      var l10 = ctx.lordOf(10);
+      if (has(['exalted', 'own', 'mt'], dig(l10))) {
+        var aspL = mod(ctx.lag - ctx.sign(l10), 12) + 1, sp = { Mars: [4, 8], Jupiter: [5, 9], Saturn: [3, 10] }[l10] || [];
+        if (aspL === 7 || has(sp, aspL)) add('raja_10th_lord', 'The 10th lord, ' + l10 + ', is ' + describe(ctx, l10) + ' and aspects the Lagna.');
+      }
+      var six = ctx.lordOf(6), eight = ctx.lordOf(8), twelve = ctx.lordOf(12);
+      if (has(DUSTHANA, ctx.houseOf(six))) add('harsha', 'The 6th lord, ' + six + ', is in the ' + ord(ctx.houseOf(six)) + ' house.');
+      if (has(DUSTHANA, ctx.houseOf(eight))) add('sarala', 'The 8th lord, ' + eight + ', is in the ' + ord(ctx.houseOf(eight)) + ' house.');
+      if (has(DUSTHANA, ctx.houseOf(twelve))) add('vimala', 'The 12th lord, ' + twelve + ', is in the ' + ord(ctx.houseOf(twelve)) + ' house.');
+      var dignK = C.GRAHAS.slice(0, 7).filter(function (n) { return has(['exalted', 'own', 'mt'], dig(n)) && has(KENDRA, ctx.houseOf(n)); });
+      if (dignK.length >= 3) add('many_dignified', dignK.join(', ') + ' are in their own or exaltation signs and in angles.');
+    }
+    // Gajakesari (full form): Jupiter in an angle from the Lagna or the Moon, joined or aspected by a benefic, not debilitated, combust or in an enemy's sign
+    var jupOk = !has(['debilitated', 'enemy'], dig('Jupiter')) && !P.Jupiter.combust;
+    var jupK = kendraFrom('Jupiter', ctx.sign('Moon')) || (L && has(KENDRA, ctx.houseOf('Jupiter')));
+    var jupBen = C.GRAHAS.some(function (n) { return n !== 'Jupiter' && ctx.benefic(n) && (ctx.sign(n) === ctx.sign('Jupiter') || ctx.aspects(n, 'Jupiter')); });
+    if (jupOk && jupK && jupBen) add('gajakesari', 'Jupiter is in an angle from ' + (kendraFrom('Jupiter', ctx.sign('Moon')) ? 'the Moon' : 'the Lagna') + ', joined or aspected by a benefic, and free of debilitation, combustion and an enemy\'s sign.');
+    else if (kendraFrom('Jupiter', ctx.sign('Moon'))) add('gajakesari_basic', 'Jupiter is in the ' + ord(mod(ctx.sign('Jupiter') - ctx.sign('Moon'), 12) + 1) + ' from the Moon.');
+    // Lunar yogas (BPHS 37): planets other than the Sun (and the nodes) in the 2nd and 12th from the Moon
+    var five = ['Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn'], ms = ctx.sign('Moon');
+    var in2 = five.filter(function (n) { return ctx.sign(n) === mod(ms + 1, 12); }), in12 = five.filter(function (n) { return ctx.sign(n) === mod(ms - 1, 12); });
+    if (in2.length && in12.length) add('durudhara', in2.join(', ') + ' in the 2nd and ' + in12.join(', ') + ' in the 12th from the Moon.');
+    else if (in2.length) add('sunapha', in2.join(', ') + ' in the 2nd from the Moon.');
+    else if (in12.length) add('anapha', in12.join(', ') + ' in the 12th from the Moon.');
+    else {
+      var withMoon = five.some(function (n) { return ctx.sign(n) === ms; });
+      var inAngle = L && five.concat(['Moon']).some(function (n) { return has(KENDRA, ctx.houseOf(n)); });
+      if (!withMoon && L && !inAngle && level !== 'reserved') add('kemadruma', 'No planet (leaving out the Sun) is with the Moon, in the 2nd or 12th from it, or in an angle from the Lagna.');
+    }
+    // Wealth from the Moon: benefics in the 3rd, 6th, 10th and 11th from it (all three: great; two: moderate; one: little)
+    var up = ['Mercury', 'Jupiter', 'Venus'].filter(function (n) { return has([3, 6, 10, 11], mod(ctx.sign(n) - ms, 12) + 1); });
+    if (up.length) add('dhana_moon', up.join(', ') + ' in the upachaya houses from the Moon: ' + ['', 'one benefic, a little wealth', 'two benefics, moderate wealth', 'all three benefics, great wealth'][up.length] + '.');
+    var ex = C.GRAHAS.slice(0, 7).filter(function (n) { return dig(n) === 'exalted'; });
+    if (ex.length >= 3) add('yavana_raja', ex.join(', ') + ' are exalted.');
+    // Cancellation of debilitation, first two conditions of the verse
+    C.GRAHAS.slice(0, 7).forEach(function (n) {
+      if (dig(n) !== 'debilitated') return;
+      var ds = ctx.sign(n), dl = C.SIGN_LORD[ds], el = C.SIGN_LORD[C.EXALT[n][0]], why = [];
+      [dl, el].forEach(function (l) { if (l === n) return;
+        if (kendraFrom(l, ms)) why.push(l + ' (lord of the debilitation or exaltation sign) is in an angle from the Moon');
+        else if (L && has(KENDRA, ctx.houseOf(l))) why.push(l + ' (lord of the debilitation or exaltation sign) is in an angle from the Lagna'); });
+      if (dl !== el && has(KENDRA, mod(ctx.sign(dl) - ctx.sign(el), 12) + 1)) why.push(dl + ' and ' + el + ' are in angles from each other');
+      if (why.length) add('neecha_bhanga', n + ' is debilitated, but ' + why.join('; ') + '.');
+    });
+    return out;
+  }
+
+  /* ---------- The reading ---------- */
+  function read(chart, R, o) {
+    o = o || {};
+    var level = o.level || 'reserved', now = o.now || Date.now();
+    var ctx = new Ctx(chart, { lagnaStable: o.lagnaStable });
+    var out = { level: level, lagnaKnown: ctx.lagnaKnown, nature: [], strengths: [], yogas: [], areas: [], periods: [], low: [], opportunity: [], wellness: {}, remedies: [], transits: [], method: [] };
+    var P = ctx.P, moon = P.Moon;
+
+    // Your nature (background layers: they describe, they never time an event)
+    if (ctx.lagnaKnown) out.nature.push({ title: 'Your Lagna: ' + C.SIGNS[ctx.lag], text: R.lagna.signs[C.SIGNS[ctx.lag]], source: R.lagna.source, link: LINK.nature });
+    out.nature.push({ title: 'Your Moon sign: ' + C.SIGNS[moon.sign], text: R.moon.signs[C.SIGNS[moon.sign]], source: R.moon.source, link: LINK.moon });
+    var nk = R.moon.nakshatras[moon.nakshatra.name];
+    if (nk && !/omitted/.test(nk)) out.nature.push({ title: 'Your birth star: ' + moon.nakshatra.name, text: nk.replace(/\s*\(a verdict omitted\)/, ''), source: R.moon.source, link: LINK.moon });
+
+    // Strength: dignified planets and their house; yogas
+    C.GRAHAS.forEach(function (n) {
+      var d = ctx.dig(n); if (!has(['exalted', 'mt', 'own'], d)) return;
+      var item = { title: n + ' ' + { exalted: 'exalted', mt: 'in its moolatrikona', own: 'in its own sign' }[d] + ' in ' + C.SIGNS[P[n].sign], text: '', source: 'BPHS 3.49–54 (dignity)', link: LINK.planets };
+      if (ctx.lagnaKnown) { var ph = R.inHouse.placements[n + '-' + ctx.houseOf(n)]; if (ph) { item.text = 'In the ' + ord(ctx.houseOf(n)) + ' house: ' + ph.text + '.'; item.source += '; ' + R.inHouse.source; } }
+      out.strengths.push(item);
+    });
+    out.yogas = yogas(ctx, R, level);
+
+    // Life areas, house by house: the house lord's placement and the planets in the house
+    if (ctx.lagnaKnown) {
+      for (var h = 1; h <= 12; h++) {
+        var lord = ctx.lordOf(h), lh = ctx.houseOf(lord), lp = R.lords.placements[h + '-' + lh], items = [], tone = 0, n = 0;
+        if (lp) { items.push({ text: 'Its lord ' + lord + ' is in the ' + ord(lh) + ': ' + lp.text + '.', source: R.lords.source + ' (' + h + 'th lord in the ' + ord(lh) + ')', pol: lp.pol }); tone += lp.pol === '+' ? 1 : lp.pol === '-' ? -1 : 0; n++; }
+        chart.planets.forEach(function (p) {
+          if (ctx.houseOf(p.name) !== h) return;
+          var ip = R.inHouse.placements[p.name + '-' + h];
+          if (ip) { items.push({ text: p.name + ' here: ' + ip.text + '.', source: R.inHouse.source, pol: ip.pol }); tone += ip.pol === '+' ? 1 : ip.pol === '-' ? -1 : 0; n++; }
+        });
+        out.areas.push({ house: h, sign: C.SIGNS[mod(ctx.lag + h - 1, 12)], name: HOUSE_NAMES[h], items: items, tone: !n ? '' : tone > 0 ? '+' : tone < 0 ? '−' : 'mixed', link: LINK.houses });
+      }
+    }
+
+    // Periods: the running sub-period and the next ones, over about ten years
+    var horizon = now + 10 * 365.25 * 864e5;
+    chart.dasha.periods.forEach(function (md) {
+      md.antar.forEach(function (ad) {
+        if (ad.end < now || ad.start > horizon) return;
+        var rule = (R.antar[md.lord] || {})[ad.lord]; if (!rule) return;
+        var j = ctx.judge(rule, ad.lord, md.lord);
+        var per = { maha: md.lord, antar: ad.lord, start: ad.start, end: ad.end, now: ad.start <= now && now < ad.end, verdict: j.verdict, why: j.why, notes: j.notes,
+          source: rule.source, general: j.general, unknown: j.unknown, link: LINK.dasha, good: [], bad: [], health: null, maraka: false, remedies: [] };
+        if (j.verdict === 'good' || j.verdict === 'mixed') per.good = rule.good.slice();
+        if (j.verdict === 'bad' || j.verdict === 'mixed') {
+          per.bad = level === 'reserved' ? [] : rule.bad.slice();
+          if (level === 'reserved') per.gentle = 'The texts advise patience and care in this period.';
+          if (rule.illness.length) {
+            if (level === 'reserved') per.health = { kind: 'care', text: 'Take good care of your health in this period.' };
+            else if (level === 'candid') per.health = { kind: 'themes', list: themesOf(rule.illness, R), text: 'Not medical advice.' };
+            else per.health = { kind: 'names', list: rule.illness.slice(), text: DOCTOR, source: rule.source };
+          }
+        }
+        // Maraka (BPHS ch. 44 and the dasha chapters): lords of the 2nd and 7th. Never a prediction of death.
+        if (rule.maraka && ctx.lagnaKnown && (has(ctx.owns(ad.lord), 2) || has(ctx.owns(ad.lord), 7)) && level !== 'reserved') {
+          per.maraka = level === 'candid' ? 'A period the classical texts treat with caution (' + ad.lord + ' rules the ' + ctx.owns(ad.lord).filter(function (x) { return x === 2 || x === 7; }).map(ord).join(' and ') + ').'
+            : 'A maraka period in the classical texts (' + ad.lord + ' rules the ' + ctx.owns(ad.lord).filter(function (x) { return x === 2 || x === 7; }).map(ord).join(' and ') + '): a serious period for health in their view, and a good time for a medical check-up.';
+        }
+        if (o.remedies && (j.verdict === 'bad' || j.verdict === 'mixed') && rule.remedies.length) per.remedies = rule.remedies.slice();
+        // Wealth in the periods of the 5th and 9th lords (BPHS dhana yoga, R.yogas.dhana_5_9)
+        if (ctx.lagnaKnown && (ad.lord === ctx.lordOf(5) || ad.lord === ctx.lordOf(9))) per.dhana = 'The texts expect gains of wealth in the periods of the 5th and 9th lords, according to their strength (' + R.yogas.dhana_5_9.source + ').';
+        out.periods.push(per);
+      });
+    });
+    out.low = out.periods.filter(function (p) { return p.verdict === 'bad' || p.verdict === 'mixed'; });
+    out.opportunity = out.periods.filter(function (p) { return p.verdict === 'good' || p.verdict === 'mixed' || p.dhana; });
+
+    // Wellness: an illness theme is shown only when at least two separate rules point to it (Phaladeepika XIV.1)
+    // Each theme counts for its broad body area(s) (R.areas); an area needs at least two separate
+    // indications (Phaladeepika XIV.1), and only the strongest few are shown.
+    var votes = {};
+    function vote(names, from) {
+      names.forEach(function (nm) {
+        var t = R.themes[nm]; if (!t) return;
+        (R.areas[t] || [t]).forEach(function (area) {
+          var v = votes[area] = votes[area] || { theme: area, from: [], names: [] };
+          if (v.from.indexOf(from) < 0) v.from.push(from);
+          if (v.names.indexOf(nm) < 0) v.names.push(nm);
+        });
+      });
+    }
+    if (ctx.lagnaKnown) {
+      var six = ctx.lordOf(6), sixSign = ctx.sign(six);
+      chart.planets.forEach(function (p) {
+        var hh = ctx.houseOf(p.name);
+        if ((hh === 6 || hh === 8 || hh === 12) && R.disease.byPlanet[p.name]) vote(R.disease.byPlanet[p.name], p.name + ' in the ' + ord(hh) + ' house (Phaladeepika XIV)');
+        if (p.name !== six && p.sign === sixSign && R.disease.byPlanet[p.name]) vote(R.disease.byPlanet[p.name], p.name + ' with the 6th lord (Phaladeepika XIV)');
+      });
+      if (R.disease.byPlanet[six]) vote(R.disease.byPlanet[six], 'the 6th lord, ' + six + ' (Phaladeepika XIV)');
+    }
+    out.periods.forEach(function (p) { if (p.verdict === 'bad' || p.verdict === 'mixed') { var rule = R.antar[p.maha][p.antar]; vote(rule.illness, 'the ' + p.maha + '–' + p.antar + ' period (' + rule.source + ')'); } });
+    var themes = Object.keys(votes).map(function (k) { return votes[k]; }).filter(function (v) { return v.from.length >= 2; })
+      .sort(function (a, b) { return b.from.length - a.from.length || a.theme.localeCompare(b.theme); }).slice(0, 4);
+    out.wellness = {
+      level: level,
+      care: out.periods.filter(function (p) { return p.health; }).map(function (p) { return { maha: p.maha, antar: p.antar, start: p.start, end: p.end }; }),
+      themes: level === 'reserved' ? [] : themes.map(function (v) { return { theme: v.theme, from: v.from, names: level === 'explicit' ? v.names : [] }; }),
+      note: level === 'explicit' ? DOCTOR : 'Not medical advice: these are the body areas the classical texts link to your chart. If you have any health concern, see a doctor.',
+      rule: R.disease.rule, link: LINK.health
+    };
+
+    // Remedies (only on request): BPHS 84 worship for the lords of the difficult periods ahead
+    if (o.remedies) {
+      uniq(out.low.map(function (p) { return p.antar; })).forEach(function (n) {
+        out.remedies.push({ planet: n, form: R.remedies.forms[n], homa: R.remedies.homa[n], metal: R.remedies.metal[n], count: R.remedies.count, offerings: R.remedies.offerings,
+          period: out.low.filter(function (p) { return p.antar === n; }).reduce(function (a, p) { return a.concat(p.remedies); }, []).filter(function (x, i, a) { return a.indexOf(x) === i; }),
+          source: R.remedies.source, link: LINK.remedies });
+      });
+    }
+
+    out.method = [
+      'Sidereal zodiac (Lahiri), whole-sign houses, Vimshottari dasha with the balance measured by time (BPHS 46.16).',
+      'Period judgements: the antardasha verses of BPHS (chapters 53–61), each condition checked against your chart; where no verse applies, the general rule of BPHS 47.5–6.',
+      'Aspects: the full aspects of BPHS 26; Rahu and Ketu are given the 5th, 7th and 9th, a school choice.',
+      '"Strong" and "weak" in the verses are read from dignity, combustion and house: an engine choice, since the verses do not define them.'
+    ];
+    if (!ctx.lagnaKnown) out.method.push('Your birth time does not fix the Lagna, so every rule that needs it is left out, never guessed.');
+    return out;
+  }
+
+  /* ---------- Transits of Jupiter and Saturn over the next year (Phaladeepika XXVI), counted from the Moon ---------- */
+  function transits(R, moonSign, from, siderealAt) {
+    var out = [], step = 5 * 864e5, end = from + 366 * 864e5;
+    ['Jupiter', 'Saturn', 'Rahu'].forEach(function (pl) {
+      var seg = null;
+      for (var t = from; t <= end + step; t += step) {
+        var lon = siderealAt(Math.min(t, end)), s = Math.floor(lon[pl] / 30);
+        if (!seg || seg.sign !== s || t > end) {
+          if (seg) { seg.end = Math.min(t, end); out.push(seg); }
+          if (t > end) break;
+          var hFrom = mod(s - moonSign, 12) + 1, good = has(R.gochara.good[pl], hFrom);
+          // Obstruction (vedha) by the other slow planets during the stay; the fast ones pass in days
+          var vh = good ? R.gochara.vedha[pl][String(hFrom)] : null, blocked = [];
+          if (vh) ['Jupiter', 'Saturn', 'Rahu', 'Ketu'].forEach(function (o) { if (o !== pl && mod(Math.floor(lon[o] / 30) - moonSign, 12) + 1 === vh) blocked.push(o); });
+          seg = { planet: pl, sign: s, house: hFrom, start: t, good: good && !blocked.length, blocked: blocked, source: R.gochara.source, link: LINK.transit };
+        }
+      }
+    });
+    var sat = out.filter(function (x) { return x.planet === 'Saturn'; });
+    sat.forEach(function (x) { if (has([12, 1, 2], x.house)) x.popular = 'Sade sati: ' + R.gochara.saturn.sade_sati; else if (x.house === 4) x.popular = 'Ardhashtama: ' + R.gochara.saturn.ardhashtama; else if (x.house === 8) x.popular = 'Ashtama: ' + R.gochara.saturn.ashtama_shani; });
+    return out;
+  }
+
+  return { read: read, transits: transits, Ctx: Ctx, HOUSE_NAMES: HOUSE_NAMES };
+});

@@ -78,12 +78,12 @@
 <div data-panel="2" hidden>
 <fieldset class="pe-fieldset" style="margin-top:0"><legend>How plainly should your reading speak?</legend>
 <div class="pe-pills n3">
-<label class="pe-pill pe-level"><input type="radio" name="level" value="reserved"><b>Reserved</b><span>Gentle wording; health only as "take care" periods.</span></label>
-<label class="pe-pill pe-level"><input type="radio" name="level" value="candid" checked><b>Candid</b><span>Difficult periods named plainly; health as body areas, never as diagnoses.</span></label>
+<label class="pe-pill pe-level"><input type="radio" name="level" value="reserved" checked><b>Reserved</b><span>Gentle wording; health only as "take care" periods.</span></label>
+<label class="pe-pill pe-level"><input type="radio" name="level" value="candid"><b>Candid</b><span>Difficult periods named plainly; health as body areas, never as diagnoses.</span></label>
 <label class="pe-pill pe-level"><input type="radio" name="level" value="explicit"><b>Explicit · 18+</b><span>The texts' own lists, with chapter and verse and clear warnings.</span></label>
 </div></fieldset>
 <label class="pe-check"><input type="checkbox" id="f-remedies"><span>Show traditional remedies <small style="color:#a9c3cf">(prayer, conduct, charity and the like, as the texts prescribe them; never a promise)</small></span></label>
-<label class="pe-check" id="pe-understand-row"><input type="checkbox" id="f-understand" checked><span>I understand that this is what the classical texts say, not a forecast that has been proven, and not medical, legal or financial advice.</span></label>
+<label class="pe-check" id="pe-understand-row"><input type="checkbox" id="f-understand"><span>I understand that this is what the classical texts say, not a forecast that has been proven, and not medical, legal or financial advice.</span></label>
 <label class="pe-check" id="pe-adult-row" hidden><input type="checkbox" id="f-adult"><span>I am 18 or older.</span></label>
 </div>
 
@@ -173,6 +173,35 @@
 <p style="margin:14px 0 0;color:#a9c3cf;font-size:14px">Vimshottari dasha from the Moon's nakshatra (BPHS 46), with 365.25-day years. The balance at birth is measured by the time the Moon had spent in its nakshatra, as BPHS 46.16 says; most software measures degrees instead, which can move dates by a few days. How the texts judge each period is explained in the <a href="/jyotish/dashas.html">Dashas</a> guide.</p>
 </div>
 
+
+<section class="pe-card pe-section pe-reading" id="pe-reading" aria-labelledby="pe-rd-title">
+<div class="pe-card-head"><h2 id="pe-rd-title">Your reading</h2><p id="pe-rd-sub"></p></div>
+<p class="pe-rd-intro">What the classical Parashari texts say about your chart, line by line. Open <b>Why?</b> under any line to see the verse and the condition in your chart that it rests on.</p>
+<nav class="pe-slow" id="pe-slow" aria-label="Your reading at a glance"></nav>
+<div id="pe-rd-loading" class="pe-rd-loading">Reading the texts…</div>
+<div id="pe-rd-body" hidden>
+<h3 class="pe-rd-h" id="rd-nature">Your nature</h3>
+<div class="pe-rd-grid" id="pe-rd-nature"></div>
+<h3 class="pe-rd-h" id="rd-strength"><span class="pe-letter">S</span>Strength: yogas and strong grahas</h3>
+<div class="pe-rd-grid two" id="pe-rd-strength"></div>
+<h3 class="pe-rd-h" id="rd-time">The next ten years, period by period</h3>
+<div class="pe-timeline" id="pe-rd-timeline"></div>
+<div class="pe-tl-key"><span class="good">Favourable</span><span class="mixed">Mixed</span><span class="bad">Difficult</span><span class="neutral">Quiet</span></div>
+<h3 class="pe-rd-h" id="rd-low"><span class="pe-letter">L</span>Low: periods that ask for care</h3>
+<div class="pe-rd-grid two" id="pe-rd-low"></div>
+<h3 class="pe-rd-h" id="rd-opp"><span class="pe-letter">O</span>Opportunity: periods and transits that open doors</h3>
+<div class="pe-rd-grid two" id="pe-rd-opp"></div>
+<h3 class="pe-rd-h">Jupiter, Saturn and Rahu over the next twelve months</h3>
+<div class="pe-rd-grid three" id="pe-rd-transits"></div>
+<h3 class="pe-rd-h" id="rd-well"><span class="pe-letter">W</span>Wellness</h3>
+<div id="pe-rd-well"></div>
+<h3 class="pe-rd-h" id="rd-areas">Your life, house by house</h3>
+<div class="pe-rd-grid three" id="pe-rd-areas"></div>
+<div id="pe-rd-remedies-wrap" hidden><h3 class="pe-rd-h" id="rd-remedies">Traditional remedies</h3><p class="pe-rd-note">You asked to see them. They are what the classical texts prescribe, as practices of devotion and conduct; the texts promise nothing, and neither do we.</p><div class="pe-rd-grid two" id="pe-rd-remedies"></div></div>
+<details class="pe-method"><summary>How this reading was made</summary><ul id="pe-rd-method"></ul><p>This version reads the Parashari texts. The KP, Jaimini and Nadi layers, and the agreement between traditions, are being added; where they disagree, both sides will be shown.</p></details>
+</div>
+</section>
+
 <div class="pe-section pe-noprint">
 <h2 style="text-align:center;margin-bottom:14px">Understand your chart</h2>
 <div class="pe-learn">
@@ -188,6 +217,7 @@
 <script src="/prophecy/js/calc.js" defer></script>
 <script src="/prophecy/js/names.js" defer></script>
 <script src="/prophecy/js/chart-view.js" defer></script>
+<script src="/prophecy/js/reading.js" defer></script>
 <script src="/prophecy/js/app.js" defer></script>
 <script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});}</script>
 <script src="/owl-guide.js" defer></script>

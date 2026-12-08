@@ -241,6 +241,20 @@ def parse(phrase):
     return tree, note
 
 
+# Verdicts on a person's character are left out at every level (rules README; levels.json). Some survived
+# in the house texts; the compiler removes the phrase and keeps the rest of the line.
+CHARACTER = re.compile(r"\b(miserly|crafty|jealous|fickle|spendthrift|bad habits|deceitful|dishonest|cruel|wicked|sinful|immoral|lustful)\b", re.I)
+
+
+def drop_verdicts(text):
+    out = []
+    for clause in text.split('; '):
+        parts = [p for p in re.split(r', (?:but )?|,? but ', clause) if p and not CHARACTER.search(p)]
+        parts = [re.sub(r'^(?:but|and) ', '', p) for p in parts]
+        if parts: out.append(', '.join(parts))
+    return '; '.join(out)
+
+
 def conds(phrases, unparsed, where):
     out = []
     for ph in phrases or []:
@@ -283,17 +297,17 @@ def main():
                                   'remedies': ex.get('remedies', [])}
 
     ls = rd('parashara', 'lagna_signs.json')
-    out['lagna'] = {'source': ls['source'], 'signs': {k: v['description'] for k, v in ls['signs'].items()}}
+    out['lagna'] = {'source': ls['source'], 'signs': {k: drop_verdicts(v['description']) for k, v in ls['signs'].items()}}
     mn = rd('parashara', 'moon_nakshatra_sign.json')
-    out['moon'] = {'source': mn['source'], 'signs': mn['signs'], 'nakshatras': mn['nakshatras']}
+    out['moon'] = {'source': mn['source'], 'signs': {k: drop_verdicts(v) for k, v in mn['signs'].items()}, 'nakshatras': {k: drop_verdicts(v) for k, v in mn['nakshatras'].items()}}
     pih = rd('parashara', 'planets_in_houses.json')
     out['inHouse'] = {'source': pih['source'],
-                      'placements': {k: {'pol': v.get('polarity'), 'text': v['description'], 'areas': v.get('areas', []),
+                      'placements': {k: {'pol': v.get('polarity'), 'text': drop_verdicts(v['description']), 'areas': v.get('areas', []),
                                          'illness': (v.get('explicit') or {}).get('illness', [])}
                                      for k, v in pih['placements'].items() if v.get('description')}}
     bl = rd('parashara', 'bhava_lords.json')
     out['lords'] = {'source': bl['source'],
-                    'placements': {k: {'pol': v.get('polarity'), 'text': v['effects'], 'illness': (v.get('explicit') or {}).get('illness', [])}
+                    'placements': {k: {'pol': v.get('polarity'), 'text': drop_verdicts(v['effects']), 'illness': (v.get('explicit') or {}).get('illness', [])}
                                    for k, v in bl['placements'].items() if v.get('effects')}}
     ys = rd('parashara', 'yogas.json')
     out['yogas'] = {y['id']: {'name': y['name'], 'source': y['source'], 'meaning': y.get('meaning', ''), 'areas': y.get('areas', [])} for y in ys['yogas']}
@@ -302,6 +316,28 @@ def main():
     out['disease'] = {'source': 'Phaladeepika ' + dz['by_planet']['source'], 'rule': dz['where_to_look']['engine'],
                       'byPlanet': {k: v['illness'] for k, v in dz['by_planet']['planets'].items()}}
     out['themes'] = {k: v for k, v in levels['health_themes_candid'].items() if k != 'note'}
+    # Engine design: each Candid theme belongs to one or two broad body areas, so that indications can be
+    # counted together (Phaladeepika XIV.1 asks for two or more agreeing indications before naming anything).
+    AREA = {
+        'abdomen': ['digestion and abdomen'], 'accidents and injuries': ['accidents and injuries'], 'arms and legs': ['limbs, joints and bones'],
+        'arms and shoulders': ['limbs, joints and bones'], 'back': ['limbs, joints and bones'], 'balance and head': ['head'],
+        'blood': ['blood and circulation'], 'blood and digestion': ['blood and circulation', 'digestion and abdomen'], 'blood circulation': ['blood and circulation'],
+        'blood sugar': ['blood sugar'], 'bones': ['limbs, joints and bones'], 'chest': ['chest and breathing'], 'chest and breathing': ['chest and breathing'],
+        'circulation': ['blood and circulation'], 'digestion': ['digestion and abdomen'], 'digestion (parasites)': ['digestion and abdomen'],
+        'digestion and heat': ['digestion and abdomen', 'heat and fevers'], 'digestion and joints': ['digestion and abdomen', 'limbs, joints and bones'],
+        'ears': ['eyes, ears and nose'], 'energy': ['energy and general strength'], 'eyes': ['eyes, ears and nose'], 'food and drink safety': ['food and drink safety'],
+        'general strength': ['energy and general strength'], 'general wellbeing': ['energy and general strength'], 'growths': ['growths'], 'head': ['head'],
+        'head and circulation': ['head', 'blood and circulation'], 'heart': ['heart'], 'heat': ['heat and fevers'], 'heat and fevers': ['heat and fevers'],
+        'infections with skin eruptions': ['skin'], 'joints': ['limbs, joints and bones'], 'joints and fevers': ['limbs, joints and bones', 'heat and fevers'],
+        'joints and nerves': ['limbs, joints and bones', 'nerves, mind and sleep'], 'kidneys and bladder': ['kidneys and fluids'], 'kidneys and fluids': ['kidneys and fluids'],
+        'legs': ['limbs, joints and bones'], 'legs and injuries': ['limbs, joints and bones', 'accidents and injuries'], 'liver and digestion': ['digestion and abdomen'],
+        'mind and stress': ['nerves, mind and sleep'], 'neck': ['limbs, joints and bones'], 'nerves': ['nerves, mind and sleep'], 'nose and sinuses': ['eyes, ears and nose'],
+        'private health': ['reproductive and private health'], 'reproductive health': ['reproductive and private health'], 'skin': ['skin'], 'sleep': ['nerves, mind and sleep'],
+        'speech and throat': ['throat, mouth and teeth'], 'teeth and mouth': ['throat, mouth and teeth'], 'throat': ['throat, mouth and teeth'],
+    }
+    missing_area = sorted(set(out['themes'].values()) - set(AREA))
+    if missing_area: sys.exit('themes without a body area: ' + ', '.join(missing_area))
+    out['areas'] = AREA
     rem = rd('parashara', 'remedies_bphs.json')['planet_worship_84']
     out['remedies'] = {'source': 'BPHS ' + rem['source'], 'forms': rem['forms'], 'homa': rem['homa_woods'], 'metal': rem['idols'],
                        'food': rem.get('food', {}), 'offerings': rem['offerings'], 'count': rem['homa_count']}
