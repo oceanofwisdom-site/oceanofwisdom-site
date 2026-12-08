@@ -1,0 +1,80 @@
+# Grand Launch Plan: the Prophecy Engine and the site makeover
+
+Agreed with the site owner on 2026-12-08. This file is the working plan; update it as phases complete.
+
+## Owner's decisions
+
+1. **The Prophecy Engine is the eighth engine and the king of the site.** Every other page takes a role around it.
+2. **Two wings.** Pages that match the king's subject (sky, time, destiny, the self, the sacred) form *the Court*. Pages that do not match move to a second wing, *the Gurukul* (the pupils' wing: the house of learning). No page is removed; pages may be renamed and re-sequenced.
+3. **Free to use, always.** Visitors are never charged and no feature is locked. Google AdSense may be used to keep the site sustainable.
+4. **One grand launch.** Everything is built on the work branch (`ccr-715807c5-ua1sbm`). Nothing is merged to `main` until every part looks equally grand; then it all launches in one go.
+5. **12 to 20 sessions** for the engine, the guide and the makeover, taking the time needed for accuracy and care. The engine is finished only after all back-test reports are in.
+
+## Standing rules (unchanged)
+
+- No predictions of death or life span, at any level; illness only as tendencies; remedies only if the visitor asks.
+- Gender-dependent rules are skipped for visitors who do not identify as male or female.
+- Everything in our own words, with book, chapter and verse; no copyrighted text.
+- Charts are computed in the visitor's browser; nothing about them is sent or stored.
+- Reports say what the classical texts say, and state honestly what our back-tests found.
+
+## Ads (AdSense) - proposed placement rules
+
+- Ads may appear on Gurukul pages, guide pages and Court pages other than the engine itself.
+- No ads inside the Prophecy questionnaire, the report, the PDF or the owl's panel: a visitor's reading is never interrupted.
+- Before ads go live: a privacy policy page, a consent banner where the law requires one (EEA, UK), and `ads.txt`.
+
+## URLs
+
+Page addresses stay as they are (search ranking and shared links). The makeover changes titles, menu labels, order and grouping. A page that has to move gets a redirect, as the site already does for its 38 old addresses.
+
+## The map
+
+### The Court
+
+**King**
+- Prophecy Engine (new): questionnaire, SLOW report (Strength, Low, Opportunity, Wellness), Match report, downloadable PDF, with the owl as guide.
+
+**Ministers: serve the king directly**
+- Jyotish Reference Guide (`/jyotish/`): topic pages, Books at a Glance, Sources. Every "Why?" in a report links here.
+- Surya Siddhanta Calendar (`/calendar/`, protected: linked, not edited without approval): today's sky and panchanga.
+- Sacred Calendar (`sacred-calendar.html`): sacred days, sky events and festivals.
+- Ancient Cosmology (`ancient-cosmology.html`): cosmic time and early astronomy.
+- Sky and Time Tools (from `tools/`): Aryabhata's Kuttaka, Babylonian Base-60, Julian-Gregorian, Maya Long Count, Sulbasutra Geometry.
+
+**Advisors: the wisdom around destiny and the self**
+- Great Questions: Who Am I?, What Is Truth?, What Is Bliss?, What Is All This?, Am I Connected?, I Am That.
+- Traditions: Sanatana Dharma and Hinduism, Buddhism, Jainism, Sikhism, Islam, Christianity, Zoroastrianism.
+- Pilgrimage Atlas (`sacred-india-pilgrimage-map.html`): sacred places, including the Navagraha temples for visitors who ask for remedies.
+- Healing Traditions (`healing-traditions.html`): Ayurveda and world medicine, the context for health tendencies (never medical advice).
+
+### The Gurukul (the pupils' wing)
+
+**Science and engineering through time**
+- Ancient Water Engineering, Architectural Marvels, Metallurgy and Minerals, Environmental and Industrial Microbiology, Millennial Building Simulator, Lapis Lazuli and Ancient Trade, World Economic Power.
+
+**Languages, cultures and the arts**
+- World Ancient Languages and Living Scripts, Bharata Bhasha Classical Languages Atlas (with its language, culture and translator pages), Cultures of the World, World Music Lab.
+
+**Everyday tools**
+- Land Unit Converter, Construction Material Estimator, Electricity Bill, Rooftop Solar, Rainwater Harvesting, Carbon Footprint, Water Footprint, Trees and CO2, Evaporative Cooling, Trip Distance and Fuel Cost, Amount in Words, Archimedes' Lever, Soroban.
+
+### Outside the hierarchy
+
+Home, Search, About, Contact, Image Credits, the offline page and the search-console file.
+
+## Roadmap
+
+| Phase | Sessions | Work | Status |
+|---|---|---|---|
+| A. Foundations | 1-2 | Scaled back-test report; this map; design direction for the engine and the new menu and homepage | in progress |
+| B. The guide | 3-5 | The remaining topic pages; key points for all 60+ books | started (5 topic pages, 9 books) |
+| C. The engine | 6-14 | Questionnaire; chart calculations in the browser, checked against the Python harness on 100+ charts; rules; the traditions' votes; SLOW report at three levels; PDF; owl help mode; Match report | not started |
+| D. Makeover | 15-18 | Menu, homepage, the two wings, renames and order; depth and tone of the minister pages; links up to the king; languages; ads groundwork (privacy policy, consent, ads.txt) | not started |
+| E. Test and launch | 19-20 | Every page on phone and desktop, in all languages, accessibility and speed; merge to main; launch | not started |
+
+## Done so far on the work branch
+
+- Rule library (108 files, 60+ books) and its tests; pilot back-test (17 charts); scaled back-test code (v2) and data fetch.
+- Jyotish Reference Guide: hub, Dashas, Yogas, Longevity and Maraka (study only), Sources, Books at a Glance (sample).
+- Owl guide: all 25 languages of the site's language menu; follows that menu; no stall on non-English questions; on the guide pages.
