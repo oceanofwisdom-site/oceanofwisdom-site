@@ -628,5 +628,16 @@ check("jataka alankara health themes valid", all(i in themes for it in _ja["heal
 check("jataka alankara exchanges 2-12", all(str(h) in _ja["lagna_lord_exchanges_ch6"] for h in range(2, 13)))
 check("jataka alankara: no death or verdict wording", not _re.search(r"\b(death|die|dies|died|dead|short-lived|long-lived|widow\w*|visha|eunuch|cuckold|thief|leprosy patient)\b", json.dumps({k: v for k, v in _ja.items() if k != "not_used"}).lower()))
 
+# 52. Sanketa Nidhi: twelve avasthas with a reading per planet; avastha formula gives 1-12; no death or verdict wording.
+_sn = json.loads((ROOT / "parashara/sanketa_nidhi.json").read_text(encoding="utf-8"))
+_av = _sn["shayanadi_avasthas"]
+check("sanketa: 12 avastha names", len(_av["names"]) == 12)
+check("sanketa: each planet has 12 avastha readings", all(len(v) == 12 for v in _av["results"].values()) and len(_av["results"]) == 8)
+def _avastha(pl_no, star_no, deg, birth_star, ghati, lagna_no):
+    r = (pl_no * star_no * deg + birth_star + ghati + lagna_no) % 12
+    return r or 12
+check("sanketa: avastha formula stays in 1-12", all(1 <= _avastha(p, s, g, b, h, l) <= 12 for p in range(1, 10) for s in (1, 14, 27) for g in (1, 15, 30) for b in (1, 27) for h in (0, 59) for l in (1, 12)))
+check("sanketa: no death or verdict wording", not _re.search(r"\b(death|die|dies|died|dead|short-lived|widow\w*|prostitut\w*|thief|imprison\w*|caste)\b", json.dumps({k: v for k, v in _sn.items() if k != "not_used"}).lower()))
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)

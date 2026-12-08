@@ -1,0 +1,165 @@
+{
+ "title": "Sanketa Nidhi (Rama Dayalu, mid-19th century)",
+ "source": "Rama Dayalu, Sanketanidhi, English translation with notes (Word document in the owner's repository, 'Classics books/Sanketanidhi.doc', 9 sanketas; the 6-page article '#Articles/Sanketanidhi.pdf' summarises it). Paraphrased; no text stored.",
+ "status": "text-verified",
+ "engine_use": "Shayanadi avasthas as a minor, optional quality note for each planet; house items added to the Parashari reading.",
+ "not_used": "Sanketa 2's prediction of a child's sex from a query or conception chart, Sanketa 3 (infant mortality), every death, loss-of-wife and loss-of-children reading in Sanketas 4-5 (including the avastha results of slokas 31-42), caste, chastity and 'prostitute' verdicts, missing-article and horary rules (Sanketas 8-9, Tajika itthasala for queries), and the drishti/cheshta/vicheshta step (it needs the numerical value of the initial letter of the person's name).",
+ "rectification_sanketa_1": [
+  "Adhana (conception) check: the Moon's longitude at conception equal to the birth Ascendant, or the birth Moon equal to the conception Ascendant (the same rule as the Trutina Hermetis; see kp/khullar_kcil.json rectification_book).",
+  "Bhava check: when planets sit on both sides (2nd and 12th) of a house, compare the house's longitude computed two ways and move the birth time until they agree.",
+  "Parva check: cast the chart for the end of the new or full Moon before birth and compare its Lagna and navamsa with the birth chart."
+ ],
+ "shayanadi_avasthas": {
+  "names": [
+   "Shayana",
+   "Upaveshana",
+   "Netrapani",
+   "Prakasha",
+   "Gamana",
+   "Agamana",
+   "Sabha",
+   "Aagama",
+   "Bhojana",
+   "Nrityalipsa",
+   "Kautuka",
+   "Nidra"
+  ],
+  "method": "Planet number (Sun 1 ... Ketu 9) x the number of the star it occupies (from Ashwini) x its degree in the sign (completed degrees + 1); add the birth star number, the ghati of birth counted from sunrise, and the Lagna's sign number (Aries 1). Divide by 12: the remainder (0 = 12) counted from Shayana is the posture.",
+  "status": "school-choice; minor weight. BPHS also gives this posture scheme (its avastha chapter); the library had not stored it before.",
+  "results": {
+   "Sun": {
+    "Shayana": "digestive or chest discomfort, strain with the father, money losses",
+    "Upaveshana": "restless thoughts, friction with others",
+    "Netrapani": "contentment, gains through government",
+    "Prakasha": "generous, honoured, happy",
+    "Gamana": "low energy and irritability",
+    "Agamana": "restless desires, reputation needs care",
+    "Sabha": "public role, helpful, forgiving",
+    "Aagama": "pressure from rivals, unsteady mind",
+    "Bhojana": "worries and money strain",
+    "Nrityalipsa": "honoured among the eminent",
+    "Kautuka": "success over rivals, official honour",
+    "Nidra": "inertia; strain in money and marriage"
+   },
+   "Moon": {
+    "Shayana": "slow to grasp, modest means",
+    "Upaveshana": "health and judgement need care",
+    "Netrapani": "sharp speech",
+    "Prakasha": "good qualities, favoured by authority, happy",
+    "Gamana": "eye strain",
+    "Agamana": "strain in money; foot complaints",
+    "Sabha": "a commanding presence",
+    "Aagama": "good with a waxing Moon; health care with a waning one",
+    "Bhojana": "comforts with a waxing Moon",
+    "Nrityalipsa": "enjoys music (waxing Moon)",
+    "Kautuka": "prominent, capable, comfort-loving",
+    "Nidra": "honoured with Jupiter; not with Rahu"
+   },
+   "Mars": {
+    "Shayana": "skin complaints",
+    "Upaveshana": "wealthy but contrary",
+    "Netrapani": "a civic leader (outside the Lagna)",
+    "Prakasha": "high standing with Jupiter (outside the 5th)",
+    "Gamana": "quarrels, worry, money losses",
+    "Agamana": "liked by others; success over rivals with effort",
+    "Sabha": "desires fulfilled (outside the 5th, 9th, 12th)",
+    "Aagama": "health and conduct need care",
+    "Bhojana": "fond of sweets",
+    "Nrityalipsa": "happy in every way",
+    "Kautuka": "friends, children and wealth",
+    "Nidra": "hot-tempered, unsettled, money strain"
+   },
+   "Mercury": {
+    "Shayana": "eye or mobility complaints",
+    "Upaveshana": "fortunate if dignified; poorer if afflicted",
+    "Netrapani": "very intelligent, unsteady (in the 5th: few children)",
+    "Prakasha": "learned, kind, upright and happy",
+    "Gamana": "favour from authorities",
+    "Agamana": "wealthy, builds a fine home",
+    "Sabha": "all-round happiness if exalted",
+    "Aagama": "well known",
+    "Bhojana": "quarrelsome, lean",
+    "Nrityalipsa": "happy and wealthy",
+    "Kautuka": "very good in the Lagna or 9th",
+    "Nidra": "(no general reading)"
+   },
+   "Jupiter": {
+    "Shayana": "fair complexion; rivals",
+    "Upaveshana": "talkative and proud; trouble from rivals or authorities",
+    "Netrapani": "health and money need care; sensual",
+    "Prakasha": "brilliant, devout, very rich",
+    "Gamana": "friends, children and wealth",
+    "Agamana": "famous for good qualities, learned, wealthy",
+    "Sabha": "honoured and wealthy",
+    "Aagama": "high standing, many dependants, every comfort",
+    "Bhojana": "fond of sweets, many siblings, wealthy",
+    "Nrityalipsa": "spiritual understanding, opulence",
+    "Kautuka": "respected by siblings and relatives",
+    "Nidra": "unhelpful, money strain"
+   },
+   "Venus": {
+    "Shayana": "dental complaints, standing needs care",
+    "Upaveshana": "respected by authority, happy, beats rivals",
+    "Netrapani": "eye strain in the 6th, 7th or 10th",
+    "Prakasha": "eminent in its own, exalted or friendly sign",
+    "Gamana": "goes against the mother's wishes, health care",
+    "Agamana": "(no general reading)",
+    "Sabha": "high standing, admired",
+    "Aagama": "gains through partner, children and wealth; health care",
+    "Bhojana": "hunger, rivals, illness",
+    "Nrityalipsa": "intelligent and wealthy",
+    "Kautuka": "important, wealthy, respected",
+    "Nidra": "reputation and hearing need care"
+   },
+   "Saturn": {
+    "Shayana": "hard-working, sickly early and happy later",
+    "Upaveshana": "proud; trouble with authorities; lung care",
+    "Netrapani": "very wealthy, owns land, patient, skilled in arts",
+    "Prakasha": "devout, clever, wise, kind, happy",
+    "Gamana": "wealthy, happy with relatives, capable",
+    "Agamana": "few children, sickly, solitary",
+    "Sabha": "wealthy, happy, brilliant",
+    "Aagama": "health and enjoyment limited",
+    "Bhojana": "rich food; eye strain",
+    "Nrityalipsa": "wealthy and charitable",
+    "Kautuka": "enjoys music and dance",
+    "Nidra": "a person of wide tastes and merit, happy"
+   },
+   "Rahu": {
+    "Shayana": "wealthy in Aries, Taurus, Gemini or Virgo; difficult elsewhere",
+    "Upaveshana": "short of money though favoured",
+    "Netrapani": "risk of theft, rivals and losses; eye strain",
+    "Prakasha": "famous, wealthy, lucky",
+    "Gamana": "happy, intelligent, good children, honoured",
+    "Agamana": "little affection, quick temper, health care",
+    "Sabha": "learned, wealthy but thrifty, good qualities",
+    "Aagama": "family friction; a fall through rivals' schemes",
+    "Bhojana": "hunger and separation from family",
+    "Nrityalipsa": "eye strain; rivals",
+    "Kautuka": "(the text's verdict omitted)",
+    "Nidra": "a good partner and children"
+   }
+  },
+  "ketu": "Ketu as Rahu.",
+  "house_notes": [
+   "The Sun in Netrapani in the 10th, 5th, 9th or 7th: wishes fulfilled.",
+   "The Sun in Kautuka in the 6th: success over rivals.",
+   "The Moon in any posture is favourable in the bright fortnight.",
+   "Venus in Netrapani in the 1st, 7th or 10th: domestic happiness.",
+   "Saturn in a good posture gives good results, in a bad one difficult.",
+   "Rahu in Nidra in the 5th or 9th: a life near holy places and rivers."
+  ]
+ },
+ "houses_sanketa_4": {
+  "note": "Mostly restates the standard bhava significations (stored). Additions:",
+  "items": [
+   "Benefics in the 6th, 7th and 8th from the Lagna or the Moon unaspected by malefics: strength and high standing (adhi yoga; agrees with the stored rule).",
+   "The Sun and Mars in the Lagna: a red mark, Rahu and Saturn: a dark mark, on the body part ruled by the rising sign (samudrika note).",
+   "Venus in the 2nd aspected by Mercury: gains; a strong Jupiter or Mercury in the 2nd: an eloquent, pleasant speaker; the Sun with Mercury in the 2nd: wealth tied up with the relative shown by the other planet's house.",
+   "Jupiter in its own sign in the 3rd: prosperous siblings; Mercury, Jupiter or Venus in the 3rd: good for siblings; Saturn in the 3rd: fortunate.",
+   "The home by the planet in the 4th (the strongest if several): Mercury - artistic; Moon - new; Jupiter - strong and durable; Venus - lovely; Mars - one that has suffered fire damage; Saturn or Rahu - old; Sun or Ketu - lightly built. Tastes: the Moon and Venus in the 4th - sweet, delicate food and silver.",
+   "Mind by the planet in the 5th: Sun - steady; Moon - changeable; Mars - hard; Mercury - balanced; Jupiter - virtuous; Venus - soft-hearted; Saturn or Rahu - unyielding; benefics there - devout and intelligent.",
+   "Children: benefics in or aspecting the 5th, a benefic sign or amsa there - good children; male planets aspecting the 5th lean to sons, female to daughters (shown only when the visitor asks about children)."
+  ]
+ }
+}
