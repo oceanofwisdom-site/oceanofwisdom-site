@@ -3,9 +3,10 @@
  "status": "text-verified",
  "engine_use": "School-choice 'KP - Khullar (KCIL)' mode beside the stored KP Reader rules. KCIL needs birth time to the second (cusp sub-sub lords change every few seconds of time), so the engine offers it only for rectified or exact birth times and labels results 'requires an exact birth time'. Death, suicide, 'zero longevity' and rape/criminality queries are never computed.",
  "sources": {
-  "key": "S.P. Khullar with R.S. Gaunt, Key to Learn Sub Sub & Cuspal Interlinks Theory (workshop lessons 1-15 and appendices; text layer of the copy in the owner's repository)"
+  "key": "S.P. Khullar with R.S. Gaunt, Key to Learn Sub Sub & Cuspal Interlinks Theory (workshop lessons 1-15 and appendices; text layer of the copy in the owner's repository)",
+  "kcil": "S.P. Khullar, Kalamsa and Cuspal Interlinks Theory, Simplified and Enlarged (text layer of the copy in the owner's repository), ch. 1-14; the theory chapters restate the Key's lessons, the house chapters add the rules below."
  },
- "not_used": "Lesson 9's suicide-promise rules, the father's-death and 'twin deaths' case studies, Appendix A (zero longevity and death-time charts, Moon's star on the day of death), the death and maraka/badhaka conditions in lessons 10-11, and the rape, criminality, imprisonment and 'unnatural death' rows of Appendix B.",
+ "not_used": "Lesson 9's suicide-promise rules, the father's-death and 'twin deaths' case studies, Appendix A (zero longevity and death-time charts, Moon's star on the day of death), the death and maraka/badhaka conditions in lessons 10-11, and the rape, criminality, imprisonment and 'unnatural death' rows of Appendix B. From Kalamsa and Cuspal Interlinks: the partner's 'longevity', sexual-capacity and 'perversion' questions, and the 'brothels' entry of the 7th-house profession list.",
  "setup": {
   "houses": "Placidus cusps (as the stored KP rules).",
   "ayanamsa_khullar": {
@@ -433,5 +434,40 @@
    "rule": "Khullar also fixes the time by the native's sex: in a male chart the Ascendant should fall in the first half of its sub-sub arc when the Ascendant sign is male (odd), second half when female (even); reversed for a female chart; the sign of the sub-sub lord of the Ascendant's SSL decides when all planets' sub-sub lords are in signs of one gender.",
    "engine": "Gender-dependent: used only as an optional rectification aid for visitors who identify as male or female, never as a test of a person's identity; skipped for others."
   }
- }
+ },
+ "marriage_kcil": {
+  "houses": "Marriage is enacted by cusps 5, 7 and 11 (Khullar doubts the use of the 2nd, 4th and 12th).",
+  "promise": "Promised when the Ascendant's SSL links through its star lord to the 5th, 7th or 11th cusp, and the 7th cusp's SSL links to the 5th, 7th or 11th. Denied only when both SSLs link through their star lords to the 4th, 6th, 10th and 12th and not to 5, 7 or 11 (shown in the report as 'marriage is not clearly indicated', never as a denial).",
+  "delay": "Delay when: the Ascendant's SSL links to 5/7/11 by its star lord but to 2, 4, 10 or 12 by its sub or sub-sub lord; the Ascendant's sub lord links to the 7th by its star lord and to 2, 4, 10, 12 by its sub or sub-sub lord; the 7th SSL links to 2, 4, 6, 10, 12 as well as 5/7/11; or the 11th SSL links to the 7th by its star lord and to 2, 4, 6, 10, 12 by its sub. Early marriage when none of these hold and the 7th SSL's star lord links to 3, 5, 7 or 11.",
+  "harmony": "⚠ Risk factor: the Ascendant and 7th-cusp SSLs both linked to the 4th, 6th and 12th - strain in married life, more so in dashas signifying 4, 6, 10, 12. Links of both SSLs to 3, 5, 7, 9, 11 favour a happy marriage. Where the cause of friction comes from the 7th SSL's sub lord: 1st - a dominant partner; 2nd - money and status; 4th - the mother or the partner's work; 6th - health; 10th - over-involvement in work.",
+  "fidelity": "⚠ Risk factor only, marriage match: the Ascendant and 7th SSLs linking by their star lords to the 9th (with 5, 7 or 11 by sub or sub-sub) - Khullar stresses this is a necessary condition, never a confirmation.",
+  "second_marriage": "The 9th (3rd from the 7th) is the primary cusp: promised when the Ascendant and 7th SSLs link to the 9th as above and the 9th SSL links to the 7th; timed in the bhukti of a planet strongly linked to the 9th. Remarriage of the same couple needs the promise in both charts and the 9th cusp of each to reflect the other's Moon and Ascendant.",
+  "partner": "Read the 7th cusp as the partner's Ascendant. Age gap from the 7th SSL and its star lord: Saturn - older or older-looking; Jupiter, Sun, Venus - a usual gap; Moon, Mars, Mercury - younger or a small gap. Direction of the partner's birthplace from the star lord of the 7th SSL and the cusp it occupies; locality from the 10th SSL (4th from the 7th): linked to the 4th - same place, 9th - far away, 12th - overseas.",
+  "how_met": "The cusp the linking planet ties marriage to shows how it comes about: 1st - own effort; 2nd - family; 3rd - neighbours or correspondence; 4th - the mother; 5th - a love marriage or a partner in the arts or sport; 6th - maternal relatives or colleagues; and so on by house meaning."
+ },
+ "profession_kcil": {
+  "service_or_business": "The Ascendant SSL strongly linked by its star lord to the 6th and 10th: service; to the 7th and 10th: business; success needs links to 2, 6, 10 and 11 supported by its sub and sub-sub lords.",
+  "tenth_cusp": "The four co-rulers of the 10th cusp describe the work in general; the 10th SSL's star-lord links show the field, qualified by its sub and sub-sub lords; other cusps whose SSLs link to the 10th add their colour; the 11th SSL linked to the 1st and 10th shows success; the 4th or 9th SSL linked to the 10th shows education used in work.",
+  "linked_house_fields": {
+   "1": "self-employment, advisory roles, psychology, physical training, neurology",
+   "2": "finance, banking, revenue, accounts, jewellery, dentistry and ENT",
+   "3": "communications, print media, news, commission agencies, physiotherapy, anaesthesia",
+   "4": "education institutions, construction and real estate, agriculture and dairy, cardiology, furniture",
+   "5": "stock exchange, sport, arts and cinema, entertainment, children's products, paediatrics, gynaecology, clergy",
+   "6": "public health, pharmacy, law department, factory repair units, labour-intensive work, plastics, leather",
+   "7": "courts and law, public relations, embassies, marriage bureaus, public administration, private firms, private business",
+   "8": "history and archaeology, geology, insurance, mining, tax collection, audit, surgery, urology",
+   "9": "research, universities, religious bodies, export, aviation and space, travel, politics, law",
+   "10": "government, production houses, politics, management, self-employment",
+   "11": "computer hardware, general medicine, charities, commerce, journalism",
+   "12": "prisons and investigation, hospitals and asylums, research, work abroad"
+  },
+  "job": "A job is promised when the SSLs of the Ascendant, 6th and 10th cusps link through their star lords. Temporary work when their sub-sub lords also fall in the 5th or 9th. Government work: the Sun or Ketu strongly linked to the 6th or 10th by star lord and to 2, 6 or 10 by sub (or the 6th SSL is the Sun or Ketu linked to the 10th and the 2nd). Private employment: the 10th SSL linked to the 6th by star and the 7th by sub, or to the 7th by star and the 2nd by sub. A move or transfer: antara, sookshma or prana lords involving the 10th and committing to the 3rd or 12th."
+ },
+ "health_kcil": {
+  "rule": "Health: the Ascendant SSL linked through its star lord to the 6th, 8th and 12th together shows proneness to serious illness; the cusps involved and their signs point to the body areas. The 6th cusp's co-rulers describe the illness; its SSL (as modified by the 6th sign and the signs on the cusps where its star lord appears) shows its nature; the SSL of that SSL linked to 1, 5 or 11 promises recovery, to 8 or 12 a long course. Illness comes in the periods of planets linked to the 6th, 8th or 12th by star lord and to the Ascendant; recovery in periods of planets linked to 1, 5 and 11.",
+  "engine": "Shown only as Candid health tendencies with recovery windows; the 8th-cusp 'serious or fatal' step is not used."
+ },
+ "education_kcil": "Education: the Ascendant SSL linked to the 4th and 9th (or through the 11th) promises basic and higher study; the 3rd SSL shows competitive strength in examinations; the 4th SSL the field (2nd - mathematics, 6th - chemistry and medicine, 10th - engineering, 5th - arts); the 9th SSL's links to 4, 8 or 12 show breaks; the 11th SSL linked to the 9th fulfils the aim.",
+ "children_kcil": "Children: the 5th cusp's SSL linked through its star lord to houses favourable from the 5th (1, 3, 5, 9, 11 from it) and to the 2nd or 11th shows the capacity for children; linked only to the 4th and 12th (12th and 8th from the 5th), difficulty or delay. Direct link: its star lord in the 2nd; indirect: star lord in the 11th with sub lord in the 2nd. The same sub-lord link means a different thing for each question (the 4th is an obstacle for children but describes the medium for an artist)."
 }

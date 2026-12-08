@@ -207,7 +207,7 @@ Numbering follows the 63-book count agreed with the owner (Jaimini counted as fo
 53. Satya Jataka / Dhruva Nadi - done
 54. Core of Nadi Astrology - done
 55. S.P. Khullar, Key to KP Cuspal System - done
-56. S.P. Khullar, Kalamsa and Cuspal Interlinks - pending
+56. S.P. Khullar, Kalamsa and Cuspal Interlinks - done
 57. Baskaran, Applications of Cuspal Interlinks - pending
 58. S.P. Khullar, Your True Horoscope (rectification) - pending
 59. Stri Jataka - pending
@@ -225,3 +225,4 @@ Numbering follows the 63-book count agreed with the owner (Jaimini counted as fo
 
 **Nadi group complete (books 50-54).**
 - 55 S.P. Khullar with R.S. Gaunt, Key to Learn Sub Sub & Cuspal Interlinks Theory (text layer): done - kp/khullar_kcil.json, a school-choice 'KP - Khullar (KCIL)' mode offered only for exact or rectified birth times. Stored: Khullar ayanamsa formula (reproduces the four ayanamsa values printed on the book's charts to 1 arc-second; about 5' more than the stored KP fit), sub and sub-sub division, positional and stellar status, the nodes acting as their sign and star lords, the sub-lord rules ('star proposes, sub disposes'; involvement and commitment), the sub-sub lord as end result, cusp promise from the cusp sub-sub lord in three steps, Appendix B's primary and supporting cusps (70 event rows), dasha-level and transit-chain rules, and the rectification conditions (the sex-of-native arc check kept as an optional, gender-dependent aid). Not used: suicide, death, zero-longevity and death-time-chart rules, and the rape, criminality and imprisonment rows. Test section 50.
+- 56 S.P. Khullar, Kalamsa and Cuspal Interlinks Theory (Simplified and Enlarged, text layer): done - added to kp/khullar_kcil.json. Its theory chapters restate the Key (book 55). Added: marriage (promise through cusps 5, 7, 11; five delay conditions; harmony and the 7th SSL's sub lord as the source of friction; fidelity and second-marriage conditions as marriage-match risk factors only; partner age gap, direction and locality; how the marriage comes about), profession (service or business, 10th-cusp method, 12 linked-house fields, job promise, temporary, government or private work, transfers), health (6th-cusp method with recovery windows; the 'fatal' 8th-cusp step not used), education and children. Not used: the partner's 'longevity', sexual-capacity and 'perversion' questions and one 7th-house trade. Covered by test section 50.
