@@ -639,5 +639,21 @@ def _avastha(pl_no, star_no, deg, birth_star, ghati, lagna_no):
 check("sanketa: avastha formula stays in 1-12", all(1 <= _avastha(p, s, g, b, h, l) <= 12 for p in range(1, 10) for s in (1, 14, 27) for g in (1, 15, 30) for b in (1, 27) for h in (0, 59) for l in (1, 12)))
 check("sanketa: no death or verdict wording", not _re.search(r"\b(death|die|dies|died|dead|short-lived|widow\w*|prostitut\w*|thief|imprison\w*|caste)\b", json.dumps({k: v for k, v in _sn.items() if k != "not_used"}).lower()))
 
+# 53. Conditional dasha selection (Narasimha Rao): nine controllers, all different planets, matching the stored dashas; the selection rule reproduces his worked cases.
+_ds = json.loads((ROOT / "parashara/dasha_systems.json").read_text(encoding="utf-8"))
+_sel = _ds["dasha_selection_pvr"]
+_ctl = _sel["controlling_planets"]["table"]
+check("pvr: nine controlling planets, all distinct", len(_ctl) == 9 and len({c["controller"] for c in _ctl}) == 9)
+check("pvr: every controlled dasha is stored", all(c["dasha"] in _ds["nakshatra_systems"] for c in _ctl))
+def _pick(applies):
+    best, rank = "vimshottari", 0
+    for dsh, st in applies.items():
+        r = _sel["strength_rank"][st]
+        if r > rank:
+            best, rank = dsh, r
+    return best
+for _i, _c in enumerate(_sel["test_cases"]):
+    check(f"pvr selection case {_i + 1}", _pick(_c["applies"]) == _c["expect"], _pick(_c["applies"]))
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)
