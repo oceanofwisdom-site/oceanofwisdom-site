@@ -67,7 +67,7 @@ Home, Search, About, Contact, Image Credits, the offline page and the search-con
 
 | Phase | Sessions | Work | Status |
 |---|---|---|---|
-| A. Foundations | 1-2 | Scaled back-test report; this map; design direction for the engine and the new menu and homepage | in progress |
+| A. Foundations | 1-2 | Scaled back-test report (done: `prophecy/backtest/REPORT_V2.md`); this map (done); design direction for the engine and the new menu and homepage | in progress |
 | B. The guide | 3-5 | The remaining topic pages; key points for all 60+ books | started (5 topic pages, 9 books) |
 | C. The engine | 6-14 | Questionnaire; chart calculations in the browser, checked against the Python harness on 100+ charts; rules; the traditions' votes; SLOW report at three levels; PDF; owl help mode; Match report | not started |
 | D. Makeover | 15-18 | Menu, homepage, the two wings, renames and order; depth and tone of the minister pages; links up to the king; languages; ads groundwork (privacy policy, consent, ads.txt) | not started |
@@ -75,6 +75,6 @@ Home, Search, About, Contact, Image Credits, the offline page and the search-con
 
 ## Done so far on the work branch
 
-- Rule library (108 files, 60+ books) and its tests; pilot back-test (17 charts); scaled back-test code (v2) and data fetch.
+- Rule library (108 files, 60+ books) and its tests; pilot back-test (17 charts); scaled back-test (138 charts, 281 events, 5 timing systems): none better than chance at the pre-registered standard.
 - Jyotish Reference Guide: hub, Dashas, Yogas, Longevity and Maraka (study only), Sources, Books at a Glance (sample).
 - Owl guide: all 25 languages of the site's language menu; follows that menu; no stall on non-English questions; on the guide pages.
