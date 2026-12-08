@@ -16,6 +16,7 @@ Ocean of Wisdom is a gradually expanding, multilingual knowledge and philosophy 
 - `editorial-policy.html` — editorial, source and rights policy
 - `banner.png`, `logo.png`, `logo-nav.png`, `favicon.png` — site graphics (ownership/licence review remains necessary)
 - `CNAME`, `robots.txt`, `sitemap.xml` — site configuration
+- `owl-guide.js` — the owl guide in the bottom-right corner: answers visitors' questions from the site's own pages in their language, gives a tour, and speaks with the visitor's device voices. Free, no server. Loaded on content pages with one script line before `</body>`.
 
 ## Editorial and rights standard
 
