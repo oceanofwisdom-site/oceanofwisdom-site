@@ -299,10 +299,22 @@ body .pe h1,body .pe h2,body .pe .pe-display{font-family:'Cinzel','Noto Sans','N
   html,body{background:#072529!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
   #oow-global-brand,#oow-starfield,.owlg,.oow-footer,.pe-hero,.pe-form-wrap,.pe-head-actions,.pe-toggle,.pe-noprint{display:none!important}
   .pe{padding:0;max-width:none}
-  .pe-card,.pe-evidence,.pe-key,.pe-antar div,.pe-rd-item,.pe-gcard{break-inside:avoid}
+  .pe-card,.pe-evidence,.pe-key,.pe-antar div,.pe-rd-item,.pe-gcard,.pe-well>div{break-inside:avoid}
+  .pe-timeline{break-after:avoid;page-break-after:avoid}
   .pe-reading{break-inside:auto}
   .pe-why summary,.pe-slow{display:none}
   .pe-gimg img{animation:none!important;transform:none!important}
   .pe-grid-2{grid-template-columns:1fr 1fr}
+  .pe{zoom:.86}
   .pl,.pl-orbit,.pl-counter,.pe-lag{animation:none!important}
+  /* The site banner and the sky band stay on screen; the report starts with its own header */
+  #oow-cinematic-hero{display:none!important}
+  .pe-print-head,.pe-print-foot{display:block!important}
+  /* Keep each heading with what follows it */
+  .pe h2,.pe h3,.pe-rd-h,.pe-card-head,.pe-tl-key,.pe-rd-note{break-after:avoid;page-break-after:avoid}
+  .pe-rd-h+*,.pe-card-head+*{break-before:avoid;page-break-before:avoid}
 }
+.pe-print-head,.pe-print-foot{display:none}
+.pe-print-head{margin:0 0 14px;padding:10px 14px;border-bottom:1px solid rgba(240,213,141,.45);color:#cdd9e8;font-size:13px}
+.pe-print-head b{display:block;font-family:'Cinzel',serif;color:#f0d58d;font-size:20px}
+.pe-print-foot{margin-top:18px;padding:12px 14px;border-top:1px solid rgba(240,213,141,.45);color:#cdd9e8;font-size:12.5px;break-inside:avoid}
