@@ -219,7 +219,23 @@
     var box = $('pe-keys'); box.innerHTML = '';
     keys.forEach(function (k) { var d = document.createElement('div'); d.className = 'pe-key'; d.innerHTML = '<span></span><b></b><small></small>'; d.children[0].textContent = k[0]; d.children[1].textContent = k[1]; d.children[2].textContent = k[2]; box.appendChild(d); });
   }
+  // A card for each graha: its labelled picture (a slow, living zoom) and where it stood at birth.
+  function drawGallery() {
+    var g = $('pe-gallery'), L = state.lang; g.innerHTML = '';
+    state.chart.planets.forEach(function (p) {
+      var d = document.createElement('figure'); d.className = 'pe-gcard' + (p.retrograde ? ' retro' : '');
+      var dig = p.dignity ? p.dignity.replace('mt', 'moolatrikona') : '';
+      d.innerHTML = '<div class="pe-gimg"><img loading="lazy" decoding="async" width="240" height="240" alt=""></div><figcaption><b></b><span></span><em></em><small></small></figcaption>';
+      var img = d.querySelector('img'); img.src = '/assets/sky/planets/' + p.name.toLowerCase() + '-card.webp'; img.alt = N.planets[p.name][0];
+      d.querySelector('b').textContent = N.planets[p.name][L] + (p.retrograde && p.name !== 'Rahu' && p.name !== 'Ketu' ? ' ᴿ' : '');
+      d.querySelector('span').textContent = N.signs[p.sign][L] + ' ' + V.dm(p.deg);
+      d.querySelector('em').textContent = state.chart.ascendant.chandra ? 'house ' + p.house + ' from the Moon' : 'House ' + p.house;
+      d.querySelector('small').textContent = N.naks[p.nakshatra.index][L] + ' ' + p.nakshatra.pada + (dig ? ' · ' + dig : '') + (p.retrograde ? ' · retrograde' : '');
+      g.appendChild(d);
+    });
+  }
   function drawPlanets() {
+    drawGallery();
     var tb = $('pe-planets'), L = state.lang; tb.innerHTML = '';
     state.chart.planets.forEach(function (p) {
       var tr = document.createElement('tr');
@@ -272,20 +288,22 @@
     if (gap) return cb(gap);
     if ((tries || 0) < 40) setTimeout(function () { skyHost(cb, (tries || 0) + 1); }, 100);
   }
-  function drawSky(lon, title, when) {
+  function drawSky(lon, title, when, retro) {
     skyHost(function (gap) {
       var sky = gap.querySelector('.pe-sky');
       if (!sky) { sky = document.createElement('div'); sky.className = 'pe-sky'; gap.appendChild(sky); gap.classList.add('pe-sky-gap'); }
       var L = state.lang, html = '<p class="pe-sky-title"><b></b><span></span></p><div class="pe-sky-band" role="img"><div class="pe-sky-lanes">';
       var pts = SKY_ORDER.map(function (n) { return { n: n, x: lon[n] / 360 * 100 }; }).sort(function (a, b) { return a.x - b.x; });
-      var laneEnd = [-99, -99, -99];
+      // Planets close together stack upwards in up to four lanes; a fifth or more steps a little to the side.
+      var laneEnd = [-99, -99, -99, -99];
       pts.forEach(function (p) {
-        var lane = 0; while (lane < 2 && p.x - laneEnd[lane] < 3.4) lane++;
+        var lane = 0; while (lane < 4 && p.x - laneEnd[lane] < 3.2) lane++;
+        if (lane === 4) { p.x += 1.6; lane = 0; while (lane < 3 && p.x - laneEnd[lane] < 1.5) lane++; }
         laneEnd[lane] = p.x; p.lane = lane;
       });
       pts.forEach(function (p) {
         html += '<span class="pe-sky-pl lane' + p.lane + '" style="left:' + p.x.toFixed(2) + '%" title="' + N.planets[p.n][0] + ' · ' + N.signs[Math.floor(lon[p.n] / 30)][0] + ' ' + V.dm(lon[p.n] % 30) + '">' +
-          '<span class="pl-orbit' + (p.n === 'Rahu' || p.n === 'Ketu' ? ' pl-retro' : '') + '"><span class="pl-counter"><span class="pl pl-' + p.n.toLowerCase() + '"></span></span></span></span>';
+          '<span class="pl-orbit' + (retro[p.n] ? ' pl-retro' : '') + '"><span class="pl-counter"><span class="pl pl-' + p.n.toLowerCase() + '"></span></span></span></span>';
       });
       html += '</div><div class="pe-sky-signs">';
       for (var i = 0; i < 12; i++) html += '<span><b>' + N.signs[i][L] + '</b><i>' + N.signs[i][L].slice(0, 3) + '</i></span>';
@@ -298,13 +316,15 @@
   }
   function skyNow() {
     try {
-      var now = new Date();
-      drawSky(C.siderealPositions(window.Astronomy.MakeTime(now)).lon, 'The sky now', now.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) + ' · the nine grahas on the sidereal zodiac');
+      var now = new Date(), lon = C.siderealPositions(window.Astronomy.MakeTime(now)).lon;
+      var next = C.siderealPositions(window.Astronomy.MakeTime(new Date(now.getTime() + 864e5))).lon, retro = {};
+      SKY_ORDER.forEach(function (n) { retro[n] = n !== 'Sun' && n !== 'Moon' && ((next[n] - lon[n] + 540) % 360 - 180) < 0; });
+      drawSky(lon, 'The sky now', now.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) + ' · the nine grahas on the sidereal zodiac', retro);
     } catch (e) { /* the band is decoration; the engine works without it */ }
   }
   function skyBirth() {
-    var lon = {}; state.chart.planets.forEach(function (p) { lon[p.name] = p.lon; });
-    drawSky(lon, 'The sky at your birth', new Date(state.chart.utcMs).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) + ' · the nine grahas on the sidereal zodiac');
+    var lon = {}, retro = {}; state.chart.planets.forEach(function (p) { lon[p.name] = p.lon; retro[p.name] = p.retrograde; });
+    drawSky(lon, 'The sky at your birth', new Date(state.chart.utcMs).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) + ' · the nine grahas on the sidereal zodiac', retro);
   }
 
   /* ---------- Wiring ---------- */

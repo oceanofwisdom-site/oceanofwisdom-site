@@ -14,7 +14,7 @@
   var EAST_POLY = ['160,0 320,0 320,160 160,160', '0,0 160,0 160,160', '0,0 160,160 0,160', '0,160 160,160 160,320 0,320', '0,320 160,320 0,480',
     '160,320 160,480 0,480', '160,320 320,320 320,480 160,480', '320,320 320,480 480,480', '320,320 480,320 480,480', '320,160 480,160 480,320 320,320',
     '480,0 480,160 320,160', '320,0 480,0 320,160'];
-  var SIZE = { Sun: 28, Moon: 14, Mars: 17, Mercury: 15, Jupiter: 25, Venus: 20, Saturn: 21, Rahu: 23, Ketu: 23 }; // body sizes in planets.css
+  var SIZE = { Sun: 34, Moon: 20, Mars: 23, Mercury: 21, Jupiter: 30, Venus: 26, Saturn: 20, Rahu: 32, Ketu: 32 }; // body sizes in planets.css
 
   function pct(v) { return (v / 480 * 100).toFixed(3) + '%'; }
   function el(tag, cls, css) { var e = document.createElement(tag); if (cls) e.className = cls; if (css) e.style.cssText = css; return e; }
@@ -90,6 +90,7 @@
         if (mid) obs.push([e[0] - 26, e[1] + 60, 10], [e[0], e[1] + 60, 10], [e[0] + 26, e[1] + 60, 10]);
         if (sgn === lag) { var ly = e[1] + (mid ? -22 : 22); obs.push([e[0] - 16, ly, 14], [e[0] + 16, ly, 14]); }
       }
+      g.sort(function (a, b) { return (a.name === 'Saturn') - (b.name === 'Saturn'); });
       var spots = fit(poly, obs, g.length);
       g.forEach(function (p, i) { box.appendChild(planet(p, spots[i][0], spots[i][1], L, scale * spots[i][2], spots[i][2] < 0.8)); });
     });
@@ -116,7 +117,7 @@
   }
   // A spot holds a planet body (radius about 14 units) with its short name below it.
   function spotOk(poly, obs, x, y, sc) {
-    var br = 15 * sc, ly = y + 20 * sc + 3, lr = 9;
+    var br = 18 * sc, ly = y + 21 * sc + 4, lr = 9;
     if (!inside(poly, x, y) || edgeDist(poly, x, y) < br) return false;
     if (!inside(poly, x, ly) || edgeDist(poly, x, ly) < lr) return false;
     for (var k = 0; k < obs.length; k++) {
@@ -126,7 +127,7 @@
     return true;
   }
   function patterns(n, sc) {
-    var dx = 34 * sc, dy = 26 * sc + 18, out = [];
+    var dx = 41 * sc, dy = 30 * sc + 18, out = [];
     function grid(cols) {
       var pts = [], rows = Math.ceil(n / cols);
       for (var i = 0; i < n; i++) {
@@ -173,13 +174,13 @@
     var sz = el('span', 'pe-scale', 'transform:scale(' + scale.toFixed(3) + ')');
     var tip = N.planets[p.name][0] + ' · ' + N.signs[p.sign][0] + ' ' + dm(p.deg) + (p.retrograde ? ' · retrograde' : '');
     w.title = tip;
-    var orbit = el('span', 'pl-orbit' + (p.name === 'Rahu' || p.name === 'Ketu' ? ' pl-retro' : ''));
+    var orbit = el('span', 'pl-orbit' + (p.retrograde ? ' pl-retro' : '')); // clockwise when direct, anticlockwise when retrograde
     var counter = el('span', 'pl-counter');
     var body = el('span', 'pl pl-' + p.name.toLowerCase());
     body.setAttribute('aria-hidden', 'true');
     counter.appendChild(body); orbit.appendChild(counter); sz.appendChild(orbit); w.appendChild(sz);
     var lab = el('span', 'pe-planet-label' + (small ? ' sm' : '')); lab.textContent = N.abbr[p.name][L] + (p.retrograde && p.name !== 'Rahu' && p.name !== 'Ketu' ? 'ᴿ' : '');
-    lab.style.top = (Math.max(SIZE[p.name], 16) * scale / 2 + 3) + 'px';
+    lab.style.top = (Math.max(SIZE[p.name], 18) * scale / 2 + 2) + 'px';
     w.appendChild(lab);
     return w;
   }
