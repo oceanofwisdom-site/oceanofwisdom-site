@@ -1,0 +1,35 @@
+/* Ocean of Wisdom: the nine grahas as small painted bodies.
+   Shared by the Jyotish Reference Guide and the Prophecy Engine.
+   Usage: <span class="pl pl-saturn" role="img" aria-label="Saturn"></span>
+   Sizes keep the true order (Moon < Mercury < Mars < Venus < Saturn < Jupiter < Sun) on a compressed scale.
+   Motion: wrap a body in <span class="pl-orbit" style="--d:22s"><span class="pl-counter">…</span></span>;
+   the duration comes from the planet's mean daily motion on a cube-root scale (see --pl-dur below). */
+
+.pl{display:inline-block;position:relative;vertical-align:middle;border-radius:50%;flex:0 0 auto;
+  width:var(--pl-size,18px);height:var(--pl-size,18px);box-shadow:inset -3px -3px 6px rgba(0,0,0,.35)}
+.pl-sun{--pl-size:28px;--pl-dur:7.1s;background:radial-gradient(circle at 40% 38%,#fffbe0,#ffd04a 40%,#f39a1e 75%,#c4520f);
+  box-shadow:0 0 10px 3px rgba(255,190,70,.6);animation:pl-glow 4s ease-in-out infinite}
+.pl-moon{--pl-size:14px;--pl-dur:3s;background:radial-gradient(circle at 62% 60%,rgba(120,126,138,.55) 0 12%,transparent 13%),
+  radial-gradient(circle at 34% 68%,rgba(120,126,138,.5) 0 9%,transparent 10%),radial-gradient(circle at 35% 35%,#fff,#d9dce3 55%,#949baa)}
+.pl-mars{--pl-size:17px;--pl-dur:8.8s;background:radial-gradient(circle at 35% 35%,#ffb898,#d4572d 55%,#86270f)}
+.pl-mercury{--pl-size:15px;--pl-dur:6.4s;background:radial-gradient(circle at 35% 35%,#e2ddd8,#9d958f 60%,#5a544f)}
+.pl-jupiter{--pl-size:25px;--pl-dur:16.2s;background:radial-gradient(circle at 34% 30%,rgba(255,255,255,.45),transparent 52%),
+  repeating-linear-gradient(180deg,#efdcbd 0 3px,#c99a6b 3px 5px,#f5e6cd 5px 7px,#b0754a 7px 8px);animation:pl-bands 9s linear infinite}
+.pl-venus{--pl-size:20px;--pl-dur:6.7s;background:radial-gradient(circle at 35% 35%,#fffaea,#f2dca6 55%,#c49c58)}
+.pl-saturn{--pl-size:21px;--pl-dur:22s;background:radial-gradient(circle at 35% 35%,#fff2cc,#e2c07c 55%,#a9843f)}
+.pl-saturn::after{content:"";position:absolute;left:50%;top:50%;width:180%;height:48%;border:2.5px solid rgba(232,206,150,.9);
+  border-radius:50%;transform:translate(-50%,-50%) rotate(-16deg);box-sizing:border-box}
+.pl-rahu{--pl-size:16px;--pl-dur:19s;background:radial-gradient(circle,#14141f 58%,#4a3d7a);box-shadow:0 0 0 2px rgba(160,140,220,.45)}
+.pl-ketu{--pl-size:16px;--pl-dur:19s;background:radial-gradient(circle,#1f1610 58%,#8a4b25);box-shadow:0 0 0 2px rgba(230,150,90,.4)}
+.pl-sm{transform:scale(.8)}
+
+/* Gentle orbit inside a chart house. Rahu and Ketu move backwards. */
+.pl-orbit{display:inline-block;animation:pl-orb var(--d,var(--pl-dur,10s)) linear infinite}
+.pl-counter{display:inline-block;animation:pl-unorb var(--d,var(--pl-dur,10s)) linear infinite}
+.pl-retro,.pl-retro .pl-counter{animation-direction:reverse}
+
+@keyframes pl-orb{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+@keyframes pl-unorb{from{transform:translateX(5px) rotate(0)}to{transform:translateX(5px) rotate(-360deg)}}
+@keyframes pl-glow{0%,100%{box-shadow:0 0 10px 3px rgba(255,190,70,.6)}50%{box-shadow:0 0 18px 7px rgba(255,170,50,.85)}}
+@keyframes pl-bands{from{background-position:0 0,0 0}to{background-position:0 0,40px 0}}
+@media (prefers-reduced-motion:reduce){.pl,.pl-orbit,.pl-counter{animation:none!important}}

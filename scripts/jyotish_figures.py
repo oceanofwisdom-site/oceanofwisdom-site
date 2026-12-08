@@ -1,0 +1,155 @@
+#!/usr/bin/env python3
+"""Infographics for the Jyotish Reference Guide, drawn with exact geometry and inserted between
+<!--fig:NAME--> and <!--/fig:NAME--> markers in the guide pages. Safe to run repeatedly.
+Usage: python3 scripts/jyotish_figures.py
+"""
+import math, re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent / "jyotish"
+GOLD, TEAL, INK, SOFT, CARD = "#f0d58d", "#6fe0d4", "#e6edf3", "#a9c3cf", "#0e3d45"
+
+SIGNS = [("Mesha", "Aries"), ("Vrishabha", "Taurus"), ("Mithuna", "Gemini"), ("Karka", "Cancer"), ("Simha", "Leo"),
+         ("Kanya", "Virgo"), ("Tula", "Libra"), ("Vrishchika", "Scorpio"), ("Dhanu", "Sagittarius"),
+         ("Makara", "Capricorn"), ("Kumbha", "Aquarius"), ("Mina", "Pisces")]
+NAKS = ["Ashwini", "Bharani", "Krittika", "Rohini", "Mrigashira", "Ardra", "Punarvasu", "Pushya", "Ashlesha", "Magha",
+        "P. Phalguni", "U. Phalguni", "Hasta", "Chitra", "Swati", "Vishakha", "Anuradha", "Jyeshtha", "Mula",
+        "P. Ashadha", "U. Ashadha", "Shravana", "Dhanishta", "Shatabhisha", "P. Bhadrapada", "U. Bhadrapada", "Revati"]
+# Vimshottari order and years (BPHS 46.12-15); nakshatra lords repeat in this order from Ashwini.
+VIM = [("Ketu", 7, "#8a4b25"), ("Venus", 20, "#e9d3a0"), ("Sun", 6, "#f39a1e"), ("Moon", 10, "#c9ced8"),
+       ("Mars", 7, "#d4572d"), ("Rahu", 18, "#5b4b95"), ("Jupiter", 16, "#c99a6b"), ("Saturn", 19, "#6f87a6"),
+       ("Mercury", 17, "#8fb79a")]
+
+
+def pol(cx, cy, r, deg):
+    """Point on a circle; 0 deg = 9 o'clock (the eastern horizon, where Aries starts), counter-clockwise."""
+    a = math.radians(180 - deg)
+    return cx + r * math.cos(a), cy - r * math.sin(a)
+
+
+def arc(cx, cy, r1, r2, d1, d2, fill, stroke="#072529"):
+    p1, p2 = pol(cx, cy, r2, d1), pol(cx, cy, r2, d2)
+    p3, p4 = pol(cx, cy, r1, d2), pol(cx, cy, r1, d1)
+    large = 1 if d2 - d1 > 180 else 0
+    return (f'<path d="M{p1[0]:.1f} {p1[1]:.1f}A{r2} {r2} 0 {large} 1 {p2[0]:.1f} {p2[1]:.1f}'
+            f'L{p3[0]:.1f} {p3[1]:.1f}A{r1} {r1} 0 {large} 0 {p4[0]:.1f} {p4[1]:.1f}Z" fill="{fill}" stroke="{stroke}" stroke-width="1.2"/>')
+
+
+def text_at(cx, cy, r, deg, s, size, fill, weight=400, rotate=True):
+    x, y = pol(cx, cy, r, deg)
+    rot = ""
+    if rotate:
+        ang = (deg - 90) % 360  # along the circle, kept upright
+        if ang > 90:
+            ang -= 180
+        if ang > 90:
+            ang -= 180
+        rot = f' transform="rotate({ang:.1f} {x:.1f} {y:.1f})"'
+    return (f'<text x="{x:.1f}" y="{y:.1f}" text-anchor="middle" dominant-baseline="central" font-size="{size}" '
+            f'font-weight="{weight}" fill="{fill}"{rot}>{s}</text>')
+
+
+def zodiac_wheel():
+    cx = cy = 320
+    o = ['<svg viewBox="0 0 640 640" role="img" aria-labelledby="zw-t zw-d" font-family="Noto Sans, sans-serif">',
+         '<title id="zw-t">The zodiac of Jyotish</title>',
+         '<desc id="zw-d">Twelve signs of 30 degrees each, from Mesha (Aries) to Mina (Pisces), inside a ring of 27 nakshatras '
+         'of 13 degrees 20 minutes each, from Ashwini to Revati. Nine nakshatra quarters make one sign.</desc>',
+         f'<circle cx="{cx}" cy="{cy}" r="312" fill="#072529"/>']
+    for i, n in enumerate(NAKS):
+        d1, d2 = i * 360 / 27, (i + 1) * 360 / 27
+        o.append(arc(cx, cy, 236, 306, d1, d2, "#0b3a41" if i % 2 else "#0e4d55"))
+        o.append(text_at(cx, cy, 284, (d1 + d2) / 2, str(i + 1), 12, GOLD, 700, rotate=False))
+        o.append(text_at(cx, cy, 256, (d1 + d2) / 2, n, 7.4 if len(n) > 10 else 8.6, INK))
+    for i, (sa, en) in enumerate(SIGNS):
+        d1, d2 = i * 30, (i + 1) * 30
+        o.append(arc(cx, cy, 150, 232, d1, d2, CARD if i % 2 else "#114a54", GOLD))
+        o.append(text_at(cx, cy, 206, d1 + 15, sa, 13, GOLD, 700))
+        o.append(text_at(cx, cy, 182, d1 + 15, en, 11, SOFT))
+        o.append(text_at(cx, cy, 160, d1 + 15, str(i + 1), 10, TEAL, 700, rotate=False))
+    o.append(f'<circle cx="{cx}" cy="{cy}" r="146" fill="#072529" stroke="{GOLD}" stroke-width="1.5"/>')
+    o.append(f'<text x="{cx}" y="{cy - 14}" text-anchor="middle" font-family="Cinzel, serif" font-size="26" fill="{GOLD}">Bhachakra</text>')
+    o.append(f'<text x="{cx}" y="{cy + 14}" text-anchor="middle" font-size="13" fill="{SOFT}">12 signs × 30°</text>')
+    o.append(f'<text x="{cx}" y="{cy + 34}" text-anchor="middle" font-size="13" fill="{SOFT}">27 nakshatras × 13°20′</text>')
+    o.append("</svg>")
+    return ('<figure class="jy-fig">' + "".join(o) +
+            '<figcaption>The zodiac as Jyotish divides it (sidereal). The inner ring holds the twelve signs (rashis) of 30° '
+            'each; the outer ring the 27 nakshatras of 13°20′ each, numbered from Ashwini. Each nakshatra has four quarters '
+            '(padas) of 3°20′, so nine padas fill one sign and every three signs hold exactly four nakshatras.</figcaption></figure>')
+
+
+def vimshottari_ring():
+    cx = cy = 300
+    o = ['<svg viewBox="0 0 600 600" role="img" aria-labelledby="vr-t vr-d" font-family="Noto Sans, sans-serif">',
+         '<title id="vr-t">The 120-year Vimshottari cycle</title>',
+         '<desc id="vr-d">Nine periods in fixed order: Ketu 7 years, Venus 20, Sun 6, Moon 10, Mars 7, Rahu 18, Jupiter 16, '
+         'Saturn 19, Mercury 17, totalling 120 years.</desc>',
+         '<style>@keyframes vr-sweep{to{transform:rotate(-360deg)}}.vr-hand{transform-origin:300px 300px;animation:vr-sweep 120s linear infinite}'
+         '@media (prefers-reduced-motion:reduce){.vr-hand{animation:none}}</style>']
+    start = 0.0
+    for name, yrs, col in VIM:
+        span = yrs * 3
+        o.append(arc(cx, cy, 150, 262, start, start + span, col))
+        mid = start + span / 2
+        o.append(text_at(cx, cy, 222, mid, name, 15 if yrs > 8 else 12, "#0b2d33", 700))
+        o.append(text_at(cx, cy, 188, mid, f"{yrs} yrs", 12 if yrs > 8 else 10.5, "#0b2d33"))
+        start += span
+    o.append(f'<circle cx="{cx}" cy="{cy}" r="146" fill="#072529" stroke="{GOLD}" stroke-width="1.5"/>')
+    o.append(f'<circle cx="{cx}" cy="{cy}" r="268" fill="none" stroke="{GOLD}" stroke-width="1.2"/>')
+    hx, hy = pol(cx, cy, 276, 0)
+    o.append(f'<g class="vr-hand"><line x1="{cx}" y1="{cy}" x2="{hx:.1f}" y2="{hy:.1f}" stroke="{GOLD}" stroke-width="2.5" stroke-linecap="round"/>'
+             f'<circle cx="{hx:.1f}" cy="{hy:.1f}" r="6" fill="{GOLD}"/></g>')
+    o.append(f'<circle cx="{cx}" cy="{cy}" r="8" fill="{GOLD}"/>')
+    o.append(f'<text x="{cx}" y="{cy - 22}" text-anchor="middle" font-family="Cinzel, serif" font-size="40" fill="{GOLD}">120</text>')
+    o.append(f'<text x="{cx}" y="{cy + 22}" text-anchor="middle" font-size="15" fill="{SOFT}">years in one cycle</text>')
+    o.append("</svg>")
+    return ('<figure class="jy-fig">' + "".join(o) +
+            '<figcaption>Vimshottari runs through the nine grahas in this fixed order, each for a fixed number of years '
+            '(BPHS 46.12–15). The cycle starts with the lord of the Moon\'s birth nakshatra, part-way through that period. '
+            'The gold hand sweeps the whole cycle in two minutes, one second for each year.</figcaption></figure>')
+
+
+def house_kinds():
+    # North Indian layout: houses fixed, House 1 at the top centre.
+    H = {1: "120,120 240,0 360,120 240,240", 2: "0,0 240,0 120,120", 3: "0,0 120,120 0,240",
+         4: "0,240 120,120 240,240 120,360", 5: "0,240 120,360 0,480", 6: "0,480 120,360 240,480",
+         7: "120,360 240,240 360,360 240,480", 8: "240,480 360,360 480,480", 9: "480,480 360,360 480,240",
+         10: "240,240 360,120 480,240 360,360", 11: "480,240 360,120 480,0", 12: "480,0 360,120 240,0"}
+    C = {1: (240, 120), 2: (120, 42), 3: (42, 120), 4: (120, 240), 5: (42, 360), 6: (120, 438), 7: (240, 360),
+         8: (360, 438), 9: (438, 360), 10: (360, 240), 11: (438, 120), 12: (360, 42)}
+    kind = {1: "both", 4: "k", 7: "k", 10: "k", 5: "t", 9: "t", 6: "d", 8: "d", 12: "d"}
+    fill = {"both": "url(#hk-both)", "k": "#d9bd6e", "t": "#4fc2b6", "d": "#22394a"}
+    o = ['<svg viewBox="-10 -10 500 500" role="img" aria-labelledby="hk-t hk-d" font-family="Noto Sans, sans-serif">',
+         '<title id="hk-t">Kendras, trikonas and dusthanas</title>',
+         '<desc id="hk-d">A North Indian chart. Houses 1, 4, 7 and 10 are kendras (angles); houses 1, 5 and 9 are trikonas '
+         '(trines); house 1 is both. Houses 6, 8 and 12 are dusthanas. The others are 2, 3 and 11.</desc>',
+         '<defs><linearGradient id="hk-both" x1="0" y1="0" x2="1" y2="0"><stop offset="50%" stop-color="#d9bd6e"/>'
+         '<stop offset="50%" stop-color="#4fc2b6"/></linearGradient></defs>',
+         '<rect x="0" y="0" width="480" height="480" fill="#0b3a41"/>']
+    for h, pts in H.items():
+        o.append(f'<polygon points="{pts}" fill="{fill.get(kind.get(h), "transparent")}" stroke="{GOLD}" stroke-width="1.6"/>')
+        x, y = C[h]
+        dark = kind.get(h) in ("both", "k", "t")
+        o.append(f'<text x="{x}" y="{y}" text-anchor="middle" dominant-baseline="central" font-size="20" font-weight="700" fill="{"#0b2d33" if dark else INK}">{h}</text>')
+    o.append("</svg>")
+    legend = ('<ul class="jy-legend"><li><span class="jy-swatch" style="background:#d9bd6e"></span>Kendras (angles): 1, 4, 7, 10</li>'
+              '<li><span class="jy-swatch" style="background:#4fc2b6"></span>Trikonas (trines): 1, 5, 9</li>'
+              '<li><span class="jy-swatch" style="background:#22394a;border:1px solid #6b8597"></span>Dusthanas: 6, 8, 12</li></ul>')
+    return ('<figure class="jy-fig">' + "".join(o) + legend +
+            '<figcaption>Raja yogas join the lord of a kendra with the lord of a trikona, and the 1st house counts as both '
+            '(BPHS 34.11–13). The 6th, 8th and 12th are the dusthanas; their lords placed in one another\'s houses give the '
+            'viparita raja yogas (Phaladeepika VI.57–69).</figcaption></figure>')
+
+
+FIGS = {"zodiac": zodiac_wheel, "vimshottari": vimshottari_ring, "houses-kinds": house_kinds}
+
+if __name__ == "__main__":
+    for page in sorted(ROOT.glob("*.html")):
+        s = page.read_text(encoding="utf-8")
+        new = s
+        for name, fn in FIGS.items():
+            new = re.sub(rf"<!--fig:{name}-->.*?<!--/fig:{name}-->",
+                         lambda m, fn=fn, name=name: f"<!--fig:{name}-->" + fn() + f"<!--/fig:{name}-->", new, flags=re.S)
+        if new != s:
+            page.write_text(new, encoding="utf-8")
+            print("updated", page.name)
