@@ -1,0 +1,352 @@
+{
+  "marriage": {
+    "n_events": 15,
+    "D": {
+      "observed": 10,
+      "expected": 10.77,
+      "lift": 0.93,
+      "perm_p": 0.8381
+    },
+    "T": {
+      "observed": 12,
+      "expected": 9.76,
+      "lift": 1.23,
+      "perm_p": 0.138
+    },
+    "DT": {
+      "observed": 7,
+      "expected": 6.74,
+      "lift": 1.04,
+      "perm_p": 0.5272
+    },
+    "random_chart_DT_rate": 0.451,
+    "real_chart_DT_rate": 0.4667,
+    "people": [
+      {
+        "name": "Charles III",
+        "event": "1981-07-29",
+        "hit": {
+          "D": false,
+          "T": true,
+          "DT": false
+        },
+        "base_DT": 0.369
+      },
+      {
+        "name": "Bill Clinton",
+        "event": "1975-10-11",
+        "hit": {
+          "D": false,
+          "T": true,
+          "DT": false
+        },
+        "base_DT": 0.347
+      },
+      {
+        "name": "Albert Einstein",
+        "event": "1903-01-06",
+        "hit": {
+          "D": true,
+          "T": true,
+          "DT": true
+        },
+        "base_DT": 0.658
+      },
+      {
+        "name": "Elizabeth II",
+        "event": "1947-11-20",
+        "hit": {
+          "D": true,
+          "T": true,
+          "DT": true
+        },
+        "base_DT": 0.538
+      },
+      {
+        "name": "Indira Gandhi",
+        "event": "1942-03-26",
+        "hit": {
+          "D": true,
+          "T": true,
+          "DT": true
+        },
+        "base_DT": 0.193
+      },
+      {
+        "name": "Bill Gates",
+        "event": "1994-01-01",
+        "hit": {
+          "D": true,
+          "T": false,
+          "DT": false
+        },
+        "base_DT": 0.411
+      },
+      {
+        "name": "Prince Harry",
+        "event": "2018-05-19",
+        "hit": {
+          "D": false,
+          "T": true,
+          "DT": false
+        },
+        "base_DT": 0.528
+      },
+      {
+        "name": "Grace Kelly",
+        "event": "1956-04-18",
+        "hit": {
+          "D": true,
+          "T": true,
+          "DT": true
+        },
+        "base_DT": 0.513
+      },
+      {
+        "name": "Madonna",
+        "event": "1985-08-16",
+        "hit": {
+          "D": true,
+          "T": false,
+          "DT": false
+        },
+        "base_DT": 0.308
+      },
+      {
+        "name": "Paul McCartney",
+        "event": "1969-03-12",
+        "hit": {
+          "D": true,
+          "T": true,
+          "DT": true
+        },
+        "base_DT": 0.623
+      },
+      {
+        "name": "Barack Obama",
+        "event": "1992-10-03",
+        "hit": {
+          "D": true,
+          "T": true,
+          "DT": true
+        },
+        "base_DT": 0.589
+      },
+      {
+        "name": "Elvis Presley",
+        "event": "1967-05-01",
+        "hit": {
+          "D": false,
+          "T": true,
+          "DT": false
+        },
+        "base_DT": 0.196
+      },
+      {
+        "name": "Meryl Streep",
+        "event": "1978-09-30",
+        "hit": {
+          "D": true,
+          "T": true,
+          "DT": true
+        },
+        "base_DT": 0.291
+      },
+      {
+        "name": "Donald Trump",
+        "event": "1977-04-07",
+        "hit": {
+          "D": false,
+          "T": true,
+          "DT": false
+        },
+        "base_DT": 0.465
+      },
+      {
+        "name": "Prince William",
+        "event": "2011-04-29",
+        "hit": {
+          "D": true,
+          "T": false,
+          "DT": false
+        },
+        "base_DT": 0.709
+      }
+    ]
+  },
+  "first_child": {
+    "n_events": 15,
+    "D": {
+      "observed": 6,
+      "expected": 8.43,
+      "lift": 0.71,
+      "perm_p": 0.8765
+    },
+    "T": {
+      "observed": 9,
+      "expected": 8.78,
+      "lift": 1.03,
+      "perm_p": 0.6487
+    },
+    "DT": {
+      "observed": 5,
+      "expected": 4.94,
+      "lift": 1.01,
+      "perm_p": 0.4675
+    },
+    "random_chart_DT_rate": 0.4033,
+    "real_chart_DT_rate": 0.3333,
+    "people": [
+      {
+        "name": "Charles III",
+        "event": "1982-06-21",
+        "hit": {
+          "D": false,
+          "T": true,
+          "DT": false
+        },
+        "base_DT": 0.181
+      },
+      {
+        "name": "Bill Clinton",
+        "event": "1980-02-27",
+        "hit": {
+          "D": false,
+          "T": false,
+          "DT": false
+        },
+        "base_DT": 0.394
+      },
+      {
+        "name": "Elizabeth II",
+        "event": "1948-11-14",
+        "hit": {
+          "D": false,
+          "T": false,
+          "DT": false
+        },
+        "base_DT": 0.215
+      },
+      {
+        "name": "Indira Gandhi",
+        "event": "1944-08-20",
+        "hit": {
+          "D": false,
+          "T": true,
+          "DT": false
+        },
+        "base_DT": 0.411
+      },
+      {
+        "name": "Bill Gates",
+        "event": "1996-04-26",
+        "hit": {
+          "D": false,
+          "T": false,
+          "DT": false
+        },
+        "base_DT": 0.196
+      },
+      {
+        "name": "Prince Harry",
+        "event": "2019-05-06",
+        "hit": {
+          "D": false,
+          "T": false,
+          "DT": false
+        },
+        "base_DT": 0.474
+      },
+      {
+        "name": "Grace Kelly",
+        "event": "1957-01-23",
+        "hit": {
+          "D": false,
+          "T": false,
+          "DT": false
+        },
+        "base_DT": 0.2
+      },
+      {
+        "name": "Madonna",
+        "event": "1996-10-14",
+        "hit": {
+          "D": true,
+          "T": true,
+          "DT": true
+        },
+        "base_DT": 0.161
+      },
+      {
+        "name": "Paul McCartney",
+        "event": "1969-08-29",
+        "hit": {
+          "D": true,
+          "T": true,
+          "DT": true
+        },
+        "base_DT": 0.306
+      },
+      {
+        "name": "Jawaharlal Nehru",
+        "event": "1917-11-19",
+        "hit": {
+          "D": false,
+          "T": true,
+          "DT": false
+        },
+        "base_DT": 0.247
+      },
+      {
+        "name": "Barack Obama",
+        "event": "1998-07-04",
+        "hit": {
+          "D": true,
+          "T": true,
+          "DT": true
+        },
+        "base_DT": 0.521
+      },
+      {
+        "name": "Elvis Presley",
+        "event": "1968-02-01",
+        "hit": {
+          "D": false,
+          "T": true,
+          "DT": false
+        },
+        "base_DT": 0.357
+      },
+      {
+        "name": "Meryl Streep",
+        "event": "1979-11-14",
+        "hit": {
+          "D": true,
+          "T": true,
+          "DT": true
+        },
+        "base_DT": 0.355
+      },
+      {
+        "name": "Donald Trump",
+        "event": "1977-12-31",
+        "hit": {
+          "D": true,
+          "T": false,
+          "DT": false
+        },
+        "base_DT": 0.149
+      },
+      {
+        "name": "Prince William",
+        "event": "2013-07-22",
+        "hit": {
+          "D": true,
+          "T": true,
+          "DT": true
+        },
+        "base_DT": 0.77
+      }
+    ]
+  }
+}
