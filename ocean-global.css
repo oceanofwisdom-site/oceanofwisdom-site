@@ -369,3 +369,12 @@ html body{top:0!important}
  .oow-mega a small{display:none}
  .oow-mega .oow-mega-king span{display:block}
 }
+/* Ministers point up to the king */
+.oow-king-link{position:relative;z-index:1;box-sizing:border-box;max-width:1120px;width:calc(100% - 2*clamp(16px,4vw,32px));margin:clamp(36px,5vw,56px) auto 0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px;padding:18px 24px;border-radius:16px;background:radial-gradient(circle at 90% 0,rgba(240,213,141,.18),transparent 60%),linear-gradient(135deg,#0e4d55,#072529);border:1px solid rgba(240,213,141,.45);font-family:'Noto Sans',sans-serif}
+.oow-king-link small{display:block;color:#6fe0d4;font:700 11.5px/1.2 'Noto Sans',sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.oow-king-link p{margin:6px 0 0;color:#e6edf3;font-size:15.5px;line-height:1.5}
+.oow-king-link div{flex:1 1 320px;min-width:0}
+.oow-king-link a{flex:0 0 auto;padding:12px 22px;border-radius:999px;background:#f0d58d;color:#0b2d33;font-weight:800;text-decoration:none}
+.oow-king-link a:hover,.oow-king-link a:focus-visible{background:#f6e2a6;outline:none}
+.oow-king-link+.oow-footer{margin-top:clamp(28px,4vw,44px)}
+@media print{.oow-king-link{display:none}}

@@ -144,6 +144,17 @@ if(!document.body.hasAttribute('data-oow-no-footer')){
   if(existing&&existing.parentNode){existing.parentNode.replaceChild(f,existing);}else{document.body.appendChild(f);}
 }
 
+/* ---- Ministers point up to the king: a short link to the Prophecy Engine above the footer ---- */
+(function(){
+  var p=location.pathname, MIN=/^\/(jyotish\/|calendar\/|sacred-calendar\.html|ancient-cosmology\.html|surya-siddhanta\.html)/;
+  if(!MIN.test(p)||document.querySelector('.oow-king-link'))return;
+  var jy=p.indexOf('/jyotish/')===0;
+  var a=document.createElement('aside');a.className='oow-king-link';a.setAttribute('aria-label','The Prophecy Engine');
+  a.innerHTML='<div><small>The Prophecy Engine</small><p>'+(jy?'See these rules applied to your own birth chart, with every line traced to its book.':'Your own birth chart, read from more than 60 classical books. Free and private.')+'</p></div><a href="/prophecy/">Begin your reading →</a>';
+  var foot=document.querySelector('footer.oow-footer');
+  if(foot&&foot.parentNode)foot.parentNode.insertBefore(a,foot);else document.body.appendChild(a);
+})();
+
 const ts=document.createElement('script');ts.src='/oow-translate.js';ts.defer=true;document.head.appendChild(ts);
 const vs=document.createElement('script');vs.src='/oow-visitors.js';vs.defer=true;document.head.appendChild(vs);
 })();
