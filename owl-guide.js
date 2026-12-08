@@ -77,6 +77,7 @@
     { t: "Cultures of the World", u: "/cultures-of-the-world.html", d: "Countries, languages, foods and living traditions.", k: "culture cultures countries food foods festival traditions world country संस्कृति देश भोजन त्योहार സംസ്കാരം ഭക്ഷണം பண்பாடு கலாச்சாரம் உணவு సంస్కృతి ಸಂಸ್ಕೃತಿ সংস্কৃতি" },
     { t: "What's coming: sacred calendar", u: "/sacred-calendar.html", d: "Upcoming sacred days and festivals.", k: "festival festivals upcoming holy days ekadashi diwali eid christmas त्योहार पर्व उत्सव ഉത്സവം திருவிழா పండుగ ಹಬ್ಬ উৎসব" },
     { t: "About Ocean of Wisdom", u: "/about.html", d: "Who makes this site and how.", k: "about who made creator author site website परिचय" },
+    { t: "Privacy", u: "/privacy.html", d: "What the site keeps and sends. Your birth details never leave your device.", k: "privacy private data stored store saved cookie cookies tracking ads advertising safe गोपनीयता डेटा സ്വകാര്യത தனியுரிமை" },
     { t: "Contact", u: "/contact.html", d: "Write to the site's maker.", k: "contact email message feedback संपर्क ബന്ധപ്പെടുക தொடர்பு సంప్రదించండి" }
   ];
 
