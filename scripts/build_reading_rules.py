@@ -409,6 +409,22 @@ def main():
                          for h, x in hs.items()} for pl, hs in gf['effects_by_house']['planets'].items()},
         'when': gf['when_in_the_sign']['rule'], 'modifiers': [m['rule'] for m in gf['modifiers']]}
 
+    # The Match report: the matching tables as stored (Muhurta Chintamani, Raman, KP Reader IV), with the
+    # 'never' wording kept out (no partner's death is ever shown)
+    mk = rd('match', 'marriage_kuta.json'); hz = rd('kp', 'reader_vi_horary.json')['business_partnership']
+    ak = mk['ashtakoota_MC']['kutas']; dp = mk['dasa_porutham_Raman']
+    out['match'] = {
+        'varna': ak['varna']['groups'], 'vashya_raman': {k: v for k, v in ak['vashya']['Raman_list'].items() if k != 'source'},
+        'yoni': ak['yoni']['animals'], 'yoni_enemies': ak['yoni']['great_enemies'], 'gana': ak['gana']['groups'], 'nadi': ak['nadi']['groups'],
+        'rajju': dp['rajju']['groups'], 'vedha': dp['vedha']['pairs'], 'dina': {k: dp['dina'][k] for k in ('best', 'moderate', 'bad')},
+        'mahendra': dp['mahendra']['good'],
+        'kuja_kp_cancel': mk['kuja_dosha_KP']['cancellations'], 'kuja_weight': mk['kuja_dosha_Raman']['weight'],
+        'harmony': mk['cross_chart_harmony_Raman_HTJ2']['rules'], 'each': mk['marriage_harmony_in_each_chart_Raman']['rules'],
+        'business_continue': hz['continue_or_break'], 'business_find': hz['have_a_partner'],
+        'sources': {'kuta': mk['ashtakoota_MC']['source'], 'porutham': dp['source'], 'kuja': mk['kuja_dosha_KP']['source'] + '; ' + mk['kuja_dosha_Raman']['source'],
+                    'harmony': mk['cross_chart_harmony_Raman_HTJ2']['source'], 'business': 'KP Reader VI (business partnership); KP Reader III (houses 2, 7, 10)'}
+    }
+
     # Every remaining illness name must have a Candid theme, or it cannot be shown at Candid level.
     names = set()
     for m in out['antar'].values():
