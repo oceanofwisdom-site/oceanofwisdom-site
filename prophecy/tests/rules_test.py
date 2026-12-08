@@ -657,5 +657,19 @@ def _pick(applies):
 for _i, _c in enumerate(_sel["test_cases"]):
     check(f"pvr selection case {_i + 1}", _pick(_c["applies"]) == _c["expect"], _pick(_c["applies"]))
 
+# 54. Tier 3 articles: pushkar navamsas are all ruled by benefics; Chandra Navamsa ages; themes valid; no death wording.
+_t3 = json.loads((ROOT / "parashara/tier3_articles.json").read_text(encoding="utf-8"))
+_LORD_OF = {"Aries":"Mars","Taurus":"Venus","Gemini":"Mercury","Cancer":"Moon","Leo":"Sun","Virgo":"Mercury","Libra":"Venus","Scorpio":"Mars","Sagittarius":"Jupiter","Capricorn":"Saturn","Aquarius":"Saturn","Pisces":"Jupiter"}
+_PUSH = {0: (7, 9), 1: (3, 5), 2: (6, 8), 3: (1, 3)}   # element index (sign % 4) -> pushkar navamsa numbers
+_NAV_START = {0: 0, 1: 9, 2: 6, 3: 3}                  # first navamsa: fire Aries, earth Capricorn, air Libra, water Cancer
+for _si, _sg in enumerate(_S):
+    for _n in _PUSH[_si % 4]:
+        _nav = _S[(_NAV_START[_si % 4] + _n - 1) % 12]
+        check(f"pushkar navamsa {_n} of {_sg} is benefic-ruled ({_nav})", _LORD_OF[_nav] in ("Moon", "Mercury", "Jupiter", "Venus"))
+_cn_age = lambda sign: 28 + _S.index(sign)
+check("chandra navamsa ages: Aries 28, Pisces 39, Virgo 33 (and 21), Aquarius 38 (and 26)", (_cn_age("Aries"), _cn_age("Pisces"), _cn_age("Virgo"), _cn_age("Virgo") - 12, _cn_age("Aquarius"), _cn_age("Aquarius") - 12) == (28, 39, 33, 21, 38, 26))
+check("tier3 gandanta themes valid", all(i in themes for i in _t3["gandanta"]["illness"]))
+check("tier3: no death wording", not _re.search(r"\b(death|die|dies|died|dead|longevity|life span)\b", json.dumps({k: v for k, v in _t3.items() if k != "not_used"}).lower()))
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)
