@@ -1,0 +1,3244 @@
+[
+ {
+  "local": "1972-08-15T02:53:00",
+  "utc_offset_hours": -7,
+  "utc": "1972-08-15T09:53:00",
+  "place": "Berkeley, California",
+  "lat": 37.86666666666667,
+  "lon": -122.26666666666667,
+  "zone": "PDT h7w (is daylight saving time)",
+  "rodden": "AA",
+  "name": "Ben Affleck",
+  "page": "Affleck,_Ben",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "2005-06-29",
+    "line": "Relationship : Marriage 29 June 2005 (Jennifer Garner)"
+   },
+   "career": {
+    "date": "1998-03-23",
+    "line": "Work : Prize 23 March 1998 (Oscar for Best Original Screenplay)"
+   },
+   "child": {
+    "date": "2005-12-01",
+    "line": "Family : Change in family responsibilities 1 December 2005 at 3:26 PM in Los Angeles, CA (daughter Violet born)"
+   }
+  }
+ },
+ {
+  "local": "1980-12-18T10:46:00",
+  "utc_offset_hours": -5,
+  "utc": "1980-12-18T15:46:00",
+  "place": "Staten Island, New York",
+  "lat": 40.583333333333336,
+  "lon": -74.15,
+  "zone": "EST h5w (is standard time)",
+  "rodden": "A",
+  "name": "Christina Aguilera",
+  "page": "Aguilera,_Christina",
+  "gender": "F",
+  "events": {
+   "marriage": {
+    "date": "2005-11-19",
+    "line": "Relationship : Marriage 19 November 2005 (Jordan Bratman in Rutherford, CA)"
+   },
+   "career": {
+    "date": "2007-02-11",
+    "line": "Work : Prize 11 February 2007 (Grammy)"
+   },
+   "child": {
+    "date": "2008-01-12",
+    "line": "Family : Change in family responsibilities 12 January 2008 at 10:05 PM in Los Angeles, CA (First child, a boy named Max)"
+   }
+  }
+ },
+ {
+  "local": "1958-03-14T10:50:00",
+  "utc_offset_hours": 1,
+  "utc": "1958-03-14T09:50:00",
+  "place": "Monte Carlo, Monaco",
+  "lat": 43.75,
+  "lon": 7.416666666666667,
+  "zone": "MET h1e (is standard time)",
+  "rodden": "AA",
+  "name": "Prince of Monaco Albert II",
+  "page": "Albert_II,_Prince_of_Monaco",
+  "gender": "M",
+  "events": {
+   "career": {
+    "date": "2005-07-12",
+    "line": "Work : Gain social status 12 July 2005 (Assumed the throne)"
+   },
+   "child": {
+    "date": "1992-03-04",
+    "line": "parent->child relationship with Grimaldi, Jazmin Grace (born 4 March 1992)"
+   }
+  }
+ },
+ {
+  "local": "1942-01-17T18:35:00",
+  "utc_offset_hours": -6,
+  "utc": "1942-01-18T00:35:00",
+  "place": "Louisville, Kentucky",
+  "lat": 38.25,
+  "lon": -85.76666666666667,
+  "zone": "CST h6w (is standard time)",
+  "rodden": "AA",
+  "name": "Muhammad Ali",
+  "page": "Ali,_Muhammad",
+  "gender": "M",
+  "events": {
+   "career": {
+    "date": "1960-10",
+    "line": "Work : New Career October 1960 (Began pro boxing)"
+   },
+   "child": {
+    "date": "1968-06-18",
+    "line": "parent->child relationship with Ali, Maryum (born 18 June 1968)"
+   }
+  }
+ },
+ {
+  "local": "1935-12-01T22:55:00",
+  "utc_offset_hours": -5,
+  "utc": "1935-12-02T03:55:00",
+  "place": "Bronx, New York",
+  "lat": 40.85,
+  "lon": -73.9,
+  "zone": "EST h5w (is standard time)",
+  "rodden": "AA",
+  "name": "Woody Allen",
+  "page": "Allen,_Woody",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1956-03-15",
+    "line": "Relationship : Marriage 15 March 1956 in Los Angeles (Harlene Rosen, 1st wife)"
+   },
+   "career": {
+    "date": "1965-10-10",
+    "line": "Work : Great Achievement 10 October 1965 in Manhattan (1st appearance on The Ed Sullivan Show)"
+   },
+   "child": {
+    "date": "1987-12-19",
+    "line": "parent->child relationship with Farrow, Ronan (born 19 December 1987)"
+   }
+  }
+ },
+ {
+  "local": "1969-02-11T22:22:00",
+  "utc_offset_hours": -8,
+  "utc": "1969-02-12T06:22:00",
+  "place": "Los Angeles, California",
+  "lat": 34.05,
+  "lon": -118.25,
+  "zone": "PST h8w (is standard time)",
+  "rodden": "AA",
+  "name": "Jennifer Aniston",
+  "page": "Aniston,_Jennifer",
+  "gender": "F",
+  "events": {
+   "marriage": {
+    "date": "2000-07-29",
+    "line": "Relationship : Marriage 29 July 2000 at 7:02 PM in Malibu (Brad Pitt)"
+   },
+   "career": {
+    "date": "2003-01",
+    "line": "Work : Prize January 2003 (Golden Globe award for best actress in a TV comedy)"
+   }
+  }
+ },
+ {
+  "local": "1950-08-15T11:50:00",
+  "utc_offset_hours": 1,
+  "utc": "1950-08-15T10:50:00",
+  "place": "London, England",
+  "lat": 51.5,
+  "lon": -0.16666666666666666,
+  "zone": "GDT h1e (is daylight saving time)",
+  "rodden": "AA",
+  "name": "Princess Royal Anne",
+  "page": "Anne,_Princess_Royal",
+  "gender": "F",
+  "events": {
+   "marriage": {
+    "date": "1973-11-14",
+    "line": "Relationship : Marriage 14 November 1973 (Mark Phillips)"
+   },
+   "child": {
+    "date": "1977-11-15",
+    "line": "parent->child relationship with Phillips, Peter (born 15 November 1977)"
+   }
+  }
+ },
+ {
+  "local": "1915-08-29T03:30:00",
+  "utc_offset_hours": 1,
+  "utc": "1915-08-29T02:30:00",
+  "place": "Stockholm, Sweden",
+  "lat": 59.333333333333336,
+  "lon": 18.05,
+  "zone": "MET h1e (is standard time)",
+  "rodden": "AA",
+  "name": "Ingrid Bergman",
+  "page": "Bergman,_Ingrid",
+  "gender": "F",
+  "events": {
+   "child": {
+    "date": "1950-02-02",
+    "line": "Family : Change in family responsibilities 2 February 1950 (Boy born, Robertino)"
+   }
+  }
+ },
+ {
+  "local": "1942-11-20T08:30:00",
+  "utc_offset_hours": -4,
+  "utc": "1942-11-20T12:30:00",
+  "place": "Scranton, Pennsylvania",
+  "lat": 41.416666666666664,
+  "lon": -75.66666666666667,
+  "zone": "EWT h4w (is war time)",
+  "rodden": "A",
+  "name": "Joe Biden",
+  "page": "Biden,_Joe",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1966-08-27",
+    "line": "Relationship : Marriage 27 August 1966 in Skaneateles (Neilia Hunter)"
+   },
+   "career": {
+    "date": "2006-12-26",
+    "line": "Work : Gain social status 26 December 2006 (Announced candidacy for President)"
+   },
+   "child": {
+    "date": "1969-02-03",
+    "line": "Family : Change in family responsibilities 3 February 1969 in Wilmington (Son, Beau Biden)"
+   }
+  }
+ },
+ {
+  "local": "1953-05-06T06:10:00",
+  "utc_offset_hours": 1,
+  "utc": "1953-05-06T05:10:00",
+  "place": "Edinburgh, Scotland",
+  "lat": 55.95,
+  "lon": -3.216666666666667,
+  "zone": "GDT h1e (is daylight saving time)",
+  "rodden": "AA",
+  "name": "Tony Blair",
+  "page": "Blair,_Tony",
+  "gender": "M",
+  "events": {
+   "career": {
+    "date": "1994-09-01",
+    "line": "Work : Gain social status 1 September 1994 (Leader of the Labour Party)"
+   },
+   "child": {
+    "date": "2000-05-20",
+    "line": "parent->child relationship with Blair, Leo (born 20 May 2000)"
+   }
+  }
+ },
+ {
+  "local": "1935-02-16T21:21:00",
+  "utc_offset_hours": -5,
+  "utc": "1935-02-17T02:21:00",
+  "place": "Detroit, Michigan",
+  "lat": 42.333333333333336,
+  "lon": -83.05,
+  "zone": "EST h5w (is standard time)",
+  "rodden": "AA",
+  "name": "Sonny Bono",
+  "page": "Bono,_Sonny",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1964-10-27",
+    "line": "Relationship : Marriage 27 October 1964 (Cher)"
+   },
+   "career": {
+    "date": "1965-06",
+    "line": "Work : Gain social status June 1965 (Hit song \"I Got You Babe\")"
+   },
+   "child": {
+    "date": "1969-03-04",
+    "line": "Family : Change in family responsibilities 4 March 1969 (Daughter Chastity born)"
+   }
+  }
+ },
+ {
+  "local": "1956-06-06T23:55:00",
+  "utc_offset_hours": 1,
+  "utc": "1956-06-06T22:55:00",
+  "place": "Stockholm, Sweden",
+  "lat": 59.333333333333336,
+  "lon": 18.05,
+  "zone": "MET h1e (is standard time)",
+  "rodden": "A",
+  "name": "Bj\u00f6rn Borg",
+  "page": "Borg,_Bjorn",
+  "gender": "M",
+  "events": {
+   "child": {
+    "date": "1985-09-18",
+    "line": "Family : Change in family responsibilities 18 September 1985 (Child born with girl friend Jannick Bjorline)"
+   }
+  }
+ },
+ {
+  "local": "1947-01-08T09:00:00",
+  "utc_offset_hours": 0,
+  "utc": "1947-01-08T09:00:00",
+  "place": "Brixton (London), England",
+  "lat": 51.483333333333334,
+  "lon": -0.1,
+  "zone": "GMT h0e (is standard time)",
+  "rodden": "A",
+  "name": "David Bowie",
+  "page": "Bowie,_David",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1970-03-19",
+    "line": "Relationship : Marriage 19 March 1970 (Angela Burnet)"
+   },
+   "career": {
+    "date": "1964-01",
+    "line": "Work : New Career January 1964 (Formed first band, The King Bees)"
+   },
+   "child": {
+    "date": "1971-05-28",
+    "line": "Family : Change in family responsibilities 28 May 1971 (Son born with Angie)"
+   }
+  }
+ },
+ {
+  "local": "1977-08-03T11:48:00",
+  "utc_offset_hours": -7,
+  "utc": "1977-08-03T18:48:00",
+  "place": "San Mateo, California",
+  "lat": 37.56666666666667,
+  "lon": -122.31666666666666,
+  "zone": "PDT h7w (is daylight saving time)",
+  "rodden": "AA",
+  "name": "Tom Brady",
+  "page": "Brady,_Tom",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "2009-02-26",
+    "line": "Relationship : Marriage 26 February 2009 at 6:00 PM in Santa Monica, CA (To Gisele Bundchen)"
+   },
+   "career": {
+    "date": "2002-02-03",
+    "line": "Work : Prize 3 February 2002 (MVP and Superbowl Championship)"
+   },
+   "child": {
+    "date": "2007-08-22",
+    "line": "Family : Change in family responsibilities 22 August 2007 (First child, a son John born)"
+   }
+  }
+ },
+ {
+  "local": "1950-07-18T07:00:00",
+  "utc_offset_hours": 1,
+  "utc": "1950-07-18T06:00:00",
+  "place": "Blackheath (London), England",
+  "lat": 51.46666666666667,
+  "lon": 0.016666666666666666,
+  "zone": "GDT h1e (is daylight saving time)",
+  "rodden": "A",
+  "name": "Richard Branson",
+  "page": "Branson,_Richard",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1972-07-22",
+    "line": "Relationship : Marriage 22 July 1972 (First wife)"
+   }
+  }
+ },
+ {
+  "local": "1969-02-05T05:21:00",
+  "utc_offset_hours": -5,
+  "utc": "1969-02-05T10:21:00",
+  "place": "Boston, Massachusetts",
+  "lat": 42.36666666666667,
+  "lon": -71.06666666666666,
+  "zone": "EST h5w (is standard time)",
+  "rodden": "AA",
+  "name": "Bobby Brown",
+  "page": "Brown,_Bobby",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1992-07",
+    "line": "Relationship : Marriage July 1992 (First marriage, Whitney Houston)"
+   },
+   "child": {
+    "date": "1993-03-04",
+    "line": "parent->child relationship with Brown, Bobbi Kristina (born 4 March 1993)"
+   }
+  }
+ },
+ {
+  "local": "1930-08-30T15:00:00",
+  "utc_offset_hours": -6,
+  "utc": "1930-08-30T21:00:00",
+  "place": "Omaha, Nebraska",
+  "lat": 41.266666666666666,
+  "lon": -95.93333333333334,
+  "zone": "CST h6w (is standard time)",
+  "rodden": "A",
+  "name": "Warren Buffett",
+  "page": "Buffett,_Warren",
+  "gender": "M",
+  "events": {
+   "career": {
+    "date": "2006-06-25",
+    "line": "Work : Gain social status 25 June 2006 (Decision to donate most of his fortune to charity)"
+   }
+  }
+ },
+ {
+  "local": "1980-07-20T17:00:00",
+  "utc_offset_hours": -3,
+  "utc": "1980-07-20T20:00:00",
+  "place": "Tr\u00eas de Maio (Rio Grande do Sul), Brazil",
+  "lat": -27.773333333333333,
+  "lon": -54.24,
+  "zone": "BZT h3w (is standard time)",
+  "rodden": "AA",
+  "name": "Gisele B\u00fcndchen",
+  "page": "Bundchen,_Gisele",
+  "gender": "F",
+  "events": {
+   "marriage": {
+    "date": "2009-02-26",
+    "line": "Relationship : Marriage 26 February 2009 (married Tom Brady)"
+   },
+   "child": {
+    "date": "2012-12-05",
+    "line": "Family : Change in family responsibilities 5 December 2012 (gave birth to daughter Vivian Lake Brady)"
+   }
+  }
+ },
+ {
+  "local": "1957-01-23T09:27:00",
+  "utc_offset_hours": 1,
+  "utc": "1957-01-23T08:27:00",
+  "place": "Monte Carlo, Monaco",
+  "lat": 43.75,
+  "lon": 7.416666666666667,
+  "zone": "MET h1e (is standard time)",
+  "rodden": "A",
+  "name": "Princess of Monaco Caroline",
+  "page": "Caroline,_Princess_of_Monaco",
+  "gender": "F",
+  "events": {
+   "marriage": {
+    "date": "1978-06",
+    "line": "Relationship : Marriage June 1978 (Philippe Junot, 27 months)"
+   },
+   "child": {
+    "date": "1984-06-08",
+    "line": "Family : Change in family responsibilities 8 June 1984 (Son Andrea born)"
+   }
+  }
+ },
+ {
+  "local": "1924-10-01T07:00:00",
+  "utc_offset_hours": -6,
+  "utc": "1924-10-01T13:00:00",
+  "place": "Plains, Georgia (US)",
+  "lat": 32.03333333333333,
+  "lon": -84.4,
+  "zone": "CST h6w (is standard time)",
+  "rodden": "AA",
+  "name": "Jimmy Carter",
+  "page": "Carter,_Jimmy",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1946-07-07",
+    "line": "Relationship : Marriage 7 July 1946 (Rosalynn Smith)"
+   },
+   "career": {
+    "date": "1977-01-20",
+    "line": "Work : Gain social status 20 January 1977 (Sworn in as U.S. President)"
+   },
+   "child": {
+    "date": "1950-04-12",
+    "line": "parent->child relationship with Carter, Chip (born 12 April 1950)"
+   }
+  }
+ },
+ {
+  "local": "1948-11-14T21:14:00",
+  "utc_offset_hours": 0,
+  "utc": "1948-11-14T21:14:00",
+  "place": "London, England",
+  "lat": 51.5,
+  "lon": -0.16666666666666666,
+  "zone": "GMT h0e (is standard time)",
+  "rodden": "A",
+  "name": "King of the United Kingdom Charles III",
+  "page": "Charles_III,_King_of_the_United_Kingdom",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1981-07-29",
+    "line": "Relationship : Marriage 29 July 1981 (Diana Spencer)"
+   },
+   "career": {
+    "date": "2022-09-08",
+    "line": "Work : Gain social status 8 September 2022 at 3:11 PM in Balmoral Castle (Ascended to UK throne)"
+   },
+   "child": {
+    "date": "1982-06-21",
+    "line": "parent->child relationship with William, Prince of Wales (born 21 June 1982)"
+   }
+  }
+ },
+ {
+  "local": "1946-05-20T07:25:00",
+  "utc_offset_hours": -8,
+  "utc": "1946-05-20T15:25:00",
+  "place": "El Centro, California",
+  "lat": 32.8,
+  "lon": -115.56666666666666,
+  "zone": "PST h8w (is standard time)",
+  "rodden": "AA",
+  "name": "Cher",
+  "page": "Cher",
+  "gender": "F",
+  "events": {
+   "marriage": {
+    "date": "1964-10-27",
+    "line": "Relationship : Marriage 27 October 1964 (Sonny Bono)"
+   },
+   "career": {
+    "date": "1965-06",
+    "line": "Work : Gain social status June 1965 (I Got You Baby sold three million)"
+   },
+   "child": {
+    "date": "1969-03-04",
+    "line": "Family : Change in family responsibilities 4 March 1969 (Daughter Chastity born)"
+   }
+  }
+ },
+ {
+  "local": "1874-11-30T01:30:00",
+  "utc_offset_hours": 0,
+  "utc": "1874-11-30T01:30:00",
+  "place": "Woodstock, England",
+  "lat": 51.86666666666667,
+  "lon": -1.35,
+  "zone": "GMT h0e (is standard time)",
+  "rodden": "A",
+  "name": "Winston Churchill",
+  "page": "Churchill,_Winston",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1908-09-12",
+    "line": "Relationship : Marriage 12 September 1908 (Clementine Hozier)"
+   },
+   "child": {
+    "date": "1911-05-28",
+    "line": "parent->child relationship with Churchill, Randolph (born 28 May 1911)"
+   }
+  }
+ },
+ {
+  "local": "1946-08-19T08:51:00",
+  "utc_offset_hours": -6,
+  "utc": "1946-08-19T14:51:00",
+  "place": "Hope, Arkansas",
+  "lat": 33.666666666666664,
+  "lon": -93.58333333333333,
+  "zone": "CST h6w (is standard time)",
+  "rodden": "A",
+  "name": "Bill Clinton",
+  "page": "Clinton,_Bill",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1975-10",
+    "line": "Relationship : Marriage October 1975 (Hillary Rodham)"
+   },
+   "career": {
+    "date": "1984-11-02",
+    "line": "Work : Gain social status 2 November 1984 (Elected to third term as Governor)"
+   },
+   "child": {
+    "date": "1980-02-27",
+    "line": "Family : Change in family responsibilities 27 February 1980 (Daughter Chelsea Victoria born)"
+   }
+  }
+ },
+ {
+  "local": "1947-10-26T18:45:00",
+  "utc_offset_hours": -6,
+  "utc": "1947-10-27T00:45:00",
+  "place": "Chicago, Illinois",
+  "lat": 41.85,
+  "lon": -87.65,
+  "zone": "CST h6w (is standard time)",
+  "rodden": "AA",
+  "name": "Hillary Clinton",
+  "page": "Clinton,_Hillary",
+  "gender": "F",
+  "events": {
+   "marriage": {
+    "date": "1975-10-11",
+    "line": "Relationship : Marriage 11 October 1975 (Bill Clinton)"
+   },
+   "career": {
+    "date": "1993-01-20",
+    "line": "Work : Gain social status 20 January 1993 at 11:59 AM in Washington, DC (husband sworn in to office as U.S. President)"
+   },
+   "child": {
+    "date": "1980-02-27",
+    "line": "parent->child relationship with Clinton, Chelsea (born 27 February 1980)"
+   }
+  }
+ },
+ {
+  "local": "1930-08-25T18:05:00",
+  "utc_offset_hours": 1,
+  "utc": "1930-08-25T17:05:00",
+  "place": "Edinburgh, Scotland",
+  "lat": 55.95,
+  "lon": -3.216666666666667,
+  "zone": "GDT h1e (is daylight saving time)",
+  "rodden": "AA",
+  "name": "Sean Connery",
+  "page": "Connery,_Sean",
+  "gender": "M",
+  "events": {
+   "career": {
+    "date": "2000-07-05",
+    "line": "Work : Great Achievement 5 July 2000 (Knighted)"
+   },
+   "child": {
+    "date": "1963-01-11",
+    "line": "Family : Change in family responsibilities 11 January 1963 (Son Jason born)"
+   }
+  }
+ },
+ {
+  "local": "1939-04-07T01:38:00",
+  "utc_offset_hours": -5,
+  "utc": "1939-04-07T06:38:00",
+  "place": "Detroit, Michigan",
+  "lat": 42.333333333333336,
+  "lon": -83.05,
+  "zone": "EST h5w (is standard time)",
+  "rodden": "AA",
+  "name": "Francis Ford Coppola",
+  "page": "Coppola,_Francis_Ford",
+  "gender": "M",
+  "events": {
+   "child": {
+    "date": "1963-09-17",
+    "line": "parent->child relationship with Coppola, Gian-Carlo (born 17 September 1963)"
+   }
+  }
+ },
+ {
+  "local": "1867-11-07T12:00:00",
+  "utc_offset_hours": 1.4,
+  "utc": "1867-11-07T10:36:00",
+  "place": "Warsaw, Poland",
+  "lat": 52.25,
+  "lon": 21.0,
+  "zone": "LMT m21e0 (is local mean time)",
+  "rodden": "AA",
+  "name": "Marie Curie",
+  "page": "Curie,_Marie",
+  "gender": "F",
+  "events": {
+   "career": {
+    "date": "1903-06-15",
+    "line": "Work : Prize 15 June 1903 (Nobel Prize for Physics)"
+   },
+   "child": {
+    "date": "1897-09-12",
+    "line": "parent->child relationship with Joliot-Curie, Ir\u00e8ne (born 12 September 1897)"
+   }
+  }
+ },
+ {
+  "local": "1970-10-08T15:22:00",
+  "utc_offset_hours": -4,
+  "utc": "1970-10-08T19:22:00",
+  "place": "Boston, Massachusetts",
+  "lat": 42.36666666666667,
+  "lon": -71.06666666666666,
+  "zone": "EDT h4w (is daylight saving time)",
+  "rodden": "AA",
+  "name": "Matt Damon",
+  "page": "Damon,_Matt",
+  "gender": "M",
+  "events": {
+   "career": {
+    "date": "1998-03-23",
+    "line": "Work : Prize 23 March 1998 (Oscar for Best Screenplay)"
+   },
+   "child": {
+    "date": "2006-06-11",
+    "line": "Family : Change in family responsibilities 11 June 2006 (Daughter Isabella)"
+   }
+  }
+ },
+ {
+  "local": "1943-08-17T03:00:00",
+  "utc_offset_hours": -4,
+  "utc": "1943-08-17T07:00:00",
+  "place": "Brooklyn (Kings County), New York",
+  "lat": 40.63333333333333,
+  "lon": -73.93333333333334,
+  "zone": "EWT h4w (is war time)",
+  "rodden": "A",
+  "name": "Robert De Niro",
+  "page": "De_Niro,_Robert",
+  "gender": "M",
+  "events": {
+   "child": {
+    "date": "1976-11-09",
+    "line": "parent->child relationship with De Niro, Raphael (born 9 November 1976)"
+   }
+  }
+ },
+ {
+  "local": "1963-06-09T08:44:00",
+  "utc_offset_hours": -5,
+  "utc": "1963-06-09T13:44:00",
+  "place": "Owensboro, Kentucky",
+  "lat": 37.766666666666666,
+  "lon": -87.11666666666666,
+  "zone": "CDT h5w (is daylight saving time)",
+  "rodden": "AA",
+  "name": "Johnny Depp",
+  "page": "Depp,_Johnny",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "2015-02-03",
+    "line": "Relationship : Marriage 3 February 2015 in Los Angeles (Amber Heard)"
+   },
+   "career": {
+    "date": "2003-11",
+    "line": "Work : Gain social status November 2003 (named \"Sexiest Man Alive\" by People magazine)"
+   },
+   "child": {
+    "date": "1999-05-27",
+    "line": "Family : Change in family responsibilities 27 May 1999 (Daughter Lily-Rose born)"
+   }
+  }
+ },
+ {
+  "local": "1974-11-11T02:47:00",
+  "utc_offset_hours": -8,
+  "utc": "1974-11-11T10:47:00",
+  "place": "Los Angeles, California",
+  "lat": 34.05,
+  "lon": -118.25,
+  "zone": "PST h8w (is standard time)",
+  "rodden": "AA",
+  "name": "Leonardo DiCaprio",
+  "page": "DiCaprio,_Leonardo",
+  "gender": "M",
+  "events": {
+   "career": {
+    "date": "2016-02-28",
+    "line": "Work : Prize 28 February 2016 in Hollywood (Oscar for Best Actor for \"The Revenant\")"
+   }
+  }
+ },
+ {
+  "local": "1961-07-01T19:45:00",
+  "utc_offset_hours": 1,
+  "utc": "1961-07-01T18:45:00",
+  "place": "Sandringham, England",
+  "lat": 52.833333333333336,
+  "lon": 0.5,
+  "zone": "BST h1e (is daylight saving time)",
+  "rodden": "A",
+  "name": "Princess of Wales Diana",
+  "page": "Diana,_Princess_of_Wales",
+  "gender": "F",
+  "events": {
+   "marriage": {
+    "date": "1981-07-29",
+    "line": "Relationship : Marriage 29 July 1981 at 11:17 AM in London, England (Prince Charles)"
+   },
+   "child": {
+    "date": "1982-06-21",
+    "line": "parent->child relationship with William, Prince of Wales (born 21 June 1982)"
+   }
+  }
+ },
+ {
+  "local": "1968-03-30T12:15:00",
+  "utc_offset_hours": -5,
+  "utc": "1968-03-30T17:15:00",
+  "place": "Charlemagne, Quebec (CAN)",
+  "lat": 45.71666666666667,
+  "lon": -73.48333333333333,
+  "zone": "EST h5w (is standard time)",
+  "rodden": "A",
+  "name": "Celine Dion",
+  "page": "Dion,_Celine",
+  "gender": "F",
+  "events": {
+   "career": {
+    "date": "1998-05-01",
+    "line": "Work : Prize 1 May 1998 (Insignia of an Officer in the Order of Canada)"
+   },
+   "child": {
+    "date": "2001-01-25",
+    "line": "Family : Change in family responsibilities 25 January 2001 at 01:00 AM in Palm Beach, FL (birth of son)"
+   }
+  }
+ },
+ {
+  "local": "1916-12-09T10:15:00",
+  "utc_offset_hours": -5,
+  "utc": "1916-12-09T15:15:00",
+  "place": "Amsterdam, New York",
+  "lat": 42.93333333333333,
+  "lon": -74.18333333333334,
+  "zone": "EST h5w (is standard time)",
+  "rodden": "AA",
+  "name": "Kirk Douglas",
+  "page": "Douglas,_Kirk",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1943-11-02",
+    "line": "Relationship : Marriage 2 November 1943 (Diana Dill)"
+   },
+   "child": {
+    "date": "1944-09-25",
+    "line": "parent->child relationship with Douglas, Michael (born 25 September 1944)"
+   }
+  }
+ },
+ {
+  "local": "1944-09-25T10:30:00",
+  "utc_offset_hours": -4,
+  "utc": "1944-09-25T14:30:00",
+  "place": "New Brunswick, New Jersey",
+  "lat": 40.483333333333334,
+  "lon": -74.45,
+  "zone": "EWT h4w (is war time)",
+  "rodden": "AA",
+  "name": "Michael Douglas",
+  "page": "Douglas,_Michael",
+  "gender": "M",
+  "events": {
+   "career": {
+    "date": "1988-04-11",
+    "line": "Work : Prize 11 April 1988 (Oscar for Wall Street)"
+   },
+   "child": {
+    "date": "2000-08-08",
+    "line": "Family : Change in family responsibilities 8 August 2000 at 5:52 PM in Los Angeles (Son Dylan Michael born)"
+   }
+  }
+ },
+ {
+  "local": "1941-05-24T21:05:00",
+  "utc_offset_hours": -6,
+  "utc": "1941-05-25T03:05:00",
+  "place": "Duluth, Minnesota",
+  "lat": 46.78333333333333,
+  "lon": -92.1,
+  "zone": "CST h6w (is standard time)",
+  "rodden": "AA",
+  "name": "Bob Dylan",
+  "page": "Dylan,_Bob",
+  "gender": "M",
+  "events": {
+   "career": {
+    "date": "1962-03",
+    "line": "Work : New Career March 1962 (First album released)"
+   }
+  }
+ },
+ {
+  "local": "1930-05-31T17:35:00",
+  "utc_offset_hours": -8,
+  "utc": "1930-06-01T01:35:00",
+  "place": "San Francisco, California",
+  "lat": 37.78333333333333,
+  "lon": -122.41666666666667,
+  "zone": "PST h8w (is standard time)",
+  "rodden": "AA",
+  "name": "Clint Eastwood",
+  "page": "Eastwood,_Clint",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1996-03-31",
+    "line": "Relationship : Marriage 31 March 1996 (Dina Ruiz)"
+   },
+   "career": {
+    "date": "1993-03-29",
+    "line": "Work : Prize 29 March 1993 (\"Unforgiven\" won Oscar for Best Picture)"
+   },
+   "child": {
+    "date": "1972-05-22",
+    "line": "parent->child relationship with Eastwood, Alison (born 22 May 1972)"
+   }
+  }
+ },
+ {
+  "local": "1964-03-10T20:20:00",
+  "utc_offset_hours": 0,
+  "utc": "1964-03-10T20:20:00",
+  "place": "London, England",
+  "lat": 51.5,
+  "lon": -0.16666666666666666,
+  "zone": "GMT h0e (is standard time)",
+  "rodden": "A",
+  "name": "Duke of Edinburgh Edward",
+  "page": "Edward,_Duke_of_Edinburgh",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1999-06-19",
+    "line": "Relationship : Marriage 19 June 1999 (Sophie Rhys Jones)"
+   },
+   "career": {
+    "date": "2023-03-10",
+    "line": "Work : Gain social status 10 March 2023 (Became Duke of Edinburgh)"
+   },
+   "child": {
+    "date": "2003-11-08",
+    "line": "Family : Change in family responsibilities 8 November 2003 at 11:32 PM in London (Birth of first child, daughter)"
+   }
+  }
+ },
+ {
+  "local": "1879-03-14T11:30:00",
+  "utc_offset_hours": 0.6666666666666666,
+  "utc": "1879-03-14T10:50:00",
+  "place": "Ulm, Germany",
+  "lat": 48.4,
+  "lon": 10.0,
+  "zone": "LMT m10e0 (is local mean time)",
+  "rodden": "AA",
+  "name": "Albert Einstein",
+  "page": "Einstein,_Albert",
+  "gender": "M",
+  "events": {
+   "child": {
+    "date": "1904-05-14",
+    "line": "Family : Change in family responsibilities 14 May 1904 (Birth of son Hans)"
+   }
+  }
+ },
+ {
+  "local": "1926-04-21T02:40:00",
+  "utc_offset_hours": 1,
+  "utc": "1926-04-21T01:40:00",
+  "place": "Mayfair (London), England",
+  "lat": 51.5,
+  "lon": -0.15,
+  "zone": "GDT h1e (is daylight saving time)",
+  "rodden": "AA",
+  "name": "Queen of the United Kingdom Elizabeth II",
+  "page": "Elizabeth_II,_Queen_of_the_United_Kingdom",
+  "gender": "F",
+  "events": {
+   "marriage": {
+    "date": "1947-11-20",
+    "line": "Relationship : Marriage 20 November 1947 (Prince Philip of Greece)"
+   },
+   "career": {
+    "date": "1952-02",
+    "line": "Work : Gain social status February 1952 (Queen after her father's death)"
+   },
+   "child": {
+    "date": "1948-11-14",
+    "line": "Family : Change in family responsibilities 14 November 1948 (Son Charles born)"
+   }
+  }
+ },
+ {
+  "local": "1945-02-09T11:27:00",
+  "utc_offset_hours": -7,
+  "utc": "1945-02-09T18:27:00",
+  "place": "Los Angeles, California",
+  "lat": 34.05,
+  "lon": -118.25,
+  "zone": "PWT h7w (is war time)",
+  "rodden": "AA",
+  "name": "Mia Farrow",
+  "page": "Farrow,_Mia",
+  "gender": "F",
+  "events": {
+   "marriage": {
+    "date": "1966-07-19",
+    "line": "Relationship : Marriage 19 July 1966 at 5:20 PM in Las Vegas, NV (Frank Sinatra)"
+   },
+   "child": {
+    "date": "1970-02-26",
+    "line": "Family : Change in family responsibilities 26 February 1970 (Twin sons with Previn)"
+   }
+  }
+ },
+ {
+  "local": "1981-08-08T08:40:00",
+  "utc_offset_hours": 2,
+  "utc": "1981-08-08T06:40:00",
+  "place": "Basel, Switzerland",
+  "lat": 47.55,
+  "lon": 7.583333333333333,
+  "zone": "MEDT h2e (is daylight saving time)",
+  "rodden": "A",
+  "name": "Roger Federer",
+  "page": "Federer,_Roger",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "2009-04-12",
+    "line": "Relationship : Marriage 12 April 2009 (Miroslava \"Mirka\" Vavrinec)"
+   },
+   "career": {
+    "date": "2009-07",
+    "line": "Work : Prize July 2009 (Wimbledon)"
+   },
+   "child": {
+    "date": "2009-07-23",
+    "line": "Family : Change in family responsibilities 23 July 2009 (Birth of twin girls)"
+   }
+  }
+ },
+ {
+  "local": "1959-10-15T09:03:00",
+  "utc_offset_hours": 0,
+  "utc": "1959-10-15T09:03:00",
+  "place": "London, England",
+  "lat": 51.5,
+  "lon": -0.16666666666666666,
+  "zone": "GMT h0e (is standard time)",
+  "rodden": "A",
+  "name": "Sarah Ferguson",
+  "page": "Ferguson,_Sarah",
+  "gender": "F",
+  "events": {
+   "marriage": {
+    "date": "1986-07-23",
+    "line": "Relationship : Marriage 23 July 1986 (Prince Andrew)"
+   },
+   "child": {
+    "date": "1988-08-08",
+    "line": "Family : Change in family responsibilities 8 August 1988 (Daughter Beatrice)"
+   }
+  }
+ },
+ {
+  "local": "1937-12-21T09:14:00",
+  "utc_offset_hours": -5,
+  "utc": "1937-12-21T14:14:00",
+  "place": "Manhattan, New York",
+  "lat": 40.766666666666666,
+  "lon": -73.98333333333333,
+  "zone": "EST h5w (is standard time)",
+  "rodden": "AA",
+  "name": "Jane Fonda",
+  "page": "Fonda,_Jane",
+  "gender": "F",
+  "events": {
+   "marriage": {
+    "date": "1965-08-14",
+    "line": "Relationship : Marriage 14 August 1965 (First marriage, Roger Vadim)"
+   },
+   "career": {
+    "date": "1972-04-10",
+    "line": "Work : Prize 10 April 1972 (Oscar for \"Klute\")"
+   },
+   "child": {
+    "date": "1968-09-28",
+    "line": "parent->child relationship with Vadim, Vanessa (born 28 September 1968)"
+   }
+  }
+ },
+ {
+  "local": "1913-07-14T00:43:00",
+  "utc_offset_hours": -6,
+  "utc": "1913-07-14T06:43:00",
+  "place": "Omaha, Nebraska",
+  "lat": 41.266666666666666,
+  "lon": -95.93333333333334,
+  "zone": "CST h6w (is standard time)",
+  "rodden": "AA",
+  "name": "Gerald Ford",
+  "page": "Ford,_Gerald",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1948-10-15",
+    "line": "Relationship : Marriage 15 October 1948 (Elizabeth Bloomer)"
+   },
+   "career": {
+    "date": "1941-06-07",
+    "line": "Work : New Career 7 June 1941 (Passed the bar)"
+   },
+   "child": {
+    "date": "1950-03-14",
+    "line": "parent->child relationship with Ford, Michael (born 14 March 1950)"
+   }
+  }
+ },
+ {
+  "local": "1856-05-06T18:30:00",
+  "utc_offset_hours": 0.9622222222222222,
+  "utc": "1856-05-06T17:32:16",
+  "place": "Freiberg/M\u00e4hren, Czech Republic",
+  "lat": 49.65,
+  "lon": 18.166666666666668,
+  "zone": "LST m14e26 (is standard time)",
+  "rodden": "AA",
+  "name": "Sigmund Freud",
+  "page": "Freud,_Sigmund",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1886-09",
+    "line": "Relationship : Marriage September 1886 (Martha Bernays)"
+   },
+   "child": {
+    "date": "1895-12-03",
+    "line": "parent->child relationship with Freud, Anna (born 3 December 1895)"
+   }
+  }
+ },
+ {
+  "local": "1917-11-19T23:11:00",
+  "utc_offset_hours": 5.5,
+  "utc": "1917-11-19T17:41:00",
+  "place": "Allahabad, India",
+  "lat": 25.45,
+  "lon": 81.85,
+  "zone": "IST h5e30 (is standard time)",
+  "rodden": "A",
+  "name": "Indira Gandhi",
+  "page": "Gandhi,_Indira",
+  "gender": "F",
+  "events": {
+   "child": {
+    "date": "1944-08-20",
+    "line": "parent->child relationship with Gandhi, Rajiv (born 20 August 1944)"
+   }
+  }
+ },
+ {
+  "local": "1944-08-20T06:34:00",
+  "utc_offset_hours": 4.855555555555555,
+  "utc": "1944-08-20T01:42:40",
+  "place": "Bombay, India",
+  "lat": 18.966666666666665,
+  "lon": 72.83333333333333,
+  "zone": "LMT m72e50 (is local mean time)",
+  "rodden": "AA",
+  "name": "Rajiv Gandhi",
+  "page": "Gandhi,_Rajiv",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1968-02-25",
+    "line": "Relationship : Marriage 25 February 1968 (Sonia Maino)"
+   },
+   "child": {
+    "date": "1970-06-19",
+    "line": "parent->child relationship with Gandhi, Rahul (born 19 June 1970)"
+   }
+  }
+ },
+ {
+  "local": "1946-12-14T09:27:00",
+  "utc_offset_hours": 5.5,
+  "utc": "1946-12-14T03:57:00",
+  "place": "Delhi, India",
+  "lat": 28.666666666666668,
+  "lon": 77.21666666666667,
+  "zone": "IST h5e30 (is standard time)",
+  "rodden": "AA",
+  "name": "Sanjay Gandhi",
+  "page": "Gandhi,_Sanjay",
+  "gender": "M",
+  "events": {
+   "child": {
+    "date": "1980-03-13",
+    "line": "parent->child relationship with Gandhi, Varun (born 13 March 1980)"
+   }
+  }
+ },
+ {
+  "local": "1946-12-09T21:30:00",
+  "utc_offset_hours": 1,
+  "utc": "1946-12-09T20:30:00",
+  "place": "Lusiana, Italy",
+  "lat": 45.78333333333333,
+  "lon": 11.566666666666666,
+  "zone": "MET h1e (is standard time)",
+  "rodden": "AA",
+  "name": "Sonia Gandhi",
+  "page": "Gandhi,_Sonia",
+  "gender": "F",
+  "events": {
+   "marriage": {
+    "date": "1968-02-25",
+    "line": "Relationship : Marriage 25 February 1968 (Rajiv Gandhi)"
+   },
+   "career": {
+    "date": "1998-01-11",
+    "line": "Work : New Career 11 January 1998 (Gave first political speech as candidate)"
+   },
+   "child": {
+    "date": "1970-06-19",
+    "line": "parent->child relationship with Gandhi, Rahul (born 19 June 1970)"
+   }
+  }
+ },
+ {
+  "local": "1955-10-28T22:00:00",
+  "utc_offset_hours": -8,
+  "utc": "1955-10-29T06:00:00",
+  "place": "Seattle, Washington",
+  "lat": 47.6,
+  "lon": -122.33333333333333,
+  "zone": "PST h8w (is standard time)",
+  "rodden": "A",
+  "name": "Bill Gates",
+  "page": "Gates,_Bill",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1994-01-01",
+    "line": "Relationship : Marriage 1 January 1994 (Melinda French)"
+   },
+   "child": {
+    "date": "1996-04-26",
+    "line": "Family : Change in family responsibilities 26 April 1996 (Daughter Jennifer born)"
+   }
+  }
+ },
+ {
+  "local": "1948-03-31T12:53:00",
+  "utc_offset_hours": -5,
+  "utc": "1948-03-31T17:53:00",
+  "place": "Washington, District of Columbia",
+  "lat": 38.9,
+  "lon": -77.03333333333333,
+  "zone": "EST h5w (is standard time)",
+  "rodden": "AA",
+  "name": "Al Gore",
+  "page": "Gore,_Al",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1970-05-19",
+    "line": "Relationship : Marriage 19 May 1970 (Mary Aitcheson, \"Tipper\")"
+   },
+   "career": {
+    "date": "2000-03-07",
+    "line": "Work : Gain social status 7 March 2000 (Won primaries)"
+   },
+   "child": {
+    "date": "1973-08-06",
+    "line": "Family : Change in family responsibilities 6 August 1973 (Daughter Karenna born, Nashville)"
+   }
+  }
+ },
+ {
+  "local": "1969-06-14T04:40:00",
+  "utc_offset_hours": 1,
+  "utc": "1969-06-14T03:40:00",
+  "place": "Mannheim, Germany",
+  "lat": 49.483333333333334,
+  "lon": 8.483333333333333,
+  "zone": "MET h1e (is standard time)",
+  "rodden": "AA",
+  "name": "Steffi Graf",
+  "page": "Graf,_Steffi",
+  "gender": "F",
+  "events": {
+   "marriage": {
+    "date": "2001-10-22",
+    "line": "Relationship : Marriage 22 October 2001 (Andre Agassi)"
+   },
+   "child": {
+    "date": "2001-10-26",
+    "line": "Family : Change in family responsibilities 26 October 2001 (Son Jaden born)"
+   }
+  }
+ },
+ {
+  "local": "1961-01-26T07:45:00",
+  "utc_offset_hours": -5,
+  "utc": "1961-01-26T12:45:00",
+  "place": "Brantford, Ontario (CAN)",
+  "lat": 43.13333333333333,
+  "lon": -80.26666666666667,
+  "zone": "EST h5w (is standard time)",
+  "rodden": "AA",
+  "name": "Wayne Gretzky",
+  "page": "Gretzky,_Wayne",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1988-07-17",
+    "line": "Relationship : Marriage 17 July 1988 in Edmonton (Married Janet Jones)"
+   },
+   "career": {
+    "date": "1982-01-09",
+    "line": "Work : Prize 9 January 1982 (Named Star Athlete of the Year)"
+   },
+   "child": {
+    "date": "1988-12-19",
+    "line": "parent->child relationship with Gretzky, Paulina (born 19 December 1988)"
+   }
+  }
+ },
+ {
+  "local": "1956-07-09T11:17:00",
+  "utc_offset_hours": -7,
+  "utc": "1956-07-09T18:17:00",
+  "place": "Concord, California",
+  "lat": 37.983333333333334,
+  "lon": -122.03333333333333,
+  "zone": "PDT h7w (is daylight saving time)",
+  "rodden": "AA",
+  "name": "Tom Hanks",
+  "page": "Hanks,_Tom",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1988-03-30",
+    "line": "Relationship : Marriage 30 March 1988 (Rita Wilson)"
+   },
+   "career": {
+    "date": "1994-03-21",
+    "line": "Work : Prize 21 March 1994 (Oscar Best Actor for \"Philadelphia\")"
+   },
+   "child": {
+    "date": "1977-11-24",
+    "line": "Family : Change in family responsibilities 24 November 1977 (Birth of son, Colin Hanks)"
+   }
+  }
+ },
+ {
+  "local": "1964-10-20T21:28:00",
+  "utc_offset_hours": -7,
+  "utc": "1964-10-21T04:28:00",
+  "place": "Oakland, California",
+  "lat": 37.8,
+  "lon": -122.26666666666667,
+  "zone": "PDT h7w (is daylight saving time)",
+  "rodden": "AA",
+  "name": "Kamala Harris",
+  "page": "Harris,_Kamala",
+  "gender": "F",
+  "events": {
+   "marriage": {
+    "date": "2014-08-22",
+    "line": "Relationship : Marriage 22 August 2014 (Douglas Emhoff)"
+   },
+   "career": {
+    "date": "2016-11-08",
+    "line": "Work : New Career 8 November 2016 (Elected to US senate)"
+   }
+  }
+ },
+ {
+  "local": "1943-02-25T00:10:00",
+  "utc_offset_hours": 1,
+  "utc": "1943-02-24T23:10:00",
+  "place": "Liverpool, England",
+  "lat": 53.416666666666664,
+  "lon": -2.9166666666666665,
+  "zone": "GDT h1e (is daylight saving time)",
+  "rodden": "A",
+  "name": "George Harrison",
+  "page": "Harrison,_George",
+  "gender": "M",
+  "events": {
+   "career": {
+    "date": "2004-03-15",
+    "line": "Work : Prize 15 March 2004 (posthumously inducted into Rock and Roll Hall of Fame)"
+   }
+  }
+ },
+ {
+  "local": "1984-09-15T16:20:00",
+  "utc_offset_hours": 1,
+  "utc": "1984-09-15T15:20:00",
+  "place": "Paddington, England",
+  "lat": 51.53333333333333,
+  "lon": -0.2,
+  "zone": "GDT h1e (is daylight saving time)",
+  "rodden": "A",
+  "name": "Duke of Sussex Harry",
+  "page": "Harry,_Duke_of_Sussex",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "2018-05-19",
+    "line": "Relationship : Marriage 19 May 2018 at 12:39 PM in Windsor Castle (Meghan Markle)"
+   },
+   "child": {
+    "date": "2019-05-06",
+    "line": "Family : Change in family responsibilities 6 May 2019 at 05:26 AM in London (Birth of son, Archie)"
+   }
+  }
+ },
+ {
+  "local": "1945-11-21T09:20:00",
+  "utc_offset_hours": -5,
+  "utc": "1945-11-21T14:20:00",
+  "place": "Washington, District of Columbia",
+  "lat": 38.9,
+  "lon": -77.03333333333333,
+  "zone": "EST h5w (is standard time)",
+  "rodden": "AA",
+  "name": "Goldie Hawn",
+  "page": "Hawn,_Goldie",
+  "gender": "F",
+  "events": {
+   "marriage": {
+    "date": "1969-05-16",
+    "line": "Relationship : Marriage 16 May 1969 (First marriage, Gus Trikonis)"
+   },
+   "career": {
+    "date": "1968-01-22",
+    "line": "Work : New Career 22 January 1968 (TV Series, \"Rowan and Martin's Laugh In\")"
+   },
+   "child": {
+    "date": "1976-09-07",
+    "line": "parent->child relationship with Hudson, Oliver (born 7 September 1976)"
+   }
+  }
+ },
+ {
+  "local": "1899-07-21T08:00:00",
+  "utc_offset_hours": -6,
+  "utc": "1899-07-21T14:00:00",
+  "place": "Oak Park, Illinois",
+  "lat": 41.88333333333333,
+  "lon": -87.78333333333333,
+  "zone": "CST h6w (is standard time)",
+  "rodden": "AA",
+  "name": "Ernest Hemingway",
+  "page": "Hemingway,_Ernest",
+  "gender": "M",
+  "events": {
+   "child": {
+    "date": "1923-10-10",
+    "line": "parent->child relationship with Hemingway, Jack (born 10 October 1923)"
+   }
+  }
+ },
+ {
+  "local": "1937-12-31T09:15:00",
+  "utc_offset_hours": 0,
+  "utc": "1937-12-31T09:15:00",
+  "place": "Port Talbot, Wales",
+  "lat": 51.6,
+  "lon": -3.783333333333333,
+  "zone": "GMT h0e (is standard time)",
+  "rodden": "A",
+  "name": "Anthony Hopkins",
+  "page": "Hopkins,_Anthony",
+  "gender": "M",
+  "events": {
+   "career": {
+    "date": "2021-04-25",
+    "line": "Work : Prize 25 April 2021 (Oscar for Best Actor, \"The Father\")"
+   }
+  }
+ },
+ {
+  "local": "1963-08-09T20:55:00",
+  "utc_offset_hours": -4,
+  "utc": "1963-08-10T00:55:00",
+  "place": "Newark, New Jersey",
+  "lat": 40.733333333333334,
+  "lon": -74.16666666666667,
+  "zone": "EDT h4w (is daylight saving time)",
+  "rodden": "AA",
+  "name": "Whitney Houston",
+  "page": "Houston,_Whitney",
+  "gender": "F",
+  "events": {
+   "marriage": {
+    "date": "1992-07",
+    "line": "Relationship : Marriage July 1992 (Bobby Brown)"
+   },
+   "career": {
+    "date": "2000-02-23",
+    "line": "Work : Prize 23 February 2000 (Grammy award)"
+   },
+   "child": {
+    "date": "1993-03-04",
+    "line": "parent->child relationship with Brown, Bobbi Kristina (born 4 March 1993)"
+   }
+  }
+ },
+ {
+  "local": "1943-07-26T02:30:00",
+  "utc_offset_hours": 2,
+  "utc": "1943-07-26T00:30:00",
+  "place": "Dartford, England",
+  "lat": 51.45,
+  "lon": 0.23333333333333334,
+  "zone": "BDST h2e (is daylight saving time)",
+  "rodden": "A",
+  "name": "Mick Jagger",
+  "page": "Jagger,_Mick",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1971-05-12",
+    "line": "Relationship : Marriage 12 May 1971 (with Bianca Perez Morena de Macias)"
+   },
+   "career": {
+    "date": "2003-12-12",
+    "line": "Work : Gain social status 12 December 2003 (Knighted by HRH The Prince of Wales)"
+   },
+   "child": {
+    "date": "1970-11-04",
+    "line": "Family : Change in family responsibilities 4 November 1970 (Birth of 1st child, daughter Karis with Marsha Hunt)"
+   }
+  }
+ },
+ {
+  "local": "1955-02-24T19:15:00",
+  "utc_offset_hours": -8,
+  "utc": "1955-02-25T03:15:00",
+  "place": "San Francisco, California",
+  "lat": 37.78333333333333,
+  "lon": -122.41666666666667,
+  "zone": "PST h8w (is standard time)",
+  "rodden": "AA",
+  "name": "Steve Jobs",
+  "page": "Jobs,_Steve",
+  "gender": "M",
+  "events": {
+   "child": {
+    "date": "1978-05-17",
+    "line": "parent->child relationship with Brennan-Jobs, Lisa (born 17 May 1978)"
+   }
+  }
+ },
+ {
+  "local": "1964-06-19T14:00:00",
+  "utc_offset_hours": -4,
+  "utc": "1964-06-19T18:00:00",
+  "place": "New York, New York",
+  "lat": 40.71666666666667,
+  "lon": -74.0,
+  "zone": "EDT h4w (is daylight saving time)",
+  "rodden": "A",
+  "name": "Boris Johnson",
+  "page": "Johnson,_Boris",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1987-09-05",
+    "line": "Relationship : Marriage 5 September 1987 (Allegra Mostyn-Owen)"
+   },
+   "career": {
+    "date": "2019-12-12",
+    "line": "Work : Gain social status 12 December 2019 (Elected prime minister)"
+   },
+   "child": {
+    "date": "2020-04-29",
+    "line": "Family : Change in family responsibilities 29 April 2020 at 09:00 AM in London (Birth of son, Wilfred Lawrie Nicholas)"
+   }
+  }
+ },
+ {
+  "local": "1975-06-04T09:09:00",
+  "utc_offset_hours": -7,
+  "utc": "1975-06-04T16:09:00",
+  "place": "Los Angeles Cedars of Lebanon, California",
+  "lat": 34.096111111111114,
+  "lon": -118.29444444444444,
+  "zone": "PDT h7w (is daylight saving time)",
+  "rodden": "AA",
+  "name": "Angelina Jolie",
+  "page": "Jolie,_Angelina",
+  "gender": "F",
+  "events": {
+   "child": {
+    "date": "2006-05-28",
+    "line": "Family : Change in family responsibilities 28 May 2006 at 01:40 AM in Walvis Bay, Namibia (Daughter Shiloh born (see bio for more info))"
+   }
+  }
+ },
+ {
+  "local": "1963-02-17T13:40:00",
+  "utc_offset_hours": -5,
+  "utc": "1963-02-17T18:40:00",
+  "place": "Brooklyn (Kings County), New York",
+  "lat": 40.63333333333333,
+  "lon": -73.93333333333334,
+  "zone": "EST h5w (is standard time)",
+  "rodden": "AA",
+  "name": "Michael Jordan",
+  "page": "Jordan,_Michael",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1989-09-02",
+    "line": "Relationship : Marriage 2 September 1989 at 03:30 AM in Las Vegas, NV (Juanita)"
+   },
+   "child": {
+    "date": "1988-11",
+    "line": "Family : Change in family responsibilities November 1988 (Jeffrey born)"
+   }
+  }
+ },
+ {
+  "local": "1980-10-21T10:46:00",
+  "utc_offset_hours": -7,
+  "utc": "1980-10-21T17:46:00",
+  "place": "Los Angeles, California",
+  "lat": 34.05,
+  "lon": -118.25,
+  "zone": "PDT h7w (is daylight saving time)",
+  "rodden": "AA",
+  "name": "Kim Kardashian",
+  "page": "Kardashian,_Kim",
+  "gender": "F",
+  "events": {
+   "child": {
+    "date": "2013-06-15",
+    "line": "Family : Change in family responsibilities 15 June 2013 at 05:34 AM in Los Angeles Cedars Sinai Hospital (Birth of daughter North)"
+   }
+  }
+ },
+ {
+  "local": "1929-11-12T05:31:00",
+  "utc_offset_hours": -5,
+  "utc": "1929-11-12T10:31:00",
+  "place": "Philadelphia, Pennsylvania",
+  "lat": 39.95,
+  "lon": -75.16666666666667,
+  "zone": "EST h5w (is standard time)",
+  "rodden": "AA",
+  "name": "Grace Kelly",
+  "page": "Kelly,_Grace",
+  "gender": "F",
+  "events": {
+   "marriage": {
+    "date": "1956-04-18",
+    "line": "Relationship : Marriage 18 April 1956 (Prince Rainier)"
+   },
+   "career": {
+    "date": "1955-03-30",
+    "line": "Work : Prize 30 March 1955 (Oscar for Best Actress)"
+   },
+   "child": {
+    "date": "1957-01-23",
+    "line": "Family : Change in family responsibilities 23 January 1957 at 09:27 AM in Monte Carlo (Princess Caroline born)"
+   }
+  }
+ },
+ {
+  "local": "1917-05-29T15:00:00",
+  "utc_offset_hours": -5,
+  "utc": "1917-05-29T20:00:00",
+  "place": "Brookline, Massachusetts",
+  "lat": 42.333333333333336,
+  "lon": -71.11666666666666,
+  "zone": "EST h5w (is standard time)",
+  "rodden": "A",
+  "name": "John F. Kennedy",
+  "page": "Kennedy,_John_F.",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1953-09-12",
+    "line": "Relationship : Marriage 12 September 1953 in Newport (Jacqueline Lee Bouvier)"
+   },
+   "career": {
+    "date": "1957-05-15",
+    "line": "Work : Prize 15 May 1957 (Pulitzer Prize)"
+   },
+   "child": {
+    "date": "1957-11-27",
+    "line": "Family : Change in family responsibilities 27 November 1957 at 08:15 AM in New York (Birth of daughter Caroline)"
+   }
+  }
+ },
+ {
+  "local": "1960-11-25T00:22:00",
+  "utc_offset_hours": -5,
+  "utc": "1960-11-25T05:22:00",
+  "place": "Washington, District of Columbia",
+  "lat": 38.9,
+  "lon": -77.03333333333333,
+  "zone": "EST h5w (is standard time)",
+  "rodden": "A",
+  "name": "John F. Jr. Kennedy",
+  "page": "Kennedy,_John_F._Jr.",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1996-09-21",
+    "line": "Relationship : Marriage 21 September 1996 at 12:00 noon in Cumberland Island, GA (Carolyn Bessette)"
+   }
+  }
+ },
+ {
+  "local": "1925-11-20T15:11:00",
+  "utc_offset_hours": -5,
+  "utc": "1925-11-20T20:11:00",
+  "place": "Brookline, Massachusetts",
+  "lat": 42.333333333333336,
+  "lon": -71.11666666666666,
+  "zone": "EST h5w (is standard time)",
+  "rodden": "A",
+  "name": "Robert F. Kennedy",
+  "page": "Kennedy,_Robert_F.",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1950-06-17",
+    "line": "Relationship : Marriage 17 June 1950 (Ethel Skakel)"
+   },
+   "child": {
+    "date": "1951-07-04",
+    "line": "parent->child relationship with Townsend, Kathleen Kennedy (born 4 July 1951)"
+   }
+  }
+ },
+ {
+  "local": "1965-11-02T06:25:00",
+  "utc_offset_hours": 5.5,
+  "utc": "1965-11-02T00:55:00",
+  "place": "Delhi, India",
+  "lat": 28.666666666666668,
+  "lon": 77.21666666666667,
+  "zone": "IST h5e30 (is standard time)",
+  "rodden": "A",
+  "name": "Shah Rukh Khan",
+  "page": "Khan,_Shah_Rukh",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1991-10-25",
+    "line": "Relationship : Marriage 25 October 1991 (Gauri Chibber)"
+   },
+   "child": {
+    "date": "2013-05-27",
+    "line": "parent->child relationship with Khan, AbRam (born 27 May 2013)"
+   }
+  }
+ },
+ {
+  "local": "1967-06-20T15:15:00",
+  "utc_offset_hours": -10,
+  "utc": "1967-06-21T01:15:00",
+  "place": "Honolulu, Hawaii",
+  "lat": 21.3,
+  "lon": -157.86666666666667,
+  "zone": "AHST h10w (is standard time)",
+  "rodden": "A",
+  "name": "Nicole Kidman",
+  "page": "Kidman,_Nicole",
+  "gender": "F",
+  "events": {
+   "child": {
+    "date": "2008-07-07",
+    "line": "Family : Change in family responsibilities 7 July 2008 at 09:00 AM in Nashville (Daughter Sunday Rose)"
+   }
+  }
+ },
+ {
+  "local": "1934-09-20T14:10:00",
+  "utc_offset_hours": 1,
+  "utc": "1934-09-20T13:10:00",
+  "place": "Rome, Italy",
+  "lat": 41.9,
+  "lon": 12.483333333333333,
+  "zone": "MET h1e (is standard time)",
+  "rodden": "AA",
+  "name": "Sophia Loren",
+  "page": "Loren,_Sophia",
+  "gender": "F",
+  "events": {
+   "child": {
+    "date": "1968-12-29",
+    "line": "Family : Change in family responsibilities 29 December 1968 (Son Carlo, Jr. born)"
+   }
+  }
+ },
+ {
+  "local": "1977-12-21T10:40:00",
+  "utc_offset_hours": 1,
+  "utc": "1977-12-21T09:40:00",
+  "place": "Amiens, France",
+  "lat": 49.9,
+  "lon": 2.3,
+  "zone": "MET h1e (is standard time)",
+  "rodden": "AA",
+  "name": "Emmanuel Macron",
+  "page": "Macron,_Emmanuel",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "2007-10-20",
+    "line": "Relationship : Marriage 20 October 2007 (Brigitte Trogneux)"
+   },
+   "career": {
+    "date": "2017-05-07",
+    "line": "Work : Gain social status 7 May 2017 (Elected president)"
+   }
+  }
+ },
+ {
+  "local": "1958-08-16T07:05:00",
+  "utc_offset_hours": -5,
+  "utc": "1958-08-16T12:05:00",
+  "place": "Bay City, Michigan",
+  "lat": 43.6,
+  "lon": -83.88333333333334,
+  "zone": "EST h5w (is standard time)",
+  "rodden": "AA",
+  "name": "Madonna",
+  "page": "Madonna",
+  "gender": "F",
+  "events": {
+   "marriage": {
+    "date": "1985-08-16",
+    "line": "Relationship : Marriage 16 August 1985"
+   },
+   "career": {
+    "date": "2007-02-11",
+    "line": "Work : Prize 11 February 2007 (Grammy)"
+   },
+   "child": {
+    "date": "1996-10-14",
+    "line": "Family : Change in family responsibilities 14 October 1996 (Daughter Lourdes born)"
+   }
+  }
+ },
+ {
+  "local": "1936-08-29T18:25:00",
+  "utc_offset_hours": -5,
+  "utc": "1936-08-29T23:25:00",
+  "place": "Col\u00f3n, Panama",
+  "lat": 9.366666666666667,
+  "lon": -79.9,
+  "zone": "EST h5w (is standard time)",
+  "rodden": "AA",
+  "name": "John McCain",
+  "page": "McCain,_John",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1965-07-03",
+    "line": "Relationship : Marriage 3 July 1965 (married Carol and adopted her two sons)"
+   },
+   "career": {
+    "date": "2004-11-02",
+    "line": "Work : Gain social status 2 November 2004 (re-elected to the US Senate)"
+   },
+   "child": {
+    "date": "1984-10-23",
+    "line": "parent->child relationship with McCain, Meghan (born 23 October 1984)"
+   }
+  }
+ },
+ {
+  "local": "1942-06-18T14:00:00",
+  "utc_offset_hours": 2,
+  "utc": "1942-06-18T12:00:00",
+  "place": "Liverpool, England",
+  "lat": 53.416666666666664,
+  "lon": -2.9166666666666665,
+  "zone": "BDST h2e (is daylight saving time)",
+  "rodden": "A",
+  "name": "Paul McCartney",
+  "page": "McCartney,_Paul",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1969-03",
+    "line": "Relationship : Marriage March 1969 (Linda Eastman)"
+   },
+   "career": {
+    "date": "1997-03-11",
+    "line": "Work : Gain social status 11 March 1997 (Knighted by Queen Elizabeth II)"
+   },
+   "child": {
+    "date": "1969-08-29",
+    "line": "parent->child relationship with McCartney, Mary (born 29 August 1969)"
+   }
+  }
+ },
+ {
+  "local": "1981-08-04T04:46:00",
+  "utc_offset_hours": -7,
+  "utc": "1981-08-04T11:46:00",
+  "place": "Canoga Park, California",
+  "lat": 34.2,
+  "lon": -118.6,
+  "zone": "PDT h7w (is daylight saving time)",
+  "rodden": "AA",
+  "name": "Duchess of Sussex Meghan",
+  "page": "Meghan,_Duchess_of_Sussex",
+  "gender": "F",
+  "events": {
+   "marriage": {
+    "date": "2011-09-10",
+    "line": "Relationship : Marriage 10 September 2011 (Trevor Engelson)"
+   },
+   "child": {
+    "date": "2019-05-06",
+    "line": "parent->child relationship with Mountbatten-Windsor, Archie (born 6 May 2019)"
+   }
+  }
+ },
+ {
+  "local": "1987-06-24T20:30:00",
+  "utc_offset_hours": -3,
+  "utc": "1987-06-24T23:30:00",
+  "place": "Rosario (Santa F\u00e9), Argentina",
+  "lat": -32.95,
+  "lon": -60.666666666666664,
+  "zone": "-03 h3w (is standard time)",
+  "rodden": "AA",
+  "name": "Lionel Messi",
+  "page": "Messi,_Lionel",
+  "gender": "M",
+  "events": {
+   "career": {
+    "date": "2008-08-23",
+    "line": "Work : Prize 23 August 2008 (Gold medal at Olympics in Beijing)"
+   },
+   "child": {
+    "date": "2015-11-02",
+    "line": "Family : Change in family responsibilities 2 November 2015 at 5:15 PM (Birth of son Thiago)"
+   }
+  }
+ },
+ {
+  "local": "1926-06-01T09:30:00",
+  "utc_offset_hours": -8,
+  "utc": "1926-06-01T17:30:00",
+  "place": "Los Angeles, California",
+  "lat": 34.05,
+  "lon": -118.25,
+  "zone": "PST h8w (is standard time)",
+  "rodden": "AA",
+  "name": "Marilyn Monroe",
+  "page": "Monroe,_Marilyn",
+  "gender": "F",
+  "events": {
+   "marriage": {
+    "date": "1942-06-19",
+    "line": "Relationship : Marriage 19 June 1942 (Jim Dougherty)"
+   }
+  }
+ },
+ {
+  "local": "1962-11-11T14:16:00",
+  "utc_offset_hours": -7,
+  "utc": "1962-11-11T21:16:00",
+  "place": "Roswell, New Mexico",
+  "lat": 33.4,
+  "lon": -104.51666666666667,
+  "zone": "MST h7w (is standard time)",
+  "rodden": "A",
+  "name": "Demi Moore",
+  "page": "Moore,_Demi",
+  "gender": "F",
+  "events": {
+   "marriage": {
+    "date": "1987-11-21",
+    "line": "Relationship : Marriage 21 November 1987 (Bruce Willis)"
+   },
+   "child": {
+    "date": "1988-08-16",
+    "line": "parent->child relationship with Willis, Rumer (born 16 August 1988)"
+   }
+  }
+ },
+ {
+  "local": "1931-03-11T23:59:00",
+  "utc_offset_hours": 10,
+  "utc": "1931-03-11T13:59:00",
+  "place": "Melbourne, Australia",
+  "lat": -37.81666666666667,
+  "lon": 144.96666666666667,
+  "zone": "AEST h10e (is standard time)",
+  "rodden": "A",
+  "name": "Rupert Murdoch",
+  "page": "Murdoch,_Rupert",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1956-03-01",
+    "line": "Relationship : Marriage 1 March 1956 (First wife, Patricia Booker)"
+   },
+   "child": {
+    "date": "1968-08-22",
+    "line": "parent->child relationship with Murdoch, Elisabeth (born 22 August 1968)"
+   }
+  }
+ },
+ {
+  "local": "1956-10-18T16:40:00",
+  "utc_offset_hours": 1,
+  "utc": "1956-10-18T15:40:00",
+  "place": "Prague, Czech Republic",
+  "lat": 50.083333333333336,
+  "lon": 14.433333333333334,
+  "zone": "MET h1e (is standard time)",
+  "rodden": "A",
+  "name": "Martina Navratilova",
+  "page": "Navratilova,_Martina",
+  "gender": "F",
+  "events": {
+   "marriage": {
+    "date": "2014-12-15",
+    "line": "Relationship : Marriage 15 December 2014 (Julia Lemigova)"
+   },
+   "career": {
+    "date": "1978-07",
+    "line": "Work : Prize July 1978 (First Wimbledon win)"
+   }
+  }
+ },
+ {
+  "local": "1889-11-14T23:30:00",
+  "utc_offset_hours": 5.352777777777778,
+  "utc": "1889-11-14T18:08:50",
+  "place": "Allahabad, India",
+  "lat": 25.45,
+  "lon": 81.85,
+  "zone": "MMT m80e1730 (is standard time)",
+  "rodden": "A",
+  "name": "Jawaharlal Nehru",
+  "page": "Nehru,_Jawaharlal",
+  "gender": "M",
+  "events": {
+   "career": {
+    "date": "1947-08-15",
+    "line": "Work : New Career 15 August 1947 (First P.M. of India)"
+   },
+   "child": {
+    "date": "1917-11-19",
+    "line": "parent->child relationship with Gandhi, Indira (born 19 November 1917)"
+   }
+  }
+ },
+ {
+  "local": "1925-01-26T06:30:00",
+  "utc_offset_hours": -5,
+  "utc": "1925-01-26T11:30:00",
+  "place": "Cleveland, Ohio",
+  "lat": 41.5,
+  "lon": -81.7,
+  "zone": "EST h5w (is standard time)",
+  "rodden": "AA",
+  "name": "Paul Newman",
+  "page": "Newman,_Paul",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1958-01-29",
+    "line": "Relationship : Marriage 29 January 1958 (Second wife, Joanne Woodward)"
+   },
+   "career": {
+    "date": "1987-03-30",
+    "line": "Work : Prize 30 March 1987 (Oscar for \"The Color of Money\")"
+   },
+   "child": {
+    "date": "1950-09-23",
+    "line": "parent->child relationship with Newman, Scott (born 23 September 1950)"
+   }
+  }
+ },
+ {
+  "local": "1937-04-22T11:00:00",
+  "utc_offset_hours": -5,
+  "utc": "1937-04-22T16:00:00",
+  "place": "Neptune, New Jersey",
+  "lat": 40.21666666666667,
+  "lon": -74.03333333333333,
+  "zone": "EST h5w (is standard time)",
+  "rodden": "A",
+  "name": "Jack Nicholson",
+  "page": "Nicholson,_Jack",
+  "gender": "M",
+  "events": {
+   "career": {
+    "date": "1998-03",
+    "line": "Work : Prize March 1998 (Best Actor Oscar)"
+   },
+   "child": {
+    "date": "1990-04-16",
+    "line": "Family : Change in family responsibilities 16 April 1990 (Birth of daughter)"
+   }
+  }
+ },
+ {
+  "local": "1913-01-09T21:35:00",
+  "utc_offset_hours": -8,
+  "utc": "1913-01-10T05:35:00",
+  "place": "Yorba Linda, California",
+  "lat": 33.88333333333333,
+  "lon": -117.81666666666666,
+  "zone": "PST h8w (is standard time)",
+  "rodden": "AA",
+  "name": "Richard Nixon",
+  "page": "Nixon,_Richard",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1940-06-21",
+    "line": "Relationship : Marriage 21 June 1940 (Pat Ryan)"
+   },
+   "career": {
+    "date": "1968-11-05",
+    "line": "Work : Gain social status 5 November 1968 (Elected President)"
+   },
+   "child": {
+    "date": "1946-02-21",
+    "line": "parent->child relationship with Cox, Tricia (born 21 February 1946)"
+   }
+  }
+ },
+ {
+  "local": "1961-08-04T19:24:00",
+  "utc_offset_hours": -10,
+  "utc": "1961-08-05T05:24:00",
+  "place": "Honolulu, Hawaii",
+  "lat": 21.3,
+  "lon": -157.86666666666667,
+  "zone": "AHST h10w (is standard time)",
+  "rodden": "AA",
+  "name": "Barack Obama",
+  "page": "Obama,_Barack",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1992-10-03",
+    "line": "Relationship : Marriage 3 October 1992 (to Michelle Robinson)"
+   },
+   "career": {
+    "date": "2004-07-27",
+    "line": "Work : Gain social status 27 July 2004 (Gave rousing keynote address at DNC)"
+   },
+   "child": {
+    "date": "1998-07-04",
+    "line": "Family : Change in family responsibilities 4 July 1998 at 1:00 PM in Chicago (Birth of daughter Malia)"
+   }
+  }
+ },
+ {
+  "local": "1940-04-25T11:02:00",
+  "utc_offset_hours": -5,
+  "utc": "1940-04-25T16:02:00",
+  "place": "Manhattan, New York",
+  "lat": 40.766666666666666,
+  "lon": -73.98333333333333,
+  "zone": "EST h5w (is standard time)",
+  "rodden": "AA",
+  "name": "Al Pacino",
+  "page": "Pacino,_Al",
+  "gender": "M",
+  "events": {
+   "career": {
+    "date": "1993-03-29",
+    "line": "Work : Prize 29 March 1993 (Oscar for Best Actor)"
+   },
+   "child": {
+    "date": "2001-01-25",
+    "line": "Family : Change in family responsibilities 25 January 2001 (Twins born to girlfriend)"
+   }
+  }
+ },
+ {
+  "local": "1972-09-27T17:25:00",
+  "utc_offset_hours": -7,
+  "utc": "1972-09-28T00:25:00",
+  "place": "Los Angeles, California",
+  "lat": 34.05,
+  "lon": -118.25,
+  "zone": "PDT h7w (is daylight saving time)",
+  "rodden": "AA",
+  "name": "Gwyneth Paltrow",
+  "page": "Paltrow,_Gwyneth",
+  "gender": "F",
+  "events": {
+   "marriage": {
+    "date": "2003-12-05",
+    "line": "Relationship : Marriage 5 December 2003 (to Chris Martin)"
+   },
+   "child": {
+    "date": "2004-05-14",
+    "line": "Family : Change in family responsibilities 14 May 2004 at 01:00 AM in London, England (first child, daughter Apple Martin, born)"
+   }
+  }
+ },
+ {
+  "local": "1946-01-19T20:25:00",
+  "utc_offset_hours": -6,
+  "utc": "1946-01-20T02:25:00",
+  "place": "Sevierville, Tennessee",
+  "lat": 35.86666666666667,
+  "lon": -83.56666666666666,
+  "zone": "CST h6w (is standard time)",
+  "rodden": "AA",
+  "name": "Dolly Parton",
+  "page": "Parton,_Dolly",
+  "gender": "F",
+  "events": {
+   "marriage": {
+    "date": "1966-05-30",
+    "line": "Relationship : Marriage 30 May 1966 in Ringgold (Carl Dean)"
+   },
+   "career": {
+    "date": "1999-09-22",
+    "line": "Work : Prize 22 September 1999 (Country Music Hall of Fame)"
+   }
+  }
+ },
+ {
+  "local": "1940-10-21T03:00:00",
+  "utc_offset_hours": -3,
+  "utc": "1940-10-21T06:00:00",
+  "place": "Tr\u00eas Cora\u00e7\u00f5es (Minas Gerais), Brazil",
+  "lat": -21.696944444444444,
+  "lon": -45.25333333333333,
+  "zone": "BZT h3w (is standard time)",
+  "rodden": "AA",
+  "name": "Pel\u00e9",
+  "page": "Pele",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1966-02-21",
+    "line": "Relationship : Marriage 21 February 1966 (First wife, Rosemeri dos Reis Cholbi)"
+   },
+   "child": {
+    "date": "1964-08-24",
+    "line": "Family : Change in family responsibilities 24 August 1964 (Daughter Sandra born)"
+   }
+  }
+ },
+ {
+  "local": "1921-06-10T10:00:00",
+  "utc_offset_hours": 2,
+  "utc": "1921-06-10T08:00:00",
+  "place": "Mon Repos, Greece",
+  "lat": 39.6,
+  "lon": 19.933333333333334,
+  "zone": "EET h2e (is standard time)",
+  "rodden": "AA",
+  "name": "Duke of Edinburgh Philip",
+  "page": "Philip,_Duke_of_Edinburgh",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1947-11-20",
+    "line": "Relationship : Marriage 20 November 1947 (Queen Elizabeth II)"
+   },
+   "child": {
+    "date": "1948-11-14",
+    "line": "parent->child relationship with Charles III, King of the United Kingdom (born 14 November 1948)"
+   }
+  }
+ },
+ {
+  "local": "1881-10-25T23:15:00",
+  "utc_offset_hours": -0.29444444444444445,
+  "utc": "1881-10-25T23:32:40",
+  "place": "M\u00e1laga, Spain",
+  "lat": 36.71666666666667,
+  "lon": -4.416666666666667,
+  "zone": "LMT m4w25 (is local mean time)",
+  "rodden": "AA",
+  "name": "Pablo Picasso",
+  "page": "Picasso,_Pablo",
+  "gender": "M",
+  "events": {
+   "child": {
+    "date": "1921-02-04",
+    "line": "parent->child relationship with Picasso, Paulo (born 4 February 1921)"
+   }
+  }
+ },
+ {
+  "local": "1971-09-18T12:38:00",
+  "utc_offset_hours": -4,
+  "utc": "1971-09-18T16:38:00",
+  "place": "Baltimore, Maryland",
+  "lat": 39.28333333333333,
+  "lon": -76.61666666666666,
+  "zone": "EDT h4w (is daylight saving time)",
+  "rodden": "A",
+  "name": "Jada Pinkett Smith",
+  "page": "Pinkett_Smith,_Jada",
+  "gender": "F",
+  "events": {
+   "marriage": {
+    "date": "1997-12-31",
+    "line": "Relationship : Marriage 31 December 1997 (Will Smith)"
+   },
+   "child": {
+    "date": "1998-07-08",
+    "line": "Family : Change in family responsibilities 8 July 1998 (Birth of son, Jaden)"
+   }
+  }
+ },
+ {
+  "local": "1963-12-18T06:31:00",
+  "utc_offset_hours": -6,
+  "utc": "1963-12-18T12:31:00",
+  "place": "Shawnee, Oklahoma",
+  "lat": 35.333333333333336,
+  "lon": -96.93333333333334,
+  "zone": "CST h6w (is standard time)",
+  "rodden": "A",
+  "name": "Brad Pitt",
+  "page": "Pitt,_Brad",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "2000-07-29",
+    "line": "Relationship : Marriage 29 July 2000 (Jennifer Aniston)"
+   },
+   "career": {
+    "date": "2020-02-09",
+    "line": "Work : Prize 9 February 2020 (Best supporting actor Oscar)"
+   },
+   "child": {
+    "date": "2006-05-28",
+    "line": "Family : Change in family responsibilities 28 May 2006 at 01:40 AM in Walvis Bay, Namibia (Daughter Shiloh born)"
+   }
+  }
+ },
+ {
+  "local": "1935-01-08T04:35:00",
+  "utc_offset_hours": -6,
+  "utc": "1935-01-08T10:35:00",
+  "place": "Tupelo, Mississippi",
+  "lat": 34.25,
+  "lon": -88.7,
+  "zone": "CST h6w (is standard time)",
+  "rodden": "AA",
+  "name": "Elvis Presley",
+  "page": "Presley,_Elvis",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1967-05-01",
+    "line": "Relationship : Marriage 1 May 1967 at 09:41 AM in Las Vegas, NV (Prescilla Beaulieu)"
+   },
+   "child": {
+    "date": "1968-02-01",
+    "line": "Family : Change in family responsibilities 1 February 1968 (Daughter Lisa Marie born)"
+   }
+  }
+ },
+ {
+  "local": "1968-02-01T17:01:00",
+  "utc_offset_hours": -6,
+  "utc": "1968-02-01T23:01:00",
+  "place": "Memphis, Tennessee",
+  "lat": 35.15,
+  "lon": -90.05,
+  "zone": "CST h6w (is standard time)",
+  "rodden": "AA",
+  "name": "Lisa Marie Presley",
+  "page": "Presley,_Lisa_Marie",
+  "gender": "F",
+  "events": {
+   "marriage": {
+    "date": "1988-10-03",
+    "line": "Relationship : Marriage 3 October 1988 (First husband, Danny Keough)"
+   },
+   "child": {
+    "date": "1989-05-29",
+    "line": "Family : Change in family responsibilities 29 May 1989 (Birth of daughter, Riley)"
+   }
+  }
+ },
+ {
+  "local": "1923-05-31T06:00:00",
+  "utc_offset_hours": 1,
+  "utc": "1923-05-31T05:00:00",
+  "place": "Monte Carlo, Monaco",
+  "lat": 43.75,
+  "lon": 7.416666666666667,
+  "zone": "GDT h1e (is daylight saving time)",
+  "rodden": "A",
+  "name": "Prince of Monaco Rainier III",
+  "page": "Rainier_III,_Prince_of_Monaco",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1956-04-18",
+    "line": "Relationship : Marriage 18 April 1956 (Grace Kelly)"
+   },
+   "child": {
+    "date": "1957-01-23",
+    "line": "parent->child relationship with Caroline, Princess of Monaco (born 23 January 1957)"
+   }
+  }
+ },
+ {
+  "local": "1936-08-18T20:02:00",
+  "utc_offset_hours": -8,
+  "utc": "1936-08-19T04:02:00",
+  "place": "Santa Monica, California",
+  "lat": 34.016666666666666,
+  "lon": -118.48333333333333,
+  "zone": "PST h8w (is standard time)",
+  "rodden": "AA",
+  "name": "Robert Redford",
+  "page": "Redford,_Robert",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1958-09-12",
+    "line": "Relationship : Marriage 12 September 1958 (Lola Van Wagenen)"
+   },
+   "career": {
+    "date": "2002-03-25",
+    "line": "Work : Prize 25 March 2002 (Honorary Oscar)"
+   },
+   "child": {
+    "date": "1970-10-22",
+    "line": "parent->child relationship with Redford, Amy (born 22 October 1970)"
+   }
+  }
+ },
+ {
+  "local": "1943-12-18T06:00:00",
+  "utc_offset_hours": 1,
+  "utc": "1943-12-18T05:00:00",
+  "place": "Dartford, England",
+  "lat": 51.45,
+  "lon": 0.23333333333333334,
+  "zone": "GDT h1e (is daylight saving time)",
+  "rodden": "A",
+  "name": "Keith Richards",
+  "page": "Richards,_Keith",
+  "gender": "M",
+  "events": {
+   "child": {
+    "date": "1985-03-18",
+    "line": "parent->child relationship with Richards, Theodora (born 18 March 1985)"
+   }
+  }
+ },
+ {
+  "local": "1947-03-12T09:51:00",
+  "utc_offset_hours": -5,
+  "utc": "1947-03-12T14:51:00",
+  "place": "Detroit, Michigan",
+  "lat": 42.333333333333336,
+  "lon": -83.05,
+  "zone": "EST h5w (is standard time)",
+  "rodden": "A",
+  "name": "Mitt Romney",
+  "page": "Romney,_Mitt",
+  "gender": "M",
+  "events": {
+   "career": {
+    "date": "2012-05",
+    "line": "Work : Great Achievement May 2012 (won enough primaries to become the party's presumptive nominee)"
+   }
+  }
+ },
+ {
+  "local": "1882-01-30T20:45:00",
+  "utc_offset_hours": -4.928888888888889,
+  "utc": "1882-01-31T01:40:44",
+  "place": "Hyde Park (Dutchess County), New York",
+  "lat": 41.78333333333333,
+  "lon": -73.93333333333334,
+  "zone": "LMT m73w56 (is local mean time)",
+  "rodden": "AA",
+  "name": "Franklin D. Roosevelt",
+  "page": "Roosevelt,_Franklin_D.",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1905-03-17",
+    "line": "Relationship : Marriage 17 March 1905 (Eleanor Roosevelt)"
+   },
+   "child": {
+    "date": "1906-05-03",
+    "line": "parent->child relationship with Roosevelt, Anna (born 3 May 1906)"
+   }
+  }
+ },
+ {
+  "local": "1944-03-26T23:46:00",
+  "utc_offset_hours": -4,
+  "utc": "1944-03-27T03:46:00",
+  "place": "Detroit, Michigan",
+  "lat": 42.333333333333336,
+  "lon": -83.05,
+  "zone": "EWT h4w (is war time)",
+  "rodden": "AA",
+  "name": "Diana Ross",
+  "page": "Ross,_Diana",
+  "gender": "F",
+  "events": {
+   "child": {
+    "date": "1972-10-29",
+    "line": "parent->child relationship with Ross, Tracee Ellis (born 29 October 1972)"
+   }
+  }
+ },
+ {
+  "local": "1951-03-17T10:42:00",
+  "utc_offset_hours": -5,
+  "utc": "1951-03-17T15:42:00",
+  "place": "Springfield, Massachusetts",
+  "lat": 42.1,
+  "lon": -72.58333333333333,
+  "zone": "EST h5w (is standard time)",
+  "rodden": "AA",
+  "name": "Kurt Russell",
+  "page": "Russell,_Kurt",
+  "gender": "M",
+  "events": {
+   "child": {
+    "date": "1986-07-10",
+    "line": "parent->child relationship with Russell, Wyatt (born 10 July 1986)"
+   }
+  }
+ },
+ {
+  "local": "1947-07-30T04:10:00",
+  "utc_offset_hours": 2,
+  "utc": "1947-07-30T02:10:00",
+  "place": "Graz, Austria",
+  "lat": 47.083333333333336,
+  "lon": 15.45,
+  "zone": "MEDT h2e (is daylight saving time)",
+  "rodden": "A",
+  "name": "Arnold Schwarzenegger",
+  "page": "Schwarzenegger,_Arnold",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1986-04-26",
+    "line": "Relationship : Marriage 26 April 1986 (Maria Shriver)"
+   },
+   "career": {
+    "date": "2003-10-07",
+    "line": "Work : Gain social status 7 October 2003 (elected Governor of California)"
+   },
+   "child": {
+    "date": "1989-12-13",
+    "line": "parent->child relationship with Schwarzenegger, Katherine (born 13 December 1989)"
+   }
+  }
+ },
+ {
+  "local": "1955-11-06T17:12:00",
+  "utc_offset_hours": -6,
+  "utc": "1955-11-06T23:12:00",
+  "place": "Chicago, Illinois",
+  "lat": 41.85,
+  "lon": -87.65,
+  "zone": "CST h6w (is standard time)",
+  "rodden": "AA",
+  "name": "Maria Shriver",
+  "page": "Shriver,_Maria",
+  "gender": "F",
+  "events": {
+   "marriage": {
+    "date": "1986-03-26",
+    "line": "Relationship : Marriage 26 March 1986 (Arnold Schwarzenegger)"
+   },
+   "child": {
+    "date": "1989-12-13",
+    "line": "parent->child relationship with Schwarzenegger, Katherine (born 13 December 1989)"
+   }
+  }
+ },
+ {
+  "local": "1915-12-12T03:00:00",
+  "utc_offset_hours": -5,
+  "utc": "1915-12-12T08:00:00",
+  "place": "Hoboken, New Jersey",
+  "lat": 40.75,
+  "lon": -74.03333333333333,
+  "zone": "EST h5w (is standard time)",
+  "rodden": "A",
+  "name": "Frank Sinatra",
+  "page": "Sinatra,_Frank",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1939-02-04",
+    "line": "Relationship : Marriage 4 February 1939 (Nancy Barbato)"
+   },
+   "career": {
+    "date": "1941-05",
+    "line": "Work : Gain social status May 1941 (Named top male vocalist)"
+   },
+   "child": {
+    "date": "1940-06-08",
+    "line": "parent->child relationship with Sinatra, Nancy (born 8 June 1940)"
+   }
+  }
+ },
+ {
+  "local": "1968-09-25T21:47:00",
+  "utc_offset_hours": -4,
+  "utc": "1968-09-26T01:47:00",
+  "place": "Philadelphia, Pennsylvania",
+  "lat": 39.95,
+  "lon": -75.16666666666667,
+  "zone": "EDT h4w (is daylight saving time)",
+  "rodden": "A",
+  "name": "Will Smith",
+  "page": "Smith,_Will",
+  "gender": "M",
+  "events": {
+   "child": {
+    "date": "1992-11-11",
+    "line": "parent->child relationship with Smith, Trey (born 11 November 1992)"
+   }
+  }
+ },
+ {
+  "local": "1981-12-02T01:30:00",
+  "utc_offset_hours": -6,
+  "utc": "1981-12-02T07:30:00",
+  "place": "McComb, Mississippi",
+  "lat": 31.25,
+  "lon": -90.45,
+  "zone": "CST h6w (is standard time)",
+  "rodden": "A",
+  "name": "Britney Spears",
+  "page": "Spears,_Britney",
+  "gender": "F",
+  "events": {
+   "marriage": {
+    "date": "2004-01-03",
+    "line": "Relationship : Marriage 3 January 2004 (Jason Allen Alexander, \"a joke that went too far\")"
+   },
+   "child": {
+    "date": "2005-09-14",
+    "line": "Family : Change in family responsibilities 14 September 2005 at 12:57 PM in Santa Monica (Baby boy born by Caesarian)"
+   }
+  }
+ },
+ {
+  "local": "1946-12-18T18:16:00",
+  "utc_offset_hours": -5,
+  "utc": "1946-12-18T23:16:00",
+  "place": "Cincinnati, Ohio",
+  "lat": 39.166666666666664,
+  "lon": -84.45,
+  "zone": "EST h5w (is standard time)",
+  "rodden": "AA",
+  "name": "Steven Spielberg",
+  "page": "Spielberg,_Steven",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1985-11-27",
+    "line": "Relationship : Marriage 27 November 1985 (Amy Irving)"
+   },
+   "career": {
+    "date": "1994-03-21",
+    "line": "Work : Prize 21 March 1994 (Oscar)"
+   },
+   "child": {
+    "date": "1985-06-13",
+    "line": "parent->child relationship with Spielberg, Max (born 13 June 1985)"
+   }
+  }
+ },
+ {
+  "local": "1949-09-23T22:50:00",
+  "utc_offset_hours": -4,
+  "utc": "1949-09-24T02:50:00",
+  "place": "Long Branch, New Jersey",
+  "lat": 40.3,
+  "lon": -74.0,
+  "zone": "EDT h4w (is daylight saving time)",
+  "rodden": "AA",
+  "name": "Bruce Springsteen",
+  "page": "Springsteen,_Bruce",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1985-05-15",
+    "line": "Relationship : Marriage 15 May 1985 at 12:14 AM in Lk. Oswega, OR (Julianne Phillips)"
+   },
+   "child": {
+    "date": "1990-07-25",
+    "line": "Family : Change in family responsibilities 25 July 1990 (Son Evan James born)"
+   }
+  }
+ },
+ {
+  "local": "1946-07-06T19:20:00",
+  "utc_offset_hours": -4,
+  "utc": "1946-07-06T23:20:00",
+  "place": "New York, New York",
+  "lat": 40.71666666666667,
+  "lon": -74.0,
+  "zone": "EDT h4w (is daylight saving time)",
+  "rodden": "A",
+  "name": "Sylvester Stallone",
+  "page": "Stallone,_Sylvester",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1985-12",
+    "line": "Relationship : Marriage December 1985 (Brigitte Nielsen)"
+   },
+   "child": {
+    "date": "1994-02-24",
+    "line": "Family : Change in family responsibilities 24 February 1994 (Daughter born)"
+   }
+  }
+ },
+ {
+  "local": "1940-07-07T00:05:00",
+  "utc_offset_hours": 1,
+  "utc": "1940-07-06T23:05:00",
+  "place": "Liverpool, England",
+  "lat": 53.416666666666664,
+  "lon": -2.9166666666666665,
+  "zone": "GDT h1e (is daylight saving time)",
+  "rodden": "A",
+  "name": "Ringo Starr",
+  "page": "Starr,_Ringo",
+  "gender": "M",
+  "events": {
+   "child": {
+    "date": "1965-09-13",
+    "line": "Family : Change in family responsibilities 13 September 1965 (Son Zak born)"
+   }
+  }
+ },
+ {
+  "local": "1949-06-22T08:05:00",
+  "utc_offset_hours": -4,
+  "utc": "1949-06-22T12:05:00",
+  "place": "Summit, New Jersey",
+  "lat": 40.733333333333334,
+  "lon": -74.36666666666666,
+  "zone": "EDT h4w (is daylight saving time)",
+  "rodden": "AA",
+  "name": "Meryl Streep",
+  "page": "Streep,_Meryl",
+  "gender": "F",
+  "events": {
+   "marriage": {
+    "date": "1978-09-30",
+    "line": "Relationship : Marriage 30 September 1978 (Don Gummer)"
+   },
+   "career": {
+    "date": "2012-01",
+    "line": "Work : Prize January 2012 (Golden Globe)"
+   },
+   "child": {
+    "date": "1979-11-14",
+    "line": "Family : Change in family responsibilities 14 November 1979 (First child born, Henry)"
+   }
+  }
+ },
+ {
+  "local": "1942-04-24T05:08:00",
+  "utc_offset_hours": -4,
+  "utc": "1942-04-24T09:08:00",
+  "place": "Brooklyn (Kings County), New York",
+  "lat": 40.63333333333333,
+  "lon": -73.93333333333334,
+  "zone": "EWT h4w (is war time)",
+  "rodden": "AA",
+  "name": "Barbra Streisand",
+  "page": "Streisand,_Barbra",
+  "gender": "F",
+  "events": {
+   "career": {
+    "date": "2001-02-22",
+    "line": "Work : Gain social status 22 February 2001 (Life Achievement Award)"
+   },
+   "child": {
+    "date": "1966-12-26",
+    "line": "Family : Change in family responsibilities 26 December 1966 (Son born)"
+   }
+  }
+ },
+ {
+  "local": "1932-02-27T02:30:00",
+  "utc_offset_hours": 0,
+  "utc": "1932-02-27T02:30:00",
+  "place": "London, England",
+  "lat": 51.5,
+  "lon": -0.16666666666666666,
+  "zone": "GMT h0e (is standard time)",
+  "rodden": "AA",
+  "name": "Elizabeth Taylor",
+  "page": "Taylor,_Elizabeth",
+  "gender": "F",
+  "events": {
+   "career": {
+    "date": "2000-05-16",
+    "line": "Work : Prize 16 May 2000 (Awarded title of Dame by Queen Elizabeth)"
+   },
+   "child": {
+    "date": "1953-01-06",
+    "line": "parent->child relationship with Wilding, Michael (born 6 January 1953)"
+   }
+  }
+ },
+ {
+  "local": "1973-04-24T13:00:00",
+  "utc_offset_hours": 5.5,
+  "utc": "1973-04-24T07:30:00",
+  "place": "Bombay, India",
+  "lat": 18.966666666666665,
+  "lon": 72.83333333333333,
+  "zone": "IST h5e30 (is standard time)",
+  "rodden": "A",
+  "name": "Sachin Tendulkar",
+  "page": "Tendulkar,_Sachin",
+  "gender": "M",
+  "events": {
+   "child": {
+    "date": "1999-09-24",
+    "line": "parent->child relationship with Tendulkar, Arjun (born 24 September 1999)"
+   }
+  }
+ },
+ {
+  "local": "1925-10-13T09:00:00",
+  "utc_offset_hours": 0,
+  "utc": "1925-10-13T09:00:00",
+  "place": "Grantham, England",
+  "lat": 52.916666666666664,
+  "lon": -0.65,
+  "zone": "GMT h0e (is standard time)",
+  "rodden": "A",
+  "name": "Margaret Thatcher",
+  "page": "Thatcher,_Margaret",
+  "gender": "F",
+  "events": {
+   "marriage": {
+    "date": "1951-12-13",
+    "line": "Relationship : Marriage 13 December 1951 (Dennis Thatcher)"
+   },
+   "career": {
+    "date": "1959-10-08",
+    "line": "Work : Gain social status 8 October 1959 (Elected to House of Commons)"
+   },
+   "child": {
+    "date": "1953-08-15",
+    "line": "parent->child relationship with Thatcher, Carol (born 15 August 1953)"
+   }
+  }
+ },
+ {
+  "local": "1981-01-31T18:30:00",
+  "utc_offset_hours": -6,
+  "utc": "1981-02-01T00:30:00",
+  "place": "Memphis, Tennessee",
+  "lat": 35.15,
+  "lon": -90.05,
+  "zone": "CST h6w (is standard time)",
+  "rodden": "AA",
+  "name": "Justin Timberlake",
+  "page": "Timberlake,_Justin",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "2012-10-19",
+    "line": "Relationship : Marriage 19 October 2012 (with Jessica Biel)"
+   },
+   "career": {
+    "date": "2007-02-11",
+    "line": "Work : Prize 11 February 2007 (Grammy awards)"
+   },
+   "child": {
+    "date": "2015-04-08",
+    "line": "Family : Change in family responsibilities 8 April 2015 (Son Silas born)"
+   }
+  }
+ },
+ {
+  "local": "1954-02-18T14:53:00",
+  "utc_offset_hours": -5,
+  "utc": "1954-02-18T19:53:00",
+  "place": "Englewood, New Jersey",
+  "lat": 40.9,
+  "lon": -73.96666666666667,
+  "zone": "EST h5w (is standard time)",
+  "rodden": "AA",
+  "name": "John Travolta",
+  "page": "Travolta,_John",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1991-09-05",
+    "line": "Relationship : Marriage 5 September 1991 (Kelly Preston)"
+   },
+   "child": {
+    "date": "1992-04-13",
+    "line": "Family : Change in family responsibilities 13 April 1992 (Son Jett born)"
+   }
+  }
+ },
+ {
+  "local": "1971-12-25T21:27:00",
+  "utc_offset_hours": -5,
+  "utc": "1971-12-26T02:27:00",
+  "place": "Ottawa, Ontario (CAN)",
+  "lat": 45.416666666666664,
+  "lon": -75.7,
+  "zone": "EST h5w (is standard time)",
+  "rodden": "A",
+  "name": "Justin Trudeau",
+  "page": "Trudeau,_Justin",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "2005-05-28",
+    "line": "Relationship : Marriage 28 May 2005 (Sophie Gr\u00e9goire)"
+   },
+   "career": {
+    "date": "2013-04-14",
+    "line": "Work : Gain social status 14 April 2013 (Elected as leader of the Liberal party)"
+   },
+   "child": {
+    "date": "2007-10-18",
+    "line": "Family : Change in family responsibilities 18 October 2007 at 12:30 PM in Montr\u00e9al (Birth of son Xavier James)"
+   }
+  }
+ },
+ {
+  "local": "1884-05-08T16:00:00",
+  "utc_offset_hours": -6,
+  "utc": "1884-05-08T22:00:00",
+  "place": "Lamar, Missouri",
+  "lat": 37.5,
+  "lon": -94.28333333333333,
+  "zone": "CST h6w (is standard time)",
+  "rodden": "A",
+  "name": "Harry S. Truman",
+  "page": "Truman,_Harry_S.",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1919-06-12",
+    "line": "Relationship : Marriage 12 June 1919 (Bess Wallace)"
+   },
+   "career": {
+    "date": "1944-07-21",
+    "line": "Work : Gain social status 21 July 1944 (nominated for vice presidency)"
+   },
+   "child": {
+    "date": "1924-02-17",
+    "line": "parent->child relationship with Daniel, Margaret (born 17 February 1924)"
+   }
+  }
+ },
+ {
+  "local": "1946-06-14T10:54:00",
+  "utc_offset_hours": -4,
+  "utc": "1946-06-14T14:54:00",
+  "place": "Jamaica Hospital Queens (Queens County), New York",
+  "lat": 40.7,
+  "lon": -73.81638888888888,
+  "zone": "EDT h4w (is daylight saving time)",
+  "rodden": "AA",
+  "name": "Donald Trump",
+  "page": "Trump,_Donald",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "1977-04-07",
+    "line": "Relationship : Marriage 7 April 1977 (Ivana Zeln\u00ed\u010dkov\u00e1)"
+   },
+   "career": {
+    "date": "2004-01-08",
+    "line": "Work : Gain social status 8 January 2004 (Host of reality TV series, \"The Apprentice\")"
+   },
+   "child": {
+    "date": "1977-12-31",
+    "line": "Family : Change in family responsibilities 31 December 1977 in New York (Son Donald, Jr. born)"
+   }
+  }
+ },
+ {
+  "local": "1949-02-20T00:55:00",
+  "utc_offset_hours": 1,
+  "utc": "1949-02-19T23:55:00",
+  "place": "Gottwaldov, Czech Republic",
+  "lat": 49.21666666666667,
+  "lon": 17.683333333333334,
+  "zone": "MET h1e (is standard time)",
+  "rodden": "A",
+  "name": "Ivana Trump",
+  "page": "Trump,_Ivana",
+  "gender": "F",
+  "events": {
+   "child": {
+    "date": "1977-12-31",
+    "line": "Family : Change in family responsibilities 31 December 1977 (Son Donald Jr. born)"
+   }
+  }
+ },
+ {
+  "local": "1939-11-26T22:10:00",
+  "utc_offset_hours": -6,
+  "utc": "1939-11-27T04:10:00",
+  "place": "Brownsville (Haywood County), Tennessee",
+  "lat": 35.6,
+  "lon": -89.26666666666667,
+  "zone": "CST h6w (is standard time)",
+  "rodden": "AA",
+  "name": "Tina Turner",
+  "page": "Turner,_Tina",
+  "gender": "F",
+  "events": {
+   "marriage": {
+    "date": "1962-11-26",
+    "line": "Relationship : Marriage 26 November 1962 (Ike Turner)"
+   },
+   "child": {
+    "date": "1958-08-20",
+    "line": "Family : Change in family responsibilities 20 August 1958 (Gave birth to son Raymond Craig)"
+   }
+  }
+ },
+ {
+  "local": "1954-12-28T00:09:00",
+  "utc_offset_hours": -5,
+  "utc": "1954-12-28T05:09:00",
+  "place": "Mount Vernon (Westchester County), New York",
+  "lat": 40.916666666666664,
+  "lon": -73.83333333333333,
+  "zone": "EST h5w (is standard time)",
+  "rodden": "AA",
+  "name": "Denzel Washington",
+  "page": "Washington,_Denzel",
+  "gender": "M",
+  "events": {
+   "career": {
+    "date": "1990-03-26",
+    "line": "Work : Prize 26 March 1990 in Los Angeles (Oscar for Best Supporting Actor)"
+   }
+  }
+ },
+ {
+  "local": "1982-06-21T21:03:00",
+  "utc_offset_hours": 1,
+  "utc": "1982-06-21T20:03:00",
+  "place": "Paddington, England",
+  "lat": 51.53333333333333,
+  "lon": -0.2,
+  "zone": "GDT h1e (is daylight saving time)",
+  "rodden": "AA",
+  "name": "Prince of Wales William",
+  "page": "William,_Prince_of_Wales",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "2011-04-29",
+    "line": "Relationship : Marriage 29 April 2011 at 11:20 AM in London, England (Catherine \"Kate\" Middleton)"
+   },
+   "career": {
+    "date": "2022-09-08",
+    "line": "Work : Gain social status 8 September 2022 (First in line to UK throne)"
+   },
+   "child": {
+    "date": "2013-07-22",
+    "line": "parent->child relationship with George, Prince of Wales (born 22 July 2013)"
+   }
+  }
+ },
+ {
+  "local": "1981-09-26T20:28:00",
+  "utc_offset_hours": -4,
+  "utc": "1981-09-27T00:28:00",
+  "place": "Saginaw, Michigan",
+  "lat": 43.416666666666664,
+  "lon": -83.95,
+  "zone": "EDT h4w (is daylight saving time)",
+  "rodden": "AA",
+  "name": "Serena Williams",
+  "page": "Williams,_Serena",
+  "gender": "F",
+  "events": {
+   "career": {
+    "date": "1999-09-11",
+    "line": "Work : Gain social status 11 September 1999 (Defeated Hingis; No.1 champ)"
+   },
+   "child": {
+    "date": "2017-09-01",
+    "line": "Family : Change in family responsibilities 1 September 2017 (Birth of daughter, Alexis Olympia Ohanian Jr.)"
+   }
+  }
+ },
+ {
+  "local": "1980-06-17T14:12:00",
+  "utc_offset_hours": -7,
+  "utc": "1980-06-17T21:12:00",
+  "place": "Lynwood, California",
+  "lat": 33.93333333333333,
+  "lon": -118.21666666666667,
+  "zone": "PDT h7w (is daylight saving time)",
+  "rodden": "AA",
+  "name": "Venus Williams",
+  "page": "Williams,_Venus",
+  "gender": "F",
+  "events": {
+   "career": {
+    "date": "1997-09",
+    "line": "Work : New Career September 1997 (Powerful debut)"
+   }
+  }
+ },
+ {
+  "local": "1955-03-19T18:32:00",
+  "utc_offset_hours": 1,
+  "utc": "1955-03-19T17:32:00",
+  "place": "Idar-Oberstein, Germany",
+  "lat": 49.7,
+  "lon": 7.316666666666666,
+  "zone": "MET h1e (is standard time)",
+  "rodden": "A",
+  "name": "Bruce Willis",
+  "page": "Willis,_Bruce",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "2009-03-21",
+    "line": "Relationship : Marriage 21 March 2009 (To Emma Heming)"
+   },
+   "child": {
+    "date": "1988-08-16",
+    "line": "Family : Change in family responsibilities 16 August 1988 (First daughter born)"
+   }
+  }
+ },
+ {
+  "local": "1954-01-29T04:30:00",
+  "utc_offset_hours": -6,
+  "utc": "1954-01-29T10:30:00",
+  "place": "Kosciusko, Mississippi",
+  "lat": 33.05,
+  "lon": -89.58333333333333,
+  "zone": "CST h6w (is standard time)",
+  "rodden": "A",
+  "name": "Oprah Winfrey",
+  "page": "Winfrey,_Oprah",
+  "gender": "F",
+  "events": {
+   "career": {
+    "date": "2007-01-02",
+    "line": "Work : Great Achievement 2 January 2007 (Opened school in South Africa)"
+   }
+  }
+ },
+ {
+  "local": "1975-12-30T22:50:00",
+  "utc_offset_hours": -8,
+  "utc": "1975-12-31T06:50:00",
+  "place": "Long Beach, California",
+  "lat": 33.766666666666666,
+  "lon": -118.18333333333334,
+  "zone": "PST h8w (is standard time)",
+  "rodden": "AA",
+  "name": "Tiger Woods",
+  "page": "Woods,_Tiger",
+  "gender": "M",
+  "events": {
+   "marriage": {
+    "date": "2004-10-05",
+    "line": "Relationship : Marriage 5 October 2004 at 5:40 PM in Holetown, Barbados (to Elin Nordegren at Sandy Lane Beach Resort, near Holetown, in St. James parish)"
+   },
+   "career": {
+    "date": "1996-08",
+    "line": "Work : New Career August 1996 (Became professional)"
+   },
+   "child": {
+    "date": "2007-06-18",
+    "line": "Family : Change in family responsibilities 18 June 2007 (Daughter Sam born)"
+   }
+  }
+ },
+ {
+  "local": "1930-02-27T04:00:00",
+  "utc_offset_hours": -5,
+  "utc": "1930-02-27T09:00:00",
+  "place": "Thomasville (Thomas County), Georgia (US)",
+  "lat": 30.833333333333332,
+  "lon": -83.98333333333333,
+  "zone": "EST h5w (is standard time)",
+  "rodden": "AA",
+  "name": "Joanne Woodward",
+  "page": "Woodward,_Joanne",
+  "gender": "F",
+  "events": {
+   "marriage": {
+    "date": "1958-01-29",
+    "line": "Relationship : Marriage 29 January 1958 at 6:00 PM in Las Vegas, NV (Paul Newman)"
+   },
+   "career": {
+    "date": "1958-03-26",
+    "line": "Work : Prize 26 March 1958 in Hollywood (Academy Award, Best Actress in \"Three Faces of Eve\")"
+   },
+   "child": {
+    "date": "1959-04-08",
+    "line": "Family : Change in family responsibilities 8 April 1959 in New York (First child, Elinor Teresa Newman)"
+   }
+  }
+ },
+ {
+  "local": "1969-09-25T14:40:00",
+  "utc_offset_hours": 1,
+  "utc": "1969-09-25T13:40:00",
+  "place": "Swansea, Wales",
+  "lat": 51.63333333333333,
+  "lon": -3.95,
+  "zone": "MET h1e (is standard time)",
+  "rodden": "A",
+  "name": "Catherine Zeta-Jones",
+  "page": "Zeta-Jones,_Catherine",
+  "gender": "F",
+  "events": {
+   "marriage": {
+    "date": "2000-11-18",
+    "line": "Relationship : Marriage 18 November 2000 (to Michael Douglas)"
+   },
+   "career": {
+    "date": "2003-03-23",
+    "line": "Work : Prize 23 March 2003 (Oscar for Best Supporting Actress in a Musical)"
+   },
+   "child": {
+    "date": "2000-08-08",
+    "line": "Family : Change in family responsibilities 8 August 2000 (son Dylan)"
+   }
+  }
+ }
+]
