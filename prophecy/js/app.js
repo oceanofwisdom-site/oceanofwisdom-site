@@ -328,8 +328,8 @@
       paintKP(kp, R, v);
       paintJaimini(state.jm, v);
       paintNadi(state.nd, state.ndEvents, v);
-      try { paintComing(window.OOWComing.all({ chart: state.chart, R: R, level: v.level, now: Date.now(), kp: kp, KP: window.OOWKP, jm: state.jm, Jm: window.OOWJaimini, ndEvents: state.ndEvents }), v); } catch (e) { $('pe-coming').innerHTML = ''; $('pe-coming').appendChild(empty('The coming months could not be worked out for this chart.')); }
-      try { paintLife(window.OOWLife.all({ chart: state.chart, kp: kp, jm: state.jm, nd: state.nd, ndApi: window.OOWNadi, ndEvents: state.ndEvents, gender: v.gender, R: R, rd: rd, level: v.level, status: v.status, now: Date.now() }), v); } catch (e) { $('pe-lq').innerHTML = ''; $('pe-lq').appendChild(empty('The life questions could not be worked out for this chart.')); }
+      try { state.coming = window.OOWComing.all({ chart: state.chart, R: R, level: v.level, now: Date.now(), kp: kp, KP: window.OOWKP, jm: state.jm, Jm: window.OOWJaimini, ndEvents: state.ndEvents }); paintComing(state.coming, v); } catch (e) { $('pe-coming').innerHTML = ''; $('pe-coming').appendChild(empty('The coming months could not be worked out for this chart.')); }
+      try { state.life = window.OOWLife.all({ chart: state.chart, kp: kp, jm: state.jm, nd: state.nd, ndApi: window.OOWNadi, ndEvents: state.ndEvents, gender: v.gender, R: R, rd: rd, level: v.level, status: v.status, now: Date.now() }); paintLife(state.life, v); } catch (e) { $('pe-lq').innerHTML = ''; $('pe-lq').appendChild(empty('The life questions could not be worked out for this chart.')); }
       $('pe-rd-loading').hidden = true; $('pe-rd-body').hidden = false;
     }).catch(function () { $('pe-rd-loading').textContent = 'The reading could not be loaded. Please check your connection and try again.'; });
   }
@@ -461,6 +461,94 @@
   var openedForPrint = [];
   window.addEventListener('beforeprint', function () { var pd = $('pe-print-date'); if (pd) pd.textContent = 'Printed ' + new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) + '.'; openedForPrint = [].slice.call(document.querySelectorAll('.pe-why:not([open]), .pe-method:not([open]):not(.pe-kp-tables)')); openedForPrint.forEach(function (d) { d.open = true; }); });
   window.addEventListener('afterprint', function () { openedForPrint.forEach(function (d) { d.open = false; }); openedForPrint = []; });
+
+  /* ---------- The owl's help mode: answers from the visitor's own reading, on this device only ---------- */
+  var OWL_TERMS = [
+    [/\b(lagna|ascendant|rising sign)\b|लग्न|ലഗ്ന|லக்ன/i, 'The Lagna (ascendant) is the sign rising on the eastern horizon at the moment of birth. It is the first house, and every other house is counted from it, so it needs an accurate birth time.', '/jyotish/houses.html'],
+    [/\b(nakshatra|birth star|star sign)\b|नक्षत्र|നക്ഷത്ര|நட்சத்திர/i, 'A nakshatra is one of the 27 lunar mansions of 13°20′ each. Your birth star is the one the Moon was in when you were born; it also decides where your Vimshottari dasha begins.', '/jyotish/'],
+    [/\bpratyantar|sub-?sub/i, 'A pratyantar is a sub-sub-period: each sub-period (antardasha) divides again into nine parts in the same order, each in proportion to its planet\'s years (BPHS 61). The "next two years" cards list them with what BPHS says of each.', '/jyotish/dashas.html'],
+    [/\b(dasha|mahadasha|antardasha|bhukti|period)\b|दशा|ദശ|தசை/i, 'A dasha is a planetary period. The Vimshottari system gives 120 years in nine major periods (mahadashas), each divided into nine sub-periods (antardashas). The texts judge each by the placement of its lords.', '/jyotish/dashas.html'],
+    [/\bsub[- ]?lord|\bkp\b|krishnamurti|cusp/i, 'KP (Krishnamurti Paddhati) uses Placidus house cusps and divides every nakshatra into nine unequal "subs". The planet a cusp\'s sub belongs to, its sub-lord, decides whether that house\'s promise is fulfilled.', '/jyotish/kp.html'],
+    [/\b(jaimini|karaka|atmakaraka|darakaraka|upapada|arudha|karakamsa|chara)\b/i, 'Jaimini ranks the planets by their degrees into seven karakas (the Atmakaraka is the self, the Darakaraka the partner), reads the arudhas (how the world sees you; the upapada for marriage) and uses a dasha of signs, the chara dasha.', '/jyotish/jaimini.html'],
+    [/\bnadi\b|bhrigu/i, 'The Nadi way (Bhrigu Nandi Nadi, as R.G. Rao applies it) reads each part of life from its karaka planet and the planets around it, and times events by when Jupiter and Saturn reach your natal planets.', '/jyotish/nadi.html'],
+    [/\bslow\b/i, 'SLOW stands for Strength, Low, Opportunity and Wellness: the yogas and strong planets, the periods that ask for care, the periods and transits that open doors, and the body areas to look after.', '#rd-strength'],
+    [/\b(vedha|obstruct)/i, 'Vedha is obstruction: a transit that would be favourable is cancelled when another planet stands in its paired vedha house at the same time (Phaladeepika XXVI).', '/jyotish/transits.html'],
+    [/\bmaraka\b/i, 'Maraka periods, of the lords of the 2nd and 7th, are periods the classical texts treat with caution for health. The engine never predicts death; at Explicit level it simply suggests a medical check-up.', '/jyotish/longevity-maraka.html'],
+    [/retrograde|anti-?clockwise|clockwise|spin|revolv|rotat/i, 'In the chart, a planet moving directly circles and turns clockwise; a retrograde planet circles and turns anticlockwise, as Rahu and Ketu always do. The animation only draws the result: it never changes the calculated degrees.', '#pe-chart'],
+    [/\b(south|north|east) indian\b|chart style/i, 'The three chart styles show the same chart: South Indian keeps the signs fixed, North Indian keeps the houses fixed with the Lagna at the top, and East Indian keeps the signs fixed with Aries at the top centre. Use the buttons above the chart to switch.', '#pe-chart'],
+    [/traditions? (agree|differ)|four traditions|votes?/i, 'Each tradition (Parashara, KP, Jaimini and Nadi) gives its own lean for a period from its own rules: favourable, difficult or neither. The cards show all four side by side and never average them away.', '#rd-low'],
+    [/\b(true|accurate|accuracy|reliable|proof|proven|evidence|back-?test|scientific)\b/i, 'The chart itself is calculated precisely (to within about an arc-minute). What the texts say about it is a tradition, not a proven forecast: in our own test on 138 documented lives, the texts\' timing rules did no better than chance.', '/jyotish/#evidence'],
+    [/\b(pdf|download|print)\b/i, 'Use "Download PDF" at the top of your reading. You can take the full report (about 30 pages) or tick only the parts you want.', '#pe-pdf'],
+    [/life questions/i, 'The life questions bring the four traditions together on what people most often ask: marriage, wealth, learning, children, growth and the next turning point. Each answer shows every tradition\'s vote, and the age windows show only months where at least two traditions agree.', '#rd-life'],
+    [/next two years|three months at a time/i, 'The next two years are read three months at a time: the sub-sub-periods running (BPHS 61), the transits from your Moon sign (Phaladeepika XXVI) and how the four traditions lean. The colour strip at the top gives the whole two years at a glance.', '#rd-coming'],
+    [/low periods|periods that ask for care/i, 'The Low list gathers the sub-periods of the next ten years that the BPHS verses judge difficult or mixed, with what the texts say of each and how the other traditions lean.', '#rd-low'],
+    [/opportunit(y|ies) periods|open doors/i, 'Opportunity gathers the favourable sub-periods of the next ten years, and the periods of the 5th and 9th lords, which the texts link with gains.', '#rd-opp'],
+    [/house by house|life areas/i, 'House by house reads each of the twelve houses from where its lord sits and which planets occupy it (Phaladeepika VIII and the BPHS house-lord verses).', '#rd-areas'],
+    [/\bremed/i, 'Remedies appear only if you tick "Show traditional remedies" in the second step. They are what the classical texts prescribe, as practices of devotion and conduct; the texts promise nothing, and neither do we.', '/jyotish/remedies.html']
+  ];
+  function years(w) { return Math.floor(w.ageFrom) + (Math.floor(w.ageTo) > Math.floor(w.ageFrom) ? '–' + Math.floor(w.ageTo) : ''); }
+  function caveat() { return ' These are what the texts point to; in our back-test their timing rules did no better than chance.'; }
+  window.OwlGuideLocal = function (qEn, q) {
+    var s = (qEn + ' ' + q).toLowerCase(), has = function (re) { return re.test(s); };
+    var mine = /\b(my|me|i|will i|when|mine|am i|do i)\b|मेरा|मेरी|मुझे|എന്റെ|എനിക്ക്|என்|எனக்கு/i.test(s);
+    var L = state.life, rd = state.reading, link = function (t, u) { return [{ t: t, u: u, d: '' }]; };
+    // Help with the questionnaire
+    if (!state.chart) {
+      if (mine && has(/marri|wedding|spouse|partner|wealth|rich|money|career|job|child|study|education|future|year|month/)) return { text: 'Fill in the three short steps and read your chart; then ask me again and I can answer from your own reading. It stays on this device.', links: [] };
+      if (has(/birth time|time of birth|don'?t know.*time|exact time/)) return { text: FAQ.time, links: [] };
+      if (has(/place|town|city|village|not in the list|coordinates/)) return { text: FAQ.place, links: [] };
+      if (has(/privacy|private|stored|saved|safe|data/)) return { text: FAQ.private, links: [] };
+      if (has(/level|reserved|candid|explicit/)) return { text: FAQ.levels, links: [] };
+      if (has(/marital|are you married|why.*married|married question/)) return { text: 'The engine asks whether you are married so that, if you are, it speaks about married life rather than when you might marry. "Prefer not to say" is fine.', links: [] };
+      if (has(/gender|male|female/)) return { text: 'A few classical rules depend on gender (the Nadi partner reading, for example). If you choose "another identity, or prefer not to say", those rules are simply left out.', links: [] };
+    }
+    // Terms used in the report
+    for (var i = 0; i < OWL_TERMS.length; i++) {
+      var T = OWL_TERMS[i];
+      if (T[0].test(qEn) || T[0].test(q)) {
+        if (/dasha|period/.test(s) && mine && state.chart) break;      // "what is my current period" is answered below
+        return { text: T[1], links: link('Learn more', T[2]) };
+      }
+    }
+    if (!state.chart || !rd) return null;
+    // From the visitor's own reading
+    if (has(/marri|wedding|wed\b|spouse|husband|wife|partner|love|arranged|शादी|विवाह|വിവാഹ|கல்யாண|திருமண/)) {
+      var M = L && L.marriage; if (!M) return { text: 'Marriage questions are shown from the age of 16.', links: [] };
+      var t = M.label + ' (' + M.count + ').';
+      if (M.kind.length) t += ' ' + M.kind[0].text;
+      if (M.partner.length && has(/partner|spouse|husband|wife|who|what kind|nature|qualit/)) t += ' The partner: ' + M.partner.slice(0, 2).map(function (x) { return x.text; }).join(' ');
+      if (M.timing && M.timing.best.length) { var b = M.timing.best.slice().sort(function (a, c) { return c.max - a.max; })[0]; t += ' The strongest window is around age ' + years(b) + ', when ' + b.max + ' traditions agree at once.' + caveat(); }
+      return { text: t, links: link('Marriage, in your reading', '#lq-marriage') };
+    }
+    if (has(/rich|wealth|money|crore|lakh|finance|income|पैसा|धन|പണം|സമ്പത്ത്|பணம்|செல்வ/)) {
+      var g = L.growth.best[0];
+      return { text: 'The traditions together give: ' + L.wealth.label + (L.wealth.gloss ? ' (' + L.wealth.gloss + ')' : '') + '.' + (g ? ' The next window of rising income opens around age ' + years(g) + '.' + caveat() : ''), links: link('Wealth, in your reading', '#lq-wealth') };
+    }
+    if (has(/educat|study|studies|degree|phd|graduat|exam|learning|पढ़|शिक्षा|പഠന|വിദ്യാഭ്യാസ|படிப்ப|கல்வி/)) return { text: 'The traditions together give: ' + L.learning.label + (L.learning.gloss ? ' (' + L.learning.gloss + ')' : '') + '. The texts speak of degrees of learning, not of particular degrees; the modern level is only a gloss.', links: link('Learning, in your reading', '#lq-learning') };
+    if (has(/child|children|baby|son|daughter|बच्च|संतान|കുട്ടി|குழந்தை/)) {
+      var C2 = L.children; if (!C2) return { text: 'Children are shown between the ages of 16 and 50.', links: [] };
+      return { text: C2.best.length ? 'The years the texts favour for children: ' + C2.best.map(years).join(', ') + ' (ages). These are years the texts favour, not a deadline or a promise; the sex of a child is never predicted.' + caveat() : 'No years ahead in which two traditions agree for children.', links: link('Children, in your reading', '#lq-children') };
+    }
+    if (has(/career|job|work|promotion|business|growth|opportunit|नौकरी|काम|ജോലി|வேலை/)) {
+      return { text: L.growth.best.length ? 'Windows of rise in work and income: ages ' + L.growth.best.map(years).join(', ') + '.' + caveat() : 'No window ahead where the traditions agree on a rise in work.', links: link('Growth, in your reading', '#lq-growth') };
+    }
+    if (has(/turning point|big change|change in (my )?life/)) return L.turning ? { text: 'Your next turning point is ' + L.turning.year + ', around age ' + L.turning.age + ': ' + L.turning.why.join('; ') + '.', links: link('Turning point', '#lq-turn') } : null;
+    if (has(/tomorrow|next week|this week|next month|this month|coming|next (few )?months|this year|next year|future/)) {
+      var W = state.coming; if (!W || !W.length) return null;
+      var k = has(/next year/) ? 4 : 0, w = W[k];
+      return { text: 'Months ' + w.from + '–' + w.to + ' from now: ' + w.summary + '.' + (w.periods[0] ? ' The period running: ' + w.periods[0].maha + '–' + w.periods[0].antar + '–' + w.periods[0].praty + ', ' + w.periods[0].text + '.' : '') + ' The engine reads the coming two years three months at a time.', links: link('The next two years', '#cm-' + k) };
+    }
+    if (has(/dasha|period|now running|current/)) {
+      var now = rd.periods.filter(function (p) { return p.now; })[0];
+      return now ? { text: 'You are now in the ' + now.maha + ' mahadasha, ' + now.antar + ' sub-period, until ' + monthYear(now.end) + '. The BPHS verses judge it ' + VERDICT[now.verdict].toLowerCase() + '.', links: link('The next ten years', '#rd-time') } : null;
+    }
+    if (has(/health|ill|disease|sick/)) return { text: state.input.level === 'reserved' ? 'At the Reserved level health appears only as periods to take good care of yourself; see Wellness in your reading. This is never medical advice.' : 'Wellness in your reading lists the body areas the texts link to your chart, each with two or more separate indications. It is not medical advice: for any health concern, see a doctor.', links: link('Wellness', '#rd-well') };
+    if (has(/\b(my )?(lagna|ascendant|moon sign|rashi|birth star)\b/) && mine) {
+      var a = state.chart.ascendant, m = state.chart.planets[1];
+      return { text: (a.chandra ? 'Your birth time does not fix the Lagna. ' : 'Your Lagna is ' + C.SIGNS[a.sign] + '. ') + 'Your Moon sign is ' + C.SIGNS[m.sign] + ', and your birth star ' + m.nakshatra.name + ' (pada ' + m.nakshatra.pada + ').', links: link('Your chart', '#pe-chart') };
+    }
+    return null;
+  };
 
   /* ---------- The next two years ---------- */
   function paintComing(W, v) {
@@ -824,6 +912,32 @@
       });
     });
     var today = new Date(); $('f-date').max = today.toISOString().slice(0, 10);
+    // The owl's tips while filling in the questionnaire
+    var TIPS = {
+      'f-name': 'Your name is optional; it only appears at the top of your own report, on this device.',
+      'f-date': 'The date of birth as written on the birth record. The engine handles dates from 1800 to 2100 and the old time zones of each place.',
+      'f-time': FAQ.time, 'f-place': FAQ.place,
+      acc: 'Be honest about how sure you are of the time. If the Lagna could change within that range, the reading says so, and rules that need it are left out rather than guessed.',
+      gender: 'A few classical rules depend on gender. Choose "another identity, or prefer not to say" and those rules are simply left out.',
+      status: 'If you are married, the reading speaks of married life instead of when you might marry.',
+      level: FAQ.levels,
+      'f-remedies': 'Tick this only if you want the traditional remedies: prayer, conduct and charity as the texts prescribe them. They are never a promise.',
+      'f-understand': 'This is the honest frame of the whole reading: what the classical texts say, not a proven forecast.'
+    };
+    Object.keys(TIPS).forEach(function (k) {
+      var els = document.getElementById(k) ? [document.getElementById(k)] : [].slice.call(document.querySelectorAll('input[name="' + k + '"]'));
+      els.forEach(function (el) { el.addEventListener('focus', function () { $('pe-owl-bubble').textContent = TIPS[k]; }); el.addEventListener('change', function () { $('pe-owl-bubble').textContent = TIPS[k]; }); });
+    });
+    // "Ask the owl" beside each section of the reading
+    [['rd-life', 'What are the life questions?'], ['rd-coming', 'What is shown in the next two years?'], ['rd-strength', 'What is SLOW?'], ['rd-time', 'What is a dasha?'],
+     ['rd-low', 'What are the low periods that ask for care?'], ['rd-opp', 'What are the opportunity periods that open doors?'], ['rd-well', 'How should I read the health part?'],
+     ['rd-areas', 'What is house by house?'], ['pe-kp-title', 'What is KP?'], ['pe-jm-title', 'What is Jaimini?'], ['pe-nd-title', 'What is Nadi?']].forEach(function (x) {
+      var hd = document.getElementById(x[0]); if (!hd) return;
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'pe-ask-owl'; b.textContent = '🦉 Ask the owl';
+      b.setAttribute('aria-label', 'Ask the owl: ' + x[1]);
+      b.addEventListener('click', function () { if (window.OwlGuide) window.OwlGuide.ask(x[1]); });
+      hd.appendChild(b);
+    });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();

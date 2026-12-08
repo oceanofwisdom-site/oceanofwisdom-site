@@ -23,6 +23,7 @@
   var PAGES = [
     { t: "Surya Siddhanta Calendar", u: "/calendar/", d: "Panchanga, nakshatras, planetary positions and astronomical cycles.", k: "calendar panchanga panchang nakshatra tithi astronomy planets sun moon festival date पंचांग नक्षत्र तिथि ज्योतिष पञ्चाङ्ग പഞ്ചാംഗം നക്ഷത്രം பஞ்சாங்கம் நட்சத்திரம் పంచాంగం ಪಂಚಾಂಗ পঞ্জিকা" },
     { t: "Surya Siddhanta Engine", u: "/surya-siddhanta.html", d: "Sun, Moon and tithi by the classical method, beside modern astronomy.", k: "surya siddhanta sun moon tithi classical astronomy सूर्य सिद्धांत सिद्धान्त सूर्य സൂര്യസിദ്ധാന്തം சூரிய சித்தாந்தம்" },
+    { t: "Prophecy Engine", u: "/prophecy/", d: "Your birth chart and what the classical texts say about it: life questions, the next two years, the SLOW reading and four traditions, free and private.", k: "prophecy engine horoscope kundli kundali janam patri jathakam birth chart prediction future reading marriage when wealth rich career education children predict my future भविष्य कुंडली जन्मपत्री ജാതകം ഭാവി ജ്യോതിഷം ஜாதகம் எதிர்காலம் జాతకం ಜಾತಕ" },
     { t: "Jyotish Reference Guide", u: "/jyotish/", d: "Classical Indian astrology explained topic by topic, in our own words, with references and our back-test findings.", k: "jyotish jyotisha astrology vedic horoscope kundli kundali chart birth chart dasha yoga reference guide books ज्योतिष कुंडली जन्मकुंडली ज्योतिष्य ജ്യോതിഷം ജാതകം ஜோதிடம் ஜாதகம் జ్యోతిష్యం జాతకం ಜ್ಯೋತಿಷ್ಯ ಜಾತಕ জ্যোতিষ কোষ্ঠী જ્યોતિષ ਜੋਤਿਸ਼" },
     { t: "The twelve houses and their lords", u: "/jyotish/houses.html", d: "What each house governs, house groups, functional benefics and malefics for every ascendant, and how a house is judged.", k: "house houses bhava bhavas lord lords lagna ascendant kendra trikona dusthana upachaya yogakaraka functional benefic malefic भाव लग्न केंद्र त्रिकोण ഭാവം ലഗ്നം பாவம் லக்னம் భావం ಭಾವ ভাব" },
     { t: "The nine grahas and their states", u: "/jyotish/planets.html", d: "What each planet signifies, dignities, friendships, aspects, combustion, retrogression, planetary war, avasthas and shadbala.", k: "planet planets graha grahas navagraha sun moon mars mercury jupiter venus saturn rahu ketu exaltation debilitation dignity combust combustion retrograde aspect drishti shadbala avastha ग्रह नवग्रह सूर्य चंद्र मंगल बुध गुरु शुक्र शनि राहु केतु ഗ്രഹം സൂര്യൻ ചന്ദ്രൻ கிரகம் சூரியன் சந்திரன் గ్రహం ಗ್ರಹ গ্রহ" },
@@ -1085,8 +1086,19 @@
       if (ABOUT.test(q)) { addMsg("o", T.about); speak(T.about); return; }
       if (HELLO.test(q) && q.length < 25) { addMsg("o", T.greet); speak(T.greet); return; }
 
-      startCrawl();
       var qEn = lang === "en" ? q : (await translate(q, lang, "en")) || q;
+      // A page can answer first from what only it knows (the Prophecy Engine answers from the visitor's own
+      // reading, which never leaves the device); otherwise the owl searches the site as usual.
+      if (typeof window.OwlGuideLocal === "function") {
+        var loc = null;
+        try { loc = window.OwlGuideLocal(qEn, q); } catch (e) { loc = null; }
+        if (loc && loc.text) {
+          var lt = lang === "en" ? loc.text : (await translate(loc.text, "en", lang)) || loc.text;
+          addMsg("o", lt, loc.links || []); speak(firstSentences(lt, 3));
+          return;
+        }
+      }
+      startCrawl();
       var hits = search(q);
       if (!hits.length && qEn !== q) hits = search(qEn);
       var hitUrls = hits.map(function (p) { return p.u; });

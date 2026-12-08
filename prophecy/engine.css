@@ -212,6 +212,8 @@ body .pe h1,body .pe h2,body .pe .pe-display{font-family:'Cinzel','Noto Sans','N
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 @media (max-width:900px){.pe-strip{grid-template-columns:repeat(4,minmax(0,1fr))}.pe-pdf-parts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:600px){.pe-pills.n2,.pe-pdf-parts{grid-template-columns:1fr}}
+.pe-ask-owl{margin-left:auto;padding:4px 12px;border-radius:999px;border:1px solid rgba(111,224,212,.5);background:rgba(111,224,212,.08);color:#6fe0d4;font:600 13px 'Noto Sans',sans-serif;cursor:pointer}
+.pe-ask-owl:hover,.pe-ask-owl:focus-visible{background-color:rgba(111,224,212,.2)}
 .pe-kp-h{margin:20px 0 10px;color:#f0d58d;font-size:16px}
 .pe-kp-line{padding:8px 10px;border-radius:10px;background:rgba(111,224,212,.08);border:1px solid rgba(111,224,212,.3);font-size:14px}
 .pe-agree{display:inline-block;margin-left:6px;padding:1px 9px;border-radius:999px;font-size:12px;font-weight:700;vertical-align:1px}
@@ -364,7 +366,7 @@ body .pe h1,body .pe h2,body .pe .pe-display{font-family:'Cinzel','Noto Sans','N
   .pe-card,.pe-evidence,.pe-key,.pe-antar div,.pe-rd-item,.pe-gcard,.pe-well>div{break-inside:avoid}
   .pe-timeline{break-after:avoid;page-break-after:avoid}
   .pe-reading{break-inside:auto}
-  .pe-why summary,.pe-slow,.pe-lq-nav{display:none}
+  .pe-why summary,.pe-slow,.pe-lq-nav,.pe-ask-owl{display:none}
   /* In print, timing windows and body-area boxes keep their source line; the month-by-month reasons stay on screen */
   .pe-transit .pe-why ul,.pe-well .pe-why ul{display:none}
   .pe-pdf-pick{display:none!important}
