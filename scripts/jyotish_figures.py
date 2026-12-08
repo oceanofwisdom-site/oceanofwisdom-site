@@ -241,7 +241,41 @@ def rashi_drishti():
             'Aries, for example, aspects Leo, Scorpio and Aquarius but not its neighbour Taurus.</figcaption></figure>')
 
 
-FIGS = {"zodiac": zodiac_wheel, "vimshottari": vimshottari_ring, "houses-kinds": house_kinds, "aspects": aspect_wheels, "house-names": house_names, "rashi-drishti": rashi_drishti}
+def kp_subs():
+    """One nakshatra (Ashwini, ruled by Ketu) cut into nine subs in proportion to the Vimshottari years."""
+    W, X0, Y0, H = 600, 20, 60, 70
+    total = 120
+    o = ['<svg viewBox="0 0 640 182" role="img" aria-labelledby="kp-t kp-d" font-family="Noto Sans, sans-serif">',
+         '<title id="kp-t">The nine subs of a nakshatra</title>',
+         '<desc id="kp-d">Ashwini, 0 to 13 degrees 20 minutes of Aries, is ruled by Ketu. Its nine subs follow the Vimshottari order from Ketu: '
+         'Ketu, Venus, Sun, Moon, Mars, Rahu, Jupiter, Saturn, Mercury, each as long as its years out of 120.</desc>',
+         f'<text x="{X0}" y="34" font-family="Cinzel, serif" font-size="20" fill="{GOLD}">Ashwini · ruled by Ketu · 0° to 13°20′ of Aries</text>']
+    x = X0
+    acc_min = 0.0
+    for name, yrs, col in VIM:
+        w = W * yrs / total
+        o.append(f'<rect x="{x:.1f}" y="{Y0}" width="{w:.1f}" height="{H}" fill="{col}" stroke="#072529" stroke-width="1.5"/>')
+        label = name if w > 44 else name[:2]
+        o.append(f'<text x="{x + w / 2:.1f}" y="{Y0 + 30}" text-anchor="middle" font-size="{13 if w > 44 else 11}" font-weight="700" fill="#0b2d33">{label}</text>')
+        span = 800 * yrs / 120  # minutes of arc (13 deg 20 min = 800 min)
+        dm = f"{int(span // 60)}°{int(round(span % 60)):02d}′" if span >= 60 else f"{span:.0f}′"
+        o.append(f'<text x="{x + w / 2:.1f}" y="{Y0 + 50}" text-anchor="middle" font-size="{10.5 if w > 44 else 9}" fill="#0b2d33">{dm}</text>')
+        acc_min += span
+        x += w
+    o.append(f'<line x1="{X0}" y1="{Y0 + H + 14}" x2="{X0 + W}" y2="{Y0 + H + 14}" stroke="{SOFT}" stroke-width="1"/>')
+    for deg, lbl in [(0, "0°"), (800, "13°20′")]:
+        xx = X0 + W * deg / 800
+        o.append(f'<line x1="{xx}" y1="{Y0 + H + 8}" x2="{xx}" y2="{Y0 + H + 20}" stroke="{SOFT}"/>')
+        o.append(f'<text x="{xx}" y="{Y0 + H + 38}" text-anchor="{"start" if deg == 0 else "end"}" font-size="12" fill="{SOFT}">{lbl}</text>')
+    o.append(f'<text x="{X0 + W / 2}" y="{Y0 + H + 38}" text-anchor="middle" font-size="12" fill="{SOFT}">each sub = 13°20′ × years ÷ 120</text>')
+    o.append("</svg>")
+    return ('<figure class="jy-fig">' + "".join(o) +
+            '<figcaption>KP divides every nakshatra into nine unequal subs, starting with the nakshatra\'s own lord and following the '
+            'Vimshottari order, each in proportion to that lord\'s years (KP Reader I). Venus\'s sub is the longest, 2°13′20″; the Sun\'s '
+            'the shortest, 40′. Across the zodiac this gives the familiar table of 249 sub-divisions once the subs that cross a sign boundary are split.</figcaption></figure>')
+
+
+FIGS = {"zodiac": zodiac_wheel, "vimshottari": vimshottari_ring, "houses-kinds": house_kinds, "aspects": aspect_wheels, "house-names": house_names, "rashi-drishti": rashi_drishti, "kp-subs": kp_subs}
 
 if __name__ == "__main__":
     for page in sorted(ROOT.glob("*.html")):
