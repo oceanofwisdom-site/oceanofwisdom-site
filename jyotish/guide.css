@@ -45,3 +45,4 @@ body .jy h2{font-weight:600}
 @media (max-width:600px){.jy-fig{padding:12px}.jy-topics a{font-size:13px;padding:6px 11px}}
 @media (prefers-reduced-motion:reduce){.jy *{animation:none!important;transition:none!important}}
 .jy .pl-saturn{margin-left:7px;margin-right:7px}
+.jy-table.fit{min-width:0}
