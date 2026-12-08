@@ -365,6 +365,27 @@ def main():
         'second': [{'houses': r['houses'], 'text': kp_text(r['result']), 'illness': r.get('illness', [])} for r in k3['second_cusp_sub_lord']['readings']],
     }
 
+    # Nadi (Bhrigu Nandi Nadi, R.G. Rao): karaka-first reading and Jupiter/Saturn transit timing.
+    # Items marked with a warning sign are marriage-match risk factors: the phrase is dropped here.
+    bnn = rd('nadi', 'bhrigu_nandi_nadi.json'); con = rd('nadi', 'core_of_nadi.json')
+    def nadi_text(t):
+        t = re.split(r';?\s*⚠', t)[0].strip(' ;,')
+        t = re.sub(r';?\s*may need surgery[^;]*', '', t)          # a health remark about the partner
+        t = re.sub(r'\s*\(Candid theme[^)]*\)', '', t)            # an editor's note
+        return t.strip(' ;,')
+    def table(d):
+        return {k: nadi_text(v) for k, v in d.items() if isinstance(v, str) and nadi_text(v)}
+    out['nadi'] = {
+        'source': bnn['source'], 'honesty': bnn['honesty_note'], 'principles': bnn['principles'],
+        'friendship': {k: v for k, v in bnn['friendship_nadi'].items() if k != 'note'},
+        'karakas': {k: v for k, v in bnn['karakas'].items() if k != 'gender_note'},
+        'contacts': bnn['jupiter_transit_timing']['contacts'], 'jupiter_rule': bnn['jupiter_transit_timing']['rule'],
+        'saturn_rule': bnn['jupiter_transit_timing']['saturn'],
+        'planet_fields': bnn['career']['planet_fields'], 'sign_fields': bnn['career']['sign_fields'], 'saturn_in_sign': bnn['career']['saturn_in_sign'],
+        'wife': table(con['wife_from_venus_male_chart']), 'husband': table(con['husband_from_mars_female_chart']),
+        'partner_source': con['source'],
+    }
+
     # Every remaining illness name must have a Candid theme, or it cannot be shown at Candid level.
     names = set()
     for m in out['antar'].values():

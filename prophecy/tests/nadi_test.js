@@ -1,0 +1,20 @@
+// Nadi layer tests. Run: node prophecy/tests/nadi_test.js
+const C = require('../js/calc.js'), Nd = require('../js/nadi.js'), R = require('../data/reading.json');
+let fails = 0; const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); if (!c) fails++; };
+const ch = C.chart({ y: 1988, m: 3, d: 14, hh: 6, mi: 45, lat: 8.4855, lon: 76.9492, tz: 'Asia/Kolkata' });
+const F = Nd.build(ch, R, 'female'), M = Nd.build(ch, R, 'male'), O = Nd.build(ch, R, 'other');
+ok(Nd.partner(O) === null, 'no partner table for a visitor who does not identify as male or female');
+ok(Nd.partner(M).karaka === 'Venus' && Nd.partner(F).karaka === 'Mars', 'Venus describes the partner in a man\'s chart, Mars in a woman\'s');
+ok(!/⚠|fidelity|indulgence|affair/i.test(JSON.stringify(R.nadi)), 'no marriage-match risk factors in the Nadi data');
+const ev = Nd.transits(F, 80);
+const jr = ev.filter(e => e.by === 'Jupiter' && e.planet === 'Jupiter').map(e => Math.round(e.age));
+ok(jr.slice(0, 5).every((a, i) => Math.abs(a - 12 * (i + 1)) <= 1), 'Jupiter returns to its natal sign at about 12, 24, 36, 48, 60 (' + jr.slice(0, 5).join(', ') + ')');
+const dup = ev.some((e, i) => ev.some((f, j) => j > i && f.by === e.by && f.planet === e.planet && Math.abs(f.start - e.start) < 365 * 864e5));
+ok(!dup, 'retrograde loops are merged: no contact is counted twice within a year');
+ok(ev.every(e => e.end > e.start && (e.endAge - e.age) < (e.by === 'Jupiter' ? 2.2 : 3.6)), 'each stay is about a year (Jupiter) or two and a half years (Saturn)');
+ok(!/\b(son|daughter|death|die)\b/i.test(JSON.stringify(ev.map(e => e.text))), 'no prediction of a child\'s sex, and no death');
+const sat = ev.filter(e => e.by === 'Saturn' && e.planet === 'Saturn').map(e => Math.round(e.age));
+ok(sat.length >= 2 && Math.abs(sat[0] - 29.5) <= 1.5, 'Saturn returns to its natal sign at about 29–30 (' + sat.join(', ') + ')');
+const w = Nd.work(F); ok(w.fields.length >= 1 && ['good', 'bad', 'mixed'].includes(w.reading.tone), 'work is read from Saturn with its fields');
+const v = Nd.vote(ev, Date.UTC(2023, 0, 1), Date.UTC(2025, 0, 1)); ok([-1, 0, 1].includes(v.vote), 'a period gives a Nadi vote of +1, 0 or −1');
+console.log(fails ? fails + ' FAILED' : 'ALL PASSED'); process.exit(fails ? 1 : 0);
