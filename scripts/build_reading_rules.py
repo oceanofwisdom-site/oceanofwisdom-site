@@ -1,0 +1,334 @@
+#!/usr/bin/env python3
+"""Build prophecy/data/reading.json: the part of the rule library the browser needs for a reading.
+
+The dasha and antardasha files state their conditions in plain words ("in the 6th, 8th or 12th
+from the lagna", "with or aspected by malefics"). This script turns each phrase into a small
+condition tree the engine can check. A phrase it cannot read completely is kept out of the
+reading (never guessed) and listed in prophecy/data/reading_unparsed.txt for review.
+
+Condition atoms (all about the planet being judged, "P"):
+  {"dig": [...]}           P's dignity is one of exalted / own / mt / friend / neutral / enemy / debilitated
+  {"h": [..], "from": [..]} P sits in one of these houses counted from a reference
+                            (lagna, dasha = the major-period lord, Moon, or a named planet); "kendra",
+                            "trine" and "upachaya" are expanded to numbers
+  {"with": T}              P shares a sign with target T
+  {"asp": T}               P is aspected by target T (Parashari full aspects)
+  {"nav": [...]}           P's navamsa is own / exalted / debilitated / benefic / malefic / friend
+  {"sign": [...]}          P is in one of these signs (0 = Aries)
+  {"benSign": true}        P is in a sign owned by a natural benefic
+  {"comb": true}, {"weak": true}, {"strong": true}, {"waxing": true}, {"waning": true}, {"digbala": true}
+  {"lordOf": [..]}         P owns one of these houses from the lagna
+  {"yk": true}             P is a yoga karaka (owns both an angle and a trine, other than the lagna)
+Targets T: {"kind": "malefic"|"benefic"|"yk"|"dasha"|"maraka"|"friendly"|"combust"|"debilitated"|"kendraLord"}
+           or {"planets": [...], "all": bool} or {"lords": [...]}
+Trees: {"or": [...]}, {"and": [...]}; a phrase's bracketed note is kept as "note".
+"""
+import json, re, glob, os, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+RULES = os.path.join(ROOT, 'prophecy', 'rules')
+PLANETS = ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn', 'Rahu', 'Ketu']
+SIGNS = ['Aries', 'Taurus', 'Gemini', 'Cancer', 'Leo', 'Virgo', 'Libra', 'Scorpio', 'Sagittarius', 'Capricorn', 'Aquarius', 'Pisces']
+KENDRA, TRINE, UPACHAYA = [1, 4, 7, 10], [1, 5, 9], [3, 6, 10, 11]
+
+ORD = r'(?:\d{1,2}(?:st|nd|rd|th)|lagna|1st)'
+HITEM = r'(?:(?:the|a|an) )?(?:kendra|trine|upachaya house(?: \(3, 6, 10, 11\))?|' + ORD + r')'
+HLIST = HITEM + r'(?:(?:,| or|, or| and|, and) ' + HITEM + r')*'
+REF = r'(?:the lagna|lagna|the dasha lord|the Moon|' + '|'.join(PLANETS) + r')'
+REFS = REF + r'(?: or (?:from )?' + REF + r')*'
+TGT_ONE = (r'(?:malefics|a malefic|benefics|a benefic|a strong yoga karaka|a yoga karaka|the dasha lord(?: \(\w+\))?|maraka planets|'
+           r'a friendly planet|a combust planet|a debilitated planet|a kendra lord|a yoga karaka in exaltation|'
+           r'(?:the )?(?:' + '|'.join(PLANETS) + r')|'
+           r'the (?:lagna|' + ORD + r')(?:(?:,| or| and|, or|, and) (?:lagna|' + ORD + r'))* lords?|those houses\' lords)')
+TGT = TGT_ONE + r'(?:(?:,| or| and|, or|, and) ' + TGT_ONE + r')*'
+
+DIGW = {
+    'exalted': ['exalted'], 'exaltation': ['exalted'], 'deep exaltation': ['exalted'], 'in deep exaltation': ['exalted'],
+    'own sign': ['own', 'mt'], 'its own sign': ['own', 'mt'], 'moolatrikona': ['mt'],
+    "a friend's sign": ['friend'], "own or a friend's sign": ['own', 'mt', 'friend'], "an enemy's sign": ['enemy'],
+    'debilitated': ['debilitated'], 'debilitation': ['debilitated'], 'own varga': ['own', 'mt'],
+}
+NAVW = {
+    'own navamsa': ['own'], 'exalted navamsa': ['exalted'], 'exalted or own navamsa': ['exalted', 'own'],
+    'its own or exalted navamsa': ['own', 'exalted'], 'own or exalted navamsa': ['own', 'exalted'],
+    'debilitated navamsa': ['debilitated'], 'a benefic navamsa': ['benefic'], 'a good navamsa': ['benefic'],
+    'a friendly navamsa': ['friend', 'own'], "a malefic's sign or navamsa": None,
+}
+
+
+def ordnum(t):
+    t = t.strip()
+    for art in ('the ', 'a ', 'an '):
+        if t.startswith(art):
+            t = t[len(art):]
+    if t == 'kendra': return KENDRA
+    if t == 'trine': return TRINE
+    if t.startswith('upachaya'): return UPACHAYA
+    if t in ('lagna', '1st'): return [1]
+    m = re.match(r'(\d+)', t)
+    return [int(m.group(1))]
+
+
+def houses(lst):
+    out = []
+    for item in re.split(r',? (?:or|and) |, ', lst):
+        if item.strip():
+            for n in ordnum(item):
+                if n not in out: out.append(n)
+    return sorted(out)
+
+
+def refs(txt):
+    out = []
+    for r in re.split(r' or (?:from )?', txt):
+        r = r.replace('the ', '').strip()
+        out.append('lagna' if r == 'lagna' else 'dasha' if r == 'dasha lord' else r)
+    return out
+
+
+def target(txt):
+    """'malefics' / 'the Sun, Mars and Rahu' / 'the 9th or 10th lord' -> target(s)."""
+    txt = txt.strip()
+    m = re.fullmatch(r'the ((?:lagna|' + ORD + r')(?:(?:,| or| and|, or|, and) (?:lagna|' + ORD + r'))*) lords?', txt)
+    if m:
+        return {'lords': houses(m.group(1)), 'all': ' and ' in m.group(1) and ' or ' not in m.group(1)}
+    parts = [p for p in re.split(r',? (?:or|and) |, ', txt) if p]
+    every = ' and ' in txt and ' or ' not in txt
+    kinds, planets = [], []
+    for p in parts:
+        p = p.strip()
+        q = p[4:] if p.startswith('the ') else p
+        q = re.sub(r' \(\w+\)$', '', q)
+        if q in PLANETS: planets.append(q); continue
+        k = {'malefics': 'malefic', 'a malefic': 'malefic', 'benefics': 'benefic', 'a benefic': 'benefic',
+             'a yoga karaka': 'yk', 'a strong yoga karaka': 'yk', 'a yoga karaka in exaltation': 'ykExalted',
+             'dasha lord': 'dasha', 'maraka planets': 'maraka', 'a friendly planet': 'friendly',
+             'a combust planet': 'combust', 'a debilitated planet': 'debilitated', 'a kendra lord': 'kendraLord'}.get(q)
+        if k: kinds.append(k); continue
+        if re.fullmatch(r'(?:lagna|' + ORD + r') lord', q):
+            kinds.append(('lord', houses(q[:-5]))); continue
+        return None
+    ts = []
+    if planets: ts.append({'planets': planets, 'all': every})
+    for k in kinds:
+        ts.append({'lords': k[1], 'all': False} if isinstance(k, tuple) else {'kind': k})
+    if not ts: return None
+    return ts[0] if len(ts) == 1 else {'anyOf': ts, 'all': every}
+
+
+# Each segment: (regex, builder). Tried in order at the current position.
+SEGMENTS = [
+    (r'(?:with or aspected by|aspected by or with|joined or aspected by|joined with or aspected by) (' + TGT + ')',
+     lambda m: {'or': [{'with': target(m.group(1))}, {'asp': target(m.group(1))}]} if target(m.group(1)) else None),
+    (r'related to (' + TGT + ')',
+     lambda m: {'or': [{'with': target(m.group(1))}, {'asp': target(m.group(1))}, {'exch': target(m.group(1))}]} if target(m.group(1)) else None),
+    (r'(?:joined with|joined by|with) (' + TGT + ')', lambda m: {'with': target(m.group(1))} if target(m.group(1)) else None),
+    (r'aspected by (' + TGT + ')', lambda m: {'asp': target(m.group(1))} if target(m.group(1)) else None),
+    (r'(?:in )?(' + HLIST + r')(?: from (' + REFS + '))?',
+     lambda m: {'h': houses(m.group(1)), 'from': refs(m.group(2)) if m.group(2) else ['lagna']}),
+    (r'(?:in )?(?:a |an )?(' + '|'.join(re.escape(k) for k in sorted(NAVW, key=len, reverse=True)) + ')',
+     lambda m: {'nav': NAVW[m.group(1)]} if NAVW[m.group(1)] else {'or': [{'nav': ['malefic']}, {'malSign': True}]}),
+    (r'(?:in )?(' + '|'.join(re.escape(k) for k in sorted(DIGW, key=len, reverse=True)) + r')(?: \((?:' + '|'.join(SIGNS) + r')\))?',
+     lambda m: {'dig': DIGW[m.group(1)]}),
+    (r'in (' + '|'.join(SIGNS) + r')(?: \(exaltation\))?', lambda m: {'sign': [SIGNS.index(m.group(1))]}),
+    (r'(' + '|'.join(SIGNS) + r')', lambda m: {'sign': [SIGNS.index(m.group(1))]}),
+    (r'in a benefic sign', lambda m: {'benSign': True}),
+    (r'in a bad house or sign', lambda m: {'or': [{'h': [6, 8, 12], 'from': ['lagna']}, {'dig': ['debilitated', 'enemy']}]}),
+    (r'without dignity or strength', lambda m: {'and': [{'not': {'dig': ['exalted', 'own', 'mt']}}, {'weak': True}]}),
+    (r'with positional strength', lambda m: {'digbala': True}),
+    (r'well placed from (' + REFS + ')', lambda m: {'h': KENDRA + [5, 9, 11], 'from': refs(m.group(1))}),
+    (r'(?:otherwise )?well placed', lambda m: {'h': KENDRA + [5, 9, 11], 'from': ['lagna']}),
+    (r'lord of the (' + HLIST + ')', lambda m: {'lordOf': houses(m.group(1))}),
+    (r'(?:a strong |a )?yoga karaka', lambda m: {'yk': True}),
+    (r'combust', lambda m: {'comb': True}),
+    (r'weak', lambda m: {'weak': True}),
+    (r'strong', lambda m: {'strong': True}),
+    (r'full', lambda m: {'waxing': True}),
+    (r'waxing', lambda m: {'waxing': True}),
+    (r'waning', lambda m: {'waning': True}),
+]
+CONNECT = [(r', or ', 'or'), (r', and ', 'and'), (r' or ', 'or'), (r' and ', 'and'), (r', ', 'or'), (r' ', 'and')]
+
+# Phrases whose grammar is too loose for the general reader; written out by hand from the verse.
+OVERRIDES = {
+    'in a kendra, trine or 11th from the lagna, or in own sign, aspected by benefics':
+        {'or': [{'h': KENDRA + [5, 9, 11], 'from': ['lagna']}, {'and': [{'dig': ['own', 'mt']}, {'asp': {'kind': 'benefic'}}]}]},
+    'in a kendra, trine or exaltation from the dasha lord':
+        {'or': [{'h': sorted(set(KENDRA + TRINE)), 'from': ['dasha']}, {'dig': ['exalted']}]},
+    'in a kendra, or the 9th, 4th, 10th or lagna with those houses\' lords':
+        {'and': [{'h': [1, 4, 9, 10], 'from': ['lagna']}, {'with': {'lords': [1, 4, 9, 10], 'all': False}}]},
+    'benefics in the 1st, 9th or a kendra from the dasha lord':
+        {'benInFrom': [1, 4, 7, 9, 10], 'from': 'dasha'},
+    'full and strong and well placed from Jupiter':
+        {'and': [{'waxing': True}, {'strong': True}, {'h': KENDRA + [5, 9, 11], 'from': ['Jupiter']}]},
+    'in a trine etc. from the dasha lord':
+        {'h': KENDRA + [5, 9, 11], 'from': ['dasha']},
+    'aspected by a benefic, in the 9th, or lord of the 10th':
+        {'or': [{'asp': {'kind': 'benefic'}}, {'h': [9], 'from': ['lagna']}, {'lordOf': [10]}]},
+    'joined or aspected by benefics, in a benefic sign, in the 1st, 4th, 7th, 10th, 11th or 3rd':
+        {'or': [{'with': {'kind': 'benefic'}}, {'asp': {'kind': 'benefic'}}, {'benSign': True}, {'h': [1, 3, 4, 7, 10, 11], 'from': ['lagna']}]},
+    'joined or aspected by a benefic, in a kendra or trine in Sagittarius or Pisces':
+        {'or': [{'with': {'kind': 'benefic'}}, {'asp': {'kind': 'benefic'}}, {'and': [{'h': sorted(set(KENDRA + TRINE)), 'from': ['lagna']}, {'sign': [8, 11]}]}]},
+    'in the 4th as lord of the 9th or 10th':
+        {'and': [{'h': [4], 'from': ['lagna']}, {'lordOf': [9, 10]}]},
+    'in the 2nd, exalted or in own sign, or with the 11th lord there':
+        {'and': [{'h': [2], 'from': ['lagna']}, {'or': [{'dig': ['exalted', 'own', 'mt']}, {'with': {'lords': [11], 'all': False}}]}]},
+    'with or aspected by a benefic in a friendly navamsa, in the 3rd, 6th or 11th':
+        {'and': [{'or': [{'with': {'kind': 'benefic'}}, {'asp': {'kind': 'benefic'}}]}, {'nav': ['friend', 'own']}, {'h': [3, 6, 11], 'from': ['lagna']}]},
+    'waning, with or aspected by malefics, debilitated or in a malefic\'s sign or navamsa':
+        {'or': [{'waning': True}, {'with': {'kind': 'malefic'}}, {'asp': {'kind': 'malefic'}}, {'dig': ['debilitated']}, {'malSign': True}, {'nav': ['malefic']}]},
+    'in a kendra, trine or 11th with the 10th and 11th lords':
+        {'and': [{'h': KENDRA + [5, 9, 11], 'from': ['lagna']}, {'with': {'lords': [10, 11], 'all': True}}]},
+    'with the 10th lord in a kendra or trine':
+        {'and': [{'with': {'lords': [10], 'all': False}}, {'h': sorted(set(KENDRA + TRINE)), 'from': ['lagna']}]},
+    'exalted, in own sign, own varga or a friend\'s sign':
+        {'dig': ['exalted', 'own', 'mt', 'friend']},
+    'exalted, in own or a friend\'s sign, with a friendly planet':
+        {'or': [{'dig': ['exalted', 'own', 'mt', 'friend']}, {'with': {'kind': 'friendly'}}]},
+    'in exaltation (Taurus), moolatrikona (Gemini) or own sign (Aquarius)':
+        {'dig': ['exalted', 'mt', 'own']},
+    'strong in its divisions': None,
+    'with a malefic without benefic aspect':
+        {'and': [{'with': {'kind': 'malefic'}}, {'not': {'asp': {'kind': 'benefic'}}}]},
+    'in a kendra, 11th or 2nd with strength':
+        {'and': [{'h': KENDRA + [2, 11], 'from': ['lagna']}, {'strong': True}]},
+    'with the 9th or 10th lord or benefics':
+        {'or': [{'with': {'lords': [9, 10], 'all': False}}, {'with': {'kind': 'benefic'}}]},
+}
+HOUSE_SUBJECT_ORDER = None
+
+
+def parse(phrase):
+    note = None
+    m = re.search(r'\s*\(([^()]*)\)\s*$', phrase)
+    core = phrase
+    if m and not re.fullmatch(r'(?:' + '|'.join(SIGNS) + r'|exaltation|3, 6, 10, 11)', m.group(1)):
+        note = m.group(1); core = phrase[:m.start()]
+    core = core.strip().rstrip('.')
+    if core in OVERRIDES:
+        tree = OVERRIDES[core]
+        return (tree, note) if tree is not None else (None, note)
+    items, ops, pos = [], [], 0
+    while pos < len(core):
+        if items:
+            for rx, op in CONNECT:
+                mm = re.match(rx, core[pos:])
+                if mm: ops.append(op); pos += mm.end(); break
+            else:
+                return None, note
+        best = None
+        for rx, fn in SEGMENTS:
+            mm = re.match(rx, core[pos:])
+            if mm and mm.end() > 0 and (best is None or mm.end() > best[0].end()):
+                best = (mm, fn)
+        if not best:
+            return None, note
+        node = best[1](best[0])
+        if node is None:
+            return None, note
+        items.append(node); pos += best[0].end()
+    if not items:
+        return None, note
+    # 'and' binds tighter than 'or'
+    groups, cur = [], [items[0]]
+    for op, it in zip(ops, items[1:]):
+        if op == 'and': cur.append(it)
+        else: groups.append(cur); cur = [it]
+    groups.append(cur)
+    terms = [g[0] if len(g) == 1 else {'and': g} for g in groups]
+    tree = terms[0] if len(terms) == 1 else {'or': terms}
+    # A house list followed only by 'from X' in a later item (e.g. "exalted, in own sign, a kendra or trine")
+    return tree, note
+
+
+def conds(phrases, unparsed, where):
+    out = []
+    for ph in phrases or []:
+        tree, note = parse(ph)
+        if tree is None:
+            unparsed.append(f'{where}: {ph}')
+            continue
+        c = {'if': tree, 'text': ph}
+        if note: c['note'] = note
+        out.append(c)
+    return out
+
+
+def main():
+    unparsed = []
+    rd = lambda *p: json.load(open(os.path.join(RULES, *p)))
+    levels = rd('levels.json')
+    de = rd('parashara', 'dasha_effects.json')
+    out = {'built_by': 'scripts/build_reading_rules.py', 'note': 'Generated from prophecy/rules. Do not edit by hand.'}
+
+    out['maha'] = {}
+    for p, v in de['planets'].items():
+        out['maha'][p] = {'source': 'BPHS ' + v.get('source', ''), 'good': v.get('good_effects', []), 'bad': v.get('bad_effects', []),
+                          'goodWhen': conds(v.get('good_when'), unparsed, f'maha {p} good'),
+                          'badWhen': conds(v.get('bad_when'), unparsed, f'maha {p} bad'),
+                          'timing': v.get('timing'), 'illness': (v.get('explicit') or {}).get('illness', [])}
+    out['maha_general'] = de['general_rules']
+
+    out['antar'] = {}
+    for f in sorted(glob.glob(os.path.join(RULES, 'parashara', 'antardasha', '*.json'))):
+        d = json.load(open(f))
+        if 'subs' not in d: continue
+        M = d['maha']; out['antar'][M] = {}
+        for S, v in d['subs'].items():
+            ex = v.get('explicit') or {}
+            out['antar'][M][S] = {'source': 'BPHS ' + v.get('source', ''), 'good': v.get('good', []), 'bad': v.get('bad', []),
+                                  'goodWhen': conds(v.get('good_when'), unparsed, f'antar {M}/{S} good'),
+                                  'badWhen': conds(v.get('bad_when'), unparsed, f'antar {M}/{S} bad'),
+                                  'illness': ex.get('illness', []), 'maraka': bool(ex.get('maraka')),
+                                  'remedies': ex.get('remedies', [])}
+
+    ls = rd('parashara', 'lagna_signs.json')
+    out['lagna'] = {'source': ls['source'], 'signs': {k: v['description'] for k, v in ls['signs'].items()}}
+    mn = rd('parashara', 'moon_nakshatra_sign.json')
+    out['moon'] = {'source': mn['source'], 'signs': mn['signs'], 'nakshatras': mn['nakshatras']}
+    pih = rd('parashara', 'planets_in_houses.json')
+    out['inHouse'] = {'source': pih['source'],
+                      'placements': {k: {'pol': v.get('polarity'), 'text': v['description'], 'areas': v.get('areas', []),
+                                         'illness': (v.get('explicit') or {}).get('illness', [])}
+                                     for k, v in pih['placements'].items() if v.get('description')}}
+    bl = rd('parashara', 'bhava_lords.json')
+    out['lords'] = {'source': bl['source'],
+                    'placements': {k: {'pol': v.get('polarity'), 'text': v['effects'], 'illness': (v.get('explicit') or {}).get('illness', [])}
+                                   for k, v in bl['placements'].items() if v.get('effects')}}
+    ys = rd('parashara', 'yogas.json')
+    out['yogas'] = {y['id']: {'name': y['name'], 'source': y['source'], 'meaning': y.get('meaning', ''), 'areas': y.get('areas', [])} for y in ys['yogas']}
+    out['functional'] = ys['functional_nature']['by_lagna_bphs34']['table']
+    dz = rd('parashara', 'diseases.json')
+    out['disease'] = {'source': 'Phaladeepika ' + dz['by_planet']['source'], 'rule': dz['where_to_look']['engine'],
+                      'byPlanet': {k: v['illness'] for k, v in dz['by_planet']['planets'].items()}}
+    out['themes'] = {k: v for k, v in levels['health_themes_candid'].items() if k != 'note'}
+    rem = rd('parashara', 'remedies_bphs.json')['planet_worship_84']
+    out['remedies'] = {'source': 'BPHS ' + rem['source'], 'forms': rem['forms'], 'homa': rem['homa_woods'], 'metal': rem['idols'],
+                       'food': rem.get('food', {}), 'offerings': rem['offerings'], 'count': rem['homa_count']}
+    tm = rd('parashara', 'timing.json')['gochara']
+    out['gochara'] = {'source': tm['source'], 'good': tm['favourable_houses'], 'vedha': tm['vedha']['pairs_good_to_vedha'],
+                      'saturn': tm['saturn_periods']}
+
+    # Every remaining illness name must have a Candid theme, or it cannot be shown at Candid level.
+    names = set()
+    for m in out['antar'].values():
+        for s in m.values(): names.update(s['illness'])
+    for v in out['disease']['byPlanet'].values(): names.update(v)
+    missing = sorted(n for n in names if n not in out['themes'])
+
+    dst = os.path.join(ROOT, 'prophecy', 'data', 'reading.json')
+    json.dump(out, open(dst, 'w'), ensure_ascii=False, separators=(',', ':'))
+    rep = os.path.join(ROOT, 'prophecy', 'data', 'reading_unparsed.txt')
+    with open(rep, 'w') as f:
+        f.write('Condition phrases the compiler could not read; they are left out of readings.\n\n')
+        f.write('\n'.join(unparsed) + '\n')
+        if missing:
+            f.write('\nIllness names without a Candid body-area theme (shown only at Explicit level):\n' + '\n'.join(missing) + '\n')
+    total = sum(len(s['goodWhen']) + len(s['badWhen']) for m in out['antar'].values() for s in m.values()) + \
+        sum(len(v['goodWhen']) + len(v['badWhen']) for v in out['maha'].values())
+    print(f'conditions compiled: {total}; unparsed: {len(unparsed)}; illness names without a theme: {len(missing)}; '
+          f'{os.path.getsize(dst) // 1024} KB')
+
+
+if __name__ == '__main__':
+    main()

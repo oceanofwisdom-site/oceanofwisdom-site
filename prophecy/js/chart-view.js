@@ -14,7 +14,7 @@
   var EAST_POLY = ['160,0 320,0 320,160 160,160', '0,0 160,0 160,160', '0,0 160,160 0,160', '0,160 160,160 160,320 0,320', '0,320 160,320 0,480',
     '160,320 160,480 0,480', '160,320 320,320 320,480 160,480', '320,320 320,480 480,480', '320,320 480,320 480,480', '320,160 480,160 480,320 320,320',
     '480,0 480,160 320,160', '320,0 480,0 320,160'];
-  var SIZE = { Sun: 28, Moon: 14, Mars: 17, Mercury: 15, Jupiter: 25, Venus: 20, Saturn: 21, Rahu: 16, Ketu: 16 }; // body sizes in planets.css
+  var SIZE = { Sun: 28, Moon: 14, Mars: 17, Mercury: 15, Jupiter: 25, Venus: 20, Saturn: 21, Rahu: 18, Ketu: 18 }; // body sizes in planets.css
 
   function pct(v) { return (v / 480 * 100).toFixed(3) + '%'; }
   function el(tag, cls, css) { var e = document.createElement(tag); if (cls) e.className = cls; if (css) e.style.cssText = css; return e; }

@@ -1,0 +1,3 @@
+Condition phrases the compiler could not read; they are left out of readings.
+
+maha Sun good: strong in its divisions
