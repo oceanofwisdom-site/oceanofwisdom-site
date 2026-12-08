@@ -1,0 +1,193 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#0e4d55">
+<meta name="description" content="The Prophecy Engine: your birth chart in South, North or East Indian style, your birth date in the Hindu calendar in four languages, your planets and dasha periods, worked out on your own device from the classical texts. Free and private.">
+<title>The Prophecy Engine | Ocean of Wisdom</title>
+<link rel="icon" href="/favicon.png">
+<link rel="canonical" href="https://www.oceanofwisdom.site/prophecy/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"The Prophecy Engine","url":"https://www.oceanofwisdom.site/prophecy/","applicationCategory":"LifestyleApplication","operatingSystem":"Any (runs in the browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"description":"A free birth-chart engine that reads the chart from the classical Jyotish texts, computed privately in the visitor's browser.","publisher":{"@type":"Organization","name":"Ocean of Wisdom","url":"https://www.oceanofwisdom.site/"}}</script>
+<link rel="stylesheet" href="/ocean-global.css">
+<link rel="stylesheet" href="/assets/sky/planets.css">
+<link rel="stylesheet" href="/prophecy/engine.css">
+<script src="/ocean-global.js" defer></script>
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Ocean of Wisdom">
+<meta name="mobile-web-app-capable" content="yes">
+</head>
+<body>
+<main id="oow-page-content" class="pe">
+
+<section class="pe-hero" id="pe-hero">
+<img class="pe-yantra" src="/images/prophecy/sri-yantra.jpg" alt="Sri Yantra" width="210" height="210">
+<h1>The Prophecy Engine</h1>
+<p class="pe-lead">Your birth chart, read from more than sixty books of Parashari, KP, Jaimini and Nadi astrology, with every line traced to its source.</p>
+<div class="pe-trust">
+<div><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6fe0d4" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Worked out on your device</div>
+<div><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6fe0d4" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Free, always</div>
+<div><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6fe0d4" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Honest about the evidence</div>
+</div>
+</section>
+
+<section class="pe-form-wrap" id="pe-form-wrap" aria-label="Your details">
+<div class="pe-grid-form">
+<form class="pe-card" id="pe-form" novalidate>
+<ol class="pe-steps" aria-label="Steps">
+<li data-step="1" aria-current="step">1 · Birth details</li>
+<li data-step="2">2 · Your choices</li>
+<li data-step="3">3 · Check and read</li>
+</ol>
+
+<div data-panel="1">
+<div class="pe-fields">
+<label class="pe-field">Your name <small>Optional; it only appears on your own report</small><input type="text" id="f-name" autocomplete="off" placeholder="As you usually write it"></label>
+<label class="pe-field">Date of birth <small>Day, month and year</small><input type="date" id="f-date" required min="1800-01-01" max="2100-12-31"></label>
+<label class="pe-field">Time of birth <small>As on the birth record, if you have one</small><input type="time" id="f-time" value="12:00"></label>
+<div class="pe-field pe-place">
+<label for="f-place">Place of birth <small>Type a town or city; the list works offline</small></label>
+<input type="text" id="f-place" autocomplete="off" placeholder="e.g. Thiruvananthapuram" role="combobox" aria-expanded="false" aria-controls="pe-results" aria-autocomplete="list">
+<ul class="pe-results" id="pe-results" role="listbox" hidden></ul>
+<p class="pe-placeinfo" id="pe-placeinfo" aria-live="polite"></p>
+</div>
+<details class="pe-full pe-manual" id="pe-manual">
+<summary style="cursor:pointer;color:#6fe0d4;font-size:14px">My town is not in the list: enter coordinates</summary>
+<div class="pe-fields" style="margin-top:12px;grid-template-columns:repeat(3,minmax(0,1fr))">
+<label class="pe-field">Latitude <small>North positive</small><input type="number" id="f-lat" step="0.0001" min="-89" max="89" placeholder="8.4855"></label>
+<label class="pe-field">Longitude <small>East positive</small><input type="number" id="f-lon" step="0.0001" min="-180" max="180" placeholder="76.9492"></label>
+<label class="pe-field">Time zone <small>As used at the birthplace</small><select id="f-tz"></select></label>
+</div>
+</details>
+</div>
+<fieldset class="pe-fieldset"><legend>How sure are you of the birth time?</legend>
+<div class="pe-pills n5">
+<label class="pe-pill"><input type="radio" name="acc" value="0" checked>To the minute</label>
+<label class="pe-pill"><input type="radio" name="acc" value="15">Within 15 minutes</label>
+<label class="pe-pill"><input type="radio" name="acc" value="60">Within an hour</label>
+<label class="pe-pill"><input type="radio" name="acc" value="120">Within two hours</label>
+<label class="pe-pill"><input type="radio" name="acc" value="unknown">I don't know</label>
+</div></fieldset>
+<fieldset class="pe-fieldset"><legend>Gender <small style="font-weight:400;color:#a9c3cf">· a few classical rules depend on it; otherwise they are left out</small></legend>
+<div class="pe-pills n3">
+<label class="pe-pill"><input type="radio" name="gender" value="female">Female</label>
+<label class="pe-pill"><input type="radio" name="gender" value="male">Male</label>
+<label class="pe-pill"><input type="radio" name="gender" value="other" checked>Another identity, or prefer not to say</label>
+</div></fieldset>
+</div>
+
+<div data-panel="2" hidden>
+<fieldset class="pe-fieldset" style="margin-top:0"><legend>How plainly should your reading speak?</legend>
+<div class="pe-pills n3">
+<label class="pe-pill pe-level"><input type="radio" name="level" value="reserved"><b>Reserved</b><span>Gentle wording; health only as "take care" periods.</span></label>
+<label class="pe-pill pe-level"><input type="radio" name="level" value="candid" checked><b>Candid</b><span>Difficult periods named plainly; health as body areas, never as diagnoses.</span></label>
+<label class="pe-pill pe-level"><input type="radio" name="level" value="explicit"><b>Explicit · 18+</b><span>The texts' own lists, with chapter and verse and clear warnings.</span></label>
+</div></fieldset>
+<label class="pe-check"><input type="checkbox" id="f-remedies"><span>Show traditional remedies <small style="color:#a9c3cf">(prayer, conduct, charity and the like, as the texts prescribe them; never a promise)</small></span></label>
+<label class="pe-check" id="pe-understand-row"><input type="checkbox" id="f-understand" checked><span>I understand that this is what the classical texts say, not a forecast that has been proven, and not medical, legal or financial advice.</span></label>
+<label class="pe-check" id="pe-adult-row" hidden><input type="checkbox" id="f-adult"><span>I am 18 or older.</span></label>
+</div>
+
+<div data-panel="3" hidden>
+<dl class="pe-summary" id="pe-summary"></dl>
+</div>
+
+<p class="pe-error" id="pe-error" role="alert" hidden></p>
+<div class="pe-actions">
+<p class="pe-note"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6fe0d4" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Stays on this device. Nothing is sent or stored.</p>
+<div style="display:flex;gap:10px;flex-wrap:wrap">
+<button type="button" class="pe-btn ghost" id="pe-back" hidden>Back</button>
+<button type="button" class="pe-btn" id="pe-next">Next: your choices</button>
+</div>
+</div>
+</form>
+
+<aside class="pe-card pe-owl" aria-label="Help from the owl">
+<div class="pe-owl-head">
+<svg viewBox="0 0 100 110" width="64" height="70" aria-hidden="true"><circle cx="50" cy="52" r="46" fill="none" stroke="#f0d58d" stroke-width="3"/><ellipse cx="50" cy="74" rx="27" ry="25" fill="#f7f1e8"/><ellipse cx="50" cy="40" rx="33" ry="29" fill="#f3ece1"/><path d="M50 22C40 13 21 17 22 38C23 55 38 63 50 67C62 63 77 55 78 38C79 17 60 13 50 22Z" fill="#fffdf9" stroke="#e6d8c2" stroke-width="1.5"/><circle cx="38" cy="40" r="8" fill="#c8803a"/><circle cx="62" cy="40" r="8" fill="#c8803a"/><circle cx="38" cy="40" r="6" fill="#2b1a10"/><circle cx="62" cy="40" r="6" fill="#2b1a10"/><circle cx="40.5" cy="37.5" r="2" fill="#fff"/><circle cx="64.5" cy="37.5" r="2" fill="#fff"/><path d="M46 48Q50 46 54 48L50 56Z" fill="#e8a58a"/><path d="M16 99Q30 94 50 98T84 98" stroke="#f0d58d" stroke-width="5" fill="none" stroke-linecap="round"/></svg>
+<div><h2 style="margin:0;font-size:20px">Your guide</h2><p style="margin:0;color:#a9c3cf;font-size:14px">Tap a question</p></div>
+</div>
+<div class="pe-owl-bubble" id="pe-owl-bubble" aria-live="polite">Fill in what you know. If you are not sure of your birth time, say how sure you are and I will show which parts of the chart could change.</div>
+<button type="button" class="pe-ask" data-faq="time">Where do I find my birth time?</button>
+<button type="button" class="pe-ask" data-faq="place">My town isn't in the list</button>
+<button type="button" class="pe-ask" data-faq="private">Is my information kept?</button>
+<button type="button" class="pe-ask" data-faq="levels">What do the three levels mean?</button>
+<button type="button" class="pe-ask" data-faq="owl">Ask the owl anything</button>
+</aside>
+</div>
+</section>
+
+<div class="pe-pause" id="pe-pause" hidden role="dialog" aria-modal="true" aria-labelledby="pe-pause-title">
+<div class="pe-pause-yantra">
+<svg viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="190" fill="none" stroke="rgba(240,213,141,.15)" stroke-width="2"/><circle class="pe-ring" cx="200" cy="200" r="190" fill="none" stroke="#f0d58d" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="1194" transform="rotate(-90 200 200)"/></svg>
+<img src="/images/prophecy/sri-yantra.jpg" alt="Sri Yantra">
+</div>
+<p class="pe-sanskrit" lang="sa">तमसो मा ज्योतिर्गमय</p>
+<p class="cite">"Lead me from darkness to light" · Brihadaranyaka Upanishad 1.3.28</p>
+<h2 id="pe-pause-title">Take a breath before you read</h2>
+<p style="margin:0;max-width:560px;color:#c6d3e4;font-size:17px">Your chart is being read from the classical texts. While it is prepared, sit quietly for a moment and ask yourself what you hope to understand.</p>
+<label class="pe-field">Your intention <small>Optional; it stays on this device</small><input type="text" id="f-intention" placeholder="For example: clarity about my work"></label>
+<button type="button" class="pe-btn" id="pe-ready" disabled style="min-width:260px">Your reading is ready in 9…</button>
+</div>
+
+<section id="pe-result" hidden aria-label="Your chart">
+<div class="pe-card pe-result-head">
+<img src="/images/prophecy/sri-yantra.jpg" alt="" aria-hidden="true">
+<div><p style="margin:0;color:#6fe0d4;font-size:13px;letter-spacing:.14em;text-transform:uppercase" id="pe-r-level"></p><h2 id="pe-r-name" style="font-size:clamp(24px,3vw,34px)"></h2><p class="pe-meta" id="pe-r-meta"></p><p class="pe-meta" id="pe-r-intention" hidden></p></div>
+<div class="pe-head-actions"><button type="button" class="pe-btn" id="pe-pdf"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 4v11m0 0l-5-5m5 5l5-5M5 20h14"/></svg>Download PDF</button><button type="button" class="pe-btn ghost" id="pe-edit">Change details</button></div>
+</div>
+<div class="pe-evidence"><strong style="color:#6fe0d4">What this is.</strong> Your chart and calendar are calculated exactly, on your device. What the classical texts say about it is a tradition to understand, not a proven forecast: in our own tests on 138 documented lives, the texts' timing rules did no better than chance. <a href="/jyotish/#evidence">See the evidence</a>.</div>
+<div class="pe-evidence" id="pe-r-uncertain" hidden></div>
+
+<div class="pe-grid-2 pe-section">
+<div class="pe-card pe-flex">
+<div class="pe-card-head"><h2>Your birth chart</h2><p id="pe-r-ayan"></p></div>
+<div class="pe-toggle n3" role="group" aria-label="Chart style"><button type="button" data-style="south" aria-pressed="true">South Indian</button><button type="button" data-style="north" aria-pressed="false">North Indian</button><button type="button" data-style="east" aria-pressed="false">East Indian</button></div>
+<div class="pe-chart" id="pe-chart"></div>
+<p class="pe-chart-note">The glowing house is your Lagna. Gold badges are house numbers; in the North Indian style the houses stay fixed and the teal badges are sign numbers. Each planet circles at a pace set by its real speed; Rahu and Ketu move backwards.</p>
+</div>
+<div class="pe-stack">
+<div class="pe-card pe-flex pe-pan-card">
+<div class="pe-card-head"><h2 id="pe-p-title">Your birth date in the Hindu calendar</h2></div>
+<div class="pe-toggle n4" role="group" aria-label="Language"><button type="button" data-plang="0" aria-pressed="true">English</button><button type="button" data-plang="1" aria-pressed="false" lang="hi">हिन्दी</button><button type="button" data-plang="2" aria-pressed="false" lang="ta">தமிழ்</button><button type="button" data-plang="3" aria-pressed="false" lang="ml">മലയാളം</button></div>
+<p id="pe-p-sub" style="margin:0 0 12px;color:#a9c3cf;font-size:14px"></p>
+<dl class="pe-dl" id="pe-panchanga"></dl>
+<div class="pe-phase" id="pe-phase"></div>
+</div>
+<div class="pe-keys" id="pe-keys"></div>
+</div>
+</div>
+
+<div class="pe-card pe-section">
+<div class="pe-card-head"><h2>The nine grahas</h2><p>Sidereal positions, Lahiri ayanamsa</p></div>
+<div class="pe-table-wrap"><table class="pe-table"><thead><tr><th scope="col">Graha</th><th scope="col">Sign</th><th scope="col">Degree</th><th scope="col">Nakshatra · pada</th><th scope="col">House</th><th scope="col">Dignity</th><th scope="col">State</th></tr></thead><tbody id="pe-planets"></tbody></table></div>
+</div>
+
+<div class="pe-card pe-section">
+<div class="pe-card-head"><h2>Your dasha periods</h2><p id="pe-d-sub"></p></div>
+<div class="pe-life" id="pe-life"></div>
+<div class="pe-life-scale" id="pe-life-scale"></div>
+<h3 style="margin-top:20px" id="pe-d-now"></h3>
+<div class="pe-antar" id="pe-antar"></div>
+<p style="margin:14px 0 0;color:#a9c3cf;font-size:14px">Vimshottari dasha from the Moon's nakshatra (BPHS 46), with 365.25-day years. How the texts judge each period is explained in the <a href="/jyotish/dashas.html">Dashas</a> guide.</p>
+</div>
+
+<div class="pe-section pe-noprint">
+<h2 style="text-align:center;margin-bottom:14px">Understand your chart</h2>
+<div class="pe-learn">
+<a href="/jyotish/houses.html"><b>Houses and lords</b><span>What each house of your chart governs.</span></a>
+<a href="/jyotish/planets.html"><b>The nine grahas</b><span>Dignity, friendship, aspects and strength.</span></a>
+<a href="/jyotish/dashas.html"><b>Dashas</b><span>How your periods are built and judged.</span></a>
+<a href="/jyotish/books.html"><b>Books at a glance</b><span>The sixty-plus books behind every rule.</span></a>
+</div>
+</div>
+</section>
+</main>
+<script src="/assets/sky/astronomy.browser.min.js" defer></script>
+<script src="/prophecy/js/calc.js" defer></script>
+<script src="/prophecy/js/names.js" defer></script>
+<script src="/prophecy/js/chart-view.js" defer></script>
+<script src="/prophecy/js/app.js" defer></script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});}</script>
+<script src="/owl-guide.js" defer></script>
+</body>
+</html>

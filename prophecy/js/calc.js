@@ -154,7 +154,7 @@
     var shaka = (gm <= 2 || ((gm === 3 || gm === 4) && lunarIndex >= 10)) ? gy - 79 : gy - 78;
     var kollam = (gm > 8 || (gm === 8 && solarSign === 4)) ? gy - 824 : gy - 825;
     return {
-      tithiNumber: tithiNum, paksha: paksha, tithi: tithi, weekday: weekday, beforeSunrise: !!beforeSunrise,
+      tithiNumber: tithiNum, elongation: elong, paksha: paksha, tithi: tithi, weekday: weekday, beforeSunrise: !!beforeSunrise,
       nakshatra: nakshatraOf(P.Moon), yoga: yoga, karana: karana,
       lunarMonth: LUNAR_MONTHS[lunarIndex], lunarMonthIndex: lunarIndex, solarSign: solarSign,
       shaka: shaka, vikram: shaka + 135, kollam: kollam, sunrise: rise ? rise.date.getTime() : null
