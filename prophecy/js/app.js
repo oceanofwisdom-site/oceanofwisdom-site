@@ -316,7 +316,11 @@
       var rd = window.OOWReading.read(state.chart, R, { level: v.level, remedies: v.remedies, lagnaStable: res.lagnaStable, now: Date.now() });
       var tr = window.OOWReading.transits(R, state.chart.planets[1].sign, Date.now(), function (ms) { return C.siderealPositions(window.Astronomy.MakeTime(new Date(ms))).lon; });
       state.reading = rd;
+      var kp = null;
+      if (res.lagnaStable && window.OOWKP) { try { kp = window.OOWKP.build(state.chart, { lat: v.place.lat, lon: v.place.lon }, R); } catch (e) { kp = null; } }
+      state.kp = kp;
       paintReading(rd, tr, v);
+      paintKP(kp, R, v);
       $('pe-rd-loading').hidden = true; $('pe-rd-body').hidden = false;
     }).catch(function () { $('pe-rd-loading').textContent = 'The reading could not be loaded. Please check your connection and try again.'; });
   }
@@ -364,6 +368,7 @@
         if (p.dhana) body.push(p.dhana);
       }
       if (p.notes.length) body.push('The verse adds: ' + p.notes.join('; ') + '.');
+      if (state.kp) body.push(kpLine(p));
       if (p.remedies.length && side === 'low') body.push('Remedies the text gives for this period: ' + p.remedies.join('; ') + '.');
       var c = item(p.verdict, p.maha + ' – ' + p.antar + (p.now ? ' (running now)' : ''), monthYear(p.start) + ' – ' + monthYear(p.end) + ' · ' + VERDICT[p.verdict], body);
       c.id = side === 'low' || !document.getElementById('per-' + i) ? 'per-' + i : '';
@@ -447,6 +452,68 @@
   var openedForPrint = [];
   window.addEventListener('beforeprint', function () { var pd = $('pe-print-date'); if (pd) pd.textContent = 'Printed ' + new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) + '.'; openedForPrint = [].slice.call(document.querySelectorAll('.pe-why:not([open]), .pe-method:not([open])')); openedForPrint.forEach(function (d) { d.open = true; }); });
   window.addEventListener('afterprint', function () { openedForPrint.forEach(function (d) { d.open = false; }); openedForPrint = []; });
+
+  /* ---------- The KP view ---------- */
+  function kpLine(p) {
+    var K = window.OOWKP, view = K.periodView(state.kp, RULES, p.maha, p.antar, state.input.level), vt = K.vote(view);
+    var par = p.verdict === 'good' ? 1 : p.verdict === 'bad' ? -1 : 0;
+    var d = h('p', 'pe-kp-line');
+    d.appendChild(h('b', null, 'KP view: '));
+    var txt = view.on.length ? 'this period brings ' + view.on.map(function (x) { return x.label; }).join(', ') + ' (both lords signify the houses, and the sub-lord ' + view.sub + ' fulfils them)' : 'no life area is clearly brought to fruition in this period';
+    if (view.off.length) txt += '; the sub-lord ' + view.sub + ' works against ' + view.off.map(function (x) { return x.label; }).join(', ');
+    d.appendChild(document.createTextNode(txt + '.' + (view.health ? ' ' + view.health : '')));
+    var tag = vt === 0 ? ['quiet', 'KP: no clear lean'] : par === 0 ? ['quiet', 'Parashara: mixed or quiet'] : vt === par ? ['yes', 'KP agrees'] : ['no', 'KP differs'];
+    d.appendChild(h('span', 'pe-agree ' + tag[0], tag[1]));
+    return d;
+  }
+  function paintKP(kp, R, v) {
+    var wrap = $('rd-kp'), body = $('pe-kp-body'), intro = $('pe-kp-intro');
+    if (!kp) { body.hidden = true; intro.textContent = 'KP works from the exact house cusps, so it needs a birth time that fixes the Lagna. With the time you gave, the KP view is left out rather than guessed.'; return; }
+    body.hidden = false; wrap.hidden = false;
+    var K = window.OOWKP, lv = v.level;
+    // Promises
+    var pr = $('pe-kp-promises'); pr.innerHTML = '';
+    var proms = K.promises(kp, R, lv);
+    if (!proms.length) pr.appendChild(empty('At your birthplace\'s latitude Placidus cusps cannot be drawn reliably, so the cusp sub-lord rules are left out (decisions.json, high latitude).'));
+    proms.forEach(function (p) {
+      var c = item(p.verdict, p.title, p.cusp + 'th cusp · sub-lord ' + p.sub, [p.text]);
+      c.appendChild(why(['The ' + p.cusp + 'th cusp lies in the star of ' + p.star + ' and the sub of ' + p.sub + '.', p.sub + ' signifies houses ' + p.signifies.join(', ') + '.',
+        'Houses that give it: ' + p.favour.join(', ') + '; houses that oppose it (the 12th from each): ' + p.negate.join(', ') + '.', R.kp.cusp_rule], p.source, '/jyotish/kp.html'));
+      pr.appendChild(c);
+    });
+    // 1st and 2nd cusp sub-lord readings
+    var rdg = $('pe-kp-readings'); rdg.innerHTML = '';
+    var cr = K.cuspReadings(kp, R, lv);
+    [['Your nature, by the 1st cusp sub-lord', cr.asc, cr.ascSub, 1], ['How money comes, by the 2nd cusp sub-lord', cr.second, cr.secondSub, 2]].forEach(function (x) {
+      if (kp.highLatitude) return;
+      var c = item('', x[0], 'Sub-lord ' + x[2] + ' · signifies ' + kp.sig[x[2]].join(', '), [x[1].length ? list(x[1].map(function (r) { return r.text + ' (' + r.houses.join(' + ') + ')'; })) : 'None of the combinations in the table matches this sub-lord.']);
+      c.appendChild(why(['Each line is a combination of houses from KP Reader III that the sub-lord signifies, read together with the ' + (x[3] === 1 ? '1st' : '2nd') + '.'], R.kp.reader3, '/jyotish/kp.html'));
+      rdg.appendChild(c);
+    });
+    // Ruling planets at this moment, at the birthplace
+    var rp = K.rulingPlanets(Date.now(), v.place.lat, v.place.lon, v.place.tz, R), rbox = $('pe-kp-ruling'); rbox.innerHTML = '';
+    var g = h('div', 'pe-rp');
+    rp.forEach(function (x) { var d = h('div'); d.appendChild(spinIcon(x.planet)); d.appendChild(h('b', null, x.planet)); d.appendChild(h('small', null, x.role)); g.appendChild(d); });
+    rbox.appendChild(g);
+    rbox.appendChild(h('p', 'pe-rd-note', 'At this moment, for your birthplace. KP checks a judgement against the ruling planets: an event comes when the periods of its significators and the ruling planets agree. ' + R.kp.ruling_strength.replace(/\s*\(Reader VI\)\.?$/, '.') + ' (' + R.kp.ruling_source + ')'));
+    // Tables
+    var tb = $('pe-kp-tables'); tb.innerHTML = '';
+    var t1 = h('table', 'pe-kp-table'); t1.innerHTML = '<thead><tr><th>Cusp</th><th>Sign</th><th>Star</th><th>Sub</th><th>Significators (strongest first)</th></tr></thead>';
+    var b1 = h('tbody');
+    kp.cusps.forEach(function (c, i) {
+      var lv4 = kp.levels[i], sg = [].concat(lv4.a, lv4.b, lv4.c, lv4.d).filter(function (x, j, a) { return a.indexOf(x) === j; });
+      var tr = h('tr'); [String(c.house), C.SIGNS[c.sign] + ' ' + V.dm(c.lon % 30), c.star, c.sub, sg.join(', ')].forEach(function (t) { tr.appendChild(h('td', null, t)); }); b1.appendChild(tr);
+    });
+    t1.appendChild(b1);
+    var t2 = h('table', 'pe-kp-table'); t2.innerHTML = '<thead><tr><th>Graha</th><th>House</th><th>Star</th><th>Sub</th><th>Signifies houses</th></tr></thead>';
+    var b2 = h('tbody');
+    C.GRAHAS.forEach(function (n) { var p = kp.planets[n], tr = h('tr'); [n, String(p.bhava), p.star, p.sub, kp.sig[n].join(', ')].forEach(function (t) { tr.appendChild(h('td', null, t)); }); b2.appendChild(tr); });
+    t2.appendChild(b2);
+    [t1, t2].forEach(function (t) { var w = h('div', 'pe-table-wrap'); w.appendChild(t); tb.appendChild(w); });
+    tb.appendChild(h('p', 'pe-rd-note', 'KP ayanamsa ' + V.dm(kp.ayanamsa) + ' (Krishnamurti\'s table); Placidus cusps. Significators of a house, strongest first: ' + R.kp.significators.join('; ') + ' (' + R.kp.significators_source + ').'));
+    tb.lastChild.style.gridColumn = '1 / -1';
+  }
+  function spinIcon(n) { var o = h('span', 'pl-orbit'), c = h('span', 'pl-counter'), b = h('span', 'pl pl-' + n.toLowerCase()); b.setAttribute('aria-hidden', 'true'); c.appendChild(b); o.appendChild(c); return o; }
 
   /* ---------- The sky band: fills the starry pause under the site banner (this page only) ---------- */
   var SKY_ORDER = ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn', 'Rahu', 'Ketu'];

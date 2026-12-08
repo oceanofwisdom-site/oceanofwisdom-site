@@ -345,6 +345,26 @@ def main():
     out['gochara'] = {'source': tm['source'], 'good': tm['favourable_houses'], 'vedha': tm['vedha']['pairs_good_to_vedha'],
                       'saturn': tm['saturn_periods']}
 
+    # KP (Krishnamurti Paddhati): event house groups, the 1st and 2nd cusp sub-lord readings, ayanamsa
+    kp = rd('kp', 'core.json'); k3 = rd('kp', 'reader_iii_predictive.json')
+    def kp_text(t):
+        t = re.split(r'\s*⚠', t)[0]                       # fidelity remarks belong to the marriage match only
+        t = re.sub(r',? careless about hygiene', '', t)  # a verdict on the person
+        t = re.sub(r"\s*\(Krishnamurti's [^)]*worded so\)", '', t)  # an editor's note, not part of the reading
+        return t.strip(' ;,')
+    out['kp'] = {
+        'source_setup': kp['setup']['source'], 'ayanamsa': kp['setup']['ayanamsa']['coefficients_arcmin'],
+        'groups': {k: {f: v[f] for f in ('cusp', 'favour', 'negate', 'property_favour', 'vehicle_favour', 'signifiers', 'source') if f in v}
+                   for k, v in kp['event_house_groups'].items() if isinstance(v, dict)},
+        'significators': kp['significators']['levels_strongest_first'], 'significators_source': kp['significators']['source'],
+        'cusp_rule': kp['cuspal_sub_lord']['rule'], 'cusp_source': kp['cuspal_sub_lord']['source'],
+        'timing': kp['timing']['rules'], 'timing_source': kp['timing']['source'],
+        'ruling': kp['ruling_planets']['list'], 'ruling_source': kp['ruling_planets']['source'], 'ruling_strength': kp['ruling_planets']['strength'],
+        'source_result': k3['source_result_rule']['rule'], 'reader3': k3['source'],
+        'asc': [{'houses': r['houses'], 'text': kp_text(r['result']), 'illness': r.get('illness', [])} for r in k3['ascendant_sub_lord']['readings']],
+        'second': [{'houses': r['houses'], 'text': kp_text(r['result']), 'illness': r.get('illness', [])} for r in k3['second_cusp_sub_lord']['readings']],
+    }
+
     # Every remaining illness name must have a Candid theme, or it cannot be shown at Candid level.
     names = set()
     for m in out['antar'].values():
