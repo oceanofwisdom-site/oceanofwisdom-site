@@ -319,8 +319,14 @@
       var kp = null;
       if (res.lagnaStable && window.OOWKP) { try { kp = window.OOWKP.build(state.chart, { lat: v.place.lat, lon: v.place.lon }, R); } catch (e) { kp = null; } }
       state.kp = kp;
+      // Jaimini (needs a fixed Lagna for the chara dasha and arudhas) and Nadi (karaka-based; works without it)
+      state.jm = null; state.nd = null; state.ndEvents = [];
+      try { if (res.lagnaStable && window.OOWJaimini) state.jm = window.OOWJaimini.build(state.chart); } catch (e) { state.jm = null; }
+      try { if (window.OOWNadi) { state.nd = window.OOWNadi.build(state.chart, R, v.gender); state.ndEvents = window.OOWNadi.transits(state.nd, 100); } } catch (e) { state.nd = null; }
       paintReading(rd, tr, v);
       paintKP(kp, R, v);
+      paintJaimini(state.jm, v);
+      paintNadi(state.nd, state.ndEvents, v);
       $('pe-rd-loading').hidden = true; $('pe-rd-body').hidden = false;
     }).catch(function () { $('pe-rd-loading').textContent = 'The reading could not be loaded. Please check your connection and try again.'; });
   }
@@ -368,7 +374,7 @@
         if (p.dhana) body.push(p.dhana);
       }
       if (p.notes.length) body.push('The verse adds: ' + p.notes.join('; ') + '.');
-      if (state.kp) body.push(kpLine(p));
+      body.push(traditions(p));
       if (p.remedies.length && side === 'low') body.push('Remedies the text gives for this period: ' + p.remedies.join('; ') + '.');
       var c = item(p.verdict, p.maha + ' – ' + p.antar + (p.now ? ' (running now)' : ''), monthYear(p.start) + ' – ' + monthYear(p.end) + ' · ' + VERDICT[p.verdict], body);
       c.id = side === 'low' || !document.getElementById('per-' + i) ? 'per-' + i : '';
@@ -453,19 +459,90 @@
   window.addEventListener('beforeprint', function () { var pd = $('pe-print-date'); if (pd) pd.textContent = 'Printed ' + new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) + '.'; openedForPrint = [].slice.call(document.querySelectorAll('.pe-why:not([open]), .pe-method:not([open])')); openedForPrint.forEach(function (d) { d.open = true; }); });
   window.addEventListener('afterprint', function () { openedForPrint.forEach(function (d) { d.open = false; }); openedForPrint = []; });
 
-  /* ---------- The KP view ---------- */
-  function kpLine(p) {
-    var K = window.OOWKP, view = K.periodView(state.kp, RULES, p.maha, p.antar, state.input.level), vt = K.vote(view);
-    var par = p.verdict === 'good' ? 1 : p.verdict === 'bad' ? -1 : 0;
-    var d = h('p', 'pe-kp-line');
-    d.appendChild(h('b', null, 'KP view: '));
-    var txt = view.on.length ? 'this period brings ' + view.on.map(function (x) { return x.label; }).join(', ') + ' (both lords signify the houses, and the sub-lord ' + view.sub + ' fulfils them)' : 'no life area is clearly brought to fruition in this period';
-    if (view.off.length) txt += '; the sub-lord ' + view.sub + ' works against ' + view.off.map(function (x) { return x.label; }).join(', ');
-    d.appendChild(document.createTextNode(txt + '.' + (view.health ? ' ' + view.health : '')));
-    var tag = vt === 0 ? ['quiet', 'KP: no clear lean'] : par === 0 ? ['quiet', 'Parashara: mixed or quiet'] : vt === par ? ['yes', 'KP agrees'] : ['no', 'KP differs'];
-    d.appendChild(h('span', 'pe-agree ' + tag[0], tag[1]));
-    return d;
+  /* ---------- The four traditions on a period (decisions.json, synthesis: one vote each, never averaged) ---------- */
+  function traditions(p) {
+    var rows = [], votes = [];
+    var pv = p.verdict === 'good' ? 1 : p.verdict === 'bad' ? -1 : 0;
+    rows.push(['Parashara', pv, VERDICT[p.verdict] + ' by the BPHS verses for ' + p.maha + '–' + p.antar]); votes.push(pv);
+    if (state.kp) {
+      var kv = window.OOWKP.periodView(state.kp, RULES, p.maha, p.antar, state.input.level), kvote = window.OOWKP.vote(kv);
+      rows.push(['KP', kvote, (kv.on.length ? 'brings ' + kv.on.map(function (x) { return x.label; }).join(', ') + ' (sub-lord ' + kv.sub + ')' : 'no life area clearly brought to fruition') + (kv.off.length ? '; works against ' + kv.off.map(function (x) { return x.label; }).join(', ') : '') + (kv.health ? '. ' + kv.health : '')]); votes.push(kvote);
+    }
+    if (state.jm) {
+      var jv = window.OOWJaimini.vote(state.jm, p.start, p.end);
+      if (jv) { rows.push(['Jaimini', jv.vote, 'chara period of ' + C.SIGNS[jv.mahaSign] + ', sub-period ' + C.SIGNS[jv.antarSign] + ': ' + (jv.maha.why.concat(jv.antar.why).slice(0, 2).map(function (w) { return w.text; }).join('; ') || 'no rule applies')]); votes.push(jv.vote); }
+    }
+    if (state.nd) {
+      var nv = window.OOWNadi.vote(state.ndEvents, p.start, p.end);
+      rows.push(['Nadi', nv.vote, nv.events.length ? nv.events.slice(0, 3).map(function (e) { return e.by + ' reaches ' + e.planet + ': ' + e.text; }).join('; ') : 'Jupiter and Saturn reach no natal planet in this period']); votes.push(nv.vote);
+    }
+    var plus = votes.filter(function (x) { return x > 0; }).length, minus = votes.filter(function (x) { return x < 0; }).length, n = votes.length;
+    var sum = plus && minus ? 'The traditions differ: ' + plus + ' favourable, ' + minus + ' difficult, ' + (n - plus - minus) + ' neutral'
+      : plus >= 3 ? 'Favourable: ' + plus + ' of ' + n + ' traditions agree' : minus >= 3 ? 'Difficult: ' + minus + ' of ' + n + ' traditions agree'
+      : plus ? 'Leaning favourable: ' + plus + ' of ' + n + ' traditions' : minus ? 'Leaning difficult: ' + minus + ' of ' + n + ' traditions' : 'Quiet: no tradition leans either way';
+    var box = h('div', 'pe-trad'); box.appendChild(h('div', 'pe-trad-sum', sum));
+    rows.forEach(function (r) { var row = h('div', 'pe-trad-row'); row.appendChild(h('b', null, r[0])); row.appendChild(h('i', r[1] > 0 ? 'p' : r[1] < 0 ? 'm' : 'z', r[1] > 0 ? '+' : r[1] < 0 ? '−' : '·')); row.appendChild(h('span', null, cap(r[2]))); box.appendChild(row); });
+    return box;
   }
+
+  /* ---------- The Jaimini view ---------- */
+  var JNAME = { AK: ['Atmakaraka', 'the self'], AmK: ['Amatyakaraka', 'career'], BK: ['Bhratrikaraka', 'siblings'], MK: ['Matrikaraka', 'mother, home'], PK: ['Putrakaraka', 'children'], GK: ['Gnatikaraka', 'challenges'], DK: ['Darakaraka', 'partner'] };
+  function paintJaimini(J, v) {
+    var body = $('pe-jm-body'); body.innerHTML = '';
+    if (!J) { body.appendChild(empty('The Jaimini view starts from the Lagna (the chara dasha and the arudhas), which your birth time does not fix, so it is left out.')); return; }
+    var Jm = window.OOWJaimini, lv = v.level;
+    var kar = h('div', 'pe-karakas');
+    ['AK', 'AmK', 'BK', 'MK', 'PK', 'GK', 'DK'].forEach(function (k) { var d = h('div'); d.appendChild(spinIcon(J.karakas[k])); d.appendChild(h('b', null, J.karakas[k])); d.appendChild(h('small', null, JNAME[k][0] + ' · ' + JNAME[k][1])); kar.appendChild(d); });
+    body.appendChild(kar);
+    body.appendChild(h('p', 'pe-rd-note', 'Karakamsa (the Atmakaraka’s navamsa): ' + C.SIGNS[J.karakamsa] + ' · Arudha lagna (your image in the world): ' + C.SIGNS[J.al] + ' · Upapada (marriage): ' + C.SIGNS[J.ul] + '. Seven karakas, as the Jaimini commentators and K.N. Rao use them (BPHS 32 records an eight-karaka variant).'));
+    var g = h('div', 'pe-rd-grid two');
+    var now = Jm.periodAt(J, Date.now());
+    if (now) {
+      var jm = Jm.judgeSign(J, now.maha.sign), ja = now.antar ? Jm.judgeSign(J, now.antar.sign) : null;
+      var c = item(jm.verdict, 'Running chara period: ' + C.SIGNS[now.maha.sign], monthYear(now.maha.start) + ' – ' + monthYear(now.maha.end) + ' (' + now.maha.years + ' years)' + (now.antar ? ' · sub-period ' + C.SIGNS[now.antar.sign] + ' until ' + monthYear(now.antar.end) : ''),
+        [list(jm.why.map(function (w) { return w.text; }).concat(ja ? ja.why.slice(0, 2).map(function (w) { return 'sub-period: ' + w.text; }) : []))]);
+      c.appendChild(why(['Each sign’s period is judged by the BPHS 50 rules as Murthy summarises them; two or more net points make it favourable or difficult (an engine choice).'], 'BPHS 46.155–167 (chara dasha); BPHS 50 (results)', '/jyotish/jaimini.html'));
+      g.appendChild(c);
+    }
+    var w = Jm.wealth(J, lv);
+    var cw = item(w.grade === 'plenty' ? 'good' : w.grade === 'ordinary' ? 'bad' : w.grade === 'mixed' ? 'mixed' : 'neutral', 'Wealth from the arudha lagna', C.SIGNS[w.al], [w.text, (w.benefics.length ? 'Benefic argalas: ' + w.benefics.join(', ') + '. ' : '') + (w.malefics.length ? 'Malefic argalas: ' + w.malefics.join(', ') + '.' : '')]);
+    cw.appendChild(why(['Planets in the 2nd, 4th and 11th from the arudha lagna and from its 7th intervene (argala) unless outnumbered by planets in the 12th, 10th and 3rd.'], w.source, '/jyotish/jaimini.html'));
+    g.appendChild(cw);
+    var m = Jm.marriage(J, lv);
+    var cm = item('', 'Marriage and partner', 'Upapada ' + C.SIGNS[m.ul] + ' · Darakaraka ' + m.dk, [m.items.length ? list(m.items.map(function (x) { return x.text; })) : 'No upapada or karakamsa rule from the texts applies.']);
+    cm.appendChild(why(['The upapada is the arudha of the 12th house (Jaimini Sutras 1.4.1); the Darakaraka is the planet with the fewest degrees in its sign.'], m.source, '/jyotish/jaimini.html'));
+    g.appendChild(cm);
+    var l = Jm.learning(J);
+    var cl = item(l.grade === 'high' ? 'good' : l.grade === 'none' ? 'neutral' : 'mixed', 'Learning', '5th from the karakamsa: ' + C.SIGNS[l.sign], [l.items.length ? list(l.items) : 'No planet in the karakamsa or its 5th: the text gives no reading here.']);
+    cl.appendChild(why(['Planets in the karakamsa and in the 5th from it describe learning and calling.'], l.source, '/jyotish/jaimini.html'));
+    g.appendChild(cl);
+    if (g.children.length % 2) g.lastChild.style.gridColumn = '1 / -1';
+    body.appendChild(g);
+  }
+
+  /* ---------- The Nadi view ---------- */
+  function paintNadi(D, events, v) {
+    var body = $('pe-nd-body'); body.innerHTML = '';
+    if (!D) { body.appendChild(empty('The Nadi view could not be drawn.')); return; }
+    var Nd = window.OOWNadi, g = h('div', 'pe-rd-grid two');
+    var wk = Nd.work(D), cw = item(wk.reading.tone, 'Work, read from Saturn', 'Saturn in ' + C.SIGNS[wk.reading.sign], [list(wk.fields), 'Fields of ' + C.SIGNS[wk.reading.sign] + ': ' + wk.signField + '.']);
+    cw.appendChild(why(wk.reading.why, wk.source, '/jyotish/nadi.html')); g.appendChild(cw);
+    var pt = Nd.partner(D);
+    if (pt) { var cp = item(pt.reading.tone, 'The partner, read from ' + pt.karaka, pt.karaka + ' in ' + C.SIGNS[D.sign[pt.karaka]] + (pt.with.length ? ' · with ' + pt.with.join(', ') : ''), [pt.text ? cap(pt.text) + '.' : 'No planet comes with ' + pt.karaka + ': the table gives no description.']);
+      cp.appendChild(why(pt.reading.why.concat(['Venus describes the partner in a man’s chart and Mars in a woman’s; this is skipped for visitors who do not identify as male or female.']), pt.source, '/jyotish/nadi.html')); g.appendChild(cp); }
+    var ln = Nd.learning(D), cl = item(ln.reading.tone, 'Learning, read from Mercury', 'Mercury in ' + C.SIGNS[ln.reading.sign], [ln.reading.tone === 'good' ? 'Friendly planets around Mercury: learning comes well.' : ln.reading.tone === 'bad' ? 'Unfriendly planets around Mercury: learning takes more effort.' : 'Mixed company around Mercury: learning comes with ups and downs.']);
+    cl.appendChild(why(ln.reading.why, ln.source, '/jyotish/nadi.html')); g.appendChild(cl);
+    var now = Date.now(), soon = events.filter(function (e) { return e.end > now && e.start < now + 12 * 365.25 * 864e5; });
+    var ul = h('ul', 'pe-transit');
+    soon.forEach(function (e) { var li = h('li', e.tone > 0 ? 'good' : e.tone < 0 ? 'mixed' : ''); li.appendChild(h('b', null, monthYear(Math.max(e.start, now)) + ' – ' + monthYear(e.end) + ' · age ' + Math.floor(e.age) + (Math.floor(e.endAge) > Math.floor(e.age) ? '–' + Math.floor(e.endAge) : ''))); li.appendChild(h('span', null, e.by + ' reaches ' + e.planet + ' (' + C.SIGNS[e.sign] + '): ' + e.text)); ul.appendChild(li); });
+    var ct = item('', 'When Jupiter and Saturn reach your planets', 'The next twelve years', [soon.length ? ul : 'No contact in the next twelve years.']);
+    ct.appendChild(why([RULES.nadi.jupiter_rule, RULES.nadi.saturn_rule], 'Bhrigu Nandi Nadi (R.G. Rao)', '/jyotish/nadi.html'));
+    g.appendChild(ct);
+    if (g.children.length % 2) g.lastChild.style.gridColumn = '1 / -1';
+    body.appendChild(g);
+  }
+
+  /* ---------- The KP view ---------- */
   function paintKP(kp, R, v) {
     var wrap = $('rd-kp'), body = $('pe-kp-body'), intro = $('pe-kp-intro');
     if (!kp) { body.hidden = true; intro.textContent = 'KP works from the exact house cusps, so it needs a birth time that fixes the Lagna. With the time you gave, the KP view is left out rather than guessed.'; return; }

@@ -200,7 +200,7 @@
 <div class="pe-rd-grid three" id="pe-rd-areas"></div>
 <section class="pe-kp" id="rd-kp" aria-labelledby="pe-kp-title">
 <h3 class="pe-rd-h" id="pe-kp-title"><span class="pe-letter">K</span>The KP view (Krishnamurti Paddhati)</h3>
-<p class="pe-rd-note" id="pe-kp-intro">KP reads the same sky differently: Placidus house cusps, Krishnamurti's own ayanamsa, and the sub-lord of each cusp as the deciding voice. Where KP and Parashara agree or differ on a period, the period cards above say so.</p>
+<p class="pe-rd-note" id="pe-kp-intro">KP reads the same sky differently: Placidus house cusps, Krishnamurti's own ayanamsa, and the sub-lord of each cusp as the deciding voice. How KP leans on each period is shown on the period cards above, beside the other traditions.</p>
 <div id="pe-kp-body">
 <h4 class="pe-kp-h">What the cusp sub-lords promise</h4>
 <div class="pe-rd-grid three" id="pe-kp-promises"></div>
@@ -210,8 +210,18 @@
 <details class="pe-method pe-kp-tables"><summary>KP tables: cusps, planets and significators</summary><div class="pe-rd-grid two" id="pe-kp-tables"></div></details>
 </div>
 </section>
+<section class="pe-kp" id="rd-jaimini" aria-labelledby="pe-jm-title">
+<h3 class="pe-rd-h" id="pe-jm-title"><span class="pe-letter">J</span>The Jaimini view</h3>
+<p class="pe-rd-note">Jaimini reads the chart through the chara karakas (planets ranked by their degrees), the arudhas (how the world sees you) and a dasha of signs rather than planets.</p>
+<div id="pe-jm-body"></div>
+</section>
+<section class="pe-kp" id="rd-nadi" aria-labelledby="pe-nd-title">
+<h3 class="pe-rd-h" id="pe-nd-title"><span class="pe-letter">N</span>The Nadi view</h3>
+<p class="pe-rd-note">The Nadi way (Bhrigu Nandi Nadi, as R.G. Rao applies it) puts the Lagna aside: each part of life is read from its karaka planet and the planets around it, and events are timed by when Jupiter and Saturn reach your natal planets.</p>
+<div id="pe-nd-body"></div>
+</section>
 <div id="pe-rd-remedies-wrap" hidden><h3 class="pe-rd-h" id="rd-remedies">Traditional remedies</h3><p class="pe-rd-note">You asked to see them. They are what the classical texts prescribe, as practices of devotion and conduct; the texts promise nothing, and neither do we.</p><div class="pe-rd-grid two" id="pe-rd-remedies"></div></div>
-<details class="pe-method"><summary>How this reading was made</summary><ul id="pe-rd-method"></ul><p>This version reads the Parashari texts and Krishnamurti Paddhati (KP). The Jaimini and Nadi layers are being added; where the traditions disagree, both sides are shown.</p></details>
+<details class="pe-method"><summary>How this reading was made</summary><ul id="pe-rd-method"></ul><p>This version reads four traditions: Parashara, Krishnamurti Paddhati (KP), Jaimini and the Nadi way. Each gives its own lean for every period; where they disagree, both sides are shown and nothing is averaged away. How each tradition’s lean is worked out from its rules is an engine choice, described on each card.</p></details>
 </div>
 </section>
 
@@ -234,6 +244,8 @@
 <script src="/prophecy/js/chart-view.js" defer></script>
 <script src="/prophecy/js/reading.js" defer></script>
 <script src="/prophecy/js/kp.js" defer></script>
+<script src="/prophecy/js/jaimini.js" defer></script>
+<script src="/prophecy/js/nadi.js" defer></script>
 <script src="/prophecy/js/app.js" defer></script>
 <script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});}</script>
 <script src="/owl-guide.js" defer></script>

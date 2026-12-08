@@ -113,7 +113,7 @@
       e.work = true;
     }
     // The sex of children is never predicted (rules: 'reported only as children')
-    e.text = text.replace(/\ba son\b/g, 'a child').replace(/,? ?a daughter\b/g, '').replace(/^comforts$/, 'comforts and ease at home');
+    e.text = text.replace(/\s*\(Rao's examples\)/, '').replace(/\ba son\b/g, 'a child').replace(/,? ?a daughter\b/g, '').replace(/^comforts$/, 'comforts and ease at home');
     e.tone = tone; return e;
   }
   // Engine design: Nadi's vote for a period, from the contacts falling inside it.
