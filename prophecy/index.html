@@ -73,6 +73,12 @@
 <label class="pe-pill"><input type="radio" name="gender" value="male">Male</label>
 <label class="pe-pill"><input type="radio" name="gender" value="other" checked>Another identity, or prefer not to say</label>
 </div></fieldset>
+<fieldset class="pe-fieldset"><legend>Are you married? <small style="font-weight:400;color:#a9c3cf">· so the reading speaks of married life rather than "when"</small></legend>
+<div class="pe-pills n3">
+<label class="pe-pill"><input type="radio" name="status" value="single">Not yet married</label>
+<label class="pe-pill"><input type="radio" name="status" value="married">Married</label>
+<label class="pe-pill"><input type="radio" name="status" value="unsaid" checked>Prefer not to say</label>
+</div></fieldset>
 </div>
 
 <div data-panel="2" hidden>
@@ -181,6 +187,10 @@
 <nav class="pe-slow" id="pe-slow" aria-label="Your reading at a glance"></nav>
 <div id="pe-rd-loading" class="pe-rd-loading">Reading the texts…</div>
 <div id="pe-rd-body" hidden>
+<nav class="pe-lq-nav" id="pe-lq-nav" aria-label="Life questions"></nav>
+<h3 class="pe-rd-h" id="rd-life"><span class="pe-letter">✦</span>Life questions</h3>
+<p class="pe-rd-note">The questions people most often bring to an astrologer, answered by all four traditions together. Every timing below comes from the same rules our back-test checked on 138 documented lives, where none of them did better than chance (closest: the Nadi rule for marriage, p = 0.06, and Jaimini's chara dasha for children, p = 0.056). Read the years as what the texts point to, not as dates that will come true.</p>
+<div class="pe-lq" id="pe-lq"></div>
 <h3 class="pe-rd-h" id="rd-nature">Your nature</h3>
 <div class="pe-rd-grid" id="pe-rd-nature"></div>
 <h3 class="pe-rd-h" id="rd-strength"><span class="pe-letter">S</span>Strength: yogas and strong grahas</h3>
@@ -246,6 +256,7 @@
 <script src="/prophecy/js/kp.js" defer></script>
 <script src="/prophecy/js/jaimini.js" defer></script>
 <script src="/prophecy/js/nadi.js" defer></script>
+<script src="/prophecy/js/lifeq.js" defer></script>
 <script src="/prophecy/js/app.js" defer></script>
 <script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});}</script>
 <script src="/owl-guide.js" defer></script>

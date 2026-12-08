@@ -361,6 +361,9 @@ def main():
         'timing': kp['timing']['rules'], 'timing_source': kp['timing']['source'],
         'ruling': kp['ruling_planets']['list'], 'ruling_source': kp['ruling_planets']['source'], 'ruling_strength': kp['ruling_planets']['strength'],
         'source_result': k3['source_result_rule']['rule'], 'reader3': k3['source'],
+        # Partner descriptions (Reader IV): unkind words about a real person are dropped, the rest kept
+        'partner': {pl: {sg: ', '.join(w for w in txt.split(', ') if not re.search(r'\b(plain|quarrelsome|vain|jealous)\b', w))
+                         for sg, txt in tbl.items()} for pl, tbl in rd('kp', 'reader_iv_marriage.json')['partner_description']['table'].items()},
         'asc': [{'houses': r['houses'], 'text': kp_text(r['result']), 'illness': r.get('illness', [])} for r in k3['ascendant_sub_lord']['readings']],
         'second': [{'houses': r['houses'], 'text': kp_text(r['result']), 'illness': r.get('illness', [])} for r in k3['second_cusp_sub_lord']['readings']],
     }

@@ -71,6 +71,7 @@
     var place = manual ? { city: 'Coordinates', prov: '', country: '', lat: +$('f-lat').value, lon: +$('f-lon').value, tz: $('f-tz').value, manual: true } : state.place;
     return { name: $('f-name').value.trim(), date: date, time: time, acc: acc, place: place,
       gender: (document.querySelector('input[name="gender"]:checked') || {}).value,
+      status: (document.querySelector('input[name="status"]:checked') || {}).value || 'unsaid',
       level: (document.querySelector('input[name="level"]:checked') || {}).value,
       remedies: $('f-remedies').checked, understand: $('f-understand').checked, adult: $('f-adult').checked };
   }
@@ -105,7 +106,7 @@
     var v = readInput(), dl = $('pe-summary'), acc = { '0': 'to the minute', '15': 'within 15 minutes', '60': 'within an hour', '120': 'within two hours', unknown: 'not known (noon is used)' }[v.acc];
     var rows = [['Name', v.name || '(not given)'], ['Date of birth', fmtDate(v.date)], ['Time of birth', v.acc === 'unknown' ? 'Not known' : v.time + ', ' + acc],
       ['Place', v.place.manual ? coords(v.place.lat, v.place.lon) : placeLabel(v.place)], ['Time zone', v.place.tz],
-      ['Gender', { female: 'Female', male: 'Male', other: 'Not used' }[v.gender]], ['Level', LEVEL[v.level]], ['Remedies', v.remedies ? 'Shown' : 'Not shown']];
+      ['Gender', { female: 'Female', male: 'Male', other: 'Not used' }[v.gender]], ['Married', { single: 'Not yet', married: 'Yes', unsaid: 'Not said' }[v.status]], ['Level', LEVEL[v.level]], ['Remedies', v.remedies ? 'Shown' : 'Not shown']];
     dl.innerHTML = '';
     rows.forEach(function (r) { var d = document.createElement('div'); d.innerHTML = '<dt></dt><dd></dd>'; d.firstChild.textContent = r[0]; d.lastChild.textContent = r[1]; dl.appendChild(d); });
   }
@@ -327,6 +328,7 @@
       paintKP(kp, R, v);
       paintJaimini(state.jm, v);
       paintNadi(state.nd, state.ndEvents, v);
+      try { paintLife(window.OOWLife.all({ chart: state.chart, kp: kp, jm: state.jm, nd: state.nd, ndApi: window.OOWNadi, ndEvents: state.ndEvents, gender: v.gender, R: R, rd: rd, level: v.level, status: v.status, now: Date.now() }), v); } catch (e) { $('pe-lq').innerHTML = ''; $('pe-lq').appendChild(empty('The life questions could not be worked out for this chart.')); }
       $('pe-rd-loading').hidden = true; $('pe-rd-body').hidden = false;
     }).catch(function () { $('pe-rd-loading').textContent = 'The reading could not be loaded. Please check your connection and try again.'; });
   }
@@ -458,6 +460,90 @@
   var openedForPrint = [];
   window.addEventListener('beforeprint', function () { var pd = $('pe-print-date'); if (pd) pd.textContent = 'Printed ' + new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) + '.'; openedForPrint = [].slice.call(document.querySelectorAll('.pe-why:not([open]), .pe-method:not([open])')); openedForPrint.forEach(function (d) { d.open = true; }); });
   window.addEventListener('afterprint', function () { openedForPrint.forEach(function (d) { d.open = false; }); openedForPrint = []; });
+
+  /* ---------- Life questions ---------- */
+  function voteRows(votes) {
+    var box = h('div', 'pe-trad');
+    votes.forEach(function (r) { var row = h('div', 'pe-trad-row'); row.appendChild(h('b', null, r.trad)); row.appendChild(h('i', r.v > 0 ? 'p' : r.v < 0 ? 'm' : 'z', r.v > 0 ? '+' : r.v < 0 ? '−' : '·')); row.appendChild(h('span', null, cap(r.text))); box.appendChild(row); });
+    return box;
+  }
+  function ruler(t, birthMs) {
+    var r = t.range, span = r[1] - r[0], wrap = h('div');
+    var bar = h('div', 'pe-ruler'); bar.setAttribute('role', 'img');
+    bar.setAttribute('aria-label', 'Ages ' + r[0] + ' to ' + r[1] + '; windows: ' + (t.best.map(function (w) { return Math.floor(w.ageFrom) + '–' + Math.ceil(w.ageTo); }).join(', ') || 'none'));
+    t.all.forEach(function (w) { var d = h('span', 'w s' + w.max); d.style.left = ((w.ageFrom - r[0]) / span * 100).toFixed(2) + '%'; d.style.width = Math.max(0.6, (w.ageTo - w.ageFrom) / span * 100).toFixed(2) + '%'; d.title = 'Age ' + w.ageFrom.toFixed(1) + '–' + w.ageTo.toFixed(1) + ': ' + w.systems.join(', '); bar.appendChild(d); });
+    var ageNow = (Date.now() - birthMs) / (365.25 * 864e5);
+    if (ageNow > r[0] && ageNow < r[1]) { var n = h('span', 'now'); n.style.left = ((ageNow - r[0]) / span * 100).toFixed(2) + '%'; bar.appendChild(n); }
+    for (var a = r[0]; a <= r[1]; a += (span > 40 ? 10 : 5)) { var tk = h('span', 'tick', String(a)); tk.style.left = ((a - r[0]) / span * 100) + '%'; bar.appendChild(tk); }
+    wrap.appendChild(bar);
+    var ul = h('ul', 'pe-transit');
+    t.best.forEach(function (w) {
+      var li = h('li', w.max >= 3 ? 'good' : 'mixed');
+      li.appendChild(h('b', null, monthYear(w.start) + ' – ' + monthYear(w.end) + ' · age ' + Math.floor(w.ageFrom) + (Math.floor(w.ageTo) > Math.floor(w.ageFrom) ? '–' + Math.floor(w.ageTo) : '')));
+      li.appendChild(h('span', null, 'Up to ' + w.max + ' of ' + t.used.length + ' traditions agree at the same time; across the window: ' + w.systems.join(', ') + '.'));
+      var d = why(w.why.slice(0, 6), 'the back-test rules (PROTOCOL_V2): K.N. Rao, Jaimini chara dasha, KP, Nadi', '/jyotish/#evidence'); li.appendChild(d);
+      ul.appendChild(li);
+    });
+    if (!t.best.length) wrap.appendChild(h('p', 'pe-rd-note', t.used.length < 2 ? 'Too few traditions can be applied to this chart to look for agreement.' : 'No months ahead in which two traditions agree.'));
+    wrap.appendChild(ul);
+    return wrap;
+  }
+  function meter(labels, on) { var m = h('div', 'pe-meter'); labels.forEach(function (l, i) { m.appendChild(h('span', i === on ? 'on' : '', l)); }); return m; }
+  function card(cls, title, sub) { var c = h('article', 'pe-rd-item ' + (cls || '')); c.appendChild(h('h4', null, title)); if (sub) c.appendChild(h('span', 'when', sub)); return c; }
+
+  function paintLife(L, v) {
+    var box = $('pe-lq'), nav = $('pe-lq-nav'); box.innerHTML = ''; nav.innerHTML = '';
+    var birth = state.chart.utcMs, tiles = [];
+    // Marriage
+    var M = L.marriage, cm = card('', 'Marriage', null); cm.id = 'lq-marriage'; cm.classList.add('wide');
+    if (!M) { cm.appendChild(h('p', null, 'Marriage questions are shown from the age of 16.')); tiles.push(['Marriage', 'from age 16', 'lq-marriage']); }
+    else {
+      var hd = h('div', 'pe-lq-head'); hd.appendChild(h('span', 'pe-badge-big ' + ({ promised: 'good', 'promised-delay': 'mixed', mixed: 'mixed', obstacles: 'bad' }[M.verdict] || ''), M.label)); hd.appendChild(h('span', 'when', M.count)); cm.appendChild(hd);
+      cm.appendChild(voteRows(M.votes));
+      if (M.kind.length) { cm.appendChild(h('p', null, 'How you may meet: love or arranged, near or far')); cm.appendChild(list(M.kind.map(function (k) { return k.text; }))); }
+      if (M.partner.length) { cm.appendChild(h('p', null, 'Your partner, as the texts describe')); cm.appendChild(list(M.partner.map(function (k) { return k.text; }))); }
+      if (M.early.length || M.late.length) { cm.appendChild(h('p', null, 'Early or late')); cm.appendChild(list(M.early.concat(M.late))); }
+      if (M.timing) { cm.appendChild(h('p', null, v.status === 'unsaid' ? 'When (if you are not yet married): the windows where the traditions agree' : 'When: the windows where the traditions agree')); cm.appendChild(ruler(M.timing, birth)); }
+      else cm.appendChild(h('p', 'pe-rd-note', 'You said you are married, so no marriage timing is shown; the lines above describe what the texts see for the partnership.'));
+      cm.appendChild(why(['Promise: the 7th house (Parashara), the 7th cusp sub-lord (KP Reader IV), the upapada (Jaimini, BPHS 30) and the partner\'s karaka (Nadi). Each tradition casts one vote; the label counts them.'], 'BPHS; KP Reader IV; BPHS 30, 33; Bhrigu Nandi Nadi', '/jyotish/matching.html'));
+      var best = M.timing && M.timing.best.length ? M.timing.best.slice().sort(function (a, b) { return b.max - a.max; })[0] : null;
+      tiles.push(['Marriage', M.label.split(':')[0] + (best ? '; strongest window at age ' + Math.floor(best.ageFrom) + '–' + Math.floor(best.ageTo) : ''), 'lq-marriage']);
+    }
+    box.appendChild(cm);
+    // Wealth
+    var W = L.wealth, cw = card(W.grade === 0 || W.grade === 1 ? 'good' : W.grade === 2 ? 'mixed' : W.grade === 3 ? 'bad' : '', 'Wealth', W.gloss); cw.id = 'lq-wealth';
+    cw.appendChild(meter(['Great wealth', 'Comfortable', 'Moderate', v.level === 'reserved' ? 'Steady effort' : 'Struggle'], W.grade));
+    cw.appendChild(h('p', null, W.label + (W.gloss ? ': ' + W.gloss + '.' : '.'))); cw.appendChild(voteRows(W.votes));
+    var gb = L.growth.best.slice().sort(function (a, b) { return a.start - b.start; })[0];
+    cw.appendChild(h('p', 'pe-rd-note', gb ? 'Years of rising income: see Growth, below. KP reads money and work from the same houses (2, 6, 10, 11), so they rise together; the next such window opens around age ' + Math.floor(gb.ageFrom) + '.' : 'No window ahead where the traditions agree on rising income.'));
+    cw.appendChild(why(['The grade is an engine choice: each tradition scores −1 to +2 from its own rules (Parashara: wealth yogas and the 2nd and 11th houses; KP: the 2nd cusp sub-lord; Jaimini: the argalas on the arudha lagna), and the total picks one of four grades. The texts speak of great, moderate or little wealth, never of amounts.'], 'BPHS; KP Reader III; Jaimini Sutras 1.3.22–23', '/jyotish/yogas.html'));
+    box.appendChild(cw); tiles.push(['Wealth', W.label, 'lq-wealth']);
+    // Learning
+    var E = L.learning, ce = card(E.grade === 0 || E.grade === 1 ? 'good' : E.grade === 2 ? 'mixed' : E.grade === 3 ? 'neutral' : '', 'Learning', E.gloss); ce.id = 'lq-learning';
+    ce.appendChild(meter(['High (postgraduate, research)', 'Good (graduate)', 'Ordinary', 'Through life'], E.grade));
+    ce.appendChild(h('p', null, E.label + (E.gloss ? ': ' + E.gloss + '.' : '.'))); ce.appendChild(voteRows(E.votes));
+    ce.appendChild(why(['The texts speak of little learning, the learned, the very learned and the scholar; the modern degree in brackets is only a gloss. The grade is an engine choice from the four traditions\' votes.'], 'BPHS; KP Reader III; BPHS 33; Bhrigu Nandi Nadi', '/jyotish/houses.html'));
+    box.appendChild(ce); tiles.push(['Learning', E.label, 'lq-learning']);
+    // Children
+    var cc = card('', 'Children', 'Years the texts favour'); cc.id = 'lq-children';
+    if (!L.children) cc.appendChild(h('p', null, 'Shown between the ages of 16 and 50.'));
+    else { cc.appendChild(h('p', 'pe-rd-note', 'These are the years the texts favour for children, not a deadline or a promise. The texts never decide a child\'s sex, and neither do we.')); cc.appendChild(ruler(L.children, birth)); }
+    box.appendChild(cc); tiles.push(['Children', L.children && L.children.best.length ? 'years favoured from age ' + Math.floor(L.children.best[0].ageFrom) : 'years favoured', 'lq-children']);
+    // Growth
+    var cg = card('', 'Growth in work and income', 'Windows of rise'); cg.id = 'lq-growth';
+    cg.appendChild(ruler(L.growth, birth));
+    box.appendChild(cg); tiles.push(['Growth', gb ? 'next window from age ' + Math.floor(gb.ageFrom) : 'windows of rise', 'lq-growth']);
+    // Turning point
+    var T = L.turning, ct = card('', 'Your next turning point', null); ct.id = 'lq-turn'; ct.classList.add('wide');
+    if (T) {
+      var tp = h('div', 'pe-turn'); tp.appendChild(h('b', 'big', String(T.year))); var tx = h('div');
+      tx.appendChild(h('p', null, 'Around age ' + T.age + ': ' + T.why.join('; ') + '.'));
+      tx.appendChild(h('p', 'pe-rd-note', 'The texts have no single rule for a turning point. The engine picks the coming year with the most change: a new Vimshottari mahadasha counts most, then Saturn returning to its natal sign, then a new Jaimini chara period or Jupiter\'s return.'));
+      tp.appendChild(tx); ct.appendChild(tp);
+    } else ct.appendChild(h('p', null, 'No marked change in the next thirty years.'));
+    box.appendChild(ct); tiles.push(['Turning point', T ? T.year + ' (age ' + T.age + ')' : '—', 'lq-turn']);
+    tiles.forEach(function (t) { var a = h('a'); a.href = '#' + t[2]; a.appendChild(h('b', null, t[0])); a.appendChild(h('small', null, t[1])); nav.appendChild(a); });
+  }
 
   /* ---------- The four traditions on a period (decisions.json, synthesis: one vote each, never averaged) ---------- */
   function traditions(p) {
