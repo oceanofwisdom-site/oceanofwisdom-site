@@ -155,7 +155,7 @@
     var ak = ashtakoota(A, B, M), po = poruthams(A, B, M), kA = kuja(A), kB = kuja(B);
     var dA = kA.present && !kA.cancelled, dB = kB.present && !kB.cancelled;
     var kujaMatch = dA === dB ? (dA ? 'Both have an uncancelled Kuja dosha: by KP\'s rule they pair with each other.' : 'Neither has an uncancelled Kuja dosha: they match on this point.') : 'Only one has an uncancelled Kuja dosha: KP advises pairing like with like (Raman: only one factor among many).';
-    var NAMES = { nadi: 'Nadi', bhakoot: 'Bhakoot (the distance between the Moon signs)' };
+    var NAMES = { nadi: 'Nadi', bhakoot: 'Bhakoot, the distance between the Moon signs' };
     var grave = ak.grave.map(function (g) { return NAMES[g] || g; }).concat(po.grave);
     var head = grave.length ? (level === 'reserved' ? 'An important factor does not agree (' + grave.join(', ') + '); the texts advise care' : 'A grave fault the texts advise against: ' + grave.join(', ')) : ak.total / ak.max >= 0.65 && po.agree >= po.of - 1 ? 'Good agreement' : ak.total / ak.max >= 0.5 ? 'Fair agreement' : 'Weak agreement';
     return { kind: 'marriage', head: head, kuta: ak, poruthams: po, kuja: [kA, kB], kujaMatch: kujaMatch, kujaWeight: M.kuja_weight, harmony: harmony(A, B, level), risks: [risks(A, level), risks(B, level)] };
