@@ -265,9 +265,52 @@
   function yr(ms) { return new Date(ms).getUTCFullYear(); }
   function mon(ms) { return new Date(ms).toLocaleDateString('en-GB', { month: 'short', year: 'numeric', timeZone: 'UTC' }); }
 
+  /* ---------- The sky band: fills the starry pause under the site banner (this page only) ---------- */
+  var SKY_ORDER = ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn', 'Rahu', 'Ketu'];
+  function skyHost(cb, tries) {
+    var gap = document.querySelector('#oow-cinematic-hero .oow-star-gap');
+    if (gap) return cb(gap);
+    if ((tries || 0) < 40) setTimeout(function () { skyHost(cb, (tries || 0) + 1); }, 100);
+  }
+  function drawSky(lon, title, when) {
+    skyHost(function (gap) {
+      var sky = gap.querySelector('.pe-sky');
+      if (!sky) { sky = document.createElement('div'); sky.className = 'pe-sky'; gap.appendChild(sky); gap.classList.add('pe-sky-gap'); }
+      var L = state.lang, html = '<p class="pe-sky-title"><b></b><span></span></p><div class="pe-sky-band" role="img"><div class="pe-sky-lanes">';
+      var pts = SKY_ORDER.map(function (n) { return { n: n, x: lon[n] / 360 * 100 }; }).sort(function (a, b) { return a.x - b.x; });
+      var laneEnd = [-99, -99, -99];
+      pts.forEach(function (p) {
+        var lane = 0; while (lane < 2 && p.x - laneEnd[lane] < 3.4) lane++;
+        laneEnd[lane] = p.x; p.lane = lane;
+      });
+      pts.forEach(function (p) {
+        html += '<span class="pe-sky-pl lane' + p.lane + '" style="left:' + p.x.toFixed(2) + '%" title="' + N.planets[p.n][0] + ' · ' + N.signs[Math.floor(lon[p.n] / 30)][0] + ' ' + V.dm(lon[p.n] % 30) + '">' +
+          '<span class="pl-orbit' + (p.n === 'Rahu' || p.n === 'Ketu' ? ' pl-retro' : '') + '"><span class="pl-counter"><span class="pl pl-' + p.n.toLowerCase() + '"></span></span></span></span>';
+      });
+      html += '</div><div class="pe-sky-signs">';
+      for (var i = 0; i < 12; i++) html += '<span><b>' + N.signs[i][L] + '</b><i>' + N.signs[i][L].slice(0, 3) + '</i></span>';
+      html += '</div></div>';
+      sky.innerHTML = html;
+      sky.querySelector('.pe-sky-title b').textContent = title;
+      sky.querySelector('.pe-sky-title span').textContent = when;
+      sky.querySelector('.pe-sky-band').setAttribute('aria-label', title + ', ' + when + ': ' + SKY_ORDER.map(function (n) { return N.planets[n][0] + ' in ' + N.signs[Math.floor(lon[n] / 30)][0]; }).join(', '));
+    });
+  }
+  function skyNow() {
+    try {
+      var now = new Date();
+      drawSky(C.siderealPositions(window.Astronomy.MakeTime(now)).lon, 'The sky now', now.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) + ' · the nine grahas on the sidereal zodiac');
+    } catch (e) { /* the band is decoration; the engine works without it */ }
+  }
+  function skyBirth() {
+    var lon = {}; state.chart.planets.forEach(function (p) { lon[p.name] = p.lon; });
+    drawSky(lon, 'The sky at your birth', new Date(state.chart.utcMs).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) + ' · the nine grahas on the sidereal zodiac');
+  }
+
   /* ---------- Wiring ---------- */
   function start() {
     fillZones();
+    skyNow();
     $('f-place').addEventListener('focus', loadCities);
     $('f-place').addEventListener('input', function () {
       state.place = null; $('pe-placeinfo').textContent = '';
@@ -295,12 +338,12 @@
       pause(function () {
         var res = compute(v);
         $('pe-hero').hidden = true; $('pe-form-wrap').hidden = true; $('pe-result').hidden = false;
-        render(v, res); lastW = $('pe-chart').clientWidth;
+        render(v, res); lastW = $('pe-chart').clientWidth; skyBirth();
         window.scrollTo({ top: 0 });
       });
     });
     $('pe-back').addEventListener('click', function () { go(state.step - 1); });
-    $('pe-edit').addEventListener('click', function () { $('pe-result').hidden = true; $('pe-hero').hidden = false; $('pe-form-wrap').hidden = false; go(1); window.scrollTo({ top: 0 }); });
+    $('pe-edit').addEventListener('click', function () { skyNow(); $('pe-result').hidden = true; $('pe-hero').hidden = false; $('pe-form-wrap').hidden = false; go(1); window.scrollTo({ top: 0 }); });
     $('pe-pdf').addEventListener('click', function () { window.print(); });
     document.querySelectorAll('[data-style]').forEach(function (b) {
       b.addEventListener('click', function () { state.style = b.dataset.style; document.querySelectorAll('[data-style]').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); }); drawChart(); });
