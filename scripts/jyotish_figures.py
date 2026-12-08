@@ -275,7 +275,38 @@ def kp_subs():
             'the shortest, 40′. Across the zodiac this gives the familiar table of 249 sub-divisions once the subs that cross a sign boundary are split.</figcaption></figure>')
 
 
-FIGS = {"zodiac": zodiac_wheel, "vimshottari": vimshottari_ring, "houses-kinds": house_kinds, "aspects": aspect_wheels, "house-names": house_names, "rashi-drishti": rashi_drishti, "kp-subs": kp_subs}
+def nadi_directions():
+    """R.G. Rao's four 'directions': signs grouped by element; planets in one direction (trines) form one combination."""
+    cx = cy = 260
+    DIRS = [("East", "fire", "#e8894a", [0, 4, 8]), ("South", "earth", "#b9a36a", [1, 5, 9]),
+            ("West", "air", "#7fb0d6", [2, 6, 10]), ("North", "water", "#4fc2b6", [3, 7, 11])]
+    o = ['<svg viewBox="0 0 520 520" role="img" aria-labelledby="nd-t nd-d" font-family="Noto Sans, sans-serif">',
+         '<title id="nd-t">The four directions of Nadi astrology</title>',
+         '<desc id="nd-d">East: Aries, Leo, Sagittarius (fire). South: Taurus, Virgo, Capricorn (earth). West: Gemini, Libra, Aquarius (air). '
+         'North: Cancer, Scorpio, Pisces (water). Planets in signs of the same direction are read together.</desc>']
+    colour = {}
+    for name, el, col, signs in DIRS:
+        for i in signs:
+            colour[i] = col
+    for i, (sa, en) in enumerate(SIGNS):
+        o.append(arc(cx, cy, 150, 236, i * 30, (i + 1) * 30, colour[i], "#072529"))
+        o.append(text_at(cx, cy, 204, i * 30 + 15, en, 13, "#0b2d33", 700))
+        o.append(text_at(cx, cy, 176, i * 30 + 15, sa, 11, "#0b2d33"))
+    for name, el, col, signs in DIRS:
+        pts = [pol(cx, cy, 146, i * 30 + 15) for i in signs]
+        o.append('<polygon points="' + " ".join(f"{x:.1f},{y:.1f}" for x, y in pts) + f'" fill="none" stroke="{col}" stroke-width="2.4"/>')
+    o.append(f'<circle cx="{cx}" cy="{cy}" r="58" fill="#072529" stroke="{GOLD}" stroke-width="1.2"/>')
+    o.append(f'<text x="{cx}" y="{cy - 4}" text-anchor="middle" font-family="Cinzel, serif" font-size="18" fill="{GOLD}">Four</text>')
+    o.append(f'<text x="{cx}" y="{cy + 18}" text-anchor="middle" font-family="Cinzel, serif" font-size="18" fill="{GOLD}">directions</text>')
+    o.append("</svg>")
+    legend = '<ul class="jy-legend">' + "".join(
+        f'<li><span class="jy-swatch" style="background:{col}"></span>{name} ({el})</li>' for name, el, col, _ in DIRS) + "</ul>"
+    return ('<figure class="jy-fig">' + "".join(o) + legend +
+            '<figcaption>In R.G. Rao\'s Nadi method the signs fall into four "directions" by element. Planets anywhere in one direction, '
+            'that is in trine to one another, are read as a single combination, as if joined (Essence of Nadi Astrology).</figcaption></figure>')
+
+
+FIGS = {"zodiac": zodiac_wheel, "vimshottari": vimshottari_ring, "houses-kinds": house_kinds, "aspects": aspect_wheels, "house-names": house_names, "rashi-drishti": rashi_drishti, "kp-subs": kp_subs, "nadi-directions": nadi_directions}
 
 if __name__ == "__main__":
     for page in sorted(ROOT.glob("*.html")):
