@@ -177,5 +177,44 @@
   ],
   "gender_policy": "Applied as 'partner' rules for anyone whose chart is read with women's rules; skipped where the gender policy says so.",
   "not_reproduced": "Husband's-death and widowhood lines (sl. 2, 28-30) are not reproduced."
+ },
+ "stri_jataka_rao": {
+  "source": "B. Suryanarain Rao, Stri Jataka or Female Horoscopy (1931); readable text edition in the owner's repository (Classics books/STRIJATAKA.pdf, 63 pp.). Paraphrased; no text stored.",
+  "status": "text-verified",
+  "gender_scope": "female",
+  "agreement": "Chapters I-IX restate Brihat Jataka XXIV, Phaladeepika XI, Saravali 45 and BPHS 80 (stored above): houses (appearance from the Lagna, marriage from the 7th, children from the 5th), even and odd signs for the Lagna and Moon, and the 7th-navamsa partner readings. Rao's own commentary repeatedly warns that these verdicts need great discretion.",
+  "status_yogas": {
+   "note": "Ch. X raja yogas. The text frames each as 'becomes the wife of a king'; the engine reads them in the visitor's own right as high status, wealth and influence, never as a statement about whom she marries.",
+   "list": [
+    "Jupiter in the Lagna, the Moon in the 7th or in its own vargas, Venus in the 10th: rises to high standing even from humble beginnings.",
+    "Jupiter strong in its vargas in the 3rd, 4th, 5th, 7th, 8th, 9th or 10th with the Moon's strong aspect: wealth and comforts.",
+    "Benefics in the kendras or the Lagna, with the 7th in a human sign (Gemini, Virgo, Libra, first half of Sagittarius, Aquarius) holding malefics: wealth, an even temper and authority over rivals.",
+    "The Moon in the 11th, Mercury and Venus in the 7th aspected by Jupiter: a life of distinction and comfort.",
+    "Virgo Lagna with Mercury in it and Jupiter exalted in the 11th: great respect and authority.",
+    "Venus in the Lagna, Mercury in the 3rd and a strong Jupiter in the 4th: high standing and comforts.",
+    "A head-rising sign on the 7th with the full Moon there and no malefics in the kendras: high standing, vehicles, affection in marriage, success over rivals.",
+    "Three planets strong in their six vargas: high standing; four: very high; five: exceptional.",
+    "Aquarius Lagna with the full Moon in the 4th (Taurus) aspected by Jupiter: a leading position, children, success over rivals.",
+    "Mercury in Gemini or Virgo aspected by Jupiter, strong in vargas, with Venus aspecting the 4th: high standing.",
+    "Mars in the 3rd or 6th, Saturn strong in the 11th and Jupiter aspecting a fixed-sign Lagna: authority.",
+    "Gemini Lagna with the full Moon, the Sun exalted in the 11th and Mercury in the 10th: respected, principled.",
+    "The Sun strong in vargas in the 3rd with Saturn in the 6th: high standing and a loving marriage.",
+    "The Sun exalted in Aries, strong in vargas, joined or aspected by benefics, with a fixed-sign Lagna: authority and comforts.",
+    "Virgo Lagna with Mercury, Jupiter in the 11th, Venus in the 2nd and the full Moon in the 10th: exceptional standing, generous, eloquent and charitable."
+   ],
+   "head_rising_signs": "Rao lists Gemini, Leo, Virgo, Libra, Scorpio and Aquarius as head-rising (sirshodaya) signs."
+  },
+  "saubhagya_yogas": {
+   "note": "Ch. XI: combinations for a long and happy married life (marriage section, female charts).",
+   "list": [
+    "The 7th lord joined with the Lagna lord in the Lagna, aspected by Venus.",
+    "The 7th lord in the 7th with the Lagna lord, aspected by Jupiter and the Moon.",
+    "The 7th lord exalted and the Lagna lord in the Lagna.",
+    "The Lagna lord in deep exaltation, the 7th lord aspecting the 7th, and benefics in the kendras.",
+    "The 7th lord exalted, in own sign or moolatrikona, and strong in vargas."
+   ]
+  },
+  "sahacharya_yogas": "Ch. XI also gives four 'sahacharya' combinations of the 7th, 6th and 12th lords (e.g. the 7th lord in the 6th; the 6th and 7th lords together in the 12th or in one navamsa or star) for an upright, well-liked and respected woman. Kept as character tendencies.",
+  "not_used": "Ch. III-VI and parts of IX and XI (chastity, 'prostitute', adultery and 'husband-killer' verdicts), the widowhood combinations (ch. XI), the Arthava Lagna and first-menses chapters XII-XIV (predictions from the moment of first menstruation; visitors are not asked for it), the 'change of sex' discussion in ch. I and the question-direction chapter. All stay out of reports; the earlier note that only an unreadable scan was available is superseded."
  }
 }

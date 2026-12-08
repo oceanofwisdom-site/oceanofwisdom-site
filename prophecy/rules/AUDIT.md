@@ -210,7 +210,7 @@ Numbering follows the 63-book count agreed with the owner (Jaimini counted as fo
 56. S.P. Khullar, Kalamsa and Cuspal Interlinks - done
 57. Baskaran, Applications of Cuspal Interlinks - done
 58. S.P. Khullar, Your True Horoscope (rectification) - done
-59. Stri Jataka - pending
+59. Stri Jataka - done
 60. Jataka Alankara - pending
 61. Sanketa Nidhi - pending
 62. Parashari Conditional Dashas - pending
@@ -230,3 +230,4 @@ Numbering follows the 63-book count agreed with the owner (Jaimini counted as fo
 - 58 S.P. Khullar, Your True Horoscope: Birth Time Rectification (2nd ed., text layer): done - kp/khullar_kcil.json rectification_book, used by a rectification assistant that tests candidate times against the visitor's own dated life events. Stored: the two ruling-planet schools with the book's worked example (and Khullar's objection to Krishnamurti's retrograde rule), the prenatal-epoch theories (Trutina Hermetis, Sepharial, Chiwa) as background, Moon and Ascendant timing to the second (checked), twins conditions, and the event-fit procedure. The Nadi tattva method is recorded as reference only because it infers a person's sex; the engine never does. Not used: 'immediate death' conditions and relatives' deaths as test events. Covered by test section 50.
 
 **KP group complete (books 55-58).**
+- 59 B. Suryanarain Rao, Stri Jataka or Female Horoscopy (readable text edition, 63 pp.): done - parashara/women_charts.json stri_jataka_rao (female charts only). Chapters I-IX restate Brihat Jataka XXIV, Phaladeepika XI, Saravali 45 and BPHS 80, all stored. Added: 15 status yogas from ch. X (read as the visitor's own standing, not as 'wife of a king'), five saubhagya yogas for a long and happy marriage, and the sahacharya yogas as character tendencies. Not used: chastity and adultery verdicts, widowhood combinations, first-menses (Arthava Lagna) predictions and the 'change of sex' discussion. Supersedes the earlier 'scan unusable' note.
