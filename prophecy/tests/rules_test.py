@@ -637,6 +637,8 @@ def _avastha(pl_no, star_no, deg, birth_star, ghati, lagna_no):
     r = (pl_no * star_no * deg + birth_star + ghati + lagna_no) % 12
     return r or 12
 check("sanketa: avastha formula stays in 1-12", all(1 <= _avastha(p, s, g, b, h, l) <= 12 for p in range(1, 10) for s in (1, 14, 27) for g in (1, 15, 30) for b in (1, 27) for h in (0, 59) for l in (1, 12)))
+_tv = _av["test_vector_navamsa"]
+check("sanketa: Adawal example reproduces his printed Bhojana only without the ghatis", (_tv["planet_no"] * _tv["star_no"] * _tv["navamsa_no"] + _tv["birth_star"] + _tv["lagna"]) % 12 == _tv["printed_without_ghati"] and _avastha(_tv["planet_no"], _tv["star_no"], _tv["navamsa_no"], _tv["birth_star"], _tv["ghati"], _tv["lagna"]) == _tv["expect_with_ghati"])
 check("sanketa: no death or verdict wording", not _re.search(r"\b(death|die|dies|died|dead|short-lived|widow\w*|prostitut\w*|thief|imprison\w*|caste)\b", json.dumps({k: v for k, v in _sn.items() if k != "not_used"}).lower()))
 
 # 53. Conditional dasha selection (Narasimha Rao): nine controllers, all different planets, matching the stored dashas; the selection rule reproduces his worked cases.

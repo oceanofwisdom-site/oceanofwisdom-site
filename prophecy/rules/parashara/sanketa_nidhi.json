@@ -148,7 +148,18 @@
    "Venus in Netrapani in the 1st, 7th or 10th: domestic happiness.",
    "Saturn in a good posture gives good results, in a bad one difficult.",
    "Rahu in Nidra in the 5th or 9th: a life near holy places and rivers."
-  ]
+  ],
+  "variant_navamsa": "Shanker Adawal's Encyclopedia of Vedic Astrology: Dasha Systems (ch. 4) gives the same formula but multiplies by the planet's NAVAMSA number (its position among the nine navamsas of the sign) instead of its degree; its worked example (Sun in Mrigashira, 8th navamsa, Hasta birth star, Cancer Lagna, 5 ghatis) adds 40 + 13 + 4 = 57 and so leaves out the ghatis it lists - a slip (with them the sum is 62, remainder 2, Upaveshana, instead of Bhojana). No BPHS text of the avastha chapter is in the library to settle which multiplier is classical; the engine shows the posture by both readings and labels them, and the posture is a minor factor either way.",
+  "test_vector_navamsa": {
+   "planet_no": 1,
+   "star_no": 5,
+   "navamsa_no": 8,
+   "birth_star": 13,
+   "ghati": 5,
+   "lagna": 4,
+   "expect_with_ghati": 2,
+   "printed_without_ghati": 9
+  }
  },
  "houses_sanketa_4": {
   "note": "Mostly restates the standard bhava significations (stored). Additions:",
