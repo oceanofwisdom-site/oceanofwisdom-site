@@ -172,7 +172,38 @@ def aspect_wheels():
             '(BPHS 26.2–5). Partial aspects on other houses are left out of the picture.</figcaption></figure>')
 
 
-FIGS = {"zodiac": zodiac_wheel, "vimshottari": vimshottari_ring, "houses-kinds": house_kinds, "aspects": aspect_wheels}
+def house_names():
+    H = {1: "120,120 240,0 360,120 240,240", 2: "0,0 240,0 120,120", 3: "0,0 120,120 0,240",
+         4: "0,240 120,120 240,240 120,360", 5: "0,240 120,360 0,480", 6: "0,480 120,360 240,480",
+         7: "120,360 240,240 360,360 240,480", 8: "240,480 360,360 480,480", 9: "480,480 360,360 480,240",
+         10: "240,240 360,120 480,240 360,360", 11: "480,240 360,120 480,0", 12: "480,0 360,120 240,0"}
+    C = {1: (240, 110), 2: (120, 38), 3: (40, 120), 4: (120, 230), 5: (40, 360), 6: (120, 442), 7: (240, 350),
+         8: (360, 442), 9: (440, 360), 10: (360, 230), 11: (440, 120), 12: (360, 38)}
+    N = {1: ("Tanu", "self"), 2: ("Dhana", "wealth"), 3: ("Sahaja", "courage"), 4: ("Sukha", "home"),
+         5: ("Putra", "children"), 6: ("Ari", "rivals"), 7: ("Yuvati", "partner"), 8: ("Randhra", "obstacles"),
+         9: ("Dharma", "fortune"), 10: ("Karma", "career"), 11: ("Labha", "gains"), 12: ("Vyaya", "expenses")}
+    kind = {1: "#d9bd6e", 4: "#d9bd6e", 7: "#d9bd6e", 10: "#d9bd6e"}
+    o = ['<svg viewBox="-10 -10 500 500" role="img" aria-labelledby="hn-t hn-d" font-family="Noto Sans, sans-serif">',
+         '<title id="hn-t">The twelve houses</title>',
+         '<desc id="hn-d">A North Indian chart with each house named: 1 Tanu (self), 2 Dhana (wealth), 3 Sahaja (courage), '
+         '4 Sukha (home), 5 Putra (children), 6 Ari (rivals), 7 Yuvati (partner), 8 Randhra (obstacles), 9 Dharma (fortune), '
+         '10 Karma (career), 11 Labha (gains), 12 Vyaya (expenses). The four angles are shaded gold.</desc>',
+         '<rect x="0" y="0" width="480" height="480" fill="#0b3a41"/>']
+    for h, pts in H.items():
+        o.append(f'<polygon points="{pts}" fill="{kind.get(h, "transparent")}" fill-opacity="{0.9 if h in kind else 0}" stroke="{GOLD}" stroke-width="1.6"/>')
+        x, y = C[h]
+        dark = h in kind
+        small = h in (2, 3, 5, 6, 8, 9, 11, 12)
+        o.append(f'<text x="{x}" y="{y - (9 if small else 14)}" text-anchor="middle" font-size="{12 if small else 15}" font-weight="700" fill="{"#0b2d33" if dark else GOLD}">{h} · {N[h][0]}</text>')
+        o.append(f'<text x="{x}" y="{y + (7 if small else 10)}" text-anchor="middle" font-size="{11 if small else 13}" fill="{"#0b2d33" if dark else SOFT}">{N[h][1]}</text>')
+    o.append("</svg>")
+    return ('<figure class="jy-fig">' + "".join(o) +
+            '<figcaption>The twelve houses (bhavas) on a North Indian chart, where the houses stay fixed and the signs move. '
+            'Names from BPHS 11; the one-word glosses are only reminders, and each house governs much more (see the table below). '
+            'Gold marks the four angles (kendras).</figcaption></figure>')
+
+
+FIGS = {"zodiac": zodiac_wheel, "vimshottari": vimshottari_ring, "houses-kinds": house_kinds, "aspects": aspect_wheels, "house-names": house_names}
 
 if __name__ == "__main__":
     for page in sorted(ROOT.glob("*.html")):
