@@ -141,7 +141,38 @@ def house_kinds():
             'viparita raja yogas (Phaladeepika VI.57–69).</figcaption></figure>')
 
 
-FIGS = {"zodiac": zodiac_wheel, "vimshottari": vimshottari_ring, "houses-kinds": house_kinds}
+def aspect_wheels():
+    """Four small wheels: houses counted from the planet (1 at the top, counting anticlockwise); aspected houses glow."""
+    sets = [("All planets", "#e6edf3", [7], "pl-sun"), ("Mars", "#d4572d", [4, 7, 8], "pl-mars"),
+            ("Jupiter", "#c99a6b", [5, 7, 9], "pl-jupiter"), ("Saturn", "#e2c07c", [3, 7, 10], "pl-saturn")]
+    cards = []
+    for title, col, hs, _ in sets:
+        cx = cy = 110
+        o = [f'<svg viewBox="0 0 220 250" role="img" aria-label="{title}: aspects the {", ".join(str(h) for h in hs)} house(s) counted from itself" font-family="Noto Sans, sans-serif">',
+             '<defs><marker id="ah-%s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="%s"/></marker></defs>' % (title[:3], GOLD)]
+        for h in range(1, 13):
+            d1 = 90 - (h - 1) * 30 + 15  # house 1 centred at the top, then clockwise
+            d2 = d1 - 30
+            on = h in hs
+            o.append(arc(cx, cy, 58, 100, d2, d1, GOLD if on else ("#0e4d55" if h % 2 else "#0b3a41"), "#072529"))
+            o.append(text_at(cx, cy, 80, d1 - 15, str(h), 13, "#0b2d33" if on else SOFT, 700, rotate=False))
+        o.append(f'<circle cx="{cx}" cy="{cy}" r="54" fill="#072529"/>')
+        px, py = pol(cx, cy, 34, 90)
+        for h in hs:
+            tx, ty = pol(cx, cy, 50, 90 - (h - 1) * 30)
+            o.append(f'<line x1="{px:.1f}" y1="{py:.1f}" x2="{tx:.1f}" y2="{ty:.1f}" stroke="{GOLD}" stroke-width="2" marker-end="url(#ah-{title[:3]})"/>')
+        o.append(f'<circle cx="{px:.1f}" cy="{py:.1f}" r="9" fill="{col}" stroke="#072529" stroke-width="1.5"/>')
+        o.append(f'<text x="{cx}" y="236" text-anchor="middle" font-family="Cinzel, serif" font-size="17" fill="{GOLD}">{title}</text>')
+        o.append("</svg>")
+        cards.append("".join(o))
+    grid = '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px">' + "".join(f"<div>{c}</div>" for c in cards) + "</div>"
+    return ('<figure class="jy-fig">' + grid +
+            '<figcaption>Aspects (drishti), counting houses anticlockwise from the planet itself, which sits in house 1 at the top. '
+            'Every planet aspects the 7th fully; Mars also the 4th and 8th, Jupiter the 5th and 9th, Saturn the 3rd and 10th '
+            '(BPHS 26.2–5). Partial aspects on other houses are left out of the picture.</figcaption></figure>')
+
+
+FIGS = {"zodiac": zodiac_wheel, "vimshottari": vimshottari_ring, "houses-kinds": house_kinds, "aspects": aspect_wheels}
 
 if __name__ == "__main__":
     for page in sorted(ROOT.glob("*.html")):
