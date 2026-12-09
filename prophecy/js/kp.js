@@ -40,7 +40,7 @@
       return lam;
     }
     var c = new Array(12);
-    c[0] = mod(C.ascendant(t, lat, lon) + C.lahiri(jd), 360);
+    c[0] = mod(C.ascendant(t, lat, lon) + C.trueAyanamsa(jd), 360);   // back to the tropical ascendant
     c[9] = lamFromRa(ramc);
     c[10] = cusp(1 / 3, false); c[11] = cusp(2 / 3, false);
     c[1] = cusp(2 / 3, true); c[2] = cusp(1 / 3, true);
@@ -187,7 +187,7 @@
   /* ---------- Ruling planets at the moment of judgement (Reader VI) ---------- */
   function rulingPlanets(ms, lat, lon, tz, R) {
     var t = A.MakeTime(new Date(ms)), jd = t.ut + 2451545.0, ay = ayanamsa(jd, R.kp.ayanamsa);
-    var lah = C.lahiri(jd);
+    var lah = C.trueAyanamsa(jd);
     var asc = mod(C.ascendant(t, lat, lon) + lah - ay, 360), moon = mod(C.siderealPositions(t).lon.Moon + lah - ay, 360);
     var wd = C.panchanga(ms, lat, lon, tz).weekday;
     var DAY = ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn'];

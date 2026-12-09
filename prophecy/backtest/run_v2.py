@@ -43,7 +43,7 @@ class Natal:
         self.karakas = jaimini.karakas(self.pos)
         self.ul = jaimini.upapada(self.lagna, self.pos)
         cusps, ay = kp.cusps_kp(utc, lat, lon)
-        shift = chart.lahiri(float(__import__("ephem").Date(utc)) + 2415020.0) - ay   # Lahiri -> KP longitudes
+        shift = chart.true_ayanamsa(float(__import__("ephem").Date(utc)) + 2415020.0) - ay   # Lahiri -> KP longitudes
         self.pos_kp = {p: (l + shift) % 360.0 for p, l in self.pos.items()}
         self.kp_sig = kp.significations(self.pos_kp, cusps)
 

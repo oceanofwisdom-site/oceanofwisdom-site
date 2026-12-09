@@ -16,7 +16,7 @@
   var OJA = [0, 1, 2, 6, 7, 8];                      // counted forward (BPHS 46)
   var CO_LORD = { 7: 'Ketu', 10: 'Rahu' };           // Scorpio, Aquarius
   var BEN_SIGNS = [1, 6, 8, 11, 2, 5];               // Taurus, Libra, Sagittarius, Pisces, Gemini, Virgo (BPHS 50, Murthy)
-  var YEAR = 365.25 * 864e5;
+  var YEAR = 360 * 864e5, CIVIL_YEAR = 365.25 * 864e5;   // dasha years are Savana years of 360 days (calc.js YEAR_DAYS)
   function mod(a, n) { return ((a % n) + n) % n; }
   function has(l, x) { return l.indexOf(x) >= 0; }
   function signOf(lon) { return Math.floor(mod(lon, 360) / 30); }
@@ -59,7 +59,7 @@
   }
   function charaDasha(birthMs, lagna, pos, untilYears) {
     var ak = karakas(pos).AK, forward = has(OJA, mod(lagna + 8, 12)), rows = [], t = birthMs, k = 0;
-    while (t - birthMs < (untilYears || 100) * YEAR) {
+    while (t - birthMs < (untilYears || 100) * CIVIL_YEAR) {
       var s = mod(lagna + (forward ? k : -k), 12), yrs = dashaYears(s, pos, ak), subFwd = has(OJA, mod(s + 8, 12)), sub = yrs * YEAR / 12, antar = [];
       for (var j = 0; j < 12; j++) antar.push({ sign: mod(s + (subFwd ? 1 + j : -(1 + j)), 12), start: t + j * sub, end: t + (j + 1) * sub });
       rows.push({ sign: s, years: yrs, start: t, end: t + yrs * YEAR, antar: antar });

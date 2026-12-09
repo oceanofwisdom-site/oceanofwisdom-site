@@ -81,7 +81,7 @@ def chara_dasha(birth_utc, lagna_sign, pos, until_years=100):
     ak = karakas(pos)["AK"]
     forward = ((lagna_sign + 8) % 12) in OJA
     rows, t, k = [], birth_utc, 0
-    while (t - birth_utc).days < until_years * chart.YEAR_DAYS:
+    while (t - birth_utc).days < until_years * chart.CIVIL_YEAR_DAYS:
         s = (lagna_sign + (k if forward else -k)) % 12
         yrs = dasha_years(s, pos, ak)
         sub_fwd = ((s + 8) % 12) in OJA

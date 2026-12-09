@@ -51,7 +51,7 @@ def placidus_tropical(utc, lat, lon):
         return lam
 
     mc = lam_from_ra(ramc)
-    asc = (chart.ascendant(utc, lat, lon) + chart.lahiri(jd)) % 360.0   # tropical ascendant
+    asc = (chart.ascendant(utc, lat, lon) + chart.true_ayanamsa(jd)) % 360.0   # tropical ascendant
     c = [0.0] * 12
     c[0], c[9] = asc, mc
     c[10] = cusp(1 / 3, False)

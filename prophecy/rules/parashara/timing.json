@@ -41,14 +41,19 @@
     "antardasha_rule": "Each major period (mahadasha) divides into nine sub-periods (antardashas) in the same order, starting with the major lord itself. Sub-period length = major years × sub-lord years ÷ 120.",
     "pratyantardasha_rule": "Each sub-period divides again in the same proportions, starting with the sub-lord.",
     "year_length": {
-      "status": "school-choice",
-      "options": [
-        "365.25 days (solar year)",
-        "365.2422 days (tropical year)",
-        "360 days (savana year)"
+      "status": "text-verified",
+      "rule": "A dasha year is a Savana year of 360 days, in months of 30 days.",
+      "sources": [
+        "N.C. Lahiri, Advance Ephemeris 1951-2050, preface to the first edition: the Savana Calendar is given 'to facilitate fixing the date of ending of a dasa period which is based on the Savana year of 360 days'; Savana Calendar pp. 97-99 (months of 30 days, year of 360 days, days counted at midnight).",
+        "BPHS 46.16 (Santhanam): the worked balance of dasha is expressed in years, months of 30 days and days (12 x 30).",
+        "S. Adawal, Encyclopedia of Vedic Astrology: Dasa Systems, ch. 1: the 360-day year of Vimshottari, quoting the note under Lahiri's Vimshottari tables ('the year is of 360 days')."
       ],
-      "chosen": "365.25 days",
-      "why": "The convention used by most modern Parashari software, so visitors can compare our dates with other tools."
+      "not_used": [
+        "365.25 days (the civil year used by most modern software; no classical or reference text in the library supports it)",
+        "365.2422 days (tropical year)"
+      ],
+      "engine": "calc.js YEAR_DAYS = 360 for Vimshottari and its sub-periods; jaimini.js uses the same for chara dasha. Ages and calendar windows use 365.25 days.",
+      "changed": "2026-12-09 audit: was 365.25 days ('modern software convention')."
     },
     "reading_rules": {
       "status": "text-verified",

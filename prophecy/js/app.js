@@ -74,15 +74,19 @@
       status: (document.querySelector('input[name="status"]:checked') || {}).value || 'unsaid',
       level: (document.querySelector('input[name="level"]:checked') || {}).value,
       remedies: $('f-remedies').checked, understand: $('f-understand').checked, adult: $('f-adult').checked,
-      clock: clockAsked(place, date) ? $('f-clock').value : 'auto' };
+      clock: clockAsked(place, date) ? $('f-clock').value : 'auto',
+      ghatikas: $('f-ghati').value === '' ? null : +$('f-ghati').value, palas: +$('f-pala').value || 0 };
   }
-  /* Old Indian clocks (calc.js birthOffsetMinutes): ask only for South Asian births before 1956. */
-  var SOUTH_ASIA = ['Asia/Kolkata', 'Asia/Calcutta', 'Asia/Karachi', 'Asia/Dhaka'];
-  function clockAsked(place, date) { return !!(place && date && SOUTH_ASIA.indexOf(place.tz) >= 0 && +date.slice(0, 4) < 1956); }
+  /* Old Indian clocks (calc.js birthOffsetMinutes) and ghatikas after sunrise: asked for South Asian births only. */
+  var SOUTH_ASIA = ['Asia/Kolkata', 'Asia/Calcutta', 'Asia/Karachi', 'Asia/Dhaka', 'Asia/Colombo', 'Asia/Kathmandu'];
+  function clockAsked(place, date) { return !!(place && date && SOUTH_ASIA.indexOf(place.tz) >= 0); }
+  function ghatiTxt(v) { return v.ghatikas + ' ghatikas ' + (v.palas || 0) + ' palas after sunrise'; }
   function updateClockRow() {
     var manual = $('pe-manual').open && $('f-lat').value !== '' && $('f-lon').value !== '';
     var place = manual ? { tz: $('f-tz').value } : state.place;
     $('pe-clock-row').hidden = !clockAsked(place, $('f-date').value);
+    var g = $('f-clock').value === 'ghati'; $('pe-ghati').hidden = !g; $('pe-ghati').style.display = g ? 'flex' : 'none';
+    $('f-time').disabled = g;
   }
   /* The province of 1941 that decides the clock: from the state in the place list, or the nearest listed town. */
   function regionOf(place) {
@@ -104,6 +108,7 @@
       var y = +v.date.slice(0, 4); if (y < 1800 || y > 2100) return 'Please enter a date between 1800 and 2100.';
       if (!v.place) return 'Please choose the place of birth from the list, or enter its coordinates.';
       if (v.place.manual && (Math.abs(v.place.lat) > 89 || Math.abs(v.place.lon) > 180)) return 'Please check the latitude and longitude.';
+      if (v.clock === 'ghati' && v.acc !== 'unknown' && (v.ghatikas == null || v.ghatikas < 0 || v.ghatikas > 59 || v.palas < 0 || v.palas > 59 || v.ghatikas % 1 || v.palas % 1)) return 'Please enter the ghatikas (0 to 59) and palas (0 to 59) after sunrise, as written in the horoscope.';
     }
     if (step === 2) {
       if (v.level !== 'reserved' && !v.understand) return 'Please tick "I understand" to continue at this level, or choose Reserved.';
@@ -123,10 +128,10 @@
     if (step === 3) summary();
     error('');
   }
-  var CLOCK_TXT = { auto: 'The clock in official use then', ist: 'Indian Standard Time', lmt: 'Local time of the birthplace', madras: 'Old railway (Madras) time', calcutta: 'Calcutta time' };
+  var CLOCK_TXT = { auto: 'The ordinary clock', ghati: 'Ghatikas after sunrise', ist: 'Indian Standard Time', lmt: 'Local time of the birthplace', madras: 'Old railway (Madras) time', calcutta: 'Calcutta time' };
   function summary() {
     var v = readInput(), dl = $('pe-summary'), acc = { '0': 'to the minute', '15': 'within 15 minutes', '60': 'within an hour', '120': 'within two hours', unknown: 'not known (noon is used)' }[v.acc];
-    var rows = [['Name', v.name || '(not given)'], ['Date of birth', fmtDate(v.date)], ['Time of birth', v.acc === 'unknown' ? 'Not known' : v.time + ', ' + acc],
+    var rows = [['Name', v.name || '(not given)'], ['Date of birth', fmtDate(v.date)], ['Time of birth', v.acc === 'unknown' ? 'Not known' : (v.clock === 'ghati' ? ghatiTxt(v) : v.time) + ', ' + acc],
       ['Place', v.place.manual ? coords(v.place.lat, v.place.lon) : placeLabel(v.place)], ['Time zone', v.place.tz],
       clockAsked(v.place, v.date) ? ['Clock', CLOCK_TXT[v.clock] || CLOCK_TXT.auto] : null,
       ['Gender', { female: 'Female', male: 'Male', other: 'Not used' }[v.gender]], ['Married', { single: 'Not yet', married: 'Yes', unsaid: 'Not said' }[v.status]], ['Level', LEVEL[v.level]], ['Remedies', v.remedies ? 'Shown' : 'Not shown']];
@@ -151,7 +156,8 @@
   function compute(v) {
     var p = v.date.split('-'), t = v.time.split(':');
     var input = { y: +p[0], m: +p[1], d: +p[2], hh: +t[0], mi: +t[1], lat: v.place.lat, lon: v.place.lon, tz: v.place.tz,
-      region: regionOf(v.place), clock: v.clock || 'auto' };
+      region: regionOf(v.place), clock: v.clock === 'ghati' ? 'auto' : (v.clock || 'auto') };
+    if (v.clock === 'ghati' && v.ghatikas != null && v.acc !== 'unknown') { input.ghatikas = v.ghatikas; input.palas = v.palas || 0; }
     var ch = C.chart(input), notes = [], lagnaStable = v.acc !== 'unknown';
     if (v.acc === '15' || v.acc === '60' || v.acc === '120') {
       var span = +v.acc * 60000, lo = shifted(input, -span), hi = shifted(input, span);
@@ -188,7 +194,7 @@
     var wd = N.weekdays[ch.panchanga.weekday][0];
     var off = ch.offsetMinutes, sec = Math.round(Math.abs(off) * 60), hh = Math.floor(sec / 3600), mm = Math.floor(sec / 60) % 60, ss = sec % 60;
     var offTxt = 'UTC' + (off >= 0 ? '+' : '−') + hh + (mm || ss ? ':' + String(mm).padStart(2, '0') : '') + (ss ? ':' + String(ss).padStart(2, '0') : '');
-    $('pe-r-meta').textContent = 'Born ' + fmtDate(v.date) + (v.acc === 'unknown' ? ' (time not known)' : ' at ' + v.time) + ' · ' + (v.place.manual ? coords(v.place.lat, v.place.lon) : placeLabel(v.place) + ' (' + coords(v.place.lat, v.place.lon) + ')') + ' · ' + offTxt;
+    $('pe-r-meta').textContent = 'Born ' + fmtDate(v.date) + (v.acc === 'unknown' ? ' (time not known)' : v.clock === 'ghati' ? ', ' + ghatiTxt(v) : ' at ' + v.time) + ' · ' + (v.place.manual ? coords(v.place.lat, v.place.lon) : placeLabel(v.place) + ' (' + coords(v.place.lat, v.place.lon) + ')') + ' · ' + offTxt;
     var intent = $('f-intention').value.trim();
     $('pe-r-intention').hidden = !intent; $('pe-r-intention').textContent = intent ? 'Your intention: ' + intent : '';
     $('pe-r-uncertain').hidden = !res.notes.length; $('pe-r-uncertain').textContent = res.notes.join(' ');
@@ -1366,14 +1372,14 @@
   }
 
   /* ---------- Saved on this phone, locked with the visitor's passcode (prophecy/js/vault.js) ---------- */
-  var SAVE_FIELDS = ['name', 'date', 'time', 'acc', 'place', 'gender', 'status', 'level', 'remedies', 'understand', 'adult', 'clock'];
+  var SAVE_FIELDS = ['name', 'date', 'time', 'acc', 'place', 'gender', 'status', 'level', 'remedies', 'understand', 'adult', 'clock', 'ghatikas', 'palas'];
   function pick(v) { var o = {}; SAVE_FIELDS.forEach(function (k) { o[k] = v[k]; }); return o; }
   function setRadio(name, val) { var r = document.querySelector('input[name="' + name + '"][value="' + val + '"]'); if (r) { r.checked = true; r.dispatchEvent(new Event('change')); } }
   function fillForm(v) {
     $('f-name').value = v.name || ''; $('f-date').value = v.date; $('f-time').value = v.time;
     setRadio('acc', v.acc); setRadio('gender', v.gender); setRadio('status', v.status); setRadio('level', v.level);
     $('f-remedies').checked = !!v.remedies; $('f-understand').checked = !!v.understand; $('f-adult').checked = !!v.adult;
-    $('f-clock').value = v.clock || 'auto';
+    $('f-clock').value = v.clock || 'auto'; $('f-ghati').value = v.ghatikas == null ? '' : v.ghatikas; $('f-pala').value = v.palas || 0;
     if (v.place && v.place.manual) {
       state.place = null; $('pe-manual').open = true; $('f-lat').value = v.place.lat; $('f-lon').value = v.place.lon; $('f-tz').value = v.place.tz; $('f-place').value = '';
     } else if (v.place) {

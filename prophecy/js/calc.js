@@ -19,7 +19,10 @@
   var GRAHAS = ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn', 'Rahu', 'Ketu'];
   var DASHA_ORDER = ['Ketu', 'Venus', 'Sun', 'Moon', 'Mars', 'Rahu', 'Jupiter', 'Saturn', 'Mercury'];
   var DASHA_YEARS = { Ketu: 7, Venus: 20, Sun: 6, Moon: 10, Mars: 7, Rahu: 18, Jupiter: 16, Saturn: 19, Mercury: 17 };
-  var YEAR_DAYS = 365.25, DAY = 86400000, NAK = 360 / 27;
+  // A dasha year is a Savana year of 360 days of 30-day months: Lahiri, Advance Ephemeris (preface; Savana Calendar
+  // pp. 97-99, made 'to facilitate fixing the date of ending of a dasa period which is based on the Savana year of
+  // 360 days'), and the 12 x 30 arithmetic of BPHS 46.16 (Santhanam). Ages and calendar windows use 365.25 days.
+  var YEAR_DAYS = 360, CIVIL_YEAR_DAYS = 365.25, DAY = 86400000, NAK = 360 / 27;
   var NAKS = ['Ashwini', 'Bharani', 'Krittika', 'Rohini', 'Mrigashira', 'Ardra', 'Punarvasu', 'Pushya', 'Ashlesha', 'Magha',
     'Purva Phalguni', 'Uttara Phalguni', 'Hasta', 'Chitra', 'Swati', 'Vishakha', 'Anuradha', 'Jyeshtha', 'Mula',
     'Purva Ashadha', 'Uttara Ashadha', 'Shravana', 'Dhanishta', 'Shatabhisha', 'Purva Bhadrapada', 'Uttara Bhadrapada', 'Revati'];
@@ -41,6 +44,15 @@
   // Lahiri (Chitra-paksha) ayanamsa: 23°51′25.5″ at J2000, which reproduces the mean ayanamsa of Jan 0 tabulated in
   // Lahiri's Indian Ephemeris (Advance Ephemeris 1951-2050, p. 52) to 0.1′; the earlier 23.85306 ran 0.24′ low.
   function lahiri(jd) { var t = (jd - 2451545.0) / 36525.0; return 23.857092 + (5029.0966 * t + 1.11113 * t * t) / 3600.0; }
+  // Nutation in longitude (degrees), its four largest terms (good to about 0.5"). Lahiri's nirayana longitudes are the
+  // apparent longitudes minus the TRUE ayanamsa (mean + nutation): his Sun tables for 1991-94 (nutation +16") and
+  // 2003-06 (-11") differ from apparent-minus-mean by the nutation itself (audit, slope 0.8, 4 standard errors).
+  function nutationLon(jd) {
+    var t = (jd - 2451545.0) / 36525.0, r = Math.PI / 180;
+    var om = (125.04452 - 1934.136261 * t) * r, l = (280.4665 + 36000.7698 * t) * r, lp = (218.3165 + 481267.8813 * t) * r;
+    return (-17.20 * Math.sin(om) - 1.32 * Math.sin(2 * l) - 0.23 * Math.sin(2 * lp) + 0.21 * Math.sin(2 * om)) / 3600;
+  }
+  function trueAyanamsa(jd) { return lahiri(jd) + nutationLon(jd); }
   function meanNode(jd) { var t = (jd - 2451545.0) / 36525.0; return mod(125.0445479 - 1934.1362891 * t + 0.0020754 * t * t, 360); }
 
   /* Tropical longitude of date (true ecliptic and equinox of date), apparent position. */
@@ -51,9 +63,9 @@
   }
 
   function siderealPositions(time) {
-    var ay = lahiri(jdOf(time)), out = {};
+    var ay = trueAyanamsa(jdOf(time)), out = {};
     ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn'].forEach(function (b) { out[b] = mod(tropical(b, time) - ay, 360); });
-    out.Rahu = mod(meanNode(jdOf(time)) - ay, 360);
+    out.Rahu = mod(meanNode(jdOf(time)) - lahiri(jdOf(time)), 360);   // a mean node carries no nutation
     out.Ketu = mod(out.Rahu + 180, 360);
     return { lon: out, ayanamsa: ay };
   }
@@ -64,7 +76,7 @@
     var t = (jdOf(time) - 2451545.0) / 36525.0;
     var eps = (23.4392911 - 0.0130042 * t) * Math.PI / 180, phi = lat * Math.PI / 180;
     var asc = Math.atan2(Math.cos(ramc), -(Math.sin(ramc) * Math.cos(eps) + Math.tan(phi) * Math.sin(eps))) * 180 / Math.PI;
-    return mod(asc - lahiri(jdOf(time)), 360);
+    return mod(asc - trueAyanamsa(jdOf(time)), 360);
   }
 
   /* Offset (minutes) of an IANA time zone at a UTC instant, from the browser's own time-zone database. */
@@ -143,7 +155,7 @@
   }
 
   /* Sidereal Moon at an instant (ms). */
-  function moonSid(ms) { var t = A.MakeTime(new Date(ms)); return mod(tropical('Moon', t) - lahiri(jdOf(t)), 360); }
+  function moonSid(ms) { var t = A.MakeTime(new Date(ms)); return mod(tropical('Moon', t) - trueAyanamsa(jdOf(t)), 360); }
   /* The instant the Moon crosses sidereal longitude `target`, searched between lo and hi (ms). */
   function moonCross(target, lo, hi) {
     for (var k = 0; k < 40; k++) {
@@ -165,7 +177,7 @@
     var nak = Math.floor(moonLon / NAK), frac = nakFraction(birthMs, moonLon, method);
     var first = DASHA_ORDER[nak % 9];
     var t = birthMs - frac * DASHA_YEARS[first] * YEAR_DAYS * DAY;
-    var i = DASHA_ORDER.indexOf(first), out = [], end = birthMs + (untilYears || 120) * YEAR_DAYS * DAY;
+    var i = DASHA_ORDER.indexOf(first), out = [], end = birthMs + (untilYears || 120) * CIVIL_YEAR_DAYS * DAY;
     while (t < end) {
       var maha = DASHA_ORDER[i % 9], mdMs = DASHA_YEARS[maha] * YEAR_DAYS * DAY, j = DASHA_ORDER.indexOf(maha), at = t, subs = [];
       for (var k = 0; k < 9; k++) {
@@ -202,7 +214,7 @@
     // weekday from sunrise to sunrise, at the birthplace
     var obs = new A.Observer(lat, lon, 0);
     var localMidnight = localToUtc.apply(null, ymdIn(utcMs, tz).concat([0, 0, tz]));
-    var rise = A.SearchRiseSet('Sun', obs, +1, A.MakeTime(new Date(localMidnight)), 1.2);
+    var rise = sunrise(obs, localMidnight);
     var vdate = new Date(utcMs + (typeof tz === 'number' ? tz : zoneOffsetMinutes(utcMs, tz)) * 60000);
     var weekday = vdate.getUTCDay();
     var beforeSunrise = rise && utcMs < rise.date.getTime();
@@ -230,11 +242,27 @@
     return [d.getUTCFullYear(), d.getUTCMonth() + 1, d.getUTCDate()];
   }
 
+  /* Sunrise as the Indian ephemeris defines it: 'apparent noon minus half day', the half day from the Sun's
+     declination (Lahiri, Advance Ephemeris p. 91) - the centre of the Sun on the true horizon, without refraction.
+     It falls about 3-4 minutes after the astronomers' sunrise (upper limb, with refraction). */
+  function sunrise(obs, fromMs) { return A.SearchAltitude('Sun', obs, +1, A.MakeTime(new Date(fromMs)), 1.2, 0); }
+
+  /* A birth recorded as ghatikas and palas after local sunrise (1 ghatika = 24 minutes, 1 pala = 24 seconds): the
+     'strict Indian usage' of Swamikannu Pillai, An Indian Ephemeris, ch. I sec. 22; Raman, 110-Year Ephemeris, p. vii
+     (before 1906 'births used to be recorded in terms of ghatis ... from sunrise'). Sunrise as in sunrise() above. */
+  function fromSunrise(input, zone) {
+    var midnight = localToUtc(input.y, input.m, input.d, 0, 0, zone);
+    var rise = sunrise(new A.Observer(input.lat, input.lon, 0), midnight);
+    if (!rise) throw new Error('No sunrise at this place on this date (polar day or night): give the time on the clock instead.');
+    return rise.date.getTime() + ((+input.ghatikas || 0) * 24 + (+input.palas || 0) * 0.4) * 60000;
+  }
+
   /* The whole birth chart. input: {y,m,d,hh,mi, lat, lon, tz (IANA name) or offsetMinutes} */
   function chart(input) {
     var fixed = input.offsetMinutes != null ? input.offsetMinutes : birthOffsetMinutes(input);
     var zone = fixed != null ? fixed : input.tz;
-    var utcMs = localToUtc(input.y, input.m, input.d, input.hh, input.mi, zone) + (input.shiftMs || 0);
+    var utcMs = input.ghatikas != null ? fromSunrise(input, zone) : localToUtc(input.y, input.m, input.d, input.hh, input.mi, zone);
+    utcMs += input.shiftMs || 0;
     var time = A.MakeTime(new Date(utcMs));
     var sp = siderealPositions(time), P = sp.lon;
     var tNext = A.MakeTime(new Date(utcMs + DAY)), Pn = siderealPositions(tNext).lon;
@@ -265,7 +293,7 @@
     return null;
   }
 
-  return { SIGNS: SIGNS, SIGN_LORD: SIGN_LORD, GRAHAS: GRAHAS, NAKS: NAKS, DASHA_ORDER: DASHA_ORDER, DASHA_YEARS: DASHA_YEARS,
-    lahiri: lahiri, siderealPositions: siderealPositions, ascendant: ascendant, localToUtc: localToUtc, zoneOffsetMinutes: zoneOffsetMinutes, birthOffsetMinutes: birthOffsetMinutes, clockChange: clockChange, indiaRegion: indiaRegion,
+  return { SIGNS: SIGNS, SIGN_LORD: SIGN_LORD, GRAHAS: GRAHAS, NAKS: NAKS, DASHA_ORDER: DASHA_ORDER, DASHA_YEARS: DASHA_YEARS, DASHA_YEAR_DAYS: YEAR_DAYS,
+    lahiri: lahiri, trueAyanamsa: trueAyanamsa, siderealPositions: siderealPositions, ascendant: ascendant, localToUtc: localToUtc, zoneOffsetMinutes: zoneOffsetMinutes, birthOffsetMinutes: birthOffsetMinutes, clockChange: clockChange, indiaRegion: indiaRegion,
     nakshatraOf: nakshatraOf, dignity: dignity, EXALT: EXALT, MOOLA: MOOLA, OWN: OWN, FRIENDS: FRIENDS, ENEMIES: ENEMIES, NODE_DIGNITY: NODE_DIGNITY, vimshottari: vimshottari, panchanga: panchanga, chart: chart, currentPeriod: currentPeriod };
 });

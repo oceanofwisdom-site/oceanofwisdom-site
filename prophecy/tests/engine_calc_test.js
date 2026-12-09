@@ -24,7 +24,7 @@ for (const r of ref) {
   worstAsc = Math.max(worstAsc, diff(asc, r.asc) * 60);
   if (Math.floor(asc / 30) !== Math.floor(r.asc / 30)) signMiss++;
 }
-ok(worst < 1.0, `planet positions within 1 arc-minute of the Python harness on ${ref.length} charts (worst ${worst.toFixed(2)}')`);
+ok(worst < 0.25, `planet positions within 0.25 arc-minute of the Python harness on ${ref.length} charts (worst ${worst.toFixed(2)}')`);
 ok(worstAsc < 0.1, `ascendant within 0.1 arc-minute (worst ${worstAsc.toFixed(3)}')`);
 ok(signMiss === 0 && nakMiss === 0, `no sign or Moon-nakshatra mismatches (${signMiss}, ${nakMiss})`);
 
@@ -58,6 +58,11 @@ const sh = C.chart({ y: 1935, m: 3, d: 1, hh: 6, mi: 0, lat: 22.57, lon: 88.36, 
 ok(sh.utcMs - kol.utcMs === 600000, 'shiftMs moves the moment and keeps the clock (used by the lagna stability check)');
 ok(Math.abs(C.zoneOffsetMinutes(Date.UTC(1850, 0, 1), 'Asia/Kolkata') - (353 + 28 / 60)) < 1e-9, 'old local-mean-time offsets keep their seconds (Calcutta 5 h 53 m 28 s in 1850)');
 
+// 3e. Ghatikas after sunrise (Swamikannu Pillai ch. I sec. 22; Raman p. vii): 1 ghatika = 24 min, 1 pala = 24 s.
+{ const base = C.chart({ y: 1915, m: 4, d: 1, hh: 6, mi: 0, lat: 13.08, lon: 80.27, tz: 'Asia/Kolkata' }), rise = base.panchanga.sunrise;
+  const g = C.chart({ y: 1915, m: 4, d: 1, hh: 0, mi: 0, ghatikas: 15, palas: 30, lat: 13.08, lon: 80.27, tz: 'Asia/Kolkata' });
+  ok(Math.abs(g.utcMs - rise - (15 * 24 + 30 * 0.4) * 60000) < 1000, 'Madras, 1 April 1915: 15 ghatikas 30 palas = 6 h 12 min after that morning\'s sunrise'); }
+
 // 3d. Clock changes: flagged, and the clock before the change is used.
 ok(C.clockChange(2021, 3, 14, 2, 30, 'America/New_York') === 'gap' && C.localToUtc(2021, 3, 14, 2, 30, 'America/New_York') === Date.UTC(2021, 2, 14, 7, 30), 'a skipped hour (New York, March 2021) is flagged and read on the old clock');
 ok(C.clockChange(1990, 10, 28, 1, 30, 'Europe/London') === 'overlap' && C.localToUtc(1990, 10, 28, 1, 30, 'Europe/London') === Date.UTC(1990, 9, 28, 0, 30), 'a repeated hour (London, October 1990) is flagged and read as its first occurrence');
@@ -76,6 +81,24 @@ ok(C.clockChange(2021, 6, 1, 12, 0, 'America/New_York') === null && C.clockChang
   const got = C.ascendant(A.MakeTime(new Date(ms)), la, lo);
   ok(diff(got, want) * 60 < 2, `ascendant ${n}: ${(got % 30).toFixed(2)}° of sign ${Math.floor(got / 30) + 1} (Lahiri ${(want % 30).toFixed(2)}°; off ${(diff(got, want) * 60).toFixed(1)}')`);
 });
+// Lahiri, Advance Ephemeris p. xii: his annual Indian Ephemeris for 4 Oct 1968, 5:30 a.m. IST (0h UT).
+{ const P = C.siderealPositions(A.MakeTime(new Date(Date.UTC(1968, 9, 4)))).lon;
+  const ie = { Sun: 167 + 24 / 60, Moon: 317 + 56 / 60, Rahu: 345.9, Mercury: 187.8, Venus: 195.5, Mars: 134.2 }, tol = { Sun: 0.6, Moon: 0.6, Rahu: 3, Mercury: 3, Venus: 3, Mars: 3 };
+  ok(Object.keys(ie).every(k => diff(P[k], ie[k]) * 60 <= tol[k]), "Lahiri's Indian Ephemeris, 4 Oct 1968: Sun and Moon within 0.6' (printed to the minute), Rahu, Mercury, Venus, Mars within 3' (printed to 0.1 deg)"); }
+// Lahiri, Advance Ephemeris: the nirayana Sun on the 0th of each month (0h UT, to the minute) for 1991-94, when the
+// nutation was about +16", and 2003 and 2005-06, when it was about -11". Apparent minus the TRUE ayanamsa fits both.
+{ const T = { 1991: '8 15 18|9 16 52|10 15 9|11 16 3|0 15 26|1 15 20|2 14 0|3 13 34|4 13 22|5 12 36|6 13 19|7 13 31',
+    1992: '8 15 3|9 16 36|10 15 54|11 16 47|0 16 9|1 16 3|2 14 42|3 14 17|4 14 5|5 13 19|6 14 4|7 14 16',
+    1993: '8 15 48|9 17 22|10 15 39|11 16 32|0 15 54|1 15 48|2 14 28|3 14 2|4 13 50|5 13 4|6 13 48|7 14 1',
+    1994: '8 15 32|9 17 6|10 15 23|11 16 16|0 15 39|1 15 33|2 14 13|3 13 48|4 13 35|5 12 49|6 13 33|7 13 45',
+    2003: '8 15 14|9 16 47|10 15 5|11 15 58|0 15 21|1 15 15|2 13 55|3 13 30|4 13 17|5 12 31|6 13 14|7 13 26',
+    2005: '8 15 43|9 17 17||11 16 27|0 15 50|1 15 43|2 14 23|3 13 58|4 13 46|5 13 0|6 13 44|7 13 56',
+    2006: '8 15 28|9 17 1|10 15 19|11 16 12|0 15 35|1 15 29|2 14 9|3 13 43|4 13 31|5 12 45|6 13 28|7 13 40' };
+  const g = { early: [], late: [] };
+  for (const y in T) T[y].split('|').forEach((v, i) => { if (!v) return; const [sg, d, m] = v.split(' ').map(Number);
+    const e = ((C.siderealPositions(A.MakeTime(new Date(Date.UTC(+y, i, 0)))).lon.Sun - (sg * 30 + d + m / 60) + 540) % 360 - 180) * 60; g[y < 2000 ? 'early' : 'late'].push(e); });
+  const mean = a => a.reduce((x, y) => x + y, 0) / a.length, e1 = mean(g.early), e2 = mean(g.late), w = Math.max(...g.early.concat(g.late).map(Math.abs));
+  ok(Math.abs(e1) < 0.2 && Math.abs(e2) < 0.2 && Math.abs(e1 - e2) < 0.2 && w <= 1.0, `Lahiri's nirayana Sun, ${g.early.length + g.late.length} monthly values: mean offset ${e1.toFixed(2)}' (1991-94) and ${e2.toFixed(2)}' (2003-06), worst ${w.toFixed(2)}'`); }
 // B.V. Raman, 110-Year Ephemeris: tropical longitudes at 12h GMT (rounded to the minute).
 const tropOf = (b, t) => { const v = A.RotateVector(A.Rotation_EQJ_ECT(t), A.GeoVector(b, t, true)); return (A.SphereFromVector(v).lon + 360) % 360; };
 [[1900, 1, 5, { Sun: '284 45', Mars: '287 20', Mercury: '264 59', Jupiter: '242 0', Venus: '311 58', Saturn: '268 14' }],

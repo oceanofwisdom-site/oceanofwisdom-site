@@ -60,9 +60,13 @@ test('old Indian clocks: the question appears for a 1935 Kolkata birth and the c
   await page.goto('/prophecy/');
   await page.fill('#f-date', '1990-02-20');
   await page.locator('#f-place').click();
-  await page.locator('#f-place').pressSequentially('Kolkata', { delay: 30 });
+  await page.locator('#f-place').pressSequentially('London', { delay: 30 });
   await page.locator('#pe-results button').first().click();
   await expect(page.locator('#pe-clock-row')).toBeHidden();
+  await page.locator('#f-place').fill('');
+  await page.locator('#f-place').pressSequentially('Kolkata', { delay: 30 });
+  await page.locator('#pe-results button').first().click();
+  await expect(page.locator('#pe-clock-row')).toBeVisible();
   await page.fill('#f-date', '1935-03-01');
   await page.fill('#f-time', '06:00');
   await expect(page.locator('#pe-clock-row')).toBeVisible();
@@ -71,12 +75,35 @@ test('old Indian clocks: the question appears for a 1935 Kolkata birth and the c
   await page.locator('#pe-next').click();
   await page.locator('label:has(input[name="level"][value="reserved"])').click();
   await page.locator('#pe-next').click();
-  await expect(page.locator('#pe-summary')).toContainText('The clock in official use then');
+  await expect(page.locator('#pe-summary')).toContainText('The ordinary clock');
   await page.locator('#pe-next').click();
   await page.locator('#pe-ready:not([disabled])').waitFor({ timeout: 20000 });
   await page.evaluate(() => document.getElementById('pe-ready').click());
   await page.locator('#pe-rd-body:not([hidden])').waitFor({ timeout: 30000 });
   await expect(page.locator('#pe-r-meta')).toContainText('UTC+5:53:20');
+});
+
+test('a traditional horoscope time in ghatikas after sunrise is accepted', async ({ page }) => {
+  test.setTimeout(120000);
+  await page.goto('/prophecy/');
+  await page.fill('#f-date', '1975-08-10');
+  await page.locator('#f-place').click();
+  await page.locator('#f-place').pressSequentially('Thiruvananthapuram', { delay: 30 });
+  await page.locator('#pe-results button').first().click();
+  await page.selectOption('#f-clock', 'ghati');
+  await expect(page.locator('#pe-ghati')).toBeVisible();
+  await expect(page.locator('#f-time')).toBeDisabled();
+  await page.fill('#f-ghati', '12'); await page.fill('#f-pala', '30');
+  await page.locator('label:has(input[name="gender"][value="female"])').click();
+  await page.locator('#pe-next').click();
+  await page.locator('label:has(input[name="level"][value="reserved"])').click();
+  await page.locator('#pe-next').click();
+  await expect(page.locator('#pe-summary')).toContainText('12 ghatikas 30 palas after sunrise');
+  await page.locator('#pe-next').click();
+  await page.locator('#pe-ready:not([disabled])').waitFor({ timeout: 20000 });
+  await page.evaluate(() => document.getElementById('pe-ready').click());
+  await page.locator('#pe-rd-body:not([hidden])').waitFor({ timeout: 30000 });
+  await expect(page.locator('#pe-r-meta')).toContainText('12 ghatikas 30 palas after sunrise');
 });
 
 test('without an exact birth time the higher divisional charts are not read', async ({ page }) => {

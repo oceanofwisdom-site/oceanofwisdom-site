@@ -73,13 +73,18 @@
 </div>
 </details>
 </div>
-<label class="pe-field pe-full" id="pe-clock-row" hidden>Which clock is the birth time written in? <small>Clocks in India changed several times before 1948 (Lahiri, Tables of Ascendants). If unsure, keep the first choice.</small><select id="f-clock">
-<option value="auto">Not sure: the clock in official use at that place and date</option>
+<div class="pe-field pe-full" id="pe-clock-row" hidden><label for="f-clock">Which clock is the birth time written in? <small>Most records use the ordinary clock: keep the first choice. Clocks in India changed several times before 1948 (Lahiri, Tables of Ascendants), and traditional horoscopes give ghatikas (nazhika) after sunrise.</small></label><select id="f-clock">
+<option value="auto">The ordinary clock (if unsure, this one): the clock in official use at that place and date</option>
+<option value="ghati">Ghatikas (nazhika) and palas after sunrise, as in a traditional horoscope</option>
 <option value="ist">Indian Standard Time, already corrected (no war-time hour)</option>
 <option value="lmt">Local time of the birthplace (for example Bombay time)</option>
 <option value="madras">Old railway time (Madras time)</option>
 <option value="calcutta">Calcutta time</option>
-</select></label>
+</select>
+<div class="pe-ghati" id="pe-ghati" hidden style="display:none;gap:12px;margin-top:10px">
+<label class="pe-field">Ghatikas <small>0 to 59; one ghatika is 24 minutes</small><input type="number" id="f-ghati" min="0" max="59" step="1" inputmode="numeric"></label>
+<label class="pe-field">Palas <small>0 to 59; one pala is 24 seconds</small><input type="number" id="f-pala" min="0" max="59" step="1" inputmode="numeric" value="0"></label>
+</div></div>
 <fieldset class="pe-fieldset"><legend>How sure are you of the birth time?</legend>
 <div class="pe-pills n5">
 <label class="pe-pill"><input type="radio" name="acc" value="0" checked>To the minute</label>
