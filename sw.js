@@ -1,9 +1,11 @@
 /* Ocean of Wisdom — service worker
    Strategy:
    - HTML navigations: network-first (fresh content), fall back to cache, then offline page.
-   - Static assets (css/js/img/fonts): stale-while-revalidate.
+   - Same-site styles, scripts and data (css/js/json): network-first, so an update shows on the very next
+     visit; the cached copy is used only offline.
+   - Images and fonts: stale-while-revalidate.
    Bump CACHE_VERSION to invalidate old caches on deploy. */
-const CACHE_VERSION = 'oow-v1';
+const CACHE_VERSION = 'oow-v2';
 const CORE_CACHE = CACHE_VERSION + '-core';
 const RUNTIME_CACHE = CACHE_VERSION + '-runtime';
 
@@ -51,17 +53,19 @@ self.addEventListener('fetch', (event) => {
     url.hostname === 'fonts.googleapis.com' || url.hostname === 'fonts.gstatic.com';
   if (!sameOrigin && !cacheableCrossOrigin) return;
 
-  if (isHTMLRequest(request) && sameOrigin) {
-    // Network-first for pages.
+  if (sameOrigin && (isHTMLRequest(request) || /\.(css|js|json|webmanifest)$/.test(url.pathname))) {
+    // Network-first for pages, styles, scripts and data.
     event.respondWith(
       fetch(request)
         .then((response) => {
-          const copy = response.clone();
-          caches.open(RUNTIME_CACHE).then((cache) => cache.put(request, copy));
+          if (response && response.ok) {
+            const copy = response.clone();
+            caches.open(RUNTIME_CACHE).then((cache) => cache.put(request, copy));
+          }
           return response;
         })
         .catch(() =>
-          caches.match(request).then((cached) => cached || caches.match('/offline.html'))
+          caches.match(request).then((cached) => cached || (isHTMLRequest(request) ? caches.match('/offline.html') : Response.error()))
         )
     );
     return;
