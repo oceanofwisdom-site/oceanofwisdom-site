@@ -1,8 +1,8 @@
 /* Ocean of Wisdom · Prophecy Engine · the Jaimini layer.
    Chara karakas (7, Jaimini scheme), rashi drishti, arudhas (BPHS 29), the upapada (arudha of the 12th),
    the karakamsa (BPHS 33) and chara dasha (BPHS 46.155-167, as Murthy and K.N. Rao teach it), ported from
-   the back-test harness (prophecy/backtest/jaimini.py) and checked against it.
-   Readings come from prophecy/rules/jaimini/core.json: BPHS 50 for the dasha signs, the Jaimini Sutras
+   the back-test harness and checked against it.
+   Readings come from our rule library (compiled into reading.json): BPHS 50 for the dasha signs, the Jaimini Sutras
    (1.3.22-34) for wealth, BPHS 30 and Raman for marriage, BPHS 33 for learning.
    Safety: the sutras' death, longevity, shoola-dasha, imprisonment and adultery items are never used. */
 (function (root, factory) {

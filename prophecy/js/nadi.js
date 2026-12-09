@@ -3,7 +3,7 @@
    Venus or Mars for the partner), from the planets with it, in its 2nd and 12th, its 7th and its trines, judged
    friendly or not by the Nadi friendship table. Events are timed by the real dates when Jupiter (and, for work,
    Saturn) reach the sign of a natal planet.
-   Rules from prophecy/rules/nadi/ (compiled into reading.json). Gender-dependent tables are used only for
+   Rules from our Nadi rule library (compiled into reading.json). Gender-dependent tables are used only for
    visitors who identify as male or female. Marriage-match risk factors are never shown here. */
 (function (root, factory) {
   if (typeof module === 'object' && module.exports) module.exports = factory(require('./calc.js'), require('../../assets/sky/astronomy.browser.min.js'));

@@ -1,0 +1,26 @@
+# GitHub Pages build settings.
+# Only the website is published. Working files (tests, back-test data, scripts, audits, notes and plans)
+# stay in the repository and are left out of the site, so they are not served or indexed.
+# Note: this list replaces Jekyll's own default list, so its defaults are repeated at the end.
+exclude:
+  - tests/
+  - test-results/
+  - scripts/
+  - audits/
+  - Nakshatra_Knowledge_Library/
+  - prophecy/tests/
+  - prophecy/backtest/
+  - prophecy/rules/
+  - prophecy/data/reading_unparsed.txt
+  - GRAND_LAUNCH_PLAN.md
+  - PREDEPLOYMENT-CHECKLIST.md
+  - README.md
+  - Logo files.zip
+  - package.json
+  - package-lock.json
+  - playwright.config.js
+  # Jekyll's defaults
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+  - vendor/

@@ -1,7 +1,7 @@
 /* Ocean of Wisdom · Prophecy Engine · life questions: marriage, wealth, learning, children, growth and the
    turning point. Each answer gathers what the four traditions say; nothing is averaged away.
 
-   Timing uses exactly the rules of the back-test (prophecy/backtest/run_v2.py, PROTOCOL_V2.md), so the
+   Timing uses exactly the rules of the back-test (the v2 back-test protocol), so the
    page and the evidence report speak of the same thing:
      K.N. Rao  - the Vimshottari lords connect with the house, its lord or its karaka, and Jupiter and
                  Saturn both influence the house or its lord from the Lagna or the Moon (double transit);
