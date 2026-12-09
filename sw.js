@@ -4,10 +4,77 @@
    - Same-site styles, scripts and data (css/js/json): network-first, so an update shows on the very next
      visit; the cached copy is used only offline.
    - Images and fonts: stale-while-revalidate.
+   - The Prophecy Engine works offline: when a visitor opens it, the engine page asks this worker to keep
+     the engine's own files (pages, scripts, rules, city list, images: about 2 MB) in ENGINE_CACHE. Only
+     the site's own files are kept; never anything a visitor types, and never photos (blob: and data:
+     addresses are not handled here at all).
    Bump CACHE_VERSION to invalidate old caches on deploy. */
-const CACHE_VERSION = 'oow-v2';
+const CACHE_VERSION = 'oow-v3';
 const CORE_CACHE = CACHE_VERSION + '-core';
 const RUNTIME_CACHE = CACHE_VERSION + '-runtime';
+const ENGINE_CACHE = CACHE_VERSION + '-engine';
+// Every file the engine and the Match report need with the internet switched off (checked by prophecy/tests/offline_test.js).
+const ENGINE_ASSETS = [
+  '/prophecy/',
+  '/prophecy/index.html',
+  '/prophecy/match.html',
+  '/prophecy/manifest.webmanifest',
+  '/prophecy/engine.css',
+  '/prophecy/data/reading.json',
+  '/prophecy/data/cities.json',
+  '/assets/sky/astronomy.browser.min.js',
+  '/assets/sky/planets.css',
+  '/images/prophecy/sri-yantra.jpg',
+  '/owl-guide.js',
+  '/icons/apple-touch-icon.png',
+  '/icons/maskable-192.png',
+  '/icons/maskable-512.png',
+  '/prophecy/js/app.js',
+  '/prophecy/js/askq.js',
+  '/prophecy/js/calc.js',
+  '/prophecy/js/chart-view.js',
+  '/prophecy/js/coming.js',
+  '/prophecy/js/jaimini.js',
+  '/prophecy/js/kp.js',
+  '/prophecy/js/lifeq.js',
+  '/prophecy/js/lifeq2.js',
+  '/prophecy/js/love.js',
+  '/prophecy/js/match-app.js',
+  '/prophecy/js/match.js',
+  '/prophecy/js/nadi.js',
+  '/prophecy/js/offline.js',
+  '/prophecy/js/names.js',
+  '/prophecy/js/reading.js',
+  '/prophecy/js/sky-ahead.js',
+  '/prophecy/js/vault.js',
+  '/assets/sky/planets/jupiter-card.webp',
+  '/assets/sky/planets/jupiter-surface.webp',
+  '/assets/sky/planets/jupiter.webp',
+  '/assets/sky/planets/ketu-card.webp',
+  '/assets/sky/planets/ketu.webp',
+  '/assets/sky/planets/mars-card.webp',
+  '/assets/sky/planets/mars-surface.webp',
+  '/assets/sky/planets/mars.webp',
+  '/assets/sky/planets/mercury-card.webp',
+  '/assets/sky/planets/mercury-surface.webp',
+  '/assets/sky/planets/mercury.webp',
+  '/assets/sky/planets/moon-card.webp',
+  '/assets/sky/planets/moon-surface.webp',
+  '/assets/sky/planets/moon.webp',
+  '/assets/sky/planets/rahu-card.webp',
+  '/assets/sky/planets/rahu.webp',
+  '/assets/sky/planets/saturn-card.webp',
+  '/assets/sky/planets/saturn-surface.webp',
+  '/assets/sky/planets/saturn-whole.webp',
+  '/assets/sky/planets/sun-card.webp',
+  '/assets/sky/planets/sun-corona.webp',
+  '/assets/sky/planets/sun-surface.webp',
+  '/assets/sky/planets/sun.webp',
+  '/assets/sky/planets/surface-aspect.json',
+  '/assets/sky/planets/venus-card.webp',
+  '/assets/sky/planets/venus-surface.webp',
+  '/assets/sky/planets/venus.webp'
+];
 
 const CORE_ASSETS = [
   '/',
@@ -32,7 +99,7 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys().then((keys) => Promise.all(
-      keys.filter((k) => k !== CORE_CACHE && k !== RUNTIME_CACHE).map((k) => caches.delete(k))
+      keys.filter((k) => k !== CORE_CACHE && k !== RUNTIME_CACHE && k !== ENGINE_CACHE).map((k) => caches.delete(k))
     )).then(() => self.clients.claim())
   );
 });
@@ -42,11 +109,25 @@ function isHTMLRequest(request) {
     (request.headers.get('accept') || '').includes('text/html');
 }
 
+// The engine page asks for its files to be kept for offline use; the answer says whether all of them were.
+self.addEventListener('message', (event) => {
+  if (!event.data || event.data.type !== 'cache-engine') return;
+  const port = event.ports && event.ports[0];
+  const reply = (msg) => { if (port) port.postMessage(msg); };
+  event.waitUntil(
+    caches.open(ENGINE_CACHE)
+      .then((cache) => cache.addAll(ENGINE_ASSETS))
+      .then(() => reply({ ok: true, files: ENGINE_ASSETS.length }))
+      .catch(() => reply({ ok: false }))
+  );
+});
+
 self.addEventListener('fetch', (event) => {
   const { request } = event;
   if (request.method !== 'GET') return;
 
   const url = new URL(request.url);
+  if (url.protocol !== 'https:' && url.protocol !== 'http:') return;   // never blob:, data: or anything else
   const sameOrigin = url.origin === self.location.origin;
   // Allow caching Google Fonts (used by the stylesheet); skip everything else cross-origin.
   const cacheableCrossOrigin =
@@ -65,7 +146,7 @@ self.addEventListener('fetch', (event) => {
           return response;
         })
         .catch(() =>
-          caches.match(request).then((cached) => cached || (isHTMLRequest(request) ? caches.match('/offline.html') : Response.error()))
+          caches.match(request, { ignoreSearch: isHTMLRequest(request) }).then((cached) => cached || (isHTMLRequest(request) ? caches.match('/offline.html') : Response.error()))
         )
     );
     return;

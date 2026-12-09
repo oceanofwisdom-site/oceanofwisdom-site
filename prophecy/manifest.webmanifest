@@ -1,0 +1,24 @@
+{
+  "name": "The Prophecy Engine · Ocean of Wisdom",
+  "short_name": "Prophecy Engine",
+  "description": "Your birth chart read from the classical Jyotish texts, worked out on your own device. Free, private, and it works offline.",
+  "lang": "en",
+  "dir": "ltr",
+  "id": "/prophecy/",
+  "start_url": "/prophecy/?source=app",
+  "scope": "/prophecy/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0e4d55",
+  "theme_color": "#0e4d55",
+  "categories": ["education", "lifestyle"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Match report", "short_name": "Match", "url": "/prophecy/match.html?source=app" }
+  ]
+}

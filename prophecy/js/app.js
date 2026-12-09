@@ -9,7 +9,7 @@
   var FAQ = {
     time: 'Look on the birth certificate or the hospital record; in India the municipal birth register also records it. A family horoscope written at birth usually notes the time too. If you only know it roughly, choose how sure you are and I will show which parts of the chart could change.',
     place: 'Choose the nearest large town in the list: within about 50 km the chart barely changes. Or open "enter coordinates" and type the latitude and longitude from any map, with the time zone used at the birthplace.',
-    private: 'Nothing leaves this device. The chart is calculated here, in your browser; your details are not sent anywhere or saved. Close the page and they are gone.',
+    private: 'Nothing leaves this device. The chart is calculated here, in your browser; your details are not sent anywhere or saved. Close the page and they are gone. If you want to keep a reading, "Save on this phone" locks your answers with a passcode you choose; only that passcode opens them. It even works with your internet switched off.',
     levels: 'Reserved keeps the wording gentle. Candid names difficult periods plainly and shows health only as body areas. Explicit gives the texts\' own lists with chapter and verse, for adults. No level ever predicts death or life span.',
     owl: null
   };
@@ -1215,6 +1215,74 @@
   }
 
   /* ---------- Wiring ---------- */
+  function showReading(v) {
+    var res = compute(v);
+    $('pe-hero').hidden = true; $('pe-form-wrap').hidden = true; $('pe-saved').hidden = true; $('pe-result').hidden = false;
+    render(v, res); lastW = $('pe-chart').clientWidth; skyBirth();
+    window.scrollTo({ top: 0 });
+  }
+
+  /* ---------- Saved on this phone, locked with the visitor's passcode (prophecy/js/vault.js) ---------- */
+  var SAVE_FIELDS = ['name', 'date', 'time', 'acc', 'place', 'gender', 'status', 'level', 'remedies', 'understand', 'adult'];
+  function pick(v) { var o = {}; SAVE_FIELDS.forEach(function (k) { o[k] = v[k]; }); return o; }
+  function setRadio(name, val) { var r = document.querySelector('input[name="' + name + '"][value="' + val + '"]'); if (r) { r.checked = true; r.dispatchEvent(new Event('change')); } }
+  function fillForm(v) {
+    $('f-name').value = v.name || ''; $('f-date').value = v.date; $('f-time').value = v.time;
+    setRadio('acc', v.acc); setRadio('gender', v.gender); setRadio('status', v.status); setRadio('level', v.level);
+    $('f-remedies').checked = !!v.remedies; $('f-understand').checked = !!v.understand; $('f-adult').checked = !!v.adult;
+    if (v.place && v.place.manual) {
+      state.place = null; $('pe-manual').open = true; $('f-lat').value = v.place.lat; $('f-lon').value = v.place.lon; $('f-tz').value = v.place.tz; $('f-place').value = '';
+    } else if (v.place) {
+      $('pe-manual').open = false; state.place = v.place; $('f-place').value = placeLabel(v.place); $('pe-placeinfo').textContent = coords(v.place.lat, v.place.lon) + ' · time zone ' + v.place.tz;
+    }
+  }
+  function when(ms) { return new Date(ms).toLocaleString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', hour: 'numeric', minute: '2-digit' }); }
+  function savedMsg(t) { var m = $('pe-saved-msg'); m.textContent = t || ''; m.hidden = !t; }
+  function savedRender() {
+    var V = window.OOWVault, box = $('pe-saved'), ul = $('pe-saved-list');
+    if (!V || !V.available()) { box.hidden = true; return; }
+    var all = V.list(); ul.innerHTML = ''; savedMsg('');
+    box.hidden = !all.length || !$('pe-result').hidden;
+    all.forEach(function (e, i) {
+      var li = h('li', 'pe-saved-item'), lab = h('label', null, 'Saved reading ' + (i + 1) + ' · saved ' + when(e.savedAt));
+      var inp = h('input'); inp.type = 'password'; inp.autocomplete = 'current-password'; inp.placeholder = 'Passcode'; inp.id = 'pe-open-' + e.id; lab.setAttribute('for', inp.id);
+      var go = h('button', 'pe-btn', 'Open'); go.type = 'button';
+      var del = h('button', 'pe-btn ghost', 'Delete'); del.type = 'button';
+      function openIt() {
+        if (!inp.value) { savedMsg('Please type the passcode for this reading.'); inp.focus(); return; }
+        go.disabled = true; savedMsg('');
+        V.open(e.id, inp.value).then(function (v) { inp.value = ''; go.disabled = false; fillForm(v); go1(); showReading(v); },
+          function (err) { inp.value = ''; go.disabled = false; savedMsg(err.message); inp.focus(); });
+      }
+      go.addEventListener('click', openIt);
+      inp.addEventListener('keydown', function (ev) { if (ev.key === 'Enter') { ev.preventDefault(); openIt(); } });
+      del.addEventListener('click', function () { if (confirm('Delete this saved reading from this phone? This cannot be undone.')) { V.remove(e.id); savedRender(); } });
+      li.appendChild(lab); var row = h('div', 'pe-saved-row'); row.appendChild(inp); row.appendChild(go); row.appendChild(del); li.appendChild(row); ul.appendChild(li);
+    });
+  }
+  function go1() { go(1); }
+  function saveSetup() {
+    var V = window.OOWVault, panel = $('pe-save-panel'), btn = $('pe-save');
+    if (!V || !V.available()) { btn.hidden = true; return; }
+    function msg(t) { var m = $('pe-save-msg'); m.textContent = t || ''; m.hidden = !t; }
+    function close() { panel.hidden = true; btn.setAttribute('aria-expanded', 'false'); $('pe-save-pass').value = ''; $('pe-save-pass2').value = ''; msg(''); }
+    btn.addEventListener('click', function () { var open = panel.hidden; if (!open) return close(); panel.hidden = false; btn.setAttribute('aria-expanded', 'true'); $('pe-save-pass').focus(); });
+    $('pe-save-cancel').addEventListener('click', close);
+    $('pe-save-go').addEventListener('click', function () {
+      var a = $('pe-save-pass').value, b = $('pe-save-pass2').value;
+      if (a.length < V.MIN_PASS) return msg('Please choose a passcode of at least ' + V.MIN_PASS + ' characters.');
+      if (a !== b) return msg('The two passcodes do not match.');
+      if (!state.input) return msg('Make a reading first.');
+      $('pe-save-go').disabled = true;
+      V.save(pick(state.input), a).then(function () {
+        $('pe-save-go').disabled = false; $('pe-save-pass').value = ''; $('pe-save-pass2').value = '';
+        msg(''); panel.hidden = true; btn.setAttribute('aria-expanded', 'false'); btn.textContent = 'Saved on this phone ✓';
+      }, function (err) { $('pe-save-go').disabled = false; msg(err.message); });
+    });
+    $('pe-saved-clear').addEventListener('click', function () { if (confirm('Delete every saved reading from this phone? This cannot be undone.')) { V.clear(); savedRender(); } });
+    savedRender();
+  }
+
   function start() {
     fillZones();
     skyNow();
@@ -1242,16 +1310,11 @@
       var err = validate(state.step); if (err) return error(err);
       if (state.step < 3) return go(state.step + 1);
       var v = readInput();
-      pause(function () {
-        var res = compute(v);
-        $('pe-hero').hidden = true; $('pe-form-wrap').hidden = true; $('pe-result').hidden = false;
-        render(v, res); lastW = $('pe-chart').clientWidth; skyBirth();
-        window.scrollTo({ top: 0 });
-      });
+      pause(function () { showReading(v); });
     });
     $('pe-back').addEventListener('click', function () { go(state.step - 1); });
-    $('pe-edit').addEventListener('click', function () { skyNow(); $('pe-result').hidden = true; $('pe-hero').hidden = false; $('pe-form-wrap').hidden = false; go(1); window.scrollTo({ top: 0 }); });
-    setupPdf(); askSetup();
+    $('pe-edit').addEventListener('click', function () { skyNow(); $('pe-result').hidden = true; $('pe-hero').hidden = false; $('pe-form-wrap').hidden = false; $('pe-save').textContent = 'Save on this phone'; go(1); savedRender(); window.scrollTo({ top: 0 }); });
+    setupPdf(); askSetup(); saveSetup();
     document.querySelectorAll('[data-style]').forEach(function (b) {
       b.addEventListener('click', function () { state.style = b.dataset.style; document.querySelectorAll('[data-style]').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); }); drawChart(); });
     });
