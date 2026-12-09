@@ -298,6 +298,9 @@
     };
   }
 
+  /* Sidereal longitudes of the nine grahas at an instant (ms). */
+  function positionsAt(ms) { return siderealPositions(A.MakeTime(new Date(ms))).lon; }
+
   function currentPeriod(dasha, ms) {
     for (var i = 0; i < dasha.periods.length; i++) {
       var p = dasha.periods[i];
@@ -307,6 +310,6 @@
   }
 
   return { SIGNS: SIGNS, SIGN_LORD: SIGN_LORD, GRAHAS: GRAHAS, NAKS: NAKS, DASHA_ORDER: DASHA_ORDER, DASHA_YEARS: DASHA_YEARS, DASHA_YEAR_DAYS: YEAR_DAYS,
-    lahiri: lahiri, trueAyanamsa: trueAyanamsa, siderealPositions: siderealPositions, ascendant: ascendant, localToUtc: localToUtc, zoneOffsetMinutes: zoneOffsetMinutes, birthOffsetMinutes: birthOffsetMinutes, clockChange: clockChange, indiaRegion: indiaRegion,
+    lahiri: lahiri, trueAyanamsa: trueAyanamsa, siderealPositions: siderealPositions, positionsAt: positionsAt, ascendant: ascendant, localToUtc: localToUtc, zoneOffsetMinutes: zoneOffsetMinutes, birthOffsetMinutes: birthOffsetMinutes, clockChange: clockChange, indiaRegion: indiaRegion,
     nakshatraOf: nakshatraOf, dignity: dignity, EXALT: EXALT, MOOLA: MOOLA, OWN: OWN, FRIENDS: FRIENDS, ENEMIES: ENEMIES, NODE_DIGNITY: NODE_DIGNITY, vimshottari: vimshottari, panchanga: panchanga, chart: chart, currentPeriod: currentPeriod };
 });

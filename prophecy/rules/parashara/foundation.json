@@ -412,10 +412,10 @@
       ]
     },
     "rahu_ketu": {
-      "status": "school-choice",
-      "chosen": "5th, 7th and 9th, like Jupiter",
-      "why": "A common Parashari practice; some schools give the nodes no special aspects.",
-      "note": "BPHS chapter 26 gives no special aspects for Rahu and Ketu; this remains a school choice."
+      "status": "text-verified",
+      "chosen": "the 7th only",
+      "why": "BPHS 26.2-5: 'All planets aspect the 7th fully'; only Saturn, Jupiter and Mars are given special aspects, so Rahu and Ketu have none (2026-12-09 audit; the engine used 5th, 7th and 9th, sourced only to 'common practice').",
+      "not_used": "P.S. Sastri's note to Uttara Kalamrita (aspects): 'According to Parasara, Rahu aspects 5, 7, 9 and 12 fully, 2 and 10 by half, and 3 and 6 by a quarter.' A translator's note; not found in the BPHS text (Santhanam). Listed for the owner."
     },
     "partial": "All planets also aspect the 3rd and 10th with ¼ strength, the 5th and 9th with ½, and the 4th and 8th with ¾. The special aspects of Saturn, Jupiter and Mars on those houses are full.",
     "bphs26_values": {

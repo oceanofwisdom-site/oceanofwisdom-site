@@ -33,7 +33,7 @@ ok(exp.periods.filter(p => p.maraka).every(p => /medical check-up/.test(p.maraka
 const jm = cnd.periods.find(p => p.maha === 'Jupiter' && p.antar === 'Mercury'), jk = cnd.periods.find(p => p.maha === 'Jupiter' && p.antar === 'Ketu');
 ok(jk && jk.verdict === 'bad' && jk.why.some(w => /6th, 8th or 12th from Jupiter/.test(w.text)) && jk.why.some(w => /with malefics/.test(w.text)), 'Jupiter–Ketu is difficult: Ketu is 6th from Jupiter and joined by the waning Moon (BPHS 56)');
 ok(jm && /7th/.test(jm.maraka), 'Jupiter–Mercury is a caution period because Mercury rules the 7th for a Pisces Lagna');
-ok(cnd.yogas.some(y => y.id === 'raja' && /exchanged/.test(y.why)), 'Raja yoga: Jupiter and Mars exchange signs (lords of the 1st/10th and 2nd/9th)');
+ok(!cnd.yogas.some(y => y.id === 'raja' && /Mars/.test(y.why) && /exchanged/.test(y.why)), 'BPHS 34.15: the Jupiter-Mars exchange is not a Raja yoga here - Mars also rules the 2nd (an evil house, 34.7), and the 2nd is Aries, his moolatrikona, so the evil lordship prevails');
 ok(cnd.yogas.some(y => y.id === 'harsha'), 'Harsha yoga: the 6th lord (Sun) is in the 12th');
 ok(cnd.areas.length === 12 && cnd.areas[0].items.some(i => /Jupiter is in the 2nd/.test(i.text)), 'twelve life areas; the Lagna lord Jupiter is read in the 2nd');
 
@@ -47,5 +47,21 @@ ok(unk.periods.every(p => !p.maraka && !p.dhana), 'unknown time: no maraka or ho
 const A = require('../../assets/sky/astronomy.browser.min.js');
 const tr = Rd.transits(R, 9 /* a Capricorn Moon */, now, ms => C.siderealPositions(A.MakeTime(new Date(ms))).lon);
 ok(tr.some(t => t.planet === 'Jupiter' && C.SIGNS[t.sign] === 'Cancer' && t.house === 7 && !t.good && t.blocked.indexOf('Saturn') >= 0), 'Jupiter in Cancer (7th from a Capricorn Moon) is obstructed by Saturn in the 3rd (vedha, Phaladeepika XXVI)');
+
+// 5. Audit fixes (rule fidelity)
+{ const ch = C.chart({ y: 1988, m: 3, d: 5, hh: 7, mi: 25, lat: 10, lon: 77, tz: 'Asia/Kolkata' }), cx = new Rd.Ctx(ch, {});
+  const signOf = n => cx.sign(n), h = (a, b) => ((signOf(b) - signOf(a) + 12) % 12) + 1;
+  const names = C.GRAHAS.filter(n => n !== 'Rahu');
+  ok(names.every(n => cx.aspects('Rahu', n) === (h('Rahu', n) === 7)) && C.GRAHAS.filter(n => n !== 'Ketu').every(n => cx.aspects('Ketu', n) === (h('Ketu', n) === 7)),
+    'Rahu and Ketu aspect the 7th only (BPHS 26.2-5 gives them no other aspect)');
+  // BPHS 47.5-6: the general rule reads the lord's place at the start of the period
+  const md = ch.dasha.periods[2], ad = md.antar[3], st = cx.atStart(ad.lord, ad.start), lonThen = C.positionsAt(ad.start)[ad.lord];
+  ok(Math.abs(st.lon - lonThen) < 1e-9 && st.dignity === C.dignity(ad.lord, lonThen), 'the general dasha rule (BPHS 47.5-6) uses the lord\'s position when the period begins');
+  const j = cx.judge({ goodWhen: [], badWhen: [] }, ad.lord, md.lord, ad.start);
+  ok(j.general && j.why.every(w => /when the period begins/.test(w.text)), 'the reason given says it is the position when the period begins'); }
+// Phaladeepika XXVI gives no vedha for Rahu: a good Rahu transit is no longer always blocked by Ketu
+{ const fixed = { Sun: 0, Moon: 0, Mars: 0, Mercury: 0, Jupiter: 100, Venus: 0, Saturn: 200, Rahu: 65, Ketu: 245 };
+  const tr2 = Rd.transits(R, 0 /* Aries Moon */, now, () => fixed), rh = tr2.find(t => t.planet === 'Rahu');
+  ok(rh && rh.house === 3 && rh.good && !rh.blocked.length, 'Rahu in the 3rd from the Moon is good and not obstructed by Ketu in the 9th'); }
 
 console.log(fails ? fails + ' FAILED' : 'ALL PASSED'); process.exit(fails ? 1 : 0);

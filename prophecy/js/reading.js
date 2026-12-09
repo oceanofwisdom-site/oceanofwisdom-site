@@ -49,10 +49,12 @@
     if (n === 'Mercury') { var s = this.sign('Mercury'), self = this; return !['Sun', 'Mars', 'Saturn', 'Rahu', 'Ketu'].some(function (m) { return self.sign(m) === s; }) && !(this.sign('Moon') === s && !this.waxing); }
     return false;
   };
-  Ctx.prototype.aspects = function (a, b) {          // does a aspect b (full aspects, BPHS 26; nodes 5/7/9, school choice)
+  // Does a aspect b: the full aspects of BPHS 26.2-5 - every planet the 7th; Saturn also the 3rd and 10th, Jupiter the
+  // 5th and 9th, Mars the 4th and 8th. BPHS gives the nodes no other aspect, so they aspect the 7th only (as in lifeq.js).
+  Ctx.prototype.aspects = function (a, b) {
     var h = mod(this.sign(b) - this.sign(a), 12) + 1;
     if (h === 7) return true;
-    var sp = { Mars: [4, 8], Jupiter: [5, 9], Saturn: [3, 10], Rahu: [5, 9], Ketu: [5, 9] }[a];
+    var sp = { Mars: [4, 8], Jupiter: [5, 9], Saturn: [3, 10] }[a];
     return !!sp && has(sp, h);
   };
   Ctx.prototype.dig = function (n) {
@@ -163,22 +165,29 @@
   };
 
   /* ---------- Periods ---------- */
-  // BPHS 47.5-6 when no specific verse decides: favourable in the Lagna, exalted, own or a friend's sign;
-  // unfavourable in the 6th, 8th or 12th, debilitated or in an enemy's sign.
-  Ctx.prototype.general = function (P) {
-    var d = this.dig(P), h = this.lagnaKnown ? this.houseOf(P) : null;
+  // BPHS 47.5-6 when no specific verse decides: 'favourable if, at the commencement of the Dasha, the Dasha lord be in
+  // the Ascendant, in his sign of exaltation, in his own sign or in a friend's sign; unfavourable if in the 6th, the 8th
+  // or the 12th house, in his sign of debilitation or in an inimical sign' - the lord's place when the period begins.
+  Ctx.prototype.atStart = function (P, ms) {
+    var lon = C.positionsAt(ms)[P], s = Math.floor(lon / 30);
+    return { lon: lon, sign: s, dignity: C.dignity(P, lon), house: this.lagnaKnown ? mod(s - this.lag, 12) + 1 : null };
+  };
+  Ctx.prototype.general = function (P, startMs) {
+    var st = startMs != null ? this.atStart(P, startMs) : null;
+    var d = st ? ({ exalted: 'exalted', moolatrikona: 'mt', 'own sign': 'own', "friend's sign": 'friend', "enemy's sign": 'enemy', "neutral's sign": 'neutral', debilitated: 'debilitated' }[st.dignity] || 'none') : this.dig(P);
+    var h = st ? st.house : this.lagnaKnown ? this.houseOf(P) : null;
     var good = has(['exalted', 'mt', 'own', 'friend'], d) || h === 1, bad = d === 'debilitated' || d === 'enemy' || (h !== null && has(DUSTHANA, h));
     return { good: good, bad: bad };
   };
-  Ctx.prototype.judge = function (rule, P, M) {
+  Ctx.prototype.judge = function (rule, P, M, startMs) {
     var self = this, why = [], good = false, bad = false, notes = [], unknown = 0;
     rule.goodWhen.forEach(function (c) { var v = self.test(c.if, P, M); if (v === true) { good = true; why.push({ dir: '+', text: c.text }); if (c.note) notes.push(c.note); } else if (v === null) unknown++; });
     rule.badWhen.forEach(function (c) { var v = self.test(c.if, P, M); if (v === true) { bad = true; why.push({ dir: '−', text: c.text }); if (c.note) notes.push(c.note); } else if (v === null) unknown++; });
     var general = false;
     if (!good && !bad) {
-      var g = this.general(P); general = true;
-      if (g.good) { good = true; why.push({ dir: '+', text: 'no specific verse applies; by the general rule the lord is ' + describe(self, P), src: 'BPHS 47.5–6' }); }
-      if (g.bad) { bad = true; why.push({ dir: '−', text: 'no specific verse applies; by the general rule the lord is ' + describe(self, P), src: 'BPHS 47.5–6' }); }
+      var g = this.general(P, startMs), where = startMs != null ? describeAt(self, P, this.atStart(P, startMs)) : describe(self, P); general = true;
+      if (g.good) { good = true; why.push({ dir: '+', text: 'no specific verse applies; by the general rule, when the period begins the lord is ' + where, src: 'BPHS 47.5–6' }); }
+      if (g.bad) { bad = true; why.push({ dir: '−', text: 'no specific verse applies; by the general rule, when the period begins the lord is ' + where, src: 'BPHS 47.5–6' }); }
     }
     return { verdict: good && bad ? 'mixed' : good ? 'good' : bad ? 'bad' : 'neutral', why: why, notes: notes, general: general, unknown: unknown };
   };
@@ -188,6 +197,12 @@
     if (ctx.lagnaKnown) parts.push('in the ' + ord(ctx.houseOf(P)) + ' house');
     if (ctx.P[P].combust) parts.push('combust');
     return parts.join(', ') || 'without special dignity';
+  }
+  function describeAt(ctx, P, st) {
+    var d = st.dignity, parts = ['in ' + C.SIGNS[st.sign]];
+    if (d && d !== "neutral's sign") parts.push(d === 'exalted' || d === 'debilitated' ? d : d === 'moolatrikona' ? 'its moolatrikona' : 'a' + (d[0] === 'e' ? 'n ' : ' ') + d);
+    if (st.house) parts.push('the ' + ord(st.house) + ' house from your Lagna');
+    return parts.join(', ');
   }
   function ord(n) { return n + (n % 10 === 1 && n !== 11 ? 'st' : n % 10 === 2 && n !== 12 ? 'nd' : n % 10 === 3 && n !== 13 ? 'rd' : 'th'); }
 
@@ -203,14 +218,29 @@
       [['ruchaka', 'Mars'], ['bhadra', 'Mercury'], ['hamsa', 'Jupiter'], ['malavya', 'Venus'], ['sasa', 'Saturn']].forEach(function (x) {
         if (has(['exalted', 'own', 'mt'], dig(x[1])) && has(KENDRA, ctx.houseOf(x[1]))) add(x[0], x[1] + ' is ' + describe(ctx, x[1]) + '.');
       });
-      // Raja yoga: an angle lord related to a trine lord (exchange, mutual aspect or conjunction), or a yoga karaka
-      var kl = uniq([1, 4, 7, 10].map(function (h) { return ctx.lordOf(h); })), tl = uniq([5, 9].map(function (h) { return ctx.lordOf(h); }));
-      var pairs = [];
+      // Raja yoga, BPHS 34.11-12: an angular lord and a trinal lord exchange signs, or join in an angle or a trine, or
+      // aspect each other fully; or a trinal lord is in an angle, or an angular lord in a trine. 34.15: a lord who also
+      // owns an evil house (34.7: the 3rd, 6th, 11th, 2nd, 8th, 12th) does not count - unless, per the translator's note,
+      // the angle or trine is his moolatrikona sign.
+      var EVIL = [2, 3, 6, 8, 11, 12], MT_SIGN = { Sun: 4, Moon: 1, Mars: 0, Mercury: 5, Jupiter: 8, Venus: 6, Saturn: 10 };
+      var clean = function (n, good) {
+        var o = ctx.owns(n); if (!o.some(function (h) { return has(EVIL, h); })) return true;
+        return MT_SIGN[n] != null && good.some(function (h) { return o.indexOf(h) >= 0 && mod(ctx.lag + h - 1, 12) === MT_SIGN[n]; });
+      };
+      var kl = uniq([1, 4, 7, 10].map(function (h) { return ctx.lordOf(h); })).filter(function (n) { return clean(n, [1, 4, 7, 10]); });
+      var tl = uniq([1, 5, 9].map(function (h) { return ctx.lordOf(h); })).filter(function (n) { return clean(n, [1, 5, 9]); });
+      var pairs = [], seen = [], lords = function (n) { return '(lord of the ' + ctx.owns(n).map(ord).join(' and ') + ')'; };
       kl.forEach(function (a) { tl.forEach(function (b) {
         if (a === b) return;
-        var rel = ctx.sign(a) === ctx.sign(b) ? 'are together in ' + C.SIGNS[ctx.sign(a)] : (C.SIGN_LORD[ctx.sign(a)] === b && C.SIGN_LORD[ctx.sign(b)] === a) ? 'have exchanged signs' : (ctx.aspects(a, b) && ctx.aspects(b, a)) ? 'aspect each other' : null;
-        if (rel) pairs.push(a + ' (lord of the ' + ctx.owns(a).map(ord).join(' and ') + ') and ' + b + ' (lord of the ' + ctx.owns(b).map(ord).join(' and ') + ') ' + rel + '.');
+        var hA = ctx.houseOf(a), together = ctx.sign(a) === ctx.sign(b);
+        var rel = (C.SIGN_LORD[ctx.sign(a)] === b && C.SIGN_LORD[ctx.sign(b)] === a) ? 'have exchanged signs'
+          : together && (has(KENDRA, hA) || has(TRINE, hA)) ? 'are together in the ' + ord(hA) + ' house'
+          : (!together && ctx.aspects(a, b) && ctx.aspects(b, a)) ? 'aspect each other' : null;
+        var key = [a, b].sort().join('+');
+        if (rel && seen.indexOf(key) < 0) { seen.push(key); pairs.push(a + ' ' + lords(a) + ' and ' + b + ' ' + lords(b) + ' ' + rel + '.'); }
       }); });
+      tl.forEach(function (b) { if (ctx.lordOf(1) !== b && has([4, 7, 10], ctx.houseOf(b))) pairs.push(b + ', a trinal lord ' + lords(b) + ', is in the ' + ord(ctx.houseOf(b)) + ' house, an angle.'); });
+      kl.forEach(function (a) { if (ctx.lordOf(1) !== a && has([5, 9], ctx.houseOf(a))) pairs.push(a + ', an angular lord ' + lords(a) + ', is in the ' + ord(ctx.houseOf(a)) + ' house, a trine.'); });
       var yk = C.GRAHAS.filter(function (n) { return ctx.isYK(n); });
       yk.forEach(function (n) { pairs.push(n + ' rules both an angle and a trine (the ' + ctx.owns(n).map(ord).join(' and ') + '): a yoga karaka.'); });
       if (pairs.length) add('raja', pairs.join(' '));
@@ -304,7 +334,7 @@
       md.antar.forEach(function (ad) {
         if (ad.end < now || ad.start > horizon) return;
         var rule = (R.antar[md.lord] || {})[ad.lord]; if (!rule) return;
-        var j = ctx.judge(rule, ad.lord, md.lord);
+        var j = ctx.judge(rule, ad.lord, md.lord, ad.start);
         var per = { maha: md.lord, antar: ad.lord, start: ad.start, end: ad.end, now: ad.start <= now && now < ad.end, verdict: j.verdict, why: j.why, notes: j.notes,
           source: rule.source, general: j.general, unknown: j.unknown, link: LINK.dasha, good: [], bad: [], health: null, maraka: false, remedies: [] };
         if (j.verdict === 'good' || j.verdict === 'mixed') per.good = rule.good.slice();
@@ -377,7 +407,7 @@
     out.method = [
       'Sidereal zodiac (Lahiri), whole-sign houses, Vimshottari dasha with the balance measured by time (BPHS 46.16).',
       'Period judgements: the antardasha verses of BPHS (chapters 53–61), each condition checked against your chart; where no verse applies, the general rule of BPHS 47.5–6.',
-      'Aspects: the full aspects of BPHS 26; Rahu and Ketu are given the 5th, 7th and 9th, a school choice.',
+      'Aspects: the full aspects of BPHS 26 (every planet the 7th; Mars, Jupiter and Saturn their special aspects). Rahu and Ketu aspect the 7th only, as BPHS gives them no other.',
       '"Strong" and "weak" in the verses are read from dignity, combustion and house: an engine choice, since the verses do not define them.'
     ];
     if (!ctx.lagnaKnown) out.method.push('Your birth time does not fix the Lagna, so every rule that needs it is left out, never guessed.');
@@ -396,7 +426,8 @@
           if (t > end) break;
           var hFrom = mod(s - moonSign, 12) + 1, good = has(R.gochara.good[pl], hFrom);
           // Obstruction (vedha) by the other slow planets during the stay; the fast ones pass in days
-          var vh = good ? R.gochara.vedha[pl][String(hFrom)] : null, blocked = [];
+          // Phaladeepika XXVI.3-8 give vedha places for the seven planets only, none for Rahu (whose would always fall on Ketu)
+          var vh = good && pl !== 'Rahu' && pl !== 'Ketu' ? R.gochara.vedha[pl][String(hFrom)] : null, blocked = [];
           if (vh) ['Jupiter', 'Saturn', 'Rahu', 'Ketu'].forEach(function (o) { if (o !== pl && mod(Math.floor(lon[o] / 30) - moonSign, 12) + 1 === vh) blocked.push(o); });
           seg = { planet: pl, sign: s, house: hFrom, start: t, good: good && !blocked.length, blocked: blocked, source: R.gochara.source, link: LINK.transit };
         }
