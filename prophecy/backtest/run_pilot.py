@@ -132,7 +132,7 @@ def main():
             base = {c: sum(v[i] for v in vals) / len(vals) for i, c in enumerate(("D", "T"))}
             base["DT"] = sum(1 for v in vals if v[0] and v[1]) / len(vals)
             d, t = flags[key]
-            rows.append({"name": p["name"], "event": p[field], "age_months": (ev.year - n.utc.year) * 12 + ev.month - n.utc.month,
+            rows.append({"id": p["id"], "event": p[field], "age_months": (ev.year - n.utc.year) * 12 + ev.month - n.utc.month,
                          "hit": {"D": d, "T": t, "DT": d and t}, "base": base, "flags": flags, "natal": n, "person": p})
         out = {"n_events": len(rows)}
         for c in ("D", "T", "DT"):
@@ -171,7 +171,7 @@ def main():
                 rand_total += 1
         out["random_chart_DT_rate"] = round(rand_hits / rand_total, 4) if rand_total else None
         out["real_chart_DT_rate"] = round(out["DT"]["observed"] / len(rows), 4) if rows else None
-        out["people"] = [{"name": r["name"], "event": r["event"], "hit": r["hit"], "base_DT": round(r["base"]["DT"], 3)} for r in rows]
+        out["people"] = [{"id": r["id"], "event": r["event"], "hit": r["hit"], "base_DT": round(r["base"]["DT"], 3)} for r in rows]
         results[rule] = out
     (HERE / f"results_{VARIANT}.json").write_text(json.dumps(results, indent=2))
     print(json.dumps({k: {kk: vv for kk, vv in v.items() if kk != "people"} for k, v in results.items()}, indent=2))

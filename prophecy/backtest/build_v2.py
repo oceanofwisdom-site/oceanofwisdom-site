@@ -86,8 +86,15 @@ def main(raw_dir):
         rows.append(dict(r, name=title.split(", birth date")[0].strip() if ", birth date" in title else f.stem,
                          page=f.stem, gender=gender(t),
                          events={k: {"date": v[0], "line": v[1][:160]} for k, v in ev.items()}))
-    Path("dataset_v2.json").write_text(json.dumps(rows, indent=1))
-    Path("dataset_v2_skipped.json").write_text(json.dumps(skipped, indent=1))
+    # Names, page addresses, birthplaces and the quoted event text stay in the local raw folder only:
+    # the repository keeps anonymous ids, coordinates, times and event dates.
+    anon = [dict({"id": "P%03d" % (i + 1)}, **{k: v for k, v in r.items() if k not in ("name", "page", "place", "events")},
+                 events={k: {"date": e["date"]} for k, e in r["events"].items()}) for i, r in enumerate(rows)]
+    Path("dataset_v2.json").write_text(json.dumps(anon, indent=1))
+    by_reason = {}
+    for why in skipped.values():
+        by_reason[why] = by_reason.get(why, 0) + 1
+    Path("dataset_v2_skipped.json").write_text(json.dumps({"note": "Pages left out of the v2 sample, counted by reason (names are not kept in the repository).", "by_reason": by_reason}, indent=1))
     n = {k: sum(1 for r in rows if k in r["events"]) for k in ("marriage", "child", "career")}
     print(len(rows), "charts;", n, "; skipped", len(skipped))
 

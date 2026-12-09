@@ -3,7 +3,7 @@
 Protocol: `PROTOCOL.md` (fixed before scoring; one logged change, also before scoring). Data: `pilot_data.json` (17 public figures, Astro-Databank Rodden AA/A; event months from Wikipedia and Astro-Databank, sources per person), exclusions in `pilot_excluded.json`. Raw scores: `results_library.json`, `results_strict.json`. Run: `python3 run_pilot.py`.
 
 ## Sample
-- 17 charts (9 AA, 8 A). 15 first marriages and 15 first-child births had a reliable month (Einstein's first child, Nehru's wedding and both of Angelina Jolie's events lacked one and were dropped).
+- 17 charts (9 AA, 8 A). 15 first marriages and 15 first-child births had a reliable month (four events lacked one and were dropped).
 - 12 other people were planned but their Astro-Databank pages did not load (the site's browser check); 4 were dropped for ratings below A or no birth time.
 
 ## Results

@@ -5,7 +5,7 @@ Protocol: `PROTOCOL_V2.md`, fixed before any scoring (its change log records thr
 ## Sample
 - **138 charts** with Astro-Databank Rodden rating AA (85) or A (53); 89 men and 49 women; born 1856 to 1987.
 - Events inside the age windows: **89 first marriages, 116 first children, 76 career milestones** (281 events; the pilot had 30).
-- Skipped: 22 pages rated X (no birth time), 13 DD, 12 C, 11 B; 6 without a usable dated event; 18 names not found at the address in our name list (for example Gandhi and Martin Luther King, who are filed under other names); 5 pages that never got past the site's browser check (G.W. Bush, B. Bardot, J. Roberts, J. Cash, D. Maradona). These losses have nothing to do with the charts' astrology, so they should not bias the result; they only make the sample smaller.
+- Skipped: 22 pages rated X (no birth time), 13 DD, 12 C, 11 B; 6 without a usable dated event; 18 names not found at the address in our name list (filed under other names); 5 pages that never got past the site's browser check. These losses have nothing to do with the charts' astrology, so they should not bias the result; they only make the sample smaller.
 
 ## Results
 

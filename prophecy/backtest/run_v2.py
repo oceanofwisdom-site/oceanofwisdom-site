@@ -142,7 +142,7 @@ def month_keys(n, lo, hi):
 def main():
     data = json.loads((HERE / "dataset_v2.json").read_text())
     rng = random.Random(20261208)
-    natal = {r["page"]: Natal(dt.datetime.fromisoformat(r["utc"]), r["lat"], r["lon"], r.get("gender")) for r in data}
+    natal = {r["id"]: Natal(dt.datetime.fromisoformat(r["utc"]), r["lat"], r["lon"], r.get("gender")) for r in data}
     results = {}
     for event in ("marriage", "child", "career"):
         lo, hi = WINDOW[event]
@@ -150,7 +150,7 @@ def main():
         for r in data:
             if event not in r["events"]:
                 continue
-            n = natal[r["page"]]
+            n = natal[r["id"]]
             key = r["events"][event]["date"][:7]
             age = (int(key[:4]) - n.utc.year) + (int(key[5:7]) - n.utc.month) / 12
             if not (lo <= age <= hi):
@@ -167,7 +167,7 @@ def main():
                 ev = fl.get(key) or n.fires(system, mid(key), event)
                 hits["D"] += ev[0]; hits["T"] += ev[1]; hits["DT"] += ev[0] and ev[1]
                 flags_all.append((n, fl, key))
-                rows.append({"name": r["name"], "date": r["events"][event]["date"], "hit": bool(ev[0] and ev[1]),
+                rows.append({"id": r["id"], "date": r["events"][event]["date"], "hit": bool(ev[0] and ev[1]),
                              "base": round(sum(1 for v in vals if v[0] and v[1]) / len(vals), 3)})
             # shuffled-date control (full rule)
             offs = [(int(k[:4]) - n.utc.year) * 12 + int(k[5:7]) - n.utc.month for n, fl, k in flags_all]
