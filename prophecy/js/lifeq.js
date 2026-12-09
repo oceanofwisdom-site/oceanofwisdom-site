@@ -3,8 +3,8 @@
 
    Timing uses exactly the rules of the back-test (the v2 back-test protocol), so the
    page and the evidence report speak of the same thing:
-     K.N. Rao  - the Vimshottari lords connect with the house, its lord or its karaka, and Jupiter and
-                 Saturn both influence the house or its lord from the Lagna or the Moon (double transit);
+     K.N. Rao  - the Vimshottari lords connect with the Lagna, the event's house or their lords, and Jupiter and
+                 Saturn both influence one of them (double transit) - parameters 1 and 4 of his team's book;
      Jaimini   - the chara period or sub-period sign holds the karaka, is the house sign (or the upapada for
                  marriage), or receives the karaka's sign aspect;
      KP        - the sub-period lord signifies two of the event's houses and the period lord one;
@@ -57,23 +57,36 @@
   };
 
   /* ---------- The four systems, as in the back-test ---------- */
+  // K.N. Rao's team, Astrology and Timing of Marriage, parameters 1 and 4 (marriage): the Vimshottari period or
+  // sub-period lord is connected by position, aspect or conjunction with the Lagna, the Lagna lord, the 7th house or
+  // the 7th lord (or a planet associated with them); and transiting Saturn and Jupiter both activate the Lagna, the
+  // 7th house, the Lagna lord or the 7th lord. For children, career and home the event's house replaces the 7th (an
+  // engine extension: the book is about marriage). Rashi chart only; the book also checks the navamsa.
   Ctx.prototype.kn = function (ms, ev) {
     if (!this.lagnaKnown) return null;
-    var sp = S(ev), self = this, h = sp.house, kar = sp.karaka, va = this.vimAt(ms), hsign = this.hs(h), lord = C.SIGN_LORD[hsign];
-    var ds = [lord, kar].concat(C.GRAHAS.filter(function (p) { return self.sign[p] === hsign; }));
-    var ls = this.sign[lord];
-    C.GRAHAS.forEach(function (p) { var s = self.sign[p]; if (s === ls || (p !== 'Rahu' && p !== 'Ketu' && has(aspected(p, s), hsign))) ds.push(p); });
-    var targets = [];
-    [this.lagna, this.moon].forEach(function (ref) { var x = self.hs(h, ref); targets.push(x, self.sign[C.SIGN_LORD[x]]); });
+    var sp = S(ev), self = this, h = sp.house, va = this.vimAt(ms), hsign = this.hs(h), lord = C.SIGN_LORD[hsign], ll = C.SIGN_LORD[this.lagna];
+    var pointSigns = uniq([this.lagna, hsign, this.sign[ll], this.sign[lord]]);
+    var ds = uniq([ll, lord]);
+    C.GRAHAS.forEach(function (p) { var s = self.sign[p]; if (has(pointSigns, s) || aspected(p, s).some(function (x) { return x === self.lagna || x === hsign; })) ds.push(p); });
     var d = has(ds, va[0]) || has(ds, va[1]);
     var t = this.transit(ms);
-    var tt = infl('Jupiter', t.Jupiter).some(function (s) { return has(targets, s); }) && infl('Saturn', t.Saturn).some(function (s) { return has(targets, s); });
-    return d && tt ? 'the ' + va[0] + '–' + va[1] + ' period connects with the ' + h + 'th house, its lord or ' + kar + ', and Jupiter and Saturn both touch it in transit' : false;
+    var tt = infl('Jupiter', t.Jupiter).some(function (s) { return has(pointSigns, s); }) && infl('Saturn', t.Saturn).some(function (s) { return has(pointSigns, s); });
+    return d && tt ? 'the ' + va[0] + '–' + va[1] + ' period connects with the Lagna, the ' + h + 'th house or their lords, and Jupiter and Saturn both touch them in transit' : false;
   };
   Ctx.prototype.jcd = function (ms, ev) {
     if (!this.J) return null;
     var p = Jm.periodAt(this.J, ms); if (!p) return false;
     var sp = S(ev); if (!sp.jkar) return null;
+    if (sp.ev === 'marriage') {
+      // K.N. Rao's team, parameter 2: the chara ANTARDASHA sign connects - by the 1-7 axis or Jaimini (sign) aspect - with
+      // the darakaraka, its navamsa sign, the dara pada (A7), the upapada or the 7th lord (rashi chart).
+      if (!p.antar) return false;
+      var J = this.J, dk = J.karakas.DK, dkLon = J.pos[dk], s7 = this.hs(7);
+      var pts = [['the darakaraka (' + dk + ')', this.sign[dk]], ['the darakaraka\'s navamsa sign', Math.floor(dkLon / (30 / 9)) % 12],
+        ['the dara pada (A7)', Jm.arudha(s7, J.pos)], ['the upapada', J.ul], ['the 7th lord (' + C.SIGN_LORD[s7] + ')', this.sign[C.SIGN_LORD[s7]]]];
+      var as = p.antar.sign, hits = pts.filter(function (q) { var x = q[1]; return x === as || x === mod(as + 6, 12) || has(Jm.rashiDrishti(as), x); }).map(function (q) { return q[0]; });
+      return hits.length ? 'the chara sub-period of ' + C.SIGNS[as] + ' is on the 1-7 axis with, or aspects, ' + hits.join(', ') : false;
+    }
     var k = this.J.karakas[sp.jkar], ks = this.sign[k], good = [ks, this.hs(sp.house)];
     if (sp.ev === 'marriage') good.push(this.J.ul);
     var ok = function (s) { return has(good, s) || has(Jm.rashiDrishti(ks), s); };
