@@ -91,14 +91,14 @@
   /* The province of 1941 that decides the clock: from the state in the place list, or the nearest listed town. */
   function regionOf(place) {
     if (!place || (place.tz !== 'Asia/Kolkata' && place.tz !== 'Asia/Calcutta')) return 'india';
-    if (place.prov) return C.indiaRegion(place.prov);
+    if (place.prov) return C.indiaRegion(place.prov, place.lat, place.lon);
     var best = null, bd = 1e9;
     (cities || []).forEach(function (c) {
       if (c.country !== 'India') return;
       var d = Math.pow(c.lat - place.lat, 2) + Math.pow((c.lon - place.lon) * Math.cos(place.lat * Math.PI / 180), 2);
       if (d < bd) { bd = d; best = c; }
     });
-    return best && bd < 2.25 ? C.indiaRegion(best.prov) : 'india';   // within about 150 km
+    return best && bd < 2.25 ? C.indiaRegion(best.prov, place.lat, place.lon) : C.indiaRegion('', place.lat, place.lon);   // within about 150 km
   }
   function error(msg) { var e = $('pe-error'); e.textContent = msg || ''; e.hidden = !msg; }
   function validate(step) {
@@ -128,7 +128,7 @@
     if (step === 3) summary();
     error('');
   }
-  var CLOCK_TXT = { auto: 'The ordinary clock', ghati: 'Ghatikas after sunrise', ist: 'Indian Standard Time', lmt: 'Local time of the birthplace', madras: 'Old railway (Madras) time', calcutta: 'Calcutta time' };
+  var CLOCK_TXT = { auto: 'The ordinary clock', ghati: 'Ghatikas after sunrise', bombay: 'Bombay time', ist: 'Indian Standard Time', lmt: 'Local time of the birthplace', madras: 'Old railway (Madras) time', calcutta: 'Calcutta time' };
   function summary() {
     var v = readInput(), dl = $('pe-summary'), acc = { '0': 'to the minute', '15': 'within 15 minutes', '60': 'within an hour', '120': 'within two hours', unknown: 'not known (noon is used)' }[v.acc];
     var rows = [['Name', v.name || '(not given)'], ['Date of birth', fmtDate(v.date)], ['Time of birth', v.acc === 'unknown' ? 'Not known' : (v.clock === 'ghati' ? ghatiTxt(v) : v.time) + ', ' + acc],
@@ -166,6 +166,11 @@
       if (lagSet.length > 1) lagnaStable = false;
       notes.push(lagSet.length > 1 ? 'Your Lagna could be ' + lagSet.join(' or ') + ' within the time range you gave, so the houses may shift; everything else below is unaffected.' : 'Your Lagna stays ' + ch.ascendant.signName + ' across the whole time range you gave.');
       if (nakSet.length > 1) notes.push('The Moon changes nakshatra within your time range (' + nakSet.join(' / ') + '), which also changes the starting dasha.');
+    }
+    // Bombay 1906-1955: two clocks ran side by side, so give the Lagna on the other one too.
+    if (input.region === 'bombay' && input.clock === 'auto' && input.ghatikas == null && v.acc !== 'unknown' && input.y >= 1906 && input.y <= 1955) {
+      var bt = input.y * 10000 + input.m * 100 + input.d <= 19410930, alt = C.chart(Object.assign({}, input, { clock: bt ? 'ist' : 'bombay' }));
+      notes.push('Bombay kept two clocks until 1955: Bombay time (4 h 51 m ahead of GMT) and Indian Standard Time. This chart reads your time as ' + (bt ? 'Bombay time, as most Bombay records of 1906-1941 were' : 'the official clock (Indian Standard Time)') + ' and gives the Lagna ' + ch.ascendant.signName + ' ' + ch.ascendant.deg.toFixed(1) + '°. If the record was in ' + (bt ? 'Indian Standard Time' : 'Bombay time') + ', the Lagna would be ' + alt.ascendant.signName + ' ' + alt.ascendant.deg.toFixed(1) + '°' + (alt.ascendant.sign === ch.ascendant.sign ? ' (the same sign).' : ': a different sign, so please check which clock the record used and choose it under "Which clock".'));
     }
     var cc = ch.clockFixed ? null : C.clockChange(input.y, input.m, input.d, input.hh, input.mi, input.tz);
     if (cc && v.acc !== 'unknown') notes.push(cc === 'overlap' ? 'Clocks went back that night, so ' + v.time + ' happened twice. The chart uses the first of the two; if the record means the second, the time was one hour later in absolute terms, so please check the Lagna.' : 'Clocks went forward that night, so ' + v.time + ' did not exist on the local clock. The chart reads it as if the clock had not yet changed; please check the time on the birth record.');

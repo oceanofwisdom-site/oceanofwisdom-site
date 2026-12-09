@@ -73,6 +73,13 @@ ok(C.clockChange(2021, 3, 14, 2, 30, 'America/New_York') === 'gap' && C.localToU
 ok(C.clockChange(1990, 10, 28, 1, 30, 'Europe/London') === 'overlap' && C.localToUtc(1990, 10, 28, 1, 30, 'Europe/London') === Date.UTC(1990, 9, 28, 0, 30), 'a repeated hour (London, October 1990) is flagged and read as its first occurrence');
 ok(C.clockChange(2021, 6, 1, 12, 0, 'America/New_York') === null && C.clockChange(1990, 6, 1, 12, 0, 'Asia/Kolkata') === null, 'ordinary times are not flagged');
 
+// Bombay: Bombay time (4 h 51 m) for 1906 - Sept 1941 (Lahiri p. v, 'big cities' kept local time; owner's research),
+// the official clock after that; places beyond about 30 km of the city follow the ordinary rules.
+{ const R = C.indiaRegion('Maharashtra', 19.017, 72.857), P = C.indiaRegion('Maharashtra', 18.52, 73.86);
+  const off = (y, m, d) => C.birthOffsetMinutes({ y, m, d, lon: 72.857, tz: 'Asia/Kolkata', region: R });
+  ok(R === 'bombay' && P === 'india' && off(1930, 6, 1) === 291 && off(1941, 9, 30) === 291 && off(1941, 10, 1) === 330 && off(1943, 6, 1) === 390 && off(1950, 6, 1) === 330 && off(1900, 6, 1) === 72.857 * 4,
+    'Mumbai: Bombay time 1906 - Sept 1941, then I.S.T. (war time 1942-45); local mean time before 1906; Pune is not Bombay'); }
+
 // 3c. Against the printed references the owner supplied.
 // Lahiri, Advance Ephemeris 1951-2050, p. 52: mean ayanamsa on Jan 0 (to 0.1').
 [[1950, 23, 9.5], [1970, 23, 26.3], [1990, 23, 43.0], [2000, 23, 51.4], [2010, 23, 59.8], [2030, 24, 16.6], [2050, 24, 33.3]].forEach(([y, d, m]) => {

@@ -83,6 +83,24 @@ test('old Indian clocks: the question appears for a 1935 Kolkata birth and the c
   await expect(page.locator('#pe-r-meta')).toContainText('UTC+5:53:20');
 });
 
+test('a 1930 Mumbai birth is read in Bombay time and the Lagna on the other clock is shown', async ({ page }) => {
+  test.setTimeout(120000);
+  await page.goto('/prophecy/');
+  await page.fill('#f-date', '1930-05-10'); await page.fill('#f-time', '08:15');
+  await page.locator('#f-place').click();
+  await page.locator('#f-place').pressSequentially('Mumbai', { delay: 30 });
+  await page.locator('#pe-results button').first().click();
+  await page.locator('label:has(input[name="gender"][value="male"])').click();
+  await page.locator('#pe-next').click();
+  await page.locator('label:has(input[name="level"][value="reserved"])').click();
+  await page.locator('#pe-next').click(); await page.locator('#pe-next').click();
+  await page.locator('#pe-ready:not([disabled])').waitFor({ timeout: 20000 });
+  await page.evaluate(() => document.getElementById('pe-ready').click());
+  await page.locator('#pe-rd-body:not([hidden])').waitFor({ timeout: 30000 });
+  await expect(page.locator('#pe-r-meta')).toContainText('UTC+4:51');
+  await expect(page.locator('#pe-result')).toContainText('Bombay kept two clocks until 1955');
+});
+
 test('a traditional horoscope time in ghatikas after sunrise is accepted', async ({ page }) => {
   test.setTimeout(120000);
   await page.goto('/prophecy/');

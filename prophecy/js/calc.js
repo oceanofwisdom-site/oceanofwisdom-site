@@ -116,18 +116,28 @@
    * Old Railway time was the local time of Madras, 5 h 21 m ahead of G.M.T. Returns minutes east of Greenwich. */
   var IN_REGION = { 'West Bengal': 'bengal', Bihar: 'bihar', Jharkhand: 'bihar', Assam: 'assam', Meghalaya: 'assam', Mizoram: 'assam',
     Nagaland: 'assam', 'Arunachal Pradesh': 'assam' };            // the provinces of 1941 in today's states
-  var CLOCKS = { ist: 330, madras: 321 + 10 / 60, calcutta: 353 + 20 / 60 };
-  function indiaRegion(state) { return IN_REGION[state] || 'india'; }
+  var CLOCKS = { ist: 330, madras: 321 + 10 / 60, calcutta: 353 + 20 / 60, bombay: 291 };
+  // Bombay (Mumbai): Lahiri (p. v) says 'some big cities of other states' kept their local time to the end of September
+  // 1941; for Bombay the owner's research adds that civil, hospital and municipal records of 1906-1941 were mostly in
+  // Bombay time (4 h 51 m ahead of G.M.T.) and that both clocks ran until 1955. So the engine reads 1906 - Sept 1941
+  // in Bombay time and, for 1941-1955, uses the official clock but reports the Lagna on both (app.js).
+  var BOMBAY = { lat: 18.96, lon: 72.84, km: 30 };
+  function nearBombay(lat, lon) {
+    var dy = (lat - BOMBAY.lat) * 111, dx = (lon - BOMBAY.lon) * 111 * Math.cos(lat * Math.PI / 180);
+    return Math.sqrt(dx * dx + dy * dy) <= BOMBAY.km;
+  }
+  function indiaRegion(state, lat, lon) { return lat != null && lon != null && nearBombay(lat, lon) ? 'bombay' : IN_REGION[state] || 'india'; }
   function lahiriIndiaOffset(y, m, d, lon, region) {
     var n = y * 10000 + m * 100 + d;
     if (n < 19060101) return lon * 4;
+    if (region === 'bombay' && n <= 19410930) return CLOCKS.bombay;
     if (region === 'bengal') return n < 19411001 ? CLOCKS.calcutta : n <= 19420514 ? 390 : n <= 19420831 ? 330 : n <= 19470831 ? 390 : 330;
     if (region === 'assam' && n >= 19411101 && n <= 19420514) return 390;
     if (region === 'bihar' && n >= 19411201 && n <= 19420514) return 390;
     return n >= 19420901 && n <= 19451014 ? 390 : 330;
   }
   /* Offset (minutes) to use for a birth, or null to use the time-zone database. input.clock: 'auto' (default), 'ist',
-   * 'lmt' (local mean time of the birthplace, e.g. Bombay time), 'madras' (old Railway time) or 'calcutta'. */
+   * 'lmt' (local mean time of the birthplace), 'bombay' (Bombay time), 'madras' (old Railway time) or 'calcutta'. */
   function birthOffsetMinutes(input) {
     var c = input.clock;
     if (c === 'lmt') return input.lon * 4;
