@@ -21,7 +21,9 @@ ok(kid.marriage === null && kid.children === null, 'an eleven-year-old sees no m
 const Rs = run(adult, 'female', 'single', 'reserved');
 ok(!/Struggle|denial/.test(Rs.wealth.label + Rs.marriage.label), 'Reserved: no "struggle" or "denial" labels');
 ok(['Great wealth (maha-dhana)', 'Comfortable wealth', 'Moderate wealth', 'Wealth comes with struggle'].includes(A.wealth.label), 'wealth uses the four text grades');
-ok(['High learning', 'Good learning', 'Ordinary learning', 'Learning through life'].includes(A.learning.label), 'learning uses the four grades');
+ok(['Outstanding signs for learning', 'Strong signs for learning', 'Steady signs for learning', 'Learning through effort and experience'].includes(A.learning.label), 'learning uses the four grades, worded as how strongly the chart supports learning');
+ok(![A, Rs].some(x => /graduate|doctorate|degree|school|classroom|average|below|above/i.test(x.learning.label + ' ' + x.learning.gloss)), 'learning grades never name a degree level or rank a person against others');
+ok(/^Score [+-]?\d+ from \d tradition/.test(A.learning.score) && (A.learning.grade === 0 ? /top grade/.test(A.learning.score) : A.learning.toNext.need >= 1 && new RegExp('short of ' + A.learning.toNext.grade).test(A.learning.score)), 'the score shows how close the call was: ' + A.learning.score);
 const txt = JSON.stringify(A) + JSON.stringify(Rs);
 ok(!/\b(son|daughter|death|die|widow|affair|fidelity|caste|religion)\b/i.test(txt), 'no child\'s sex, death, fidelity, caste or religion wording');
 ok(A.turning && A.turning.year >= 2026 && A.turning.why.length, 'a turning point year ahead, with its reasons');

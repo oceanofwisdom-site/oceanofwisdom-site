@@ -437,3 +437,4 @@ body .pe h1,body .pe h2,body .pe .pe-display{font-family:'Cinzel','Noto Sans','N
 .pe-love-now input{min-height:42px;padding:6px 10px;border-radius:10px;border:1px solid rgba(240,213,141,.5);background:#072529;color:#eef4f7;font:15px 'Noto Sans',sans-serif;color-scheme:dark}
 .pe-match-link{display:inline-block;margin:4px 0 8px;color:#f0d58d;font-weight:700}
 @media print{.pe-love-ask,.pe-love-now{display:none!important}}
+.pe-section[id],.pe-rd-item[id]{scroll-margin-top:110px}

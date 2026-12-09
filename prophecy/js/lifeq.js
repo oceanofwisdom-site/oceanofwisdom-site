@@ -221,9 +221,18 @@
     if (ctx.J) { var l = Jm.learning(ctx.J); votes.push({ trad: 'Jaimini', v: { high: 2, good: 1, ordinary: 0, none: 0 }[l.grade], text: l.items.length ? l.items.join('; ') : 'no planet in the karakamsa or its 5th' }); }
     if (ctx.nd) { var nl = ctx.ndApi.learning(ctx.nd); votes.push({ trad: 'Nadi', v: { good: 1, mixed: 0, bad: -1 }[nl.reading.tone], text: 'Mercury, the karaka of learning, has ' + { good: 'friendly', mixed: 'mixed', bad: 'unfriendly' }[nl.reading.tone] + ' company' }); }
     var total = votes.reduce(function (a, x) { return a + x.v; }, 0), n = votes.length;
-    var g4 = !n ? null : total >= n + 1 ? 0 : total >= 2 ? 1 : total >= 0 ? 2 : 3;
-    var GR = [['High learning', 'postgraduate study, research or a doctorate'], ['Good learning', 'graduate level'], ['Ordinary learning', 'school and practical learning'], ['Learning through life', 'more from experience than from classrooms']];
-    return { votes: votes, grade: g4, label: g4 === null ? 'Not enough to judge' : GR[g4][0], gloss: g4 === null ? '' : GR[g4][1], total: total };
+    var CUT = [n + 1, 2, 0];                                   // lowest total for grades 0, 1 and 2
+    var g4 = !n ? null : total >= CUT[0] ? 0 : total >= CUT[1] ? 1 : total >= CUT[2] ? 2 : 3;
+    // The grade says how strongly the chart supports learning, in the texts' own terms (the learned, the very learned,
+    // the scholar): never a degree level, and never a ranking against other people.
+    var GR = [['Outstanding signs for learning', 'the texts see unusual ability and scholarship', 'Outstanding'],
+      ['Strong signs for learning', 'study comes well and is rewarded', 'Strong'],
+      ['Steady signs for learning', 'good results through effort, with some friction to work through', 'Steady'],
+      ['Learning through effort and experience', 'the texts see obstacles in study, so persistence and practice count most', 'Through effort']];
+    var toNext = null;
+    if (g4 !== null && g4 > 0) { var need = Math.max(1, CUT[g4 - 1] - total); toNext = { need: need, grade: GR[g4 - 1][2], text: need + ' point' + (need > 1 ? 's' : '') + ' short of ' + GR[g4 - 1][2] }; }
+    var score = g4 === null ? '' : 'Score ' + (total > 0 ? '+' : '') + total + ' from ' + n + ' tradition' + (n > 1 ? 's' : '') + ': ' + (toNext ? toNext.text : 'the top grade');
+    return { votes: votes, grade: g4, label: g4 === null ? 'Not enough to judge' : GR[g4][0], gloss: g4 === null ? '' : GR[g4][1], total: total, toNext: toNext, score: score };
   }
 
   /* ---------- Turning point: the coming year with the most change (engine design, explained on the page) ---------- */

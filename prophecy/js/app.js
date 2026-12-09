@@ -797,9 +797,13 @@
     box.appendChild(cw); tiles.push(['Wealth', W.label, 'lq-wealth']);
     // Learning
     var E = L.learning, ce = card(E.grade === 0 || E.grade === 1 ? 'good' : E.grade === 2 ? 'mixed' : E.grade === 3 ? 'neutral' : '', 'Learning', E.gloss); ce.id = 'lq-learning';
-    ce.appendChild(meter(['High (postgraduate, research)', 'Good (graduate)', 'Ordinary', 'Through life'], E.grade));
-    ce.appendChild(h('p', null, E.label + (E.gloss ? ': ' + E.gloss + '.' : '.'))); ce.appendChild(voteRows(E.votes));
-    ce.appendChild(why(['The texts speak of little learning, the learned, the very learned and the scholar; the modern degree in brackets is only a gloss. The grade is an engine choice from the four traditions\' votes.'], 'BPHS; KP Reader III; BPHS 33; Bhrigu Nandi Nadi', '/jyotish/houses.html'));
+    ce.appendChild(meter(['Outstanding', 'Strong', 'Steady', 'Through effort'], E.grade));
+    ce.appendChild(h('p', null, E.label + (E.gloss ? ': ' + E.gloss + '.' : '.')));
+    if (E.score) ce.appendChild(h('p', 'pe-rd-note', E.score + '.'));
+    ce.appendChild(voteRows(E.votes));
+    var dp = h('p', 'pe-rd-note', 'Study results tend to rise and fall with your dasha periods, which can say more than the grade. '), dl = h('a', null, 'See your dasha periods');
+    dl.href = '#pe-dasha'; dp.appendChild(dl); dp.appendChild(document.createTextNode('.')); ce.appendChild(dp);
+    ce.appendChild(why(['The texts speak of the learned (vidvan), the very learned and the scholar: qualities of mind, not marks or degrees. The grade is an engine choice from the four traditions\' votes. It says how strongly the chart supports learning, not how you compare with other people.'], 'BPHS; KP Reader III; BPHS 33; Bhrigu Nandi Nadi', '/jyotish/houses.html'));
     box.appendChild(ce); tiles.push(['Learning', E.label, 'lq-learning']);
     // Children
     var cc = card('', 'Children', 'Years the texts favour'); cc.id = 'lq-children';
