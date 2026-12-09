@@ -845,9 +845,9 @@
     var ht='<div class="el-head"><span>Appliance</span><span>Qty</span><span>Watts</span><span>Hrs/day</span></div>';
     APP.forEach(function(a,i){
       ht+='<div class="el-row"><label>'+a.n+'</label>'
-        +'<input id="el_c'+i+'" inputmode="numeric" value="'+a.c+'">'
-        +'<input id="el_w'+i+'" inputmode="numeric" value="'+a.w+'">'
-        +'<input id="el_h'+i+'" inputmode="decimal" value="'+a.h+'"></div>';
+        +'<input id="el_c'+i+'" inputmode="numeric" value="'+a.c+'" aria-label="'+a.n+': quantity">'
+        +'<input id="el_w'+i+'" inputmode="numeric" value="'+a.w+'" aria-label="'+a.n+': watts">'
+        +'<input id="el_h'+i+'" inputmode="decimal" value="'+a.h+'" aria-label="'+a.n+': hours a day"></div>';
     });
     $("el_table").innerHTML=ht;
     $("el_btn").onclick=function(){

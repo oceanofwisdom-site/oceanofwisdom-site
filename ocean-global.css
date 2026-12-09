@@ -378,3 +378,6 @@ html body{top:0!important}
 .oow-king-link a:hover,.oow-king-link a:focus-visible{background:#f6e2a6;outline:none}
 .oow-king-link+.oow-footer{margin-top:clamp(28px,4vw,44px)}
 @media print{.oow-king-link{display:none}}
+/* Related-topics panels on older pages: links readable on the dark panel */
+#oow-related-topics a{color:#7fe6dc;text-decoration:underline;text-underline-offset:2px}
+#oow-related-topics a:hover,#oow-related-topics a:focus-visible{color:#f0d58d}

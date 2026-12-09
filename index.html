@@ -38,7 +38,6 @@
 .hk-also a{color:var(--teal);font-weight:600;text-decoration:none}
 .hk-also a:hover{color:var(--gold);text-decoration:underline}
 .hk-chart{flex:0 1 420px;display:block;max-width:420px;width:100%;margin:0 auto;border-radius:6px;filter:drop-shadow(0 0 28px rgba(240,213,141,.18));transition:transform .25s ease,filter .25s ease}
-.hk-chart:hover,.hk-chart:focus-visible{transform:scale(1.015);filter:drop-shadow(0 0 36px rgba(240,213,141,.32));outline:none}
 .hk-chart svg{display:block;width:100%;height:auto}
 
 /* how a reading works */
@@ -136,7 +135,7 @@
       </ul>
       <p class="hk-also">Two people? <a href="/prophecy/match.html">Match two charts →</a></p>
     </div>
-    <a class="hk-chart" href="/prophecy/" aria-label="Begin your reading">
+    <div class="hk-chart">
       <svg viewBox="0 0 400 400" role="img" aria-label="A birth chart drawn in gold">
         <rect x="20" y="20" width="360" height="360" fill="#0e3d45" stroke="#f0d58d" stroke-width="3"/>
         <path d="M20 20L380 380M380 20L20 380M200 20L380 200L200 380L20 200Z" stroke="#f0d58d" stroke-width="2" fill="none"/>
@@ -151,7 +150,7 @@
           <text x="100" y="345">Ke</text>
         </g>
       </svg>
-    </a>
+    </div>
   </section>
 
   <section class="hk-band" id="how" aria-labelledby="how-title">
@@ -221,7 +220,7 @@
   </section>
 
   <section class="hk-today-row" aria-label="Today">
-    <button class="home-fact" id="home-fact" type="button" aria-label="An interesting fact — tap for another">
+    <button class="home-fact" id="home-fact" type="button">
       <span class="hf-badge">Did you know?</span>
       <span class="hf-text" id="hf-text">…</span>
       <span class="hf-more">tap for another ↻</span>

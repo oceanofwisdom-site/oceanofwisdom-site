@@ -43,7 +43,7 @@ header.innerHTML=
  '</nav>'+
  '<div class="oow-ico-group">'+
   '<a class="oow-ico oow-ico-home" href="/" aria-label="Home" title="Home">'+ICON_HOME+'</a>'+
-  '<button class="oow-ico oow-ico-translate" type="button" aria-label="Choose language" title="Language" aria-expanded="false">'+ICON_TRANSLATE+'</button>'+
+  '<button class="oow-ico oow-ico-translate" type="button" aria-label="文A Choose language" title="Language" aria-expanded="false">'+ICON_TRANSLATE+'</button>'+
   '<button class="oow-ico oow-ico-menu" type="button" aria-label="Open menu" title="Menu" aria-expanded="false" aria-controls="oow-nav">'+ICON_MENU+'</button>'+
  '</div>'+
  '<div id="oow-header-translate" aria-hidden="false"></div>'+
