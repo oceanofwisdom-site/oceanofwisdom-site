@@ -41,7 +41,7 @@
   Kit.prototype.aspects = function (p, s) { var ps = this.sign[p]; return (ASPECTS[p] || [7]).some(function (h) { return mod(ps + h - 1, 12) === s; }); };
   Kit.prototype.touches = function (p, h, ref) {         // a planet in the house, aspecting it, or with its lord
     var s = this.hs(h, ref); if (this.sign[p] === s) return 'in the ' + ord(h);
-    if (p !== 'Rahu' && p !== 'Ketu' && this.aspects(p, s)) return 'aspecting the ' + ord(h);
+    if (this.aspects(p, s)) return 'aspecting the ' + ord(h);
     var l = this.lord(h, ref); if (l !== p && this.sign[p] === this.sign[l]) return 'with the ' + ord(h) + ' lord';
     return null;
   };
@@ -110,7 +110,7 @@
         else if (mode === 1) { nat++; place.push(comp + ', with the Lagna lord, is in a fixed sign: settled in one place (' + V['XVI.3'].source + ')'); }
       }
       var l10b = k.lord(10), s10 = k.hs(10), own10 = k.sign[l10b] === s10 || k.aspects(l10b, s10);
-      var others10 = C.GRAHAS.filter(function (p) { return p !== l10b && (k.sign[p] === s10 || (p !== 'Rahu' && p !== 'Ketu' && k.aspects(p, s10))); });
+      var others10 = C.GRAHAS.filter(function (p) { return p !== l10b && (k.sign[p] === s10 || k.aspects(p, s10)); });   // every planet aspects the 7th (BPHS 26.2-5)
       if (own10 && !others10.length) { nat++; place.push('the 10th is held or aspected by its own lord only: earning in your own country (Phaladeepika V.9)'); }
       else if (others10.length && !own10) { away++; place.push('the 10th is held or aspected by other planets (' + others10.join(', ') + '): earning away from home (Phaladeepika V.9)'); }
     }

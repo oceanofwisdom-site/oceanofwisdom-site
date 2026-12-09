@@ -92,4 +92,28 @@ const jm = V.judgeHouse({ D4: { Lagna: 0, Sun: 3, Moon: 7, Mars: 3, Mercury: 1, 
 ok(jm.grade === 'mixed' && jm.plus.some(x => /5th from it/.test(x)), 'a debilitated lord in a trine from the house, with malefics in it, is mixed (XV.2 counts the trine for it)');
 const hr = V.hora(A);
 ok(hr.sun.length + hr.moon.length === 7, 'the hora: every planet in the Sun\'s or the Moon\'s half');
+// BPHS ch. 6 (Santhanam) restated verse by verse, independently of varga.js (2026-12-09 audit)
+{ const mod=(a,n)=>((a%n)+n)%n;
+function bphs(lon,n){const s=Math.floor(lon/30),d=lon-30*s,odd=s%2===0,mov=s%3===0,fix=s%3===1,dual=s%3===2,part=k=>Math.floor(d/(30/k));
+ switch(n){
+ case 1:return s;
+ case 2:return odd?(d<15?4:3):(d<15?3:4);                       // 6.5-6: Sun's hora Leo, Moon's Cancer
+ case 3:return mod(s+[0,4,8][part(3)],12);                        // 6.7-8: 1st, 5th, 9th
+ case 4:return mod(s+[0,3,6,9][part(4)],12);                      // 6.9: angles
+ case 7:return mod((odd?s:s+6)+part(7),12);                       // 6.10-11
+ case 9:return mod((mov?s:fix?s+8:s+4)+part(9),12);               // 6.12
+ case 10:return mod((odd?s:s+8)+part(10),12);                     // 6.13-14
+ case 12:return mod(s+part(12),12);                               // 6.15
+ case 16:return mod((mov?0:fix?4:8)+part(16),12);                 // 6.16 Aries/Leo/Sagittarius
+ case 20:return mod((mov?0:fix?8:4)+part(20),12);                 // 6.17-21 Aries/Sagittarius/Leo
+ case 24:return mod((odd?4:3)+part(24),12);                       // 6.22-23 Leo/Cancer
+ case 27:return mod([0,3,6,9][s%4]+part(27),12);                  // 6.24-26 from the movable sign of the element
+ case 30:{const L=odd?[[5,0],[10,10],[18,8],[25,2],[30,6]]:[[5,1],[12,5],[20,11],[25,9],[30,7]];for(const [lim,sg] of L) if(d<lim) return sg;}
+ case 40:return mod((odd?0:6)+part(40),12);                       // 6.29-30 Aries/Libra
+ case 45:return mod((mov?0:fix?4:8)+part(45),12);                 // 6.31-32
+ case 60:return mod(s+Math.floor(d*2)%12,12);                     // 6.33 and the translator's example
+ }}
+  const ns = [1, 2, 3, 4, 7, 9, 10, 12, 16, 20, 24, 27, 30, 40, 45, 60]; let miss = 0;
+  for (let i = 0; i < 2000; i++) { const lon = (i * 0.1799 + 0.013) % 360; for (const n of ns) if (V.sign(lon, n) !== bphs(lon, n)) miss++; }
+  ok(miss === 0, 'all 16 vargas agree with BPHS 6.5-41 restated verse by verse (2000 longitudes; D60 counted from the sign, per the translator\'s example)'); }
 console.log(fails ? fails + ' FAILED' : 'ALL PASSED'); process.exit(fails ? 1 : 0);
