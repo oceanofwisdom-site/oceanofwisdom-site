@@ -10,6 +10,9 @@
      KP        - the sub-period lord signifies two of the event's houses and the period lord one;
      Nadi      - Jupiter in the sign of Venus (a man's chart) or Mars (a woman's) for marriage, of natal
                  Jupiter for children; Saturn on Jupiter, the Sun or Venus for career.
+   Home (an engine extension, not part of the back-test): the same four rules with the 4th house, Mars
+   (land), the Matrikaraka (MK, Jaimini's karaka of mother and home) and KP's houses for owning a
+   building (4, 11, 12: Reader III); Nadi: Jupiter over natal Mars.
    A window is a run of months in which at least two traditions fire together. In our back-test none of these
    rules timed events better than chance; the page says so beside every window. */
 (function (root, factory) {
@@ -18,15 +21,18 @@
 })(typeof self !== 'undefined' ? self : this, function (C, A, Jm) {
   'use strict';
   var YEAR = 365.25 * 864e5, MONTH = YEAR / 12;
-  var HOUSE = { marriage: 7, child: 5, career: 10 }, KARAKA = { marriage: 'Venus', child: 'Jupiter', career: 'Saturn' };
-  var JKAR = { marriage: 'DK', child: 'PK', career: 'AmK' }, KPSET = { marriage: [2, 7, 11], child: [2, 5, 11], career: [2, 6, 10, 11] };
-  var RANGE = { marriage: [16, 50], child: [16, 50], career: [16, 70] };
+  var HOUSE = { marriage: 7, child: 5, career: 10, home: 4 }, KARAKA = { marriage: 'Venus', child: 'Jupiter', career: 'Saturn', home: 'Mars' };
+  var JKAR = { marriage: 'DK', child: 'PK', career: 'AmK', home: 'MK' }, KPSET = { marriage: [2, 7, 11], child: [2, 5, 11], career: [2, 6, 10, 11], home: [4, 11, 12] };
+  var RANGE = { marriage: [16, 50], child: [16, 50], career: [16, 70], home: [21, 75] };
   var ASPECTS = { Mars: [4, 7, 8], Jupiter: [5, 7, 9], Saturn: [3, 7, 10] };
   function mod(a, n) { return ((a % n) + n) % n; }
   function has(l, x) { return l.indexOf(x) >= 0; }
   function aspected(planet, s) { return (ASPECTS[planet] || [7]).map(function (h) { return mod(s + h - 1, 12); }); }
   function infl(planet, s) { return [s].concat(aspected(planet, s)); }
   function uniq(a) { return a.filter(function (x, i) { return a.indexOf(x) === i; }); }
+  // An event is a name from the tables above, or (for the visitor's own questions) a spec object:
+  // { ev, house, karaka, jkar, kpset, range, nadi } where nadi is the natal planet Jupiter must reach.
+  function S(ev) { return typeof ev === 'string' ? { ev: ev, house: HOUSE[ev], karaka: KARAKA[ev], jkar: JKAR[ev], kpset: KPSET[ev], range: RANGE[ev] } : ev; }
 
   function Ctx(chart, kp, J, gender) {
     var self = this;
@@ -53,7 +59,7 @@
   /* ---------- The four systems, as in the back-test ---------- */
   Ctx.prototype.kn = function (ms, ev) {
     if (!this.lagnaKnown) return null;
-    var self = this, h = HOUSE[ev], kar = KARAKA[ev], va = this.vimAt(ms), hsign = this.hs(h), lord = C.SIGN_LORD[hsign];
+    var sp = S(ev), self = this, h = sp.house, kar = sp.karaka, va = this.vimAt(ms), hsign = this.hs(h), lord = C.SIGN_LORD[hsign];
     var ds = [lord, kar].concat(C.GRAHAS.filter(function (p) { return self.sign[p] === hsign; }));
     var ls = this.sign[lord];
     C.GRAHAS.forEach(function (p) { var s = self.sign[p]; if (s === ls || (p !== 'Rahu' && p !== 'Ketu' && has(aspected(p, s), hsign))) ds.push(p); });
@@ -67,40 +73,44 @@
   Ctx.prototype.jcd = function (ms, ev) {
     if (!this.J) return null;
     var p = Jm.periodAt(this.J, ms); if (!p) return false;
-    var k = this.J.karakas[JKAR[ev]], ks = this.sign[k], good = [ks, this.hs(HOUSE[ev])];
-    if (ev === 'marriage') good.push(this.J.ul);
+    var sp = S(ev); if (!sp.jkar) return null;
+    var k = this.J.karakas[sp.jkar], ks = this.sign[k], good = [ks, this.hs(sp.house)];
+    if (sp.ev === 'marriage') good.push(this.J.ul);
     var ok = function (s) { return has(good, s) || has(Jm.rashiDrishti(ks), s); };
     var hit = ok(p.maha.sign) ? p.maha.sign : p.antar && ok(p.antar.sign) ? p.antar.sign : null;
-    return hit === null ? false : 'the chara period of ' + C.SIGNS[hit] + ' holds or receives the aspect of ' + k + ' (' + JKAR[ev] + ')' + (ev === 'marriage' ? ' or is the upapada' : '') + ' or the ' + HOUSE[ev] + 'th sign';
+    return hit === null ? false : 'the chara period of ' + C.SIGNS[hit] + ' holds or receives the aspect of ' + k + ' (' + sp.jkar + ')' + (sp.ev === 'marriage' ? ' or is the upapada' : '') + ' or the ' + sp.house + 'th sign';
   };
   Ctx.prototype.kpr = function (ms, ev) {
     if (!this.kp) return null;
     var va = this.vimAt(ms); if (!va[0]) return false;
-    var need = KPSET[ev], a = this.kp.sig[va[0]].filter(function (h) { return has(need, h); }), b = this.kp.sig[va[1]].filter(function (h) { return has(need, h); });
+    var need = S(ev).kpset, a = this.kp.sig[va[0]].filter(function (h) { return has(need, h); }), b = this.kp.sig[va[1]].filter(function (h) { return has(need, h); });
     return b.length >= 2 && a.length >= 1 ? va[1] + ' signifies houses ' + b.join(', ') + ' and ' + va[0] + ' house ' + a.join(', ') + ' of ' + need.join(', ') : false;
   };
   Ctx.prototype.nj = function (ms, ev) {
-    var t = this.transit(ms);
+    var t = this.transit(ms), sp0 = S(ev);
+    if (typeof ev !== 'string') { if (!sp0.nadi) return null; return t.Jupiter === this.sign[sp0.nadi] ? 'Jupiter passes through natal ' + sp0.nadi + '\'s sign, ' + C.SIGNS[this.sign[sp0.nadi]] : false; }
     if (ev === 'marriage') {
       if (this.gender !== 'male' && this.gender !== 'female') return null;
       var k = this.gender === 'male' ? 'Venus' : 'Mars';
       return t.Jupiter === this.sign[k] ? 'Jupiter passes through natal ' + k + '\'s sign, ' + C.SIGNS[this.sign[k]] : false;
     }
     if (ev === 'child') return t.Jupiter === this.sign.Jupiter ? 'Jupiter returns to its natal sign, ' + C.SIGNS[this.sign.Jupiter] : false;
+    // home (engine extension of the Nadi rule): Jupiter over Mars, the karaka of land and property in Bhrigu Nandi Nadi
+    if (ev === 'home') return t.Jupiter === this.sign.Mars ? 'Jupiter passes through natal Mars\'s sign, ' + C.SIGNS[this.sign.Mars] + ' (Mars: land and property)' : false;
     var hit = ['Jupiter', 'Sun', 'Venus'].filter(function (p) { return this.sign[p] === t.Saturn; }, this);
     return hit.length ? 'Saturn passes over natal ' + hit.join(' and ') : false;
   };
 
   /* ---------- Windows ---------- */
   function windows(ctx, ev, fromMs) {
-    var r = RANGE[ev], start = Math.max(ctx.birth + r[0] * YEAR, fromMs), end = ctx.birth + r[1] * YEAR, months = [];
+    var sp = S(ev), r = sp.range || [16, 80], start = Math.max(ctx.birth + r[0] * YEAR, fromMs), end = Math.min(ctx.birth + r[1] * YEAR, fromMs + (sp.horizonYears || 200) * YEAR), months = [];
     for (var ms = start; ms < end; ms += MONTH) {
       var f = { 'K.N. Rao (Parashara)': ctx.kn(ms, ev), Jaimini: ctx.jcd(ms, ev), KP: ctx.kpr(ms, ev), Nadi: ctx.nj(ms, ev) };
       var on = Object.keys(f).filter(function (k) { return f[k]; });
       months.push({ ms: ms, on: on, why: on.map(function (k) { return k + ': ' + f[k]; }) });
     }
-    var used = Object.keys({ 'K.N. Rao (Parashara)': ctx.lagnaKnown, Jaimini: !!ctx.J, KP: !!ctx.kp, Nadi: ev !== 'marriage' || ctx.gender === 'male' || ctx.gender === 'female' })
-      .filter(function (k) { return { 'K.N. Rao (Parashara)': ctx.lagnaKnown, Jaimini: !!ctx.J, KP: !!ctx.kp, Nadi: ev !== 'marriage' || ctx.gender === 'male' || ctx.gender === 'female' }[k]; });
+    var avail = { 'K.N. Rao (Parashara)': ctx.lagnaKnown, Jaimini: !!ctx.J && !!sp.jkar, KP: !!ctx.kp && !!sp.kpset, Nadi: typeof ev === 'string' ? (ev !== 'marriage' || ctx.gender === 'male' || ctx.gender === 'female') : !!sp.nadi };
+    var used = Object.keys(avail).filter(function (k) { return avail[k]; });
     var need = Math.min(2, used.length), out = [], cur = null;
     months.forEach(function (m) {
       if (m.on.length >= need && need > 0) {

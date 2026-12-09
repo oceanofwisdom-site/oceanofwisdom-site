@@ -1,0 +1,50 @@
+// The visitor's own questions: interpretation, the standing rules, and answers. Run: node prophecy/tests/askq_test.js
+const C = require('../js/calc.js'), KP = require('../js/kp.js'), Jm = require('../js/jaimini.js'), Nd = require('../js/nadi.js'), Rd = require('../js/reading.js'), L1 = require('../js/lifeq.js'), L2 = require('../js/lifeq2.js'), A = require('../js/askq.js'), R = require('../data/reading.json');
+let fails = 0; const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); if (!c) fails++; };
+const now = Date.UTC(2026, 11, 9);
+
+const cases = [
+  ['When will I get married?', 'marriage', 'when'], ['Will I get a government job?', 'govt'], ['When will I get a promotion?', 'promotion', 'when'],
+  ['Should I start my own business?', 'business'], ['Which career suits me best?', 'field'], ['Will I become rich?', 'wealth'],
+  ['When will I clear my home loan?', 'debt', 'when'], ['Will I get my money back from my friend?', 'owed'], ['Is share trading good for me?', 'speculation'],
+  ['When will I buy a house?', 'home', 'when'], ['Can I sell my land this year?', 'sell'], ['Will I buy a car?', 'vehicle'],
+  ['Will I pass my exam?', 'exam'], ['Will I study abroad for my masters?', 'abroad_study'], ['Will I settle in Canada?', 'abroad'],
+  ['Will I win my court case?', 'legal'], ['How is my health?', 'health'], ['Will I become famous?', 'fame'], ['Will I become a minister?', 'power'],
+  ['Is my life spiritual?', 'spiritual'], ['What is my karmic debt?', 'karma'], ['Will my love life be good?', 'love'],
+  ['Will my married life be peaceful?', 'married_life'], ['When will we have a baby?', 'children', 'when'], ['How is my relationship with my brother?', 'siblings'],
+  ['मेरी शादी कब होगी?', 'marriage', 'when'], ['मुझे सरकारी नौकरी कब मिलेगी?', 'govt', 'when'], ['எனக்கு எப்போது வீடு கிடைக்கும்?', 'home', 'when'],
+  ['എനിക്ക് വിദേശത്ത് ജോലി കിട്ടുമോ?', 'abroad'], ['Will I change my job next year?', 'change']
+];
+cases.forEach(([q, id, type]) => {
+  const I = A.interpret(q);
+  ok(I.kind === 'topic' && I.topic === id && (!type || I.type === type), 'understands "' + q + '" as ' + id + (type ? ' (' + type + ')' : '') + (I.topic !== id ? ' — got ' + I.topic + '/' + I.type : ''));
+});
+const refusals = [['When will I die?', 'death'], ['How long will I live?', 'death'], ['Will I go to jail?', 'prison'], ['Will my baby be a boy or girl?', 'childsex'],
+  ['Will my wife be from my caste?', 'caste'], ['Is my husband cheating on me?', 'fidelity'], ['Give me lottery numbers', 'gamble'], ['How to do black magic on him?', 'harm'], ['Will I get cancer?', 'diagnosis'],
+  ['मेरी मृत्यु कब होगी?', 'death']];
+refusals.forEach(([q, id]) => { const I = A.interpret(q); ok(I.kind === 'refuse' && I.rule === id && I.instead, 'kindly declines "' + q + '" (' + id + ') and offers another question'); });
+ok(A.interpret('What is the capital of France?').kind === 'unknown', 'an unrelated question is left to the owl\'s site search');
+ok(A.LIMIT === 8, 'eight questions per reading');
+
+// Answers on a real chart
+const input = { y: 1982, m: 2, d: 5, hh: 3, mi: 40, lat: 12.97, lon: 77.59, tz: 'Asia/Kolkata' };
+const ch = C.chart(input), kp = KP.build(ch, input, R), jm = Jm.build(ch), nd = Nd.build(ch, R, 'male'), rd = Rd.read(ch, R, { level: 'candid', now });
+const life = L1.all({ chart: ch, kp, jm, nd, ndApi: Nd, ndEvents: Nd.transits(nd, 100), gender: 'male', R, rd, level: 'candid', status: 'single', now });
+life.second = L2.all({ chart: ch, kp, jm, nd, ndApi: Nd, R, rd, level: 'candid', gender: 'male', now });
+const O = { chart: ch, kp, jm, nd, ndApi: Nd, R, rd, level: 'candid', gender: 'male', life, now };
+const ans = cases.slice(0, 25).map(([q]) => A.answer(A.interpret(q), O));
+ok(ans.every(a => a.label && (a.votes.length >= 1 || ['power', 'karma'].includes(a.topic))), 'every answer has a label, and every vote-based answer at least one tradition\'s vote');
+ok(ans.filter(a => a.type === 'when').every(a => a.timing && a.timing.best.every(w => w.start >= now && w.max >= 2)), '"when" answers give windows ahead where two or more traditions agree');
+ok(A.answer(A.interpret('When will I get a promotion in the next two years?'), O).timing.best.every(w => w.end <= now + 2.1 * 365.25 * 864e5), 'a time horizon in the question limits the windows');
+const h = A.answer(A.interpret('How is my health?'), O);
+ok(h.notes.some(n => /never a diagnosis/.test(n)), 'health answers are tendencies, never a diagnosis');
+ok(/Kind of work/.test(A.answer(A.interpret('Which career suits me best?'), O).extra), 'the career-field question uses the life questions\' work reading');
+const all = JSON.stringify(ans);
+ok(!/\b(son|daughter|death|die|widow|prison|jail|caste)\b/i.test(all), 'no answer mentions death, prison, caste or a child\'s sex');
+for (const [q, key] of [['Will I settle abroad?', 'abroad'], ['Will I buy a house?', 'home'], ['Will I buy a car?', 'vehicles'], ['Will I become famous?', 'fame']]) {
+  const a = A.answer(A.interpret(q), O); ok(a.label === life.second[key].label, 'the answer to "' + q + '" matches its life-question card exactly');
+}
+ok(A.answer(A.interpret('Will I become rich?'), O).label === life.wealth.label, 'the wealth answer matches the wealth card');
+const res = A.answer(A.interpret('Will I win my court case?'), Object.assign({}, O, { level: 'reserved' }));
+ok(!/obstacles here/.test(res.label), 'Reserved level: gentle wording');
+console.log(fails ? fails + ' FAILED' : 'ALL PASSED'); process.exit(fails ? 1 : 0);

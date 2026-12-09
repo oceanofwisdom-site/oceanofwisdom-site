@@ -182,6 +182,6 @@
   }
   function uniq(a) { return a.filter(function (x, i) { return a.indexOf(x) === i; }); }
 
-  return { karakas: karakas, rashiDrishti: rashiDrishti, arudha: arudha, charaDasha: charaDasha, dashaYears: dashaYears, build: build,
+  return { argala: argala, karakas: karakas, rashiDrishti: rashiDrishti, arudha: arudha, charaDasha: charaDasha, dashaYears: dashaYears, build: build,
     judgeSign: judgeSign, periodAt: periodAt, vote: vote, wealth: wealth, marriage: marriage, learning: learning, KARAKA_NAME: KARAKA_NAME };
 });

@@ -1,0 +1,64 @@
+// Life questions, second set: home, work, fields, fame, honours and power, vehicles, abroad, spiritual life.
+// Run: node prophecy/tests/lifeq2_test.js
+const C = require('../js/calc.js'), KP = require('../js/kp.js'), Jm = require('../js/jaimini.js'), Nd = require('../js/nadi.js'), Rd = require('../js/reading.js'), L2 = require('../js/lifeq2.js'), R = require('../data/reading.json');
+let fails = 0; const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); if (!c) fails++; };
+const now = Date.UTC(2026, 11, 9);
+function moonChart(ch) {
+  const ms = ch.planets[1].sign;
+  const c = Object.assign({}, ch, { ascendant: Object.assign({}, ch.ascendant, { sign: ms, signName: C.SIGNS[ms], chandra: true }) });
+  c.planets = ch.planets.map(p => Object.assign({}, p, { house: ((p.sign - ms + 12) % 12) + 1 }));
+  return c;
+}
+function run(input, gender, level, timeKnown = true) {
+  let ch = C.chart(input);
+  const kp = timeKnown ? KP.build(ch, input, R) : null, jm = timeKnown ? Jm.build(ch) : null;
+  if (!timeKnown) ch = moonChart(ch);
+  const nd = Nd.build(ch, R, gender), rd = Rd.read(ch, R, { level, now });
+  return L2.all({ chart: ch, kp, jm, nd, ndApi: Nd, R, rd, level, gender, now });
+}
+const charts = [
+  { y: 1982, m: 2, d: 5, hh: 3, mi: 40, lat: 12.97, lon: 77.59, tz: 'Asia/Kolkata' },
+  { y: 1988, m: 3, d: 14, hh: 6, mi: 45, lat: 8.4855, lon: 76.9492, tz: 'Asia/Kolkata' },
+  { y: 1969, m: 8, d: 2, hh: 17, mi: 30, lat: 28.61, lon: 77.21, tz: 'Asia/Kolkata' },
+  { y: 1995, m: 1, d: 26, hh: 11, mi: 5, lat: 19.07, lon: 72.88, tz: 'Asia/Kolkata' },
+  { y: 2001, m: 11, d: 3, hh: 23, mi: 50, lat: 13.08, lon: 80.27, tz: 'Asia/Kolkata' },
+  { y: 1975, m: 4, d: 9, hh: 8, mi: 20, lat: 51.51, lon: -0.13, tz: 'Europe/London' }
+];
+const FIELDS = new Set(L2.FIELDS);
+const out = charts.map((c, i) => run(c, i % 2 ? 'female' : 'male', ['reserved', 'candid', 'explicit'][i % 3]));
+
+ok(out.every(o => o.home.votes.length === 4), 'home: four traditions vote when the birth time is known');
+ok(out.every(o => ['build', 'buy', 'either', null].includes(o.home.buyBuild.choice)), 'home: buy or build is one of build, buy, either, or no sign');
+ok(out.every(o => ['native', 'away', 'either', null].includes(o.home.where)), 'home: native place or away is one of the three answers, or no sign');
+ok(out.every(o => o.home.timing && o.home.timing.best.every(w => w.start >= now && w.max >= 2 && w.ageFrom >= 21)), 'home windows lie ahead, from age 21, with at least two traditions agreeing');
+ok(out.every(o => o.home.verdict !== 'promised' || o.home.votes.filter(v => v.v > 0).length >= 2), 'home is called "promised" only when at least half the traditions agree');
+ok(out.every(o => ['government', 'private', 'business', 'mixed'].includes(o.work.kind)), 'work: government, private, business or mixed');
+ok(out.every(o => o.work.votes.length >= 2 && o.work.votes.every(v => /^(Government service|A salaried job|Your own business|Mixed)/.test(v.text))), 'work: each tradition names one kind of work and why');
+ok(out.every(o => o.fields.list.length >= 1 && o.fields.list.every(f => FIELDS.has(f.field) && f.why.length)), 'fields: one to four named fields, each with its sources');
+ok(out.every(o => o.fields.classical && o.fields.modern), 'fields: the classical line from Phaladeepika V and its modern equivalent are given');
+ok(out.every(o => o.fame.grade !== null && o.fame.votes.length === 4), 'fame: a grade from four traditions');
+ok(out.every(o => o.power.length === 3 && o.power.every(p => ['strong', 'some', 'few'].includes(p.grade))), 'power: honours, office and politics, each strong, some or few');
+ok(out.every(o => o.power.every(p => p.grade === 'few' || p.why.length >= 1)), 'power: every "some" or "strong" names its reasons');
+ok(out.every(o => o.vehicles.votes.length === 3 && o.abroad.votes.length === 3 && o.spiritual.votes.length === 3), 'vehicles, abroad and the spiritual life each have three votes');
+
+const reserved = run(charts[0], 'male', 'reserved');
+ok(!/obstacles to owning|few vehicles|A private life rather/.test(JSON.stringify(reserved)), 'Reserved: gentle wording, no "obstacles" or "few vehicles"');
+const all = JSON.stringify(out) + JSON.stringify(reserved);
+ok(!/\b(son|daughter|death|die|dies|widow|prison|jail|imprison|captiv|caste|religion of)\b/i.test(all.replace(/religion, temples/g, '')), 'no death, prison, caste or a child\'s sex anywhere');
+
+const noTime = run(charts[1], 'female', 'candid', false);
+ok(noTime.home.votes.length === 1 && noTime.home.votes[0].trad === 'Nadi', 'unknown birth time: only the Nadi karaka votes on the home (no Lagna, no KP, no Jaimini)');
+ok(noTime.fields.list.length >= 1 && noTime.work.votes.length >= 1, 'unknown birth time: work and fields still read from the Moon and Sun');
+ok(noTime.power.every(p => p.grade), 'unknown birth time: power items still graded');
+
+// Karma and this life
+ok(out.every(o => o.karma && /every birth follows karma/.test(o.karma.birth)), 'karma: never says a birth is "not karmic"');
+ok(out.every(o => ['Strong', 'Marked', 'Light'].includes(o.karma.intensity.label)), 'karma: strength is strong, marked or light');
+ok(out.every(o => ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn'].includes(o.karma.ak.planet) && o.karma.ak.lesson), 'karma: the Atmakaraka and its lesson');
+ok(out.every(o => o.karma.debts.every(d => d.why.length && d.repay === null)), 'karma: ways to repay a debt are hidden unless remedies were asked for');
+const withRem = (() => { const c = charts[2]; let ch = C.chart(c); const kp = KP.build(ch, c, R), jm = Jm.build(ch), nd = Nd.build(ch, R, 'male'), rd = Rd.read(ch, R, { level: 'candid', now }); return L2.all({ chart: ch, kp, jm, nd, ndApi: Nd, R, rd, level: 'candid', gender: 'male', remedies: true, now }); })();
+ok(withRem.karma.debts.length && withRem.karma.debts.every(d => d.repay), 'karma: with remedies on, each stressed debt shows how the tradition repays it');
+ok(!/\b(curse|cursed|sins?|punish\w*)\b/i.test(JSON.stringify(out.map(o => o.karma)) + JSON.stringify(withRem.karma)), 'karma: no curse, sin or punishment wording');
+let sexHits = 0; (function walk(o) { if (typeof o === 'string') { if (/\b(sons?|daughters?)\b/i.test(o)) sexHits++; } else if (o && typeof o === 'object') for (const k in o) walk(o[k]); })(R);
+ok(sexHits === 0, 'the compiled rules never name a child\'s sex (no son or daughter anywhere in reading.json)');
+console.log(fails ? fails + ' FAILED' : 'ALL PASSED'); process.exit(fails ? 1 : 0);

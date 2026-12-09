@@ -153,6 +153,7 @@
 <label><input type="checkbox" value="grahas" checked> Your nine grahas</label>
 <label><input type="checkbox" value="dasha"> Dasha periods</label>
 <label><input type="checkbox" value="life" checked> Life questions</label>
+<label><input type="checkbox" value="questions" checked> Your own questions</label>
 <label><input type="checkbox" value="coming" checked> The next two years</label>
 <label><input type="checkbox" value="slow" checked> The SLOW reading</label>
 <label><input type="checkbox" value="areas"> Life, house by house</label>
@@ -213,6 +214,23 @@
 <h3 class="pe-rd-h" id="rd-life"><span class="pe-letter">✦</span>Life questions</h3>
 <p class="pe-rd-note">The questions people most often bring to an astrologer, answered by all four traditions together. Every timing below comes from the same rules our back-test checked on 138 documented lives, where none of them did better than chance (closest: the Nadi rule for marriage, p = 0.06, and Jaimini's chara dasha for children, p = 0.056). Read the years as what the texts point to, not as dates that will come true.</p>
 <div class="pe-lq" id="pe-lq"></div>
+</div>
+<div data-pdf="questions" class="pe-ask" id="pe-ask">
+<h3 class="pe-rd-h" id="rd-ask"><span class="pe-letter">?</span>Ask your own questions</h3>
+<p class="pe-rd-note">Ask the owl anything about your own life, in your own words and language: up to eight questions, one at a time. The owl works out what the question is about, asks the four traditions the way the life questions do, and shows their answer here. Nothing you type leaves this device.</p>
+<div class="pe-ask-chips" id="pe-ask-chips" aria-label="Example questions"></div>
+<form class="pe-ask-form" id="pe-ask-form" autocomplete="off">
+<label class="pe-sr" for="pe-ask-in">Your question</label>
+<input type="text" id="pe-ask-in" maxlength="300" placeholder="For example: When will I buy a house?">
+<button type="submit" class="pe-btn pe-btn-gold" id="pe-ask-go">Ask</button>
+</form>
+<p class="pe-ask-count" id="pe-ask-count">0 of 8 questions asked</p>
+<div class="pe-ask-list" id="pe-ask-list" aria-live="polite"></div>
+<div class="pe-ask-done" id="pe-ask-done" hidden>
+<p>Happy with your answers?</p>
+<button type="button" class="pe-btn pe-btn-gold" id="pe-ask-pdf">Download my answers (PDF)</button>
+<button type="button" class="pe-btn" id="pe-ask-full">Download the full report</button>
+</div>
 </div>
 <div data-pdf="coming">
 <h3 class="pe-rd-h" id="rd-coming"><span class="pe-letter">⟳</span>The next two years, three months at a time</h3>
@@ -291,6 +309,9 @@
 <script src="/prophecy/js/jaimini.js" defer></script>
 <script src="/prophecy/js/nadi.js" defer></script>
 <script src="/prophecy/js/lifeq.js" defer></script>
+<script src="/prophecy/js/lifeq2.js" defer></script>
+<script src="/prophecy/js/askq.js" defer></script>
+<script src="/prophecy/js/love.js" defer></script>
 <script src="/prophecy/js/coming.js" defer></script>
 <script src="/prophecy/js/app.js" defer></script>
 <script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});}</script>

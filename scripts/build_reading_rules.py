@@ -425,6 +425,32 @@ def main():
                     'harmony': mk['cross_chart_harmony_Raman_HTJ2']['source'], 'business': 'KP Reader VI (business partnership); KP Reader III (houses 2, 7, 10)'}
     }
 
+    # Life questions, second set: home, kind of work, fields, fame, honours and power, vehicles, abroad,
+    # spiritual life. Only the rules used are copied, with their sources; 'long-lived' and similar phrases
+    # are already marked not_predicted in the rule files and are not copied.
+    pf = rd('parashara', 'profession.json'); be = rd('parashara', 'bhava_effects.json')
+    hd = rd('parashara', 'houses_detail.json'); ys2 = rd('parashara', 'yogas.json')
+    def nat(src):
+        r = [x for x in be['natal'] if x.get('source') == src][0]
+        return {'source': 'Phaladeepika ' + src, 'text': r['rule']}
+    def hdr(src):
+        r = [x for x in hd['rules'] if x.get('source') == src][0]
+        return {'source': src, 'text': r['condition'] + ': ' + r['effect']}
+    asc_y = ys2['ascetic_yogas_phaladeepika']
+    out['life2'] = {
+        'work': {'source': ', '.join(pf['sources']), 'rule': pf['kind_of_work']['rule'],
+                 'by': {k: {'text': v['text'], 'modern': v['modern']} for k, v in pf['kind_of_work']['by_navamsa_lord'].items()},
+                 'place': pf['place_of_earning'], 'strength': pf['strength']['rule']},
+        'verses': {k: v for k, v in {
+            'XVI.2': nat('XVI.2'), 'XVI.3': nat('XVI.3'), 'XVI.13': nat('XVI.13'), 'XVI.14': nat('XVI.14'), 'XVI.27': nat('XVI.27'),
+            'BPHS 15.3': hdr('BPHS 15.3'), 'BPHS 15.4': hdr('BPHS 15.4'), 'BPHS 21.8': hdr('BPHS 21.8'),
+            'BPHS 23.10': hdr('BPHS 23.10'), 'BPHS 23.11–12': hdr('BPHS 23.11–12'), 'BPHS 20.29': hdr('BPHS 20.29'),
+        }.items()},
+        'ascetic': {'source': 'Phaladeepika XXVII; Brihat Jataka XV', 'rules': [r['rule'] for r in asc_y['rules'][:2]] + [asc_y['rules'][6]['rule'], asc_y['rules'][7]['rule']]},
+        'kp3': {'career': k3['career_changes'], 'home': k3['house_and_vehicle'], 'study': k3['study'], 'source': k3['source']},
+        'karma': {k: v for k, v in rd('parashara', 'karma.json').items() if k not in ('title', 'status', 'uses')},
+    }
+
     # Every remaining illness name must have a Candid theme, or it cannot be shown at Candid level.
     names = set()
     for m in out['antar'].values():
@@ -434,6 +460,23 @@ def main():
         for v in hs.values(): names.update(v['illness'])
     for v in out['disease']['byPlanet'].values(): names.update(v)
     missing = sorted(n for n in names if n not in out['themes'])
+
+    # A child's sex is never predicted (owner's rule): clauses that forecast it are dropped, and the rest
+    # say "child" or "children" instead of son or daughter.
+    def no_child_sex(t):
+        t = re.sub(r";?\s*daughters more than sons", '', t)
+        t = re.sub(r";?\s*an? (son|daughter) is likely", '', t)
+        t = re.sub(r"\ban? (son|daughter)'s birth", "a child's birth", t)
+        t = re.sub(r"\bfew sons\b", 'few children', t)
+        t = re.sub(r"\ban? (son|daughter)\b", 'a child', t)
+        t = re.sub(r"\b(sons|daughters)\b", 'children', t)
+        return re.sub(r'\s*([,;])\s*(?=[,;]|$)', '', t).strip(' ;,')
+    def scrub(o):
+        if isinstance(o, str): return no_child_sex(o)
+        if isinstance(o, list): return [scrub(x) for x in o]
+        if isinstance(o, dict): return {k: scrub(v) for k, v in o.items()}
+        return o
+    out = scrub(out)
 
     dst = os.path.join(ROOT, 'prophecy', 'data', 'reading.json')
     json.dump(out, open(dst, 'w'), ensure_ascii=False, separators=(',', ':'))
