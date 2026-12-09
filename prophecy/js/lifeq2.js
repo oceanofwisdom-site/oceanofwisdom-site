@@ -353,7 +353,7 @@
 
   function all(o) {
     var k = new Kit(o), now = o.now || Date.now(), age = (now - o.chart.utcMs) / (365.25 * 864e5);
-    var wk = work(k), ctx = new L1.Ctx(o.chart, o.kp, o.jm, o.gender); ctx.nd = o.nd; ctx.ndApi = o.ndApi;
+    var wk = work(k), ctx = new L1.Ctx(o.chart, o.kp, o.jm, o.gender); ctx.nd = o.nd; ctx.ndApi = o.ndApi; ctx.d9Stable = o.d9Stable === true;
     var hm = home(k);
     hm.timing = age < 75 ? L1.windows(ctx, 'home', now) : null;
     return { home: hm, work: wk, fields: fields(k, wk), fame: fame(k), power: power(k, wk), vehicles: vehicles(k), abroad: abroad(k), spiritual: spiritual(k), karma: karma(k, o.remedies) };

@@ -27,4 +27,14 @@ ok(/^Score [+-]?\d+ from \d tradition/.test(A.learning.score) && (A.learning.gra
 const txt = JSON.stringify(A) + JSON.stringify(Rs);
 ok(!/\b(son|daughter|death|die|widow|affair|fidelity|caste|religion)\b/i.test(txt), 'no child\'s sex, death, fidelity, caste or religion wording');
 ok(A.turning && A.turning.year >= 2026 && A.turning.why.length, 'a turning point year ahead, with its reasons');
+// K.N. Rao parameter 1 in the navamsa: used only when the birth time fixes the D9 lagna; adds months, never removes one
+{ const Jm = require('../js/jaimini.js'); let only9 = 0, removed = 0, without = 0;
+  for (let k = 0; k < 12; k++) {
+    const ch = C.chart({ y: 1950 + k, m: 1 + k, d: 3 + k, hh: (k * 5) % 24, mi: (k * 13) % 60, lat: 12 + k, lon: 72 + k, tz: 'Asia/Kolkata' }), J = Jm.build(ch);
+    const a = new L.Ctx(ch, null, J, 'male'), b = new L.Ctx(ch, null, J, 'male'); b.d9Stable = true;
+    for (let ms = ch.utcMs + 20 * 365.25 * 864e5; ms < ch.utcMs + 40 * 365.25 * 864e5; ms += 30 * 864e5) {
+      const ra = a.kn(ms, 'marriage'), rb = b.kn(ms, 'marriage');
+      if (!ra && rb) only9++; if (ra && !rb) removed++; if (ra && /navamsa/.test(ra)) without++;
+    } }
+  ok(only9 > 0 && removed === 0 && without === 0, `K.N. Rao parameter 1 in the navamsa adds ${only9} months over 12 charts, removes none, and is never used without a fixed D9 lagna`); }
 console.log(fails ? fails + ' FAILED' : 'ALL PASSED'); process.exit(fails ? 1 : 0);

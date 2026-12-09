@@ -40,6 +40,10 @@
     this.birth = chart.utcMs; this.lagna = chart.ascendant.sign; this.sign = {};
     chart.planets.forEach(function (p) { self.sign[p.name] = p.sign; });
     this.moon = this.sign.Moon; this.lagnaKnown = !chart.ascendant.chandra;
+    // navamsa signs (BPHS 6.12; the continuous count is the same rule); used only when d9Stable is set by the caller
+    var nav = function (lon) { return Math.floor(mod(lon, 360) / (30 / 9)) % 12; };
+    this.nav = {}; chart.planets.forEach(function (p) { self.nav[p.name] = nav(p.lon); }); this.nav.Lagna = nav(chart.ascendant.lon);
+    this.d9Stable = false;
     this.tr = {};
   }
   Ctx.prototype.hs = function (h, ref) { return mod((ref === undefined ? this.lagna : ref) + h - 1, 12); };
@@ -61,17 +65,24 @@
   // sub-period lord is connected by position, aspect or conjunction with the Lagna, the Lagna lord, the 7th house or
   // the 7th lord (or a planet associated with them); and transiting Saturn and Jupiter both activate the Lagna, the
   // 7th house, the Lagna lord or the 7th lord. For children, career and home the event's house replaces the 7th (an
-  // engine extension: the book is about marriage). Rashi chart only; the book also checks the navamsa.
+  // engine extension: the book is about marriage). The navamsa half of parameters 1 and 2 is used for marriage when
+  // the birth time fixes the navamsa lagna (d9Stable).
   Ctx.prototype.kn = function (ms, ev) {
     if (!this.lagnaKnown) return null;
     var sp = S(ev), self = this, h = sp.house, va = this.vimAt(ms), hsign = this.hs(h), lord = C.SIGN_LORD[hsign], ll = C.SIGN_LORD[this.lagna];
     var pointSigns = uniq([this.lagna, hsign, this.sign[ll], this.sign[lord]]);
     var ds = uniq([ll, lord]);
     C.GRAHAS.forEach(function (p) { var s = self.sign[p]; if (has(pointSigns, s) || aspected(p, s).some(function (x) { return x === self.lagna || x === hsign; })) ds.push(p); });
-    var d = has(ds, va[0]) || has(ds, va[1]);
+    var d = has(ds, va[0]) || has(ds, va[1]), in9 = false;
+    if (!d && sp.ev === 'marriage' && this.d9Stable) {
+      // parameter 1 in the navamsa: the same connection with the D9 Lagna, its lord, the D9 7th and its lord
+      var N = this.nav, l9 = N.Lagna, h9 = mod(l9 + 6, 12), ll9 = C.SIGN_LORD[l9], sl9 = C.SIGN_LORD[h9], pts9 = uniq([l9, h9, N[ll9], N[sl9]]), ds9 = uniq([ll9, sl9]);
+      C.GRAHAS.forEach(function (p) { var s9 = N[p]; if (has(pts9, s9) || aspected(p, s9).some(function (x) { return x === l9 || x === h9; })) ds9.push(p); });
+      in9 = has(ds9, va[0]) || has(ds9, va[1]); d = in9;
+    }
     var t = this.transit(ms);
     var tt = infl('Jupiter', t.Jupiter).some(function (s) { return has(pointSigns, s); }) && infl('Saturn', t.Saturn).some(function (s) { return has(pointSigns, s); });
-    return d && tt ? 'the ' + va[0] + '–' + va[1] + ' period connects with the Lagna, the ' + h + 'th house or their lords, and Jupiter and Saturn both touch them in transit' : false;
+    return d && tt ? 'the ' + va[0] + '–' + va[1] + ' period connects with the Lagna, the ' + h + 'th house or their lords' + (in9 ? ' in the navamsa' : '') + ', and Jupiter and Saturn both touch them in transit' : false;
   };
   Ctx.prototype.jcd = function (ms, ev) {
     if (!this.J) return null;
@@ -84,6 +95,7 @@
       var J = this.J, dk = J.karakas.DK, dkLon = J.pos[dk], s7 = this.hs(7);
       var pts = [['the darakaraka (' + dk + ')', this.sign[dk]], ['the darakaraka\'s navamsa sign', Math.floor(dkLon / (30 / 9)) % 12],
         ['the dara pada (A7)', Jm.arudha(s7, J.pos)], ['the upapada', J.ul], ['the 7th lord (' + C.SIGN_LORD[s7] + ')', this.sign[C.SIGN_LORD[s7]]]];
+      if (this.d9Stable) { var l97 = C.SIGN_LORD[mod(this.nav.Lagna + 6, 12)]; pts.push(['the navamsa\'s 7th lord (' + l97 + ')', this.sign[l97]]); }
       var as = p.antar.sign, hits = pts.filter(function (q) { var x = q[1]; return x === as || x === mod(as + 6, 12) || has(Jm.rashiDrishti(as), x); }).map(function (q) { return q[0]; });
       return hits.length ? 'the chara sub-period of ' + C.SIGNS[as] + ' is on the 1-7 axis with, or aspects, ' + hits.join(', ') : false;
     }
@@ -265,7 +277,7 @@
   }
 
   function all(o) {
-    var ctx = new Ctx(o.chart, o.kp, o.jm, o.gender); ctx.nd = o.nd; ctx.ndApi = o.ndApi;
+    var ctx = new Ctx(o.chart, o.kp, o.jm, o.gender); ctx.nd = o.nd; ctx.ndApi = o.ndApi; ctx.d9Stable = o.d9Stable === true;
     var now = o.now || Date.now(), age = (now - ctx.birth) / YEAR;
     return {
       age: age,

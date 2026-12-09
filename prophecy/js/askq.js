@@ -195,7 +195,7 @@
     var spec = t.ev || { ev: t.id, house: t.house, karaka: t.kar, jkar: t.j || null, kpset: t.kp ? t.kp.favour : null, nadi: t.nadi || null, range: [Math.max(0, Math.floor(age)), Math.min(90, Math.floor(age) + 30)], horizonYears: I.horizon || 30 };
     if (typeof spec === 'string' && I.horizon) spec = { ev: spec, house: t.house, karaka: t.kar, jkar: t.j || null, kpset: (t.kp && t.kp.favour) || { marriage: [2, 7, 11], child: [2, 5, 11], career: [2, 6, 10, 11], home: [4, 11, 12] }[t.ev], nadi: null, range: [Math.max(0, Math.floor(age)), Math.floor(age) + 30], horizonYears: I.horizon };
     if ((I.type === 'when' || I.horizon) && t.id !== 'karma') {   // karma is read, not timed
-      var ctx = new L1.Ctx(ch, o.kp, o.jm, o.gender); ctx.nd = o.nd; ctx.ndApi = o.ndApi;
+      var ctx = new L1.Ctx(ch, o.kp, o.jm, o.gender); ctx.nd = o.nd; ctx.ndApi = o.ndApi; ctx.d9Stable = o.d9Stable === true;
       try { out.timing = L1.windows(ctx, spec, now); } catch (e) { out.timing = null; }
     }
     // What the life questions already say

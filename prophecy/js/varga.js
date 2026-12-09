@@ -243,6 +243,61 @@
   // The hora (D-2) has only the Sun's and the Moon's halves: no house reading, only who falls where
   function hora(V) { return { sun: SEVEN.filter(function (p) { return V.D2[p] === 4; }), moon: SEVEN.filter(function (p) { return V.D2[p] === 3; }) }; }
 
-  return { LIST: LIST, POINTS: POINTS, sign: sign, all: all, vargottama: vargottama, stability: stability, WINDOW: WINDOW,
+  /* ---------- BPHS 6.33-41, 6.52 and 7.1-8: good divisions, the shashtiamsas, and what each division shows ----------
+     Good division (6.52): the planet's exaltation, moolatrikona or own sign, or a sign owned by the lord of an angle
+     from the Arudha Lagna; a combust planet's divisions are not counted as good. What each division shows (7.1-8):
+     the hora wealth, the bhamsa strength and weakness, the trimsamsa evils, the khavedamsa auspicious and inauspicious
+     effects, the akshavedamsa and shashtiamsa all indications. The houses are judged as the translator shows for
+     learning: the lords of the houses of the matter in a good division. 7.8: 'The Bhava whose lord is in a malefic
+     Shashtiamsa will diminish ... whose lord is in a benefic Shodashamsa (Kalamsa) flourish'; a benefic shodashamsa is
+     one in a sign of a benefic (translator's note). Benefic or malefic shashtiamsas: the translator's marks. */
+  var SHASH = ['Ghora', 'Rakshasa', 'Deva', 'Kubera', 'Yaksha', 'Kinnara', 'Bhrashta', 'Kulaghna', 'Garala', 'Vahni', 'Maya', 'Purishaka',
+    'Apampathi', 'Marutwan', 'Kala', 'Sarpa', 'Amrita', 'Indu', 'Mridu', 'Komala', 'Heramba', 'Brahma', 'Vishnu', 'Maheswara', 'Deva',
+    'Ardra', 'Kalinasa', 'Kshiteesa', 'Kamalakara', 'Gulika', 'Mrityu', 'Kaala', 'Davagni', 'Ghora', 'Yama', 'Kantaka', 'Sudha', 'Amrita',
+    'Poornachandra', 'Vishadagdha', 'Kulanasa', 'Vamsakshaya', 'Utpata', 'Kaala', 'Saumya', 'Komala', 'Seetala', 'Karala Damshtra',
+    'Chandramukhi', 'Praveena', 'Kalapavaka', 'Dandayudha', 'Nirmala', 'Saumya', 'Kroora', 'Atiseetala', 'Amrita', 'Payodhi', 'Bhramana', 'Chandrarekha'];
+  var SHASH_MALEFIC = [1, 2, 7, 8, 9, 10, 11, 12, 15, 16, 30, 31, 32, 33, 34, 35, 36, 40, 41, 42, 43, 44, 48, 51, 52, 55, 59];
+  function shashtiamsa(lon) {
+    var s = Math.floor(mod(lon, 360) / 30), k = Math.min(59, Math.floor((mod(lon, 360) - s * 30) * 2)), idx = odd(s) ? k : 59 - k;
+    return { n: idx + 1, name: SHASH[idx], benefic: SHASH_MALEFIC.indexOf(idx + 1) < 0 };
+  }
+  function goodDivision(p, sg, al, combust) {
+    if (combust) return false;
+    if (C.NODE_DIGNITY[p]) { var nd = C.NODE_DIGNITY[p]; if (sg === nd.exalt || nd.own.indexOf(sg) >= 0) return true; }
+    else if (C.EXALT[p][0] === sg || C.MOOLA[p][0] === sg || C.OWN[p].indexOf(sg) >= 0) return true;
+    if (al == null) return false;
+    return [0, 3, 6, 9].some(function (k) { return C.SIGN_LORD[mod(al + k, 12)] === C.SIGN_LORD[sg]; });
+  }
+  var BENEFIC_LORDS = ['Jupiter', 'Venus', 'Mercury', 'Moon'];
+  // o: { al (Arudha Lagna sign, or null), lagnaKnown, stable (stability map or null), level }
+  function bphs7(chart, V, o) {
+    o = o || {};
+    var P = {}, all9 = SEVEN.concat(['Rahu', 'Ketu']); chart.planets.forEach(function (q) { P[q.name] = q; });
+    var ok = function (key, p) { return !o.stable || !o.stable[key] || o.stable[key][p] !== false; };
+    var good = function (key, p) { return goodDivision(p, V[key][p], o.al, P[p].combust); };
+    var lag = chart.ascendant.sign, lord = function (h) { return C.SIGN_LORD[mod(lag + h - 1, 12)]; };
+    var out = { divisions: [], bhavas: [], source: 'BPHS 6.33-41, 6.52 and 7.1-8 (R. Santhanam); benefic and malefic shashtiamsas as the translator marks them' };
+    function division(key, title, shows, planets) {
+      var list = planets.filter(function (p) { return ok(key, p); }), g = list.filter(function (p) { return good(key, p); });
+      out.divisions.push({ key: key, title: title, shows: shows, checked: list, good: g, unsure: planets.filter(function (p) { return !ok(key, p); }) });
+    }
+    if (o.lagnaKnown) division('D2', 'Hora', 'wealth (the lord of the 2nd, the house of wealth)', [lord(2)]);
+    division('D27', 'Bhamsa', 'strength and weakness', all9);
+    if (o.level && o.level !== 'reserved') division('D30', 'Trimsamsa', 'misfortunes: a planet in a good trimsamsa is not read as a source of them', all9);
+    division('D40', 'Khavedamsa', 'auspicious and inauspicious effects', all9);
+    division('D45', 'Akshavedamsa', 'all indications', all9);
+    division('D60', 'Shashtiamsa', 'all indications', all9);
+    out.shashtiamsa = all9.filter(function (p) { return ok('D60', p); }).map(function (p) { var x = shashtiamsa(P[p].lon); return { planet: p, n: x.n, name: x.name, benefic: x.benefic }; });
+    if (o.lagnaKnown) {
+      for (var h = 1; h <= 12; h++) {
+        var L = lord(h); if (!ok('D60', L) || !ok('D16', L)) { out.bhavas.push({ house: h, lord: L, unsure: true }); continue; }
+        var sh = shashtiamsa(P[L].lon), kal = BENEFIC_LORDS.indexOf(C.SIGN_LORD[V.D16[L]]) >= 0;
+        out.bhavas.push({ house: h, lord: L, diminish: !sh.benefic, flourish: kal, shash: sh.name, kalamsa: C.SIGNS[V.D16[L]] });
+      }
+    }
+    return out;
+  }
+
+  return { LIST: LIST, POINTS: POINTS, sign: sign, all: all, shashtiamsa: shashtiamsa, goodDivision: goodDivision, bphs7: bphs7, vargottama: vargottama, stability: stability, WINDOW: WINDOW,
     vimshopaka: vimshopaka, compound: compound, WEIGHTS: WEIGHTS, asChart: asChart, navamsaMarriage: navamsaMarriage, pushkara: pushkara, areas: areas, judgeHouse: judgeHouse, dasamsaCareer: dasamsaCareer, hora: hora, AREAS: AREAS };
 });

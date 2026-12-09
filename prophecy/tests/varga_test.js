@@ -116,4 +116,18 @@ function bphs(lon,n){const s=Math.floor(lon/30),d=lon-30*s,odd=s%2===0,mov=s%3==
   const ns = [1, 2, 3, 4, 7, 9, 10, 12, 16, 20, 24, 27, 30, 40, 45, 60]; let miss = 0;
   for (let i = 0; i < 2000; i++) { const lon = (i * 0.1799 + 0.013) % 360; for (const n of ns) if (V.sign(lon, n) !== bphs(lon, n)) miss++; }
   ok(miss === 0, 'all 16 vargas agree with BPHS 6.5-41 restated verse by verse (2000 longitudes; D60 counted from the sign, per the translator\'s example)'); }
+// BPHS 6.33-41, 6.52 and 7.1-8
+{ const Cc = require('../js/calc.js'), Jm = require('../js/jaimini.js');
+  // translator's worked example: Venus at 13 deg 25' Capricorn -> the D60 count lands in Pisces
+  ok(Cc.SIGNS[V.sign(270 + 13 + 25 / 60, 60)] === 'Pisces', "shashtiamsa sign: Venus 13 deg 25' Capricorn counts 3 signs to Pisces (translator's example)");
+  ok(V.shashtiamsa(0.2).name === 'Ghora' && !V.shashtiamsa(0.2).benefic && V.shashtiamsa(29.8).name === 'Chandrarekha' && V.shashtiamsa(29.8).benefic && V.shashtiamsa(30.2).name === 'Chandrarekha',
+    'shashtiamsa names: odd signs run Ghora ... Chandrarekha, even signs in reverse; benefic/malefic as the translator marks them');
+  ok(V.goodDivision('Sun', 0, null, false) && V.goodDivision('Sun', 4, null, false) && !V.goodDivision('Sun', 6, null, false) && !V.goodDivision('Sun', 0, null, true),
+    'good division (6.52): exaltation or own sign; never for a combust planet');
+  ok(V.goodDivision('Sun', 6, 0, false), 'good division (6.52): a sign owned by the lord of an angle from the Arudha Lagna (Libra is Venus\'s; Venus rules the 7th from an Aries AL)');
+  const ch = Cc.chart({ y: 1988, m: 3, d: 5, hh: 7, mi: 25, lat: 10, lon: 77, tz: 'Asia/Kolkata' }), Vv = V.all(ch), r = V.bphs7(ch, Vv, { al: Jm.build(ch).al, lagnaKnown: true, level: 'candid' });
+  ok(r.divisions.map(d => d.key).join() === 'D2,D27,D30,D40,D45,D60' && r.bhavas.length === 12 && r.shashtiamsa.length === 9, 'BPHS 7.1-8: hora, bhamsa, trimsamsa, khavedamsa, akshavedamsa and shashtiamsa read; 7.8 for all twelve houses');
+  const rr = V.bphs7(ch, Vv, { al: null, lagnaKnown: false, level: 'reserved' });
+  ok(!rr.divisions.some(d => d.key === 'D30' || d.key === 'D2') && !rr.bhavas.length, 'Reserved level: no trimsamsa (misfortunes); without a fixed Lagna: no hora house reading and no 7.8');
+  r.bhavas.forEach(b => { const sh = V.shashtiamsa(ch.planets.find(p => p.name === b.lord).lon); if (b.diminish !== !sh.benefic) fails++; }); }
 console.log(fails ? fails + ' FAILED' : 'ALL PASSED'); process.exit(fails ? 1 : 0);

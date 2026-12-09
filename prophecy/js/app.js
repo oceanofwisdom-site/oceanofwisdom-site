@@ -368,6 +368,7 @@
     var HR = W.hora(G.all);
     abox.appendChild(h('p', 'pe-rd-note', 'Wealth and the hora (D2): the hora has only two signs, the Sun\'s half (Leo: ' + (HR.sun.join(', ') || 'none') + ') and the Moon\'s half (Cancer: ' + (HR.moon.join(', ') || 'none') + '), so it gives no house reading; BPHS weighs it through strength (below).'));
     try { vargaCardLines(); } catch (e) { }
+    try { drawBphs7(G, unk); } catch (e) { }
 
     // Vimshopaka
     var vm = W.vimshopaka(G.all, 'shodasa'), sh = W.vimshopaka(G.all, 'shad'), sp = W.vimshopaka(G.all, 'sapta'), ds = W.vimshopaka(G.all, 'dasa');
@@ -385,6 +386,42 @@
     var wy = $('pe-vg-why'); wy.innerHTML = '';
     wy.appendChild(why(['The sixteen vargas and their uses: BPHS 6.5-41 and 7.1-8. Vimshopaka strength: BPHS 7.17-32, with compound friendship from BPHS 3.55-56 (natural relationship plus position in the rashi chart). The engine\'s "strong" and "weak" in the dasha verses still come from dignity, combustion and house, as recorded in its design; Vimshopaka is shown here beside them. Checked against an independent implementation at 2,952 positions. These make the reading fuller and more traditional; they are not shown to make it more accurate.'], 'BPHS chapters 3, 6 and 7', '/jyotish/houses.html'));
   }
+
+  // BPHS 6.52 and 7.1-8 (varga.js bphs7): the divisions BPHS gives a use but the life cards do not read, and 7.8 for every house
+  var PEOPLE_HOUSES = [3, 4, 5, 7, 9];
+  function drawBphs7(G, unk) {
+    var box = $('pe-vg-b7'); if (!box) return; box.innerHTML = '';
+    var lv = state.input.level, lagnaKnown = !unk && G.stable.D1.Lagna !== false;
+    var J7 = null; try { J7 = lagnaKnown && window.OOWJaimini ? window.OOWJaimini.build(state.chart) : null; } catch (e) { J7 = null; }
+    var r = W7().bphs7(state.chart, G.all, { al: J7 ? J7.al : null, lagnaKnown: lagnaKnown, stable: unk ? null : G.stable, level: lv });
+    var rows = r.divisions.map(function (d) {
+      if (!d.checked.length) return d.title + ' (' + d.key + ', ' + d.shows + '): not read, as it could change within your birth-time window.';
+      var no = d.checked.filter(function (p) { return d.good.indexOf(p) < 0; });
+      return d.title + ' (' + d.key + ', ' + d.shows + '): ' + (d.good.length ? 'in a good division: ' + d.good.join(', ') : 'none in a good division') + (no.length ? '; not: ' + no.join(', ') : '') + (d.unsure.length ? '; uncertain: ' + d.unsure.join(', ') : '') + '.';
+    });
+    box.appendChild(list(rows));
+    if (r.shashtiamsa.length) box.appendChild(h('p', null, 'Shashtiamsa of each planet (BPHS 6.33-41; benefic or malefic as the translator marks them): ' + r.shashtiamsa.map(function (x) { return x.planet + ' ' + x.name + ' (' + (x.benefic ? 'benefic' : 'malefic') + ')'; }).join(', ') + '.'));
+    if (r.bhavas.length) {
+      var fl = r.bhavas.filter(function (b) { return !b.unsure && b.flourish && !b.diminish; }), mx = r.bhavas.filter(function (b) { return !b.unsure && b.flourish && b.diminish; }),
+        dm = r.bhavas.filter(function (b) { return !b.unsure && b.diminish && !b.flourish; });
+      var hs = function (a) { return a.map(function (b) { return ordinal(b.house) + ' (' + b.lord + ')'; }).join(', '); };
+      var lines = [];
+      if (fl.length) lines.push('Houses whose lord is in a benefic\'s shodashamsa, which BPHS says flourish: ' + hs(fl) + '.');
+      if (mx.length) lines.push('Houses whose lord is in a benefic\'s shodashamsa but a malefic shashtiamsa, so both rules apply: ' + hs(mx) + '.');
+      if (dm.length) {
+        var ppl = dm.filter(function (b) { return PEOPLE_HOUSES.indexOf(b.house) >= 0; }), oth = dm.filter(function (b) { return PEOPLE_HOUSES.indexOf(b.house) < 0; });
+        if (oth.length) lines.push('Houses whose lord is in a malefic shashtiamsa, ' + (lv === 'explicit' ? 'which BPHS says diminish: ' : 'which the texts say need more care: ') + hs(oth) + '.');
+        if (ppl.length) lines.push('Houses of people whose lord is in a malefic shashtiamsa, which the texts say need more care: ' + hs(ppl) + '.');
+      }
+      if (r.bhavas.some(function (b) { return b.unsure; })) lines.push('Not read for ' + hs(r.bhavas.filter(function (b) { return b.unsure; })) + ': the lord\'s shashtiamsa or shodashamsa could change within your birth-time window.');
+      box.appendChild(h('h4', null, 'BPHS 7.8: each house by its lord\'s shashtiamsa and shodashamsa'));
+      box.appendChild(list(lines.length ? lines : ['No house meets either rule.']));
+    } else box.appendChild(h('p', 'pe-rd-note', 'BPHS 7.8 reads each house by its lord, so it needs a birth time that fixes the Lagna.'));
+    box.appendChild(h('p', 'pe-rd-note', r.source + '. A benefic shodashamsa is one in a sign of Jupiter, Venus, Mercury or the Moon (translator\'s note to 7.8).'));
+  }
+  function W7() { return window.OOWVarga; }
+  // The navamsa lagna is fixed by the birth time (used by K.N. Rao's navamsa conditions in lifeq.js)
+  function d9Fixed() { var G = state.varga; return !!(G && !G.unknown && G.stable && G.stable.D9 && G.stable.D9.Lagna !== false); }
 
   // One line in each life card that has a divisional chart of its own (drawn again whenever the cards are)
   function vargaCardLines() {
@@ -490,8 +527,8 @@
       paintJaimini(state.jm, v);
       paintNadi(state.nd, state.ndEvents, v);
       try { state.coming = window.OOWComing.all({ chart: state.chart, R: R, level: v.level, now: Date.now(), kp: kp, KP: window.OOWKP, jm: state.jm, Jm: window.OOWJaimini, ndEvents: state.ndEvents }); paintComing(state.coming, v); } catch (e) { $('pe-coming').innerHTML = ''; $('pe-coming').appendChild(empty('The coming months could not be worked out for this chart.')); }
-      try { state.life = window.OOWLife.all({ chart: state.chart, kp: kp, jm: state.jm, nd: state.nd, ndApi: window.OOWNadi, ndEvents: state.ndEvents, gender: v.gender, R: R, rd: rd, level: v.level, status: v.status, now: Date.now() });
-        try { state.life.second = window.OOWLife2 ? window.OOWLife2.all({ chart: state.chart, kp: kp, jm: state.jm, nd: state.nd, ndApi: window.OOWNadi, R: R, rd: rd, level: v.level, gender: v.gender, remedies: !!v.remedies, now: Date.now() }) : null; } catch (e2) { state.life.second = null; }
+      try { state.life = window.OOWLife.all({ chart: state.chart, kp: kp, jm: state.jm, nd: state.nd, ndApi: window.OOWNadi, d9Stable: d9Fixed(), ndEvents: state.ndEvents, gender: v.gender, R: R, rd: rd, level: v.level, status: v.status, now: Date.now() });
+        try { state.life.second = window.OOWLife2 ? window.OOWLife2.all({ chart: state.chart, kp: kp, jm: state.jm, nd: state.nd, ndApi: window.OOWNadi, d9Stable: d9Fixed(), R: R, rd: rd, level: v.level, gender: v.gender, remedies: !!v.remedies, now: Date.now() }) : null; } catch (e2) { state.life.second = null; }
         paintLife(state.life, v); askReset(); try { vargaCardLines(); } catch (e2) { /* a divisional-chart line must never break the life questions */ } } catch (e) { $('pe-lq').innerHTML = ''; $('pe-lq').appendChild(empty('The life questions could not be worked out for this chart.')); }
       $('pe-rd-loading').hidden = true; $('pe-rd-body').hidden = false;
     }).catch(function () { $('pe-rd-loading').textContent = 'The reading could not be loaded. Please check your connection and try again.'; });
@@ -786,7 +823,7 @@
      as a card. Eight questions per reading; then the visitor can download the answers. Nothing leaves the device. */
   var EXAMPLES = ['When will I buy a house?', 'Will I get a government job?', 'Should I start my own business?', 'When will I get a promotion?',
     'Will I settle abroad?', 'Will I win my court case?', 'Which career suits me best?', 'What is my karmic debt?'];
-  function askCtx() { return { chart: state.chart, kp: state.kp, jm: state.jm, nd: state.nd, ndApi: window.OOWNadi, R: RULES, rd: state.reading, level: state.input.level, gender: state.input.gender, life: state.life, now: Date.now() }; }
+  function askCtx() { return { chart: state.chart, kp: state.kp, jm: state.jm, nd: state.nd, ndApi: window.OOWNadi, d9Stable: d9Fixed(), R: RULES, rd: state.reading, level: state.input.level, gender: state.input.gender, life: state.life, now: Date.now() }; }
   function askReset() {
     state.asked = [];
     var l = $('pe-ask-list'); if (!l) return;
