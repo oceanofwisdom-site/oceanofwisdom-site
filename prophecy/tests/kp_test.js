@@ -52,4 +52,13 @@ ok(Array.isArray(pv.on) && [-1, 0, 1].includes(KP.vote(pv)), 'a period gives KP\
 const hi = KP.build(C.chart({ y: 1990, m: 6, d: 1, hh: 12, mi: 0, lat: 69.65, lon: 18.96, tz: 'Europe/Oslo' }), { lat: 69.65, lon: 18.96 }, R);
 ok(hi.highLatitude && KP.promises(hi, R, 'candid').length === 0, 'above 66° latitude the cusp sub-lord rules are skipped');
 
+// KP Reader II: a node is the agent of the planet conjoined with it; if none, of the planet aspecting it; else its sign lord.
+{ const kp = KP.build(C.chart({ y: 1988, m: 3, d: 5, hh: 7, mi: 25, lat: 10, lon: 77, tz: 'Asia/Kolkata' }), { lat: 10, lon: 77 }, R);
+  const SEVEN = ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn'];
+  const check = n => { const ns = kp.planets[n].sign, conj = SEVEN.filter(p => kp.planets[p].sign === ns);
+    const asp = SEVEN.filter(p => { const h = ((ns - kp.planets[p].sign + 12) % 12) + 1; return h === 7 || ({ Mars: [4, 8], Jupiter: [5, 9], Saturn: [3, 10] }[p] || []).includes(h); });
+    const want = conj.length ? conj : asp.length ? asp : [C.SIGN_LORD[ns]];
+    return JSON.stringify(kp.agents[n]) === JSON.stringify(want) && want.every(a => [kp.planets[a].bhava].concat(kp.owns[a]).every(h => kp.sig[n].includes(h))); };
+  ok(check('Rahu') && check('Ketu'), 'Rahu and Ketu signify the houses of the planets they act for (conjoined, else aspecting, else sign lord: KP Reader II)'); }
+
 console.log(fails ? fails + ' FAILED' : 'ALL PASSED'); process.exit(fails ? 1 : 0);

@@ -77,13 +77,23 @@
     var cuspInfo = cusps.map(function (c, i) { var L = lords(c); return { house: i + 1, lon: c, sign: L.sign, star: L.star, sub: L.sub, lord: C.SIGN_LORD[L.sign] }; });
     var owns = {}; C.GRAHAS.forEach(function (n) { owns[n] = []; });
     cuspInfo.forEach(function (c) { owns[c.lord].push(c.house); });
-    // Houses a planet signifies (KP Reader III): those it occupies and owns, and those of its star lord;
-    // Rahu and Ketu, as agents, also those of their sign lord.
+    // Houses a planet signifies (KP Reader III): those it occupies and owns, and those of its star lord.
+    // Rahu and Ketu are agents (KP Reader II): of the planet conjoined with them; if none, of the planet aspecting
+    // them; only if neither, of the lord of their sign.
     function basic(n) { return [planets[n].bhava].concat(owns[n]); }
+    var SEVEN = ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn'], SPECIAL = { Mars: [4, 8], Jupiter: [5, 9], Saturn: [3, 10] };
+    function agentsOf(node) {
+      var ns = planets[node].sign;
+      var conj = SEVEN.filter(function (p) { return planets[p].sign === ns; });
+      if (conj.length) return conj;
+      var asp = SEVEN.filter(function (p) { var h = mod(ns - planets[p].sign, 12) + 1; return h === 7 || has(SPECIAL[p] || [], h); });
+      return asp.length ? asp : [C.SIGN_LORD[ns]];
+    }
+    var agents = {};
     var sig = {};
     C.GRAHAS.forEach(function (n) {
       var s = basic(n).concat(basic(planets[n].star));
-      if (n === 'Rahu' || n === 'Ketu') s = s.concat(basic(C.SIGN_LORD[planets[n].sign]));
+      if (n === 'Rahu' || n === 'Ketu') { agents[n] = agentsOf(n); agents[n].forEach(function (a) { s = s.concat(basic(a)); }); }
       sig[n] = s.filter(function (x, i) { return s.indexOf(x) === i; }).sort(function (a, b) { return a - b; });
     });
     // Significators of each house in the four levels, strongest first
@@ -96,7 +106,7 @@
         c: C.GRAHAS.filter(function (n) { return planets[n].star === lord; }),
         d: [lord] };
     });
-    return { cusps: cuspInfo, planets: planets, sig: sig, owns: owns, levels: levels, ayanamsa: ay, highLatitude: Math.abs(input.lat) > 66 };
+    return { cusps: cuspInfo, planets: planets, sig: sig, owns: owns, agents: agents, levels: levels, ayanamsa: ay, highLatitude: Math.abs(input.lat) > 66 };
   }
 
   /* ---------- What the cusp sub-lords promise (Readers III and IV) ---------- */
