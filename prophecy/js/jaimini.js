@@ -134,13 +134,18 @@
   }
 
   /* ---------- Wealth: argalas on the arudha lagna and its 7th (Jaimini Sutras 1.3.22-23) ---------- */
+  // BPHS 31.2-9: argala from the 2nd, 4th, 11th and 5th, obstructed from the 12th, 10th, 3rd and 9th; the argala
+  // prevails 'if the numbers of Argala are more than the obstructing planets' (strength, the verse's other test, is not
+  // computed here, so a tie does not prevail). Three or more malefics in the 3rd give vipreet argala, 'very favourable'.
   function argala(J, s) {
-    var pairs = [[2, 12], [4, 10], [11, 3]], ben = [], mal = [];
+    var pairs = [[2, 12], [4, 10], [11, 3], [5, 9]], ben = [], mal = [];
     pairs.forEach(function (pr) {
       var on = J.inSign(mod(s + pr[0] - 1, 12)), ob = J.inSign(mod(s + pr[1] - 1, 12));
-      if (on.length && on.length >= ob.length) on.forEach(function (n) { (J.benefic(n) ? ben : mal).push(n); });   // unobstructed when not outnumbered
+      if (on.length && on.length > ob.length) on.forEach(function (n) { (J.benefic(n) ? ben : mal).push(n); });
     });
-    return { ben: ben, mal: mal };
+    var third = J.inSign(mod(s + 2, 12)).filter(function (n) { return !J.benefic(n); });
+    if (third.length >= 3) third.forEach(function (n) { if (ben.indexOf(n) < 0) ben.push(n); });   // vipreet argala
+    return { ben: ben, mal: mal, vipreet: third.length >= 3 };
   }
   function wealth(J, level) {
     var a1 = argala(J, J.al), a7 = argala(J, mod(J.al + 6, 12)), ben = a1.ben.concat(a7.ben), mal = a1.mal.concat(a7.mal);

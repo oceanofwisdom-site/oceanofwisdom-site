@@ -157,10 +157,10 @@
     if (known && ok('Venus') && benefic('Venus') && strong10) items.push({ tone: '+', text: 'Venus is in a benefic sign or navamsa and your 10th lord, ' + L10 + ', is strong: the texts read a partner of good qualities.', src: 'Prasna Marga XX st. 27' });
     ['Venus'].concat(known ? [L7] : []).filter(function (p, i, a) { return a.indexOf(p) === i; }).forEach(function (p) {
       if (!ok(p)) return;
-      if (vg.indexOf(p) >= 0) items.push({ tone: '+', text: p + (p === L7 ? ' (your 7th lord)' : '') + ' is vargottama, which strengthens it.', src: 'Vargottama: Brihat Jataka as quoted in secondary sources (school choice)' });
+      if (vg.indexOf(p) >= 0) items.push({ tone: '+', text: p + (p === L7 ? ' (your 7th lord)' : '') + ' is vargottama, which strengthens it.', src: 'Vargottama: the navamsa of the same sign (Phaladeepika III); the dasa of a planet in it gives good results (Phaladeepika XX.22)' });
       else if (pushkara(lonOfP(p))) items.push({ tone: '+', text: p + (p === L7 ? ' (your 7th lord)' : '') + ' is in a pushkara navamsa, read as strengthening it like a vargottama planet.', src: 'Pushkara navamsa: secondary sources (school choice)' });
     });
-    if (known && ok('Lagna') && vg.indexOf('Lagna') >= 0) items.push({ tone: '+', text: 'Your lagna is vargottama, which the texts read as strengthening the whole chart.', src: 'Brihat Jataka, as quoted in secondary sources (school choice)' });
+    if (known && ok('Lagna') && vg.indexOf('Lagna') >= 0) items.push({ tone: '+', text: 'Your lagna is vargottama: Phaladeepika makes a vargottama rising navamsa part of a raja yoga when four planets aspect the lagna.', src: 'Phaladeepika VII.5' });
     if (known) {
       var weak = [L7, L1, 'Venus'].filter(function (p, i, a) { return a.indexOf(p) === i && ok(p) && (debil(p) || enemyNav(p)); });
       if (weak.length >= 2) items.push({ tone: '-', text: level === 'reserved' ? 'Marriage is an area that asks for patience: ' + weak.join(' and ') + ' are in difficult navamsas.' : weak.join(' and ') + ' are debilitated or in an enemy\'s sign in the navamsa: the texts see delay or effort around marriage.', src: 'Prasna Marga XX st. 6 and 64 (the navamsa part of the rule)' });
