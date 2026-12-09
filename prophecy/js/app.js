@@ -901,6 +901,18 @@
     votes.forEach(function (r) { var row = h('div', 'pe-trad-row'); row.appendChild(h('b', null, r.trad)); row.appendChild(h('i', 'z', '·')); row.appendChild(h('span', null, cap(r.text))); box.appendChild(row); });
     return box;
   }
+  // "When" for a life card: the same windows a typed "when" question gets (two or more traditions agreeing), so the two never differ.
+  function cardWhen(c, topic, label, birth) {
+    var A = window.OOWAsk, a = null;
+    if (!A || !state.chart) return null;
+    try { a = A.answer({ kind: 'topic', topic: topic, type: 'when' }, askCtx()); } catch (e) { return null; }
+    if (!a || !a.timing) return null;
+    c.appendChild(h('p', null, 'When: ' + label));
+    if (a.timing.best.length) c.appendChild(ruler(a.timing, birth));
+    else c.appendChild(h('p', 'pe-rd-note', 'No period in the next ' + (a.timing.range[1] - a.timing.range[0]) + ' years in which two traditions agree.'));
+    return a.timing;
+  }
+  function firstAge(t) { var b = t && t.best && t.best.length ? t.best[0] : null; return b ? '; first window at age ' + Math.floor(b.ageFrom) : ''; }
   function paintLife2(S, v, box, tiles, birth) {
     var lv = v.level;
     try { paintLove(v, box, tiles, (Date.now() - birth) / (365.25 * 864e5)); } catch (e) { }
@@ -923,16 +935,18 @@
     cw.appendChild(h('p', null, 'The fields that suit you best'));
     var fl = h('ol', 'pe-fields'); F.list.forEach(function (f) { var li = h('li'); li.appendChild(h('b', null, f.field)); li.appendChild(h('span', null, ' · from ' + f.why.join('; '))); fl.appendChild(li); }); cw.appendChild(fl);
     cw.appendChild(h('p', 'pe-rd-note', 'What the text says for your chart (' + F.navLord + ' navamsa): ' + F.classical + '. In today\'s terms: ' + F.modern + '.'));
+    var tW = cardWhen(cw, 'job', 'periods for a career step (a new job or a rise), where the traditions agree', birth);
     cw.appendChild(why(['Work type: the navamsa lord of the strongest 10th lord (from the Lagna, Moon or Sun), the Sun in the 10th and the 6th–10th and 7th–10th links (Phaladeepika V); the 10th cusp sub-lord with service houses 2, 6, 10 and business houses 2, 7, 10 (KP Reader III); and what joins Saturn, the karaka of work (Nadi). Fields: the same navamsa lords (Phaladeepika V, Brihat Jataka X), Saturn\'s sign and companions (Nadi), the 2nd cusp sub-lord (KP Reader III) and the Amatyakaraka (Jaimini). The modern field names are the rule library\'s own equivalents; the grouping into fields is an engine choice. ' + TESTED], F.source + '; KP Reader III; Bhrigu Nandi Nadi', '/jyotish/houses.html'));
     box.appendChild(cw);
-    tiles.push(['Kind of work', Wk.label + (F.list.length ? '; ' + F.list[0].field.split(',')[0] : ''), 'lq-work']);
+    tiles.push(['Kind of work', Wk.label + (F.list.length ? '; ' + F.list[0].field.split(',')[0] : '') + firstAge(tW), 'lq-work']);
 
     // Name and fame
     var Fm = S.fame, cf = card(Fm.grade === 0 || Fm.grade === 1 ? 'good' : Fm.grade === 2 ? 'mixed' : 'neutral', 'Name and fame', Fm.gloss); cf.id = 'lq-fame';
     cf.appendChild(meter(['Wide recognition', 'Known in your field', 'Your own circle', lv === 'reserved' ? 'A quieter path' : 'A private life'], Fm.grade));
     cf.appendChild(h('p', null, Fm.label + (Fm.gloss ? ': ' + Fm.gloss + '.' : '.'))); cf.appendChild(voteRows(Fm.votes));
+    var tF = cardWhen(cf, 'fame', 'periods when recognition comes most readily', birth);
     cf.appendChild(why(['Phaladeepika XVI.27 (a benefic in the 10th with a strong 10th lord, or the Lagna lord in the 10th: widely renowned) and XVI.2; yogas of standing; the ascendant sub-lord signifying the 10th (KP Reader III); argala on the arudha lagna (BPHS 31); the Sun (Nadi). The four grades are an engine choice. ' + TESTED], 'Phaladeepika XVI; KP Reader III; BPHS 31; Bhrigu Nandi Nadi', '/jyotish/yogas.html'));
-    box.appendChild(cf); tiles.push(['Name and fame', Fm.label, 'lq-fame']);
+    box.appendChild(cf); tiles.push(['Name and fame', Fm.label + firstAge(tF), 'lq-fame']);
 
     // Honours and power
     var cp = card('', 'Honours, office and power', 'Government awards, a high position, politics'); cp.id = 'lq-power';
@@ -940,6 +954,7 @@
     S.power.forEach(function (p) { var li = h('li', p.grade === 'strong' ? 'good' : p.grade === 'some' ? 'mixed' : ''); li.appendChild(h('b', null, p.title + ': ' + p.label)); if (p.why.length) li.appendChild(h('span', null, cap(p.why.join('; ')) + '.')); pl.appendChild(li); });
     cp.appendChild(pl);
     cp.appendChild(h('p', 'pe-rd-note', 'These are tendencies the texts describe, never a promise of any office. For the years of rise, see Growth in work and income.'));
+    cardWhen(cp, 'power', 'periods for honours or a position of responsibility', birth);
     cp.appendChild(why(['Honours: the Sun strong in the 10th or 11th, the 10th and 11th lords together in a kendra (BPHS 21.8), the ascendant sub-lord on the 10th (KP Reader III). Office: a government leaning in the work reading, yogas of standing, KP\'s promotion houses 2, 6, 10, 11. Politics: KP Reader III (Jupiter, Mercury, Mars and Saturn signifying 1, 6, 9, 10, 11), yogas of standing, and the Sun, Mars, Saturn and Rahu in the houses of action and gain. Two points or more make "some", three "strong": an engine choice. ' + TESTED], 'BPHS 21; KP Reader III; Phaladeepika XVI', '/jyotish/yogas.html'));
     box.appendChild(cp);
     tiles.push(['Honours and power', S.power.map(function (p) { return p.title.split(' ').slice(-1)[0] + ': ' + p.grade; }).join(' · '), 'lq-power']);
@@ -947,19 +962,22 @@
     // Vehicles
     var Ve = S.vehicles, cv = card(BADGE[Ve.verdict] || '', 'Vehicles and comforts', Ve.count); cv.id = 'lq-vehicles';
     cv.appendChild(h('p', null, Ve.label + '.')); cv.appendChild(voteRows(Ve.votes));
+    var tV = cardWhen(cv, 'vehicle', 'periods for buying a vehicle', birth);
     cv.appendChild(why(['The 4th lord and Venus (BPHS 15.3; Phaladeepika XVI.13), KP\'s vehicle houses 4, 9, 10, 11 (Reader III) and Venus as the karaka of comforts and vehicles (Nadi). ' + TESTED], 'BPHS 15; Phaladeepika XVI; KP Reader III; Bhrigu Nandi Nadi', '/jyotish/houses.html'));
-    box.appendChild(cv); tiles.push(['Vehicles', Ve.label, 'lq-vehicles']);
+    box.appendChild(cv); tiles.push(['Vehicles', Ve.label + firstAge(tV), 'lq-vehicles']);
 
     // Living abroad
     var Ab = S.abroad, ca = card(BADGE[Ab.verdict] || '', 'Living or working abroad', Ab.count); ca.id = 'lq-abroad';
     ca.appendChild(h('p', null, Ab.label + '.')); ca.appendChild(voteRows(Ab.votes));
+    var tA = cardWhen(ca, 'abroad', 'periods for travel or a move abroad', birth);
     ca.appendChild(why(['The 12th house and its lord with malefics: distant lands; with benefics: travel at home (BPHS 23.11–12); Rahu, the karaka of foreign things; KP\'s overseas houses 3, 9, 12 (Reader VI); Rahu with the Moon or Saturn (Nadi). ' + TESTED], 'BPHS 23; KP Reader VI; Bhrigu Nandi Nadi', '/jyotish/houses.html'));
-    box.appendChild(ca); tiles.push(['Abroad', Ab.label.split(':')[0], 'lq-abroad']);
+    box.appendChild(ca); tiles.push(['Abroad', Ab.label.split(':')[0] + firstAge(tA), 'lq-abroad']);
 
     // Spiritual life
     var Sp = S.spiritual, cs = card('', 'The spiritual life', Sp.gloss); cs.id = 'lq-spirit';
     cs.appendChild(meter(['A strong pull', 'Balanced', 'A worldly focus'], Sp.grade));
     cs.appendChild(h('p', null, Sp.label + (Sp.gloss ? ': ' + Sp.gloss + '.' : '.'))); cs.appendChild(voteRows(Sp.votes));
+    cardWhen(cs, 'spiritual', 'periods that favour a spiritual turn', birth);
     cs.appendChild(why(['The 9th house of dharma and pilgrimage; four or more planets in one sign (Phaladeepika XXVII.2; Brihat Jataka XV); a benefic in the 12th with a strong lord (BPHS 23.10); the 12th from the karakamsa (BPHS 33); Ketu, the karaka of religion and pilgrimage (Nadi). ' + TESTED], 'Phaladeepika XXVII; Brihat Jataka XV; BPHS 23, 33; Bhrigu Nandi Nadi', '/jyotish/yogas.html'));
     box.appendChild(cs); tiles.push(['Spiritual life', Sp.label, 'lq-spirit']);
 

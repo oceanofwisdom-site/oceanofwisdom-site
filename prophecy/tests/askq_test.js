@@ -47,4 +47,9 @@ for (const [q, key] of [['Will I settle abroad?', 'abroad'], ['Will I buy a hous
 ok(A.answer(A.interpret('Will I become rich?'), O).label === life.wealth.label, 'the wealth answer matches the wealth card');
 const res = A.answer(A.interpret('Will I win my court case?'), Object.assign({}, O, { level: 'reserved' }));
 ok(!/obstacles here/.test(res.label), 'Reserved level: gentle wording');
+// Timing for every topic where "when" makes sense; never for karma
+const timed = A.topics.filter(t => t.id !== 'karma').map(t => [t.id, A.answer({ kind: 'topic', topic: t.id, type: 'when' }, O).timing]);
+ok(timed.every(([, T]) => T && Array.isArray(T.best)), 'every topic but karma answers "when" (a topic without a KP rule no longer breaks the timing): ' + timed.filter(([, T]) => !T).map(([id]) => id).join(', '));
+ok(['fame', 'power'].every(id => A.answer({ kind: 'topic', topic: id, type: 'when' }, O).timing.best.every(w => w.max >= 2 && w.start >= now)), 'fame and honours: windows ahead only where two or more traditions agree');
+ok(A.answer({ kind: 'topic', topic: 'karma', type: 'when' }, O).timing == null, 'karma is read, never timed');
 console.log(fails ? fails + ' FAILED' : 'ALL PASSED'); process.exit(fails ? 1 : 0);

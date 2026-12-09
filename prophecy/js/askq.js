@@ -91,11 +91,11 @@
       re: /\b(court|case|legal|lawsuit|litigation|dispute|quarrel|enem(y|ies)|rival|opponent|win (the|my) case)\b|मुकदमा|कोर्ट|शत्रु|കേസ്|കോടതി|வழக்கு|எதிரி/i },
     { id: 'health', name: 'Health tendencies', house: 1, kar: 'Sun', j: 'GK', kp: { cusp: 1, favour: [1, 5, 11], negate: [6, 8, 12], src: 'KP Reader III (health 1, 5, 11; illness 6, 8, 12)' }, nadi: 'Sun',
       re: /\b(health|healthy|ill(ness)?|sick|disease|recover\w*|surgery|operation|hospital|fitness)\b|स्वास्थ्य|सेहत|बीमारी|ആരോഗ്യ|രോഗ|உடல்நல|நோய்/i },
-    { id: 'fame', name: 'Name and fame', house: 10, kar: 'Sun', life: 'lq-fame',
+    { id: 'fame', name: 'Name and fame', house: 10, kar: 'Sun', j: 'AmK', kp: { cusp: 1, favour: [10, 11], src: 'KP Reader III (honour, prestige and a public rise: 10, 11)' }, nadi: 'Sun', life: 'lq-fame',
       re: /\b(fam(e|ous)|popular|recogni\w*|celebrity|name and fame|well[- ]known|reputation)\b|प्रसिद्ध|मशहूर|പ്രശസ്ത|புகழ்/i },
-    { id: 'power', name: 'Honours, office and power', house: 10, kar: 'Sun', life: 'lq-power',
+    { id: 'power', name: 'Honours, office and power', house: 10, kar: 'Sun', j: 'AmK', kp: { cusp: 10, favour: [6, 10, 11], src: 'KP Reader III (honours and awards 10, 11; rise in service and elections 6, 10, 11)' }, nadi: 'Sun', life: 'lq-power',
       re: /\b(award|honou?r|politic\w*|minister|mla|\bmp\b|election|power(ful)?|high position|officer|collector)\b|राजनीति|मंत्री|पुरस्कार|രാഷ്ട്രീയ|அரசியல்/i },
-    { id: 'spiritual', name: 'The spiritual life', house: 12, kar: 'Ketu', life: 'lq-spirit',
+    { id: 'spiritual', name: 'The spiritual life', house: 12, kar: 'Ketu', nadi: 'Ketu', life: 'lq-spirit',
       re: /\b(spiritual\w*|moksha|liberation|meditat\w*|sanyas\w*|enlighten\w*|guru|god|devotion|bhakti)\b|आध्यात्म|मोक्ष|ആത്മീയ|ஆன்மீக/i },
     { id: 'pilgrimage', name: 'Pilgrimage', house: 9, kar: 'Ketu', kp: { cusp: 9, favour: [3, 9, 12], src: 'KP (long journeys 3, 9, 12)' }, nadi: 'Ketu',
       re: /\b(pilgrimage|teerth|tirth|kashi|sabarimala|tirupati|char dham|haj|temple visit)\b|तीर्थ|തീർത്ഥ|யாத்திரை/i },
@@ -194,7 +194,7 @@
     var now = o.now || Date.now(), age = (now - ch.utcMs) / YEAR;
     var spec = t.ev || { ev: t.id, house: t.house, karaka: t.kar, jkar: t.j || null, kpset: t.kp ? t.kp.favour : null, nadi: t.nadi || null, range: [Math.max(0, Math.floor(age)), Math.min(90, Math.floor(age) + 30)], horizonYears: I.horizon || 30 };
     if (typeof spec === 'string' && I.horizon) spec = { ev: spec, house: t.house, karaka: t.kar, jkar: t.j || null, kpset: (t.kp && t.kp.favour) || { marriage: [2, 7, 11], child: [2, 5, 11], career: [2, 6, 10, 11], home: [4, 11, 12] }[t.ev], nadi: null, range: [Math.max(0, Math.floor(age)), Math.floor(age) + 30], horizonYears: I.horizon };
-    if (I.type === 'when' || I.horizon) {
+    if ((I.type === 'when' || I.horizon) && t.id !== 'karma') {   // karma is read, not timed
       var ctx = new L1.Ctx(ch, o.kp, o.jm, o.gender); ctx.nd = o.nd; ctx.ndApi = o.ndApi;
       try { out.timing = L1.windows(ctx, spec, now); } catch (e) { out.timing = null; }
     }

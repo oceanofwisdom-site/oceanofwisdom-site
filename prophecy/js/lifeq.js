@@ -82,8 +82,9 @@
   };
   Ctx.prototype.kpr = function (ms, ev) {
     if (!this.kp) return null;
+    var need = S(ev).kpset; if (!need) return null;   // no KP rule for this event: KP takes no part
     var va = this.vimAt(ms); if (!va[0]) return false;
-    var need = S(ev).kpset, a = this.kp.sig[va[0]].filter(function (h) { return has(need, h); }), b = this.kp.sig[va[1]].filter(function (h) { return has(need, h); });
+    var a = this.kp.sig[va[0]].filter(function (h) { return has(need, h); }), b = this.kp.sig[va[1]].filter(function (h) { return has(need, h); });
     return b.length >= 2 && a.length >= 1 ? va[1] + ' signifies houses ' + b.join(', ') + ' and ' + va[0] + ' house ' + a.join(', ') + ' of ' + need.join(', ') : false;
   };
   Ctx.prototype.nj = function (ms, ev) {
