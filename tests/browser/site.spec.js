@@ -109,7 +109,7 @@ test('all Classical Languages Atlas routes load with a document language and glo
 test('shared navigation dropdowns open exclusively and close with Escape or outside click', async ({ page }) => {
   await page.goto('/');
   const dropdowns = page.locator('#oow-nav .oow-nav-dd');
-  await expect(dropdowns).toHaveCount(2);
+  await expect(dropdowns).toHaveCount(3); // Sacred Wisdom, Gurukul, About
   const first = dropdowns.nth(0), second = dropdowns.nth(1);
   const menuButton = page.locator('#oow-global-brand .oow-ico-menu');
   if (await menuButton.isVisible()) {
@@ -158,15 +158,22 @@ test('shared navigation remains usable across desktop, tablet and mobile widths'
   }
 });
 
-test('homepage exposes the current tool-first engine launch links', async ({ page }) => {
+test('homepage leads with the Prophecy Engine and still launches the Gurukul engines', async ({ page }) => {
   await page.goto('/');
+  const main = page.locator('#oow-page-content');
+  await expect(main.getByRole('heading', { level: 1, name: 'The Prophecy Engine' })).toBeVisible();
+  await expect(main.getByRole('link', { name: 'Begin your reading' }).first()).toHaveAttribute('href', '/prophecy/');
+  await expect(main.getByRole('link', { name: /Match two charts/ })).toHaveAttribute('href', '/prophecy/match.html');
   for (const [label, href] of [
-    ['World Economic Power & Development Explorer', '/world-economic-power.html'],
-    ['World Ancient Languages & Living Scripts', '/world-ancient-languages.html'],
-    ['Millennial Sustainable Building Simulator', '/millennial-building-simulator.html']
+    ['World Economic Power', '/world-economic-power.html'],
+    ['World Ancient Languages', '/world-ancient-languages.html'],
+    ['Building Simulator', '/millennial-building-simulator.html']
   ]) {
-    await expect(page.getByRole('link', { name: new RegExp(label, 'i') })).toHaveAttribute('href', href);
+    await expect(main.locator('#gurukul').getByRole('link', { name: label, exact: true })).toHaveAttribute('href', href);
   }
+  // The audit's protected destinations remain reachable from the homepage.
+  await expect(main.locator('a[href="/calendar/"]').first()).toBeVisible();
+  await expect(main.locator('a[href="/tools.html"]').first()).toBeVisible();
 });
 
 test('primary navigation exposes the current site sections and tradition links', async ({ page }) => {
@@ -175,19 +182,25 @@ test('primary navigation exposes the current site sections and tradition links',
   const menuButton = page.locator('#oow-global-brand .oow-ico-menu');
   if (await menuButton.isVisible()) await menuButton.click();
   for (const [label, href] of [
-    ['Tools', '/tools.html'],
-    ['Pilgrimage Atlas', '/sacred-india-pilgrimage-map.html'],
-    ['Sacred Calendar', '/sacred-calendar.html']
+    ['Prophecy Engine', '/prophecy/'],
+    ['Jyotish Guide', '/jyotish/'],
+    ['Calendar', '/calendar/']
   ]) {
-    await expect(nav.getByRole('link', {name:label})).toHaveAttribute('href', href);
+    await expect(nav.getByRole('link', {name:label, exact:true})).toHaveAttribute('href', href);
   }
-  const traditionsButton = nav.getByRole('button', {name:'Traditions'});
-  await expect(traditionsButton).toBeVisible();
-  await traditionsButton.click();
-  const traditions = traditionsButton.locator('xpath=..');
-  for (const href of ['/hinduism.html','/buddhism.html','/jainism.html','/sikhism.html','/islam.html','/christianity.html','/zoroastrianism.html']) {
-    await expect(traditions.locator(`.oow-nav-ddmenu a[href="${href}"]`)).toHaveCount(1);
+  const wisdomButton = nav.getByRole('button', {name:'Sacred Wisdom'});
+  await expect(wisdomButton).toBeVisible();
+  await wisdomButton.click();
+  const wisdom = wisdomButton.locator('xpath=..');
+  await expect(wisdom).toHaveClass(/open/);
+  for (const href of ['/sacred-calendar.html','/sacred-india-pilgrimage-map.html','/hinduism.html','/buddhism.html','/jainism.html','/sikhism.html','/islam.html','/christianity.html','/zoroastrianism.html']) {
+    await expect(wisdom.locator(`.oow-nav-ddmenu a[href="${href}"]`).first()).toBeAttached();
   }
+  const gurukulButton = nav.getByRole('button', {name:'Gurukul'});
+  await gurukulButton.click();
+  const gurukul = gurukulButton.locator('xpath=..');
+  await expect(gurukul).toHaveClass(/open/);
+  await expect(gurukul.locator('.oow-nav-ddmenu a[href="/tools.html"]')).toBeVisible();
 });
 
 test('question-page scroll cues target the current main content', async ({ page }) => {
