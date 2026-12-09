@@ -51,7 +51,9 @@
 
   function chartOf(p) {
     var d = p.date.split('-'), t = p.time.split(':');
-    return C.chart({ y: +d[0], m: +d[1], d: +d[2], hh: +t[0], mi: +t[1], lat: p.place.lat, lon: p.place.lon, tz: p.place.tz });
+    // Old Indian clocks follow Lahiri's table by the state of the birthplace (calc.js birthOffsetMinutes).
+    return C.chart({ y: +d[0], m: +d[1], d: +d[2], hh: +t[0], mi: +t[1], lat: p.place.lat, lon: p.place.lon, tz: p.place.tz,
+      region: p.place.prov ? C.indiaRegion(p.place.prov) : 'india' });
   }
 
   function run(e) {

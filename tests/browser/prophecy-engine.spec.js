@@ -55,6 +55,30 @@ test('a full reading, with the divisional charts and each life area in its own c
   expect(errors, 'uncaught JavaScript errors').toEqual([]);
 });
 
+test('old Indian clocks: the question appears for a 1935 Kolkata birth and the chart uses Calcutta time', async ({ page }) => {
+  test.setTimeout(120000);
+  await page.goto('/prophecy/');
+  await page.fill('#f-date', '1990-02-20');
+  await page.locator('#f-place').click();
+  await page.locator('#f-place').pressSequentially('Kolkata', { delay: 30 });
+  await page.locator('#pe-results button').first().click();
+  await expect(page.locator('#pe-clock-row')).toBeHidden();
+  await page.fill('#f-date', '1935-03-01');
+  await page.fill('#f-time', '06:00');
+  await expect(page.locator('#pe-clock-row')).toBeVisible();
+  await expect(page.locator('#f-clock')).toHaveValue('auto');
+  await page.locator('label:has(input[name="gender"][value="female"])').click();
+  await page.locator('#pe-next').click();
+  await page.locator('label:has(input[name="level"][value="reserved"])').click();
+  await page.locator('#pe-next').click();
+  await expect(page.locator('#pe-summary')).toContainText('The clock in official use then');
+  await page.locator('#pe-next').click();
+  await page.locator('#pe-ready:not([disabled])').waitFor({ timeout: 20000 });
+  await page.evaluate(() => document.getElementById('pe-ready').click());
+  await page.locator('#pe-rd-body:not([hidden])').waitFor({ timeout: 30000 });
+  await expect(page.locator('#pe-r-meta')).toContainText('UTC+5:53:20');
+});
+
 test('without an exact birth time the higher divisional charts are not read', async ({ page }) => {
   test.setTimeout(120000);
   await makeReading(page, { acc: 'unknown', level: 'reserved' });

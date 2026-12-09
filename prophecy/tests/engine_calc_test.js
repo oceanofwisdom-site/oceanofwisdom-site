@@ -18,7 +18,9 @@ for (const r of ref) {
     worst = Math.max(worst, diff(sp[k], r.P[k]) * 60);
     if (Math.floor(sp[k] / 30) !== Math.floor(r.P[k] / 30)) signMiss++;
   }
-  if (Math.floor(sp.Moon / (360 / 27)) !== Math.floor(r.P.Moon / (360 / 27))) nakMiss++;
+  // A Moon within 0.05' of a nakshatra edge is beyond what two ephemerides can settle (one 1963 chart sits 0.2" from it).
+  const edge = Math.min(sp.Moon % (360 / 27), 360 / 27 - sp.Moon % (360 / 27)) * 60;
+  if (edge > 0.05 && Math.floor(sp.Moon / (360 / 27)) !== Math.floor(r.P.Moon / (360 / 27))) nakMiss++;
   worstAsc = Math.max(worstAsc, diff(asc, r.asc) * 60);
   if (Math.floor(asc / 30) !== Math.floor(r.asc / 30)) signMiss++;
 }
@@ -43,9 +45,50 @@ ok(Math.abs(arc.dasha.balanceYears - 1.57) < 0.01 && Math.abs(arc.dasha.balanceY
 ok(C.zoneOffsetMinutes(Date.UTC(1943, 5, 1), 'Asia/Kolkata') === 390, 'India war time 1943: +6:30');
 ok(C.zoneOffsetMinutes(Date.UTC(1970, 5, 1), 'Europe/London') === 60, 'British Standard Time 1970: +1:00');
 
+// 3b. Old Indian clocks follow N.C. Lahiri, Tables of Ascendants, "Changes in the timings in India" (p. v).
+const offIN = (y, m, d, lon, region, clock) => C.birthOffsetMinutes({ y, m, d, lon, tz: 'Asia/Kolkata', region, clock });
+ok(offIN(1930, 6, 1, 76.95, 'india') === 330 && offIN(1930, 6, 1, 88.36, 'bengal') === 353 + 20 / 60, '1930: I.S.T. in Kerala; Calcutta time (I.S.T. + 23 m) in Bengal');
+ok(offIN(1942, 1, 10, 76.95, 'india') === 330 && offIN(1942, 1, 10, 88.36, 'bengal') === 390 && offIN(1942, 1, 10, 91.77, 'assam') === 390 && offIN(1941, 11, 15, 85.13, 'bihar') === 330, 'Oct 1941 - May 1942: Bengal time in Bengal and Assam only (Bihar from 1 Dec 1941)');
+ok(offIN(1943, 6, 1, 76.95, 'india') === 390 && offIN(1946, 6, 1, 76.95, 'india') === 330 && offIN(1946, 6, 1, 88.36, 'bengal') === 390 && offIN(1947, 9, 1, 88.36, 'bengal') === 330, 'war time 1942-45 everywhere; Bengal time in Bengal until 31 Aug 1947');
+ok(Math.abs(offIN(1890, 6, 1, 72.83, 'india') - 291.32) < 0.01 && offIN(1890, 6, 1, 72.83, 'india', 'madras') === 321 + 10 / 60, 'before 1906: local mean time of the town (Bombay 4 h 51 m), or Madras railway time if chosen');
+ok(C.birthOffsetMinutes({ y: 1990, m: 1, d: 1, lon: -74, tz: 'America/New_York' }) === null, 'outside South Asia the time-zone database decides');
+const kol = C.chart({ y: 1935, m: 3, d: 1, hh: 6, mi: 0, lat: 22.57, lon: 88.36, tz: 'Asia/Kolkata', region: 'bengal' });
+ok(kol.clockFixed && Math.abs(kol.offsetMinutes - 353.333) < 0.01 && kol.utcMs === Date.UTC(1935, 2, 1, 6, 0) - (353 * 60 + 20) * 1000, 'a 1935 Calcutta birth is read in Calcutta time');
+const sh = C.chart({ y: 1935, m: 3, d: 1, hh: 6, mi: 0, lat: 22.57, lon: 88.36, tz: 'Asia/Kolkata', region: 'bengal', shiftMs: 600000 });
+ok(sh.utcMs - kol.utcMs === 600000, 'shiftMs moves the moment and keeps the clock (used by the lagna stability check)');
+ok(Math.abs(C.zoneOffsetMinutes(Date.UTC(1850, 0, 1), 'Asia/Kolkata') - (353 + 28 / 60)) < 1e-9, 'old local-mean-time offsets keep their seconds (Calcutta 5 h 53 m 28 s in 1850)');
+
+// 3d. Clock changes: flagged, and the clock before the change is used.
+ok(C.clockChange(2021, 3, 14, 2, 30, 'America/New_York') === 'gap' && C.localToUtc(2021, 3, 14, 2, 30, 'America/New_York') === Date.UTC(2021, 2, 14, 7, 30), 'a skipped hour (New York, March 2021) is flagged and read on the old clock');
+ok(C.clockChange(1990, 10, 28, 1, 30, 'Europe/London') === 'overlap' && C.localToUtc(1990, 10, 28, 1, 30, 'Europe/London') === Date.UTC(1990, 9, 28, 0, 30), 'a repeated hour (London, October 1990) is flagged and read as its first occurrence');
+ok(C.clockChange(2021, 6, 1, 12, 0, 'America/New_York') === null && C.clockChange(1990, 6, 1, 12, 0, 'Asia/Kolkata') === null, 'ordinary times are not flagged');
+
+// 3c. Against the printed references the owner supplied.
+// Lahiri, Advance Ephemeris 1951-2050, p. 52: mean ayanamsa on Jan 0 (to 0.1').
+[[1950, 23, 9.5], [1970, 23, 26.3], [1990, 23, 43.0], [2000, 23, 51.4], [2010, 23, 59.8], [2030, 24, 16.6], [2050, 24, 33.3]].forEach(([y, d, m]) => {
+  const t = A.MakeTime(new Date(Date.UTC(y - 1, 11, 31))), got = C.lahiri(t.ut + 2451545) * 60;
+  ok(Math.abs(got - (d * 60 + m)) <= 0.1, `ayanamsa Jan 0 ${y}: ${Math.floor(got / 60)}°${(got % 60).toFixed(2)}' v Lahiri ${d}°${m}'`);
+});
+// Lahiri, Tables of Ascendants, worked examples 1-3 (published to the minute; the book interpolates its tables).
+[['Calcutta, 12 Jun 1947, 2:55 pm IST', Date.UTC(1947, 5, 12, 9, 25), 22 + 35 / 60, 88 + 22.5 / 60, 192 + 55 / 60],
+ ['16°43′N 74°14′E, 13 Apr 1908, 4:00 am IST', Date.UTC(1908, 3, 12, 22, 30), 16 + 43 / 60, 74 + 14 / 60, 315 + 39 / 60],
+ ['Cape Town, 1 Feb 1940, 10 pm (southern hemisphere)', Date.UTC(1940, 1, 1, 20, 0), -(33 + 56 / 60), 18 + 29 / 60, 156]].forEach(([n, ms, la, lo, want]) => {
+  const got = C.ascendant(A.MakeTime(new Date(ms)), la, lo);
+  ok(diff(got, want) * 60 < 2, `ascendant ${n}: ${(got % 30).toFixed(2)}° of sign ${Math.floor(got / 30) + 1} (Lahiri ${(want % 30).toFixed(2)}°; off ${(diff(got, want) * 60).toFixed(1)}')`);
+});
+// B.V. Raman, 110-Year Ephemeris: tropical longitudes at 12h GMT (rounded to the minute).
+const tropOf = (b, t) => { const v = A.RotateVector(A.Rotation_EQJ_ECT(t), A.GeoVector(b, t, true)); return (A.SphereFromVector(v).lon + 360) % 360; };
+[[1900, 1, 5, { Sun: '284 45', Mars: '287 20', Mercury: '264 59', Jupiter: '242 0', Venus: '311 58', Saturn: '268 14' }],
+ [1925, 4, 15, { Sun: '25 0', Mars: '74 25', Mercury: '30 17', Jupiter: '291 33', Venus: '22 47', Saturn: '222 13' }],
+ [1945, 1, 5, { Sun: '284 48', Mars: '269 46', Mercury: '263 17', Jupiter: '177 25', Venus: '329 39', Saturn: '96 43' }]].forEach(([y, m, d, want]) => {
+  const t = A.MakeTime(new Date(Date.UTC(y, m - 1, d, 12))); let w = 0;
+  for (const b in want) { const [dd, mm] = want[b].split(' ').map(Number); w = Math.max(w, diff(tropOf(b, t), dd + mm / 60) * 60); }
+  ok(w < 1.5, `Raman ${y}-${m}-${d}: six planets within ${w.toFixed(1)}' of the printed tropical longitudes`);
+});
+
 // 4. Dignities follow BPHS 3.49-54.
 ok(C.dignity('Sun', 10) === 'exalted' && C.dignity('Sun', 190) === 'debilitated' && C.dignity('Sun', 125) === 'moolatrikona', 'Sun exalted in Aries, debilitated in Libra, moolatrikona Leo 0-20');
-ok(C.dignity('Moon', 32) === 'exalted' && C.dignity('Moon', 40) === 'moolatrikona' && C.dignity('Mercury', 165) === 'exalted' && C.dignity('Mercury', 168) === 'moolatrikona' && C.dignity('Mercury', 175) === 'own sign', 'shared signs split by degree: Moon in Taurus (exalted to 4, then moolatrikona); Mercury in Virgo (exalted to 16, moolatrikona 16-20, then own sign)');
+ok(C.dignity('Moon', 32) === 'exalted' && C.dignity('Moon', 33.5) === 'moolatrikona' && C.dignity('Moon', 40) === 'moolatrikona' && C.dignity('Mercury', 164.9) === 'exalted' && C.dignity('Mercury', 165.5) === 'moolatrikona' && C.dignity('Mercury', 168) === 'moolatrikona' && C.dignity('Mercury', 175) === 'own sign', 'shared signs split by degree (BPHS 3.51-54): Moon in Taurus exalted in the first 3°, then moolatrikona; Mercury in Virgo exalted to 15°, moolatrikona 15°-20°, then own sign');
 
 console.log(fails ? fails + ' FAILED' : 'ALL PASSED');
 process.exit(fails ? 1 : 0);

@@ -73,7 +73,28 @@
       gender: (document.querySelector('input[name="gender"]:checked') || {}).value,
       status: (document.querySelector('input[name="status"]:checked') || {}).value || 'unsaid',
       level: (document.querySelector('input[name="level"]:checked') || {}).value,
-      remedies: $('f-remedies').checked, understand: $('f-understand').checked, adult: $('f-adult').checked };
+      remedies: $('f-remedies').checked, understand: $('f-understand').checked, adult: $('f-adult').checked,
+      clock: clockAsked(place, date) ? $('f-clock').value : 'auto' };
+  }
+  /* Old Indian clocks (calc.js birthOffsetMinutes): ask only for South Asian births before 1956. */
+  var SOUTH_ASIA = ['Asia/Kolkata', 'Asia/Calcutta', 'Asia/Karachi', 'Asia/Dhaka'];
+  function clockAsked(place, date) { return !!(place && date && SOUTH_ASIA.indexOf(place.tz) >= 0 && +date.slice(0, 4) < 1956); }
+  function updateClockRow() {
+    var manual = $('pe-manual').open && $('f-lat').value !== '' && $('f-lon').value !== '';
+    var place = manual ? { tz: $('f-tz').value } : state.place;
+    $('pe-clock-row').hidden = !clockAsked(place, $('f-date').value);
+  }
+  /* The province of 1941 that decides the clock: from the state in the place list, or the nearest listed town. */
+  function regionOf(place) {
+    if (!place || (place.tz !== 'Asia/Kolkata' && place.tz !== 'Asia/Calcutta')) return 'india';
+    if (place.prov) return C.indiaRegion(place.prov);
+    var best = null, bd = 1e9;
+    (cities || []).forEach(function (c) {
+      if (c.country !== 'India') return;
+      var d = Math.pow(c.lat - place.lat, 2) + Math.pow((c.lon - place.lon) * Math.cos(place.lat * Math.PI / 180), 2);
+      if (d < bd) { bd = d; best = c; }
+    });
+    return best && bd < 2.25 ? C.indiaRegion(best.prov) : 'india';   // within about 150 km
   }
   function error(msg) { var e = $('pe-error'); e.textContent = msg || ''; e.hidden = !msg; }
   function validate(step) {
@@ -102,13 +123,15 @@
     if (step === 3) summary();
     error('');
   }
+  var CLOCK_TXT = { auto: 'The clock in official use then', ist: 'Indian Standard Time', lmt: 'Local time of the birthplace', madras: 'Old railway (Madras) time', calcutta: 'Calcutta time' };
   function summary() {
     var v = readInput(), dl = $('pe-summary'), acc = { '0': 'to the minute', '15': 'within 15 minutes', '60': 'within an hour', '120': 'within two hours', unknown: 'not known (noon is used)' }[v.acc];
     var rows = [['Name', v.name || '(not given)'], ['Date of birth', fmtDate(v.date)], ['Time of birth', v.acc === 'unknown' ? 'Not known' : v.time + ', ' + acc],
       ['Place', v.place.manual ? coords(v.place.lat, v.place.lon) : placeLabel(v.place)], ['Time zone', v.place.tz],
+      clockAsked(v.place, v.date) ? ['Clock', CLOCK_TXT[v.clock] || CLOCK_TXT.auto] : null,
       ['Gender', { female: 'Female', male: 'Male', other: 'Not used' }[v.gender]], ['Married', { single: 'Not yet', married: 'Yes', unsaid: 'Not said' }[v.status]], ['Level', LEVEL[v.level]], ['Remedies', v.remedies ? 'Shown' : 'Not shown']];
     dl.innerHTML = '';
-    rows.forEach(function (r) { var d = document.createElement('div'); d.innerHTML = '<dt></dt><dd></dd>'; d.firstChild.textContent = r[0]; d.lastChild.textContent = r[1]; dl.appendChild(d); });
+    rows.filter(Boolean).forEach(function (r) { var d = document.createElement('div'); d.innerHTML = '<dt></dt><dd></dd>'; d.firstChild.textContent = r[0]; d.lastChild.textContent = r[1]; dl.appendChild(d); });
   }
   function fmtDate(iso) { var p = iso.split('-'); var d = new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])); return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }); }
 
@@ -127,7 +150,8 @@
   /* ---------- Compute and render ---------- */
   function compute(v) {
     var p = v.date.split('-'), t = v.time.split(':');
-    var input = { y: +p[0], m: +p[1], d: +p[2], hh: +t[0], mi: +t[1], lat: v.place.lat, lon: v.place.lon, tz: v.place.tz };
+    var input = { y: +p[0], m: +p[1], d: +p[2], hh: +t[0], mi: +t[1], lat: v.place.lat, lon: v.place.lon, tz: v.place.tz,
+      region: regionOf(v.place), clock: v.clock || 'auto' };
     var ch = C.chart(input), notes = [], lagnaStable = v.acc !== 'unknown';
     if (v.acc === '15' || v.acc === '60' || v.acc === '120') {
       var span = +v.acc * 60000, lo = shifted(input, -span), hi = shifted(input, span);
@@ -137,6 +161,8 @@
       notes.push(lagSet.length > 1 ? 'Your Lagna could be ' + lagSet.join(' or ') + ' within the time range you gave, so the houses may shift; everything else below is unaffected.' : 'Your Lagna stays ' + ch.ascendant.signName + ' across the whole time range you gave.');
       if (nakSet.length > 1) notes.push('The Moon changes nakshatra within your time range (' + nakSet.join(' / ') + '), which also changes the starting dasha.');
     }
+    var cc = ch.clockFixed ? null : C.clockChange(input.y, input.m, input.d, input.hh, input.mi, input.tz);
+    if (cc && v.acc !== 'unknown') notes.push(cc === 'overlap' ? 'Clocks went back that night, so ' + v.time + ' happened twice. The chart uses the first of the two; if the record means the second, the time was one hour later in absolute terms, so please check the Lagna.' : 'Clocks went forward that night, so ' + v.time + ' did not exist on the local clock. The chart reads it as if the clock had not yet changed; please check the time on the birth record.');
     if (v.acc === 'unknown') notes.push('Without a birth time the Lagna and houses cannot be known, so the chart uses the Moon\'s sign as the first house (Chandra Lagna), a classical alternative. The planets\' signs are certain unless one changed sign on that day; the Moon moves about 13° a day.');
     var W = window.OOWVarga, vg = null;
     if (W) {
@@ -146,11 +172,7 @@
     if (v.acc === 'unknown') ch = moonChart(ch);
     return { chart: ch, notes: notes, lagnaStable: lagnaStable, varga: vg };
   }
-  function shifted(input, ms) {
-    var utc = C.localToUtc(input.y, input.m, input.d, input.hh, input.mi, input.tz) + ms;
-    var off = C.zoneOffsetMinutes(utc, input.tz), d = new Date(utc + off * 60000);
-    return C.chart({ y: d.getUTCFullYear(), m: d.getUTCMonth() + 1, d: d.getUTCDate(), hh: d.getUTCHours(), mi: d.getUTCMinutes(), lat: input.lat, lon: input.lon, tz: input.tz });
-  }
+  function shifted(input, ms) { return C.chart(Object.assign({}, input, { shiftMs: ms })); }
   function moonChart(ch) {
     var moon = ch.planets[1], ms = moon.sign;
     var c = Object.assign({}, ch, { ascendant: Object.assign({}, ch.ascendant, { sign: ms, signName: C.SIGNS[ms], chandra: true }) });
@@ -164,7 +186,8 @@
     $('pe-r-level').textContent = LEVEL[v.level] + ' level · Vedic chart (sidereal)';
     $('pe-r-name').textContent = v.name || 'Your chart';
     var wd = N.weekdays[ch.panchanga.weekday][0];
-    var off = ch.offsetMinutes, offTxt = 'UTC' + (off >= 0 ? '+' : '−') + Math.floor(Math.abs(off) / 60) + (Math.abs(off) % 60 ? ':' + String(Math.abs(off) % 60).padStart(2, '0') : '');
+    var off = ch.offsetMinutes, sec = Math.round(Math.abs(off) * 60), hh = Math.floor(sec / 3600), mm = Math.floor(sec / 60) % 60, ss = sec % 60;
+    var offTxt = 'UTC' + (off >= 0 ? '+' : '−') + hh + (mm || ss ? ':' + String(mm).padStart(2, '0') : '') + (ss ? ':' + String(ss).padStart(2, '0') : '');
     $('pe-r-meta').textContent = 'Born ' + fmtDate(v.date) + (v.acc === 'unknown' ? ' (time not known)' : ' at ' + v.time) + ' · ' + (v.place.manual ? coords(v.place.lat, v.place.lon) : placeLabel(v.place) + ' (' + coords(v.place.lat, v.place.lon) + ')') + ' · ' + offTxt;
     var intent = $('f-intention').value.trim();
     $('pe-r-intention').hidden = !intent; $('pe-r-intention').textContent = intent ? 'Your intention: ' + intent : '';
@@ -1343,18 +1366,20 @@
   }
 
   /* ---------- Saved on this phone, locked with the visitor's passcode (prophecy/js/vault.js) ---------- */
-  var SAVE_FIELDS = ['name', 'date', 'time', 'acc', 'place', 'gender', 'status', 'level', 'remedies', 'understand', 'adult'];
+  var SAVE_FIELDS = ['name', 'date', 'time', 'acc', 'place', 'gender', 'status', 'level', 'remedies', 'understand', 'adult', 'clock'];
   function pick(v) { var o = {}; SAVE_FIELDS.forEach(function (k) { o[k] = v[k]; }); return o; }
   function setRadio(name, val) { var r = document.querySelector('input[name="' + name + '"][value="' + val + '"]'); if (r) { r.checked = true; r.dispatchEvent(new Event('change')); } }
   function fillForm(v) {
     $('f-name').value = v.name || ''; $('f-date').value = v.date; $('f-time').value = v.time;
     setRadio('acc', v.acc); setRadio('gender', v.gender); setRadio('status', v.status); setRadio('level', v.level);
     $('f-remedies').checked = !!v.remedies; $('f-understand').checked = !!v.understand; $('f-adult').checked = !!v.adult;
+    $('f-clock').value = v.clock || 'auto';
     if (v.place && v.place.manual) {
       state.place = null; $('pe-manual').open = true; $('f-lat').value = v.place.lat; $('f-lon').value = v.place.lon; $('f-tz').value = v.place.tz; $('f-place').value = '';
     } else if (v.place) {
       $('pe-manual').open = false; state.place = v.place; $('f-place').value = placeLabel(v.place); $('pe-placeinfo').textContent = coords(v.place.lat, v.place.lon) + ' · time zone ' + v.place.tz;
     }
+    updateClockRow();
   }
   function when(ms) { return new Date(ms).toLocaleString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', hour: 'numeric', minute: '2-digit' }); }
   function savedMsg(t) { var m = $('pe-saved-msg'); m.textContent = t || ''; m.hidden = !t; }
@@ -1405,6 +1430,8 @@
 
   function start() {
     fillZones();
+    var p1 = document.querySelector('[data-panel="1"]');
+    ['input', 'change', 'click', 'toggle'].forEach(function (ev) { p1.addEventListener(ev, function () { setTimeout(updateClockRow, 0); }, true); });
     skyNow();
     $('f-place').addEventListener('focus', loadCities);
     $('f-place').addEventListener('input', function () {
@@ -1452,7 +1479,7 @@
     // The owl's tips while filling in the questionnaire
     var TIPS = {
       'f-name': 'Your name is optional; it only appears at the top of your own report, on this device.',
-      'f-date': 'The date of birth as written on the birth record. The engine handles dates from 1800 to 2100 and the old time zones of each place.',
+      'f-date': 'The date of birth as written on the birth record. The engine handles dates from 1800 to 2100 and the old time zones of each place; for India before 1948 it follows N.C. Lahiri\'s table of the clocks then in use.',
       'f-time': FAQ.time, 'f-place': FAQ.place,
       acc: 'Be honest about how sure you are of the time. If the Lagna could change within that range, the reading says so, and rules that need it are left out rather than guessed.',
       gender: 'A few classical rules depend on gender. Choose "another identity, or prefer not to say" and those rules are simply left out.',

@@ -24,8 +24,9 @@
     'Purva Phalguni', 'Uttara Phalguni', 'Hasta', 'Chitra', 'Swati', 'Vishakha', 'Anuradha', 'Jyeshtha', 'Mula',
     'Purva Ashadha', 'Uttara Ashadha', 'Shravana', 'Dhanishta', 'Shatabhisha', 'Purva Bhadrapada', 'Uttara Bhadrapada', 'Revati'];
   // BPHS 3.49-54 (foundation.json): exaltation sign and degree; moolatrikona sign and degree range; own signs.
+  // 3.51-54: the Moon's moolatrikona is Taurus after the first 3° (exaltation); Mercury's is Virgo 15°-20°.
   var EXALT = { Sun: [0, 10], Moon: [1, 3], Mars: [9, 28], Mercury: [5, 15], Jupiter: [3, 5], Venus: [11, 27], Saturn: [6, 20] };
-  var MOOLA = { Sun: [4, 0, 20], Moon: [1, 4, 30], Mars: [0, 0, 12], Mercury: [5, 16, 20], Jupiter: [8, 0, 10], Venus: [6, 0, 15], Saturn: [10, 0, 20] };
+  var MOOLA = { Sun: [4, 0, 20], Moon: [1, 3, 30], Mars: [0, 0, 12], Mercury: [5, 15, 20], Jupiter: [8, 0, 10], Venus: [6, 0, 15], Saturn: [10, 0, 20] };
   var OWN = { Sun: [4], Moon: [3], Mars: [0, 7], Mercury: [2, 5], Jupiter: [8, 11], Venus: [1, 6], Saturn: [9, 10] };
   var NODE_DIGNITY = { Rahu: { exalt: 1, debil: 7, own: [10] }, Ketu: { exalt: 7, debil: 1, own: [7] } }; // BPHS 47.34-39
   // BPHS 3.55 natural relationships (foundation.json)
@@ -37,7 +38,9 @@
 
   function mod(a, n) { return ((a % n) + n) % n; }
   function jdOf(time) { return time.ut + 2451545.0; }
-  function lahiri(jd) { var t = (jd - 2451545.0) / 36525.0; return 23.85306 + (5029.0966 * t + 1.11113 * t * t) / 3600.0; }
+  // Lahiri (Chitra-paksha) ayanamsa: 23°51′25.5″ at J2000, which reproduces the mean ayanamsa of Jan 0 tabulated in
+  // Lahiri's Indian Ephemeris (Advance Ephemeris 1951-2050, p. 52) to 0.1′; the earlier 23.85306 ran 0.24′ low.
+  function lahiri(jd) { var t = (jd - 2451545.0) / 36525.0; return 23.857092 + (5029.0966 * t + 1.11113 * t * t) / 3600.0; }
   function meanNode(jd) { var t = (jd - 2451545.0) / 36525.0; return mod(125.0445479 - 1934.1362891 * t + 0.0020754 * t * t, 360); }
 
   /* Tropical longitude of date (true ecliptic and equinox of date), apparent position. */
@@ -69,15 +72,57 @@
     var f = new Intl.DateTimeFormat('en-US', { timeZone: tz, hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit' });
     var p = {}; f.formatToParts(new Date(utcMs)).forEach(function (x) { p[x.type] = x.value; });
     var asUtc = Date.UTC(+p.year, +p.month - 1, +p.day, +p.hour % 24, +p.minute, +p.second);
-    return Math.round((asUtc - utcMs) / 60000);
+    return (asUtc - Math.floor(utcMs / 1000) * 1000) / 60000;   // keeps the seconds of old local-mean-time offsets
   }
   /* Local wall-clock time in a zone -> UTC milliseconds. A fixed offset (minutes) may be given instead of a zone. */
   function localToUtc(y, m, d, hh, mi, tzOrOffset) {
     var naive = Date.UTC(y, m - 1, d, hh, mi, 0);
     if (typeof tzOrOffset === 'number') return naive - tzOrOffset * 60000;
+    // In a clock change (calc.clockChange) the clock before the change is used: the first of a repeated hour, and the
+    // old clock for an hour that was skipped.
+    var before = zoneOffsetMinutes(naive - 864e5 / 2, tzOrOffset);
+    if (before !== zoneOffsetMinutes(naive + 864e5 / 2, tzOrOffset) && clockChange(y, m, d, hh, mi, tzOrOffset)) return naive - before * 60000;
     var guess = naive - zoneOffsetMinutes(naive, tzOrOffset) * 60000;
     var off2 = zoneOffsetMinutes(guess, tzOrOffset);
     return naive - off2 * 60000;
+  }
+
+  /* Does a wall-clock time fall in a clock change? 'gap' = the time never existed (clocks went forward),
+     'overlap' = it happened twice (clocks went back); null otherwise. */
+  function clockChange(y, m, d, hh, mi, tz) {
+    if (typeof tz !== 'string') return null;
+    var naive = Date.UTC(y, m - 1, d, hh, mi, 0), o1 = zoneOffsetMinutes(naive - 864e5 / 2, tz), o2 = zoneOffsetMinutes(naive + 864e5 / 2, tz);
+    if (o1 === o2) return null;
+    var ok1 = zoneOffsetMinutes(naive - o1 * 60000, tz) === o1, ok2 = zoneOffsetMinutes(naive - o2 * 60000, tz) === o2;
+    return ok1 && ok2 ? 'overlap' : !ok1 && !ok2 ? 'gap' : null;
+  }
+
+  /* The clock behind a birth time recorded in India. N.C. Lahiri, Tables of Ascendants, "Changes in the timings in India"
+   * (p. v): each town kept its own local mean time until the present I.S.T. came in 1906; Calcutta and much of Bengal kept
+   * Calcutta time to the end of September 1941; Bengal time (I.S.T. + 1 h) ran in Bengal 1.10.41-14.5.42 and 1.9.42-31.8.47,
+   * in Assam 1.11.41-14.5.42 and in Bihar 1.12.41-14.5.42; all India was one hour ahead 1.9.42-14.10.45.
+   * Old Railway time was the local time of Madras, 5 h 21 m ahead of G.M.T. Returns minutes east of Greenwich. */
+  var IN_REGION = { 'West Bengal': 'bengal', Bihar: 'bihar', Jharkhand: 'bihar', Assam: 'assam', Meghalaya: 'assam', Mizoram: 'assam',
+    Nagaland: 'assam', 'Arunachal Pradesh': 'assam' };            // the provinces of 1941 in today's states
+  var CLOCKS = { ist: 330, madras: 321 + 10 / 60, calcutta: 353 + 20 / 60 };
+  function indiaRegion(state) { return IN_REGION[state] || 'india'; }
+  function lahiriIndiaOffset(y, m, d, lon, region) {
+    var n = y * 10000 + m * 100 + d;
+    if (n < 19060101) return lon * 4;
+    if (region === 'bengal') return n < 19411001 ? CLOCKS.calcutta : n <= 19420514 ? 390 : n <= 19420831 ? 330 : n <= 19470831 ? 390 : 330;
+    if (region === 'assam' && n >= 19411101 && n <= 19420514) return 390;
+    if (region === 'bihar' && n >= 19411201 && n <= 19420514) return 390;
+    return n >= 19420901 && n <= 19451014 ? 390 : 330;
+  }
+  /* Offset (minutes) to use for a birth, or null to use the time-zone database. input.clock: 'auto' (default), 'ist',
+   * 'lmt' (local mean time of the birthplace, e.g. Bombay time), 'madras' (old Railway time) or 'calcutta'. */
+  function birthOffsetMinutes(input) {
+    var c = input.clock;
+    if (c === 'lmt') return input.lon * 4;
+    if (CLOCKS[c] != null) return CLOCKS[c];
+    if (input.tz === 'Asia/Kolkata') return lahiriIndiaOffset(input.y, input.m, input.d, input.lon, input.region || 'india');
+    if ((input.tz === 'Asia/Karachi' || input.tz === 'Asia/Dhaka') && input.y * 10000 + input.m * 100 + input.d < 19060101) return input.lon * 4;
+    return null;
   }
 
   function nakshatraOf(lon) { var i = Math.floor(lon / NAK); return { index: i, name: NAKS[i], pada: Math.floor((lon % NAK) / (NAK / 4)) + 1, lord: DASHA_ORDER[i % 9] }; }
@@ -158,7 +203,7 @@
     var obs = new A.Observer(lat, lon, 0);
     var localMidnight = localToUtc.apply(null, ymdIn(utcMs, tz).concat([0, 0, tz]));
     var rise = A.SearchRiseSet('Sun', obs, +1, A.MakeTime(new Date(localMidnight)), 1.2);
-    var vdate = new Date(utcMs + zoneOffsetMinutes(utcMs, tz) * 60000);
+    var vdate = new Date(utcMs + (typeof tz === 'number' ? tz : zoneOffsetMinutes(utcMs, tz)) * 60000);
     var weekday = vdate.getUTCDay();
     var beforeSunrise = rise && utcMs < rise.date.getTime();
     if (beforeSunrise) weekday = (weekday + 6) % 7;
@@ -187,8 +232,9 @@
 
   /* The whole birth chart. input: {y,m,d,hh,mi, lat, lon, tz (IANA name) or offsetMinutes} */
   function chart(input) {
-    var zone = input.offsetMinutes != null ? input.offsetMinutes : input.tz;
-    var utcMs = localToUtc(input.y, input.m, input.d, input.hh, input.mi, zone);
+    var fixed = input.offsetMinutes != null ? input.offsetMinutes : birthOffsetMinutes(input);
+    var zone = fixed != null ? fixed : input.tz;
+    var utcMs = localToUtc(input.y, input.m, input.d, input.hh, input.mi, zone) + (input.shiftMs || 0);
     var time = A.MakeTime(new Date(utcMs));
     var sp = siderealPositions(time), P = sp.lon;
     var tNext = A.MakeTime(new Date(utcMs + DAY)), Pn = siderealPositions(tNext).lon;
@@ -204,7 +250,7 @@
         dignity: dignity(g, lon), signLord: SIGN_LORD[s] };
     });
     return {
-      utcMs: utcMs, offsetMinutes: input.offsetMinutes != null ? input.offsetMinutes : zoneOffsetMinutes(utcMs, input.tz),
+      utcMs: utcMs, offsetMinutes: fixed != null ? fixed : zoneOffsetMinutes(utcMs, input.tz), clockFixed: fixed != null,
       ayanamsa: sp.ayanamsa, ascendant: { lon: asc, sign: lagna, signName: SIGNS[lagna], deg: asc % 30, nakshatra: nakshatraOf(asc), lord: SIGN_LORD[lagna] },
       planets: planets, dasha: vimshottari(utcMs, P.Moon, 120, input.dashaMethod),
       panchanga: panchanga(utcMs, input.lat, input.lon, zone)
@@ -220,6 +266,6 @@
   }
 
   return { SIGNS: SIGNS, SIGN_LORD: SIGN_LORD, GRAHAS: GRAHAS, NAKS: NAKS, DASHA_ORDER: DASHA_ORDER, DASHA_YEARS: DASHA_YEARS,
-    lahiri: lahiri, siderealPositions: siderealPositions, ascendant: ascendant, localToUtc: localToUtc, zoneOffsetMinutes: zoneOffsetMinutes,
+    lahiri: lahiri, siderealPositions: siderealPositions, ascendant: ascendant, localToUtc: localToUtc, zoneOffsetMinutes: zoneOffsetMinutes, birthOffsetMinutes: birthOffsetMinutes, clockChange: clockChange, indiaRegion: indiaRegion,
     nakshatraOf: nakshatraOf, dignity: dignity, EXALT: EXALT, MOOLA: MOOLA, OWN: OWN, FRIENDS: FRIENDS, ENEMIES: ENEMIES, NODE_DIGNITY: NODE_DIGNITY, vimshottari: vimshottari, panchanga: panchanga, chart: chart, currentPeriod: currentPeriod };
 });

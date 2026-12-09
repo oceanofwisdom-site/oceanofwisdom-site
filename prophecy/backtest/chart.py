@@ -22,7 +22,7 @@ BODIES = {"Sun": ephem.Sun, "Moon": ephem.Moon, "Mars": ephem.Mars, "Mercury": e
 def lahiri(jd):
     """Lahiri ayanamsa in degrees: 23 deg 51' 11" at J2000 plus general precession (about 50.29"/yr)."""
     t = (jd - 2451545.0) / 36525.0
-    return 23.85306 + (5029.0966 * t + 1.11113 * t * t) / 3600.0
+    return 23.857092 + (5029.0966 * t + 1.11113 * t * t) / 3600.0
 
 
 def _jd(d):  # ephem.Date -> Julian day
