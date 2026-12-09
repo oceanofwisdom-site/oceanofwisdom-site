@@ -50,6 +50,7 @@ const ENGINE_ASSETS = [
   '/prophecy/js/names.js',
   '/prophecy/js/reading.js',
   '/prophecy/js/sky-ahead.js',
+  '/prophecy/js/varga.js',
   '/prophecy/js/vault.js',
   '/assets/sky/planets/jupiter-card.webp',
   '/assets/sky/planets/jupiter-surface.webp',

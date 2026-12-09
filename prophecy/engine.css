@@ -494,3 +494,23 @@ body .pe h1,body .pe h2,body .pe .pe-display{font-family:'Cinzel','Noto Sans','N
 .fx-lines i.dot{height:0;border-top:3px dotted;background:none}
 @media (max-width:520px){.fx-key{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .pe-fx .pe-pill.pe-level{min-height:0;padding-top:12px;padding-bottom:12px}
+/* Divisional charts (vargas) */
+.pe-vg-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.pe-vg-tabs .pe-ask-chip{min-width:52px;justify-content:center}
+.pe-vg-tabs .pe-vg-unsure{border-style:dashed}
+.pe-vg-view{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:start}
+.pe-vg-about h3{margin:0 0 6px;font-size:18px}
+.pe-vg-warn{color:#f0d58d!important}
+.pe-vg-grid{font-size:13px}
+.pe-vg-grid th,.pe-vg-grid td{padding:6px 5px;text-align:center;white-space:nowrap}
+.pe-vg-grid tbody th{text-align:left}
+.pe-vg-grid td.pe-vg-unsure{color:#8fa6b0;font-style:italic}
+.pe-vg-grid td.pe-vg-vargottama{text-decoration:underline;text-decoration-color:#6fe0d4;text-underline-offset:3px}
+.pe-vg-bars{list-style:none;margin:8px 0;padding:0;display:grid;gap:8px}
+.pe-vg-bars li{display:grid;grid-template-columns:90px minmax(0,1fr) auto;gap:10px;align-items:center;font-size:14px}
+.pe-vg-bars .bar{height:10px;border-radius:6px;background:rgba(240,213,141,.15);overflow:hidden}
+.pe-vg-bars .bar i{display:block;height:100%;background:linear-gradient(90deg,#6fe0d4,#f0d58d)}
+.pe-vg-bars .v{color:#cdd9e8;font-size:13px}
+.pe-vg-marriage{margin-top:10px;padding-top:10px;border-top:1px dashed rgba(240,213,141,.3)}
+.pe-vg-items small{color:#a9c3cf}
+@media (max-width:760px){.pe-vg-view{grid-template-columns:1fr}.pe-vg-bars li{grid-template-columns:72px minmax(0,1fr);}.pe-vg-bars .v{grid-column:1 / -1}}

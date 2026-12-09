@@ -107,7 +107,7 @@
         "other nine": 0.5
       }
     },
-    "engine_uses": "shodasa_varga (all 16 charts) for 'strong / weak' in the dasha and yoga rules",
+    "engine_uses": "shodasa_varga (all 16 charts), with the six-, seven- and ten-varga scores beside it, shown for each planet in the report's Divisional charts section (prophecy/js/varga.js, from 2026-12-09). 'Strong' and 'weak' in the dasha and yoga rules still come from dignity, combustion and house (decisions.json).",
     "meaning": {
       "below 5": "not able to give good results",
       "5–10": "some good results",

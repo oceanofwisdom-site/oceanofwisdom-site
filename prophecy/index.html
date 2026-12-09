@@ -176,6 +176,7 @@
 <label><input type="checkbox" value="chart" checked> Birth chart and Hindu calendar</label>
 <label><input type="checkbox" value="grahas" checked> Your nine grahas</label>
 <label><input type="checkbox" value="dasha"> Dasha periods</label>
+<label><input type="checkbox" value="vargas"> Divisional charts</label>
 <label><input type="checkbox" value="life" checked> Life questions</label>
 <label><input type="checkbox" value="questions" checked> Your own questions</label>
 <label><input type="checkbox" value="coming" checked> The next two years</label>
@@ -215,6 +216,19 @@
 <div class="pe-gallery" id="pe-gallery"></div>
 <div class="pe-card-head" style="margin-top:22px"><h3>In detail</h3><p>Sidereal positions, Lahiri ayanamsa</p></div>
 <div class="pe-table-wrap"><table class="pe-table"><thead><tr><th scope="col">Graha</th><th scope="col">Sign</th><th scope="col">Degree</th><th scope="col">Nakshatra · pada</th><th scope="col">House</th><th scope="col">Dignity</th><th scope="col">State</th></tr></thead><tbody id="pe-planets"></tbody></table></div>
+</div>
+
+<div class="pe-card pe-section" data-pdf="vargas" id="pe-vargas">
+<div class="pe-card-head"><h2>Divisional charts (vargas)</h2><p id="pe-vg-sub">The sixteen charts of BPHS chapter 6</p></div>
+<p class="pe-rd-note" style="margin-top:0">Each varga divides every sign into equal parts (the trimsamsa into five unequal ones) and places each planet again. BPHS gives each a use: the navamsa (D-9) the spouse and the strength of planets, the dasamsa (D-10) career, the saptamsa (D-7) children and so on. BPHS uses most of them to weigh a planet's strength; reading a varga as a chart of its own is later practice (K. N. Rao, Sanjay Rath). The higher vargas change within minutes, so each is checked across your birth-time window and marked where it could change.</p>
+<div class="pe-vg-tabs" id="pe-vg-tabs" role="group" aria-label="Choose a divisional chart"></div>
+<p class="pe-rd-note" style="margin-top:0">A dashed button means that chart's lagna could change within your birth-time window.</p>
+<div class="pe-vg-view"><div class="pe-chart pe-vg-chart" id="pe-vg-chart"></div><div class="pe-vg-about" id="pe-vg-about" aria-live="polite"></div></div>
+<h3 class="pe-rd-h" style="font-size:18px!important">All sixteen at a glance</h3>
+<div class="pe-table-wrap" id="pe-vg-table"></div>
+<h3 class="pe-rd-h" style="font-size:18px!important">Strength across the vargas (Vimshopaka)</h3>
+<div id="pe-vg-strength"></div>
+<div id="pe-vg-why"></div>
 </div>
 
 <div class="pe-card pe-section" data-pdf="dasha" id="pe-dasha">
@@ -337,6 +351,7 @@
 <script src="/prophecy/js/askq.js" defer></script>
 <script src="/prophecy/js/love.js" defer></script>
 <script src="/prophecy/js/coming.js" defer></script>
+<script src="/prophecy/js/varga.js" defer></script>
 <script src="/prophecy/js/vault.js" defer></script>
 <script src="/prophecy/js/app.js" defer></script>
 <script src="/prophecy/js/offline.js" defer></script>

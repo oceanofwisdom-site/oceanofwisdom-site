@@ -138,8 +138,13 @@
       if (nakSet.length > 1) notes.push('The Moon changes nakshatra within your time range (' + nakSet.join(' / ') + '), which also changes the starting dasha.');
     }
     if (v.acc === 'unknown') notes.push('Without a birth time the Lagna and houses cannot be known, so the chart uses the Moon\'s sign as the first house (Chandra Lagna), a classical alternative. The planets\' signs are certain unless one changed sign on that day; the Moon moves about 13° a day.');
+    var W = window.OOWVarga, vg = null;
+    if (W) {
+      var mins = W.WINDOW[v.acc] || 3, early = shifted(input, -mins * 60000), late = shifted(input, mins * 60000);
+      vg = { all: W.all(ch), stable: W.stability([early, ch, late]), mins: mins, unknown: v.acc === 'unknown' };
+    }
     if (v.acc === 'unknown') ch = moonChart(ch);
-    return { chart: ch, notes: notes, lagnaStable: lagnaStable };
+    return { chart: ch, notes: notes, lagnaStable: lagnaStable, varga: vg };
   }
   function shifted(input, ms) {
     var utc = C.localToUtc(input.y, input.m, input.d, input.hh, input.mi, input.tz) + ms;
@@ -165,7 +170,8 @@
     $('pe-r-intention').hidden = !intent; $('pe-r-intention').textContent = intent ? 'Your intention: ' + intent : '';
     $('pe-r-uncertain').hidden = !res.notes.length; $('pe-r-uncertain').textContent = res.notes.join(' ');
     $('pe-r-ayan').textContent = 'Lahiri ayanamsa ' + V.dm(ch.ayanamsa);
-    drawChart(); drawPanchanga(); drawKeys(); drawPlanets(); drawDasha();
+    state.varga = res.varga; state.vgKey = state.vgKey || 'D9';
+    drawChart(); drawPanchanga(); drawKeys(); drawPlanets(); drawVargas(); drawDasha();
     drawReading(v, res);
     // The name stays out of the tab title, which Google's page translator would read; it is used only as the PDF's name.
     document.title = 'Your chart · The Prophecy Engine'; state.printTitle = 'Prophecy Engine · ' + (v.name || 'Your chart');
@@ -255,6 +261,67 @@
       g.appendChild(d);
     });
   }
+  /* ---------- Divisional charts (vargas): prophecy/js/varga.js ---------- */
+  var VG_POINTS = ['Lagna', 'Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn', 'Rahu', 'Ketu'];
+  function drawVargas() {
+    var W = window.OOWVarga, G = state.varga, box = $('pe-vargas');
+    if (!W || !G) { if (box) box.hidden = true; return; }
+    box.hidden = false;
+    var L = state.lang, unk = G.unknown;
+    $('pe-vg-sub').textContent = unk ? 'Without a birth time the lagna of every varga is unknown; the planets are shown where they stay the same through the day.' : 'Checked across your birth-time window of ' + G.mins + ' minutes either side';
+    // Tabs
+    var tabs = $('pe-vg-tabs'); tabs.innerHTML = '';
+    W.LIST.forEach(function (d) {
+      var b = h('button', 'pe-ask-chip', d.key); b.type = 'button'; b.title = d.name + ': ' + d.use; b.setAttribute('aria-pressed', String(d.key === state.vgKey));
+      var unsteady = !unk && !G.stable[d.key].Lagna;
+      if (unsteady) { b.classList.add('pe-vg-unsure'); b.title += ' (its lagna could change within your birth-time window)'; }
+      b.addEventListener('click', function () { state.vgKey = d.key; drawVargas(); });
+      tabs.appendChild(b);
+    });
+    // The chosen varga as a chart
+    var d = W.LIST.filter(function (x) { return x.key === state.vgKey; })[0];
+    V.render($('pe-vg-chart'), W.asChart(state.chart, G.all, d.key), state.style, L);
+    var moving = VG_POINTS.filter(function (p) { return G.stable[d.key][p] === false && !(unk && p === 'Lagna'); });
+    var ab = $('pe-vg-about'); ab.innerHTML = '';
+    ab.appendChild(h('h3', null, d.key + ' · ' + d.name));
+    ab.appendChild(h('p', null, 'Its use in BPHS: ' + d.use + '.'));
+    ab.appendChild(h('p', moving.length ? 'pe-rd-note pe-vg-warn' : 'pe-rd-note', unk && d.key !== 'D1' ? 'Its lagna needs a birth time; only the planets that stay in one sign through the day are reliable here.' :
+      moving.length ? 'Could change within your birth-time window: ' + moving.join(', ') + '. Read those with caution, or not at all.' : 'Stable across your birth-time window.'));
+    // All sixteen at a glance
+    var t = h('table', 'pe-table pe-vg-grid'), hr = h('tr'); hr.appendChild(h('th', null, ''));
+    W.LIST.forEach(function (x) { var th = h('th', null, x.key); th.setAttribute('scope', 'col'); th.title = x.name; hr.appendChild(th); });
+    var th0 = h('thead'); th0.appendChild(hr); t.appendChild(th0); var tb = h('tbody');
+    VG_POINTS.forEach(function (p) {
+      var tr = h('tr'), rh = h('th', null, p === 'Lagna' ? 'Lagna' : N.planets[p][L]); rh.setAttribute('scope', 'row'); tr.appendChild(rh);
+      W.LIST.forEach(function (x) {
+        var sgn = G.all[x.key][p], sure = G.stable[x.key][p] !== false && !(unk && p === 'Lagna');
+        var td = h('td', sure ? '' : 'pe-vg-unsure', C.SIGNS[sgn].slice(0, 3) + (sure ? '' : '?'));
+        td.title = (p === 'Lagna' ? 'Lagna' : p) + ' in ' + C.SIGNS[sgn] + ' in the ' + x.name + (sure ? '' : ': could change within your birth-time window');
+        if (x.key === 'D9' && G.all.D1[p] === sgn) td.classList.add('pe-vg-vargottama');
+        tr.appendChild(td);
+      });
+      tb.appendChild(tr);
+    });
+    t.appendChild(tb); var tw = $('pe-vg-table'); tw.innerHTML = ''; tw.appendChild(t);
+    var vgo = W.vargottama(G.all).filter(function (p) { return G.stable.D9[p] !== false && !(unk && p === 'Lagna'); });
+    tw.appendChild(h('p', 'pe-rd-note', 'A "?" marks a sign that could change within your birth-time window. ' + (vgo.length ? 'Vargottama (the same sign in the rashi and the navamsa, underlined in the D9 column): ' + vgo.join(', ') + '.' : 'No point is vargottama (the same sign in the rashi and the navamsa).')));
+    // Vimshopaka
+    var vm = W.vimshopaka(G.all, 'shodasa'), sh = W.vimshopaka(G.all, 'shad'), sp = W.vimshopaka(G.all, 'sapta'), ds = W.vimshopaka(G.all, 'dasa');
+    var sbox = $('pe-vg-strength'); sbox.innerHTML = '';
+    var ul = h('ul', 'pe-vg-bars');
+    Object.keys(vm).forEach(function (p) {
+      var li = h('li'), lab = h('span', 'n', N.planets[p][L]), bar = h('span', 'bar'), fill = h('i'); fill.style.width = (vm[p].total / 20 * 100).toFixed(1) + '%'; bar.appendChild(fill);
+      var shaky = ['D10', 'D16', 'D20', 'D24', 'D27', 'D30', 'D40', 'D45', 'D60'].some(function (k) { return G.stable[k][p] === false; });
+      li.appendChild(lab); li.appendChild(bar); li.appendChild(h('span', 'v', vm[p].total.toFixed(1) + ' / 20 · ' + vm[p].band + (shaky ? ' (approximate)' : '')));
+      li.title = 'Six vargas ' + sh[p].total.toFixed(1) + ', seven ' + sp[p].total.toFixed(1) + ', ten ' + ds[p].total.toFixed(1) + ', sixteen ' + vm[p].total.toFixed(1);
+      ul.appendChild(li);
+    });
+    sbox.appendChild(ul);
+    sbox.appendChild(h('p', 'pe-rd-note', 'Each planet scores by its compound friendship with the lord of the sign it falls in, in all sixteen vargas, weighted as BPHS gives (the navamsa and shashtiamsa count most). BPHS 7.30-32: above 15 wholly favourable results in its periods, 10-15 middling, 5-10 some good results, below 5 weak. "Approximate" means a higher varga could change within your birth-time window. Tap a row for the six-, seven- and ten-varga scores.'));
+    var wy = $('pe-vg-why'); wy.innerHTML = '';
+    wy.appendChild(why(['The sixteen vargas and their uses: BPHS 6.5-41 and 7.1-8. Vimshopaka strength: BPHS 7.17-32, with compound friendship from BPHS 3.55-56 (natural relationship plus position in the rashi chart). The engine\'s "strong" and "weak" in the dasha verses still come from dignity, combustion and house, as recorded in its design; Vimshopaka is shown here beside them. Checked against an independent implementation at 2,952 positions. These make the reading fuller and more traditional; they are not shown to make it more accurate.'], 'BPHS chapters 3, 6 and 7', '/jyotish/houses.html'));
+  }
+
   function drawPlanets() {
     drawGallery();
     var tb = $('pe-planets'), L = state.lang; tb.innerHTML = '';
@@ -782,6 +849,17 @@
       if (M.early.length || M.late.length) { cm.appendChild(h('p', null, 'Early or late')); cm.appendChild(list(M.early.concat(M.late))); }
       if (M.timing) { cm.appendChild(h('p', null, v.status === 'unsaid' ? 'When (if you are not yet married): the windows where the traditions agree' : 'When: the windows where the traditions agree')); cm.appendChild(ruler(M.timing, birth)); }
       else cm.appendChild(h('p', 'pe-rd-note', 'You said you are married, so no marriage timing is shown; the lines above describe what the texts see for the partnership.'));
+      if (state.varga && window.OOWVarga) {
+        var NM = window.OOWVarga.navamsaMarriage(state.chart, state.varga.all, { level: v.level, lagnaKnown: !!(state.reading && state.reading.lagnaKnown) && !state.varga.unknown, stable: state.varga.stable });
+        var LEAN = { supports: 'supports the marriage promise', 'mostly supports': 'mostly supports the marriage promise', mixed: 'is mixed', 'mostly cautions': 'mostly asks for patience', cautions: v.level === 'reserved' ? 'asks for patience' : 'cautions: delay or effort', quiet: 'adds nothing either way' };
+        var nv = h('div', 'pe-vg-marriage'); nv.id = 'lq-marriage-d9';
+        nv.appendChild(h('p', null, 'The navamsa (D-9), the chart BPHS gives to the spouse, ' + LEAN[NM.lean] + '.'));
+        if (NM.facts.length) nv.appendChild(list(NM.facts));
+        if (NM.items.length) { var ul9 = h('ul', 'pe-vg-items'); NM.items.forEach(function (it) { var li = h('li', it.tone === '+' ? 'good' : it.tone === '-' ? 'mixed' : '', it.text + ' '); li.appendChild(h('small', null, '(' + it.src + ')')); ul9.appendChild(li); }); nv.appendChild(ul9); }
+        if (NM.unsure.length) nv.appendChild(h('p', 'pe-rd-note', 'Not read, because it could change within your birth-time window: ' + NM.unsure.join(', ') + '.'));
+        nv.appendChild(h('p', 'pe-rd-note', 'The navamsa is shown beside the four votes above, not counted in them. See every varga under "Divisional charts".'));
+        cm.appendChild(nv);
+      }
       cm.appendChild(why(['Promise: the 7th house (Parashara), the 7th cusp sub-lord (KP Reader IV), the upapada (Jaimini, BPHS 30) and the partner\'s karaka (Nadi). Each tradition casts one vote; the label counts them.'], 'BPHS; KP Reader IV; BPHS 30, 33; Bhrigu Nandi Nadi', '/jyotish/matching.html'));
       var best = M.timing && M.timing.best.length ? M.timing.best.slice().sort(function (a, b) { return b.max - a.max; })[0] : null;
       tiles.push(['Marriage', M.label.split(':')[0] + (best ? '; strongest window at age ' + Math.floor(best.ageFrom) + '–' + Math.floor(best.ageTo) : ''), 'lq-marriage']);
@@ -1316,10 +1394,10 @@
     $('pe-edit').addEventListener('click', function () { skyNow(); $('pe-result').hidden = true; $('pe-hero').hidden = false; $('pe-form-wrap').hidden = false; $('pe-save').textContent = 'Save on this phone'; go(1); savedRender(); window.scrollTo({ top: 0 }); });
     setupPdf(); askSetup(); saveSetup();
     document.querySelectorAll('[data-style]').forEach(function (b) {
-      b.addEventListener('click', function () { state.style = b.dataset.style; document.querySelectorAll('[data-style]').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); }); drawChart(); });
+      b.addEventListener('click', function () { state.style = b.dataset.style; document.querySelectorAll('[data-style]').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); }); drawChart(); drawVargas(); });
     });
     document.querySelectorAll('[data-plang]').forEach(function (b) {
-      b.addEventListener('click', function () { state.lang = +b.dataset.plang; document.querySelectorAll('[data-plang]').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); }); drawChart(); drawPanchanga(); drawKeys(); drawPlanets(); drawDasha(); });
+      b.addEventListener('click', function () { state.lang = +b.dataset.plang; document.querySelectorAll('[data-plang]').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); }); drawChart(); drawVargas(); drawPanchanga(); drawKeys(); drawPlanets(); drawDasha(); });
     });
     document.querySelectorAll('[data-faq]').forEach(function (b) {
       b.addEventListener('click', function () {

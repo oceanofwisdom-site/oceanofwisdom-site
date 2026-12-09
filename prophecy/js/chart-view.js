@@ -172,7 +172,7 @@
   function planet(p, x, y, L, scale, small) {
     var w = el('span', 'pe-planet', 'left:' + pct(x) + ';top:' + pct(y));
     var sz = el('span', 'pe-scale', 'transform:scale(' + scale.toFixed(3) + ')');
-    var tip = N.planets[p.name][0] + ' · ' + N.signs[p.sign][0] + ' ' + dm(p.deg) + (p.retrograde ? ' · retrograde' : '');
+    var tip = N.planets[p.name][0] + ' · ' + N.signs[p.sign][0] + (p.deg == null ? '' : ' ' + dm(p.deg)) + (p.retrograde ? ' · retrograde' : '');
     w.title = tip;
     var orbit = el('span', 'pl-orbit' + (p.retrograde ? ' pl-retro' : '')); // clockwise when direct, anticlockwise when retrograde
     var counter = el('span', 'pl-counter');
@@ -188,7 +188,7 @@
   function dm(deg) { var d = Math.floor(deg), m = Math.floor((deg - d) * 60); return d + '°' + (m < 10 ? '0' : '') + m + '′'; }
 
   function describe(chart, L) {
-    return 'Birth chart. Lagna ' + N.signs[chart.ascendant.sign][0] + '. ' + chart.planets.map(function (p) {
+    return (chart.label ? 'Divisional chart ' + chart.label : 'Birth chart') + '. Lagna ' + N.signs[chart.ascendant.sign][0] + '. ' + chart.planets.map(function (p) {
       return N.planets[p.name][0] + ' in ' + N.signs[p.sign][0] + ', house ' + p.house;
     }).join('; ') + '.';
   }
