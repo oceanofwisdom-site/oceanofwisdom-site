@@ -871,6 +871,28 @@
       var nxt = ahead.filter(function (p) { return p.kind === 'commitment' || p.kind === 'reunion'; })[0];
       res.textContent = b.text + (nxt ? ' The next period of commitment: ' + monthYear(nxt.start) + ' – ' + monthYear(nxt.end) + '.' : '') + ' This reads your chart only; it says nothing about the other person.';
     });
+    // A relationship that ended: asked gently, read only if the visitor answers yes
+    c.appendChild(h('p', null, 'Has a relationship you cared about ended before?'));
+    var eq = h('div', 'pe-love-ask'), ef = h('div', 'pe-love-now'), eres = h('p', null, '');
+    ef.hidden = true; eres.id = 'pe-love-endres';
+    var elab = h('label', null, 'When did it end? (optional) '), ein = h('input'); ein.type = 'month'; ein.id = 'pe-love-end'; ein.max = new Date().toISOString().slice(0, 7);
+    elab.setAttribute('for', 'pe-love-end'); ef.appendChild(elab); ef.appendChild(ein);
+    var ego = h('button', 'pe-btn', 'Read this'); ego.type = 'button'; ego.id = 'pe-love-endgo'; ef.appendChild(ego);
+    [['yes', 'Yes'], ['no', 'No'], ['skip', 'Prefer not to say']].forEach(function (o2) {
+      var b = h('button', 'pe-ask-chip', o2[1]); b.type = 'button'; b.setAttribute('aria-pressed', 'false');
+      b.addEventListener('click', function () {
+        [].forEach.call(eq.querySelectorAll('button'), function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+        ef.hidden = o2[0] !== 'yes'; eres.textContent = '';
+        if (o2[0] === 'yes') ein.focus();
+      });
+      eq.appendChild(b);
+    });
+    c.appendChild(eq); c.appendChild(ef); c.appendChild(eres);
+    ego.addEventListener('click', function () {
+      var ms = ein.value ? Date.parse(ein.value + '-15T00:00:00Z') : null, Mk = state.life && state.life.marriage;
+      var r = window.OOWLove.ending(T, ms, Mk ? Mk.kind : [], v.level, Date.now());
+      eres.textContent = r.text + ' Your answer stays on this device.';
+    });
     // Love marriage signs, and what the engine will not judge
     var M = state.life && state.life.marriage;
     if (M && M.kind.length) { c.appendChild(h('p', null, 'Love or arranged: what the texts say')); c.appendChild(list(M.kind.map(function (k) { return k.text; }))); }

@@ -99,5 +99,29 @@
     return { period: p, text: text };
   }
 
-  return { timeline: timeline, calibrate: calibrate, beginning: beginning };
+  // A relationship that ended. The texts read the period it ended in, and the chart's own signs of a love marriage
+  // (KP Reader IV: the 5th or 9th with the marriage houses; Jaimini; Nadi), which a past ending does not change.
+  // No classical text says that a past heartbreak itself makes a love marriage more likely; the engine says so plainly.
+  function ending(T, ms, kinds, level, now) {
+    if (!T.periods) return null;
+    var out = [], reserved = level === 'reserved';
+    if (ms) {
+      var p = T.periods.filter(function (x) { return ms >= x.start && ms < x.end; })[0];
+      out.push(!p ? 'It ended in a period the texts do not single out for relationships.'
+        : { strain: reserved ? 'It ended in a testing period, when the texts expect relationships to ask for patience.' : 'It ended in a period of strain (KP Reader IV: 1, 6, 10, 12 with the marriage houses), when the texts expect separations.',
+            reunion: 'It ended in a period that holds both distance and renewal: KP Reader IV reads a separation that can be followed by reunion while the marriage houses remain.',
+            commitment: 'It ended in a period the texts read as one of commitment; endings then are often a step toward a lasting bond.',
+            romance: 'It ended in a period of romance: the texts read affection then, not yet commitment.' }[p.kind]);
+      if (p && p.karmic.length) out.push('That period is ruled by ' + p.karmic.join(' and ') + ', tied to love: a popular reading calls such a connection karmic, one that teaches something.');
+    }
+    var love = (kinds || []).filter(function (k) { return /love marriage|meet yourself|far away|another country|abroad|different or unconventional/i.test(k.text); });
+    out.push(love.length ? 'Your chart\'s own signs of a love marriage still stand: ' + love.map(function (k) { return k.text.split(' (')[0].replace(/\.$/, ''); }).join('; ') + '. The texts read these from the chart itself, and a past ending does not cancel them.'
+      : 'The texts do not single out a love marriage in your chart; they read a partner who comes through family or introductions. A past ending does not change that reading either way.');
+    var next = T.periods.filter(function (x) { return x.end > (now || Date.now()) && (x.kind === 'commitment' || x.kind === 'reunion'); })[0];
+    if (next) out.push('The next period of commitment: ' + new Date(next.start).toLocaleDateString('en-GB', { month: 'short', year: 'numeric', timeZone: 'UTC' }) + ' – ' + new Date(next.end).toLocaleDateString('en-GB', { month: 'short', year: 'numeric', timeZone: 'UTC' }) + '.');
+    out.push('No classical text says that a past heartbreak itself makes a love marriage more likely: the engine reads only what your chart shows.');
+    return { period: ms ? T.periods.filter(function (x) { return ms >= x.start && ms < x.end; })[0] || null : null, loveSigns: love.length, next: next || null, text: out.join(' ') };
+  }
+
+  return { timeline: timeline, calibrate: calibrate, beginning: beginning, ending: ending };
 });

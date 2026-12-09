@@ -40,4 +40,17 @@ const quiet = Lv.beginning(T, runs[0].ch.utcMs + 1 * YEAR, 'candid');
 ok(!quiet.period && /do not single out/.test(quiet.text), 'a beginning outside every listed period is called quiet, not good or bad');
 const all = JSON.stringify(runs.map(r => r.T)) + JSON.stringify(b);
 ok(!/\b(violent|cheat\w*|affair|unfaithful|fidelity|death|die|divorce)\b/i.test(all), 'no violence, cheating, affair, fidelity, death or divorce wording');
+// A relationship that ended
+const strainP = T.periods.find(p => p.kind === 'strain'), loveKinds = [{ text: 'KP: a love marriage, with someone you meet yourself (Venus, the deciding sub-lord, rules house 5).' }];
+const e0 = Lv.ending(T, null, [], 'candid', now);
+ok(e0 && /do not single out a love marriage/.test(e0.text) && /No classical text says that a past heartbreak itself makes a love marriage more likely/.test(e0.text), 'without a date: the chart\'s own love-marriage reading, and the honest note that a past heartbreak changes nothing in the texts');
+const e1 = Lv.ending(T, null, loveKinds, 'candid', now);
+ok(e1.loveSigns === 1 && /still stand/.test(e1.text), 'love-marriage signs in the chart are named and said to still stand');
+if (strainP) {
+  const e2 = Lv.ending(T, strainP.start + 864e5, [], 'candid', now), e3 = Lv.ending(T, strainP.start + 864e5, [], 'reserved', now);
+  ok(e2.period === strainP && /period of strain/.test(e2.text), 'an ending inside a strain period is read from that period');
+  ok(!/strain/.test(e3.text) && /testing period/.test(e3.text), 'Reserved: gentle wording, no "strain"');
+}
+ok(Lv.ending(T, runs[0].ch.utcMs + 1 * YEAR, [], 'candid', now).period === null, 'an ending outside every listed period is not read as good or bad');
+ok([e0, e1].every(e => !/\b(death|die|cheat|unfaithful|fault|blame)\b/i.test(e.text)), 'no blame, fidelity or death words');
 console.log(fails ? fails + ' FAILED' : 'ALL PASSED'); process.exit(fails ? 1 : 0);

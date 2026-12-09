@@ -189,7 +189,7 @@
     if (same) { out.verdict = same.verdict; out.label = same.label; out.count = same.count; }
     if (t.id === 'health') { out.label = { yes: 'The texts see good resilience', 'yes-effort': 'Good resilience, with periods that ask for care', mixed: 'Mixed: some periods ask for care', obstacles: reserved ? 'Periods that ask for care; look after yourself' : 'The texts see periods of strain on health', unknown: 'Not enough to judge' }[ty.verdict]; out.notes.push('These are tendencies only, never a diagnosis; please see a doctor for any concern.'); }
     if (t.id === 'speculation') out.notes.push('This is never a tip to buy or sell anything.');
-    if (t.id === 'love') out.notes.push('For your relationship periods, past and ahead, which were karmic, and whether your current relationship began in a period of commitment, see Love life over time above.');
+    if (t.id === 'love') out.notes.push('For your relationship periods, past and ahead, which were karmic, and whether your current relationship began in a period of commitment, and what a past relationship that ended means for marrying the person you love, see Love life over time above.');
     // Timing
     var now = o.now || Date.now(), age = (now - ch.utcMs) / YEAR;
     var spec = t.ev || { ev: t.id, house: t.house, karaka: t.kar, jkar: t.j || null, kpset: t.kp ? t.kp.favour : null, nadi: t.nadi || null, range: [Math.max(0, Math.floor(age)), Math.min(90, Math.floor(age) + 30)], horizonYears: I.horizon || 30 };
