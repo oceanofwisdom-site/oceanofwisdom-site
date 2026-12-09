@@ -471,7 +471,8 @@
       '<select class="owlg-lang" aria-label="Language"></select>' +
       '<button class="owlg-mute" type="button" aria-label="Voice on or off"></button>' +
       '<button class="owlg-x" type="button" aria-label="Close">✕</button></div>' +
-      '<div class="owlg-log" aria-live="polite"></div>' +
+      // On the Prophecy Engine pages the conversation can hold a visitor's own questions: keep it out of Google's page translator.
+      '<div class="owlg-log' + (/^\/prophecy\//.test(location.pathname) ? ' notranslate" translate="no' : '') + '" aria-live="polite"></div>' +
       '<div class="owlg-chips notranslate" translate="no"><button type="button" class="owlg-tour"></button><button type="button" class="owlg-page"></button></div>' +
       '<div class="owlg-note notranslate" translate="no"></div>' +
       '<form class="owlg-form notranslate" translate="no"><input type="text" autocomplete="off" aria-label="Your question" placeholder="Type or speak…">' +

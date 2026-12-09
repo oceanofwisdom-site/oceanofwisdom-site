@@ -47,8 +47,8 @@
 <div class="pe-field pe-place">
 <label for="f-place">Place of birth <small>Type a town or city; the list works offline</small></label>
 <input type="text" id="f-place" autocomplete="off" placeholder="e.g. Thiruvananthapuram" role="combobox" aria-expanded="false" aria-controls="pe-results" aria-autocomplete="list">
-<ul class="pe-results" id="pe-results" role="listbox" hidden></ul>
-<p class="pe-placeinfo" id="pe-placeinfo" aria-live="polite"></p>
+<ul class="pe-results notranslate" translate="no" id="pe-results" role="listbox" hidden></ul>
+<p class="pe-placeinfo notranslate" translate="no" id="pe-placeinfo" aria-live="polite"></p>
 </div>
 <details class="pe-full pe-manual" id="pe-manual">
 <summary style="cursor:pointer;color:#6fe0d4;font-size:14px">My town is not in the list: enter coordinates</summary>
@@ -94,7 +94,7 @@
 </div>
 
 <div data-panel="3" hidden>
-<dl class="pe-summary" id="pe-summary"></dl>
+<dl class="pe-summary notranslate" translate="no" id="pe-summary"></dl>
 </div>
 
 <p class="pe-error" id="pe-error" role="alert" hidden></p>
@@ -139,7 +139,7 @@
 <div class="pe-print-head" aria-hidden="true"><b>Ocean of Wisdom · The Prophecy Engine</b>Your birth chart, and what the classical Jyotish texts say about it. Computed on your own device: nothing was sent or stored. oceanofwisdom.site/prophecy</div>
 <div class="pe-card pe-result-head">
 <img src="/images/prophecy/sri-yantra.jpg" alt="" aria-hidden="true">
-<div><p style="margin:0;color:#6fe0d4;font-size:13px;letter-spacing:.14em;text-transform:uppercase" id="pe-r-level"></p><h2 id="pe-r-name" style="font-size:clamp(24px,3vw,34px)"></h2><p class="pe-meta" id="pe-r-meta"></p><p class="pe-meta" id="pe-r-intention" hidden></p></div>
+<div><p style="margin:0;color:#6fe0d4;font-size:13px;letter-spacing:.14em;text-transform:uppercase" id="pe-r-level"></p><h2 class="notranslate" translate="no" id="pe-r-name" style="font-size:clamp(24px,3vw,34px)"></h2><p class="pe-meta notranslate" translate="no" id="pe-r-meta"></p><p class="pe-meta" id="pe-r-intention" hidden></p></div>
 <div class="pe-head-actions"><button type="button" class="pe-btn" id="pe-pdf" aria-expanded="false" aria-controls="pe-pdf-pick"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 4v11m0 0l-5-5m5 5l5-5M5 20h14"/></svg>Download PDF</button><button type="button" class="pe-btn ghost" id="pe-edit">Change details</button></div>
 </div>
 <div class="pe-card pe-pdf-pick" id="pe-pdf-pick" hidden>

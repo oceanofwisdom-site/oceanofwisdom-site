@@ -167,7 +167,8 @@
     $('pe-r-ayan').textContent = 'Lahiri ayanamsa ' + V.dm(ch.ayanamsa);
     drawChart(); drawPanchanga(); drawKeys(); drawPlanets(); drawDasha();
     drawReading(v, res);
-    document.title = 'Prophecy Engine · ' + (v.name || 'Your chart');
+    // The name stays out of the tab title, which Google's page translator would read; it is used only as the PDF's name.
+    document.title = 'Your chart · The Prophecy Engine'; state.printTitle = 'Prophecy Engine · ' + (v.name || 'Your chart');
     void wd;
   }
   function drawChart() { V.render($('pe-chart'), state.chart, state.style, state.lang); }
@@ -478,8 +479,8 @@
 
   // The PDF carries every source: open all the 'Why?' notes while printing, then put them back.
   var openedForPrint = [];
-  window.addEventListener('beforeprint', function () { var pd = $('pe-print-date'); if (pd) pd.textContent = 'Printed ' + new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) + '.'; openedForPrint = [].slice.call(document.querySelectorAll('.pe-why:not([open]), .pe-method:not([open]):not(.pe-kp-tables)')); openedForPrint.forEach(function (d) { d.open = true; }); });
-  window.addEventListener('afterprint', function () { openedForPrint.forEach(function (d) { d.open = false; }); openedForPrint = []; });
+  window.addEventListener('beforeprint', function () { if (state.printTitle) document.title = state.printTitle; var pd = $('pe-print-date'); if (pd) pd.textContent = 'Printed ' + new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) + '.'; openedForPrint = [].slice.call(document.querySelectorAll('.pe-why:not([open]), .pe-method:not([open]):not(.pe-kp-tables)')); openedForPrint.forEach(function (d) { d.open = true; }); });
+  window.addEventListener('afterprint', function () { if (state.printTitle) document.title = 'Your chart · The Prophecy Engine'; openedForPrint.forEach(function (d) { d.open = false; }); openedForPrint = []; });
 
   /* ---------- The owl's help mode: answers from the visitor's own reading, on this device only ---------- */
   var OWL_TERMS = [
@@ -695,7 +696,7 @@
   function askCard(q, a, I) {
     var list = $('pe-ask-list'), n = (state.asked || []).length;
     var c = h('article', 'pe-rd-item pe-ask-item' + (a ? '' : ' refuse')); c.id = a ? 'ask-' + n : 'ask-r-' + Date.now();
-    var qh = h('p', 'pe-ask-q'); qh.appendChild(h('span', 'pe-ask-owl', '🦉')); qh.appendChild(h('b', null, (a ? n + '. ' : '') + q)); c.appendChild(qh);
+    var qh = h('p', 'pe-ask-q'); qh.appendChild(h('span', 'pe-ask-owl', '🦉')); var qb = h('b', 'notranslate', (a ? n + '. ' : '') + q); qb.setAttribute('translate', 'no'); qh.appendChild(qb); c.appendChild(qh);
     if (!a) { c.appendChild(h('p', null, I.text)); c.appendChild(h('p', 'pe-rd-note', 'You could ask instead: ' + I.instead)); list.appendChild(c); return c; }
     c.appendChild(h('h4', null, a.name + ({ when: ' · when', which: ' · which', where: ' · where' }[a.type] || '')));
     var hd = h('div', 'pe-lq-head'); hd.appendChild(h('span', 'pe-badge-big ' + ({ yes: 'good', 'yes-effort': 'mixed', mixed: 'mixed', obstacles: 'bad' }[a.verdict] || ''), a.label)); hd.appendChild(h('span', 'when', a.count)); c.appendChild(hd);
@@ -1134,7 +1135,7 @@
     skyHost(function (gap) {
       var sky = gap.querySelector('.pe-sky');
       if (!sky) { sky = document.createElement('div'); sky.className = 'pe-sky'; gap.appendChild(sky); gap.classList.add('pe-sky-gap'); }
-      var L = state.lang, html = '<p class="pe-sky-title"><b></b><span></span></p><div class="pe-sky-band" role="img"><div class="pe-sky-lanes">';
+      var L = state.lang, html = '<p class="pe-sky-title"><b></b><span class="notranslate" translate="no"></span></p><div class="pe-sky-band notranslate" translate="no" role="img"><div class="pe-sky-lanes">';
       var pts = SKY_ORDER.map(function (n) { return { n: n, x: lon[n] / 360 * 100 }; }).sort(function (a, b) { return a.x - b.x; });
       // Planets close together stack upwards in up to four lanes; a fifth or more steps a little to the side.
       var laneEnd = [-99, -99, -99, -99];
