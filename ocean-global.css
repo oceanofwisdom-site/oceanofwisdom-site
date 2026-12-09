@@ -381,3 +381,19 @@ html body{top:0!important}
 /* Related-topics panels on older pages: links readable on the dark panel */
 #oow-related-topics a{color:#7fe6dc;text-decoration:underline;text-underline-offset:2px}
 #oow-related-topics a:hover,#oow-related-topics a:focus-visible{color:#f0d58d}
+/* Enlargeable pictures on the Gurukul pages */
+.oow-enlarge{display:inline-flex;align-items:center;gap:4px;margin:8px 4px 2px;padding:6px 12px;border-radius:999px;border:1px solid rgba(216,173,67,.6);background:#0e3d45;color:#f0d58d;font:600 13px/1.2 'Noto Sans',sans-serif;cursor:pointer}
+.oow-enlarge:hover,.oow-enlarge:focus-visible{background:#f0d58d;color:#0a3339;outline:2px solid #f0d58d;outline-offset:2px}
+@media print{.oow-enlarge{display:none}}
+/* In-between widths (small laptops, landscape tablets): the full menu fits by tightening its spacing */
+@media(min-width:861px) and (max-width:1120px){
+ #oow-global-brand .oow-brandbar{gap:8px}
+ .oow-nav{gap:1px}
+ .oow-nav>a,.oow-nav-ddbtn{padding:9px 7px;font-size:13px}
+ .oow-nav-ddbtn::after{margin-left:0}
+ .oow-ico{width:40px;height:40px}
+ .oow-brand-home img{width:48px;height:48px}
+}
+@media(min-width:861px) and (max-width:940px){.oow-nav>a,.oow-nav-ddbtn{padding:9px 5px;font-size:12.5px}.oow-ico-group{gap:4px}}
+/* Phone menu: always ends inside the screen and scrolls within itself */
+@media(max-width:860px){.oow-nav-open .oow-nav{box-sizing:border-box;max-height:calc(100vh - 116px);max-height:calc(100dvh - 116px);overscroll-behavior:contain}}

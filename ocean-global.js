@@ -144,6 +144,21 @@ if(!document.body.hasAttribute('data-oow-no-footer')){
   if(existing&&existing.parentNode){existing.parentNode.replaceChild(f,existing);}else{document.body.appendChild(f);}
 }
 
+/* ---- Enlargeable pictures: a real "Enlarge" button inside each (it replaces the page's corner badge), instead of the whole picture acting as a button.
+   The page's own click handler on the picture still opens the large view (the button's click reaches it). ---- */
+(function(){
+  document.querySelectorAll('figure.diagram-card[role="button"],article.lang-visual-card[role="button"]').forEach(function(fig){
+    var what=(fig.getAttribute('aria-label')||'').replace(/^Enlarge\s*/i,'').replace(/^(diagram|chart|illustration)\s*:?\s*/i,'').trim();
+    fig.removeAttribute('role');fig.removeAttribute('tabindex');fig.removeAttribute('aria-label');
+    if(fig.querySelector('.oow-enlarge'))return;
+    var b=document.createElement('button');b.type='button';
+    var badge=fig.querySelector('span.dc-zoom');if(badge)badge.hidden=true;
+    b.className='oow-enlarge';b.textContent='\u2922 Enlarge';fig.appendChild(b);
+    if(what)b.title='Enlarge: '+what;
+    b.addEventListener('keydown',function(e){e.stopPropagation();});
+  });
+})();
+
 /* ---- Ministers point up to the king: a short link to the Prophecy Engine above the footer ---- */
 (function(){
   var p=location.pathname, MIN=/^\/(jyotish\/|calendar\/|sacred-calendar\.html|ancient-cosmology\.html|surya-siddhanta\.html)/;

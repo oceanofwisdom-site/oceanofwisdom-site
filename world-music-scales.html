@@ -60,7 +60,7 @@
 #mus .k .ks{font-size:clamp(9px,1.2vw,12px);line-height:1.15;opacity:.85;text-align:center;margin-top:2px;white-space:nowrap;display:block}
 #mus .bk .kn{font-size:clamp(10px,1.35vw,15px)}
 #mus .bk .ks{font-size:clamp(8px,.95vw,11px);letter-spacing:-.02em}
-#mus .k .kk{font-size:9.5px;opacity:.55;margin-top:3px;font-family:monospace}
+#mus .k .kk{font-size:9.5px;opacity:.55;margin-top:3px;font-family:monospace}.kk::after{content:attr(data-kk)}
 #mus .wk.out{background:linear-gradient(180deg,#d9d1bd,#c3b99f)!important;color:#7b6c4e!important}
 #mus .bk.out{background:linear-gradient(180deg,#5d544c,#3a332d)!important;color:#bdb19a!important}
 #mus .k.home::before{content:"";position:absolute;top:8px;left:50%;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:#d8ad43;box-shadow:0 0 0 2px #fff3}
@@ -658,8 +658,8 @@ function renderKeys(){const g=gamut(),octs=narrow()?1:2,list=[];
   b.className='k '+(k.n.b?'bk':'wk')+(isIn?'':' out')+(isIn&&k.n.c===homeCents()?' home':'');
   const f=freqFor(k.n.c,k.oct);b.dataset.c=k.n.c;b.dataset.o=k.oct;
   const keyChar=k.n.b?(BKEYS[bkIdx]||''):(WKEYS[wkIdx]||'');if(k.n.b)bkIdx++;else wkIdx++;
-  b.dataset.key=keyChar;b.setAttribute('aria-label',lab.n+(lab.s?' ('+lab.s+')':'')+', '+f.toFixed(1)+' hertz'+(isIn?'':', outside this scale'));
-  b.innerHTML='<span class="kn">'+esc(lab.n)+'</span>'+(lab.s?'<span class="ks">'+esc(lab.s)+'</span>':'')+(keyChar&&!('ontouchstart' in window)?'<span class="kk">'+esc(keyChar.toUpperCase())+'</span>':'');
+  b.dataset.key=keyChar;b.setAttribute('aria-label',lab.n+(lab.s?' '+lab.s:'')+', '+f.toFixed(1)+' hertz'+(keyChar&&!('ontouchstart' in window)?', computer key '+keyChar.toUpperCase():'')+(isIn?'':', outside this scale'));
+  b.innerHTML='<span class="kn">'+esc(lab.n)+'</span>'+(lab.s?' <span class="ks">'+esc(lab.s)+'</span>':'')+(keyChar&&!('ontouchstart' in window)?'<span class="kk" data-kk="'+esc(keyChar.toUpperCase())+'"></span>':'');
   if(k.n.b){gapBlacks.push(b);}else{placeBlacks();wi++;}
   kb.appendChild(b);keyEls.push(b);});
  placeBlacks();fitLabels();
