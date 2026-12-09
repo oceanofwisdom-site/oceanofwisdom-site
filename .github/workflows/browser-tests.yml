@@ -23,6 +23,10 @@ jobs:
           node-version: 20
       - name: Install test dependencies
         run: npm install
+      - name: Run the Prophecy Engine's calculation and rule tests
+        run: |
+          for f in prophecy/tests/*_test.js; do echo "== $f"; node "$f" > /tmp/out.txt || { cat /tmp/out.txt; exit 1; }; tail -1 /tmp/out.txt; done
+          python3 prophecy/tests/rules_test.py | tail -1
       - name: Install Chromium and WebKit
         run: npx playwright install --with-deps chromium webkit
       - name: Run desktop, laptop, Android and iOS-emulation tests
