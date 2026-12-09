@@ -397,3 +397,13 @@ html body{top:0!important}
 @media(min-width:861px) and (max-width:940px){.oow-nav>a,.oow-nav-ddbtn{padding:9px 5px;font-size:12.5px}.oow-ico-group{gap:4px}}
 /* Phone menu: always ends inside the screen and scrolls within itself */
 @media(max-width:860px){.oow-nav-open .oow-nav{box-sizing:border-box;max-height:calc(100vh - 116px);max-height:calc(100dvh - 116px);overscroll-behavior:contain}}
+/* Key-fact cards that lead to a section: the whole card is tappable, with a small "Read →" */
+.oow-keyfacts .kf:has(.kf-go){position:relative;transition:border-color .15s ease,transform .15s ease,background .15s ease}
+.oow-keyfacts .kf:has(.kf-go):hover,.oow-keyfacts .kf:has(.kf-go):focus-within{border-color:#d8ad43;background:#145560;transform:translateY(-2px)}
+.oow-keyfacts .kf-go{display:block;width:max-content;margin-top:8px;color:#f0d58d;font-size:13px;font-weight:700;text-decoration:none;white-space:nowrap}
+.oow-keyfacts .kf-go::after{content:"";position:absolute;inset:0;border-radius:inherit}
+.oow-keyfacts .kf-go:focus-visible{outline:none}
+.oow-keyfacts .kf:has(.kf-go:focus-visible){outline:2px solid #f0d58d;outline-offset:2px}
+.oow-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+/* Headings reached by a link stop just below the sticky menu */
+h2[id],h3[id]{scroll-margin-top:110px}
