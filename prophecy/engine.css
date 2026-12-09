@@ -514,3 +514,4 @@ body .pe h1,body .pe h2,body .pe .pe-display{font-family:'Cinzel','Noto Sans','N
 .pe-vg-marriage{margin-top:10px;padding-top:10px;border-top:1px dashed rgba(240,213,141,.3)}
 .pe-vg-items small{color:#a9c3cf}
 @media (max-width:760px){.pe-vg-view{grid-template-columns:1fr}.pe-vg-bars li{grid-template-columns:72px minmax(0,1fr);}.pe-vg-bars .v{grid-column:1 / -1}}
+.pe-vg-line{margin:10px 0 6px;padding:8px 10px;border-left:3px solid rgba(111,224,212,.6);background:rgba(7,37,41,.5);border-radius:0 10px 10px 0;font-size:14px}

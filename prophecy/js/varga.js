@@ -82,7 +82,7 @@
     return out;
   }
   // The birth-time window for the engine's accuracy choices, in minutes either side
-  var WINDOW = { '0': 3, '15': 15, '60': 60, '120': 120, unknown: 720 };
+  var WINDOW = { '0': 2, '15': 15, '60': 60, '120': 120, unknown: 720 };
 
   /* ---------- Vimshopaka strength (BPHS 7.17-32) ----------
      In each varga a planet scores by its compound relationship with the lord of the sign it occupies there:
@@ -173,6 +173,76 @@
     return { facts: facts, items: items, lean: lean, unsure: unsure, L7: L7 };
   }
 
+  /* ---------- Each area of life in its own divisional chart (step 5) ----------
+     Which varga serves which area: BPHS 6-7 and Rath, Timing of Events II.7. How the matching house is judged:
+     Phaladeepika XV.1-5 (text-verified), applied inside the varga. Reading a varga as a chart of its own is later
+     practice (school choice); the report says so. The career chart also uses Rath's dasamsa rules (TOE XIII, II.7).
+     A house that stands for people (children, parents, siblings) is never read as loss: only "asks for care". */
+  var AREAS = [
+    { id: 'career', name: 'Career', key: 'D10', house: 10, karaka: 'Sun', card: 'lq-work' },
+    { id: 'children', name: 'Children', key: 'D7', house: 5, karaka: 'Jupiter', people: true, card: 'lq-children' },
+    { id: 'home', name: 'Home and property', key: 'D4', house: 4, karaka: 'Mars', card: 'lq-home' },
+    { id: 'learning', name: 'Learning', key: 'D24', house: 4, karaka: 'Mercury', card: 'lq-learning' },
+    { id: 'father', name: 'Father', key: 'D12', house: 9, karaka: 'Sun', people: true },
+    { id: 'mother', name: 'Mother', key: 'D12', house: 4, karaka: 'Moon', people: true },
+    { id: 'siblings', name: 'Siblings', key: 'D3', house: 3, karaka: 'Mars', people: true },
+    { id: 'vehicles', name: 'Vehicles and comforts', key: 'D16', house: 4, karaka: 'Venus', card: 'lq-vehicles' },
+    { id: 'spiritual', name: 'Spiritual life', key: 'D20', house: 9, karaka: 'Jupiter', card: 'lq-spirit' }
+  ];
+  var NAT_BENEFIC = ['Jupiter', 'Venus', 'Mercury', 'Moon'], NAT_MALEFIC = ['Sun', 'Mars', 'Saturn', 'Rahu', 'Ketu'];
+  var CAREER_FIELD = { Sun: 'politics or public service', Mars: 'police, intelligence or the armed forces', Jupiter: 'law, judging, teaching of dharma or astrology',
+    Mercury: 'business, writing, publishing or trade', Venus: 'entertainment, the arts or beauty', Saturn: 'heavy or practical, hands-on work', Rahu: 'imports and foreign trade', Ketu: 'exports' };
+  function dignityIn(p, sg) {
+    if (!C.EXALT[p]) return 'none';
+    if (sg === C.EXALT[p][0]) return 'exalted';
+    if (sg === mod(C.EXALT[p][0] + 6, 12)) return 'debilitated';
+    if (C.OWN[p].indexOf(sg) >= 0) return 'own';
+    var l = C.SIGN_LORD[sg]; return C.FRIENDS[p].indexOf(l) >= 0 ? 'friend' : C.ENEMIES[p].indexOf(l) >= 0 ? 'enemy' : 'neutral';
+  }
+  function judgeHouse(V, key, house) {
+    var D = V[key], hs = mod(D.Lagna + house - 1, 12), lord = C.SIGN_LORD[hs], ls = D[lord], from = mod(ls - hs, 12) + 1;
+    var occ = SEVEN.concat(['Rahu', 'Ketu']).filter(function (p) { return D[p] === hs; });
+    var plus = [], minus = [], dg = dignityIn(lord, ls);
+    var ben = occ.filter(function (p) { return NAT_BENEFIC.indexOf(p) >= 0; }), mal = occ.filter(function (p) { return NAT_MALEFIC.indexOf(p) >= 0 && p !== lord; });
+    if (ben.length) plus.push('natural benefics in it (' + ben.join(', ') + ')');
+    if (occ.indexOf(lord) >= 0) plus.push('its own lord, ' + lord + ', in it');
+    if (dg === 'exalted' || dg === 'own') plus.push('its lord ' + lord + ' ' + (dg === 'own' ? 'in its own sign' : 'exalted'));
+    if ([2, 4, 5, 7, 9, 10].indexOf(from) >= 0) plus.push('its lord in the ' + ORD[from] + ' from it');
+    if (dg === 'debilitated') minus.push('its lord ' + lord + ' debilitated');
+    if (dg === 'enemy') minus.push('its lord ' + lord + ' in an enemy\'s sign');
+    if ([6, 8, 12].indexOf(from) >= 0) minus.push('its lord in the ' + ORD[from] + ' from it');
+    if (mal.length && !ben.length) minus.push('malefics in it (' + mal.join(', ') + ') with no benefic');
+    var score = plus.length - minus.length;
+    return { sign: hs, lord: lord, lordSign: ls, lordFrom: from, lordDignity: dg, occupants: occ, plus: plus, minus: minus, grade: score >= 2 ? 'strong' : score <= -2 ? 'weak' : 'mixed', points: [lord].concat(occ) };
+  }
+  // The career chart's own rules (Rath, Timing of Events XIII and II.7)
+  function dasamsaCareer(V) {
+    var D = V.D10, at = function (h) { var hs = mod(D.Lagna + h - 1, 12); return SEVEN.concat(['Rahu', 'Ketu']).filter(function (p) { return D[p] === hs; }); };
+    var fields = []; [10, 2, 6, 7].forEach(function (h) { at(h).forEach(function (p) { if (CAREER_FIELD[p] && fields.indexOf(CAREER_FIELD[p]) < 0) fields.push(CAREER_FIELD[p]); }); });
+    var n6 = at(6).length, n7 = at(7).length, ll = C.SIGN_LORD[D.Lagna], llFrom = mod(D[ll] - D.Lagna, 12) + 1;
+    return { fields: fields.slice(0, 4), lean: n6 > n7 ? 'service' : n7 > n6 ? 'business' : null, boss: llFrom === 9 ? 'own' : llFrom === 5 ? 'service' : null, lagnaLord: ll };
+  }
+  // o: { stable, unknown, level }
+  function areas(V, o) {
+    o = o || {};
+    return AREAS.map(function (a) {
+      var out = { id: a.id, name: a.name, key: a.key, house: a.house, people: !!a.people, card: a.card || null, use: LIST.filter(function (x) { return x.key === a.key; })[0].use };
+      var st = o.stable && o.stable[a.key];
+      if (o.unknown) { out.status = 'no-time'; return out; }
+      if (st && st.Lagna === false) { out.status = 'unstable'; return out; }
+      var j = judgeHouse(V, a.key, a.house);
+      var shaky = st ? j.points.filter(function (p) { return st[p] === false; }) : [];
+      out.status = 'read'; out.j = j; out.shaky = shaky;
+      out.karaka = { planet: a.karaka, sign: V[a.key][a.karaka], dignity: dignityIn(a.karaka, V[a.key][a.karaka]) };
+      var lv = o.level || 'reserved';
+      out.label = j.grade === 'strong' ? 'strong' : j.grade === 'mixed' ? 'mixed' : a.people ? 'asks for care' : lv === 'reserved' ? 'asks for effort' : 'weak';
+      if (a.id === 'career') out.dasamsa = dasamsaCareer(V);
+      return out;
+    });
+  }
+  // The hora (D-2) has only the Sun's and the Moon's halves: no house reading, only who falls where
+  function hora(V) { return { sun: SEVEN.filter(function (p) { return V.D2[p] === 4; }), moon: SEVEN.filter(function (p) { return V.D2[p] === 3; }) }; }
+
   return { LIST: LIST, POINTS: POINTS, sign: sign, all: all, vargottama: vargottama, stability: stability, WINDOW: WINDOW,
-    vimshopaka: vimshopaka, compound: compound, WEIGHTS: WEIGHTS, asChart: asChart, navamsaMarriage: navamsaMarriage, pushkara: pushkara };
+    vimshopaka: vimshopaka, compound: compound, WEIGHTS: WEIGHTS, asChart: asChart, navamsaMarriage: navamsaMarriage, pushkara: pushkara, areas: areas, judgeHouse: judgeHouse, dasamsaCareer: dasamsaCareer, hora: hora, AREAS: AREAS };
 });

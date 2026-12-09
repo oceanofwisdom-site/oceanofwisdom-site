@@ -47,7 +47,7 @@ const same = V.stability([ch, ch, ch]);
 ok(V.LIST.every(v => V.POINTS.every(p => same[v.key][p])), 'with an exact time, every varga is stable');
 const wide = V.stability([shift(-120), ch, shift(120)]);
 ok(!wide.D60.Lagna && !wide.D9.Lagna && wide.D1.Sun && wide.D9.Saturn, 'two hours either way: the lagna\'s D-9 and D-60 change, the slow planets do not');
-ok(V.WINDOW['0'] === 3 && V.WINDOW['120'] === 120 && V.WINDOW.unknown === 720, 'the window follows the visitor\'s stated accuracy');
+ok(V.WINDOW['0'] === 2 && V.WINDOW['120'] === 120 && V.WINDOW.unknown === 720, 'the window follows the visitor\'s stated accuracy');
 
 // 6. The navamsa view of marriage
 const charts = [input, { y: 1995, m: 1, d: 26, hh: 11, mi: 5, lat: 19.07, lon: 72.88, tz: 'Asia/Kolkata' }, { y: 1969, m: 8, d: 2, hh: 17, mi: 30, lat: 28.61, lon: 77.21, tz: 'Asia/Kolkata' }];
@@ -66,4 +66,30 @@ ok(!unk.L7 && !unk.items.some(i => /7th lord/.test(i.text)) && !unk.facts.some(f
 const unsure = V.navamsaMarriage(ch, A, { level: 'candid', stable: wide });
 ok(unsure.unsure.includes('the navamsa lagna') && !unsure.facts.some(f => /Navamsa lagna/.test(f)), 'where the birth-time window moves a navamsa, the engine says so instead of reading it');
 ok(V.pushkara(30 * 0 + 6 * 10 / 3 + 0.1) && !V.pushkara(0.1), 'pushkara navamsa: the 7th navamsa of a fire sign is one, the 1st is not');
+// 7. Each area of life in its own chart (step 5)
+const AREAS = V.areas(A, { stable: same, level: 'candid' });
+ok(AREAS.length === 9 && AREAS.map(a => a.key).join() === 'D10,D7,D4,D24,D12,D12,D3,D16,D20', 'nine areas, each in the varga BPHS and Rath give it: career D10, children D7, home D4, learning D24, father and mother D12, siblings D3, vehicles D16, spiritual life D20');
+ok(AREAS.every(a => a.status === 'read' && ['strong', 'mixed', 'weak', 'asks for care'].includes(a.label) && a.j.plus.concat(a.j.minus).every(x => typeof x === 'string')), 'with an exact time every area is read, with its reasons');
+let allPeople = true;
+for (const inp of charts) for (const level of ['reserved', 'candid', 'explicit']) {
+  const c = C.chart(inp), VV = V.all(c);
+  V.areas(VV, { stable: V.stability([c, c, c]), level }).forEach(a => {
+    if (a.people && !['strong', 'mixed', 'asks for care'].includes(a.label)) allPeople = false;
+    if (!a.people && level === 'reserved' && a.label === 'weak') allPeople = false;
+  });
+}
+ok(allPeople, 'children, parents and siblings are never read as "weak", only "asks for care"; at Reserved nothing is called weak');
+const wideAreas = V.areas(A, { stable: wide, level: 'candid' });
+ok(wideAreas.every(a => a.status === 'unstable' ? !a.j : true) && wideAreas.some(a => a.status === 'unstable'), 'a varga whose lagna could change within the window is not read');
+ok(V.areas(A, { unknown: true }).every(a => a.status === 'no-time'), 'without a birth time no varga house is read');
+const car = AREAS.find(a => a.id === 'career');
+ok(car.dasamsa && car.dasamsa.fields.length <= 4 && [null, 'service', 'business'].includes(car.dasamsa.lean) && [null, 'own', 'service'].includes(car.dasamsa.boss), 'the career chart adds Rath\'s dasamsa rules (work fields, service or business, one\'s own boss)');
+const jh = V.judgeHouse({ D4: { Lagna: 0, Sun: 0, Moon: 3, Mars: 0, Mercury: 5, Jupiter: 3, Venus: 7, Saturn: 6, Rahu: 9, Ketu: 3 } }, 'D4', 4);
+ok(jh.sign === 3 && jh.lord === 'Moon' && jh.grade === 'strong' && jh.plus.some(x => /benefics in it/.test(x)) && jh.plus.some(x => /own lord/.test(x)) && jh.plus.some(x => /own sign/.test(x)), 'Phaladeepika XV: a 4th house holding its own lord and Jupiter is strong');
+const jw = V.judgeHouse({ D4: { Lagna: 0, Mars: 5, Saturn: 0, Sun: 3, Moon: 3, Mercury: 4, Jupiter: 4, Venus: 4, Rahu: 9, Ketu: 3 } }, 'D4', 1);
+ok(jw.grade === 'weak' && jw.minus.some(x => /enemy/.test(x)) && jw.minus.some(x => /6th from it/.test(x)) && jw.minus.some(x => /malefics in it/.test(x)), 'a house whose lord is in an enemy\'s sign 6th from it, with only a malefic in it, is weak');
+const jm = V.judgeHouse({ D4: { Lagna: 0, Sun: 3, Moon: 7, Mars: 3, Mercury: 1, Jupiter: 1, Venus: 1, Saturn: 3, Rahu: 9, Ketu: 3 } }, 'D4', 4);
+ok(jm.grade === 'mixed' && jm.plus.some(x => /5th from it/.test(x)), 'a debilitated lord in a trine from the house, with malefics in it, is mixed (XV.2 counts the trine for it)');
+const hr = V.hora(A);
+ok(hr.sun.length + hr.moon.length === 7, 'the hora: every planet in the Sun\'s or the Moon\'s half');
 console.log(fails ? fails + ' FAILED' : 'ALL PASSED'); process.exit(fails ? 1 : 0);

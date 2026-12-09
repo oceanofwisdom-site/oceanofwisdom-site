@@ -1,0 +1,126 @@
+// The Prophecy Engine end to end, on every device project (desktop, laptop, Android phone and tablet, iPhone and iPad):
+// a full reading with the divisional charts, the phone lock, the face, palm and thumb page, and offline use.
+// Birth details here are made up.
+const { test, expect } = require('@playwright/test');
+
+test.beforeEach(async ({ page }) => {
+  await page.addInitScript(() => { try { localStorage.setItem('owlGuide.seen', '1'); localStorage.setItem('owlGuide.muted', '1'); } catch (e) {} });
+});
+
+async function noOverflow(page, what) {
+  const d = await page.evaluate(() => ({ v: document.documentElement.clientWidth, d: document.documentElement.scrollWidth }));
+  expect(d.d, 'horizontal overflow: ' + what).toBeLessThanOrEqual(d.v + 1);
+}
+
+async function makeReading(page, { acc = '0', level = 'candid' } = {}) {
+  await page.goto('/prophecy/');
+  await page.fill('#f-name', 'Test Reader');
+  await page.fill('#f-date', '1990-02-20');
+  await page.fill('#f-time', '06:30');
+  await page.locator(`label:has(input[name="acc"][value="${acc}"])`).click();
+  await page.locator('label:has(input[name="gender"][value="male"])').click();
+  await page.locator('#f-place').click();
+  await page.locator('#f-place').pressSequentially('Madurai', { delay: 30 });
+  await page.locator('#pe-results button').first().click();
+  await page.locator('#pe-next').click();
+  await page.locator(`label:has(input[name="level"][value="${level}"])`).click();
+  if (level !== 'reserved') await page.locator('label:has(#f-understand)').click();
+  await page.locator('#pe-next').click();
+  await page.locator('#pe-next').click();
+  await page.locator('#pe-ready:not([disabled])').waitFor({ timeout: 20000 });
+  await page.evaluate(() => document.getElementById('pe-ready').click());
+  await page.locator('#pe-rd-body:not([hidden])').waitFor({ timeout: 30000 });
+}
+
+test('a full reading, with the divisional charts and each life area in its own chart', async ({ page }) => {
+  test.setTimeout(120000);
+  const errors = []; page.on('pageerror', e => errors.push(e.message));
+  await makeReading(page);
+  await expect(page.locator('#pe-chart .pe-planet')).toHaveCount(9);
+  await expect(page.locator('#pe-vg-tabs button')).toHaveCount(16);
+  await expect(page.locator('#pe-vg-chart .pe-planet')).toHaveCount(9);
+  await page.locator('#pe-vg-tabs button', { hasText: /^D10$/ }).click();
+  await expect(page.locator('#pe-vg-about')).toContainText('D10 · Dasamsa');
+  await expect(page.locator('#pe-vg-table tbody tr')).toHaveCount(10);
+  expect(await page.locator('#pe-vg-table tbody tr').first().locator('td').count()).toBe(16);
+  await expect(page.locator('#pe-vg-areas article')).toHaveCount(9);
+  await expect(page.locator('#vg-area-career')).toContainText('Career · D10');
+  await expect(page.locator('.pe-vg-bars li')).toHaveCount(7);
+  await expect(page.locator('#lq-marriage-d9')).toContainText('navamsa (D-9)');
+  for (const id of ['lq-work', 'lq-home', 'lq-learning', 'lq-vehicles', 'lq-spirit']) await expect(page.locator('#' + id + ' .pe-vg-line')).toHaveCount(1);
+  const text = await page.locator('#pe-result').innerText();
+  expect(text).not.toMatch(/\b(undefined|NaN)\b/);
+  expect(text).not.toMatch(/\b(will die|death of|widow|imprison|sons|daughters)\b/i);
+  await noOverflow(page, 'the reading');
+  expect(errors, 'uncaught JavaScript errors').toEqual([]);
+});
+
+test('without an exact birth time the higher divisional charts are not read', async ({ page }) => {
+  test.setTimeout(120000);
+  await makeReading(page, { acc: 'unknown', level: 'reserved' });
+  await expect(page.locator('#pe-vg-areas article').first()).toContainText('Needs a birth time');
+  await expect(page.locator('#lq-marriage-d9')).not.toContainText('Navamsa lagna');
+});
+
+test('a reading saved on the phone is locked with the visitor\'s passcode', async ({ page }) => {
+  test.setTimeout(120000);
+  await makeReading(page);
+  await page.locator('#pe-save').click();
+  await page.fill('#pe-save-pass', 'lotus-2026');
+  await page.fill('#pe-save-pass2', 'lotus-2026');
+  await page.locator('#pe-save-go').click();
+  await expect(page.locator('#pe-save')).toContainText('Saved on this phone', { timeout: 20000 });
+  const stored = await page.evaluate(() => localStorage.getItem('oowEngine.saved'));
+  expect(stored).toBeTruthy();
+  expect(stored).not.toMatch(/Test Reader|Madurai|1990|06:30/);
+  await page.reload();
+  await expect(page.locator('#pe-saved')).toBeVisible();
+  await page.locator('.pe-saved-item input').fill('wrong-code');
+  await page.locator('.pe-saved-item button', { hasText: 'Open' }).click();
+  await expect(page.locator('#pe-saved-msg')).toContainText('does not open', { timeout: 20000 });
+  await page.locator('.pe-saved-item input').fill('lotus-2026');
+  await page.locator('.pe-saved-item button', { hasText: 'Open' }).click();
+  await page.locator('#pe-rd-body:not([hidden])').waitFor({ timeout: 30000 });
+  await expect(page.locator('#pe-r-meta')).toContainText('20 February 1990');
+  page.on('dialog', d => d.accept());
+  await page.locator('#pe-edit').click();
+  await page.locator('#pe-saved-clear').click();
+  expect(await page.evaluate(() => localStorage.getItem('oowEngine.saved'))).toBeNull();
+});
+
+test('the face, palm and thumb page reads features on the device and contacts no other website', async ({ page }) => {
+  const errors = []; page.on('pageerror', e => errors.push(e.message));
+  await page.goto('/prophecy/features.html');
+  expect(await page.evaluate(() => fetch('https://example.com/').then(() => 'reached', () => 'blocked'))).toBe('blocked');
+  expect(await page.locator('script[src*="oow-visitors"], script[src*="oow-translate"]').count()).toBe(0);
+  await page.locator('#fx-go-manual').click();
+  await expect(page.locator('#fx-start-err')).toContainText('own face and hand');
+  await page.locator('label:has(input[name="fx-set"][value="men"])').click();
+  await page.locator('label:has(#fx-consent)').click();
+  await page.locator('#fx-go-manual').click();
+  await page.locator('#fx-part-bs0 .fx-chip', { hasText: 'long' }).first().click();
+  await page.locator('#fx-part-chh .fx-chip', { hasText: 'square' }).first().click();
+  await page.locator('#fx-make').click();
+  await expect(page.locator('#fx-items')).toContainText('Face shape (long)');
+  await expect(page.locator('#fx-erased')).toContainText('No photo was used');
+  expect(await page.locator('#fx-result img, #fx-result canvas, #fx-result video').count()).toBe(0);
+  await page.locator('#fx-erase-2').click();
+  await expect(page.locator('#fx-start')).toBeVisible();
+  await noOverflow(page, 'the face, palm and thumb page');
+  expect(errors, 'uncaught JavaScript errors').toEqual([]);
+});
+
+test('the engine keeps working with the internet switched off', async ({ page, context, browserName }) => {
+  test.skip(browserName !== 'chromium', 'Playwright drives service workers only in Chromium; WebKit offline use is checked by hand');
+  test.setTimeout(120000);
+  await page.goto('/prophecy/');
+  await expect(page.locator('#pe-offline')).toHaveAttribute('data-state', 'ready', { timeout: 60000 });
+  await context.setOffline(true);
+  await page.reload();
+  await expect(page.locator('#pe-offline')).toHaveAttribute('data-state', 'offline');
+  await page.fill('#f-date', '1990-02-20');
+  await page.locator('#f-place').click();
+  await page.locator('#f-place').pressSequentially('Madurai', { delay: 30 });
+  await expect(page.locator('#pe-results button').first()).toBeVisible();
+  await context.setOffline(false);
+});

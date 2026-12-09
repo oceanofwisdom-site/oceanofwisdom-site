@@ -305,6 +305,36 @@
     t.appendChild(tb); var tw = $('pe-vg-table'); tw.innerHTML = ''; tw.appendChild(t);
     var vgo = W.vargottama(G.all).filter(function (p) { return G.stable.D9[p] !== false && !(unk && p === 'Lagna'); });
     tw.appendChild(h('p', 'pe-rd-note', 'A "?" marks a sign that could change within your birth-time window. ' + (vgo.length ? 'Vargottama (the same sign in the rashi and the navamsa, underlined in the D9 column): ' + vgo.join(', ') + '.' : 'No point is vargottama (the same sign in the rashi and the navamsa).')));
+    // Each area of life in its own chart
+    var AR = W.areas(G.all, { stable: G.stable, unknown: unk, level: state.input.level }), abox = $('pe-vg-areas'); abox.innerHTML = '';
+    state.vgAreas = AR;
+    var GOOD = { strong: 'good', mixed: 'mixed' };
+    var agrid = h('div', 'pe-rd-grid two');
+    AR.forEach(function (a) {
+      var c = h('article', 'pe-rd-item ' + (a.status === 'read' ? (GOOD[a.j.grade] || 'neutral') : 'neutral')); c.id = 'vg-area-' + a.id;
+      c.appendChild(h('h4', null, a.name + ' · ' + a.key));
+      if (a.status !== 'read') {
+        c.appendChild(h('p', 'pe-rd-note', a.status === 'no-time' ? 'Needs a birth time: the ' + a.key + ' lagna cannot be known without one.' : 'Not read: the ' + a.key + ' lagna could change within your birth-time window, so its houses cannot be fixed. An exact birth time would allow it.'));
+      } else {
+        var hd = h('div', 'pe-lq-head'); hd.appendChild(h('span', 'pe-badge-big ' + (GOOD[a.j.grade] || 'bad'), cap(a.label))); hd.appendChild(h('span', 'when', 'the ' + ordinal(a.house) + ' house of the ' + a.key + ', ' + C.SIGNS[a.j.sign])); c.appendChild(hd);
+        var bits = a.j.plus.map(function (x) { return '+ ' + x; }).concat(a.j.minus.map(function (x) { return '− ' + x; }));
+        c.appendChild(list(bits.length ? bits : ['nothing stands out either way']));
+        c.appendChild(h('p', 'pe-rd-note', 'Its lord, ' + a.j.lord + ', is in ' + C.SIGNS[a.j.lordSign] + ' in the ' + a.key + '; the karaka ' + a.karaka.planet + ' is ' + { exalted: 'exalted', debilitated: 'debilitated', own: 'in its own sign', friend: 'in a friend\'s sign', enemy: 'in an enemy\'s sign', neutral: 'in a neutral sign' }[a.karaka.dignity] + ' there.' + (a.shaky.length ? ' Could change within your birth-time window: ' + a.shaky.join(', ') + '.' : '')));
+        if (a.dasamsa) {
+          var dz = a.dasamsa, lines = [];
+          if (dz.fields.length) lines.push('Planets in the D10\'s 10th, 2nd, 6th and 7th point to ' + dz.fields.join('; ') + ' (Rath, Timing of Events XIII).');
+          if (dz.lean) lines.push((dz.lean === 'service' ? 'More planets in the 6th than the 7th: a leaning to service' : 'More planets in the 7th than the 6th: a leaning to business') + ' (TOE XIII).');
+          if (dz.boss) lines.push('The D10 lagna lord, ' + dz.lagnaLord + ', is in the ' + (dz.boss === 'own' ? '9th: a preference for being one\'s own boss' : '5th: a preference for service') + ' (TOE II.7).');
+          lines.forEach(function (l) { c.appendChild(h('p', null, l)); });
+        }
+      }
+      agrid.appendChild(c);
+    });
+    abox.appendChild(agrid);
+    var HR = W.hora(G.all);
+    abox.appendChild(h('p', 'pe-rd-note', 'Wealth and the hora (D2): the hora has only two signs, the Sun\'s half (Leo: ' + (HR.sun.join(', ') || 'none') + ') and the Moon\'s half (Cancer: ' + (HR.moon.join(', ') || 'none') + '), so it gives no house reading; BPHS weighs it through strength (below).'));
+    try { vargaCardLines(); } catch (e) { }
+
     // Vimshopaka
     var vm = W.vimshopaka(G.all, 'shodasa'), sh = W.vimshopaka(G.all, 'shad'), sp = W.vimshopaka(G.all, 'sapta'), ds = W.vimshopaka(G.all, 'dasa');
     var sbox = $('pe-vg-strength'); sbox.innerHTML = '';
@@ -320,6 +350,18 @@
     sbox.appendChild(h('p', 'pe-rd-note', 'Each planet scores by its compound friendship with the lord of the sign it falls in, in all sixteen vargas, weighted as BPHS gives (the navamsa and shashtiamsa count most). BPHS 7.30-32: above 15 wholly favourable results in its periods, 10-15 middling, 5-10 some good results, below 5 weak. "Approximate" means a higher varga could change within your birth-time window. Tap a row for the six-, seven- and ten-varga scores.'));
     var wy = $('pe-vg-why'); wy.innerHTML = '';
     wy.appendChild(why(['The sixteen vargas and their uses: BPHS 6.5-41 and 7.1-8. Vimshopaka strength: BPHS 7.17-32, with compound friendship from BPHS 3.55-56 (natural relationship plus position in the rashi chart). The engine\'s "strong" and "weak" in the dasha verses still come from dignity, combustion and house, as recorded in its design; Vimshopaka is shown here beside them. Checked against an independent implementation at 2,952 positions. These make the reading fuller and more traditional; they are not shown to make it more accurate.'], 'BPHS chapters 3, 6 and 7', '/jyotish/houses.html'));
+  }
+
+  // One line in each life card that has a divisional chart of its own (drawn again whenever the cards are)
+  function vargaCardLines() {
+    (state.vgAreas || []).forEach(function (a) {
+      if (!a.card) return;
+      var el = document.getElementById(a.card); if (!el) return;
+      var old = el.querySelector('.pe-vg-line'); if (old) old.remove();
+      var p = h('p', 'pe-vg-line', a.key + ' (its own divisional chart, modern practice): ' + (a.status === 'read' ? a.label + (a.j.plus.length || a.j.minus.length ? ', with ' + a.j.plus.length + ' point' + (a.j.plus.length === 1 ? '' : 's') + ' for and ' + a.j.minus.length + ' against' : '') + '. ' : a.status === 'no-time' ? 'needs a birth time. ' : 'not read: your birth time is not exact enough for it. '));
+      var lk = h('a', null, 'See it'); lk.href = '#vg-area-' + a.id; p.appendChild(lk);
+      var w = el.querySelector('details.pe-why'); if (w && w.parentNode) w.parentNode.insertBefore(p, w); else el.appendChild(p);
+    });
   }
 
   function drawPlanets() {
@@ -416,7 +458,7 @@
       try { state.coming = window.OOWComing.all({ chart: state.chart, R: R, level: v.level, now: Date.now(), kp: kp, KP: window.OOWKP, jm: state.jm, Jm: window.OOWJaimini, ndEvents: state.ndEvents }); paintComing(state.coming, v); } catch (e) { $('pe-coming').innerHTML = ''; $('pe-coming').appendChild(empty('The coming months could not be worked out for this chart.')); }
       try { state.life = window.OOWLife.all({ chart: state.chart, kp: kp, jm: state.jm, nd: state.nd, ndApi: window.OOWNadi, ndEvents: state.ndEvents, gender: v.gender, R: R, rd: rd, level: v.level, status: v.status, now: Date.now() });
         try { state.life.second = window.OOWLife2 ? window.OOWLife2.all({ chart: state.chart, kp: kp, jm: state.jm, nd: state.nd, ndApi: window.OOWNadi, R: R, rd: rd, level: v.level, gender: v.gender, remedies: !!v.remedies, now: Date.now() }) : null; } catch (e2) { state.life.second = null; }
-        paintLife(state.life, v); askReset(); } catch (e) { $('pe-lq').innerHTML = ''; $('pe-lq').appendChild(empty('The life questions could not be worked out for this chart.')); }
+        paintLife(state.life, v); askReset(); try { vargaCardLines(); } catch (e2) { /* a divisional-chart line must never break the life questions */ } } catch (e) { $('pe-lq').innerHTML = ''; $('pe-lq').appendChild(empty('The life questions could not be worked out for this chart.')); }
       $('pe-rd-loading').hidden = true; $('pe-rd-body').hidden = false;
     }).catch(function () { $('pe-rd-loading').textContent = 'The reading could not be loaded. Please check your connection and try again.'; });
   }
