@@ -220,7 +220,7 @@
     var eras = N.eras[L];
     var rows = [[lab.weekday, N.weekdays[pa.weekday][L]], [lab.tithi, N.paksha[pa.paksha][L] + ' ' + N.tithis[pa.tithi][L]], [lab.nakshatra, nk],
       [lab.yoga, N.yogaName(pa.yoga, L)], [lab.karana, N.karanaName(pa.karana, L)],
-      [lab.month, N.lunarMonths[pa.lunarMonthIndex][L] + ' (' + lab.lunar + ') · ' + solar + ' (' + lab.solar + ')'],
+      [lab.month, (pa.adhika ? ['Adhika', 'अधिक', 'அதிக', 'അധിക'][L] + ' ' : '') + N.lunarMonths[pa.lunarMonthIndex][L] + ' (' + lab.lunar + ') · ' + solar + ' (' + lab.solar + ')'],
       [lab.year, eras[0] + ' ' + pa.shaka + ' · ' + eras[1] + ' ' + pa.vikram + ' · ' + eras[2] + ' ' + pa.kollam]];
     // Born before sunrise: the Hindu day (vara) runs sunrise to sunrise, so it is still the previous weekday.
     if (pa.beforeSunrise && pa.sunrise) {

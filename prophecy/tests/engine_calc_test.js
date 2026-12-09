@@ -63,6 +63,11 @@ ok(Math.abs(C.zoneOffsetMinutes(Date.UTC(1850, 0, 1), 'Asia/Kolkata') - (353 + 2
   const g = C.chart({ y: 1915, m: 4, d: 1, hh: 0, mi: 0, ghatikas: 15, palas: 30, lat: 13.08, lon: 80.27, tz: 'Asia/Kolkata' });
   ok(Math.abs(g.utcMs - rise - (15 * 24 + 30 * 0.4) * 60000) < 1000, 'Madras, 1 April 1915: 15 ghatikas 30 palas = 6 h 12 min after that morning\'s sunrise'); }
 
+// 3f. Adhika months (Lahiri, Advance Ephemeris p. ix): two new moons in one solar month, the first is adhika.
+{ const pm = (y, m, d) => C.chart({ y, m, d, hh: 12, mi: 0, lat: 28.6, lon: 77.2, tz: 'Asia/Kolkata' }).panchanga;
+  const a = pm(2023, 7, 25), b = pm(2023, 8, 25), c = pm(2020, 9, 25), e = pm(2022, 7, 25);
+  ok(a.adhika && a.lunarMonth === 'Shravana' && !b.adhika && b.lunarMonth === 'Shravana' && c.adhika && c.lunarMonth === 'Ashvina' && !e.adhika, 'Adhika Shravana 2023 and Adhika Ashvina 2020 are marked; the real months and ordinary years are not'); }
+
 // 3d. Clock changes: flagged, and the clock before the change is used.
 ok(C.clockChange(2021, 3, 14, 2, 30, 'America/New_York') === 'gap' && C.localToUtc(2021, 3, 14, 2, 30, 'America/New_York') === Date.UTC(2021, 2, 14, 7, 30), 'a skipped hour (New York, March 2021) is flagged and read on the old clock');
 ok(C.clockChange(1990, 10, 28, 1, 30, 'Europe/London') === 'overlap' && C.localToUtc(1990, 10, 28, 1, 30, 'Europe/London') === Date.UTC(1990, 9, 28, 0, 30), 'a repeated hour (London, October 1990) is flagged and read as its first occurrence');

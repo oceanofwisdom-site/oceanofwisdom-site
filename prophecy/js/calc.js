@@ -225,6 +225,9 @@
     var nm = A.SearchMoonPhase(0, approxNew, 4);
     var sunAtNew = siderealPositions(nm).lon.Sun;
     var lunarIndex = (Math.floor(sunAtNew / 30) + 1) % 12;     // Pisces -> Chaitra
+    // Adhika (extra) month: the next new moon also falls before the Sun changes sign, so two months begin in one solar
+    // month; the first is adhika, the second the real one (Lahiri, Advance Ephemeris p. ix).
+    var nextNm = A.SearchMoonPhase(0, nm.AddDays(1), 35), adhika = !!nextNm && Math.floor(siderealPositions(nextNm).lon.Sun / 30) === Math.floor(sunAtNew / 30);
     var solarSign = Math.floor(P.Sun / 30);
     var ymd = ymdIn(utcMs, tz), gy = ymd[0], gm = ymd[1];
     var shaka = (gm <= 2 || ((gm === 3 || gm === 4) && lunarIndex >= 10)) ? gy - 79 : gy - 78;
@@ -232,7 +235,7 @@
     return {
       tithiNumber: tithiNum, elongation: elong, paksha: paksha, tithi: tithi, weekday: weekday, beforeSunrise: !!beforeSunrise,
       nakshatra: nakshatraOf(P.Moon), yoga: yoga, karana: karana,
-      lunarMonth: LUNAR_MONTHS[lunarIndex], lunarMonthIndex: lunarIndex, solarSign: solarSign,
+      lunarMonth: LUNAR_MONTHS[lunarIndex], lunarMonthIndex: lunarIndex, adhika: adhika, solarSign: solarSign,
       shaka: shaka, vikram: shaka + 135, kollam: kollam, sunrise: rise ? rise.date.getTime() : null
     };
   }
