@@ -13,7 +13,7 @@ ok(Array.isArray(E) && E.length > 40, 'the service worker lists the engine\'s fi
 
 // Every same-site file the two engine pages load
 const need = new Set();
-for (const page of ['prophecy/index.html', 'prophecy/match.html']) {
+for (const page of ['prophecy/index.html', 'prophecy/match.html', 'prophecy/features.html']) {
   const s = read(page);
   for (const m of s.matchAll(/<(?:script|img|link)\b[^>]*?(?:src|href)="(\/[^"#?]*)"/g)) {
     const u = m[1];
@@ -48,5 +48,5 @@ ok(/k !== ENGINE_CACHE/.test(swSrc), 'the engine\'s offline copy survives the wo
 const M = JSON.parse(read('prophecy/manifest.webmanifest'));
 ok(M.start_url.startsWith(M.scope) && M.display === 'standalone' && M.name && M.short_name.length <= 15, 'the engine installs as its own app, opening on the engine');
 ok(M.icons.every(i => fs.existsSync(path.join(ROOT, i.src))) && M.icons.some(i => i.purpose === 'maskable'), 'its icons exist, including maskable ones');
-ok(['prophecy/index.html', 'prophecy/match.html'].every(p => /rel="manifest" href="\/prophecy\/manifest\.webmanifest"/.test(read(p)) && /\/prophecy\/js\/offline\.js/.test(read(p))), 'both engine pages link the app manifest and the offline script');
+ok(['prophecy/index.html', 'prophecy/match.html', 'prophecy/features.html'].every(p => /rel="manifest" href="\/prophecy\/manifest\.webmanifest"/.test(read(p)) && /\/prophecy\/js\/offline\.js/.test(read(p))), 'all three engine pages link the app manifest and the offline script');
 console.log(fails ? fails + ' FAILED' : 'ALL PASSED'); process.exit(fails ? 1 : 0);

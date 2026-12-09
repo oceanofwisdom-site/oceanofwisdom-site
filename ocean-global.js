@@ -170,6 +170,10 @@ if(!document.body.hasAttribute('data-oow-no-footer')){
   if(foot&&foot.parentNode)foot.parentNode.insertBefore(a,foot);else document.body.appendChild(a);
 })();
 
+// Pages marked data-oow-private (the face, palm and thumb reader) load nothing from other websites:
+// no Google translator and no visitor counter there.
+if(!document.documentElement.hasAttribute('data-oow-private')){
 const ts=document.createElement('script');ts.src='/oow-translate.js';ts.defer=true;document.head.appendChild(ts);
 const vs=document.createElement('script');vs.src='/oow-visitors.js';vs.defer=true;document.head.appendChild(vs);
+}
 })();

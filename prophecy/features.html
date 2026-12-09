@@ -1,0 +1,144 @@
+<!doctype html><html lang="en" data-oow-private><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#0e4d55">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; media-src 'self' blob: mediastream:; connect-src 'self'; font-src 'self'; worker-src 'self' blob:; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Face, palm and thumb read by Samudrika (Brihat Samhita) and Cheiro, entirely on your own device. Your photos never leave your phone and are erased as soon as your reading is made. Free.">
+<title>Face, palm and thumb | The Prophecy Engine | Ocean of Wisdom</title>
+<link rel="icon" href="/favicon.png">
+<link rel="canonical" href="https://www.oceanofwisdom.site/prophecy/features.html">
+<link rel="stylesheet" href="/ocean-global.css">
+<link rel="stylesheet" href="/prophecy/engine.css">
+<script src="/ocean-global.js" defer></script>
+<link rel="manifest" href="/prophecy/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+</head>
+<body>
+<main id="oow-page-content" class="pe pe-fx notranslate" translate="no">
+
+<section class="pe-hero" id="fx-hero">
+<h1>Face, palm and thumb</h1>
+<p class="pe-lead">What Samudrika (Brihat Samhita, chapters 68 and 70) and Cheiro's <i>Language of the Hand</i> associate with your features, read entirely on your own device.</p>
+<div class="fx-promise" role="note">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6fe0d4" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+<p><b>Your photos never leave your phone, and they are erased as soon as your reading is made.</b> This page cannot contact any other website: your browser is told to block it. Nothing is saved. Switch off your internet and try it.</p>
+</div>
+<div class="pe-app-row"><p class="pe-offline" id="pe-offline" role="status" aria-live="polite"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6fe0d4" stroke-width="2" aria-hidden="true"><path d="M2 8.8a15 15 0 0 1 20 0M5.5 12.4a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0"/><circle cx="12" cy="19.5" r="1.3" fill="#6fe0d4"/></svg><span>Works offline</span></p><button type="button" class="pe-btn ghost pe-install" id="pe-install" hidden>Install the app</button><p class="pe-install-tip" id="pe-install-tip" hidden></p></div>
+</section>
+
+<section class="pe-card pe-section" id="fx-start" aria-labelledby="fx-start-title">
+<h2 id="fx-start-title">Before you begin</h2>
+<fieldset class="pe-fieldset" style="margin-top:0"><legend>Which verses should be read?</legend>
+<p class="pe-rd-note" style="margin-top:0">Brihat Samhita gives separate verses for men (chapter 68) and women (chapter 70), and reads the right hand of a man and the left hand of a woman. Choose the set you want; if neither fits you, read both.</p>
+<div class="pe-pills n3">
+<label class="pe-pill pe-level"><input type="radio" name="fx-set" value="men"><b>The verses for men</b><span>Right hand</span></label>
+<label class="pe-pill pe-level"><input type="radio" name="fx-set" value="women"><b>The verses for women</b><span>Left hand</span></label>
+<label class="pe-pill pe-level"><input type="radio" name="fx-set" value="both" checked><b>Both</b><span>Either hand; both sets shown</span></label>
+</div></fieldset>
+<fieldset class="pe-fieldset"><legend>How plainly should it be worded?</legend>
+<div class="pe-pills n3">
+<label class="pe-pill pe-level"><input type="radio" name="fx-level" value="reserved" checked><b>Reserved</b><span>Favourable readings; anything else only as an area to nurture</span></label>
+<label class="pe-pill pe-level"><input type="radio" name="fx-level" value="candid"><b>Candid</b><span>Plain words, favourable and not</span></label>
+<label class="pe-pill pe-level"><input type="radio" name="fx-level" value="explicit"><b>Explicit</b><span>Plain words with every book and verse</span></label>
+</div></fieldset>
+<label class="pe-check"><input type="checkbox" id="fx-consent"><span>This is my own face and hand, and I am 18 or older.</span></label>
+<p class="pe-rd-note">Please read only your own face and hand. The texts speak about the person whose features they are; reading someone else's, even privately, makes statements about them without their agreement.</p>
+<p class="pe-error" id="fx-start-err" role="alert" hidden></p>
+<div class="pe-actions" style="justify-content:flex-start;gap:10px;flex-wrap:wrap">
+<button type="button" class="pe-btn" id="fx-go-camera">Use my camera</button>
+<button type="button" class="pe-btn ghost" id="fx-go-manual">Describe my features without a camera</button>
+</div>
+</section>
+
+<section class="pe-card pe-section" id="fx-face" hidden aria-labelledby="fx-face-title">
+<h2 id="fx-face-title">Your face</h2>
+<div id="fx-cam-face" class="fx-cam" hidden>
+<p class="pe-rd-note" style="margin-top:0">The camera starts only when you tap the button, and stops the moment the picture is taken. The picture is analysed here, in memory, and erased when your reading is made.</p>
+<p class="fx-status" id="fx-face-status" role="status" aria-live="polite"></p>
+<video id="fx-video" playsinline muted hidden></video>
+<canvas id="fx-face-shot" class="fx-shot" hidden aria-label="Your photo, on this device only"></canvas>
+<div class="pe-actions" style="justify-content:flex-start;gap:10px;flex-wrap:wrap">
+<button type="button" class="pe-btn" id="fx-face-start">Turn on the front camera</button>
+<button type="button" class="pe-btn" id="fx-face-snap" hidden>Take the picture</button>
+<label class="pe-btn ghost fx-file">Or choose a photo<input type="file" id="fx-face-file" accept="image/*" hidden></label>
+</div>
+<p class="pe-rd-note">The camera can judge only a few proportions (a long face, uneven brows, large eyes, a long nose, a small lower lip), and only roughly. It marks them <span class="fx-sug-key">camera's suggestion</span>; you decide.</p>
+</div>
+<div id="fx-face-parts"></div>
+</section>
+
+<section class="pe-card pe-section" id="fx-hand" hidden aria-labelledby="fx-hand-title">
+<h2 id="fx-hand-title">Your palm and thumb</h2>
+<p class="pe-rd-note" id="fx-hand-which" style="margin-top:0"></p>
+<div id="fx-cam-hand" class="fx-cam" hidden>
+<p class="pe-rd-note" style="margin-top:0">A photo of your palm helps you compare it with the drawings. It is not analysed: phone cameras cannot read fine lines reliably, so you choose what matches.</p>
+<canvas id="fx-hand-shot" class="fx-shot" hidden aria-label="Your palm photo, on this device only"></canvas>
+<div class="pe-actions" style="justify-content:flex-start;gap:10px;flex-wrap:wrap">
+<button type="button" class="pe-btn" id="fx-hand-start">Turn on the back camera</button>
+<button type="button" class="pe-btn" id="fx-hand-snap" hidden>Take the picture</button>
+<label class="pe-btn ghost fx-file">Or choose a photo<input type="file" id="fx-hand-file" accept="image/*" hidden></label>
+</div>
+</div>
+<figure class="fx-map">
+<svg viewBox="0 0 300 380" role="img" aria-labelledby="fx-map-t"><title id="fx-map-t">A palm with the mounts numbered and the five main lines drawn; the key below names them</title>
+<path d="M70 360 C60 300 52 250 60 200 L40 150 C30 128 52 112 66 130 L92 168 L92 70 C92 50 120 50 120 70 L122 150 L132 40 C134 18 164 18 164 40 L164 148 L178 52 C180 32 208 34 206 56 L196 160 L222 94 C230 74 256 84 250 104 L222 210 C214 260 214 300 206 360 Z" fill="rgba(240,213,141,.08)" stroke="#f0d58d" stroke-width="2"/>
+<path d="M98 210 C84 250 92 300 120 345" fill="none" stroke="#6fe0d4" stroke-width="3.5"/>
+<path d="M100 214 C140 226 180 240 214 256" fill="none" stroke="#9ec9ff" stroke-width="3.5"/>
+<path d="M106 196 C150 188 196 192 230 206" fill="none" stroke="#ff9e9e" stroke-width="3.5"/>
+<path d="M152 352 C151 300 151 250 150 204" fill="none" stroke="#f0d58d" stroke-width="3" stroke-dasharray="7 5"/>
+<path d="M186 306 C186 270 185 236 184 200" fill="none" stroke="#e8c4ff" stroke-width="2.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+<g font-size="10" font-weight="700" text-anchor="middle" fill="#072529">
+<circle cx="106" cy="178" r="8" fill="#f0d58d"/><text x="106" y="181.5">1</text>
+<circle cx="148" cy="172" r="8" fill="#f0d58d"/><text x="148" y="175.5">2</text>
+<circle cx="182" cy="176" r="8" fill="#f0d58d"/><text x="182" y="179.5">3</text>
+<circle cx="214" cy="188" r="8" fill="#f0d58d"/><text x="214" y="191.5">4</text>
+<circle cx="74" cy="290" r="8" fill="#f0d58d"/><text x="74" y="293.5">5</text>
+<circle cx="110" cy="242" r="8" fill="#f0d58d"/><text x="110" y="245.5">6</text>
+<circle cx="202" cy="224" r="8" fill="#f0d58d"/><text x="202" y="227.5">7</text>
+<circle cx="196" cy="322" r="8" fill="#f0d58d"/><text x="196" y="325.5">8</text>
+</g>
+</svg>
+<figcaption>
+<ol class="fx-key"><li>Jupiter</li><li>Saturn</li><li>Sun (Apollo)</li><li>Mercury</li><li>Venus</li><li>Upper Mars</li><li>Lower Mars</li><li>Luna</li></ol>
+<ul class="fx-lines"><li><i style="background:#6fe0d4"></i>Life line</li><li><i style="background:#9ec9ff"></i>Head line</li><li><i style="background:#ff9e9e"></i>Heart line</li><li><i class="dash" style="border-color:#f0d58d"></i>Fate line</li><li><i class="dot" style="border-color:#e8c4ff"></i>Sun line</li></ul>
+The mounts and the five main lines, as Cheiro names them.
+</figcaption>
+</figure>
+<div id="fx-hand-parts"></div>
+<fieldset class="pe-fieldset"><legend>Your thumb print pattern (optional)</legend>
+<div class="fx-prints" id="fx-prints"></div>
+<p class="pe-rd-note" id="fx-print-note"></p>
+</fieldset>
+</section>
+
+<section class="pe-card pe-section" id="fx-more" hidden aria-labelledby="fx-more-title">
+<h2 id="fx-more-title">Your voice and skin</h2>
+<div id="fx-more-parts"></div>
+<p class="pe-error" id="fx-make-err" role="alert" hidden></p>
+<div class="pe-actions" style="justify-content:flex-end;gap:10px;flex-wrap:wrap">
+<button type="button" class="pe-btn ghost" id="fx-erase-1">Erase everything</button>
+<button type="button" class="pe-btn" id="fx-make">Make my reading</button>
+</div>
+</section>
+
+<section class="pe-card pe-section" id="fx-result" hidden aria-labelledby="fx-result-title">
+<div class="pe-print-head" aria-hidden="true"><b>Ocean of Wisdom · Face, palm and thumb</b>What the texts associate with the features you chose. Read on your own device; no photo is kept.</div>
+<h2 id="fx-result-title">What the texts associate with your features</h2>
+<p class="fx-erased" id="fx-erased" role="status"></p>
+<div class="pe-evidence"><strong style="color:#6fe0d4">What this is.</strong> What Brihat Samhita and Cheiro associate with features, not a forecast and not a judgement of you. These readings have not been shown to predict anything, and a camera makes them look more scientific than they are. The site's own back-tests of astrology's timing rules found them no better than chance: <a href="/jyotish/#evidence">read the evidence</a>. Readings that judge a person's character or worth, and any reading of death, illness as a diagnosis, imprisonment or a child's sex, are left out at every level.</div>
+<div id="fx-areas" class="fx-areas"></div>
+<div id="fx-items"></div>
+<div id="fx-print-pattern"></div>
+<div class="pe-actions" style="justify-content:flex-end;gap:10px;flex-wrap:wrap">
+<button type="button" class="pe-btn ghost" id="fx-erase-2">Erase everything</button>
+<button type="button" class="pe-btn" id="fx-pdf">Download as PDF</button>
+</div>
+<p class="pe-rd-note">The PDF holds only these words, never a photo or a measurement. Your birth chart: <a href="/prophecy/">the Prophecy Engine</a>.</p>
+</section>
+
+<p class="pe-rd-note fx-credit">The face reader is MediaPipe Face Landmarker by Google (Apache License 2.0: <a href="/assets/vendor/mediapipe/LICENSE.txt">licence</a>, <a href="/assets/vendor/mediapipe/NOTICE.txt">notices</a>), hosted on this site so the page never contacts another. Readings: Brihat Samhita (Varahamihira), chapters 68 and 70, in N. Chidambaram Iyer's 1884 translation checked against V. Subrahmanya Sastri's of 1946; Cheiro, <i>The Language of the Hand</i> (1897). <a href="/privacy.html">Privacy</a>.</p>
+</main>
+<script src="/prophecy/js/samudrika.js" defer></script>
+<script src="/prophecy/js/features.js" defer></script>
+<script src="/owl-guide.js" defer></script>
+<script src="/prophecy/js/offline.js" defer></script>
+</body></html>
