@@ -27,7 +27,7 @@ ok(A.interpret('What is the capital of France?').kind === 'unknown', 'an unrelat
 ok(A.LIMIT === 8, 'eight questions per reading');
 
 // Answers on a real chart
-const input = { y: 1982, m: 2, d: 5, hh: 3, mi: 40, lat: 12.97, lon: 77.59, tz: 'Asia/Kolkata' };
+const input = { y: 1982, m: 2, d: 5, hh: 3, mi: 40, lat: 13, lon: 77.5, tz: 'Asia/Kolkata' };
 const ch = C.chart(input), kp = KP.build(ch, input, R), jm = Jm.build(ch), nd = Nd.build(ch, R, 'male'), rd = Rd.read(ch, R, { level: 'candid', now });
 const life = L1.all({ chart: ch, kp, jm, nd, ndApi: Nd, ndEvents: Nd.transits(nd, 100), gender: 'male', R, rd, level: 'candid', status: 'single', now });
 life.second = L2.all({ chart: ch, kp, jm, nd, ndApi: Nd, R, rd, level: 'candid', gender: 'male', now });

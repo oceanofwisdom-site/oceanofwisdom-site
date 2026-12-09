@@ -1,7 +1,7 @@
 // Nadi layer tests. Run: node prophecy/tests/nadi_test.js
 const C = require('../js/calc.js'), Nd = require('../js/nadi.js'), R = require('../data/reading.json');
 let fails = 0; const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); if (!c) fails++; };
-const ch = C.chart({ y: 1988, m: 3, d: 14, hh: 6, mi: 45, lat: 8.4855, lon: 76.9492, tz: 'Asia/Kolkata' });
+const ch = C.chart({ y: 1988, m: 3, d: 5, hh: 7, mi: 25, lat: 10, lon: 77, tz: 'Asia/Kolkata' });
 const F = Nd.build(ch, R, 'female'), M = Nd.build(ch, R, 'male'), O = Nd.build(ch, R, 'other');
 ok(Nd.partner(O) === null, 'no partner table for a visitor who does not identify as male or female');
 ok(Nd.partner(M).karaka === 'Venus' && Nd.partner(F).karaka === 'Mars', 'Venus describes the partner in a man\'s chart, Mars in a woman\'s');

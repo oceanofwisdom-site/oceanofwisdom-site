@@ -15,7 +15,7 @@ ok(!/\b(miserly|crafty|jealous|spendthrift|bad habits|deceitful|dishonest|cruel|
 ok(Object.values(R.themes).every(t => R.areas[t]), 'every health theme belongs to a body area');
 
 // 2. Levels and opt-ins
-const ch = C.chart({ y: 1988, m: 3, d: 14, hh: 6, mi: 45, lat: 8.4855, lon: 76.9492, tz: 'Asia/Kolkata' });
+const ch = C.chart({ y: 1988, m: 3, d: 5, hh: 7, mi: 25, lat: 10, lon: 77, tz: 'Asia/Kolkata' });
 const now = Date.UTC(2026, 11, 8);
 const res = lv => Rd.read(ch, R, { level: lv, now });
 const rsv = res('reserved'), cnd = res('candid'), exp = Rd.read(ch, R, { level: 'explicit', now, remedies: true });
@@ -29,9 +29,9 @@ ok(cnd.remedies.length === 0 && rsv.remedies.length === 0 && cnd.periods.every(p
 ok(exp.remedies.length > 0, 'remedies appear when asked for');
 ok(exp.periods.filter(p => p.maraka).every(p => /medical check-up/.test(p.maraka) && !/death/i.test(p.maraka)), 'maraka is worded as a health caution, never as death');
 
-// 3. Known results for this chart (Pisces Lagna; Jupiter mahadasha)
-const jm = cnd.periods.find(p => p.maha === 'Jupiter' && p.antar === 'Mercury');
-ok(jm && jm.verdict === 'bad' && jm.why.some(w => /with a malefic without benefic aspect/.test(w.text)), 'Jupiter–Mercury is difficult: Mercury is with malefics and no benefic aspects it (BPHS 56)');
+// 3. Known results for this chart (Pisces Lagna; Jupiter and Venus in Aries, Mars and Saturn in Sagittarius, Sun in Aquarius, waning Moon with Ketu in Virgo)
+const jm = cnd.periods.find(p => p.maha === 'Jupiter' && p.antar === 'Mercury'), jk = cnd.periods.find(p => p.maha === 'Jupiter' && p.antar === 'Ketu');
+ok(jk && jk.verdict === 'bad' && jk.why.some(w => /6th, 8th or 12th from Jupiter/.test(w.text)) && jk.why.some(w => /with malefics/.test(w.text)), 'Jupiter–Ketu is difficult: Ketu is 6th from Jupiter and joined by the waning Moon (BPHS 56)');
 ok(jm && /7th/.test(jm.maraka), 'Jupiter–Mercury is a caution period because Mercury rules the 7th for a Pisces Lagna');
 ok(cnd.yogas.some(y => y.id === 'raja' && /exchanged/.test(y.why)), 'Raja yoga: Jupiter and Mars exchange signs (lords of the 1st/10th and 2nd/9th)');
 ok(cnd.yogas.some(y => y.id === 'harsha'), 'Harsha yoga: the 6th lord (Sun) is in the 12th');
@@ -45,7 +45,7 @@ ok(unk.periods.every(p => !p.maraka && !p.dhana), 'unknown time: no maraka or ho
 
 // 5. Transits
 const A = require('../../assets/sky/astronomy.browser.min.js');
-const tr = Rd.transits(R, ch.planets[1].sign, now, ms => C.siderealPositions(A.MakeTime(new Date(ms))).lon);
+const tr = Rd.transits(R, 9 /* a Capricorn Moon */, now, ms => C.siderealPositions(A.MakeTime(new Date(ms))).lon);
 ok(tr.some(t => t.planet === 'Jupiter' && C.SIGNS[t.sign] === 'Cancer' && t.house === 7 && !t.good && t.blocked.indexOf('Saturn') >= 0), 'Jupiter in Cancer (7th from a Capricorn Moon) is obstructed by Saturn in the 3rd (vedha, Phaladeepika XXVI)');
 
 console.log(fails ? fails + ' FAILED' : 'ALL PASSED'); process.exit(fails ? 1 : 0);

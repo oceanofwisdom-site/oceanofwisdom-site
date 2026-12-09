@@ -26,18 +26,18 @@ ok(worst < 1.0, `planet positions within 1 arc-minute of the Python harness on $
 ok(worstAsc < 0.1, `ascendant within 0.1 arc-minute (worst ${worstAsc.toFixed(3)}')`);
 ok(signMiss === 0 && nakMiss === 0, `no sign or Moon-nakshatra mismatches (${signMiss}, ${nakMiss})`);
 
-// 2. Worked example: 14 March 1988, 06:45 IST, Thiruvananthapuram (checked by hand against the calendar method).
-const c = C.chart({ y: 1988, m: 3, d: 14, hh: 6, mi: 45, lat: 8.49, lon: 76.95, tz: 'Asia/Kolkata' });
+// 2. Worked example: a made-up birth, 5 March 1988, 07:25 IST at 10°N 77°E (values checked against the Python harness, prophecy/backtest/chart.py).
+const c = C.chart({ y: 1988, m: 3, d: 5, hh: 7, mi: 25, lat: 10, lon: 77, tz: 'Asia/Kolkata' });
 const pa = c.panchanga;
-ok(new Date(c.utcMs).toISOString() === '1988-03-14T01:15:00.000Z', 'local time to UTC (IST +5:30)');
-ok(c.ascendant.signName === 'Pisces' && Math.abs(c.ascendant.deg - 3.49) < 0.05, 'ascendant Pisces 3°29′');
-ok(pa.weekday === 1 && !pa.beforeSunrise, 'weekday Monday (birth after sunrise)');
-ok(pa.paksha === 'Krishna' && pa.tithi === 'Ekadashi', 'tithi Krishna Ekadashi');
-ok(pa.nakshatra.name === 'Uttara Ashadha' && pa.yoga === 'Parigha' && pa.karana === 'Bava', 'nakshatra, yoga and karana');
+ok(new Date(c.utcMs).toISOString() === '1988-03-05T01:55:00.000Z', 'local time to UTC (IST +5:30)');
+ok(c.ascendant.signName === 'Pisces' && Math.abs(c.ascendant.deg - 4.88) < 0.05, 'ascendant Pisces 4°53′');
+ok(pa.weekday === 6 && !pa.beforeSunrise, 'weekday Saturday (birth after sunrise)');
+ok(pa.paksha === 'Krishna' && pa.tithi === 'Dvitiya', 'tithi Krishna Dvitiya');
+ok(pa.nakshatra.name === 'Uttara Phalguni' && pa.yoga === 'Shula' && pa.karana === 'Taitila', 'nakshatra, yoga and karana');
 ok(pa.lunarMonth === 'Phalguna' && pa.shaka === 1909 && pa.vikram === 2044 && pa.kollam === 1163, 'month Phalguna (amanta); Shaka 1909, Vikram 2044, Kollam 1163');
-ok(c.dasha.firstLord === 'Sun' && c.dasha.method === 'time' && Math.abs(c.dasha.balanceYears - 2.70) < 0.01, 'Vimshottari starts in the Sun period with 2.70 years left (BPHS 46.16, by time)');
-const arc = C.chart({ y: 1988, m: 3, d: 14, hh: 6, mi: 45, lat: 8.49, lon: 76.95, tz: 'Asia/Kolkata', dashaMethod: 'arc' });
-ok(Math.abs(arc.dasha.balanceYears - 2.72) < 0.01 && Math.abs(arc.dasha.balanceYears - c.dasha.balanceYears) < 0.05, 'the modern arc method gives 2.72 years; the two differ by days, not months');
+ok(c.dasha.firstLord === 'Sun' && c.dasha.method === 'time' && Math.abs(c.dasha.balanceYears - 1.57) < 0.01, 'Vimshottari starts in the Sun period with 1.57 years left (BPHS 46.16, by time)');
+const arc = C.chart({ y: 1988, m: 3, d: 5, hh: 7, mi: 25, lat: 10, lon: 77, tz: 'Asia/Kolkata', dashaMethod: 'arc' });
+ok(Math.abs(arc.dasha.balanceYears - 1.57) < 0.01 && Math.abs(arc.dasha.balanceYears - c.dasha.balanceYears) < 0.05, 'the modern arc method gives 1.57 years; the two differ by days, not months');
 
 // 3. Historical time zones come from the browser's database.
 ok(C.zoneOffsetMinutes(Date.UTC(1943, 5, 1), 'Asia/Kolkata') === 390, 'India war time 1943: +6:30');

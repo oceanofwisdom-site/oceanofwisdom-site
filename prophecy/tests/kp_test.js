@@ -31,8 +31,8 @@ ok(L(13.3333 - 0.01).sub === 'Mercury' && L(13.34).star === 'Venus' && L(13.34).
 let subs = 0; for (let k = 0; k < 27; k++) { let prev = null; for (let x = k * 360 / 27 + 1e-7; x < (k + 1) * 360 / 27 - 1e-7; x += 0.01) { const s = L(x).sub; if (s !== prev) { subs++; prev = s; } } }
 ok(subs === 243, '243 subs in the zodiac (27 × 9)');
 
-// 4. The test chart (Pisces Lagna, Thiruvananthapuram 1988)
-const input = { y: 1988, m: 3, d: 14, hh: 6, mi: 45, lat: 8.4855, lon: 76.9492, tz: 'Asia/Kolkata' };
+// 4. The test chart (a made-up birth with a Pisces Lagna)
+const input = { y: 1988, m: 3, d: 5, hh: 7, mi: 25, lat: 10, lon: 77, tz: 'Asia/Kolkata' };
 const ch = C.chart(input), kp = KP.build(ch, input, R);
 ok(C.SIGNS[kp.cusps[0].sign] === 'Pisces' && d360(kp.cusps[0].lon, ref[0].cusps[0]) * 60 < 1.5, 'KP Lagna in Pisces, as in the harness');
 ok(Object.values(kp.sig).every(s => s.length >= 1), 'every planet signifies at least one house');
@@ -44,7 +44,7 @@ const cr = KP.cuspReadings(kp, R, 'reserved');
 ok(cr.asc.every(r => !r.health) && cr.second.every(r => !r.health), 'Reserved: no health readings from the cusp sub-lords');
 ok(!/opposite sex|fidelity|careless|not always faithful|unreliable|vindictive|delicate health/i.test(JSON.stringify(R.kp)), 'no fidelity remarks, verdicts on character or partner-health remarks in the KP texts');
 ok(!/\b(death|die|longevity|maraka|badhaka)\b/i.test(JSON.stringify(R.kp.asc.concat(R.kp.second))), 'no death, maraka or badhaka readings');
-const rp = KP.rulingPlanets(Date.UTC(2026, 11, 8, 6, 0), 8.4855, 76.9492, 'Asia/Kolkata', R);
+const rp = KP.rulingPlanets(Date.UTC(2026, 11, 8, 6, 0), 10, 77, 'Asia/Kolkata', R);
 ok(rp.length === 5 && rp.every(x => C.GRAHAS.includes(x.planet)), 'five ruling planets at the moment of judgement');
 const pv = KP.periodView(kp, R, 'Jupiter', 'Saturn', 'candid');
 ok(Array.isArray(pv.on) && [-1, 0, 1].includes(KP.vote(pv)), 'a period gives KP\'s areas and a vote of +1, 0 or −1');

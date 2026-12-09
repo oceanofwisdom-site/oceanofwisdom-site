@@ -17,8 +17,8 @@ function run(input, gender, level, timeKnown = true) {
   return L2.all({ chart: ch, kp, jm, nd, ndApi: Nd, R, rd, level, gender, now });
 }
 const charts = [
-  { y: 1982, m: 2, d: 5, hh: 3, mi: 40, lat: 12.97, lon: 77.59, tz: 'Asia/Kolkata' },
-  { y: 1988, m: 3, d: 14, hh: 6, mi: 45, lat: 8.4855, lon: 76.9492, tz: 'Asia/Kolkata' },
+  { y: 1982, m: 2, d: 5, hh: 3, mi: 40, lat: 13, lon: 77.5, tz: 'Asia/Kolkata' },
+  { y: 1988, m: 3, d: 5, hh: 7, mi: 25, lat: 10, lon: 77, tz: 'Asia/Kolkata' },
   { y: 1969, m: 8, d: 2, hh: 17, mi: 30, lat: 28.61, lon: 77.21, tz: 'Asia/Kolkata' },
   { y: 1995, m: 1, d: 26, hh: 11, mi: 5, lat: 19.07, lon: 72.88, tz: 'Asia/Kolkata' },
   { y: 2001, m: 11, d: 3, hh: 23, mi: 50, lat: 13.08, lon: 80.27, tz: 'Asia/Kolkata' },

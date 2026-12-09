@@ -1,7 +1,7 @@
 // The next two years: eight windows of three months. Run: node prophecy/tests/coming_test.js
 const C = require('../js/calc.js'), KP = require('../js/kp.js'), Jm = require('../js/jaimini.js'), Nd = require('../js/nadi.js'), Cm = require('../js/coming.js'), R = require('../data/reading.json');
 let fails = 0; const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); if (!c) fails++; };
-const input = { y: 1988, m: 3, d: 14, hh: 6, mi: 45, lat: 8.4855, lon: 76.9492, tz: 'Asia/Kolkata' }, ch = C.chart(input), now = Date.UTC(2026, 11, 8);
+const input = { y: 1988, m: 3, d: 5, hh: 7, mi: 25, lat: 10, lon: 77, tz: 'Asia/Kolkata' }, ch = C.chart(input), now = Date.UTC(2026, 11, 8);
 const base = { chart: ch, R, now, kp: KP.build(ch, input, R), KP, jm: Jm.build(ch), Jm, ndEvents: Nd.transits(Nd.build(ch, R, 'female'), 100) };
 const W = Cm.all(Object.assign({ level: 'candid' }, base));
 ok(W.length === 8 && W.every((w, k) => w.from === 3 * k && w.to === 3 * k + 3), 'eight windows: 0–3, 3–6 … 21–24 months');

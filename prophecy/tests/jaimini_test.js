@@ -28,7 +28,7 @@ ok(J.dashaYears(6, pos, 'Moon') === 8 && J.dashaYears(5, pos, 'Moon') === 4 && J
 ok(JSON.stringify(J.rashiDrishti(0)) === '[4,7,10]' && JSON.stringify(J.rashiDrishti(1)) === '[3,6,9]' && JSON.stringify(J.rashiDrishti(2)) === '[5,8,11]', 'rashi drishti: Aries sees Leo, Scorpio, Aquarius; Taurus sees Cancer, Libra, Capricorn; Gemini the other duals');
 
 // Readings and safety
-const ch = C.chart({ y: 1988, m: 3, d: 14, hh: 6, mi: 45, lat: 8.4855, lon: 76.9492, tz: 'Asia/Kolkata' }), B = J.build(ch);
+const ch = C.chart({ y: 1988, m: 3, d: 5, hh: 7, mi: 25, lat: 10, lon: 77, tz: 'Asia/Kolkata' }), B = J.build(ch);
 const v = J.vote(B, Date.UTC(2026, 0, 1), Date.UTC(2027, 0, 1));
 ok(v && [-1, 0, 1].includes(v.vote) && v.maha.why.length, 'a chara period gives a vote of +1, 0 or −1, with its BPHS 50 reasons');
 const all = ['reserved', 'candid', 'explicit'].map(l => JSON.stringify([J.marriage(B, l), J.wealth(B, l), J.learning(B)])).join(' ');

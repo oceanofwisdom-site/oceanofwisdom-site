@@ -7,7 +7,7 @@ function run(input, gender, status, level) {
   const rd = Rd.read(ch, R, { level, now });
   return L.all({ chart: ch, kp, jm, nd, ndApi: Nd, ndEvents: ev, gender, R, rd, level, status, now });
 }
-const adult = { y: 1988, m: 3, d: 14, hh: 6, mi: 45, lat: 8.4855, lon: 76.9492, tz: 'Asia/Kolkata' };
+const adult = { y: 1988, m: 3, d: 5, hh: 7, mi: 25, lat: 10, lon: 77, tz: 'Asia/Kolkata' };
 const A = run(adult, 'female', 'single', 'candid');
 ok(A.marriage && A.marriage.votes.length === 4, 'marriage: four traditions vote for a woman with a known birth time');
 ok(A.marriage.timing.best.every(w => w.max >= 2 && w.start >= now), 'every marriage window lies ahead and has at least two traditions agreeing');

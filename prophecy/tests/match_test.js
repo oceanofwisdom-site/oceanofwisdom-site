@@ -23,8 +23,8 @@ ak = Mt.ashtakoota(moonOnly(0, 0, 'male'), moonOnly(3, 1, 'female'), M);
 const yo = ak.rows.find(r => r.id === 'yoni');
 ok(yo.pts === null && ak.max === 32, 'horse and serpent: yoni not judged (MC classes only same and great-enemy pairs); total out of 32');
 // 6. Real charts
-const a = { y: 1988, m: 3, d: 14, hh: 6, mi: 45, lat: 8.4855, lon: 76.9492, tz: 'Asia/Kolkata' }, b = { y: 1985, m: 11, d: 2, hh: 14, mi: 30, lat: 9.93, lon: 76.26, tz: 'Asia/Kolkata' };
-const ca = C.chart(a), cb = C.chart(b), A = Mt.person(ca, 'Asha', 'female', true), B = Mt.person(cb, 'Arun', 'male', true);
+const a = { y: 1988, m: 3, d: 5, hh: 7, mi: 25, lat: 10, lon: 77, tz: 'Asia/Kolkata' }, b = { y: 1987, m: 7, d: 9, hh: 14, mi: 30, lat: 11, lon: 76, tz: 'Asia/Kolkata' };
+const ca = C.chart(a), cb = C.chart(b), A = Mt.person(ca, 'Person A', 'female', true), B = Mt.person(cb, 'Person B', 'male', true);
 for (const lv of ['reserved', 'candid', 'explicit']) {
   const m = Mt.marriage(A, B, M, lv), s = JSON.stringify(m);
   ok(!/\b(death|die|dies|widow|longevity|caste|brahmin|kshatriya|vaishya|shudra)\b/i.test(s), lv + ': no death, widowhood or caste words');
