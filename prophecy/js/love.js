@@ -4,7 +4,8 @@
      KP      - KP Reader IV: marriage and commitment from houses 2, 7, 11; separation from 1, 6, 10, 12 when a
                significator of 2, 7 or 11 also signifies them, short and followed by reunion when it still signifies
                2, 7 or 11 strongly; love marriage when the 5th (or 9th) joins (partner-locality rule)
-     Parashara - the period lords rule or occupy the 5th or 7th, or join Venus (K.N. Rao's connection rule)
+     Parashara - the period lords rule or occupy the 5th or 7th, or join Venus (an engine reading in the form of K.N.
+                 Rao's connection rule, which his team states for marriage only: listed as unsourced)
      Nadi    - Jupiter passes the partner's karaka: Venus in a man's chart, Mars in a woman's (skipped otherwise)
    A period is marked karmic when its lord is Rahu, Ketu or Saturn and is tied to the 5th, the 7th or Venus: a
    popular modern reading, labelled as such on the page.

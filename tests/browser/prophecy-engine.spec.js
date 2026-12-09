@@ -47,6 +47,8 @@ test('a full reading, with the divisional charts and each life area in its own c
   await expect(page.locator('#vg-area-career')).toContainText('Career · D10');
   await expect(page.locator('.pe-vg-bars li')).toHaveCount(7);
   await expect(page.locator('#lq-marriage-d9')).toContainText('navamsa (D-9)');
+  await expect(page.locator('#pe-vg-b7')).toContainText('Shashtiamsa of each planet');
+  await expect(page.locator('#pe-vg-b7')).toContainText('BPHS 7.8');
   for (const id of ['lq-work', 'lq-home', 'lq-learning', 'lq-vehicles', 'lq-spirit']) await expect(page.locator('#' + id + ' .pe-vg-line')).toHaveCount(1);
   const text = await page.locator('#pe-result').innerText();
   expect(text).not.toMatch(/\b(undefined|NaN)\b/);

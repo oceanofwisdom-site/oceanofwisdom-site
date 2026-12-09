@@ -112,3 +112,33 @@ each life area in its divisional chart (Rath); Lo Shu, Kua, destiny number.
 Ambiguous in the texts: 'evil house' in BPHS 34.15 (34.4 v 34.7); nodes in Sunapha/Anapha; the Moon in an angle
 cancelling Kemadruma; BPHS 15.3 '5th lord' (Santhanam) used for the 4th lord; Rahu's aspects per P.S. Sastri's note
 (not used); start of IST (Raman 1 Jan v Pillai 1 Jul 1906); clocks of princely states.
+
+## 8. Follow-ups approved by the owner (2026-12-09)
+1. **BPHS 7.8** implemented (varga.js bphs7, report section 'What BPHS reads from the other divisions'): a house
+   whose lord is in a malefic shashtiamsa diminishes, one whose lord is in a benefic's shodashamsa flourishes
+   (translator's note: 'benefic' = a sign of a benefic). Benefic/malefic shashtiamsas: the translator's marks
+   (33 benefic, 27 malefic). Houses of people are only said to 'need more care'.
+2. **The other divisions** (BPHS 7.1-8 with 6.52's good divisions: exaltation, moolatrikona or own sign, or a sign
+   of the lord of an angle from the Arudha Lagna; combust planets excluded): hora (the 2nd lord), bhamsa,
+   khavedamsa, akshavedamsa, shashtiamsa; the trimsamsa (misfortunes) only at Candid and Explicit. Method as the
+   translator shows for learning (house lords in a good division of that varga). There is no D90 in BPHS; the
+   engine has BPHS's sixteen (D1-D60) and adds no unsourced division.
+3. **K.N. Rao parameters 1 and 2 in the navamsa** (lifeq.js): D9 Lagna, its lord, the D9 7th and its lord; the D9
+   7th lord for the chara condition; used only when the birth time fixes the D9 Lagna.
+4. **Verse check of the remaining period rules and the smaller modules:**
+   - 78 period rules (BPHS 52-61): every condition the engine uses was checked to appear in its verse (automatic
+     term check, then the 12 flagged rules read by hand): 77 confirmed; Jupiter-Mars good conditions (56.64-68)
+     cannot be checked - the page is missing from the scan.
+   - askq.js KP house sets: all found in the Readers; two citations corrected (health 1-5-11 is Reader V; change
+     of work 3-10-12 is Reader VI).
+   - love.js: KP separation and short-separation-then-reunion rule confirmed (Reader IV); its Parashara rule
+     (period lords on the 5th/7th or with Venus) relabelled as an engine reading - K.N. Rao states his rule for
+     marriage only.
+   - coming.js: sub-sub-periods in proportion to the dasha years (BPHS 61, confirmed through 62.1); transits as
+     Phaladeepika XXVI.
+   - match.js: Bhakoot = Muhurta Chintamani's 'षष्टाष्टे नवपंचमे व्ययधने' (6-8, 9-5, 12-2) with the same-lord /
+     friendly-lord exception; nadi and gana groups confirmed. (Raman's South Indian Rasi Kuta is directional - a
+     different school, not used.)
+   - samudrika/features: 'right hand of a man, left of a woman' cited to Iyer's note to Brihat Samhita 70.10 - the
+     note is not legible in the local scan: cannot verify here.
+   - nadi.js: rules are R.G. Rao's example-based readings (already labelled school choice); not re-checked line by line.
