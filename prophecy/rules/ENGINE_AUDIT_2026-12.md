@@ -186,7 +186,7 @@ vedha, unknown-time warnings, places retry), fe6697b (Gaja Kesari, ascetic yoga,
 ### 9.4 Questionnaire
 Kept (each used by a rule): date, time, accuracy of the time (stability of Lagna, D9 and now the dasha-date
 spread), place (lat, lon, zone, Indian clock region), which clock / ghatikas (Lahiri's clocks; Pillai's ghatikas),
-gender (the gendered tables of Nadi, Stri Jataka and K.N. Rao's karakas; skipped for 'another identity'), status
+gender (Nadi's partner karaka, Venus or Mars; Samudrika's verses for men and for women; skipped for 'another identity'), status
 (marriage timing is not offered to the married), level, remedies opt-in, 'I understand', 18+.
 Edited: date of birth must not be in the future (main form and match). Deleted: none. Added: none - the rules
 need nothing more. Display only, no rule: name and intention (the owner kept them; both stay on the device).
