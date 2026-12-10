@@ -42,5 +42,25 @@ Full texts read from the Internet Archive to check the rules. The texts themselv
 - *Nakshatra Jyotish: Cuspal Interlinks and Sub-Sub Theory* (Hindi): a later offshoot of KP, not Krishnamurti's own system.
 - *What the Stars Foretell: Transit — Gochara and Ashtakavarga* ("Jupiter", 1960): chapter II compiles transit results from Brihat Samhita, Phaladeepika and Brihat Jataka (already in `parashara/gochara_effects.json`); chapters VII–IX build the author's own scoring system (a 'co-ordinated table of planetary values' and 'arcs of effective transit') from one example chart, which no classical text supports. Only its ashtakavarga table variants are recorded (ashtakavarga.json, verification).
 - *Stri Jataka or Female Horoscopy* (B. Suryanarain Rao, 1931; archive.org/details/Astrology_Books_by_B_Suryanarayana_Row): the scan's two text columns are merged line by line, so verses cannot be read reliably; its topics (women's charts, long married life, widowhood, first menses) restate Brihat Jataka XXIV, Phaladeepika XI and BPHS 80, which are stored (parashara/women_charts.json). Studied, not used. Update (Tier 2): a readable text edition in the owner's repository was read; its new material (status yogas, long-marriage and sahacharya yogas) is stored in women_charts.json stri_jataka_rao.
-- Saravali (Kalyanavarma): no English translation is available on archive.org or wisdomlib; the Sanskrit 1907 edition (archive.org/details/saravali00kalyuoft) is to be read in Sanskrit.
+- Saravali (Kalyanavarma): read in R. Santhanam's English translation (local text layer) and the Sanskrit 1907 edition (archive.org/details/saravali00kalyuoft). Recorded in the library (shadbala.json, profession.json); not used by the engine's predictions. (Corrected in the 2026-12 full audit: this line used to say no English translation was available.)
 - Sarvartha Chintamani: the 1899 English translation (B. Suryanarain Row) covers chapters I–III only; the rest is read from the Sanskrit–Hindi edition (archive.org/details/sarvartha-chintamani-mahidhar-sharma). An archive item labelled 'Sarvartha Chintamani' (in.ernet.dli.2015.241659) is in fact a book of Mahabharata stories.
+
+## Other sources (supplied by the owner or read elsewhere), added in the 2026-12 full audit
+
+Not archive.org downloads, so missing from the table above until now. Paraphrased only; no text stored.
+
+| Work | Used for |
+|---|---|
+| N.C. Lahiri, *Indian Ephemeris* / *Advance Ephemeris 1951-2050*; *Tables of Ascendants* | ayanamsa, 360-day dasha year, sunrise, adhika months, India's clocks (calc.js) |
+| B.V. Raman, *A Hundred and Ten Years' Ephemeris* | test positions, war-time clocks |
+| L.D. Swamikannu Pillai, *An Indian Ephemeris* | ghatikas after sunrise; tithi and nakshatra tests |
+| B.V. Raman, *How to Judge a Horoscope* I-II; *Graha and Bhava Balas* (13th ed.); *Three Hundred Important Combinations*; *Studies in Jaimini Astrology*; *Prasna Marga* (tr.); *Bhavartha Ratnakara* (tr.) | yogas, match harmony, strengths, Jaimini |
+| R. Santhanam, *Saravali* (tr.) | recorded only |
+| P.S. Sastri, *Uttara Kalamrita* (tr.) | recorded only |
+| K.N. Rao and team, *Astrology and Timing of Marriage* | marriage timing (lifeq.js) |
+| Sanjay Rath, *Crux of Vedic Astrology: Timing of Events* I-II | modern practice, labelled |
+| G.V. Prabhakara Murthy, *Introduction to Jaimini Astrology* | Jaimini |
+| R.G. Rao, *Bhrigu Nandi Nadi*; *Core of Nadi Astrology*; *Essence of Nadi Astrology* (2007) | the Nadi layer (strict textual mode) |
+| A. Jagadeesan and K. Jothimani, 'A Study of the Basic Rules in Bhrigu Nandi Nadi', IJCRME 7(2), 2022 | secondary summary; experimental rules only |
+| Jataka Desa Marga; Hora Sara; Jataka Alankara; Sanketa Nidhi; Kalaprakasika (1917) | recorded; Jataka Desa Marga and Prasna Marga cited in the navamsa marriage lines |
+| Swiss Ephemeris (pyswisseph, Moshier) | independent test reference only (prophecy/tests/swisseph_test.js) |

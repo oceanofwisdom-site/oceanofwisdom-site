@@ -1,0 +1,971 @@
+text,file,lines (first six),references in file
+Brihat Parashara Hora Shastra (BPHS),Nakshatra_Knowledge_Library/compiled_knowledge/00_Master_Predictive_Principles.md,236 237,2
+Brihat Parashara Hora Shastra (BPHS),audits/PHASE0_MANIFEST.md,630,1
+Brihat Parashara Hora Shastra (BPHS),jyotish/books.html,3 7 78 172 219 248,6
+Brihat Parashara Hora Shastra (BPHS),jyotish/dashas.html,3 7 30 33 42 44,6
+Brihat Parashara Hora Shastra (BPHS),jyotish/health.html,34 42 43 49 77,5
+Brihat Parashara Hora Shastra (BPHS),jyotish/houses.html,3 7 30 36 39 41,6
+Brihat Parashara Hora Shastra (BPHS),jyotish/index.html,68,1
+Brihat Parashara Hora Shastra (BPHS),jyotish/jaimini.html,3 36 43 57 60 63,6
+Brihat Parashara Hora Shastra (BPHS),jyotish/kp.html,45,1
+Brihat Parashara Hora Shastra (BPHS),jyotish/longevity-maraka.html,3 38 47 48 51 53,6
+Brihat Parashara Hora Shastra (BPHS),jyotish/planets.html,3 7 33 40 49 50,6
+Brihat Parashara Hora Shastra (BPHS),jyotish/remedies.html,3 7 26 34 42 46,6
+Brihat Parashara Hora Shastra (BPHS),jyotish/sources.html,36,1
+Brihat Parashara Hora Shastra (BPHS),jyotish/transits.html,39 43 79 80 103,5
+Brihat Parashara Hora Shastra (BPHS),jyotish/yogas.html,33 42 50 53 56 57,6
+Brihat Parashara Hora Shastra (BPHS),prophecy/backtest/PROTOCOL_V2.md,20,1
+Brihat Parashara Hora Shastra (BPHS),prophecy/backtest/chart.py,17,1
+Brihat Parashara Hora Shastra (BPHS),prophecy/backtest/jaimini.py,1 67,2
+Brihat Parashara Hora Shastra (BPHS),prophecy/backtest/varga.py,1 38 71,3
+Brihat Parashara Hora Shastra (BPHS),prophecy/data/reading.json,1,1
+Brihat Parashara Hora Shastra (BPHS),prophecy/index.html,236 237 244 246 247 260,6
+Brihat Parashara Hora Shastra (BPHS),prophecy/js/app.js,321 369 385 387 390 403,6
+Brihat Parashara Hora Shastra (BPHS),prophecy/js/askq.js,9 104 106 108 159,5
+Brihat Parashara Hora Shastra (BPHS),prophecy/js/calc.js,24 29 34 35 39 65,6
+Brihat Parashara Hora Shastra (BPHS),prophecy/js/coming.js,2 15 75,3
+Brihat Parashara Hora Shastra (BPHS),prophecy/js/jaimini.js,2 3 5 6 16 18,6
+Brihat Parashara Hora Shastra (BPHS),prophecy/js/lifeq.js,43 205,2
+Brihat Parashara Hora Shastra (BPHS),prophecy/js/lifeq2.js,6 8 75 76 85 113,6
+Brihat Parashara Hora Shastra (BPHS),prophecy/js/match-app.js,148 162,2
+Brihat Parashara Hora Shastra (BPHS),prophecy/js/match.js,46,1
+Brihat Parashara Hora Shastra (BPHS),prophecy/js/reading.js,46 52 53 168 189 190,6
+Brihat Parashara Hora Shastra (BPHS),prophecy/js/varga.js,2 5 35 87 90 177,6
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/AUDIT.md,16 32 38 39 40 41,6
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/ENGINE_AUDIT_2026-12.md,9 21 23 39 40 41,6
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/README.md,9 11,2
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/SOURCES.md,12 44,2
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/decisions.json,207,1
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/jaimini/core.json,6 11 14 15 55 56,6
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/kp/core.json,362,1
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/levels.json,27 29 38 44,4
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/match/marriage_kuta.json,286 718 844,3
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/nadi/bhrigu_saral_paddhati.json,10,1
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/nadi/meena_stellar.json,728,1
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/nadi/satya_jatakam.json,6 47,2
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/antardasha/index.json,3,1
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/antardasha/jupiter.json,3 35 40 85 93 139,6
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/antardasha/ketu.json,3 28 34 76 85 127,6
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/antardasha/mars.json,3 29 37 74 115 121,6
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/antardasha/mercury.json,3 30 36 76 81 116,6
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/antardasha/moon.json,3 32 38 77 105 110,6
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/antardasha/rahu.json,3 29 34 83 88 127,6
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/antardasha/saturn.json,3 30 37 72 74 79,6
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/antardasha/sun.json,3 26 29 75 82 123,6
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/antardasha/venus.json,3 34 37 73 78 121,6
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/antardasha_phaladeepika.json,5,1
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/ashtakavarga.json,2 4 471 473 474 475,6
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/bhava_judgment.json,84,1
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/bhava_lords.json,3,1
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/bphs_75_79.json,2 5,2
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/bphs_background.json,2 5 8 25 44 53,6
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/brihat_jataka.json,10 22 26 73 121 122,6
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/children_phaladeepika.json,5,1
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/dasha_effects.json,3 58 61 102 136 139,6
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/dasha_phaladeepika.json,7 97,2
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/dasha_systems.json,2 4 297 331 383 396,6
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/definitions.json,5 53 74 118 119 122,6
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/foundation.json,4 145 244 262 268 372,6
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/houses_detail.json,3 7 15 23 31 39,6
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/jataka_parijata.json,5 143 153 445 484 1013,6
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/kalachakra.json,236 257 278,3
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/karma.json,5 7 36 54 59 64,6
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/maraka.json,2 3 17 23 24 28,6
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/marriage_phaladeepika.json,5,1
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/nabhasa_yogas.json,4 5,2
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/phaladeepika_definitions.json,5 85,2
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/pratyantar.json,3 7 12,3
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/raman_how_to_judge_i.json,204 206,2
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/remedies_bphs.json,2 4,2
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/sanketa_nidhi.json,28 152,2
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/sarvartha_chintamani.json,10 483 529,3
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/shadbala.json,5 9 11 36 40 51,6
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/sookshma_prana.json,5 6 13 17 18,5
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/sudarshana.json,4,1
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/tier3_articles.json,40 41 46,3
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/timing.json,4 10 38 48 67,5
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/timing_rath_knrao.json,16 19,2
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/upagrahas.json,205,1
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/uttara_kalamrita.json,1289 1301 1346 1426 1477,5
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/women_charts.json,72 185,2
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/yogas.json,4 9 21 23 182 194,6
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/yogas_bphs36.json,2 4 18,3
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/yogas_bphs_38_40_42.json,5,1
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/parashara/yogas_bphs_39_41.json,2 5,2
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/reference_only/ashtakavarga_longevity_phaladeepika.json,4,1
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/reference_only/brihat_jataka_longevity.json,30,1
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/reference_only/curses_and_births_bphs.json,4 6,2
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/reference_only/dasha_death_bphs.json,4 6 16 17 18,5
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/reference_only/evils_at_birth_bphs.json,4 6,2
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/reference_only/family_loss_phaladeepika.json,4,1
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/reference_only/longevity_bphs.json,4 6 15,3
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/samudrika/bphs_81_82.json,2 4 39 86,4
+Brihat Parashara Hora Shastra (BPHS),prophecy/rules/western/core.json,217,1
+Brihat Parashara Hora Shastra (BPHS),prophecy/tests/coming_test.js,9 11,2
+Brihat Parashara Hora Shastra (BPHS),prophecy/tests/engine_calc_test.js,40 124 126,3
+Brihat Parashara Hora Shastra (BPHS),prophecy/tests/jaimini_test.js,33 38,2
+Brihat Parashara Hora Shastra (BPHS),prophecy/tests/lifeq2_test.js,64,1
+Brihat Parashara Hora Shastra (BPHS),prophecy/tests/reading_test.js,34 36 56 57 59,5
+Brihat Parashara Hora Shastra (BPHS),prophecy/tests/rules_test.py,32 44 48 62 165 267,6
+Brihat Parashara Hora Shastra (BPHS),prophecy/tests/varga_reference.json,1,1
+Brihat Parashara Hora Shastra (BPHS),prophecy/tests/varga_test.js,10 12 35 39 71 95,6
+Brihat Parashara Hora Shastra (BPHS),scripts/build_reading_rules.py,280 293 342 400 448 449,6
+Brihat Parashara Hora Shastra (BPHS),scripts/jyotish_figures.py,18 108 140 172 202 208,6
+Brihat Parashara Hora Shastra (BPHS),tests/browser/prophecy-engine.spec.js,51,1
+Phaladeepika (Mantreswara),Nakshatra_Knowledge_Library/compiled_knowledge/00_Master_Predictive_Principles.md,24 365,2
+Phaladeepika (Mantreswara),Nakshatra_Knowledge_Library/compiled_knowledge/01_Nakshatras_01_to_07.md,38 103 168 232 296 359,6
+Phaladeepika (Mantreswara),Nakshatra_Knowledge_Library/compiled_knowledge/02_Nakshatras_08_to_14.md,38 104 168 232 295 358,6
+Phaladeepika (Mantreswara),Nakshatra_Knowledge_Library/compiled_knowledge/03_Nakshatras_15_to_21.md,38 102 167 232 295 358,6
+Phaladeepika (Mantreswara),Nakshatra_Knowledge_Library/compiled_knowledge/04_Nakshatras_22_to_27.md,38 101 164 225 288 353,6
+Phaladeepika (Mantreswara),Nakshatra_Knowledge_Library/tools/nak_data.py,10,1
+Phaladeepika (Mantreswara),Nakshatra_Knowledge_Library/tools/nak_json.py,51,1
+Phaladeepika (Mantreswara),Nakshatra_Knowledge_Library/tools/nak_render.py,71,1
+Phaladeepika (Mantreswara),jyotish/books.html,3 7 93 112 113 130,6
+Phaladeepika (Mantreswara),jyotish/dashas.html,3 49 52 54 82 112,6
+Phaladeepika (Mantreswara),jyotish/health.html,7 30 36 46 49 51,6
+Phaladeepika (Mantreswara),jyotish/houses.html,7 30 39 59 60 94,6
+Phaladeepika (Mantreswara),jyotish/longevity-maraka.html,38 47 55 56 59 75,6
+Phaladeepika (Mantreswara),jyotish/muhurta.html,64,1
+Phaladeepika (Mantreswara),jyotish/planets.html,33 99 123 133,4
+Phaladeepika (Mantreswara),jyotish/remedies.html,3 26 34 42 46 53,6
+Phaladeepika (Mantreswara),jyotish/sources.html,37,1
+Phaladeepika (Mantreswara),jyotish/transits.html,7 39 43 54 55 61,6
+Phaladeepika (Mantreswara),jyotish/yogas.html,53 58 86 87 96 107,6
+Phaladeepika (Mantreswara),prophecy/data/reading.json,1,1
+Phaladeepika (Mantreswara),prophecy/index.html,244 295,2
+Phaladeepika (Mantreswara),prophecy/js/app.js,614 632 642 675 683 686,6
+Phaladeepika (Mantreswara),prophecy/js/coming.js,3 48 75,3
+Phaladeepika (Mantreswara),prophecy/js/lifeq2.js,6 114 115 137 140 141,6
+Phaladeepika (Mantreswara),prophecy/js/reading.js,367 369 385 386 388 420,6
+Phaladeepika (Mantreswara),prophecy/js/varga.js,160 163 168 169 178,5
+Phaladeepika (Mantreswara),prophecy/rules/AUDIT.md,16 27 59 65 74 77,6
+Phaladeepika (Mantreswara),prophecy/rules/ENGINE_AUDIT_2026-12.md,9 26 42 53 54 78,6
+Phaladeepika (Mantreswara),prophecy/rules/README.md,9,1
+Phaladeepika (Mantreswara),prophecy/rules/SOURCES.md,7 43 44,3
+Phaladeepika (Mantreswara),prophecy/rules/jaimini/core.json,476,1
+Phaladeepika (Mantreswara),prophecy/rules/muhurta/raman_muhurtha.json,42,1
+Phaladeepika (Mantreswara),prophecy/rules/nadi/meena_stellar.json,728,1
+Phaladeepika (Mantreswara),prophecy/rules/nadi/satya_jatakam.json,24,1
+Phaladeepika (Mantreswara),prophecy/rules/nakshatra/core.json,43 140 235 332 428 521,6
+Phaladeepika (Mantreswara),prophecy/rules/parashara/antardasha_phaladeepika.json,2 4 5,3
+Phaladeepika (Mantreswara),prophecy/rules/parashara/ashtakavarga.json,480 481 494 521 591 599,6
+Phaladeepika (Mantreswara),prophecy/rules/parashara/bhava_effects.json,4,1
+Phaladeepika (Mantreswara),prophecy/rules/parashara/bhava_judgment.json,4 106 115,3
+Phaladeepika (Mantreswara),prophecy/rules/parashara/bphs_75_79.json,70,1
+Phaladeepika (Mantreswara),prophecy/rules/parashara/bphs_background.json,44 107 183 264 269,5
+Phaladeepika (Mantreswara),prophecy/rules/parashara/brihat_jataka.json,8 10 22 25 136 176,6
+Phaladeepika (Mantreswara),prophecy/rules/parashara/children_phaladeepika.json,4,1
+Phaladeepika (Mantreswara),prophecy/rules/parashara/conjunctions.json,4,1
+Phaladeepika (Mantreswara),prophecy/rules/parashara/dasha_effects.json,443,1
+Phaladeepika (Mantreswara),prophecy/rules/parashara/dasha_phaladeepika.json,2 3,2
+Phaladeepika (Mantreswara),prophecy/rules/parashara/dasha_systems.json,297,1
+Phaladeepika (Mantreswara),prophecy/rules/parashara/definitions.json,118,1
+Phaladeepika (Mantreswara),prophecy/rules/parashara/diseases.json,4,1
+Phaladeepika (Mantreswara),prophecy/rules/parashara/foundation.json,434 670,2
+Phaladeepika (Mantreswara),prophecy/rules/parashara/gochara_effects.json,4 857 902 927,4
+Phaladeepika (Mantreswara),prophecy/rules/parashara/jataka_parijata.json,5 548 1074 1075 1887 1890,6
+Phaladeepika (Mantreswara),prophecy/rules/parashara/kalachakra.json,4 5,2
+Phaladeepika (Mantreswara),prophecy/rules/parashara/karma.json,54,1
+Phaladeepika (Mantreswara),prophecy/rules/parashara/lagna_signs.json,4,1
+Phaladeepika (Mantreswara),prophecy/rules/parashara/marriage_phaladeepika.json,4 265,2
+Phaladeepika (Mantreswara),prophecy/rules/parashara/marriage_timing_knrao.json,63,1
+Phaladeepika (Mantreswara),prophecy/rules/parashara/phaladeepika_definitions.json,2 4 5 85,4
+Phaladeepika (Mantreswara),prophecy/rules/parashara/planets_in_houses.json,4 8 12 17 32 39,6
+Phaladeepika (Mantreswara),prophecy/rules/parashara/profession.json,5 8 10 25 26 65,6
+Phaladeepika (Mantreswara),prophecy/rules/parashara/raman_how_to_judge_i.json,284,1
+Phaladeepika (Mantreswara),prophecy/rules/parashara/sarvartha_chintamani.json,13 483,2
+Phaladeepika (Mantreswara),prophecy/rules/parashara/shadbala.json,6 36 55 72 91 119,6
+Phaladeepika (Mantreswara),prophecy/rules/parashara/tier3_articles.json,10 29 54,3
+Phaladeepika (Mantreswara),prophecy/rules/parashara/timing.json,5 73 228 233 236 237,6
+Phaladeepika (Mantreswara),prophecy/rules/parashara/upagrahas.json,4 722,2
+Phaladeepika (Mantreswara),prophecy/rules/parashara/uttara_kalamrita.json,1424 1477,2
+Phaladeepika (Mantreswara),prophecy/rules/parashara/women_charts.json,2 4 143 185,4
+Phaladeepika (Mantreswara),prophecy/rules/parashara/yogas.json,5 474 486 497 509 521,6
+Phaladeepika (Mantreswara),prophecy/rules/parashara/yogas_bphs36.json,169,1
+Phaladeepika (Mantreswara),prophecy/rules/reference_only/ashtakavarga_longevity_phaladeepika.json,4 6,2
+Phaladeepika (Mantreswara),prophecy/rules/reference_only/ayurdaya_phaladeepika.json,4 6,2
+Phaladeepika (Mantreswara),prophecy/rules/reference_only/brihat_jataka_longevity.json,30,1
+Phaladeepika (Mantreswara),prophecy/rules/reference_only/death_and_afterlife_phaladeepika.json,5 7,2
+Phaladeepika (Mantreswara),prophecy/rules/reference_only/family_loss_phaladeepika.json,4 6,2
+Phaladeepika (Mantreswara),prophecy/rules/reference_only/jataka_parijata_longevity.json,44 48 68,3
+Phaladeepika (Mantreswara),prophecy/rules/reference_only/longevity_phaladeepika.json,5 7,2
+Phaladeepika (Mantreswara),prophecy/tests/coming_test.js,18 20,2
+Phaladeepika (Mantreswara),prophecy/tests/lifeq2_test.js,38,1
+Phaladeepika (Mantreswara),prophecy/tests/reading_test.js,49 62,2
+Phaladeepika (Mantreswara),prophecy/tests/rules_test.py,183 198 208 218 222 232,6
+Phaladeepika (Mantreswara),prophecy/tests/varga_test.js,63 88,2
+Phaladeepika (Mantreswara),scripts/build_reading_rules.py,316 320 400 437 451,5
+Phaladeepika (Mantreswara),scripts/jyotish_figures.py,141,1
+Brihat Jataka (Varahamihira),Nakshatra_Knowledge_Library/README.md,17,1
+Brihat Jataka (Varahamihira),Nakshatra_Knowledge_Library/compiled_knowledge/00_Master_Predictive_Principles.md,17 28,2
+Brihat Jataka (Varahamihira),Nakshatra_Knowledge_Library/compiled_knowledge/01_Nakshatras_01_to_07.md,6 44 110 174 238 301,6
+Brihat Jataka (Varahamihira),Nakshatra_Knowledge_Library/compiled_knowledge/02_Nakshatras_08_to_14.md,6 45 110 173 238 300,6
+Brihat Jataka (Varahamihira),Nakshatra_Knowledge_Library/compiled_knowledge/03_Nakshatras_15_to_21.md,6 44 109 173 237 300,6
+Brihat Jataka (Varahamihira),Nakshatra_Knowledge_Library/compiled_knowledge/04_Nakshatras_22_to_27.md,6 44 107 169 231 295,6
+Brihat Jataka (Varahamihira),Nakshatra_Knowledge_Library/tools/nak_data.py,4,1
+Brihat Jataka (Varahamihira),Nakshatra_Knowledge_Library/tools/nak_json.py,80,1
+Brihat Jataka (Varahamihira),Nakshatra_Knowledge_Library/tools/nak_render.py,80 121,2
+Brihat Jataka (Varahamihira),jyotish/books.html,3 108 148 180 219 272,6
+Brihat Jataka (Varahamihira),jyotish/longevity-maraka.html,59 92,2
+Brihat Jataka (Varahamihira),jyotish/sources.html,38 95,2
+Brihat Jataka (Varahamihira),jyotish/transits.html,80,1
+Brihat Jataka (Varahamihira),jyotish/yogas.html,58 96 110,3
+Brihat Jataka (Varahamihira),prophecy/data/reading.json,1,1
+Brihat Jataka (Varahamihira),prophecy/js/app.js,555 1156 1198,3
+Brihat Jataka (Varahamihira),prophecy/js/lifeq2.js,6 294 296 302 308 309,6
+Brihat Jataka (Varahamihira),prophecy/rules/AUDIT.md,25 27 43 61 65 66,6
+Brihat Jataka (Varahamihira),prophecy/rules/ENGINE_AUDIT_2026-12.md,79 149 175 198 230 247,6
+Brihat Jataka (Varahamihira),prophecy/rules/README.md,9,1
+Brihat Jataka (Varahamihira),prophecy/rules/SOURCES.md,8 9 43 44,4
+Brihat Jataka (Varahamihira),prophecy/rules/decisions.json,190,1
+Brihat Jataka (Varahamihira),prophecy/rules/match/marriage_kuta.json,717,1
+Brihat Jataka (Varahamihira),prophecy/rules/nakshatra/core.json,7,1
+Brihat Jataka (Varahamihira),prophecy/rules/parashara/ashtakavarga.json,4 471 479,3
+Brihat Jataka (Varahamihira),prophecy/rules/parashara/bhavartha_ratnakara.json,43 79,2
+Brihat Jataka (Varahamihira),prophecy/rules/parashara/bphs_background.json,263,1
+Brihat Jataka (Varahamihira),prophecy/rules/parashara/brihat_jataka.json,2 4 73,3
+Brihat Jataka (Varahamihira),prophecy/rules/parashara/dasha_effects.json,374 444,2
+Brihat Jataka (Varahamihira),prophecy/rules/parashara/foundation.json,5,1
+Brihat Jataka (Varahamihira),prophecy/rules/parashara/jataka_parijata.json,657 1886 1887 2078 2098 2513,6
+Brihat Jataka (Varahamihira),prophecy/rules/parashara/kalachakra.json,231,1
+Brihat Jataka (Varahamihira),prophecy/rules/parashara/marriage_phaladeepika.json,312,1
+Brihat Jataka (Varahamihira),prophecy/rules/parashara/moon_nakshatra_sign.json,4,1
+Brihat Jataka (Varahamihira),prophecy/rules/parashara/planets_in_houses.json,21 26 1374 1375 1377 1378,6
+Brihat Jataka (Varahamihira),prophecy/rules/parashara/planets_in_signs.json,4 81 153 154,4
+Brihat Jataka (Varahamihira),prophecy/rules/parashara/profession.json,6 8 10 11 21 25,6
+Brihat Jataka (Varahamihira),prophecy/rules/parashara/raman_how_to_judge_ii.json,257 260,2
+Brihat Jataka (Varahamihira),prophecy/rules/parashara/sarvartha_chintamani.json,10 400,2
+Brihat Jataka (Varahamihira),prophecy/rules/parashara/tier3_articles.json,64,1
+Brihat Jataka (Varahamihira),prophecy/rules/parashara/uttara_kalamrita.json,1317,1
+Brihat Jataka (Varahamihira),prophecy/rules/parashara/women_charts.json,143 172 185,3
+Brihat Jataka (Varahamihira),prophecy/rules/parashara/yogas.json,359 420 433 447 460 464,6
+Brihat Jataka (Varahamihira),prophecy/rules/reference_only/ayurdaya_phaladeepika.json,17,1
+Brihat Jataka (Varahamihira),prophecy/rules/reference_only/brihat_jataka_longevity.json,4 6,2
+Brihat Jataka (Varahamihira),prophecy/rules/reference_only/jataka_parijata_longevity.json,68,1
+Brihat Jataka (Varahamihira),prophecy/rules/reference_only/omitted_verdicts.json,25,1
+Brihat Jataka (Varahamihira),prophecy/tests/lifeq2_test.js,68 76 79,3
+Brihat Jataka (Varahamihira),prophecy/tests/rules_test.py,183,1
+Brihat Jataka (Varahamihira),scripts/build_reading_rules.py,451,1
+Brihat Samhita (Varahamihira),Nakshatra_Knowledge_Library/compiled_knowledge/00_Master_Predictive_Principles.md,18,1
+Brihat Samhita (Varahamihira),Nakshatra_Knowledge_Library/compiled_knowledge/01_Nakshatras_01_to_07.md,7 45 111 175 239 302,6
+Brihat Samhita (Varahamihira),Nakshatra_Knowledge_Library/compiled_knowledge/02_Nakshatras_08_to_14.md,7 46 111 174 239 301,6
+Brihat Samhita (Varahamihira),Nakshatra_Knowledge_Library/compiled_knowledge/03_Nakshatras_15_to_21.md,7 45 110 174 238 301,6
+Brihat Samhita (Varahamihira),Nakshatra_Knowledge_Library/compiled_knowledge/04_Nakshatras_22_to_27.md,7 45 108 170 232 296,6
+Brihat Samhita (Varahamihira),Nakshatra_Knowledge_Library/tools/nak_data.py,5,1
+Brihat Samhita (Varahamihira),Nakshatra_Knowledge_Library/tools/nak_json.py,81,1
+Brihat Samhita (Varahamihira),Nakshatra_Knowledge_Library/tools/nak_render.py,82 84 122,3
+Brihat Samhita (Varahamihira),hinduism.html,566 567 582 609 614 615,6
+Brihat Samhita (Varahamihira),jyotish/books.html,137 550,2
+Brihat Samhita (Varahamihira),jyotish/index.html,56,1
+Brihat Samhita (Varahamihira),jyotish/muhurta.html,72 102 116,3
+Brihat Samhita (Varahamihira),jyotish/remedies.html,37 55 76,3
+Brihat Samhita (Varahamihira),jyotish/sources.html,39 95,2
+Brihat Samhita (Varahamihira),prophecy/data/samudrika.json,1,1
+Brihat Samhita (Varahamihira),prophecy/features.html,5 20 31 127 138,5
+Brihat Samhita (Varahamihira),prophecy/js/features.js,71,1
+Brihat Samhita (Varahamihira),prophecy/js/samudrika.js,12,1
+Brihat Samhita (Varahamihira),prophecy/rules/AUDIT.md,27 59 110 138 155 167,6
+Brihat Samhita (Varahamihira),prophecy/rules/ENGINE_AUDIT_2026-12.md,142 223,2
+Brihat Samhita (Varahamihira),prophecy/rules/README.md,12,1
+Brihat Samhita (Varahamihira),prophecy/rules/SOURCES.md,11 40 43,3
+Brihat Samhita (Varahamihira),prophecy/rules/decisions.json,205,1
+Brihat Samhita (Varahamihira),prophecy/rules/muhurta/raman_muhurtha.json,46 539,2
+Brihat Samhita (Varahamihira),prophecy/rules/nakshatra/core.json,8,1
+Brihat Samhita (Varahamihira),prophecy/rules/parashara/gochara_effects.json,855,1
+Brihat Samhita (Varahamihira),prophecy/rules/parashara/remedies_bphs.json,89,1
+Brihat Samhita (Varahamihira),prophecy/rules/samudrika/bphs_81_82.json,37,1
+Brihat Samhita (Varahamihira),prophecy/rules/samudrika/core.json,5 10,2
+Brihat Samhita (Varahamihira),prophecy/rules/samudrika/palmistry_cheiro.json,7,1
+Brihat Samhita (Varahamihira),prophecy/rules/samudrika/sariraka.json,114,1
+Brihat Samhita (Varahamihira),prophecy/tests/samudrika_test.js,14 16 57,3
+Brihat Samhita (Varahamihira),sanatana-dharma.html,560 561 576 603 608 609,6
+Brihat Samhita (Varahamihira),scripts/build_samudrika.py,66 72 83 112,4
+Jataka Parijata (Vaidyanatha),jyotish/books.html,112 145 272,3
+Jataka Parijata (Vaidyanatha),jyotish/longevity-maraka.html,38 51 59 75 76 79,6
+Jataka Parijata (Vaidyanatha),jyotish/sources.html,40,1
+Jataka Parijata (Vaidyanatha),jyotish/yogas.html,59 86 96 108,4
+Jataka Parijata (Vaidyanatha),prophecy/data/reading.json,1,1
+Jataka Parijata (Vaidyanatha),prophecy/js/reading.js,265,1
+Jataka Parijata (Vaidyanatha),prophecy/js/varga.js,154,1
+Jataka Parijata (Vaidyanatha),prophecy/rules/AUDIT.md,26 61 64 65 67 86,6
+Jataka Parijata (Vaidyanatha),prophecy/rules/ENGINE_AUDIT_2026-12.md,80 149 174 199 228 246,6
+Jataka Parijata (Vaidyanatha),prophecy/rules/SOURCES.md,31,1
+Jataka Parijata (Vaidyanatha),prophecy/rules/nadi/satya_jatakam.json,24,1
+Jataka Parijata (Vaidyanatha),prophecy/rules/parashara/ashtakavarga.json,679,1
+Jataka Parijata (Vaidyanatha),prophecy/rules/parashara/conjunctions.json,748,1
+Jataka Parijata (Vaidyanatha),prophecy/rules/parashara/dasha_effects.json,371 373,2
+Jataka Parijata (Vaidyanatha),prophecy/rules/parashara/dasha_phaladeepika.json,97,1
+Jataka Parijata (Vaidyanatha),prophecy/rules/parashara/jataka_parijata.json,2 4,2
+Jataka Parijata (Vaidyanatha),prophecy/rules/parashara/planets_in_signs.json,81 154,2
+Jataka Parijata (Vaidyanatha),prophecy/rules/parashara/sarvartha_chintamani.json,104 199 295 307 472 483,6
+Jataka Parijata (Vaidyanatha),prophecy/rules/parashara/tier3_articles.json,29 31 63,3
+Jataka Parijata (Vaidyanatha),prophecy/rules/parashara/timing_rath_knrao.json,15,1
+Jataka Parijata (Vaidyanatha),prophecy/rules/parashara/uttara_kalamrita.json,1346,1
+Jataka Parijata (Vaidyanatha),prophecy/rules/parashara/yogas.json,332 333 339 341 346 460,6
+Jataka Parijata (Vaidyanatha),prophecy/rules/parashara/yogas_bphs36.json,169,1
+Jataka Parijata (Vaidyanatha),prophecy/rules/reference_only/jataka_parijata_longevity.json,4 6,2
+Jataka Parijata (Vaidyanatha),prophecy/tests/reading_test.js,67 72,2
+Jataka Parijata (Vaidyanatha),prophecy/tests/rules_test.py,294,1
+Saravali (Kalyanavarma),jyotish/books.html,3 112 123 148 180 219,6
+Saravali (Kalyanavarma),jyotish/health.html,36 54 78,3
+Saravali (Kalyanavarma),jyotish/planets.html,85 99 134,3
+Saravali (Kalyanavarma),jyotish/sources.html,41,1
+Saravali (Kalyanavarma),jyotish/yogas.html,35 61 109,3
+Saravali (Kalyanavarma),prophecy/rules/AUDIT.md,119 171 172 233 237,5
+Saravali (Kalyanavarma),prophecy/rules/ENGINE_AUDIT_2026-12.md,81 204,2
+Saravali (Kalyanavarma),prophecy/rules/SOURCES.md,45,1
+Saravali (Kalyanavarma),prophecy/rules/parashara/ashtakavarga.json,678 683,2
+Saravali (Kalyanavarma),prophecy/rules/parashara/brihat_jataka.json,65 138,2
+Saravali (Kalyanavarma),prophecy/rules/parashara/conjunctions.json,746 749 1142 1145,4
+Saravali (Kalyanavarma),prophecy/rules/parashara/dasha_effects.json,377 384 443,3
+Saravali (Kalyanavarma),prophecy/rules/parashara/diseases.json,232,1
+Saravali (Kalyanavarma),prophecy/rules/parashara/foundation.json,368,1
+Saravali (Kalyanavarma),prophecy/rules/parashara/houses_detail.json,650 654 662 670 678 686,6
+Saravali (Kalyanavarma),prophecy/rules/parashara/jataka_parijata.json,5,1
+Saravali (Kalyanavarma),prophecy/rules/parashara/planets_in_houses.json,1389 1390 1392,3
+Saravali (Kalyanavarma),prophecy/rules/parashara/planets_in_signs.json,79 81 151 153,4
+Saravali (Kalyanavarma),prophecy/rules/parashara/profession.json,81,1
+Saravali (Kalyanavarma),prophecy/rules/parashara/shadbala.json,193 210,2
+Saravali (Kalyanavarma),prophecy/rules/parashara/tier3_articles.json,10 55,2
+Saravali (Kalyanavarma),prophecy/rules/parashara/timing_rath_knrao.json,16 114,2
+Saravali (Kalyanavarma),prophecy/rules/parashara/women_charts.json,142 166 172 185,4
+Saravali (Kalyanavarma),prophecy/rules/parashara/yogas.json,700 724 749,3
+Saravali (Kalyanavarma),prophecy/rules/reference_only/omitted_verdicts.json,31,1
+Saravali (Kalyanavarma),prophecy/tests/rules_test.py,472,1
+Uttara Kalamrita (Kalidasa),jyotish/books.html,153 296,2
+Uttara Kalamrita (Kalidasa),jyotish/planets.html,99 134,2
+Uttara Kalamrita (Kalidasa),jyotish/sources.html,42,1
+Uttara Kalamrita (Kalidasa),jyotish/yogas.html,71 87 111,3
+Uttara Kalamrita (Kalidasa),prophecy/rules/AUDIT.md,120 149 237,3
+Uttara Kalamrita (Kalidasa),prophecy/rules/ENGINE_AUDIT_2026-12.md,10 82 204,3
+Uttara Kalamrita (Kalidasa),prophecy/rules/jaimini/core.json,437,1
+Uttara Kalamrita (Kalidasa),prophecy/rules/parashara/foundation.json,418,1
+Uttara Kalamrita (Kalidasa),prophecy/rules/parashara/tier3_articles.json,10 54,2
+Uttara Kalamrita (Kalidasa),prophecy/rules/parashara/uttara_kalamrita.json,2 4 1287 1345,4
+Sarvartha Chintamani (Venkatesa),jyotish/books.html,161 296,2
+Sarvartha Chintamani (Venkatesa),jyotish/sources.html,43,1
+Sarvartha Chintamani (Venkatesa),prophecy/rules/AUDIT.md,121 150 237,3
+Sarvartha Chintamani (Venkatesa),prophecy/rules/ENGINE_AUDIT_2026-12.md,204,1
+Sarvartha Chintamani (Venkatesa),prophecy/rules/SOURCES.md,46,1
+Sarvartha Chintamani (Venkatesa),prophecy/rules/parashara/marriage_phaladeepika.json,218,1
+Sarvartha Chintamani (Venkatesa),prophecy/rules/parashara/sarvartha_chintamani.json,2 5 6 103 170 294,6
+Sarvartha Chintamani (Venkatesa),prophecy/rules/parashara/timing_rath_knrao.json,86,1
+Sarvartha Chintamani (Venkatesa),prophecy/rules/parashara/yogas.json,749,1
+Bhavartha Ratnakara,jyotish/books.html,192,1
+Bhavartha Ratnakara,jyotish/sources.html,47,1
+Bhavartha Ratnakara,prophecy/rules/AUDIT.md,125 166,2
+Bhavartha Ratnakara,prophecy/rules/ENGINE_AUDIT_2026-12.md,204,1
+Bhavartha Ratnakara,prophecy/rules/parashara/bhavartha_ratnakara.json,2 4,2
+Bhavartha Ratnakara,prophecy/rules/parashara/raman_how_to_judge_ii.json,345,1
+Bhavartha Ratnakara,prophecy/rules/parashara/yogas.json,749,1
+Jataka Alankara,prophecy/rules/AUDIT.md,214,1
+Jataka Alankara,prophecy/rules/parashara/jataka_alankara.json,2 3,2
+Jataka Alankara,prophecy/tests/rules_test.py,624,1
+Sanketa Nidhi,jyotish/books.html,208,1
+Sanketa Nidhi,jyotish/planets.html,109 134,2
+Sanketa Nidhi,jyotish/sources.html,49,1
+Sanketa Nidhi,prophecy/rules/AUDIT.md,215,1
+Sanketa Nidhi,prophecy/rules/parashara/sanketa_nidhi.json,2,1
+Sanketa Nidhi,prophecy/rules/parashara/tier3_articles.json,10 57,2
+Sanketa Nidhi,prophecy/tests/rules_test.py,631,1
+Jataka Desa Marga,jyotish/books.html,184,1
+Jataka Desa Marga,jyotish/matching.html,73 106,2
+Jataka Desa Marga,jyotish/sources.html,46,1
+Jataka Desa Marga,prophecy/js/varga.js,169,1
+Jataka Desa Marga,prophecy/rules/AUDIT.md,168,1
+Jataka Desa Marga,prophecy/rules/match/marriage_kuta.json,1128,1
+Jataka Desa Marga,prophecy/rules/parashara/ashtakavarga.json,620,1
+Jataka Desa Marga,prophecy/rules/parashara/bhava_judgment.json,104 170,2
+Jataka Desa Marga,prophecy/rules/parashara/children_phaladeepika.json,225,1
+Jataka Desa Marga,prophecy/rules/parashara/dasha_systems.json,407,1
+Jataka Desa Marga,prophecy/rules/parashara/marriage_phaladeepika.json,263,1
+Jataka Desa Marga,prophecy/rules/parashara/yogas.json,610,1
+Prasna Marga,jyotish/books.html,140 187 496,3
+Prasna Marga,jyotish/longevity-maraka.html,79 94,2
+Prasna Marga,jyotish/matching.html,32 36 73 74 77 106,6
+Prasna Marga,jyotish/sources.html,90,1
+Prasna Marga,jyotish/transits.html,75 104,2
+Prasna Marga,prophecy/data/reading.json,1,1
+Prasna Marga,prophecy/js/varga.js,154 157 166,3
+Prasna Marga,prophecy/rules/AUDIT.md,123 167 170,3
+Prasna Marga,prophecy/rules/decisions.json,190,1
+Prasna Marga,prophecy/rules/match/marriage_kuta.json,961 1000 1002 1130 1133 1138,6
+Prasna Marga,prophecy/rules/parashara/ashtakavarga.json,658,1
+Prasna Marga,prophecy/rules/parashara/children_phaladeepika.json,136 227,2
+Prasna Marga,prophecy/rules/parashara/gochara_effects.json,855 927,2
+Prasna Marga,prophecy/rules/parashara/marriage_phaladeepika.json,87 265 321,3
+Prasna Marga,prophecy/rules/parashara/timing_rath_knrao.json,78,1
+Prasna Marga,prophecy/tests/rules_test.py,461,1
+Hora Sara,Nakshatra_Knowledge_Library/compiled_knowledge/00_Master_Predictive_Principles.md,19,1
+Hora Sara,Nakshatra_Knowledge_Library/compiled_knowledge/01_Nakshatras_01_to_07.md,8 46 112 176 240 303,6
+Hora Sara,Nakshatra_Knowledge_Library/compiled_knowledge/02_Nakshatras_08_to_14.md,8 47 112 175 240 302,6
+Hora Sara,Nakshatra_Knowledge_Library/compiled_knowledge/03_Nakshatras_15_to_21.md,8 46 111 175 239 302,6
+Hora Sara,Nakshatra_Knowledge_Library/compiled_knowledge/04_Nakshatras_22_to_27.md,8 46 109 171 233 297,6
+Hora Sara,Nakshatra_Knowledge_Library/tools/nak_data.py,424 455,2
+Hora Sara,Nakshatra_Knowledge_Library/tools/nak_json.py,83,1
+Hora Sara,Nakshatra_Knowledge_Library/tools/nak_render.py,85 123,2
+Hora Sara,jyotish/books.html,177 550,2
+Hora Sara,jyotish/sources.html,45 95,2
+Hora Sara,prophecy/rules/AUDIT.md,124 171,2
+Hora Sara,prophecy/rules/nakshatra/core.json,10,1
+Hora Sara,prophecy/rules/parashara/conjunctions.json,749,1
+Hora Sara,prophecy/rules/parashara/women_charts.json,170,1
+Jaimini Sutras,jyotish/books.html,307,1
+Jaimini Sutras,jyotish/jaimini.html,3 7 43 90,4
+Jaimini Sutras,jyotish/longevity-maraka.html,62 93,2
+Jaimini Sutras,jyotish/sources.html,65,1
+Jaimini Sutras,prophecy/js/app.js,987 1280,2
+Jaimini Sutras,prophecy/js/jaimini.js,5 136 157,3
+Jaimini Sutras,prophecy/rules/AUDIT.md,104,1
+Jaimini Sutras,prophecy/rules/SOURCES.md,16 17,2
+Jaimini Sutras,prophecy/rules/jaimini/core.json,11 14 73,3
+Jaimini Sutras,prophecy/tests/jaimini_test.js,37,1
+Muhurta Chintamani,Nakshatra_Knowledge_Library/compiled_knowledge/00_Master_Predictive_Principles.md,23 365,2
+Muhurta Chintamani,Nakshatra_Knowledge_Library/compiled_knowledge/01_Nakshatras_01_to_07.md,9,1
+Muhurta Chintamani,Nakshatra_Knowledge_Library/compiled_knowledge/02_Nakshatras_08_to_14.md,9,1
+Muhurta Chintamani,Nakshatra_Knowledge_Library/compiled_knowledge/03_Nakshatras_15_to_21.md,9,1
+Muhurta Chintamani,Nakshatra_Knowledge_Library/compiled_knowledge/04_Nakshatras_22_to_27.md,9,1
+Muhurta Chintamani,Nakshatra_Knowledge_Library/tools/nak_data.py,9,1
+Muhurta Chintamani,Nakshatra_Knowledge_Library/tools/nak_json.py,51 86,2
+Muhurta Chintamani,Nakshatra_Knowledge_Library/tools/nak_render.py,124,1
+Muhurta Chintamani,jyotish/books.html,510 521 550,3
+Muhurta Chintamani,jyotish/matching.html,3 35 43 70 104,5
+Muhurta Chintamani,jyotish/muhurta.html,3 38 64 104 114,5
+Muhurta Chintamani,jyotish/sources.html,88,1
+Muhurta Chintamani,jyotish/transits.html,39 43 54 102,4
+Muhurta Chintamani,prophecy/js/match-app.js,113 125,2
+Muhurta Chintamani,prophecy/js/match.js,2 28,2
+Muhurta Chintamani,prophecy/rules/AUDIT.md,59 97 141,3
+Muhurta Chintamani,prophecy/rules/ENGINE_AUDIT_2026-12.md,86 139,2
+Muhurta Chintamani,prophecy/rules/README.md,9,1
+Muhurta Chintamani,prophecy/rules/SOURCES.md,14,1
+Muhurta Chintamani,prophecy/rules/decisions.json,106,1
+Muhurta Chintamani,prophecy/rules/match/marriage_kuta.json,5 842 854,3
+Muhurta Chintamani,prophecy/rules/muhurta/raman_muhurtha.json,42 487,2
+Muhurta Chintamani,prophecy/rules/nakshatra/core.json,13 43 140 235 332 428,6
+Muhurta Chintamani,prophecy/rules/parashara/timing.json,6 227 234 242 310 316,6
+Muhurta Chintamani,scripts/build_reading_rules.py,414,1
+Kalaprakasika,Nakshatra_Knowledge_Library/compiled_knowledge/00_Master_Predictive_Principles.md,25 298 316,3
+Kalaprakasika,Nakshatra_Knowledge_Library/compiled_knowledge/01_Nakshatras_01_to_07.md,122,1
+Kalaprakasika,Nakshatra_Knowledge_Library/compiled_knowledge/02_Nakshatras_08_to_14.md,122 186 249 312,4
+Kalaprakasika,Nakshatra_Knowledge_Library/compiled_knowledge/03_Nakshatras_15_to_21.md,56 121 249 312 375 415,6
+Kalaprakasika,Nakshatra_Knowledge_Library/compiled_knowledge/04_Nakshatras_22_to_27.md,55 118 180 242 307 370,6
+Kalaprakasika,Nakshatra_Knowledge_Library/tools/nak_data.py,47 49 302 338 344 348,6
+Kalaprakasika,jyotish/books.html,526,1
+Kalaprakasika,jyotish/matching.html,106,1
+Kalaprakasika,jyotish/muhurta.html,3 38 59 63 68 69,6
+Kalaprakasika,jyotish/sources.html,89,1
+Kalaprakasika,prophecy/rules/AUDIT.md,118 148,2
+Kalaprakasika,prophecy/rules/ENGINE_AUDIT_2026-12.md,204,1
+Kalaprakasika,prophecy/rules/match/marriage_kuta.json,7 8 84 523 524 526,6
+Kalaprakasika,prophecy/rules/muhurta/kalaprakasika.json,2 4,2
+Kalaprakasika,prophecy/rules/muhurta/raman_muhurtha.json,5 651,2
+Kalaprakasika,prophecy/rules/nakshatra/core.json,158 830 926 1020 1117 1405,6
+Kalaprakasika,prophecy/rules/reference_only/omitted_verdicts.json,50,1
+Kalaprakasika,prophecy/tests/rules_test.py,344 345 367 372 374 375,6
+Stri Jataka (Suryanarain Rao),jyotish/books.html,216,1
+Stri Jataka (Suryanarain Rao),jyotish/sources.html,50,1
+Stri Jataka (Suryanarain Rao),prophecy/rules/AUDIT.md,129 153 213 233,4
+Stri Jataka (Suryanarain Rao),prophecy/rules/ENGINE_AUDIT_2026-12.md,204,1
+Stri Jataka (Suryanarain Rao),prophecy/rules/SOURCES.md,44,1
+Stri Jataka (Suryanarain Rao),prophecy/rules/parashara/women_charts.json,182,1
+Surya Siddhanta,GRAND_LAUNCH_PLAN.md,27 52,2
+Surya Siddhanta,PREDEPLOYMENT-CHECKLIST.md,38 74,2
+Surya Siddhanta,about.html,42,1
+Surya Siddhanta,ancient-cosmology.html,82 90 101 102 113 151,6
+Surya Siddhanta,audits/PHASE0_MANIFEST.md,55,1
+Surya Siddhanta,calendar/index.html,4 8 90 95 96 100,6
+Surya Siddhanta,hinduism.html,3126,1
+Surya Siddhanta,index.html,9 106 111 176 278,5
+Surya Siddhanta,jyotish/index.html,106,1
+Surya Siddhanta,jyotish/muhurta.html,59 69 120,3
+Surya Siddhanta,jyotish/planets.html,97 139,2
+Surya Siddhanta,jyotish/transits.html,108,1
+Surya Siddhanta,ocean-global.js,38 137,2
+Surya Siddhanta,owl-guide.js,24 25,2
+Surya Siddhanta,prophecy/js/names.js,2,1
+Surya Siddhanta,prophecy/rules/AUDIT.md,243,1
+Surya Siddhanta,prophecy/rules/ENGINE_AUDIT_2026-12.md,97,1
+Surya Siddhanta,prophecy/rules/parashara/definitions.json,149,1
+Surya Siddhanta,prophecy/rules/parashara/tier3_articles.json,9 45 46,3
+Surya Siddhanta,sacred-calendar.html,74 109 154,3
+Surya Siddhanta,sanatana-dharma.html,3116,1
+Surya Siddhanta,scripts/site-audit.mjs,142 143,2
+Surya Siddhanta,surya-siddhanta.html,1 8,2
+Surya Siddhanta,tools.html,384 385 941,3
+KP Readers / Krishnamurti Paddhati (K.S. Krishnamurti),audits/PHASE0_MANIFEST.md,105,1
+KP Readers / Krishnamurti Paddhati (K.S. Krishnamurti),jyotish/books.html,7 364 367 381 421 534,6
+KP Readers / Krishnamurti Paddhati (K.S. Krishnamurti),jyotish/dashas.html,96,1
+KP Readers / Krishnamurti Paddhati (K.S. Krishnamurti),jyotish/index.html,7 54,2
+KP Readers / Krishnamurti Paddhati (K.S. Krishnamurti),jyotish/kp.html,3 4 7 30 34 49,6
+KP Readers / Krishnamurti Paddhati (K.S. Krishnamurti),jyotish/matching.html,81 107,2
+KP Readers / Krishnamurti Paddhati (K.S. Krishnamurti),jyotish/sources.html,71 73,2
+KP Readers / Krishnamurti Paddhati (K.S. Krishnamurti),owl-guide.js,35,1
+KP Readers / Krishnamurti Paddhati (K.S. Krishnamurti),prophecy/backtest/PROTOCOL_V2.md,24,1
+KP Readers / Krishnamurti Paddhati (K.S. Krishnamurti),prophecy/backtest/kp.py,1,1
+KP Readers / Krishnamurti Paddhati (K.S. Krishnamurti),prophecy/data/reading.json,1,1
+KP Readers / Krishnamurti Paddhati (K.S. Krishnamurti),prophecy/index.html,321 343,2
+KP Readers / Krishnamurti Paddhati (K.S. Krishnamurti),prophecy/js/app.js,671 890 976 987 997 1031,6
+KP Readers / Krishnamurti Paddhati (K.S. Krishnamurti),prophecy/js/askq.js,50 52 56 58 60 62,6
+KP Readers / Krishnamurti Paddhati (K.S. Krishnamurti),prophecy/js/kp.js,1 3 80 81 188,5
+KP Readers / Krishnamurti Paddhati (K.S. Krishnamurti),prophecy/js/lifeq.js,180 186 195 200 202 207,6
+KP Readers / Krishnamurti Paddhati (K.S. Krishnamurti),prophecy/js/lifeq2.js,242,1
+KP Readers / Krishnamurti Paddhati (K.S. Krishnamurti),prophecy/js/love.js,4 95 98 104 112 113,6
+KP Readers / Krishnamurti Paddhati (K.S. Krishnamurti),prophecy/js/match-app.js,113 126 148 157,4
+KP Readers / Krishnamurti Paddhati (K.S. Krishnamurti),prophecy/js/match.js,3 4 71 89 142,5
+KP Readers / Krishnamurti Paddhati (K.S. Krishnamurti),prophecy/rules/AUDIT.md,99 100 143 147,4
+KP Readers / Krishnamurti Paddhati (K.S. Krishnamurti),prophecy/rules/ENGINE_AUDIT_2026-12.md,10 29 44 83,4
+KP Readers / Krishnamurti Paddhati (K.S. Krishnamurti),prophecy/rules/README.md,10,1
+KP Readers / Krishnamurti Paddhati (K.S. Krishnamurti),prophecy/rules/SOURCES.md,19 35 36 41,4
+KP Readers / Krishnamurti Paddhati (K.S. Krishnamurti),prophecy/rules/kp/core.json,2 4 5 6 7 8,6
+KP Readers / Krishnamurti Paddhati (K.S. Krishnamurti),prophecy/rules/kp/khullar_kcil.json,4,1
+KP Readers / Krishnamurti Paddhati (K.S. Krishnamurti),prophecy/rules/kp/reader_ii_signs.json,2,1
+KP Readers / Krishnamurti Paddhati (K.S. Krishnamurti),prophecy/rules/kp/reader_iii_predictive.json,2,1
+KP Readers / Krishnamurti Paddhati (K.S. Krishnamurti),prophecy/rules/kp/reader_iv_marriage.json,2 4,2
+KP Readers / Krishnamurti Paddhati (K.S. Krishnamurti),prophecy/rules/kp/reader_v_transit.json,2,1
+KP Readers / Krishnamurti Paddhati (K.S. Krishnamurti),prophecy/rules/kp/reader_vi_horary.json,2 4,2
+KP Readers / Krishnamurti Paddhati (K.S. Krishnamurti),prophecy/rules/match/marriage_kuta.json,7,1
+KP Readers / Krishnamurti Paddhati (K.S. Krishnamurti),prophecy/rules/western/lilly_marriage.json,65,1
+KP Readers / Krishnamurti Paddhati (K.S. Krishnamurti),prophecy/tests/kp_test.js,55 62,2
+KP Readers / Krishnamurti Paddhati (K.S. Krishnamurti),prophecy/tests/rules_test.py,419,1
+KP Readers / Krishnamurti Paddhati (K.S. Krishnamurti),scripts/build_reading_rules.py,354 414 427,3
+KP Readers / Krishnamurti Paddhati (K.S. Krishnamurti),scripts/jyotish_figures.py,274,1
+"Lahiri, Advance Ephemeris / Tables of Ascendants / Indian Ephemeris",ancient-cosmology.html,83 88 169,3
+"Lahiri, Advance Ephemeris / Tables of Ascendants / Indian Ephemeris",audits/PHASE0_MANIFEST.md,599 626 652,3
+"Lahiri, Advance Ephemeris / Tables of Ascendants / Indian Ephemeris",calendar/index.html,191 260 308,3
+"Lahiri, Advance Ephemeris / Tables of Ascendants / Indian Ephemeris",jyotish/index.html,90,1
+"Lahiri, Advance Ephemeris / Tables of Ascendants / Indian Ephemeris",jyotish/kp.html,44,1
+"Lahiri, Advance Ephemeris / Tables of Ascendants / Indian Ephemeris",prophecy/backtest/PILOT_REPORT.md,34,1
+"Lahiri, Advance Ephemeris / Tables of Ascendants / Indian Ephemeris",prophecy/backtest/PROTOCOL.md,11,1
+"Lahiri, Advance Ephemeris / Tables of Ascendants / Indian Ephemeris",prophecy/backtest/PROTOCOL_V3.md,8 21,2
+"Lahiri, Advance Ephemeris / Tables of Ascendants / Indian Ephemeris",prophecy/backtest/REPORT_V2.md,40,1
+"Lahiri, Advance Ephemeris / Tables of Ascendants / Indian Ephemeris",prophecy/backtest/chart.py,3 17 24 25 50,5
+"Lahiri, Advance Ephemeris / Tables of Ascendants / Indian Ephemeris",prophecy/backtest/run_v2.py,46,1
+"Lahiri, Advance Ephemeris / Tables of Ascendants / Indian Ephemeris",prophecy/backtest/validate.py,3 4 22,3
+"Lahiri, Advance Ephemeris / Tables of Ascendants / Indian Ephemeris",prophecy/index.html,77 231,2
+"Lahiri, Advance Ephemeris / Tables of Ascendants / Indian Ephemeris",prophecy/js/app.js,206 1534,2
+"Lahiri, Advance Ephemeris / Tables of Ascendants / Indian Ephemeris",prophecy/js/calc.js,3 22 44 45 47 121,6
+"Lahiri, Advance Ephemeris / Tables of Ascendants / Indian Ephemeris",prophecy/js/match-app.js,66,1
+"Lahiri, Advance Ephemeris / Tables of Ascendants / Indian Ephemeris",prophecy/js/reading.js,411,1
+"Lahiri, Advance Ephemeris / Tables of Ascendants / Indian Ephemeris",prophecy/js/sky-ahead.js,3,1
+"Lahiri, Advance Ephemeris / Tables of Ascendants / Indian Ephemeris",prophecy/rules/ENGINE_AUDIT_2026-12.md,7 16 17 19 31 32,6
+"Lahiri, Advance Ephemeris / Tables of Ascendants / Indian Ephemeris",prophecy/rules/decisions.json,229,1
+"Lahiri, Advance Ephemeris / Tables of Ascendants / Indian Ephemeris",prophecy/rules/kp/core.json,18,1
+"Lahiri, Advance Ephemeris / Tables of Ascendants / Indian Ephemeris",prophecy/rules/parashara/foundation.json,12 17,2
+"Lahiri, Advance Ephemeris / Tables of Ascendants / Indian Ephemeris",prophecy/rules/parashara/timing.json,47 49,2
+"Lahiri, Advance Ephemeris / Tables of Ascendants / Indian Ephemeris",prophecy/rules/parashara/timing_rath_knrao.json,156,1
+"Lahiri, Advance Ephemeris / Tables of Ascendants / Indian Ephemeris",prophecy/tests/engine_calc_test.js,48 66 76 84 87 89,6
+"Lahiri, Advance Ephemeris / Tables of Ascendants / Indian Ephemeris",prophecy/tests/engine_reference.json,1,1
+"Lahiri, Advance Ephemeris / Tables of Ascendants / Indian Ephemeris",prophecy/tests/sky_ahead_test.js,11,1
+"Lahiri, Advance Ephemeris / Tables of Ascendants / Indian Ephemeris",prophecy/tests/swisseph_reference.json,1,1
+"Lahiri, Advance Ephemeris / Tables of Ascendants / Indian Ephemeris",prophecy/tests/swisseph_test.js,1 42,2
+"Lahiri, Advance Ephemeris / Tables of Ascendants / Indian Ephemeris",sacred-calendar.html,77 128,2
+"Lahiri, Advance Ephemeris / Tables of Ascendants / Indian Ephemeris",scripts/build_swisseph_reference.py,2 45,2
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),Nakshatra_Knowledge_Library/compiled_knowledge/00_Master_Predictive_Principles.md,153 155 157 165 172 183,6
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),Nakshatra_Knowledge_Library/compiled_knowledge/01_Nakshatras_01_to_07.md,32 33 97 98 162 163,6
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),Nakshatra_Knowledge_Library/compiled_knowledge/02_Nakshatras_08_to_14.md,32 33 98 99 162 163,6
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),Nakshatra_Knowledge_Library/compiled_knowledge/03_Nakshatras_15_to_21.md,32 33 96 97 161 162,6
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),Nakshatra_Knowledge_Library/compiled_knowledge/04_Nakshatras_22_to_27.md,32 33 95 96 158 159,6
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),Nakshatra_Knowledge_Library/tools/nak_data.py,45 49,2
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),Nakshatra_Knowledge_Library/tools/nak_render.py,65 66,2
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),jyotish/books.html,68 193 246 248 254 262,6
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),jyotish/houses.html,80 113,2
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),jyotish/jaimini.html,74 92,2
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),jyotish/longevity-maraka.html,94,1
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),jyotish/matching.html,36 73 81 87 91 92,6
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),jyotish/muhurta.html,3 35 38 47 51 59,6
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),jyotish/sources.html,47 56 90,3
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),jyotish/transits.html,102 104,2
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),jyotish/yogas.html,30 50 94 96 112,5
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),lapis-lazuli.html,54 60,2
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),prophecy/backtest/PROTOCOL_V2.md,38,1
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),prophecy/backtest/validate.py,1 3 22,3
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),prophecy/data/reading.json,1,1
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),prophecy/js/calc.js,5 273,2
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),prophecy/js/jaimini.js,6 160 165 171,4
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),prophecy/js/lifeq.js,188 205,2
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),prophecy/js/match-app.js,113 126 132 133 135 136,6
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),prophecy/js/match.js,2 4 5 36 38 71,6
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),prophecy/rules/AUDIT.md,5 59 65 98 126 141,6
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),prophecy/rules/ENGINE_AUDIT_2026-12.md,8 16 38 86 89 95,6
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),prophecy/rules/decisions.json,106 190 197,3
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),prophecy/rules/jaimini/core.json,353 359 362 377 380 444,6
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),prophecy/rules/match/marriage_kuta.json,6 10 12 72 86 242,6
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),prophecy/rules/muhurta/raman_muhurtha.json,2 4 13 42 89 284,6
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),prophecy/rules/nadi/meena_stellar.json,674,1
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),prophecy/rules/nakshatra/core.json,1565 1663,2
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),prophecy/rules/parashara/bhavartha_ratnakara.json,2 4 6 152 192,5
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),prophecy/rules/parashara/children_phaladeepika.json,136,1
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),prophecy/rules/parashara/foundation.json,13,1
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),prophecy/rules/parashara/gochara_effects.json,855 906,2
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),prophecy/rules/parashara/marriage_phaladeepika.json,87 213 214 244 256,5
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),prophecy/rules/parashara/marriage_timing_knrao.json,8,1
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),prophecy/rules/parashara/raman_how_to_judge_i.json,2 4 6 14 204 206,6
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),prophecy/rules/parashara/raman_how_to_judge_ii.json,2 4 5 45 63 65,6
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),prophecy/rules/parashara/shadbala.json,224 232 244 247 381,5
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),prophecy/rules/parashara/tier3_articles.json,18,1
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),prophecy/rules/parashara/timing.json,242 303 317 320,4
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),prophecy/rules/parashara/yogas.json,747 749 867 884 893 894,6
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),prophecy/tests/engine_calc_test.js,61 114 121,3
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),prophecy/tests/rules_test.py,333 490 501 513,4
+B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...),scripts/build_reading_rules.py,414,1
+"L.D. Swamikannu Pillai, An Indian Ephemeris",prophecy/js/calc.js,273,1
+"L.D. Swamikannu Pillai, An Indian Ephemeris",prophecy/rules/ENGINE_AUDIT_2026-12.md,8 90 96 114 188,5
+"L.D. Swamikannu Pillai, An Indian Ephemeris",prophecy/tests/engine_calc_test.js,61,1
+"K.N. Rao (and team), Astrology and Timing of Marriage",jyotish/books.html,231 235 278 338 339 341,6
+"K.N. Rao (and team), Astrology and Timing of Marriage",jyotish/dashas.html,68 77 86 89 96 101,6
+"K.N. Rao (and team), Astrology and Timing of Marriage",jyotish/index.html,76 83 84 90,4
+"K.N. Rao (and team), Astrology and Timing of Marriage",jyotish/jaimini.html,60 80 92,3
+"K.N. Rao (and team), Astrology and Timing of Marriage",jyotish/sources.html,57 68,2
+"K.N. Rao (and team), Astrology and Timing of Marriage",jyotish/transits.html,96,1
+"K.N. Rao (and team), Astrology and Timing of Marriage",jyotish/yogas.html,88,1
+"K.N. Rao (and team), Astrology and Timing of Marriage",prophecy/backtest/PILOT_REPORT.md,13 33,2
+"K.N. Rao (and team), Astrology and Timing of Marriage",prophecy/backtest/PROTOCOL.md,17,1
+"K.N. Rao (and team), Astrology and Timing of Marriage",prophecy/backtest/PROTOCOL_V2.md,18,1
+"K.N. Rao (and team), Astrology and Timing of Marriage",prophecy/backtest/PROTOCOL_V3.md,6 19,2
+"K.N. Rao (and team), Astrology and Timing of Marriage",prophecy/backtest/REPORT_V2.md,16 17 21 22 26 27,6
+"K.N. Rao (and team), Astrology and Timing of Marriage",prophecy/backtest/REPORT_V3.md,15 20 25 34 35 41,6
+"K.N. Rao (and team), Astrology and Timing of Marriage",prophecy/backtest/run_v2.py,53,1
+"K.N. Rao (and team), Astrology and Timing of Marriage",prophecy/data/reading.json,1,1
+"K.N. Rao (and team), Astrology and Timing of Marriage",prophecy/index.html,237 244,2
+"K.N. Rao (and team), Astrology and Timing of Marriage",prophecy/js/app.js,423 941 1096 1264,4
+"K.N. Rao (and team), Astrology and Timing of Marriage",prophecy/js/jaimini.js,3,1
+"K.N. Rao (and team), Astrology and Timing of Marriage",prophecy/js/lifeq.js,6 64 92 134 138,5
+"K.N. Rao (and team), Astrology and Timing of Marriage",prophecy/js/varga.js,6,1
+"K.N. Rao (and team), Astrology and Timing of Marriage",prophecy/rules/AUDIT.md,179 180 186 187 202 219,6
+"K.N. Rao (and team), Astrology and Timing of Marriage",prophecy/rules/ENGINE_AUDIT_2026-12.md,10 27 43 63 84 108,6
+"K.N. Rao (and team), Astrology and Timing of Marriage",prophecy/rules/README.md,11,1
+"K.N. Rao (and team), Astrology and Timing of Marriage",prophecy/rules/jaimini/core.json,5 8 11 54 59 136,6
+"K.N. Rao (and team), Astrology and Timing of Marriage",prophecy/rules/parashara/karma.json,41,1
+"K.N. Rao (and team), Astrology and Timing of Marriage",prophecy/rules/parashara/marriage_timing_knrao.json,2 4 31,3
+"K.N. Rao (and team), Astrology and Timing of Marriage",prophecy/rules/parashara/tier3_articles.json,40,1
+"K.N. Rao (and team), Astrology and Timing of Marriage",prophecy/rules/parashara/timing_rath_knrao.json,2 6 59,3
+"K.N. Rao (and team), Astrology and Timing of Marriage",prophecy/rules/parashara/yogas.json,192,1
+"K.N. Rao (and team), Astrology and Timing of Marriage",prophecy/tests/lifeq_test.js,30 39,2
+"K.N. Rao (and team), Astrology and Timing of Marriage",prophecy/tests/rules_test.py,519,1
+"Sanjay Rath, Timing of Events",classical-languages/odia.html,25,1
+"Sanjay Rath, Timing of Events",index.html,293,1
+"Sanjay Rath, Timing of Events",jyotish/books.html,278 280 355 357,4
+"Sanjay Rath, Timing of Events",jyotish/jaimini.html,81,1
+"Sanjay Rath, Timing of Events",jyotish/sources.html,58,1
+"Sanjay Rath, Timing of Events",prophecy/data/reading.json,1,1
+"Sanjay Rath, Timing of Events",prophecy/index.html,237 244,2
+"Sanjay Rath, Timing of Events",prophecy/js/app.js,359,1
+"Sanjay Rath, Timing of Events",prophecy/js/varga.js,6 177 179 218,4
+"Sanjay Rath, Timing of Events",prophecy/rules/AUDIT.md,187 203 219 239,4
+"Sanjay Rath, Timing of Events",prophecy/rules/ENGINE_AUDIT_2026-12.md,87 111,2
+"Sanjay Rath, Timing of Events",prophecy/rules/jaimini/core.json,11 600,2
+"Sanjay Rath, Timing of Events",prophecy/rules/parashara/karma.json,41,1
+"Sanjay Rath, Timing of Events",prophecy/rules/parashara/timing_rath_knrao.json,2 5 15 20 92,5
+"Sanjay Rath, Timing of Events",prophecy/tests/varga_test.js,71 86,2
+"Sanjay Rath, Timing of Events",sacred-calendar.html,90,1
+"Sanjay Rath, Timing of Events",sacred-india-pilgrimage-map.html,477 478,2
+"Prabhakara Murthy, Introduction to Jaimini Astrology",jyotish/books.html,323 341,2
+"Prabhakara Murthy, Introduction to Jaimini Astrology",jyotish/dashas.html,86 115,2
+"Prabhakara Murthy, Introduction to Jaimini Astrology",jyotish/jaimini.html,43 80 85 92,4
+"Prabhakara Murthy, Introduction to Jaimini Astrology",jyotish/sources.html,66,1
+"Prabhakara Murthy, Introduction to Jaimini Astrology",prophecy/backtest/PROTOCOL_V2.md,20,1
+"Prabhakara Murthy, Introduction to Jaimini Astrology",prophecy/backtest/jaimini.py,1 67,2
+"Prabhakara Murthy, Introduction to Jaimini Astrology",prophecy/js/app.js,1271,1
+"Prabhakara Murthy, Introduction to Jaimini Astrology",prophecy/js/jaimini.js,3 18 90,3
+"Prabhakara Murthy, Introduction to Jaimini Astrology",prophecy/rules/AUDIT.md,105 157,2
+"Prabhakara Murthy, Introduction to Jaimini Astrology",prophecy/rules/SOURCES.md,18,1
+"Prabhakara Murthy, Introduction to Jaimini Astrology",prophecy/rules/jaimini/core.json,11 14 15 54 62 73,6
+"R.G. Rao, Bhrigu Nandi Nadi / Core of Nadi / Essence of Nadi",jyotish/books.html,435 436 459 467,4
+"R.G. Rao, Bhrigu Nandi Nadi / Core of Nadi / Essence of Nadi",jyotish/dashas.html,96,1
+"R.G. Rao, Bhrigu Nandi Nadi / Core of Nadi / Essence of Nadi",jyotish/index.html,55 65 83,3
+"R.G. Rao, Bhrigu Nandi Nadi / Core of Nadi / Essence of Nadi",jyotish/nadi.html,3 7 36 57 58 59,6
+"R.G. Rao, Bhrigu Nandi Nadi / Core of Nadi / Essence of Nadi",jyotish/sources.html,82,1
+"R.G. Rao, Bhrigu Nandi Nadi / Core of Nadi / Essence of Nadi",jyotish/transits.html,91,1
+"R.G. Rao, Bhrigu Nandi Nadi / Core of Nadi / Essence of Nadi",owl-guide.js,36,1
+"R.G. Rao, Bhrigu Nandi Nadi / Core of Nadi / Essence of Nadi",prophecy/data/reading.json,1,1
+"R.G. Rao, Bhrigu Nandi Nadi / Core of Nadi / Essence of Nadi",prophecy/index.html,339,1
+"R.G. Rao, Bhrigu Nandi Nadi / Core of Nadi / Essence of Nadi",prophecy/js/app.js,673 890 976 997 1096 1143,6
+"R.G. Rao, Bhrigu Nandi Nadi / Core of Nadi / Essence of Nadi",prophecy/js/askq.js,10 164,2
+"R.G. Rao, Bhrigu Nandi Nadi / Core of Nadi / Essence of Nadi",prophecy/js/lifeq.js,124 192,2
+"R.G. Rao, Bhrigu Nandi Nadi / Core of Nadi / Essence of Nadi",prophecy/js/lifeq2.js,9 61 158 282,4
+"R.G. Rao, Bhrigu Nandi Nadi / Core of Nadi / Essence of Nadi",prophecy/js/match-app.js,148,1
+"R.G. Rao, Bhrigu Nandi Nadi / Core of Nadi / Essence of Nadi",prophecy/js/nadi.js,1 37 94 117,4
+"R.G. Rao, Bhrigu Nandi Nadi / Core of Nadi / Essence of Nadi",prophecy/rules/AUDIT.md,204 206 220 222 224,5
+"R.G. Rao, Bhrigu Nandi Nadi / Core of Nadi / Essence of Nadi",prophecy/rules/ENGINE_AUDIT_2026-12.md,85 144 149 202 203 273,6
+"R.G. Rao, Bhrigu Nandi Nadi / Core of Nadi / Essence of Nadi",prophecy/rules/decisions.json,260 263,2
+"R.G. Rao, Bhrigu Nandi Nadi / Core of Nadi / Essence of Nadi",prophecy/rules/nadi/bhrigu_nandi_nadi.json,2 3,2
+"R.G. Rao, Bhrigu Nandi Nadi / Core of Nadi / Essence of Nadi",prophecy/rules/nadi/core_of_nadi.json,2 3,2
+"R.G. Rao, Bhrigu Nandi Nadi / Core of Nadi / Essence of Nadi",prophecy/rules/nadi/essence_of_nadi.json,2 3,2
+"R.G. Rao, Bhrigu Nandi Nadi / Core of Nadi / Essence of Nadi",prophecy/rules/parashara/karma.json,29 59,2
+"R.G. Rao, Bhrigu Nandi Nadi / Core of Nadi / Essence of Nadi",prophecy/tests/rules_test.py,558,1
+"R.G. Rao, Bhrigu Nandi Nadi / Core of Nadi / Essence of Nadi",scripts/build_reading_rules.py,377,1
+"R.G. Rao, Bhrigu Nandi Nadi / Core of Nadi / Essence of Nadi",scripts/jyotish_figures.py,279 305,2
+"Jagadeesan & Jothimani, IJCRME 2022",jyotish/nadi.html,95,1
+"Jagadeesan & Jothimani, IJCRME 2022",jyotish/sources.html,82,1
+"Jagadeesan & Jothimani, IJCRME 2022",prophecy/data/reading.json,1,1
+"Jagadeesan & Jothimani, IJCRME 2022",prophecy/js/nadi.js,18 44 54 97,4
+"Jagadeesan & Jothimani, IJCRME 2022",prophecy/rules/AUDIT.md,220 222,2
+"Jagadeesan & Jothimani, IJCRME 2022",prophecy/rules/ENGINE_AUDIT_2026-12.md,172 173 202 226 243 256,6
+"Jagadeesan & Jothimani, IJCRME 2022",prophecy/rules/decisions.json,260,1
+"Jagadeesan & Jothimani, IJCRME 2022",prophecy/rules/nadi/bhrigu_nandi_nadi.json,3,1
+"Jagadeesan & Jothimani, IJCRME 2022",prophecy/rules/nadi/essence_of_nadi.json,60,1
+"Jagadeesan & Jothimani, IJCRME 2022",prophecy/tests/nadi_test.js,21,1
+"Meena (R. Gopalakrishna Row), Nadi Jyothisha",Nakshatra_Knowledge_Library/compiled_knowledge/00_Master_Predictive_Principles.md,21 91 97 113 126 128,6
+"Meena (R. Gopalakrishna Row), Nadi Jyothisha",Nakshatra_Knowledge_Library/tools/nak_json.py,90,1
+"Meena (R. Gopalakrishna Row), Nadi Jyothisha",jyotish/books.html,451 550,2
+"Meena (R. Gopalakrishna Row), Nadi Jyothisha",jyotish/index.html,55,1
+"Meena (R. Gopalakrishna Row), Nadi Jyothisha",jyotish/kp.html,58 109,2
+"Meena (R. Gopalakrishna Row), Nadi Jyothisha",jyotish/matching.html,87 107,2
+"Meena (R. Gopalakrishna Row), Nadi Jyothisha",jyotish/nadi.html,3 7 36 45 46 96,6
+"Meena (R. Gopalakrishna Row), Nadi Jyothisha",jyotish/sources.html,81,1
+"Meena (R. Gopalakrishna Row), Nadi Jyothisha",owl-guide.js,36,1
+"Meena (R. Gopalakrishna Row), Nadi Jyothisha",prophecy/rules/AUDIT.md,103 146,2
+"Meena (R. Gopalakrishna Row), Nadi Jyothisha",prophecy/rules/SOURCES.md,22,1
+"Meena (R. Gopalakrishna Row), Nadi Jyothisha",prophecy/rules/kp/core.json,11 344 345,3
+"Meena (R. Gopalakrishna Row), Nadi Jyothisha",prophecy/rules/kp/khullar_kcil.json,477,1
+"Meena (R. Gopalakrishna Row), Nadi Jyothisha",prophecy/rules/match/marriage_kuta.json,992 995 996 997,4
+"Meena (R. Gopalakrishna Row), Nadi Jyothisha",prophecy/rules/nadi/meena_stellar.json,2 4 8 124 403 549,6
+"Meena (R. Gopalakrishna Row), Nadi Jyothisha",prophecy/rules/nakshatra/core.json,17,1
+"Meena (R. Gopalakrishna Row), Nadi Jyothisha",prophecy/rules/parashara/foundation.json,134,1
+"Meena (R. Gopalakrishna Row), Nadi Jyothisha",prophecy/rules/parashara/jataka_parijata.json,2565,1
+Satya Jatakam,jyotish/books.html,474,1
+Satya Jatakam,jyotish/index.html,55,1
+Satya Jatakam,jyotish/nadi.html,3 7 36 48 97,5
+Satya Jatakam,jyotish/sources.html,51,1
+Satya Jatakam,owl-guide.js,36,1
+Satya Jatakam,prophecy/rules/AUDIT.md,223,1
+Satya Jatakam,prophecy/rules/nadi/satya_jatakam.json,2 3 9,3
+Satya Jatakam,prophecy/tests/rules_test.py,590,1
+"Bhrigu Saral Paddhati (Watching Sky, 2016)",jyotish/books.html,482,1
+"Bhrigu Saral Paddhati (Watching Sky, 2016)",jyotish/index.html,55,1
+"Bhrigu Saral Paddhati (Watching Sky, 2016)",jyotish/nadi.html,3 7 85 98,4
+"Bhrigu Saral Paddhati (Watching Sky, 2016)",jyotish/sources.html,83,1
+"Bhrigu Saral Paddhati (Watching Sky, 2016)",owl-guide.js,36,1
+"Bhrigu Saral Paddhati (Watching Sky, 2016)",prophecy/rules/AUDIT.md,205 221 243,3
+"Bhrigu Saral Paddhati (Watching Sky, 2016)",prophecy/rules/nadi/bhrigu_saral_paddhati.json,2 3,2
+"Bhrigu Saral Paddhati (Watching Sky, 2016)",prophecy/rules/parashara/tier3_articles.json,76,1
+"Bhrigu Saral Paddhati (Watching Sky, 2016)",prophecy/tests/rules_test.py,573,1
+"Khullar, KCIL",jyotish/books.html,390 392 398 400 408 414,6
+"Khullar, KCIL",jyotish/dashas.html,96,1
+"Khullar, KCIL",jyotish/kp.html,3 98 99 110,4
+"Khullar, KCIL",jyotish/sources.html,74,1
+"Khullar, KCIL",prophecy/backtest/PROTOCOL_V2.md,38,1
+"Khullar, KCIL",prophecy/rules/AUDIT.md,209 210 212 227 228 229,6
+"Khullar, KCIL",prophecy/rules/kp/khullar_kcil.json,2 4 6 7 8 9,6
+"Khullar, KCIL",prophecy/tests/rules_test.py,609,1
+"Ptolemy, Tetrabiblos",jyotish/books.html,560,1
+"Ptolemy, Tetrabiblos",jyotish/sources.html,106,1
+"Ptolemy, Tetrabiblos",prophecy/rules/AUDIT.md,30 107 162,3
+"Ptolemy, Tetrabiblos",prophecy/rules/README.md,16,1
+"Ptolemy, Tetrabiblos",prophecy/rules/SOURCES.md,28,1
+"Ptolemy, Tetrabiblos",prophecy/rules/western/core.json,4 7 12 33 162 244,6
+"Ptolemy, Tetrabiblos",prophecy/rules/western/synastry.json,109,1
+"William Lilly, Christian Astrology",jyotish/books.html,567 568 584,3
+"William Lilly, Christian Astrology",jyotish/sources.html,106,1
+"William Lilly, Christian Astrology",prophecy/rules/AUDIT.md,13 106 151 152 161 162,6
+"William Lilly, Christian Astrology",prophecy/rules/README.md,16,1
+"William Lilly, Christian Astrology",prophecy/rules/SOURCES.md,29,1
+"William Lilly, Christian Astrology",prophecy/rules/western/core.json,5 7 12 18 23 28,6
+"William Lilly, Christian Astrology",prophecy/rules/western/lilly_marriage.json,2 4 20 30 32 42,6
+"William Lilly, Christian Astrology",prophecy/rules/western/lilly_natal.json,2 4 29 32 36 66,6
+"William Lilly, Christian Astrology",prophecy/rules/western/solar_return.json,852,1
+"William Lilly, Christian Astrology",prophecy/rules/western/synastry.json,129,1
+"William Lilly, Christian Astrology",prophecy/tests/rules_test.py,456,1
+"Al-Biruni, Book of Instruction (Tafhim)",jyotish/books.html,596 598,2
+"Al-Biruni, Book of Instruction (Tafhim)",jyotish/sources.html,106,1
+"Al-Biruni, Book of Instruction (Tafhim)",prophecy/rules/AUDIT.md,12 59 108 163,4
+"Al-Biruni, Book of Instruction (Tafhim)",prophecy/rules/README.md,15,1
+"Al-Biruni, Book of Instruction (Tafhim)",prophecy/rules/arab/core.json,4 7 10 29 33 116,6
+"Al-Biruni, Book of Instruction (Tafhim)",prophecy/rules/western/core.json,233 258 259,3
+"Simmonite, Solar Revolutions",jyotish/books.html,575 577,2
+"Simmonite, Solar Revolutions",jyotish/sources.html,106,1
+"Simmonite, Solar Revolutions",prophecy/rules/AUDIT.md,28 76 109 160,4
+"Simmonite, Solar Revolutions",prophecy/rules/kp/reader_vi_horary.json,244,1
+"Simmonite, Solar Revolutions",prophecy/rules/parashara/uttara_kalamrita.json,1475,1
+"Simmonite, Solar Revolutions",prophecy/rules/western/solar_return.json,4 852 855 857 1058 1104,6
+"Simmonite, Solar Revolutions",prophecy/tests/rules_test.py,188,1
+Alan Leo,jyotish/books.html,582,1
+Alan Leo,jyotish/sources.html,106,1
+Alan Leo,prophecy/rules/AUDIT.md,127 151,2
+Alan Leo,prophecy/rules/western/synastry.json,5,1
+Sepharial,jyotish/books.html,589 617,2
+Sepharial,jyotish/sources.html,106,1
+Sepharial,prophecy/rules/AUDIT.md,128 130 152 154 230,5
+Sepharial,prophecy/rules/kp/khullar_kcil.json,491,1
+Sepharial,prophecy/rules/numerology/sepharial_kabala.json,2 4 102 119 124 125,6
+Sepharial,prophecy/rules/western/synastry.json,6,1
+Cheiro (Count Louis Hamon),jyotish/books.html,609 610 623 624,4
+Cheiro (Count Louis Hamon),jyotish/index.html,56,1
+Cheiro (Count Louis Hamon),jyotish/sources.html,106,1
+Cheiro (Count Louis Hamon),prophecy/data/samudrika.json,1,1
+Cheiro (Count Louis Hamon),prophecy/features.html,5 20 103 127 138,5
+Cheiro (Count Louis Hamon),prophecy/index.html,36,1
+Cheiro (Count Louis Hamon),prophecy/js/samudrika.js,1 12,2
+Cheiro (Count Louis Hamon),prophecy/rules/AUDIT.md,29 59 73 111 112 113,6
+Cheiro (Count Louis Hamon),prophecy/rules/README.md,17,1
+Cheiro (Count Louis Hamon),prophecy/rules/SOURCES.md,23 24,2
+Cheiro (Count Louis Hamon),prophecy/rules/decisions.json,111 211,2
+Cheiro (Count Louis Hamon),prophecy/rules/numerology/core.json,5 12 76 81 94 95,6
+Cheiro (Count Louis Hamon),prophecy/rules/samudrika/palmistry_cheiro.json,2 4 7 10 14 50,6
+Cheiro (Count Louis Hamon),prophecy/tests/rules_test.py,175 443 449,3
+Cheiro (Count Louis Hamon),prophecy/tests/samudrika_test.js,14 57,2
+Cheiro (Count Louis Hamon),scripts/build_samudrika.py,85 86 91 94 106 108,6
+"Benham, Laws of Scientific Hand Reading",jyotish/books.html,631,1
+"Benham, Laws of Scientific Hand Reading",jyotish/sources.html,106,1
+"Benham, Laws of Scientific Hand Reading",prophecy/rules/AUDIT.md,131 156,2
+"Benham, Laws of Scientific Hand Reading",prophecy/rules/samudrika/benham.json,2 4 5 8 13 29,6
+"Benham, Laws of Scientific Hand Reading",prophecy/tests/rules_test.py,406,1
+Sariraka Sastra (V.A.K. Ayer),jyotish/books.html,637,1
+Sariraka Sastra (V.A.K. Ayer),jyotish/sources.html,106,1
+Sariraka Sastra (V.A.K. Ayer),prophecy/rules/AUDIT.md,114 164,2
+Sariraka Sastra (V.A.K. Ayer),prophecy/rules/SOURCES.md,27 40,2
+Sariraka Sastra (V.A.K. Ayer),prophecy/rules/samudrika/sariraka.json,2 4 7,3
+"Dale, Indian Palmistry",prophecy/rules/SOURCES.md,40,1
+BaZi: The Destiny Code (Joey Yap),jyotish/books.html,602 662,2
+BaZi: The Destiny Code (Joey Yap),jyotish/sources.html,106,1
+BaZi: The Destiny Code (Joey Yap),prophecy/rules/AUDIT.md,11 52 53 115 132 165,6
+BaZi: The Destiny Code (Joey Yap),prophecy/rules/ENGINE_AUDIT_2026-12.md,91 205,2
+BaZi: The Destiny Code (Joey Yap),prophecy/rules/README.md,14,1
+BaZi: The Destiny Code (Joey Yap),prophecy/rules/SOURCES.md,33,1
+BaZi: The Destiny Code (Joey Yap),prophecy/rules/chinese/bazi.json,2 8 100 262 274 366,6
+BaZi: The Destiny Code (Joey Yap),prophecy/rules/decisions.json,110 123 132 139 185 206,6
+BaZi: The Destiny Code (Joey Yap),prophecy/tests/rules_test.py,119 126,2
+Lo Shu / Kua (Chinese numerology),prophecy/rules/AUDIT.md,15,1
+Lo Shu / Kua (Chinese numerology),prophecy/rules/ENGINE_AUDIT_2026-12.md,111,1
+Lo Shu / Kua (Chinese numerology),prophecy/rules/README.md,17,1
+Lo Shu / Kua (Chinese numerology),prophecy/rules/decisions.json,206,1
+Lo Shu / Kua (Chinese numerology),prophecy/rules/numerology/core.json,2 4 8 36 67,5
+Taittiriya Samhita,hinduism.html,903,1
+Taittiriya Samhita,prophecy/data/reading.json,1,1
+Taittiriya Samhita,prophecy/js/app.js,1223,1
+Taittiriya Samhita,prophecy/js/lifeq2.js,371,1
+Taittiriya Samhita,prophecy/rules/parashara/karma.json,12,1
+Taittiriya Samhita,sanatana-dharma.html,897,1
+Taittiriya Samhita,what-is-bliss.html,406 416,2
+Taittiriya Samhita,what-is-truth.html,394,1
+Shatapatha Brahmana,prophecy/data/reading.json,1,1
+Shatapatha Brahmana,prophecy/js/app.js,1223,1
+Shatapatha Brahmana,prophecy/js/lifeq2.js,371,1
+Shatapatha Brahmana,prophecy/rules/parashara/karma.json,18,1
+Bhagavad Gita,hinduism.html,8 493 510 544 1315 1337,6
+Bhagavad Gita,sanatana-dharma.html,8 495 538 1309 1331 1485,6
+Upanishads (any),GRAND_LAUNCH_PLAN.md,31,1
+Upanishads (any),am-i-connected.html,408 418 480,3
+Upanishads (any),classical-languages/sanskrit.html,25,1
+Upanishads (any),hinduism.html,8 11 493 510 576 578,6
+Upanishads (any),i-am-that.html,592 609 771,3
+Upanishads (any),prophecy/index.html,159,1
+Upanishads (any),sanatana-dharma.html,8 11 495 570 572 611,6
+Upanishads (any),what-is-all-this.html,405 415 477,3
+Upanishads (any),what-is-bliss.html,406 416,2
+Upanishads (any),what-is-truth.html,394,1
+Upanishads (any),who-am-i.html,552 578,2
+Rigveda,ancient-cosmology.html,78,1
+Rigveda,hinduism.html,570 571 572 574 577 616,6
+Rigveda,sanatana-dharma.html,564 565 566 568 571 610,6
+Rigveda,world-music-scales.html,827,1
+Yajurveda / Samaveda / Atharvaveda,hinduism.html,753 755 756 763 764 770,6
+Yajurveda / Samaveda / Atharvaveda,sanatana-dharma.html,747 749 750 757 758 764,6
+Brahma Sutras,hinduism.html,1315 1332 1334 1484 1489 1492,6
+Brahma Sutras,sanatana-dharma.html,1309 1326 1328 1478 1483 1486,6
+Yoga Sutras (Patanjali),healing-traditions.html,470 647 648,3
+Yoga Sutras (Patanjali),hinduism.html,2334,1
+Yoga Sutras (Patanjali),sanatana-dharma.html,2328,1
+Mahabharata,PREDEPLOYMENT-CHECKLIST.md,66,1
+Mahabharata,audits/repository-content-inventory-2026-11.md,290,1
+Mahabharata,classical-languages/odia.html,25,1
+Mahabharata,classical-languages/sanskrit.html,25,1
+Mahabharata,classical-languages/telugu.html,25,1
+Mahabharata,hinduism.html,1678 2536 2678 2680 2723 2725,6
+Mahabharata,prophecy/rules/SOURCES.md,46,1
+Mahabharata,sanatana-dharma.html,1672 2530 2672 2674 2717 2719,6
+Ramayana,classical-languages/malayalam.html,25,1
+Ramayana,classical-languages/sanskrit.html,25,1
+Ramayana,hinduism.html,1956 2588 2596 2598 2641 2643,6
+Ramayana,prophecy/rules/parashara/children_phaladeepika.json,122,1
+Ramayana,sacred-india-pilgrimage-map.html,179 260,2
+Ramayana,sanatana-dharma.html,1950 2582 2590 2592 2635 2637,6
+Puranas (any),hinduism.html,568 1934 2547 2548 2549 2550,6
+Puranas (any),prophecy/data/cities.json,1,1
+Puranas (any),sanatana-dharma.html,562 1928 2541 2542 2543 2544,6
+Arthashastra,PREDEPLOYMENT-CHECKLIST.md,17 22 98,3
+Arthashastra,ancient-water-engineering.html,114,1
+Natya Shastra,world-music-scales.html,356 383 800 807,4
+Charaka Samhita / Sushruta Samhita,healing-traditions.html,170 231 239 317 347 464,6
+Charaka Samhita / Sushruta Samhita,index.html,281,1
+Dhammapada,buddhism.html,75,1
+Dhammapada,classical-languages/pali.html,25,1
+Dhammapada,what-is-bliss.html,431,1
+Dhammapada,who-am-i.html,626,1
+Tipitaka / Pali Canon / Suttas,buddhism.html,41 81 83,3
+Tipitaka / Pali Canon / Suttas,classical-languages.html,47,1
+Tipitaka / Pali Canon / Suttas,classical-languages/pali.html,25,1
+Agamas (Jain),prophecy/rules/parashara/sanketa_nidhi.json,19 36 50 64 78 92,6
+Tattvartha Sutra,am-i-connected.html,463,1
+Tattvartha Sutra,jainism.html,72,1
+Tattvartha Sutra,who-am-i.html,736,1
+Guru Granth Sahib,am-i-connected.html,438,1
+Guru Granth Sahib,audits/PHASE0_MANIFEST.md,143,1
+Guru Granth Sahib,hinduism.html,1887,1
+Guru Granth Sahib,i-am-that.html,645,1
+Guru Granth Sahib,sacred-india-pilgrimage-map.html,586 636,2
+Guru Granth Sahib,sanatana-dharma.html,1881,1
+Guru Granth Sahib,sikhism.html,3 4 7 13 14 19,6
+Guru Granth Sahib,what-is-all-this.html,435,1
+Guru Granth Sahib,who-am-i.html,642,1
+Guru Granth Sahib,world-music-scales.html,827,1
+Bible,audits/PHASE0_MANIFEST.md,56,1
+Bible,christianity.html,4 7 13 18 32 38,6
+Bible,hinduism.html,2233,1
+Bible,i-am-that.html,627,1
+Bible,lapis-lazuli.html,37,1
+Bible,owl-guide.js,65,1
+Bible,prophecy/rules/numerology/core.json,605,1
+Bible,sanatana-dharma.html,2227,1
+Bible,what-is-bliss.html,441,1
+Bible,who-am-i.html,610,1
+Quran,am-i-connected.html,423,1
+Quran,audits/PHASE0_MANIFEST.md,97,1
+Quran,audits/repository-content-inventory-2026-11.md,109 179 199 276,4
+Quran,islam.html,3 4 7 13 14 19,6
+Quran,owl-guide.js,64,1
+Quran,prophecy/data/cities.json,1,1
+Quran,what-is-all-this.html,420 465,2
+Quran,what-is-bliss.html,421,1
+Quran,what-is-truth.html,399,1
+Quran,who-am-i.html,594,1
+Quran,world-music-scales.html,827,1
+Avesta / Gathas,audits/PHASE0_MANIFEST.md,180,1
+Avesta / Gathas,audits/repository-content-inventory-2026-11.md,111 199 277,3
+Avesta / Gathas,hinduism.html,747,1
+Avesta / Gathas,i-am-that.html,679,1
+Avesta / Gathas,sanatana-dharma.html,741,1
+Avesta / Gathas,what-is-bliss.html,456,1
+Avesta / Gathas,who-am-i.html,720,1
+Avesta / Gathas,zoroastrianism.html,3 4 7 13 14 19,6
+Tao Te Ching / Daodejing,what-is-all-this.html,445,1
+Tao Te Ching / Daodejing,what-is-bliss.html,446,1
+Tao Te Ching / Daodejing,what-is-truth.html,424,1
+Tao Te Ching / Daodejing,who-am-i.html,674,1
+Analects (Confucius),PREDEPLOYMENT-CHECKLIST.md,66,1
+Analects (Confucius),am-i-connected.html,473,1
+Analects (Confucius),what-is-bliss.html,471,1
+Analects (Confucius),who-am-i.html,752,1
+Vivekachudamani,hinduism.html,1315,1
+Vivekachudamani,sanatana-dharma.html,1309,1
+Ashtavakra Gita,audits/repository-content-inventory-2026-11.md,131,1
+Ashtavakra Gita,hinduism.html,2811 2813 2814 2824 2826 2841,6
+Ashtavakra Gita,sanatana-dharma.html,2805 2807 2808 2818 2820 2835,6
+I Am That (Nisargadatta Maharaj),GRAND_LAUNCH_PLAN.md,58,1
+I Am That (Nisargadatta Maharaj),PREDEPLOYMENT-CHECKLIST.md,29,1
+I Am That (Nisargadatta Maharaj),am-i-connected.html,499,1
+I Am That (Nisargadatta Maharaj),audits/PHASE0_MANIFEST.md,93,1
+I Am That (Nisargadatta Maharaj),i-am-that.html,8 652,2
+I Am That (Nisargadatta Maharaj),ocean-global.js,38 139,2
+I Am That (Nisargadatta Maharaj),owl-guide.js,72,1
+I Am That (Nisargadatta Maharaj),what-is-all-this.html,496,1
+I Am That (Nisargadatta Maharaj),what-is-bliss.html,497,1
+I Am That (Nisargadatta Maharaj),what-is-truth.html,475,1
+I Am That (Nisargadatta Maharaj),who-am-i.html,826 836,2
+GeoNames / city-timezones data,audits/PHASE0_MANIFEST.md,33 598,2
+GeoNames / city-timezones data,prophecy/data/cities.json,1,1
+GeoNames / city-timezones data,prophecy/index.html,66,1
+GeoNames / city-timezones data,prophecy/js/places.js,3 5,2
+GeoNames / city-timezones data,prophecy/match.html,35,1
+GeoNames / city-timezones data,scripts/build_places.py,1 6 7 60 82 86,6

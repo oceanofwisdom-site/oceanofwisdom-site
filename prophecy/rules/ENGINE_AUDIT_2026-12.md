@@ -291,3 +291,9 @@ and Brihat Jataka XV with Varahamihira's strengths (Iyer's translation; 'powerfu
 threshold, flagged). The report tells the visitor that Saturn's aspects are left out in strict mode.
 Tests: nadi_test runs every experimental rule with `{ strict: false }` and checks that strict mode leaves each one
 out; all 19 suites, the rule-library test and the engine browser tests (10/10) pass; back-test v3 unchanged.
+
+## 12. Correction (full audit, Phase 1, 2026-12-10)
+Section 10.3 said no worked shadbala example was available. Wrong: B.V. Raman's *Graha and Bhava Balas* (13th ed.), with
+worked examples on his Standard Horoscope, is in the local library, as is BPHS 27. A shadbala implementation can be
+tested against Raman's figures (planned for Phase 3). Also: Iyer's note to Brihat Samhita (70).10 is legible (VERIFIED);
+see audits/PHASE1_PROVENANCE.md.

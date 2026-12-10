@@ -1,0 +1,254 @@
+# Phase 1: source texts and canonical provenance (2026-12-10)
+
+Closed-world rule: a rule is checked only against the texts in this session's local library (the scans and text layers
+read for the rule library; not stored in the repository, by the owner's copyright rule) and the owner-supplied PDFs. The
+rule texts in the engine are paraphrases (owner's rule: never commit raw text), so "word for word" applies to the
+*conditions*; Phase 3 shows each source passage beside the code.
+
+Files: `audits/phase1_rules.csv` (every rule: 742 compiled + 68 in the code, with status, basis and note) and
+`audits/phase1_text_refs.csv` (every reference to every text found: file and line numbers).
+
+## 1. Corrections to earlier statements
+
+1. **Raman, *Graha and Bhava Balas* is in the local library** (13th edition, with worked examples on his "Standard Horoscope").
+   Audit 3 said no worked shadbala example was available: wrong. Full shadbala can be built and tested against Raman's figures
+   (and BPHS 27, also present: Santhanam text lines 17034-21263).
+2. **Iyer's note to Brihat Samhita (70).10 is legible** in the text layer: "(a) In the case of a woman, the left hand and in the case
+   of a man the right hand shall be examined." The rule is VERIFIED - as Iyer's footnote, not Varahamihira's verse.
+3. **Verse numbering offset (owner's caution):** Iyer 1884 numbers the second part twice, e.g. "CHAPTER XXI (68.) On the Features of Man",
+   "CHAPTER XXIII (70) On the Features of Women". Neither 68.1 nor 70.1 states right/left: 68.1 lists the twelve features to examine, 70.1
+   the toes and feet. The right/left statement is only Iyer's note (a) to 70.10.
+4. **The Jupiter-Mars sub-period** is cited by the engine as BPHS 56.65-71 (not 56.64-68): the missing page should cover 56.64-71.
+
+## 2. Texts used for astrology and astronomy
+
+"Engine" = files in prophecy/js and the compiled data that cite the text; "Library" = prophecy/rules files; "Pages" = served HTML pages.
+
+| Text | Author | Translator / edition | Local full text | Engine files | Library files | Pages | Notes |
+|---|---|---|---|---|---|---|---|
+| Brihat Parashara Hora Shastra (BPHS) | attributed to Parashara | R. Santhanam, 2 vols (Ranjan); Sitaram Jha recension | yes (bphs-santhanam; also BPHSEnglish) | 12 | 66 | 14 | Santhanam: 'the available version'; he compared four printed versions and chose Sitaram Jha's. Dating not assessed (no critical source provided). |
+| Phaladeepika (Mantreswara) | Mantreswara | V. Subrahmanya Sastri, 1937 | yes | 6 | 47 | 12 | Sastri: Mantreswara of Tinnevelly, 'about the XVI century'. |
+| Brihat Jataka (Varahamihira) | Varahamihira | N. Chidambaram Iyer, 1885 (also B. Suryanarain Rao, 1919) | yes (both) | 3 | 26 | 5 | Iyer's notes quote Bhattotpala's commentary in places; the commentary itself is not in the library. |
+| Brihat Samhita (Varahamihira) | Varahamihira | N. Chidambaram Iyer, 1884 (also V.S. Sastri and M.R. Bhat, 1946) | yes (both) | 3 | 9 | 8 | Iyer numbers the second part twice: 'CHAPTER XXI (68)'. The engine cites the running numbers (68), (70). |
+| Jataka Parijata (Vaidyanatha) | Vaidyanatha Dikshita | V. Subrahmanya Sastri, 1932 | yes | 3 | 14 | 4 |  |
+| Saravali (Kalyanavarma) | Kalyanavarma | R. Santhanam (English); 1907 Sanskrit edition | yes (saravali-santhanam; saravali-1907) | 0 | 17 | 5 | SOURCES.md wrongly says no English translation is available. |
+| Uttara Kalamrita (Kalidasa) | attributed to Kalidasa | P.S. Sastri | yes | 0 | 4 | 4 |  |
+| Sarvartha Chintamani (Venkatesa) | Venkatesa Daivajna | B. Suryanarain Row 1899 (chs. I-III); Mahidhar Sharma (Sanskrit-Hindi) | yes | 0 | 4 | 2 |  |
+| Bhavartha Ratnakara | attributed to Ramanuja (astrologer) | B.V. Raman (tr.) | yes (bhavartha) | 0 | 3 | 2 |  |
+| Jataka Alankara | Ganesa | - | yes (cls/ja) | 0 | 1 | 0 | library cites it once; not used by the engine |
+| Sanketa Nidhi | Rama Dayalu | - | yes (cls/sn) | 0 | 2 | 3 |  |
+| Jataka Desa Marga | Putumana Somayaji | - | yes (jdm*) | 1 | 7 | 3 |  |
+| Prasna Marga | Kerala (anonymous) | B.V. Raman (tr.) | yes (pm1, pm2) | 2 | 7 | 5 |  |
+| Hora Sara | Prithuyasas | - | yes (horasara) | 0 | 3 | 2 |  |
+| Jaimini Sutras | attributed to Jaimini | B. Suryanarain Rao 1949; 1911 edition; B.S. Rao 1955 | yes | 2 | 1 | 4 |  |
+| Muhurta Chintamani | Rama Daivajna | 1954 edition with commentary | yes | 2 | 5 | 5 |  |
+| Kalaprakasika | N.P. Subramania Iyer (tr.) | 1917 | yes | 0 | 5 | 4 |  |
+| Stri Jataka (Suryanarain Rao) | B. Suryanarain Rao | 1931 | yes (stri) | 0 | 1 | 2 |  |
+| Surya Siddhanta | - | - | not in the rules library | 1 | 2 | 13 | cited on 13 pages and in names.js (names only) |
+| KP Readers / Krishnamurti Paddhati (K.S. Krishnamurti) | K.S. Krishnamurti | Readers I-VI; KP Vol. I | yes | 9 | 9 | 7 |  |
+| Lahiri, Advance Ephemeris / Tables of Ascendants / Indian Ephemeris | N.C. Lahiri | Advance Ephemeris 1951-2050; Tables of Ascendants | yes (owner-supplied PDFs) | 5 | 5 | 6 |  |
+| B.V. Raman (110-Year Ephemeris; Muhurtha; How to Judge a Horoscope; Graha and Bhava Balas ...) | B.V. Raman | 110-Year Ephemeris; Muhurtha 1948; How to Judge I-II; Graha and Bhava Balas 13th ed.; 300 Important Combinations; Studies in Jaimini | yes (all named) | 6 | 18 | 10 | modern author (20th century); labelled as Raman wherever used |
+| L.D. Swamikannu Pillai, An Indian Ephemeris | L.D. Swamikannu Pillai | 1922 (vols for 1800-2000) | yes (owner-supplied) | 1 | 0 | 0 | used in calc.js; not listed on jyotish/sources.html |
+| K.N. Rao (and team), Astrology and Timing of Marriage | K.N. Rao and team | - | yes | 5 | 6 | 8 | modern |
+| Sanjay Rath, Timing of Events | Sanjay Rath | Crux of Vedic Astrology: Timing of Events I-II | yes (PDF) | 3 | 3 | 8 | modern; labelled modern practice |
+| Prabhakara Murthy, Introduction to Jaimini Astrology | G.V. Prabhakara Murthy | - | yes | 2 | 1 | 4 | modern |
+| R.G. Rao, Bhrigu Nandi Nadi / Core of Nadi / Essence of Nadi | R.G. Rao | Bhrigu Nandi Nadi; Core of Nadi Astrology; Essence of Nadi Astrology (2007) | yes (owner's copies) | 7 | 5 | 7 | modern; strict textual mode uses these only |
+| Jagadeesan & Jothimani, IJCRME 2022 | A. Jagadeesan, K. Jothimani | IJCRME 7(2), 2022, pp. 23-31 | yes | 2 | 3 | 2 | secondary summary; experimental rules only |
+
+Other astrology, palmistry and divination works recorded in the library (not used by the engine's predictions): Meena, Nadi
+Jyothisha; Satya Jatakam; Bhrigu Saral Paddhati (Watching Sky, 2016 - a web article); Khullar, KCIL; Ptolemy, Tetrabiblos (Ashmand 1822);
+Lilly, Christian Astrology (1647); al-Biruni, Book of Instruction (Wright); Simmonite; Alan Leo; Sepharial; Benham; Sariraka Sastra (Ayer
+1960); Joey Yap, BaZi: The Destiny Code; Lo Shu/Kua. Used by the face, palm and thumb page: Brihat Samhita (68), (70) and Cheiro.
+
+## 3. Other works named on the site
+
+Found by a pattern scan of every page, script and document (named works plus italic and Sanskrit-style titles; the scan cannot
+promise to catch a work named in a way it does not recognise - Phase 6 reads every page word by word). These are not astrological
+rules: their quotations are copy, checked in Phase 6. Under the closed-world rule a quotation counts as UNVERIFIED unless its source
+is supplied or the page links a public-domain text.
+
+| Work | Files | Pages |
+|---|---|---|
+| Meena (R. Gopalakrishna Row), Nadi Jyothisha | 18 | `jyotish/books.html`, `jyotish/index.html`, `jyotish/kp.html`, `jyotish/matching.html`, `jyotish/nadi.html`, `jyotish/sources.html` |
+| Satya Jatakam | 8 | `jyotish/books.html`, `jyotish/index.html`, `jyotish/nadi.html`, `jyotish/sources.html` |
+| Bhrigu Saral Paddhati (Watching Sky, 2016) | 9 | `jyotish/books.html`, `jyotish/index.html`, `jyotish/nadi.html`, `jyotish/sources.html` |
+| Khullar, KCIL | 8 | `jyotish/books.html`, `jyotish/dashas.html`, `jyotish/kp.html`, `jyotish/sources.html` |
+| Ptolemy, Tetrabiblos | 7 | `jyotish/books.html`, `jyotish/sources.html` |
+| William Lilly, Christian Astrology | 11 | `jyotish/books.html`, `jyotish/sources.html` |
+| Al-Biruni, Book of Instruction (Tafhim) | 6 | `jyotish/books.html`, `jyotish/sources.html` |
+| Simmonite, Solar Revolutions | 7 | `jyotish/books.html`, `jyotish/sources.html` |
+| Alan Leo | 4 | `jyotish/books.html`, `jyotish/sources.html` |
+| Sepharial | 6 | `jyotish/books.html`, `jyotish/sources.html` |
+| Cheiro (Count Louis Hamon) | 16 | `jyotish/books.html`, `jyotish/index.html`, `jyotish/sources.html`, `prophecy/features.html`, `prophecy/index.html` |
+| Benham, Laws of Scientific Hand Reading | 5 | `jyotish/books.html`, `jyotish/sources.html` |
+| Sariraka Sastra (V.A.K. Ayer) | 5 | `jyotish/books.html`, `jyotish/sources.html` |
+| Dale, Indian Palmistry | 1 | - |
+| BaZi: The Destiny Code (Joey Yap) | 9 | `jyotish/books.html`, `jyotish/sources.html` |
+| Lo Shu / Kua (Chinese numerology) | 5 | - |
+| Taittiriya Samhita | 8 | `hinduism.html`, `sanatana-dharma.html`, `what-is-bliss.html`, `what-is-truth.html` |
+| Shatapatha Brahmana | 4 | - |
+| Bhagavad Gita | 2 | `hinduism.html`, `sanatana-dharma.html` |
+| Upanishads (any) | 11 | `am-i-connected.html`, `classical-languages/sanskrit.html`, `hinduism.html`, `i-am-that.html`, `prophecy/index.html`, `sanatana-dharma.html`, `what-is-all-this.html`, `what-is-bliss.html` ... |
+| Rigveda | 4 | `ancient-cosmology.html`, `hinduism.html`, `sanatana-dharma.html`, `world-music-scales.html` |
+| Yajurveda / Samaveda / Atharvaveda | 2 | `hinduism.html`, `sanatana-dharma.html` |
+| Brahma Sutras | 2 | `hinduism.html`, `sanatana-dharma.html` |
+| Yoga Sutras (Patanjali) | 3 | `healing-traditions.html`, `hinduism.html`, `sanatana-dharma.html` |
+| Mahabharata | 8 | `classical-languages/odia.html`, `classical-languages/sanskrit.html`, `classical-languages/telugu.html`, `hinduism.html`, `sanatana-dharma.html` |
+| Ramayana | 6 | `classical-languages/malayalam.html`, `classical-languages/sanskrit.html`, `hinduism.html`, `sacred-india-pilgrimage-map.html`, `sanatana-dharma.html` |
+| Puranas (any) | 3 | `hinduism.html`, `sanatana-dharma.html` |
+| Arthashastra | 2 | `ancient-water-engineering.html` |
+| Natya Shastra | 1 | `world-music-scales.html` |
+| Charaka Samhita / Sushruta Samhita | 2 | `healing-traditions.html`, `index.html` |
+| Dhammapada | 4 | `buddhism.html`, `classical-languages/pali.html`, `what-is-bliss.html`, `who-am-i.html` |
+| Tipitaka / Pali Canon / Suttas | 3 | `buddhism.html`, `classical-languages.html`, `classical-languages/pali.html` |
+| Agamas (Jain) | 1 | - |
+| Tattvartha Sutra | 3 | `am-i-connected.html`, `jainism.html`, `who-am-i.html` |
+| Guru Granth Sahib | 10 | `am-i-connected.html`, `hinduism.html`, `i-am-that.html`, `sacred-india-pilgrimage-map.html`, `sanatana-dharma.html`, `sikhism.html`, `what-is-all-this.html`, `who-am-i.html` ... |
+| Bible | 10 | `christianity.html`, `hinduism.html`, `i-am-that.html`, `lapis-lazuli.html`, `sanatana-dharma.html`, `what-is-bliss.html`, `who-am-i.html` |
+| Quran | 11 | `am-i-connected.html`, `islam.html`, `what-is-all-this.html`, `what-is-bliss.html`, `what-is-truth.html`, `who-am-i.html`, `world-music-scales.html` |
+| Avesta / Gathas | 8 | `hinduism.html`, `i-am-that.html`, `sanatana-dharma.html`, `what-is-bliss.html`, `who-am-i.html`, `zoroastrianism.html` |
+| Tao Te Ching / Daodejing | 4 | `what-is-all-this.html`, `what-is-bliss.html`, `what-is-truth.html`, `who-am-i.html` |
+| Analects (Confucius) | 4 | `am-i-connected.html`, `what-is-bliss.html`, `who-am-i.html` |
+| Vivekachudamani | 2 | `hinduism.html`, `sanatana-dharma.html` |
+| Ashtavakra Gita | 3 | `hinduism.html`, `sanatana-dharma.html` |
+| I Am That (Nisargadatta Maharaj) | 11 | `am-i-connected.html`, `i-am-that.html`, `what-is-all-this.html`, `what-is-bliss.html`, `what-is-truth.html`, `who-am-i.html` |
+| GeoNames / city-timezones data | 6 | `prophecy/index.html`, `prophecy/match.html` |
+
+Also named on pages (scan of titles): the principal Upanishads by name (Brihadaranyaka, Chandogya, Isha, Taittiriya, Mandukya, Katha,
+Mundaka, Aitareya, Prashna, Kena, Kaushitaki, Maitri, Shvetashvatara), eighteen Puranas by name, Sri Bhashya, Brahmasutra Bhashya, Gita
+Bhashya, Upadesasahasri, Shiva Sutras, Heart Sutra, Avatamsaka Sutra, Hatha Yoga Pradipika, Pancha Siddhantika, the Pyramid Texts,
+Enuma Elish; and journal articles on the science pages. Full list: `audits/phase1_text_refs.csv`.
+
+## 4. Cross-flags
+
+**Cited but not used by the engine** (library or pages only): Saravali, Uttara Kalamrita, Sarvartha Chintamani, Bhavartha Ratnakara,
+Jataka Alankara, Sanketa Nidhi, Hora Sara, Kalaprakasika, Stri Jataka, Meena, Satya Jatakam, BSP, KCIL, all Western, Arab, Chinese and
+numerology works, Graha and Bhava Balas, 300 Important Combinations (its two yogas are recorded, not used). Not a defect: they are
+studied for the guide pages; each library entry says "recorded, not used" where so.
+
+**Used but not cited where used:**
+- Lahiri (Advance Ephemeris, Tables of Ascendants), Raman's 110-Year Ephemeris and Pillai's Indian Ephemeris: used by calc.js and its tests, absent from both jyotish/sources.html and SOURCES.md. **Fixed:** a section "Astronomy and calendar" added to jyotish/sources.html; SOURCES.md completed.
+- R.G. Rao's three books, IJCRME 2022, K.N. Rao, Rath, Raman's books, Uttara Kalamrita, Swiss Ephemeris (test reference only): absent from SOURCES.md, which listed only the archive.org downloads (jyotish/sources.html lists them). **Fixed:** added to SOURCES.md.
+- The engine-design choices (section 6, UNSOURCED) are cited as "engine design" in the code and on the page, as they should be.
+
+**Misattributed or mis-stated (found in audits 2-4; all corrected):**
+- The Nadi rule numbers 1-20 were credited to R.G. Rao; they are Jagadeesan and Jothimani's numbering (IJCRME 2022) of Rao's rules.
+- Gaja Kesari basic form: "weaker than the full form" was presented as Jataka Parijata's; it is Santhanam's note to BPHS 36.3-4.
+- The ascetic yoga cited Brihat Jataka XV while applying only Phaladeepika XXVII.2's condition.
+- askq.js: health 1-5-11 and change of work 3-10-12 were cited to the wrong KP Readers (now Reader V and VI).
+- love.js: a Parashara rule was presented as K.N. Rao's; his team states it for marriage only (now labelled an engine reading).
+- SOURCES.md: "no English translation of Saravali is available" - Santhanam's is in the library. **Fixed.**
+
+**Modern or popular rules that could pass for classical** (each is labelled on the page; status UNSOURCED): sade sati, ardhashtama and
+ashtama shani as names; Ketu = the past, Rahu = the direction; "karmic" periods; atmakaraka lessons; pushkara navamsa; each life area
+read in its divisional chart (Rath, modern practice); D10 career fields. No modern rule is presented as a shloka.
+
+**Spurious or interpolated works:** none identified from the editions' own accounts. Santhanam calls BPHS "the available version" and
+chose Sitaram Jha's recension from four printed versions; no critical edition or manuscript study is in the library, so recension
+questions beyond the translators' own notes are not assessed.
+
+## 5. Status of every rule
+
+| Status | Compiled rules (reading.json) | Rules in the code | Total |
+|---|---|---|---|
+| VERIFIED | 709 | 34 | 743 |
+| DISPUTED | 11 | 11 | 22 |
+| UNVERIFIED | 3 | 3 | 6 |
+| UNSOURCED | 19 | 20 | 39 |
+| **all** | **742** | **68** | **810** |
+
+Of the VERIFIED compiled rules, 574 rest on the check made when the library was built (conditions read against the local text) and have
+not yet been re-shown passage by passage in an audit; Phase 3 shows each beside its source and demotes any that fail. The rest were
+re-checked in audits 1-4. The house-lord entry 8-8 is intentionally empty: every effect in BPHS 24's verse is one the engine never
+predicts (death, loss) or a character verdict.
+
+### DISPUTED: the sources or editions conflict (the engine's choice in the note)
+
+| Rule | Where | Source cited | Note |
+|---|---|---|---|
+| yoga/raja | reading.json | BPHS 34.11–13; 41.28 | BPHS 34.15 "evil house": 34.4 (3, 6, 11) or 34.7 (3, 6, 8, 11, 12) - the engine uses 34.7 plus the 2nd; owner question since audit 1 |
+| yoga/gajakesari_basic | reading.json | Jataka Parijata (1932 translation) VII.116 | Jataka Parijata VII.116 second form: all three of Venus, Jupiter, Mercury aspecting (owner: all three) or any one |
+| yoga/sunapha | reading.json | BPHS 37.7–10 | whether Rahu and Ketu count as the planet in the 2nd from the Moon: BPHS 37.7-10 names no nodes; editions and commentators differ |
+| yoga/anapha | reading.json | BPHS 37.7–10 | as sunapha |
+| yoga/durudhara | reading.json | BPHS 37.7–10 | as sunapha |
+| yoga/kemadruma | reading.json | BPHS 37.11–13 | whether the Moon itself in an angle cancels Kemadruma: BPHS 37.11-13 v. later texts |
+| match/south_rasi_kuta | reading.json | Raman, Muhurtha IX | a different school from MC; not used |
+| life2/BPHS 15.3 | reading.json | BPHS 15.3 | Santhanam's text says '5th lord'; the engine applies it to the 4th lord (owner question) |
+| life2/work | reading.json | Phaladeepika (Sastri 1937) chapter V, slokas 1–9, Brihat Jataka (Iyer 1885) chapter X, stanzas 1–4 (cross-check) | Phaladeepika V: always, the strongest leads; Brihat Jataka X: only when the 10th is empty, all three apply - the engine follows Phaladeepika |
+| life2/ascetic_four_planets | reading.json | Phaladeepika XXVII.2; Brihat Jataka XV.1 | Brihat Jataka asks that they be powerful; both shown |
+| nadi/friendship_tiers | reading.json | R.G. Rao, Bhrigu Nandi Nadi / Core of Nadi Astrology / Essence of Nadi Astrology | Rao's two tables disagree; owner's two-tier design (-1 / -0.5) |
+| calc/node_dignity | js/calc.js:34 | BPHS 47.34-39 (Santhanam) | the verse itself: own signs Aquarius/Scorpio, 'some learned' say Virgo/Pisces. Gap: the verse's moolatrikona (Rahu Gemini, Ketu Sagittarius) is not in calc.js - Phase 3 fix |
+| calc/vimshottari_balance | js/calc.js:188 | timing.json balance_rule (school-choice) | texts and practitioners differ (time v. arc); the visitor can switch |
+| calc/mean_node | js/calc.js:60 | foundation.json (school-choice) | Lahiri tabulates the mean node; many modern programs use the true node |
+| calc/bombay_time | js/calc.js:133 | owner's research, consistent with Lahiri | Lahiri does not tabulate Bombay time; the end date is the owner's research |
+| calc/ist_start | js/calc.js:139 | Raman (1 Jan 1906) v. Pillai (1 Jul 1906) | owner question since audit 1 |
+| reading/aspects | js/reading.js:54 | BPHS 26.2-5 | the nodes' aspects: BPHS gives none beyond the 7th; P.S. Sastri's note to Uttara Kalamrita gives 5/7/9/12 (not used) |
+| reading/raja_code | js/reading.js:213-300 | BPHS 34.11-15 | see yoga/raja |
+| jaimini/karakas | js/jaimini.js:24 | BPHS 32; Murthy | seven v. eight karakas (school-choice) |
+| jaimini/co_lords | js/jaimini.js:17 | Jaimini school-choice | library build; side by side in Phase 3 |
+| jaimini/chara_dasha | js/jaimini.js:47-69 | BPHS 46.155-167 | chara dasha variants (school-choice) |
+| jaimini/judge_sign | js/jaimini.js:93 | BPHS 50 as Murthy summarises; threshold engine | the rules from Murthy's summary; the 2-point threshold is an engine choice |
+
+### UNVERIFIED - SOURCE TEXT REQUIRED
+
+| Rule | Where | Source cited | Note |
+|---|---|---|---|
+| antar/Jupiter-Mars | reading.json | BPHS 56.65–71 | the engine cites 56.65-71 |
+| karma/three_debts | reading.json | Taittiriya Samhita 6.3.10.5 | SOURCE TEXT REQUIRED: Taittiriya Samhita is not in the local library |
+| karma/five_offerings | reading.json | Shatapatha Brahmana 11.5.6.1–3 | SOURCE TEXT REQUIRED: Shatapatha Brahmana is not in the local library |
+| calc/princely_clocks | js/calc.js:139 | none in the local texts | the visitor can choose local mean time |
+| lifeq2/shadbala | (not implemented) | BPHS 27 (present in the Santhanam scan, text lines 17034-21263) | the engine does not use shadbala |
+| bj/bhattotpala | (not used) | not in the local library | nothing in the engine depends on it |
+
+### UNSOURCED: no textual authority (engine design, popular or secondary-only)
+
+| Rule | Where | Source cited | Note |
+|---|---|---|---|
+| disease/two_indications | reading.json | engine design (decisions.json) | engine design: a safety threshold, no text |
+| themes_areas | reading.json | engine mapping (decisions.json) | 97 illnesses mapped to 50 areas |
+| gochara_popular/sade_sati | reading.json | popular (labelled on the page) | the texts describe ordinary Saturn transits |
+| gochara_popular/ardhashtama | reading.json | popular (labelled on the page) | the texts describe ordinary Saturn transits |
+| gochara_popular/ashtama_shani | reading.json | popular (labelled on the page) | the texts describe ordinary Saturn transits |
+| kp/thresholds | reading.json | engine design | engine design |
+| life2/bj_powerful_threshold | reading.json | engine design | owner question |
+| karma/node_axis | reading.json | Modern Vedic practice; not found in BPHS or Phaladeepika | library status popular (labelled on the page) |
+| karma/atmakaraka_lessons | reading.json | Modern Jaimini teaching (as widely taught after K.N. Rao and Sanjay Rath); engine summary | library status popular (labelled on the page) |
+| karma/debts_in_the_chart | reading.json | Engine choice, using the classical karakas (BPHS 32: Sun the father, Moon the mother, Jupiter the teacher) and house meanings (BPHS 11) | engine choice |
+| karma/intensity | reading.json | engine measure | engine design |
+| nadi/rule_5 | reading.json | IJCRME 7(2) 2022 (summary of Rao) | IJCRME only; experimental, off |
+| nadi/rule_8 | reading.json | IJCRME 7(2) 2022 (summary of Rao) | contradicted by Rao (BNN: exalted Mars all alone gives great fame); experimental, off |
+| nadi/rule_10 | reading.json | IJCRME 7(2) 2022 (summary of Rao) | IJCRME form; Rao's example differs; experimental, off |
+| nadi/rules_11_12_15_16 | reading.json | R.G. Rao, Bhrigu Nandi Nadi / Core of Nadi Astrology / Essence of Nadi Astrology | Rao: debility 'cannot be considered wholly'; experimental, off |
+| nadi/rule_18 | reading.json | IJCRME 7(2) 2022 (summary of Rao) | not found in Rao; experimental, off |
+| nadi/rule_20a | reading.json | IJCRME 7(2) 2022 (summary of Rao) | not found in Rao; experimental, off |
+| nadi/saturn_aspect_trigger | reading.json | R.G. Rao, Bhrigu Nandi Nadi / Core of Nadi Astrology / Essence of Nadi Astrology | aspect definition is Rao's (3, 7, 11) but not as a Saturn trigger; experimental, off |
+| nadi/weights_thresholds | reading.json | R.G. Rao, Bhrigu Nandi Nadi / Core of Nadi Astrology / Essence of Nadi Astrology | weights 3/3/2/1/2 and tone thresholds: engine choice |
+| varga/stability_window | js/varga.js:85 | engine design | audit 1 (2026-12-09) |
+| varga/pushkara | js/varga.js:132 | popular (labelled) | audit 1 (2026-12-09) |
+| varga/areas_in_vargas | js/varga.js:181 | Rath, Timing of Events (modern practice, labelled) | modern practice, not a classical rule; labelled on the page |
+| varga/d10_fields | js/varga.js:193 | modern practice | library build; side by side in Phase 3 |
+| reading/strong_weak | js/reading.js (Ctx) | engine design | listed since audit 1 |
+| lifeq/knrao_other_events | js/lifeq.js:131 | engine extension | his team states them for marriage only |
+| lifeq/two_traditions | js/lifeq.js:131 | engine design | audit 1 (2026-12-09) |
+| lifeq/jupiter_over_mars_home | js/lifeq.js | engine design | audit 1 (2026-12-09) |
+| lifeq/wealth_learning_grades | js/lifeq.js:219-263 | engine design | audit 1 (2026-12-09) |
+| lifeq/turning_point | js/lifeq.js:264 | engine design | audit 1 (2026-12-09) |
+| lifeq2/grades_tally | js/lifeq2.js:52 | engine design | audit 1 (2026-12-09) |
+| lifeq2/buy_or_build | js/lifeq2.js:95 | engine reading (labelled) | library build; side by side in Phase 3 |
+| lifeq2/six_ten_link | js/lifeq2.js:147 | none | audit 2 (2026-12-10) |
+| lifeq2/ketu12_jupiter9 | js/lifeq2.js:300 | none | audit 2 (2026-12-10) |
+| love/parashara | js/love.js:36 | engine reading in the form of K.N. Rao's connection rule | labelled |
+| love/karmic | js/love.js:25 | popular (labelled) | audit 1 (2026-12-09) |
+| love/calibration | js/love.js:73 | engine design (labelled: a few matches can be chance) | audit 2 (2026-12-10) |
+| askq/intent | js/askq.js:119 | engine design | not an astrological rule |
+| coming/votes | js/coming.js:86 | engine design | audit 1 (2026-12-09) |
+| samudrika/face_thresholds | js/samudrika.js:42 | engine design | the camera only suggests; the visitor decides |
+
+## 6. Still needed from the owner
+
+1. The BPHS page with 56.64-71 (Jupiter-Mars) - UNVERIFIED until then.
+2. Taittiriya Samhita 6.3.10.5 and Shatapatha Brahmana 11.5.6.1-3 (the three debts and five offerings in the karma card) - UNVERIFIED.
+3. A source for the clocks of the princely states, if one exists - UNVERIFIED (the form offers local mean time instead).
+4. Bhattotpala's commentary on Brihat Jataka - not needed by any rule; UNVERIFIED.
+5. Decisions on the DISPUTED rules (section 5): most are long-standing owner questions from audit 1.
+
