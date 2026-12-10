@@ -61,4 +61,20 @@ ok(withRem.karma.debts.length && withRem.karma.debts.every(d => d.repay), 'karma
 ok(!/\b(curse|cursed|sins?|punish\w*)\b/i.test(JSON.stringify(out.map(o => o.karma)) + JSON.stringify(withRem.karma)), 'karma: no curse, sin or punishment wording');
 let sexHits = 0; (function walk(o) { if (typeof o === 'string') { if (/\b(sons?|daughters?)\b/i.test(o)) sexHits++; } else if (o && typeof o === 'object') for (const k in o) walk(o[k]); })(R);
 ok(sexHits === 0, 'the compiled rules never name a child\'s sex (no son or daughter anywhere in reading.json)');
+// Planetary war (BPHS 79.9), C.G. Rajan's example in Santhanam's notes: Mars and Saturn at the same longitude,
+// 15 Dec 1925, 03:47 IST; Saturn, further north, wins.
+{ const w = C.planetaryWars(C.chart({ y: 1925, m: 12, d: 15, hh: 3, mi: 47, lat: 13, lon: 80, tz: 'Asia/Kolkata', offsetMinutes: 330 }).planets);
+  ok(w.some(x => x.winner === 'Saturn' && x.loser === 'Mars'), 'planetary war, Rajan\'s 1925 example: Saturn (northern) defeats Mars'); }
+// Brihat Jataka XV.1-2 with Varahamihira's strengths: Mars, Mercury, Jupiter and Venus in Scorpio for an Aquarius
+// Lagna at night in the dark half. Mars (own sign, 10th, night) is the strongest, but Jupiter, 0.3 deg away and
+// further north, defeats him, and Saturn aspects him from Taurus: a wish for the renunciate life not fulfilled.
+{ const P = (name, lon, extra) => Object.assign({ name, lon, sign: Math.floor(lon / 30), retrograde: false, combust: false, latitude: 0, dignity: "neutral's sign" }, extra || {});
+  const fk = { utcMs: Date.UTC(2000, 0, 1), ascendant: { lon: 315, sign: 10 }, panchanga: { weekday: 2, sunrise: Date.UTC(2000, 0, 1) - 15 * 36e5 },
+    planets: [P('Sun', 75), P('Moon', 280), P('Mars', 220.5, { dignity: 'own sign', latitude: -1 }), P('Mercury', 225), P('Jupiter', 220.2, { dignity: "friend's sign", latitude: 1 }),
+      P('Venus', 230), P('Saturn', 40), P('Rahu', 5), P('Ketu', 185)] };
+  const B = L2.bjStrength({ chart: fk });
+  ok(B.Mars.powerful && B.Mars.kinds.join() === 'positional,directional,temporal' && B.Jupiter.kinds.includes('motional') && !B.Jupiter.powerful, 'Brihat Jataka II.19-21: Mars positional, directional and temporal; Jupiter gains motional strength by winning the war');
+  const sp = L2.spiritual({ chart: fk, rd: { areas: Array(12).fill({ tone: '' }) }, level: 'candid' });
+  const t = sp.votes[0].text;
+  ok(/strongest is Mars/.test(t) && /defeated in planetary war by Jupiter/.test(t) && /not fulfilled \(Brihat Jataka XV\.2\)/.test(t) && !/Buddhist|Jain|Sakya|Ajivika|Nirgrantha/i.test(t), 'Brihat Jataka XV.1-2: the strongest planet, its defeat and the aspect; no religious order named'); }
 console.log(fails ? fails + ' FAILED' : 'ALL PASSED'); process.exit(fails ? 1 : 0);

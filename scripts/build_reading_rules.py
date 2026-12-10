@@ -387,6 +387,7 @@ def main():
     out['nadi'] = {
         'source': bnn['source'], 'honesty': bnn['honesty_note'], 'principles': bnn['principles'],
         'friendship': {k: v for k, v in bnn['friendship_nadi'].items() if k != 'note'},
+        'enmity_rao': {k: v for k, v in rd('nadi', 'essence_of_nadi.json')['enmity_rao'].items() if k != 'note'},
         'karakas': {k: v for k, v in bnn['karakas'].items() if k != 'gender_note'},
         'contacts': bnn['jupiter_transit_timing']['contacts'], 'jupiter_rule': bnn['jupiter_transit_timing']['rule'],
         'saturn_rule': bnn['jupiter_transit_timing']['saturn'],

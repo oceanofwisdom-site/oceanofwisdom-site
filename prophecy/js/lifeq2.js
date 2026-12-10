@@ -292,10 +292,23 @@
       var grp = Object.keys(counts).filter(function (s) { return counts[s] >= 4; })[0];
       if (grp !== undefined) {
         // The texts differ: Phaladeepika XXVII.2 asks only for four or more planets in one house; Brihat Jataka XV.1
-        // asks that they be powerful (Iyer's note: with none powerful there is no such yoga). Both are shown.
-        var strongOnes = C.GRAHAS.filter(function (p) { return p !== 'Rahu' && p !== 'Ketu' && k.sign[p] === +grp && k.strong(p); });
-        sc += strongOnes.length ? 2 : 1;
-        why.push('four or more planets in one sign: a strong inner calling (Phaladeepika XXVII.2). Brihat Jataka XV.1 also asks that they be powerful: ' + (strongOnes.length ? strongOnes.join(', ') + (strongOnes.length > 1 ? ' are' : ' is') + ', so both texts agree' : 'none is here, so by that text the yoga does not form'));
+        // asks that they be powerful (Iyer's note: with none powerful there is no such yoga), strength being
+        // Varahamihira's own (Brihat Jataka II.19-21, bjStrength below). Both are shown. The texts' ascetic orders
+        // are not named: the owner's rule is no religion predictions.
+        var B = bjStrength(k), group = SEVEN.filter(function (p) { return k.sign[p] === +grp; });
+        var powerful = group.filter(function (p) { return B[p].powerful; });
+        var top = group.slice().sort(function (a, b) { return B[b].count - B[a].count || NAISARGIKA.indexOf(a) - NAISARGIKA.indexOf(b); })[0];
+        sc += powerful.length ? 2 : 1;
+        var t = 'four or more planets in one sign (' + group.join(', ') + '): a strong inner calling (Phaladeepika XXVII.2). Brihat Jataka XV.1 asks that they be powerful by its own measures of strength (II.19-21): ';
+        if (!powerful.length) t += 'none is, so by that text the yoga does not form';
+        else {
+          t += powerful.join(', ') + (powerful.length > 1 ? ' are' : ' is') + ', so both texts agree; the strongest is ' + top + ' (' + B[top].kinds.join(', ') + ')';
+          var war = (k.ch.wars || C.planetaryWars(k.ch.planets)).filter(function (w) { return w.loser === top; })[0];
+          var seen = SEVEN.some(function (p) { return p !== top && k.aspects(p, k.sign[top]); });
+          if (k.P[top].combust) t += '. But ' + top + ' is combust: reverence for the renunciate path without taking it up (Brihat Jataka XV.2)';
+          else if (war) t += '. But ' + top + ' is defeated in planetary war by ' + war.winner + ' (BPHS 79.9): ' + (seen ? 'a strong wish for it that is not fulfilled (Brihat Jataka XV.2)' : 'it is taken up and later left (Brihat Jataka XV.1)');
+        }
+        why.push(t);
       }
       var b12 = k.inH(12).filter(function (p) { return has(BENEFIC, p); });
       if (b12.length && (k.dig(k.lord(12)) >= 4 || C.GRAHAS.some(function (p) { return has(BENEFIC, p) && k.sign[p] === k.sign[k.lord(12)]; }))) { sc++; why.push('a benefic in the 12th with its lord exalted or with a benefic (BPHS 23.10: liberation)'); }
@@ -311,6 +324,44 @@
     var g = !n ? null : tot >= 2 ? 0 : tot >= 0 ? 1 : 2;
     var GR = [['A strong spiritual pull', 'pilgrimage, practice and inner life matter deeply'], ['A balanced inner life', 'faith and practice alongside worldly duties'], ['A worldly focus', 'meaning found mostly through family, work and service']];
     return { votes: votes, grade: g, label: g === null ? 'Not enough to judge' : GR[g][0], gloss: g === null ? '' : GR[g][1] };
+  }
+
+  /* ---------- Varahamihira's strengths (Brihat Jataka II.19-21), for Brihat Jataka XV.1 ----------
+     Positional (sthana): exaltation sign, a friend's sign, own sign, own drekkana or own navamsa (II.19).
+     Directional (dik): Mercury and Jupiter in the 1st, the Sun and Mars in the 10th, Saturn in the 7th, the Moon and
+     Venus in the 4th (II.19). Motional (cheshta): the Sun and the Moon in the six signs from Capricorn; the others
+     retrograde, with the Moon, or the northern winner of a planetary war (II.20; 'greatest brilliancy' is not
+     defined in the text and is not used). Temporal (kala): the Moon, Mars and Saturn at night, Mercury always, the
+     others by day; malefics in the dark half, benefics in the bright half; the lord of the weekday and of the
+     hour (II.21; the lords of the year and month are not used). Natural strength (II.21): Sun > Moon > Venus >
+     Jupiter > Mercury > Mars > Saturn, used to break ties.
+     Engine choices (owner question): 'powerful' = three or more of the four kinds; the strongest = the most kinds. */
+  var SEVEN = ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn'];
+  var NAISARGIKA = ['Sun', 'Moon', 'Venus', 'Jupiter', 'Mercury', 'Mars', 'Saturn'];
+  var HORA_ORDER = ['Sun', 'Venus', 'Mercury', 'Moon', 'Saturn', 'Jupiter', 'Mars'], DAY_LORD = ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn'];
+  var DIK = { Mercury: 1, Jupiter: 1, Sun: 10, Mars: 10, Saturn: 7, Moon: 4, Venus: 4 };
+  function bjStrength(k) {
+    var ch = k.ch, out = {}, wars = C.planetaryWars(ch.planets), pc = ch.panchanga || {};
+    var day = mod(ch.ascendant.lon - k.P.Sun.lon, 360) < 180;        // the Sun above the horizon
+    var waxing = mod(k.P.Moon.lon - k.P.Sun.lon, 360) < 180;
+    var dayLord = pc.weekday != null ? DAY_LORD[pc.weekday] : null, horaLord = null;
+    if (dayLord && pc.sunrise) {
+      var rise = ch.utcMs >= pc.sunrise ? pc.sunrise : pc.sunrise - 864e5, hrs = Math.floor((ch.utcMs - rise) / 36e5);
+      horaLord = HORA_ORDER[(HORA_ORDER.indexOf(dayLord) + hrs) % 7];
+    }
+    SEVEN.forEach(function (p) {
+      var P = k.P[p], kinds = [], d = P.dignity, deg = P.lon % 30;
+      var dk = mod(P.sign + Math.floor(deg / 10) * 4, 12), nv = navSign(P.lon);
+      if (d === 'exalted' || d === 'own sign' || d === 'moolatrikona' || d === "friend's sign" || C.SIGN_LORD[dk] === p || C.SIGN_LORD[nv] === p) kinds.push('positional');
+      if (k.known && k.houseOf(p) === DIK[p]) kinds.push('directional');
+      var ch1 = p === 'Sun' || p === 'Moon' ? has([9, 10, 11, 0, 1, 2], P.sign)
+        : P.retrograde || k.sign[p] === k.sign.Moon || wars.some(function (w) { return w.winner === p; });
+      if (ch1) kinds.push('motional');
+      var kala = p === 'Mercury' || (has(['Moon', 'Mars', 'Saturn'], p) ? !day : day) || (has(['Sun', 'Mars', 'Saturn'], p) ? !waxing : waxing) || p === dayLord || p === horaLord;
+      if (kala) kinds.push('temporal');
+      out[p] = { kinds: kinds, count: kinds.length, powerful: kinds.length >= 3 };
+    });
+    return out;
   }
 
   /* ---------- Karma and this life ----------
@@ -365,5 +416,5 @@
     hm.timing = age < 75 ? L1.windows(ctx, 'home', now) : null;
     return { home: hm, work: wk, fields: fields(k, wk), fame: fame(k), power: power(k, wk), vehicles: vehicles(k), abroad: abroad(k), spiritual: spiritual(k), karma: karma(k, o.remedies) };
   }
-  return { all: all, FIELDS: FIELDS.map(function (f) { return f[0]; }) };
+  return { all: all, bjStrength: function (o) { return bjStrength(new Kit(o)); }, spiritual: function (o) { return spiritual(new Kit(o)); }, FIELDS: FIELDS.map(function (f) { return f[0]; }) };
 });

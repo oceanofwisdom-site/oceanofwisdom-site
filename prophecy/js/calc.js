@@ -62,6 +62,12 @@
     return mod(A.SphereFromVector(r).lon, 360);
   }
 
+  /* Ecliptic latitude of date (degrees, north positive): decides the winner of a planetary war (BPHS 79.9). */
+  function eclipticLat(body, time) {
+    var r = A.RotateVector(A.Rotation_EQJ_ECT(time), A.GeoVector(body, time, true));
+    return A.SphereFromVector(r).lat;
+  }
+
   function siderealPositions(time) {
     var ay = trueAyanamsa(jdOf(time)), out = {};
     ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn'].forEach(function (b) { out[b] = mod(tropical(b, time) - ay, 360); });
@@ -293,6 +299,7 @@
       if (COMBUST[g]) { var dist = Math.abs(mod(lon - P.Sun + 180, 360) - 180); combust = dist <= COMBUST[g][retro ? 1 : 0]; }
       return { name: g, lon: lon, sign: s, signName: SIGNS[s], deg: lon % 30, house: mod(s - lagna, 12) + 1,
         nakshatra: nakshatraOf(lon), speed: speed, retrograde: retro && g !== 'Sun' && g !== 'Moon', combust: combust,
+        latitude: g === 'Rahu' || g === 'Ketu' ? 0 : eclipticLat(g, time),
         dignity: dignity(g, lon), signLord: SIGN_LORD[s] };
     });
     return {
@@ -304,6 +311,20 @@
   }
 
   /* Sidereal longitudes of the nine grahas at an instant (ms). */
+  /* Planetary war (BPHS 79.9): two or more of Mars, Mercury, Jupiter, Venus and Saturn within one degree. Venus wins
+     wherever she is; otherwise the northern one (greater ecliptic latitude) wins and the southern is defeated. */
+  function planetaryWars(planets) {
+    var S = ['Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn'], P = {}, out = [];
+    planets.forEach(function (p) { P[p.name] = p; });
+    for (var i = 0; i < S.length; i++) for (var j = i + 1; j < S.length; j++) {
+      var a = P[S[i]], b = P[S[j]]; if (!a || !b) continue;
+      if (Math.abs(mod(a.lon - b.lon + 180, 360) - 180) > 1) continue;
+      var win = a.name === 'Venus' ? a : b.name === 'Venus' ? b : (a.latitude >= b.latitude ? a : b);
+      out.push({ winner: win.name, loser: win === a ? b.name : a.name });
+    }
+    return out;
+  }
+
   function positionsAt(ms) { return siderealPositions(A.MakeTime(new Date(ms))).lon; }
 
   /* Every change of the Moon's nakshatra between two instants, to the minute (a fast Moon can pass through a whole
@@ -331,6 +352,6 @@
   }
 
   return { trueObliquity: trueObliquity, SIGNS: SIGNS, SIGN_LORD: SIGN_LORD, GRAHAS: GRAHAS, NAKS: NAKS, DASHA_ORDER: DASHA_ORDER, DASHA_YEARS: DASHA_YEARS, DASHA_YEAR_DAYS: YEAR_DAYS,
-    lahiri: lahiri, trueAyanamsa: trueAyanamsa, siderealPositions: siderealPositions, positionsAt: positionsAt, moonNakChanges: moonNakChanges, ascendant: ascendant, localToUtc: localToUtc, zoneOffsetMinutes: zoneOffsetMinutes, birthOffsetMinutes: birthOffsetMinutes, clockChange: clockChange, indiaRegion: indiaRegion,
+    lahiri: lahiri, trueAyanamsa: trueAyanamsa, siderealPositions: siderealPositions, positionsAt: positionsAt, planetaryWars: planetaryWars, eclipticLat: eclipticLat, moonNakChanges: moonNakChanges, ascendant: ascendant, localToUtc: localToUtc, zoneOffsetMinutes: zoneOffsetMinutes, birthOffsetMinutes: birthOffsetMinutes, clockChange: clockChange, indiaRegion: indiaRegion,
     nakshatraOf: nakshatraOf, dignity: dignity, EXALT: EXALT, MOOLA: MOOLA, OWN: OWN, FRIENDS: FRIENDS, ENEMIES: ENEMIES, NODE_DIGNITY: NODE_DIGNITY, vimshottari: vimshottari, panchanga: panchanga, chart: chart, currentPeriod: currentPeriod };
 });

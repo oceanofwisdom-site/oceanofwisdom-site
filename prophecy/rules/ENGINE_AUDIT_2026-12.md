@@ -235,3 +235,34 @@ Rectification: none is offered, so there is no method to check.
    'over'. Add the aspects (7th and trines, Nadi's 'same direction')?
 Engine-design items added to section 7's list: the Nadi weights and tone thresholds; 'Ketu in the 12th or
 Jupiter in the 9th' and 'the 6th and 10th lords linked' in life questions 2.
+
+## 10. The owner's answers to 9.7 (2026-12-10), as implemented
+Each answer was checked against the texts before coding; where the reasoning offered went beyond what the texts
+say, the texts were followed and the difference is noted.
+1. **Nadi enmity in two tiers** (owner's design): an enemy in Rao's short table (Essence of Nadi Astrology) counts
+   -1; an enemy only in the longer table (IJCRME / Core of Nadi) counts -0.5 and is worded 'mild friction'. Jupiter
+   and Rahu: friends in the longer table, enemies in the short one - the short table wins (-1). No new prediction
+   texts were added for the tiers (the suggested 'mental restlessness' wordings have no source).
+2. **Gaja Kesari, Jataka Parijata VII.116**: all three of Venus, Jupiter and Mercury must aspect the Moon (kept).
+3. **Brihat Jataka XV.1 strength**: Varahamihira's own measures (II.19-21: positional, directional, motional,
+   temporal; natural strength for ties) rather than BPHS shadbala, because no worked shadbala example is available
+   to test a shadbala implementation against. 'Powerful' = three or more of the four kinds (engine choice).
+   Planetary war per BPHS 79.9 (within 1 deg; Venus always wins, otherwise the northern planet), with ecliptic
+   latitude now computed (C.G. Rajan's 1925 Mars-Saturn example reproduced: Saturn wins; Rajan prints Saturn's
+   latitude as 2 deg 25', the engine and Swiss Ephemeris give 2 deg 05'). Exceptions: XV.2 (strongest combust:
+   reverence without initiation; defeated and aspected: the wish is not fulfilled) and XV.1 (defeated, not
+   aspected: taken up, later left). The ascetic orders themselves (Sakya, Ajivika ...) are not named: owner's rule
+   of no religion predictions. Not used: 'greatest brilliancy' (undefined in the text), lords of year and month.
+4. **Nadi rules 10-17 and Saturn's aspects**, as the rules are printed (IJCRME 2022): 10 - Jupiter and Saturn on
+   opposite sides of the Rahu-Ketu axis: work 'set outside'; 11, 12, 15, 16 - in an exchange of signs each planet
+   is read in its own sign and debility is removed; 17 - follows from that (the arriving planet meets an exalted
+   one); 13 - combustion removed (the Nadi layer does not use combustion); 14 - a retrograde karaka takes the
+   planets in the sign behind it as company (weight 2, an engine choice for the text's 'half-sighted').
+   Exchanges apply to the natal reading only; transit timing stays on the birth signs (Rao's Chart 4).
+   Saturn's aspect for the transit rule uses Rao's own definition (Essence of Nadi Astrology, preface): a planet
+   is aspected from the 3rd, 7th and 11th signs, the nodes excepted - not the 1-5-9 / 2 / 7 / 12 set suggested,
+   which is the natal 'combination' rule, nor Parashari 3rd/10th. Only natal Jupiter, Venus and the Sun, as the
+   rule names them. Rules 10-17 contain nothing on degree order within a sign, so none was added.
+- **Tests:** nadi_test (rules 10, 14, 15, Saturn's aspects), lifeq2_test (Rajan's planetary war; XV.1-2 on a
+  hand-built chart), all 19 suites, engine browser tests 10/10. Back-test v3 re-run: unchanged (its Nadi tests time
+  Jupiter only), so the new Saturn-aspect timing is **not yet measured** against real lives.

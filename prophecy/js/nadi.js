@@ -17,20 +17,39 @@
   function build(chart, R, gender) {
     var N = R.nadi, sign = {}, retro = {}, dig = {};
     chart.planets.forEach(function (p) { sign[p.name] = p.sign; retro[p.name] = p.retrograde; dig[p.name] = p.dignity; });
-    // Rule 18: a direct planet in exchange of signs with a retrograde one is read as retrograde too.
-    var SEVEN = ['Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn', 'Sun', 'Moon'], swapped = {};
+    // Exchange of signs (parivartana) between two of the seven planets:
+    //  rules 11, 12, 15, 16 - each goes to its own sign and a debilitated one loses its debility; rule 17 - so an
+    //  exalted planet there meets whoever arrives (Rao's example: Saturn exchanging into Capricorn joins exalted Mars);
+    //  rule 13 - combustion is removed (the Nadi layer does not use combustion); rule 18 - a direct planet exchanging
+    //  with a retrograde one is read as retrograde. This is the natal reading only: transit timing stays on the birth
+    //  signs (natalSign), as in Rao's Chart 4, where Jupiter (exchanged with Saturn) meets them by transiting Pisces.
+    var SEVEN = ['Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn', 'Sun', 'Moon'], swapped = {}, exchange = {}, natalSign = {};
+    Object.keys(sign).forEach(function (n) { natalSign[n] = sign[n]; });
     SEVEN.forEach(function (a) { SEVEN.forEach(function (b) {
-      if (a !== b && C.SIGN_LORD[sign[a]] === b && C.SIGN_LORD[sign[b]] === a && retro[b] && !retro[a]) swapped[a] = b;
+      if (a < b && C.SIGN_LORD[natalSign[a]] === b && C.SIGN_LORD[natalSign[b]] === a) { exchange[a] = b; exchange[b] = a; }
     }); });
+    Object.keys(exchange).forEach(function (a) {
+      var b = exchange[a];
+      if (retro[b] && !chart.planets.filter(function (p) { return p.name === a; })[0].retrograde) swapped[a] = b;
+      sign[a] = natalSign[b];                                   // into its own sign
+      if (dig[a] === 'debilitated') dig[a] = 'own sign';         // rules 11, 12, 15, 16
+    });
     Object.keys(swapped).forEach(function (a) { retro[a] = true; });
-    return { chart: chart, N: N, sign: sign, retro: retro, dig: dig, gender: gender, exchangeRetro: swapped };
+    return { chart: chart, N: N, sign: sign, natalSign: natalSign, exchange: exchange, retro: retro, dig: dig, gender: gender, exchangeRetro: swapped };
   }
-  function rel(D, a, b) { var f = D.N.friendship[a]; if (!f) return 0; return has(f.friends, b) ? 1 : has(f.enemies, b) ? -1 : 0; }
+  // Owner's decision (2026-12-10), an engine design over two of Rao's tables: an enemy in his short table (Essence of
+  // Nadi Astrology) is a bitter enemy, -1; an enemy only in the longer table (IJCRME, as Core of Nadi) is mild, -0.5.
+  function rel(D, a, b) {
+    var f = D.N.friendship[a], hard = (D.N.enmity_rao || {})[a] || [];
+    if (has(hard, b)) return -1;
+    if (!f) return 0;
+    return has(f.enemies, b) ? -0.5 : has(f.friends, b) ? 1 : 0;
+  }
+  function relWord(r) { return r > 0 ? 'a friend' : r <= -1 ? 'an enemy' : r < 0 ? 'mild friction (an enemy only in the longer table)' : 'neutral'; }
   function at(D, s) { return C.GRAHAS.filter(function (n) { return D.sign[n] === s; }); }
 
   /* Read a karaka from the planets around it (rules 1-9, 18-20 as numbered by Jagadeesan and Jothimani, IJCRME 7(2) 2022,
-     from R.G. Rao). Not implemented: rule 10 (the node axis), 11-17 (exchanges cancelling debility or combustion), 14
-     (a retrograde karaka also acts from the previous sign) - the report says so rather than guess. */
+     from R.G. Rao). Rules 10-17 are in build() (exchanges), here (rule 14) and in work() (rule 10). */
   function karaka(D, k) {
     var s = D.sign[k], around = [], score = 0, why = [];
     function look(off, label, weight) {
@@ -38,14 +57,19 @@
         if (n === k) return;
         var r = rel(D, k, n);
         if (off === 1 && !D.retro[n] && r < 0) { why.push(n + ' in the 2nd has already passed ' + k + ' and does no harm'); return; }       // rule 20
-        if (off === 11 && D.retro[n] && r < 0) { why.push(n + ', retrograde in the 12th, moves away and does no harm'); return; }          // rule 19
+        if (off === 11 && D.retro[n] && r < 0 && !(D.retro[k] && k !== 'Rahu' && k !== 'Ketu')) { why.push(n + ', retrograde in the 12th, moves away and does no harm'); return; }   // rule 19
         if (off === 1 && D.retro[n]) r = -1;                                                                                                // rule 6
         around.push({ planet: n, place: label, rel: r });
         score += r * weight;
-        why.push(n + ' ' + label + ' is ' + (r > 0 ? 'a friend' : r < 0 ? 'an enemy' : 'neutral') + ' of ' + k);
+        why.push(n + ' ' + label + ' is ' + relWord(r) + ' of ' + k);
       });
     }
-    look(0, 'with it', 3); look(6, 'in the 7th from it', 3); look(1, 'in the 2nd from it', 2); look(11, 'in the 12th from it', 1);
+    // Rule 14: a retrograde karaka moves back towards its 12th, so the planets there join it (Rao's example: retrograde
+    // Jupiter 'gets a half-sighted view' of the Moon and Rahu in the sign behind it). Weight 2, under a conjunction's 3,
+    // for the 'half' - an engine choice.
+    if (D.retro[k] && k !== 'Rahu' && k !== 'Ketu') look(11, 'in the sign behind it, which it moves back to (rule 14)', 2);
+    else look(11, 'in the 12th from it', 1);
+    look(0, 'with it', 3); look(6, 'in the 7th from it', 3); look(1, 'in the 2nd from it', 2);
     look(4, 'in the 5th from it (same direction)', 2); look(8, 'in the 9th from it (same direction)', 2);
     // Tone thresholds and the weights above (7th and conjunction 3, 2nd 2, 12th 1, trines 2) are an engine choice
     // following rule 7's order (the 7th most, then the 2nd and 12th); the rules give no numbers.
@@ -54,7 +78,8 @@
     var foe = function (o) { return at(D, mod(s + o, 12)).some(function (n) { return n !== k && rel(D, k, n) < 0; }); };
     if (exalt && !present) { tone = 'mixed'; why.push(k + ' is exalted but has no planets around it: it stays neutral (rule 8)'); }
     else if (exalt && foe(1) && foe(11)) { tone = 'mixed'; why.push(k + ' is exalted but hemmed in by enemies in the 2nd and 12th: neither its full good nor harm (rule 5)'); }
-    return { karaka: k, sign: s, around: around, score: score, tone: tone, why: why };
+    if (D.exchange && D.exchange[k]) why.unshift(k + ' exchanges signs with ' + D.exchange[k] + ', so it is read in its own sign, ' + C.SIGNS[s] + ' (rules 11-17)');
+    return { karaka: k, sign: s, natalSign: D.natalSign ? D.natalSign[k] : s, exchangedWith: D.exchange ? D.exchange[k] || null : null, around: around, score: score, tone: tone, why: why };
   }
 
   /* Work: Saturn for every chart (Rao's career method) */
@@ -62,7 +87,16 @@
     var K = karaka(D, 'Saturn'), N = D.N, fields = [N.saturn_in_sign[C.SIGNS[D.sign.Saturn]]];
     K.around.filter(function (x) { return x.place === 'with it' || x.place === 'in the 7th from it' || /same direction/.test(x.place); })
       .forEach(function (x) { if (N.planet_fields[x.planet]) fields.push(x.planet + ': ' + N.planet_fields[x.planet]); });
-    return { reading: K, fields: fields, signField: N.sign_fields[C.SIGNS[D.sign.Saturn]], source: 'Bhrigu Nandi Nadi (R.G. Rao): Saturn, the karaka of work' };
+    return { reading: K, fields: fields, signField: N.sign_fields[C.SIGNS[D.sign.Saturn]], outside: nodeAxis(D), source: 'Bhrigu Nandi Nadi (R.G. Rao): Saturn, the karaka of work' };
+  }
+  /* Rule 10: Rahu and Ketu divide the chart in two; with Jupiter on one side and Saturn on the other, 'the
+     profession is set outside' (Rao's example as the rule gives it). Not read when either sits on the axis. */
+  function nodeAxis(D) {
+    var r = D.sign.Rahu, side = function (p) { var d = mod(D.sign[p] - r, 12); return d === 0 || d === 6 ? 0 : d < 6 ? 1 : 2; };
+    var j = side('Jupiter'), sa = side('Saturn');
+    if (!j || !sa) return null;
+    return j !== sa ? { text: 'Jupiter and Saturn lie on opposite sides of the Rahu-Ketu axis: work is set outside, away from home (rule 10)', away: true }
+      : { text: 'Jupiter and Saturn lie on the same side of the Rahu-Ketu axis (rule 10 does not apply)', away: false };
   }
   /* The partner: Venus in a man's chart, Mars in a woman's (skipped otherwise) */
   function partner(D) {
@@ -104,9 +138,15 @@
     var birth = D.chart.utcMs, out = [];
     stays(D, years).forEach(function (st) {
       if (st.start === birth) return;                       // the stay running at birth is not an event
-      var met = C.GRAHAS.filter(function (n) { return D.sign[n] === st.sign; });
+      var met = C.GRAHAS.filter(function (n) { return D.natalSign[n] === st.sign; });
       if (st.by === 'Saturn') met = met.filter(function (n) { return has(['Jupiter', 'Venus', 'Sun', 'Rahu', 'Saturn'], n); });
       met.forEach(function (n) { out.push(describe(D, { by: st.by, planet: n, sign: st.sign, start: st.start, end: st.end, age: (st.start - birth) / YEAR, endAge: (st.end - birth) / YEAR })); });
+      // Saturn's aspect (the rule: 'its transit over or aspect from natal Jupiter, Venus or the Sun'): a planet is
+      // aspected by those in the 3rd, 7th and 11th signs from it, the nodes excepted (Rao, Essence of Nadi Astrology).
+      if (st.by === 'Saturn') ['Jupiter', 'Venus', 'Sun'].forEach(function (n) {
+        var h = mod(st.sign - D.natalSign[n], 12) + 1;
+        if (h === 3 || h === 7 || h === 11) out.push(describe(D, { by: 'Saturn', planet: n, aspect: h, sign: st.sign, start: st.start, end: st.end, age: (st.start - birth) / YEAR, endAge: (st.end - birth) / YEAR }));
+      });
     });
     return out.sort(function (x, y) { return x.start - y.start; });
   }
@@ -122,6 +162,7 @@
     } else {
       if (e.planet === 'Saturn') { text = 'Saturn returns to its own sign: a turn in work'; tone = 0; e.turn = true; }
       else if (e.planet === 'Rahu') { text = 'Saturn over Rahu: setbacks at work'; tone = -1; }
+      else if (e.aspect) { text = 'Saturn aspects ' + e.planet + ' from the ' + e.aspect + (e.aspect === 3 ? 'rd' : 'th') + ': promotion or recognition at work'; tone = 1; e.growth = true; }
       else { text = 'Saturn over ' + e.planet + ': promotion or recognition at work'; tone = 1; e.growth = true; }
       e.work = true;
     }

@@ -1292,12 +1292,12 @@
     var body = $('pe-nd-body'); body.innerHTML = '';
     if (!D) { body.appendChild(empty('The Nadi view could not be drawn.')); return; }
     var Nd = window.OOWNadi, g = h('div', 'pe-rd-grid two');
-    var wk = Nd.work(D), cw = item(wk.reading.tone, 'Work, read from Saturn', 'Saturn in ' + C.SIGNS[wk.reading.sign], [list(wk.fields), 'Fields of ' + C.SIGNS[wk.reading.sign] + ': ' + wk.signField + '.']);
+    var wk = Nd.work(D), cw = item(wk.reading.tone, 'Work, read from Saturn', 'Saturn in ' + C.SIGNS[wk.reading.natalSign] + (wk.reading.exchangedWith ? ', read in ' + C.SIGNS[wk.reading.sign] + ' by exchange with ' + wk.reading.exchangedWith : ''), [list(wk.fields), 'Fields of ' + C.SIGNS[wk.reading.sign] + ': ' + wk.signField + '.'].concat(wk.outside && wk.outside.away ? [wk.outside.text + ' (Bhrigu Nandi Nadi).'] : []));
     cw.appendChild(why(wk.reading.why, wk.source, '/jyotish/nadi.html')); g.appendChild(cw);
     var pt = Nd.partner(D);
-    if (pt) { var cp = item(pt.reading.tone, 'The partner, read from ' + pt.karaka, pt.karaka + ' in ' + C.SIGNS[D.sign[pt.karaka]] + (pt.with.length ? ' · with ' + pt.with.join(', ') : ''), [pt.text ? cap(pt.text) + '.' : 'No planet comes with ' + pt.karaka + ': the table gives no description.']);
+    if (pt) { var cp = item(pt.reading.tone, 'The partner, read from ' + pt.karaka, pt.karaka + ' in ' + C.SIGNS[D.natalSign[pt.karaka]] + (pt.with.length ? ' · with ' + pt.with.join(', ') : ''), [pt.text ? cap(pt.text) + '.' : 'No planet comes with ' + pt.karaka + ': the table gives no description.']);
       cp.appendChild(why(pt.reading.why.concat(['Venus describes the partner in a man’s chart and Mars in a woman’s; this is skipped for visitors who do not identify as male or female.']), pt.source, '/jyotish/nadi.html')); g.appendChild(cp); }
-    var ln = Nd.learning(D), cl = item(ln.reading.tone, 'Learning, read from Mercury', 'Mercury in ' + C.SIGNS[ln.reading.sign], [ln.reading.tone === 'good' ? 'Friendly planets around Mercury: learning comes well.' : ln.reading.tone === 'bad' ? 'Unfriendly planets around Mercury: learning takes more effort.' : 'Mixed company around Mercury: learning comes with ups and downs.']);
+    var ln = Nd.learning(D), cl = item(ln.reading.tone, 'Learning, read from Mercury', 'Mercury in ' + C.SIGNS[ln.reading.natalSign] + (ln.reading.exchangedWith ? ', read in ' + C.SIGNS[ln.reading.sign] + ' by exchange with ' + ln.reading.exchangedWith : ''), [ln.reading.tone === 'good' ? 'Friendly planets around Mercury: learning comes well.' : ln.reading.tone === 'bad' ? 'Unfriendly planets around Mercury: learning takes more effort.' : 'Mixed company around Mercury: learning comes with ups and downs.']);
     cl.appendChild(why(ln.reading.why, ln.source, '/jyotish/nadi.html')); g.appendChild(cl);
     var now = Date.now(), soon = events.filter(function (e) { return e.end > now && e.start < now + 12 * 365.25 * 864e5; });
     var ul = h('ul', 'pe-transit');
