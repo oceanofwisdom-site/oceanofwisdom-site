@@ -51,6 +51,17 @@ see operator errors, so Phase 3 checks the logic of every condition, not only it
 - **Still differing (DISPUTED):** the raja yoga forms - Santhanam has both lords in an angle or trine and full aspect; the class notes have
   together in any sign and full or partial aspect. The engine follows Santhanam's translation.
 
+## 1d. Switches for the disputed choices (owner, 2026-12-10)
+
+Each DISPUTED choice that the code can make either way is now a named switch in prophecy/rules/decisions.json ("switches"),
+written by scripts/build_reading_rules.py into prophecy/js/config.js, which every module reads. Defaults are the current choices:
+raja_yoga_forms (santhanam | class_notes), gajakesari_jp_second_form (all | any), node_aspects (7 | 5_7_9_12), node_own_signs
+(aquarius_scorpio | virgo_pisces), node_type (mean | true - the true node, new, agrees with Swiss Ephemeris to 0.34'), dasha_balance
+(time | arc), ist_start (1906-01-01 | 1906-07-01), bombay_time (on | off), jaimini_co_lords (on | off), jaimini_judge_points (2),
+nadi_enmity (tiers | ijcrme | rao_short), strict_textual_mode. Not yet switchable: eight Jaimini karakas; Brihat Jataka X's work rule.
+Tests: prophecy/tests/switches_test.js flips each switch; prophecy/tests/golden_test.js freezes the whole reading of five fixed
+made-up births (and one match) in golden_reference.json, so any change to a report fails until reviewed and refreshed with --update.
+
 ## 1b. The four texts the owner pointed to
 
 | Item | Result |
@@ -214,7 +225,7 @@ predicts (death, loss) or a character verdict.
 | life2/work | reading.json | Phaladeepika (Sastri 1937) chapter V, slokas 1–9, Brihat Jataka (Iyer 1885) chapter X, stanzas 1–4 (cross-check) | Phaladeepika V: always, the strongest leads; Brihat Jataka X: only when the 10th is empty, all three apply - the engine follows Phaladeepika |
 | life2/ascetic_four_planets | reading.json | Phaladeepika XXVII.2; Brihat Jataka XV.1 | Brihat Jataka asks that they be powerful; both shown |
 | nadi/friendship_tiers | reading.json | R.G. Rao, Bhrigu Nandi Nadi / Core of Nadi Astrology / Essence of Nadi Astrology | Rao's two tables disagree; owner's two-tier design (-1 / -0.5) |
-| calc/node_dignity | js/calc.js:34 | BPHS 47.34-39 (Santhanam) | the verse itself: own signs Aquarius/Scorpio, 'some learned' say Virgo/Pisces. Gap: the verse's moolatrikona (Rahu Gemini, Ketu Sagittarius) is not in calc.js - Phase 3 fix |
+| calc/node_dignity | js/calc.js:34 | BPHS 47.34-39 (Santhanam) | the verse itself: own signs Aquarius/Scorpio, 'some learned' say Virgo/Pisces - switch node_own_signs. The moolatrikona was missing: added. |
 | calc/vimshottari_balance | js/calc.js:188 | timing.json balance_rule (school-choice) | texts and practitioners differ (time v. arc); the visitor can switch |
 | calc/mean_node | js/calc.js:60 | foundation.json (school-choice) | Lahiri tabulates the mean node; many modern programs use the true node |
 | calc/bombay_time | js/calc.js:133 | owner's research, consistent with Lahiri | Lahiri does not tabulate Bombay time; the end date is the owner's research |

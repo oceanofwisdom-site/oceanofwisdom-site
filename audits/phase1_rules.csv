@@ -744,7 +744,7 @@ nadi/weights_thresholds,prophecy/data/reading.json (compiled from prophecy/rules
 calc/exaltation,prophecy/js/calc.js:31,exaltation signs and degrees,BPHS 3.49-50,VERIFIED,audit 1 (2026-12-09),
 calc/moolatrikona,prophecy/js/calc.js:32,"moolatrikona ranges (Moon 3-30 Taurus, Mercury 15-20 Virgo ...)",BPHS 3.51-54,VERIFIED,audit 1 (2026-12-09),fixed in audit 1
 calc/own_signs,prophecy/js/calc.js:33,own signs,BPHS 3,VERIFIED,audit 1 (2026-12-09),
-calc/node_dignity,prophecy/js/calc.js:34,"Rahu exalted Taurus, Ketu Scorpio; own Aquarius / Scorpio",BPHS 47.34-39 (Santhanam),DISPUTED,audit 4 (Phase 1): verse read,"the verse itself: own signs Aquarius/Scorpio, 'some learned' say Virgo/Pisces. Gap: the verse's moolatrikona (Rahu Gemini, Ketu Sagittarius) is not in calc.js - Phase 3 fix"
+calc/node_dignity,prophecy/js/calc.js:34,"Rahu exalted Taurus, Ketu Scorpio; moolatrikona Gemini / Sagittarius; own Aquarius / Scorpio",BPHS 47.34-39 (Santhanam),DISPUTED,audit 4 (Phase 1): verse read,"the verse itself: own signs Aquarius/Scorpio, 'some learned' say Virgo/Pisces - switch node_own_signs. The moolatrikona was missing: added."
 calc/natural_friendship,prophecy/js/calc.js:36,natural friends and enemies,BPHS 3.55,VERIFIED,audit 1 (2026-12-09),recomputed from 3.55 in audit 1
 calc/combustion,prophecy/js/calc.js:40,combustion limits (direct / retrograde),BPHS translator's table (definitions.json),VERIFIED,audit 1 (2026-12-09),"the limits are Santhanam's table, not a verse"
 calc/ayanamsa,prophecy/js/calc.js:46,"Lahiri ayanamsa, true (with nutation)","Lahiri, Advance Ephemeris p. 52, p. 109",VERIFIED,audit 1 (2026-12-09); audit 2 (2026-12-10),Swiss Ephemeris agrees to 0.014 arc-minute

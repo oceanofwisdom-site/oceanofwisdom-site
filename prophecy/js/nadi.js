@@ -12,12 +12,14 @@
   'use strict';
   var YEAR = 365.25 * 864e5;
   function mod(a, n) { return ((a % n) + n) % n; }
+  function cfg(k) { var K = typeof module === 'object' && module.exports ? require('./config.js') : (typeof self !== 'undefined' ? self.OOWConfig : null); return K ? K.get(k) : undefined; }
   function has(l, x) { return l.indexOf(x) >= 0; }
 
   /* Strict textual mode (owner, 2026-12-10; decisions.json): only rules stated in Rao's own books run. Rules found only
      in the 2022 IJCRME summary are experimental (EXP below) and run when R.nadi.strict_textual_mode is false. */
+  var R0 = null;   // the Nadi rules, kept for relation() (tests)
   function build(chart, R, gender, opts) {
-    var N = R.nadi, sign = {}, retro = {}, dig = {};
+    var N = R.nadi, sign = {}, retro = {}, dig = {}; R0 = N;
     var strict = opts && opts.strict != null ? !!opts.strict : N.strict_textual_mode !== false;
     chart.planets.forEach(function (p) { sign[p.name] = p.sign; retro[p.name] = p.retrograde; dig[p.name] = p.dignity; });
     // Exchange of signs (parivartana) between two of the seven planets:
@@ -42,8 +44,11 @@
   }
   // Owner's decision (2026-12-10), an engine design over two of Rao's tables: an enemy in his short table (Essence of
   // Nadi Astrology) is a bitter enemy, -1; an enemy only in the longer table (IJCRME, as Core of Nadi) is mild, -0.5.
+  // switch nadi_enmity: 'tiers' (default), 'ijcrme' (the longer table only, -1), 'rao_short' (Rao's short table only, -1)
   function rel(D, a, b) {
-    var f = D.N.friendship[a], hard = (D.N.enmity_rao || {})[a] || [];
+    var f = D.N.friendship[a], hard = (D.N.enmity_rao || {})[a] || [], mode = cfg('nadi_enmity') || 'tiers';
+    if (mode === 'rao_short') return has(hard, b) ? -1 : f && has(f.friends, b) ? 1 : 0;
+    if (mode === 'ijcrme') return !f ? 0 : has(f.enemies, b) ? -1 : has(f.friends, b) ? 1 : 0;
     if (has(hard, b)) return -1;
     if (!f) return 0;
     return has(f.enemies, b) ? -0.5 : has(f.friends, b) ? 1 : 0;
@@ -182,5 +187,5 @@
     return { vote: v > 0 ? 1 : v < 0 ? -1 : 0, events: inside };
   }
 
-  return { build: build, karaka: karaka, work: work, partner: partner, learning: learning, transits: transits, vote: vote };
+  return { relation: function (a, b) { return rel({ N: R0 }, a, b); }, setRules: function (R) { R0 = R.nadi; }, build: build, karaka: karaka, work: work, partner: partner, learning: learning, transits: transits, vote: vote };
 });

@@ -22,6 +22,7 @@
   var DOCTOR = 'This is what a classical text says, not a medical diagnosis. If you have any health concern, see a doctor.';
 
   function mod(a, n) { return ((a % n) + n) % n; }
+  function cfg(k) { var K = typeof module === 'object' && module.exports ? require('./config.js') : (typeof self !== 'undefined' ? self.OOWConfig : null); return K ? K.get(k) : undefined; }
   function has(list, x) { return list.indexOf(x) >= 0; }
   function uniq(a) { return a.filter(function (x, i) { return a.indexOf(x) === i; }); }
 
@@ -54,7 +55,7 @@
   Ctx.prototype.aspects = function (a, b) {
     var h = mod(this.sign(b) - this.sign(a), 12) + 1;
     if (h === 7) return true;
-    var sp = { Mars: [4, 8], Jupiter: [5, 9], Saturn: [3, 10] }[a];
+    var sp = { Mars: [4, 8], Jupiter: [5, 9], Saturn: [3, 10] }[a] || ((a === 'Rahu' || a === 'Ketu') && cfg('node_aspects') === '5_7_9_12' ? [5, 9, 12] : null);
     return !!sp && has(sp, h);
   };
   Ctx.prototype.dig = function (n) {
@@ -239,9 +240,12 @@
       kl.forEach(function (a) { tl.forEach(function (b) {
         if (a === b) return;
         var hA = ctx.houseOf(a), together = ctx.sign(a) === ctx.sign(b);
+        // switch raja_yoga_forms: 'class_notes' adds 'together in any sign' and partial mutual aspect
+        var wide = cfg('raja_yoga_forms') === 'class_notes', hd = mod(ctx.sign(b) - ctx.sign(a), 12) + 1;
         var rel = (C.SIGN_LORD[ctx.sign(a)] === b && C.SIGN_LORD[ctx.sign(b)] === a) ? 'have exchanged signs'
-          : together && (has(KENDRA, hA) || has(TRINE, hA)) ? 'are together in the ' + ord(hA) + ' house'
-          : (!together && ctx.aspects(a, b) && ctx.aspects(b, a)) ? 'aspect each other' : null;
+          : together && (wide || has(KENDRA, hA) || has(TRINE, hA)) ? 'are together in the ' + ord(hA) + ' house'
+          : (!together && ctx.aspects(a, b) && ctx.aspects(b, a)) ? 'aspect each other'
+          : (wide && !together && has([4, 5, 9, 10], hd)) ? 'aspect each other partially' : null;   // BPHS 26: mutual only at 4/10, 5/9 (7 is full)
         var key = [a, b].sort().join('+');
         if (rel && seen.indexOf(key) < 0) { seen.push(key); pairs.push(a + ' ' + lords(a) + ' and ' + b + ' ' + lords(b) + ' ' + rel + '.'); }
       }); });
@@ -277,7 +281,7 @@
     else if (kendraFrom('Jupiter', ctx.sign('Moon'))) add('gajakesari_basic', 'Jupiter is in the ' + ord(mod(ctx.sign('Jupiter') - ctx.sign('Moon'), 12) + 1) + ' from the Moon.');
     // Jataka Parijata VII.116, second form: the Moon aspected by Venus, Jupiter and Mercury, none debilitated or combust
     // (read as all three, as the library records the verse; an owner question in the audit)
-    else if (['Venus', 'Jupiter', 'Mercury'].every(function (n) { return ctx.aspects(n, 'Moon') && dig(n) !== 'debilitated' && !P[n].combust; })) add('gajakesari_basic', 'The Moon is aspected by Venus, Jupiter and Mercury, none of them debilitated or combust.');
+    else if (['Venus', 'Jupiter', 'Mercury'][cfg('gajakesari_jp_second_form') === 'any' ? 'some' : 'every'](function (n) { return ctx.aspects(n, 'Moon') && dig(n) !== 'debilitated' && !P[n].combust; })) add('gajakesari_basic', 'The Moon is aspected by Venus, Jupiter and Mercury, none of them debilitated or combust.');
     // Lunar yogas (BPHS 37.7-10): planets other than the Sun in the 2nd and 12th from the Moon. Only the five Mars-Saturn
     // count, not the nodes: Brihat Jataka XIII.4 gives Sunapha and Anapha 'thirty-one sorts' each - every group of those
     // five (2^5 - 1). Owner's decision, 2026-12-10.

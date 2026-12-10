@@ -267,5 +267,90 @@
       "Nadi rule 20, first half: a direct enemy in the 2nd has passed the karaka and does no harm",
       "Saturn's transit aspect (3rd, 7th, 11th) to natal Jupiter, Venus and the Sun as a timing trigger (Rao defines the aspects but states the trigger for transit over natal Jupiter only)"
     ]
+  },
+  "switches": {
+    "note": "One switch per disputed choice (full audit, 2026-12-10). The default is the engine's current choice. scripts/build_reading_rules.py writes these into prophecy/js/config.js, which every module reads; change a value here and rebuild.",
+    "raja_yoga_forms": {
+      "value": "santhanam",
+      "options": {
+        "santhanam": "BPHS 34.11-12 as Santhanam translates: exchange, both lords in an angle or a trine, a trine lord in an angle or the reverse, full mutual aspect",
+        "class_notes": "the owner's class notes on BPHS 34: also together in any sign, and full or partial mutual aspect (3rd/10th, 4th/8th, 5th/9th, 7th)"
+      }
+    },
+    "gajakesari_jp_second_form": {
+      "value": "all",
+      "options": {
+        "all": "Jataka Parijata VII.116: the Moon aspected by Venus, Jupiter AND Mercury (owner's choice)",
+        "any": "aspected by any one of them"
+      }
+    },
+    "node_aspects": {
+      "value": "7",
+      "options": {
+        "7": "BPHS 26.2-5: the nodes aspect the 7th only",
+        "5_7_9_12": "P.S. Sastri's note to Uttara Kalamrita: Rahu and Ketu also aspect the 5th, 9th and 12th"
+      }
+    },
+    "node_own_signs": {
+      "value": "aquarius_scorpio",
+      "options": {
+        "aquarius_scorpio": "BPHS 47.34-39: Rahu owns Aquarius, Ketu Scorpio",
+        "virgo_pisces": "the view of 'some learned' in the same verse: Rahu Virgo, Ketu Pisces"
+      }
+    },
+    "node_type": {
+      "value": "mean",
+      "options": {
+        "mean": "mean node (Lahiri tabulates the mean node)",
+        "true": "true (osculating) node"
+      }
+    },
+    "dasha_balance": {
+      "value": "time",
+      "options": {
+        "time": "the share of time the Moon has yet to spend in its nakshatra",
+        "arc": "the share of the nakshatra's arc still to run"
+      }
+    },
+    "ist_start": {
+      "value": "1906-01-01",
+      "options": {
+        "1906-01-01": "Raman, 110-Year Ephemeris",
+        "1906-07-01": "Swamikannu Pillai, An Indian Ephemeris"
+      }
+    },
+    "bombay_time": {
+      "value": true,
+      "options": {
+        "true": "Mumbai 1906 - Sept 1941 read in Bombay time (owner's research, consistent with Lahiri)",
+        "false": "IST from its start"
+      }
+    },
+    "jaimini_co_lords": {
+      "value": true,
+      "options": {
+        "true": "Ketu co-lord of Scorpio, Rahu of Aquarius in the chara dasha",
+        "false": "no co-lords"
+      }
+    },
+    "jaimini_judge_points": {
+      "value": 2,
+      "options": {
+        "2": "two net points make a chara period favourable or difficult (engine choice)"
+      }
+    },
+    "nadi_enmity": {
+      "value": "tiers",
+      "options": {
+        "tiers": "owner's two tiers: Rao's short table -1, the longer table only -0.5",
+        "ijcrme": "the longer table (IJCRME / Core of Nadi) only, -1",
+        "rao_short": "Rao's short table (Essence of Nadi) only, -1"
+      }
+    },
+    "not_yet_switchable": [
+      "seven or eight Jaimini karakas (the engine uses seven)",
+      "Brihat Jataka X's form of the work rule (only when the 10th is empty; the engine follows Phaladeepika V)",
+      "Raman's South Indian rasi kuta (not used)"
+    ]
   }
 }

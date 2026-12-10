@@ -263,7 +263,7 @@
   }
   function goodDivision(p, sg, al, combust) {
     if (combust) return false;
-    if (C.NODE_DIGNITY[p]) { var nd = C.NODE_DIGNITY[p]; if (sg === nd.exalt || nd.own.indexOf(sg) >= 0) return true; }
+    if (C.NODE_DIGNITY[p]) { var nd = C.dignity(p, sg * 30 + 15); if (nd === 'exalted' || nd === 'moolatrikona' || nd === 'own sign') return true; }
     else if (C.EXALT[p][0] === sg || C.MOOLA[p][0] === sg || C.OWN[p].indexOf(sg) >= 0) return true;
     if (al == null) return false;
     return [0, 3, 6, 9].some(function (k) { return C.SIGN_LORD[mod(al + k, 12)] === C.SIGN_LORD[sg]; });

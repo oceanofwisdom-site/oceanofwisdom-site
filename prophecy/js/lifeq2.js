@@ -18,6 +18,9 @@
   'use strict';
   var BENEFIC = ['Jupiter', 'Venus', 'Mercury', 'Moon'], MALEFIC = ['Sun', 'Mars', 'Saturn', 'Rahu', 'Ketu'];
   var ASPECTS = { Mars: [4, 7, 8], Jupiter: [5, 7, 9], Saturn: [3, 7, 10] };
+  // switch node_aspects (config.js): BPHS 26 gives the nodes the 7th only; P.S. Sastri's note adds the 5th, 9th and 12th
+  function cfgNodes() { var K = typeof module === 'object' && module.exports ? require('./config.js') : (typeof self !== 'undefined' ? self.OOWConfig : null); return K && K.get('node_aspects') === '5_7_9_12'; }
+  function aspList(p) { return ASPECTS[p] || ((p === 'Rahu' || p === 'Ketu') && cfgNodes() ? [5, 7, 9, 12] : [7]); }
   var KT = [1, 4, 5, 7, 9, 10], DUS = [6, 8, 12];
   var DIG = { exalted: 5, moolatrikona: 4, 'own sign': 3, "friend's sign": 2, "neutral's sign": 1, "enemy's sign": 0, debilitated: -1 };
   function mod(a, n) { return ((a % n) + n) % n; }
@@ -38,7 +41,7 @@
   Kit.prototype.inH = function (h, ref) { var s = this.hs(h, ref), k = this; return C.GRAHAS.filter(function (p) { return k.sign[p] === s; }); };
   Kit.prototype.dig = function (p) { var d = (this.P[p] || {}).dignity; return d in DIG ? DIG[d] : 1; };
   Kit.prototype.strong = function (p) { return this.dig(p) >= 3; };
-  Kit.prototype.aspects = function (p, s) { var ps = this.sign[p]; return (ASPECTS[p] || [7]).some(function (h) { return mod(ps + h - 1, 12) === s; }); };
+  Kit.prototype.aspects = function (p, s) { var ps = this.sign[p]; return aspList(p).some(function (h) { return mod(ps + h - 1, 12) === s; }); };
   Kit.prototype.touches = function (p, h, ref) {         // a planet in the house, aspecting it, or with its lord
     var s = this.hs(h, ref); if (this.sign[p] === s) return 'in the ' + ord(h);
     if (this.aspects(p, s)) return 'aspecting the ' + ord(h);

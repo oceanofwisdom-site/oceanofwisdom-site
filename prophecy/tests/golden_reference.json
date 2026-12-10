@@ -1,0 +1,1254 @@
+{
+ "chennai-1985": {
+  "chart": {
+   "utc": "1985-06-15T00:40:00.000Z",
+   "offset": 330,
+   "asc": 65.71,
+   "ayanamsa": 23.65,
+   "planets": [
+    [
+     "Sun",
+     60.22,
+     "Mrigashira 3",
+     "neutral's sign",
+     "",
+     ""
+    ],
+    [
+     "Moon",
+     21.36,
+     "Bharani 3",
+     "neutral's sign",
+     "",
+     ""
+    ],
+    [
+     "Mars",
+     70.07,
+     "Ardra 2",
+     "enemy's sign",
+     "",
+     "c"
+    ],
+    [
+     "Mercury",
+     69.2,
+     "Ardra 1",
+     "own sign",
+     "",
+     "c"
+    ],
+    [
+     "Jupiter",
+     293.15,
+     "Shravana 4",
+     "debilitated",
+     "R",
+     ""
+    ],
+    [
+     "Venus",
+     14.49,
+     "Bharani 1",
+     "neutral's sign",
+     "",
+     ""
+    ],
+    [
+     "Saturn",
+     209.09,
+     "Vishakha 3",
+     "exalted",
+     "R",
+     ""
+    ],
+    [
+     "Rahu",
+     22.76,
+     "Bharani 3",
+     "",
+     "R",
+     ""
+    ],
+    [
+     "Ketu",
+     202.76,
+     "Vishakha 1",
+     "",
+     "R",
+     ""
+    ]
+   ],
+   "panchanga": [
+    "Dvadashi",
+    "Krishna",
+    "Sukarma",
+    "Taitila",
+    "Jyeshtha",
+    false,
+    6
+   ],
+   "dasha": [
+    "Venus",
+    7.93,
+    "Venus 1973-07-23",
+    "Sun 1993-04-09",
+    "Moon 1999-03-09",
+    "Mars 2009-01-15"
+   ]
+  },
+  "vargas": [
+   "D1:9622200620",
+   "D10:0135577324",
+   "D12:6346589525",
+   "D16:001110110387",
+   "D2:4344433344",
+   "D20:337101023749",
+   "D24:9108011910343",
+   "D27:112113278861",
+   "D3:5226288224",
+   "D30:921081022608",
+   "D4:6325569323",
+   "D40:0671046207",
+   "D45:10104119810789",
+   "D60:73110869424",
+   "D7:81134445023",
+   "D9:3079866264"
+  ],
+  "reading": {
+   "yogas": [
+    "bhadra",
+    "dhana_moon",
+    "gajakesari_basic",
+    "neecha_bhanga"
+   ],
+   "periods": [
+    [
+     "Rahu",
+     "Ketu",
+     "mixed"
+    ],
+    [
+     "Rahu",
+     "Venus",
+     "mixed"
+    ],
+    [
+     "Rahu",
+     "Sun",
+     "good"
+    ],
+    [
+     "Rahu",
+     "Moon",
+     "good"
+    ],
+    [
+     "Rahu",
+     "Mars",
+     "good"
+    ],
+    [
+     "Jupiter",
+     "Jupiter",
+     "bad"
+    ],
+    [
+     "Jupiter",
+     "Saturn",
+     "mixed"
+    ]
+   ],
+   "wellness": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  "kp": [
+   "Moon",
+   "Rahu",
+   "Saturn",
+   "Rahu",
+   "Ketu",
+   "Saturn",
+   "Rahu",
+   "Jupiter",
+   "Saturn",
+   "Sun",
+   "Venus",
+   "Mercury"
+  ],
+  "jaimini": {
+   "karakas": {
+    "AK": "Saturn",
+    "AmK": "Jupiter",
+    "BK": "Moon",
+    "MK": "Venus",
+    "PK": "Mars",
+    "GK": "Mercury",
+    "DK": "Sun"
+   },
+   "al": 11
+  },
+  "nadi": {
+   "work": "mixed",
+   "learning": "mixed",
+   "events": [
+    "Jupiter>Moon 1987-06-17",
+    "Jupiter>Venus 1987-06-17",
+    "Jupiter>Rahu 1987-06-17",
+    "Jupiter>Sun 1989-07-06",
+    "Jupiter>Mars 1989-07-06",
+    "Jupiter>Mercury 1989-07-06",
+    "Saturn>Jupiter 1990-03-21",
+    "Jupiter>Saturn 1993-10-13",
+    "Jupiter>Ketu 1993-10-13",
+    "Jupiter>Jupiter 1997-01-01",
+    "Saturn>Venus 1998-04-20",
+    "Saturn>Rahu 1998-04-20"
+   ]
+  },
+  "coming": [
+   "lean-bad",
+   "mixed",
+   "lean-good",
+   "lean-good",
+   "lean-good",
+   "mixed",
+   "lean-bad",
+   "lean-bad"
+  ],
+  "love": [
+   "romance 2000-07-31",
+   "commitment 2002-01-22",
+   "romance 2003-05-17",
+   "romance 2006-05-01",
+   "romance 2006-11-27",
+   "romance 2009-06-11",
+   "commitment 2010-06-24",
+   "romance 2011-05-26",
+   "romance 2013-06-20",
+   "romance 2013-11-14",
+   "romance 2015-05-14",
+   "romance 2015-12-10",
+   "commitment 2018-08-08",
+   "romance 2020-12-19",
+   "romance 2026-04-16",
+   "romance 2027-04-29",
+   "romance 2031-03-03"
+  ],
+  "life": {
+   "marriage": [
+    "promised-delay",
+    "2031-03-11 Jaimini+KP+K.N. Rao (Parashara)"
+   ],
+   "wealth": 1,
+   "learning": 1,
+   "home": "promised-delay",
+   "work": "business",
+   "fame": 1,
+   "spiritual": 1,
+   "karma": "Strong"
+  }
+ },
+ "london-1990": {
+  "chart": {
+   "utc": "1990-12-01T22:45:00.000Z",
+   "offset": 0,
+   "asc": 129.3,
+   "ayanamsa": 23.73,
+   "planets": [
+    [
+     "Sun",
+     225.75,
+     "Anuradha 4",
+     "friend's sign",
+     "",
+     ""
+    ],
+    [
+     "Moon",
+     40.33,
+     "Rohini 1",
+     "moolatrikona",
+     "",
+     ""
+    ],
+    [
+     "Mars",
+     40.1,
+     "Rohini 1",
+     "neutral's sign",
+     "R",
+     ""
+    ],
+    [
+     "Mercury",
+     246.19,
+     "Mula 2",
+     "neutral's sign",
+     "",
+     ""
+    ],
+    [
+     "Jupiter",
+     109.86,
+     "Ashlesha 1",
+     "exalted",
+     "R",
+     ""
+    ],
+    [
+     "Venus",
+     233.26,
+     "Jyeshtha 2",
+     "neutral's sign",
+     "",
+     "c"
+    ],
+    [
+     "Saturn",
+     268.68,
+     "Uttara Ashadha 1",
+     "neutral's sign",
+     "",
+     ""
+    ],
+    [
+     "Rahu",
+     276.99,
+     "Uttara Ashadha 4",
+     "",
+     "R",
+     ""
+    ],
+    [
+     "Ketu",
+     96.99,
+     "Pushya 2",
+     "",
+     "R",
+     ""
+    ]
+   ],
+   "panchanga": [
+    "Purnima",
+    "Shukla",
+    "Shiva",
+    "Bava",
+    "Margashirsha",
+    false,
+    6
+   ],
+   "dasha": [
+    "Moon",
+    9.75,
+    "Moon 1990-09-02",
+    "Mars 2000-07-11",
+    "Rahu 2007-06-05",
+    "Jupiter 2025-03-02"
+   ]
+  },
+  "vargas": [
+   "D1:3341819877",
+   "D10:517010075810",
+   "D12:1057510511714",
+   "D16:1038911931104",
+   "D2:4343433344",
+   "D20:142282411611",
+   "D24:6811118118239",
+   "D27:23805091115",
+   "D3:73458594113",
+   "D30:11510510556119",
+   "D4:9374849514",
+   "D40:8307873231",
+   "D45:510575710332",
+   "D60:641098910525",
+   "D7:11069994246",
+   "D9:85201011879"
+  ],
+  "reading": {
+   "yogas": [
+    "dhana_moon",
+    "raja",
+    "sarala"
+   ],
+   "periods": [
+    [
+     "Jupiter",
+     "Jupiter",
+     "mixed"
+    ],
+    [
+     "Jupiter",
+     "Saturn",
+     "mixed"
+    ],
+    [
+     "Jupiter",
+     "Mercury",
+     "mixed"
+    ],
+    [
+     "Jupiter",
+     "Ketu",
+     "good"
+    ],
+    [
+     "Jupiter",
+     "Venus",
+     "good"
+    ],
+    [
+     "Jupiter",
+     "Sun",
+     "good"
+    ],
+    [
+     "Jupiter",
+     "Moon",
+     "mixed"
+    ]
+   ],
+   "wellness": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  "kp": [
+   "Saturn",
+   "Rahu",
+   "Jupiter",
+   "Moon",
+   "Jupiter",
+   "Rahu",
+   "Jupiter",
+   "Moon",
+   "Jupiter",
+   "Rahu",
+   "Jupiter",
+   "Mars"
+  ],
+  "jaimini": {
+   "karakas": {
+    "AK": "Saturn",
+    "AmK": "Venus",
+    "BK": "Jupiter",
+    "MK": "Sun",
+    "PK": "Moon",
+    "GK": "Mars",
+    "DK": "Mercury"
+   },
+   "al": 7
+  },
+  "nadi": {
+   "work": "mixed",
+   "learning": "good",
+   "events": [
+    "Saturn>Rahu 1990-12-19",
+    "Jupiter>Sun 1994-11-16",
+    "Jupiter>Venus 1994-11-16",
+    "Jupiter>Mercury 1995-12-11",
+    "Jupiter>Saturn 1995-12-11",
+    "Jupiter>Rahu 1996-12-29",
+    "Jupiter>Moon 2000-06-05",
+    "Jupiter>Mars 2000-06-05",
+    "Jupiter>Jupiter 2002-07-07",
+    "Jupiter>Ketu 2002-07-07",
+    "Saturn>Jupiter 2004-09-06",
+    "Jupiter>Sun 2006-11-01"
+   ]
+  },
+  "coming": [
+   "mixed",
+   "mixed",
+   "mixed",
+   "lean-good",
+   "mixed",
+   "lean-bad",
+   "lean-bad",
+   "lean-good"
+  ],
+  "love": [
+   "strain 2006-07-04",
+   "romance 2010-02-01",
+   "reunion 2012-06-14",
+   "reunion 2017-10-10",
+   "reunion 2021-10-07",
+   "romance 2025-03-02",
+   "reunion 2027-04-09"
+  ],
+  "life": {
+   "marriage": [
+    "promised"
+   ],
+   "wealth": 1,
+   "learning": 1,
+   "home": "promised",
+   "work": "mixed",
+   "fame": 1,
+   "spiritual": 0,
+   "karma": "Light"
+  }
+ },
+ "palakkad-1952": {
+  "chart": {
+   "utc": "1952-09-09T10:00:00.000Z",
+   "offset": 330,
+   "asc": 275.66,
+   "ayanamsa": 23.2,
+   "planets": [
+    [
+     "Sun",
+     143.45,
+     "Purva Phalguni 4",
+     "own sign",
+     "",
+     ""
+    ],
+    [
+     "Moon",
+     33.48,
+     "Krittika 3",
+     "moolatrikona",
+     "",
+     ""
+    ],
+    [
+     "Mars",
+     224.6,
+     "Anuradha 4",
+     "own sign",
+     "",
+     ""
+    ],
+    [
+     "Mercury",
+     130.13,
+     "Magha 4",
+     "friend's sign",
+     "",
+     "c"
+    ],
+    [
+     "Jupiter",
+     27.79,
+     "Krittika 1",
+     "friend's sign",
+     "",
+     ""
+    ],
+    [
+     "Venus",
+     164.27,
+     "Hasta 2",
+     "debilitated",
+     "",
+     ""
+    ],
+    [
+     "Saturn",
+     170.95,
+     "Hasta 4",
+     "friend's sign",
+     "",
+     ""
+    ],
+    [
+     "Rahu",
+     296.89,
+     "Dhanishta 2",
+     "",
+     "R",
+     ""
+    ],
+    [
+     "Ketu",
+     116.89,
+     "Ashlesha 4",
+     "",
+     "R",
+     ""
+    ]
+   ],
+   "panchanga": [
+    "Shashthi",
+    "Krishna",
+    "Harshana",
+    "Vanija",
+    "Bhadrapada",
+    false,
+    2
+   ],
+   "dasha": [
+    "Sun",
+    2.96,
+    "Sun 1949-09-10",
+    "Moon 1955-08-10",
+    "Mars 1965-06-18",
+    "Rahu 1972-05-12"
+   ]
+  },
+  "vargas": [
+   "D1:0397419545",
+   "D10:976771017115",
+   "D12:1111108271110",
+   "D16:22311952743",
+   "D2:3433434433",
+   "D20:653521055111",
+   "D24:20720507102",
+   "D27:19810963993",
+   "D3:811911815109",
+   "D30:675118179211",
+   "D4:909107161118",
+   "D40:15111105971",
+   "D45:5481794335",
+   "D60:78800721029",
+   "D7:6344679392",
+   "D9:8111073105371"
+  ],
+  "reading": {
+   "yogas": [
+    "anapha",
+    "harsha",
+    "neecha_bhanga",
+    "raja",
+    "sarala"
+   ],
+   "periods": [
+    [
+     "Mercury",
+     "Mercury",
+     "bad"
+    ],
+    [
+     "Mercury",
+     "Ketu",
+     "neutral"
+    ],
+    [
+     "Mercury",
+     "Venus",
+     "good"
+    ],
+    [
+     "Mercury",
+     "Sun",
+     "mixed"
+    ],
+    [
+     "Mercury",
+     "Moon",
+     "good"
+    ],
+    [
+     "Mercury",
+     "Mars",
+     "good"
+    ],
+    [
+     "Mercury",
+     "Rahu",
+     "good"
+    ],
+    [
+     "Mercury",
+     "Jupiter",
+     "good"
+    ]
+   ],
+   "wellness": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  "kp": [
+   "Mercury",
+   "Rahu",
+   "Mars",
+   "Venus",
+   "Rahu",
+   "Rahu",
+   "Mercury",
+   "Jupiter",
+   "Rahu",
+   "Mercury",
+   "Mars",
+   "Jupiter"
+  ],
+  "jaimini": {
+   "karakas": {
+    "AK": "Jupiter",
+    "AmK": "Sun",
+    "BK": "Saturn",
+    "MK": "Mars",
+    "PK": "Venus",
+    "GK": "Mercury",
+    "DK": "Moon"
+   },
+   "al": 1
+  },
+  "nadi": {
+   "work": "good",
+   "learning": "good",
+   "events": [
+    "Jupiter>Moon 1953-04-13",
+    "Jupiter>Ketu 1954-09-11",
+    "Jupiter>Sun 1955-10-06",
+    "Jupiter>Mercury 1955-10-06",
+    "Jupiter>Venus 1956-10-30",
+    "Jupiter>Saturn 1956-10-30",
+    "Jupiter>Mars 1958-12-31",
+    "Saturn>Rahu 1961-02-06",
+    "Jupiter>Rahu 1961-02-12",
+    "Jupiter>Jupiter 1964-03-16",
+    "Jupiter>Moon 1964-08-07",
+    "Jupiter>Ketu 1966-08-27"
+   ]
+  },
+  "coming": [
+   "lean-bad",
+   "lean-good",
+   "mixed",
+   "lean-good",
+   "mixed",
+   "lean-bad",
+   "lean-good",
+   "mixed"
+  ],
+  "love": [
+   "commitment 1967-10-27",
+   "romance 1970-04-17",
+   "commitment 1977-05-22",
+   "romance 1983-09-30",
+   "commitment 2005-11-15",
+   "romance 2012-08-01",
+   "romance 2027-12-14"
+  ],
+  "life": {
+   "marriage": [
+    "promised"
+   ],
+   "wealth": 1,
+   "learning": 0,
+   "home": "promised-delay",
+   "work": "mixed",
+   "fame": 2,
+   "spiritual": 2,
+   "karma": "Light"
+  }
+ },
+ "mumbai-1930-bombay-time": {
+  "chart": {
+   "utc": "1930-04-01T23:29:00.000Z",
+   "offset": 291,
+   "asc": 317.67,
+   "ayanamsa": 22.88,
+   "planets": [
+    [
+     "Sun",
+     348.62,
+     "Revati 1",
+     "friend's sign",
+     "",
+     ""
+    ],
+    [
+     "Moon",
+     21.4,
+     "Bharani 3",
+     "neutral's sign",
+     "",
+     ""
+    ],
+    [
+     "Mars",
+     319.43,
+     "Shatabhisha 4",
+     "neutral's sign",
+     "",
+     ""
+    ],
+    [
+     "Mercury",
+     349.09,
+     "Revati 1",
+     "debilitated",
+     "",
+     "c"
+    ],
+    [
+     "Jupiter",
+     49,
+     "Rohini 3",
+     "enemy's sign",
+     "",
+     ""
+    ],
+    [
+     "Venus",
+     2,
+     "Ashwini 1",
+     "neutral's sign",
+     "",
+     ""
+    ],
+    [
+     "Saturn",
+     258.69,
+     "Purva Ashadha 2",
+     "neutral's sign",
+     "",
+     ""
+    ],
+    [
+     "Rahu",
+     11.24,
+     "Ashwini 4",
+     "",
+     "R",
+     ""
+    ],
+    [
+     "Ketu",
+     191.24,
+     "Swati 2",
+     "",
+     "R",
+     ""
+    ]
+   ],
+   "panchanga": [
+    "Tritiya",
+    "Shukla",
+    "Vishkambha",
+    "Garaja",
+    "Chaitra",
+    false,
+    2
+   ],
+   "dasha": [
+    "Venus",
+    7.87,
+    "Venus 1918-04-16",
+    "Sun 1938-01-01",
+    "Moon 1943-12-01",
+    "Mars 1953-10-09"
+   ]
+  },
+  "vargas": [
+   "D1:16101011008110",
+   "D10:3934173210",
+   "D12:81055684360",
+   "D16:25126115551",
+   "D2:4433434344",
+   "D20:8778427441",
+   "D24:6067690655",
+   "D27:849112710411",
+   "D3:51022384030",
+   "D30:1188211282110",
+   "D4:7944563250",
+   "D40:72111742062",
+   "D45:84690840112",
+   "D60:24901610903",
+   "D7:11822942090",
+   "D9:291111863580"
+  ],
+  "reading": {
+   "yogas": [
+    "durudhara",
+    "neecha_bhanga",
+    "raja"
+   ],
+   "periods": [
+    [
+     "Mercury",
+     "Jupiter",
+     "good"
+    ],
+    [
+     "Mercury",
+     "Saturn",
+     "good"
+    ],
+    [
+     "Ketu",
+     "Ketu",
+     "good"
+    ],
+    [
+     "Ketu",
+     "Venus",
+     "good"
+    ],
+    [
+     "Ketu",
+     "Sun",
+     "good"
+    ],
+    [
+     "Ketu",
+     "Moon",
+     "mixed"
+    ],
+    [
+     "Ketu",
+     "Mars",
+     "good"
+    ],
+    [
+     "Ketu",
+     "Rahu",
+     "neutral"
+    ],
+    [
+     "Ketu",
+     "Jupiter",
+     "good"
+    ],
+    [
+     "Ketu",
+     "Saturn",
+     "good"
+    ],
+    [
+     "Ketu",
+     "Mercury",
+     "bad"
+    ],
+    [
+     "Venus",
+     "Venus",
+     "good"
+    ]
+   ],
+   "wellness": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  "kp": [
+   "Sun",
+   "Rahu",
+   "Ketu",
+   "Sun",
+   "Moon",
+   "Jupiter",
+   "Mars",
+   "Rahu",
+   "Ketu",
+   "Moon",
+   "Rahu",
+   "Jupiter"
+  ],
+  "jaimini": {
+   "karakas": {
+    "AK": "Moon",
+    "AmK": "Mars",
+    "BK": "Mercury",
+    "MK": "Jupiter",
+    "PK": "Saturn",
+    "GK": "Sun",
+    "DK": "Venus"
+   },
+   "al": 6
+  },
+  "nadi": {
+   "work": "good",
+   "learning": "mixed",
+   "events": [
+    "Jupiter>Ketu 1934-01-28",
+    "Jupiter>Saturn 1936-03-12",
+    "Saturn>Sun 1937-03-01",
+    "Jupiter>Mars 1938-04-01",
+    "Jupiter>Sun 1939-04-14",
+    "Jupiter>Mercury 1939-04-14",
+    "Saturn>Venus 1939-05-02",
+    "Saturn>Rahu 1939-05-02",
+    "Jupiter>Moon 1940-04-20",
+    "Jupiter>Venus 1940-04-20",
+    "Jupiter>Rahu 1940-04-20",
+    "Jupiter>Jupiter 1941-04-27"
+   ]
+  },
+  "coming": [
+   "lean-good",
+   "lean-good",
+   "lean-bad",
+   "lean-good",
+   "lean-good",
+   "lean-good",
+   "mixed",
+   "lean-bad"
+  ],
+  "love": [
+   "romance 1988-10-17",
+   "romance 2004-01-06",
+   "romance 2019-01-20"
+  ],
+  "life": {
+   "marriage": [
+    "promised"
+   ],
+   "wealth": 1,
+   "learning": 1,
+   "home": "promised-delay",
+   "work": "private",
+   "fame": 1,
+   "spiritual": 1,
+   "karma": "Marked"
+  }
+ },
+ "sydney-2004-leap-day": {
+  "chart": {
+   "utc": "2004-02-29T12:59:00.000Z",
+   "offset": 660,
+   "asc": 228.16,
+   "ayanamsa": 23.91,
+   "planets": [
+    [
+     "Sun",
+     316.37,
+     "Shatabhisha 3",
+     "enemy's sign",
+     "",
+     ""
+    ],
+    [
+     "Moon",
+     61.52,
+     "Mrigashira 3",
+     "friend's sign",
+     "",
+     ""
+    ],
+    [
+     "Mars",
+     22.77,
+     "Bharani 3",
+     "own sign",
+     "",
+     ""
+    ],
+    [
+     "Mercury",
+     313.31,
+     "Shatabhisha 2",
+     "neutral's sign",
+     "",
+     "c"
+    ],
+    [
+     "Jupiter",
+     140.53,
+     "Purva Phalguni 3",
+     "friend's sign",
+     "R",
+     ""
+    ],
+    [
+     "Venus",
+     0.24,
+     "Ashwini 1",
+     "neutral's sign",
+     "",
+     ""
+    ],
+    [
+     "Saturn",
+     72.42,
+     "Ardra 2",
+     "friend's sign",
+     "R",
+     ""
+    ],
+    [
+     "Rahu",
+     20.64,
+     "Bharani 3",
+     "",
+     "R",
+     ""
+    ],
+    [
+     "Ketu",
+     200.64,
+     "Vishakha 1",
+     "",
+     "R",
+     ""
+    ]
+   ],
+   "panchanga": [
+    "Navami",
+    "Shukla",
+    "Priti",
+    "Kaulava",
+    "Phalguna",
+    false,
+    0
+   ],
+   "dasha": [
+    "Mars",
+    2.7,
+    "Mars 1999-12-02",
+    "Rahu 2006-10-26",
+    "Jupiter 2024-07-23",
+    "Saturn 2040-04-30"
+   ]
+  },
+  "vargas": [
+   "D1:467010202100",
+   "D10:10097226630",
+   "D12:0229328640",
+   "D16:2111011811200",
+   "D2:3343443434",
+   "D20:9183451060",
+   "D24:88510258154",
+   "D27:6018576580",
+   "D3:02118228620",
+   "D30:22112802880",
+   "D4:10019126540",
+   "D40:3366523490",
+   "D45:10671011106240",
+   "D60:91179055260",
+   "D7:81055124410",
+   "D9:60869669100"
+  ],
+  "reading": {
+   "yogas": [
+    "dhana_moon",
+    "harsha",
+    "raja",
+    "vimala"
+   ],
+   "periods": [
+    [
+     "Jupiter",
+     "Saturn",
+     "mixed"
+    ],
+    [
+     "Jupiter",
+     "Mercury",
+     "good"
+    ],
+    [
+     "Jupiter",
+     "Ketu",
+     "good"
+    ],
+    [
+     "Jupiter",
+     "Venus",
+     "mixed"
+    ],
+    [
+     "Jupiter",
+     "Sun",
+     "good"
+    ],
+    [
+     "Jupiter",
+     "Moon",
+     "bad"
+    ]
+   ],
+   "wellness": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  "kp": [
+   "Mercury",
+   "Mercury",
+   "Saturn",
+   "Saturn",
+   "Moon",
+   "Jupiter",
+   "Mercury",
+   "Saturn",
+   "Saturn",
+   "Saturn",
+   "Rahu",
+   "Rahu"
+  ],
+  "jaimini": {
+   "karakas": {
+    "AK": "Mars",
+    "AmK": "Jupiter",
+    "BK": "Sun",
+    "MK": "Mercury",
+    "PK": "Saturn",
+    "GK": "Moon",
+    "DK": "Venus"
+   },
+   "al": 5
+  },
+  "nadi": {
+   "work": "mixed",
+   "learning": "mixed",
+   "events": [
+    "Jupiter>Ketu 2005-10-03",
+    "Saturn>Jupiter 2006-11-03",
+    "Jupiter>Sun 2009-05-03",
+    "Jupiter>Mercury 2009-05-03",
+    "Jupiter>Mars 2011-05-11",
+    "Jupiter>Venus 2011-05-11",
+    "Jupiter>Rahu 2011-05-11",
+    "Jupiter>Moon 2013-06-05",
+    "Jupiter>Saturn 2013-06-05",
+    "Jupiter>Jupiter 2015-07-19",
+    "Jupiter>Ketu 2017-09-12",
+    "Jupiter>Sun 2021-04-06"
+   ]
+  },
+  "coming": [
+   "lean-good",
+   "lean-good",
+   "lean-good",
+   "lean-good",
+   "lean-bad",
+   "lean-bad",
+   "lean-bad",
+   "lean-bad"
+  ],
+  "love": [
+   "romance 2018-03-15",
+   "strain 2022-01-17",
+   "strain 2023-07-11",
+   "reunion 2024-07-23",
+   "reunion 2031-05-24"
+  ],
+  "life": {
+   "marriage": [
+    "mixed",
+    "2031-06-10 Jaimini+KP+K.N. Rao (Parashara)",
+    "2034-07-10 K.N. Rao (Parashara)+Jaimini",
+    "2035-04-10 Jaimini+Nadi"
+   ],
+   "wealth": 1,
+   "learning": 2,
+   "home": "mixed",
+   "work": "mixed",
+   "fame": 2,
+   "spiritual": 2,
+   "karma": "Marked"
+  }
+ },
+ "match": {
+  "head": "A grave fault the texts advise against: Bhakoot, the distance between the Moon signs",
+  "kuta": 18.5,
+  "poruthams": 3
+ }
+}

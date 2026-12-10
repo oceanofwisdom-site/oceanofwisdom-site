@@ -31,7 +31,10 @@
   var EXALT = { Sun: [0, 10], Moon: [1, 3], Mars: [9, 28], Mercury: [5, 15], Jupiter: [3, 5], Venus: [11, 27], Saturn: [6, 20] };
   var MOOLA = { Sun: [4, 0, 20], Moon: [1, 3, 30], Mars: [0, 0, 12], Mercury: [5, 15, 20], Jupiter: [8, 0, 10], Venus: [6, 0, 15], Saturn: [10, 0, 20] };
   var OWN = { Sun: [4], Moon: [3], Mars: [0, 7], Mercury: [2, 5], Jupiter: [8, 11], Venus: [1, 6], Saturn: [9, 10] };
-  var NODE_DIGNITY = { Rahu: { exalt: 1, debil: 7, own: [10] }, Ketu: { exalt: 7, debil: 1, own: [7] } }; // BPHS 47.34-39
+  // BPHS 47.34-39: Rahu exalted in Taurus, Ketu in Scorpio; moolatrikona Gemini and Sagittarius (added in the full
+  // audit - it was missing); own signs Aquarius and Scorpio, or Virgo and Pisces in the view of 'some learned' (switch).
+  var NODE_DIGNITY = { Rahu: { exalt: 1, debil: 7, mt: 2, own: [10] }, Ketu: { exalt: 7, debil: 1, mt: 8, own: [7] } };
+  function nodeOwn(p) { return cfg('node_own_signs') === 'virgo_pisces' ? (p === 'Rahu' ? [5] : [11]) : NODE_DIGNITY[p].own; }
   // BPHS 3.55 natural relationships (foundation.json)
   var FRIENDS = { Sun: ['Moon', 'Mars', 'Jupiter'], Moon: ['Sun', 'Mercury'], Mars: ['Sun', 'Moon', 'Jupiter'], Mercury: ['Sun', 'Venus'],
     Jupiter: ['Sun', 'Moon', 'Mars'], Venus: ['Mercury', 'Saturn'], Saturn: ['Mercury', 'Venus'] };
@@ -40,6 +43,9 @@
   var COMBUST = { Moon: [12, 12], Mars: [17, 8], Mercury: [14, 12], Jupiter: [11, 11], Venus: [10, 8], Saturn: [16, 16] };
 
   function mod(a, n) { return ((a % n) + n) % n; }
+  // The switches for the disputed choices (prophecy/js/config.js, generated from rules/decisions.json).
+  function cfg(k) { var K = typeof module === 'object' && module.exports ? require('./config.js') : (typeof self !== 'undefined' ? self.OOWConfig : null); return K ? K.get(k) : undefined; }
+  function istStart() { return cfg('ist_start') === '1906-07-01' ? 19060701 : 19060101; }
   function jdOf(time) { return time.ut + 2451545.0; }
   // Lahiri (Chitra-paksha) ayanamsa: 23°51′25.5″ at J2000, which reproduces the mean ayanamsa of Jan 0 tabulated in
   // Lahiri's Indian Ephemeris (Advance Ephemeris 1951-2050, p. 52) to 0.1′; the earlier 23.85306 ran 0.24′ low.
@@ -68,10 +74,21 @@
     return A.SphereFromVector(r).lat;
   }
 
+  /* True (osculating) ascending node of the Moon, tropical of date: the line where the Moon's instantaneous orbital
+     plane (position x velocity, velocity by a two-hour central difference) crosses the ecliptic of date. */
+  function trueNode(time) {
+    var R = A.Rotation_EQJ_ECT(time), d = 1 / 24;
+    var p = A.RotateVector(R, A.GeoMoon(time)), a = A.RotateVector(A.Rotation_EQJ_ECT(time.AddDays(-d)), A.GeoMoon(time.AddDays(-d))), b = A.RotateVector(A.Rotation_EQJ_ECT(time.AddDays(d)), A.GeoMoon(time.AddDays(d)));
+    var v = { x: b.x - a.x, y: b.y - a.y, z: b.z - a.z };
+    var hx = p.y * v.z - p.z * v.y, hy = p.z * v.x - p.x * v.z;
+    return mod(Math.atan2(hx, -hy) * 180 / Math.PI, 360);
+  }
+
   function siderealPositions(time) {
     var ay = trueAyanamsa(jdOf(time)), out = {};
     ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn'].forEach(function (b) { out[b] = mod(tropical(b, time) - ay, 360); });
-    out.Rahu = mod(meanNode(jdOf(time)) - lahiri(jdOf(time)), 360);   // a mean node carries no nutation
+    // a mean node carries no nutation (mean ayanamsa); the true node is of date (true ayanamsa) - switch node_type
+    out.Rahu = cfg('node_type') === 'true' ? mod(trueNode(time) - ay, 360) : mod(meanNode(jdOf(time)) - lahiri(jdOf(time)), 360);
     out.Ketu = mod(out.Rahu + 180, 360);
     return { lon: out, ayanamsa: ay };
   }
@@ -138,8 +155,8 @@
   function indiaRegion(state, lat, lon) { return lat != null && lon != null && nearBombay(lat, lon) ? 'bombay' : IN_REGION[state] || 'india'; }
   function lahiriIndiaOffset(y, m, d, lon, region) {
     var n = y * 10000 + m * 100 + d;
-    if (n < 19060101) return lon * 4;
-    if (region === 'bombay' && n <= 19410930) return CLOCKS.bombay;
+    if (n < istStart()) return lon * 4;
+    if (region === 'bombay' && n <= 19410930 && cfg('bombay_time') !== false) return CLOCKS.bombay;
     if (region === 'bengal') return n < 19411001 ? CLOCKS.calcutta : n <= 19420514 ? 390 : n <= 19420831 ? 330 : n <= 19470831 ? 390 : 330;
     if (region === 'assam' && n >= 19411101 && n <= 19420514) return 390;
     if (region === 'bihar' && n >= 19411201 && n <= 19420514) return 390;
@@ -152,7 +169,7 @@
     if (c === 'lmt') return input.lon * 4;
     if (CLOCKS[c] != null) return CLOCKS[c];
     if (input.tz === 'Asia/Kolkata') return lahiriIndiaOffset(input.y, input.m, input.d, input.lon, input.region || 'india');
-    if ((input.tz === 'Asia/Karachi' || input.tz === 'Asia/Dhaka') && input.y * 10000 + input.m * 100 + input.d < 19060101) return input.lon * 4;
+    if ((input.tz === 'Asia/Karachi' || input.tz === 'Asia/Dhaka') && input.y * 10000 + input.m * 100 + input.d < istStart()) return input.lon * 4;
     return null;
   }
 
@@ -160,7 +177,7 @@
 
   function dignity(p, lon) {
     var s = Math.floor(lon / 30), deg = lon % 30;
-    if (NODE_DIGNITY[p]) { var nd = NODE_DIGNITY[p]; return s === nd.exalt ? 'exalted' : s === nd.debil ? 'debilitated' : nd.own.indexOf(s) >= 0 ? 'own sign' : null; }
+    if (NODE_DIGNITY[p]) { var nd = NODE_DIGNITY[p]; return s === nd.exalt ? 'exalted' : s === nd.debil ? 'debilitated' : s === nd.mt ? 'moolatrikona' : nodeOwn(p).indexOf(s) >= 0 ? 'own sign' : null; }
     var mt = MOOLA[p];
     // Where exaltation and moolatrikona share a sign (the Moon in Taurus, Mercury in Virgo), the sign is split by degree.
     if (EXALT[p][0] === s && (mt[0] !== s || deg < mt[1])) return 'exalted';
@@ -305,7 +322,7 @@
     return {
       utcMs: utcMs, offsetMinutes: fixed != null ? fixed : zoneOffsetMinutes(utcMs, input.tz), clockFixed: fixed != null,
       ayanamsa: sp.ayanamsa, ascendant: { lon: asc, sign: lagna, signName: SIGNS[lagna], deg: asc % 30, nakshatra: nakshatraOf(asc), lord: SIGN_LORD[lagna] },
-      planets: planets, dasha: vimshottari(utcMs, P.Moon, 120, input.dashaMethod),
+      planets: planets, dasha: vimshottari(utcMs, P.Moon, 120, input.dashaMethod || cfg('dasha_balance')),
       panchanga: panchanga(utcMs, input.lat, input.lon, zone)
     };
   }
@@ -352,6 +369,6 @@
   }
 
   return { trueObliquity: trueObliquity, SIGNS: SIGNS, SIGN_LORD: SIGN_LORD, GRAHAS: GRAHAS, NAKS: NAKS, DASHA_ORDER: DASHA_ORDER, DASHA_YEARS: DASHA_YEARS, DASHA_YEAR_DAYS: YEAR_DAYS,
-    lahiri: lahiri, trueAyanamsa: trueAyanamsa, siderealPositions: siderealPositions, positionsAt: positionsAt, planetaryWars: planetaryWars, eclipticLat: eclipticLat, moonNakChanges: moonNakChanges, ascendant: ascendant, localToUtc: localToUtc, zoneOffsetMinutes: zoneOffsetMinutes, birthOffsetMinutes: birthOffsetMinutes, clockChange: clockChange, indiaRegion: indiaRegion,
+    lahiri: lahiri, trueAyanamsa: trueAyanamsa, siderealPositions: siderealPositions, trueNode: trueNode, positionsAt: positionsAt, planetaryWars: planetaryWars, eclipticLat: eclipticLat, moonNakChanges: moonNakChanges, ascendant: ascendant, localToUtc: localToUtc, zoneOffsetMinutes: zoneOffsetMinutes, birthOffsetMinutes: birthOffsetMinutes, clockChange: clockChange, indiaRegion: indiaRegion,
     nakshatraOf: nakshatraOf, dignity: dignity, EXALT: EXALT, MOOLA: MOOLA, OWN: OWN, FRIENDS: FRIENDS, ENEMIES: ENEMIES, NODE_DIGNITY: NODE_DIGNITY, vimshottari: vimshottari, panchanga: panchanga, chart: chart, currentPeriod: currentPeriod };
 });

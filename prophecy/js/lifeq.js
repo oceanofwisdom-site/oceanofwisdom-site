@@ -25,9 +25,12 @@
   var JKAR = { marriage: 'DK', child: 'PK', career: 'AmK', home: 'MK' }, KPSET = { marriage: [2, 7, 11], child: [2, 5, 11], career: [2, 6, 10, 11], home: [4, 11, 12] };
   var RANGE = { marriage: [16, 50], child: [16, 50], career: [16, 70], home: [21, 75] };
   var ASPECTS = { Mars: [4, 7, 8], Jupiter: [5, 7, 9], Saturn: [3, 7, 10] };
+  // switch node_aspects (config.js): BPHS 26 gives the nodes the 7th only; P.S. Sastri's note adds the 5th, 9th and 12th
+  function cfgNodes() { var K = typeof module === 'object' && module.exports ? require('./config.js') : (typeof self !== 'undefined' ? self.OOWConfig : null); return K && K.get('node_aspects') === '5_7_9_12'; }
+  function aspList(p) { return ASPECTS[p] || ((p === 'Rahu' || p === 'Ketu') && cfgNodes() ? [5, 7, 9, 12] : [7]); }
   function mod(a, n) { return ((a % n) + n) % n; }
   function has(l, x) { return l.indexOf(x) >= 0; }
-  function aspected(planet, s) { return (ASPECTS[planet] || [7]).map(function (h) { return mod(s + h - 1, 12); }); }
+  function aspected(planet, s) { return aspList(planet).map(function (h) { return mod(s + h - 1, 12); }); }
   function infl(planet, s) { return [s].concat(aspected(planet, s)); }
   function uniq(a) { return a.filter(function (x, i) { return a.indexOf(x) === i; }); }
   // An event is a name from the tables above, or (for the visitor's own questions) a spec object:
