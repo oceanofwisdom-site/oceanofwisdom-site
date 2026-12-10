@@ -10,14 +10,14 @@
   },
   "three_debts": {
     "source": "Taittiriya Samhita 6.3.10.5",
-    "status": "standard",
+    "status": "text-verified (A.B. Keith, The Veda of the Black Yajus School, HOS 18-19, 1914; full audit, Phase 1): 'A Brahman on birth is born with a threefold debt, of pupilship to the Rsis, of sacrifice to the gods, of offspring to the Pitrs.' The engine applies it to everyone (no caste in readings).",
     "rule": "A person is born owing three debts: to the sages (rishi rina), repaid by study; to the gods (deva rina), repaid by worship and offering; and to the ancestors (pitru rina), repaid through the family line.",
     "engine_note": "The text names offspring for the debt to the ancestors. The engine reads it widely, as honouring parents and ancestors and carrying the family's good forward, and never treats childlessness as a debt unpaid."
   },
   "five_offerings": {
     "source": "Shatapatha Brahmana 11.5.6.1–3",
-    "status": "standard",
-    "rule": "Five daily offerings (pancha mahayajna): to the gods, to living beings, to the ancestors, to people (hospitality to guests) and to the Veda (daily study). The debt to people (manushya rina) is repaid by hospitality and service.",
+    "status": "text-verified (J. Eggeling, SBE 44, 1900, pp. 95-96; full audit, Phase 1): five great sacrifices - to beings, to men (presents to guests), to the Fathers, to the gods, and to the Brahman (one's daily study). The verse names sacrifices, not debts: the 'debt to people' below is the engine's reading.",
+    "rule": "Five daily offerings (pancha mahayajna): to the gods, to living beings, to the ancestors, to people (hospitality to guests) and to the Veda (daily study). The engine reads the offering to people as a fourth debt (manushya rina), repaid by hospitality and service - its reading, not the verse's word.",
     "repaid_by": {
       "rishi": "study, and passing knowledge on; respect for teachers",
       "deva": "worship, offering and gratitude; keeping one's dharma",

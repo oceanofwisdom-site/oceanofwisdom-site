@@ -45,7 +45,8 @@ see operator errors, so Phase 3 checks the logic of every condition, not only it
 | Item | Result |
 |---|---|
 | BPHS 56.64-71 | found in the local BPHSEnglish scan; VERIFIED after the fix above |
-| Taittiriya Samhita 6.3.10.5 (Keith); Satapatha Brahmana 11.5.6 (Eggeling, SBE 44) | archive.org items found, but archive.org serves the files from changing servers that this session's network does not allow - still UNVERIFIED |
+| Taittiriya Samhita 6.3.10.5 (Keith, HOS 18-19) | owner-supplied PDF, p. 284: "A Brahman on birth is born with a threefold debt, of pupilship to the Rsis, of sacrifice to the gods, of offspring to the Pitrs." VERIFIED; the card now says the verse speaks of a Brahman and the engine applies it to everyone |
+| Satapatha Brahmana XI.5.6.1-3 (Eggeling, SBE 44) | owner-supplied PDF (scan, read by OCR), printed pp. 95-96: five great sacrifices - to beings, men, Fathers, gods and the Brahman (daily study). VERIFIED; it names sacrifices, not debts, so the card now calls the fourth debt (to people) the engine's reading |
 | Princely-state clocks | Wikipedia's Indian Standard Time article (the owner's suggestion) has nothing on princely states' clocks (it says Calcutta kept its time to 1948, Bombay to 1955 - checked in Phase 2); still UNVERIFIED |
 | Bhattotpala's commentary | not downloadable here (same archive.org limit); no rule depends on it; UNVERIFIED |
 
@@ -180,9 +181,9 @@ questions beyond the translators' own notes are not assessed.
 
 | Status | Compiled rules (reading.json) | Rules in the code | Total |
 |---|---|---|---|
-| VERIFIED | 710 | 34 | 744 |
+| VERIFIED | 712 | 34 | 746 |
 | DISPUTED | 11 | 11 | 22 |
-| UNVERIFIED | 2 | 2 | 4 |
+| UNVERIFIED | 0 | 2 | 2 |
 | UNSOURCED | 19 | 20 | 39 |
 | **all** | **742** | **67** | **809** |
 
@@ -222,8 +223,6 @@ predicts (death, loss) or a character verdict.
 
 | Rule | Where | Source cited | Note |
 |---|---|---|---|
-| karma/three_debts | reading.json | Taittiriya Samhita 6.3.10.5 | SOURCE TEXT REQUIRED: Taittiriya Samhita is not in the local library |
-| karma/five_offerings | reading.json | Shatapatha Brahmana 11.5.6.1–3 | SOURCE TEXT REQUIRED: Shatapatha Brahmana is not in the local library |
 | calc/princely_clocks | js/calc.js:139 | none in the local texts | the visitor can choose local mean time |
 | bj/bhattotpala | (not used) | not in the local library | nothing in the engine depends on it |
 
@@ -273,8 +272,7 @@ predicts (death, loss) or a character verdict.
 
 ## 6. Still needed from the owner
 
-1. Taittiriya Samhita 6.3.10.5 and Shatapatha Brahmana 11.5.6.1-3 (the three debts and five offerings in the karma card) - UNVERIFIED.
-2. A source for the clocks of the princely states, if one exists - UNVERIFIED (the form offers local mean time instead).
-3. Bhattotpala's commentary on Brihat Jataka - not needed by any rule; UNVERIFIED.
-4. Decisions on the DISPUTED rules (section 5): most are long-standing owner questions from audit 1.
+1. A source for the clocks of the princely states, if one exists - UNVERIFIED (the form offers local mean time instead).
+2. Bhattotpala's commentary on Brihat Jataka - not needed by any rule; UNVERIFIED.
+3. Decisions on the DISPUTED rules (section 5): most are long-standing owner questions from audit 1.
 
