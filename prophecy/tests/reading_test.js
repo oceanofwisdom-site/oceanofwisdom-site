@@ -81,4 +81,10 @@ ok(tr.some(t => t.planet === 'Jupiter' && C.SIGNS[t.sign] === 'Cancer' && t.hous
   const fk = Object.assign({}, ch, { ascendant: Object.assign({}, ch.ascendant, { sign: 0, lon: 10 }), planets: ch.planets.map(p => Object.assign({}, p, { sign: signs[p.name], lon: signs[p.name] * 30 + 10, house: signs[p.name] + 1, combust: false, dignity: "neutral's sign" })) });
   const y = Rd.read(fk, R, { level: 'candid', now }).yogas.find(x => x.id === 'raja');
   ok(y && /Rahu, in the 4th house, is joined by Sun/.test(y.why) && /34\.17/.test(y.why), 'BPHS 34.17: Rahu in an angle joined by a trine lord is a yoga karaka'); }
+// Kemadruma (BPHS 37.11-13 with Garga's 'vina candram'): the Moon alone in an angle does not cancel it; another planet in
+// an angle does. Aries Lagna, Moon in Cancer (4th), Mars-Saturn in the 6th, 8th, 9th, 11th and 12th.
+{ const mk = extra => { const signs = Object.assign({ Sun: 0, Moon: 3, Mars: 5, Mercury: 7, Jupiter: 8, Venus: 10, Saturn: 11, Rahu: 1, Ketu: 7 }, extra);
+    const fk = Object.assign({}, ch, { ascendant: Object.assign({}, ch.ascendant, { sign: 0, lon: 10 }), planets: ch.planets.map(p => Object.assign({}, p, { sign: signs[p.name], lon: signs[p.name] * 30 + 10, house: signs[p.name] + 1, combust: false, dignity: "neutral's sign" })) });
+    return Rd.read(fk, R, { level: 'candid', now }).yogas.some(x => x.id === 'kemadruma'); };
+  ok(mk({}) && !mk({ Saturn: 9 }), 'Kemadruma: the Moon alone in an angle does not cancel it (Garga, BPHS 37.11-13); Saturn in the 10th does'); }
 console.log(fails ? fails + ' FAILED' : 'ALL PASSED'); process.exit(fails ? 1 : 0);

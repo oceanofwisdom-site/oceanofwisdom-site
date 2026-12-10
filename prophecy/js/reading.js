@@ -288,7 +288,11 @@
     else if (in12.length) add('anapha', in12.join(', ') + ' in the 12th from the Moon.');
     else {
       var withMoon = five.some(function (n) { return ctx.sign(n) === ms; });
-      var inAngle = L && five.concat(['Moon']).some(function (n) { return has(KENDRA, ctx.houseOf(n)); });
+      // BPHS 37.11-13 read with Garga as Bhattotpala quotes him ('kascit syad va vina candram lagnat kendragato'): a planet
+      // OTHER THAN THE MOON in an angle from the Lagna cancels Kemadruma; the Moon itself there does not. Owner's
+      // decision (A), 2026-12-10. Until then the engine also let the Moon in an angle cancel it (the 'others' that
+      // Brihat Jataka XIII.3 reports; Varahamihira himself, says Bhattotpala, accepts Kemadruma even then).
+      var inAngle = L && five.some(function (n) { return has(KENDRA, ctx.houseOf(n)); });
       if (!withMoon && L && !inAngle && level !== 'reserved') add('kemadruma', 'No planet (leaving out the Sun) is with the Moon, in the 2nd or 12th from it, or in an angle from the Lagna.');
     }
     // Wealth from the Moon: benefics in the 3rd, 6th, 10th and 11th from it (all three: great; two: moderate; one: little)

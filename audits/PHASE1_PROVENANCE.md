@@ -192,8 +192,8 @@ questions beyond the translators' own notes are not assessed.
 
 | Status | Compiled rules (reading.json) | Rules in the code | Total |
 |---|---|---|---|
-| VERIFIED | 715 | 36 | 751 |
-| DISPUTED | 8 | 11 | 19 |
+| VERIFIED | 716 | 36 | 752 |
+| DISPUTED | 7 | 11 | 18 |
 | UNVERIFIED | 0 | 1 | 1 |
 | UNSOURCED | 19 | 20 | 39 |
 | **all** | **742** | **68** | **810** |
@@ -209,7 +209,6 @@ predicts (death, loss) or a character verdict.
 |---|---|---|---|
 | yoga/raja | reading.json | BPHS 34.11–13; 41.28 | Evil houses settled (owner's class notes and Santhanam's verse 34.2-7 agree: 3, 6, 11; the engine used the translator's note 7 - fixed). Still disputed: the forms - Santhanam: both in an angle or trine, full aspect; the class notes: together in any sign, full or partial aspect. The engine follows Santhanam. |
 | yoga/gajakesari_basic | reading.json | Jataka Parijata (1932 translation) VII.116 | Jataka Parijata VII.116 second form: all three of Venus, Jupiter, Mercury aspecting (owner: all three) or any one |
-| yoga/kemadruma | reading.json | BPHS 37.11–13 | whether the Moon itself in an angle cancels Kemadruma: BPHS 37.11-13 v. later texts |
 | match/south_rasi_kuta | reading.json | Raman, Muhurtha IX | a different school from MC; not used |
 | life2/BPHS 15.3 | reading.json | BPHS 15.3 | Santhanam's text says '5th lord'; the engine applies it to the 4th lord (owner question) |
 | life2/work | reading.json | Phaladeepika (Sastri 1937) chapter V, slokas 1–9, Brihat Jataka (Iyer 1885) chapter X, stanzas 1–4 (cross-check) | Phaladeepika V: always, the strongest leads; Brihat Jataka X: only when the 10th is empty, all three apply - the engine follows Phaladeepika |
