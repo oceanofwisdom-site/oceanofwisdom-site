@@ -151,8 +151,10 @@ CONNECT = [(r', or ', 'or'), (r', and ', 'and'), (r' or ', 'or'), (r' and ', 'an
 
 # Phrases whose grammar is too loose for the general reader; written out by hand from the verse.
 OVERRIDES = {
+    # 56.39-43: '... if he be in kendra, trikona, the 11th from the Ascendant or be in his own sign, and be aspected by a
+    # benefic or benefics' - the aspect is needed in both cases (corrected in the full audit).
     'in a kendra, trine or 11th from the lagna, or in own sign, aspected by benefics':
-        {'or': [{'h': KENDRA + [5, 9, 11], 'from': ['lagna']}, {'and': [{'dig': ['own', 'mt']}, {'asp': {'kind': 'benefic'}}]}]},
+        {'and': [{'or': [{'h': KENDRA + [5, 9, 11], 'from': ['lagna']}, {'dig': ['own', 'mt']}]}, {'asp': {'kind': 'benefic'}}]},
     'in a kendra, trine or exaltation from the dasha lord':
         {'or': [{'h': sorted(set(KENDRA + TRINE)), 'from': ['dasha']}, {'dig': ['exalted']}]},
     'in a kendra, or the 9th, 4th, 10th or lagna with those houses\' lords':
@@ -165,8 +167,10 @@ OVERRIDES = {
         {'h': KENDRA + [5, 9, 11], 'from': ['dasha']},
     'aspected by a benefic, in the 9th, or lord of the 10th':
         {'or': [{'asp': {'kind': 'benefic'}}, {'h': [9], 'from': ['lagna']}, {'lordOf': [10]}]},
+    # 47.34-43: 'If Rahu be associated or aspected by benefices, be in a benefice sign and be in the 1st, the 4th, the 7th,
+    # the 10th, the 11th or the 3rd house' - all three together (corrected in the full audit).
     'joined or aspected by benefics, in a benefic sign, in the 1st, 4th, 7th, 10th, 11th or 3rd':
-        {'or': [{'with': {'kind': 'benefic'}}, {'asp': {'kind': 'benefic'}}, {'benSign': True}, {'h': [1, 3, 4, 7, 10, 11], 'from': ['lagna']}]},
+        {'and': [{'or': [{'with': {'kind': 'benefic'}}, {'asp': {'kind': 'benefic'}}]}, {'benSign': True}, {'h': [1, 3, 4, 7, 10, 11], 'from': ['lagna']}]},
     'joined or aspected by a benefic, in a kendra or trine in Sagittarius or Pisces':
         {'or': [{'with': {'kind': 'benefic'}}, {'asp': {'kind': 'benefic'}}, {'and': [{'h': sorted(set(KENDRA + TRINE)), 'from': ['lagna']}, {'sign': [8, 11]}]}]},
     'in the 4th as lord of the 9th or 10th':
@@ -183,8 +187,9 @@ OVERRIDES = {
         {'and': [{'with': {'lords': [10], 'all': False}}, {'h': sorted(set(KENDRA + TRINE)), 'from': ['lagna']}]},
     'exalted, in own sign, own varga or a friend\'s sign':
         {'dig': ['exalted', 'own', 'mt', 'friend']},
+    # 52.40-42: '... in a friendly sign and in conjunction with a friendly planet' (corrected in the full audit).
     'exalted, in own or a friend\'s sign, with a friendly planet':
-        {'or': [{'dig': ['exalted', 'own', 'mt', 'friend']}, {'with': {'kind': 'friendly'}}]},
+        {'and': [{'dig': ['exalted', 'own', 'mt', 'friend']}, {'with': {'kind': 'friendly'}}]},
     'in exaltation (Taurus), moolatrikona (Gemini) or own sign (Aquarius)':
         {'dig': ['exalted', 'mt', 'own']},
     'strong in its divisions': None,
@@ -208,6 +213,21 @@ def parse(phrase):
     if core in OVERRIDES:
         tree = OVERRIDES[core]
         return (tree, note) if tree is not None else (None, note)
+    # Santhanam's grammar (full audit, Phase 1, 2026-12-10): a final ', and ...' or a final qualifier after a comma
+    # (', aspected by ...', ', with or aspected by ...', ', associated with ...') applies to everything before it -
+    # 'in kendra, trikona, the 11th or the 2nd and be associated with or aspected by benefics' (56.67-68). Before this
+    # the comma was read as 'or' and six dasha rules lost their qualifier. A qualifier introduced by 'or' stays an
+    # alternative ('... or aspected by benefics', 57.43-45).
+    q = re.match(r'^(.*\S), (?:and )?((?:with or |joined or )?(?:aspected|associated|joined|conjoined|with)\b.*|strong|and strong)$', core)
+    if q and ', and ' not in q.group(1):
+        head, tail = parse(q.group(1))[0], parse(re.sub(r'^and ', '', q.group(2)))[0]
+        if head is not None and tail is not None:
+            return {'and': [head, tail]}, note
+    a = re.match(r'^(.*\S), and (.+)$', core)
+    if a:
+        head, tail = parse(a.group(1))[0], parse(a.group(2))[0]
+        if head is not None and tail is not None:
+            return {'and': [head, tail]}, note
     items, ops, pos = [], [], 0
     while pos < len(core):
         if items:

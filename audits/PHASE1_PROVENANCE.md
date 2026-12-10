@@ -5,7 +5,7 @@ read for the rule library; not stored in the repository, by the owner's copyrigh
 rule texts in the engine are paraphrases (owner's rule: never commit raw text), so "word for word" applies to the
 *conditions*; Phase 3 shows each source passage beside the code.
 
-Files: `audits/phase1_rules.csv` (every rule: 742 compiled + 68 in the code, with status, basis and note) and
+Files: `audits/phase1_rules.csv` (every rule: 742 compiled + 67 in the code, with status, basis and note) and
 `audits/phase1_text_refs.csv` (every reference to every text found: file and line numbers).
 
 ## 1. Corrections to earlier statements
@@ -18,7 +18,36 @@ Files: `audits/phase1_rules.csv` (every rule: 742 compiled + 68 in the code, wit
 3. **Verse numbering offset (owner's caution):** Iyer 1884 numbers the second part twice, e.g. "CHAPTER XXI (68.) On the Features of Man",
    "CHAPTER XXIII (70) On the Features of Women". Neither 68.1 nor 70.1 states right/left: 68.1 lists the twelve features to examine, 70.1
    the toes and feet. The right/left statement is only Iyer's note (a) to 70.10.
-4. **The Jupiter-Mars sub-period** is cited by the engine as BPHS 56.65-71 (not 56.64-68): the missing page should cover 56.64-71.
+4. **BPHS 56.65-71 (Jupiter-Mars) was not missing after all:** the second local scan (archive.org BPHSEnglish, the same Santhanam
+   translation, pp. 688-689) has it. Reading it found a real bug, and a search for the same pattern found five more - section 1a.
+
+## 1a. Six dasha rules had "or" where the verse has "and" (fixed)
+
+The rule compiler (scripts/build_reading_rules.py) read a comma as "or", so a final qualifier lost its hold on the list before it;
+two hand-written exceptions had the same mistake. Each verse below was read in the local Santhanam text:
+
+| Rule | Verse (Santhanam) | Before | Now |
+|---|---|---|---|
+| Rahu maha dasha, good | 47.40-43: 'associated or aspected by benefices, be in a benefice sign and be in the 1st, the 4th, the 7th, the 10th, the 11th or the 3rd' | any one of the three | all three |
+| Jupiter-Venus, good | 56.39-43: 'in kendra, trikona, the 11th from the Ascendant or be in his own sign, and be aspected by a benefic' | house alone sufficed | (house or own sign) and aspected |
+| Jupiter-Mars, good | 56.67-68: 'in kendra, trikona, the 11th or the 2nd and be associated with or aspected by benefics' | either sufficed | both |
+| Mars-Mars, good | 54.3-4: 'exalted, in his own sign or in his own Navamsa, and be endowed with strength' | strength only for the navamsa | strength in every case |
+| Rahu-Mars, bad | 55.80-82: 'in the 6th, the 8th or the 12th from the lord of the Dasa (Rahu) aspected by malefics' | either sufficed | both |
+| Sun-Saturn, good | 52.40-42: 'in a friendly sign and in conjunction with a friendly planet' | either sufficed | both |
+
+Checked and left as "or" (the verse lists alternatives): Mercury maha 47.62-65 ('aspected by a benefic, be in the 9th, or be lord of the
+10th'), Saturn-Moon bad 57.46-48, Rahu-Mars good 55.76-77. Exactly these six compiled conditions changed (diffed before and after); a
+regression test now holds them (reading_test.js). Lesson for Phase 3: the earlier word-by-word term check of the 78 period rules could not
+see operator errors, so Phase 3 checks the logic of every condition, not only its words.
+
+## 1b. The four texts the owner pointed to
+
+| Item | Result |
+|---|---|
+| BPHS 56.64-71 | found in the local BPHSEnglish scan; VERIFIED after the fix above |
+| Taittiriya Samhita 6.3.10.5 (Keith); Satapatha Brahmana 11.5.6 (Eggeling, SBE 44) | archive.org items found, but archive.org serves the files from changing servers that this session's network does not allow - still UNVERIFIED |
+| Princely-state clocks | Wikipedia's Indian Standard Time article (the owner's suggestion) has nothing on princely states' clocks (it says Calcutta kept its time to 1948, Bombay to 1955 - checked in Phase 2); still UNVERIFIED |
+| Bhattotpala's commentary | not downloadable here (same archive.org limit); no rule depends on it; UNVERIFIED |
 
 ## 2. Texts used for astrology and astronomy
 
@@ -151,13 +180,13 @@ questions beyond the translators' own notes are not assessed.
 
 | Status | Compiled rules (reading.json) | Rules in the code | Total |
 |---|---|---|---|
-| VERIFIED | 709 | 34 | 743 |
+| VERIFIED | 710 | 34 | 744 |
 | DISPUTED | 11 | 11 | 22 |
-| UNVERIFIED | 3 | 3 | 6 |
+| UNVERIFIED | 2 | 2 | 4 |
 | UNSOURCED | 19 | 20 | 39 |
-| **all** | **742** | **68** | **810** |
+| **all** | **742** | **67** | **809** |
 
-Of the VERIFIED compiled rules, 574 rest on the check made when the library was built (conditions read against the local text) and have
+Of the VERIFIED compiled rules, 572 rest on the check made when the library was built (conditions read against the local text) and have
 not yet been re-shown passage by passage in an audit; Phase 3 shows each beside its source and demotes any that fail. The rest were
 re-checked in audits 1-4. The house-lord entry 8-8 is intentionally empty: every effect in BPHS 24's verse is one the engine never
 predicts (death, loss) or a character verdict.
@@ -193,11 +222,9 @@ predicts (death, loss) or a character verdict.
 
 | Rule | Where | Source cited | Note |
 |---|---|---|---|
-| antar/Jupiter-Mars | reading.json | BPHS 56.65–71 | the engine cites 56.65-71 |
 | karma/three_debts | reading.json | Taittiriya Samhita 6.3.10.5 | SOURCE TEXT REQUIRED: Taittiriya Samhita is not in the local library |
 | karma/five_offerings | reading.json | Shatapatha Brahmana 11.5.6.1–3 | SOURCE TEXT REQUIRED: Shatapatha Brahmana is not in the local library |
 | calc/princely_clocks | js/calc.js:139 | none in the local texts | the visitor can choose local mean time |
-| lifeq2/shadbala | (not implemented) | BPHS 27 (present in the Santhanam scan, text lines 17034-21263) | the engine does not use shadbala |
 | bj/bhattotpala | (not used) | not in the local library | nothing in the engine depends on it |
 
 ### UNSOURCED: no textual authority (engine design, popular or secondary-only)
@@ -246,9 +273,8 @@ predicts (death, loss) or a character verdict.
 
 ## 6. Still needed from the owner
 
-1. The BPHS page with 56.64-71 (Jupiter-Mars) - UNVERIFIED until then.
-2. Taittiriya Samhita 6.3.10.5 and Shatapatha Brahmana 11.5.6.1-3 (the three debts and five offerings in the karma card) - UNVERIFIED.
-3. A source for the clocks of the princely states, if one exists - UNVERIFIED (the form offers local mean time instead).
-4. Bhattotpala's commentary on Brihat Jataka - not needed by any rule; UNVERIFIED.
-5. Decisions on the DISPUTED rules (section 5): most are long-standing owner questions from audit 1.
+1. Taittiriya Samhita 6.3.10.5 and Shatapatha Brahmana 11.5.6.1-3 (the three debts and five offerings in the karma card) - UNVERIFIED.
+2. A source for the clocks of the princely states, if one exists - UNVERIFIED (the form offers local mean time instead).
+3. Bhattotpala's commentary on Brihat Jataka - not needed by any rule; UNVERIFIED.
+4. Decisions on the DISPUTED rules (section 5): most are long-standing owner questions from audit 1.
 

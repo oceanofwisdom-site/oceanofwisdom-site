@@ -70,4 +70,9 @@ ok(tr.some(t => t.planet === 'Jupiter' && C.SIGNS[t.sign] === 'Cancer' && t.hous
   const fk = Object.assign({}, ch, { planets: ch.planets.map(p => Object.assign({}, p, { sign: signs[p.name], lon: signs[p.name] * 30 + 10, house: ((signs[p.name] - ch.ascendant.sign + 12) % 12) + 1, combust: false, dignity: "neutral's sign" })) });
   const y = Rd.read(fk, R, { level: 'candid', now }).yogas.find(x => x.id === 'gajakesari_basic');
   ok(y && /aspected by Venus, Jupiter and Mercury/.test(y.why), 'Gaja Kesari, Jataka Parijata VII.116 second form: the Moon aspected by Venus, Jupiter and Mercury'); }
+// 'and' versus 'or' as the verses have them (full audit, Phase 1): a trailing qualifier binds the whole list.
+{ const A = R.antar, top = (r, side, i) => Object.keys(r[side][i || 0].if)[0];
+  ok(top(R.maha.Rahu, 'goodWhen', 1) === 'and' && top(A.Jupiter.Venus, 'goodWhen') === 'and' && top(A.Jupiter.Mars, 'goodWhen', 1) === 'and'
+    && top(A.Mars.Mars, 'goodWhen', 2) === 'and' && top(A.Rahu.Mars, 'badWhen') === 'and' && top(A.Sun.Saturn, 'goodWhen', 1) === 'and',
+    'BPHS 47.40-43, 56.39-43, 56.67-68, 54.3-4, 55.80-82, 52.40-42: the qualifier applies to the whole list ("and")'); }
 console.log(fails ? fails + ' FAILED' : 'ALL PASSED'); process.exit(fails ? 1 : 0);
