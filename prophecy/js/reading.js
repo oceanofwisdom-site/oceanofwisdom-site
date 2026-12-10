@@ -262,6 +262,9 @@
     var jupBen = C.GRAHAS.some(function (n) { return n !== 'Jupiter' && ctx.benefic(n) && (ctx.sign(n) === ctx.sign('Jupiter') || ctx.aspects(n, 'Jupiter')); });
     if (jupOk && jupK && jupBen) add('gajakesari', 'Jupiter is in an angle from ' + (kendraFrom('Jupiter', ctx.sign('Moon')) ? 'the Moon' : 'the Lagna') + ', joined or aspected by a benefic, and free of debilitation, combustion and an enemy\'s sign.');
     else if (kendraFrom('Jupiter', ctx.sign('Moon'))) add('gajakesari_basic', 'Jupiter is in the ' + ord(mod(ctx.sign('Jupiter') - ctx.sign('Moon'), 12) + 1) + ' from the Moon.');
+    // Jataka Parijata VII.116, second form: the Moon aspected by Venus, Jupiter and Mercury, none debilitated or combust
+    // (read as all three, as the library records the verse; an owner question in the audit)
+    else if (['Venus', 'Jupiter', 'Mercury'].every(function (n) { return ctx.aspects(n, 'Moon') && dig(n) !== 'debilitated' && !P[n].combust; })) add('gajakesari_basic', 'The Moon is aspected by Venus, Jupiter and Mercury, none of them debilitated or combust.');
     // Lunar yogas (BPHS 37): planets other than the Sun (and the nodes) in the 2nd and 12th from the Moon
     var five = ['Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn'], ms = ctx.sign('Moon');
     var in2 = five.filter(function (n) { return ctx.sign(n) === mod(ms + 1, 12); }), in12 = five.filter(function (n) { return ctx.sign(n) === mod(ms - 1, 12); });

@@ -52,7 +52,7 @@
         var kind = isCommit && isStrain ? 'reunion' : isCommit ? 'commitment' : isStrain ? 'strain' : isLove ? 'romance' : null;
         var why = { KP: null, Parashara: null, Nadi: null };
         if (kind) why.KP = S + ' (the sub-period lord) signifies ' + sg.filter(function (h) { return has([1, 2, 5, 6, 7, 10, 11, 12], h); }).join(', ') + (inter([2, 5, 7, 11], sm).length ? '; ' + M + ' (the period lord) signifies ' + inter([2, 5, 7, 11], sm).join(', ') : '');
-        var pl = pLink(S).concat ? pLink(S).concat(pLink(M) || []) : null;
+        var pl = known ? pLink(S).concat(pLink(M)) : null;   // pLink is null without a known Lagna
         if (pl && pl.length) why.Parashara = pl.join('; ');
         if (nk) { for (var t = Math.max(a.start, birth); t < a.end; t += MONTH) if (jupSign(t) === sign[nk]) { why.Nadi = 'Jupiter passes natal ' + nk + ' (' + C.SIGNS[sign[nk]] + '), the partner\'s karaka'; break; } }
         var on = Object.keys(why).filter(function (k) { return why[k]; }), avail = 1 + (known ? 1 : 0) + (nk ? 1 : 0);

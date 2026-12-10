@@ -64,4 +64,10 @@ ok(tr.some(t => t.planet === 'Jupiter' && C.SIGNS[t.sign] === 'Cancer' && t.hous
   const tr2 = Rd.transits(R, 0 /* Aries Moon */, now, () => fixed), rh = tr2.find(t => t.planet === 'Rahu');
   ok(rh && rh.house === 3 && rh.good && !rh.blocked.length, 'Rahu in the 3rd from the Moon is good and not obstructed by Ketu in the 9th'); }
 
+// Jataka Parijata VII.116, second form: the Moon aspected by Venus, Jupiter and Mercury (Jupiter by its 9th aspect,
+// not in an angle from the Moon), none debilitated or combust.
+{ const signs = { Sun: 7, Moon: 0, Mars: 10, Mercury: 6, Jupiter: 4, Venus: 6, Saturn: 2, Rahu: 3, Ketu: 9 };
+  const fk = Object.assign({}, ch, { planets: ch.planets.map(p => Object.assign({}, p, { sign: signs[p.name], lon: signs[p.name] * 30 + 10, house: ((signs[p.name] - ch.ascendant.sign + 12) % 12) + 1, combust: false, dignity: "neutral's sign" })) });
+  const y = Rd.read(fk, R, { level: 'candid', now }).yogas.find(x => x.id === 'gajakesari_basic');
+  ok(y && /aspected by Venus, Jupiter and Mercury/.test(y.why), 'Gaja Kesari, Jataka Parijata VII.116 second form: the Moon aspected by Venus, Jupiter and Mercury'); }
 console.log(fails ? fails + ' FAILED' : 'ALL PASSED'); process.exit(fails ? 1 : 0);

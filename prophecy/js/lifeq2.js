@@ -289,7 +289,14 @@
     if (k.known) {
       var sc = tone(k.rd.areas[8]), why = [];
       var counts = {}; C.GRAHAS.forEach(function (p) { if (p !== 'Rahu' && p !== 'Ketu') counts[k.sign[p]] = (counts[k.sign[p]] || 0) + 1; });
-      if (Object.keys(counts).some(function (s) { return counts[s] >= 4; })) { sc += 2; why.push('four or more planets in one sign (Phaladeepika XXVII.2; Brihat Jataka XV): a strong inner calling'); }
+      var grp = Object.keys(counts).filter(function (s) { return counts[s] >= 4; })[0];
+      if (grp !== undefined) {
+        // The texts differ: Phaladeepika XXVII.2 asks only for four or more planets in one house; Brihat Jataka XV.1
+        // asks that they be powerful (Iyer's note: with none powerful there is no such yoga). Both are shown.
+        var strongOnes = C.GRAHAS.filter(function (p) { return p !== 'Rahu' && p !== 'Ketu' && k.sign[p] === +grp && k.strong(p); });
+        sc += strongOnes.length ? 2 : 1;
+        why.push('four or more planets in one sign: a strong inner calling (Phaladeepika XXVII.2). Brihat Jataka XV.1 also asks that they be powerful: ' + (strongOnes.length ? strongOnes.join(', ') + (strongOnes.length > 1 ? ' are' : ' is') + ', so both texts agree' : 'none is here, so by that text the yoga does not form'));
+      }
       var b12 = k.inH(12).filter(function (p) { return has(BENEFIC, p); });
       if (b12.length && (k.dig(k.lord(12)) >= 4 || C.GRAHAS.some(function (p) { return has(BENEFIC, p) && k.sign[p] === k.sign[k.lord(12)]; }))) { sc++; why.push('a benefic in the 12th with its lord exalted or with a benefic (BPHS 23.10: liberation)'); }
       if (k.houseOf('Ketu') === 12 || k.houseOf('Jupiter') === 9) { sc++; why.push(k.houseOf('Ketu') === 12 ? 'Ketu in the 12th' : 'Jupiter in the 9th'); }
