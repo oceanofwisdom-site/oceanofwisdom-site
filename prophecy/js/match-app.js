@@ -10,13 +10,12 @@
   function keep(e) { e.classList.add('notranslate'); e.setAttribute('translate', 'no'); return e; }
   function np(name, text, tag) { var e = h(tag || 'p'); e.appendChild(keep(h('span', null, name))); e.appendChild(document.createTextNode(': ' + text)); return e; }
   function norm(s) { return String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
+  var PL = window.OOWPlaces;   // js/places.js: towns first, then Indian villages by name prefix
   function loadCities() {
-    if (cities) return Promise.resolve(cities);
-    if (!loading) loading = fetch('/prophecy/data/cities.json').then(function (r) { return r.json(); }).then(function (d) {
-      cities = d.rows.map(function (r) { return { city: r[0], prov: r[1], country: r[2], lat: r[3], lon: r[4], tz: r[5], key: norm(r[0] + ' ' + r[1]) }; }); return cities; });
+    return PL.load().then(function (l) { cities = l; return l; });
     return loading;
   }
-  function label(c) { return c.city + (c.prov && c.prov !== c.city ? ', ' + c.prov : '') + ', ' + c.country; }
+  function label(c) { return PL.label(c); }
 
   function personFields(i) {
     var box = document.querySelector('.mt-person[data-p="' + i + '"] .mt-fields');
@@ -31,13 +30,16 @@
     var inp = $('m' + i + '-place'), ul = $('m' + i + '-results');
     inp.addEventListener('input', function () {
       people[i].place = null; $('m' + i + '-info').textContent = '';
-      var q = norm(this.value.trim());
-      loadCities().then(function () {
-        ul.innerHTML = ''; if (q.length < 2) { ul.hidden = true; return; }
-        var out = [];
-        for (var k = 0; k < cities.length && out.length < 8; k++) { var c = cities[k]; if (norm(c.city).indexOf(q) === 0 || c.key.indexOf(' ' + q) >= 0) out.push(c); }
+      var raw = this.value, q = norm(raw.trim());
+      var draw = function (out) {
+        ul.innerHTML = '';
         out.forEach(function (c) { var li = h('li'), b = h('button', null, label(c)); b.type = 'button'; b.addEventListener('click', function () { people[i].place = c; inp.value = label(c); ul.hidden = true; $('m' + i + '-info').textContent = c.lat.toFixed(2) + '°, ' + c.lon.toFixed(2) + '° · ' + c.tz; }); li.appendChild(b); ul.appendChild(li); });
         ul.hidden = !out.length; inp.setAttribute('aria-expanded', String(!!out.length));
+      };
+      loadCities().then(function () {
+        if (q.length < 2) { ul.innerHTML = ''; ul.hidden = true; return; }
+        var towns = PL.search(raw); draw(towns);
+        if (towns.length < PL.SHOW) PL.villages(raw).then(function (v) { if (inp.value === raw && v.length) draw(towns.concat(v).slice(0, PL.SHOW)); });
       });
     });
   }

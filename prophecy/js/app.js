@@ -8,7 +8,7 @@
   var LEVEL = { reserved: 'Reserved', candid: 'Candid', explicit: 'Explicit' };
   var FAQ = {
     time: 'Look on the birth certificate or the hospital record; in India the municipal birth register also records it. A family horoscope written at birth usually notes the time too. If you only know it roughly, choose how sure you are and I will show which parts of the chart could change.',
-    place: 'Choose the nearest large town in the list: within about 50 km the chart barely changes. Or open "enter coordinates" and type the latitude and longitude from any map, with the time zone used at the birthplace.',
+    place: 'Type the name of your town or village. Over half a million Indian villages are included, with their district so that villages of the same name can be told apart; old names such as Palghat, Trivandrum or Calicut work too. If yours is not in the list, choose the nearest one (within about 50 km the chart barely changes) or open "enter coordinates" and type the latitude and longitude from any map, with the time zone used at the birthplace.',
     private: 'Nothing leaves this device. The chart is calculated here, in your browser; your details are not sent anywhere or saved. Close the page and they are gone. If you want to keep a reading, "Save on this phone" locks your answers with a passcode you choose; only that passcode opens them. It even works with your internet switched off.',
     levels: 'Reserved keeps the wording gentle. Candid names difficult periods plainly and shows health only as body areas. Explicit gives the texts\' own lists with chapter and verse, for adults. No level ever predicts death or life span.',
     owl: null
@@ -22,25 +22,12 @@
     sel.value = zones.indexOf('Asia/Kolkata') >= 0 ? 'Asia/Kolkata' : zones[0];
   }
   var cities = null, citiesLoading = null;
-  function loadCities() {
-    if (cities) return Promise.resolve(cities);
-    if (!citiesLoading) citiesLoading = fetch('/prophecy/data/cities.json').then(function (r) { return r.json(); }).then(function (d) {
-      cities = d.rows.map(function (r) { return { city: r[0], prov: r[1], country: r[2], lat: r[3], lon: r[4], tz: r[5], key: norm(r[0] + ' ' + r[1]) }; });
-      return cities;
-    });
-    return citiesLoading;
-  }
+  // Birthplaces: js/places.js (towns first; Indian villages fetched by name prefix when the towns do not fill the list)
+  var PL = window.OOWPlaces;
+  function loadCities() { return PL.load().then(function (l) { cities = l; return l; }); }
   function norm(s) { return String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
-  function searchCities(q) {
-    q = norm(q.trim()); if (q.length < 2) return [];
-    var out = [];
-    for (var i = 0; i < cities.length && out.length < 8; i++) {
-      var c = cities[i], k = norm(c.city);
-      if (k.indexOf(q) === 0 || c.key.indexOf(' ' + q) >= 0 && out.length < 8) out.push(c);
-    }
-    return out;
-  }
-  function placeLabel(c) { return c.city + (c.prov && c.prov !== c.city ? ', ' + c.prov : '') + ', ' + c.country; }
+  function searchCities(q) { return PL.search(q); }
+  function placeLabel(c) { return PL.label(c); }
   function coords(lat, lon) { return Math.abs(lat).toFixed(2) + '° ' + (lat >= 0 ? 'N' : 'S') + ', ' + Math.abs(lon).toFixed(2) + '° ' + (lon >= 0 ? 'E' : 'W'); }
   function showResults(list) {
     var ul = $('pe-results'), inp = $('f-place');
@@ -1484,7 +1471,10 @@
     $('f-place').addEventListener('focus', loadCities);
     $('f-place').addEventListener('input', function () {
       state.place = null; $('pe-placeinfo').textContent = '';
-      var q = this.value; loadCities().then(function () { showResults(searchCities(q)); });
+      var q = this.value, inp = this; loadCities().then(function () {
+        var towns = searchCities(q); showResults(towns);
+        if (towns.length < PL.SHOW) PL.villages(q).then(function (v) { if (inp.value === q && v.length) showResults(towns.concat(v).slice(0, PL.SHOW)); });
+      });
     });
     $('f-place').addEventListener('keydown', function (e) {
       if (e.key === 'ArrowDown') { var f = document.querySelector('#pe-results button'); if (f) { e.preventDefault(); f.focus(); } }

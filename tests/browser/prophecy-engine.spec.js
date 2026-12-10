@@ -103,6 +103,19 @@ test('a 1930 Mumbai birth is read in Bombay time and the Lagna on the other cloc
   await expect(page.locator('#pe-result')).toContainText('Bombay kept two clocks until 1955');
 });
 
+test('birthplaces: Palakkad by its old name, and a village with its district', async ({ page }) => {
+  test.setTimeout(60000);
+  await page.goto('/prophecy/');
+  await page.locator('#f-place').click();
+  await page.locator('#f-place').pressSequentially('Palghat', { delay: 30 });
+  await expect(page.locator('#pe-results button').first()).toContainText('Palakkad, Kerala, India');
+  await page.locator('#f-place').fill('');
+  await page.locator('#f-place').pressSequentially('Kollengode', { delay: 30 });
+  await expect(page.locator('#pe-results')).toContainText('Kollengode, Palakkad district, Kerala, India');
+  await page.locator('#pe-results button', { hasText: 'Kollengode, Palakkad district' }).first().click();
+  await expect(page.locator('#pe-placeinfo')).toContainText('Asia/Kolkata');
+});
+
 test('a traditional horoscope time in ghatikas after sunrise is accepted', async ({ page }) => {
   test.setTimeout(120000);
   await page.goto('/prophecy/');

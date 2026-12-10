@@ -59,10 +59,11 @@
 <label class="pe-field">Date of birth <small>Day, month and year</small><input type="date" id="f-date" required min="1800-01-01" max="2100-12-31"></label>
 <label class="pe-field">Time of birth <small>As on the birth record, if you have one</small><input type="time" id="f-time" value="12:00"></label>
 <div class="pe-field pe-place">
-<label for="f-place">Place of birth <small>Type a town or city; the list works offline</small></label>
+<label for="f-place">Place of birth <small>Type your town or village; towns work offline, Indian villages need the internet the first time</small></label>
 <input type="text" id="f-place" autocomplete="off" placeholder="e.g. Thiruvananthapuram" role="combobox" aria-expanded="false" aria-controls="pe-results" aria-autocomplete="list">
 <ul class="pe-results notranslate" translate="no" id="pe-results" role="listbox" hidden></ul>
 <p class="pe-placeinfo notranslate" translate="no" id="pe-placeinfo" aria-live="polite"></p>
+<p class="pe-rd-note" style="margin:2px 0 0;font-size:12px">Places: <a href="https://www.geonames.org" rel="noopener">GeoNames</a> (CC BY 4.0) for South Asia, including over half a million Indian villages; city-timezones (MIT) for the rest of the world.</p>
 </div>
 <details class="pe-full pe-manual" id="pe-manual">
 <summary style="cursor:pointer;color:#6fe0d4;font-size:14px">My town is not in the list: enter coordinates</summary>
@@ -372,6 +373,7 @@
 <script src="/prophecy/js/coming.js" defer></script>
 <script src="/prophecy/js/varga.js" defer></script>
 <script src="/prophecy/js/vault.js" defer></script>
+<script src="/prophecy/js/places.js" defer></script>
 <script src="/prophecy/js/app.js" defer></script>
 <script src="/prophecy/js/offline.js" defer></script>
 <script src="/owl-guide.js" defer></script>

@@ -9,7 +9,7 @@
      the site's own files are kept; never anything a visitor types, and never photos (blob: and data:
      addresses are not handled here at all).
    Bump CACHE_VERSION to invalidate old caches on deploy. */
-const CACHE_VERSION = 'oow-v3';
+const CACHE_VERSION = 'oow-v4';
 const CORE_CACHE = CACHE_VERSION + '-core';
 const RUNTIME_CACHE = CACHE_VERSION + '-runtime';
 const ENGINE_CACHE = CACHE_VERSION + '-engine';
@@ -31,6 +31,7 @@ const ENGINE_ASSETS = [
   '/icons/apple-touch-icon.png',
   '/icons/maskable-192.png',
   '/icons/maskable-512.png',
+  '/prophecy/js/places.js',
   '/prophecy/js/app.js',
   '/prophecy/js/askq.js',
   '/prophecy/js/calc.js',
