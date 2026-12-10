@@ -17,6 +17,9 @@
     "jaimini_co_lords": true,
     "jaimini_judge_points": 2,
     "nadi_enmity": "tiers",
+    "western_houses": "regiomontanus",
+    "western_orbs": "lilly",
+    "western_pluto": "position_only",
     "strict_textual_mode": true
   };
   return { get: function (k) { return C[k]; }, set: function (k, v) { C[k] = v; }, all: C };

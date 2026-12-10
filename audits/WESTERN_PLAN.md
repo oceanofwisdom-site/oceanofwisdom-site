@@ -68,3 +68,11 @@ before any).
 
 Recommendation: finish the Vedic audit (Phases 2-8) first, so the Western layer is built on audited foundations; or run
 W1 alongside Phase 2 (astronomy), since both test against Swiss Ephemeris.
+
+## 7. Owner's decisions (2026-12-10)
+1. Houses: Regiomontanus (Lilly's own) for Lilly's rules; Placidus shown for comparison - switch western_houses.
+2. Pluto: shown without interpretation - switch western_pluto.
+3. Orbs: Lilly's own table - switch western_orbs.
+4. First readings: the wheel, aspects, Lilly's character / money / profession, Leo on Uranus and Neptune, Lilly's
+   marriage rules in the Match report, the solar return.
+5. Placement: a Western tab in the same report.

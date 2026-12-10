@@ -351,6 +351,27 @@
       "seven or eight Jaimini karakas (the engine uses seven)",
       "Brihat Jataka X's form of the work rule (only when the 10th is empty; the engine follows Phaladeepika V)",
       "Raman's South Indian rasi kuta (not used)"
-    ]
+    ],
+    "western_houses": {
+      "value": "regiomontanus",
+      "options": {
+        "regiomontanus": "Lilly's own house system (owner, 2026-12-10), so his house rules are read in the houses he meant",
+        "placidus": "the system most tools use today; shown for comparison"
+      }
+    },
+    "western_orbs": {
+      "value": "lilly",
+      "options": {
+        "lilly": "Lilly's own table of orbs (moieties), Christian Astrology p. 107 (owner, 2026-12-10)",
+        "simplified": "the modern simplification: 8 deg for the Sun and Moon, 6 deg for the others"
+      }
+    },
+    "western_pluto": {
+      "value": "position_only",
+      "options": {
+        "position_only": "Pluto drawn and listed without interpretation: no text in the library covers it (owner, 2026-12-10)",
+        "omit": "left out"
+      }
+    }
   }
 }
