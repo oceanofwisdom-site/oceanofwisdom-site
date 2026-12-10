@@ -142,3 +142,96 @@ cancelling Kemadruma; BPHS 15.3 '5th lord' (Santhanam) used for the 4th lord; Ra
    - samudrika/features: 'right hand of a man, left of a woman' cited to Iyer's note to Brihat Samhita 70.10 - the
      note is not legible in the local scan: cannot verify here.
    - nadi.js: rules are R.G. Rao's example-based readings (already labelled school choice); not re-checked line by line.
+
+## 9. Second audit (2026-12-10)
+The owner sent the same brief again. This pass covered what the first one did not: an independent ephemeris, the
+modules not read line by line (nadi.js, coming.js, love.js, lifeq2.js, places.js, match-app.js, vault.js,
+offline.js, sky-ahead.js, samudrika.js), and the texts not re-checked (Brihat Jataka, Jataka Parijata, R.G. Rao).
+
+### 9.1 Most serious problems found (all fixed)
+1. **Wrong retrograde flag near a station** (calc.js): direction came from a one-day forward step; 36 of 2022
+   test charts disagreed with Swiss Ephemeris's instantaneous speed. Retrograde feeds combustion limits, the Nadi
+   rules (6, 18-20) and the chart. Now a two-hour central difference: 0 disagreements. Same fix for 'the sky now'.
+2. **Ascendant and KP cusps up to 1.6' off at high latitude** (calc.js, kp.js): the mean obliquity was used with
+   the apparent sidereal time. Now the true obliquity; worst 0.29' on 2022 charts (0.01' on the permanent set).
+3. **Rahu's good transits always blocked in 'the coming months'** (coming.js): the first audit fixed this in
+   reading.js only. Also the Sun could obstruct Saturn, which Phaladeepika XXVI.5 excludes; Mars got no vedha check.
+4. **Unknown birth time presented as certain** (match-app.js, app.js): every kuta counts from the Moon's
+   nakshatra, which changes on most days; the match now names the change(s) and the time. The main report says
+   whether the Moon changed sign or nakshatra that day, or how many years the dasha dates can be off; with a time
+   range, how many months they move.
+
+### 9.2 Findings table
+| File | Line | Problem | Source or reason | Fix | Severity |
+|---|---|---|---|---|---|
+| js/calc.js | chart(), speed | Retrograde by a 1-day forward step; 36/2022 wrong | Swiss Ephemeris speeds | Central difference, ±1 h | High |
+| js/calc.js, js/kp.js | ascendant(), placidus() | Mean obliquity with apparent sidereal time: to 1.6' (lat 65) | Swiss Ephemeris houses | True obliquity (A.e_tilt) | Medium |
+| js/coming.js | 46-63 | Vedha for Rahu (always Ketu); Sun obstructing Saturn; Mars unchecked | Phaladeepika XXVI.3-5 | As the verses, as reading.js | Medium |
+| js/match-app.js | render | Unknown time: noon Moon's nakshatra shown as certain | correctness | Names each change and its time | Medium |
+| js/app.js | compute | Unknown/rough time: no statement of dasha-date uncertainty | correctness | Sign/nakshatra change or years/months shown | Medium |
+| js/nadi.js | build, karaka | Rules 5 and 18 missing; rule 8 tested the wrong list | IJCRME 2022 rules 5, 8, 18 | Implemented, tested | Low |
+| rules/nadi/essence_of_nadi.json | enmity_rao note | Said Rao's short enemy table is used; the engine uses the IJCRME table | build_reading_rules.py | Note corrected; owner question | Low |
+| js/reading.js | gajakesari | Jataka Parijata VII.116's second form never coded; 'weaker' not in JP | JP VII.116-117; Santhanam's note | Coded; meaning as VII.117 | Low |
+| js/lifeq2.js | spiritual | Cited Brihat Jataka XV but applied only Phaladeepika's condition | BJ XV.1 'powerful'; Ph. XXVII.2 | Both shown, which applies | Low |
+| js/places.js | load, villages | A failed fetch was cached: villages never loaded after going online | correctness | Failures not cached; test | Low |
+| js/love.js | timeline | null.concat when the Lagna is unknown (unreachable today) | robustness | Guarded | Low |
+| js/app.js, js/match-app.js | validate | A future date of birth was accepted | input validation | Refused | Low |
+| js/app.js | drawSky | Same 1-day retrograde step | as row 1 | as row 1 | Low |
+| js/offline.js, sw.js | comments | 'about 2 MB' offline; it is 2.75 MB | measured | 'about 3 MB' | Info |
+
+### 9.3 Corrected code
+Commits on `ccr-715807c5-ua1sbm`: 0a994a1 (obliquity, retrograde, Swiss Ephemeris test), a17ef5e (Nadi rules,
+vedha, unknown-time warnings, places retry), fe6697b (Gaja Kesari, ascetic yoga, love guard), and this report.
+
+### 9.4 Questionnaire
+Kept (each used by a rule): date, time, accuracy of the time (stability of Lagna, D9 and now the dasha-date
+spread), place (lat, lon, zone, Indian clock region), which clock / ghatikas (Lahiri's clocks; Pillai's ghatikas),
+gender (the gendered tables of Nadi, Stri Jataka and K.N. Rao's karakas; skipped for 'another identity'), status
+(marriage timing is not offered to the married), level, remedies opt-in, 'I understand', 18+.
+Edited: date of birth must not be in the future (main form and match). Deleted: none. Added: none - the rules
+need nothing more. Display only, no rule: name and intention (the owner kept them; both stay on the device).
+Rectification: none is offered, so there is no method to check.
+
+### 9.5 Texts checked in this pass
+| Text | Used by the engine for | Checked | Status |
+|---|---|---|---|
+| Brihat Jataka (Iyer 1885) | Moon-sign portraits (XVII), work (X, cross-check), ascetic yoga (XV) | XVII.1 and 8 against the code's text; XV.1 | verified (paraphrased and softened, by the owner's rules); XV fixed |
+| Jataka Parijata (1932) | Gaja Kesari basic form (VII.116-117) | VII.116-117 | verified; second form added |
+| BPHS (Santhanam) | Gaja Kesari full form (36.3-4) | 36.3-4 | verified, code matches |
+| Phaladeepika (Sastri 1937) | vedha (XXVI.3-5), ascetic yoga (XXVII.2) | read | verified; coming.js fixed |
+| R.G. Rao's rules as numbered by A. Jagadeesan and K. Jothimani, IJCRME 7(2) 2022 | nadi.js karaka reading | rules 1-20 read | 1-9, 18-20 implemented; 10-17 not (listed) |
+| R.G. Rao, Core of Nadi Astrology / Essence of Nadi Astrology | friendship tables | Mercury's enemies | the two books disagree (owner question) |
+| Saravali, Uttara Kalamrita, Sarvartha Chintamani, Bhavartha Ratnakara, Kalaprakasika, Stri Jataka | in the library | not cited by any compiled engine rule | cited-but-unused by the engine (library and guide pages only) |
+| Western, Arab, BaZi, numerology rule files | other pages of the site | not loaded by the engine | outside the engine |
+
+### 9.6 Test plan and measured results
+- **Independent ephemeris:** Swiss Ephemeris 2.10.03 (Moshier, no data files) on 2022 charts, 1800-2099 (22 edge
+  cases: midnight, one second before midnight, leap days 1904/2000/2024, 1800-1888, Tromso, Svalbard, McMurdo,
+  Ushuaia, Quito, the date line both sides). Worst: Sun 0.10', Mars 0.22', Mercury 0.24', Jupiter 0.19', Venus
+  0.35', Saturn 0.22', mean node 0.01', Lahiri ayanamsa 0.014', ascendant 0.29', Placidus cusps 0.30' (below 66°).
+  The Moon is within 0.18' to 2049 and 1.1' by 2100: the two programs extrapolate future Delta-T differently, which
+  nobody can settle yet. No sign, nakshatra or ascendant-sign disagreement; retrograde flags 0 disagreements.
+  KP ayanamsa: the engine follows Krishnamurti's own table, which differs from Swiss Ephemeris's KP ayanamsa by
+  up to 0.58' (1815) - the book is followed. Sunrise (disc centre, no refraction, as Lahiri): within 0.3 s on 32.
+  Permanent: prophecy/tests/swisseph_test.js (302 charts) and scripts/build_swisseph_reference.py.
+- **Suites:** 19 node suites and the rule-library test pass; engine browser tests 10/10 on desktop Chromium (new:
+  the match warns of a Moon change on 1 July 1992, when the Moon crossed all of Punarvasu; the dasha note).
+- **Accuracy:** back-test v3 re-run on the new code (backtest/results_v3_rerun_2026-12-10.json): real-chart hits
+  identical, two random-chart rates moved by 0.001. Still no rule beats chance (smallest p 0.030 against the
+  pre-registered 0.0033). No accuracy figure is claimed anywhere on the site.
+- **Still unproven:** every interpretive rule (the back-test found none better than chance); Nadi rules 10-17;
+  the Jupiter-Mars period verses (56.64-68, page missing); Iyer's note to Brihat Samhita 70.10 (illegible).
+
+### 9.7 New questions for the owner
+1. Nadi friendship: Rao's Core of Nadi (Mercury's enemies: Moon, Ketu, Jupiter, Mars; used now, with the IJCRME
+   table) or the short enemy table of Essence of Nadi Astrology (Mercury's enemies: Mars, Ketu)?
+2. Jataka Parijata VII.116, second Gaja Kesari form: does 'aspected by Venus, Jupiter and Mercury' mean all three
+   (coded now) or any of them?
+3. Brihat Jataka XV.1 'powerful': the engine reads it as exalted, moolatrikona or own sign. Is that the reading
+   you want, or shadbala?
+4. Nadi rules 10-17 (the node axis; exchanges cancelling debility or combustion; a retrograde karaka acting from
+   the previous sign): implement them, or leave them out as now?
+5. Saturn's Nadi transit rule says 'over or aspect from' natal Jupiter, Venus or the Sun; the engine times only
+   'over'. Add the aspects (7th and trines, Nadi's 'same direction')?
+Engine-design items added to section 7's list: the Nadi weights and tone thresholds; 'Ketu in the 12th or
+Jupiter in the 9th' and 'the 6th and 10th lords linked' in life questions 2.

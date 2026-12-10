@@ -72,6 +72,8 @@
     e.preventDefault(); err('');
     var a = read(0), b = read(1), purpose = (document.querySelector('input[name="purpose"]:checked') || {}).value, level = (document.querySelector('input[name="level"]:checked') || {}).value;
     if (!a.date || !b.date) return err('Please enter both dates of birth.');
+    var td = new Date(), today = td.getFullYear() + '-' + ('0' + (td.getMonth() + 1)).slice(-2) + '-' + ('0' + td.getDate()).slice(-2);
+    if (a.date > today || b.date > today) return err('A date of birth is in the future: please check both dates.');
     if (!a.place || !b.place) return err('Please choose both places of birth from the list.');
     if (!$('m-consent').checked) return err('Please confirm that the second person has agreed to have their chart checked.');
     if (level !== 'reserved' && !$('m-understand').checked) return err('Please tick "I understand" to continue at this level, or choose Reserved.');

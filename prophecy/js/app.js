@@ -87,12 +87,14 @@
     });
     return best && bd < 2.25 ? C.indiaRegion(best.prov, place.lat, place.lon) : C.indiaRegion('', place.lat, place.lon);   // within about 150 km
   }
+  function todayStr() { var d = new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
   function error(msg) { var e = $('pe-error'); e.textContent = msg || ''; e.hidden = !msg; }
   function validate(step) {
     var v = readInput();
     if (step === 1) {
       if (!v.date) return 'Please enter the date of birth.';
       var y = +v.date.slice(0, 4); if (y < 1800 || y > 2100) return 'Please enter a date between 1800 and 2100.';
+      if (v.date > todayStr()) return 'That date is in the future: please enter the date of birth.';
       if (!v.place) return 'Please choose the place of birth from the list, or enter its coordinates.';
       if (v.place.manual && (Math.abs(v.place.lat) > 89 || Math.abs(v.place.lon) > 180)) return 'Please check the latitude and longitude.';
       if (v.clock === 'ghati' && v.acc !== 'unknown' && (v.ghatikas == null || v.ghatikas < 0 || v.ghatikas > 59 || v.palas < 0 || v.palas > 59 || v.ghatikas % 1 || v.palas % 1)) return 'Please enter the ghatikas (0 to 59) and palas (0 to 59) after sunrise, as written in the horoscope.';
