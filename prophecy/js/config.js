@@ -6,7 +6,7 @@
 })(typeof self !== 'undefined' ? self : this, function () {
   'use strict';
   var C = {
-    "raja_yoga_forms": "santhanam",
+    "raja_yoga_forms": "phaladeepika",
     "gajakesari_jp_second_form": "all",
     "node_aspects": "7",
     "node_own_signs": "aquarius_scorpio",

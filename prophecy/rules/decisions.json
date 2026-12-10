@@ -271,10 +271,10 @@
   "switches": {
     "note": "One switch per disputed choice (full audit, 2026-12-10). The default is the engine's current choice. scripts/build_reading_rules.py writes these into prophecy/js/config.js, which every module reads; change a value here and rebuild.",
     "raja_yoga_forms": {
-      "value": "santhanam",
+      "value": "phaladeepika",
       "options": {
-        "santhanam": "BPHS 34.11-12 as Santhanam translates: exchange, both lords in an angle or a trine, a trine lord in an angle or the reverse, full mutual aspect",
-        "class_notes": "the owner's class notes on BPHS 34: also together in any sign, and full or partial mutual aspect (3rd/10th, 4th/8th, 5th/9th, 7th)"
+        "phaladeepika": "Phaladeepika XV.30 and XX.45-47 (owner's decision B, 2026-12-10; the owner's class notes on BPHS 34 read the same): exchange, together in any sign, full mutual aspect, mutual angles (4th/10th) or mutual trines (5th/9th); BPHS 34.15's 3rd/6th/11th cancellation kept",
+        "santhanam": "BPHS 34.11-12 as Santhanam translates: exchange, both lords in an angle or a trine, full mutual aspect"
       }
     },
     "gajakesari_jp_second_form": {

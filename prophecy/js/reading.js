@@ -220,9 +220,8 @@
         if (has(['exalted', 'own', 'mt'], dig(x[1])) && has(KENDRA, ctx.houseOf(x[1]))) add(x[0], x[1] + ' is ' + describe(ctx, x[1]) + '.');
       });
       // Raja yoga, BPHS 34.11-12: an angular lord and a trinal lord exchange signs, or join in an angle or a trine, or
-      // aspect each other fully; or a trinal lord is in an angle, or an angular lord in a trine (Santhanam's reading; the
-      // owner's class notes read 'together in any sign' and 'full or partial aspect' - a translation difference, kept
-      // DISPUTED; the engine follows Santhanam).
+      // aspect each other fully; or a trinal lord is in an angle, or an angular lord in a trine (Santhanam's reading). The
+      // wider connections of Phaladeepika XV.30 are the default since the owner's decision B (see below).
       // BPHS 34.15: an angle or trine lord that also owns an 'evil house' gives no raja yoga by these relations. The evil
       // houses are those of 34.2-7: 'Any planet owning the 3rd, 6th, or the 11th will give evil effects'; the lords of
       // the 2nd, 8th and 12th 'depend on their association' (Santhanam's verse; the same reading in a class on BPHS 34
@@ -240,12 +239,16 @@
       kl.forEach(function (a) { tl.forEach(function (b) {
         if (a === b) return;
         var hA = ctx.houseOf(a), together = ctx.sign(a) === ctx.sign(b);
-        // switch raja_yoga_forms: 'class_notes' adds 'together in any sign' and partial mutual aspect
-        var wide = cfg('raja_yoga_forms') === 'class_notes', hd = mod(ctx.sign(b) - ctx.sign(a), 12) + 1;
+        // switch raja_yoga_forms. Default 'phaladeepika' (owner's decision B): the five connections of Phaladeepika XV.30,
+        // used for this yoga by XX.45-47 - exchange, together in any sign, mutual aspect, mutual angles (4th/10th, 90 deg)
+        // or mutual trines (5th/9th); the owner's class notes on BPHS 34 read the same. 'santhanam': both in an angle or
+        // a trine, full mutual aspect only. BPHS 34.15's cancellation (EVIL above) applies either way.
+        var wide = cfg('raja_yoga_forms') !== 'santhanam', hd = mod(ctx.sign(b) - ctx.sign(a), 12) + 1;
         var rel = (C.SIGN_LORD[ctx.sign(a)] === b && C.SIGN_LORD[ctx.sign(b)] === a) ? 'have exchanged signs'
           : together && (wide || has(KENDRA, hA) || has(TRINE, hA)) ? 'are together in the ' + ord(hA) + ' house'
           : (!together && ctx.aspects(a, b) && ctx.aspects(b, a)) ? 'aspect each other'
-          : (wide && !together && has([4, 5, 9, 10], hd)) ? 'aspect each other partially' : null;   // BPHS 26: mutual only at 4/10, 5/9 (7 is full)
+          : (wide && has([4, 10], hd)) ? 'stand in mutual angles (4th and 10th from each other)'
+          : (wide && has([5, 9], hd)) ? 'stand in mutual trines (5th and 9th from each other)' : null;
         var key = [a, b].sort().join('+');
         if (rel && seen.indexOf(key) < 0) { seen.push(key); pairs.push(a + ' ' + lords(a) + ' and ' + b + ' ' + lords(b) + ' ' + rel + '.'); }
       }); });

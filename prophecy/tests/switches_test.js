@@ -35,7 +35,7 @@ const tgt = C.GRAHAS.find(n => ((ch.planets.find(p => p.name === n).sign - rs + 
 ok(!tgt || (!cx.aspects('Rahu', tgt) && flip('node_aspects', '5_7_9_12', () => cx.aspects('Rahu', tgt))), 'node_aspects: the nodes aspect the 7th only by default; the 5th, 9th and 12th too when switched (P.S. Sastri)');
 // raja_yoga_forms: the class-notes reading never finds fewer raja yoga links than Santhanam's
 const n = () => { const y = Rd.read(ch, R, { level: 'candid', now: Date.UTC(2026, 11, 8) }).yogas.find(x => x.id === 'raja'); return y ? y.why.split('. ').length : 0; };
-ok(flip('raja_yoga_forms', 'class_notes', n) >= n(), 'raja_yoga_forms: the wider class-notes reading finds at least as many links as Santhanam\'s');
+ok(K.get('raja_yoga_forms') === 'phaladeepika' && flip('raja_yoga_forms', 'santhanam', n) <= n(), 'raja_yoga_forms: Phaladeepika XV.30 (default) finds at least as many links as Santhanam\'s narrower reading');
 // nadi_enmity: Mercury and Jupiter (an enemy only in the longer table), Mercury and Mars (in both)
 Nd.setRules(R);
 const rr = mode => flip('nadi_enmity', mode, () => [Nd.relation('Mercury', 'Jupiter'), Nd.relation('Mercury', 'Mars')].join(','));

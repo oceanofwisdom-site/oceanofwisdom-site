@@ -203,8 +203,8 @@ questions beyond the translators' own notes are not assessed.
 
 | Status | Compiled rules (reading.json) | Rules in the code | Total |
 |---|---|---|---|
-| VERIFIED | 717 | 37 | 754 |
-| DISPUTED | 6 | 10 | 16 |
+| VERIFIED | 718 | 38 | 756 |
+| DISPUTED | 5 | 9 | 14 |
 | UNVERIFIED | 0 | 1 | 1 |
 | UNSOURCED | 19 | 20 | 39 |
 | **all** | **742** | **68** | **810** |
@@ -218,7 +218,6 @@ predicts (death, loss) or a character verdict.
 
 | Rule | Where | Source cited | Note |
 |---|---|---|---|
-| yoga/raja | reading.json | BPHS 34.11–13; 41.28 | Evil houses settled (owner's class notes and Santhanam's verse 34.2-7 agree: 3, 6, 11; the engine used the translator's note 7 - fixed). Still disputed: the forms - Santhanam: both in an angle or trine, full aspect; the class notes: together in any sign, full or partial aspect. The engine follows Santhanam. |
 | yoga/gajakesari_basic | reading.json | Jataka Parijata (1932 translation) VII.116 | Jataka Parijata VII.116 second form: all three of Venus, Jupiter, Mercury aspecting (owner: all three) or any one |
 | match/south_rasi_kuta | reading.json | Raman, Muhurtha IX | a different school from MC; not used |
 | life2/work | reading.json | Phaladeepika (Sastri 1937) chapter V, slokas 1–9, Brihat Jataka (Iyer 1885) chapter X, stanzas 1–4 (cross-check) | Phaladeepika V: always, the strongest leads; Brihat Jataka X: only when the 10th is empty, all three apply - the engine follows Phaladeepika |
@@ -229,7 +228,6 @@ predicts (death, loss) or a character verdict.
 | calc/mean_node | js/calc.js:60 | foundation.json (school-choice) | Lahiri tabulates the mean node; many modern programs use the true node |
 | calc/bombay_time | js/calc.js:133 | owner's research, consistent with Lahiri | Lahiri does not tabulate Bombay time; the end date is the owner's research |
 | reading/aspects | js/reading.js:54 | BPHS 26.2-5 | the nodes' aspects: BPHS gives none beyond the 7th; P.S. Sastri's note to Uttara Kalamrita gives 5/7/9/12 (not used) |
-| reading/raja_code | js/reading.js:221-260 | BPHS 34.2-7, 34.11-15 | evil houses fixed to 3/6/11 (the verse); the forms differ between Santhanam and the class notes - see yoga/raja |
 | jaimini/karakas | js/jaimini.js:24 | BPHS 32; Murthy | seven v. eight karakas (school-choice) |
 | jaimini/co_lords | js/jaimini.js:17 | Jaimini school-choice | library build; side by side in Phase 3 |
 | jaimini/chara_dasha | js/jaimini.js:47-69 | BPHS 46.155-167 | chara dasha variants (school-choice) |
