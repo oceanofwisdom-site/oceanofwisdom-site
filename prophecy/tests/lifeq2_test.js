@@ -77,4 +77,12 @@ ok(sexHits === 0, 'the compiled rules never name a child\'s sex (no son or daugh
   const sp = L2.spiritual({ chart: fk, rd: { areas: Array(12).fill({ tone: '' }) }, level: 'candid' });
   const t = sp.votes[0].text;
   ok(/strongest is Mars/.test(t) && /defeated in planetary war by Jupiter/.test(t) && /not fulfilled \(Brihat Jataka XV\.2\)/.test(t) && !/Buddhist|Jain|Sakya|Ajivika|Nirgrantha/i.test(t), 'Brihat Jataka XV.1-2: the strongest planet, its defeat and the aspect; no religious order named'); }
+// Brihat Jataka II.19 in the Sanskrit (Sitaram Jha, with Bhattotpala): a TEMPORAL friend's sign counts, own drekkana
+// does not. Mars at 22 Leo (own drekkana, natural friend's sign) with the Sun 8th from Leo: no positional strength;
+// with the Sun in Libra (3rd from Leo, a temporal friend) it has it.
+{ const P = (name, lon, extra) => Object.assign({ name, lon, sign: Math.floor(lon / 30), retrograde: false, combust: false, latitude: 0, dignity: "neutral's sign" }, extra || {});
+  const base = sun => ({ utcMs: Date.UTC(2000, 0, 1), ascendant: { lon: 15, sign: 0 }, panchanga: { weekday: 0, sunrise: Date.UTC(2000, 0, 1) - 3 * 36e5 },
+    planets: [P('Sun', sun), P('Moon', 100), P('Mars', 142, { dignity: "friend's sign" }), P('Mercury', 300), P('Jupiter', 60), P('Venus', 330), P('Saturn', 200), P('Rahu', 5), P('Ketu', 185)] });
+  const off = L2.bjStrength({ chart: base(345) }).Mars.kinds, on = L2.bjStrength({ chart: base(195) }).Mars.kinds;
+  ok(!off.includes('positional') && on.includes('positional'), 'Brihat Jataka II.19 (Sanskrit, Bhattotpala): a temporal friend\'s sign gives positional strength; own drekkana does not'); }
 console.log(fails ? fails + ' FAILED' : 'ALL PASSED'); process.exit(fails ? 1 : 0);

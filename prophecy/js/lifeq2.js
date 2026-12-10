@@ -327,8 +327,11 @@
   }
 
   /* ---------- Varahamihira's strengths (Brihat Jataka II.19-21), for Brihat Jataka XV.1 ----------
-     Positional (sthana): exaltation sign, a friend's sign, own sign, own drekkana or own navamsa (II.19 as Iyer 1885 has
-     it; V. Subrahmanya Sastri's translation has moolatrikona in place of the drekkana - the engine counts both).
+     Positional (sthana), II.19 in Varahamihira's Sanskrit (Sitaram Jha's edition with Bhattotpala, owner-supplied):
+     'svocca-suhrt-svatrikona-navamsaih sthanabalam svagrhopagataish ca' - own exaltation, a friend's sign, own
+     moolatrikona, own navamsa, own sign; any one suffices ('etesham anyatame'). Bhattotpala: the friend is the
+     TEMPORAL friend ('tatkalikasya suhrdo', II.18: 2nd/12th, 3rd/11th, 4th/10th). Iyer's 'own drekkana' is not in the
+     verse (Sastri's translation agrees with the Sanskrit).
      Directional (dik): Mercury and Jupiter in the 1st, the Sun and Mars in the 10th, Saturn in the 7th, the Moon and
      Venus in the 4th (II.19). Motional (cheshta): the Sun and the Moon in the six signs from Capricorn; the others
      retrograde, with the Moon, or the northern winner of a planetary war (II.20; Iyer's 'greatest brilliancy' is, in
@@ -353,9 +356,9 @@
       horaLord = HORA_ORDER[(HORA_ORDER.indexOf(dayLord) + hrs) % 7];
     }
     SEVEN.forEach(function (p) {
-      var P = k.P[p], kinds = [], d = P.dignity, deg = P.lon % 30;
-      var dk = mod(P.sign + Math.floor(deg / 10) * 4, 12), nv = navSign(P.lon);
-      if (d === 'exalted' || d === 'own sign' || d === 'moolatrikona' || d === "friend's sign" || C.SIGN_LORD[dk] === p || C.SIGN_LORD[nv] === p) kinds.push('positional');
+      var P = k.P[p], kinds = [], d = P.dignity;
+      var nv = navSign(P.lon), L = C.SIGN_LORD[P.sign], tf = L !== p && k.P[L] && has([2, 3, 4, 10, 11, 12], mod(k.sign[L] - P.sign, 12) + 1);
+      if (d === 'exalted' || d === 'own sign' || d === 'moolatrikona' || C.SIGN_LORD[nv] === p || tf) kinds.push('positional');
       if (k.known && k.houseOf(p) === DIK[p]) kinds.push('directional');
       var ch1 = p === 'Sun' || p === 'Moon' ? has([9, 10, 11, 0, 1, 2], P.sign)
         : P.retrograde || k.sign[p] === k.sign.Moon || wars.some(function (w) { return w.winner === p; });
