@@ -1303,7 +1303,7 @@
     var ul = h('ul', 'pe-transit');
     soon.forEach(function (e) { var li = h('li', e.tone > 0 ? 'good' : e.tone < 0 ? 'mixed' : ''); li.appendChild(h('b', null, monthYear(Math.max(e.start, now)) + ' – ' + monthYear(e.end) + ' · age ' + Math.floor(e.age) + (Math.floor(e.endAge) > Math.floor(e.age) ? '–' + Math.floor(e.endAge) : ''))); li.appendChild(h('span', null, e.by + ' reaches ' + e.planet + ' (' + C.SIGNS[e.sign] + '): ' + e.text)); ul.appendChild(li); });
     var ct = item('', 'When Jupiter and Saturn reach your planets', 'The next twelve years', [soon.length ? ul : 'No contact in the next twelve years.']);
-    ct.appendChild(why([RULES.nadi.jupiter_rule, RULES.nadi.saturn_rule], 'Bhrigu Nandi Nadi (R.G. Rao)', '/jyotish/nadi.html'));
+    ct.appendChild(why([RULES.nadi.jupiter_rule, RULES.nadi.saturn_rule].concat(D.strict ? ['Only rules stated in R.G. Rao\'s own books are used: Saturn is timed by its transit over a natal planet; its aspects, given only in a later summary, are left out.'] : []), 'Bhrigu Nandi Nadi (R.G. Rao)', '/jyotish/nadi.html'));
     g.appendChild(ct);
     if (g.children.length % 2) g.lastChild.style.gridColumn = '1 / -1';
     body.appendChild(g);

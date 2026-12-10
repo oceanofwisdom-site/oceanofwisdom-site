@@ -14,8 +14,11 @@
   function mod(a, n) { return ((a % n) + n) % n; }
   function has(l, x) { return l.indexOf(x) >= 0; }
 
-  function build(chart, R, gender) {
+  /* Strict textual mode (owner, 2026-12-10; decisions.json): only rules stated in Rao's own books run. Rules found only
+     in the 2022 IJCRME summary are experimental (EXP below) and run when R.nadi.strict_textual_mode is false. */
+  function build(chart, R, gender, opts) {
     var N = R.nadi, sign = {}, retro = {}, dig = {};
+    var strict = opts && opts.strict != null ? !!opts.strict : N.strict_textual_mode !== false;
     chart.planets.forEach(function (p) { sign[p.name] = p.sign; retro[p.name] = p.retrograde; dig[p.name] = p.dignity; });
     // Exchange of signs (parivartana) between two of the seven planets:
     //  rules 11, 12, 15, 16 - each goes to its own sign and a debilitated one loses its debility; rule 17 - so an
@@ -30,12 +33,12 @@
     }); });
     Object.keys(exchange).forEach(function (a) {
       var b = exchange[a];
-      if (retro[b] && !chart.planets.filter(function (p) { return p.name === a; })[0].retrograde) swapped[a] = b;
-      sign[a] = natalSign[b];                                   // into its own sign
-      if (dig[a] === 'debilitated') dig[a] = 'own sign';         // rules 11, 12, 15, 16
+      if (!strict && retro[b] && !chart.planets.filter(function (p) { return p.name === a; })[0].retrograde) swapped[a] = b;   // EXP rule 18
+      sign[a] = natalSign[b];                                   // into its own sign (Rao: Core of Nadi pp. 23-24; Bhrigu Nandi Nadi)
+      if (!strict && dig[a] === 'debilitated') dig[a] = 'own sign';   // EXP rules 11, 12, 15, 16 (Rao: debility 'cannot be considered wholly')
     });
     Object.keys(swapped).forEach(function (a) { retro[a] = true; });
-    return { chart: chart, N: N, sign: sign, natalSign: natalSign, exchange: exchange, retro: retro, dig: dig, gender: gender, exchangeRetro: swapped };
+    return { chart: chart, N: N, strict: strict, sign: sign, natalSign: natalSign, exchange: exchange, retro: retro, dig: dig, gender: gender, exchangeRetro: swapped };
   }
   // Owner's decision (2026-12-10), an engine design over two of Rao's tables: an enemy in his short table (Essence of
   // Nadi Astrology) is a bitter enemy, -1; an enemy only in the longer table (IJCRME, as Core of Nadi) is mild, -0.5.
@@ -48,15 +51,16 @@
   function relWord(r) { return r > 0 ? 'a friend' : r <= -1 ? 'an enemy' : r < 0 ? 'mild friction (an enemy only in the longer table)' : 'neutral'; }
   function at(D, s) { return C.GRAHAS.filter(function (n) { return D.sign[n] === s; }); }
 
-  /* Read a karaka from the planets around it (rules 1-9, 18-20 as numbered by Jagadeesan and Jothimani, IJCRME 7(2) 2022,
-     from R.G. Rao). Rules 10-17 are in build() (exchanges), here (rule 14) and in work() (rule 10). */
+  /* Read a karaka from the planets around it (rule numbers as Jagadeesan and Jothimani, IJCRME 7(2) 2022; in strict mode
+     only those found in Rao's own books run: 1, 3, 4, 6, 7, 14, 19, 20 (retrograde half) and the exchange of signs).
+     Exchanges are in build(), rule 14 here, rule 10 in work(); EXP marks the experimental ones. */
   function karaka(D, k) {
     var s = D.sign[k], around = [], score = 0, why = [];
     function look(off, label, weight) {
       at(D, mod(s + off, 12)).forEach(function (n) {
         if (n === k) return;
         var r = rel(D, k, n);
-        if (off === 1 && !D.retro[n] && r < 0) { why.push(n + ' in the 2nd has already passed ' + k + ' and does no harm'); return; }       // rule 20
+        if (!D.strict && off === 1 && !D.retro[n] && r < 0) { why.push(n + ' in the 2nd has already passed ' + k + ' and does no harm (rule 20, experimental)'); return; }   // EXP rule 20a
         if (off === 11 && D.retro[n] && r < 0 && !(D.retro[k] && k !== 'Rahu' && k !== 'Ketu')) { why.push(n + ', retrograde in the 12th, moves away and does no harm'); return; }   // rule 19
         if (off === 1 && D.retro[n]) r = -1;                                                                                                // rule 6
         around.push({ planet: n, place: label, rel: r });
@@ -76,8 +80,8 @@
     var exalt = D.dig[k] === 'exalted', tone = score > 1 ? 'good' : score < -1 ? 'bad' : 'mixed';
     var present = [0, 1, 4, 6, 8, 11].some(function (o) { return at(D, mod(s + o, 12)).some(function (n) { return n !== k; }); });
     var foe = function (o) { return at(D, mod(s + o, 12)).some(function (n) { return n !== k && rel(D, k, n) < 0; }); };
-    if (exalt && !present) { tone = 'mixed'; why.push(k + ' is exalted but has no planets around it: it stays neutral (rule 8)'); }
-    else if (exalt && foe(1) && foe(11)) { tone = 'mixed'; why.push(k + ' is exalted but hemmed in by enemies in the 2nd and 12th: neither its full good nor harm (rule 5)'); }
+    if (!D.strict && exalt && !present) { tone = 'mixed'; why.push(k + ' is exalted but has no planets around it: it stays neutral (rule 8, experimental)'); }   // EXP rule 8
+    else if (!D.strict && exalt && foe(1) && foe(11)) { tone = 'mixed'; why.push(k + ' is exalted but hemmed in by enemies in the 2nd and 12th: neither its full good nor harm (rule 5, experimental)'); }   // EXP rule 5
     if (D.exchange && D.exchange[k]) why.unshift(k + ' exchanges signs with ' + D.exchange[k] + ', so it is read in its own sign, ' + C.SIGNS[s] + ' (rules 11-17)');
     return { karaka: k, sign: s, natalSign: D.natalSign ? D.natalSign[k] : s, exchangedWith: D.exchange ? D.exchange[k] || null : null, around: around, score: score, tone: tone, why: why };
   }
@@ -87,10 +91,11 @@
     var K = karaka(D, 'Saturn'), N = D.N, fields = [N.saturn_in_sign[C.SIGNS[D.sign.Saturn]]];
     K.around.filter(function (x) { return x.place === 'with it' || x.place === 'in the 7th from it' || /same direction/.test(x.place); })
       .forEach(function (x) { if (N.planet_fields[x.planet]) fields.push(x.planet + ': ' + N.planet_fields[x.planet]); });
-    return { reading: K, fields: fields, signField: N.sign_fields[C.SIGNS[D.sign.Saturn]], outside: nodeAxis(D), source: 'Bhrigu Nandi Nadi (R.G. Rao): Saturn, the karaka of work' };
+    return { reading: K, fields: fields, signField: N.sign_fields[C.SIGNS[D.sign.Saturn]], outside: D.strict ? null : nodeAxis(D), source: 'Bhrigu Nandi Nadi (R.G. Rao): Saturn, the karaka of work' };
   }
   /* Rule 10: Rahu and Ketu divide the chart in two; with Jupiter on one side and Saturn on the other, 'the
-     profession is set outside' (Rao's example as the rule gives it). Not read when either sits on the axis. */
+     profession is set outside' (the IJCRME summary; Rao's own example differs: Jupiter alone on one side, all the
+     others on the other). EXP. Not read when either sits on the axis. */
   function nodeAxis(D) {
     var r = D.sign.Rahu, side = function (p) { var d = mod(D.sign[p] - r, 12); return d === 0 || d === 6 ? 0 : d < 6 ? 1 : 2; };
     var j = side('Jupiter'), sa = side('Saturn');
@@ -143,7 +148,7 @@
       met.forEach(function (n) { out.push(describe(D, { by: st.by, planet: n, sign: st.sign, start: st.start, end: st.end, age: (st.start - birth) / YEAR, endAge: (st.end - birth) / YEAR })); });
       // Saturn's aspect (the rule: 'its transit over or aspect from natal Jupiter, Venus or the Sun'): a planet is
       // aspected by those in the 3rd, 7th and 11th signs from it, the nodes excepted (Rao, Essence of Nadi Astrology).
-      if (st.by === 'Saturn') ['Jupiter', 'Venus', 'Sun'].forEach(function (n) {
+      if (st.by === 'Saturn' && !D.strict) ['Jupiter', 'Venus', 'Sun'].forEach(function (n) {   // EXP: the aspect as a timing trigger
         var h = mod(st.sign - D.natalSign[n], 12) + 1;
         if (h === 3 || h === 7 || h === 11) out.push(describe(D, { by: 'Saturn', planet: n, aspect: h, sign: st.sign, start: st.start, end: st.end, age: (st.start - birth) / YEAR, endAge: (st.end - birth) / YEAR }));
       });

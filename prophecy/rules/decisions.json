@@ -253,5 +253,19 @@
       "never": "A partner's or family member's death or life span is never predicted (levels.json never_at_any_level still applies).",
       "consent": "The match form should ask the visitor to confirm that the second person agreed to have their chart checked."
     }
+  },
+  "strict_textual_mode": {
+    "value": true,
+    "decided": "owner, 2026-12-10",
+    "rule": "Only rules stated in the primary editions held (for Nadi: R.G. Rao's own Bhrigu Nandi Nadi, Core of Nadi Astrology and Essence of Nadi Astrology) run. Rules found only in a secondary summary (A. Jagadeesan and K. Jothimani, IJCRME 7(2) 2022) are experimental and run only when this is false.",
+    "experimental_when_false": [
+      "Nadi rule 5: an exalted karaka hemmed in by enemies stays in the middle",
+      "Nadi rule 8: an exalted karaka with no planets around it is neutral (Rao's own examples contradict it: 'As Mars is exalted and is all alone, the native will obtain great fame', Bhrigu Nandi Nadi)",
+      "Nadi rule 10 as the summary gives it: Jupiter and Saturn on opposite sides of the Rahu-Ketu axis (Rao's own example differs: Jupiter alone on one side, all others on the other)",
+      "Nadi rules 11, 12, 15, 16: exchange removes debility (Rao: 'the debilitation cannot be considered wholly', Core of Nadi p. 37-38)",
+      "Nadi rule 18: a direct planet exchanging with a retrograde one is read as retrograde",
+      "Nadi rule 20, first half: a direct enemy in the 2nd has passed the karaka and does no harm",
+      "Saturn's transit aspect (3rd, 7th, 11th) to natal Jupiter, Venus and the Sun as a timing trigger (Rao defines the aspects but states the trigger for transit over natal Jupiter only)"
+    ]
   }
 }

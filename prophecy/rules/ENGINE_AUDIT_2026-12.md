@@ -266,3 +266,28 @@ say, the texts were followed and the difference is noted.
 - **Tests:** nadi_test (rules 10, 14, 15, Saturn's aspects), lifeq2_test (Rajan's planetary war; XV.1-2 on a
   hand-built chart), all 19 suites, engine browser tests 10/10. Back-test v3 re-run: unchanged (its Nadi tests time
   Jupiter only), so the new Saturn-aspect timing is **not yet measured** against real lives.
+
+## 11. Strict textual mode (owner, 2026-12-10)
+The owner asked that only rules stated in the editions held be encoded, with anything from secondary notes behind
+a flag. `strict_textual_mode` (rules/decisions.json, compiled into reading.json) is **on**. Each Nadi rule was
+re-checked against R.G. Rao's own books (Bhrigu Nandi Nadi; Core of Nadi Astrology; Essence of Nadi Astrology):
+
+| Rule (IJCRME numbering) | In Rao's own books? | Strict mode |
+|---|---|---|
+| 1, 3, 4, 7: the karaka read from the planets with it, in its 7th, its 12th, 'on either side', in its trines | yes (BNN preface: the sign, its lord, planets in it, in the 7th and 12th; directions in Core/Essence; 'no planets on either side', Essence) | on |
+| 6, 19, 20 (retrograde half): a retrograde planet acts on the sign behind it | yes ('Whenever a planet becomes retro, the aspect of that planet would be on the rear sign', Essence) | on |
+| 14: a retrograde karaka meets the sign behind it | yes (same; BNN: retrograde Jupiter 'gets the Gemini power') | on |
+| Exchange of signs: each planet read in its own sign | yes (Core pp. 23-24, 37-38; BNN, the Mars-Moon example) | on |
+| 11, 12, 15, 16: exchange removes debility | no - Rao: 'the debilitation cannot be considered wholly' | experimental |
+| 5: exalted karaka hemmed in by enemies stays in the middle | no (Core: an exalted planet with an enemy loses exaltation power - a different rule) | experimental |
+| 8: exalted karaka alone is neutral | contradicted ('As Mars is exalted and is all alone, the native will obtain great fame', BNN) | experimental |
+| 10: Jupiter and Saturn on opposite sides of the node axis | no (Rao's example: Jupiter alone on one side, all others on the other) | experimental |
+| 18: a direct planet exchanging with a retrograde one is retrograde | not found | experimental |
+| 20 (first half): a direct enemy in the 2nd does no harm | not found | experimental |
+| Saturn's transit aspect (3rd, 7th, 11th) to natal Jupiter, Venus, the Sun | the aspects are Rao's (Essence, preface), the trigger is not; Rao states Saturn's transit *over* natal Jupiter | experimental |
+| 13: exchange removes combustion | the Nadi layer does not use combustion | - |
+Also kept: the owner's two-tier enmity (both tables are Rao's own books; the tiers are the owner's design, marked so)
+and Brihat Jataka XV with Varahamihira's strengths (Iyer's translation; 'powerful' = 3 of 4 kinds is an engine
+threshold, flagged). The report tells the visitor that Saturn's aspects are left out in strict mode.
+Tests: nadi_test runs every experimental rule with `{ strict: false }` and checks that strict mode leaves each one
+out; all 19 suites, the rule-library test and the engine browser tests (10/10) pass; back-test v3 unchanged.
