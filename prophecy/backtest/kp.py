@@ -12,8 +12,7 @@ def kp_ayanamsa(jd):
 
 
 def _obliquity(jd):
-    t = (jd - 2451545.0) / 36525.0
-    return math.radians(23.4392911 - 0.0130042 * t)
+    return chart.true_obliquity(jd)   # true obliquity, as chart.ascendant
 
 
 def placidus_tropical(utc, lat, lon):

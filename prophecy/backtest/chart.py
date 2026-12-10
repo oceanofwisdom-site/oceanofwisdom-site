@@ -34,6 +34,18 @@ def nutation_lon(jd):
     return (-17.20 * math.sin(om) - 1.32 * math.sin(2 * l) - 0.23 * math.sin(2 * lp) + 0.21 * math.sin(2 * om)) / 3600.0
 
 
+def true_obliquity(jd):
+    """Mean obliquity plus nutation in obliquity (four largest terms, about 0.1"): the sidereal time is apparent, so the
+    ascendant needs the true obliquity (audit 2: the mean one put it up to 1.6' off Swiss Ephemeris at latitude 65)."""
+    t = (jd - 2451545.0) / 36525.0
+    r = math.pi / 180.0
+    om = (125.04452 - 1934.136261 * t) * r
+    l = (280.4665 + 36000.7698 * t) * r
+    lp = (218.3165 + 481267.8813 * t) * r
+    deps = 9.20 * math.cos(om) + 0.57 * math.cos(2 * l) + 0.10 * math.cos(2 * lp) - 0.09 * math.cos(2 * om)
+    return math.radians(23.4392911 - 0.0130042 * t + deps / 3600.0)
+
+
 def true_ayanamsa(jd):
     """Mean ayanamsa plus nutation: Lahiri's nirayana longitudes are apparent longitudes minus this (his Sun tables for
     1991-94 and 2003-06 follow the nutation; see the audit notes)."""
@@ -72,8 +84,7 @@ def ascendant(utc, lat, lon):
     o.pressure = 0
     ramc = float(o.sidereal_time())
     jd = _jd(o.date)
-    t = (jd - 2451545.0) / 36525.0
-    eps = math.radians(23.4392911 - 0.0130042 * t)
+    eps = true_obliquity(jd)
     phi = math.radians(lat)
     asc = math.degrees(math.atan2(math.cos(ramc), -(math.sin(ramc) * math.cos(eps) + math.tan(phi) * math.sin(eps))))
     return (asc - true_ayanamsa(jd)) % 360.0

@@ -70,11 +70,14 @@
     return { lon: out, ayanamsa: ay };
   }
 
+  function trueObliquity(time) { return A.e_tilt ? A.e_tilt(time).tobl : 23.4392911 - 0.0130042 * (jdOf(time) - 2451545.0) / 36525.0; }
+
   /* Sidereal ascendant; latitude north positive, longitude east positive (degrees). */
   function ascendant(time, lat, lon) {
     var ramc = (A.SiderealTime(time) * 15 + lon) * Math.PI / 180;
-    var t = (jdOf(time) - 2451545.0) / 36525.0;
-    var eps = (23.4392911 - 0.0130042 * t) * Math.PI / 180, phi = lat * Math.PI / 180;
+    // TRUE obliquity of date: the sidereal time is apparent, so the obliquity must carry nutation too (the mean
+    // obliquity put the ascendant up to 1.6' off Swiss Ephemeris at latitude 65, audit 2).
+    var eps = trueObliquity(time) * Math.PI / 180, phi = lat * Math.PI / 180;
     var asc = Math.atan2(Math.cos(ramc), -(Math.sin(ramc) * Math.cos(eps) + Math.tan(phi) * Math.sin(eps))) * 180 / Math.PI;
     return mod(asc - trueAyanamsa(jdOf(time)), 360);
   }
@@ -278,11 +281,13 @@
     utcMs += input.shiftMs || 0;
     var time = A.MakeTime(new Date(utcMs));
     var sp = siderealPositions(time), P = sp.lon;
-    var tNext = A.MakeTime(new Date(utcMs + DAY)), Pn = siderealPositions(tNext).lon;
+    // Speed by a central difference over two hours: a one-day forward step called the wrong direction on 36 of 2022
+    // test charts near a station (audit 2, Swiss Ephemeris); the central step agrees with its instantaneous speed.
+    var H = DAY / 24, Pa = siderealPositions(A.MakeTime(new Date(utcMs - H))).lon, Pb = siderealPositions(A.MakeTime(new Date(utcMs + H))).lon;
     var asc = ascendant(time, input.lat, input.lon), lagna = Math.floor(asc / 30);
     var planets = GRAHAS.map(function (g) {
       var lon = P[g], s = Math.floor(lon / 30);
-      var speed = mod(Pn[g] - lon + 180, 360) - 180;          // degrees per day
+      var speed = (mod(Pb[g] - Pa[g] + 180, 360) - 180) * 12; // degrees per day
       var retro = g === 'Rahu' || g === 'Ketu' ? true : speed < 0;
       var combust = false;
       if (COMBUST[g]) { var dist = Math.abs(mod(lon - P.Sun + 180, 360) - 180); combust = dist <= COMBUST[g][retro ? 1 : 0]; }
@@ -309,7 +314,7 @@
     return null;
   }
 
-  return { SIGNS: SIGNS, SIGN_LORD: SIGN_LORD, GRAHAS: GRAHAS, NAKS: NAKS, DASHA_ORDER: DASHA_ORDER, DASHA_YEARS: DASHA_YEARS, DASHA_YEAR_DAYS: YEAR_DAYS,
+  return { trueObliquity: trueObliquity, SIGNS: SIGNS, SIGN_LORD: SIGN_LORD, GRAHAS: GRAHAS, NAKS: NAKS, DASHA_ORDER: DASHA_ORDER, DASHA_YEARS: DASHA_YEARS, DASHA_YEAR_DAYS: YEAR_DAYS,
     lahiri: lahiri, trueAyanamsa: trueAyanamsa, siderealPositions: siderealPositions, positionsAt: positionsAt, ascendant: ascendant, localToUtc: localToUtc, zoneOffsetMinutes: zoneOffsetMinutes, birthOffsetMinutes: birthOffsetMinutes, clockChange: clockChange, indiaRegion: indiaRegion,
     nakshatraOf: nakshatraOf, dignity: dignity, EXALT: EXALT, MOOLA: MOOLA, OWN: OWN, FRIENDS: FRIENDS, ENEMIES: ENEMIES, NODE_DIGNITY: NODE_DIGNITY, vimshottari: vimshottari, panchanga: panchanga, chart: chart, currentPeriod: currentPeriod };
 });

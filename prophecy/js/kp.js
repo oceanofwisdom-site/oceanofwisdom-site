@@ -24,7 +24,7 @@
   function placidus(utcMs, lat, lon) {
     var t = A.MakeTime(new Date(utcMs)), jd = t.ut + 2451545.0;
     var ramc = mod(A.SiderealTime(t) * 15 + lon, 360);
-    var tc = (jd - 2451545.0) / 36525, eps = rad(23.4392911 - 0.0130042 * tc), phi = rad(lat);
+    var eps = rad(C.trueObliquity(t)), phi = rad(lat);   // true obliquity, as the ascendant (calc.js)
     function lamFromRa(ra) { var r = rad(ra); return mod(deg(Math.atan2(Math.sin(r), Math.cos(r) * Math.cos(eps))), 360); }
     function cusp(frac, nocturnal) {
       var lam = mod(ramc + (nocturnal ? 180 : 90), 360);

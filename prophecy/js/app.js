@@ -1382,8 +1382,9 @@
   function skyNow() {
     try {
       var now = new Date(), lon = C.siderealPositions(window.Astronomy.MakeTime(now)).lon;
-      var next = C.siderealPositions(window.Astronomy.MakeTime(new Date(now.getTime() + 864e5))).lon, retro = {};
-      SKY_ORDER.forEach(function (n) { retro[n] = n !== 'Sun' && n !== 'Moon' && ((next[n] - lon[n] + 540) % 360 - 180) < 0; });
+      // direction by a central difference of an hour each side (a one-day forward step misreads planets near a station)
+      var T = window.Astronomy, prev = C.siderealPositions(T.MakeTime(new Date(now.getTime() - 36e5))).lon, next = C.siderealPositions(T.MakeTime(new Date(now.getTime() + 36e5))).lon, retro = {};
+      SKY_ORDER.forEach(function (n) { retro[n] = n === 'Rahu' || n === 'Ketu' || (n !== 'Sun' && n !== 'Moon' && ((next[n] - prev[n] + 540) % 360 - 180) < 0); });
       drawSky(lon, 'The sky now', now.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) + ' · the nine grahas on the sidereal zodiac', retro);
     } catch (e) { /* the band is decoration; the engine works without it */ }
   }
