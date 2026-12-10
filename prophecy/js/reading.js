@@ -278,7 +278,9 @@
     // Jataka Parijata VII.116, second form: the Moon aspected by Venus, Jupiter and Mercury, none debilitated or combust
     // (read as all three, as the library records the verse; an owner question in the audit)
     else if (['Venus', 'Jupiter', 'Mercury'].every(function (n) { return ctx.aspects(n, 'Moon') && dig(n) !== 'debilitated' && !P[n].combust; })) add('gajakesari_basic', 'The Moon is aspected by Venus, Jupiter and Mercury, none of them debilitated or combust.');
-    // Lunar yogas (BPHS 37): planets other than the Sun (and the nodes) in the 2nd and 12th from the Moon
+    // Lunar yogas (BPHS 37.7-10): planets other than the Sun in the 2nd and 12th from the Moon. Only the five Mars-Saturn
+    // count, not the nodes: Brihat Jataka XIII.4 gives Sunapha and Anapha 'thirty-one sorts' each - every group of those
+    // five (2^5 - 1). Owner's decision, 2026-12-10.
     var five = ['Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn'], ms = ctx.sign('Moon');
     var in2 = five.filter(function (n) { return ctx.sign(n) === mod(ms + 1, 12); }), in12 = five.filter(function (n) { return ctx.sign(n) === mod(ms - 1, 12); });
     if (in2.length && in12.length) add('durudhara', in2.join(', ') + ' in the 2nd and ' + in12.join(', ') + ' in the 12th from the Moon.');
