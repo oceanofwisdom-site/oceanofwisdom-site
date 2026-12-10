@@ -45,10 +45,19 @@
     });
     // Transits at mid-window (Mars at each sign it visits)
     var lonMid = C.siderealPositions(A.MakeTime(new Date(mid))).lon, tv = 0;
+    // Vedha (Phaladeepika XXVI.3-8): places for the seven planets only, none for the nodes (Rahu's would always hold
+    // Ketu); the Sun does not obstruct Saturn (XXVI.5) nor Saturn the Sun (XXVI.3), nor Mercury the Moon (XXVI.4).
+    function obstructed(pl, hse, lon) {
+      var vh = pl !== 'Rahu' && pl !== 'Ketu' && R.gochara.vedha[pl] ? R.gochara.vedha[pl][String(hse)] : null, out = [];
+      if (vh) ['Jupiter', 'Saturn', 'Rahu', 'Ketu', 'Mars', 'Sun', 'Venus', 'Mercury'].forEach(function (q) {
+        if (q === pl || (pl === 'Saturn' && q === 'Sun') || (pl === 'Sun' && q === 'Saturn') || (pl === 'Moon' && q === 'Mercury')) return;
+        if (mod(Math.floor(lon[q] / 30) - moon, 12) + 1 === vh) out.push(q);
+      });
+      return out;
+    }
     ['Jupiter', 'Saturn', 'Rahu'].forEach(function (pl) {
       var s = Math.floor(lonMid[pl] / 30), hse = mod(s - moon, 12) + 1, fx = (R.gochara_fx.planets[pl] || {})[String(hse)];
-      var good = has(R.gochara.good[pl], hse), vh = good ? R.gochara.vedha[pl][String(hse)] : null, blocked = [];
-      if (vh) ['Jupiter', 'Saturn', 'Rahu', 'Ketu', 'Mars', 'Sun', 'Venus', 'Mercury'].forEach(function (q) { if (q !== pl && mod(Math.floor(lonMid[q] / 30) - moon, 12) + 1 === vh) blocked.push(q); });
+      var good = has(R.gochara.good[pl], hse), blocked = good ? obstructed(pl, hse, lonMid) : [];
       var lean = good && !blocked.length ? 1 : good ? 0 : -1;
       tv += pl === 'Rahu' ? lean * 0.5 : lean;
       if (fx && fx.illness.length && fx.pol === '-') w.health = w.health.concat(fx.illness);
@@ -56,11 +65,12 @@
     });
     var mars = [], last = null;
     for (var t = start; t < end; t += 4 * 864e5) {
-      var ms = Math.floor(C.siderealPositions(A.MakeTime(new Date(t))).lon.Mars / 30);
-      if (ms !== last) { mars.push({ sign: ms, from: t }); last = ms; }
+      var lonT = C.siderealPositions(A.MakeTime(new Date(t))).lon, ms = Math.floor(lonT.Mars / 30);
+      if (ms !== last) { mars.push({ sign: ms, from: t, lon: lonT }); last = ms; }
     }
     mars.forEach(function (m) { var hse = mod(m.sign - moon, 12) + 1, fx = R.gochara_fx.planets.Mars[String(hse)];
-      w.transits.push({ planet: 'Mars', sign: m.sign, house: hse, from: m.from, good: has(R.gochara.good.Mars, hse), blocked: [], text: fx ? (fx.pol === '-' && level === 'reserved' ? 'a time to go steadily' : fx.text) : '' }); });
+      var good = has(R.gochara.good.Mars, hse), blocked = good ? obstructed('Mars', hse, m.lon) : [];
+      w.transits.push({ planet: 'Mars', sign: m.sign, house: hse, from: m.from, good: good && !blocked.length, blocked: blocked, text: fx ? (fx.pol === '-' && level === 'reserved' ? 'a time to go steadily' : fx.text) : '' }); });
     var parVote = pv + tv * 0.5;
     w.votes.push({ trad: 'Parashara', v: parVote > 0.4 ? 1 : parVote < -0.4 ? -1 : 0, text: 'the sub-sub-periods (BPHS 61) and the transits from your Moon (Phaladeepika XXVI)' });
     // KP: the sub-period and sub-sub-period lords at mid-window

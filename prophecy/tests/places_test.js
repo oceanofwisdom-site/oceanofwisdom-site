@@ -23,5 +23,11 @@ let fails = 0; const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); 
   ok((await PL.villages('ko')).length === 0, 'villages are fetched only after three letters');
   const files = fs.readdirSync(path.join(ROOT, 'prophecy/data/places/in')), big = files.filter(f => fs.statSync(path.join(ROOT, 'prophecy/data/places/in', f)).size > 160000);
   ok(big.length === 0, `no village file is over 160 KB (${files.length} files)`);
+  // Offline first, online later: a failed fetch is not remembered.
+  const real = global.fetch; delete require.cache[require.resolve('../js/places.js')];
+  const PL2 = require('../js/places.js'); global.fetch = () => Promise.reject(new Error('offline'));
+  const off = await PL2.villages('Kollengode'); global.fetch = real;
+  const on = await PL2.villages('Kollengode');
+  ok(off.length === 0 && on.some(c => c.city === 'Kollengode'), 'villages load once the connection is back (a failed fetch is not cached)');
   console.log(fails ? fails + ' FAILED' : 'ALL PASSED'); process.exit(fails ? 1 : 0);
 })();

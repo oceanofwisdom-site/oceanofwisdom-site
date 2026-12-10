@@ -17,12 +17,20 @@
   function build(chart, R, gender) {
     var N = R.nadi, sign = {}, retro = {}, dig = {};
     chart.planets.forEach(function (p) { sign[p.name] = p.sign; retro[p.name] = p.retrograde; dig[p.name] = p.dignity; });
-    return { chart: chart, N: N, sign: sign, retro: retro, dig: dig, gender: gender };
+    // Rule 18: a direct planet in exchange of signs with a retrograde one is read as retrograde too.
+    var SEVEN = ['Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn', 'Sun', 'Moon'], swapped = {};
+    SEVEN.forEach(function (a) { SEVEN.forEach(function (b) {
+      if (a !== b && C.SIGN_LORD[sign[a]] === b && C.SIGN_LORD[sign[b]] === a && retro[b] && !retro[a]) swapped[a] = b;
+    }); });
+    Object.keys(swapped).forEach(function (a) { retro[a] = true; });
+    return { chart: chart, N: N, sign: sign, retro: retro, dig: dig, gender: gender, exchangeRetro: swapped };
   }
   function rel(D, a, b) { var f = D.N.friendship[a]; if (!f) return 0; return has(f.friends, b) ? 1 : has(f.enemies, b) ? -1 : 0; }
   function at(D, s) { return C.GRAHAS.filter(function (n) { return D.sign[n] === s; }); }
 
-  /* Read a karaka from the planets around it (Rao's rules 1, 3, 4, 7, 8, 19, 20) */
+  /* Read a karaka from the planets around it (rules 1-9, 18-20 as numbered by Jagadeesan and Jothimani, IJCRME 7(2) 2022,
+     from R.G. Rao). Not implemented: rule 10 (the node axis), 11-17 (exchanges cancelling debility or combustion), 14
+     (a retrograde karaka also acts from the previous sign) - the report says so rather than guess. */
   function karaka(D, k) {
     var s = D.sign[k], around = [], score = 0, why = [];
     function look(off, label, weight) {
@@ -39,8 +47,13 @@
     }
     look(0, 'with it', 3); look(6, 'in the 7th from it', 3); look(1, 'in the 2nd from it', 2); look(11, 'in the 12th from it', 1);
     look(4, 'in the 5th from it (same direction)', 2); look(8, 'in the 9th from it (same direction)', 2);
+    // Tone thresholds and the weights above (7th and conjunction 3, 2nd 2, 12th 1, trines 2) are an engine choice
+    // following rule 7's order (the 7th most, then the 2nd and 12th); the rules give no numbers.
     var exalt = D.dig[k] === 'exalted', tone = score > 1 ? 'good' : score < -1 ? 'bad' : 'mixed';
-    if (exalt && !around.length) { tone = 'mixed'; why.push(k + ' is exalted but has no planets around it: it stays neutral (rule 8)'); }
+    var present = [0, 1, 4, 6, 8, 11].some(function (o) { return at(D, mod(s + o, 12)).some(function (n) { return n !== k; }); });
+    var foe = function (o) { return at(D, mod(s + o, 12)).some(function (n) { return n !== k && rel(D, k, n) < 0; }); };
+    if (exalt && !present) { tone = 'mixed'; why.push(k + ' is exalted but has no planets around it: it stays neutral (rule 8)'); }
+    else if (exalt && foe(1) && foe(11)) { tone = 'mixed'; why.push(k + ' is exalted but hemmed in by enemies in the 2nd and 12th: neither its full good nor harm (rule 5)'); }
     return { karaka: k, sign: s, around: around, score: score, tone: tone, why: why };
   }
 

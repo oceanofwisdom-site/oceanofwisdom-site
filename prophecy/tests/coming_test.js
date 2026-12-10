@@ -15,4 +15,7 @@ const Rs = Cm.all(Object.assign({ level: 'reserved' }, base));
 ok(Rs.every(w => !w.health || w.health.kind === 'care') && Rs.every(w => w.periods.every(p => p.pol !== '-' || p.text === 'a time for patience and care')), 'Reserved: gentle wording and health only as care');
 const all = JSON.stringify(W);
 ok(!/\b(death|die|captiv|imprison|widow)\w*/i.test(all), 'no death, captivity or imprisonment');
+// Phaladeepika XXVI: the nodes have no vedha (Rahu's would always fall on Ketu); the Sun never obstructs Saturn.
+const tr = W.reduce((a, w) => a.concat(w.transits), []);
+ok(tr.filter(t => t.planet === 'Rahu').every(t => !t.blocked.length) && tr.filter(t => t.planet === 'Saturn').every(t => t.blocked.indexOf('Sun') < 0), 'no vedha for Rahu; the Sun never obstructs Saturn (Phaladeepika XXVI.5)');
 console.log(fails ? fails + ' FAILED' : 'ALL PASSED'); process.exit(fails ? 1 : 0);

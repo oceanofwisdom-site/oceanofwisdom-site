@@ -306,6 +306,22 @@
   /* Sidereal longitudes of the nine grahas at an instant (ms). */
   function positionsAt(ms) { return siderealPositions(A.MakeTime(new Date(ms))).lon; }
 
+  /* Every change of the Moon's nakshatra between two instants, to the minute (a fast Moon can pass through a whole
+     nakshatra in a day, so there may be two). Used when the birth time is not known. */
+  function moonNakChanges(fromMs, toMs) {
+    var nk = function (ms) { return Math.floor(positionsAt(ms).Moon / NAK); }, out = [], t = fromMs, a = nk(t);
+    while (t < toMs) {
+      var t2 = Math.min(t + 3600000, toMs), b = nk(t2);
+      if (b !== a) {
+        var lo = t, hi = t2;
+        while (hi - lo > 60000) { var m = (lo + hi) / 2; if (nk(m) === a) lo = m; else hi = m; }
+        out.push({ at: hi, from: NAKS[a], to: NAKS[b] }); a = b;
+      }
+      t = t2;
+    }
+    return out;
+  }
+
   function currentPeriod(dasha, ms) {
     for (var i = 0; i < dasha.periods.length; i++) {
       var p = dasha.periods[i];
@@ -315,6 +331,6 @@
   }
 
   return { trueObliquity: trueObliquity, SIGNS: SIGNS, SIGN_LORD: SIGN_LORD, GRAHAS: GRAHAS, NAKS: NAKS, DASHA_ORDER: DASHA_ORDER, DASHA_YEARS: DASHA_YEARS, DASHA_YEAR_DAYS: YEAR_DAYS,
-    lahiri: lahiri, trueAyanamsa: trueAyanamsa, siderealPositions: siderealPositions, positionsAt: positionsAt, ascendant: ascendant, localToUtc: localToUtc, zoneOffsetMinutes: zoneOffsetMinutes, birthOffsetMinutes: birthOffsetMinutes, clockChange: clockChange, indiaRegion: indiaRegion,
+    lahiri: lahiri, trueAyanamsa: trueAyanamsa, siderealPositions: siderealPositions, positionsAt: positionsAt, moonNakChanges: moonNakChanges, ascendant: ascendant, localToUtc: localToUtc, zoneOffsetMinutes: zoneOffsetMinutes, birthOffsetMinutes: birthOffsetMinutes, clockChange: clockChange, indiaRegion: indiaRegion,
     nakshatraOf: nakshatraOf, dignity: dignity, EXALT: EXALT, MOOLA: MOOLA, OWN: OWN, FRIENDS: FRIENDS, ENEMIES: ENEMIES, NODE_DIGNITY: NODE_DIGNITY, vimshottari: vimshottari, panchanga: panchanga, chart: chart, currentPeriod: currentPeriod };
 });

@@ -5,7 +5,7 @@
      visit; the cached copy is used only offline.
    - Images and fonts: stale-while-revalidate.
    - The Prophecy Engine works offline: when a visitor opens it, the engine page asks this worker to keep
-     the engine's own files (pages, scripts, rules, city list, images: about 2 MB) in ENGINE_CACHE. Only
+     the engine's own files (pages, scripts, rules, city list, images: about 3 MB; the village lists are fetched when typed) in ENGINE_CACHE. Only
      the site's own files are kept; never anything a visitor types, and never photos (blob: and data:
      addresses are not handled here at all).
    Bump CACHE_VERSION to invalidate old caches on deploy. */

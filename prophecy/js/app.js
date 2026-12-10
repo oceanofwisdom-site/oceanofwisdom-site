@@ -153,6 +153,15 @@
       if (lagSet.length > 1) lagnaStable = false;
       notes.push(lagSet.length > 1 ? 'Your Lagna could be ' + lagSet.join(' or ') + ' within the time range you gave, so the houses may shift; everything else below is unaffected.' : 'Your Lagna stays ' + ch.ascendant.signName + ' across the whole time range you gave.');
       if (nakSet.length > 1) notes.push('The Moon changes nakshatra within your time range (' + nakSet.join(' / ') + '), which also changes the starting dasha.');
+      else { var dm = dashaSpread(lo, hi); if (dm >= 1) notes.push('Across your time range the dasha dates move by up to ' + dm + ' months, because the Moon keeps moving; read their start and end dates as that approximate.'); }
+    }
+    if (v.acc === 'unknown') {
+      // The day's first and last minute: does the Moon change sign or nakshatra, and how far do the dasha dates move?
+      var d0 = shifted(input, -12 * 3600000), d1 = shifted(input, (11 * 60 + 59) * 60000), m0 = d0.planets[1], m1 = d1.planets[1];
+      if (m0.sign !== m1.sign) notes.push('The Moon changed sign on this day (' + m0.signName + ' / ' + m1.signName + '), so even the Moon-sign houses below may be wrong; a birth time would settle it.');
+      var nc = C.moonNakChanges(d0.utcMs, d1.utcMs);
+      if (nc.length) notes.push('The Moon changed nakshatra on this day (' + [nc[0].from].concat(nc.map(function (c) { return c.to; })).join(', then ') + '), and the dasha sequence starts from that nakshatra: the periods below are for noon and may be wrong.');
+      else { var dy = Math.round(dashaSpread(d0, d1) / 12 * 10) / 10; notes.push('Without a birth time the dasha dates can be off by up to ' + dy + ' years (the Moon moves about 13° in a day); the order of the periods is right.'); }
     }
     // Bombay 1906-1955: two clocks ran side by side, so give the Lagna on the other one too.
     if (input.region === 'bombay' && input.clock === 'auto' && input.ghatikas == null && v.acc !== 'unknown' && input.y >= 1906 && input.y <= 1955) {
@@ -170,6 +179,8 @@
     if (v.acc === 'unknown') ch = moonChart(ch);
     return { chart: ch, notes: notes, lagnaStable: lagnaStable, varga: vg };
   }
+  // How far apart (months) two charts put the end of the first dasha, when both start from the same nakshatra.
+  function dashaSpread(a, b) { return Math.round(Math.abs(a.dasha.periods[0].end - b.dasha.periods[0].end) / (30.44 * 864e5)); }
   function shifted(input, ms) { return C.chart(Object.assign({}, input, { shiftMs: ms })); }
   function moonChart(ch) {
     var moon = ch.planets[1], ms = moon.sign;

@@ -125,5 +125,8 @@ const tropOf = (b, t) => { const v = A.RotateVector(A.Rotation_EQJ_ECT(t), A.Geo
 ok(C.dignity('Sun', 10) === 'exalted' && C.dignity('Sun', 190) === 'debilitated' && C.dignity('Sun', 125) === 'moolatrikona', 'Sun exalted in Aries, debilitated in Libra, moolatrikona Leo 0-20');
 ok(C.dignity('Moon', 32) === 'exalted' && C.dignity('Moon', 33.5) === 'moolatrikona' && C.dignity('Moon', 40) === 'moolatrikona' && C.dignity('Mercury', 164.9) === 'exalted' && C.dignity('Mercury', 165.5) === 'moolatrikona' && C.dignity('Mercury', 168) === 'moolatrikona' && C.dignity('Mercury', 175) === 'own sign', 'shared signs split by degree (BPHS 3.51-54): Moon in Taurus exalted in the first 3°, then moolatrikona; Mercury in Virgo exalted to 15°, moolatrikona 15°-20°, then own sign');
 
+// A fast Moon can cross a whole nakshatra in one day: both changes are found (1 July 1992, India).
+{ const b = Date.UTC(1992, 6, 1) - 330 * 6e4, ch = C.moonNakChanges(b, b + 86340000);
+  ok(ch.length === 2 && ch[0].to === 'Punarvasu' && ch[1].to === 'Pushya', `Moon nakshatra changes on 1 July 1992: ${ch.map(c => c.from + '>' + c.to).join(', ')}`); }
 console.log(fails ? fails + ' FAILED' : 'ALL PASSED');
 process.exit(fails ? 1 : 0);

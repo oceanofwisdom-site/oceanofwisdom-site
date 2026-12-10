@@ -51,6 +51,16 @@
   }
   function err(m) { var e = $('m-error'); e.textContent = m || ''; e.hidden = !m; }
 
+  // Every kuta is counted from the Moon's nakshatra, which changes on most days: with the birth time unknown, say
+  // whether it changed on this day and when, rather than present the noon Moon as certain.
+  function moonChange(p) {
+    var noon = chartOf({ date: p.date, time: '12:00', place: p.place }), mid = noon.utcMs - 12 * 3600000;   // local midnight
+    var ch = C.moonNakChanges(mid, mid + 86340000);
+    if (!ch.length) return null;
+    var hm = function (ms) { var m = Math.round((ms - mid) / 60000); return ('0' + Math.floor(m / 60)).slice(-2) + ':' + ('0' + m % 60).slice(-2); };
+    return ch.map(function (c) { return 'from ' + c.from + ' into ' + c.to + ' at about ' + hm(c.at); }).join(', then ');
+  }
+
   function chartOf(p) {
     var d = p.date.split('-'), t = p.time.split(':');
     // Old Indian clocks follow Lahiri's table by the state of the birthplace (calc.js birthOffsetMinutes).
@@ -84,6 +94,8 @@
       var host = h('div', 'pe-chart'); card.appendChild(host); cw.appendChild(card);
       V.render(host, x[1], 'south', 0);
       card.appendChild(h('p', 'pe-rd-note', 'Moon in ' + C.SIGNS[x[1].planets[1].sign] + ', ' + x[1].planets[1].nakshatra.name + ' pada ' + x[1].planets[1].nakshatra.pada + (x[0].unknown ? '' : ' · Lagna ' + C.SIGNS[x[1].ascendant.sign])));
+      var ch = x[0].unknown ? moonChange(x[0]) : null;
+      if (ch) card.appendChild(h('p', 'pe-rd-note warn', 'Birth time not known: on this day the Moon moved ' + ch + ' (local time). The matching below uses the noon Moon; a birth at another time of the day could change the result.'));
     });
     var body = $('mt-body'); body.innerHTML = '';
     if (purpose === 'marriage') marriage(A, B, level, R, body, a, b); else business(A, B, R, body, a, b);

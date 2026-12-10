@@ -25,7 +25,7 @@
           key: norm(r[0] + ' ' + r[1] + ' ' + aka.join(' ')) };
       });
       return cities;
-    });
+    }, function (e) { loading = null; throw e; });
     return loading;
   }
   // Towns: the name, any of its old names, or a word of its name or state starting with what was typed.
@@ -42,12 +42,13 @@
   // Villages: the file for the longest prefix of what was typed that has one.
   function villages(q) {
     var k = letters(q); if (k.length < 3) return Promise.resolve([]);
-    if (!vIndexLoading) vIndexLoading = getJSON(BASE + 'places/in/index.json').then(function (d) { vIndex = d; return d; });
+    // A failed fetch (offline) is forgotten, so the lists load once the connection is back.
+    if (!vIndexLoading) vIndexLoading = getJSON(BASE + 'places/in/index.json').then(function (d) { vIndex = d; return d; }, function (e) { vIndexLoading = null; throw e; });
     return vIndexLoading.then(function (I) {
       var file = null;
       for (var n = Math.min(k.length, 6); n >= 2 && !file; n--) if (I.files.indexOf(k.slice(0, n)) >= 0) file = k.slice(0, n);
       if (!file) return [];
-      if (!vFiles[file]) vFiles[file] = getJSON(BASE + 'places/in/' + file + '.json');
+      if (!vFiles[file]) vFiles[file] = getJSON(BASE + 'places/in/' + file + '.json').catch(function (e) { delete vFiles[file]; throw e; });
       return vFiles[file].then(function (rows) {
         var out = [];
         for (var i = 0; i < rows.length && out.length < SHOW; i++) {

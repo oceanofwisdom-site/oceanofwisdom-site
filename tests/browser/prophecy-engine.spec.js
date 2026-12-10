@@ -144,6 +144,26 @@ test('without an exact birth time the higher divisional charts are not read', as
   await makeReading(page, { acc: 'unknown', level: 'reserved' });
   await expect(page.locator('#pe-vg-areas article').first()).toContainText('Needs a birth time');
   await expect(page.locator('#lq-marriage-d9')).not.toContainText('Navamsa lagna');
+  // The dasha dates come from the Moon, which moves about 13 degrees in the day: the report says how far they can move.
+  await expect(page.locator('#pe-r-uncertain')).toContainText(/dasha dates can be off by up to [\d.]+ years|changed nakshatra on this day/);
+});
+
+test('the match report warns when an unknown birth time leaves the Moon\'s nakshatra open', async ({ page }) => {
+  test.setTimeout(120000);
+  await page.goto('/prophecy/match.html');
+  for (const [i, date, town] of [[0, '1992-07-01', 'Madurai'], [1, '1990-02-20', 'Chennai']]) {
+    await page.fill(`#m${i}-date`, date);
+    if (i === 0) await page.locator('label:has(#m0-unknown)').click();
+    await page.locator(`#m${i}-place`).pressSequentially(town, { delay: 30 });
+    await page.locator(`#m${i}-results button`).first().click();
+  }
+  await page.locator('label:has(#m-consent)').click();
+  await page.locator('label:has(input[name="level"][value="reserved"])').click();
+  await page.locator('#m-go').click();
+  await expect(page.locator('#mt-result')).toBeVisible({ timeout: 30000 });
+  // On that day the Moon passed Ardra > Punarvasu > Pushya: both changes are named.
+  await expect(page.locator('#mt-charts .pe-rd-note.warn')).toContainText(/Ardra into Punarvasu.*then from Punarvasu into Pushya/);
+  await expect(page.locator('#mt-charts .pe-rd-note.warn')).toHaveCount(1);
 });
 
 test('a reading saved on the phone is locked with the visitor\'s passcode', async ({ page }) => {
