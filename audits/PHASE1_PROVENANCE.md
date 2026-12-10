@@ -203,8 +203,8 @@ questions beyond the translators' own notes are not assessed.
 
 | Status | Compiled rules (reading.json) | Rules in the code | Total |
 |---|---|---|---|
-| VERIFIED | 717 | 36 | 753 |
-| DISPUTED | 6 | 11 | 17 |
+| VERIFIED | 717 | 37 | 754 |
+| DISPUTED | 6 | 10 | 16 |
 | UNVERIFIED | 0 | 1 | 1 |
 | UNSOURCED | 19 | 20 | 39 |
 | **all** | **742** | **68** | **810** |
@@ -228,7 +228,6 @@ predicts (death, loss) or a character verdict.
 | calc/vimshottari_balance | js/calc.js:188 | timing.json balance_rule (school-choice) | texts and practitioners differ (time v. arc); the visitor can switch |
 | calc/mean_node | js/calc.js:60 | foundation.json (school-choice) | Lahiri tabulates the mean node; many modern programs use the true node |
 | calc/bombay_time | js/calc.js:133 | owner's research, consistent with Lahiri | Lahiri does not tabulate Bombay time; the end date is the owner's research |
-| calc/ist_start | js/calc.js:139 | Raman (1 Jan 1906) v. Pillai (1 Jul 1906) | owner question since audit 1 |
 | reading/aspects | js/reading.js:54 | BPHS 26.2-5 | the nodes' aspects: BPHS gives none beyond the 7th; P.S. Sastri's note to Uttara Kalamrita gives 5/7/9/12 (not used) |
 | reading/raja_code | js/reading.js:221-260 | BPHS 34.2-7, 34.11-15 | evil houses fixed to 3/6/11 (the verse); the forms differ between Santhanam and the class notes - see yoga/raja |
 | jaimini/karakas | js/jaimini.js:24 | BPHS 32; Murthy | seven v. eight karakas (school-choice) |

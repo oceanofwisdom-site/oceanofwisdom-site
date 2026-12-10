@@ -315,8 +315,8 @@
     "ist_start": {
       "value": "1906-01-01",
       "options": {
-        "1906-01-01": "Raman, 110-Year Ephemeris",
-        "1906-07-01": "Swamikannu Pillai, An Indian Ephemeris"
+        "1906-01-01": "Raman, 110-Year Ephemeris p. viii and its time table ('introduced on 1-1-1906'); Lahiri, Tables of Ascendants p. v ('From 1906 A.D.'); timeinindia.in (modern) agrees. Owner's decision, 2026-12-10.",
+        "1906-07-01": "no source found: audit 1 attributed this date to Swamikannu Pillai, but the passage cannot be found in the local copy - kept only as an option"
       }
     },
     "bombay_time": {

@@ -111,7 +111,7 @@ Popular/modern (labelled): sade sati names; Ketu = past, Rahu = direction; 'karm
 each life area in its divisional chart (Rath); Lo Shu, Kua, destiny number.
 Ambiguous in the texts: 'evil house' in BPHS 34.15 (34.4 v 34.7); nodes in Sunapha/Anapha; the Moon in an angle
 cancelling Kemadruma; BPHS 15.3 '5th lord' (Santhanam) used for the 4th lord; Rahu's aspects per P.S. Sastri's note
-(not used); start of IST (Raman 1 Jan v Pillai 1 Jul 1906); clocks of princely states.
+(not used); start of IST (settled 2026-12-10: 1 Jan 1906, Raman and Lahiri; the '1 Jul (Pillai)' could not be found in the local copy and is withdrawn); clocks of princely states.
 
 ## 8. Follow-ups approved by the owner (2026-12-09)
 1. **BPHS 7.8** implemented (varga.js bphs7, report section 'What BPHS reads from the other divisions'): a house
