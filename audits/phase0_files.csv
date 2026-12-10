@@ -1,0 +1,2145 @@
+path,type,lines,bytes,served
+.github/workflows/browser-tests.yml,YAML,44,1297,no (excluded from site)
+.github/workflows/engine1-economic-playwright.yml,YAML,51,1477,no (excluded from site)
+.github/workflows/engine2-languages-playwright.yml,YAML,51,1511,no (excluded from site)
+.github/workflows/engine3-building-playwright.yml,YAML,49,1445,no (excluded from site)
+.github/workflows/open-image-browser-audit.yml,YAML,53,1947,no (excluded from site)
+.github/workflows/site-audit.yml,YAML,25,521,no (excluded from site)
+.github/workflows/three-engine-release-validation.yml,YAML,115,3166,no (excluded from site)
+.gitignore,git config,7,121,no (excluded from site)
+CNAME,none,1,22,yes
+GRAND_LAUNCH_PLAN.md,Markdown,93,9209,no (excluded from site)
+Logo files.zip,archive,,320172,no (excluded from site)
+Nakshatra_Knowledge_Library/.gitignore,git config,2,13,no (excluded from site)
+Nakshatra_Knowledge_Library/README.md,Markdown,28,1518,no (excluded from site)
+Nakshatra_Knowledge_Library/compiled_knowledge/00_Master_Predictive_Principles.md,Markdown,366,28275,no (excluded from site)
+Nakshatra_Knowledge_Library/compiled_knowledge/01_Nakshatras_01_to_07.md,Markdown,467,38371,no (excluded from site)
+Nakshatra_Knowledge_Library/compiled_knowledge/02_Nakshatras_08_to_14.md,Markdown,467,37482,no (excluded from site)
+Nakshatra_Knowledge_Library/compiled_knowledge/03_Nakshatras_15_to_21.md,Markdown,466,37765,no (excluded from site)
+Nakshatra_Knowledge_Library/compiled_knowledge/04_Nakshatras_22_to_27.md,Markdown,397,31471,no (excluded from site)
+Nakshatra_Knowledge_Library/tools/__pycache__/nak_data.cpython-313.pyc,Python bytecode,,58364,no (excluded from site)
+Nakshatra_Knowledge_Library/tools/__pycache__/nak_render.cpython-313.pyc,Python bytecode,,14703,no (excluded from site)
+Nakshatra_Knowledge_Library/tools/nak_data.py,Python,456,59098,no (excluded from site)
+Nakshatra_Knowledge_Library/tools/nak_json.py,Python,96,4937,no (excluded from site)
+Nakshatra_Knowledge_Library/tools/nak_render.py,Python,142,8282,no (excluded from site)
+PREDEPLOYMENT-CHECKLIST.md,Markdown,105,14323,no (excluded from site)
+README.md,Markdown,48,3564,no (excluded from site)
+_config.yml,YAML,27,753,no (excluded from site)
+about.html,HTML,79,8169,yes
+ads.txt,text,2,59,yes
+am-i-connected.html,HTML,632,210895,yes
+ancient-cosmology.html,HTML,190,24196,yes
+ancient-indian-tools.html,HTML,22,939,yes
+ancient-indian-wisdom.html,HTML,22,939,yes
+ancient-solutions.html,HTML,22,939,yes
+ancient-water-engineering.html,HTML,189,24363,yes
+ancient-world-tools.html,HTML,22,939,yes
+ancient-world-wisdom.html,HTML,22,939,yes
+architectural-marvels.html,HTML,28,37419,yes
+assets/audio/world-music/afghan-rubab.mp3,audio,,1200946,yes
+assets/audio/world-music/aloha-oe-hawaiian-guitar.mp3,audio,,1200946,yes
+assets/audio/world-music/arirang-army-strings.mp3,audio,,1304391,yes
+assets/audio/world-music/armenian-duduk.mp3,audio,,1001893,yes
+assets/audio/world-music/carnatic-flute-mayamalavagowla.mp3,audio,,470249,yes
+assets/audio/world-music/coventry-carol-army-band.mp3,audio,,1200946,yes
+assets/audio/world-music/danny-boy-tin-whistle.mp3,audio,,1065214,yes
+assets/audio/world-music/didgeridoo.mp3,audio,,458337,yes
+assets/audio/world-music/erhu-erquan-yingyue.mp3,audio,,800644,yes
+assets/audio/world-music/gayageum-folk-song.mp3,audio,,542660,yes
+assets/audio/world-music/gayatri-mantra.mp3,audio,,177676,yes
+assets/audio/world-music/ghana-drumming.mp3,audio,,1200946,yes
+assets/audio/world-music/god-rest-edison.mp3,audio,,1320691,yes
+assets/audio/world-music/husseyni-saz-semaisi.mp3,audio,,720605,yes
+assets/audio/world-music/jingle-bells-usaf.mp3,audio,,1595099,yes
+assets/audio/world-music/kalamatiano-1924.mp3,audio,,760520,yes
+assets/audio/world-music/kanun-turkish.mp3,audio,,525106,yes
+assets/audio/world-music/koto-performance.mp3,audio,,357713,yes
+assets/audio/world-music/mohan-veena-vande-mataram.mp3,audio,,1140760,yes
+assets/audio/world-music/mool-mantar.mp3,audio,,173497,yes
+assets/audio/world-music/mozart-rondo-alla-turca.mp3,audio,,2148877,yes
+assets/audio/world-music/nadaswaram-temple.mp3,audio,,1080887,yes
+assets/audio/world-music/native-american-flute.mp3,audio,,493759,yes
+assets/audio/world-music/nepali-sarangi.mp3,audio,,275584,yes
+assets/audio/world-music/qanun-arabic.mp3,audio,,935437,yes
+assets/audio/world-music/recuerdos-alhambra.mp3,audio,,1320691,yes
+assets/audio/world-music/samba-batucada.mp3,audio,,1200946,yes
+assets/audio/world-music/samba-de-fato-1932.mp3,audio,,1200946,yes
+assets/audio/world-music/scotland-the-brave-pipes.mp3,audio,,1068975,yes
+assets/audio/world-music/shakuhachi-shika-no-tone.mp3,audio,,1200946,yes
+assets/audio/world-music/siku-andes.mp3,audio,,1064624,yes
+assets/audio/world-music/silent-night-music-box.mp3,audio,,458336,yes
+assets/audio/world-music/sitar-imdad-khan-1904.mp3,audio,,1080887,yes
+assets/audio/world-music/sly-mongoose-1923.mp3,audio,,1201119,yes
+assets/audio/world-music/tango-gaucha-manuela-1912.mp3,audio,,1200946,yes
+assets/audio/world-music/tuvan-throat-singing.mp3,audio,,311320,yes
+assets/audio/world-music/veena-nilotpala-nayike.mp3,audio,,1080887,yes
+assets/audio/world-music/verdiales-flamenco.mp3,audio,,1140760,yes
+assets/audio/world-music/volga-boatmen-chaliapin.mp3,audio,,1320691,yes
+assets/bihu-dance-illustration.svg,SVG,26,2722,yes
+assets/durga-puja-illustration.svg,SVG,17,2211,yes
+assets/gaia-cover.jpg,image,,131148,yes
+assets/open-images/5th-to-6th-century-bower-manuscript-sanskrit-early-gupt-e436af1f65.jpg,image,,285377,yes
+assets/open-images/828-ce-paramesvaratantra-sanskrit-palm-leaf-manuscipt-l-a89112c401.jpg,image,,286030,yes
+assets/open-images/a-jain-ritual-offerings-and-puja-recital-at-a-temple-wo-c770294d22.jpg,image,,254364,yes
+assets/open-images/a-palm-leaf-sanskrit-manuscript-in-brahmi-script-from-m-d90230fc15.jpg,image,,171809,yes
+assets/open-images/a-sattriya-dancer-performing-the-dance-form-in-assam-in-1599b4268d.jpg,image,,243801,yes
+assets/open-images/archeological-ruins-of-nalanda-mahavihara-ab45a25e08.jpg,image,,492136,yes
+assets/open-images/assamese-traditional-dress-mekhela-sador-4746d1b3cd.jpg,image,,127079,yes
+assets/open-images/balafon-mamadou-diabate.jpg,image,,66450,yes
+assets/open-images/bandoneon-buenos-aires.jpg,image,,111839,yes
+assets/open-images/bathukamma-festival-d31b2c74d6.jpg,image,,178880,yes
+assets/open-images/bete-giyorgis-lalibela-db676d8d74.jpg,image,,254919,yes
+assets/open-images/brihadisvara-temple-thanjavur-8eaa4702d3.jpg,image,,445749,yes
+assets/open-images/cambodia-2638b---angkor-wat-bfc7c55b87.jpg,image,,459111,yes
+assets/open-images/chichen-itza-el-castillo-c3ef39e89d.jpg,image,,284493,yes
+assets/open-images/credits.json,JSON data,695,35225,yes
+assets/open-images/dholavira-archaeological-site-185d6c7f7f.jpg,image,,453135,yes
+assets/open-images/didgeridoo-sydney.jpg,image,,83615,yes
+assets/open-images/duduk-yerevan.jpg,image,,211767,yes
+assets/open-images/durga-puja-pandal---chetla-agrani-club---kolkata-2015-1-a0b6bea268.jpg,image,,313074,yes
+assets/open-images/durga-puja-pandal-in-west-bengal-8d16bdcd39.jpg,image,,284929,yes
+assets/open-images/dutar-met-museum.jpg,image,,55580,yes
+assets/open-images/english-handbells-whitechapel.jpg,image,,52867,yes
+assets/open-images/epidaurustheater-71e5ff5cf5.jpg,image,,451780,yes
+assets/open-images/erhu-player.jpg,image,,45395,yes
+assets/open-images/fujian-tulou-aab4ef65ec.jpg,image,,531017,yes
+assets/open-images/ganesh-chaturthi-festival-large-scale-production-of-sta-b3725a3fc3.jpg,image,,473113,yes
+assets/open-images/gayageum-musician-seoul.jpg,image,,62013,yes
+assets/open-images/golconda-fort-in-hyderabad-2424e66528.jpg,image,,176649,yes
+assets/open-images/golden-temple-harmandir-sahib-amritsar-ceaf864342.jpg,image,,273419,yes
+assets/open-images/great-pyramid-of-giza-1b70914985.jpg,image,,279635,yes
+assets/open-images/great-zimbabwe-aa5d920f2b.jpg,image,,412311,yes
+assets/open-images/hawa-mahal-jaipur-a4280a3699.jpg,image,,406562,yes
+assets/open-images/highland-piper.jpg,image,,267869,yes
+assets/open-images/hoysaleswara-temple-at-halebidu-5ebf231b1d.jpg,image,,282718,yes
+assets/open-images/huun-huur-tu-igil.jpg,image,,62264,yes
+assets/open-images/ilkal-saree-c6ca0e6fe8.jpg,image,,143621,yes
+assets/open-images/irish-low-whistles.jpg,image,,15938,yes
+assets/open-images/kailasa-temple-ellora-94bb543b74.jpg,image,,501560,yes
+assets/open-images/kemence-galata-mevlevihanesi.jpg,image,,181299,yes
+assets/open-images/kona-hawaiian-guitar.jpg,image,,88145,yes
+assets/open-images/konark-sun-temple-in-odisha-33a2f7c0d2.jpg,image,,649564,yes
+assets/open-images/koto-fumie-hihara.jpg,image,,74380,yes
+assets/open-images/lump-of-raw-lapis-lazuli-fad8a112cb.jpg,image,,191412,yes
+assets/open-images/machu-picchu-per-7015c17c15.jpg,image,,396642,yes
+assets/open-images/modhera-sun-temple-sculpture-d05021f0ac.jpg,image,,580487,yes
+assets/open-images/mozart-portrait-krafft.jpg,image,,76519,yes
+assets/open-images/mysore-dasara-procession-1e167fbd5c.jpg,image,,257187,yes
+assets/open-images/mysore-silk-saree-9f351647e4.jpg,image,,403593,yes
+assets/open-images/native-american-flute-two-crows.jpg,image,,74206,yes
+assets/open-images/natural-ultramarine-pigment-16efe1541c.jpg,image,,72537,yes
+assets/open-images/odia-palm-leaf-manuscript-aa49b8b088.jpg,image,,408981,yes
+assets/open-images/onam-pookalam-609b288ce6.jpg,image,,312117,yes
+assets/open-images/palm-leaf-manuscript-ancient-and-medieval-tamil-literat-b68fd6b32d.jpg,image,,291544,yes
+assets/open-images/pantheon-rome---dome-8a817e5b60.jpg,image,,539495,yes
+assets/open-images/persepolis-of-iran-2070cdc0af.jpg,image,,274154,yes
+assets/open-images/petra-treasury-3a82a408ff.jpg,image,,372704,yes
+assets/open-images/pochampalli-ikat-saree-8d59a64beb.jpg,image,,523637,yes
+assets/open-images/pongal-festival-ab4cb084ac.jpg,image,,574937,yes
+assets/open-images/pongal-festival-cdd9a90ec1.jpg,image,,574937,yes
+assets/open-images/pontdugard-6a5e5ae704.jpg,image,,295342,yes
+assets/open-images/puri-ratha-yatra-197c59840a.jpg,image,,423091,yes
+assets/open-images/qanun-cairo-osaka-museum.jpg,image,,75582,yes
+assets/open-images/ranakpur-jain-temple-rajasthan-348326c520.jpg,image,,504197,yes
+assets/open-images/repin-volga-barge-haulers.jpg,image,,68153,yes
+assets/open-images/samba-sapucai-parade.jpg,image,,49529,yes
+assets/open-images/sambalpuri-saree-65c7911523.jpg,image,,286489,yes
+assets/open-images/saraswati-veena-bangalore-museum.jpg,image,,92200,yes
+assets/open-images/siku-panpipes.jpg,image,,109008,yes
+assets/open-images/silk-saree-on-the-making-at-kanchipuram-7642281054-5c9a57dfbf.jpg,image,,108003,yes
+assets/open-images/sitar-met-museum.jpg,image,,80645,yes
+assets/open-images/temple-of-heaven-03d0fbc9bb.jpg,image,,474865,yes
+assets/open-images/teotihuacan---pyramid-of-the-sun-ebab9aeb03.jpg,image,,428340,yes
+assets/open-images/the-great-stupa-at-sanchi-b304de2165.jpg,image,,369934,yes
+assets/open-images/torres-guitar-barcelona.jpg,image,,93998,yes
+assets/open-images/tutankhamun-8078d1a677.jpg,image,,300521,yes
+assets/open-images/vedas-palm-leaf-manuscript-tamil-grantha-script-sanskri-3b50cf8e9e.jpg,image,,453157,yes
+assets/open-images/vesak-in-singapore-e52a9a431a.jpg,image,,412860,yes
+assets/open-images/vittala-temple-complex-hampi-657d9830e8.jpg,image,,522896,yes
+assets/sky/astronomy.browser.min.js,JavaScript,259,116424,yes
+assets/sky/planets.css,CSS,67,6315,yes
+assets/sky/planets/jupiter-card.webp,image,,21156,yes
+assets/sky/planets/jupiter-surface.webp,image,,7920,yes
+assets/sky/planets/jupiter.webp,image,,8370,yes
+assets/sky/planets/ketu-card.webp,image,,24764,yes
+assets/sky/planets/ketu.webp,image,,24320,yes
+assets/sky/planets/mars-card.webp,image,,16802,yes
+assets/sky/planets/mars-surface.webp,image,,6926,yes
+assets/sky/planets/mars.webp,image,,8492,yes
+assets/sky/planets/mercury-card.webp,image,,28592,yes
+assets/sky/planets/mercury-surface.webp,image,,11264,yes
+assets/sky/planets/mercury.webp,image,,11246,yes
+assets/sky/planets/moon-card.webp,image,,24310,yes
+assets/sky/planets/moon-surface.webp,image,,10162,yes
+assets/sky/planets/moon.webp,image,,11082,yes
+assets/sky/planets/rahu-card.webp,image,,22250,yes
+assets/sky/planets/rahu.webp,image,,31636,yes
+assets/sky/planets/saturn-card.webp,image,,9260,yes
+assets/sky/planets/saturn-surface.webp,image,,1902,yes
+assets/sky/planets/saturn-whole.webp,image,,15588,yes
+assets/sky/planets/sun-card.webp,image,,29368,yes
+assets/sky/planets/sun-corona.webp,image,,23818,yes
+assets/sky/planets/sun-surface.webp,image,,12666,yes
+assets/sky/planets/sun.webp,image,,13556,yes
+assets/sky/planets/surface-aspect.json,JSON data,1,99,yes
+assets/sky/planets/venus-card.webp,image,,8604,yes
+assets/sky/planets/venus-surface.webp,image,,3200,yes
+assets/sky/planets/venus.webp,image,,5782,yes
+assets/vendor/mediapipe/LICENSE.txt,text,219,12331,yes
+assets/vendor/mediapipe/NOTICE.txt,text,26003,1363782,yes
+assets/vendor/mediapipe/README.txt,text,7,545,yes
+assets/vendor/mediapipe/face_landmarker.task,ML model (binary),,3758596,yes
+assets/vendor/mediapipe/vision_bundle.mjs,JavaScript (module),2,155762,yes
+assets/vendor/mediapipe/wasm/vision_wasm_internal.js,JavaScript,9163,336957,yes
+assets/vendor/mediapipe/wasm/vision_wasm_internal.wasm,WebAssembly,,14936533,yes
+audits/repository-content-inventory-2026-11.md,Markdown,296,25059,no (excluded from site)
+banner.png,image,,1267908,yes
+banner.png.png,image,,2369317,yes
+buddhism.html,HTML,108,14372,yes
+calendar/index.html,HTML,591,90055,yes
+christianity.html,HTML,77,10131,yes
+classical-languages.html,HTML,49,16124,yes
+classical-languages/assamese.html,HTML,48,8244,yes
+classical-languages/atlas.css,CSS,7,3357,yes
+classical-languages/bengali.html,HTML,27,8114,yes
+classical-languages/connections.html,HTML,26,6417,yes
+classical-languages/culture/assamese.html,HTML,24,7269,yes
+classical-languages/culture/bengali.html,HTML,24,7158,yes
+classical-languages/culture/kannada.html,HTML,25,7894,yes
+classical-languages/culture/malayalam.html,HTML,24,7256,yes
+classical-languages/culture/marathi.html,HTML,24,7409,yes
+classical-languages/culture/odia.html,HTML,24,7187,yes
+classical-languages/culture/pali.html,HTML,24,7280,yes
+classical-languages/culture/prakrit.html,HTML,24,7552,yes
+classical-languages/culture/sanskrit.html,HTML,25,8160,yes
+classical-languages/culture/tamil.html,HTML,25,7823,yes
+classical-languages/culture/telugu.html,HTML,25,7966,yes
+classical-languages/kannada.html,HTML,27,8063,yes
+classical-languages/malayalam.html,HTML,27,8236,yes
+classical-languages/marathi.html,HTML,27,7935,yes
+classical-languages/odia.html,HTML,27,8586,yes
+classical-languages/pali.html,HTML,27,8094,yes
+classical-languages/prakrit.html,HTML,27,8318,yes
+classical-languages/sanskrit.html,HTML,27,9057,yes
+classical-languages/tamil.html,HTML,27,8747,yes
+classical-languages/telugu.html,HTML,27,7911,yes
+classical-languages/translator.html,HTML,62,15917,yes
+compassion-across-traditions.html,HTML,22,948,yes
+contact.html,HTML,124,8214,yes
+cultures-of-the-world.html,HTML,172,21865,yes
+editorial-policy.html,HTML,16,924,yes
+environmental-industrial-microbiology.html,HTML,893,90657,yes
+explore.html,HTML,22,909,yes
+favicon.png,image,,10577,yes
+finding-inner-peace.html,HTML,22,963,yes
+forgotten-books.html,HTML,22,981,yes
+googlefc697bcb5c73cf72.html,HTML,1,53,yes
+healing-traditions.html,HTML,777,94550,yes
+hinduism.html,HTML,3149,324281,yes
+i-am-that.html,HTML,827,186484,yes
+icons/apple-touch-icon.png,image,,51329,yes
+icons/icon-192.png,image,,77541,yes
+icons/icon-512.png,image,,450360,yes
+icons/maskable-192.png,image,,48352,yes
+icons/maskable-512.png,image,,293591,yes
+image-credits.html,HTML,5,38976,yes
+images/prophecy/sri-yantra.jpg,image,,110184,yes
+index.html,HTML,344,27418,yes
+indian-classic-wisdom-literature.html,HTML,22,948,yes
+indian-philosophies.html,HTML,22,948,yes
+islam.html,HTML,79,9959,yes
+jainism.html,HTML,87,10743,yes
+jyotish/books.html,HTML,723,65587,yes
+jyotish/dashas.html,HTML,126,24311,yes
+jyotish/guide.css,CSS,53,3656,yes
+jyotish/health.html,HTML,87,18774,yes
+jyotish/houses.html,HTML,122,31040,yes
+jyotish/index.html,HTML,110,37841,yes
+jyotish/jaimini.html,HTML,101,20390,yes
+jyotish/kp.html,HTML,119,16811,yes
+jyotish/longevity-maraka.html,HTML,103,15006,yes
+jyotish/matching.html,HTML,116,13052,yes
+jyotish/muhurta.html,HTML,125,15004,yes
+jyotish/nadi.html,HTML,107,20451,yes
+jyotish/planets.html,HTML,144,37510,yes
+jyotish/remedies.html,HTML,85,13121,yes
+jyotish/sources.html,HTML,116,12300,yes
+jyotish/transits.html,HTML,113,22167,yes
+jyotish/yogas.html,HTML,122,19316,yes
+language-buttons.css,CSS,82,3423,yes
+lapis-lazuli.html,HTML,67,20027,yes
+library/arts-culture.html,HTML,22,987,yes
+library/astronomy-science.html,HTML,22,975,yes
+library/civilizations-history.html,HTML,22,987,yes
+library/earth-ecology.html,HTML,22,999,yes
+library/index.html,HTML,22,909,yes
+library/mathematics-history.html,HTML,22,939,yes
+library/philosophy-traditions.html,HTML,22,948,yes
+library/research-methods.html,HTML,22,939,yes
+library/texts-manuscripts.html,HTML,22,981,yes
+logo (1).png,image,,262432,yes
+logo-nav.png,image,,21843,yes
+logo.png,image,,287335,yes
+lost-knowledge.html,HTML,22,939,yes
+manifest.webmanifest,Web manifest,21,872,yes
+metallurgy-minerals.html,HTML,725,85209,yes
+methodology.html,HTML,16,924,yes
+millennial-building-simulator.html,HTML,464,40757,yes
+ocean-global.css,CSS,411,39931,yes
+ocean-global.js,JavaScript,180,22606,yes
+ocean-of-wisdom-home-banner.svg,SVG,26,2389,yes
+ocean-wisdom-hero.svg,SVG,43,4497,yes
+ocean-wisdom-hero.webp,image,,133264,yes
+ocean-wisdom-logo.png,image,,69370,yes
+offline.html,HTML,37,1529,yes
+oow-translate.js,JavaScript,115,6122,yes
+oow-visitors.js,JavaScript,74,3287,yes
+open-access-library.html,HTML,22,909,yes
+open-access-research.html,HTML,22,909,yes
+owl-guide.js,JavaScript,1247,158141,yes
+package.json,JSON data,12,229,no (excluded from site)
+path-to-liberation.html,HTML,22,951,yes
+playwright.config.js,JavaScript,30,1174,no (excluded from site)
+privacy.html,HTML,87,8977,yes
+prophecy/backtest/.gitignore,git config,4,25,no (excluded from site)
+prophecy/backtest/PILOT_REPORT.md,Markdown,41,3423,no (excluded from site)
+prophecy/backtest/PROTOCOL.md,Markdown,42,3982,no (excluded from site)
+prophecy/backtest/PROTOCOL_V2.md,Markdown,42,5262,no (excluded from site)
+prophecy/backtest/PROTOCOL_V3.md,Markdown,43,2762,no (excluded from site)
+prophecy/backtest/REPORT_V2.md,Markdown,49,4860,no (excluded from site)
+prophecy/backtest/REPORT_V3.md,Markdown,53,3494,no (excluded from site)
+prophecy/backtest/adb_parse.py,Python,68,2663,no (excluded from site)
+prophecy/backtest/build_v2.py,Python,104,4420,no (excluded from site)
+prophecy/backtest/chart.py,Python,138,5542,no (excluded from site)
+prophecy/backtest/dataset_v2.json,JSON data,2675,48905,no (excluded from site)
+prophecy/backtest/dataset_v2_skipped.json,JSON data,10,244,no (excluded from site)
+prophecy/backtest/jaimini.py,Python,122,4727,no (excluded from site)
+prophecy/backtest/kp.py,Python,99,3226,no (excluded from site)
+prophecy/backtest/pilot_data.json,JSON data,206,5186,no (excluded from site)
+prophecy/backtest/pilot_excluded.json,JSON data,9,288,no (excluded from site)
+prophecy/backtest/requirements.txt,text,2,11,no (excluded from site)
+prophecy/backtest/results_library.json,JSON data,352,6496,no (excluded from site)
+prophecy/backtest/results_strict.json,JSON data,352,6514,no (excluded from site)
+prophecy/backtest/results_v2.json,JSON data,8741,139397,no (excluded from site)
+prophecy/backtest/results_v3.json,JSON data,8594,137646,no (excluded from site)
+prophecy/backtest/results_v3_rerun_2026-12-10.json,JSON data,8594,137645,no (excluded from site)
+prophecy/backtest/run_pilot.py,Python,187,6961,no (excluded from site)
+prophecy/backtest/run_v2.py,Python,213,8751,no (excluded from site)
+prophecy/backtest/run_v3.js,JavaScript,84,5447,no (excluded from site)
+prophecy/backtest/validate.py,Python,26,1307,no (excluded from site)
+prophecy/backtest/varga.py,Python,73,3419,no (excluded from site)
+prophecy/data/cities.json,JSON data,1,1249848,yes
+prophecy/data/places/in/a_.json,JSON data,1,33,yes
+prophecy/data/places/in/aa.json,JSON data,1,40,yes
+prophecy/data/places/in/ab.json,JSON data,1,22067,yes
+prophecy/data/places/in/ac.json,JSON data,1,18901,yes
+prophecy/data/places/in/ad.json,JSON data,1,43525,yes
+prophecy/data/places/in/ae.json,JSON data,1,256,yes
+prophecy/data/places/in/af.json,JSON data,1,2305,yes
+prophecy/data/places/in/ag.json,JSON data,1,32475,yes
+prophecy/data/places/in/ah.json,JSON data,1,42365,yes
+prophecy/data/places/in/ai.json,JSON data,1,22265,yes
+prophecy/data/places/in/aj.json,JSON data,1,20203,yes
+prophecy/data/places/in/ak.json,JSON data,1,48095,yes
+prophecy/data/places/in/al.json,JSON data,1,101496,yes
+prophecy/data/places/in/ama.json,JSON data,1,37048,yes
+prophecy/data/places/in/amb.json,JSON data,1,35324,yes
+prophecy/data/places/in/amc.json,JSON data,1,396,yes
+prophecy/data/places/in/amd.json,JSON data,1,5345,yes
+prophecy/data/places/in/ame.json,JSON data,1,3187,yes
+prophecy/data/places/in/amg.json,JSON data,1,3953,yes
+prophecy/data/places/in/amh.json,JSON data,1,1919,yes
+prophecy/data/places/in/ami.json,JSON data,1,10672,yes
+prophecy/data/places/in/amj.json,JSON data,1,2559,yes
+prophecy/data/places/in/amk.json,JSON data,1,3382,yes
+prophecy/data/places/in/aml.json,JSON data,1,10538,yes
+prophecy/data/places/in/amm.json,JSON data,1,10850,yes
+prophecy/data/places/in/amn.json,JSON data,1,1368,yes
+prophecy/data/places/in/amo.json,JSON data,1,4843,yes
+prophecy/data/places/in/amp.json,JSON data,1,1224,yes
+prophecy/data/places/in/amr.json,JSON data,1,11211,yes
+prophecy/data/places/in/ams.json,JSON data,1,1241,yes
+prophecy/data/places/in/amt.json,JSON data,1,2499,yes
+prophecy/data/places/in/amu.json,JSON data,1,2621,yes
+prophecy/data/places/in/amv.json,JSON data,1,37,yes
+prophecy/data/places/in/amw.json,JSON data,1,3426,yes
+prophecy/data/places/in/amy.json,JSON data,1,39,yes
+prophecy/data/places/in/an.json,JSON data,1,121589,yes
+prophecy/data/places/in/ao.json,JSON data,1,1346,yes
+prophecy/data/places/in/ap.json,JSON data,1,12347,yes
+prophecy/data/places/in/aq.json,JSON data,1,281,yes
+prophecy/data/places/in/ar.json,JSON data,1,100376,yes
+prophecy/data/places/in/as.json,JSON data,1,50201,yes
+prophecy/data/places/in/at.json,JSON data,1,47583,yes
+prophecy/data/places/in/au.json,JSON data,1,22420,yes
+prophecy/data/places/in/av.json,JSON data,1,11518,yes
+prophecy/data/places/in/aw.json,JSON data,1,4366,yes
+prophecy/data/places/in/ay.json,JSON data,1,17135,yes
+prophecy/data/places/in/az.json,JSON data,1,7616,yes
+prophecy/data/places/in/baa.json,JSON data,1,142,yes
+prophecy/data/places/in/bab.json,JSON data,1,38088,yes
+prophecy/data/places/in/bac.json,JSON data,1,13606,yes
+prophecy/data/places/in/bad.json,JSON data,1,64923,yes
+prophecy/data/places/in/bae.json,JSON data,1,286,yes
+prophecy/data/places/in/baf.json,JSON data,1,311,yes
+prophecy/data/places/in/bag.json,JSON data,1,84766,yes
+prophecy/data/places/in/bah.json,JSON data,1,74318,yes
+prophecy/data/places/in/bai.json,JSON data,1,60387,yes
+prophecy/data/places/in/baj.json,JSON data,1,22208,yes
+prophecy/data/places/in/bak.json,JSON data,1,38545,yes
+prophecy/data/places/in/bal.json,JSON data,1,126014,yes
+prophecy/data/places/in/bam.json,JSON data,1,48501,yes
+prophecy/data/places/in/ban.json,JSON data,1,823,yes
+prophecy/data/places/in/bana.json,JSON data,1,16391,yes
+prophecy/data/places/in/banb.json,JSON data,1,2733,yes
+prophecy/data/places/in/banc.json,JSON data,1,1224,yes
+prophecy/data/places/in/band.json,JSON data,1,53678,yes
+prophecy/data/places/in/bane.json,JSON data,1,3056,yes
+prophecy/data/places/in/bang.json,JSON data,1,22246,yes
+prophecy/data/places/in/banh.json,JSON data,1,2687,yes
+prophecy/data/places/in/bani.json,JSON data,1,11676,yes
+prophecy/data/places/in/banj.json,JSON data,1,17499,yes
+prophecy/data/places/in/bank.json,JSON data,1,21667,yes
+prophecy/data/places/in/banl.json,JSON data,1,263,yes
+prophecy/data/places/in/banm.json,JSON data,1,976,yes
+prophecy/data/places/in/bann.json,JSON data,1,3961,yes
+prophecy/data/places/in/bano.json,JSON data,1,3414,yes
+prophecy/data/places/in/banp.json,JSON data,1,4918,yes
+prophecy/data/places/in/banr.json,JSON data,1,2076,yes
+prophecy/data/places/in/bans.json,JSON data,1,20427,yes
+prophecy/data/places/in/bant.json,JSON data,1,4874,yes
+prophecy/data/places/in/banu.json,JSON data,1,2018,yes
+prophecy/data/places/in/banv.json,JSON data,1,149,yes
+prophecy/data/places/in/banw.json,JSON data,1,4673,yes
+prophecy/data/places/in/bany.json,JSON data,1,459,yes
+prophecy/data/places/in/banz.json,JSON data,1,151,yes
+prophecy/data/places/in/bao.json,JSON data,1,2412,yes
+prophecy/data/places/in/bap.json,JSON data,1,4584,yes
+prophecy/data/places/in/baq.json,JSON data,1,1583,yes
+prophecy/data/places/in/bar.json,JSON data,1,906,yes
+prophecy/data/places/in/bara.json,JSON data,1,89913,yes
+prophecy/data/places/in/barb.json,JSON data,1,9033,yes
+prophecy/data/places/in/barc.json,JSON data,1,2218,yes
+prophecy/data/places/in/bard.json,JSON data,1,12571,yes
+prophecy/data/places/in/bare.json,JSON data,1,14181,yes
+prophecy/data/places/in/barf.json,JSON data,1,37,yes
+prophecy/data/places/in/barg.json,JSON data,1,19504,yes
+prophecy/data/places/in/barh.json,JSON data,1,24353,yes
+prophecy/data/places/in/bari.json,JSON data,1,27583,yes
+prophecy/data/places/in/barj.json,JSON data,1,2865,yes
+prophecy/data/places/in/bark.json,JSON data,1,24813,yes
+prophecy/data/places/in/barl.json,JSON data,1,2940,yes
+prophecy/data/places/in/barm.json,JSON data,1,4824,yes
+prophecy/data/places/in/barn.json,JSON data,1,5333,yes
+prophecy/data/places/in/baro.json,JSON data,1,13866,yes
+prophecy/data/places/in/barp.json,JSON data,1,4639,yes
+prophecy/data/places/in/barr.json,JSON data,1,3070,yes
+prophecy/data/places/in/bars.json,JSON data,1,7575,yes
+prophecy/data/places/in/bart.json,JSON data,1,10652,yes
+prophecy/data/places/in/baru.json,JSON data,1,9657,yes
+prophecy/data/places/in/barv.json,JSON data,1,118,yes
+prophecy/data/places/in/barw.json,JSON data,1,18595,yes
+prophecy/data/places/in/bary.json,JSON data,1,971,yes
+prophecy/data/places/in/barz.json,JSON data,1,151,yes
+prophecy/data/places/in/bas.json,JSON data,1,94699,yes
+prophecy/data/places/in/bat.json,JSON data,1,33515,yes
+prophecy/data/places/in/bau.json,JSON data,1,11380,yes
+prophecy/data/places/in/bav.json,JSON data,1,2391,yes
+prophecy/data/places/in/baw.json,JSON data,1,4932,yes
+prophecy/data/places/in/bay.json,JSON data,1,3870,yes
+prophecy/data/places/in/baz.json,JSON data,1,12256,yes
+prophecy/data/places/in/bb.json,JSON data,1,82,yes
+prophecy/data/places/in/bc.json,JSON data,1,82,yes
+prophecy/data/places/in/bd.json,JSON data,1,43,yes
+prophecy/data/places/in/be.json,JSON data,1,95,yes
+prophecy/data/places/in/bea.json,JSON data,1,480,yes
+prophecy/data/places/in/beb.json,JSON data,1,493,yes
+prophecy/data/places/in/bec.json,JSON data,1,1257,yes
+prophecy/data/places/in/bed.json,JSON data,1,8581,yes
+prophecy/data/places/in/bee.json,JSON data,1,247,yes
+prophecy/data/places/in/beg.json,JSON data,1,7236,yes
+prophecy/data/places/in/beh.json,JSON data,1,14312,yes
+prophecy/data/places/in/bei.json,JSON data,1,238,yes
+prophecy/data/places/in/bej.json,JSON data,1,2709,yes
+prophecy/data/places/in/bek.json,JSON data,1,1564,yes
+prophecy/data/places/in/bel.json,JSON data,1,73631,yes
+prophecy/data/places/in/bem.json,JSON data,1,1338,yes
+prophecy/data/places/in/ben.json,JSON data,1,22269,yes
+prophecy/data/places/in/beo.json,JSON data,1,1824,yes
+prophecy/data/places/in/bep.json,JSON data,1,220,yes
+prophecy/data/places/in/ber.json,JSON data,1,21631,yes
+prophecy/data/places/in/bes.json,JSON data,1,4612,yes
+prophecy/data/places/in/bet.json,JSON data,1,11347,yes
+prophecy/data/places/in/beu.json,JSON data,1,407,yes
+prophecy/data/places/in/bev.json,JSON data,1,1805,yes
+prophecy/data/places/in/bew.json,JSON data,1,914,yes
+prophecy/data/places/in/bey.json,JSON data,1,194,yes
+prophecy/data/places/in/bez.json,JSON data,1,75,yes
+prophecy/data/places/in/bha.json,JSON data,1,34,yes
+prophecy/data/places/in/bhaa.json,JSON data,1,39,yes
+prophecy/data/places/in/bhab.json,JSON data,1,3550,yes
+prophecy/data/places/in/bhac.json,JSON data,1,278,yes
+prophecy/data/places/in/bhad.json,JSON data,1,28580,yes
+prophecy/data/places/in/bhae.json,JSON data,1,163,yes
+prophecy/data/places/in/bhag.json,JSON data,1,56894,yes
+prophecy/data/places/in/bhah.json,JSON data,1,231,yes
+prophecy/data/places/in/bhai.json,JSON data,1,37561,yes
+prophecy/data/places/in/bhaj.json,JSON data,1,5264,yes
+prophecy/data/places/in/bhak.json,JSON data,1,8451,yes
+prophecy/data/places/in/bhal.json,JSON data,1,24050,yes
+prophecy/data/places/in/bham.json,JSON data,1,10032,yes
+prophecy/data/places/in/bhan.json,JSON data,1,39989,yes
+prophecy/data/places/in/bhao.json,JSON data,1,1653,yes
+prophecy/data/places/in/bhap.json,JSON data,1,883,yes
+prophecy/data/places/in/bhar.json,JSON data,1,59930,yes
+prophecy/data/places/in/bhas.json,JSON data,1,3524,yes
+prophecy/data/places/in/bhat.json,JSON data,1,55006,yes
+prophecy/data/places/in/bhau.json,JSON data,1,12510,yes
+prophecy/data/places/in/bhav.json,JSON data,1,2183,yes
+prophecy/data/places/in/bhaw.json,JSON data,1,24574,yes
+prophecy/data/places/in/bhay.json,JSON data,1,1215,yes
+prophecy/data/places/in/bhaz.json,JSON data,1,42,yes
+prophecy/data/places/in/bhe.json,JSON data,1,26329,yes
+prophecy/data/places/in/bhg.json,JSON data,1,40,yes
+prophecy/data/places/in/bhh.json,JSON data,1,122,yes
+prophecy/data/places/in/bhi.json,JSON data,1,71954,yes
+prophecy/data/places/in/bhj.json,JSON data,1,36,yes
+prophecy/data/places/in/bhk.json,JSON data,1,38,yes
+prophecy/data/places/in/bhl.json,JSON data,1,77,yes
+prophecy/data/places/in/bho.json,JSON data,1,49929,yes
+prophecy/data/places/in/bhr.json,JSON data,1,502,yes
+prophecy/data/places/in/bhu.json,JSON data,1,67584,yes
+prophecy/data/places/in/bhw.json,JSON data,1,81,yes
+prophecy/data/places/in/bhy.json,JSON data,1,114,yes
+prophecy/data/places/in/bia.json,JSON data,1,2237,yes
+prophecy/data/places/in/bib.json,JSON data,1,8288,yes
+prophecy/data/places/in/bic.json,JSON data,1,16984,yes
+prophecy/data/places/in/bid.json,JSON data,1,10419,yes
+prophecy/data/places/in/bif.json,JSON data,1,35,yes
+prophecy/data/places/in/big.json,JSON data,1,4858,yes
+prophecy/data/places/in/bih.json,JSON data,1,11366,yes
+prophecy/data/places/in/bii.json,JSON data,1,78,yes
+prophecy/data/places/in/bij.json,JSON data,1,33191,yes
+prophecy/data/places/in/bik.json,JSON data,1,10892,yes
+prophecy/data/places/in/bil.json,JSON data,1,38391,yes
+prophecy/data/places/in/bim.json,JSON data,1,2226,yes
+prophecy/data/places/in/bin.json,JSON data,1,23584,yes
+prophecy/data/places/in/bio.json,JSON data,1,344,yes
+prophecy/data/places/in/bip.json,JSON data,1,811,yes
+prophecy/data/places/in/bir.json,JSON data,1,59431,yes
+prophecy/data/places/in/bis.json,JSON data,1,59718,yes
+prophecy/data/places/in/bit.json,JSON data,1,8940,yes
+prophecy/data/places/in/biu.json,JSON data,1,367,yes
+prophecy/data/places/in/biv.json,JSON data,1,118,yes
+prophecy/data/places/in/biw.json,JSON data,1,453,yes
+prophecy/data/places/in/biy.json,JSON data,1,934,yes
+prophecy/data/places/in/biz.json,JSON data,1,36,yes
+prophecy/data/places/in/bj.json,JSON data,1,37,yes
+prophecy/data/places/in/bk.json,JSON data,1,40,yes
+prophecy/data/places/in/bl.json,JSON data,1,565,yes
+prophecy/data/places/in/bn.json,JSON data,1,124,yes
+prophecy/data/places/in/bo.json,JSON data,1,126987,yes
+prophecy/data/places/in/br.json,JSON data,1,21580,yes
+prophecy/data/places/in/bt.json,JSON data,1,207,yes
+prophecy/data/places/in/bu.json,JSON data,1,117880,yes
+prophecy/data/places/in/by.json,JSON data,1,5644,yes
+prophecy/data/places/in/ca.json,JSON data,1,2096,yes
+prophecy/data/places/in/cb.json,JSON data,1,115,yes
+prophecy/data/places/in/cc.json,JSON data,1,43,yes
+prophecy/data/places/in/ce.json,JSON data,1,164,yes
+prophecy/data/places/in/chab.json,JSON data,1,2461,yes
+prophecy/data/places/in/chac.json,JSON data,1,4976,yes
+prophecy/data/places/in/chad.json,JSON data,1,2789,yes
+prophecy/data/places/in/chae.json,JSON data,1,111,yes
+prophecy/data/places/in/chaf.json,JSON data,1,73,yes
+prophecy/data/places/in/chag.json,JSON data,1,2213,yes
+prophecy/data/places/in/chah.json,JSON data,1,4302,yes
+prophecy/data/places/in/chai.json,JSON data,1,14536,yes
+prophecy/data/places/in/chaj.json,JSON data,1,563,yes
+prophecy/data/places/in/chak.json,JSON data,1,101608,yes
+prophecy/data/places/in/chal.json,JSON data,1,12684,yes
+prophecy/data/places/in/cham.json,JSON data,1,49208,yes
+prophecy/data/places/in/chan.json,JSON data,1,123140,yes
+prophecy/data/places/in/chao.json,JSON data,1,1898,yes
+prophecy/data/places/in/chap.json,JSON data,1,14212,yes
+prophecy/data/places/in/char.json,JSON data,1,34066,yes
+prophecy/data/places/in/chas.json,JSON data,1,720,yes
+prophecy/data/places/in/chat.json,JSON data,1,25542,yes
+prophecy/data/places/in/chau.json,JSON data,1,55231,yes
+prophecy/data/places/in/chav.json,JSON data,1,3061,yes
+prophecy/data/places/in/chaw.json,JSON data,1,2541,yes
+prophecy/data/places/in/chay.json,JSON data,1,632,yes
+prophecy/data/places/in/chaz.json,JSON data,1,46,yes
+prophecy/data/places/in/chb.json,JSON data,1,36,yes
+prophecy/data/places/in/chc.json,JSON data,1,76,yes
+prophecy/data/places/in/che.json,JSON data,1,64125,yes
+prophecy/data/places/in/chh.json,JSON data,1,121284,yes
+prophecy/data/places/in/chia.json,JSON data,1,528,yes
+prophecy/data/places/in/chib.json,JSON data,1,963,yes
+prophecy/data/places/in/chic.json,JSON data,1,9614,yes
+prophecy/data/places/in/chid.json,JSON data,1,2663,yes
+prophecy/data/places/in/chie.json,JSON data,1,43,yes
+prophecy/data/places/in/chif.json,JSON data,1,42,yes
+prophecy/data/places/in/chig.json,JSON data,1,1945,yes
+prophecy/data/places/in/chih.json,JSON data,1,771,yes
+prophecy/data/places/in/chii.json,JSON data,1,46,yes
+prophecy/data/places/in/chij.json,JSON data,1,113,yes
+prophecy/data/places/in/chik.json,JSON data,1,43593,yes
+prophecy/data/places/in/chil.json,JSON data,1,19660,yes
+prophecy/data/places/in/chim.json,JSON data,1,7420,yes
+prophecy/data/places/in/chin.json,JSON data,1,97174,yes
+prophecy/data/places/in/chio.json,JSON data,1,310,yes
+prophecy/data/places/in/chip.json,JSON data,1,3026,yes
+prophecy/data/places/in/chir.json,JSON data,1,21951,yes
+prophecy/data/places/in/chis.json,JSON data,1,782,yes
+prophecy/data/places/in/chit.json,JSON data,1,30124,yes
+prophecy/data/places/in/chiu.json,JSON data,1,1175,yes
+prophecy/data/places/in/chiv.json,JSON data,1,310,yes
+prophecy/data/places/in/chiw.json,JSON data,1,266,yes
+prophecy/data/places/in/chiy.json,JSON data,1,534,yes
+prophecy/data/places/in/chiz.json,JSON data,1,38,yes
+prophecy/data/places/in/chl.json,JSON data,1,35,yes
+prophecy/data/places/in/chm.json,JSON data,1,40,yes
+prophecy/data/places/in/chn.json,JSON data,1,199,yes
+prophecy/data/places/in/cho.json,JSON data,1,45238,yes
+prophecy/data/places/in/chr.json,JSON data,1,559,yes
+prophecy/data/places/in/chs.json,JSON data,1,44,yes
+prophecy/data/places/in/cht.json,JSON data,1,83,yes
+prophecy/data/places/in/chu.json,JSON data,1,40812,yes
+prophecy/data/places/in/chw.json,JSON data,1,38,yes
+prophecy/data/places/in/chy.json,JSON data,1,913,yes
+prophecy/data/places/in/ci.json,JSON data,1,244,yes
+prophecy/data/places/in/ck.json,JSON data,1,54,yes
+prophecy/data/places/in/cl.json,JSON data,1,120,yes
+prophecy/data/places/in/cn.json,JSON data,1,36,yes
+prophecy/data/places/in/co.json,JSON data,1,2317,yes
+prophecy/data/places/in/cr.json,JSON data,1,80,yes
+prophecy/data/places/in/cu.json,JSON data,1,872,yes
+prophecy/data/places/in/cw.json,JSON data,1,38,yes
+prophecy/data/places/in/dab.json,JSON data,1,22966,yes
+prophecy/data/places/in/dac.json,JSON data,1,1130,yes
+prophecy/data/places/in/dad.json,JSON data,1,19707,yes
+prophecy/data/places/in/dae.json,JSON data,1,75,yes
+prophecy/data/places/in/daf.json,JSON data,1,1159,yes
+prophecy/data/places/in/dag.json,JSON data,1,8373,yes
+prophecy/data/places/in/dah.json,JSON data,1,17608,yes
+prophecy/data/places/in/dai.json,JSON data,1,6452,yes
+prophecy/data/places/in/daj.json,JSON data,1,216,yes
+prophecy/data/places/in/dak.json,JSON data,1,9150,yes
+prophecy/data/places/in/dal.json,JSON data,1,30562,yes
+prophecy/data/places/in/dam.json,JSON data,1,23577,yes
+prophecy/data/places/in/dan.json,JSON data,1,58772,yes
+prophecy/data/places/in/dao.json,JSON data,1,1480,yes
+prophecy/data/places/in/dap.json,JSON data,1,2664,yes
+prophecy/data/places/in/dar.json,JSON data,1,59232,yes
+prophecy/data/places/in/das.json,JSON data,1,23487,yes
+prophecy/data/places/in/dat.json,JSON data,1,11252,yes
+prophecy/data/places/in/dau.json,JSON data,1,28356,yes
+prophecy/data/places/in/dav.json,JSON data,1,2018,yes
+prophecy/data/places/in/daw.json,JSON data,1,3755,yes
+prophecy/data/places/in/dax.json,JSON data,1,45,yes
+prophecy/data/places/in/day.json,JSON data,1,7175,yes
+prophecy/data/places/in/daz.json,JSON data,1,76,yes
+prophecy/data/places/in/dea.json,JSON data,1,848,yes
+prophecy/data/places/in/deb.json,JSON data,1,9939,yes
+prophecy/data/places/in/dec.json,JSON data,1,354,yes
+prophecy/data/places/in/ded.json,JSON data,1,2165,yes
+prophecy/data/places/in/dee.json,JSON data,1,40,yes
+prophecy/data/places/in/def.json,JSON data,1,44,yes
+prophecy/data/places/in/deg.json,JSON data,1,3213,yes
+prophecy/data/places/in/deh.json,JSON data,1,11427,yes
+prophecy/data/places/in/dei.json,JSON data,1,911,yes
+prophecy/data/places/in/dej.json,JSON data,1,154,yes
+prophecy/data/places/in/dek.json,JSON data,1,1498,yes
+prophecy/data/places/in/del.json,JSON data,1,4130,yes
+prophecy/data/places/in/dem.json,JSON data,1,1853,yes
+prophecy/data/places/in/den.json,JSON data,1,3965,yes
+prophecy/data/places/in/deo.json,JSON data,1,56570,yes
+prophecy/data/places/in/dep.json,JSON data,1,2255,yes
+prophecy/data/places/in/der.json,JSON data,1,8618,yes
+prophecy/data/places/in/des.json,JSON data,1,4280,yes
+prophecy/data/places/in/det.json,JSON data,1,549,yes
+prophecy/data/places/in/deu.json,JSON data,1,2733,yes
+prophecy/data/places/in/dev.json,JSON data,1,44793,yes
+prophecy/data/places/in/dew.json,JSON data,1,15964,yes
+prophecy/data/places/in/dey.json,JSON data,1,457,yes
+prophecy/data/places/in/dhab.json,JSON data,1,6453,yes
+prophecy/data/places/in/dhac.json,JSON data,1,119,yes
+prophecy/data/places/in/dhad.json,JSON data,1,4959,yes
+prophecy/data/places/in/dhae.json,JSON data,1,150,yes
+prophecy/data/places/in/dhag.json,JSON data,1,1866,yes
+prophecy/data/places/in/dhah.json,JSON data,1,270,yes
+prophecy/data/places/in/dhai.json,JSON data,1,1625,yes
+prophecy/data/places/in/dhaj.json,JSON data,1,438,yes
+prophecy/data/places/in/dhak.json,JSON data,1,12208,yes
+prophecy/data/places/in/dhal.json,JSON data,1,4366,yes
+prophecy/data/places/in/dham.json,JSON data,1,19117,yes
+prophecy/data/places/in/dhan.json,JSON data,1,86854,yes
+prophecy/data/places/in/dhao.json,JSON data,1,920,yes
+prophecy/data/places/in/dhap.json,JSON data,1,2517,yes
+prophecy/data/places/in/dhar.json,JSON data,1,68787,yes
+prophecy/data/places/in/dhas.json,JSON data,1,1026,yes
+prophecy/data/places/in/dhat.json,JSON data,1,3527,yes
+prophecy/data/places/in/dhau.json,JSON data,1,17146,yes
+prophecy/data/places/in/dhav.json,JSON data,1,1067,yes
+prophecy/data/places/in/dhaw.json,JSON data,1,6757,yes
+prophecy/data/places/in/dhay.json,JSON data,1,434,yes
+prophecy/data/places/in/dhc.json,JSON data,1,43,yes
+prophecy/data/places/in/dhe.json,JSON data,1,11382,yes
+prophecy/data/places/in/dhi.json,JSON data,1,18018,yes
+prophecy/data/places/in/dho.json,JSON data,1,37585,yes
+prophecy/data/places/in/dhp.json,JSON data,1,39,yes
+prophecy/data/places/in/dhr.json,JSON data,1,398,yes
+prophecy/data/places/in/dhu.json,JSON data,1,30986,yes
+prophecy/data/places/in/dhw.json,JSON data,1,37,yes
+prophecy/data/places/in/dhy.json,JSON data,1,283,yes
+prophecy/data/places/in/di.json,JSON data,1,98725,yes
+prophecy/data/places/in/dj.json,JSON data,1,149,yes
+prophecy/data/places/in/dk.json,JSON data,1,36,yes
+prophecy/data/places/in/dl.json,JSON data,1,222,yes
+prophecy/data/places/in/dn.json,JSON data,1,40,yes
+prophecy/data/places/in/do.json,JSON data,1,114342,yes
+prophecy/data/places/in/dr.json,JSON data,1,6477,yes
+prophecy/data/places/in/dua.json,JSON data,1,2455,yes
+prophecy/data/places/in/dub.json,JSON data,1,18794,yes
+prophecy/data/places/in/duc.json,JSON data,1,114,yes
+prophecy/data/places/in/dud.json,JSON data,1,18856,yes
+prophecy/data/places/in/duf.json,JSON data,1,79,yes
+prophecy/data/places/in/dug.json,JSON data,1,10366,yes
+prophecy/data/places/in/duh.json,JSON data,1,3346,yes
+prophecy/data/places/in/dui.json,JSON data,1,654,yes
+prophecy/data/places/in/duj.json,JSON data,1,607,yes
+prophecy/data/places/in/duk.json,JSON data,1,2974,yes
+prophecy/data/places/in/dul.json,JSON data,1,16766,yes
+prophecy/data/places/in/dum.json,JSON data,1,35753,yes
+prophecy/data/places/in/dun.json,JSON data,1,19353,yes
+prophecy/data/places/in/duo.json,JSON data,1,45,yes
+prophecy/data/places/in/dup.json,JSON data,1,1967,yes
+prophecy/data/places/in/dur.json,JSON data,1,27858,yes
+prophecy/data/places/in/dus.json,JSON data,1,2182,yes
+prophecy/data/places/in/dut.json,JSON data,1,841,yes
+prophecy/data/places/in/duv.json,JSON data,1,849,yes
+prophecy/data/places/in/duw.json,JSON data,1,618,yes
+prophecy/data/places/in/duy.json,JSON data,1,45,yes
+prophecy/data/places/in/dv.json,JSON data,1,252,yes
+prophecy/data/places/in/dw.json,JSON data,1,3158,yes
+prophecy/data/places/in/dy.json,JSON data,1,2467,yes
+prophecy/data/places/in/dz.json,JSON data,1,73,yes
+prophecy/data/places/in/ea.json,JSON data,1,475,yes
+prophecy/data/places/in/eb.json,JSON data,1,348,yes
+prophecy/data/places/in/ec.json,JSON data,1,868,yes
+prophecy/data/places/in/ed.json,JSON data,1,10481,yes
+prophecy/data/places/in/ef.json,JSON data,1,35,yes
+prophecy/data/places/in/eg.json,JSON data,1,4315,yes
+prophecy/data/places/in/eh.json,JSON data,1,221,yes
+prophecy/data/places/in/ei.json,JSON data,1,78,yes
+prophecy/data/places/in/ej.json,JSON data,1,490,yes
+prophecy/data/places/in/ek.json,JSON data,1,13417,yes
+prophecy/data/places/in/el.json,JSON data,1,16685,yes
+prophecy/data/places/in/em.json,JSON data,1,2259,yes
+prophecy/data/places/in/en.json,JSON data,1,7439,yes
+prophecy/data/places/in/eo.json,JSON data,1,173,yes
+prophecy/data/places/in/ep.json,JSON data,1,573,yes
+prophecy/data/places/in/er.json,JSON data,1,27725,yes
+prophecy/data/places/in/es.json,JSON data,1,1429,yes
+prophecy/data/places/in/et.json,JSON data,1,6392,yes
+prophecy/data/places/in/ev.json,JSON data,1,115,yes
+prophecy/data/places/in/ew.json,JSON data,1,73,yes
+prophecy/data/places/in/ey.json,JSON data,1,152,yes
+prophecy/data/places/in/ez.json,JSON data,1,539,yes
+prophecy/data/places/in/fa.json,JSON data,1,64370,yes
+prophecy/data/places/in/fe.json,JSON data,1,619,yes
+prophecy/data/places/in/fh.json,JSON data,1,39,yes
+prophecy/data/places/in/fi.json,JSON data,1,6794,yes
+prophecy/data/places/in/fl.json,JSON data,1,81,yes
+prophecy/data/places/in/fm.json,JSON data,1,88,yes
+prophecy/data/places/in/fo.json,JSON data,1,518,yes
+prophecy/data/places/in/fr.json,JSON data,1,330,yes
+prophecy/data/places/in/fu.json,JSON data,1,1369,yes
+prophecy/data/places/in/fy.json,JSON data,1,40,yes
+prophecy/data/places/in/gab.json,JSON data,1,3025,yes
+prophecy/data/places/in/gac.json,JSON data,1,815,yes
+prophecy/data/places/in/gad.json,JSON data,1,47666,yes
+prophecy/data/places/in/gae.json,JSON data,1,468,yes
+prophecy/data/places/in/gaf.json,JSON data,1,244,yes
+prophecy/data/places/in/gag.json,JSON data,1,7142,yes
+prophecy/data/places/in/gah.json,JSON data,1,8583,yes
+prophecy/data/places/in/gai.json,JSON data,1,10957,yes
+prophecy/data/places/in/gaj.json,JSON data,1,20109,yes
+prophecy/data/places/in/gak.json,JSON data,1,166,yes
+prophecy/data/places/in/gal.json,JSON data,1,13827,yes
+prophecy/data/places/in/gam.json,JSON data,1,13259,yes
+prophecy/data/places/in/gan.json,JSON data,1,118685,yes
+prophecy/data/places/in/gao.json,JSON data,1,3239,yes
+prophecy/data/places/in/gap.json,JSON data,1,1035,yes
+prophecy/data/places/in/gar.json,JSON data,1,92751,yes
+prophecy/data/places/in/gas.json,JSON data,1,1471,yes
+prophecy/data/places/in/gat.json,JSON data,1,7951,yes
+prophecy/data/places/in/gau.json,JSON data,1,44866,yes
+prophecy/data/places/in/gav.json,JSON data,1,4969,yes
+prophecy/data/places/in/gaw.json,JSON data,1,3373,yes
+prophecy/data/places/in/gay.json,JSON data,1,2754,yes
+prophecy/data/places/in/gaz.json,JSON data,1,2181,yes
+prophecy/data/places/in/ge.json,JSON data,1,19111,yes
+prophecy/data/places/in/gh.json,JSON data,1,147640,yes
+prophecy/data/places/in/gi.json,JSON data,1,40985,yes
+prophecy/data/places/in/gj.json,JSON data,1,82,yes
+prophecy/data/places/in/gl.json,JSON data,1,353,yes
+prophecy/data/places/in/gn.json,JSON data,1,357,yes
+prophecy/data/places/in/goa.json,JSON data,1,4369,yes
+prophecy/data/places/in/gob.json,JSON data,1,26408,yes
+prophecy/data/places/in/goc.json,JSON data,1,1413,yes
+prophecy/data/places/in/god.json,JSON data,1,14934,yes
+prophecy/data/places/in/goe.json,JSON data,1,721,yes
+prophecy/data/places/in/gof.json,JSON data,1,83,yes
+prophecy/data/places/in/gog.json,JSON data,1,6145,yes
+prophecy/data/places/in/goh.json,JSON data,1,7060,yes
+prophecy/data/places/in/goi.json,JSON data,1,3027,yes
+prophecy/data/places/in/goj.json,JSON data,1,1210,yes
+prophecy/data/places/in/gok.json,JSON data,1,9904,yes
+prophecy/data/places/in/gol.json,JSON data,1,46804,yes
+prophecy/data/places/in/gom.json,JSON data,1,3190,yes
+prophecy/data/places/in/gon.json,JSON data,1,27499,yes
+prophecy/data/places/in/goo.json,JSON data,1,197,yes
+prophecy/data/places/in/gop.json,JSON data,1,51174,yes
+prophecy/data/places/in/gor.json,JSON data,1,32767,yes
+prophecy/data/places/in/gos.json,JSON data,1,12168,yes
+prophecy/data/places/in/got.json,JSON data,1,13188,yes
+prophecy/data/places/in/gou.json,JSON data,1,1600,yes
+prophecy/data/places/in/gov.json,JSON data,1,13143,yes
+prophecy/data/places/in/gow.json,JSON data,1,2734,yes
+prophecy/data/places/in/goy.json,JSON data,1,978,yes
+prophecy/data/places/in/goz.json,JSON data,1,77,yes
+prophecy/data/places/in/gr.json,JSON data,1,2762,yes
+prophecy/data/places/in/gua.json,JSON data,1,1999,yes
+prophecy/data/places/in/gub.json,JSON data,1,2264,yes
+prophecy/data/places/in/guc.json,JSON data,1,511,yes
+prophecy/data/places/in/gud.json,JSON data,1,28043,yes
+prophecy/data/places/in/gue.json,JSON data,1,34,yes
+prophecy/data/places/in/guf.json,JSON data,1,221,yes
+prophecy/data/places/in/gug.json,JSON data,1,3778,yes
+prophecy/data/places/in/guh.json,JSON data,1,1416,yes
+prophecy/data/places/in/gui.json,JSON data,1,1586,yes
+prophecy/data/places/in/guj.json,JSON data,1,12203,yes
+prophecy/data/places/in/guk.json,JSON data,1,222,yes
+prophecy/data/places/in/gul.json,JSON data,1,30305,yes
+prophecy/data/places/in/gum.json,JSON data,1,14266,yes
+prophecy/data/places/in/gun.json,JSON data,1,43202,yes
+prophecy/data/places/in/guo.json,JSON data,1,35,yes
+prophecy/data/places/in/gup.json,JSON data,1,1195,yes
+prophecy/data/places/in/gur.json,JSON data,1,50513,yes
+prophecy/data/places/in/gus.json,JSON data,1,2420,yes
+prophecy/data/places/in/gut.json,JSON data,1,10225,yes
+prophecy/data/places/in/guv.json,JSON data,1,801,yes
+prophecy/data/places/in/guw.json,JSON data,1,1321,yes
+prophecy/data/places/in/guy.json,JSON data,1,152,yes
+prophecy/data/places/in/guz.json,JSON data,1,118,yes
+prophecy/data/places/in/gw.json,JSON data,1,5244,yes
+prophecy/data/places/in/gy.json,JSON data,1,2067,yes
+prophecy/data/places/in/ha.json,JSON data,1,33,yes
+prophecy/data/places/in/haa.json,JSON data,1,73,yes
+prophecy/data/places/in/hab.json,JSON data,1,5456,yes
+prophecy/data/places/in/hac.json,JSON data,1,717,yes
+prophecy/data/places/in/had.json,JSON data,1,8652,yes
+prophecy/data/places/in/hae.json,JSON data,1,38,yes
+prophecy/data/places/in/haf.json,JSON data,1,1714,yes
+prophecy/data/places/in/hag.json,JSON data,1,1582,yes
+prophecy/data/places/in/hah.json,JSON data,1,850,yes
+prophecy/data/places/in/hai.json,JSON data,1,10693,yes
+prophecy/data/places/in/haj.json,JSON data,1,10504,yes
+prophecy/data/places/in/hak.json,JSON data,1,5703,yes
+prophecy/data/places/in/hal.json,JSON data,1,32178,yes
+prophecy/data/places/in/ham.json,JSON data,1,11995,yes
+prophecy/data/places/in/han.json,JSON data,1,42211,yes
+prophecy/data/places/in/hao.json,JSON data,1,139,yes
+prophecy/data/places/in/hap.json,JSON data,1,1839,yes
+prophecy/data/places/in/haq.json,JSON data,1,199,yes
+prophecy/data/places/in/har.json,JSON data,1,143624,yes
+prophecy/data/places/in/has.json,JSON data,1,27444,yes
+prophecy/data/places/in/hat.json,JSON data,1,37711,yes
+prophecy/data/places/in/hau.json,JSON data,1,2120,yes
+prophecy/data/places/in/hav.json,JSON data,1,2820,yes
+prophecy/data/places/in/haw.json,JSON data,1,1637,yes
+prophecy/data/places/in/hay.json,JSON data,1,2165,yes
+prophecy/data/places/in/haz.json,JSON data,1,4238,yes
+prophecy/data/places/in/hb.json,JSON data,1,51,yes
+prophecy/data/places/in/hc.json,JSON data,1,38,yes
+prophecy/data/places/in/he.json,JSON data,1,32992,yes
+prophecy/data/places/in/hh.json,JSON data,1,34,yes
+prophecy/data/places/in/hi.json,JSON data,1,71171,yes
+prophecy/data/places/in/hj.json,JSON data,1,37,yes
+prophecy/data/places/in/hm.json,JSON data,1,307,yes
+prophecy/data/places/in/hn.json,JSON data,1,39,yes
+prophecy/data/places/in/ho.json,JSON data,1,54299,yes
+prophecy/data/places/in/hr.json,JSON data,1,353,yes
+prophecy/data/places/in/hs.json,JSON data,1,148,yes
+prophecy/data/places/in/hu.json,JSON data,1,52655,yes
+prophecy/data/places/in/hy.json,JSON data,1,807,yes
+prophecy/data/places/in/ia.json,JSON data,1,501,yes
+prophecy/data/places/in/ib.json,JSON data,1,7616,yes
+prophecy/data/places/in/ic.json,JSON data,1,9690,yes
+prophecy/data/places/in/id.json,JSON data,1,11959,yes
+prophecy/data/places/in/ig.json,JSON data,1,667,yes
+prophecy/data/places/in/ih.json,JSON data,1,504,yes
+prophecy/data/places/in/ii.json,JSON data,1,197,yes
+prophecy/data/places/in/ij.json,JSON data,1,791,yes
+prophecy/data/places/in/ik.json,JSON data,1,7167,yes
+prophecy/data/places/in/il.json,JSON data,1,11315,yes
+prophecy/data/places/in/im.json,JSON data,1,18734,yes
+prophecy/data/places/in/in.json,JSON data,1,35300,yes
+prophecy/data/places/in/index.json,JSON data,1,26591,yes
+prophecy/data/places/in/io.json,JSON data,1,225,yes
+prophecy/data/places/in/ip.json,JSON data,1,2255,yes
+prophecy/data/places/in/iq.json,JSON data,1,637,yes
+prophecy/data/places/in/ir.json,JSON data,1,15016,yes
+prophecy/data/places/in/is.json,JSON data,1,29927,yes
+prophecy/data/places/in/it.json,JSON data,1,22983,yes
+prophecy/data/places/in/iu.json,JSON data,1,82,yes
+prophecy/data/places/in/iv.json,JSON data,1,228,yes
+prophecy/data/places/in/iw.json,JSON data,1,34,yes
+prophecy/data/places/in/iy.json,JSON data,1,599,yes
+prophecy/data/places/in/iz.json,JSON data,1,667,yes
+prophecy/data/places/in/jaa.json,JSON data,1,40,yes
+prophecy/data/places/in/jab.json,JSON data,1,7447,yes
+prophecy/data/places/in/jac.json,JSON data,1,448,yes
+prophecy/data/places/in/jad.json,JSON data,1,10390,yes
+prophecy/data/places/in/jae.json,JSON data,1,140,yes
+prophecy/data/places/in/jaf.json,JSON data,1,4674,yes
+prophecy/data/places/in/jag.json,JSON data,1,58032,yes
+prophecy/data/places/in/jah.json,JSON data,1,9926,yes
+prophecy/data/places/in/jai.json,JSON data,1,35384,yes
+prophecy/data/places/in/jaj.json,JSON data,1,5911,yes
+prophecy/data/places/in/jak.json,JSON data,1,14354,yes
+prophecy/data/places/in/jal.json,JSON data,1,42870,yes
+prophecy/data/places/in/jam.json,JSON data,1,96600,yes
+prophecy/data/places/in/jan.json,JSON data,1,48452,yes
+prophecy/data/places/in/jao.json,JSON data,1,1177,yes
+prophecy/data/places/in/jap.json,JSON data,1,1514,yes
+prophecy/data/places/in/jar.json,JSON data,1,31733,yes
+prophecy/data/places/in/jas.json,JSON data,1,13580,yes
+prophecy/data/places/in/jat.json,JSON data,1,18325,yes
+prophecy/data/places/in/jau.json,JSON data,1,6914,yes
+prophecy/data/places/in/jav.json,JSON data,1,3701,yes
+prophecy/data/places/in/jaw.json,JSON data,1,8811,yes
+prophecy/data/places/in/jay.json,JSON data,1,3500,yes
+prophecy/data/places/in/jaz.json,JSON data,1,90,yes
+prophecy/data/places/in/jb.json,JSON data,1,74,yes
+prophecy/data/places/in/jc.json,JSON data,1,76,yes
+prophecy/data/places/in/jd.json,JSON data,1,42,yes
+prophecy/data/places/in/je.json,JSON data,1,18408,yes
+prophecy/data/places/in/jh.json,JSON data,1,105751,yes
+prophecy/data/places/in/ji.json,JSON data,1,46319,yes
+prophecy/data/places/in/jj.json,JSON data,1,37,yes
+prophecy/data/places/in/jm.json,JSON data,1,162,yes
+prophecy/data/places/in/jn.json,JSON data,1,164,yes
+prophecy/data/places/in/jo.json,JSON data,1,66355,yes
+prophecy/data/places/in/jp.json,JSON data,1,299,yes
+prophecy/data/places/in/jr.json,JSON data,1,116,yes
+prophecy/data/places/in/js.json,JSON data,1,40,yes
+prophecy/data/places/in/jt.json,JSON data,1,37,yes
+prophecy/data/places/in/ju.json,JSON data,1,41791,yes
+prophecy/data/places/in/jv.json,JSON data,1,43,yes
+prophecy/data/places/in/jw.json,JSON data,1,1141,yes
+prophecy/data/places/in/jy.json,JSON data,1,859,yes
+prophecy/data/places/in/ka.json,JSON data,1,33,yes
+prophecy/data/places/in/kaa.json,JSON data,1,69,yes
+prophecy/data/places/in/kab.json,JSON data,1,14471,yes
+prophecy/data/places/in/kac.json,JSON data,1,30345,yes
+prophecy/data/places/in/kad.json,JSON data,1,51677,yes
+prophecy/data/places/in/kae.json,JSON data,1,153,yes
+prophecy/data/places/in/kaf.json,JSON data,1,788,yes
+prophecy/data/places/in/kag.json,JSON data,1,4808,yes
+prophecy/data/places/in/kah.json,JSON data,1,9820,yes
+prophecy/data/places/in/kai.json,JSON data,1,36308,yes
+prophecy/data/places/in/kaj.json,JSON data,1,10251,yes
+prophecy/data/places/in/kak.json,JSON data,1,38542,yes
+prophecy/data/places/in/kal.json,JSON data,1,66,yes
+prophecy/data/places/in/kala.json,JSON data,1,43967,yes
+prophecy/data/places/in/kalb.json,JSON data,1,734,yes
+prophecy/data/places/in/kalc.json,JSON data,1,562,yes
+prophecy/data/places/in/kald.json,JSON data,1,1313,yes
+prophecy/data/places/in/kale.json,JSON data,1,6990,yes
+prophecy/data/places/in/kalg.json,JSON data,1,2155,yes
+prophecy/data/places/in/kalh.json,JSON data,1,3331,yes
+prophecy/data/places/in/kali.json,JSON data,1,32603,yes
+prophecy/data/places/in/kalj.json,JSON data,1,454,yes
+prophecy/data/places/in/kalk.json,JSON data,1,5468,yes
+prophecy/data/places/in/kall.json,JSON data,1,30691,yes
+prophecy/data/places/in/kalm.json,JSON data,1,3716,yes
+prophecy/data/places/in/kaln.json,JSON data,1,951,yes
+prophecy/data/places/in/kalo.json,JSON data,1,3124,yes
+prophecy/data/places/in/kalp.json,JSON data,1,2375,yes
+prophecy/data/places/in/kalr.json,JSON data,1,1358,yes
+prophecy/data/places/in/kals.json,JSON data,1,1914,yes
+prophecy/data/places/in/kalt.json,JSON data,1,933,yes
+prophecy/data/places/in/kalu.json,JSON data,1,7158,yes
+prophecy/data/places/in/kalv.json,JSON data,1,1936,yes
+prophecy/data/places/in/kalw.json,JSON data,1,4301,yes
+prophecy/data/places/in/kaly.json,JSON data,1,13898,yes
+prophecy/data/places/in/kam.json,JSON data,1,81833,yes
+prophecy/data/places/in/kana.json,JSON data,1,28939,yes
+prophecy/data/places/in/kanb.json,JSON data,1,531,yes
+prophecy/data/places/in/kanc.json,JSON data,1,13312,yes
+prophecy/data/places/in/kand.json,JSON data,1,43339,yes
+prophecy/data/places/in/kane.json,JSON data,1,5564,yes
+prophecy/data/places/in/kang.json,JSON data,1,9144,yes
+prophecy/data/places/in/kanh.json,JSON data,1,11902,yes
+prophecy/data/places/in/kani.json,JSON data,1,7652,yes
+prophecy/data/places/in/kanj.json,JSON data,1,10138,yes
+prophecy/data/places/in/kank.json,JSON data,1,12444,yes
+prophecy/data/places/in/kanl.json,JSON data,1,383,yes
+prophecy/data/places/in/kanm.json,JSON data,1,889,yes
+prophecy/data/places/in/kann.json,JSON data,1,15719,yes
+prophecy/data/places/in/kano.json,JSON data,1,2230,yes
+prophecy/data/places/in/kanp.json,JSON data,1,2886,yes
+prophecy/data/places/in/kanr.json,JSON data,1,1598,yes
+prophecy/data/places/in/kans.json,JSON data,1,6701,yes
+prophecy/data/places/in/kant.json,JSON data,1,11594,yes
+prophecy/data/places/in/kanu.json,JSON data,1,3796,yes
+prophecy/data/places/in/kanv.json,JSON data,1,437,yes
+prophecy/data/places/in/kanw.json,JSON data,1,3797,yes
+prophecy/data/places/in/kany.json,JSON data,1,1132,yes
+prophecy/data/places/in/kanz.json,JSON data,1,504,yes
+prophecy/data/places/in/kao.json,JSON data,1,1951,yes
+prophecy/data/places/in/kap.json,JSON data,1,24571,yes
+prophecy/data/places/in/kar.json,JSON data,1,99,yes
+prophecy/data/places/in/kara.json,JSON data,1,81789,yes
+prophecy/data/places/in/karb.json,JSON data,1,1672,yes
+prophecy/data/places/in/karc.json,JSON data,1,1938,yes
+prophecy/data/places/in/kard.json,JSON data,1,1996,yes
+prophecy/data/places/in/kare.json,JSON data,1,11120,yes
+prophecy/data/places/in/karg.json,JSON data,1,3889,yes
+prophecy/data/places/in/karh.json,JSON data,1,7031,yes
+prophecy/data/places/in/kari.json,JSON data,1,32327,yes
+prophecy/data/places/in/karj.json,JSON data,1,1935,yes
+prophecy/data/places/in/kark.json,JSON data,1,7713,yes
+prophecy/data/places/in/karl.json,JSON data,1,4031,yes
+prophecy/data/places/in/karm.json,JSON data,1,18672,yes
+prophecy/data/places/in/karn.json,JSON data,1,6901,yes
+prophecy/data/places/in/karo.json,JSON data,1,6757,yes
+prophecy/data/places/in/karp.json,JSON data,1,1981,yes
+prophecy/data/places/in/karr.json,JSON data,1,3326,yes
+prophecy/data/places/in/kars.json,JSON data,1,4049,yes
+prophecy/data/places/in/kart.json,JSON data,1,3573,yes
+prophecy/data/places/in/karu.json,JSON data,1,22741,yes
+prophecy/data/places/in/karv.json,JSON data,1,795,yes
+prophecy/data/places/in/karw.json,JSON data,1,3672,yes
+prophecy/data/places/in/kary.json,JSON data,1,580,yes
+prophecy/data/places/in/karz.json,JSON data,1,121,yes
+prophecy/data/places/in/kas.json,JSON data,1,56023,yes
+prophecy/data/places/in/kat.json,JSON data,1,120020,yes
+prophecy/data/places/in/kau.json,JSON data,1,19458,yes
+prophecy/data/places/in/kav.json,JSON data,1,18120,yes
+prophecy/data/places/in/kaw.json,JSON data,1,5123,yes
+prophecy/data/places/in/kay.json,JSON data,1,4099,yes
+prophecy/data/places/in/kaz.json,JSON data,1,5668,yes
+prophecy/data/places/in/ke.json,JSON data,1,116704,yes
+prophecy/data/places/in/kg.json,JSON data,1,37,yes
+prophecy/data/places/in/kh.json,JSON data,1,33,yes
+prophecy/data/places/in/kha.json,JSON data,1,34,yes
+prophecy/data/places/in/khaa.json,JSON data,1,52,yes
+prophecy/data/places/in/khab.json,JSON data,1,2551,yes
+prophecy/data/places/in/khac.json,JSON data,1,481,yes
+prophecy/data/places/in/khad.json,JSON data,1,11131,yes
+prophecy/data/places/in/khaf.json,JSON data,1,41,yes
+prophecy/data/places/in/khag.json,JSON data,1,3074,yes
+prophecy/data/places/in/khah.json,JSON data,1,271,yes
+prophecy/data/places/in/khai.json,JSON data,1,42112,yes
+prophecy/data/places/in/khaj.json,JSON data,1,25686,yes
+prophecy/data/places/in/khak.json,JSON data,1,5655,yes
+prophecy/data/places/in/khal.json,JSON data,1,21495,yes
+prophecy/data/places/in/kham.json,JSON data,1,26447,yes
+prophecy/data/places/in/khan.json,JSON data,1,53874,yes
+prophecy/data/places/in/khao.json,JSON data,1,420,yes
+prophecy/data/places/in/khap.json,JSON data,1,15503,yes
+prophecy/data/places/in/khar.json,JSON data,1,76393,yes
+prophecy/data/places/in/khas.json,JSON data,1,4776,yes
+prophecy/data/places/in/khat.json,JSON data,1,19248,yes
+prophecy/data/places/in/khau.json,JSON data,1,2413,yes
+prophecy/data/places/in/khav.json,JSON data,1,167,yes
+prophecy/data/places/in/khaw.json,JSON data,1,2184,yes
+prophecy/data/places/in/khay.json,JSON data,1,354,yes
+prophecy/data/places/in/khaz.json,JSON data,1,292,yes
+prophecy/data/places/in/khc.json,JSON data,1,73,yes
+prophecy/data/places/in/khe.json,JSON data,1,68953,yes
+prophecy/data/places/in/khi.json,JSON data,1,33202,yes
+prophecy/data/places/in/khj.json,JSON data,1,47,yes
+prophecy/data/places/in/khl.json,JSON data,1,38,yes
+prophecy/data/places/in/khm.json,JSON data,1,40,yes
+prophecy/data/places/in/kho.json,JSON data,1,35099,yes
+prophecy/data/places/in/khr.json,JSON data,1,190,yes
+prophecy/data/places/in/khu.json,JSON data,1,60235,yes
+prophecy/data/places/in/khw.json,JSON data,1,2593,yes
+prophecy/data/places/in/khy.json,JSON data,1,487,yes
+prophecy/data/places/in/ki.json,JSON data,1,132201,yes
+prophecy/data/places/in/kk.json,JSON data,1,38,yes
+prophecy/data/places/in/kl.json,JSON data,1,381,yes
+prophecy/data/places/in/km.json,JSON data,1,44,yes
+prophecy/data/places/in/kn.json,JSON data,1,79,yes
+prophecy/data/places/in/koa.json,JSON data,1,860,yes
+prophecy/data/places/in/kob.json,JSON data,1,1200,yes
+prophecy/data/places/in/koc.json,JSON data,1,4461,yes
+prophecy/data/places/in/kod.json,JSON data,1,35370,yes
+prophecy/data/places/in/koe.json,JSON data,1,4363,yes
+prophecy/data/places/in/kof.json,JSON data,1,113,yes
+prophecy/data/places/in/kog.json,JSON data,1,2008,yes
+prophecy/data/places/in/koh.json,JSON data,1,10869,yes
+prophecy/data/places/in/koi.json,JSON data,1,13064,yes
+prophecy/data/places/in/koj.json,JSON data,1,674,yes
+prophecy/data/places/in/kok.json,JSON data,1,12319,yes
+prophecy/data/places/in/kol.json,JSON data,1,53011,yes
+prophecy/data/places/in/kom.json,JSON data,1,15567,yes
+prophecy/data/places/in/kon.json,JSON data,1,69078,yes
+prophecy/data/places/in/koo.json,JSON data,1,189,yes
+prophecy/data/places/in/kop.json,JSON data,1,10476,yes
+prophecy/data/places/in/kor.json,JSON data,1,39073,yes
+prophecy/data/places/in/kos.json,JSON data,1,11693,yes
+prophecy/data/places/in/kot.json,JSON data,1,147508,yes
+prophecy/data/places/in/kou.json,JSON data,1,563,yes
+prophecy/data/places/in/kov.json,JSON data,1,8455,yes
+prophecy/data/places/in/kow.json,JSON data,1,1236,yes
+prophecy/data/places/in/koy.json,JSON data,1,3617,yes
+prophecy/data/places/in/koz.json,JSON data,1,637,yes
+prophecy/data/places/in/kp.json,JSON data,1,85,yes
+prophecy/data/places/in/kr.json,JSON data,1,19740,yes
+prophecy/data/places/in/ks.json,JSON data,1,470,yes
+prophecy/data/places/in/ku.json,JSON data,1,33,yes
+prophecy/data/places/in/kua.json,JSON data,1,7474,yes
+prophecy/data/places/in/kub.json,JSON data,1,4640,yes
+prophecy/data/places/in/kuc.json,JSON data,1,7960,yes
+prophecy/data/places/in/kud.json,JSON data,1,25993,yes
+prophecy/data/places/in/kue.json,JSON data,1,144,yes
+prophecy/data/places/in/kuf.json,JSON data,1,1404,yes
+prophecy/data/places/in/kug.json,JSON data,1,1243,yes
+prophecy/data/places/in/kuh.json,JSON data,1,2452,yes
+prophecy/data/places/in/kui.json,JSON data,1,3983,yes
+prophecy/data/places/in/kuj.json,JSON data,1,2166,yes
+prophecy/data/places/in/kuk.json,JSON data,1,15465,yes
+prophecy/data/places/in/kul.json,JSON data,1,37417,yes
+prophecy/data/places/in/kum.json,JSON data,1,59028,yes
+prophecy/data/places/in/kun.json,JSON data,1,73580,yes
+prophecy/data/places/in/kuo.json,JSON data,1,193,yes
+prophecy/data/places/in/kup.json,JSON data,1,14386,yes
+prophecy/data/places/in/kur.json,JSON data,1,85346,yes
+prophecy/data/places/in/kus.json,JSON data,1,39531,yes
+prophecy/data/places/in/kut.json,JSON data,1,48099,yes
+prophecy/data/places/in/kuv.json,JSON data,1,1633,yes
+prophecy/data/places/in/kuw.json,JSON data,1,915,yes
+prophecy/data/places/in/kuy.json,JSON data,1,478,yes
+prophecy/data/places/in/kuz.json,JSON data,1,639,yes
+prophecy/data/places/in/kw.json,JSON data,1,447,yes
+prophecy/data/places/in/ky.json,JSON data,1,5091,yes
+prophecy/data/places/in/laa.json,JSON data,1,42,yes
+prophecy/data/places/in/lab.json,JSON data,1,7847,yes
+prophecy/data/places/in/lac.json,JSON data,1,33866,yes
+prophecy/data/places/in/lad.json,JSON data,1,14763,yes
+prophecy/data/places/in/lae.json,JSON data,1,112,yes
+prophecy/data/places/in/laf.json,JSON data,1,227,yes
+prophecy/data/places/in/lag.json,JSON data,1,5295,yes
+prophecy/data/places/in/lah.json,JSON data,1,17082,yes
+prophecy/data/places/in/lai.json,JSON data,1,3962,yes
+prophecy/data/places/in/laj.json,JSON data,1,727,yes
+prophecy/data/places/in/lak.json,JSON data,1,64345,yes
+prophecy/data/places/in/lal.json,JSON data,1,55032,yes
+prophecy/data/places/in/lam.json,JSON data,1,16285,yes
+prophecy/data/places/in/lan.json,JSON data,1,16252,yes
+prophecy/data/places/in/lao.json,JSON data,1,833,yes
+prophecy/data/places/in/lap.json,JSON data,1,3368,yes
+prophecy/data/places/in/lar.json,JSON data,1,10953,yes
+prophecy/data/places/in/las.json,JSON data,1,7215,yes
+prophecy/data/places/in/lat.json,JSON data,1,13365,yes
+prophecy/data/places/in/lau.json,JSON data,1,8338,yes
+prophecy/data/places/in/lav.json,JSON data,1,1055,yes
+prophecy/data/places/in/law.json,JSON data,1,5228,yes
+prophecy/data/places/in/lax.json,JSON data,1,246,yes
+prophecy/data/places/in/lay.json,JSON data,1,272,yes
+prophecy/data/places/in/laz.json,JSON data,1,73,yes
+prophecy/data/places/in/le.json,JSON data,1,18670,yes
+prophecy/data/places/in/lh.json,JSON data,1,359,yes
+prophecy/data/places/in/li.json,JSON data,1,40196,yes
+prophecy/data/places/in/ll.json,JSON data,1,81,yes
+prophecy/data/places/in/lo.json,JSON data,1,82294,yes
+prophecy/data/places/in/ls.json,JSON data,1,38,yes
+prophecy/data/places/in/lu.json,JSON data,1,32083,yes
+prophecy/data/places/in/lw.json,JSON data,1,112,yes
+prophecy/data/places/in/ly.json,JSON data,1,185,yes
+prophecy/data/places/in/ma.json,JSON data,1,34,yes
+prophecy/data/places/in/maa.json,JSON data,1,42,yes
+prophecy/data/places/in/mab.json,JSON data,1,669,yes
+prophecy/data/places/in/mac.json,JSON data,1,19137,yes
+prophecy/data/places/in/mad.json,JSON data,1,113288,yes
+prophecy/data/places/in/mae.json,JSON data,1,225,yes
+prophecy/data/places/in/maf.json,JSON data,1,995,yes
+prophecy/data/places/in/mag.json,JSON data,1,16342,yes
+prophecy/data/places/in/mah.json,JSON data,1,69,yes
+prophecy/data/places/in/maha.json,JSON data,1,56484,yes
+prophecy/data/places/in/mahb.json,JSON data,1,935,yes
+prophecy/data/places/in/mahc.json,JSON data,1,161,yes
+prophecy/data/places/in/mahd.json,JSON data,1,4073,yes
+prophecy/data/places/in/mahe.json,JSON data,1,16251,yes
+prophecy/data/places/in/mahf.json,JSON data,1,45,yes
+prophecy/data/places/in/mahg.json,JSON data,1,1866,yes
+prophecy/data/places/in/mahh.json,JSON data,1,37,yes
+prophecy/data/places/in/mahi.json,JSON data,1,7741,yes
+prophecy/data/places/in/mahj.json,JSON data,1,378,yes
+prophecy/data/places/in/mahk.json,JSON data,1,1603,yes
+prophecy/data/places/in/mahl.json,JSON data,1,2635,yes
+prophecy/data/places/in/mahm.json,JSON data,1,10995,yes
+prophecy/data/places/in/mahn.json,JSON data,1,1986,yes
+prophecy/data/places/in/maho.json,JSON data,1,5224,yes
+prophecy/data/places/in/mahp.json,JSON data,1,790,yes
+prophecy/data/places/in/mahr.json,JSON data,1,7375,yes
+prophecy/data/places/in/mahs.json,JSON data,1,1829,yes
+prophecy/data/places/in/maht.json,JSON data,1,4783,yes
+prophecy/data/places/in/mahu.json,JSON data,1,39589,yes
+prophecy/data/places/in/mahw.json,JSON data,1,1549,yes
+prophecy/data/places/in/mahy.json,JSON data,1,96,yes
+prophecy/data/places/in/mahz.json,JSON data,1,39,yes
+prophecy/data/places/in/mai.json,JSON data,1,30231,yes
+prophecy/data/places/in/maj.json,JSON data,1,58334,yes
+prophecy/data/places/in/mak.json,JSON data,1,38205,yes
+prophecy/data/places/in/mal.json,JSON data,1,148364,yes
+prophecy/data/places/in/mam.json,JSON data,1,17376,yes
+prophecy/data/places/in/man.json,JSON data,1,472,yes
+prophecy/data/places/in/mana.json,JSON data,1,26601,yes
+prophecy/data/places/in/manb.json,JSON data,1,922,yes
+prophecy/data/places/in/manc.json,JSON data,1,4544,yes
+prophecy/data/places/in/mand.json,JSON data,1,48321,yes
+prophecy/data/places/in/mane.json,JSON data,1,5213,yes
+prophecy/data/places/in/manf.json,JSON data,1,38,yes
+prophecy/data/places/in/mang.json,JSON data,1,46623,yes
+prophecy/data/places/in/manh.json,JSON data,1,2555,yes
+prophecy/data/places/in/mani.json,JSON data,1,28102,yes
+prophecy/data/places/in/manj.json,JSON data,1,23347,yes
+prophecy/data/places/in/mank.json,JSON data,1,12771,yes
+prophecy/data/places/in/manl.json,JSON data,1,323,yes
+prophecy/data/places/in/manm.json,JSON data,1,1368,yes
+prophecy/data/places/in/mann.json,JSON data,1,7929,yes
+prophecy/data/places/in/mano.json,JSON data,1,7770,yes
+prophecy/data/places/in/manp.json,JSON data,1,13841,yes
+prophecy/data/places/in/manr.json,JSON data,1,1551,yes
+prophecy/data/places/in/mans.json,JSON data,1,10490,yes
+prophecy/data/places/in/mant.json,JSON data,1,4756,yes
+prophecy/data/places/in/manu.json,JSON data,1,4692,yes
+prophecy/data/places/in/manv.json,JSON data,1,134,yes
+prophecy/data/places/in/manw.json,JSON data,1,761,yes
+prophecy/data/places/in/many.json,JSON data,1,757,yes
+prophecy/data/places/in/manz.json,JSON data,1,545,yes
+prophecy/data/places/in/mao.json,JSON data,1,992,yes
+prophecy/data/places/in/map.json,JSON data,1,1034,yes
+prophecy/data/places/in/maq.json,JSON data,1,726,yes
+prophecy/data/places/in/mar.json,JSON data,1,118970,yes
+prophecy/data/places/in/mas.json,JSON data,1,32296,yes
+prophecy/data/places/in/mat.json,JSON data,1,79049,yes
+prophecy/data/places/in/mau.json,JSON data,1,18831,yes
+prophecy/data/places/in/mav.json,JSON data,1,6340,yes
+prophecy/data/places/in/maw.json,JSON data,1,8405,yes
+prophecy/data/places/in/may.json,JSON data,1,7472,yes
+prophecy/data/places/in/maz.json,JSON data,1,9150,yes
+prophecy/data/places/in/mc.json,JSON data,1,82,yes
+prophecy/data/places/in/me.json,JSON data,1,112233,yes
+prophecy/data/places/in/mg.json,JSON data,1,36,yes
+prophecy/data/places/in/mh.json,JSON data,1,2105,yes
+prophecy/data/places/in/mi.json,JSON data,1,126823,yes
+prophecy/data/places/in/ml.json,JSON data,1,40,yes
+prophecy/data/places/in/mn.json,JSON data,1,40,yes
+prophecy/data/places/in/moa.json,JSON data,1,1141,yes
+prophecy/data/places/in/mob.json,JSON data,1,907,yes
+prophecy/data/places/in/moc.json,JSON data,1,2067,yes
+prophecy/data/places/in/mod.json,JSON data,1,6549,yes
+prophecy/data/places/in/moe.json,JSON data,1,36,yes
+prophecy/data/places/in/mof.json,JSON data,1,36,yes
+prophecy/data/places/in/mog.json,JSON data,1,6251,yes
+prophecy/data/places/in/moh.json,JSON data,1,56621,yes
+prophecy/data/places/in/moi.json,JSON data,1,1625,yes
+prophecy/data/places/in/moj.json,JSON data,1,1714,yes
+prophecy/data/places/in/mok.json,JSON data,1,6739,yes
+prophecy/data/places/in/mol.json,JSON data,1,8892,yes
+prophecy/data/places/in/mom.json,JSON data,1,1702,yes
+prophecy/data/places/in/mon.json,JSON data,1,6386,yes
+prophecy/data/places/in/moo.json,JSON data,1,217,yes
+prophecy/data/places/in/mop.json,JSON data,1,1024,yes
+prophecy/data/places/in/moq.json,JSON data,1,117,yes
+prophecy/data/places/in/mor.json,JSON data,1,21874,yes
+prophecy/data/places/in/mos.json,JSON data,1,3352,yes
+prophecy/data/places/in/mot.json,JSON data,1,26698,yes
+prophecy/data/places/in/mou.json,JSON data,1,499,yes
+prophecy/data/places/in/mov.json,JSON data,1,521,yes
+prophecy/data/places/in/mow.json,JSON data,1,801,yes
+prophecy/data/places/in/moy.json,JSON data,1,1159,yes
+prophecy/data/places/in/moz.json,JSON data,1,322,yes
+prophecy/data/places/in/mp.json,JSON data,1,66,yes
+prophecy/data/places/in/mr.json,JSON data,1,369,yes
+prophecy/data/places/in/mt.json,JSON data,1,44,yes
+prophecy/data/places/in/mua.json,JSON data,1,2038,yes
+prophecy/data/places/in/mub.json,JSON data,1,8123,yes
+prophecy/data/places/in/muc.json,JSON data,1,3148,yes
+prophecy/data/places/in/mud.json,JSON data,1,24325,yes
+prophecy/data/places/in/muf.json,JSON data,1,284,yes
+prophecy/data/places/in/mug.json,JSON data,1,9502,yes
+prophecy/data/places/in/muh.json,JSON data,1,39815,yes
+prophecy/data/places/in/mui.json,JSON data,1,942,yes
+prophecy/data/places/in/muj.json,JSON data,1,4242,yes
+prophecy/data/places/in/muk.json,JSON data,1,19231,yes
+prophecy/data/places/in/mul.json,JSON data,1,23072,yes
+prophecy/data/places/in/mum.json,JSON data,1,2046,yes
+prophecy/data/places/in/mun.json,JSON data,1,60982,yes
+prophecy/data/places/in/muo.json,JSON data,1,43,yes
+prophecy/data/places/in/mup.json,JSON data,1,2044,yes
+prophecy/data/places/in/muq.json,JSON data,1,1009,yes
+prophecy/data/places/in/mur.json,JSON data,1,60194,yes
+prophecy/data/places/in/mus.json,JSON data,1,29925,yes
+prophecy/data/places/in/mut.json,JSON data,1,29031,yes
+prophecy/data/places/in/muv.json,JSON data,1,983,yes
+prophecy/data/places/in/muw.json,JSON data,1,583,yes
+prophecy/data/places/in/muy.json,JSON data,1,150,yes
+prophecy/data/places/in/muz.json,JSON data,1,3507,yes
+prophecy/data/places/in/mv.json,JSON data,1,38,yes
+prophecy/data/places/in/my.json,JSON data,1,1567,yes
+prophecy/data/places/in/na.json,JSON data,1,33,yes
+prophecy/data/places/in/naa.json,JSON data,1,121,yes
+prophecy/data/places/in/nab.json,JSON data,1,5952,yes
+prophecy/data/places/in/nac.json,JSON data,1,7259,yes
+prophecy/data/places/in/nad.json,JSON data,1,29183,yes
+prophecy/data/places/in/nae.json,JSON data,1,191,yes
+prophecy/data/places/in/naf.json,JSON data,1,151,yes
+prophecy/data/places/in/nag.json,JSON data,1,68,yes
+prophecy/data/places/in/naga.json,JSON data,1,45021,yes
+prophecy/data/places/in/nagb.json,JSON data,1,387,yes
+prophecy/data/places/in/nagc.json,JSON data,1,162,yes
+prophecy/data/places/in/nagd.json,JSON data,1,1899,yes
+prophecy/data/places/in/nage.json,JSON data,1,3159,yes
+prophecy/data/places/in/nagg.json,JSON data,1,39,yes
+prophecy/data/places/in/nagh.json,JSON data,1,1055,yes
+prophecy/data/places/in/nagi.json,JSON data,1,4663,yes
+prophecy/data/places/in/nagj.json,JSON data,1,1366,yes
+prophecy/data/places/in/nagk.json,JSON data,1,41,yes
+prophecy/data/places/in/nagla.json,JSON data,1,1876,yes
+prophecy/data/places/in/naglaa.json,JSON data,1,7843,yes
+prophecy/data/places/in/naglab.json,JSON data,1,35462,yes
+prophecy/data/places/in/naglac.json,JSON data,1,12234,yes
+prophecy/data/places/in/naglad.json,JSON data,1,15336,yes
+prophecy/data/places/in/naglae.json,JSON data,1,41,yes
+prophecy/data/places/in/naglaf.json,JSON data,1,1321,yes
+prophecy/data/places/in/naglag.json,JSON data,1,13378,yes
+prophecy/data/places/in/naglah.json,JSON data,1,9410,yes
+prophecy/data/places/in/naglai.json,JSON data,1,1372,yes
+prophecy/data/places/in/naglaj.json,JSON data,1,8840,yes
+prophecy/data/places/in/naglak.json,JSON data,1,23705,yes
+prophecy/data/places/in/naglal.json,JSON data,1,4585,yes
+prophecy/data/places/in/naglam.json,JSON data,1,18796,yes
+prophecy/data/places/in/naglan.json,JSON data,1,6603,yes
+prophecy/data/places/in/naglao.json,JSON data,1,166,yes
+prophecy/data/places/in/naglap.json,JSON data,1,13044,yes
+prophecy/data/places/in/naglaq.json,JSON data,1,430,yes
+prophecy/data/places/in/naglar.json,JSON data,1,8243,yes
+prophecy/data/places/in/naglas.json,JSON data,1,16876,yes
+prophecy/data/places/in/naglat.json,JSON data,1,7315,yes
+prophecy/data/places/in/naglau.json,JSON data,1,2302,yes
+prophecy/data/places/in/naglav.json,JSON data,1,171,yes
+prophecy/data/places/in/naglaw.json,JSON data,1,133,yes
+prophecy/data/places/in/naglay.json,JSON data,1,93,yes
+prophecy/data/places/in/naglaz.json,JSON data,1,423,yes
+prophecy/data/places/in/nagle.json,JSON data,1,42,yes
+prophecy/data/places/in/naglh.json,JSON data,1,41,yes
+prophecy/data/places/in/nagli.json,JSON data,1,1403,yes
+prophecy/data/places/in/naglo.json,JSON data,1,109,yes
+prophecy/data/places/in/naglu.json,JSON data,1,39,yes
+prophecy/data/places/in/nagm.json,JSON data,1,388,yes
+prophecy/data/places/in/nagn.json,JSON data,1,1333,yes
+prophecy/data/places/in/nago.json,JSON data,1,2305,yes
+prophecy/data/places/in/nagp.json,JSON data,1,2315,yes
+prophecy/data/places/in/nagr.json,JSON data,1,7485,yes
+prophecy/data/places/in/nags.json,JSON data,1,796,yes
+prophecy/data/places/in/nagt.json,JSON data,1,980,yes
+prophecy/data/places/in/nagu.json,JSON data,1,2712,yes
+prophecy/data/places/in/nagv.json,JSON data,1,37,yes
+prophecy/data/places/in/nagw.json,JSON data,1,3272,yes
+prophecy/data/places/in/nagy.json,JSON data,1,39,yes
+prophecy/data/places/in/nagz.json,JSON data,1,151,yes
+prophecy/data/places/in/nah.json,JSON data,1,11608,yes
+prophecy/data/places/in/nai.json,JSON data,1,25887,yes
+prophecy/data/places/in/naj.json,JSON data,1,2344,yes
+prophecy/data/places/in/nak.json,JSON data,1,21789,yes
+prophecy/data/places/in/nal.json,JSON data,1,35060,yes
+prophecy/data/places/in/nam.json,JSON data,1,9767,yes
+prophecy/data/places/in/nan.json,JSON data,1,73503,yes
+prophecy/data/places/in/nao.json,JSON data,1,3430,yes
+prophecy/data/places/in/nap.json,JSON data,1,1447,yes
+prophecy/data/places/in/naq.json,JSON data,1,40,yes
+prophecy/data/places/in/nar.json,JSON data,1,116380,yes
+prophecy/data/places/in/nas.json,JSON data,1,15542,yes
+prophecy/data/places/in/nat.json,JSON data,1,24902,yes
+prophecy/data/places/in/nau.json,JSON data,1,43167,yes
+prophecy/data/places/in/nav.json,JSON data,1,8814,yes
+prophecy/data/places/in/naw.json,JSON data,1,84703,yes
+prophecy/data/places/in/nay.json,JSON data,1,33955,yes
+prophecy/data/places/in/naz.json,JSON data,1,2781,yes
+prophecy/data/places/in/ne.json,JSON data,1,63801,yes
+prophecy/data/places/in/ng.json,JSON data,1,233,yes
+prophecy/data/places/in/nh.json,JSON data,1,288,yes
+prophecy/data/places/in/ni.json,JSON data,1,120758,yes
+prophecy/data/places/in/nj.json,JSON data,1,82,yes
+prophecy/data/places/in/nn.json,JSON data,1,42,yes
+prophecy/data/places/in/no.json,JSON data,1,22716,yes
+prophecy/data/places/in/nr.json,JSON data,1,125,yes
+prophecy/data/places/in/ns.json,JSON data,1,75,yes
+prophecy/data/places/in/nt.json,JSON data,1,34,yes
+prophecy/data/places/in/nu.json,JSON data,1,33063,yes
+prophecy/data/places/in/nw.json,JSON data,1,36,yes
+prophecy/data/places/in/ny.json,JSON data,1,1475,yes
+prophecy/data/places/in/oa.json,JSON data,1,480,yes
+prophecy/data/places/in/ob.json,JSON data,1,5267,yes
+prophecy/data/places/in/oc.json,JSON data,1,1060,yes
+prophecy/data/places/in/od.json,JSON data,1,15016,yes
+prophecy/data/places/in/oe.json,JSON data,1,115,yes
+prophecy/data/places/in/og.json,JSON data,1,1093,yes
+prophecy/data/places/in/oh.json,JSON data,1,624,yes
+prophecy/data/places/in/oi.json,JSON data,1,486,yes
+prophecy/data/places/in/oj.json,JSON data,1,3476,yes
+prophecy/data/places/in/ok.json,JSON data,1,2711,yes
+prophecy/data/places/in/ol.json,JSON data,1,8726,yes
+prophecy/data/places/in/om.json,JSON data,1,2145,yes
+prophecy/data/places/in/on.json,JSON data,1,6685,yes
+prophecy/data/places/in/oo.json,JSON data,1,123,yes
+prophecy/data/places/in/op.json,JSON data,1,915,yes
+prophecy/data/places/in/or.json,JSON data,1,10432,yes
+prophecy/data/places/in/os.json,JSON data,1,3065,yes
+prophecy/data/places/in/ot.json,JSON data,1,5178,yes
+prophecy/data/places/in/ou.json,JSON data,1,452,yes
+prophecy/data/places/in/ov.json,JSON data,1,718,yes
+prophecy/data/places/in/ow.json,JSON data,1,274,yes
+prophecy/data/places/in/ox.json,JSON data,1,69,yes
+prophecy/data/places/in/oy.json,JSON data,1,394,yes
+prophecy/data/places/in/oz.json,JSON data,1,186,yes
+prophecy/data/places/in/pab.json,JSON data,1,4245,yes
+prophecy/data/places/in/pac.json,JSON data,1,37922,yes
+prophecy/data/places/in/pad.json,JSON data,1,41919,yes
+prophecy/data/places/in/pae.json,JSON data,1,120,yes
+prophecy/data/places/in/pag.json,JSON data,1,6534,yes
+prophecy/data/places/in/pah.json,JSON data,1,39390,yes
+prophecy/data/places/in/pai.json,JSON data,1,23145,yes
+prophecy/data/places/in/paj.json,JSON data,1,3563,yes
+prophecy/data/places/in/pak.json,JSON data,1,32541,yes
+prophecy/data/places/in/pal.json,JSON data,1,105536,yes
+prophecy/data/places/in/pam.json,JSON data,1,6765,yes
+prophecy/data/places/in/pan.json,JSON data,1,142961,yes
+prophecy/data/places/in/pao.json,JSON data,1,1689,yes
+prophecy/data/places/in/pap.json,JSON data,1,18135,yes
+prophecy/data/places/in/paq.json,JSON data,1,40,yes
+prophecy/data/places/in/par.json,JSON data,1,33,yes
+prophecy/data/places/in/para.json,JSON data,1,55975,yes
+prophecy/data/places/in/parb.json,JSON data,1,4471,yes
+prophecy/data/places/in/parc.json,JSON data,1,967,yes
+prophecy/data/places/in/pard.json,JSON data,1,5608,yes
+prophecy/data/places/in/pare.json,JSON data,1,4971,yes
+prophecy/data/places/in/parg.json,JSON data,1,2391,yes
+prophecy/data/places/in/parh.json,JSON data,1,3098,yes
+prophecy/data/places/in/pari.json,JSON data,1,8136,yes
+prophecy/data/places/in/parj.json,JSON data,1,1081,yes
+prophecy/data/places/in/park.json,JSON data,1,2917,yes
+prophecy/data/places/in/parl.json,JSON data,1,3076,yes
+prophecy/data/places/in/parm.json,JSON data,1,5621,yes
+prophecy/data/places/in/parn.json,JSON data,1,1729,yes
+prophecy/data/places/in/paro.json,JSON data,1,4323,yes
+prophecy/data/places/in/parp.json,JSON data,1,896,yes
+prophecy/data/places/in/parr.json,JSON data,1,1694,yes
+prophecy/data/places/in/pars.json,JSON data,1,45196,yes
+prophecy/data/places/in/part.json,JSON data,1,13083,yes
+prophecy/data/places/in/paru.json,JSON data,1,4361,yes
+prophecy/data/places/in/parv.json,JSON data,1,1808,yes
+prophecy/data/places/in/parw.json,JSON data,1,4349,yes
+prophecy/data/places/in/pary.json,JSON data,1,115,yes
+prophecy/data/places/in/pas.json,JSON data,1,16536,yes
+prophecy/data/places/in/pat.json,JSON data,1,148430,yes
+prophecy/data/places/in/pau.json,JSON data,1,7976,yes
+prophecy/data/places/in/pav.json,JSON data,1,3291,yes
+prophecy/data/places/in/paw.json,JSON data,1,4306,yes
+prophecy/data/places/in/pay.json,JSON data,1,4568,yes
+prophecy/data/places/in/paz.json,JSON data,1,1047,yes
+prophecy/data/places/in/pb.json,JSON data,1,41,yes
+prophecy/data/places/in/pd.json,JSON data,1,87,yes
+prophecy/data/places/in/pe.json,JSON data,1,113314,yes
+prophecy/data/places/in/ph.json,JSON data,1,70449,yes
+prophecy/data/places/in/pi.json,JSON data,1,33,yes
+prophecy/data/places/in/pia.json,JSON data,1,4131,yes
+prophecy/data/places/in/pib.json,JSON data,1,83,yes
+prophecy/data/places/in/pic.json,JSON data,1,6040,yes
+prophecy/data/places/in/pid.json,JSON data,1,3562,yes
+prophecy/data/places/in/pie.json,JSON data,1,119,yes
+prophecy/data/places/in/pig.json,JSON data,1,295,yes
+prophecy/data/places/in/pih.json,JSON data,1,1044,yes
+prophecy/data/places/in/pij.json,JSON data,1,304,yes
+prophecy/data/places/in/pik.json,JSON data,1,2400,yes
+prophecy/data/places/in/pil.json,JSON data,1,18432,yes
+prophecy/data/places/in/pim.json,JSON data,1,11846,yes
+prophecy/data/places/in/pin.json,JSON data,1,18315,yes
+prophecy/data/places/in/pio.json,JSON data,1,304,yes
+prophecy/data/places/in/pip.json,JSON data,1,90409,yes
+prophecy/data/places/in/pir.json,JSON data,1,22588,yes
+prophecy/data/places/in/pis.json,JSON data,1,2366,yes
+prophecy/data/places/in/pit.json,JSON data,1,16392,yes
+prophecy/data/places/in/piu.json,JSON data,1,339,yes
+prophecy/data/places/in/piv.json,JSON data,1,161,yes
+prophecy/data/places/in/piw.json,JSON data,1,158,yes
+prophecy/data/places/in/piy.json,JSON data,1,944,yes
+prophecy/data/places/in/piz.json,JSON data,1,78,yes
+prophecy/data/places/in/pl.json,JSON data,1,874,yes
+prophecy/data/places/in/pm.json,JSON data,1,86,yes
+prophecy/data/places/in/pn.json,JSON data,1,80,yes
+prophecy/data/places/in/po.json,JSON data,1,92427,yes
+prophecy/data/places/in/pr.json,JSON data,1,16051,yes
+prophecy/data/places/in/ps.json,JSON data,1,33,yes
+prophecy/data/places/in/pt.json,JSON data,1,80,yes
+prophecy/data/places/in/pua.json,JSON data,1,435,yes
+prophecy/data/places/in/pub.json,JSON data,1,236,yes
+prophecy/data/places/in/puc.json,JSON data,1,2109,yes
+prophecy/data/places/in/pud.json,JSON data,1,43307,yes
+prophecy/data/places/in/pue.json,JSON data,1,35,yes
+prophecy/data/places/in/pug.json,JSON data,1,628,yes
+prophecy/data/places/in/puh.json,JSON data,1,488,yes
+prophecy/data/places/in/pui.json,JSON data,1,306,yes
+prophecy/data/places/in/puj.json,JSON data,1,5781,yes
+prophecy/data/places/in/puk.json,JSON data,1,4603,yes
+prophecy/data/places/in/pul.json,JSON data,1,30227,yes
+prophecy/data/places/in/pum.json,JSON data,1,1677,yes
+prophecy/data/places/in/pun.json,JSON data,1,21682,yes
+prophecy/data/places/in/pup.json,JSON data,1,645,yes
+prophecy/data/places/in/pur.json,JSON data,1,459,yes
+prophecy/data/places/in/pura.json,JSON data,1,3223,yes
+prophecy/data/places/in/puraa.json,JSON data,1,22516,yes
+prophecy/data/places/in/purab.json,JSON data,1,75760,yes
+prophecy/data/places/in/purac.json,JSON data,1,18656,yes
+prophecy/data/places/in/purad.json,JSON data,1,33768,yes
+prophecy/data/places/in/purae.json,JSON data,1,135,yes
+prophecy/data/places/in/puraf.json,JSON data,1,2884,yes
+prophecy/data/places/in/purag.json,JSON data,1,40536,yes
+prophecy/data/places/in/purah.json,JSON data,1,15157,yes
+prophecy/data/places/in/purai.json,JSON data,1,10179,yes
+prophecy/data/places/in/puraj.json,JSON data,1,19254,yes
+prophecy/data/places/in/purak.json,JSON data,1,35992,yes
+prophecy/data/places/in/pural.json,JSON data,1,19979,yes
+prophecy/data/places/in/puram.json,JSON data,1,38993,yes
+prophecy/data/places/in/puran.json,JSON data,1,25083,yes
+prophecy/data/places/in/purao.json,JSON data,1,1819,yes
+prophecy/data/places/in/purap.json,JSON data,1,32362,yes
+prophecy/data/places/in/puraq.json,JSON data,1,44,yes
+prophecy/data/places/in/purar.json,JSON data,1,33226,yes
+prophecy/data/places/in/puras.json,JSON data,1,49678,yes
+prophecy/data/places/in/purat.json,JSON data,1,17811,yes
+prophecy/data/places/in/purau.json,JSON data,1,5513,yes
+prophecy/data/places/in/purav.json,JSON data,1,465,yes
+prophecy/data/places/in/puraw.json,JSON data,1,1335,yes
+prophecy/data/places/in/puray.json,JSON data,1,165,yes
+prophecy/data/places/in/puraz.json,JSON data,1,1449,yes
+prophecy/data/places/in/purb.json,JSON data,1,1117,yes
+prophecy/data/places/in/purc.json,JSON data,1,42,yes
+prophecy/data/places/in/purd.json,JSON data,1,391,yes
+prophecy/data/places/in/pure.json,JSON data,1,11563,yes
+prophecy/data/places/in/purg.json,JSON data,1,241,yes
+prophecy/data/places/in/purh.json,JSON data,1,501,yes
+prophecy/data/places/in/puri.json,JSON data,1,2048,yes
+prophecy/data/places/in/purj.json,JSON data,1,193,yes
+prophecy/data/places/in/purk.json,JSON data,1,1231,yes
+prophecy/data/places/in/purl.json,JSON data,1,587,yes
+prophecy/data/places/in/purm.json,JSON data,1,235,yes
+prophecy/data/places/in/purn.json,JSON data,1,8225,yes
+prophecy/data/places/in/puro.json,JSON data,1,696,yes
+prophecy/data/places/in/purp.json,JSON data,1,153,yes
+prophecy/data/places/in/purr.json,JSON data,1,244,yes
+prophecy/data/places/in/purs.json,JSON data,1,921,yes
+prophecy/data/places/in/purt.json,JSON data,1,531,yes
+prophecy/data/places/in/puru.json,JSON data,1,3351,yes
+prophecy/data/places/in/purv.json,JSON data,1,190,yes
+prophecy/data/places/in/purwa.json,JSON data,1,6567,yes
+prophecy/data/places/in/purwaa.json,JSON data,1,15379,yes
+prophecy/data/places/in/purwab.json,JSON data,1,51520,yes
+prophecy/data/places/in/purwac.json,JSON data,1,14669,yes
+prophecy/data/places/in/purwad.json,JSON data,1,21087,yes
+prophecy/data/places/in/purwae.json,JSON data,1,89,yes
+prophecy/data/places/in/purwaf.json,JSON data,1,1910,yes
+prophecy/data/places/in/purwag.json,JSON data,1,30378,yes
+prophecy/data/places/in/purwah.json,JSON data,1,7793,yes
+prophecy/data/places/in/purwai.json,JSON data,1,1963,yes
+prophecy/data/places/in/purwaj.json,JSON data,1,15546,yes
+prophecy/data/places/in/purwak.json,JSON data,1,28008,yes
+prophecy/data/places/in/purwal.json,JSON data,1,16222,yes
+prophecy/data/places/in/purwam.json,JSON data,1,26499,yes
+prophecy/data/places/in/purwan.json,JSON data,1,11392,yes
+prophecy/data/places/in/purwao.json,JSON data,1,997,yes
+prophecy/data/places/in/purwap.json,JSON data,1,23909,yes
+prophecy/data/places/in/purwar.json,JSON data,1,25438,yes
+prophecy/data/places/in/purwas.json,JSON data,1,33668,yes
+prophecy/data/places/in/purwat.json,JSON data,1,11888,yes
+prophecy/data/places/in/purwau.json,JSON data,1,3316,yes
+prophecy/data/places/in/purwaw.json,JSON data,1,269,yes
+prophecy/data/places/in/purway.json,JSON data,1,284,yes
+prophecy/data/places/in/purwaz.json,JSON data,1,622,yes
+prophecy/data/places/in/purwr.json,JSON data,1,49,yes
+prophecy/data/places/in/pury.json,JSON data,1,38,yes
+prophecy/data/places/in/pus.json,JSON data,1,8141,yes
+prophecy/data/places/in/put.json,JSON data,1,21585,yes
+prophecy/data/places/in/puv.json,JSON data,1,3112,yes
+prophecy/data/places/in/puw.json,JSON data,1,158,yes
+prophecy/data/places/in/puy.json,JSON data,1,227,yes
+prophecy/data/places/in/puz.json,JSON data,1,164,yes
+prophecy/data/places/in/py.json,JSON data,1,2015,yes
+prophecy/data/places/in/qa.json,JSON data,1,11836,yes
+prophecy/data/places/in/qe.json,JSON data,1,40,yes
+prophecy/data/places/in/qi.json,JSON data,1,344,yes
+prophecy/data/places/in/qo.json,JSON data,1,40,yes
+prophecy/data/places/in/qu.json,JSON data,1,3842,yes
+prophecy/data/places/in/ra.json,JSON data,1,33,yes
+prophecy/data/places/in/rab.json,JSON data,1,3691,yes
+prophecy/data/places/in/rac.json,JSON data,1,5570,yes
+prophecy/data/places/in/rad.json,JSON data,1,7955,yes
+prophecy/data/places/in/rae.json,JSON data,1,762,yes
+prophecy/data/places/in/raf.json,JSON data,1,1436,yes
+prophecy/data/places/in/rag.json,JSON data,1,37960,yes
+prophecy/data/places/in/rah.json,JSON data,1,18807,yes
+prophecy/data/places/in/rai.json,JSON data,1,46840,yes
+prophecy/data/places/in/raj.json,JSON data,1,94305,yes
+prophecy/data/places/in/rak.json,JSON data,1,14549,yes
+prophecy/data/places/in/ral.json,JSON data,1,5399,yes
+prophecy/data/places/in/rama.json,JSON data,1,50022,yes
+prophecy/data/places/in/ramb.json,JSON data,1,5495,yes
+prophecy/data/places/in/ramc.json,JSON data,1,6494,yes
+prophecy/data/places/in/ramd.json,JSON data,1,8819,yes
+prophecy/data/places/in/rame.json,JSON data,1,3655,yes
+prophecy/data/places/in/ramg.json,JSON data,1,13740,yes
+prophecy/data/places/in/ramh.json,JSON data,1,471,yes
+prophecy/data/places/in/rami.json,JSON data,1,1960,yes
+prophecy/data/places/in/ramj.json,JSON data,1,2852,yes
+prophecy/data/places/in/ramk.json,JSON data,1,4355,yes
+prophecy/data/places/in/raml.json,JSON data,1,1428,yes
+prophecy/data/places/in/ramm.json,JSON data,1,1035,yes
+prophecy/data/places/in/ramn.json,JSON data,1,26620,yes
+prophecy/data/places/in/ramo.json,JSON data,1,703,yes
+prophecy/data/places/in/ramp.json,JSON data,1,79722,yes
+prophecy/data/places/in/ramr.json,JSON data,1,2823,yes
+prophecy/data/places/in/rams.json,JSON data,1,7177,yes
+prophecy/data/places/in/ramt.json,JSON data,1,2975,yes
+prophecy/data/places/in/ramu.json,JSON data,1,3039,yes
+prophecy/data/places/in/ramv.json,JSON data,1,121,yes
+prophecy/data/places/in/ramw.json,JSON data,1,3213,yes
+prophecy/data/places/in/ramy.json,JSON data,1,41,yes
+prophecy/data/places/in/ramz.json,JSON data,1,724,yes
+prophecy/data/places/in/ran.json,JSON data,1,79713,yes
+prophecy/data/places/in/rao.json,JSON data,1,2558,yes
+prophecy/data/places/in/rap.json,JSON data,1,2868,yes
+prophecy/data/places/in/raq.json,JSON data,1,105,yes
+prophecy/data/places/in/rar.json,JSON data,1,4250,yes
+prophecy/data/places/in/ras.json,JSON data,1,40192,yes
+prophecy/data/places/in/rat.json,JSON data,1,42032,yes
+prophecy/data/places/in/rau.json,JSON data,1,12303,yes
+prophecy/data/places/in/rav.json,JSON data,1,6885,yes
+prophecy/data/places/in/raw.json,JSON data,1,10151,yes
+prophecy/data/places/in/ray.json,JSON data,1,10828,yes
+prophecy/data/places/in/raz.json,JSON data,1,3096,yes
+prophecy/data/places/in/re.json,JSON data,1,58329,yes
+prophecy/data/places/in/rh.json,JSON data,1,748,yes
+prophecy/data/places/in/ri.json,JSON data,1,28449,yes
+prophecy/data/places/in/rl.json,JSON data,1,39,yes
+prophecy/data/places/in/rm.json,JSON data,1,81,yes
+prophecy/data/places/in/rn.json,JSON data,1,68,yes
+prophecy/data/places/in/ro.json,JSON data,1,39660,yes
+prophecy/data/places/in/rp.json,JSON data,1,43,yes
+prophecy/data/places/in/rs.json,JSON data,1,40,yes
+prophecy/data/places/in/rt.json,JSON data,1,39,yes
+prophecy/data/places/in/ru.json,JSON data,1,58126,yes
+prophecy/data/places/in/rv.json,JSON data,1,37,yes
+prophecy/data/places/in/ry.json,JSON data,1,232,yes
+prophecy/data/places/in/saa.json,JSON data,1,1188,yes
+prophecy/data/places/in/sab.json,JSON data,1,14166,yes
+prophecy/data/places/in/sac.json,JSON data,1,1211,yes
+prophecy/data/places/in/sad.json,JSON data,1,33994,yes
+prophecy/data/places/in/sae.json,JSON data,1,348,yes
+prophecy/data/places/in/saf.json,JSON data,1,2036,yes
+prophecy/data/places/in/sag.json,JSON data,1,16697,yes
+prophecy/data/places/in/sah.json,JSON data,1,39427,yes
+prophecy/data/places/in/sai.json,JSON data,1,40272,yes
+prophecy/data/places/in/saj.json,JSON data,1,7211,yes
+prophecy/data/places/in/sak.json,JSON data,1,33543,yes
+prophecy/data/places/in/sal.json,JSON data,1,83128,yes
+prophecy/data/places/in/sam.json,JSON data,1,49229,yes
+prophecy/data/places/in/san.json,JSON data,1,117653,yes
+prophecy/data/places/in/sao.json,JSON data,1,3746,yes
+prophecy/data/places/in/sap.json,JSON data,1,8799,yes
+prophecy/data/places/in/saq.json,JSON data,1,118,yes
+prophecy/data/places/in/sar.json,JSON data,1,792,yes
+prophecy/data/places/in/sara.json,JSON data,1,82756,yes
+prophecy/data/places/in/sarb.json,JSON data,1,3027,yes
+prophecy/data/places/in/sarc.json,JSON data,1,241,yes
+prophecy/data/places/in/sard.json,JSON data,1,9251,yes
+prophecy/data/places/in/sare.json,JSON data,1,5096,yes
+prophecy/data/places/in/sarf.json,JSON data,1,451,yes
+prophecy/data/places/in/sarg.json,JSON data,1,4626,yes
+prophecy/data/places/in/sarh.json,JSON data,1,3162,yes
+prophecy/data/places/in/sari.json,JSON data,1,7139,yes
+prophecy/data/places/in/sarj.json,JSON data,1,2873,yes
+prophecy/data/places/in/sark.json,JSON data,1,6908,yes
+prophecy/data/places/in/sarl.json,JSON data,1,959,yes
+prophecy/data/places/in/sarm.json,JSON data,1,2134,yes
+prophecy/data/places/in/sarn.json,JSON data,1,3732,yes
+prophecy/data/places/in/saro.json,JSON data,1,6404,yes
+prophecy/data/places/in/sarp.json,JSON data,1,1890,yes
+prophecy/data/places/in/sarr.json,JSON data,1,2566,yes
+prophecy/data/places/in/sars.json,JSON data,1,8080,yes
+prophecy/data/places/in/sart.json,JSON data,1,2083,yes
+prophecy/data/places/in/saru.json,JSON data,1,4727,yes
+prophecy/data/places/in/sarv.json,JSON data,1,2093,yes
+prophecy/data/places/in/sarw.json,JSON data,1,6657,yes
+prophecy/data/places/in/sary.json,JSON data,1,551,yes
+prophecy/data/places/in/sarz.json,JSON data,1,36,yes
+prophecy/data/places/in/sas.json,JSON data,1,7533,yes
+prophecy/data/places/in/sat.json,JSON data,1,45822,yes
+prophecy/data/places/in/sau.json,JSON data,1,12425,yes
+prophecy/data/places/in/sav.json,JSON data,1,9819,yes
+prophecy/data/places/in/saw.json,JSON data,1,10959,yes
+prophecy/data/places/in/say.json,JSON data,1,3407,yes
+prophecy/data/places/in/saz.json,JSON data,1,200,yes
+prophecy/data/places/in/sb.json,JSON data,1,90,yes
+prophecy/data/places/in/sc.json,JSON data,1,187,yes
+prophecy/data/places/in/sd.json,JSON data,1,37,yes
+prophecy/data/places/in/se.json,JSON data,1,143141,yes
+prophecy/data/places/in/sg.json,JSON data,1,37,yes
+prophecy/data/places/in/sha.json,JSON data,1,120299,yes
+prophecy/data/places/in/she.json,JSON data,1,49865,yes
+prophecy/data/places/in/shh.json,JSON data,1,123,yes
+prophecy/data/places/in/shi.json,JSON data,1,61485,yes
+prophecy/data/places/in/shl.json,JSON data,1,86,yes
+prophecy/data/places/in/shn.json,JSON data,1,122,yes
+prophecy/data/places/in/sho.json,JSON data,1,4525,yes
+prophecy/data/places/in/shr.json,JSON data,1,4063,yes
+prophecy/data/places/in/shu.json,JSON data,1,10290,yes
+prophecy/data/places/in/shv.json,JSON data,1,40,yes
+prophecy/data/places/in/shw.json,JSON data,1,83,yes
+prophecy/data/places/in/shy.json,JSON data,1,4935,yes
+prophecy/data/places/in/si.json,JSON data,1,34,yes
+prophecy/data/places/in/sia.json,JSON data,1,9290,yes
+prophecy/data/places/in/sib.json,JSON data,1,3133,yes
+prophecy/data/places/in/sic.json,JSON data,1,420,yes
+prophecy/data/places/in/sid.json,JSON data,1,23869,yes
+prophecy/data/places/in/sie.json,JSON data,1,81,yes
+prophecy/data/places/in/sif.json,JSON data,1,115,yes
+prophecy/data/places/in/sig.json,JSON data,1,5528,yes
+prophecy/data/places/in/sih.json,JSON data,1,12023,yes
+prophecy/data/places/in/sii.json,JSON data,1,42,yes
+prophecy/data/places/in/sij.json,JSON data,1,2875,yes
+prophecy/data/places/in/sik.json,JSON data,1,30616,yes
+prophecy/data/places/in/sil.json,JSON data,1,24916,yes
+prophecy/data/places/in/sim.json,JSON data,1,32839,yes
+prophecy/data/places/in/sin.json,JSON data,1,68416,yes
+prophecy/data/places/in/sio.json,JSON data,1,629,yes
+prophecy/data/places/in/sip.json,JSON data,1,4508,yes
+prophecy/data/places/in/sir.json,JSON data,1,63073,yes
+prophecy/data/places/in/sis.json,JSON data,1,16463,yes
+prophecy/data/places/in/sit.json,JSON data,1,32496,yes
+prophecy/data/places/in/siu.json,JSON data,1,2055,yes
+prophecy/data/places/in/siv.json,JSON data,1,10327,yes
+prophecy/data/places/in/siw.json,JSON data,1,4359,yes
+prophecy/data/places/in/siy.json,JSON data,1,2787,yes
+prophecy/data/places/in/sk.json,JSON data,1,267,yes
+prophecy/data/places/in/sl.json,JSON data,1,344,yes
+prophecy/data/places/in/sm.json,JSON data,1,287,yes
+prophecy/data/places/in/sn.json,JSON data,1,321,yes
+prophecy/data/places/in/so.json,JSON data,1,128758,yes
+prophecy/data/places/in/sp.json,JSON data,1,187,yes
+prophecy/data/places/in/sr.json,JSON data,1,19717,yes
+prophecy/data/places/in/ss.json,JSON data,1,47,yes
+prophecy/data/places/in/st.json,JSON data,1,844,yes
+prophecy/data/places/in/sua.json,JSON data,1,3942,yes
+prophecy/data/places/in/sub.json,JSON data,1,15039,yes
+prophecy/data/places/in/suc.json,JSON data,1,1210,yes
+prophecy/data/places/in/sud.json,JSON data,1,8362,yes
+prophecy/data/places/in/sue.json,JSON data,1,72,yes
+prophecy/data/places/in/suf.json,JSON data,1,236,yes
+prophecy/data/places/in/sug.json,JSON data,1,6954,yes
+prophecy/data/places/in/suh.json,JSON data,1,3160,yes
+prophecy/data/places/in/sui.json,JSON data,1,2205,yes
+prophecy/data/places/in/suj.json,JSON data,1,8604,yes
+prophecy/data/places/in/suk.json,JSON data,1,37075,yes
+prophecy/data/places/in/sul.json,JSON data,1,29999,yes
+prophecy/data/places/in/sum.json,JSON data,1,7237,yes
+prophecy/data/places/in/sun.json,JSON data,1,39581,yes
+prophecy/data/places/in/sup.json,JSON data,1,4761,yes
+prophecy/data/places/in/sur.json,JSON data,1,58376,yes
+prophecy/data/places/in/sus.json,JSON data,1,2765,yes
+prophecy/data/places/in/sut.json,JSON data,1,6363,yes
+prophecy/data/places/in/suv.json,JSON data,1,194,yes
+prophecy/data/places/in/suw.json,JSON data,1,1217,yes
+prophecy/data/places/in/suy.json,JSON data,1,35,yes
+prophecy/data/places/in/suz.json,JSON data,1,38,yes
+prophecy/data/places/in/sv.json,JSON data,1,131,yes
+prophecy/data/places/in/sw.json,JSON data,1,2491,yes
+prophecy/data/places/in/sy.json,JSON data,1,3346,yes
+prophecy/data/places/in/tab.json,JSON data,1,2205,yes
+prophecy/data/places/in/tac.json,JSON data,1,2302,yes
+prophecy/data/places/in/tad.json,JSON data,1,9889,yes
+prophecy/data/places/in/tae.json,JSON data,1,39,yes
+prophecy/data/places/in/taf.json,JSON data,1,119,yes
+prophecy/data/places/in/tag.json,JSON data,1,3106,yes
+prophecy/data/places/in/tah.json,JSON data,1,7582,yes
+prophecy/data/places/in/tai.json,JSON data,1,4936,yes
+prophecy/data/places/in/taj.json,JSON data,1,8923,yes
+prophecy/data/places/in/tak.json,JSON data,1,24003,yes
+prophecy/data/places/in/tal.json,JSON data,1,53981,yes
+prophecy/data/places/in/tam.json,JSON data,1,20058,yes
+prophecy/data/places/in/tan.json,JSON data,1,53310,yes
+prophecy/data/places/in/tao.json,JSON data,1,329,yes
+prophecy/data/places/in/tap.json,JSON data,1,9809,yes
+prophecy/data/places/in/taq.json,JSON data,1,346,yes
+prophecy/data/places/in/tar.json,JSON data,1,48993,yes
+prophecy/data/places/in/tas.json,JSON data,1,2270,yes
+prophecy/data/places/in/tat.json,JSON data,1,19788,yes
+prophecy/data/places/in/tau.json,JSON data,1,2595,yes
+prophecy/data/places/in/tav.json,JSON data,1,4110,yes
+prophecy/data/places/in/taw.json,JSON data,1,1753,yes
+prophecy/data/places/in/tay.json,JSON data,1,1483,yes
+prophecy/data/places/in/taz.json,JSON data,1,351,yes
+prophecy/data/places/in/tc.json,JSON data,1,37,yes
+prophecy/data/places/in/te.json,JSON data,1,113426,yes
+prophecy/data/places/in/tg.json,JSON data,1,45,yes
+prophecy/data/places/in/th.json,JSON data,1,106834,yes
+prophecy/data/places/in/tia.json,JSON data,1,1949,yes
+prophecy/data/places/in/tib.json,JSON data,1,1848,yes
+prophecy/data/places/in/tic.json,JSON data,1,80,yes
+prophecy/data/places/in/tid.json,JSON data,1,1005,yes
+prophecy/data/places/in/tig.json,JSON data,1,7940,yes
+prophecy/data/places/in/tih.json,JSON data,1,1650,yes
+prophecy/data/places/in/tij.json,JSON data,1,267,yes
+prophecy/data/places/in/tik.json,JSON data,1,37256,yes
+prophecy/data/places/in/til.json,JSON data,1,32518,yes
+prophecy/data/places/in/tim.json,JSON data,1,23289,yes
+prophecy/data/places/in/tin.json,JSON data,1,11681,yes
+prophecy/data/places/in/tio.json,JSON data,1,304,yes
+prophecy/data/places/in/tip.json,JSON data,1,10671,yes
+prophecy/data/places/in/tir.json,JSON data,1,41274,yes
+prophecy/data/places/in/tis.json,JSON data,1,3103,yes
+prophecy/data/places/in/tit.json,JSON data,1,10871,yes
+prophecy/data/places/in/tiu.json,JSON data,1,790,yes
+prophecy/data/places/in/tiv.json,JSON data,1,751,yes
+prophecy/data/places/in/tiw.json,JSON data,1,9398,yes
+prophecy/data/places/in/tiy.json,JSON data,1,927,yes
+prophecy/data/places/in/tiz.json,JSON data,1,35,yes
+prophecy/data/places/in/tj.json,JSON data,1,39,yes
+prophecy/data/places/in/tk.json,JSON data,1,50,yes
+prophecy/data/places/in/tl.json,JSON data,1,225,yes
+prophecy/data/places/in/tn.json,JSON data,1,190,yes
+prophecy/data/places/in/to.json,JSON data,1,78294,yes
+prophecy/data/places/in/tr.json,JSON data,1,8178,yes
+prophecy/data/places/in/ts.json,JSON data,1,7374,yes
+prophecy/data/places/in/tu.json,JSON data,1,92685,yes
+prophecy/data/places/in/tv.json,JSON data,1,79,yes
+prophecy/data/places/in/tw.json,JSON data,1,72,yes
+prophecy/data/places/in/ty.json,JSON data,1,1706,yes
+prophecy/data/places/in/ua.json,JSON data,1,264,yes
+prophecy/data/places/in/ub.json,JSON data,1,3610,yes
+prophecy/data/places/in/uc.json,JSON data,1,6728,yes
+prophecy/data/places/in/ud.json,JSON data,1,36791,yes
+prophecy/data/places/in/ue.json,JSON data,1,43,yes
+prophecy/data/places/in/uf.json,JSON data,1,214,yes
+prophecy/data/places/in/ug.json,JSON data,1,5367,yes
+prophecy/data/places/in/uh.json,JSON data,1,299,yes
+prophecy/data/places/in/ui.json,JSON data,1,399,yes
+prophecy/data/places/in/uj.json,JSON data,1,6517,yes
+prophecy/data/places/in/uk.json,JSON data,1,7611,yes
+prophecy/data/places/in/ul.json,JSON data,1,13368,yes
+prophecy/data/places/in/um.json,JSON data,1,40892,yes
+prophecy/data/places/in/un.json,JSON data,1,19604,yes
+prophecy/data/places/in/uo.json,JSON data,1,77,yes
+prophecy/data/places/in/up.json,JSON data,1,27627,yes
+prophecy/data/places/in/uq.json,JSON data,1,80,yes
+prophecy/data/places/in/ur.json,JSON data,1,18937,yes
+prophecy/data/places/in/us.json,JSON data,1,16876,yes
+prophecy/data/places/in/ut.json,JSON data,1,17673,yes
+prophecy/data/places/in/uv.json,JSON data,1,313,yes
+prophecy/data/places/in/uw.json,JSON data,1,75,yes
+prophecy/data/places/in/uy.json,JSON data,1,849,yes
+prophecy/data/places/in/uz.json,JSON data,1,39,yes
+prophecy/data/places/in/vab.json,JSON data,1,284,yes
+prophecy/data/places/in/vac.json,JSON data,1,325,yes
+prophecy/data/places/in/vad.json,JSON data,1,45438,yes
+prophecy/data/places/in/vae.json,JSON data,1,36,yes
+prophecy/data/places/in/vag.json,JSON data,1,6110,yes
+prophecy/data/places/in/vah.json,JSON data,1,307,yes
+prophecy/data/places/in/vai.json,JSON data,1,7060,yes
+prophecy/data/places/in/vaj.json,JSON data,1,1829,yes
+prophecy/data/places/in/vak.json,JSON data,1,3775,yes
+prophecy/data/places/in/val.json,JSON data,1,29563,yes
+prophecy/data/places/in/vam.json,JSON data,1,1552,yes
+prophecy/data/places/in/van.json,JSON data,1,22579,yes
+prophecy/data/places/in/vap.json,JSON data,1,349,yes
+prophecy/data/places/in/var.json,JSON data,1,18046,yes
+prophecy/data/places/in/vas.json,JSON data,1,5169,yes
+prophecy/data/places/in/vat.json,JSON data,1,6257,yes
+prophecy/data/places/in/vau.json,JSON data,1,203,yes
+prophecy/data/places/in/vav.json,JSON data,1,1966,yes
+prophecy/data/places/in/vaw.json,JSON data,1,114,yes
+prophecy/data/places/in/vay.json,JSON data,1,3198,yes
+prophecy/data/places/in/vaz.json,JSON data,1,950,yes
+prophecy/data/places/in/ve.json,JSON data,1,99822,yes
+prophecy/data/places/in/vh.json,JSON data,1,37,yes
+prophecy/data/places/in/vi.json,JSON data,1,53989,yes
+prophecy/data/places/in/vk.json,JSON data,1,75,yes
+prophecy/data/places/in/vm.json,JSON data,1,40,yes
+prophecy/data/places/in/vo.json,JSON data,1,6325,yes
+prophecy/data/places/in/vr.json,JSON data,1,162,yes
+prophecy/data/places/in/vs.json,JSON data,1,56,yes
+prophecy/data/places/in/vu.json,JSON data,1,3674,yes
+prophecy/data/places/in/vv.json,JSON data,1,39,yes
+prophecy/data/places/in/vy.json,JSON data,1,1340,yes
+prophecy/data/places/in/wa.json,JSON data,1,59176,yes
+prophecy/data/places/in/we.json,JSON data,1,1318,yes
+prophecy/data/places/in/wh.json,JSON data,1,119,yes
+prophecy/data/places/in/wi.json,JSON data,1,3054,yes
+prophecy/data/places/in/wo.json,JSON data,1,4572,yes
+prophecy/data/places/in/wr.json,JSON data,1,81,yes
+prophecy/data/places/in/wu.json,JSON data,1,1481,yes
+prophecy/data/places/in/wy.json,JSON data,1,190,yes
+prophecy/data/places/in/xe.json,JSON data,1,82,yes
+prophecy/data/places/in/ya.json,JSON data,1,27333,yes
+prophecy/data/places/in/ye.json,JSON data,1,32314,yes
+prophecy/data/places/in/yi.json,JSON data,1,797,yes
+prophecy/data/places/in/yl.json,JSON data,1,37,yes
+prophecy/data/places/in/yo.json,JSON data,1,876,yes
+prophecy/data/places/in/yr.json,JSON data,1,48,yes
+prophecy/data/places/in/yu.json,JSON data,1,2441,yes
+prophecy/data/places/in/za.json,JSON data,1,14619,yes
+prophecy/data/places/in/ze.json,JSON data,1,679,yes
+prophecy/data/places/in/zh.json,JSON data,1,195,yes
+prophecy/data/places/in/zi.json,JSON data,1,3123,yes
+prophecy/data/places/in/zl.json,JSON data,1,44,yes
+prophecy/data/places/in/zo.json,JSON data,1,1952,yes
+prophecy/data/places/in/zu.json,JSON data,1,1544,yes
+prophecy/data/reading.json,JSON data,1,202358,yes
+prophecy/data/reading_unparsed.txt,text,4,118,no (excluded from site)
+prophecy/data/samudrika.json,JSON data,1,43168,yes
+prophecy/engine.css,CSS,519,43581,yes
+prophecy/features.html,HTML,145,12621,yes
+prophecy/index.html,HTML,382,34812,yes
+prophecy/js/app.js,JavaScript,1560,154128,yes
+prophecy/js/askq.js,JavaScript,224,29192,yes
+prophecy/js/calc.js,JavaScript,358,25049,yes
+prophecy/js/chart-view.js,JavaScript,198,11459,yes
+prophecy/js/coming.js,JavaScript,109,8866,yes
+prophecy/js/features.js,JavaScript,215,15908,yes
+prophecy/js/jaimini.js,JavaScript,193,15590,yes
+prophecy/js/kp.js,JavaScript,217,13326,yes
+prophecy/js/lifeq.js,JavaScript,294,26009,yes
+prophecy/js/lifeq2.js,JavaScript,421,40849,yes
+prophecy/js/love.js,JavaScript,129,11220,yes
+prophecy/js/match-app.js,JavaScript,177,16675,yes
+prophecy/js/match.js,JavaScript,165,17718,yes
+prophecy/js/nadi.js,JavaScript,187,14685,yes
+prophecy/js/names.js,JavaScript,64,14359,yes
+prophecy/js/offline.js,JavaScript,57,3421,yes
+prophecy/js/places.js,JavaScript,68,4025,yes
+prophecy/js/reading.js,JavaScript,446,33733,yes
+prophecy/js/samudrika.js,JavaScript,92,5996,yes
+prophecy/js/sky-ahead.js,JavaScript,80,3826,yes
+prophecy/js/varga.js,JavaScript,304,25444,yes
+prophecy/js/vault.js,JavaScript,60,4628,yes
+prophecy/manifest.webmanifest,Web manifest,25,1050,yes
+prophecy/match.html,HTML,80,7165,yes
+prophecy/rules/AUDIT.md,Markdown,246,53103,no (excluded from site)
+prophecy/rules/ENGINE_AUDIT_2026-12.md,Markdown,294,27972,no (excluded from site)
+prophecy/rules/README.md,Markdown,43,3158,no (excluded from site)
+prophecy/rules/SOURCES.md,Markdown,47,7929,no (excluded from site)
+prophecy/rules/arab/core.json,JSON data,276,9476,no (excluded from site)
+prophecy/rules/chinese/bazi.json,JSON data,679,20758,no (excluded from site)
+prophecy/rules/decisions.json,JSON data,272,12880,no (excluded from site)
+prophecy/rules/jaimini/core.json,JSON data,602,59403,no (excluded from site)
+prophecy/rules/kp/core.json,JSON data,372,17731,no (excluded from site)
+prophecy/rules/kp/khullar_kcil.json,JSON data,503,27282,no (excluded from site)
+prophecy/rules/kp/reader_ii_signs.json,JSON data,41,3128,no (excluded from site)
+prophecy/rules/kp/reader_iii_predictive.json,JSON data,288,9504,no (excluded from site)
+prophecy/rules/kp/reader_iv_marriage.json,JSON data,196,15430,no (excluded from site)
+prophecy/rules/kp/reader_v_transit.json,JSON data,164,5352,no (excluded from site)
+prophecy/rules/kp/reader_vi_horary.json,JSON data,254,12057,no (excluded from site)
+prophecy/rules/levels.json,JSON data,183,7909,no (excluded from site)
+prophecy/rules/match/marriage_kuta.json,JSON data,1193,54040,no (excluded from site)
+prophecy/rules/muhurta/kalaprakasika.json,JSON data,396,15074,no (excluded from site)
+prophecy/rules/muhurta/raman_muhurtha.json,JSON data,655,25233,no (excluded from site)
+prophecy/rules/nadi/bhrigu_nandi_nadi.json,JSON data,252,14411,no (excluded from site)
+prophecy/rules/nadi/bhrigu_saral_paddhati.json,JSON data,238,4415,no (excluded from site)
+prophecy/rules/nadi/core.json,JSON data,22,1482,no (excluded from site)
+prophecy/rules/nadi/core_of_nadi.json,JSON data,161,11697,no (excluded from site)
+prophecy/rules/nadi/essence_of_nadi.json,JSON data,275,10982,no (excluded from site)
+prophecy/rules/nadi/meena_stellar.json,JSON data,736,22026,no (excluded from site)
+prophecy/rules/nadi/satya_jatakam.json,JSON data,75,9044,no (excluded from site)
+prophecy/rules/nakshatra/core.json,JSON data,2605,108575,no (excluded from site)
+prophecy/rules/numerology/core.json,JSON data,608,19375,no (excluded from site)
+prophecy/rules/numerology/sepharial_kabala.json,JSON data,133,6856,no (excluded from site)
+prophecy/rules/parashara/antardasha/index.json,JSON data,30,1979,no (excluded from site)
+prophecy/rules/parashara/antardasha/jupiter.json,JSON data,406,12676,no (excluded from site)
+prophecy/rules/parashara/antardasha/ketu.json,JSON data,426,13619,no (excluded from site)
+prophecy/rules/parashara/antardasha/mars.json,JSON data,422,12734,no (excluded from site)
+prophecy/rules/parashara/antardasha/mercury.json,JSON data,414,12791,no (excluded from site)
+prophecy/rules/parashara/antardasha/moon.json,JSON data,376,11051,no (excluded from site)
+prophecy/rules/parashara/antardasha/rahu.json,JSON data,445,13853,no (excluded from site)
+prophecy/rules/parashara/antardasha/saturn.json,JSON data,437,13658,no (excluded from site)
+prophecy/rules/parashara/antardasha/sun.json,JSON data,419,12967,no (excluded from site)
+prophecy/rules/parashara/antardasha/venus.json,JSON data,401,12381,no (excluded from site)
+prophecy/rules/parashara/antardasha_phaladeepika.json,JSON data,779,23864,no (excluded from site)
+prophecy/rules/parashara/ashtakavarga.json,JSON data,790,26920,no (excluded from site)
+prophecy/rules/parashara/bhava_effects.json,JSON data,168,8247,no (excluded from site)
+prophecy/rules/parashara/bhava_judgment.json,JSON data,221,15517,no (excluded from site)
+prophecy/rules/parashara/bhava_lords.json,JSON data,1387,35239,no (excluded from site)
+prophecy/rules/parashara/bhavartha_ratnakara.json,JSON data,194,13758,no (excluded from site)
+prophecy/rules/parashara/bphs_75_79.json,JSON data,73,6103,no (excluded from site)
+prophecy/rules/parashara/bphs_background.json,JSON data,282,13215,no (excluded from site)
+prophecy/rules/parashara/brihat_jataka.json,JSON data,356,28790,no (excluded from site)
+prophecy/rules/parashara/children_phaladeepika.json,JSON data,248,13698,no (excluded from site)
+prophecy/rules/parashara/conjunctions.json,JSON data,1294,34620,no (excluded from site)
+prophecy/rules/parashara/dasha_effects.json,JSON data,448,16050,no (excluded from site)
+prophecy/rules/parashara/dasha_phaladeepika.json,JSON data,98,4520,no (excluded from site)
+prophecy/rules/parashara/dasha_systems.json,JSON data,573,25288,no (excluded from site)
+prophecy/rules/parashara/definitions.json,JSON data,187,8206,no (excluded from site)
+prophecy/rules/parashara/diseases.json,JSON data,276,8829,no (excluded from site)
+prophecy/rules/parashara/foundation.json,JSON data,1047,25039,no (excluded from site)
+prophecy/rules/parashara/gochara_effects.json,JSON data,929,28939,no (excluded from site)
+prophecy/rules/parashara/houses_detail.json,JSON data,1034,36872,no (excluded from site)
+prophecy/rules/parashara/jataka_alankara.json,JSON data,163,8944,no (excluded from site)
+prophecy/rules/parashara/jataka_parijata.json,JSON data,2874,117015,no (excluded from site)
+prophecy/rules/parashara/kalachakra.json,JSON data,283,13520,no (excluded from site)
+prophecy/rules/parashara/karma.json,JSON data,89,5423,no (excluded from site)
+prophecy/rules/parashara/lagna_signs.json,JSON data,141,5627,no (excluded from site)
+prophecy/rules/parashara/maraka.json,JSON data,30,2140,no (excluded from site)
+prophecy/rules/parashara/marriage_phaladeepika.json,JSON data,324,21248,no (excluded from site)
+prophecy/rules/parashara/marriage_timing_knrao.json,JSON data,95,6780,no (excluded from site)
+prophecy/rules/parashara/moon_nakshatra_sign.json,JSON data,52,4600,no (excluded from site)
+prophecy/rules/parashara/nabhasa_yogas.json,JSON data,252,8368,no (excluded from site)
+prophecy/rules/parashara/phaladeepika_definitions.json,JSON data,626,21502,no (excluded from site)
+prophecy/rules/parashara/planets_in_houses.json,JSON data,1402,39410,no (excluded from site)
+prophecy/rules/parashara/planets_in_signs.json,JSON data,956,42728,no (excluded from site)
+prophecy/rules/parashara/pratyantar.json,JSON data,667,17712,no (excluded from site)
+prophecy/rules/parashara/profession.json,JSON data,217,11518,no (excluded from site)
+prophecy/rules/parashara/raman_how_to_judge_i.json,JSON data,543,27620,no (excluded from site)
+prophecy/rules/parashara/raman_how_to_judge_ii.json,JSON data,377,33903,no (excluded from site)
+prophecy/rules/parashara/remedies_bphs.json,JSON data,96,6354,no (excluded from site)
+prophecy/rules/parashara/sanketa_nidhi.json,JSON data,176,10233,no (excluded from site)
+prophecy/rules/parashara/sarvartha_chintamani.json,JSON data,533,36972,no (excluded from site)
+prophecy/rules/parashara/shadbala.json,JSON data,384,18949,no (excluded from site)
+prophecy/rules/parashara/sookshma_prana.json,JSON data,1369,38023,no (excluded from site)
+prophecy/rules/parashara/sudarshana.json,JSON data,25,2096,no (excluded from site)
+prophecy/rules/parashara/tier3_articles.json,JSON data,83,10872,no (excluded from site)
+prophecy/rules/parashara/timing.json,JSON data,328,12065,no (excluded from site)
+prophecy/rules/parashara/timing_rath_knrao.json,JSON data,161,13337,no (excluded from site)
+prophecy/rules/parashara/upagrahas.json,JSON data,726,21754,no (excluded from site)
+prophecy/rules/parashara/uttara_kalamrita.json,JSON data,1484,54656,no (excluded from site)
+prophecy/rules/parashara/women_charts.json,JSON data,220,14505,no (excluded from site)
+prophecy/rules/parashara/yogas.json,JSON data,908,39588,no (excluded from site)
+prophecy/rules/parashara/yogas_bphs36.json,JSON data,171,7234,no (excluded from site)
+prophecy/rules/parashara/yogas_bphs_38_40_42.json,JSON data,82,4585,no (excluded from site)
+prophecy/rules/parashara/yogas_bphs_39_41.json,JSON data,113,7075,no (excluded from site)
+prophecy/rules/reference_only/ashtakavarga_longevity_phaladeepika.json,JSON data,27,3060,no (excluded from site)
+prophecy/rules/reference_only/ayurdaya_phaladeepika.json,JSON data,53,3322,no (excluded from site)
+prophecy/rules/reference_only/brihat_jataka_longevity.json,JSON data,43,6017,no (excluded from site)
+prophecy/rules/reference_only/curses_and_births_bphs.json,JSON data,26,2767,no (excluded from site)
+prophecy/rules/reference_only/dasha_death_bphs.json,JSON data,21,2078,no (excluded from site)
+prophecy/rules/reference_only/death_and_afterlife_phaladeepika.json,JSON data,62,6730,no (excluded from site)
+prophecy/rules/reference_only/evils_at_birth_bphs.json,JSON data,67,5003,no (excluded from site)
+prophecy/rules/reference_only/family_loss_phaladeepika.json,JSON data,57,5361,no (excluded from site)
+prophecy/rules/reference_only/jataka_parijata_longevity.json,JSON data,112,9928,no (excluded from site)
+prophecy/rules/reference_only/longevity_bphs.json,JSON data,48,5787,no (excluded from site)
+prophecy/rules/reference_only/longevity_phaladeepika.json,JSON data,134,6362,no (excluded from site)
+prophecy/rules/reference_only/omitted_verdicts.json,JSON data,57,18405,no (excluded from site)
+prophecy/rules/samudrika/benham.json,JSON data,400,17129,no (excluded from site)
+prophecy/rules/samudrika/bphs_81_82.json,JSON data,91,6483,no (excluded from site)
+prophecy/rules/samudrika/core.json,JSON data,984,27379,no (excluded from site)
+prophecy/rules/samudrika/palmistry_cheiro.json,JSON data,1418,44554,no (excluded from site)
+prophecy/rules/samudrika/sariraka.json,JSON data,121,6066,no (excluded from site)
+prophecy/rules/western/core.json,JSON data,361,15103,no (excluded from site)
+prophecy/rules/western/lilly_marriage.json,JSON data,71,10677,no (excluded from site)
+prophecy/rules/western/lilly_natal.json,JSON data,185,13552,no (excluded from site)
+prophecy/rules/western/solar_return.json,JSON data,1309,46033,no (excluded from site)
+prophecy/rules/western/synastry.json,JSON data,133,14411,no (excluded from site)
+prophecy/tests/askq_test.js,JavaScript,56,6438,no (excluded from site)
+prophecy/tests/coming_test.js,JavaScript,22,2530,no (excluded from site)
+prophecy/tests/engine_calc_test.js,JavaScript,133,13964,no (excluded from site)
+prophecy/tests/engine_reference.json,JSON data,1,34496,no (excluded from site)
+prophecy/tests/jaimini_reference.json,JSON data,2002,8594,no (excluded from site)
+prophecy/tests/jaimini_test.js,JavaScript,41,3508,no (excluded from site)
+prophecy/tests/kp_reference.json,JSON data,184,2328,no (excluded from site)
+prophecy/tests/kp_test.js,JavaScript,65,5445,no (excluded from site)
+prophecy/tests/lifeq2_test.js,JavaScript,81,8575,no (excluded from site)
+prophecy/tests/lifeq_test.js,JavaScript,41,4426,no (excluded from site)
+prophecy/tests/love_test.js,JavaScript,57,5024,no (excluded from site)
+prophecy/tests/match_test.js,JavaScript,39,3606,no (excluded from site)
+prophecy/tests/nadi_test.js,JavaScript,54,6927,no (excluded from site)
+prophecy/tests/offline_test.js,JavaScript,53,4149,no (excluded from site)
+prophecy/tests/places_test.js,JavaScript,34,2978,no (excluded from site)
+prophecy/tests/reading_test.js,JavaScript,74,7773,no (excluded from site)
+prophecy/tests/rules_test.py,Python,676,50513,no (excluded from site)
+prophecy/tests/samudrika_test.js,JavaScript,60,6916,no (excluded from site)
+prophecy/tests/sky_ahead_test.js,JavaScript,46,2914,no (excluded from site)
+prophecy/tests/swisseph_reference.json,JSON data,1,165574,no (excluded from site)
+prophecy/tests/swisseph_test.js,JavaScript,48,3427,no (excluded from site)
+prophecy/tests/syntax_test.js,JavaScript,13,620,no (excluded from site)
+prophecy/tests/varga_reference.json,JSON data,1,393547,no (excluded from site)
+prophecy/tests/varga_test.js,JavaScript,134,13881,no (excluded from site)
+prophecy/tests/vault_test.js,JavaScript,40,3163,no (excluded from site)
+question-of-purpose.html,HTML,22,972,yes
+robots.txt,text,5,76,yes
+sacred-calendar.html,HTML,199,20041,yes
+sacred-geography.html,HTML,16,978,yes
+sacred-india-pilgrimage-map.html,HTML,1010,133101,yes
+sanatana-dharma.html,HTML,3136,321964,yes
+scripts/__pycache__/jyotish_figures.cpython-313.pyc,Python bytecode,,17997,no (excluded from site)
+scripts/browser_image_test.py,Python,55,2754,no (excluded from site)
+scripts/build_places.py,Python,131,6211,no (excluded from site)
+scripts/build_reading_rules.py,Python,499,33653,no (excluded from site)
+scripts/build_samudrika.py,Python,129,7859,no (excluded from site)
+scripts/build_swisseph_reference.py,Python,48,3662,no (excluded from site)
+scripts/jyotish_figures.py,Python,355,25958,no (excluded from site)
+scripts/jyotish_pages.py,Python,65,2661,no (excluded from site)
+scripts/mirror_open_images.py,Python,163,10362,no (excluded from site)
+scripts/site-audit.mjs,JavaScript (module),179,9760,no (excluded from site)
+search.html,HTML,98,10559,yes
+sikhism.html,HTML,84,10368,yes
+sitemap.xml,XML,101,13151,yes
+surya-siddhanta.html,HTML,9,1105,yes
+sw.js,JavaScript,177,6464,yes
+taoism.html,HTML,16,882,yes
+tests/browser/engine1-economic.spec.js,JavaScript,82,4315,no (excluded from site)
+tests/browser/engine2-languages.spec.js,JavaScript,65,3887,no (excluded from site)
+tests/browser/engine3-building.spec.js,JavaScript,63,3371,no (excluded from site)
+tests/browser/prophecy-engine.spec.js,JavaScript,231,13881,no (excluded from site)
+tests/browser/site.spec.js,JavaScript,221,10537,no (excluded from site)
+tools.html,HTML,950,75067,yes
+tools/amount-in-words-indian.html,HTML,22,2147,yes
+tools/archimedes-lever.html,HTML,22,2072,yes
+tools/aryabhatas-kuttaka.html,HTML,22,2095,yes
+tools/babylonian-base-60.html,HTML,22,2051,yes
+tools/carbon-footprint-estimator.html,HTML,22,2098,yes
+tools/construction-material-estimator.html,HTML,22,2220,yes
+tools/electricity-bill-calculator.html,HTML,22,2191,yes
+tools/evaporative-cooling-potential.html,HTML,22,2098,yes
+tools/julian-gregorian-calendar.html,HTML,22,2092,yes
+tools/land-unit-converter.html,HTML,22,2133,yes
+tools/maya-long-count.html,HTML,22,2033,yes
+tools/rainwater-harvesting.html,HTML,22,2098,yes
+tools/rooftop-solar-sizing.html,HTML,22,2014,yes
+tools/soroban-abacus.html,HTML,22,2076,yes
+tools/sulbasutra-geometry.html,HTML,22,2105,yes
+tools/trees-co2.html,HTML,22,2027,yes
+tools/trip-distance-fuel-cost.html,HTML,22,2138,yes
+tools/water-footprint.html,HTML,22,2027,yes
+translate-oow.js,JavaScript,54,2862,yes
+truth-beyond-words.html,HTML,22,963,yes
+unity-of-all-things.html,HTML,22,966,yes
+vedic-rishis.html,HTML,22,948,yes
+what-is-all-this.html,HTML,629,162428,yes
+what-is-bliss.html,HTML,630,159455,yes
+what-is-truth.html,HTML,608,147282,yes
+who-am-i.html,HTML,895,47902,yes
+wisdom-feed.html,HTML,22,909,yes
+wisdom-of-india.html,HTML,22,948,yes
+world-ancient-languages.html,HTML,431,48427,yes
+world-civilisations.html,HTML,16,960,yes
+world-economic-power.html,HTML,475,45616,yes
+world-literature.html,HTML,22,993,yes
+world-music-scales.html,HTML,893,142365,yes
+world-philosophies.html,HTML,16,882,yes
+zoroastrianism.html,HTML,78,9859,yes
