@@ -63,4 +63,6 @@ Not archive.org downloads, so missing from the table above until now. Paraphrase
 | R.G. Rao, *Bhrigu Nandi Nadi*; *Core of Nadi Astrology*; *Essence of Nadi Astrology* (2007) | the Nadi layer (strict textual mode) |
 | A. Jagadeesan and K. Jothimani, 'A Study of the Basic Rules in Bhrigu Nandi Nadi', IJCRME 7(2), 2022 | secondary summary; experimental rules only |
 | Jataka Desa Marga; Hora Sara; Jataka Alankara; Sanketa Nidhi; Kalaprakasika (1917) | recorded; Jataka Desa Marga and Prasna Marga cited in the navamsa marriage lines |
+| V. Subrahmanya Sastri, *Brihat Jataka* (translation and notes, 2nd ed. 1996), supplied by the owner | II.19-21 and XV.1-2 compared with Iyer (full audit, Phase 1) |
+| A.B. Keith, *The Veda of the Black Yajus School* (Taittiriya Samhita, HOS 18-19, 1914); J. Eggeling, *Satapatha-Brahmana* Part V (SBE 44, 1900), supplied by the owner | the three debts and five offerings (karma card) |
 | Swiss Ephemeris (pyswisseph, Moshier) | independent test reference only (prophecy/tests/swisseph_test.js) |

@@ -327,15 +327,18 @@
   }
 
   /* ---------- Varahamihira's strengths (Brihat Jataka II.19-21), for Brihat Jataka XV.1 ----------
-     Positional (sthana): exaltation sign, a friend's sign, own sign, own drekkana or own navamsa (II.19).
+     Positional (sthana): exaltation sign, a friend's sign, own sign, own drekkana or own navamsa (II.19 as Iyer 1885 has
+     it; V. Subrahmanya Sastri's translation has moolatrikona in place of the drekkana - the engine counts both).
      Directional (dik): Mercury and Jupiter in the 1st, the Sun and Mars in the 10th, Saturn in the 7th, the Moon and
      Venus in the 4th (II.19). Motional (cheshta): the Sun and the Moon in the six signs from Capricorn; the others
-     retrograde, with the Moon, or the northern winner of a planetary war (II.20; 'greatest brilliancy' is not
-     defined in the text and is not used). Temporal (kala): the Moon, Mars and Saturn at night, Mercury always, the
+     retrograde, with the Moon, or the northern winner of a planetary war (II.20; Iyer's 'greatest brilliancy' is, in
+     Sastri's reading, the brilliance of the northern planet in a planetary war - the same condition). Temporal (kala): the Moon, Mars and Saturn at night, Mercury always, the
      others by day; malefics in the dark half, benefics in the bright half; the lord of the weekday and of the
      hour (II.21; the lords of the year and month are not used). Natural strength (II.21): Sun > Moon > Venus >
      Jupiter > Mercury > Mars > Saturn, used to break ties.
-     Engine choices (owner question): 'powerful' = three or more of the four kinds; the strongest = the most kinds. */
+     Engine choices (owner question): 'powerful' = three or more of the four kinds; the strongest = the most kinds.
+     Sastri's note to XV.1: four or more strong planets, 'one of them exceedingly strong'; for exact strength he refers
+     to Sripati's numerical rules - a shadbala implementation (BPHS 27; Raman, Graha and Bhava Balas) is planned. */
   var SEVEN = ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn'];
   var NAISARGIKA = ['Sun', 'Moon', 'Venus', 'Jupiter', 'Mercury', 'Mars', 'Saturn'];
   var HORA_ORDER = ['Sun', 'Venus', 'Mercury', 'Moon', 'Saturn', 'Jupiter', 'Mars'], DAY_LORD = ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn'];

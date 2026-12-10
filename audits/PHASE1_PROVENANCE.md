@@ -48,7 +48,7 @@ see operator errors, so Phase 3 checks the logic of every condition, not only it
 | Taittiriya Samhita 6.3.10.5 (Keith, HOS 18-19) | owner-supplied PDF, p. 284: "A Brahman on birth is born with a threefold debt, of pupilship to the Rsis, of sacrifice to the gods, of offspring to the Pitrs." VERIFIED; the card now says the verse speaks of a Brahman and the engine applies it to everyone |
 | Satapatha Brahmana XI.5.6.1-3 (Eggeling, SBE 44) | owner-supplied PDF (scan, read by OCR), printed pp. 95-96: five great sacrifices - to beings, men, Fathers, gods and the Brahman (daily study). VERIFIED; it names sacrifices, not debts, so the card now calls the fourth debt (to people) the engine's reading |
 | Princely-state clocks | Wikipedia's Indian Standard Time article (the owner's suggestion) has nothing on princely states' clocks (it says Calcutta kept its time to 1948, Bombay to 1955 - checked in Phase 2); still UNVERIFIED |
-| Bhattotpala's commentary | not downloadable here (same archive.org limit); no rule depends on it; UNVERIFIED |
+| Bhattotpala's commentary | the owner's upload is V. Subrahmanya Sastri's Brihat Jataka (2nd ed. 1996): his translation and notes, quoting Bhattotpala at places but not on XV.1, so the claim that Bhattotpala reads XV.1's strength as the Chapter II strengths stays UNVERIFIED (no rule depends on it). The book does show: II.19 differs between translations (Iyer: own drekkana; Sastri: moolatrikona) - DISPUTED, the engine counts both; II.20's "brilliancy" is the northern war winner; Sastri's note to XV.1 asks for one planet "exceedingly strong" and refers to Sripati's numerical strengths |
 
 ## 2. Texts used for astrology and astronomy
 
@@ -58,7 +58,7 @@ see operator errors, so Phase 3 checks the logic of every condition, not only it
 |---|---|---|---|---|---|---|---|
 | Brihat Parashara Hora Shastra (BPHS) | attributed to Parashara | R. Santhanam, 2 vols (Ranjan); Sitaram Jha recension | yes (bphs-santhanam; also BPHSEnglish) | 12 | 66 | 14 | Santhanam: 'the available version'; he compared four printed versions and chose Sitaram Jha's. Dating not assessed (no critical source provided). |
 | Phaladeepika (Mantreswara) | Mantreswara | V. Subrahmanya Sastri, 1937 | yes | 6 | 47 | 12 | Sastri: Mantreswara of Tinnevelly, 'about the XVI century'. |
-| Brihat Jataka (Varahamihira) | Varahamihira | N. Chidambaram Iyer, 1885 (also B. Suryanarain Rao, 1919) | yes (both) | 3 | 26 | 5 | Iyer's notes quote Bhattotpala's commentary in places; the commentary itself is not in the library. |
+| Brihat Jataka (Varahamihira) | Varahamihira | N. Chidambaram Iyer, 1885; B. Suryanarain Rao, 1919; V. Subrahmanya Sastri, 2nd ed. 1996 (owner-supplied) | yes (all three) | 3 | 26 | 5 | Iyer's notes quote Bhattotpala's commentary in places; the commentary itself is not in the library. |
 | Brihat Samhita (Varahamihira) | Varahamihira | N. Chidambaram Iyer, 1884 (also V.S. Sastri and M.R. Bhat, 1946) | yes (both) | 3 | 9 | 8 | Iyer numbers the second part twice: 'CHAPTER XXI (68)'. The engine cites the running numbers (68), (70). |
 | Jataka Parijata (Vaidyanatha) | Vaidyanatha Dikshita | V. Subrahmanya Sastri, 1932 | yes | 3 | 14 | 4 |  |
 | Saravali (Kalyanavarma) | Kalyanavarma | R. Santhanam (English); 1907 Sanskrit edition | yes (saravali-santhanam; saravali-1907) | 0 | 17 | 5 | SOURCES.md wrongly says no English translation is available. |
@@ -181,8 +181,8 @@ questions beyond the translators' own notes are not assessed.
 
 | Status | Compiled rules (reading.json) | Rules in the code | Total |
 |---|---|---|---|
-| VERIFIED | 712 | 34 | 746 |
-| DISPUTED | 11 | 11 | 22 |
+| VERIFIED | 711 | 34 | 745 |
+| DISPUTED | 12 | 11 | 23 |
 | UNVERIFIED | 0 | 2 | 2 |
 | UNSOURCED | 19 | 20 | 39 |
 | **all** | **742** | **67** | **809** |
@@ -206,6 +206,7 @@ predicts (death, loss) or a character verdict.
 | life2/BPHS 15.3 | reading.json | BPHS 15.3 | Santhanam's text says '5th lord'; the engine applies it to the 4th lord (owner question) |
 | life2/work | reading.json | Phaladeepika (Sastri 1937) chapter V, slokas 1–9, Brihat Jataka (Iyer 1885) chapter X, stanzas 1–4 (cross-check) | Phaladeepika V: always, the strongest leads; Brihat Jataka X: only when the 10th is empty, all three apply - the engine follows Phaladeepika |
 | life2/ascetic_four_planets | reading.json | Phaladeepika XXVII.2; Brihat Jataka XV.1 | Brihat Jataka asks that they be powerful; both shown |
+| life2/bj_strength | reading.json | Brihat Jataka II.19-21 (Iyer 1885; V. Subrahmanya Sastri) | II.19: Iyer has own drekkana, Sastri moolatrikona in its place - the engine counts both; II.20 brilliancy = northern war winner (Sastri) |
 | nadi/friendship_tiers | reading.json | R.G. Rao, Bhrigu Nandi Nadi / Core of Nadi Astrology / Essence of Nadi Astrology | Rao's two tables disagree; owner's two-tier design (-1 / -0.5) |
 | calc/node_dignity | js/calc.js:34 | BPHS 47.34-39 (Santhanam) | the verse itself: own signs Aquarius/Scorpio, 'some learned' say Virgo/Pisces. Gap: the verse's moolatrikona (Rahu Gemini, Ketu Sagittarius) is not in calc.js - Phase 3 fix |
 | calc/vimshottari_balance | js/calc.js:188 | timing.json balance_rule (school-choice) | texts and practitioners differ (time v. arc); the visitor can switch |
