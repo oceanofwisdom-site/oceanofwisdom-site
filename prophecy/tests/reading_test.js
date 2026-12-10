@@ -33,7 +33,7 @@ ok(exp.periods.filter(p => p.maraka).every(p => /medical check-up/.test(p.maraka
 const jm = cnd.periods.find(p => p.maha === 'Jupiter' && p.antar === 'Mercury'), jk = cnd.periods.find(p => p.maha === 'Jupiter' && p.antar === 'Ketu');
 ok(jk && jk.verdict === 'bad' && jk.why.some(w => /6th, 8th or 12th from Jupiter/.test(w.text)) && jk.why.some(w => /with malefics/.test(w.text)), 'Jupiter–Ketu is difficult: Ketu is 6th from Jupiter and joined by the waning Moon (BPHS 56)');
 ok(jm && /7th/.test(jm.maraka), 'Jupiter–Mercury is a caution period because Mercury rules the 7th for a Pisces Lagna');
-ok(!cnd.yogas.some(y => y.id === 'raja' && /Mars/.test(y.why) && /exchanged/.test(y.why)), 'BPHS 34.15: the Jupiter-Mars exchange is not a Raja yoga here - Mars also rules the 2nd (an evil house, 34.7), and the 2nd is Aries, his moolatrikona, so the evil lordship prevails');
+ok(cnd.yogas.some(y => y.id === 'raja' && /Mars/.test(y.why) && /exchanged/.test(y.why)), 'BPHS 34.15 with 34.2-7: the Jupiter-Mars exchange is a Raja yoga - Mars also rules the 2nd, but only the 3rd, 6th and 11th are evil houses (the 2nd depends on association)');
 ok(cnd.yogas.some(y => y.id === 'harsha'), 'Harsha yoga: the 6th lord (Sun) is in the 12th');
 ok(cnd.areas.length === 12 && cnd.areas[0].items.some(i => /Jupiter is in the 2nd/.test(i.text)), 'twelve life areas; the Lagna lord Jupiter is read in the 2nd');
 
@@ -75,4 +75,10 @@ ok(tr.some(t => t.planet === 'Jupiter' && C.SIGNS[t.sign] === 'Cancer' && t.hous
   ok(top(R.maha.Rahu, 'goodWhen', 1) === 'and' && top(A.Jupiter.Venus, 'goodWhen') === 'and' && top(A.Jupiter.Mars, 'goodWhen', 1) === 'and'
     && top(A.Mars.Mars, 'goodWhen', 2) === 'and' && top(A.Rahu.Mars, 'badWhen') === 'and' && top(A.Sun.Saturn, 'goodWhen', 1) === 'and',
     'BPHS 47.40-43, 56.39-43, 56.67-68, 54.3-4, 55.80-82, 52.40-42: the qualifier applies to the whole list ("and")'); }
+// BPHS 34.17: a node in an angle joined with a trine lord is a yoga karaka. Aries Lagna; Rahu in Cancer (4th) with the
+// Sun (5th lord).
+{ const signs = { Sun: 3, Moon: 6, Mars: 10, Mercury: 1, Jupiter: 2, Venus: 7, Saturn: 11, Rahu: 3, Ketu: 9 };
+  const fk = Object.assign({}, ch, { ascendant: Object.assign({}, ch.ascendant, { sign: 0, lon: 10 }), planets: ch.planets.map(p => Object.assign({}, p, { sign: signs[p.name], lon: signs[p.name] * 30 + 10, house: signs[p.name] + 1, combust: false, dignity: "neutral's sign" })) });
+  const y = Rd.read(fk, R, { level: 'candid', now }).yogas.find(x => x.id === 'raja');
+  ok(y && /Rahu, in the 4th house, is joined by Sun/.test(y.why) && /34\.17/.test(y.why), 'BPHS 34.17: Rahu in an angle joined by a trine lord is a yoga karaka'); }
 console.log(fails ? fails + ' FAILED' : 'ALL PASSED'); process.exit(fails ? 1 : 0);

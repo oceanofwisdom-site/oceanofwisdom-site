@@ -5,7 +5,7 @@ read for the rule library; not stored in the repository, by the owner's copyrigh
 rule texts in the engine are paraphrases (owner's rule: never commit raw text), so "word for word" applies to the
 *conditions*; Phase 3 shows each source passage beside the code.
 
-Files: `audits/phase1_rules.csv` (every rule: 742 compiled + 67 in the code, with status, basis and note) and
+Files: `audits/phase1_rules.csv` (every rule: 742 compiled + 68 in the code, with status, basis and note) and
 `audits/phase1_text_refs.csv` (every reference to every text found: file and line numbers).
 
 ## 1. Corrections to earlier statements
@@ -39,6 +39,17 @@ Checked and left as "or" (the verse lists alternatives): Mercury maha 47.62-65 (
 10th'), Saturn-Moon bad 57.46-48, Rahu-Mars good 55.76-77. Exactly these six compiled conditions changed (diffed before and after); a
 regression test now holds them (reading_test.js). Lesson for Phase 3: the earlier word-by-word term check of the 78 period rules could not
 see operator errors, so Phase 3 checks the logic of every condition, not only its words.
+
+## 1c. BPHS 34 (owner's class notes, read beside Santhanam's verses)
+
+- **Evil houses in 34.15 (owner question 1, settled):** Santhanam's verse 34.2-7: "Any planet owning the 3rd, 6th, or the 11th will give evil
+  effects"; the 8th and 12th "depend on their association". The class notes agree (3, 6, 11). The engine had used the translator's note 7
+  (2, 3, 6, 8, 11, 12): fixed to 3, 6, 11. A Pisces-Lagna test now finds the Jupiter-Mars exchange a raja yoga (Mars's 2nd lordship no longer cancels it).
+- **Rahu and Ketu as yoga karakas (34.16-17), missing from the engine:** added - a node in an angle with or aspected by a trine lord, or in a trine
+  with an angle lord; test added.
+- **Natural benefics and malefics (34.8-10), kendradhipatya and the malefic angle lord (34.14):** the engine already follows them.
+- **Still differing (DISPUTED):** the raja yoga forms - Santhanam has both lords in an angle or trine and full aspect; the class notes have
+  together in any sign and full or partial aspect. The engine follows Santhanam's translation.
 
 ## 1b. The four texts the owner pointed to
 
@@ -181,11 +192,11 @@ questions beyond the translators' own notes are not assessed.
 
 | Status | Compiled rules (reading.json) | Rules in the code | Total |
 |---|---|---|---|
-| VERIFIED | 712 | 35 | 747 |
+| VERIFIED | 712 | 36 | 748 |
 | DISPUTED | 11 | 11 | 22 |
 | UNVERIFIED | 0 | 1 | 1 |
 | UNSOURCED | 19 | 20 | 39 |
-| **all** | **742** | **67** | **809** |
+| **all** | **742** | **68** | **810** |
 
 Of the VERIFIED compiled rules, 572 rest on the check made when the library was built (conditions read against the local text) and have
 not yet been re-shown passage by passage in an audit; Phase 3 shows each beside its source and demotes any that fail. The rest were
@@ -196,7 +207,7 @@ predicts (death, loss) or a character verdict.
 
 | Rule | Where | Source cited | Note |
 |---|---|---|---|
-| yoga/raja | reading.json | BPHS 34.11–13; 41.28 | BPHS 34.15 "evil house": 34.4 (3, 6, 11) or 34.7 (3, 6, 8, 11, 12) - the engine uses 34.7 plus the 2nd; owner question since audit 1 |
+| yoga/raja | reading.json | BPHS 34.11–13; 41.28 | Evil houses settled (owner's class notes and Santhanam's verse 34.2-7 agree: 3, 6, 11; the engine used the translator's note 7 - fixed). Still disputed: the forms - Santhanam: both in an angle or trine, full aspect; the class notes: together in any sign, full or partial aspect. The engine follows Santhanam. |
 | yoga/gajakesari_basic | reading.json | Jataka Parijata (1932 translation) VII.116 | Jataka Parijata VII.116 second form: all three of Venus, Jupiter, Mercury aspecting (owner: all three) or any one |
 | yoga/sunapha | reading.json | BPHS 37.7–10 | whether Rahu and Ketu count as the planet in the 2nd from the Moon: BPHS 37.7-10 names no nodes; editions and commentators differ |
 | yoga/anapha | reading.json | BPHS 37.7–10 | as sunapha |
@@ -213,7 +224,7 @@ predicts (death, loss) or a character verdict.
 | calc/bombay_time | js/calc.js:133 | owner's research, consistent with Lahiri | Lahiri does not tabulate Bombay time; the end date is the owner's research |
 | calc/ist_start | js/calc.js:139 | Raman (1 Jan 1906) v. Pillai (1 Jul 1906) | owner question since audit 1 |
 | reading/aspects | js/reading.js:54 | BPHS 26.2-5 | the nodes' aspects: BPHS gives none beyond the 7th; P.S. Sastri's note to Uttara Kalamrita gives 5/7/9/12 (not used) |
-| reading/raja_code | js/reading.js:213-300 | BPHS 34.11-15 | see yoga/raja |
+| reading/raja_code | js/reading.js:221-260 | BPHS 34.2-7, 34.11-15 | evil houses fixed to 3/6/11 (the verse); the forms differ between Santhanam and the class notes - see yoga/raja |
 | jaimini/karakas | js/jaimini.js:24 | BPHS 32; Murthy | seven v. eight karakas (school-choice) |
 | jaimini/co_lords | js/jaimini.js:17 | Jaimini school-choice | library build; side by side in Phase 3 |
 | jaimini/chara_dasha | js/jaimini.js:47-69 | BPHS 46.155-167 | chara dasha variants (school-choice) |

@@ -219,10 +219,16 @@
         if (has(['exalted', 'own', 'mt'], dig(x[1])) && has(KENDRA, ctx.houseOf(x[1]))) add(x[0], x[1] + ' is ' + describe(ctx, x[1]) + '.');
       });
       // Raja yoga, BPHS 34.11-12: an angular lord and a trinal lord exchange signs, or join in an angle or a trine, or
-      // aspect each other fully; or a trinal lord is in an angle, or an angular lord in a trine. 34.15: a lord who also
-      // owns an evil house (34.7: the 3rd, 6th, 11th, 2nd, 8th, 12th) does not count - unless, per the translator's note,
-      // the angle or trine is his moolatrikona sign.
-      var EVIL = [2, 3, 6, 8, 11, 12], MT_SIGN = { Sun: 4, Moon: 1, Mars: 0, Mercury: 5, Jupiter: 8, Venus: 6, Saturn: 10 };
+      // aspect each other fully; or a trinal lord is in an angle, or an angular lord in a trine (Santhanam's reading; the
+      // owner's class notes read 'together in any sign' and 'full or partial aspect' - a translation difference, kept
+      // DISPUTED; the engine follows Santhanam).
+      // BPHS 34.15: an angle or trine lord that also owns an 'evil house' gives no raja yoga by these relations. The evil
+      // houses are those of 34.2-7: 'Any planet owning the 3rd, 6th, or the 11th will give evil effects'; the lords of
+      // the 2nd, 8th and 12th 'depend on their association' (Santhanam's verse; the same reading in a class on BPHS 34
+      // supplied by the owner). Until the full audit the engine also counted 2, 8, 12, from Santhanam's note 7, not the
+      // verse. Santhanam's note to 34.15: when the evil house is the planet's moolatrikona the evil lordship prevails;
+      // when the angle or trine is, the good one does (kept, as the translator's note).
+      var EVIL = [3, 6, 11], MT_SIGN = { Sun: 4, Moon: 1, Mars: 0, Mercury: 5, Jupiter: 8, Venus: 6, Saturn: 10 };
       var clean = function (n, good) {
         var o = ctx.owns(n); if (!o.some(function (h) { return has(EVIL, h); })) return true;
         return MT_SIGN[n] != null && good.some(function (h) { return o.indexOf(h) >= 0 && mod(ctx.lag + h - 1, 12) === MT_SIGN[n]; });
@@ -241,6 +247,13 @@
       }); });
       tl.forEach(function (b) { if (ctx.lordOf(1) !== b && has([4, 7, 10], ctx.houseOf(b))) pairs.push(b + ', a trinal lord ' + lords(b) + ', is in the ' + ord(ctx.houseOf(b)) + ' house, an angle.'); });
       kl.forEach(function (a) { if (ctx.lordOf(1) !== a && has([5, 9], ctx.houseOf(a))) pairs.push(a + ', an angular lord ' + lords(a) + ', is in the ' + ord(ctx.houseOf(a)) + ' house, a trine.'); });
+      // BPHS 34.16-17: Rahu and Ketu take the nature of the lord they join and the house they occupy; a node in an angle
+      // joined with or aspected by a trine lord, or in a trine with an angle lord, becomes a yoga karaka.
+      ['Rahu', 'Ketu'].forEach(function (nd) {
+        var hN = ctx.houseOf(nd), want = has(KENDRA, hN) ? tl : has([5, 9], hN) ? kl : [];
+        var by = want.filter(function (l) { return ctx.sign(l) === ctx.sign(nd) || ctx.aspects(l, nd); });
+        if (by.length) pairs.push(nd + ', in the ' + ord(hN) + ' house, is ' + (ctx.sign(by[0]) === ctx.sign(nd) ? 'joined by ' : 'aspected by ') + by[0] + ' ' + lords(by[0]) + ': a yoga karaka (BPHS 34.17).');
+      });
       var yk = C.GRAHAS.filter(function (n) { return ctx.isYK(n); });
       yk.forEach(function (n) { pairs.push(n + ' rules both an angle and a trine (the ' + ctx.owns(n).map(ord).join(' and ') + '): a yoga karaka.'); });
       if (pairs.length) add('raja', pairs.join(' '));
