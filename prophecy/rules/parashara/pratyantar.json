@@ -259,11 +259,12 @@
     },
     "Rahu-Saturn": {
       "polarity": "-",
-      "effects": "the text speaks of strict confinement; loss of pleasures; rivals",
+      "effects": "loss of pleasures; trouble from rivals",
       "explicit": {
         "illness": [
           "rheumatism"
-        ]
+        ],
+        "not_predicted": "The text also speaks of strict imprisonment here; never predicted."
       }
     },
     "Rahu-Mercury": {
@@ -519,7 +520,7 @@
     },
     "Ketu-Ketu": {
       "polarity": "-",
-      "effects": "sudden setbacks, going abroad, loss of money",
+      "effects": "sudden misfortune, going abroad, loss of money",
       "explicit": {
         "illness": []
       }
@@ -577,11 +578,12 @@
     },
     "Ketu-Saturn": {
       "polarity": "-",
-      "effects": "loss of livestock and friends, very small gains",
+      "effects": "loss of livestock, very small gains",
       "explicit": {
         "illness": [
           "bodily distress"
-        ]
+        ],
+        "not_predicted": "The text also speaks of the death of friends here; never predicted."
       }
     },
     "Ketu-Mercury": {

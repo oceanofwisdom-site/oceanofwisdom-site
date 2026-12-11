@@ -15,7 +15,7 @@ expected and are not faults; an addition not in the verse, or a dropped conditio
 | Planet in a house | 108 | Phaladeepika VIII.1-33 | 103 | 5 | 0 | 2026-12-11 |
 | Transit results by house (+ timing and 4 modifiers) | 101 | Phaladeepika XXVI.9-25, 30-32, 41 | 100 | 1 | 0 | 2026-12-11 |
 | Sub-period results | 81 | BPHS 47-56 | - | - | - | already re-checked in audit follow-up 4 (2026-12-09) |
-| Sub-sub-period results | 81 | BPHS | | | | |
+| Sub-sub-period results | 81 | BPHS 61.2-82 | 78 | 3 | 0 | 2026-12-11 |
 | Others (nakshatras, signs, yogas, match, KP, Nadi) | ~63 | various | | | | |
 
 ## Fixed in group 1 (BPHS 24)
@@ -42,3 +42,17 @@ wording is right: the owner's rule is that houses of people are never read as lo
 
 - Saturn transiting the 8th: 'losses in children, livestock, friends and money' read people as loss, against the owner's rule (and Saturn in the 5th already leaves children out) - now 'losses in money and livestock; illness' (the verse also names disease). The Moon's, Mercury's, Venus's and Rahu's twelve-house lists match the verse word for word.
 
+## Fixed in group 4 (BPHS 61)
+
+Chapter 61 holds the sub-sub-period (pratyantar) verses 2-82, nine to each sub-period lord; the verse list that follows
+in chapter 62 is for the finer sookshma periods and was not used. Each pair was matched by name, since the book starts
+every group with its own lord.
+
+- Rahu-Saturn: 'the text speaks of strict confinement' stood for the verse's rigorous imprisonment, which the site never
+  predicts - removed and noted as not predicted; now 'loss of pleasures; trouble from rivals'.
+- Ketu-Saturn: 'loss of livestock and friends' turned the verse's death of friends into a loss of people, a death
+  prediction in other words - now 'loss of livestock, very small gains', with the death noted as not predicted.
+- Ketu-Ketu: 'sudden setbacks' understated the verse's sudden disaster - now 'sudden misfortune'.
+
+Kept, with the reason recorded: Saturn-Jupiter and Venus-Venus put the verse's women into gender-neutral words, and
+Venus-Moon gives 'a child's birth' where the verse names a daughter (a child's sex is never predicted).
