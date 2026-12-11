@@ -183,8 +183,8 @@ if(!document.body.hasAttribute('data-oow-no-footer')){
   var box=document.createElement('aside');box.className='oow-feedback';box.setAttribute('aria-label','Feedback on this page');box.setAttribute('translate','no');
   box.innerHTML='<div class="oow-fb-q"><p class="oow-fb-title" id="oow-fb-title">Was this page useful?</p>'+
     '<div class="oow-fb-btns" role="group" aria-labelledby="oow-fb-title"><button type="button" data-v="up">👍 Yes</button><button type="button" data-v="down">👎 Not really</button></div></div>'+
-    '<form class="oow-fb-form" hidden novalidate><label for="oow-fb-note">Thank you. Anything to add? <span>(optional)</span></label>'+
-    '<textarea id="oow-fb-note" name="message" maxlength="500" rows="3" placeholder="What helped, what was missing, or a correction"></textarea>'+
+    '<form class="oow-fb-form" hidden novalidate><label for="oow-fb-note">Thank you. Anything to tell me about the page or the website? <span>(optional)</span></label>'+
+    '<textarea id="oow-fb-note" name="message" maxlength="500" rows="3" placeholder="What helped, what was missing, a correction, or a thought on the site as a whole"></textarea>'+
     '<input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" class="oow-fb-hp">'+
     '<div class="oow-fb-row"><button type="submit" class="oow-fb-send">Send</button><span class="oow-fb-count" aria-live="polite">0 / 500</span></div>'+
     '<p class="oow-fb-small">Goes privately to Prashob by email. Please don’t include birth details or anything personal. Want a reply? Use the <a href="/contact.html#reflection">contact page</a>.</p></form>'+
