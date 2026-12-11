@@ -537,3 +537,13 @@ yoga/sarala,"Phaladeepika (Sastri 1937) VI.57, 65",CONFIRMED,"matches; long life
 yoga/vimala,"Phaladeepika (Sastri 1937) VI.57, 69",CONFIRMED,matches
 yoga/many_dignified,Phaladeepika (Sastri 1937) VII.1,CONFIRMED,"matches: three or more in own or exaltation signs in angles, a king widely renowned; five or more, even from an ordinary family"
 yoga/yavana_raja,Brihat Jataka (Iyer 1885) XI.1,FIXED,the verse names three or more exalted malefics; the benefic case is Iyer's note (a) - source and condition now say so
+life2/XVI.2,Phaladeepika (Sastri 1937) XVI.2,CONFIRMED,"matches; long life not used, by the site's rule"
+life2/XVI.3,Phaladeepika (Sastri 1937) XVI.3,CONFIRMED,matches
+life2/XVI.13,Phaladeepika (Sastri 1937) XVI.13,CONFIRMED,matches; the verse's sexual appendages omitted
+life2/XVI.14,Phaladeepika (Sastri 1937) XVI.14,CONFIRMED,"matches: the birth house burnt, an old house, belongings taken by enemies"
+life2/XVI.27,Phaladeepika (Sastri 1937) XVI.27,CONFIRMED,matches; long life not used
+life2/BPHS 15.4,BPHS (Santhanam) 15.4,CONFIRMED,matches: beautiful mansions
+life2/BPHS 21.8,BPHS (Santhanam) 21.8-10,FIXED,"the rule merged the results: honour, wealth and courage belong to the first condition only, the other two give a happy life. The honours card in prophecy/js/lifeq2.js scored the third condition as honour - it now checks the first"
+life2/BPHS 23.10,BPHS (Santhanam) 23.10,FIXED,text matches; the engine accepted the 12th lord in moolatrikona where the verse says exalted - now exalted only
+life2/BPHS 23.11–12,BPHS (Santhanam) 23.11-12,CONFIRMED,matches
+life2/BPHS 20.29,BPHS (Santhanam) 20.29,CONFIRMED,"matches: the lagna and 9th lords exchanged, Jupiter in the 7th"

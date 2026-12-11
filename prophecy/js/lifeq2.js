@@ -233,7 +233,9 @@
     // Government honours and awards
     var p1 = 0, w1 = [];
     if (k.known && has([10, 11], k.houseOf('Sun')) && k.dig('Sun') >= 2) { p1 += 2; w1.push('the Sun, the karaka of authority, is well placed in the ' + ord(k.houseOf('Sun'))); }
-    if (k.known && k.sign[k.lord(10)] === k.sign[k.lord(11)] && has([1, 4, 7, 10], k.houseOf(k.lord(10)))) { p1++; w1.push('the 10th and 11th lords are together in a kendra (' + V['BPHS 21.8'].source + ': honour)'); }
+    // BPHS 21.8 gives honour, wealth and courage for its first condition only; its other two (the 11th lord in the 10th
+    // with the 10th lord in the lagna, or the 10th and 11th lords together in a kendra) give 'a happy life' (Phase 3).
+    if (k.known && k.dig(k.lord(10)) === 5 && k.sign.Jupiter === k.sign[k.lord(10)] && k.houseOf(k.lord(9)) === 10) { p1++; w1.push('the 10th lord is exalted with Jupiter and the 9th lord is in the 10th (' + V['BPHS 21.8'].source + ': honour, wealth and courage)'); }
     if (k.kp) { var sa = k.sig(k.cuspSub(1)); if (has(sa, 10)) { p1++; w1.push('KP: the ascendant sub-lord signifies the 10th (Reader III: honour, awards)'); } }
     if (k.nd && k.ndApi.karaka(k.nd, 'Sun').tone === 'good') { p1++; w1.push('Nadi: the Sun has friendly company'); }
     item('honours', 'Government honours and awards', p1, w1);
@@ -315,7 +317,7 @@
         why.push(t);
       }
       var b12 = k.inH(12).filter(function (p) { return has(BENEFIC, p); });
-      if (b12.length && (k.dig(k.lord(12)) >= 4 || C.GRAHAS.some(function (p) { return has(BENEFIC, p) && k.sign[p] === k.sign[k.lord(12)]; }))) { sc++; why.push('a benefic in the 12th with its lord exalted or with a benefic (BPHS 23.10: liberation)'); }
+      if (b12.length && (k.dig(k.lord(12)) === 5 || C.GRAHAS.some(function (p) { return has(BENEFIC, p) && k.sign[p] === k.sign[k.lord(12)]; }))) { sc++; why.push('a benefic in the 12th with its lord exalted or with a benefic (BPHS 23.10: liberation)'); }
       if (k.houseOf('Ketu') === 12 || k.houseOf('Jupiter') === 9) { sc++; why.push(k.houseOf('Ketu') === 12 ? 'Ketu in the 12th' : 'Jupiter in the 9th'); }
       votes.push({ trad: 'Parashara', v: clamp(sc), text: why.join('; ') || 'the 9th house, of dharma and pilgrimage, reads ' + (k.rd.areas[8].tone || 'quiet') });
     }

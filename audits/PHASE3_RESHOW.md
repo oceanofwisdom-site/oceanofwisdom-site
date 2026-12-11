@@ -23,7 +23,9 @@ expected and are not faults; an addition not in the verse, or a dropped conditio
 | Illness tendencies by planet | 9 | Phaladeepika XIV.2-9 | 8 | 1 | 0 | 2026-12-11 |
 | Remedies (opt-in only) | 9 | BPHS 84.3-24 | 9 | 0 | 0 | 2026-12-11 |
 | Yogas | 16 | BPHS 36, 37, 39, 41, 75; Phaladeepika VI, VII; Brihat Jataka XI | 10 | 6 | 0 | 2026-12-11 |
-| Still to do (life questions, match, KP, karma, Nadi) | 35 | various | | | | |
+| Life-question verses | 10 | Phaladeepika XVI; BPHS 15, 20, 21, 23 | 8 | 2 | 0 | 2026-12-11 |
+| Still to do (match, KP, karma, Nadi) | 24 | various |
+| The work rule (Phaladeepika V vs Brihat Jataka X) | 1 | | | | | the owner's open dispute | | | | |
 
 ## Fixed in group 1 (BPHS 24)
 
@@ -118,3 +120,12 @@ The remedies match BPHS 84 on all nine planets.
   spouse and children', with comforts, wealth and vehicles.
 - Yavana raja yoga: Brihat Jataka XI.1 names exalted malefics; the engine also counts benefics on Iyer's note (a), and
   the source and condition now say so.
+
+## Fixed in group 10 (life questions)
+
+- BPHS 21.8: the rule merged the verse's results. Honour, wealth and courage belong to its first condition (the 10th
+  lord exalted with Jupiter, the 9th lord in the 10th); the other two give only a happy life. The honours card scored
+  the third condition (the 10th and 11th lords together in a kendra) as honour - it now checks the first.
+- BPHS 23.10: the liberation check accepted the 12th lord in moolatrikona; the verse says exalted - now exalted only.
+
+The work rule is left for the owner's decision on the dispute between Phaladeepika V and Brihat Jataka X.
