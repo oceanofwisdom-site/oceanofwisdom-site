@@ -218,3 +218,42 @@ test('question-page scroll cues target the current main content', async ({ page 
     }
   }
 });
+
+test('"Was this useful?" box: vote, optional note, success only on FormSubmit success, not on the contact page', async ({ page }) => {
+  const sent = [];
+  let reply = { success: 'true' };
+  await page.route('https://formsubmit.co/**', async route => {
+    sent.push(route.request().postDataJSON());
+    await route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(reply) });
+  });
+  await page.goto('/who-am-i.html');
+  const box = page.locator('aside.oow-feedback');
+  await expect(box).toHaveCount(1);
+  // It sits after the page's content and before the footer.
+  expect(await page.evaluate(() => {
+    const b = document.querySelector('.oow-feedback'), f = document.querySelector('footer.oow-footer');
+    return !!(b.compareDocumentPosition(f) & Node.DOCUMENT_POSITION_FOLLOWING);
+  })).toBe(true);
+  await box.getByRole('button', { name: /Yes/ }).click();
+  const note = box.locator('textarea');
+  await expect(note).toBeVisible();
+  expect(await page.evaluate(() => localStorage.getItem('oow_fb_who-am-i'))).toBe('up');
+  // FormSubmit answers 200 with success "false": the box must not claim the note arrived.
+  reply = { success: 'false', message: 'not activated' };
+  await note.fill('A clear page, thank you.');
+  await box.getByRole('button', { name: 'Send' }).click();
+  await expect(box.locator('.oow-fb-done')).toContainText('could not be sent');
+  reply = { success: 'true' };
+  await box.getByRole('button', { name: 'Send' }).click();
+  await expect(box.locator('.oow-fb-done')).toContainText('reached Prashob');
+  expect(sent.length).toBe(2);
+  expect(sent[1]).toMatchObject({ page: '/who-am-i.html', useful: 'Yes', message: 'A clear page, thank you.' });
+  expect(Object.keys(sent[1]).sort()).toEqual(['_captcha', '_subject', '_template', 'message', 'page', 'useful']);
+  // Coming back: the question is not asked again.
+  await page.reload();
+  await expect(page.locator('.oow-feedback .oow-fb-btns')).toBeHidden();
+  await expect(page.locator('.oow-feedback .oow-fb-done')).toContainText('useful');
+  // The contact page has its own form, so no box there.
+  await page.goto('/contact.html');
+  await expect(page.locator('aside.oow-feedback')).toHaveCount(0);
+});
