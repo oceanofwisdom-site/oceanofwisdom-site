@@ -205,8 +205,11 @@
         "in the 6th or 8th"
       ],
       "bad_effects": [
-        "worry about home and children",
-        "losses"
+        "loss of a home or premises",
+        "anxiety",
+        "worry about children",
+        "loss of livestock",
+        "journeys to holy places"
       ],
       "timing": "In the bad case the trouble comes only at the start; the later part brings gains and recognition.",
       "explicit": {
@@ -246,7 +249,8 @@
       "explicit": {
         "source": "BPHS 47.52–60",
         "illness": [
-          "risk of poisoning"
+          "risk of poisoning",
+          "injuries and wounds"
         ]
       }
     },
@@ -313,7 +317,8 @@
       ],
       "bad_effects": [
         "anxieties",
-        "trouble for relatives and home",
+        "trouble for relatives",
+        "damage to or loss of the home",
         "bad company"
       ],
       "explicit": {
@@ -352,6 +357,7 @@
         "friction with relatives",
         "worry for spouse",
         "losses in business",
+        "loss of livestock",
         "separation from relations"
       ],
       "translator_note": "Venus is a yoga karaka for Capricorn and Aquarius lagnas and very auspicious for Virgo lagna.",

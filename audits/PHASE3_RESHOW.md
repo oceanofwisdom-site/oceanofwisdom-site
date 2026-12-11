@@ -18,7 +18,9 @@ expected and are not faults; an addition not in the verse, or a dropped conditio
 | Sub-sub-period results | 81 | BPHS 61.2-82 | 78 | 3 | 0 | 2026-12-11 |
 | The Moon in nakshatras and signs | 37 | Brihat Jataka (Iyer 1885) XVI.1-14, XVII.2-12 | 33 | 4 | 0 | 2026-12-11 |
 | The rising sign (Lagna) | 12 | Phaladeepika IX.1-12 | 9 | 3 | 0 | 2026-12-11 |
-| Still to do (yogas, functional roles, life questions, illness, remedies, maha, match, KP, Nadi) | 91 | various | | | | |
+| Functional roles by Lagna | 12 | BPHS 34.19-44 | 12 | 0 | 0 | 2026-12-11 |
+| Maha dasha results and general rules | 10 | BPHS 47.2-89 | 6 | 4 | 0 | 2026-12-11 |
+| Still to do (yogas, life questions, illness, remedies, match, KP, karma, Nadi) | 69 | various | | | | |
 
 ## Fixed in group 1 (BPHS 24)
 
@@ -82,3 +84,16 @@ A check now scans all the compiled rules, not only the coming-months texts, for 
 - Capricorn: 'at times slow to act' softened 'indolent' with an added 'at times' - now 'slow to act'.
 
 Cancer's 'very few sons' is shown as 'few children' by the library's rule (see group 5).
+
+## Fixed in group 7 (BPHS 34 and 47)
+
+All twelve functional-role lists match BPHS 34. In BPHS 47 the same principle as group 2 applied: a property or money
+loss softened into a worry is not honest.
+
+- Jupiter, bad case: 'worry about home and children, losses' stood for loss of residential premises, anxiety, distress
+  to children, loss of cattle and pilgrimage - now each is said.
+- Saturn, bad case: injury from weapons was missing from the health tendencies - added.
+- Ketu, bad case: 'trouble for relatives and home' softened the destruction of the home - now said.
+- Venus, bad case: the destruction of cattle was missing - added.
+
+The Sun's 'loss of reputation' looked unsourced in the OCR of one copy; the cleaner copy reads 'defamation', so it stands.

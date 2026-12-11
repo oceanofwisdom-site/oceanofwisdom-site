@@ -481,3 +481,25 @@ lagna/Sagittarius,Phaladeepika (Sastri 1937) IX.9,CONFIRMED,paraphrase matches; 
 lagna/Capricorn,Phaladeepika (Sastri 1937) IX.10,FIXED,'at times slow to act' softened the verse's 'indolent' with an added 'at times' - now 'slow to act'
 lagna/Aquarius,Phaladeepika (Sastri 1937) IX.11,CONFIRMED,paraphrase matches; character and sexual verdicts omitted by the site's rules where the verse has them
 lagna/Pisces,Phaladeepika (Sastri 1937) IX.12,CONFIRMED,paraphrase matches; character and sexual verdicts omitted by the site's rules where the verse has them
+functional/Aries,BPHS (Santhanam) 34.19-22,CONFIRMED,"benefics, malefics, yoga karaka and notes match; the killer (maraka) roles are not used, by the site's no-death rule"
+functional/Taurus,BPHS (Santhanam) 34.23-24,CONFIRMED,"benefics, malefics, yoga karaka and notes match; the killer (maraka) roles are not used, by the site's no-death rule"
+functional/Gemini,BPHS (Santhanam) 34.25-26,CONFIRMED,"benefics, malefics, yoga karaka and notes match; the killer (maraka) roles are not used, by the site's no-death rule"
+functional/Cancer,BPHS (Santhanam) 34.27-28,CONFIRMED,"benefics, malefics, yoga karaka and notes match; the killer (maraka) roles are not used, by the site's no-death rule"
+functional/Leo,BPHS (Santhanam) 34.29-30,CONFIRMED,"benefics, malefics, yoga karaka and notes match; the killer (maraka) roles are not used, by the site's no-death rule"
+functional/Virgo,BPHS (Santhanam) 34.31-32,CONFIRMED,"benefics, malefics, yoga karaka and notes match; the killer (maraka) roles are not used, by the site's no-death rule"
+functional/Libra,BPHS (Santhanam) 34.33-34,CONFIRMED,"benefics, malefics, yoga karaka and notes match; the killer (maraka) roles are not used, by the site's no-death rule"
+functional/Scorpio,BPHS (Santhanam) 34.35-36,CONFIRMED,"benefics, malefics, yoga karaka and notes match; the killer (maraka) roles are not used, by the site's no-death rule"
+functional/Sagittarius,BPHS (Santhanam) 34.37-38,CONFIRMED,"benefics, malefics, yoga karaka and notes match; the killer (maraka) roles are not used, by the site's no-death rule"
+functional/Capricorn,BPHS (Santhanam) 34.39-40,CONFIRMED,"benefics, malefics, yoga karaka and notes match; the killer (maraka) roles are not used, by the site's no-death rule"
+functional/Aquarius,BPHS (Santhanam) 34.41-42,CONFIRMED,"benefics, malefics, yoga karaka and notes match; the killer (maraka) roles are not used, by the site's no-death rule"
+functional/Pisces,BPHS (Santhanam) 34.43-44,CONFIRMED,"benefics, malefics, yoga karaka and notes match; the killer (maraka) roles are not used, by the site's no-death rule"
+maha/Sun,BPHS (Santhanam) 47.7-15,CONFIRMED,"matches ('loss of reputation' is the verse's defamation); exile and the extra results with the 2nd, 4th and 5th lords are not used"
+maha/Moon,BPHS (Santhanam) 47.16-26,CONFIRMED,matches; 'worry about mother' is the gentle wording for the verse's trouble from the mother
+maha/Mars,BPHS (Santhanam) 47.27-33,CONFIRMED,matches; the extra results of a strong Mars in a kendra or the 3rd are not used
+maha/Jupiter,BPHS (Santhanam) 47.44-51,FIXED,"'worry about home and children, losses' softened the verse's loss of residential premises and left out loss of cattle and pilgrimage - now 'loss of a home or premises, anxiety, worry about children, loss of livestock, journeys to holy places'"
+maha/Saturn,BPHS (Santhanam) 47.52-60,FIXED,injury from weapons was missing from the health tendencies - added; imprisonment omitted by the site's rule
+maha/Ketu,BPHS (Santhanam) 47.71-77,FIXED,'trouble for relatives and home' softened the destruction of the home - now 'trouble for relatives; damage to or loss of the home'; imprisonment omitted
+maha/Venus,BPHS (Santhanam) 47.78-89,FIXED,the verse's destruction of cattle was missing - 'loss of livestock' added
+maha_general/0,BPHS (Santhanam) 47.2,CONFIRMED,matches
+maha_general/1,BPHS (Santhanam) 47.3,CONFIRMED,matches
+maha_general/2,BPHS (Santhanam) 47.3-4,CONFIRMED,matches
