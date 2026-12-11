@@ -73,7 +73,10 @@
     var r = roles(A, B), bi = r.b.moon.nakshatra.index, gi = r.g.moon.nakshatra.index, n = cnt(bi, gi), out = [];
     var star = function (x) { return x.moon.nakshatra.name; };
     var dina = has(M.dina.best, n) ? 'good' : has(M.dina.moderate, n) ? 'moderate' : has(M.dina.bad, n) ? 'bad' : 'partial';
-    out.push({ name: 'Dina (daily well-being)', ok: dina !== 'bad', text: 'the ' + n + 'th star from ' + (r.both ? 'the first person\'s' : 'the bride\'s') + ': ' + dina });
+    // KP Reader IV's special rule for the 27th star ('sapta vimsadhipam tyajyam'): it agrees only when both Moons are in
+    // one sign, not when the groom's Moon sign is the 12th from the bride's (Phase 3).
+    var d27 = n === 27 && r.b.moon.sign !== r.g.moon.sign; if (d27) dina = 'bad';
+    out.push({ name: 'Dina (daily well-being)', ok: dina !== 'bad', text: 'the ' + n + 'th star from ' + (r.both ? 'the first person\'s' : 'the bride\'s') + ': ' + dina + (n === 27 ? (d27 ? ' (the 27th agrees only with both Moons in one sign; KP Reader IV)' : ' (both Moons in one sign; KP Reader IV)') : '') });
     out.push({ name: 'Mahendra (family growth)', ok: has(M.mahendra, n), text: has(M.mahendra, n) ? 'present' : 'absent' });
     out.push({ name: 'Stree-deergha (prosperity after marriage)', ok: n >= 13, text: n >= 13 ? 'present' : 'absent (the count is below 13)' });
     var ra = groupOf(M.rajju, star(A)), rb = groupOf(M.rajju, star(B));
@@ -97,8 +100,15 @@
     if (has([4, 3], s) || has(['own sign', 'exalted', 'moolatrikona', "friend's sign"], mars.dignity)) why.push('Mars is in ' + (has([4, 3], s) ? 'a sign of the luminaries' : 'its own, exaltation or a friend\'s sign'));
     if (near('Jupiter') || near('Mercury') || near('Moon')) why.push('Mars is joined by ' + ['Jupiter', 'Mercury', 'Moon'].filter(near).join(' and '));
     if (near('Saturn') || near('Rahu') || near('Ketu')) why.push('Mars is joined by ' + ['Saturn', 'Rahu', 'Ketu'].filter(near).join(' and ') + ' (some sages)');
+    if (!near('Saturn') && has([3, 7, 10], mod(s - X.p.Saturn.sign, 12) + 1)) why.push('Mars is aspected by Saturn (some sages)');
     var aspJ = has([5, 7, 9], mod(s - X.p.Jupiter.sign, 12) + 1) || mod(s - X.p.Mercury.sign, 12) === 6;
     if (aspJ) why.push('Mars is aspected by Jupiter or Mercury');
+    // Raman (Muhurtha IX, p. 100): 'In Aquarius and Leo, Mars produces no dosha whatsoever' (Leo is already above).
+    if (s === 10) why.push('Mars is in Aquarius (Raman)');
+    // KP Reader IV's sign exceptions for each house (Raman gives the same pairs for the 2nd, 4th, 7th, 8th and 12th): when
+    // every house Mars holds is excepted for its sign, there is no dosha. The 1st has no such list. Added in Phase 3.
+    var EXC = { 2: [0, 7, 2, 5], 4: [6, 1, 0, 7], 7: [0, 3, 7, 9], 8: [8, 11, 3, 9], 12: [5, 2, 1, 6] };
+    if (!why.length && hits.every(function (h) { return has(EXC[h.house] || [], s); })) why.push('Mars\'s sign is excepted for ' + (hits.length > 1 ? 'each of these houses' : 'the ' + hits[0].house + (hits[0].house === 2 ? 'nd' : 'th') + ' house') + ' (KP Reader IV)');
     return { present: true, cancelled: why.length > 0, hits: hits, why: why,
       text: 'Mars is in the ' + hits.map(function (h) { return h.house + (h.house === 1 ? 'st' : h.house === 2 ? 'nd' : 'th') + ' from ' + h.from; }).join(', ') + (why.length ? '; cancelled because ' + why.join('; ') : '; no cancellation applies') + '.' };
   }

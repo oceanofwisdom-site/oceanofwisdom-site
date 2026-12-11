@@ -547,3 +547,13 @@ life2/BPHS 21.8,BPHS (Santhanam) 21.8-10,FIXED,"the rule merged the results: hon
 life2/BPHS 23.10,BPHS (Santhanam) 23.10,FIXED,text matches; the engine accepted the 12th lord in moolatrikona where the verse says exalted - now exalted only
 life2/BPHS 23.11–12,BPHS (Santhanam) 23.11-12,CONFIRMED,matches
 life2/BPHS 20.29,BPHS (Santhanam) 20.29,CONFIRMED,"matches: the lagna and 9th lords exchanged, Jupiter in the 7th"
+match/vashya_raman,"Raman, Muhurtha (1948) IX, Vasya (p. 88)",CONFIRMED,all twelve signs match
+match/yoni_enemies,Muhurtha Chintamani VI (the Sanskrit enmity verse); Raman IX p. 84,CONFIRMED,the seven great-enemy pairs match the Sanskrit (aja-vanara: ram and monkey); Raman's 'monkey and cat' is the print slip the library already notes
+match/rajju,"Raman, Muhurtha (1948) IX, Rajju (p. 89)",CONFIRMED,the five groups match; the death readings of the groups are never shown
+match/vedha,"Raman, Muhurtha (1948) IX, Vedha (pp. 89-90)",CONFIRMED,the thirteen pairs match
+match/dina,KP Reader IV pp. 20-24,FIXED,"the lists match KP IV, the cited source; KP's own 27th-star rule (agrees only with both Moons in one sign) was missing from prophecy/js/match.js - added, with tests. The library note said the engine used Kalaprakasika's rule; it never did - corrected, and the difference left for the owner"
+match/mahendra,KP Reader IV p. 26; Kalaprakasika XIII,CONFIRMED,"4th, 7th ... 25th match (KP also counts the same star; the engine follows Kalaprakasika's list, as recorded). Raman's page 78 is missing from the scan"
+match/kuja_kp_cancel,"KP Reader IV pp. 65-68; Raman, How to Judge II ch. XI and Muhurtha p. 100",FIXED,"the listed cancellations match KP IV; the engine left out the house-by-sign exceptions (e.g. Gemini or Virgo as the 2nd or 12th, Taurus as the 4th or 12th), Saturn's aspect (some sages) and Raman's Aquarius - added, with tests"
+match/kuja_weight,"Raman, Muhurtha (1948) p. 99; How to Judge II ch. XI",CONFIRMED,matches: 'much importance need not be given'
+match/harmony,"Raman, How to Judge a Horoscope II ch. XI (General Observations; Mars and Venus in Marriage)",CONFIRMED,all items match
+match/business,"KP Reader VI pp. 192, 251-254",CONFIRMED,"the 7th-cusp sub-lord rules for continuing or breaking (6: the partner leaves; 12: one leaves oneself; retrograde: attempted, not done) and the 8th-cusp rule for finding a partner match"

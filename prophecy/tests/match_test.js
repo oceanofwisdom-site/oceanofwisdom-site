@@ -22,6 +22,22 @@ ok(ak.rows.find(r => r.id === 'nadi').pts === 8, 'same Moon sign, different star
 ak = Mt.ashtakoota(moonOnly(0, 0, 'male'), moonOnly(3, 1, 'female'), M);
 const yo = ak.rows.find(r => r.id === 'yoni');
 ok(yo.pts === null && ak.max === 32, 'horse and serpent: yoni not judged (MC classes only same and great-enemy pairs); total out of 32');
+// 5b. Dina, KP Reader IV's 27th-star rule: the 27th agrees only with both Moons in one sign (Phase 3)
+{ const dn = (bn, bs, gn, gs) => Mt.poruthams(moonOnly(gn, gs, 'male'), moonOnly(bn, bs, 'female'), M).items.find(x => /^Dina/.test(x.name));
+  // bride Bharani (1, Aries); the 27th from her is Ashwini (0, Aries): same sign, agrees
+  ok(dn(1, 0, 0, 0).ok, 'Dina: the 27th star in the same Moon sign agrees (KP IV)');
+  // bride Magha (9, Leo); the 27th from her is Ashlesha (8, Cancer): the groom's sign is the 12th, so it does not agree
+  ok(!dn(9, 4, 8, 3).ok && /only with both Moons in one sign/.test(dn(9, 4, 8, 3).text), "Dina: the 27th star with the groom's Moon 12th from the bride's does not agree (KP IV, the book's own Magha-Ashlesha example)"); }
+// 5c. Kuja dosha: KP Reader IV's house-by-sign exceptions and Raman's Aquarius (Phase 3)
+{ const mk = (marsSign, lag, moon, venus, extra) => { const p = { Mars: { sign: marsSign, dignity: 'neutral' }, Moon: { sign: moon }, Venus: { sign: venus }, Jupiter: { sign: (marsSign + 1) % 12 }, Mercury: { sign: (marsSign + 1) % 12 }, Saturn: { sign: (marsSign + 1) % 12 }, Rahu: { sign: (marsSign + 3) % 12 }, Ketu: { sign: (marsSign + 9) % 12 } }; return Object.assign({ p, lagna: lag, lagnaKnown: true }, extra || {}); };
+  // Mars in Gemini (2) as the 2nd from Taurus (1); the Moon and Venus also in Taurus
+  let k = Mt.kuja(mk(2, 1, 1, 1));
+  ok(k.present && k.cancelled && /excepted/.test(k.text), 'Kuja: Mars in Gemini as the 2nd is excepted (KP IV: no dosha in the 2nd in Gemini)');
+  // Mars in Gemini as the 1st from Gemini: the 1st has no exception list
+  k = Mt.kuja(mk(2, 2, 0, 0)); // the Moon and Venus in Aries, so Mars is only in the 1st from the Lagna
+  ok(k.present && !k.cancelled, 'Kuja: Mars in Gemini in the 1st is not excepted (the 1st has no sign list)');
+  k = Mt.kuja(mk(10, 9, 9, 9));
+  ok(k.cancelled && /Aquarius \(Raman\)/.test(k.text), 'Kuja: Mars in Aquarius gives no dosha (Raman)'); }
 // 6. Real charts
 const a = { y: 1988, m: 3, d: 5, hh: 7, mi: 25, lat: 10, lon: 77, tz: 'Asia/Kolkata' }, b = { y: 1987, m: 7, d: 9, hh: 14, mi: 30, lat: 11, lon: 76, tz: 'Asia/Kolkata' };
 const ca = C.chart(a), cb = C.chart(b), A = Mt.person(ca, 'Person A', 'female', true), B = Mt.person(cb, 'Person B', 'male', true);

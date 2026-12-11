@@ -24,7 +24,8 @@ expected and are not faults; an addition not in the verse, or a dropped conditio
 | Remedies (opt-in only) | 9 | BPHS 84.3-24 | 9 | 0 | 0 | 2026-12-11 |
 | Yogas | 16 | BPHS 36, 37, 39, 41, 75; Phaladeepika VI, VII; Brihat Jataka XI | 10 | 6 | 0 | 2026-12-11 |
 | Life-question verses | 10 | Phaladeepika XVI; BPHS 15, 20, 21, 23 | 8 | 2 | 0 | 2026-12-11 |
-| Still to do (match, KP, karma, Nadi) | 24 | various |
+| Marriage and business match | 10 | Raman Muhurtha IX; MC VI; KP Readers IV, VI; Raman How to Judge II | 8 | 2 | 0 | 2026-12-11 |
+| Still to do (KP, karma, Nadi) | 14 | various |
 | The work rule (Phaladeepika V vs Brihat Jataka X) | 1 | | | | | the owner's open dispute | | | | |
 
 ## Fixed in group 1 (BPHS 24)
@@ -129,3 +130,17 @@ The remedies match BPHS 84 on all nine planets.
 - BPHS 23.10: the liberation check accepted the 12th lord in moolatrikona; the verse says exalted - now exalted only.
 
 The work rule is left for the owner's decision on the dispute between Phaladeepika V and Brihat Jataka X.
+
+## Fixed in group 11 (match)
+
+- Dina: the engine's lists are KP Reader IV's, the cited source, but KP's own rule for the 27th star (it agrees only
+  when both Moons are in one sign) was missing - added. The library also said the engine used Kalaprakasika's rule,
+  which it never did; the note is corrected. Kalaprakasika differs from KP on the 2nd (good) and the 22nd (avoided):
+  left for the owner.
+- Kuja dosha: the cancellations listed in the library match KP IV, but the engine applied only some of them. It now
+  also applies KP's house-by-sign exceptions (for example Mars in Gemini or Virgo as the 2nd or 12th, or in Taurus as
+  the 4th or 12th), Saturn's aspect ('some sages') and Raman's Aquarius. Until now such charts were shown a dosha the
+  cited books cancel.
+
+Raman's pages 78-81 (Dina, Gana, Mahendra, Stree-Deergha) are missing from the scan; Mahendra was confirmed in KP IV
+instead.
