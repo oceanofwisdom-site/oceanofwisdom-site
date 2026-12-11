@@ -95,10 +95,11 @@
       if(!nameEl.value.trim()||!msgEl.value.trim()){show('err','Please add your name and a short reflection before sending.');return;}
       var original=btn.innerHTML;btn.disabled=true;btn.textContent='Sending…';
       fetch(form.action,{method:'POST',body:new FormData(form),headers:{'Accept':'application/json'}})
-        .then(function(res){
-          if(res.ok){form.reset();show('ok','Thank you — your reflection has reached Prashob. It means a great deal that you took the time to write.');}
-          else{return res.json().then(function(d){throw new Error((d&&d.errors&&d.errors[0]&&d.errors[0].message)||'send failed');});}
-        })
+        // FormSubmit answers 200 even when it did not deliver (e.g. before the address is activated): read its 'success'.
+        .then(function(res){return res.json().catch(function(){return {};}).then(function(d){
+          if(res.ok&&d&&(d.success===true||d.success==='true')){form.reset();show('ok','Thank you — your reflection has reached Prashob. It means a great deal that you took the time to write.');}
+          else{throw new Error((d&&d.message)||'send failed');}
+        });})
         .catch(function(){show('err','Something went wrong sending your message. Please try again, or email prashobvrajamohan17@gmail.com directly.');})
         .finally(function(){btn.disabled=false;btn.innerHTML=original;});
     });
