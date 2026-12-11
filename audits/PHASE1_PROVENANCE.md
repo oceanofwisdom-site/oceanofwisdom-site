@@ -51,6 +51,10 @@ see operator errors, so Phase 3 checks the logic of every condition, not only it
 - **Still differing (DISPUTED):** the raja yoga forms - Santhanam has both lords in an angle or trine and full aspect; the class notes have
   together in any sign and full or partial aspect. The engine follows Santhanam's translation.
 
+## 1e. Node aspects settled (owner decision A, 2026-12-11)
+
+- **Rahu and Ketu aspect the 7th only** (BPHS 26.2-5, Santhanam). P.S. Sastri's note to Uttara Kalamrita ('According to Parasara, Rahu aspects 5, 7, 9 and 12 fully ...') is not found in this BPHS and stays an option only (switch `node_aspects`). An independent English rendering of the Sanskrit of BPHS 26 (vedicpupil.in, read 2026-12-11) likewise gives every planet the 7th and extra aspects only to Mars, Jupiter and Saturn. Row `reading/aspects` moved from DISPUTED to VERIFIED.
+
 ## 1d. Switches for the disputed choices (owner, 2026-12-10)
 
 Each DISPUTED choice that the code can make either way is now a named switch in prophecy/rules/decisions.json ("switches"),
@@ -203,8 +207,8 @@ questions beyond the translators' own notes are not assessed.
 
 | Status | Compiled rules (reading.json) | Rules in the code | Total |
 |---|---|---|---|
-| VERIFIED | 718 | 38 | 756 |
-| DISPUTED | 5 | 9 | 14 |
+| VERIFIED | 718 | 39 | 757 |
+| DISPUTED | 5 | 8 | 13 |
 | UNVERIFIED | 0 | 1 | 1 |
 | UNSOURCED | 19 | 20 | 39 |
 | **all** | **742** | **68** | **810** |
@@ -227,7 +231,6 @@ predicts (death, loss) or a character verdict.
 | calc/vimshottari_balance | js/calc.js:188 | timing.json balance_rule (school-choice) | texts and practitioners differ (time v. arc); the visitor can switch |
 | calc/mean_node | js/calc.js:60 | foundation.json (school-choice) | Lahiri tabulates the mean node; many modern programs use the true node |
 | calc/bombay_time | js/calc.js:133 | owner's research, consistent with Lahiri | Lahiri does not tabulate Bombay time; the end date is the owner's research |
-| reading/aspects | js/reading.js:54 | BPHS 26.2-5 | the nodes' aspects: BPHS gives none beyond the 7th; P.S. Sastri's note to Uttara Kalamrita gives 5/7/9/12 (not used) |
 | jaimini/karakas | js/jaimini.js:24 | BPHS 32; Murthy | seven v. eight karakas (school-choice) |
 | jaimini/co_lords | js/jaimini.js:17 | Jaimini school-choice | library build; side by side in Phase 3 |
 | jaimini/chara_dasha | js/jaimini.js:47-69 | BPHS 46.155-167 | chara dasha variants (school-choice) |
