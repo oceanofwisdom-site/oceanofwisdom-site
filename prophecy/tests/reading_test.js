@@ -10,7 +10,8 @@ ok(unparsed.length <= 1, 'at most one condition phrase left unread (' + unparsed
 const all = JSON.stringify(R);
 ok(!/\b(death|die|dies|died|dying|longevity|life ?span|widow\w*|orphan\w*)\b/i.test(all), 'no death or life-span wording anywhere in the reading data');
 ok(!/\b(loss|grief) (of|for) (the )?(father|mother|spouse|wife|husband|child|children|son|daughter|brother|sister)\b/i.test(all), 'no veiled loss of a family member');
-ok(!/captiv|imprison/i.test(JSON.stringify([R.pratyantar, R.gochara_fx])), 'no imprisonment or captivity in the coming-months texts');
+ok(!/captiv|imprison|\bjail/i.test(all), 'no imprisonment or captivity anywhere in the reading data');
+ok(!/\b(sons?|daughters?)\b/i.test(all), "never a child's sex anywhere in the reading data");
 ok(!/\b(miserly|crafty|jealous|spendthrift|bad habits|deceitful|dishonest|cruel|wicked|sinful|immoral|lustful)\b/i.test(JSON.stringify([R.lords, R.inHouse, R.lagna, R.moon])), 'no verdicts on character in the descriptions');
 ok(Object.values(R.themes).every(t => R.areas[t]), 'every health theme belongs to a body area');
 

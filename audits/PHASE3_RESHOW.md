@@ -16,7 +16,8 @@ expected and are not faults; an addition not in the verse, or a dropped conditio
 | Transit results by house (+ timing and 4 modifiers) | 101 | Phaladeepika XXVI.9-25, 30-32, 41 | 100 | 1 | 0 | 2026-12-11 |
 | Sub-period results | 81 | BPHS 47-56 | - | - | - | already re-checked in audit follow-up 4 (2026-12-09) |
 | Sub-sub-period results | 81 | BPHS 61.2-82 | 78 | 3 | 0 | 2026-12-11 |
-| Others (nakshatras, signs, yogas, match, KP, Nadi) | ~63 | various | | | | |
+| The Moon in nakshatras and signs | 37 | Brihat Jataka (Iyer 1885) XVI.1-14, XVII.2-12 | 32 | 5 | 0 | 2026-12-11 |
+| Still to do (yogas, Lagna signs, functional roles, life questions, illness, remedies, maha, match, KP, Nadi) | 103 | various | | | | |
 
 ## Fixed in group 1 (BPHS 24)
 
@@ -56,3 +57,15 @@ every group with its own lord.
 
 Kept, with the reason recorded: Saturn-Jupiter and Venus-Venus put the verse's women into gender-neutral words, and
 Venus-Moon gives 'a child's birth' where the verse names a daughter (a child's sex is never predicted).
+
+## Fixed in group 5 (Brihat Jataka XVI-XVII)
+
+All 27 nakshatras and all 12 signs were read (Aries and Scorpio had already been compared in audit 2 and still match).
+
+- Swati: 'devout' was not in the verse, which says charitable - now 'charitable'.
+- Dhanishtha: '(and careful with money)' turned the verse's 'niggard' into praise - now marked as a verdict omitted,
+  as Vishakha already was; Purva Bhadrapada, which had dropped the same word silently, is now marked too.
+- Taurus and Virgo: 'daughters' named a child's sex - now 'children', which the verse implies.
+- Leo: 'few children' stood for 'very few sons', which is not the same claim - removed.
+
+A check now scans all the compiled rules, not only the coming-months texts, for imprisonment and for sons or daughters.
