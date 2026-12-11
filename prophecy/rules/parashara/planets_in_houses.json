@@ -73,7 +73,7 @@
     },
     "Sun-2": {
       "polarity": "-",
-      "description": "money, learning and ease of speech come with effort",
+      "description": "little learning, modesty or money; halting speech",
       "areas": [
         "wealth",
         "learning"
@@ -107,7 +107,7 @@
     },
     "Sun-5": {
       "polarity": "-",
-      "description": "intelligent and a traveller, but happiness, money and children come with difficulty",
+      "description": "intelligent and a traveller; little happiness or money; children come with difficulty",
       "areas": [
         "intelligence",
         "children"
@@ -361,7 +361,7 @@
     },
     "Mars-2": {
       "polarity": "-",
-      "description": "learning and money come with difficulty; dependence on poor company",
+      "description": "little learning or money; dependence on poor company",
       "areas": [
         "wealth",
         "learning"
@@ -1078,7 +1078,7 @@
     },
     "Rahu-2": {
       "polarity": "0",
-      "description": "gains through authority, tender-hearted and happy, but quick-tempered and guarded in speech",
+      "description": "gains through authority, tender-hearted and happy, but quick-tempered; speech not always sincere",
       "areas": [
         "wealth"
       ],
@@ -1128,7 +1128,7 @@
     },
     "Rahu-6": {
       "polarity": "+",
-      "description": "wealthy; rivals trouble but do not prevail",
+      "description": "wealthy; troubled by rivals",
       "areas": [
         "wealth",
         "rivals"

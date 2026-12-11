@@ -12,7 +12,7 @@ expected and are not faults; an addition not in the verse, or a dropped conditio
 | Group | Rules | Source | Confirmed | Fixed | Demoted | Done |
 |---|---|---|---|---|---|---|
 | House lord in a house | 143 | BPHS 24.1-144 | 138 | 5 | 0 | 2026-12-11 |
-| Planet in a house | 108 | Phaladeepika VIII | | | | |
+| Planet in a house | 108 | Phaladeepika VIII.1-33 | 103 | 5 | 0 | 2026-12-11 |
 | Transit results by house | 96 | Phaladeepika XXVI | | | | |
 | Sub-period results | 81 | BPHS 47-56 | | | | |
 | Sub-sub-period results | 81 | BPHS | | | | |
@@ -25,3 +25,16 @@ expected and are not faults; an addition not in the verse, or a dropped conditio
 - 2-5: 'family life less happy' was not in 24.17 - removed; now 'wealth; the children too intent on earning'.
 - 4-4: 'a happy marriage' stretched 24.40's 'well disposed to his spouse' - now the verse's sense.
 - 8-11: 'with a benefic: better' stood for 24.95's 'long-lived', never predicted - removed.
+
+## Fixed in group 2 (Phaladeepika VIII)
+
+A principle came out of this group. Where the verse is about people (spouse, children, father, brothers), the gentler
+wording is right: the owner's rule is that houses of people are never read as loss. Where it is not about people
+(money, learning, speech), softening that changes the meaning is not honest, and was corrected.
+
+- Sun in the 2nd: 'come with effort' for 'devoid of learning, modesty and riches; stammering' - now 'little learning, modesty or money; halting speech'.
+- Sun in the 5th: happiness and money now 'little'; children keep the gentle wording.
+- Mars in the 2nd: 'come with difficulty' for 'devoid of learning and wealth' - now 'little learning or money'.
+- Rahu in the 2nd: 'guarded in speech' for 'dubious or insincere in speech' - now 'speech not always sincere'.
+- Rahu in the 6th: 'do not prevail' was added - removed; now 'troubled by rivals'.
+
