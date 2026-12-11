@@ -195,7 +195,8 @@ if(!document.body.hasAttribute('data-oow-no-footer')){
   if(prev){q.hidden=true;say('You told us this page was '+(prev==='up'?'useful':'not so useful')+'. Thank you.');}
   box.querySelectorAll('.oow-fb-btns button').forEach(function(b){b.addEventListener('click',function(){
     vote=b.getAttribute('data-v');try{localStorage.setItem(LS,vote);}catch(e){}
-    withDb(function(db){try{db.ref('feedback/'+key+'/'+vote).transaction(function(c){return (c||0)+1;});}catch(e){}});
+    // Votes are counted only on the real site, so test runs and local copies never add to the owner's figures.
+    if(/(^|\.)oceanofwisdom\.site$/.test(location.hostname))withDb(function(db){try{db.ref('feedback/'+key+'/'+vote).transaction(function(c){return (c||0)+1;});}catch(e){}});
     q.hidden=true;form.hidden=false;note.focus({preventScroll:true});
   });});
   note.addEventListener('input',function(){cnt.textContent=note.value.length+' / 500';});
@@ -206,7 +207,10 @@ if(!document.body.hasAttribute('data-oow-no-footer')){
     btn.disabled=true;btn.textContent='Sending…';
     // Sent as ordinary form fields, like the contact form: a 'simple' request, so browsers send it without a CORS preflight.
     var fd=new URLSearchParams({_subject:'Page feedback: '+(document.title||p),_template:'table',_captcha:'false',page:p,useful:vote==='up'?'Yes':'Not really',message:text.slice(0,500)});
-    fetch('https://formsubmit.co/ajax/94df43e924d08502bbdac41b236745a9',{method:'POST',headers:{'Accept':'application/json'},body:fd})
+    // Only the real site sends to FormSubmit (Prashob's inbox). Anywhere else (a test server, a local copy) the note goes to a
+    // same-site address that tests answer themselves, so a test can never email the owner.
+    var live=/(^|\.)oceanofwisdom\.site$/.test(location.hostname);
+    fetch(live?'https://formsubmit.co/ajax/94df43e924d08502bbdac41b236745a9':'/__oow-feedback-test__',{method:'POST',headers:{'Accept':'application/json'},body:fd})
     .then(function(r){return r.json().catch(function(){return {};}).then(function(d){
       if(r.ok&&d&&(d.success===true||d.success==='true')){form.hidden=true;say('Thank you — your note has reached Prashob.');}
       else throw new Error('send failed');});})

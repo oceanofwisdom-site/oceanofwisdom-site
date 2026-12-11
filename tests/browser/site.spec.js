@@ -219,10 +219,15 @@ test('question-page scroll cues target the current main content', async ({ page 
   }
 });
 
+// The service worker is blocked here: on WebKit it would carry the note past page.route (that is how test notes once
+// reached the owner's inbox). Off the real site the box posts to /__oow-feedback-test__, never to FormSubmit.
+test.describe('feedback box', () => {
+test.use({ serviceWorkers: 'block' });
 test('"Was this useful?" box: vote, optional note, success only on FormSubmit success, not on the contact page', async ({ page }) => {
-  const sent = [];
+  const sent = [], leaked = [];
   let reply = { success: 'true' };
-  await page.route('https://formsubmit.co/**', async route => {
+  await page.route('https://formsubmit.co/**', route => { leaked.push(route.request().url()); return route.abort(); });
+  await page.route('**/__oow-feedback-test__', async route => {
     if (route.request().method() === 'OPTIONS') { sent.push('preflight'); return route.fulfill({ status: 204, headers: { 'Access-Control-Allow-Origin': '*' } }); }
     sent.push(Object.fromEntries(new URLSearchParams(route.request().postData() || '')));
     await route.fulfill({ status: 200, contentType: 'application/json', headers: { 'Access-Control-Allow-Origin': '*' }, body: JSON.stringify(reply) });
@@ -257,6 +262,8 @@ test('"Was this useful?" box: vote, optional note, success only on FormSubmit su
   // The contact page has its own form, so no box there.
   await page.goto('/contact.html');
   await expect(page.locator('aside.oow-feedback')).toHaveCount(0);
+  expect(leaked, 'nothing was sent to the real FormSubmit').toEqual([]);
+});
 });
 
 test('each of the 18 tool pages has its own introduction and shows only the tool inside its frame', async ({ page }) => {
