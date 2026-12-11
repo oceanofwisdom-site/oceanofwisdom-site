@@ -21,7 +21,7 @@
       "lord": 1,
       "house": 2,
       "polarity": "+",
-      "effects": "gains, learning, happiness, good qualities, religious, respected; wealth by own effort; some delay in having children",
+      "effects": "gains, learning, happiness, good qualities, religious, respected; possibly more than one marriage",
       "explicit": {
         "illness": []
       }
@@ -59,7 +59,7 @@
       "lord": 1,
       "house": 6,
       "polarity": "-",
-      "effects": "weaker physical happiness; trouble from rivals unless a benefic aspects (good for Taurus and Scorpio lagnas)",
+      "effects": "if joined by a malefic: less physical happiness; trouble from rivals unless a benefic aspects (Santhanam's note: better for Taurus and Scorpio ascendants, whose Lagna lord also owns the 6th)",
       "explicit": {
         "illness": [
           "illness (not named)"
@@ -167,7 +167,7 @@
       "lord": 2,
       "house": 5,
       "polarity": "+",
-      "effects": "wealth for the person and the children; family life less happy",
+      "effects": "wealth; the children too intent on earning",
       "explicit": {
         "illness": []
       },
@@ -388,7 +388,7 @@
       "lord": 4,
       "house": 4,
       "polarity": "+",
-      "effects": "high office, all kinds of wealth, skill, virtue, honour, learning, a happy marriage",
+      "effects": "high office, all kinds of wealth, skill, virtue, honour, learning, happiness; well disposed to the spouse",
       "explicit": {
         "illness": []
       }
@@ -922,7 +922,7 @@
       "lord": 8,
       "house": 11,
       "polarity": "0",
-      "effects": "with a malefic: hardship in childhood, happier later; with a benefic: better",
+      "effects": "with a malefic: little money and hardship in childhood, happier later",
       "explicit": {
         "illness": []
       },
