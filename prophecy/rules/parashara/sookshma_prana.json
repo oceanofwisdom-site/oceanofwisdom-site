@@ -116,7 +116,7 @@
       "effects": "discord with friends and relatives, leaving home, loss of money",
       "explicit": {
         "illness": [],
-        "text_adds": "imprisonment (Explicit only)"
+        "text_adds": "imprisonment (never predicted)"
       }
     },
     "Moon-Jupiter": {
@@ -172,7 +172,7 @@
         "illness": [
           "seizures (epilepsy)"
         ],
-        "text_adds": "imprisonment (Explicit only)"
+        "text_adds": "imprisonment (never predicted)"
       }
     },
     "Mars-Rahu": {
@@ -277,7 +277,7 @@
       "effects": "loss of reputation, loss of public money",
       "explicit": {
         "illness": [],
-        "text_adds": "imprisonment (Explicit only)"
+        "text_adds": "imprisonment (never predicted)"
       }
     },
     "Rahu-Venus": {
@@ -308,7 +308,7 @@
       "effects": "defeat and retreat, anger",
       "explicit": {
         "illness": [],
-        "text_adds": "imprisonment (Explicit only)"
+        "text_adds": "imprisonment (never predicted)"
       }
     },
     "Jupiter-Jupiter": {
@@ -374,7 +374,7 @@
           "illness (not named)"
         ],
         "not_used": "The text also speaks of harm from the spouse here; not used (a verdict on another person).",
-        "text_adds": "imprisonment (Explicit only)"
+        "text_adds": "imprisonment (never predicted)"
       }
     },
     "Jupiter-Rahu": {
@@ -727,7 +727,7 @@
       "explicit": {
         "illness": [],
         "not_predicted": "The text also speaks of danger to life or the loss of a family member here; never predicted.",
-        "text_adds": "imprisonment (Explicit only)"
+        "text_adds": "imprisonment (never predicted)"
       }
     },
     "Sun-Mercury": {
@@ -838,7 +838,7 @@
         "illness": [
           "blood and bile disorders"
         ],
-        "text_adds": "imprisonment (Explicit only)"
+        "text_adds": "imprisonment (never predicted)"
       }
     },
     "Mars-Rahu": {
@@ -933,7 +933,7 @@
         "illness": [
           "illness (not named)"
         ],
-        "text_adds": "imprisonment (Explicit only)"
+        "text_adds": "imprisonment (never predicted)"
       }
     },
     "Rahu-Mercury": {
@@ -1044,7 +1044,7 @@
           "risk of poisoning"
         ],
         "not_used": "The text also speaks of harm from the spouse here; not used (a verdict on another person).",
-        "text_adds": "imprisonment (Explicit only)"
+        "text_adds": "imprisonment (never predicted)"
       }
     },
     "Jupiter-Rahu": {
@@ -1280,7 +1280,7 @@
         "illness": [
           "mental anguish"
         ],
-        "text_adds": "imprisonment (Explicit only)"
+        "text_adds": "imprisonment (never predicted)"
       }
     },
     "Ketu-Mercury": {

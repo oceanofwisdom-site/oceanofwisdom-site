@@ -20,7 +20,9 @@ expected and are not faults; an addition not in the verse, or a dropped conditio
 | The rising sign (Lagna) | 12 | Phaladeepika IX.1-12 | 9 | 3 | 0 | 2026-12-11 |
 | Functional roles by Lagna | 12 | BPHS 34.19-44 | 12 | 0 | 0 | 2026-12-11 |
 | Maha dasha results and general rules | 10 | BPHS 47.2-89 | 6 | 4 | 0 | 2026-12-11 |
-| Still to do (yogas, life questions, illness, remedies, match, KP, karma, Nadi) | 69 | various | | | | |
+| Illness tendencies by planet | 9 | Phaladeepika XIV.2-9 | 8 | 1 | 0 | 2026-12-11 |
+| Remedies (opt-in only) | 9 | BPHS 84.3-24 | 9 | 0 | 0 | 2026-12-11 |
+| Still to do (yogas, life questions, match, KP, karma, Nadi) | 51 | various | | | | |
 
 ## Fixed in group 1 (BPHS 24)
 
@@ -97,3 +99,12 @@ loss softened into a worry is not honest.
 - Venus, bad case: the destruction of cattle was missing - added.
 
 The Sun's 'loss of reputation' looked unsourced in the OCR of one copy; the cleaner copy reads 'defamation', so it stands.
+
+## Fixed in group 8 (Phaladeepika XIV, BPHS 84)
+
+- Mercury's illness list had 'nervous disorders', which XIV.5 does not give (XIV.11 gives it for Saturn in the 6th or
+  8th, already a separate rule) - removed. This matters because an illness is shown only when two separate rules agree.
+- Ten notes in the reference library still said imprisonment or confinement could be shown at the Explicit level, which
+  the owner's rule forbids. None of them reached the engine's data, but the notes now say 'never predicted'.
+
+The remedies match BPHS 84 on all nine planets.

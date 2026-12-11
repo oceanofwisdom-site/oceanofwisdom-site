@@ -503,3 +503,21 @@ maha/Venus,BPHS (Santhanam) 47.78-89,FIXED,the verse's destruction of cattle was
 maha_general/0,BPHS (Santhanam) 47.2,CONFIRMED,matches
 maha_general/1,BPHS (Santhanam) 47.3,CONFIRMED,matches
 maha_general/2,BPHS (Santhanam) 47.3-4,CONFIRMED,matches
+disease/Sun,Phaladeepika (Sastri 1937) XIV.2,CONFIRMED,"matches; spirits, gods and curses as causes are not reported"
+disease/Moon,Phaladeepika (Sastri 1937) XIV.3,CONFIRMED,"matches; spirits, gods and curses as causes are not reported"
+disease/Mars,Phaladeepika (Sastri 1937) XIV.4,CONFIRMED,"matches; spirits, gods and curses as causes are not reported"
+disease/Mercury,Phaladeepika (Sastri 1937) XIV.5,FIXED,"'nervous disorders' was not in XIV.5 (the text gives nervous disease only for Saturn in the 6th or 8th, XIV.11, already a combination rule) - removed; the rest matches; imprisonment never predicted"
+disease/Jupiter,Phaladeepika (Sastri 1937) XIV.6,CONFIRMED,"matches; spirits, gods and curses as causes are not reported"
+disease/Venus,Phaladeepika (Sastri 1937) XIV.7,CONFIRMED,"matches; spirits, gods and curses as causes are not reported"
+disease/Saturn,Phaladeepika (Sastri 1937) XIV.8,CONFIRMED,"matches; spirits, gods and curses as causes are not reported"
+disease/Rahu,Phaladeepika (Sastri 1937) XIV.9,CONFIRMED,"matches; spirits, gods and curses as causes are not reported"
+disease/Ketu,Phaladeepika (Sastri 1937) XIV.9,CONFIRMED,"matches: the verse gives Ketu disputes and enemies, no illness"
+remedies/Sun,"BPHS (Santhanam) 84.3-5, 6-13, 15-16, 21-24",CONFIRMED,"image material, form, homa wood, food and offerings match; the charity gifts of 84.25 are not used"
+remedies/Moon,"BPHS (Santhanam) 84.3-5, 6-13, 15-16, 21-24",CONFIRMED,"image material, form, homa wood, food and offerings match; the charity gifts of 84.25 are not used"
+remedies/Mars,"BPHS (Santhanam) 84.3-5, 6-13, 15-16, 21-24",CONFIRMED,"image material, form, homa wood, food and offerings match; the charity gifts of 84.25 are not used"
+remedies/Mercury,"BPHS (Santhanam) 84.3-5, 6-13, 15-16, 21-24",CONFIRMED,"image material, form, homa wood, food and offerings match; the charity gifts of 84.25 are not used"
+remedies/Jupiter,"BPHS (Santhanam) 84.3-5, 6-13, 15-16, 21-24",CONFIRMED,"image material, form, homa wood, food and offerings match; the charity gifts of 84.25 are not used"
+remedies/Venus,"BPHS (Santhanam) 84.3-5, 6-13, 15-16, 21-24",CONFIRMED,"image material, form, homa wood, food and offerings match; the charity gifts of 84.25 are not used"
+remedies/Saturn,"BPHS (Santhanam) 84.3-5, 6-13, 15-16, 21-24",CONFIRMED,"image material, form, homa wood, food and offerings match; the charity gifts of 84.25 are not used"
+remedies/Rahu,"BPHS (Santhanam) 84.3-5, 6-13, 15-16, 21-24",CONFIRMED,"image material, form, homa wood, food and offerings match; the charity gifts of 84.25 are not used"
+remedies/Ketu,"BPHS (Santhanam) 84.3-5, 6-13, 15-16, 21-24",CONFIRMED,"image material, form, homa wood, food and offerings match; the charity gifts of 84.25 are not used"
