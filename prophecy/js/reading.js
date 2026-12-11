@@ -190,6 +190,15 @@
       if (g.good) { good = true; why.push({ dir: '+', text: 'no specific verse applies; by the general rule, when the period begins the lord is ' + where, src: 'BPHS 47.5–6' }); }
       if (g.bad) { bad = true; why.push({ dir: '−', text: 'no specific verse applies; by the general rule, when the period begins the lord is ' + where, src: 'BPHS 47.5–6' }); }
     }
+    // Uttara Kalamrita VI (Kalidasa; P.S. Sastri tr., p. 154): Rahu and Ketu 'acquire the strength of the lord of the house in
+    // which they are posited', and the results of that house are read 'in the light of the strength of the lord of that
+    // house'. So a node's period also leans with the strength of its sign lord (owner's decision, 2026-12-11).
+    if (P === 'Rahu' || P === 'Ketu') {
+      var dl = C.SIGN_LORD[this.sign(P)], ds = this.strong(dl), dw = this.weak(dl), at = describe(self, dl);
+      if (ds === true) { good = true; why.push({ dir: '+', text: 'in a sign of ' + dl + ', which is strong (' + at + '), and takes on its sign lord\'s strength', src: 'Uttara Kalamrita VI, p. 154' }); }
+      else if (dw === true) { bad = true; why.push({ dir: '−', text: 'in a sign of ' + dl + ', which is weak (' + at + '), and takes on its sign lord\'s weakness', src: 'Uttara Kalamrita VI, p. 154' }); }
+      else if (ds === null || dw === null) unknown++;
+    }
     return { verdict: good && bad ? 'mixed' : good ? 'good' : bad ? 'bad' : 'neutral', why: why, notes: notes, general: general, unknown: unknown };
   };
   function describe(ctx, P) {

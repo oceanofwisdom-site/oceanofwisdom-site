@@ -51,6 +51,11 @@ see operator errors, so Phase 3 checks the logic of every condition, not only it
 - **Still differing (DISPUTED):** the raja yoga forms - Santhanam has both lords in an angle or trine and full aspect; the class notes have
   together in any sign and full or partial aspect. The engine follows Santhanam's translation.
 
+## 1f. Node own signs settled, and the nodes' sign lord (owner, 2026-12-11)
+
+- **Own signs: Aquarius (Rahu), Scorpio (Ketu)**, decision A. BPHS 47.34-36 in Sanskrit (vedicpupil.in, read 2026-12-11): 'kumbhali ca grhau proktau, kanya-minau ca kenacit' - Aquarius and Scorpio are declared their houses, Virgo and Pisces by some - given explicitly 'to know the results of their dashas' (47.34) and followed at once by the dasha result. Uttara Kalamrita VI (Kalidasa; Sastri pp. 151-153) gives the same; Sastri's table credits Virgo/Pisces to Gopala Ratnakara and shows Phaladeepika giving none. Santhanam's note on 34.16 (ownership only for Jaimini) is a translator's opinion the verse contradicts; not followed. Row `calc/node_dignity` DISPUTED -> VERIFIED.
+- **New rule `reading/node_dispositor`**: a Rahu or Ketu sub-period leans with the strength of the node's sign lord, Uttara Kalamrita VI p. 154 ('they acquire the strength of the lord of the house in which they are posited'). Correction: an earlier message credited this to 'BPHS 34.10'; Santhanam's '10. ... depositors' is point 10 of his notes, not a verse.
+
 ## 1e. Node aspects settled (owner decision A, 2026-12-11)
 
 - **Rahu and Ketu aspect the 7th only** (BPHS 26.2-5, Santhanam). P.S. Sastri's note to Uttara Kalamrita ('According to Parasara, Rahu aspects 5, 7, 9 and 12 fully ...') is not found in this BPHS and stays an option only (switch `node_aspects`). An independent English rendering of the Sanskrit of BPHS 26 (vedicpupil.in, read 2026-12-11) likewise gives every planet the 7th and extra aspects only to Mars, Jupiter and Saturn. Row `reading/aspects` moved from DISPUTED to VERIFIED.
@@ -207,11 +212,11 @@ questions beyond the translators' own notes are not assessed.
 
 | Status | Compiled rules (reading.json) | Rules in the code | Total |
 |---|---|---|---|
-| VERIFIED | 718 | 39 | 757 |
-| DISPUTED | 5 | 8 | 13 |
+| VERIFIED | 718 | 41 | 759 |
+| DISPUTED | 5 | 7 | 12 |
 | UNVERIFIED | 0 | 1 | 1 |
 | UNSOURCED | 19 | 20 | 39 |
-| **all** | **742** | **68** | **810** |
+| **all** | **742** | **69** | **811** |
 
 Of the VERIFIED compiled rules, 572 rest on the check made when the library was built (conditions read against the local text) and have
 not yet been re-shown passage by passage in an audit; Phase 3 shows each beside its source and demotes any that fail. The rest were

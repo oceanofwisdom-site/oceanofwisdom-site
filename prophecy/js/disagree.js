@@ -21,8 +21,8 @@
       '7': 'Brihat Parashara Hora Shastra (26.2–5): like every planet, Rahu and Ketu fully aspect the 7th house from where they stand, and no other.',
       '5_7_9_12': 'P.S. Sastri, in a note to Uttara Kalamrita, says Parashara also gives them the 5th, 9th and 12th. That is not in the edition of Brihat Parashara Hora Shastra this engine uses.' } },
     node_own_signs: { title: 'Which signs Rahu and Ketu own', views: {
-      aquarius_scorpio: 'Brihat Parashara Hora Shastra (47.34–39): Rahu owns Aquarius and Ketu owns Scorpio.',
-      virgo_pisces: 'The view of “some learned men” reported in the same verses: Rahu owns Virgo and Ketu owns Pisces.' } },
+      aquarius_scorpio: 'Brihat Parashara Hora Shastra (47.34–36, given there for judging the nodes’ periods) and Kalidasa’s Uttara Kalamrita: Rahu owns Aquarius and Ketu owns Scorpio.',
+      virgo_pisces: 'The view of “some” reported in the same verse (and of the Gopala Ratnakara): Rahu owns Virgo and Ketu owns Pisces.' } },
     node_type: { title: 'Mean or true Rahu and Ketu', views: {
       mean: 'The mean node, Rahu’s average position, as Lahiri’s ephemeris tabulates it.',
       true: 'The true node, Rahu’s position at that very moment. It can lie more than a degree from the mean.' },

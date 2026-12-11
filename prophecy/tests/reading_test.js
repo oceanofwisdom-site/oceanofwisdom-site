@@ -87,4 +87,13 @@ ok(tr.some(t => t.planet === 'Jupiter' && C.SIGNS[t.sign] === 'Cancer' && t.hous
     const fk = Object.assign({}, ch, { ascendant: Object.assign({}, ch.ascendant, { sign: 0, lon: 10 }), planets: ch.planets.map(p => Object.assign({}, p, { sign: signs[p.name], lon: signs[p.name] * 30 + 10, house: signs[p.name] + 1, combust: false, dignity: "neutral's sign" })) });
     return Rd.read(fk, R, { level: 'candid', now }).yogas.some(x => x.id === 'kemadruma'); };
   ok(mk({}) && !mk({ Saturn: 9 }), 'Kemadruma: the Moon alone in an angle does not cancel it (Garga, BPHS 37.11-13); Saturn in the 10th does'); }
+// Uttara Kalamrita VI (p. 154): a Rahu or Ketu sub-period takes the strength of the node's sign lord (owner, 2026-12-11).
+{ const NOW = Date.UTC(2026, 11, 10);
+  const pal = Rd.read(C.chart({ y: 1952, m: 9, d: 9, hh: 15, mi: 30, lat: 10.77, lon: 76.65, tz: 'Asia/Kolkata' }), R, { level: 'explicit', lagnaStable: true, now: NOW });
+  const mk = pal.periods.find(p => p.maha === 'Mercury' && p.antar === 'Ketu');
+  ok(mk && mk.verdict === 'good' && mk.why.some(w => w.dir === '+' && /sign of Moon, which is strong/.test(w.text) && /Uttara Kalamrita VI/.test(w.src)), 'Uttara Kalamrita VI: Ketu in the Moon\'s sign, the Moon strong - the Mercury-Ketu period leans good');
+  const syd = Rd.read(C.chart({ y: 2004, m: 2, d: 29, hh: 23, mi: 59, lat: -33.87, lon: 151.21, tz: 'Australia/Sydney' }), R, { level: 'explicit', lagnaStable: true, now: NOW });
+  const jk = syd.periods.find(p => p.maha === 'Jupiter' && p.antar === 'Ketu');
+  ok(jk && jk.verdict === 'mixed' && jk.why.some(w => w.dir === '−' && /sign of Venus, which is weak/.test(w.text)), 'Uttara Kalamrita VI: Ketu in a weak Venus\'s sign turns a good Jupiter-Ketu period mixed');
+  ok(pal.periods.concat(syd.periods).every(p => (p.antar === 'Rahu' || p.antar === 'Ketu') || !p.why.some(w => /Uttara Kalamrita VI/.test(w.src || ''))), 'the sign-lord rule touches only Rahu and Ketu periods'); }
 console.log(fails ? fails + ' FAILED' : 'ALL PASSED'); process.exit(fails ? 1 : 0);

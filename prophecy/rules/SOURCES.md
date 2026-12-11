@@ -56,7 +56,7 @@ Not archive.org downloads, so missing from the table above until now. Paraphrase
 | L.D. Swamikannu Pillai, *An Indian Ephemeris* | ghatikas after sunrise; tithi and nakshatra tests |
 | B.V. Raman, *How to Judge a Horoscope* I-II; *Graha and Bhava Balas* (13th ed.); *Three Hundred Important Combinations*; *Studies in Jaimini Astrology*; *Prasna Marga* (tr.); *Bhavartha Ratnakara* (tr.) | yogas, match harmony, strengths, Jaimini |
 | R. Santhanam, *Saravali* (tr.) | recorded only |
-| P.S. Sastri, *Uttara Kalamrita* (tr.) | recorded only |
+| P.S. Sastri, *Uttara Kalamrita* (tr.) | Rahu and Ketu: own signs Aquarius / Scorpio (VI, pp. 151-153) and the strength of their sign lord in their periods (VI, p. 154; reading.js) |
 | K.N. Rao and team, *Astrology and Timing of Marriage* | marriage timing (lifeq.js) |
 | Sanjay Rath, *Crux of Vedic Astrology: Timing of Events* I-II | modern practice, labelled |
 | G.V. Prabhakara Murthy, *Introduction to Jaimini Astrology* | Jaimini |
