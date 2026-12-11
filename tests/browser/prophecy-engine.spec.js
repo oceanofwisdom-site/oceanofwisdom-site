@@ -57,6 +57,27 @@ test('a full reading, with the divisional charts and each life area in its own c
   expect(errors, 'uncaught JavaScript errors').toEqual([]);
 });
 
+test('where the books disagree: each choice beside the other view, with what it changes in this chart', async ({ page }) => {
+  test.setTimeout(120000);
+  const errors = []; page.on('pageerror', e => errors.push(e.message));
+  await makeReading(page);
+  const box = page.locator('#pe-dis-body');
+  await expect(box.locator('.pe-dis-item').first()).toBeVisible();
+  await expect(box).toContainText(/For your chart, \d+ of these \d+ choices change something/);
+  await expect(box).toContainText('This reading follows:');
+  await expect(box).toContainText('The other view:');
+  await expect(box).toContainText('Which houses Rahu and Ketu aspect');
+  await expect(box).toContainText('Brihat Parashara Hora Shastra (26.2–5)');
+  await expect(box.locator('.pe-dis-item', { hasText: 'Which houses Rahu and Ketu aspect' })).toContainText(/Rahu would also aspect your/);
+  await expect(box.locator('details summary')).toContainText(/Choices that make no difference to your chart \(\d+\)/);
+  // Madurai 1990 is not an Indian-clock case, so those choices are left out.
+  await expect(box).not.toContainText('When Indian Standard Time began');
+  const text = await box.innerText();
+  expect(text).not.toMatch(/\b(undefined|NaN|null)\b/);
+  await noOverflow(page, 'where the books disagree');
+  expect(errors, 'uncaught JavaScript errors').toEqual([]);
+});
+
 test('old Indian clocks: the question appears for a 1935 Kolkata birth and the chart uses Calcutta time', async ({ page }) => {
   test.setTimeout(120000);
   await page.goto('/prophecy/');

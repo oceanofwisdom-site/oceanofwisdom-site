@@ -199,6 +199,7 @@
 <label><input type="checkbox" value="kp"> The KP view</label>
 <label><input type="checkbox" value="jaimini"> The Jaimini view</label>
 <label><input type="checkbox" value="nadi"> The Nadi view</label>
+<label><input type="checkbox" value="disagree"> Where the books disagree</label>
 <label id="pe-pdf-rem-row"><input type="checkbox" value="remedies"> Traditional remedies</label>
 </fieldset>
 <div class="pe-actions" style="justify-content:flex-end"><button type="button" class="pe-btn ghost" id="pe-pdf-cancel">Cancel</button><button type="button" class="pe-btn" id="pe-pdf-go">Create the PDF</button></div>
@@ -339,6 +340,11 @@
 <p class="pe-rd-note">The Nadi way (Bhrigu Nandi Nadi, as R.G. Rao applies it) puts the Lagna aside: each part of life is read from its karaka planet and the planets around it, and events are timed by when Jupiter and Saturn reach your natal planets.</p>
 <div id="pe-nd-body"></div>
 </section>
+<section class="pe-kp pe-dis" data-pdf="disagree" id="rd-disagree" aria-labelledby="pe-dis-title">
+<h3 class="pe-rd-h" id="pe-dis-title"><span class="pe-letter">≠</span>Where the books disagree</h3>
+<p class="pe-rd-note">The classical books do not always agree. Where they differ on a rule this engine uses, it follows one of them and says which. Each choice is shown here beside the other view, with what would change in your own chart if the other view were followed. Nothing is hidden or averaged away.</p>
+<div id="pe-dis-body"><p class="pe-empty">Comparing the books for your chart…</p></div>
+</section>
 <div id="pe-rd-remedies-wrap" data-pdf="remedies" hidden><h3 class="pe-rd-h" id="rd-remedies">Traditional remedies</h3><p class="pe-rd-note">You asked to see them. They are what the classical texts prescribe, as practices of devotion and conduct; the texts promise nothing, and neither do we.</p><div class="pe-rd-grid two" id="pe-rd-remedies"></div><p class="pe-rd-note">Many people also visit the nine <a href="/sacred-india-pilgrimage-map.html#navagraha-temples">Navagraha temples</a> of the Kaveri delta, one for each graha; the Pilgrimage Atlas has how to reach them.</p></div>
 <details class="pe-method"><summary>How this reading was made</summary><ul id="pe-rd-method"></ul><p>This version reads four traditions: Parashara, Krishnamurti Paddhati (KP), Jaimini and the Nadi way. Each gives its own lean for every period; where they disagree, both sides are shown and nothing is averaged away. How each tradition’s lean is worked out from its rules is an engine choice, described on each card.</p></details>
 </div>
@@ -367,6 +373,7 @@
 <script src="/prophecy/js/kp.js" defer></script>
 <script src="/prophecy/js/jaimini.js" defer></script>
 <script src="/prophecy/js/nadi.js" defer></script>
+<script src="/prophecy/js/disagree.js" defer></script>
 <script src="/prophecy/js/lifeq.js" defer></script>
 <script src="/prophecy/js/lifeq2.js" defer></script>
 <script src="/prophecy/js/askq.js" defer></script>

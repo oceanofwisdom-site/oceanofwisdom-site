@@ -179,7 +179,7 @@
       vg = { all: W.all(ch), stable: W.stability([early, ch, late]), mins: mins, unknown: v.acc === 'unknown' };
     }
     if (v.acc === 'unknown') ch = moonChart(ch);
-    return { chart: ch, notes: notes, lagnaStable: lagnaStable, varga: vg };
+    return { chart: ch, notes: notes, lagnaStable: lagnaStable, varga: vg, input: input };
   }
   // How far apart (months) two charts put the end of the first dasha, when both start from the same nakshatra.
   function dashaSpread(a, b) { return Math.round(Math.abs(a.dasha.periods[0].end - b.dasha.periods[0].end) / (30.44 * 864e5)); }
@@ -526,12 +526,60 @@
       paintKP(kp, R, v);
       paintJaimini(state.jm, v);
       paintNadi(state.nd, state.ndEvents, v);
+      paintDisagree({ chart: state.chart, input: res.input, R: R, rd: rd, jm: state.jm, nd: state.nd, gender: v.gender, lagnaStable: res.lagnaStable, level: v.level, now: Date.now() });
       try { state.coming = window.OOWComing.all({ chart: state.chart, R: R, level: v.level, now: Date.now(), kp: kp, KP: window.OOWKP, jm: state.jm, Jm: window.OOWJaimini, ndEvents: state.ndEvents }); paintComing(state.coming, v); } catch (e) { $('pe-coming').innerHTML = ''; $('pe-coming').appendChild(empty('The coming months could not be worked out for this chart.')); }
       try { state.life = window.OOWLife.all({ chart: state.chart, kp: kp, jm: state.jm, nd: state.nd, ndApi: window.OOWNadi, d9Stable: d9Fixed(), ndEvents: state.ndEvents, gender: v.gender, R: R, rd: rd, level: v.level, status: v.status, now: Date.now() });
         try { state.life.second = window.OOWLife2 ? window.OOWLife2.all({ chart: state.chart, kp: kp, jm: state.jm, nd: state.nd, ndApi: window.OOWNadi, d9Stable: d9Fixed(), R: R, rd: rd, level: v.level, gender: v.gender, remedies: !!v.remedies, now: Date.now() }) : null; } catch (e2) { state.life.second = null; }
         paintLife(state.life, v); askReset(); try { vargaCardLines(); } catch (e2) { /* a divisional-chart line must never break the life questions */ } } catch (e) { $('pe-lq').innerHTML = ''; $('pe-lq').appendChild(empty('The life questions could not be worked out for this chart.')); }
       $('pe-rd-loading').hidden = true; $('pe-rd-body').hidden = false;
     }).catch(function () { $('pe-rd-loading').textContent = 'The reading could not be loaded. Please check your connection and try again.'; });
+  }
+
+  /* ---------- Where the books disagree (disagree.js): each disputed rule beside the other view, and what it would change ---------- */
+  function paintDisagree(o) {
+    var box = $('pe-dis-body'); if (!box) return;
+    box.innerHTML = '';
+    var list = null;
+    try { list = window.OOWDisagree ? window.OOWDisagree.compare(o) : null; } catch (e) { list = null; }
+    if (!list) { box.appendChild(empty('The comparison could not be worked out for this chart.')); return; }
+    var diff = list.filter(function (x) { return x.differs; }), same = list.filter(function (x) { return !x.differs; });
+    box.appendChild(h('p', 'pe-rd-note', diff.length ? 'For your chart, ' + diff.length + ' of these ' + list.length + ' choices change something. They come first.' : 'None of the ' + list.length + ' choices changes anything in your chart.'));
+    function effects(el, eff) {
+      var ul = h('ul', 'pe-dis-eff');
+      eff.forEach(function (l) {
+        var li = h('li', null, typeof l === 'string' ? l : l.text);
+        if (l && l.items && l.items.length) { var sub = h('ul'); l.items.forEach(function (t) { sub.appendChild(h('li', null, t)); }); li.appendChild(sub); }
+        ul.appendChild(li);
+      });
+      el.appendChild(ul);
+    }
+    if (diff.length) {
+      var grid = h('div', 'pe-rd-grid two');
+      diff.forEach(function (x) {
+        var c = h('article', 'pe-rd-item pe-dis-item'); c.appendChild(h('h4', null, x.title));
+        var p1 = h('p', 'pe-dis-view'); p1.appendChild(h('b', null, 'This reading follows: ')); p1.appendChild(document.createTextNode(x.chosen)); c.appendChild(p1);
+        x.other.forEach(function (it) {
+          var p2 = h('p', 'pe-dis-view'); p2.appendChild(h('b', null, 'The other view: ')); p2.appendChild(document.createTextNode(it.text)); c.appendChild(p2);
+          if (it.differs) { c.appendChild(h('p', 'pe-dis-in', 'In your chart:')); effects(c, it.effect); }
+          else c.appendChild(h('p', 'pe-dis-in', 'In your chart: no difference.'));
+        });
+        if (x.note) c.appendChild(h('p', 'pe-rd-note', x.note));
+        grid.appendChild(c);
+      });
+      box.appendChild(grid);
+    }
+    if (same.length) {
+      var d = h('details', 'pe-method'); d.appendChild(h('summary', null, 'Choices that make no difference to your chart (' + same.length + ')'));
+      var ul = h('ul');
+      same.forEach(function (x) {
+        var li = h('li'); li.appendChild(h('b', null, x.title + '. '));
+        li.appendChild(document.createTextNode('This reading follows: ' + x.chosen + ' The other view: ' + x.other.map(function (i) { return i.text; }).join(' Or: ')));
+        var e = [].concat.apply([], x.other.map(function (i) { return i.effect.filter(function (l) { return typeof l === 'string'; }); }));
+        if (e.length) li.appendChild(document.createTextNode(' ' + e.join(' ')));
+        ul.appendChild(li);
+      });
+      d.appendChild(ul); box.appendChild(d);
+    }
   }
 
   function paintReading(rd, tr, v) {

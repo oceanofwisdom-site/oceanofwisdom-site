@@ -46,6 +46,7 @@ const ENGINE_ASSETS = [
   '/prophecy/js/match-app.js',
   '/prophecy/js/match.js',
   '/prophecy/js/nadi.js',
+  '/prophecy/js/disagree.js',
   '/prophecy/js/offline.js',
   '/prophecy/js/samudrika.js',
   '/prophecy/js/features.js',
