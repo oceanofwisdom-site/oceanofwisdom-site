@@ -170,6 +170,51 @@ if(!document.body.hasAttribute('data-oow-no-footer')){
   if(foot&&foot.parentNode)foot.parentNode.insertBefore(a,foot);else document.body.appendChild(a);
 })();
 
+/* ---- "Was this useful?" at the end of each page ----
+   A tap on Yes or No adds one to that page's count in the site's Firebase database (no name, no chart, nothing else).
+   An optional short note goes privately to Prashob by email through FormSubmit. Not on the contact page (it has its own form),
+   not on private pages, and not on pages without the site footer. One answer per page per browser (kept on this device only). */
+(function(){
+  var html=document.documentElement, p=location.pathname;
+  if(html.hasAttribute('data-oow-private')||document.body.hasAttribute('data-oow-no-footer')||document.body.hasAttribute('data-oow-no-feedback'))return;
+  if(/^\/contact(\.html)?$/.test(p)||document.querySelector('.oow-feedback')||window.self!==window.top)return;
+  var key=(p.replace(/index\.html$/,'').replace(/\.html$/,'').replace(/^\/+|\/+$/g,'')||'home').replace(/[.#$\[\]\/]/g,'_').slice(0,100);
+  var LS='oow_fb_'+key, prev=null; try{prev=localStorage.getItem(LS);}catch(e){}
+  var box=document.createElement('aside');box.className='oow-feedback';box.setAttribute('aria-label','Feedback on this page');box.setAttribute('translate','no');
+  box.innerHTML='<div class="oow-fb-q"><p class="oow-fb-title" id="oow-fb-title">Was this page useful?</p>'+
+    '<div class="oow-fb-btns" role="group" aria-labelledby="oow-fb-title"><button type="button" data-v="up">👍 Yes</button><button type="button" data-v="down">👎 Not really</button></div></div>'+
+    '<form class="oow-fb-form" hidden novalidate><label for="oow-fb-note">Thank you. Anything to add? <span>(optional)</span></label>'+
+    '<textarea id="oow-fb-note" name="message" maxlength="500" rows="3" placeholder="What helped, what was missing, or a correction"></textarea>'+
+    '<input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" class="oow-fb-hp">'+
+    '<div class="oow-fb-row"><button type="submit" class="oow-fb-send">Send</button><span class="oow-fb-count" aria-live="polite">0 / 500</span></div>'+
+    '<p class="oow-fb-small">Goes privately to Prashob by email. Please don’t include birth details or anything personal. Want a reply? Use the <a href="/contact.html#reflection">contact page</a>.</p></form>'+
+    '<p class="oow-fb-done" role="status" aria-live="polite"></p>';
+  var q=box.querySelector('.oow-fb-q'),form=box.querySelector('form'),note=box.querySelector('textarea'),done=box.querySelector('.oow-fb-done'),cnt=box.querySelector('.oow-fb-count'),vote=prev;
+  function say(t,err){done.textContent=t;done.className='oow-fb-done show'+(err?' err':'');}
+  function withDb(cb){if(window.OOWDB)return cb(window.OOWDB);window.addEventListener('oow-db',function(){cb(window.OOWDB);},{once:true});}
+  if(prev){q.hidden=true;say('You told us this page was '+(prev==='up'?'useful':'not so useful')+'. Thank you.');}
+  box.querySelectorAll('.oow-fb-btns button').forEach(function(b){b.addEventListener('click',function(){
+    vote=b.getAttribute('data-v');try{localStorage.setItem(LS,vote);}catch(e){}
+    withDb(function(db){try{db.ref('feedback/'+key+'/'+vote).transaction(function(c){return (c||0)+1;});}catch(e){}});
+    q.hidden=true;form.hidden=false;note.focus({preventScroll:true});
+  });});
+  note.addEventListener('input',function(){cnt.textContent=note.value.length+' / 500';});
+  form.addEventListener('submit',function(e){
+    e.preventDefault();var text=note.value.trim(),btn=form.querySelector('.oow-fb-send');
+    if(!text){form.hidden=true;say('Thank you for your answer.');return;}
+    if(form.querySelector('.oow-fb-hp').value){form.hidden=true;say('Thank you.');return;}
+    btn.disabled=true;btn.textContent='Sending…';
+    fetch('https://formsubmit.co/ajax/94df43e924d08502bbdac41b236745a9',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+      body:JSON.stringify({_subject:'Page feedback: '+(document.title||p),_template:'table',_captcha:'false',page:p,useful:vote==='up'?'Yes':'Not really',message:text.slice(0,500)})})
+    .then(function(r){return r.json().catch(function(){return {};}).then(function(d){
+      if(r.ok&&d&&(d.success===true||d.success==='true')){form.hidden=true;say('Thank you — your note has reached Prashob.');}
+      else throw new Error('send failed');});})
+    .catch(function(){btn.disabled=false;btn.textContent='Send';say('Sorry, the note could not be sent just now. Please try again, or use the contact page.',true);});
+  });
+  var before=document.querySelector('.oow-king-link')||document.querySelector('footer.oow-footer');
+  if(before&&before.parentNode)before.parentNode.insertBefore(box,before);else document.body.appendChild(box);
+})();
+
 // Pages marked data-oow-private (the face, palm and thumb reader) load nothing from other websites:
 // no Google translator and no visitor counter there.
 if(!document.documentElement.hasAttribute('data-oow-private')){

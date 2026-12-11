@@ -45,6 +45,9 @@
     try {
       firebase.initializeApp(CFG);
       var db = firebase.database();
+      // Shared with the "Was this useful?" box (ocean-global.js), so the page opens one database connection.
+      window.OOWDB = db;
+      try { window.dispatchEvent(new Event('oow-db')); } catch (e) {}
       var badge = makeBadge();
 
       // Total visits — count once per browser session.
