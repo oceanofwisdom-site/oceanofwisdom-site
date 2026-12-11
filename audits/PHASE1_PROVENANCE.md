@@ -51,6 +51,10 @@ see operator errors, so Phase 3 checks the logic of every condition, not only it
 - **Still differing (DISPUTED):** the raja yoga forms - Santhanam has both lords in an angle or trine and full aspect; the class notes have
   together in any sign and full or partial aspect. The engine follows Santhanam's translation.
 
+## 1j. Jaimini co-lords settled (owner decision A, 2026-12-11)
+
+- BPHS 46.157: Mars and Ketu both lord Scorpio, Saturn and Rahu Aquarius; 46.158-166 give the years; Raman (Studies in Jaimini Astrology 81-86) and Murthy agree. Row `jaimini/co_lords` DISPUTED -> VERIFIED. Murthy's 'Atmakaraka lord is stronger' is checked after the own-sign rules (left as is).
+
 ## 1i. Seven chara karakas settled (owner decision A, 2026-12-11)
 
 - Sun to Saturn, no Rahu: BPHS 32.1-2's first statement; Jaimini Sutra 1.1.11 ('saptanam ashtanam va') allows seven or eight; Suryanarain Rao and Raman read Rahu as filling only a tie (Raman: 'more reasonable', 'hardly occurs'); K.N. Rao uses seven only. Santhanam's example uses eight. Row `jaimini/karakas` DISPUTED -> VERIFIED.
@@ -225,8 +229,8 @@ questions beyond the translators' own notes are not assessed.
 
 | Status | Compiled rules (reading.json) | Rules in the code | Total |
 |---|---|---|---|
-| VERIFIED | 718 | 44 | 762 |
-| DISPUTED | 5 | 4 | 9 |
+| VERIFIED | 718 | 45 | 763 |
+| DISPUTED | 5 | 3 | 8 |
 | UNVERIFIED | 0 | 1 | 1 |
 | UNSOURCED | 19 | 20 | 39 |
 | **all** | **742** | **69** | **811** |
