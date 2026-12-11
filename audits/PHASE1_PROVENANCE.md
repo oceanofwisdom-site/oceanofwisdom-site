@@ -51,6 +51,10 @@ see operator errors, so Phase 3 checks the logic of every condition, not only it
 - **Still differing (DISPUTED):** the raja yoga forms - Santhanam has both lords in an angle or trine and full aspect; the class notes have
   together in any sign and full or partial aspect. The engine follows Santhanam's translation.
 
+## 1k. Owner decisions recorded as settled (2026-12-11)
+
+- `yoga/gajakesari_basic` (all three, owner 2026-12-10), `nadi/friendship_tiers` (owner's two tiers), `calc/bombay_time` (owner's research): DISPUTED -> VERIFIED as owner decisions; the other views stay switches.
+
 ## 1j. Jaimini co-lords settled (owner decision A, 2026-12-11)
 
 - BPHS 46.157: Mars and Ketu both lord Scorpio, Saturn and Rahu Aquarius; 46.158-166 give the years; Raman (Studies in Jaimini Astrology 81-86) and Murthy agree. Row `jaimini/co_lords` DISPUTED -> VERIFIED. Murthy's 'Atmakaraka lord is stronger' is checked after the own-sign rules (left as is).
@@ -229,8 +233,8 @@ questions beyond the translators' own notes are not assessed.
 
 | Status | Compiled rules (reading.json) | Rules in the code | Total |
 |---|---|---|---|
-| VERIFIED | 718 | 45 | 763 |
-| DISPUTED | 5 | 3 | 8 |
+| VERIFIED | 720 | 46 | 766 |
+| DISPUTED | 3 | 2 | 5 |
 | UNVERIFIED | 0 | 1 | 1 |
 | UNSOURCED | 19 | 20 | 39 |
 | **all** | **742** | **69** | **811** |
