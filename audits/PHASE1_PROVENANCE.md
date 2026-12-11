@@ -51,6 +51,11 @@ see operator errors, so Phase 3 checks the logic of every condition, not only it
 - **Still differing (DISPUTED):** the raja yoga forms - Santhanam has both lords in an angle or trine and full aspect; the class notes have
   together in any sign and full or partial aspect. The engine follows Santhanam's translation.
 
+## 1h. Dasha balance by time settled (owner decision A, 2026-12-11); Hyderabad clock note
+
+- BPHS 46.16 (Sanskrit): dasha length x bhayata / bhabhoga - the Moon's elapsed and whole stay in the nakshatra, in ghatikas (Santhanam's example 58/15 of 59/31 ghatis). Santhanam's note calls the arc (longitude) method a simpler one of modern researchers. Row `calc/vimshottari_balance` DISPUTED -> VERIFIED.
+- Princely-state clocks stay UNVERIFIED. Owner-supplied summaries say Hyderabad State kept its own local time (about UTC+5:14) for civil records until September 1948; Britannica (cited) refuses automated readers, and IRFCA's FAQ (cited by Wikipedia) says nothing on princely states. Since 2026-12-11 a birth within about 30 km of Hyderabad, 1906 - Sept 1948, gets a note with the Lagna on both clocks; the default stays IST.
+
 ## 1g. Mean node settled (owner decision A, 2026-12-11)
 
 - The classical texts give no method. Lahiri's Indian Ephemeris prints the mean node: for 4 Oct 1968 (0h UT) Rahu 345.9, against mean 345.906 and true 346.221 (now a test in switches_test.js). Modern KP practice (S.P. Khullar, KCIL: 'True positions of Rahu and Ketu are used') takes the true node; Krishnamurti's own choice was not found in the KP Readers held. Row `calc/mean_node` DISPUTED -> VERIFIED.
@@ -216,8 +221,8 @@ questions beyond the translators' own notes are not assessed.
 
 | Status | Compiled rules (reading.json) | Rules in the code | Total |
 |---|---|---|---|
-| VERIFIED | 718 | 42 | 760 |
-| DISPUTED | 5 | 6 | 11 |
+| VERIFIED | 718 | 43 | 761 |
+| DISPUTED | 5 | 5 | 10 |
 | UNVERIFIED | 0 | 1 | 1 |
 | UNSOURCED | 19 | 20 | 39 |
 | **all** | **742** | **69** | **811** |

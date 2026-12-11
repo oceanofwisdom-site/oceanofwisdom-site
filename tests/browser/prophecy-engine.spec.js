@@ -124,6 +124,30 @@ test('a 1930 Mumbai birth is read in Bombay time and the Lagna on the other cloc
   await expect(page.locator('#pe-result')).toContainText('Bombay kept two clocks until 1955');
 });
 
+test('a 1925 Hyderabad birth gets the note with the Lagna on Hyderabad local time; a 1950 birth does not', async ({ page }) => {
+  test.setTimeout(150000);
+  async function reading(date) {
+    await page.goto('/prophecy/');
+    await page.fill('#f-date', date); await page.fill('#f-time', '08:15');
+    await page.locator('#f-place').click();
+    await page.locator('#f-place').pressSequentially('Hyderabad', { delay: 30 });
+    await page.locator('#pe-results button', { hasText: /Telangana/ }).first().click();
+    await page.locator('label:has(input[name="gender"][value="male"])').click();
+    await page.locator('#pe-next').click();
+    await page.locator('label:has(input[name="level"][value="reserved"])').click();
+    await page.locator('#pe-next').click(); await page.locator('#pe-next').click();
+    await page.locator('#pe-ready:not([disabled])').waitFor({ timeout: 20000 });
+    await page.evaluate(() => document.getElementById('pe-ready').click());
+    await page.locator('#pe-rd-body:not([hidden])').waitFor({ timeout: 30000 });
+  }
+  await reading('1925-05-10');
+  await expect(page.locator('#pe-r-meta')).toContainText('UTC+5:30');
+  await expect(page.locator('#pe-r-uncertain')).toContainText('Hyderabad State is reported to have kept its own local time');
+  await expect(page.locator('#pe-r-uncertain')).toContainText(/If the record was in Hyderabad local time, the Lagna would be \w+ \d+\.\d°/);
+  await reading('1950-05-10');
+  await expect(page.locator('#pe-result')).not.toContainText('Hyderabad State is reported');
+});
+
 test('birthplaces: Palakkad by its old name, and a village with its district', async ({ page }) => {
   test.setTimeout(60000);
   await page.goto('/prophecy/');

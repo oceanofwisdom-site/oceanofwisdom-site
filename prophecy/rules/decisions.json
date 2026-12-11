@@ -308,8 +308,8 @@
     "dasha_balance": {
       "value": "time",
       "options": {
-        "time": "the share of time the Moon has yet to spend in its nakshatra",
-        "arc": "the share of the nakshatra's arc still to run"
+        "time": "BPHS 46.16 (Sanskrit: dasha length x bhayata / bhabhoga, the ghatikas the Moon has spent in its nakshatra over its whole stay; Santhanam's worked example in ghatis), the share of time the Moon has yet to spend in its nakshatra (owner's decision A, 2026-12-11)",
+        "arc": "the share of the nakshatra's arc still to run (Santhanam's note: a simpler method devised by modern researchers)"
       }
     },
     "ist_start": {

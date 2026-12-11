@@ -170,6 +170,17 @@
       var bt = input.y * 10000 + input.m * 100 + input.d <= 19410930, alt = C.chart(Object.assign({}, input, { clock: bt ? 'ist' : 'bombay' }));
       notes.push('Bombay kept two clocks until 1955: Bombay time (4 h 51 m ahead of GMT) and Indian Standard Time. This chart reads your time as ' + (bt ? 'Bombay time, as most Bombay records of 1906-1941 were' : 'the official clock (Indian Standard Time)') + ' and gives the Lagna ' + ch.ascendant.signName + ' ' + ch.ascendant.deg.toFixed(1) + '°. If the record was in ' + (bt ? 'Indian Standard Time' : 'Bombay time') + ', the Lagna would be ' + alt.ascendant.signName + ' ' + alt.ascendant.deg.toFixed(1) + '°' + (alt.ascendant.sign === ch.ascendant.sign ? ' (the same sign).' : ': a different sign, so please check which clock the record used and choose it under "Which clock".'));
     }
+    // Hyderabad 1906 - Sept 1948: the Nizam's state is reported to have kept its own local time for civil records (about
+    // 5 h 14 m ahead of GMT) until it joined India; railways and the Secunderabad cantonment are said to have used IST.
+    // Not confirmed from a primary source (owner's research, 2026-12-11), so the default stays IST and the Lagna on the
+    // local clock is given beside it. Within about 30 km of Hyderabad and Secunderabad only.
+    if (input.tz === 'Asia/Kolkata' && input.clock === 'auto' && input.ghatikas == null && v.acc !== 'unknown' && nearHyderabad(input.lat, input.lon)) {
+      var hn = input.y * 10000 + input.m * 100 + input.d;
+      if (hn >= 19060101 && hn <= 19480930) {
+        var hl = C.chart(Object.assign({}, input, { clock: 'lmt' }));
+        notes.push('Hyderabad State is reported to have kept its own local time (about 5 h 14 m ahead of GMT) for civil records until 1948, and the railways and the Secunderabad cantonment to have used Indian Standard Time; we have not been able to confirm either from an official record. This chart reads your time as Indian Standard Time and gives the Lagna ' + ch.ascendant.signName + ' ' + ch.ascendant.deg.toFixed(1) + '°. If the record was in Hyderabad local time, the Lagna would be ' + hl.ascendant.signName + ' ' + hl.ascendant.deg.toFixed(1) + '°' + (hl.ascendant.sign === ch.ascendant.sign ? ' (the same sign).' : ': a different sign, so please check the record and, if it used local time, choose "Local time of the birthplace" under "Which clock".'));
+      }
+    }
     var cc = ch.clockFixed ? null : C.clockChange(input.y, input.m, input.d, input.hh, input.mi, input.tz);
     if (cc && v.acc !== 'unknown') notes.push(cc === 'overlap' ? 'Clocks went back that night, so ' + v.time + ' happened twice. The chart uses the first of the two; if the record means the second, the time was one hour later in absolute terms, so please check the Lagna.' : 'Clocks went forward that night, so ' + v.time + ' did not exist on the local clock. The chart reads it as if the clock had not yet changed; please check the time on the birth record.');
     if (v.acc === 'unknown') notes.push('Without a birth time the Lagna and houses cannot be known, so the chart uses the Moon\'s sign as the first house (Chandra Lagna), a classical alternative. The planets\' signs are certain unless one changed sign on that day; the Moon moves about 13° a day.');
@@ -191,6 +202,8 @@
     return c;
   }
   function uniq(a) { return a.filter(function (x, i) { return a.indexOf(x) === i; }); }
+  // Within about 30 km of Hyderabad (Charminar) - the city and Secunderabad.
+  function nearHyderabad(lat, lon) { if (lat == null || lon == null) return false; var dy = (lat - 17.361) * 111, dx = (lon - 78.474) * 111 * Math.cos(lat * Math.PI / 180); return Math.sqrt(dx * dx + dy * dy) <= 30; }
 
   function render(v, res) {
     var ch = res.chart; state.chart = ch; state.input = v;

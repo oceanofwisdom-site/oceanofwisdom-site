@@ -28,8 +28,8 @@
       true: 'The true node, Rahu’s position at that very moment, as modern KP practice (S.P. Khullar) and most modern software use it. It can lie up to 2° from the mean.' },
       note: 'The classical books do not settle this; modern almanac makers differ.' },
     dasha_balance: { title: 'The dasha balance at birth', views: {
-      time: 'By time: the share of its time the Moon still has to spend in its birth nakshatra.',
-      arc: 'By arc: the share of the nakshatra’s span, in degrees, the Moon still has to cross.' },
+      time: 'Brihat Parashara Hora Shastra (46.16): by time, the share of its stay in the birth nakshatra the Moon has still to spend (bhayāta and bhabhoga).',
+      arc: 'By arc: the share of the nakshatra’s span, in degrees, the Moon still has to cross; R. Santhanam calls it a simpler method of modern researchers.' },
       note: 'Almanacs differ; the two agree when the Moon moves at an even speed, and drift apart when it does not.' },
     ist_start: { title: 'When Indian Standard Time began', views: {
       '1906-01-01': '1 January 1906, as B.V. Raman’s 110-Year Ephemeris and N.C. Lahiri’s Tables of Ascendants give it.',
