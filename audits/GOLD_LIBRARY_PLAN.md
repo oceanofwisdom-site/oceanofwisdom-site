@@ -62,3 +62,12 @@ Copyright rule (owner): copyrighted translations are read, paraphrased and cited
 | 4 | Chandra Kala Nadi (Deva Keralam) | R. Santhanam's translation, vol. 3 (2004) and other volumes; the Sanskrit edition by Achyuta and T.S. Ranganatha Josyar, Vol. II (DLI 1956, `in.ernet.dli.2015.312400` and others); Tamil-library scan. | Santhanam in copyright (owner to decide); the 1956 Sanskrit is usable. |
 
 Copyright note: items uploaded to archive.org are not thereby out of copyright. Public-domain editions (Row 1900; the 1888, 1898 and 1926 Sanskrit editions) are read freely; modern translations (Pingree 1978, Santhanam 2004, Verma) only with the owner's decision and never committed.
+
+### 2026-12-11: first reading against the five tests
+
+| Work | Original | Clear | Fills a gap | Not a copy | Testable | Verdict |
+|---|---|---|---|---|---|---|
+| Laghu Parashari (Row 1900) | yes (Sanskrit + English) | yes | yes: ascendant-wise yoga karakas and raja yogas | partly (overlaps BPHS 34) | yes (rules, not timings) | **gold**: confirmed 12/12 yoga karakas; found 3 raja-yoga differences (audits/LAGHU_PARASHARI_COMPARISON.md) |
+| Yavanajataka (Pingree 1978) | yes (oldest datable) | yes | yes: the oldest form of disputed rules | yes | rules yes | **gold for settling disputes**: ch. 10 supports the decisions on Sunapha (no nodes) and Kemadruma; ch. 22 bears on the ascetic yoga. Paraphrase begun (prophecy/rules/gold/yavanajataka.json) |
+| Chandra Kala Nadi (Santhanam) | yes | chart-specific | only its non-nadiamsa rules | yes | nadiamsa readings no (need birth time to the second) | **not gold as a whole** (prophecy/rules/gold/chandra_kala_nadi.json); its general rules may be |
+

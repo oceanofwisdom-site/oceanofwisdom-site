@@ -1,0 +1,15 @@
+{
+  "report_use": "not used: assessment only (audits/GOLD_LIBRARY_PLAN.md)",
+  "title": "Deva Keralam (Chandra Kala Nadi) of Achyuta: assessment",
+  "status": "text-read (survey)",
+  "source": "Achyuta of Kerala, Deva Keralam (Chandra Kala Nadi), tr. R. Santhanam, Books I-III (Sagar Publications, 1992-2004). In copyright: assessed and paraphrased only; no text stored. Sanskrit edition: Achyuta / T.S. Ranganatha Josyar, Vol. II (Madras 1956, Digital Library of India).",
+  "size": "over 8,200 slokas (Santhanam's preface); Book I alone 2,718",
+  "assessment": [
+    "Nearly every entry is a reading for one nadiamsa: a 150th part of a sign, 12 arcminutes of the ascendant, about 48 seconds of birth time. 'Nadiamsa' appears about 3,900 times in the three books.",
+    "Santhanam warns that a difference of even 2 arcminutes in the ayanamsa moves a planet into another division and changes the reading. Few visitors know their birth time to the second, so these readings cannot be applied honestly to an ordinary chart.",
+    "Many entries time death ('he will die in the dasa of the 8th lord'), which the engine never does; others name caste duties and religious orders, which it does not predict.",
+    "Santhanam notes 'umpteen rules' given without the nadiamsa, 'rarely found in other sources'. Those are the only part that could pass the five tests."
+  ],
+  "five_tests": {"original": "yes (a Kerala compilation from earlier Nadi works; Achyuta's date unknown)", "clear": "yes, but chart-specific", "fills_a_gap": "only its non-nadiamsa rules", "not_a_copy": "yes", "testable": "the nadiamsa readings: no (birth time to the second); the general rules: possibly"},
+  "verdict": "Not gold as a whole. Next step, if the owner agrees: extract only the rules that do not depend on the nadiamsa, paraphrase them here, and test any that time events before use."
+}
