@@ -9,7 +9,7 @@
      the site's own files are kept; never anything a visitor types, and never photos (blob: and data:
      addresses are not handled here at all).
    Bump CACHE_VERSION to invalidate old caches on deploy. */
-const CACHE_VERSION = 'oow-v6';
+const CACHE_VERSION = 'oow-v7';
 const CORE_CACHE = CACHE_VERSION + '-core';
 const RUNTIME_CACHE = CACHE_VERSION + '-runtime';
 const ENGINE_CACHE = CACHE_VERSION + '-engine';

@@ -257,3 +257,28 @@ test('"Was this useful?" box: vote, optional note, success only on FormSubmit su
   await page.goto('/contact.html');
   await expect(page.locator('aside.oow-feedback')).toHaveCount(0);
 });
+
+test('each of the 18 tool pages has its own introduction and shows only the tool inside its frame', async ({ page }) => {
+  test.setTimeout(120000);
+  const fs = require('fs'), path = require('path');
+  const slugs = fs.readdirSync(path.join(__dirname, '../../tools')).filter(f => f.endsWith('.html')).map(f => f.replace(/\.html$/, ''));
+  expect(slugs.length).toBe(18);
+  for (const slug of slugs) {
+    const html = fs.readFileSync(path.join(__dirname, '../../tools', slug + '.html'), 'utf8');
+    const words = html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<head>[\s\S]*?<\/head>/g, ' ').replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;
+    expect(words, slug + ': words of its own').toBeGreaterThan(120);
+    for (const h of ['<h1>', 'How to use it', 'How it works', 'Good to know', 'tools.html?tool=' + slug + '&amp;embed=1']) expect(html, slug + ' has ' + h).toContain(h);
+  }
+  const errors = []; page.on('pageerror', e => errors.push(e.message));
+  await page.goto('/tools/rainwater-harvesting.html');
+  await expect(page.locator('h1')).toHaveText('Rainwater Harvesting');
+  const frame = page.frameLocator('.oow-tool-frame iframe');
+  await expect(frame.locator('.tool-card')).toBeVisible();
+  await expect(frame.locator('#oow-global-brand')).toBeHidden();
+  await expect(frame.locator('footer.oow-footer')).toBeHidden();
+  await frame.locator('button', { hasText: 'Estimate' }).click();
+  await expect(frame.locator('.tool-card')).toContainText(/litres|L\b/);
+  await expect.poll(async () => parseInt(await page.locator('.oow-tool-frame iframe').evaluate(f => f.style.height), 10)).toBeGreaterThan(300);
+  expect(await page.locator('.oow-tool-frame iframe').evaluate(f => !f.contentWindow.document.getElementById('owl-guide-root') && !f.contentWindow.__owlGuideLoaded)).toBe(true);
+  expect(errors).toEqual([]);
+});

@@ -1,5 +1,9 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0e4d55"><title>Trees & CO₂ | Ocean of Wisdom</title><meta name="description" content="Estimate carbon dioxide absorption by trees over time."><link rel="canonical" href="https://www.oceanofwisdom.site/tools/trees-co2.html"><style>html,body{margin:0;width:100%;height:100%;background:#0e4d55;overflow:hidden}iframe{display:block;width:100%;height:100%;border:0;background:#0e4d55}</style>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0e4d55"><title>Trees & CO₂ | Ocean of Wisdom</title><meta name="description" content="Estimate carbon dioxide absorption by trees over time."><link rel="icon" href="/favicon.png">
+<link rel="stylesheet" href="/ocean-global.css">
+<style>.oow-tool-frame{margin:22px 0 30px;border-radius:16px;overflow:hidden;border:1px solid rgba(111,224,212,.28);background:#0b3a40}.oow-tool-frame iframe{display:block;width:100%;height:720px;border:0;background:transparent}.oow-tool-page ol li{margin:6px 0}</style>
+<script src="/ocean-global.js" defer></script>
+<link rel="canonical" href="https://www.oceanofwisdom.site/tools/trees-co2.html">
 <!-- Social / SEO preview tags -->
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Ocean of Wisdom">
@@ -17,6 +21,22 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Ocean of Wisdom">
 <meta name="mobile-web-app-capable" content="yes">
-</head><body><iframe title="Trees & CO₂" src="/tools.html?tool=trees-co2"></iframe><script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});}</script>
+</head>
+<body>
+<main id="oow-page-content" class="oow-article oow-tool-page">
+<nav class="oow-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">›</span> <a href="/tools.html">Tools</a> <span aria-hidden="true">›</span> <span aria-current="page">Trees &amp; CO₂</span></nav>
+<h1>Trees &amp; CO₂</h1>
+<p class="oow-lead">Trees take carbon dioxide out of the air as they grow. This tool estimates how much a planting absorbs over the years, or how many trees it would take to balance a given amount of CO₂.</p>
+<div class="oow-tool-frame"><iframe title="Trees &amp; CO₂" src="/tools.html?tool=trees-co2&amp;embed=1"></iframe></div>
+<h2>How to use it</h2>
+<ol><li>Enter the number of trees and the number of years.</li><li>Choose the stage of the trees: young saplings, established trees or large mature ones.</li><li>Or enter an amount of CO₂ a year to see how many trees would offset it.</li><li>Press Calculate.</li></ol>
+<h2>How it works</h2>
+<p>The tool uses typical yearly uptake per tree: about 5 kg of CO₂ for a young sapling, about 21 kg for an established tree (a common average) and about 31 kg for a large mature tree, multiplied by the number of trees and years.</p>
+<h2>Good to know</h2>
+<p>Real uptake depends heavily on the species, the climate, the soil and whether the trees survive; young trees absorb far less. Planting is no substitute for cutting emissions at the source. The tool runs entirely in your browser: nothing you enter is sent anywhere.</p>
+<p><a href="/tools.html">See all 18 tools →</a> · Related: <a href="/environmental-industrial-microbiology.html">Environmental Studies</a></p>
+</main>
+<script>(function(){var f=document.querySelector('.oow-tool-frame iframe');if(!f)return;function fit(){try{var d=f.contentDocument,m=d&&d.querySelector('main');if(!m)return;var h=Math.ceil(m.getBoundingClientRect().height+m.offsetTop+8);if(h>200)f.style.height=h+'px';}catch(e){}}f.addEventListener('load',function(){fit();try{new ResizeObserver(fit).observe(f.contentDocument.body);}catch(e){}setTimeout(fit,400);setTimeout(fit,1500);});})();</script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});}</script>
 <script src="/owl-guide.js" defer></script>
 </body></html>

@@ -1,5 +1,9 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0e4d55"><title>Trip Distance & Fuel Cost | Ocean of Wisdom</title><meta name="description" content="Estimate trip distance, fuel use and per-person driving cost."><link rel="canonical" href="https://www.oceanofwisdom.site/tools/trip-distance-fuel-cost.html"><style>html,body{margin:0;width:100%;height:100%;background:#0e4d55;overflow:hidden}iframe{display:block;width:100%;height:100%;border:0;background:#0e4d55}</style>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0e4d55"><title>Trip Distance & Fuel Cost | Ocean of Wisdom</title><meta name="description" content="Estimate trip distance, fuel use and per-person driving cost."><link rel="icon" href="/favicon.png">
+<link rel="stylesheet" href="/ocean-global.css">
+<style>.oow-tool-frame{margin:22px 0 30px;border-radius:16px;overflow:hidden;border:1px solid rgba(111,224,212,.28);background:#0b3a40}.oow-tool-frame iframe{display:block;width:100%;height:720px;border:0;background:transparent}.oow-tool-page ol li{margin:6px 0}</style>
+<script src="/ocean-global.js" defer></script>
+<link rel="canonical" href="https://www.oceanofwisdom.site/tools/trip-distance-fuel-cost.html">
 <!-- Social / SEO preview tags -->
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Ocean of Wisdom">
@@ -17,6 +21,22 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Ocean of Wisdom">
 <meta name="mobile-web-app-capable" content="yes">
-</head><body><iframe title="Trip Distance & Fuel Cost" src="/tools.html?tool=trip-distance-fuel-cost"></iframe><script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});}</script>
+</head>
+<body>
+<main id="oow-page-content" class="oow-article oow-tool-page">
+<nav class="oow-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">›</span> <a href="/tools.html">Tools</a> <span aria-hidden="true">›</span> <span aria-current="page">Trip Distance &amp; Fuel Cost</span></nav>
+<h1>Trip Distance &amp; Fuel Cost</h1>
+<p class="oow-lead">Planning a drive, a family trip or a pilgrimage? This tool estimates the distance between two places and what the fuel will cost, shared among everyone travelling.</p>
+<div class="oow-tool-frame"><iframe title="Trip Distance &amp; Fuel Cost" src="/tools.html?tool=trip-distance-fuel-cost&amp;embed=1"></iframe></div>
+<h2>How to use it</h2>
+<ol><li>Choose where you start and where you are going.</li><li>Enter your vehicle&#x27;s mileage in km per litre and today&#x27;s fuel price.</li><li>Enter the number of travellers, and raise the road factor for hill roads.</li><li>Press Estimate to see the distance, the fuel needed and the cost per person.</li></ol>
+<h2>How it works</h2>
+<p>The straight-line distance is worked out with the haversine formula, which measures the shortest path over the curved Earth. Roads wind, so it is multiplied by a road factor, about 1.3 on plains and more in the mountains. Fuel = distance ÷ mileage, and cost = fuel × price.</p>
+<h2>Good to know</h2>
+<p>It covers fuel only: tolls, parking, stops and traffic are not included, and the real road distance can differ. Check a map for the route itself. The tool runs entirely in your browser: nothing you enter is sent anywhere.</p>
+<p><a href="/tools.html">See all 18 tools →</a> · Related: <a href="/sacred-india-pilgrimage-map.html">Pilgrimage Atlas</a></p>
+</main>
+<script>(function(){var f=document.querySelector('.oow-tool-frame iframe');if(!f)return;function fit(){try{var d=f.contentDocument,m=d&&d.querySelector('main');if(!m)return;var h=Math.ceil(m.getBoundingClientRect().height+m.offsetTop+8);if(h>200)f.style.height=h+'px';}catch(e){}}f.addEventListener('load',function(){fit();try{new ResizeObserver(fit).observe(f.contentDocument.body);}catch(e){}setTimeout(fit,400);setTimeout(fit,1500);});})();</script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});}</script>
 <script src="/owl-guide.js" defer></script>
 </body></html>

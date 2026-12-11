@@ -1,5 +1,9 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0e4d55"><title>Water Footprint | Ocean of Wisdom</title><meta name="description" content="Explore estimated water use and water footprint."><link rel="canonical" href="https://www.oceanofwisdom.site/tools/water-footprint.html"><style>html,body{margin:0;width:100%;height:100%;background:#0e4d55;overflow:hidden}iframe{display:block;width:100%;height:100%;border:0;background:#0e4d55}</style>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0e4d55"><title>Water Footprint | Ocean of Wisdom</title><meta name="description" content="Explore estimated water use and water footprint."><link rel="icon" href="/favicon.png">
+<link rel="stylesheet" href="/ocean-global.css">
+<style>.oow-tool-frame{margin:22px 0 30px;border-radius:16px;overflow:hidden;border:1px solid rgba(111,224,212,.28);background:#0b3a40}.oow-tool-frame iframe{display:block;width:100%;height:720px;border:0;background:transparent}.oow-tool-page ol li{margin:6px 0}</style>
+<script src="/ocean-global.js" defer></script>
+<link rel="canonical" href="https://www.oceanofwisdom.site/tools/water-footprint.html">
 <!-- Social / SEO preview tags -->
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Ocean of Wisdom">
@@ -17,6 +21,22 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Ocean of Wisdom">
 <meta name="mobile-web-app-capable" content="yes">
-</head><body><iframe title="Water Footprint" src="/tools.html?tool=water-footprint"></iframe><script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});}</script>
+</head>
+<body>
+<main id="oow-page-content" class="oow-article oow-tool-page">
+<nav class="oow-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">›</span> <a href="/tools.html">Tools</a> <span aria-hidden="true">›</span> <span aria-current="page">Water Footprint</span></nav>
+<h1>Water Footprint</h1>
+<p class="oow-lead">Every kilogram of food carries hidden water: the rain and irrigation used to grow it and the water used to raise and process it. This tool adds up the “virtual water” behind a typical week of eating and drinking.</p>
+<div class="oow-tool-frame"><iframe title="Water Footprint" src="/tools.html?tool=water-footprint&amp;embed=1"></iframe></div>
+<h2>How to use it</h2>
+<ol><li>Enter roughly how much of each food you have in a week.</li><li>Press Add it up to see the litres behind each item and in total.</li></ol>
+<h2>How it works</h2>
+<p>It uses global average figures published by the Water Footprint Network: about 15,400 litres per kilogram of beef, 4,300 for chicken, 2,500 for rice, 1,000 litres per litre of milk, 200 per egg and 130 per cup of coffee.</p>
+<h2>Good to know</h2>
+<p>Local values differ a great deal with climate and farming methods, and the averages do not separate rainwater from irrigation. Read the result as a comparison between foods. The tool runs entirely in your browser: nothing you enter is sent anywhere.</p>
+<p><a href="/tools.html">See all 18 tools →</a> · Related: <a href="/ancient-water-engineering.html">Ancient Water Engineering</a></p>
+</main>
+<script>(function(){var f=document.querySelector('.oow-tool-frame iframe');if(!f)return;function fit(){try{var d=f.contentDocument,m=d&&d.querySelector('main');if(!m)return;var h=Math.ceil(m.getBoundingClientRect().height+m.offsetTop+8);if(h>200)f.style.height=h+'px';}catch(e){}}f.addEventListener('load',function(){fit();try{new ResizeObserver(fit).observe(f.contentDocument.body);}catch(e){}setTimeout(fit,400);setTimeout(fit,1500);});})();</script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});}</script>
 <script src="/owl-guide.js" defer></script>
 </body></html>

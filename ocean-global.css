@@ -436,3 +436,10 @@ h2[id],h3[id]{scroll-margin-top:110px}
 .oow-feedback+.oow-king-link{margin-top:clamp(20px,3vw,28px)}
 .oow-feedback+.oow-footer{margin-top:clamp(28px,4vw,44px)}
 @media print{.oow-feedback{display:none}}
+
+/* ===== A tool inside its own page (tools/*.html frames /tools.html?tool=...&embed=1): only the tool ===== */
+html.oow-embed #oow-global-brand,html.oow-embed #oow-cinematic-hero,html.oow-embed #oow-starfield,html.oow-embed .oow-footer,html.oow-embed .oow-king-link,html.oow-embed .oow-feedback,html.oow-embed main>:not(.tool-card){display:none!important}
+html.oow-embed,html.oow-embed body{background:transparent!important;min-height:0!important;padding:0!important;margin:0!important}
+html.oow-embed main{margin:0 auto!important;padding:0!important;max-width:none!important}
+html.oow-embed main>.tool-card{margin:0!important;border:0!important;box-shadow:none!important}
+

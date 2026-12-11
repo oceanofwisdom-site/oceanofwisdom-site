@@ -219,6 +219,7 @@ if(!document.body.hasAttribute('data-oow-no-footer')){
 // no Google translator and no visitor counter there.
 if(!document.documentElement.hasAttribute('data-oow-private')){
 const ts=document.createElement('script');ts.src='/oow-translate.js';ts.defer=true;document.head.appendChild(ts);
-const vs=document.createElement('script');vs.src='/oow-visitors.js';vs.defer=true;document.head.appendChild(vs);
+// A tool shown inside its own page (html.oow-embed) is part of that visit: not counted again.
+if(!document.documentElement.classList.contains('oow-embed')){const vs=document.createElement('script');vs.src='/oow-visitors.js';vs.defer=true;document.head.appendChild(vs);}
 }
 })();

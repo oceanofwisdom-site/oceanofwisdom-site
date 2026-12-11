@@ -15,6 +15,7 @@
 (function () {
   "use strict";
   if (window.__owlGuideLoaded) return;
+  if (window.self !== window.top) return;   // only in the top page, never again inside a frame (a tool inside its own page)
   window.__owlGuideLoaded = true;
 
   var SITE = "https://www.oceanofwisdom.site";

@@ -1,5 +1,9 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0e4d55"><title>Maya Long Count | Ocean of Wisdom</title><meta name="description" content="Convert Gregorian dates and Maya Long Count dates."><link rel="canonical" href="https://www.oceanofwisdom.site/tools/maya-long-count.html"><style>html,body{margin:0;width:100%;height:100%;background:#0e4d55;overflow:hidden}iframe{display:block;width:100%;height:100%;border:0;background:#0e4d55}</style>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0e4d55"><title>Maya Long Count | Ocean of Wisdom</title><meta name="description" content="Convert Gregorian dates and Maya Long Count dates."><link rel="icon" href="/favicon.png">
+<link rel="stylesheet" href="/ocean-global.css">
+<style>.oow-tool-frame{margin:22px 0 30px;border-radius:16px;overflow:hidden;border:1px solid rgba(111,224,212,.28);background:#0b3a40}.oow-tool-frame iframe{display:block;width:100%;height:720px;border:0;background:transparent}.oow-tool-page ol li{margin:6px 0}</style>
+<script src="/ocean-global.js" defer></script>
+<link rel="canonical" href="https://www.oceanofwisdom.site/tools/maya-long-count.html">
 <!-- Social / SEO preview tags -->
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Ocean of Wisdom">
@@ -17,6 +21,22 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Ocean of Wisdom">
 <meta name="mobile-web-app-capable" content="yes">
-</head><body><iframe title="Maya Long Count" src="/tools.html?tool=maya-long-count"></iframe><script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});}</script>
+</head>
+<body>
+<main id="oow-page-content" class="oow-article oow-tool-page">
+<nav class="oow-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">›</span> <a href="/tools.html">Tools</a> <span aria-hidden="true">›</span> <span aria-current="page">Maya Long Count</span></nav>
+<h1>Maya Long Count</h1>
+<p class="oow-lead">The ancient Maya dated events by counting the days since a starting point far in the past, written in five places: baktun, katun, tun, winal and kin. This tool converts any date between our calendar and the Maya Long Count.</p>
+<div class="oow-tool-frame"><iframe title="Maya Long Count" src="/tools.html?tool=maya-long-count&amp;embed=1"></iframe></div>
+<h2>How to use it</h2>
+<ol><li>Pick a date, or enter a Long Count as five numbers separated by dots (for example 13.0.0.0.0).</li><li>Press Convert both ways.</li></ol>
+<h2>How it works</h2>
+<p>A kin is one day, a winal 20 days, a tun 360 days, a katun 7,200 days and a baktun 144,000 days. The tool uses the standard GMT correlation, which puts day zero of the Long Count at Julian Day 584,283, in August 3114 BCE; 13.0.0.0.0 then falls on 21 December 2012.</p>
+<h2>Good to know</h2>
+<p>Scholars debate the correlation by a few days; the GMT value used here is the one most widely accepted. The tool runs entirely in your browser: nothing you enter is sent anywhere.</p>
+<p><a href="/tools.html">See all 18 tools →</a></p>
+</main>
+<script>(function(){var f=document.querySelector('.oow-tool-frame iframe');if(!f)return;function fit(){try{var d=f.contentDocument,m=d&&d.querySelector('main');if(!m)return;var h=Math.ceil(m.getBoundingClientRect().height+m.offsetTop+8);if(h>200)f.style.height=h+'px';}catch(e){}}f.addEventListener('load',function(){fit();try{new ResizeObserver(fit).observe(f.contentDocument.body);}catch(e){}setTimeout(fit,400);setTimeout(fit,1500);});})();</script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});}</script>
 <script src="/owl-guide.js" defer></script>
 </body></html>
