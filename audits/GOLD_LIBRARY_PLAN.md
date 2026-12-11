@@ -50,4 +50,15 @@ Copyright rule (owner): copyrighted translations are read, paraphrased and cited
 
 ## Search log
 
-(Filled in as the archives are searched.)
+### 2026-12-11: archive.org (advanced search; text read through the archive.org text view)
+
+| # | Work | Found | Status |
+|---|---|---|---|
+| 1 | Laghu Parashari | **B. Suryanarain Row, *Jatakachundrika or Moonlight to Astrology*, English translation with the Devanagari text, 2nd ed., Madras 1900** (archive.org item `Astrology_Books_by_B_Suryanarayana_Row`). Public domain (Row died 1937). 71+ stanzas with notes; stanzas 41-71 give, lagna by lagna, the good, bad and yoga-karaka planets. Also: Achyutananda Jha's Sanskrit-Hindi edition (DLI 1947, `in.ernet.dli.2015.326279`); Ram Yatna Ojha's commentary (1926); O.P. Verma's English (modern, in copyright). | **Fetched (Row 1900) for reading; not committed.** Next: compare its lagna-wise lists with the engine's yoga karakas and functional benefics/malefics (BPHS 34.18-...). |
+| 5 | Sarvartha Chintamani | Row's 1899 English is the same edition already held (chapters I-III). A complete English translation was not found; Sanskrit-Hindi editions are there (Mahidhar Sharma, already held; Sarvarthabodhini by Guruprasad Gaur; DLI `in.ernet.dli.2015.241659`, Sanskrit). | Complete English still missing. |
+| 6 | Tajika Nilakanthi | Sanskrit with Hindi (Mahidhar Sharma, Khemraj; `tajika_nilakanthi`); Sanskrit with commentary, Bombay 1888 (Venkateshwara Press); Gangadhara Mishra's commentary (Madhukanta Jha). No English found. | Sanskrit-Hindi available; to be read when annual charts are taken up. |
+| 7 | Bhattotpala | *Laghu Jatakam* with Bhattotpala's explanation, 1898 (Hari Prasad Sharma); *Shatpanchasika* with Bhattotpala's Vivriti (manuscript scan); *Brihat Samhita* with his Vivriti (Sudhakara Dvivedi; K.C. Dvivedi). Brihat Jataka with his commentary already held (Sitaram Jha). | Available, Sanskrit; to be used verse by verse when a Varahamihira reading is disputed. |
+| 3 | Yavanajataka | D. Pingree's edition and translation (HOS 48, 1978) is uploaded in several items (`PingreeYJ`, `1978-yavanajataka-1-2`), and K.S. Shukla's review of it. | In copyright: the owner to decide whether to use it (paraphrase only). |
+| 4 | Chandra Kala Nadi (Deva Keralam) | R. Santhanam's translation, vol. 3 (2004) and other volumes; the Sanskrit edition by Achyuta and T.S. Ranganatha Josyar, Vol. II (DLI 1956, `in.ernet.dli.2015.312400` and others); Tamil-library scan. | Santhanam in copyright (owner to decide); the 1956 Sanskrit is usable. |
+
+Copyright note: items uploaded to archive.org are not thereby out of copyright. Public-domain editions (Row 1900; the 1888, 1898 and 1926 Sanskrit editions) are read freely; modern translations (Pingree 1978, Santhanam 2004, Verma) only with the owner's decision and never committed.
