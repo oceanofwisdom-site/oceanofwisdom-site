@@ -13,7 +13,7 @@ expected and are not faults; an addition not in the verse, or a dropped conditio
 |---|---|---|---|---|---|---|
 | House lord in a house | 143 | BPHS 24.1-144 | 138 | 5 | 0 | 2026-12-11 |
 | Planet in a house | 108 | Phaladeepika VIII.1-33 | 103 | 5 | 0 | 2026-12-11 |
-| Transit results by house | 96 | Phaladeepika XXVI.9-24 | 95 | 1 | 0 | 2026-12-11 |
+| Transit results by house (+ timing and 4 modifiers) | 101 | Phaladeepika XXVI.9-25, 30-32, 41 | 100 | 1 | 0 | 2026-12-11 |
 | Sub-period results | 81 | BPHS 47-56 | - | - | - | already re-checked in audit follow-up 4 (2026-12-09) |
 | Sub-sub-period results | 81 | BPHS | | | | |
 | Others (nakshatras, signs, yogas, match, KP, Nadi) | ~63 | various | | | | |
