@@ -16,7 +16,7 @@ expected and are not faults; an addition not in the verse, or a dropped conditio
 | Transit results by house (+ timing and 4 modifiers) | 101 | Phaladeepika XXVI.9-25, 30-32, 41 | 100 | 1 | 0 | 2026-12-11 |
 | Sub-period results | 81 | BPHS 47-56 | - | - | - | already re-checked in audit follow-up 4 (2026-12-09) |
 | Sub-sub-period results | 81 | BPHS 61.2-82 | 78 | 3 | 0 | 2026-12-11 |
-| The Moon in nakshatras and signs | 37 | Brihat Jataka (Iyer 1885) XVI.1-14, XVII.2-12 | 32 | 5 | 0 | 2026-12-11 |
+| The Moon in nakshatras and signs | 37 | Brihat Jataka (Iyer 1885) XVI.1-14, XVII.2-12 | 33 | 4 | 0 | 2026-12-11 |
 | Still to do (yogas, Lagna signs, functional roles, life questions, illness, remedies, maha, match, KP, Nadi) | 103 | various | | | | |
 
 ## Fixed in group 1 (BPHS 24)
@@ -66,6 +66,10 @@ All 27 nakshatras and all 12 signs were read (Aries and Scorpio had already been
 - Dhanishtha: '(and careful with money)' turned the verse's 'niggard' into praise - now marked as a verdict omitted,
   as Vishakha already was; Purva Bhadrapada, which had dropped the same word silently, is now marked too.
 - Taurus and Virgo: 'daughters' named a child's sex - now 'children', which the verse implies.
-- Leo: 'few children' stood for 'very few sons', which is not the same claim - removed.
+
+Leo's 'few children' for Iyer's 'very few sons' was first removed, then restored the same day. The library's standing rule
+is that sons are shown as children: the Sanskrit words translated 'sons' (putra, suta, atmaja) commonly mean offspring of
+either sex, and the build applies the rule everywhere. Only where a verse sets sons against daughters is the clause a
+prediction of a child's sex, and then it is dropped (as the build already does for 'daughters more than sons').
 
 A check now scans all the compiled rules, not only the coming-months texts, for imprisonment and for sons or daughters.
