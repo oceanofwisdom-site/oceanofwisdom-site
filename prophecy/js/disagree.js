@@ -24,8 +24,8 @@
       aquarius_scorpio: 'Brihat Parashara Hora Shastra (47.34–36, given there for judging the nodes’ periods) and Kalidasa’s Uttara Kalamrita: Rahu owns Aquarius and Ketu owns Scorpio.',
       virgo_pisces: 'The view of “some” reported in the same verse (and of the Gopala Ratnakara): Rahu owns Virgo and Ketu owns Pisces.' } },
     node_type: { title: 'Mean or true Rahu and Ketu', views: {
-      mean: 'The mean node, Rahu’s average position, as Lahiri’s ephemeris tabulates it.',
-      true: 'The true node, Rahu’s position at that very moment. It can lie more than a degree from the mean.' },
+      mean: 'The mean node, Rahu’s average position, as N.C. Lahiri’s Indian Ephemeris prints it.',
+      true: 'The true node, Rahu’s position at that very moment, as modern KP practice (S.P. Khullar) and most modern software use it. It can lie up to 2° from the mean.' },
       note: 'The classical books do not settle this; modern almanac makers differ.' },
     dasha_balance: { title: 'The dasha balance at birth', views: {
       time: 'By time: the share of its time the Moon still has to spend in its birth nakshatra.',

@@ -51,6 +51,10 @@ see operator errors, so Phase 3 checks the logic of every condition, not only it
 - **Still differing (DISPUTED):** the raja yoga forms - Santhanam has both lords in an angle or trine and full aspect; the class notes have
   together in any sign and full or partial aspect. The engine follows Santhanam's translation.
 
+## 1g. Mean node settled (owner decision A, 2026-12-11)
+
+- The classical texts give no method. Lahiri's Indian Ephemeris prints the mean node: for 4 Oct 1968 (0h UT) Rahu 345.9, against mean 345.906 and true 346.221 (now a test in switches_test.js). Modern KP practice (S.P. Khullar, KCIL: 'True positions of Rahu and Ketu are used') takes the true node; Krishnamurti's own choice was not found in the KP Readers held. Row `calc/mean_node` DISPUTED -> VERIFIED.
+
 ## 1f. Node own signs settled, and the nodes' sign lord (owner, 2026-12-11)
 
 - **Own signs: Aquarius (Rahu), Scorpio (Ketu)**, decision A. BPHS 47.34-36 in Sanskrit (vedicpupil.in, read 2026-12-11): 'kumbhali ca grhau proktau, kanya-minau ca kenacit' - Aquarius and Scorpio are declared their houses, Virgo and Pisces by some - given explicitly 'to know the results of their dashas' (47.34) and followed at once by the dasha result. Uttara Kalamrita VI (Kalidasa; Sastri pp. 151-153) gives the same; Sastri's table credits Virgo/Pisces to Gopala Ratnakara and shows Phaladeepika giving none. Santhanam's note on 34.16 (ownership only for Jaimini) is a translator's opinion the verse contradicts; not followed. Row `calc/node_dignity` DISPUTED -> VERIFIED.
@@ -212,8 +216,8 @@ questions beyond the translators' own notes are not assessed.
 
 | Status | Compiled rules (reading.json) | Rules in the code | Total |
 |---|---|---|---|
-| VERIFIED | 718 | 41 | 759 |
-| DISPUTED | 5 | 7 | 12 |
+| VERIFIED | 718 | 42 | 760 |
+| DISPUTED | 5 | 6 | 11 |
 | UNVERIFIED | 0 | 1 | 1 |
 | UNSOURCED | 19 | 20 | 39 |
 | **all** | **742** | **69** | **811** |

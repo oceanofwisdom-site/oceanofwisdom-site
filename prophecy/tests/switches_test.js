@@ -17,6 +17,10 @@ ok(C.chart(chennai).offsetMinutes === 330 && Math.abs(flip('ist_start', '1906-07
 // bombay_time: Mumbai 1930
 const mumbai = { y: 1930, m: 5, d: 1, hh: 10, mi: 0, lat: 18.96, lon: 72.84, tz: 'Asia/Kolkata', region: 'bombay' };
 ok(C.chart(mumbai).offsetMinutes === 291 && flip('bombay_time', false, () => C.chart(mumbai).offsetMinutes) === 330, 'bombay_time: Mumbai 1930 in Bombay time (4 h 51 m) by default, IST when switched off');
+// node_type (owner's decision A): Lahiri's Indian Ephemeris prints the mean node - 4 Oct 1968, 0h UT: Rahu 345.9
+{ const d = (x, y) => Math.abs(((x - y + 540) % 360) - 180), inp = { y: 1968, m: 10, d: 4, hh: 0, mi: 0, lat: 0, lon: 0, tz: 'UTC' };
+  const mean = C.chart(inp).planets.find(p => p.name === 'Rahu').lon, tru = flip('node_type', 'true', () => C.chart(inp).planets.find(p => p.name === 'Rahu').lon);
+  ok(d(mean, 345.9) <= 0.05 && d(tru, 345.9) > 0.2, "node_type: Lahiri's printed Rahu (345.9, 4 Oct 1968) is the mean node (" + mean.toFixed(3) + "), not the true node (" + tru.toFixed(3) + ")"); }
 // node_type: the true node differs from the mean node by up to about 1.7 degrees
 const ch = C.chart({ y: 1988, m: 3, d: 5, hh: 7, mi: 25, lat: 10, lon: 77, tz: 'Asia/Kolkata' });
 const rahu = c => c.planets.find(p => p.name === 'Rahu').lon;

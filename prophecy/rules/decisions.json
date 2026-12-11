@@ -301,7 +301,7 @@
     "node_type": {
       "value": "mean",
       "options": {
-        "mean": "mean node (Lahiri tabulates the mean node)",
+        "mean": "mean node: Lahiri's Indian Ephemeris prints the mean node (4 Oct 1968: 345.9; mean 345.906, true 346.221); the classical texts give no method (owner's decision A, 2026-12-11)",
         "true": "true (osculating) node"
       }
     },
