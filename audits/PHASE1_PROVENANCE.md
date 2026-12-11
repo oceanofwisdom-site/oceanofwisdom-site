@@ -51,6 +51,12 @@ see operator errors, so Phase 3 checks the logic of every condition, not only it
 - **Still differing (DISPUTED):** the raja yoga forms - Santhanam has both lords in an angle or trine and full aspect; the class notes have
   together in any sign and full or partial aspect. The engine follows Santhanam's translation.
 
+## 1m. Core values; Jaimini threshold; book counts corrected (owner, 2026-12-11)
+
+- Core values: free knowledge, honesty, transparency (decisions.json `core_values`; About page).
+- `jaimini/judge_sign`: two net points (owner decision A), labelled an engine choice. DISPUTED -> VERIFIED.
+- Public claims corrected: the engine's rules come from 19 works (BPHS 396 rules and Phaladeepika 265 of 811), so 'more than 60 classical books' became 'about twenty classical and modern books'; Books at a Glance has 60 entries, some Western, Arabic, Chinese, numerology and palmistry, so '60+ Jyotish books' became '60 books of Jyotish and related arts'.
+
 ## 1l. Chara dasha settled (owner decision C, 2026-12-11)
 
 - BPHS 46.155-167 for the Jaimini view, with 46.166's +1 / -1 year for an exalted / debilitated lord; K.N. Rao's own chara dasha (no such year: 'I neither add one extra year for exalted planet nor deduct one extra for debilitated') wherever his parameters are applied (lifeq.js). Row `jaimini/chara_dasha` DISPUTED -> VERIFIED. In the five golden charts, marriage windows keep their dates (their Jaimini reasons change); children and career windows move for Chennai 1985 and London 1990.
@@ -237,8 +243,8 @@ questions beyond the translators' own notes are not assessed.
 
 | Status | Compiled rules (reading.json) | Rules in the code | Total |
 |---|---|---|---|
-| VERIFIED | 720 | 47 | 767 |
-| DISPUTED | 3 | 1 | 4 |
+| VERIFIED | 720 | 48 | 768 |
+| DISPUTED | 3 | 0 | 3 |
 | UNVERIFIED | 0 | 1 | 1 |
 | UNSOURCED | 19 | 20 | 39 |
 | **all** | **742** | **69** | **811** |

@@ -1,4 +1,8 @@
 {
+  "core_values": {
+    "value": ["free knowledge", "honesty", "transparency"],
+    "note": "The owner's core values (2026-12-11): every rule, choice and page is checked against them. Claims about the site (such as how many books it uses) must be exact; where a choice is the engine's own and not a book's, it says so."
+  },
   "title": "Engine design decisions (not covered by any book)",
   "status": "engine-design",
   "note": "These are choices about how the engine applies the rule library. None of them changes what a rule says.",
@@ -336,7 +340,7 @@
     "jaimini_judge_points": {
       "value": 2,
       "options": {
-        "2": "two net points make a chara period favourable or difficult (engine choice)"
+        "2": "two net points make a chara period favourable or difficult: an engine choice, not from a book (BPHS 50 and Murthy give the rules but no way to add them up); two independent indications, as elsewhere in the engine (owner's decision A, 2026-12-11)"
       }
     },
     "nadi_enmity": {
