@@ -96,7 +96,7 @@
     var K = karaka(D, 'Saturn'), N = D.N, fields = [N.saturn_in_sign[C.SIGNS[D.sign.Saturn]]];
     K.around.filter(function (x) { return x.place === 'with it' || x.place === 'in the 7th from it' || /same direction/.test(x.place); })
       .forEach(function (x) { if (N.planet_fields[x.planet]) fields.push(x.planet + ': ' + N.planet_fields[x.planet]); });
-    return { reading: K, fields: fields, signField: N.sign_fields[C.SIGNS[D.sign.Saturn]], outside: D.strict ? null : nodeAxis(D), source: 'Bhrigu Nandi Nadi (R.G. Rao): Saturn, the karaka of work' };
+    return { reading: K, fields: fields, signField: N.sign_fields[C.SIGNS[D.sign.Saturn]], outside: D.strict ? null : nodeAxis(D), source: 'Bhrigu Nandi Nadi (R.G. Rao): Saturn, the karaka of work; the fields by sign and by planet are from A. Jagadeesan and K. Jothimani\'s summary of Rao (IJCRME, 2022), not from Rao\'s own pages' };
   }
   /* Rule 10: Rahu and Ketu divide the chart in two; with Jupiter on one side and Saturn on the other, 'the
      profession is set outside' (the IJCRME summary; Rao's own example differs: Jupiter alone on one side, all the

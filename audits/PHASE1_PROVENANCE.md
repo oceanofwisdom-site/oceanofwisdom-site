@@ -258,9 +258,9 @@ questions beyond the translators' own notes are not assessed.
 | UNSOURCED | 19 | 20 | 39 |
 | **all** | **742** | **70** | **812** |
 
-Of the VERIFIED compiled rules, 572 rest on the check made when the library was built (conditions read against the local text) and have
-not yet been re-shown passage by passage in an audit; Phase 3 shows each beside its source and demotes any that fail. The rest were
-re-checked in audits 1-4. The house-lord entry 8-8 is intentionally empty: every effect in BPHS 24's verse is one the engine never
+Of the VERIFIED compiled rules, 572 rested on the check made when the library was built (conditions read against the local text).
+Phase 3 (completed 2026-12-11) laid each beside its source passage: 534 confirmed, 38 fixed, none demoted (audits/PHASE3_RESHOW.md,
+audits/phase3_results.csv). The rest were re-checked in audits 1-4. The work rule stays DISPUTED for the owner. The house-lord entry 8-8 is intentionally empty: every effect in BPHS 24's verse is one the engine never
 predicts (death, loss) or a character verdict.
 
 ### DISPUTED: the sources or editions conflict (the engine's choice in the note)

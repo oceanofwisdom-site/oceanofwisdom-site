@@ -557,3 +557,17 @@ match/kuja_kp_cancel,"KP Reader IV pp. 65-68; Raman, How to Judge II ch. XI and 
 match/kuja_weight,"Raman, Muhurtha (1948) p. 99; How to Judge II ch. XI",CONFIRMED,matches: 'much importance need not be given'
 match/harmony,"Raman, How to Judge a Horoscope II ch. XI (General Observations; Mars and Venus in Marriage)",CONFIRMED,all items match
 match/business,"KP Reader VI pp. 192, 251-254",CONFIRMED,"the 7th-cusp sub-lord rules for continuing or breaking (6: the partner leaves; 12: one leaves oneself; retrograde: attempted, not done) and the 8th-cusp rule for finding a partner match"
+kp/significators,KP Reader III (the significator rule),CONFIRMED,the five levels match word for word
+kp/cusp_rule,KP Reader IV pp. 133-134; Reader III,CONFIRMED,"matches: the 7th-cusp sub-lord connected with 4, 6, 10 denies marriage; 'it is the sub lord which is mainly responsible'"
+kp/timing,KP Reader V; KP Vol. I,CONFIRMED,"matches: 'the conjoined period of the planet, star lord and sub-lord'"
+kp/ruling,KP Reader VI (ruling planets),CONFIRMED,the five ruling planets match
+kp/ruling_strength,KP Reader VI p. 203,CONFIRMED,the quoted order matches word for word
+kp/source_result,KP Reader III pp. 133-134,CONFIRMED,"matches: the star lord gives the nature of the result, the sub lord whether it is favourable; a benefic sub gives temporary relief"
+karma/born_of_karma,BPHS (Santhanam) 2.8-13,CONFIRMED,"matches: the Jeevatma portions take birth, live by their karmas and merge again in the grahas"
+karma/karakas,"R.G. Rao, Core of Nadi Astrology; Essence of Nadi Astrology; Bhrigu Nandi Nadi",CONFIRMED,"Saturn the karaka of work, Ketu of liberation and religious matters, Rahu of obstacles - as Rao uses them"
+karma/atmakaraka,BPHS (Santhanam) 32.9-12,CONFIRMED,matches: the minister cannot go against the king
+karma/saturn_house,Rao (Saturn the karaka of work); BPHS 11,CONFIRMED,matches as labelled (a reading built on the two)
+karma/house_themes,BPHS (Santhanam) 11.2-13,FIXED,"several themes were modern glosses, not BPHS 11 (5th creativity, 8th change, 11th friends and community, 12th letting go, 6th service) - now they follow the verses; the end-of-life items are never used"
+nadi/jupiter_contacts,"R.G. Rao, Bhrigu Nandi Nadi",CONFIRMED,the round rule matches Rao's own working ('12 x 5 + 6 = 66'); the meanings of the contacts are from his examples
+nadi/partner_tables,"R.G. Rao, Core of Nadi Astrology ch. 13 (pp. 154-156) and ch. 14 (p. 166)",CONFIRMED,"23 wife entries and the husband entries checked: they match chapters 13-14 (not chapter 17, a different list); child-sex, health and fidelity items omitted by the site's rules"
+nadi/career_fields,"A. Jagadeesan and K. Jothimani, IJCRME 7(2) 2022",FIXED,"the method is Rao's, but the field tables by sign and planet are the 2022 summary's (Rao gives fields only inside worked charts); the engine labelled them as Rao's - now labelled as the summary. Under the owner's strict textual mode such summary-only rules should be experimental: the owner's question"

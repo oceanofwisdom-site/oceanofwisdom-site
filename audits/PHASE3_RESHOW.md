@@ -25,7 +25,9 @@ expected and are not faults; an addition not in the verse, or a dropped conditio
 | Yogas | 16 | BPHS 36, 37, 39, 41, 75; Phaladeepika VI, VII; Brihat Jataka XI | 10 | 6 | 0 | 2026-12-11 |
 | Life-question verses | 10 | Phaladeepika XVI; BPHS 15, 20, 21, 23 | 8 | 2 | 0 | 2026-12-11 |
 | Marriage and business match | 10 | Raman Muhurtha IX; MC VI; KP Readers IV, VI; Raman How to Judge II | 8 | 2 | 0 | 2026-12-11 |
-| Still to do (KP, karma, Nadi) | 14 | various |
+| KP method | 6 | KP Readers III-VI | 6 | 0 | 0 | 2026-12-11 |
+| Karma themes | 5 | BPHS 2, 11, 32; Rao | 4 | 1 | 0 | 2026-12-11 |
+| Nadi | 3 | R.G. Rao; IJCRME 2022 | 2 | 1 | 0 | 2026-12-11 |
 | The work rule (Phaladeepika V vs Brihat Jataka X) | 1 | | | | | the owner's open dispute | | | | |
 
 ## Fixed in group 1 (BPHS 24)
@@ -144,3 +146,18 @@ The work rule is left for the owner's decision on the dispute between Phaladeepi
 
 Raman's pages 78-81 (Dina, Gana, Mahendra, Stree-Deergha) are missing from the scan; Mahendra was confirmed in KP IV
 instead.
+
+## Fixed in group 12 (KP, karma, Nadi)
+
+- House themes (used for the Rahu, Ketu and Saturn notes in the karma card): several were modern glosses presented as
+  'BPHS 11 in brief' - the 5th's creativity, the 6th's service, the 8th's change, the 11th's friends and community,
+  the 12th's letting go. They now follow BPHS 11.2-13 (the 9th as father and the 12th as liberation from BPHS 23).
+- Nadi career fields: the method (Saturn the karaka of work) is Rao's, but the tables of fields by sign and by planet
+  come from A. Jagadeesan and K. Jothimani's 2022 summary; Rao gives fields only inside worked charts. The report
+  labelled them as Rao's; it now names the summary. The owner's strict textual mode says rules found only in that
+  summary are experimental - whether these tables should then stop running by default is put to the owner.
+
+## Phase 3 complete
+
+All 572 once-checked rules have now been laid beside their sources, except the work rule, which waits on the owner's
+dispute between Phaladeepika V and Brihat Jataka X.

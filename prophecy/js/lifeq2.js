@@ -186,8 +186,8 @@
     wk.lords.forEach(function (l, i) { var e = W.by[l.navLord]; if (e) add(e.text + ' ' + e.modern, i === 0 ? 3 : 1, (i === 0 ? 'Phaladeepika V (strongest 10th lord, ' : 'Phaladeepika V (10th lord from ' + l.from + ', ') + l.navLord + ' navamsa)'); });
     if (k.nd) {
       var N = k.R.nadi, sat = k.ndApi.karaka(k.nd, 'Saturn');
-      if (N.saturn_in_sign[C.SIGNS[k.sign.Saturn]]) add(N.saturn_in_sign[C.SIGNS[k.sign.Saturn]], 1, 'Nadi (Saturn in ' + C.SIGNS[k.sign.Saturn] + ')');
-      sat.around.filter(function (x) { return x.place === 'with it' || /7th|same direction/.test(x.place); }).forEach(function (x) { if (N.planet_fields[x.planet]) add(N.planet_fields[x.planet], 1, 'Nadi (' + x.planet + ' with Saturn)'); });
+      if (N.saturn_in_sign[C.SIGNS[k.sign.Saturn]]) add(N.saturn_in_sign[C.SIGNS[k.sign.Saturn]], 1, 'Nadi summary, IJCRME 2022 (Saturn in ' + C.SIGNS[k.sign.Saturn] + ')');
+      sat.around.filter(function (x) { return x.place === 'with it' || /7th|same direction/.test(x.place); }).forEach(function (x) { if (N.planet_fields[x.planet]) add(N.planet_fields[x.planet], 1, 'Nadi summary, IJCRME 2022 (' + x.planet + ' with Saturn)'); });
     }
     if (k.kp) {
       var s2 = k.sig(k.cuspSub(2));
