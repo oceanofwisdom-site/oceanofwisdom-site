@@ -67,3 +67,11 @@ Not archive.org downloads, so missing from the table above until now. Paraphrase
 | A.B. Keith, *The Veda of the Black Yajus School* (Taittiriya Samhita, HOS 18-19, 1914); J. Eggeling, *Satapatha-Brahmana* Part V (SBE 44, 1900), supplied by the owner | the three debts and five offerings (karma card) |
 | *Brihat Jataka* with Bhattotpala's *Vivriti*, ed. Sitaram Jha (Sanskrit-Hindi; Jyotish Prakashan, Varanasi), supplied by the owner | II.19 and XV.1-2 in the Sanskrit (full audit, Phase 1) |
 | Swiss Ephemeris (pyswisseph, Moshier) | independent test reference only (prophecy/tests/swisseph_test.js) |
+
+## Gold library additions (2026-12-11)
+
+| Work | Used for |
+|---|---|
+| B. Suryanarain Row, *Jatakachundrika* (Laghu Parashari), 1900 (public domain) | the raja yogas named for each ascendant (reading.js LAGNA_PAIRS, with BPHS 34.19-42); checked against the engine (audits/LAGHU_PARASHARI_COMPARISON.md) |
+| D. Pingree, *The Yavanajataka of Sphujidhvaja*, 1978 (in copyright: paraphrase only) | the oldest form of disputed rules (prophecy/rules/gold/yavanajataka.json); not used for predictions |
+| R. Santhanam, *Deva Keralam (Chandra Kala Nadi)*, 1992-2004 (in copyright) | surveyed and set aside (prophecy/rules/gold/chandra_kala_nadi.json) |

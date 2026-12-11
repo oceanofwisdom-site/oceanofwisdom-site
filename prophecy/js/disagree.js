@@ -14,6 +14,9 @@
     raja_yoga_forms: { title: 'Raja yoga: which links between the lords count', views: {
       phaladeepika: 'Phaladeepika (XV.30; XX.45–47): the lord of an angle and the lord of a trine form a raja yoga if they exchange signs, sit together, aspect each other fully, or stand in mutual angles (4th and 10th) or mutual trines (5th and 9th) from each other.',
       santhanam: 'Brihat Parashara Hora Shastra (34.11–12, in R. Santhanam’s translation): only an exchange of signs, sitting together in an angle or a trine, or a full mutual aspect.' } },
+    aquarius_venus_mars: { title: 'Aquarius ascendant: Venus with Mars', views: {
+      bphs: 'Brihat Parashara Hora Shastra (34.41–42): for Aquarius, Mars is a malefic and Venus the only planet that gives raja yoga, so the two together give none.',
+      laghu_parashari: 'Laghu Parashari (Jataka Chandrika, tr. B. Suryanarain Row, 1900, stanza 68): for Aquarius, Venus with Mars gives raja yoga.' } },
     gajakesari_jp_second_form: { title: 'Gaja Kesari yoga, second form', views: {
       all: 'Jataka Parijata (VII.116) read strictly: the Moon must be aspected by Venus, Jupiter and Mercury, all three.',
       any: 'A looser reading of the same verse: an aspect from any one of the three is enough.' } },
@@ -45,9 +48,9 @@
       ijcrme: 'Only the longer table of enmities (Core of Nadi), each counting fully.',
       rao_short: 'Only R.G. Rao’s short table (Essence of Nadi).' } }
   };
-  var ORDER = ['raja_yoga_forms', 'gajakesari_jp_second_form', 'node_aspects', 'node_own_signs', 'node_type', 'dasha_balance', 'ist_start', 'bombay_time', 'jaimini_co_lords', 'nadi_enmity'];
+  var ORDER = ['raja_yoga_forms', 'aquarius_venus_mars', 'gajakesari_jp_second_form', 'node_aspects', 'node_own_signs', 'node_type', 'dasha_balance', 'ist_start', 'bombay_time', 'jaimini_co_lords', 'nadi_enmity'];
   // The switch's possible values (decisions.json), here so the module needs no extra file.
-  var VALUES = { raja_yoga_forms: ['phaladeepika', 'santhanam'], gajakesari_jp_second_form: ['all', 'any'], node_aspects: ['7', '5_7_9_12'],
+  var VALUES = { raja_yoga_forms: ['phaladeepika', 'santhanam'], aquarius_venus_mars: ['bphs', 'laghu_parashari'], gajakesari_jp_second_form: ['all', 'any'], node_aspects: ['7', '5_7_9_12'],
     node_own_signs: ['aquarius_scorpio', 'virgo_pisces'], node_type: ['mean', 'true'], dasha_balance: ['time', 'arc'], ist_start: ['1906-01-01', '1906-07-01'],
     bombay_time: [true, false], jaimini_co_lords: [true, false], nadi_enmity: ['tiers', 'ijcrme', 'rao_short'] };
 
@@ -88,6 +91,8 @@
   function redignify(ch) { var c = Object.assign({}, ch); c.planets = ch.planets.map(function (p) { return Object.assign({}, p, { dignity: C.dignity(p.name, p.lon) }); }); return c; }
 
   var EFFECT = {
+    // Only an Aquarius ascendant can be touched; elsewhere the choice is left out of the panel.
+    aquarius: function (o, alt, k) { if (o.chart.ascendant.sign !== 10 || o.chart.ascendant.chandra) return null; return EFFECT.reading(o, alt, k); },
     reading: function (o, alt, k) {
       var b = withSwitch(k, alt, function () { return Rd.read(k === 'node_own_signs' ? redignify(o.chart) : o.chart, o.R, o.readOpts); });
       return readingDiff(o.rd, b);
@@ -156,7 +161,7 @@
       return out.length ? ['The Nadi reading would change. ' + out.join('; ') + '.'] : [];
     }
   };
-  var KIND = { raja_yoga_forms: 'reading', gajakesari_jp_second_form: 'reading', node_aspects: 'node_aspects', node_own_signs: 'node_own_signs', node_type: 'node_type',
+  var KIND = { raja_yoga_forms: 'reading', aquarius_venus_mars: 'aquarius', gajakesari_jp_second_form: 'reading', node_aspects: 'node_aspects', node_own_signs: 'node_own_signs', node_type: 'node_type',
     dasha_balance: 'dasha_balance', ist_start: 'clock', bombay_time: 'clock', jaimini_co_lords: 'jaimini_co_lords', nadi_enmity: 'nadi_enmity' };
 
   /* o: { chart, input, R, rd, jm, nd, gender, lagnaStable, level, now }
@@ -172,7 +177,7 @@
       var items = [], skip = false;
       others.forEach(function (alt) {
         var eff; try { eff = EFFECT[KIND[k]](o, alt, k); } catch (e) { eff = null; }
-        if (eff === null && KIND[k] === 'clock') { skip = true; return; }
+        if (eff === null && (KIND[k] === 'clock' || KIND[k] === 'aquarius')) { skip = true; return; }
         eff = eff || [];
         var same = !eff.length || eff.every(function (l) { return typeof l === 'string' && /nothing in the reading changes|same dates|comes out the same/.test(l); });
         items.push({ text: V.views[String(alt)], effect: eff, differs: !same });

@@ -281,6 +281,13 @@
         "santhanam": "BPHS 34.11-12 as Santhanam translates: exchange, both lords in an angle or a trine, full mutual aspect"
       }
     },
+    "aquarius_venus_mars": {
+      "value": "bphs",
+      "options": {
+        "bphs": "BPHS 34.41-42 (Santhanam): for Aquarius, Mars is a malefic and Venus the only raja-yoga planet, so Venus with Mars gives no raja yoga (owner's decision A, 2026-12-11)",
+        "laghu_parashari": "Laghu Parashari (Jataka Chandrika, Row 1900) st. 68: for Aquarius, Venus with Mars gives raja yoga"
+      }
+    },
     "gajakesari_jp_second_form": {
       "value": "all",
       "options": {

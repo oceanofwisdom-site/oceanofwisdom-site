@@ -39,10 +39,12 @@ Aquarius Venus; none for the other six. Laghu Parashari names the same single ra
 | Aquarius | Venus + Mars | raja yoga (st. 68) | Mars malefic; Venus the only raja-yoga planet (34.41-42) | no yoga | **the books disagree** |
 | Pisces | Jupiter + Mars | raja yoga (st. 70) | - | raja yoga | agree |
 
-## Proposed (owner to decide)
+## Decided (owner, 2026-12-11) - now in the engine (prophecy/js/reading.js LAGNA_PAIRS; tests in reading_test.js)
 
 1. Gemini: no raja yoga from Jupiter and Saturn together - both books say so. A fix.
 2. Cancer: Jupiter with Mars gives a raja yoga - Laghu Parashari says so, and BPHS's own verse for Cancer calls Jupiter
    auspicious; the general 6th-lord cancellation should not override the verse written for that ascendant. A fix.
-3. Aquarius: Venus with Mars - BPHS 34.41-42 (no; the current behaviour) or Laghu Parashari 68 (yes). A new dispute;
-   either way the other view goes under "Where the books disagree".
+3. Aquarius: Venus with Mars - BPHS 34.41-42 (no yoga), the owner's decision A; Laghu Parashari 68 (yes) is the
+   switch `aquarius_venus_mars` and is shown under "Where the books disagree" for Aquarius charts.
+
+After these: the named pairs agree 12 of 12 (Aquarius by BPHS).

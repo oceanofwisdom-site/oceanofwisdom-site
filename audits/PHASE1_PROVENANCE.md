@@ -51,6 +51,11 @@ see operator errors, so Phase 3 checks the logic of every condition, not only it
 - **Still differing (DISPUTED):** the raja yoga forms - Santhanam has both lords in an angle or trine and full aspect; the class notes have
   together in any sign and full or partial aspect. The engine follows Santhanam's translation.
 
+## 1n. Laghu Parashari and the gold library (owner, 2026-12-11)
+
+- Laghu Parashari (Row 1900) checked against the engine: yoga karakas 12/12; named raja-yoga pairs 9/12 before, 12/12 after the owner's decisions (Gemini Jupiter+Saturn none, Cancer Jupiter+Mars raja: fixes; Aquarius Venus+Mars by BPHS 34.41-42, decision A, with Laghu Parashari 68 as switch `aquarius_venus_mars`). New row `reading/raja_lagna_verses`.
+- Yavanajataka (Pingree 1978) chapters 10 and 22 paraphrased (prophecy/rules/gold/); they agree with the decisions on Sunapha and Kemadruma. Chandra Kala Nadi (Santhanam) surveyed and set aside (owner): its readings need the birth time to the nadiamsa.
+
 ## 1m. Core values; Jaimini threshold; book counts corrected (owner, 2026-12-11)
 
 - Core values: free knowledge, honesty, transparency (decisions.json `core_values`; About page).
@@ -243,11 +248,11 @@ questions beyond the translators' own notes are not assessed.
 
 | Status | Compiled rules (reading.json) | Rules in the code | Total |
 |---|---|---|---|
-| VERIFIED | 720 | 48 | 768 |
+| VERIFIED | 720 | 49 | 769 |
 | DISPUTED | 3 | 0 | 3 |
 | UNVERIFIED | 0 | 1 | 1 |
 | UNSOURCED | 19 | 20 | 39 |
-| **all** | **742** | **69** | **811** |
+| **all** | **742** | **70** | **812** |
 
 Of the VERIFIED compiled rules, 572 rest on the check made when the library was built (conditions read against the local text) and have
 not yet been re-shown passage by passage in an audit; Phase 3 shows each beside its source and demotes any that fail. The rest were

@@ -71,3 +71,4 @@ Copyright note: items uploaded to archive.org are not thereby out of copyright. 
 | Yavanajataka (Pingree 1978) | yes (oldest datable) | yes | yes: the oldest form of disputed rules | yes | rules yes | **gold for settling disputes**: ch. 10 supports the decisions on Sunapha (no nodes) and Kemadruma; ch. 22 bears on the ascetic yoga. Paraphrase begun (prophecy/rules/gold/yavanajataka.json) |
 | Chandra Kala Nadi (Santhanam) | yes | chart-specific | only its non-nadiamsa rules | yes | nadiamsa readings no (need birth time to the second) | **not gold as a whole** (prophecy/rules/gold/chandra_kala_nadi.json); its general rules may be |
 
+Owner's decisions (2026-12-11): Gemini and Cancer raja-yoga fixes made; Aquarius by BPHS (A); Chandra Kala Nadi set aside; everything that meets the core values added to the library and the public pages (Books at a Glance, Sources).

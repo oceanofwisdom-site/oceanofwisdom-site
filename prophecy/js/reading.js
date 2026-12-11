@@ -245,8 +245,21 @@
       var kl = uniq([1, 4, 7, 10].map(function (h) { return ctx.lordOf(h); })).filter(function (n) { return clean(n, [1, 4, 7, 10]); });
       var tl = uniq([1, 5, 9].map(function (h) { return ctx.lordOf(h); })).filter(function (n) { return clean(n, [1, 5, 9]); });
       var pairs = [], seen = [], lords = function (n) { return '(lord of the ' + ctx.owns(n).map(ord).join(' and ') + ')'; };
-      kl.forEach(function (a) { tl.forEach(function (b) {
-        if (a === b) return;
+      // The verses for each ascendant (BPHS 34.19-42, read beside Laghu Parashari, Row 1900, st. 41-71) decide over the
+      // general rule above where they name a pair (audits/LAGHU_PARASHARI_COMPARISON.md; owner, 2026-12-11):
+      // Gemini - Jupiter with Saturn gives no yoga, 'as for Aries' (BPHS 34.25-26; LP 46).
+      // Cancer - Jupiter with Mars gives raja yoga although Jupiter owns the 6th (BPHS 34.27-28 counts Jupiter auspicious; LP 50).
+      // Aquarius - Venus with Mars: BPHS 34.41-42 makes Mars a malefic and Venus the only raja-yoga planet (default, owner's
+      // decision A); switch aquarius_venus_mars 'laghu_parashari' gives the raja yoga of LP 68.
+      var LAGNA_PAIRS = { 2: { deny: [['Jupiter', 'Saturn']], src: 'BPHS 34.25–26; Laghu Parashari 46' },
+        3: { allow: [['Mars', 'Jupiter']], src: 'BPHS 34.27–28; Laghu Parashari 50' },
+        10: { allow: cfg('aquarius_venus_mars') === 'laghu_parashari' ? [['Mars', 'Venus']] : [], src: 'Laghu Parashari 68' } }[ctx.lag] || {};
+      var denied = function (a, b) { return (LAGNA_PAIRS.deny || []).some(function (d) { return (d[0] === a && d[1] === b) || (d[0] === b && d[1] === a); }); };
+      var cands = []; kl.forEach(function (a) { tl.forEach(function (b) { cands.push([a, b, false]); }); });
+      (LAGNA_PAIRS.allow || []).forEach(function (pr) { cands.push([pr[0], pr[1], true]); });
+      cands.forEach(function (cand) {
+        var a = cand[0], b = cand[1];
+        if (a === b || denied(a, b)) return;
         var hA = ctx.houseOf(a), together = ctx.sign(a) === ctx.sign(b);
         // switch raja_yoga_forms. Default 'phaladeepika' (owner's decision B): the five connections of Phaladeepika XV.30,
         // used for this yoga by XX.45-47 - exchange, together in any sign, mutual aspect, mutual angles (4th/10th, 90 deg)
@@ -259,8 +272,8 @@
           : (wide && has([4, 10], hd)) ? 'stand in mutual angles (4th and 10th from each other)'
           : (wide && has([5, 9], hd)) ? 'stand in mutual trines (5th and 9th from each other)' : null;
         var key = [a, b].sort().join('+');
-        if (rel && seen.indexOf(key) < 0) { seen.push(key); pairs.push(a + ' ' + lords(a) + ' and ' + b + ' ' + lords(b) + ' ' + rel + '.'); }
-      }); });
+        if (rel && seen.indexOf(key) < 0) { seen.push(key); pairs.push(a + ' ' + lords(a) + ' and ' + b + ' ' + lords(b) + ' ' + rel + (cand[2] ? ' (named for this ascendant: ' + LAGNA_PAIRS.src + ')' : '') + '.'); }
+      });
       tl.forEach(function (b) { if (ctx.lordOf(1) !== b && has([4, 7, 10], ctx.houseOf(b))) pairs.push(b + ', a trinal lord ' + lords(b) + ', is in the ' + ord(ctx.houseOf(b)) + ' house, an angle.'); });
       kl.forEach(function (a) { if (ctx.lordOf(1) !== a && has([5, 9], ctx.houseOf(a))) pairs.push(a + ', an angular lord ' + lords(a) + ', is in the ' + ord(ctx.houseOf(a)) + ' house, a trine.'); });
       // BPHS 34.16-17: Rahu and Ketu take the nature of the lord they join and the house they occupy; a node in an angle

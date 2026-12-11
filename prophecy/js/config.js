@@ -7,6 +7,7 @@
   'use strict';
   var C = {
     "raja_yoga_forms": "phaladeepika",
+    "aquarius_venus_mars": "bphs",
     "gajakesari_jp_second_form": "all",
     "node_aspects": "7",
     "node_own_signs": "aquarius_scorpio",

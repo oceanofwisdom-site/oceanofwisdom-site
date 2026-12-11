@@ -96,4 +96,19 @@ ok(tr.some(t => t.planet === 'Jupiter' && C.SIGNS[t.sign] === 'Cancer' && t.hous
   const jk = syd.periods.find(p => p.maha === 'Jupiter' && p.antar === 'Ketu');
   ok(jk && jk.verdict === 'mixed' && jk.why.some(w => w.dir === '−' && /sign of Venus, which is weak/.test(w.text)), 'Uttara Kalamrita VI: Ketu in a weak Venus\'s sign turns a good Jupiter-Ketu period mixed');
   ok(pal.periods.concat(syd.periods).every(p => (p.antar === 'Rahu' || p.antar === 'Ketu') || !p.why.some(w => /Uttara Kalamrita VI/.test(w.src || ''))), 'the sign-lord rule touches only Rahu and Ketu periods'); }
+// The verses for each ascendant decide over the general raja-yoga rule (BPHS 34.19-42 with Laghu Parashari, Row 1900;
+// audits/LAGHU_PARASHARI_COMPARISON.md). A made-up chart puts the pair together in the 2nd house.
+{ const K = require('../js/config.js');
+  const base = C.chart({ y: 1985, m: 6, d: 15, hh: 6, mi: 10, lat: 13.08, lon: 80.27, tz: 'Asia/Kolkata' });
+  const chartFor = (lag, a, b) => { const others = ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn', 'Rahu', 'Ketu'].filter(n => n !== a && n !== b);
+    const s = (lag + 1) % 12, place = { [a]: s, [b]: s }; let k = 5; others.forEach(n => { place[n] = (lag + k) % 12; k = (k + 1) % 12; if (k === 1) k = 2; });
+    return Object.assign({}, base, { ascendant: Object.assign({}, base.ascendant, { sign: lag, lon: lag * 30 + 10 }),
+      planets: base.planets.map(p => Object.assign({}, p, { sign: place[p.name], lon: place[p.name] * 30 + 12, house: ((place[p.name] - lag + 12) % 12) + 1, combust: false, retrograde: false, dignity: C.dignity(p.name, place[p.name] * 30 + 12) })) }); };
+  const raja = (lag, a, b) => new RegExp(a + ' \\(lord[^)]*\\) and ' + b + '|' + b + ' \\(lord[^)]*\\) and ' + a).test(Rd.read(chartFor(lag, a, b), R, { level: 'candid', lagnaStable: true, now }).yogas.filter(y => y.id === 'raja').map(y => y.why).join(' '));
+  ok(!raja(2, 'Jupiter', 'Saturn'), 'Gemini: Jupiter with Saturn gives no raja yoga, as for Aries (BPHS 34.25-26; Laghu Parashari 46)');
+  ok(raja(3, 'Mars', 'Jupiter'), 'Cancer: Jupiter with Mars gives raja yoga although Jupiter owns the 6th (BPHS 34.27-28; Laghu Parashari 50)');
+  ok(!raja(10, 'Mars', 'Venus'), "Aquarius: Venus with Mars gives no raja yoga by BPHS 34.41-42 (owner's decision A)");
+  const old = K.get('aquarius_venus_mars'); K.set('aquarius_venus_mars', 'laghu_parashari');
+  ok(raja(10, 'Mars', 'Venus'), 'Aquarius, switched to Laghu Parashari 68: Venus with Mars gives raja yoga'); K.set('aquarius_venus_mars', old);
+  ok(raja(4, 'Mars', 'Jupiter') && !raja(0, 'Jupiter', 'Saturn') && raja(11, 'Jupiter', 'Mars'), 'Leo, Aries and Pisces stay as the general rule gives them (agreeing with Laghu Parashari)'); }
 console.log(fails ? fails + ' FAILED' : 'ALL PASSED'); process.exit(fails ? 1 : 0);
