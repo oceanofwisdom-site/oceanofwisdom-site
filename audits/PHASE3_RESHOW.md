@@ -22,7 +22,8 @@ expected and are not faults; an addition not in the verse, or a dropped conditio
 | Maha dasha results and general rules | 10 | BPHS 47.2-89 | 6 | 4 | 0 | 2026-12-11 |
 | Illness tendencies by planet | 9 | Phaladeepika XIV.2-9 | 8 | 1 | 0 | 2026-12-11 |
 | Remedies (opt-in only) | 9 | BPHS 84.3-24 | 9 | 0 | 0 | 2026-12-11 |
-| Still to do (yogas, life questions, match, KP, karma, Nadi) | 51 | various | | | | |
+| Yogas | 16 | BPHS 36, 37, 39, 41, 75; Phaladeepika VI, VII; Brihat Jataka XI | 10 | 6 | 0 | 2026-12-11 |
+| Still to do (life questions, match, KP, karma, Nadi) | 35 | various | | | | |
 
 ## Fixed in group 1 (BPHS 24)
 
@@ -108,3 +109,12 @@ The Sun's 'loss of reputation' looked unsourced in the OCR of one copy; the clea
   the owner's rule forbids. None of them reached the engine's data, but the notes now say 'never predicted'.
 
 The remedies match BPHS 84 on all nine planets.
+
+## Fixed in group 9 (yogas)
+
+- Pancha Mahapurusha: the five conditions match BPHS 75.1-2, but the meanings come from 75.3-22 and Phaladeepika
+  VI.2-4, so the sources now name those verses. Sasa's 'persistence, organisation' is in neither text - now 'authority
+  over people, strength, good helpers'. Malavya's 'happy relationships' was wider than the verse - now 'happiness from
+  spouse and children', with comforts, wealth and vehicles.
+- Yavana raja yoga: Brihat Jataka XI.1 names exalted malefics; the engine also counts benefics on Iyer's note (a), and
+  the source and condition now say so.

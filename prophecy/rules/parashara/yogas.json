@@ -261,7 +261,7 @@
       "id": "ruchaka",
       "name": "Ruchaka (Pancha Mahapurusha)",
       "status": "text-verified",
-      "source": "BPHS 75.1–2",
+      "source": "BPHS 75.1–22; Phaladeepika VI.1–4",
       "condition": "Mars in its own sign or exaltation, in an angle from the lagna",
       "meaning": "courage, energy, victory over rivals",
       "areas": [
@@ -273,7 +273,7 @@
       "id": "bhadra",
       "name": "Bhadra (Pancha Mahapurusha)",
       "status": "text-verified",
-      "source": "BPHS 75.1–2",
+      "source": "BPHS 75.1–22; Phaladeepika VI.1–4",
       "condition": "Mercury in its own sign or exaltation, in an angle from the lagna",
       "meaning": "intelligence, eloquence, learning",
       "areas": [
@@ -285,7 +285,7 @@
       "id": "hamsa",
       "name": "Hamsa (Pancha Mahapurusha)",
       "status": "text-verified",
-      "source": "BPHS 75.1–2",
+      "source": "BPHS 75.1–22; Phaladeepika VI.1–4",
       "condition": "Jupiter in its own sign or exaltation, in an angle from the lagna",
       "meaning": "wisdom, respect, righteousness",
       "areas": [
@@ -298,9 +298,9 @@
       "id": "malavya",
       "name": "Malavya (Pancha Mahapurusha)",
       "status": "text-verified",
-      "source": "BPHS 75.1–2",
+      "source": "BPHS 75.1–22; Phaladeepika VI.1–4",
       "condition": "Venus in its own sign or exaltation, in an angle from the lagna",
-      "meaning": "comforts, refinement, happy relationships",
+      "meaning": "comforts, wealth and vehicles, refinement, happiness from spouse and children",
       "areas": [
         "relationships",
         "comforts"
@@ -310,9 +310,9 @@
       "id": "sasa",
       "name": "Sasa (Pancha Mahapurusha)",
       "status": "text-verified",
-      "source": "BPHS 75.1–2",
+      "source": "BPHS 75.1–22; Phaladeepika VI.1–4",
       "condition": "Saturn in its own sign or exaltation, in an angle from the lagna",
-      "meaning": "authority over people, persistence, organisation",
+      "meaning": "authority over people, strength, good helpers",
       "areas": [
         "career",
         "authority"
@@ -529,8 +529,8 @@
       "id": "yavana_raja",
       "name": "Raja yogas of the Yavanas (exaltation-based)",
       "status": "text-verified",
-      "source": "Brihat Jataka (Iyer 1885) XI.1–2",
-      "condition": "Three or more planets in their exaltation signs (benefics: a good ruler; malefics: a harsh one); or any of Mars, Saturn, the Sun and Jupiter exalted and rising in the lagna with others exalted, or with the Moon in Cancer.",
+      "source": "Brihat Jataka (Iyer 1885) XI.1–2, with Iyer's note (a) to XI.1",
+      "condition": "Three or more planets in their exaltation signs (the verse names malefics: a harsh ruler; Iyer's note adds benefics: a good ruler); or any of Mars, Saturn, the Sun and Jupiter exalted and rising in the lagna with others exalted, or with the Moon in Cancer.",
       "meaning": "rise to power and wealth (Jeevasarma: wealth and power without rulership)",
       "areas": [
         "status",
