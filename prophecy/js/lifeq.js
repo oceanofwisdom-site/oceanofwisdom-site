@@ -89,7 +89,8 @@
   };
   Ctx.prototype.jcd = function (ms, ev) {
     if (!this.J) return null;
-    var p = Jm.periodAt(this.J, ms); if (!p) return false;
+    // K.N. Rao's parameters run on his own chara dasha: no exaltation year (owner's decision C, 2026-12-11).
+    var p = Jm.periodAt({ chara: this.J.charaRao || this.J.chara }, ms); if (!p) return false;
     var sp = S(ev); if (!sp.jkar) return null;
     if (sp.ev === 'marriage') {
       // K.N. Rao's team, parameter 2: the chara ANTARDASHA sign connects - by the 1-7 axis or Jaimini (sign) aspect - with

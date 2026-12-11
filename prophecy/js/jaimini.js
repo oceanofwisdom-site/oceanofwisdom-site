@@ -40,31 +40,33 @@
     return out;
   }
   function count(frm, to, forward) { return (forward ? mod(to - frm, 12) : mod(frm - to, 12)) + 1; }
-  function yearsTo(sign, lord, pos) {
+  // plain: K.N. Rao's way ('I neither add one extra year for exalted planet nor deduct one extra for debilitated'), used
+  // only where his own parameters are applied (lifeq.js); otherwise BPHS 46.166's +1 / -1 (owner's decision C, 2026-12-11).
+  function yearsTo(sign, lord, pos, plain) {
     var ls = signOf(pos[lord]);
     if (ls === sign) return 12;
     var y = count(sign, ls, has(OJA, sign)) - 1;
-    if (C.EXALT[lord]) { if (ls === C.EXALT[lord][0]) y += 1; else if (ls === mod(C.EXALT[lord][0] + 6, 12)) y -= 1; }
+    if (!plain && C.EXALT[lord]) { if (ls === C.EXALT[lord][0]) y += 1; else if (ls === mod(C.EXALT[lord][0] + 6, 12)) y -= 1; }
     return Math.max(1, Math.min(12, y));
   }
   function signStrength(s) { return [1, 2, 3][modality(s)]; }   // dual > fixed > movable
-  function dashaYears(sign, pos, ak) {
+  function dashaYears(sign, pos, ak, plain) {
     var lord = C.SIGN_LORD[sign];
-    if (!CO_LORD[sign] || cfg('jaimini_co_lords') === false) return yearsTo(sign, lord, pos);   // switch jaimini_co_lords
+    if (!CO_LORD[sign] || cfg('jaimini_co_lords') === false) return yearsTo(sign, lord, pos, plain);   // switch jaimini_co_lords
     var co = CO_LORD[sign], inOwn = [lord, co].filter(function (p) { return signOf(pos[p]) === sign; });
     if (inOwn.length === 2) return 12;
-    if (inOwn.length === 1) return yearsTo(sign, inOwn[0] === lord ? co : lord, pos);
-    if (lord === ak) return yearsTo(sign, lord, pos);
+    if (inOwn.length === 1) return yearsTo(sign, inOwn[0] === lord ? co : lord, pos, plain);
+    if (lord === ak) return yearsTo(sign, lord, pos, plain);
     var w = {}; [lord, co].forEach(function (p) { w[p] = Object.keys(pos).filter(function (q) { return q !== p && signOf(pos[q]) === signOf(pos[p]); }).length; });
-    if (w[lord] !== w[co]) return yearsTo(sign, w[lord] > w[co] ? lord : co, pos);
+    if (w[lord] !== w[co]) return yearsTo(sign, w[lord] > w[co] ? lord : co, pos, plain);
     var st = {}; [lord, co].forEach(function (p) { st[p] = signStrength(signOf(pos[p])); });
-    if (st[lord] !== st[co]) return yearsTo(sign, st[lord] > st[co] ? lord : co, pos);
-    return Math.max(yearsTo(sign, lord, pos), yearsTo(sign, co, pos));
+    if (st[lord] !== st[co]) return yearsTo(sign, st[lord] > st[co] ? lord : co, pos, plain);
+    return Math.max(yearsTo(sign, lord, pos, plain), yearsTo(sign, co, pos, plain));
   }
-  function charaDasha(birthMs, lagna, pos, untilYears) {
+  function charaDasha(birthMs, lagna, pos, untilYears, plain) {
     var ak = karakas(pos).AK, forward = has(OJA, mod(lagna + 8, 12)), rows = [], t = birthMs, k = 0;
     while (t - birthMs < (untilYears || 100) * CIVIL_YEAR) {
-      var s = mod(lagna + (forward ? k : -k), 12), yrs = dashaYears(s, pos, ak), subFwd = has(OJA, mod(s + 8, 12)), sub = yrs * YEAR / 12, antar = [];
+      var s = mod(lagna + (forward ? k : -k), 12), yrs = dashaYears(s, pos, ak, plain), subFwd = has(OJA, mod(s + 8, 12)), sub = yrs * YEAR / 12, antar = [];
       for (var j = 0; j < 12; j++) antar.push({ sign: mod(s + (subFwd ? 1 + j : -(1 + j)), 12), start: t + j * sub, end: t + (j + 1) * sub });
       rows.push({ sign: s, years: yrs, start: t, end: t + yrs * YEAR, antar: antar });
       t += yrs * YEAR; k++;
@@ -88,7 +90,9 @@
     var inSign = function (s) { return C.GRAHAS.filter(function (n) { return sign[n] === s; }); };
     var dig = {}; chart.planets.forEach(function (p) { dig[p.name] = p.dignity; });
     return { pos: pos, sign: sign, lagna: lag, karakas: k, karakamsa: kk, al: al, ul: ul, benefic: benefic, inSign: inSign, dig: dig,
-      chara: charaDasha(chart.utcMs, lag, pos, 100) };
+      chara: charaDasha(chart.utcMs, lag, pos, 100),
+      // K.N. Rao's chara dasha (no exaltation year), for his parameters only
+      charaRao: charaDasha(chart.utcMs, lag, pos, 100, true) };
   }
 
   /* ---------- A chara dasha sign's results (BPHS 50 as summarised by Murthy) ---------- */
