@@ -51,6 +51,10 @@ see operator errors, so Phase 3 checks the logic of every condition, not only it
 - **Still differing (DISPUTED):** the raja yoga forms - Santhanam has both lords in an angle or trine and full aspect; the class notes have
   together in any sign and full or partial aspect. The engine follows Santhanam's translation.
 
+## 1o. Renunciation yoga settled (owner, 2026-12-11)
+
+- Strength required, by BPHS 79.2-3, Brihat Jataka XV.1 and Yavanajataka 22 (the oldest); Phaladeepika XXVII.2's view (four in one house alone) is stated in the reading. Row `life2/ascetic_four_planets` DISPUTED -> VERIFIED.
+
 ## 1n. Laghu Parashari and the gold library (owner, 2026-12-11)
 
 - Laghu Parashari (Row 1900) checked against the engine: yoga karakas 12/12; named raja-yoga pairs 9/12 before, 12/12 after the owner's decisions (Gemini Jupiter+Saturn none, Cancer Jupiter+Mars raja: fixes; Aquarius Venus+Mars by BPHS 34.41-42, decision A, with Laghu Parashari 68 as switch `aquarius_venus_mars`). New row `reading/raja_lagna_verses`.
@@ -248,8 +252,8 @@ questions beyond the translators' own notes are not assessed.
 
 | Status | Compiled rules (reading.json) | Rules in the code | Total |
 |---|---|---|---|
-| VERIFIED | 720 | 49 | 769 |
-| DISPUTED | 3 | 0 | 3 |
+| VERIFIED | 721 | 49 | 770 |
+| DISPUTED | 2 | 0 | 2 |
 | UNVERIFIED | 0 | 1 | 1 |
 | UNSOURCED | 19 | 20 | 39 |
 | **all** | **742** | **70** | **812** |

@@ -294,18 +294,19 @@
       var counts = {}; C.GRAHAS.forEach(function (p) { if (p !== 'Rahu' && p !== 'Ketu') counts[k.sign[p]] = (counts[k.sign[p]] || 0) + 1; });
       var grp = Object.keys(counts).filter(function (s) { return counts[s] >= 4; })[0];
       if (grp !== undefined) {
-        // The texts differ: Phaladeepika XXVII.2 asks only for four or more planets in one house; Brihat Jataka XV.1
-        // asks that they be powerful (Iyer's note: with none powerful there is no such yoga), strength being
-        // Varahamihira's own (Brihat Jataka II.19-21, bjStrength below). Both are shown. The texts' ascetic orders
-        // are not named: the owner's rule is no religion predictions.
+        // Strength required (owner, 2026-12-11, by the core values): BPHS 79.2-3 ('four or more planets possessed of
+        // strength'), Brihat Jataka XV.1 ('powerful'; Iyer: with none powerful there is no such yoga) and the oldest text,
+        // Yavanajataka 22.1-2 (initiations as many as the strong planets) agree; only Phaladeepika XXVII.2 asks for four in
+        // one house alone, and its view is still stated. Strength is Varahamihira's own (Brihat Jataka II.19-21,
+        // bjStrength below). The texts' ascetic orders are not named: the owner's rule is no religion predictions.
         var B = bjStrength(k), group = SEVEN.filter(function (p) { return k.sign[p] === +grp; });
         var powerful = group.filter(function (p) { return B[p].powerful; });
         var top = group.slice().sort(function (a, b) { return B[b].count - B[a].count || NAISARGIKA.indexOf(a) - NAISARGIKA.indexOf(b); })[0];
-        sc += powerful.length ? 2 : 1;
-        var t = 'four or more planets in one sign (' + group.join(', ') + '): a strong inner calling (Phaladeepika XXVII.2). Brihat Jataka XV.1 asks that they be powerful by its own measures of strength (II.19-21): ';
-        if (!powerful.length) t += 'none is, so by that text the yoga does not form';
+        if (powerful.length) sc += 2;
+        var t = 'four or more planets in one sign (' + group.join(', ') + '). BPHS 79.2-3, Brihat Jataka XV.1 and the oldest text, Yavanajataka 22, make this a yoga of renunciation only when the planets are strong (measured here by Brihat Jataka II.19-21): ';
+        if (!powerful.length) t += 'none of them is, so by these books the yoga does not form. Phaladeepika XXVII.2 alone counts four planets in one sign without strength, as a strong inner calling';
         else {
-          t += powerful.join(', ') + (powerful.length > 1 ? ' are' : ' is') + ', so both texts agree; the strongest is ' + top + ' (' + B[top].kinds.join(', ') + ')';
+          t += powerful.join(', ') + (powerful.length > 1 ? ' are' : ' is') + ', so the yoga forms (Phaladeepika XXVII.2 agrees); the strongest is ' + top + ' (' + B[top].kinds.join(', ') + ')';
           var war = (k.ch.wars || C.planetaryWars(k.ch.planets)).filter(function (w) { return w.loser === top; })[0];
           var seen = SEVEN.some(function (p) { return p !== top && k.aspects(p, k.sign[top]); });
           if (k.P[top].combust) t += '. But ' + top + ' is combust: reverence for the renunciate path without taking it up (Brihat Jataka XV.2)';

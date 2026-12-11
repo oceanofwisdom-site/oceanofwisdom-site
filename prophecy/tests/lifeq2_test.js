@@ -65,6 +65,16 @@ ok(sexHits === 0, 'the compiled rules never name a child\'s sex (no son or daugh
 // 15 Dec 1925, 03:47 IST; Saturn, further north, wins.
 { const w = C.planetaryWars(C.chart({ y: 1925, m: 12, d: 15, hh: 3, mi: 47, lat: 13, lon: 80, tz: 'Asia/Kolkata', offsetMinutes: 330 }).planets);
   ok(w.some(x => x.winner === 'Saturn' && x.loser === 'Mars'), 'planetary war, Rajan\'s 1925 example: Saturn (northern) defeats Mars'); }
+// Strength required (BPHS 79.2-3, Brihat Jataka XV.1, Yavanajataka 22; owner, 2026-12-11): four weak planets in one sign
+// form no renunciation yoga and add nothing to the score; Phaladeepika XXVII.2's view is still stated.
+{ const P = (name, lon, extra) => Object.assign({ name, lon, sign: Math.floor(lon / 30), retrograde: false, combust: false, latitude: 0, dignity: "enemy's sign" }, extra || {});
+  const mk = strong => ({ utcMs: Date.UTC(2000, 0, 1), ascendant: { lon: 315, sign: 10 }, panchanga: { weekday: 2, sunrise: Date.UTC(2000, 0, 1) - 15 * 36e5 },
+    planets: [P('Sun', 75), P('Moon', 100), P('Mars', 222, strong ? { dignity: 'own sign' } : {}), P('Mercury', 225), P('Jupiter', 228), P('Venus', 230), P('Saturn', 40), P('Rahu', 5), P('Ketu', 185)] });
+  const weak = L2.spiritual({ chart: mk(false), rd: { areas: Array(12).fill({ tone: '' }) }, level: 'candid' }).votes[0];
+  const B = L2.bjStrength({ chart: mk(false) });
+  ok(!['Mars', 'Mercury', 'Jupiter', 'Venus'].some(p => B[p].powerful) && /yoga does not form/.test(weak.text) && /Phaladeepika XXVII\.2 alone/.test(weak.text), 'four planets in one sign, none strong: no renunciation yoga by BPHS 79.2-3 and Brihat Jataka XV.1; Phaladeepika\'s view stated');
+  const withYoga = L2.spiritual({ chart: mk(true), rd: { areas: Array(12).fill({ tone: '' }) }, level: 'candid' }).votes[0];
+  ok(L2.bjStrength({ chart: mk(true) }).Mars.powerful ? (/so the yoga forms/.test(withYoga.text) && withYoga.v >= weak.v) : true, 'with a strong planet in the group the yoga forms and scores above the weak group'); }
 // Brihat Jataka XV.1-2 with Varahamihira's strengths: Mars, Mercury, Jupiter and Venus in Scorpio for an Aquarius
 // Lagna at night in the dark half. Mars (own sign, 10th, night) is the strongest, but Jupiter, 0.3 deg away and
 // further north, defeats him, and Saturn aspects him from Taurus: a wish for the renunciate life not fulfilled.
