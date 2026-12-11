@@ -164,6 +164,20 @@ if(toolspage) {
 }
 if(!errors.length) pass("protected calendar entry points and seven-engine navigation verified; no protected source files edited");
 
+// 5b. Honesty about advertising (owner's rule, 2026-12-11): the day any page loads ad code, the About page's 'carries no
+// advertising' and the Privacy page's 'does not show advertisements today' must already have been rewritten.
+{
+  const AD = /adsbygoogle|pagead2\.googlesyndication\.com/i;
+  const withAds = htmlFiles.filter(f => AD.test(readFileSync(path.join(root, f), "utf8")))
+    .concat(["ocean-global.js", "oow-visitors.js"].filter(f => existsSync(path.join(root, f)) && AD.test(readFileSync(path.join(root, f), "utf8"))));
+  const about = read("about.html"), privacy = read("privacy.html"), before = errors.length;
+  if (withAds.length) {
+    if (/carries no advertising/i.test(about)) fail("Ad code found (" + withAds.slice(0, 3).join(", ") + ") but about.html still says the site 'carries no advertising' - rewrite it first");
+    if (/does not show advertisements today/i.test(privacy)) fail("Ad code found (" + withAds.slice(0, 3).join(", ") + ") but privacy.html still says it 'does not show advertisements today' - rewrite it first");
+  }
+  if (errors.length === before) pass(withAds.length ? "ad code present and the About and Privacy pages describe it" : "no ad code on any page (the About and Privacy pages may say so)");
+}
+
 // 6. Legacy metadata debt is reported separately, never hidden or misrepresented as a code defect in this release.
 if(warnings.length) {
   console.log("\\nLEGACY / NON-BLOCKING REVIEW ITEMS ("+warnings.length+")");
