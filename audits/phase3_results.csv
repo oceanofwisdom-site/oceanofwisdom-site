@@ -469,3 +469,15 @@ moon/Sagittarius,Brihat Jataka (Iyer 1885) XVII.9,CONFIRMED,"paraphrase matches;
 moon/Capricorn,Brihat Jataka (Iyer 1885) XVII.10,CONFIRMED,"paraphrase matches; character, sexual and fidelity verdicts omitted by the site's rules where the verse has them"
 moon/Aquarius,Brihat Jataka (Iyer 1885) XVII.11,CONFIRMED,"paraphrase matches; character, sexual and fidelity verdicts omitted by the site's rules where the verse has them"
 moon/Pisces,Brihat Jataka (Iyer 1885) XVII.12,CONFIRMED,"paraphrase matches; character, sexual and fidelity verdicts omitted by the site's rules where the verse has them"
+lagna/Aries,Phaladeepika (Sastri 1937) IX.1,FIXED,"'afraid of water' was missing from the text, though the file's note said it was kept as a trait (it sat, unused, in the illness list) - now in the text"
+lagna/Taurus,Phaladeepika (Sastri 1937) IX.2,CONFIRMED,paraphrase matches; character and sexual verdicts omitted by the site's rules where the verse has them
+lagna/Gemini,Phaladeepika (Sastri 1937) IX.3,CONFIRMED,paraphrase matches; character and sexual verdicts omitted by the site's rules where the verse has them
+lagna/Cancer,Phaladeepika (Sastri 1937) IX.4,CONFIRMED,matches; 'very few sons' is shown as 'few children' by the site's rule; 'henpecked' and 'crooked in his views' omitted as verdicts
+lagna/Leo,Phaladeepika (Sastri 1937) IX.5,CONFIRMED,paraphrase matches; character and sexual verdicts omitted by the site's rules where the verse has them
+lagna/Virgo,Phaladeepika (Sastri 1937) IX.6,CONFIRMED,paraphrase matches; character and sexual verdicts omitted by the site's rules where the verse has them
+lagna/Libra,Phaladeepika (Sastri 1937) IX.7,FIXED,"'slender build' dropped the verse's 'frail' - now 'a lean, frail build'"
+lagna/Scorpio,Phaladeepika (Sastri 1937) IX.8,CONFIRMED,paraphrase matches; character and sexual verdicts omitted by the site's rules where the verse has them
+lagna/Sagittarius,Phaladeepika (Sastri 1937) IX.9,CONFIRMED,paraphrase matches; character and sexual verdicts omitted by the site's rules where the verse has them
+lagna/Capricorn,Phaladeepika (Sastri 1937) IX.10,FIXED,'at times slow to act' softened the verse's 'indolent' with an added 'at times' - now 'slow to act'
+lagna/Aquarius,Phaladeepika (Sastri 1937) IX.11,CONFIRMED,paraphrase matches; character and sexual verdicts omitted by the site's rules where the verse has them
+lagna/Pisces,Phaladeepika (Sastri 1937) IX.12,CONFIRMED,paraphrase matches; character and sexual verdicts omitted by the site's rules where the verse has them

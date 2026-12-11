@@ -5,10 +5,8 @@
   "use": "Background layer: 'Your nature' and appearance. Needs the birth time.",
   "signs": {
     "Aries": {
-      "description": "round eyes; weak knees; spare eater; always on the move; restless",
-      "illness": [
-        "water"
-      ],
+      "description": "round eyes; weak knees; spare eater; always on the move; restless; afraid of water",
+      "illness": [],
       "character_verdict_omitted": true
     },
     "Taurus": {
@@ -37,7 +35,7 @@
       "character_verdict_omitted": true
     },
     "Libra": {
-      "description": "slender build; few children; devout; travels; two names; tall; skilled in trade; brave; fair in argument",
+      "description": "a lean, frail build; few children; devout; travels; two names; tall; skilled in trade; brave; fair in argument",
       "illness": [],
       "character_verdict_omitted": true
     },
@@ -53,7 +51,7 @@
       "illness": []
     },
     "Capricorn": {
-      "description": "weak lower limbs; great strength and courage; finishes what is begun; fortunate; always on the move; at times slow to act",
+      "description": "weak lower limbs; great strength and courage; finishes what is begun; fortunate; always on the move; slow to act",
       "illness": [
         "wind disorders"
       ],

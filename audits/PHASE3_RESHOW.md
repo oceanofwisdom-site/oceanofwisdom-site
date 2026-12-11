@@ -17,7 +17,8 @@ expected and are not faults; an addition not in the verse, or a dropped conditio
 | Sub-period results | 81 | BPHS 47-56 | - | - | - | already re-checked in audit follow-up 4 (2026-12-09) |
 | Sub-sub-period results | 81 | BPHS 61.2-82 | 78 | 3 | 0 | 2026-12-11 |
 | The Moon in nakshatras and signs | 37 | Brihat Jataka (Iyer 1885) XVI.1-14, XVII.2-12 | 33 | 4 | 0 | 2026-12-11 |
-| Still to do (yogas, Lagna signs, functional roles, life questions, illness, remedies, maha, match, KP, Nadi) | 103 | various | | | | |
+| The rising sign (Lagna) | 12 | Phaladeepika IX.1-12 | 9 | 3 | 0 | 2026-12-11 |
+| Still to do (yogas, functional roles, life questions, illness, remedies, maha, match, KP, Nadi) | 91 | various | | | | |
 
 ## Fixed in group 1 (BPHS 24)
 
@@ -73,3 +74,11 @@ either sex, and the build applies the rule everywhere. Only where a verse sets s
 prediction of a child's sex, and then it is dropped (as the build already does for 'daughters more than sons').
 
 A check now scans all the compiled rules, not only the coming-months texts, for imprisonment and for sons or daughters.
+
+## Fixed in group 6 (Phaladeepika IX)
+
+- Aries: 'afraid of water' was missing from the text, though the rule file's note said it was kept as a trait - now shown.
+- Libra: 'slender build' dropped the verse's 'frail' - now 'a lean, frail build'.
+- Capricorn: 'at times slow to act' softened 'indolent' with an added 'at times' - now 'slow to act'.
+
+Cancer's 'very few sons' is shown as 'few children' by the library's rule (see group 5).
