@@ -204,8 +204,9 @@ if(!document.body.hasAttribute('data-oow-no-footer')){
     if(!text){form.hidden=true;say('Thank you for your answer.');return;}
     if(form.querySelector('.oow-fb-hp').value){form.hidden=true;say('Thank you.');return;}
     btn.disabled=true;btn.textContent='Sending…';
-    fetch('https://formsubmit.co/ajax/94df43e924d08502bbdac41b236745a9',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
-      body:JSON.stringify({_subject:'Page feedback: '+(document.title||p),_template:'table',_captcha:'false',page:p,useful:vote==='up'?'Yes':'Not really',message:text.slice(0,500)})})
+    // Sent as ordinary form fields, like the contact form: a 'simple' request, so browsers send it without a CORS preflight.
+    var fd=new URLSearchParams({_subject:'Page feedback: '+(document.title||p),_template:'table',_captcha:'false',page:p,useful:vote==='up'?'Yes':'Not really',message:text.slice(0,500)});
+    fetch('https://formsubmit.co/ajax/94df43e924d08502bbdac41b236745a9',{method:'POST',headers:{'Accept':'application/json'},body:fd})
     .then(function(r){return r.json().catch(function(){return {};}).then(function(d){
       if(r.ok&&d&&(d.success===true||d.success==='true')){form.hidden=true;say('Thank you — your note has reached Prashob.');}
       else throw new Error('send failed');});})

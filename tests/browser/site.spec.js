@@ -223,8 +223,9 @@ test('"Was this useful?" box: vote, optional note, success only on FormSubmit su
   const sent = [];
   let reply = { success: 'true' };
   await page.route('https://formsubmit.co/**', async route => {
-    sent.push(route.request().postDataJSON());
-    await route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(reply) });
+    if (route.request().method() === 'OPTIONS') { sent.push('preflight'); return route.fulfill({ status: 204, headers: { 'Access-Control-Allow-Origin': '*' } }); }
+    sent.push(Object.fromEntries(new URLSearchParams(route.request().postData() || '')));
+    await route.fulfill({ status: 200, contentType: 'application/json', headers: { 'Access-Control-Allow-Origin': '*' }, body: JSON.stringify(reply) });
   });
   await page.goto('/who-am-i.html');
   const box = page.locator('aside.oow-feedback');
@@ -246,7 +247,7 @@ test('"Was this useful?" box: vote, optional note, success only on FormSubmit su
   reply = { success: 'true' };
   await box.getByRole('button', { name: 'Send' }).click();
   await expect(box.locator('.oow-fb-done')).toContainText('reached Prashob');
-  expect(sent.length).toBe(2);
+  expect(sent.length, 'two plain posts and no CORS preflight').toBe(2);
   expect(sent[1]).toMatchObject({ page: '/who-am-i.html', useful: 'Yes', message: 'A clear page, thank you.' });
   expect(Object.keys(sent[1]).sort()).toEqual(['_captcha', '_subject', '_template', 'message', 'page', 'useful']);
   // Coming back: the question is not asked again.
