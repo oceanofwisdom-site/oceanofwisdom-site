@@ -13,8 +13,8 @@ expected and are not faults; an addition not in the verse, or a dropped conditio
 |---|---|---|---|---|---|---|
 | House lord in a house | 143 | BPHS 24.1-144 | 138 | 5 | 0 | 2026-12-11 |
 | Planet in a house | 108 | Phaladeepika VIII.1-33 | 103 | 5 | 0 | 2026-12-11 |
-| Transit results by house | 96 | Phaladeepika XXVI | | | | |
-| Sub-period results | 81 | BPHS 47-56 | | | | |
+| Transit results by house | 96 | Phaladeepika XXVI.9-24 | 95 | 1 | 0 | 2026-12-11 |
+| Sub-period results | 81 | BPHS 47-56 | - | - | - | already re-checked in audit follow-up 4 (2026-12-09) |
 | Sub-sub-period results | 81 | BPHS | | | | |
 | Others (nakshatras, signs, yogas, match, KP, Nadi) | ~63 | various | | | | |
 
@@ -37,4 +37,8 @@ wording is right: the owner's rule is that houses of people are never read as lo
 - Mars in the 2nd: 'come with difficulty' for 'devoid of learning and wealth' - now 'little learning or money'.
 - Rahu in the 2nd: 'guarded in speech' for 'dubious or insincere in speech' - now 'speech not always sincere'.
 - Rahu in the 6th: 'do not prevail' was added - removed; now 'troubled by rivals'.
+
+## Fixed in group 3 (Phaladeepika XXVI)
+
+- Saturn transiting the 8th: 'losses in children, livestock, friends and money' read people as loss, against the owner's rule (and Saturn in the 5th already leaves children out) - now 'losses in money and livestock; illness' (the verse also names disease). The Moon's, Mercury's, Venus's and Rahu's twelve-house lists match the verse word for word.
 
