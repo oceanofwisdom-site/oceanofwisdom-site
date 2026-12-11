@@ -51,6 +51,10 @@ see operator errors, so Phase 3 checks the logic of every condition, not only it
 - **Still differing (DISPUTED):** the raja yoga forms - Santhanam has both lords in an angle or trine and full aspect; the class notes have
   together in any sign and full or partial aspect. The engine follows Santhanam's translation.
 
+## 1i. Seven chara karakas settled (owner decision A, 2026-12-11)
+
+- Sun to Saturn, no Rahu: BPHS 32.1-2's first statement; Jaimini Sutra 1.1.11 ('saptanam ashtanam va') allows seven or eight; Suryanarain Rao and Raman read Rahu as filling only a tie (Raman: 'more reasonable', 'hardly occurs'); K.N. Rao uses seven only. Santhanam's example uses eight. Row `jaimini/karakas` DISPUTED -> VERIFIED.
+
 ## 1h. Dasha balance by time settled (owner decision A, 2026-12-11); Hyderabad clock note
 
 - BPHS 46.16 (Sanskrit): dasha length x bhayata / bhabhoga - the Moon's elapsed and whole stay in the nakshatra, in ghatikas (Santhanam's example 58/15 of 59/31 ghatis). Santhanam's note calls the arc (longitude) method a simpler one of modern researchers. Row `calc/vimshottari_balance` DISPUTED -> VERIFIED.
@@ -221,8 +225,8 @@ questions beyond the translators' own notes are not assessed.
 
 | Status | Compiled rules (reading.json) | Rules in the code | Total |
 |---|---|---|---|
-| VERIFIED | 718 | 43 | 761 |
-| DISPUTED | 5 | 5 | 10 |
+| VERIFIED | 718 | 44 | 762 |
+| DISPUTED | 5 | 4 | 9 |
 | UNVERIFIED | 0 | 1 | 1 |
 | UNSOURCED | 19 | 20 | 39 |
 | **all** | **742** | **69** | **811** |

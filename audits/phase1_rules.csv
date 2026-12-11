@@ -779,7 +779,7 @@ kp/placidus,prophecy/js/kp.js:24,Placidus cusps,KP Vol. I (Raphael's tables),VER
 kp/sub_lords,prophecy/js/kp.js:52,star lord and sub lord by Vimshottari proportions,KP Vol. I,VERIFIED,library build; side by side in Phase 3,
 kp/significators,prophecy/js/kp.js:100,significator levels,KP Reader III,VERIFIED,library build; side by side in Phase 3,
 kp/ruling_planets,prophecy/js/kp.js:198,ruling planets,KP Reader VI,VERIFIED,library build; side by side in Phase 3,
-jaimini/karakas,prophecy/js/jaimini.js:24,seven chara karakas,BPHS 32; Murthy,DISPUTED,library build; side by side in Phase 3,seven v. eight karakas (school-choice)
+jaimini/karakas,prophecy/js/jaimini.js:24,seven chara karakas,Jaimini Sutra 1.1.11; BPHS 32.1-2; Murthy,VERIFIED,owner decision A (2026-12-11) on the texts,"seven karakas, Sun to Saturn: BPHS 32.1-2's first statement (Santhanam: 'from among the 7 planets viz the Sun to Saturn'; 'some' add Rahu on a tie, 'yet some' always); Jaimini Sutra 1.1.11 'saptanam ashtanam va' allows both; Suryanarain Rao and B.V. Raman (Studies in Jaimini Astrology: Rahu only on a tie, 'more reasonable', 'hardly occurs'); K.N. Rao: 'seven, and only seven karakas'. Santhanam's example uses eight. A tie to the arc-second is not handled (practically never occurs)"
 jaimini/co_lords,prophecy/js/jaimini.js:17,"Ketu co-lord of Scorpio, Rahu of Aquarius",Jaimini school-choice,DISPUTED,library build; side by side in Phase 3,
 jaimini/rashi_drishti,prophecy/js/jaimini.js:29,sign aspects,Jaimini Sutras 1.1; BPHS 8,VERIFIED,library build; side by side in Phase 3,
 jaimini/chara_dasha,prophecy/js/jaimini.js:47-69,chara dasha years and order,BPHS 46.155-167,DISPUTED,library build; side by side in Phase 3,chara dasha variants (school-choice)

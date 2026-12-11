@@ -10,6 +10,8 @@
   else root.OOWJaimini = factory(root.OOWCalc);
 })(typeof self !== 'undefined' ? self : this, function (C) {
   'use strict';
+  // Seven chara karakas, Sun to Saturn (owner's decision A, 2026-12-11): BPHS 32.1-2's first statement, Jaimini Sutra 1.1.11
+  // 'saptanam ashtanam va' (seven or eight), Raman and K.N. Rao (seven). The 'Rahu fills a tie' variant is not used.
   var SEVEN = ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn'];
   var KARAKA = ['AK', 'AmK', 'BK', 'MK', 'PK', 'GK', 'DK'];
   var KARAKA_NAME = { AK: 'Atmakaraka', AmK: 'Amatyakaraka', BK: 'Bhratrikaraka', MK: 'Matrikaraka', PK: 'Putrakaraka', GK: 'Gnatikaraka', DK: 'Darakaraka' };
