@@ -59,7 +59,7 @@ for (let i = 0; i < N; i++) {
     if (shown.some(m => /death|life|die|danger/i.test(m))) bump('hard_never_life', false, 'danger to life stated');
     if (!v) { if (shown.length) bump('hard_none/' + p + '-' + t.house, false, 'hard transit shown where no verse names one'); return; }
     if (level !== 'explicit') { bump('hard_not_explicit', !shown.length, 'shown below Explicit'); return; }
-    bump('hard/' + v.slice(0, 7) + '/' + p + '-' + t.house, shown.length === 1 && shown[0].replace(' names this among the hard transits:', ':').startsWith('Phaladeepika ' + v), 'hard transit missing or worded wrongly'); });
+    bump('hard/' + v.slice(0, 7) + '/' + p + '-' + t.house, shown.length === 1 && shown[0].replace(' names this among the hard transits:', ':').startsWith('Phaladeepika ' + v) && (v.startsWith('XXVI.33') === /grave time/.test(shown[0])), 'hard transit missing or worded wrongly'); });
   // Phaladeepika XXVI.35-40 (owner's choice, 2026-12-12), read independently: the star at the start of each stay, counted
   // from the birth star, falls in the first row shown; only at Explicit; danger-to-life rows never stated
   const LB = { Sun: [1, 5, 9, 13, 19, 23, 25, 27], Moon: [2, 6, 8, 10, 15, 18, 24, 27], Mars: [2, 8, 11, 15, 17, 21, 25, 27], Mercury: [3, 6, 12, 17, 19, 27], Saturn: [1, 5, 8, 11, 15, 20, 23, 25, 27] };
@@ -70,7 +70,7 @@ for (let i = 0; i < N; i++) {
     const star = Math.floor((at(t.start)[t.planet] % 360 + 360) % 360 / (360 / 27)), count = ((star - Pl.Moon.nakshatra.index) % 27 + 27) % 27 + 1;
     const row = LB[t.planet].findIndex(b => count <= b), never = (NEVER[t.planet] || []).includes(row), x = t.stars && t.stars[0];
     if (t.stars && t.stars.some(y => /danger|death|die\b/i.test(y.text))) bump('limbs_never_life', false, 'danger to life stated');
-    bump('limbs/' + t.planet + '-' + row, !!x && x.counts[0] === count && (never ? /not given on this site/.test(x.text) : x.text === R.gochara_fx.limbs[t.planet][row].text), 'star ' + count + ' read wrongly: ' + JSON.stringify(x)); });
+    bump('limbs/' + t.planet + '-' + row, !!x && x.counts[0] === count && (never ? /grave time/.test(x.text) : x.text === R.gochara_fx.limbs[t.planet][row].text), 'star ' + count + ' read wrongly: ' + JSON.stringify(x)); });
   // coming months: sub-sub-periods and slow transits
   if (i % 3 === 0) {
     const kp = KP.build(ch, input, R), jm = Jm.build(ch), W = Cm.all({ chart: ch, R, now, kp, KP, jm, Jm, ndEvents: Nd.transits(Nd.build(ch, R, 'male'), 100), level });

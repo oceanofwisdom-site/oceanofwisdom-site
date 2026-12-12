@@ -598,9 +598,9 @@
     // Added on the owner's choice, 2026-12-12.
     var HD = R.gochara_fx.hard, hard = null, hp = pl === 'Ketu' ? 'Rahu' : pl;
     if (HD && level === 'explicit') {
-      if (has(HD.xxvi33.planets, hp) && has(HD.xxvi33.houses, hse)) hard = { source: 'Phaladeepika XXVI.33', text: HD.xxvi33.text };
+      if (has(HD.xxvi33.planets, hp) && has(HD.xxvi33.houses, hse)) hard = { source: 'Phaladeepika XXVI.33', text: HD.xxvi33.text, grave: GRAVE };
       else if (HD.xxvi34.places[hp] === hse) hard = { source: 'Phaladeepika XXVI.34', text: HD.xxvi34.text };
-      if (hard) mods.push(hard.source + ' names this among the hard transits: ' + hard.text + (out === 'good' || out === 'nothing' ? ' (shown as the verse gives it, beside the verdict)' : ''));
+      if (hard) mods.push(hard.source + ' names this among the hard transits: ' + hard.text + (out === 'good' || out === 'nothing' ? ' (shown as the verse gives it, beside the verdict)' : '') + (hard.grave ? '. ' + hard.grave.replace(/\.$/, '') : ''));
     }
     return { outcome: out, mods: mods, points: n, grade: grade, hard: hard, felt: FELT[pl] == null ? null : FELT[pl] };
   }
@@ -609,7 +609,9 @@
      the verdict. A row whose reading is danger to life is never stated. */
   var NAK = 360 / 27;
   function limbRow(R, pl, count) { var T = R.gochara_fx.limbs && R.gochara_fx.limbs[pl]; if (!T) return null; for (var i = 0; i < T.length; i++) if (count >= T[i].a && count <= T[i].b) return { i: i, r: T[i] }; return null; }
-  function limbText(r, level) { return r.never ? 'a time for care (the verse\'s own reading here is not given on this site)' : r.pol === '-' && level === 'reserved' ? 'a time to go steadily' : r.text; }
+  // A row whose reading is danger to life reads as a grave time, never as death (owner's choice of wording, 2026-12-12)
+  var GRAVE = 'The texts treat this as a grave time. Take extra care of your health and safety.';
+  function limbText(r, level) { return r.never ? 'a grave time in the texts\' view: take extra care of your health and safety' : r.pol === '-' && level === 'reserved' ? 'a time to go steadily' : r.text; }
   function starPath(R, pl, seg, siderealAt, natal, level) {
     if (!natal || !R.gochara_fx.limbs || level !== 'explicit') return null;
     var birth = natal.planets[1].nakshatra.index, step = pl === 'Moon' ? 2 * 3600e3 : 6 * 3600e3, out = [], cur = null;

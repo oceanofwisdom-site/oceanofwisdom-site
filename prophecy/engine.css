@@ -116,6 +116,9 @@ body .pe h1,body .pe h2,body .pe .pe-display{font-family:'Cinzel','Noto Sans','N
 
 /* The reading */
 .pe-rd-intro{margin:0 0 16px;color:#cdd9e8}
+.pe-disclaimer{margin:0 0 18px;padding:14px 16px;border:2px solid #e8b04a;border-radius:12px;background:rgba(232,176,74,.08);color:#f3e6c8;font-size:15px;line-height:1.55}
+.pe-disclaimer p{margin:0 0 8px}.pe-disclaimer p:last-child{margin:0}
+@media print{.pe-disclaimer{border-color:#000;background:none;color:#000}}
 .pe-rd-loading{padding:20px;text-align:center;color:#a9c3cf}
 .pe-slow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:8px}
 .pe-slow a{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;align-items:center;padding:14px 16px;border-radius:16px;text-decoration:none;color:#e6edf3;

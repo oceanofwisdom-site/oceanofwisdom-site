@@ -10,7 +10,7 @@
     time: 'Look on the birth certificate or the hospital record; in India the municipal birth register also records it. A family horoscope written at birth usually notes the time too. If you only know it roughly, choose how sure you are and I will show which parts of the chart could change.',
     place: 'Type the name of your town or village. Over half a million Indian villages are included, with their district so that villages of the same name can be told apart; old names such as Palghat, Trivandrum or Calicut work too. If yours is not in the list, choose the nearest one (within about 50 km the chart barely changes) or open "enter coordinates" and type the latitude and longitude from any map, with the time zone used at the birthplace.',
     private: 'Nothing leaves this device. The chart is calculated here, in your browser; your details are not sent anywhere or saved. Close the page and they are gone. If you want to keep a reading, "Save on this phone" locks your answers with a passcode you choose; only that passcode opens them. It even works with your internet switched off.',
-    levels: 'Reserved keeps the wording gentle. Candid names difficult periods plainly and shows health only as body areas. Explicit gives the texts\' own lists with chapter and verse, for adults. No level ever predicts death or life span.',
+    levels: 'Reserved keeps the wording gentle. Candid names difficult periods plainly and shows health only as body areas. Explicit gives the texts\' own lists and hard readings with chapter and verse, for adults only, under a disclaimer. No level ever predicts death or life span: where a verse speaks of danger to life, the Explicit report calls it a grave time in the texts\' view.',
     owl: null
   };
 
@@ -518,7 +518,7 @@
     return base + bl + md + (res ? '; ' + res : '') + '.' + felt + st;
   }
   // Phaladeepika XXVI.33-34 and 35-40 (owner's choice, 2026-12-12): named in the Why? notes at the Explicit level only
-  function hardWhy(level) { return level !== 'explicit' ? '' : ' Phaladeepika XXVI.33-34 single out some transits as hard: the Sun, Mars, Jupiter or Saturn in the 12th, 8th or 1st (a fall from position and loss of money), and the Moon in the 8th, Mars in the 7th, Rahu in the 9th, Venus in the 6th, Jupiter in the 3rd, the Sun in the 5th, Saturn in the 1st or Mercury in the 4th (loss of honour and money). They are named beside the transit and do not change its verdict; the danger to life the verses add is never stated on this site. Each transit also shows the star the planet passes, counted from your birth star, with the reading of XXVI.35-40 for it.'; }
+  function hardWhy(level) { return level !== 'explicit' ? '' : ' Phaladeepika XXVI.33-34 single out some transits as hard: the Sun, Mars, Jupiter or Saturn in the 12th, 8th or 1st (a fall from position and loss of money), and the Moon in the 8th, Mars in the 7th, Rahu in the 9th, Venus in the 6th, Jupiter in the 3rd, the Sun in the 5th, Saturn in the 1st or Mercury in the 4th (loss of honour and money). They are named beside the transit and do not change its verdict; XXVI.33 also adds danger to life, and XXVI.34 adds it "if all the conditions exist"; the verses\' own words are stronger than this site states, and XXVI.33\'s transits are shown as a grave time in the texts\' view, with a word to take extra care of health and safety. Death is never predicted on this site. Each transit also shows the star the planet passes, counted from your birth star, with the reading of XXVI.35-40 for it; where a verse\'s reading there is danger to life, it is shown as a grave time in the texts\' view.'; }
   function dayMonth(ms) { return new Date(ms).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }); }
   function why(lines, source, link) {
     var d = h('details', 'pe-why'); d.appendChild(h('summary', null, 'Why?'));
@@ -541,6 +541,8 @@
   function drawReading(v, res) {
     $('pe-rd-loading').hidden = false; $('pe-rd-body').hidden = true;
     $('pe-rd-sub').textContent = LEVEL[v.level] + ' level' + (v.remedies ? ' · remedies shown' : '');
+    // The disclaimer stands at the top of every report; the adults-only line at the Explicit level (owner, 2026-12-12)
+    if ($('pe-disclaimer-explicit')) $('pe-disclaimer-explicit').hidden = v.level !== 'explicit';
     loadRules().then(function (R) {
       var rd = window.OOWReading.read(state.chart, R, { level: v.level, remedies: v.remedies, lagnaStable: res.lagnaStable, now: Date.now() });
       var tr = window.OOWReading.transits(R, state.chart.planets[1].sign, Date.now(), function (ms) { return C.siderealPositions(window.Astronomy.MakeTime(new Date(ms))).lon; }, state.chart, v.level);
