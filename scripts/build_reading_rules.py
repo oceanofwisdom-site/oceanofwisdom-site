@@ -436,7 +436,9 @@ def main():
         'planets': {pl: {h: {'pol': x.get('polarity'), 'text': drop_verdicts(x['effect']), 'illness': [i for i in x.get('illness', []) if i != 'illness (not named)']}
                          for h, x in hs.items()} for pl, hs in gf['effects_by_house']['planets'].items()},
         'when': gf['when_in_the_sign']['rule'], 'when_source': 'Phaladeepika ' + gf['when_in_the_sign']['source'],
-        'modifiers': [{'rule': m['rule'], 'source': 'Phaladeepika ' + m['source']} for m in gf['modifiers']]}
+        'modifiers': [{'rule': m['rule'], 'source': 'Phaladeepika ' + m['source']} for m in gf['modifiers']],
+        # XXVI.33-34, the hard transits, without the danger to life the verses add (owner's choice, 2026-12-12)
+        'hard': {'xxvi33': gf['serious_transits']['xxvi33'], 'xxvi34': gf['serious_transits']['xxvi34'], 'level': gf['serious_transits']['level']}}
 
     # The Match report: the matching tables as stored (Muhurta Chintamani, Raman, KP Reader IV), with the
     # 'never' wording kept out (no partner's death is ever shown)

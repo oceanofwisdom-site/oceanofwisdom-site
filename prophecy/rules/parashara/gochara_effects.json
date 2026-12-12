@@ -582,7 +582,36 @@
     "source": "XXVI.33–34",
     "rule": "Saturn, the Sun, Mars or Jupiter transiting the 12th, 8th or 1st from the Moon: fall from position, loss of money. The Moon in the 8th, Mars in the 7th, Rahu in the 9th, Venus in the 6th, Jupiter in the 3rd, the Sun in the 5th, Saturn in the 1st and Mercury in the 4th: loss of honour and money.",
     "level": "candid",
-    "not_predicted": "Both slokas add danger to life; never stated."
+    "not_predicted": "Both slokas add danger to life; never stated.",
+    "xxvi33": {
+      "planets": [
+        "Saturn",
+        "Sun",
+        "Mars",
+        "Jupiter"
+      ],
+      "houses": [
+        12,
+        8,
+        1
+      ],
+      "text": "a fall from position and loss of money"
+    },
+    "xxvi34": {
+      "places": {
+        "Moon": 8,
+        "Mars": 7,
+        "Rahu": 9,
+        "Venus": 6,
+        "Jupiter": 3,
+        "Sun": 5,
+        "Saturn": 1,
+        "Mercury": 4
+      },
+      "text": "loss of honour and money"
+    },
+    "checked": "checked against Sastri's translation (2nd ed. 1950, the wisdomlib.org text, page 335). XXVI.34's 'if all the conditions exist' is read as qualifying only the added danger to life, which is never stated; each placement alone brings loss of honour and money.",
+    "engine": "Shown beside the transit at the Candid and Explicit levels, as the verse gives it; it does not change the transit's verdict. Ketu takes Rahu's place (XXVI.2: Rahu and Ketu are treated alike), an engine reading. XXVI.34's Mercury in the 4th falls in a house XXVI.1-2 call favourable for Mercury; both are shown. Read on the owner's choice, 2026-12-12."
   },
   "nakshatra_limbs": {
     "source": "XXVI.35–40",

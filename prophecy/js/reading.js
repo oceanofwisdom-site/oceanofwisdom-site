@@ -593,7 +593,16 @@
       grade = { n: n, pol: st.pol, text: st.pol === '-' && level === 'reserved' ? 'a time to go steadily' : st.text };
       mods.push((lifted ? 'and ' : 'it has ' + n + ' of 8 Ashtakavarga points here, and ') + (R.ashtakavarga.points_source || 'Phaladeepika XXIII.11') + ' reads ' + n + (n === 1 ? ' point' : ' points') + ' as ' + grade.text);
     }
-    return { outcome: out, mods: mods, points: n, grade: grade, felt: FELT[pl] == null ? null : FELT[pl] };
+    // Phaladeepika XXVI.33-34, the hard transits, shown beside the transit at the Candid and Explicit levels; they do not
+    // change its verdict. The danger to life both verses add is never stated (site rule). Ketu takes Rahu's place (XXVI.2).
+    // Added on the owner's choice, 2026-12-12.
+    var HD = R.gochara_fx.hard, hard = null, hp = pl === 'Ketu' ? 'Rahu' : pl;
+    if (HD && level !== 'reserved') {
+      if (has(HD.xxvi33.planets, hp) && has(HD.xxvi33.houses, hse)) hard = { source: 'Phaladeepika XXVI.33', text: HD.xxvi33.text };
+      else if (HD.xxvi34.places[hp] === hse) hard = { source: 'Phaladeepika XXVI.34', text: HD.xxvi34.text };
+      if (hard) mods.push(hard.source + ' names this among the hard transits: ' + hard.text + (out === 'good' || out === 'nothing' ? ' (shown as the verse gives it, beside the verdict)' : ''));
+    }
+    return { outcome: out, mods: mods, points: n, grade: grade, hard: hard, felt: FELT[pl] == null ? null : FELT[pl] };
   }
   // XXVI.25: the part of a stay when the effect is felt (the decanate), as dates
   function feltSpan(pl, seg, siderealAt) {
@@ -609,13 +618,14 @@
      obedience audit (2026-12-12): these rules were in the library but never shown. */
   function fastTransits(R, moonSign, from, siderealAt, level, natal) {
     var out = [], step = 6 * 3600e3, ALL = ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn'];
-    var span = { Sun: 60, Mercury: 60, Venus: 60, Moon: 7 };
+    var span = { Sun: 60, Mercury: 60, Venus: 60, Mars: 60, Moon: 7 };
     function house(lon, pl) { return mod(Math.floor(lon[pl] / 30) - moonSign, 12) + 1; }
     function blockedBy(pl, hse, lon) {
       var vh = R.gochara.vedha[pl] ? R.gochara.vedha[pl][String(hse)] : null; if (!vh) return [];
       return ALL.filter(function (q) { return q !== pl && !((pl === 'Sun' && q === 'Saturn') || (pl === 'Saturn' && q === 'Sun') || (pl === 'Moon' && q === 'Mercury') || (pl === 'Mercury' && q === 'Moon')) && house(lon, q) === vh; });
     }
-    ['Sun', 'Mercury', 'Venus', 'Moon'].forEach(function (pl) {
+    // Mars added on the owner's choice to read every transit rule (2026-12-12): XXVI.9-25 give its results house by house
+    ['Sun', 'Mercury', 'Venus', 'Mars', 'Moon'].forEach(function (pl) {
       var end = from + span[pl] * 864e5, seg = null;
       for (var t = from; ; t += step) {
         var last = t >= end, lon = siderealAt(Math.min(t, end)), s = Math.floor(lon[pl] / 30);

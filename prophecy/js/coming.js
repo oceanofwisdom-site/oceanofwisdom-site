@@ -64,7 +64,7 @@
       var lean = gj.outcome === 'good' ? 1 : gj.outcome === 'nothing' ? 0 : -1;
       tv += pl === 'Rahu' || pl === 'Ketu' ? lean * 0.5 : lean;
       if (fx && fx.illness.length && fx.pol === '-' && gj.outcome !== 'nothing' && gj.outcome !== 'good') w.health = w.health.concat(fx.illness);
-      w.transits.push({ planet: pl, sign: s, house: hse, good: gj.outcome === 'good', outcome: gj.outcome, mods: gj.mods, blocked: blocked, text: fx ? (fx.pol === '-' && level === 'reserved' ? 'a time to go steadily' : fx.text) : '' });
+      w.transits.push({ planet: pl, sign: s, house: hse, good: gj.outcome === 'good', outcome: gj.outcome, mods: gj.mods, hard: gj.hard || null, blocked: blocked, text: fx ? (fx.pol === '-' && level === 'reserved' ? 'a time to go steadily' : fx.text) : '' });
     });
     var mars = [], last = null;
     for (var t = start; t < end; t += 4 * 864e5) {
@@ -74,7 +74,7 @@
     mars.forEach(function (m) { var hse = mod(m.sign - moon, 12) + 1, fx = R.gochara_fx.planets.Mars[String(hse)];
       var good = has(R.gochara.good.Mars, hse), blocked = good ? obstructed('Mars', hse, m.lon) : [];
       var gj = Rd ? Rd.gochara(R, 'Mars', hse, m.lon, o.chart, blocked, level) : { outcome: good && !blocked.length ? 'good' : good ? 'nothing' : 'bad', mods: [] };
-      w.transits.push({ planet: 'Mars', sign: m.sign, house: hse, from: m.from, good: gj.outcome === 'good', outcome: gj.outcome, mods: gj.mods, blocked: blocked, text: fx ? (fx.pol === '-' && level === 'reserved' ? 'a time to go steadily' : fx.text) : '' }); });
+      w.transits.push({ planet: 'Mars', sign: m.sign, house: hse, from: m.from, good: gj.outcome === 'good', outcome: gj.outcome, mods: gj.mods, hard: gj.hard || null, blocked: blocked, text: fx ? (fx.pol === '-' && level === 'reserved' ? 'a time to go steadily' : fx.text) : '' }); });
     var parVote = pv + tv * 0.5;
     w.votes.push({ trad: 'Parashara', v: parVote > 0.4 ? 1 : parVote < -0.4 ? -1 : 0, text: 'the sub-sub-periods (BPHS 61) and the transits from your Moon (Phaladeepika XXVI)' });
     // KP: the sub-period and sub-sub-period lords at mid-window
