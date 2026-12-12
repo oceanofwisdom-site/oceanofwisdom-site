@@ -1,0 +1,319 @@
+{
+ "protocol": "PROTOCOL_V5.md",
+ "commit": "38f556b",
+ "ran": "2026-12-12T11:15:58.912Z",
+ "people": 136,
+ "events": 281,
+ "discover": {
+  "marriage M1": {
+   "n": 47,
+   "hits": 3,
+   "expected": 7.9,
+   "lift": 0.38,
+   "share_of_years_marked": 0.17,
+   "p": 0.9876
+  },
+  "marriage M2": {
+   "n": 48,
+   "hits": 7,
+   "expected": 3.67,
+   "lift": 1.91,
+   "share_of_years_marked": 0.08,
+   "p": 0.0911
+  },
+  "marriage M3": {
+   "n": 47,
+   "hits": 23,
+   "expected": 23.18,
+   "lift": 0.99,
+   "share_of_years_marked": 0.49,
+   "p": 0.5792
+  },
+  "marriage M4": {
+   "n": 47,
+   "hits": 16,
+   "expected": 17.26,
+   "lift": 0.93,
+   "share_of_years_marked": 0.37,
+   "p": 0.8073
+  },
+  "marriage M5": {
+   "n": 45,
+   "hits": 23,
+   "expected": 19.43,
+   "lift": 1.18,
+   "share_of_years_marked": 0.43,
+   "p": 0.1831
+  },
+  "marriage ANY": {
+   "n": 44,
+   "hits": 41,
+   "expected": 37.86,
+   "lift": 1.08,
+   "share_of_years_marked": 0.86,
+   "p": 0.0901
+  },
+  "child C1": {
+   "n": 56,
+   "hits": 10,
+   "expected": 10.89,
+   "lift": 0.92,
+   "share_of_years_marked": 0.19,
+   "p": 0.6171
+  },
+  "child C2": {
+   "n": 57,
+   "hits": 8,
+   "expected": 5.09,
+   "lift": 1.57,
+   "share_of_years_marked": 0.09,
+   "p": 0.1747
+  },
+  "child C3": {
+   "n": 58,
+   "hits": 15,
+   "expected": 13.01,
+   "lift": 1.15,
+   "share_of_years_marked": 0.22,
+   "p": 0.2916
+  },
+  "child C4": {
+   "n": 58,
+   "hits": 1,
+   "expected": 1.52,
+   "lift": 0.66,
+   "share_of_years_marked": 0.03,
+   "p": 0.7349
+  },
+  "child ANY": {
+   "n": 55,
+   "hits": 31,
+   "expected": 25.78,
+   "lift": 1.2,
+   "share_of_years_marked": 0.47,
+   "p": 0.0608
+  },
+  "career K1": {
+   "n": 37,
+   "hits": 8,
+   "expected": 4.23,
+   "lift": 1.89,
+   "share_of_years_marked": 0.11,
+   "p": 0.046
+  },
+  "career K2": {
+   "n": 38,
+   "hits": 1,
+   "expected": 0.55,
+   "lift": 1.83,
+   "share_of_years_marked": 0.01,
+   "p": 0.566
+  },
+  "career K3": {
+   "n": 38,
+   "hits": 3,
+   "expected": 3.08,
+   "lift": 0.97,
+   "share_of_years_marked": 0.08,
+   "p": 0.7437
+  },
+  "career K4": {
+   "n": 38,
+   "hits": 1,
+   "expected": 3.22,
+   "lift": 0.31,
+   "share_of_years_marked": 0.08,
+   "p": 0.9694
+  },
+  "career ANY": {
+   "n": 37,
+   "hits": 12,
+   "expected": 9.75,
+   "lift": 1.23,
+   "share_of_years_marked": 0.26,
+   "p": 0.2639
+  }
+ },
+ "confirm": {
+  "marriage M1": {
+   "n": 40,
+   "hits": 7,
+   "expected": 7.93,
+   "lift": 0.88,
+   "share_of_years_marked": 0.2,
+   "p": 0.7819,
+   "carried": false,
+   "passes": false
+  },
+  "marriage M2": {
+   "n": 41,
+   "hits": 4,
+   "expected": 3.13,
+   "lift": 1.28,
+   "share_of_years_marked": 0.08,
+   "p": 0.4384,
+   "carried": true,
+   "passes": false
+  },
+  "marriage M3": {
+   "n": 40,
+   "hits": 23,
+   "expected": 20.12,
+   "lift": 1.14,
+   "share_of_years_marked": 0.5,
+   "p": 0.3542,
+   "carried": false,
+   "passes": false
+  },
+  "marriage M4": {
+   "n": 41,
+   "hits": 23,
+   "expected": 17.89,
+   "lift": 1.29,
+   "share_of_years_marked": 0.44,
+   "p": 0.0513,
+   "carried": false,
+   "passes": false
+  },
+  "marriage M5": {
+   "n": 39,
+   "hits": 15,
+   "expected": 18.08,
+   "lift": 0.83,
+   "share_of_years_marked": 0.46,
+   "p": 0.8839,
+   "carried": false,
+   "passes": false
+  },
+  "marriage ANY": {
+   "n": 41,
+   "hits": 40,
+   "expected": 36.75,
+   "lift": 1.09,
+   "share_of_years_marked": 0.9,
+   "p": 0.15,
+   "carried": true,
+   "passes": false
+  },
+  "child C1": {
+   "n": 57,
+   "hits": 8,
+   "expected": 11.12,
+   "lift": 0.72,
+   "share_of_years_marked": 0.2,
+   "p": 0.9348,
+   "carried": false,
+   "passes": false
+  },
+  "child C2": {
+   "n": 57,
+   "hits": 4,
+   "expected": 4.34,
+   "lift": 0.92,
+   "share_of_years_marked": 0.08,
+   "p": 0.6507,
+   "carried": false,
+   "passes": false
+  },
+  "child C3": {
+   "n": 57,
+   "hits": 15,
+   "expected": 12.72,
+   "lift": 1.18,
+   "share_of_years_marked": 0.22,
+   "p": 0.334,
+   "carried": false,
+   "passes": false
+  },
+  "child C4": {
+   "n": 58,
+   "hits": 2,
+   "expected": 1.86,
+   "lift": 1.07,
+   "share_of_years_marked": 0.03,
+   "p": 0.674,
+   "carried": false,
+   "passes": false
+  },
+  "child ANY": {
+   "n": 57,
+   "hits": 27,
+   "expected": 25.8,
+   "lift": 1.05,
+   "share_of_years_marked": 0.45,
+   "p": 0.5553,
+   "carried": true,
+   "passes": false
+  },
+  "career K1": {
+   "n": 37,
+   "hits": 3,
+   "expected": 3.67,
+   "lift": 0.82,
+   "share_of_years_marked": 0.1,
+   "p": 0.6355,
+   "carried": true,
+   "passes": false
+  },
+  "career K2": {
+   "n": 38,
+   "hits": 1,
+   "expected": 0.58,
+   "lift": 1.72,
+   "share_of_years_marked": 0.02,
+   "p": 0.4362,
+   "carried": false,
+   "passes": false
+  },
+  "career K3": {
+   "n": 38,
+   "hits": 3,
+   "expected": 3.04,
+   "lift": 0.99,
+   "share_of_years_marked": 0.08,
+   "p": 0.7126,
+   "carried": false,
+   "passes": false
+  },
+  "career K4": {
+   "n": 38,
+   "hits": 2,
+   "expected": 3.15,
+   "lift": 0.64,
+   "share_of_years_marked": 0.08,
+   "p": 0.8567,
+   "carried": false,
+   "passes": false
+  },
+  "career ANY": {
+   "n": 37,
+   "hits": 7,
+   "expected": 9.48,
+   "lift": 0.74,
+   "share_of_years_marked": 0.26,
+   "p": 0.8529,
+   "carried": false,
+   "passes": false
+  }
+ },
+ "carried": [
+  "marriage M2",
+  "marriage ANY",
+  "child ANY",
+  "career K1"
+ ],
+ "confirm_threshold": 0.0125,
+ "supported": [],
+ "events_by_half": {
+  "discover": {
+   "marriage": 48,
+   "child": 58,
+   "career": 38
+  },
+  "confirm": {
+   "marriage": 41,
+   "child": 58,
+   "career": 38
+  }
+ }
+}
