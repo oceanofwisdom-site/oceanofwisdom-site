@@ -10,9 +10,8 @@
      KP        - the sub-period lord signifies two of the event's houses and the period lord one;
      Nadi      - Jupiter in the sign of Venus (a man's chart) or Mars (a woman's) for marriage, of natal
                  Jupiter for children; Saturn on Jupiter, the Sun or Venus for career.
-   Home (an engine extension, not part of the back-test): the same four rules with the 4th house, Mars
-   (land), the Matrikaraka (MK, Jaimini's karaka of mother and home) and KP's houses for owning a
-   building (4, 11, 12: Reader III); Nadi: Jupiter over natal Mars.
+   K.N. Rao's parameters are used for marriage only, as his team state them. Home: the Matrikaraka (MK,
+   Jaimini's karaka of mother and home) and KP's houses for owning a building (4, 11, 12: Reader III).
    A window is a run of months in which at least two traditions fire together. In our back-test none of these
    rules timed events better than chance; the page says so beside every window. */
 (function (root, factory) {
@@ -72,6 +71,9 @@
   // the birth time fixes the navamsa lagna (d9Stable).
   Ctx.prototype.kn = function (ms, ev) {
     if (!this.lagnaKnown) return null;
+    // K.N. Rao's team state these parameters for marriage only; using them for other events was the engine's own
+    // extension and was removed (owner, 2026-12-12: no reading without a source).
+    if (S(ev).ev !== 'marriage') return null;
     var sp = S(ev), self = this, h = sp.house, va = this.vimAt(ms), hsign = this.hs(h), lord = C.SIGN_LORD[hsign], ll = C.SIGN_LORD[this.lagna];
     var pointSigns = uniq([this.lagna, hsign, this.sign[ll], this.sign[lord]]);
     var ds = uniq([ll, lord]);
@@ -125,8 +127,8 @@
       return t.Jupiter === this.sign[k] ? 'Jupiter passes through natal ' + k + '\'s sign, ' + C.SIGNS[this.sign[k]] : false;
     }
     if (ev === 'child') return t.Jupiter === this.sign.Jupiter ? 'Jupiter returns to its natal sign, ' + C.SIGNS[this.sign.Jupiter] : false;
-    // home (engine extension of the Nadi rule): Jupiter over Mars, the karaka of land and property in Bhrigu Nandi Nadi
-    if (ev === 'home') return t.Jupiter === this.sign.Mars ? 'Jupiter passes through natal Mars\'s sign, ' + C.SIGNS[this.sign.Mars] + ' (Mars: land and property)' : false;
+    // home: Jupiter over Mars was the engine's extension of the Nadi rule, with no text behind it; removed (owner, 2026-12-12)
+    if (ev === 'home') return null;
     var hit = ['Jupiter', 'Sun', 'Venus'].filter(function (p) { return this.sign[p] === t.Saturn; }, this);
     return hit.length ? 'Saturn passes over natal ' + hit.join(' and ') : false;
   };
@@ -139,7 +141,7 @@
       var on = Object.keys(f).filter(function (k) { return f[k]; });
       months.push({ ms: ms, on: on, why: on.map(function (k) { return k + ': ' + f[k]; }) });
     }
-    var avail = { 'K.N. Rao (Parashara)': ctx.lagnaKnown, Jaimini: !!ctx.J && !!sp.jkar, KP: !!ctx.kp && !!sp.kpset, Nadi: typeof ev === 'string' ? (ev !== 'marriage' || ctx.gender === 'male' || ctx.gender === 'female') : !!sp.nadi };
+    var avail = { 'K.N. Rao (Parashara)': ctx.lagnaKnown && sp.ev === 'marriage', Jaimini: !!ctx.J && !!sp.jkar, KP: !!ctx.kp && !!sp.kpset, Nadi: typeof ev === 'string' ? (ev === 'marriage' ? ctx.gender === 'male' || ctx.gender === 'female' : ev !== 'home') : !!sp.nadi };
     var used = Object.keys(avail).filter(function (k) { return avail[k]; });
     var need = Math.min(2, used.length), out = [], cur = null;
     months.forEach(function (m) {

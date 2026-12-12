@@ -671,9 +671,6 @@
    "meaning": "Damaging habits (smoking, drinking), constant dissatisfaction, or relationships that wear one down; weigh its strength before judging.",
    "rule": "Counts only between adjacent pillars in the chart (static), or between a natal branch and the year or luck-pillar branch (dynamic). Involving the day branch: the Spouse Palace."
   },
-  "pair_matching": {
-   "status": "engine-design",
-   "rule": "Business and marriage match: compare the two people's day branches (and year branches). Six combination or three harmony: natural affinity; clash: friction and movement; harm: hidden strain; punishment: recurring difficult patterns; destruction: wear and dissatisfaction. Also check whether each person's favourable element is supplied by the other's chart (from the useful-god analysis). Labelled as an application of the book's single-chart rules to a pair."
-  }
+  "removed_no_source": "Owner, 2026-12-12: the engine's pair-matching rule (an application of the book's single-chart rules to two people) was removed; no source states it."
  }
 }

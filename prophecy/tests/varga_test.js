@@ -65,7 +65,7 @@ const unk = V.navamsaMarriage(ch, A, { level: 'candid', lagnaKnown: false });
 ok(!unk.L7 && !unk.items.some(i => /7th lord/.test(i.text)) && !unk.facts.some(f => /lagna/i.test(f)), 'without a birth time: nothing that needs the lagna');
 const unsure = V.navamsaMarriage(ch, A, { level: 'candid', stable: wide });
 ok(unsure.unsure.includes('the navamsa lagna') && !unsure.facts.some(f => /Navamsa lagna/.test(f)), 'where the birth-time window moves a navamsa, the engine says so instead of reading it');
-ok(V.pushkara(30 * 0 + 6 * 10 / 3 + 0.1) && !V.pushkara(0.1), 'pushkara navamsa: the 7th navamsa of a fire sign is one, the 1st is not');
+ok(V.pushkara === undefined, 'pushkara navamsa removed (secondary sources only)');
 // 7. Each area of life in its own chart (step 5)
 const AREAS = V.areas(A, { stable: same, level: 'candid' });
 ok(AREAS.length === 9 && AREAS.map(a => a.key).join() === 'D10,D7,D4,D24,D12,D12,D3,D16,D20', 'nine areas, each in the varga BPHS and Rath give it: career D10, children D7, home D4, learning D24, father and mother D12, siblings D3, vehicles D16, spiritual life D20');
@@ -83,7 +83,7 @@ const wideAreas = V.areas(A, { stable: wide, level: 'candid' });
 ok(wideAreas.every(a => a.status === 'unstable' ? !a.j : true) && wideAreas.some(a => a.status === 'unstable'), 'a varga whose lagna could change within the window is not read');
 ok(V.areas(A, { unknown: true }).every(a => a.status === 'no-time'), 'without a birth time no varga house is read');
 const car = AREAS.find(a => a.id === 'career');
-ok(car.dasamsa && car.dasamsa.fields.length <= 4 && [null, 'service', 'business'].includes(car.dasamsa.lean) && [null, 'own', 'service'].includes(car.dasamsa.boss), 'the career chart adds Rath\'s dasamsa rules (work fields, service or business, one\'s own boss)');
+ok(car.dasamsa && car.dasamsa.fields === undefined && [null, 'service', 'business'].includes(car.dasamsa.lean) && [null, 'own', 'service'].includes(car.dasamsa.boss), 'the career chart adds Rath\'s dasamsa rules (work fields, service or business, one\'s own boss)');
 const jh = V.judgeHouse({ D4: { Lagna: 0, Sun: 0, Moon: 3, Mars: 0, Mercury: 5, Jupiter: 3, Venus: 7, Saturn: 6, Rahu: 9, Ketu: 3 } }, 'D4', 4);
 ok(jh.sign === 3 && jh.lord === 'Moon' && jh.grade === 'strong' && jh.plus.some(x => /benefics in it/.test(x)) && jh.plus.some(x => /own lord/.test(x)) && jh.plus.some(x => /own sign/.test(x)), 'Phaladeepika XV: a 4th house holding its own lord and Jupiter is strong');
 const jw = V.judgeHouse({ D4: { Lagna: 0, Mars: 5, Saturn: 0, Sun: 3, Moon: 3, Mercury: 4, Jupiter: 4, Venus: 4, Rahu: 9, Ketu: 3 } }, 'D4', 1);

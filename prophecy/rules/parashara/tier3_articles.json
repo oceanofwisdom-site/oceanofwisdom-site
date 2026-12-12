@@ -1,38 +1,21 @@
 {
  "title": "Tier 3 articles: special conditions of planets",
- "status": "secondary sources - school-choice unless marked as agreeing with a stored classic",
+ "status": "named astrologers' articles: kept only where they quote a classic or a renowned astrologer, each labelled",
  "sources": {
-  "manglik": "'Cases where the Manglik Dosha does not exist' (astromandir.com web page, 2016)",
   "neechabhanga_paliwal": "O.P. Paliwal, 'Neecha Bhanga Rajayoga' (article)",
   "neechabhanga_boney": "Marc Boney, 'Debilitated Planets and that Great Parashara Exception' (2006)",
   "neecha_goldstein": "David A. Goldstein, 'Debilitated (Neecha) Planets - Life's Interesting Challenge' (article)",
   "graha_yuddha": "Edith Hathaway, 'Graha Yuddha: Testing the Parameters of Astrology and Astronomy' (2003/2010); 'Planetary War - Vedic Astrology' (web article on the Surya Siddhanta types)",
-  "vakri": "'Vakri grahas' (encyclopaedia-style article citing Phaladeepika, Saravali, Uttara Kalamrita, Sanketa Nidhi)",
-  "pushkar": "A. Writer, 'Notes on Navamsa and Pushkar Navamsa' (Bharatiya Vidya Bhavan student notes, after C.S. Patel)",
-  "gandanta": "G.H. Visweswara, 'Gandanta case studies' (article)",
-  "d60": "N. Gupta, 'Shastyamsa D-60' (web page); 'Secrets of Shastiamsa' 11 (Saptarishis Astrology)",
-  "chandra_navamsa": "'Birth Time Rectification - The Chandra Navamsa Paddathi, Parts 1-2' (divine-jyotish.com, 2015)"
+  "vakri": "'Vakri grahas' (encyclopaedia-style article citing Phaladeepika, Saravali, Uttara Kalamrita, Sanketa Nidhi)"
  },
  "not_used": "Remedies sold or recommended in the articles (gems, homas); the gandanta article's 'may inflict death' and longevity homa lines; past-life readings; the case-study readings of named people beyond the rules they illustrate.",
- "manglik_additions": {
-  "note": "Added to the cancellations already stored (Raman and KP lists in match/marriage_kuta.json); like those, it reduces a caution and never creates a verdict.",
-  "items": [
-   "Mars in a sign of its friends the Sun, Moon or Jupiter (Leo, Cancer, Sagittarius, Pisces) - cancelled (agrees with KP's friend's-sign rule).",
-   "Cancer or Leo Lagna: Mars is a yogakaraka, so no dosha wherever it is.",
-   "Aquarius Lagna with Mars in the 4th or 8th: cancelled.",
-   "Jupiter or Venus in the Lagna: no dosha.",
-   "Mars joined or aspected by the Sun or Mercury (as well as Saturn and Rahu, stored): cancelled.",
-   "The page also says there is no such thing as 'double manglik' - the engine does not double-count."
-  ]
- },
  "neechabhanga_additions": {
   "agrees": "Paliwal's conditions 1-4 restate Phaladeepika VII.26-29 and Jataka Parijata VII.13, stored in parashara/yogas.json (neecha_bhanga). He stresses that condition 1 (both the dispositor and the exaltation-sign lord in kendras from the Moon) is stricter than condition 2 (either of them in a kendra from the Lagna or the Moon).",
   "extra_conditions": [
    "The planet in its exalted navamsa or a benefic shashtyamsa (Jataka Parijata VII.20; Deva Keralam II.69).",
    "The planet that would be exalted in the debilitated planet's sign in a kendra (Boney's list).",
    "The debilitated planet joined or aspected by its exaltation lord (Boney).",
-   "Exchange with its debilitation-sign lord (Boney).",
-   "Joined with an exalted planet (Boney's own experience, no textual authority - shown as a weak extra)."
+   "Exchange with its debilitation-sign lord (Boney)."
   ],
   "timing": "Deva Keralam (II.87-88, as quoted): a native with cancelled debility prospers after about 33-35 years of age ('Amrita raja yoga'); a planet whose debility is cancelled in two or more ways gives stronger results; the yoga works in that planet's dasha, more in the stronger (by shadbala) of two such planets.",
   "caution": "Boney: cancelled debility is not equal to exaltation; the planet still carries its struggle, which it overcomes. Goldstein reads debilitated planets psychologically - an area of intense effort and eventual mastery. The engine words neecha bhanga as 'rise after early difficulty', never as 'exalted'.",
@@ -53,31 +36,10 @@
   "views": [
    "Phaladeepika and Uttara Kalamrita: a retrograde planet in debilitation acts as if exalted, and a retrograde planet in exaltation acts as if debilitated; Uttara Kalamrita adds that a planet joined with a retrograde planet loses half its strength (stored shadbala rules agree on retrograde strength).",
    "Saravali: retrograde benefics give high standing, retrograde malefics trouble and wandering; exalted retrograde planets lack strength.",
-   "Common modern reading: retrogression intensifies a planet - benefics more helpful, malefics more harsh - and brings 'reconsideration' of its matters; natural benefics ruling kendras become less helpful when retrograde, natural malefics more helpful.",
    "Sanketa Nidhi (as quoted): a retrograde planet also gives the results of a further house - Mars the 3rd from its own, Mercury the 4th, Jupiter the 5th, Venus the 7th, Saturn the 8th.",
    "A planet hemmed between two retrograde planets behaves as retrograde (also applies to the Moon)."
   ],
   "engine": "Retrogression changes strength (stored shadbala) and is shown as 'intensified, reconsidered'; the inversion and house-shift readings are school-choice notes, not applied by default (the sources disagree)."
  },
- "pushkar_navamsa": {
-  "rule": "Two navamsas in each sign are 'pushkar' (very auspicious), all ruled by natural benefics: fire signs - the 7th and 9th navamsas; earth signs - the 3rd and 5th; air signs - the 6th and 8th; water signs - the 1st and 3rd. 24 in all; 3 of them are also vargottama. A planet in a pushkar navamsa is strengthened like a vargottama planet. Pushkar bhaga (single degrees) per Jataka Parijata I.58 is stored in parashara/jataka_parijata.json.",
-  "vargottama_planets": "Vargottama planets (same sign in rasi and navamsa): Sun - firm mind, health, status; Moon - intellect, memory, impartiality; Mars - interest in astrology, ups and downs explained; Mercury - sharp, persuasive; Jupiter - truth-seeking, understanding of others; Venus - weighs pros and cons; Saturn - restraint and care. A vargottama Lagna strengthens the whole chart; a benefic vargottama rising navamsa with benefics around it: lasting contentment (Brihat Jataka, as quoted)."
- },
- "gandanta": {
-  "rule": "Gandanta: the junction of a water sign and the following fire sign where a nakshatra also ends - the last 3 deg 20' of Cancer, Scorpio and Pisces (Ashlesha, Jyeshtha, Revati) and the first 3 deg 20' of Leo, Sagittarius and Aries (Magha, Moola, Ashwini); the degree on either side is the most sensitive. Jyeshtha-Moola is the strongest, Revati-Ashwini the mildest. Planets at the very start or end of any sign (rasi sandhi) are also weak. Definitions stored in remedies_bphs.json gandanta_definitions.",
-  "effects": "A planet in gandanta or rasi sandhi is weak for the houses it rules and its significations; its dasha (and transits through these zones during difficult periods) can bring setbacks, injuries, health strain or relationship breaks, eased in a benefic's bhukti. Shown as a Candid health and stress caution only.",
-  "illness": [
-   "injuries and wounds",
-   "mental anguish",
-   "illness (not named)"
-  ]
- },
- "age_cycles": {
-  "bhrigu_chakra_paddhati": "BCP (Saptarishis school): each house stands for one year of completed age in a 12-year cycle (house = completed age modulo 12, e.g. the 11th for ages 23, 35, 47, 59); planets in that house and its lord colour the year. Agrees in idea with the stored Bhrigu Saral Paddhati (nadi/bhrigu_saral_paddhati.json), which counts the running year; the one-year offset is recorded, not resolved.",
-  "d60": "D-60 (shashtyamsa) changes roughly every 2 minutes of birth time and gets the highest weight (5 of 20) in Parashara's vimshopaka scheme; read it with the usual house rules. Its timing is done with the 'moola' (Lagna-kendradi) dasha: planets in the kendras first (from the stronger kendra holding planets), then panaparas, then apoklimas - the stored kendradi dasha (dasha_systems.json). Used only for rectified birth times.",
-  "chandra_navamsa_timing": {
-   "rule": "Rectification check from a Nadi table (via C.S. Patel's Chandra Kala Nadi work): the Moon's navamsa sign gives a year of life in which matters of the Moon's navamsa house, its dispositor and aspecting planets come up: Aries 28, Taurus 29, Gemini 30 ... Pisces 39, repeating every 12 years (Aries also 16, 40, 52; Aquarius 26, 38; Virgo 21, 33). Years are running years (the first year runs from birth to the first birthday).",
-   "status": "school-choice rectification aid; the authors themselves say it is one tool among several."
-  }
- }
+ "removed_no_source": "Owner, 2026-12-12 (no reading without a valid source): the parts taken from unsigned web pages and student notes were removed: the manglik cancellations (astromandir.com), the pushkar navamsa (student notes), the gandanta case studies, the age cycles (Bhrigu Chakra Paddhati, D-60 web page, Chandra Navamsa web article), the 'common modern reading' of retrograde planets, and Boney's extra condition that he gives from his own experience with no text."
 }

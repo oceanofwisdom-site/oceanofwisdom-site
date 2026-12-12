@@ -1,8 +1,10 @@
 {
   "title": "Karma and this life: the debts one is born with, the soul's significator, and the karmic planets",
   "status": "mixed (see each entry)",
-  "uses": ["life questions: Karma and this life"],
-  "honesty": "The classical texts do not sort births into karmic and not karmic: every birth is taken to follow karma (BPHS 2.8). The engine therefore never says a birth is or is not karmic; it shows which themes the chart stresses. Fear and blame are not used: BPHS 83, which names curses behind childlessness, is recorded in remedies_bphs.json for study and never applied to anyone.",
+  "uses": [
+    "life questions: Karma and this life"
+  ],
+  "honesty": "The classical texts do not sort births into karmic and not karmic: every birth is taken to follow karma (BPHS 2.8). The engine therefore never says a birth is or is not karmic, and it does not read karma from the chart beyond naming the Atmakaraka by BPHS 32. Fear and blame are not used: BPHS 83, which names curses behind childlessness, is recorded in remedies_bphs.json for study and never applied to anyone. Removed on 2026-12-12 (owner: every reading needs a named source): the lessons of each Atmakaraka (modern teaching, an engine summary), the Rahu-Ketu axis as past and future (modern practice), Saturn's house as where duty is asked, the karmic-intensity grade and the debts read from the chart (engine choices).",
   "born_of_karma": {
     "source": "BPHS (Santhanam) 2.8",
     "status": "text-verified",
@@ -11,19 +13,24 @@
   "three_debts": {
     "source": "Taittiriya Samhita 6.3.10.5",
     "status": "text-verified (A.B. Keith, The Veda of the Black Yajus School, HOS 18-19, 1914; full audit, Phase 1): 'A Brahman on birth is born with a threefold debt, of pupilship to the Rsis, of sacrifice to the gods, of offspring to the Pitrs.' The engine applies it to everyone (no caste in readings).",
-    "rule": "A person is born owing three debts: to the sages (rishi rina), repaid by study; to the gods (deva rina), repaid by worship and offering; and to the ancestors (pitru rina), repaid through the family line.",
-    "engine_note": "The text names offspring for the debt to the ancestors. The engine reads it widely, as honouring parents and ancestors and carrying the family's good forward, and never treats childlessness as a debt unpaid."
+    "rule": "A person is born owing three debts: to the sages (rishi rina), repaid by study; to the gods (deva rina), repaid by worship and offering; and to the ancestors (pitru rina), repaid through the family line."
+  },
+  "four_debts": {
+    "source": "Shatapatha Brahmana I.7.2.1-5",
+    "status": "text-verified (J. Eggeling, SBE 12, 1882; read in the wisdomlib.org text, 2026-12-12)",
+    "rule": "Whoever is born is born owing a debt to the gods, to the rishis, to the fathers and to men (I.7.2.1). Each is discharged as the verses say.",
+    "repaid_by": {
+      "deva": "by sacrifice and offerings to the gods (I.7.2.2)",
+      "rishi": "by study of the Veda (I.7.2.3)",
+      "pitru": "by a continued, unbroken family line (I.7.2.4)",
+      "manushya": "by hospitality: giving people shelter and food (I.7.2.5)"
+    },
+    "use": "Stated as the text's teaching for every person, never read from a chart. The ways to discharge each debt are shown only when the visitor opts into traditional remedies."
   },
   "five_offerings": {
     "source": "Shatapatha Brahmana 11.5.6.1–3",
-    "status": "text-verified (J. Eggeling, SBE 44, 1900, pp. 95-96; full audit, Phase 1): five great sacrifices - to beings, to men (presents to guests), to the Fathers, to the gods, and to the Brahman (one's daily study). The verse names sacrifices, not debts: the 'debt to people' below is the engine's reading.",
-    "rule": "Five daily offerings (pancha mahayajna): to the gods, to living beings, to the ancestors, to people (hospitality to guests) and to the Veda (daily study). The engine reads the offering to people as a fourth debt (manushya rina), repaid by hospitality and service - its reading, not the verse's word.",
-    "repaid_by": {
-      "rishi": "study, and passing knowledge on; respect for teachers",
-      "deva": "worship, offering and gratitude; keeping one's dharma",
-      "pitru": "honouring parents and ancestors (shraddha), and carrying the family's good forward",
-      "manushya": "hospitality, service and help to others"
-    }
+    "status": "text-verified (J. Eggeling, SBE 44, 1900, pp. 95-96; full audit, Phase 1): five great sacrifices - to beings, to men (presents to guests), to the Fathers, to the gods, and to the Brahman (one's daily study).",
+    "rule": "Five daily offerings (pancha mahayajna): to the gods, to living beings, to the ancestors, to people (hospitality to guests) and to the Veda (daily study)."
   },
   "karakas": {
     "source": "Bhrigu Nandi Nadi (R.G. Rao), karakas; Essence of Nadi Astrology (R.G. Rao, 2007)",
@@ -36,54 +43,5 @@
     "source": "BPHS (Santhanam) 32.9–12",
     "status": "text-verified",
     "rule": "The Atmakaraka, the planet furthest advanced in its sign, is the most important planet: when it is afflicted the other karakas cannot give their good fully; when it is favourable they cannot impose their bad fully."
-  },
-  "atmakaraka_lessons": {
-    "source": "Modern Jaimini teaching (as widely taught after K.N. Rao and Sanjay Rath); engine summary",
-    "status": "popular",
-    "by_planet": {
-      "Sun": "pride and the right use of authority",
-      "Moon": "care given and received; steadiness of feeling",
-      "Mars": "courage without anger",
-      "Mercury": "honest speech and the right use of the intellect",
-      "Jupiter": "wisdom, teaching and right guidance",
-      "Venus": "desire, relationships and the right use of pleasure",
-      "Saturn": "duty, patience and service without bitterness"
-    }
-  },
-  "node_axis": {
-    "source": "Modern Vedic practice; not found in BPHS or Phaladeepika",
-    "status": "popular",
-    "rule": "Ketu's house is read as what one brings from the past and can now let go; Rahu's house as what one is drawn to grow into in this life."
-  },
-  "saturn_house": {
-    "source": "Bhrigu Nandi Nadi (Saturn the karaka of karma); house meanings from BPHS 11",
-    "status": "standard",
-    "rule": "Saturn's house shows where steady duty and patient effort are asked."
-  },
-  "house_themes": {
-    "source": "BPHS (Santhanam) 11.2-13 (house significations), in brief; the 9th as father and the 12th as liberation from BPHS 23; what BPHS 11 says of the end of life is never used",
-    "status": "standard",
-    "note": "Until Phase 3 (2026-12-11) several themes were modern glosses not in BPHS 11 (the 5th's creativity, the 8th's change, the 11th's friends and community, the 12th's letting go); they now follow the verses.",
-    "1": "the self, the body and one's nature",
-    "2": "wealth, family and food",
-    "3": "courage, siblings, helpers and journeys",
-    "4": "home, mother, vehicles and happiness",
-    "5": "children, learning and wisdom",
-    "6": "rivals, illness and maternal relatives",
-    "7": "partnership, trade and travel",
-    "8": "inheritance, struggles, and hidden matters of past and future",
-    "9": "fortune, dharma, father and pilgrimage",
-    "10": "work, authority and honour",
-    "11": "gains, income and prosperity",
-    "12": "expenses and giving; the inner life and liberation"
-  },
-  "debts_in_the_chart": {
-    "source": "Engine choice, using the classical karakas (BPHS 32: Sun the father, Moon the mother, Jupiter the teacher) and house meanings (BPHS 11)",
-    "status": "school-choice",
-    "pitru": "the Sun and Moon (parents) and the 9th house and its lord (father, ancestors): afflicted or weak, the debt to the ancestors is stressed",
-    "rishi": "Jupiter (teachers, knowledge) and the 5th house and its lord (learning): afflicted or weak, the debt to the sages is stressed",
-    "deva": "the 9th and 12th houses (dharma, offering) with malefics, or Ketu there: the debt to the divine is stressed",
-    "manushya": "the 7th and 11th houses (others, community) with Saturn or other malefics: the debt to people is stressed",
-    "note": "Afflicted means joined by Saturn, Rahu or Ketu, or debilitated, or (for a lord) placed in the 6th, 8th or 12th."
   }
 }

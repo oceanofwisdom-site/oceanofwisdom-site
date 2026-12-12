@@ -362,8 +362,7 @@ def main():
     out['remedies'] = {'source': 'BPHS ' + rem['source'], 'forms': rem['forms'], 'homa': rem['homa_woods'], 'metal': rem['idols'],
                        'food': rem.get('food', {}), 'offerings': rem['offerings'], 'count': rem['homa_count']}
     tm = rd('parashara', 'timing.json')['gochara']
-    out['gochara'] = {'source': tm['source'], 'good': tm['favourable_houses'], 'vedha': tm['vedha']['pairs_good_to_vedha'],
-                      'saturn': tm['saturn_periods']}
+    out['gochara'] = {'source': tm['source'], 'good': tm['favourable_houses'], 'vedha': tm['vedha']['pairs_good_to_vedha']}
 
     # Verdicts on a real person's character, fidelity, health or looks, dropped from the partner descriptions
     PARTNER_DROP = {'careless', 'careless with debts', 'coarse hair', 'deceptions and disappointments', 'delicate health', 'disappointments in love',

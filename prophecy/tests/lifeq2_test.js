@@ -28,7 +28,7 @@ const FIELDS = new Set(L2.FIELDS);
 const out = charts.map((c, i) => run(c, i % 2 ? 'female' : 'male', ['reserved', 'candid', 'explicit'][i % 3]));
 
 ok(out.every(o => o.home.votes.length === 4), 'home: four traditions vote when the birth time is known');
-ok(out.every(o => ['build', 'buy', 'either', null].includes(o.home.buyBuild.choice)), 'home: buy or build is one of build, buy, either, or no sign');
+ok(out.every(o => o.home.buyBuild === undefined), 'home: no buy-or-build reading (no source; removed 2026-12-12)');
 ok(out.every(o => ['native', 'away', 'either', null].includes(o.home.where)), 'home: native place or away is one of the three answers, or no sign');
 ok(out.every(o => o.home.timing && o.home.timing.best.every(w => w.start >= now && w.max >= 2 && w.ageFrom >= 21)), 'home windows lie ahead, from age 21, with at least two traditions agreeing');
 ok(out.every(o => o.home.verdict !== 'promised' || o.home.votes.filter(v => v.v > 0).length >= 2), 'home is called "promised" only when at least half the traditions agree');
@@ -53,11 +53,11 @@ ok(noTime.power.every(p => p.grade), 'unknown birth time: power items still grad
 
 // Karma and this life
 ok(out.every(o => o.karma && /every birth follows karma/.test(o.karma.birth)), 'karma: never says a birth is "not karmic"');
-ok(out.every(o => ['Strong', 'Marked', 'Light'].includes(o.karma.intensity.label)), 'karma: strength is strong, marked or light');
-ok(out.every(o => ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn'].includes(o.karma.ak.planet) && o.karma.ak.lesson), 'karma: the Atmakaraka and its lesson');
-ok(out.every(o => o.karma.debts.every(d => d.why.length && d.repay === null)), 'karma: ways to repay a debt are hidden unless remedies were asked for');
+ok(out.every(o => o.karma.intensity === undefined && o.karma.ak.lesson === undefined && o.karma.ketu === undefined), 'karma: no intensity grade, Atmakaraka lesson or node reading (no source; removed 2026-12-12)');
+ok(out.every(o => ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn'].includes(o.karma.ak.planet) && /BPHS/.test(o.karma.ak.source)), 'karma: the Atmakaraka, with BPHS 32 as its source');
+ok(out.every(o => o.karma.debts.length === 4 && o.karma.debts.every(d => d.repay === null)), 'karma: the same four debts for everyone; how to discharge them is hidden unless remedies were asked for');
 const withRem = (() => { const c = charts[2]; let ch = C.chart(c); const kp = KP.build(ch, c, R), jm = Jm.build(ch), nd = Nd.build(ch, R, 'male'), rd = Rd.read(ch, R, { level: 'candid', now }); return L2.all({ chart: ch, kp, jm, nd, ndApi: Nd, R, rd, level: 'candid', gender: 'male', remedies: true, now }); })();
-ok(withRem.karma.debts.length && withRem.karma.debts.every(d => d.repay), 'karma: with remedies on, each stressed debt shows how the tradition repays it');
+ok(withRem.karma.debts.length === 4 && withRem.karma.debts.every(d => /I\.7\.2\.[2-5]/.test(d.repay)), 'karma: with remedies on, each debt shows how Shatapatha Brahmana I.7.2 says it is discharged');
 ok(!/\b(curse|cursed|sins?|punish\w*)\b/i.test(JSON.stringify(out.map(o => o.karma)) + JSON.stringify(withRem.karma)), 'karma: no curse, sin or punishment wording');
 let sexHits = 0; (function walk(o) { if (typeof o === 'string') { if (/\b(sons?|daughters?)\b/i.test(o)) sexHits++; } else if (o && typeof o === 'object') for (const k in o) walk(o[k]); })(R);
 ok(sexHits === 0, 'the compiled rules never name a child\'s sex (no son or daughter anywhere in reading.json)');
@@ -72,9 +72,9 @@ ok(sexHits === 0, 'the compiled rules never name a child\'s sex (no son or daugh
     planets: [P('Sun', 75), P('Moon', 100), P('Mars', 222, strong ? { dignity: 'own sign' } : {}), P('Mercury', 225), P('Jupiter', 228), P('Venus', 230), P('Saturn', 40), P('Rahu', 5), P('Ketu', 185)] });
   const weak = L2.spiritual({ chart: mk(false), rd: { areas: Array(12).fill({ tone: '' }) }, level: 'candid' }).votes[0];
   const B = L2.bjStrength({ chart: mk(false) });
-  ok(!['Mars', 'Mercury', 'Jupiter', 'Venus'].some(p => B[p].powerful) && /yoga does not form/.test(weak.text) && /Phaladeepika XXVII\.2 alone/.test(weak.text), 'four planets in one sign, none strong: no renunciation yoga by BPHS 79.2-3 and Brihat Jataka XV.1; Phaladeepika\'s view stated');
+  ok(/does not say whether the yoga forms/.test(weak.text) && /Phaladeepika XXVII\.2 counts four planets/.test(weak.text) && !/yoga forms \(/.test(weak.text), 'four planets in one sign: every book\'s view stated, and no engine decision on whether the yoga forms (owner, 2026-12-12)');
   const withYoga = L2.spiritual({ chart: mk(true), rd: { areas: Array(12).fill({ tone: '' }) }, level: 'candid' }).votes[0];
-  ok(L2.bjStrength({ chart: mk(true) }).Mars.powerful ? (/so the yoga forms/.test(withYoga.text) && withYoga.v >= weak.v) : true, 'with a strong planet in the group the yoga forms and scores above the weak group'); }
+  ok(/Mars positional/.test(withYoga.text) && withYoga.v === weak.v, 'a strong planet is listed with its kinds of strength, and the engine adds no score for it'); }
 // Brihat Jataka XV.1-2 with Varahamihira's strengths: Mars, Mercury, Jupiter and Venus in Scorpio for an Aquarius
 // Lagna at night in the dark half. Mars (own sign, 10th, night) is the strongest, but Jupiter, 0.3 deg away and
 // further north, defeats him, and Saturn aspects him from Taurus: a wish for the renunciate life not fulfilled.
@@ -83,10 +83,10 @@ ok(sexHits === 0, 'the compiled rules never name a child\'s sex (no son or daugh
     planets: [P('Sun', 75), P('Moon', 280), P('Mars', 220.5, { dignity: 'own sign', latitude: -1 }), P('Mercury', 225), P('Jupiter', 220.2, { dignity: "friend's sign", latitude: 1 }),
       P('Venus', 230), P('Saturn', 40), P('Rahu', 5), P('Ketu', 185)] };
   const B = L2.bjStrength({ chart: fk });
-  ok(B.Mars.powerful && B.Mars.kinds.join() === 'positional,directional,temporal' && B.Jupiter.kinds.includes('motional') && !B.Jupiter.powerful, 'Brihat Jataka II.19-21: Mars positional, directional and temporal; Jupiter gains motional strength by winning the war');
+  ok(B.Mars.kinds.join() === 'positional,directional,temporal' && B.Jupiter.kinds.includes('motional') && B.Mars.powerful === undefined, 'Brihat Jataka II.19-21: Mars positional, directional and temporal; Jupiter gains motional strength by winning the war; no engine threshold');
   const sp = L2.spiritual({ chart: fk, rd: { areas: Array(12).fill({ tone: '' }) }, level: 'candid' });
   const t = sp.votes[0].text;
-  ok(/strongest is Mars/.test(t) && /defeated in planetary war by Jupiter/.test(t) && /not fulfilled \(Brihat Jataka XV\.2\)/.test(t) && !/Buddhist|Jain|Sakya|Ajivika|Nirgrantha/i.test(t), 'Brihat Jataka XV.1-2: the strongest planet, its defeat and the aspect; no religious order named'); }
+  ok(/Mars positional, directional, temporal/.test(t) && !/Buddhist|Jain|Sakya|Ajivika|Nirgrantha/i.test(t), 'each planet\'s kinds of strength listed; no religious order named'); }
 // Brihat Jataka II.19 in the Sanskrit (Sitaram Jha, with Bhattotpala): a TEMPORAL friend's sign counts, own drekkana
 // does not. Mars at 22 Leo (own drekkana, natural friend's sign) with the Sun 8th from Leo: no positional strength;
 // with the Sun in Libra (3rd from Leo, a temporal friend) it has it.

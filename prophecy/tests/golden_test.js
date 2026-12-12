@@ -35,7 +35,7 @@ function snapshot(b) {
     coming: coming.map(w => w.tone), love: love.periods ? love.periods.map(p => p.kind + ' ' + day(p.start)) : 'needs time',
     life: { marriage: life.marriage ? [life.marriage.verdict].concat(((life.marriage.timing || {}).all || []).slice(0, 3).map(w => day(w.start) + ' ' + w.systems.join('+'))) : null,
       wealth: life.wealth && (life.wealth.grade != null ? life.wealth.grade : life.wealth.label), learning: life.learning && (life.learning.grade != null ? life.learning.grade : life.learning.label),
-      home: life2.home.verdict, work: life2.work.kind, fame: life2.fame.grade, spiritual: life2.spiritual.grade, karma: life2.karma.intensity.label }
+      home: life2.home.verdict, work: life2.work.kind, fame: life2.fame.grade, spiritual: life2.spiritual.grade, karma: life2.karma.ak.planet }
   };
 }
 const now = {}; BIRTHS.forEach(b => { now[b.id] = snapshot(b); });

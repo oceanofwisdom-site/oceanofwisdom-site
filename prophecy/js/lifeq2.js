@@ -8,7 +8,7 @@
      Jaimini   - argala (BPHS 31) on the 4th and on the arudha lagna; the karakamsa (BPHS 33)
      Nadi      - Bhrigu Nandi Nadi karakas: Sun (government), Mars (land), Venus (vehicles), Saturn (work),
                  Rahu (foreign things), Ketu (religion and pilgrimage)
-   Where the engine has to combine rules (buy or build, the modern field names, the grades), it says so on
+   Where the engine has to combine rules (the modern field names, the grades), it says so on
    the page. Nothing here predicts death, imprisonment, caste or a child's sex; our back-tests found none
    of these methods better than chance, and the page says that too. */
 (function (root, factory) {
@@ -92,16 +92,7 @@
     var label = { promised: 'A home of your own is promised', 'promised-delay': 'A home of your own, after effort or some delay', mixed: 'Mixed: the traditions do not agree',
       obstacles: k.level === 'reserved' ? 'The texts see delays; steady saving helps' : 'The texts see obstacles to owning property', unknown: 'Not enough to judge' }[t.verdict];
 
-    // Buy or build (engine reading from the karakas): Mars (land, building) and Saturn (construction and labour)
-    // point to building; Venus and the Moon (comforts, a ready home) and Mercury (trade, real estate) to buying.
-    var bb = null;
-    if (k.known) {
-      var bld = ['Mars', 'Saturn'].map(function (p) { var w = k.touches(p, 4); return w ? p + ' ' + w : null; }).filter(Boolean);
-      var buy = ['Venus', 'Moon', 'Mercury'].map(function (p) { var w = k.touches(p, 4); return w ? p + ' ' + w : null; }).filter(Boolean);
-      var choice = bld.length > buy.length ? 'build' : buy.length > bld.length ? 'buy' : bld.length ? 'either' : null;
-      bb = { choice: choice, label: { build: 'Build, or buy land and build', buy: 'Buy a ready home', either: 'Either: the signs point both ways' }[choice] || 'No clear sign either way',
-        why: (bld.length ? 'towards building: ' + bld.join(', ') : '') + (bld.length && buy.length ? '; ' : '') + (buy.length ? 'towards buying: ' + buy.join(', ') : '') };
-    }
+    // Buy or build was removed (owner, 2026-12-12): it was the engine's own reading of the karakas, with no text behind it.
     // Native place or away
     var nat = 0, away = 0, place = [];
     if (k.known) {
@@ -124,7 +115,7 @@
     }
     var where = nat > away ? 'native' : away > nat ? 'away' : place.length ? 'either' : null;
     var whereLabel = { native: 'Most likely in your native place', away: 'Most likely away from your native place, where your work takes you', either: 'Either: the signs point both ways' }[where] || 'No clear sign either way';
-    return { votes: votes, verdict: t.verdict, label: label, count: t.count, buyBuild: bb, where: where, whereLabel: whereLabel, place: place };
+    return { votes: votes, verdict: t.verdict, label: label, count: t.count, where: where, whereLabel: whereLabel, place: place };
   }
 
   /* ---------- Kind of work and the fields that suit you ---------- */
@@ -155,7 +146,6 @@
     var tenth = k.known ? k.inH(10) : k.inH(10, k.sign.Moon);
     if (has(tenth, 'Sun')) { g++; pw.push('the Sun in the 10th (government and authority)'); }
     if (k.known && (k.houseOf(k.lord(7)) === 10 || k.houseOf(k.lord(10)) === 7)) { b++; pw.push('the 7th and 10th lords are linked (partnership and trade)'); }
-    if (k.known && (k.houseOf(k.lord(6)) === 10 || k.houseOf(k.lord(10)) === 6)) { s++; pw.push('the 6th and 10th lords are linked (service)'); }
     var pk = g > b && g > s ? 'government' : b > g && b > s ? 'business' : s > g && s > b ? 'private' : 'mixed';
     votes.push({ trad: 'Parashara', kind: pk, text: pw.join('; ') });
     if (k.kp) {
@@ -330,24 +320,15 @@
         // Yavanajataka 22.1-2 (initiations as many as the strong planets) agree; only Phaladeepika XXVII.2 asks for four in
         // one house alone, and its view is still stated. Strength is Varahamihira's own (Brihat Jataka II.19-21,
         // bjStrength below). The texts' ascetic orders are not named: the owner's rule is no religion predictions.
+        // The books ask for strength but do not say how many of Varahamihira's kinds of strength (Brihat Jataka
+        // II.19-21) make a planet 'powerful', so the engine lists each planet's kinds and does not decide (owner,
+        // 2026-12-12: no reading without a source; the old rule of three kinds of four was the engine's own).
         var B = bjStrength(k), group = SEVEN.filter(function (p) { return k.sign[p] === +grp; });
-        var powerful = group.filter(function (p) { return B[p].powerful; });
-        var top = group.slice().sort(function (a, b) { return B[b].count - B[a].count || NAISARGIKA.indexOf(a) - NAISARGIKA.indexOf(b); })[0];
-        if (powerful.length) sc += 2;
-        var t = 'four or more planets in one sign (' + group.join(', ') + '). BPHS 79.2-3, Brihat Jataka XV.1 and the oldest text, Yavanajataka 22, make this a yoga of renunciation only when the planets are strong (measured here by Brihat Jataka II.19-21): ';
-        if (!powerful.length) t += 'none of them is, so by these books the yoga does not form. Phaladeepika XXVII.2 alone counts four planets in one sign without strength, as a strong inner calling';
-        else {
-          t += powerful.join(', ') + (powerful.length > 1 ? ' are' : ' is') + ', so the yoga forms (Phaladeepika XXVII.2 agrees); the strongest is ' + top + ' (' + B[top].kinds.join(', ') + ')';
-          var war = (k.ch.wars || C.planetaryWars(k.ch.planets)).filter(function (w) { return w.loser === top; })[0];
-          var seen = SEVEN.some(function (p) { return p !== top && k.aspects(p, k.sign[top]); });
-          if (k.P[top].combust) t += '. But ' + top + ' is combust: reverence for the renunciate path without taking it up (Brihat Jataka XV.2)';
-          else if (war) t += '. But ' + top + ' is defeated in planetary war by ' + war.winner + ' (BPHS 79.9): ' + (seen ? 'a strong wish for it that is not fulfilled (Brihat Jataka XV.2)' : 'it is taken up and later left (Brihat Jataka XV.1)');
-        }
+        var t = 'four or more planets in one sign (' + group.join(', ') + '). BPHS 79.2-3, Brihat Jataka XV.1 and the oldest text, Yavanajataka 22, make this a yoga of renunciation only when the planets are strong; Phaladeepika XXVII.2 counts four planets in one sign alone, as a strong inner calling. The books do not say how much strength is enough, so the engine does not say whether the yoga forms. Each planet\'s kinds of strength by Brihat Jataka II.19-21: ' + group.map(function (p) { return p + ' ' + (B[p].kinds.length ? B[p].kinds.join(', ') : 'none'); }).join('; ');
         why.push(t);
       }
       var b12 = k.inH(12).filter(function (p) { return has(BENEFIC, p); });
       if (b12.length && (k.dig(k.lord(12)) === 5 || C.GRAHAS.some(function (p) { return has(BENEFIC, p) && k.sign[p] === k.sign[k.lord(12)]; }))) { sc++; why.push('a benefic in the 12th with its lord exalted or with a benefic (BPHS 23.10: liberation)'); }
-      if (k.houseOf('Ketu') === 12 || k.houseOf('Jupiter') === 9) { sc++; why.push(k.houseOf('Ketu') === 12 ? 'Ketu in the 12th' : 'Jupiter in the 9th'); }
       votes.push({ trad: 'Parashara', v: clamp(sc), text: why.join('; ') || 'the 9th house, of dharma and pilgrimage, reads ' + (k.rd.areas[8].tone || 'quiet') });
     }
     if (k.J) {
@@ -374,7 +355,7 @@
      others by day; malefics in the dark half, benefics in the bright half; the lord of the weekday and of the
      hour (II.21; the lords of the year and month are not used). Natural strength (II.21): Sun > Moon > Venus >
      Jupiter > Mercury > Mars > Saturn, used to break ties.
-     Engine choices (owner question): 'powerful' = three or more of the four kinds; the strongest = the most kinds.
+     The texts do not say how many kinds make a planet powerful, so the engine only lists them (owner, 2026-12-12).
      Sastri's note to XV.1: four or more strong planets, 'one of them exceedingly strong'; for exact strength he refers
      to Sripati's numerical rules - a shadbala implementation (BPHS 27; Raman, Graha and Bhava Balas) is planned. */
   var SEVEN = ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn'];
@@ -400,53 +381,28 @@
       if (ch1) kinds.push('motional');
       var kala = p === 'Mercury' || (has(['Moon', 'Mars', 'Saturn'], p) ? !day : day) || (has(['Sun', 'Mars', 'Saturn'], p) ? !waxing : waxing) || p === dayLord || p === horaLord;
       if (kala) kinds.push('temporal');
-      out[p] = { kinds: kinds, count: kinds.length, powerful: kinds.length >= 3 };
+      out[p] = { kinds: kinds, count: kinds.length };
     });
     return out;
   }
 
   /* ---------- Karma and this life ----------
-     The texts take every birth to follow karma (BPHS 2.8), so the engine never says a birth is or is not
-     karmic. It shows how strongly the chart stresses karmic themes (an engine measure, factors listed), the
-     soul's significator (BPHS 32), Ketu and Rahu by house (a popular modern reading, marked as such), Saturn
-     by house, and which of the Vedic debts (Taittiriya Samhita 6.3.10.5; Shatapatha Brahmana 11.5.6) the
-     chart puts weight on. How each debt is repaid is shown only to visitors who asked for remedies. */
-  var DEBT_NAME = { pitru: 'To parents and ancestors (pitru rina)', rishi: 'To teachers and learning (rishi rina)', deva: 'To the divine and one\'s dharma (deva rina)', manushya: 'To people and community (manushya rina)' };
+     The texts take every birth to follow karma (BPHS 2.8), so the engine never says a birth is or is not karmic.
+     It names the soul's significator (BPHS 32) and gives the Shatapatha Brahmana's four debts (I.7.2.1-5) as the
+     text's teaching for everyone; how each is discharged is shown only to visitors who asked for remedies. */
+  var DEBT_NAME = { pitru: 'To the fathers (pitru rina)', rishi: 'To the rishis (rishi rina)', deva: 'To the gods (deva rina)', manushya: 'To men (manushya rina)' };
   function karma(k, showRepay) {
-    var K = k.R.life2.karma, NODES = ['Saturn', 'Rahu', 'Ketu'];
-    var seven = ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn'];
+    // Only what the texts say (owner, 2026-12-12: every reading needs a named source). The Atmakaraka is found by the
+    // BPHS 32 rule; the debts are the Shatapatha Brahmana's teaching for every person, never read from the chart.
+    var K = k.R.life2.karma, seven = ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn'];
     var ak = k.J ? k.J.karakas.AK : seven.slice().sort(function (a, b) { return (k.P[b].lon % 30) - (k.P[a].lon % 30); })[0];
-    function afflicted(p) { return k.P[p].dignity === 'debilitated' || NODES.some(function (n) { return n !== p && k.sign[n] === k.sign[p]; }); }
-    function lordWeak(h) { var l = k.lord(h); return has(DUS, k.houseOf(l)) || afflicted(l); }
-    // How strongly the chart stresses karmic themes (engine measure)
-    var f = [];
-    if (k.sign.Saturn === k.lagna || k.sign.Saturn === k.sign.Moon || k.aspects('Saturn', k.lagna) || k.aspects('Saturn', k.sign.Moon)) f.push('Saturn, the karaka of karma, joins or aspects the ' + (k.known ? 'Lagna or ' : '') + 'Moon');
-    if (['Rahu', 'Ketu'].some(function (n) { return k.sign[n] === k.sign.Moon || k.sign[n] === k.sign.Sun || (k.known && (k.houseOf(n) === 1 || k.houseOf(n) === 7)); })) f.push('Rahu or Ketu ' + (k.known ? 'on the Lagna–7th axis or ' : '') + 'with the Sun or Moon');
-    if (afflicted(ak)) f.push('the Atmakaraka, ' + ak + ', is afflicted (BPHS 32.9–12: it colours all the other karakas)');
-    if (k.sign.Ketu === k.sign[ak]) f.push('Ketu joins the Atmakaraka');
-    if (k.known) { var dus = C.GRAHAS.filter(function (p) { return has(DUS, k.houseOf(p)); }); if (dus.length >= 3) f.push(dus.length + ' planets in the 6th, 8th and 12th (' + dus.join(', ') + ')'); }
-    var g = f.length >= 4 ? 0 : f.length >= 2 ? 1 : 2;
-    var INT = [['Strong', 'the chart carries karmic themes strongly: much of this life is about working through them'], ['Marked', 'karmic themes are clear in a few areas of life'], ['Light', 'the chart carries karma lightly: more of this life is new ground']];
-    // The Vedic debts the chart puts weight on (engine choice from the classical karakas and houses)
-    var D = { pitru: [], rishi: [], deva: [], manushya: [] };
-    ['Sun', 'Moon'].forEach(function (p) { if (afflicted(p)) D.pitru.push((p === 'Sun' ? 'the Sun (father)' : 'the Moon (mother)') + ' is ' + (k.P[p].dignity === 'debilitated' ? 'debilitated' : 'joined by ' + NODES.filter(function (n) { return k.sign[n] === k.sign[p]; }).join(' and '))); });
-    if (k.known && lordWeak(9)) D.pitru.push('the 9th lord (father, ancestors) is weak or in the 6th, 8th or 12th');
-    if (afflicted('Jupiter') || k.P.Jupiter.combust) D.rishi.push('Jupiter (teachers, knowledge) is ' + (k.P.Jupiter.combust ? 'combust' : k.P.Jupiter.dignity === 'debilitated' ? 'debilitated' : 'joined by ' + NODES.filter(function (n) { return k.sign[n] === k.sign.Jupiter; }).join(' and ')));
-    if (k.known && lordWeak(5)) D.rishi.push('the 5th lord (learning) is weak or in the 6th, 8th or 12th');
-    if (k.known) {
-      [9, 12].forEach(function (h) { var m = k.inH(h).filter(function (p) { return has(MALEFIC, p); }); if (m.length) D.deva.push(m.join(' and ') + ' in the ' + ord(h) + (h === 9 ? ' (dharma)' : ' (offering, letting go)')); });
-      [7, 11].forEach(function (h) { var m = k.inH(h).filter(function (p) { return p === 'Saturn' || p === 'Rahu' || p === 'Ketu' || p === 'Mars'; }); if (m.length) D.manushya.push(m.join(' and ') + ' in the ' + ord(h) + (h === 7 ? ' (dealings with others)' : ' (community)')); });
-    }
-    var debts = Object.keys(D).filter(function (d) { return D[d].length; }).sort(function (a, b) { return D[b].length - D[a].length; })
-      .map(function (d) { return { id: d, name: DEBT_NAME[d], why: D[d], repay: showRepay ? K.five_offerings.repaid_by[d] : null }; });
-    function nodeTheme(p) { var hN = k.houseOf(p); return { planet: p, house: hN, theme: K.house_themes[String(hN)] }; }
+    var D4 = K.four_debts;
     return {
-      birth: 'In the classical view every birth follows karma (BPHS 2.8), so no birth is "not karmic". What differs is how strongly the chart carries karmic themes, and where.',
-      intensity: { grade: g, label: INT[g][0], gloss: INT[g][1], factors: f },
-      ak: { planet: ak, lesson: K.atmakaraka_lessons.by_planet[ak] },
-      ketu: nodeTheme('Ketu'), rahu: nodeTheme('Rahu'), saturn: nodeTheme('Saturn'),
-      debts: debts, repayShown: !!showRepay, known: k.known,
-      sources: { debts: K.three_debts.source + '; ' + K.five_offerings.source, nodes: K.node_axis.source, ak: K.atmakaraka.source + '; ' + K.atmakaraka_lessons.source }
+      birth: 'In the classical view every birth follows karma (BPHS 2.8), so no birth is "not karmic", and the texts give no measure of how karmic a chart is.',
+      ak: { planet: ak, rule: K.atmakaraka.rule, source: K.atmakaraka.source },
+      debts: ['deva', 'rishi', 'pitru', 'manushya'].map(function (d) { return { id: d, name: DEBT_NAME[d], repay: showRepay ? D4.repaid_by[d] : null }; }),
+      repayShown: !!showRepay, known: k.known,
+      sources: { debts: D4.source + '; ' + K.three_debts.source, ak: K.atmakaraka.source, birth: K.born_of_karma.source }
     };
   }
 

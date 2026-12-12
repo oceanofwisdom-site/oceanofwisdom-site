@@ -1,4 +1,4 @@
-// Love life over time: periods, karmic marks, the visitor's own past answers, and a relationship's beginning.
+// Love life over time: periods, the visitor's own past answers, and a relationship's beginning.
 // Run: node prophecy/tests/love_test.js
 const C = require('../js/calc.js'), KP = require('../js/kp.js'), Lv = require('../js/love.js'), R = require('../data/reading.json');
 let fails = 0; const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); if (!c) fails++; };
@@ -16,8 +16,9 @@ charts.forEach((inp, i) => ['male', 'female', 'other'].forEach(g => {
 }));
 ok(runs.every(r => r.T.periods.every(p => p.end > r.ch.utcMs + 15 * YEAR && p.start < now + 5 * YEAR)), 'every period lies between age 15 and five years ahead');
 ok(runs.every(r => r.T.periods.every(p => ['commitment', 'reunion', 'romance', 'strain'].includes(p.kind))), 'every period is commitment, reunion, romance or strain');
-ok(runs.every(r => r.T.periods.every(p => p.on.length >= 2)), 'a period is listed only when at least two traditions agree');
-ok(runs.every(r => r.T.periods.every(p => p.karmic.every(k => ['Rahu', 'Ketu', 'Saturn'].includes(k) && [p.maha, p.antar].includes(k)))), 'karmic marks come only from a Rahu, Ketu or Saturn period lord');
+ok(runs.every(r => r.T.periods.every(p => p.on[0] === 'KP')), 'a period is listed on the KP reading; Nadi stands beside it');
+ok(runs.every(r => r.T.periods.every(p => p.karmic === undefined && p.why.Parashara === undefined)), 'no karmic marks and no Parashara link (removed: no source)');
+ok(runs.every(r => r.T.periods.every(p => p.why.KP)), 'every listed period is read by KP Reader IV');
 ok(runs.filter(r => r.g === 'other').every(r => r.T.periods.every(p => !p.why.Nadi)), 'no Nadi partner-karaka reading for a visitor who does not identify as male or female');
 ok(runs.every(r => r.T.periods.length <= 14), 'the timeline is selective (at most 14 periods across the years read)');
 ok(Lv.timeline({ chart: runs[0].ch, kp: null, gender: 'male', now }).needsTime, 'without a birth time (no KP cusps) the timeline asks for one');
@@ -28,7 +29,7 @@ const ans = {}; past.slice(0, 3).forEach(p => { ans[p.start] = 'yes'; });
 const cal = Lv.calibrate(T, ans);
 ok(cal && cal.answered === 3 && cal.by.KP.hit === 3, 'three "yes" answers on KP-marked periods count as three KP matches');
 ok(Lv.calibrate(T, {}) === null, 'no answers, no calibration');
-const c2 = Lv.calibrate({ periods: [{ start: 1, why: { KP: 'x', Parashara: 'y', Nadi: null } }] }, { 1: 'yes' });
+const c2 = Lv.calibrate({ periods: [{ start: 1, why: { KP: 'x', Nadi: 'y' } }] }, { 1: 'yes' });
 ok(c2.best === null, 'when two traditions match equally, none is named best');
 const skip = {}; past.slice(0, 2).forEach(p => { skip[p.start] = 'skip'; });
 ok(Lv.calibrate(T, skip) === null, '"Prefer not to say" answers are not counted');

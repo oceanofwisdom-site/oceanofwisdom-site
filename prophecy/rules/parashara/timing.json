@@ -202,14 +202,6 @@
       "rule": "Saturn, Jupiter, Rahu and Ketu set the tone for months and years; Mars for weeks; the Sun, Mercury and Venus for days to weeks; the Moon for a single day.",
       "note": "Not a rule from the texts: how much weight the engine gives each transit in each time window."
     },
-    "saturn_periods": {
-      "status": "popular",
-      "note": "The names below are widely used by practitioners, though the classical texts describe these as ordinary Saturn transits.",
-      "sade_sati": "Saturn transiting the 12th, 1st and 2nd signs from the natal Moon (about 7½ years): a period of effort, responsibility and slow progress.",
-      "ardhashtama": "Saturn transiting the 4th from the natal Moon: pressures at home and work.",
-      "ashtama_shani": "Saturn transiting the 8th from the natal Moon: obstacles and delays.",
-      "report_wording": "Described as periods of hard work and patience, never as danger."
-    },
     "rahu_ketu_note": "Sloka 2: \"Rahu and Ketu are similar to the Sun\", so they share the Sun's favourable houses and vedha places.",
     "cross_check": {
       "status": "text-verified",
@@ -297,10 +289,6 @@
   "chandra_bala": {
     "status": "school-choice",
     "source": "Muhurta Chintamani; Phaladeepika (Moon's transit)",
-    "chandrashtama": {
-      "status": "popular",
-      "rule": "The Moon transiting the 8th sign from the natal Moon (about 2¼ days a month) is a day for caution and rest."
-    },
     "options": [
       "Moon's transit (Phaladeepika XXVI.2; Muhurta Chintamani Gochara 1): favourable in the 1st, 3rd, 6th, 7th, 10th and 11th from the birth Moon",
       "Raman (1948): the Moon should not be in the 6th, 8th or 12th from the birth Moon"

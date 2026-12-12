@@ -436,5 +436,10 @@
     "candid": "Softened words behind a strong warning and tick.",
     "explicit": "The texts' hard readings as the books state them, behind a very strong warning with danger icons and ticks.",
     "exception": "Death, a family member's death, child loss or stillbirth, rape, and killing or being hanged are never applied to the visitor's chart; they are shown, with sources, in the general 'What the texts also say' section at Explicit (owner's yes, 2026-12-12)."
+  },
+  "source_only_rule": {
+    "decided": "owner, 2026-12-12",
+    "rule": "The engine predicts nothing without a valid source: classical texts, peer-reviewed papers, or the written claims of well-renowned astrologers. Anything that cannot be traced to one is removed, not labelled. Core values: Honesty, Originality, Wisdom (HOW).",
+    "audit": "audits/SOURCE_ONLY_AUDIT.md"
   }
 }

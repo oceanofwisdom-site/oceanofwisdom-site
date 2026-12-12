@@ -184,7 +184,7 @@
       if (t.id === 'spiritual') same = { votes: S0.spiritual.votes, label: S0.spiritual.label, count: S0.spiritual.votes.length + ' traditions', verdict: ['yes', 'mixed', 'mixed'][S0.spiritual.grade] || 'unknown' };
       if (t.id === 'govt' || t.id === 'field') same = { votes: S0.work.votes, label: (t.id === 'govt' ? 'The traditions lean to: ' : '') + S0.work.label, count: S0.work.votes.length + ' traditions', verdict: t.id === 'govt' ? (S0.work.kind === 'government' ? 'yes' : 'mixed') : 'yes' };
       if (t.id === 'power') same = { votes: [], label: S0.power.map(function (x) { return x.label.split(' ')[0]; }).join(' · ') + ' indications', count: 'honours · office · politics', verdict: S0.power.some(function (x) { return x.grade === 'strong'; }) ? 'yes' : S0.power.some(function (x) { return x.grade === 'some'; }) ? 'yes-effort' : 'mixed' };
-      if (t.id === 'karma' && S0.karma) same = { votes: [], label: 'Karmic themes: ' + S0.karma.intensity.label.toLowerCase(), count: S0.karma.intensity.factors.length + ' factors', verdict: 'mixed' };
+      if (t.id === 'karma' && S0.karma) same = { votes: [], label: 'Every birth follows karma (BPHS 2.8); the texts give no measure of it', count: 'BPHS 2.8; Shatapatha Brahmana I.7.2', verdict: 'mixed' };
     }
     if (L0) {
       if (t.id === 'wealth') same = { votes: L0.wealth.votes, label: L0.wealth.label, count: L0.wealth.votes.length + ' traditions', verdict: ['yes', 'yes', 'yes-effort', 'obstacles'][L0.wealth.grade] || 'unknown' };
@@ -199,7 +199,7 @@
     if (same) { out.verdict = same.verdict; out.label = same.label; out.count = same.count; }
     if (t.id === 'health') { out.label = { yes: 'The texts see good resilience', 'yes-effort': 'Good resilience, with periods that ask for care', mixed: 'Mixed: some periods ask for care', obstacles: reserved ? 'Periods that ask for care; look after yourself' : 'The texts see periods of strain on health', unknown: 'Not enough to judge' }[ty.verdict]; out.notes.push('These are tendencies only, never a diagnosis; please see a doctor for any concern.'); }
     if (t.id === 'speculation') out.notes.push('This is never a tip to buy or sell anything.');
-    if (t.id === 'love') out.notes.push('For your relationship periods, past and ahead, which were karmic, and whether your current relationship began in a period of commitment, and what a past relationship that ended means for marrying the person you love, see Love life over time above.');
+    if (t.id === 'love') out.notes.push('For your relationship periods, past and ahead, and whether your current relationship began in a period of commitment, and what a past relationship that ended means for marrying the person you love, see Love life over time above.');
     // Timing
     var now = o.now || Date.now(), age = (now - ch.utcMs) / YEAR;
     var spec = t.ev || { ev: t.id, house: t.house, karaka: t.kar, jkar: t.j || null, kpset: t.kp ? t.kp.favour : null, nadi: t.nadi || null, range: [Math.max(0, Math.floor(age)), Math.min(90, Math.floor(age) + 30)], horizonYears: I.horizon || 30 };
@@ -212,11 +212,11 @@
     var S = o.life && o.life.second;
     if (S) {
       if (t.id === 'field' || t.id === 'govt') { out.extra = 'Kind of work: ' + S.work.label + '. The fields that suit you best: ' + S.fields.list.slice(0, 3).map(function (x) { return x.field; }).join('; ') + '.'; }
-      if (t.id === 'home') out.extra = 'Buy or build: ' + (S.home.buyBuild ? S.home.buyBuild.label : 'no clear sign') + '. Where: ' + S.home.whereLabel + '.';
+      if (t.id === 'home') out.extra = 'Where: ' + S.home.whereLabel + '.';
       if (t.id === 'fame' && S.fame.gloss) out.extra = cap1(S.fame.gloss) + '.';
       if (t.id === 'power') out.extra = S.power.map(function (p) { return p.title + ': ' + p.label.toLowerCase(); }).join('; ') + '. Tendencies only, never a promise of office.';
       if (t.id === 'spiritual' && S.spiritual.gloss) out.extra = cap1(S.spiritual.gloss) + '.';
-      if (t.id === 'karma' && S.karma) out.extra = S.karma.birth + ' Your Atmakaraka is ' + S.karma.ak.planet + ': ' + S.karma.ak.lesson + '.' + (S.karma.debts.length ? ' The debt this chart stresses: ' + S.karma.debts[0].name.toLowerCase() + '.' : '');
+      if (t.id === 'karma' && S.karma) out.extra = S.karma.birth + ' Your Atmakaraka is ' + S.karma.ak.planet + ' (' + S.karma.ak.source + '). The Shatapatha Brahmana (I.7.2.1-5) gives every person the same four debts, to the gods, the rishis, the fathers and men.';
     }
     var L = o.life;
     if (L) {

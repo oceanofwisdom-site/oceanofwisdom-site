@@ -561,7 +561,7 @@ _P9 = ["Sun","Moon","Mars","Mercury","Jupiter","Venus","Saturn","Rahu","Ketu"]
 for _pl in _P9:
     _fr = _bn["friendship_nadi"][_pl]
     check(f"bnn friendship disjoint and valid: {_pl}", not set(_fr["friends"]) & set(_fr["enemies"]) and _pl not in _fr["friends"] + _fr["enemies"] and set(_fr["friends"] + _fr["enemies"]) <= set(_P9))
-check("bnn 20 rules (11-12 merged)", len(_bn["rules_rao"]) == 19)
+check("bnn 13 rules from Rao (summary-only 5, 8, 10, 15, 16, 18 removed 2026-12-12)", len(_bn["rules_rao"]) == 13 and not any(r.split(" ")[0] in ("5.", "8.", "10.", "15.", "16.", "18.") for r in _bn["rules_rao"]))
 for _k in ("sign_fields", "saturn_in_sign"):
     check(f"bnn career {_k} has 12 signs", list(_bn["career"][_k]) == _S)
 check("bnn planet fields cover 9 planets", set(_bn["career"]["planet_fields"]) == set(_P9))
@@ -570,13 +570,8 @@ def _bn_age(jup, planet, rnd):
 check("bnn Jupiter-round rule of thumb: Jupiter Capricorn, Venus Virgo, 3rd round = 32 (Rao: about 30; engine uses ephemeris)", _bn_age("Capricorn", "Virgo", 3) == 32)
 check("bnn no death wording", not _re.search(r"\b(death|die|dies|died|dead|widow\w*|longevity|life span)\b", json.dumps({k: v for k, v in _bn.items() if k != "not_used"}).lower()))
 
-# 46. Bhrigu Saral Paddhati: house-age cycle examples; specific-age table well formed.
-_bsp = json.loads((ROOT / "nadi/bhrigu_saral_paddhati.json").read_text(encoding="utf-8"))
-_bsp_house = lambda age: age % 12 or 12
-check("bsp cycle: 17 -> 5th, 28 -> 4th, 12 -> 12th, 1 -> 1st", [_bsp_house(a) for a in (17, 28, 12, 1)] == [5, 4, 12, 1])
-_tb = _bsp["specific_ages"]["table"]
-check("bsp table: 30 rules in age order", len(_tb) == 30 and [r["age"] for r in _tb] == sorted(r["age"] for r in _tb))
-check("bsp table: valid planets and houses", all(r["from"] in _P9 and all(1 <= h <= 12 for h in r["houses"]) for r in _tb))
+# 46. Bhrigu Saral Paddhati: removed (owner, 2026-12-12; a three-page web summary, not the original text).
+check("bsp file removed", not (ROOT / "nadi/bhrigu_saral_paddhati.json").exists())
 
 # 47. Essence of Nadi Astrology: four directions partition the zodiac by element; enmity table valid; named yogas are 4-planet sets; no death wording.
 _en = json.loads((ROOT / "nadi/essence_of_nadi.json").read_text(encoding="utf-8"))
@@ -657,19 +652,17 @@ def _pick(applies):
 for _i, _c in enumerate(_sel["test_cases"]):
     check(f"pvr selection case {_i + 1}", _pick(_c["applies"]) == _c["expect"], _pick(_c["applies"]))
 
-# 54. Tier 3 articles: pushkar navamsas are all ruled by benefics; Chandra Navamsa ages; themes valid; no death wording.
+# 54. Tier 3 articles: only named authors' parts remain (owner, 2026-12-12); no death wording.
 _t3 = json.loads((ROOT / "parashara/tier3_articles.json").read_text(encoding="utf-8"))
-_LORD_OF = {"Aries":"Mars","Taurus":"Venus","Gemini":"Mercury","Cancer":"Moon","Leo":"Sun","Virgo":"Mercury","Libra":"Venus","Scorpio":"Mars","Sagittarius":"Jupiter","Capricorn":"Saturn","Aquarius":"Saturn","Pisces":"Jupiter"}
-_PUSH = {0: (7, 9), 1: (3, 5), 2: (6, 8), 3: (1, 3)}   # element index (sign % 4) -> pushkar navamsa numbers
-_NAV_START = {0: 0, 1: 9, 2: 6, 3: 3}                  # first navamsa: fire Aries, earth Capricorn, air Libra, water Cancer
-for _si, _sg in enumerate(_S):
-    for _n in _PUSH[_si % 4]:
-        _nav = _S[(_NAV_START[_si % 4] + _n - 1) % 12]
-        check(f"pushkar navamsa {_n} of {_sg} is benefic-ruled ({_nav})", _LORD_OF[_nav] in ("Moon", "Mercury", "Jupiter", "Venus"))
-_cn_age = lambda sign: 28 + _S.index(sign)
-check("chandra navamsa ages: Aries 28, Pisces 39, Virgo 33 (and 21), Aquarius 38 (and 26)", (_cn_age("Aries"), _cn_age("Pisces"), _cn_age("Virgo"), _cn_age("Virgo") - 12, _cn_age("Aquarius"), _cn_age("Aquarius") - 12) == (28, 39, 33, 21, 38, 26))
-check("tier3 gandanta themes valid", all(i in themes for i in _t3["gandanta"]["illness"]))
+check("tier3: web-page parts removed", not any(k in _t3 for k in ("manglik_additions", "pushkar_navamsa", "gandanta", "age_cycles")))
 check("tier3: no death wording", not _re.search(r"\b(death|die|dies|died|dead|longevity|life span)\b", json.dumps({k: v for k, v in _t3.items() if k != "not_used"}).lower()))
+# 55. Source-only rule (owner, 2026-12-12): popular and engine-only sections are gone from the library.
+_nm = json.loads((ROOT / "numerology/core.json").read_text(encoding="utf-8"))
+check("numerology: Lo Shu, bhagyank and personal years removed", "lo_shu" not in _nm and "bhagyank" not in _nm["indian"] and "personal_cycles" not in _nm["indian"])
+_wc = json.loads((ROOT / "western/core.json").read_text(encoding="utf-8"))
+check("western: outer planets, own orbs and progressions removed", "outer_planets" not in _wc["setup"] and "natal_orbs" not in _wc["aspects"] and "secondary_progressions" not in _wc["predictive"])
+_kj = json.loads((ROOT / "parashara/karma.json").read_text(encoding="utf-8"))
+check("karma: only text-verified sections remain", not any(k in _kj for k in ("atmakaraka_lessons", "node_axis", "saturn_house", "house_themes", "debts_in_the_chart")) and "four_debts" in _kj)
 
 # 25. What the texts also say (owner, 2026-12-12): every reference-only book, each with a title; no suicide, caste or child's-sex line.
 _also = json.loads((ROOT.parent / "data/texts_also_say.json").read_text(encoding="utf-8"))

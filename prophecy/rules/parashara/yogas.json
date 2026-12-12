@@ -881,8 +881,8 @@
         "name": "Budha-Aditya",
         "rule": "Mercury joined with the Sun.",
         "result": "intelligent, skilful, good reputation, comfort.",
-        "status": "modern-compiled (Raman); not found in BPHS, Phaladeepika, Brihat Jataka or Jataka Parijata (AUDIT section 6)",
-        "engine": "Shown with the label 'popular yoga'; weakened when Mercury is combust (very close to the Sun).",
+        "status": "renowned astrologer: B.V. Raman, Three Hundred Important Combinations; not found in BPHS, Phaladeepika, Brihat Jataka or Jataka Parijata",
+        "engine": "Shown with Raman named as its source; weakened when Mercury is combust (very close to the Sun).",
         "areas": [
           "learning",
           "reputation"
@@ -892,7 +892,7 @@
         "name": "Chandra-Mangala",
         "rule": "The Moon joined with Mars; Raman adds mutual aspect (e.g. Moon in Taurus with Mars in Scorpio, Moon in Cancer with Mars in Capricorn).",
         "result": "Raman: a strong factor for financial worth; with both planets well disposed the earnings come through approved means; good in the 2nd, 9th, 10th or 11th. The classical character verdicts are not used.",
-        "status": "modern-compiled (Raman)",
+        "status": "renowned astrologer: B.V. Raman, Three Hundred Important Combinations; not found in BPHS, Phaladeepika, Brihat Jataka or Jataka Parijata",
         "areas": [
           "money"
         ]
@@ -900,7 +900,8 @@
       {
         "name": "Kemadruma cancellation",
         "rule": "Kemadruma (no planets 2nd or 12th from the Moon) is cancelled when a planet is in a kendra from the Lagna or the Moon, or the Moon is joined by a planet.",
-        "agrees": "Jataka Parijata VII.82-83 and BPHS 37 (stored)."
+        "agrees": "Jataka Parijata VII.82-83 and BPHS 37 (stored).",
+        "status": "renowned astrologer: B.V. Raman, Three Hundred Important Combinations; not found in BPHS, Phaladeepika, Brihat Jataka or Jataka Parijata"
       }
     ],
     "not_used": "Disease, death-of-parent, mutilation and character-verdict yogas in the book; the engine keeps the classical versions where they are stored (with the library's safety rules)."

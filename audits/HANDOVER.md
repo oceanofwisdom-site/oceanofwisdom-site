@@ -54,15 +54,12 @@ For the next Claude session. Read this first, then audits/OBEDIENCE_AUDIT.md and
 
 ## 3. Where things are now
 
-- **Main is at 7f78b33** (the owner approved 99bc859 and 7f78b33 on 2026-12-12). All four CI runs passed on it:
-  browser tests on 6 devices, site audit, pages deploy, image audit.
-- **The branch is ahead of main by** e20194d (XXVI.33-34 hard transits), 2ddcfc9 (XXVI.35-40 star limbs), f903d72
-  (grave-time wording and the bold disclaimer), 2f0e506 (XXVI.42-47 lattas), 4700ef9 (Saravali 54 natal points) and the
-  report-levels commit (18+ and PG, the Candid and Explicit warnings, "What the texts also say"). All suites and the
-  site audit pass; browser tests run only in CI, on a push to main. **They wait for the owner's approval to go to
-  main;** a yes for some of them covers only those. After pushing, watch CI:
-  `gh api "repos/oceanofwisdom-site/oceanofwisdom-site/actions/runs?head_sha=SHA"` for the runs (pages deploy, site
-  audit, image audit, browser tests). The clone may be single-branch: use `git fetch origin main` and FETCH_HEAD.
+- **Main is at 855e06d** (the owner approved the hard-transit, star-limb, latta, Saravali 54, wording and report-levels
+  commits on 2026-12-12). All four CI runs passed on it.
+- **The work branch is ahead of main by** the source-only audit (owner's rule, 2026-12-12): every engine rule and
+  library section without a valid source removed; see audits/SOURCE_ONLY_AUDIT.md. It waits for the owner's approval
+  to go to main. The engine's ways of combining traditions (verdicts, grades, scores, turning point) wait for the
+  owner's decision (section 4 of that file).
 - **Report levels (owner, 2026-12-12):** the engine is for 18+; a birth date under 18 gets only the safe report
   (Reserved) marked PG. Candid has a strong warning and tick; Explicit has a very strong warning with danger icons
   and ticks. The hard readings appear only at Explicit. Death, a family member's death, child loss or stillbirth,

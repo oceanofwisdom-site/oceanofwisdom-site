@@ -129,7 +129,7 @@
      o: { lagnaKnown, level, stable (stability map or null) } */
   var BENEFIC_SIGNS = [1, 2, 3, 5, 6, 8, 11];          // signs of Venus, Mercury, the Moon and Jupiter
   var ORD = ['', '1st', '2nd', '3rd', '4th', '5th', '6th', '7th', '8th', '9th', '10th', '11th', '12th'];
-  function pushkara(lon) { var s = Math.floor(mod(lon, 360) / 30), k = Math.floor((mod(lon, 360) % 30) / (30 / 9)) + 1; return [[7, 9], [3, 5], [6, 8], [1, 3]][s % 4].indexOf(k) >= 0; }
+  // The pushkara navamsa (secondary sources only) was removed on the owner's rule of 2026-12-12: no reading without a source.
   function navamsaMarriage(chart, V, o) {
     o = o || {}; var level = o.level || 'reserved', S = C.SIGNS, items = [], facts = [], unsure = [];
     var lag = chart.ascendant.sign, known = o.lagnaKnown !== false;
@@ -158,7 +158,6 @@
     ['Venus'].concat(known ? [L7] : []).filter(function (p, i, a) { return a.indexOf(p) === i; }).forEach(function (p) {
       if (!ok(p)) return;
       if (vg.indexOf(p) >= 0) items.push({ tone: '+', text: p + (p === L7 ? ' (your 7th lord)' : '') + ' is vargottama, which strengthens it.', src: 'Vargottama: the navamsa of the same sign (Phaladeepika III); the dasa of a planet in it gives good results (Phaladeepika XX.22)' });
-      else if (pushkara(lonOfP(p))) items.push({ tone: '+', text: p + (p === L7 ? ' (your 7th lord)' : '') + ' is in a pushkara navamsa, read as strengthening it like a vargottama planet.', src: 'Pushkara navamsa: secondary sources (school choice)' });
     });
     if (known && ok('Lagna') && vg.indexOf('Lagna') >= 0) items.push({ tone: '+', text: 'Your lagna is vargottama: Phaladeepika makes a vargottama rising navamsa part of a raja yoga when four planets aspect the lagna.', src: 'Phaladeepika VII.5' });
     if (known) {
@@ -190,8 +189,7 @@
     { id: 'spiritual', name: 'Spiritual life', key: 'D20', house: 9, karaka: 'Jupiter', card: 'lq-spirit' }
   ];
   var NAT_BENEFIC = ['Jupiter', 'Venus', 'Mercury', 'Moon'], NAT_MALEFIC = ['Sun', 'Mars', 'Saturn', 'Rahu', 'Ketu'];
-  var CAREER_FIELD = { Sun: 'politics or public service', Mars: 'police, intelligence or the armed forces', Jupiter: 'law, judging, teaching of dharma or astrology',
-    Mercury: 'business, writing, publishing or trade', Venus: 'entertainment, the arts or beauty', Saturn: 'heavy or practical, hands-on work', Rahu: 'imports and foreign trade', Ketu: 'exports' };
+  // Career fields by the planets in the D10 (modern practice, no text) were removed on the owner's rule of 2026-12-12.
   function dignityIn(p, sg) {
     if (!C.EXALT[p]) return 'none';
     if (sg === C.EXALT[p][0]) return 'exalted';
@@ -218,9 +216,8 @@
   // The career chart's own rules (Rath, Timing of Events XIII and II.7)
   function dasamsaCareer(V) {
     var D = V.D10, at = function (h) { var hs = mod(D.Lagna + h - 1, 12); return SEVEN.concat(['Rahu', 'Ketu']).filter(function (p) { return D[p] === hs; }); };
-    var fields = []; [10, 2, 6, 7].forEach(function (h) { at(h).forEach(function (p) { if (CAREER_FIELD[p] && fields.indexOf(CAREER_FIELD[p]) < 0) fields.push(CAREER_FIELD[p]); }); });
     var n6 = at(6).length, n7 = at(7).length, ll = C.SIGN_LORD[D.Lagna], llFrom = mod(D[ll] - D.Lagna, 12) + 1;
-    return { fields: fields.slice(0, 4), lean: n6 > n7 ? 'service' : n7 > n6 ? 'business' : null, boss: llFrom === 9 ? 'own' : llFrom === 5 ? 'service' : null, lagnaLord: ll };
+    return { lean: n6 > n7 ? 'service' : n7 > n6 ? 'business' : null, boss: llFrom === 9 ? 'own' : llFrom === 5 ? 'service' : null, lagnaLord: ll };
   }
   // o: { stable, unknown, level }
   function areas(V, o) {
@@ -299,5 +296,5 @@
   }
 
   return { LIST: LIST, POINTS: POINTS, sign: sign, all: all, shashtiamsa: shashtiamsa, goodDivision: goodDivision, bphs7: bphs7, vargottama: vargottama, stability: stability, WINDOW: WINDOW,
-    vimshopaka: vimshopaka, compound: compound, WEIGHTS: WEIGHTS, asChart: asChart, navamsaMarriage: navamsaMarriage, pushkara: pushkara, areas: areas, judgeHouse: judgeHouse, dasamsaCareer: dasamsaCareer, hora: hora, AREAS: AREAS };
+    vimshopaka: vimshopaka, compound: compound, WEIGHTS: WEIGHTS, asChart: asChart, navamsaMarriage: navamsaMarriage, areas: areas, judgeHouse: judgeHouse, dasamsaCareer: dasamsaCareer, hora: hora, AREAS: AREAS };
 });

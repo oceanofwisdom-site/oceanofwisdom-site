@@ -30,21 +30,15 @@
   "2. Planets in the same direction (trine) work together: e.g. Saturn, Mercury and Jupiter in trine are read as one combination.",
   "3. A friendly planet in the 7th from a karaka helps it; an inimical one harms it (e.g. Jupiter 7th from the Moon - support for the mother and gains through travel; Mars or Saturn 7th - friction among siblings, setbacks at work).",
   "4. Friendly planets in the 2nd and 12th from a karaka - favourable; inimical - adverse; mixed - mixed (e.g. the Sun and Mars on either side of Saturn - frequent job changes and a restless workplace).",
-  "5. An exalted karaka flanked by inimical planets in its 2nd and 12th gives neither its full good nor much harm.",
   "6. A retrograde planet in the 2nd from a karaka harms that karaka.",
   "7. Strength of influence: the 7th from a karaka first, then the 2nd, then the 12th.",
-  "8. An exalted karaka with no planets in its 2nd, 12th, 7th, 5th or 9th stays neutral and does not give exalted results.",
   "9. A debilitated karaka with friendly planets in its 2nd, 12th, 7th, 5th or 9th still gives its significations well; inimical planets there make it weaker.",
-  "10. The Rahu-Ketu axis divides the chart in two; karakas on opposite sides of the axis act in separate spheres (e.g. Jupiter and Saturn on opposite sides - work away from home).",
-  "11-12. A debilitated planet in sign exchange with a friend is read in its own sign; the debility is cancelled.",
+  "11-12. A planet in sign exchange is read in its own sign (Rao, Core of Nadi pp. 23-24); Rao adds that its debility cannot be considered wholly removed.",
   "13. A combust planet in sign exchange is read in its own sign; the combustion is cancelled.",
   "14. A retrograde karaka is also read as if in the 12th from its sign (it 'moves back').",
-  "15. Two debilitated planets exchanging signs both gain (e.g. Mars in Cancer and the Moon in Scorpio).",
-  "16. Through exchange a debilitated planet can even be read as exalted (e.g. Mercury in Pisces exchanging with Jupiter in Virgo).",
   "17. In transit exchanges an exalted planet can be weakened by an inimical planet brought onto it.",
-  "18. A direct planet exchanging with a retrograde one is also read as retrograde.",
   "19. A planet in the 12th from a karaka is moving towards it; if that planet is inimical but retrograde it moves away and does no harm.",
-  "20. A planet in the 2nd from a karaka has already passed it and does not harm it - unless it is retrograde, when it moves back onto the karaka and harms it."
+  "20. A retrograde planet in the 2nd from a karaka moves back onto it and harms it (as rule 6)."
  ],
  "friendship_nadi": {
   "note": "Nadi friendship differs from the Parashari natural friendship table and is used only inside this layer. Two printing slips corrected: Venus listed as its own friend (dropped), and 'Tuesday' for Ketu read as Mars.",
@@ -187,11 +181,11 @@
    "natal_Jupiter": "return to its own sign (12, 24, 36 ...): name, promotion, a son or a new phase"
   },
   "siblings": "Planets Jupiter meets in its first round (ahead of it) are read as younger siblings (Mars, Sun, Saturn - brothers; Moon, Venus - sisters); planets behind Jupiter (in the 12th side, before it in the zodiac) as elder siblings. No planet behind Jupiter: the eldest child. Shown as tendencies.",
-  "saturn": "Saturn (about 2.5 years per sign, 30-year cycle) times work: its transit over or aspect from natal Jupiter, Venus or the Sun brings promotions or recognition; over Rahu or an inimical sign - setbacks; its return to its natal sign (about 30, 59) - a turn in career, often retirement at the second return.",
+  "saturn": "Saturn (about 2.5 years per sign, 30-year cycle) times work: its transit over natal Jupiter, Venus or the Sun brings promotions or recognition; over Rahu or an inimical sign - setbacks; its return to its natal sign (about 30, 59) - a turn in career, often retirement at the second return.",
   "venus_mercury": "Rao also follows Venus and Mercury in their 'rounds' for marriage and studies; the engine uses Jupiter and Saturn only."
  },
  "career": {
-    "fields_source": "The method (Saturn the karaka of work, the planets around it) is Rao's. The tables planet_fields, sign_fields and saturn_in_sign are from A. Jagadeesan and K. Jothimani, IJCRME 7(2) 2022 ('Industries caused by Saturn standing in the 12 zodiacs'); Rao's own books give fields only inside worked charts. Found in Phase 3 (2026-12-11). Owner, 2026-12-12: they keep running in strict textual mode, labelled as the summary, because the summary is drawn from Rao's work (decisions.json, strict_textual_mode.exception_nadi_career_tables).",
+  "fields_source": "The method (Saturn the karaka of work, the planets around it) is Rao's. The tables planet_fields, sign_fields and saturn_in_sign are from A. Jagadeesan and K. Jothimani, IJCRME 7(2) 2022 ('Industries caused by Saturn standing in the 12 zodiacs'); Rao's own books give fields only inside worked charts. Found in Phase 3 (2026-12-11). Owner, 2026-12-12: they keep running in strict textual mode, labelled as the summary, because the summary is drawn from Rao's work (decisions.json, strict_textual_mode.exception_nadi_career_tables).",
   "method": [
    "Saturn is the karaka of work for every chart.",
    "Note Saturn's sign and its lord, and its direction (element).",
@@ -249,5 +243,6 @@
   "Moon with Venus: vehicles.",
   "The Sun with Rahu in its 2nd: hurdles in a first government post.",
   "Jupiter with Ketu: born near a temple; devotional nature."
- ]
+ ],
+ "removed_no_source": "Owner, 2026-12-12 (no reading without a valid source): rules 5, 8, 10, 15, 16 and 18, the cancelling of debility by exchange (11-12), the first half of rule 20 (a direct planet in the 2nd does no harm) and Saturn's aspect as a timing trigger were removed. They appear only in A. Jagadeesan and K. Jothimani's 2022 summary (IJCRME 7(2)), not in R.G. Rao's own books, and Rao's own text contradicts rule 8 (exalted Mars all alone gives great fame) and gives a different example for rule 10."
 }

@@ -1,5 +1,5 @@
 {
- "title": "Lo Shu grid and Indian (Chaldean) numerology",
+ "title": "Indian (Chaldean) numerology",
  "texts": [
   "The Lo Shu square (ancient Chinese tradition)",
   "Cheiro's Book of Numbers (1926)",
@@ -11,74 +11,11 @@
   "rule": "Add the digits of a number repeatedly until one digit (1–9) remains.",
   "source": "Cheiro's Book of Numbers, chapter II ('natural addition')"
  },
- "lo_shu": {
-  "square": [
-   [
-    4,
-    9,
-    2
-   ],
-   [
-    3,
-    5,
-    7
-   ],
-   [
-    8,
-    1,
-    6
-   ]
-  ],
-  "square_status": "standard",
-  "square_note": "Every row, column and diagonal adds up to 15.",
-  "birth_grid": {
-   "status": "popular",
-   "rule": "Place each non-zero digit of the date of birth in its cell of the square. In Indian practice the birth number (moolank), destiny number (bhagyank) and Kua number are also added.",
-   "repeats": "A digit appearing more than once strengthens that quality; a missing digit marks a quality to develop."
-  },
-  "digit_meanings": {
-   "status": "popular",
-   "1": "communication, self-expression (Water, North)",
-   "2": "sensitivity, intuition, cooperation (Earth, South-west)",
-   "3": "imagination, memory, planning (Wood, East)",
-   "4": "order, method, practicality (Wood, South-east)",
-   "5": "balance, the centre, emotional steadiness (Earth, centre)",
-   "6": "home, responsibility, creativity (Metal, North-west)",
-   "7": "reflection, learning through experience (Metal, West)",
-   "8": "knowledge, wealth-building, persistence (Earth, North-east)",
-   "9": "ambition, idealism, humanitarian drive (Fire, South)"
-  },
-  "planes": {
-   "status": "popular",
-   "note": "Names vary between authors; the engine uses these.",
-   "4-9-2": "mental plane (thinking)",
-   "3-5-7": "emotional plane (feeling)",
-   "8-1-6": "practical plane (doing)",
-   "4-3-8": "thought plane (planning)",
-   "9-5-1": "will plane (determination)",
-   "2-7-6": "action plane (carrying through)",
-   "4-5-6": "determination diagonal",
-   "2-5-8": "spirituality diagonal"
-  },
-  "kua_number": {
-   "status": "popular",
-   "rule_before_2000": "Reduce the last two digits of the birth year. Male: 10 − that number. Female: that number + 5 (reduced).",
-   "rule_from_2000": "Male: 9 − the reduced last two digits. Female: reduced last two digits + 6 (reduced).",
-   "five_rule": "A Kua of 5 becomes 2 for men and 8 for women.",
-   "year_boundary": "The year changes at Lichun (about 4 February), as in Chinese astrology.",
-   "verification_note": "Practitioners differ on sex-based formulas; the engine asks nothing beyond date of birth and uses this standard version."
-  }
- },
  "indian": {
   "moolank": {
    "status": "text-verified",
    "rule": "Birth number: the day of the month reduced to one digit (e.g. the 29th → 2+9 = 11 → 2).",
    "source": "Cheiro's Book of Numbers, chapter II ('The day of birth giving a key number')"
-  },
-  "bhagyank": {
-   "status": "popular",
-   "rule": "Destiny number: all digits of the full date of birth added and reduced (e.g. 29-08-1985 → 2+9+0+8+1+9+8+5 = 42 → 6).",
-   "note": "Cheiro works from the birth day; the destiny number from the full date is modern Indian practice. Shown as such."
   },
   "planets": {
    "status": "text-verified",
@@ -146,23 +83,6 @@
     "K"
    ],
    "no_nine": "'No single letter was ascribed to' 9, which stands for the nine-lettered name of God (Cheiro)."
-  },
-  "personal_cycles": {
-   "status": "popular",
-   "personal_year": "Birth day + birth month + the current year, reduced.",
-   "personal_month": "Personal year + the calendar month number, reduced.",
-   "personal_day": "Personal month + the day of the month, reduced.",
-   "themes": {
-    "1": "new starts",
-    "2": "patience and partnership",
-    "3": "expression and social life",
-    "4": "hard work and foundations",
-    "5": "change and travel",
-    "6": "home, family and responsibility",
-    "7": "rest, study and reflection",
-    "8": "money, power and results",
-    "9": "completion and letting go"
-   }
   },
   "friendly_numbers": {
    "status": "text-verified",
@@ -604,5 +524,6 @@
    },
    "not_used": "Horse-racing numbers (ch. XXX), US presidents and Bible examples (XXXI-XXXII), music-number links (XXVII) - recorded, not used."
   }
- }
+ },
+ "removed_no_source": "Owner, 2026-12-12 (no reading without a valid source): the Lo Shu grid, its digit meanings and planes, the Kua number, the destiny number (bhagyank) and the personal years were removed. They are modern popular methods with no classical book, research paper or named renowned author behind them."
 }

@@ -252,7 +252,7 @@
    "work": "business",
    "fame": 1,
    "spiritual": 1,
-   "karma": "Strong"
+   "karma": "Saturn"
   }
  },
  "london-1990": {
@@ -494,7 +494,7 @@
    "work": "mixed",
    "fame": 1,
    "spiritual": 0,
-   "karma": "Light"
+   "karma": "Saturn"
   }
  },
  "palakkad-1952": {
@@ -743,7 +743,7 @@
    "work": "mixed",
    "fame": 2,
    "spiritual": 2,
-   "karma": "Light"
+   "karma": "Jupiter"
   }
  },
  "mumbai-1930-bombay-time": {
@@ -1006,7 +1006,7 @@
    "work": "private",
    "fame": 1,
    "spiritual": 1,
-   "karma": "Marked"
+   "karma": "Moon"
   }
  },
  "sydney-2004-leap-day": {
@@ -1245,7 +1245,7 @@
    "work": "mixed",
    "fame": 2,
    "spiritual": 2,
-   "karma": "Marked"
+   "karma": "Mars"
   }
  },
  "match": {

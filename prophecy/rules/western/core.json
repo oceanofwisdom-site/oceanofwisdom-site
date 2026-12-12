@@ -21,11 +21,6 @@
    ],
    "chosen": "Placidus",
    "why": "The most widely used system today, so visitors can compare with other tools. Lilly used Regiomontanus."
-  },
-  "outer_planets": {
-   "status": "school-choice",
-   "chosen": "Include Uranus, Neptune and Pluto in transits only",
-   "why": "Ptolemy and Lilly didn't know these planets, but modern practitioners widely use their transits. The report labels them as modern."
   }
  },
  "planets": {
@@ -187,15 +182,6 @@
     "nature": "polarity, relationships, confrontation"
    }
   ],
-  "natal_orbs": {
-   "status": "school-choice",
-   "chosen": "8° for the Sun and Moon, 6° for other planets",
-   "why": "A common modern simplification of Lilly's planetary orbs (moieties)."
-  },
-  "transit_orbs": {
-   "status": "school-choice",
-   "chosen": "1° for exact timing; 3° for 'building' and 'fading' windows"
-  },
   "ptolemy": "Opposition (six signs, 180°), trine (four signs, 120°), square (three signs, 90°) and sextile (two signs, 60°); the conjunction is treated in later chapters."
  },
  "houses": {
@@ -222,11 +208,6 @@
    "rule": "Transiting planets forming aspects to birth-chart planets and angles trigger matters of the houses involved. Slow planets (Saturn, Jupiter and the modern outer planets) mark months-long themes; Mars marks weeks; the Sun, Mercury and Venus mark days.",
    "note": "Transits are the main modern timing method.",
    "source": "Lilly, Christian Astrology, title page and Book III ('by Profections, Revolutions, Transits')"
-  },
-  "secondary_progressions": {
-   "status": "school-choice",
-   "rule": "Each day after birth corresponds to a year of life. Progressed Moon changing sign or house (about every 2½ years) marks a new emotional chapter.",
-   "why": "Widely used in modern practice; not in Ptolemy or Lilly."
   },
   "profections_and_revolutions": {
    "status": "text-verified",
@@ -357,5 +338,6 @@
    "luminaries": "The Moon at her northern or southern limits: more varied, versatile; at her nodes: sharper, more practical; in the ascendant and waxing: more ingenious and firm. The Sun joined to the lord of the mind, well placed: integrity, industry, honour.",
    "diseases_of_mind_III19": "Not used beyond 'the mind needs rest and support' when Mercury and the Moon are unconnected and afflicted (Candid theme: mind and stress)."
   }
- }
+ },
+ "removed_no_source": "Owner, 2026-12-12 (no reading without a valid source): Uranus, Neptune and Pluto (unknown to Ptolemy and Lilly; no named source), the engine's own natal and transit orbs (a modern simplification of Lilly's moieties), and secondary progressions (modern practice; not in Ptolemy or Lilly) were removed."
 }

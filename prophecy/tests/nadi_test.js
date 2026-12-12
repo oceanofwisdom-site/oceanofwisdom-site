@@ -17,30 +17,15 @@ const sat = ev.filter(e => e.by === 'Saturn' && e.planet === 'Saturn').map(e => 
 ok(sat.length >= 2 && Math.abs(sat[0] - 29.5) <= 1.5, 'Saturn returns to its natal sign at about 29–30 (' + sat.join(', ') + ')');
 const w = Nd.work(F); ok(w.fields.length >= 1 && ['good', 'bad', 'mixed'].includes(w.reading.tone), 'work is read from Saturn with its fields');
 const v = Nd.vote(ev, Date.UTC(2023, 0, 1), Date.UTC(2025, 0, 1)); ok([-1, 0, 1].includes(v.vote), 'a period gives a Nadi vote of +1, 0 or −1');
-// Hand-built charts for the numbered rules (signs 0 = Aries ...). EXP = experimental mode (rules found only in the
-// IJCRME summary); the default is strict textual mode (decisions.json).
-const EXP = { strict: false };
+// Hand-built charts for the numbered rules (signs 0 = Aries ...).
 function fake(pl) { return { utcMs: 0, planets: Object.keys(pl).map(n => ({ name: n, sign: pl[n][0], retrograde: !!pl[n][1], dignity: pl[n][2] || '' })) }; }
-// Rule 18: Mars in Pisces (Jupiter's) and Jupiter retrograde in Aries (Mars's): Mars is read as retrograde too.
-const X = Nd.build(fake({ Sun: [4], Moon: [3], Mars: [11], Mercury: [5], Jupiter: [0, 1], Venus: [6], Saturn: [9], Rahu: [2, 1], Ketu: [8, 1] }), R, 'other', EXP);
-ok(X.retro.Mars === true && X.exchangeRetro.Mars === 'Jupiter', 'rule 18: a direct planet exchanging signs with a retrograde one is read as retrograde');
-// Rule 5: the Moon exalted in Taurus with enemies on both sides (Rahu in Gemini, Saturn in Aries): neither full good nor harm.
-const Y = Nd.build(fake({ Sun: [6], Moon: [1, 0, 'exalted'], Mars: [4], Mercury: [7], Jupiter: [10], Venus: [8], Saturn: [0], Rahu: [2, 1], Ketu: [8, 1] }), R, 'other', EXP);
-const yk = Nd.karaka(Y, 'Moon'); ok(yk.tone === 'mixed' && yk.why.some(w => /rule 5/.test(w)), 'rule 5: an exalted karaka hemmed in by enemies stays in the middle');
-// Rule 8: exalted with no planets around it is neutral.
-const Z = Nd.build(fake({ Sun: [0, 0, 'exalted'], Moon: [3], Mars: [3], Mercury: [3], Jupiter: [3], Venus: [3], Saturn: [3], Rahu: [3, 1], Ketu: [9, 1] }), R, 'other', EXP);
-ok(Nd.karaka(Z, 'Sun').why.some(w => /rule 8/.test(w)), 'rule 8: an exalted karaka with no planets around it is neutral');
-// Saturn's aspect by Rao's definition (3rd, 7th, 11th from the natal planet), only to Jupiter, Venus and the Sun.
-const FX = Nd.build(ch, R, 'female', EXP), asp = Nd.transits(FX, 80).filter(e => e.by === 'Saturn' && e.aspect);
-ok(asp.length > 0 && asp.every(e => ['Jupiter', 'Venus', 'Sun'].includes(e.planet) && [3, 7, 11].includes(((e.sign - FX.natalSign[e.planet] + 12) % 12) + 1)), 'Saturn aspects natal Jupiter, Venus or the Sun from the 3rd, 7th or 11th (' + asp.length + ' in 80 years)');
-// Exchange (rules 11-17): both planets are read in their own signs; debility removed; transits stay on birth signs.
-const XC = Nd.build(fake({ Sun: [4], Moon: [7, 0, 'debilitated'], Mars: [3, 0, 'debilitated'], Mercury: [5], Jupiter: [8], Venus: [6], Saturn: [9], Rahu: [2, 1], Ketu: [8, 1] }), R, 'other', EXP);
-ok(XC.sign.Moon === 3 && XC.sign.Mars === 7 && XC.dig.Moon === 'own sign' && XC.dig.Mars === 'own sign' && XC.natalSign.Moon === 7, 'rule 15: the Moon in Scorpio and Mars in Cancer exchange: both read in their own signs, debility removed');
+// The rules found only in the IJCRME summary were removed (owner, 2026-12-12): asking for them changes nothing.
+{ const X = Nd.build(fake({ Sun: [4], Moon: [3], Mars: [11], Mercury: [5], Jupiter: [0, 1], Venus: [6], Saturn: [9], Rahu: [2, 1], Ketu: [8, 1] }), R, 'other', { strict: false });
+  ok(X.strict === true && !X.exchangeRetro.Mars, 'rule 18 removed: a strict:false option no longer switches on summary-only rules'); }
+ok(Nd.nodeAxis === undefined, 'rule 10 removed');
 // Rule 14: a retrograde karaka takes the planets in the sign behind it as company.
-const RT = Nd.build(fake({ Sun: [0], Moon: [7], Mars: [2], Mercury: [1], Jupiter: [8, 1], Venus: [5], Saturn: [4], Rahu: [7, 1], Ketu: [1, 1] }), R, 'other', EXP);
+const RT = Nd.build(fake({ Sun: [0], Moon: [7], Mars: [2], Mercury: [1], Jupiter: [8, 1], Venus: [5], Saturn: [4], Rahu: [7, 1], Ketu: [1, 1] }), R, 'other');
 ok(Nd.karaka(RT, 'Jupiter').around.some(x => x.planet === 'Moon' && /rule 14/.test(x.place)), 'rule 14: retrograde Jupiter in Sagittarius meets the Moon and Rahu in Scorpio');
-// Rule 10: Jupiter and Saturn on opposite sides of the node axis.
-ok(Nd.work(RT).outside && Nd.work(RT).outside.away === true, 'rule 10: Jupiter and Saturn on opposite sides of Rahu-Ketu - work set outside');
 // Strict textual mode (the default): the secondary-only rules do not run.
 ok(R.nadi.strict_textual_mode === true && F.strict === true, 'strict textual mode is the default (decisions.json)');
 ok(!ev.some(e => e.aspect), 'strict: no Saturn-aspect timing (the trigger is stated by the summary, not by Rao)');

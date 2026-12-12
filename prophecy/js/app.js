@@ -397,7 +397,6 @@
         c.appendChild(h('p', 'pe-rd-note', 'Its lord, ' + a.j.lord + ', is in ' + C.SIGNS[a.j.lordSign] + ' in the ' + a.key + '; the karaka ' + a.karaka.planet + ' is ' + { exalted: 'exalted', debilitated: 'debilitated', own: 'in its own sign', friend: 'in a friend\'s sign', enemy: 'in an enemy\'s sign', neutral: 'in a neutral sign' }[a.karaka.dignity] + ' there.' + (a.shaky.length ? ' Could change within your birth-time window: ' + a.shaky.join(', ') + '.' : '')));
         if (a.dasamsa) {
           var dz = a.dasamsa, lines = [];
-          if (dz.fields.length) lines.push('Planets in the D10\'s 10th, 2nd, 6th and 7th point to ' + dz.fields.join('; ') + ' (Rath, Timing of Events XIII).');
           if (dz.lean) lines.push((dz.lean === 'service' ? 'More planets in the 6th than the 7th: a leaning to service' : 'More planets in the 7th than the 6th: a leaning to business') + ' (TOE XIII).');
           if (dz.boss) lines.push('The D10 lagna lord, ' + dz.lagnaLord + ', is in the ' + (dz.boss === 'own' ? '9th: a preference for being one\'s own boss' : '5th: a preference for service') + ' (TOE II.7).');
           lines.forEach(function (l) { c.appendChild(h('p', null, l)); });
@@ -470,7 +469,7 @@
       if (!a.card) return;
       var el = document.getElementById(a.card); if (!el) return;
       var old = el.querySelector('.pe-vg-line'); if (old) old.remove();
-      var p = h('p', 'pe-vg-line', a.key + ' (its own divisional chart, modern practice): ' + (a.status === 'read' ? a.label + (a.j.plus.length || a.j.minus.length ? ', with ' + a.j.plus.length + ' point' + (a.j.plus.length === 1 ? '' : 's') + ' for and ' + a.j.minus.length + ' against' : '') + '. ' : a.status === 'no-time' ? 'needs a birth time. ' : 'not read: your birth time is not exact enough for it. '));
+      var p = h('p', 'pe-vg-line', a.key + ' (its own divisional chart, after Sanjay Rath, Timing of Events): ' + (a.status === 'read' ? a.label + (a.j.plus.length || a.j.minus.length ? ', with ' + a.j.plus.length + ' point' + (a.j.plus.length === 1 ? '' : 's') + ' for and ' + a.j.minus.length + ' against' : '') + '. ' : a.status === 'no-time' ? 'needs a birth time. ' : 'not read: your birth time is not exact enough for it. '));
       var lk = h('a', null, 'See it'); lk.href = '#vg-area-' + a.id; p.appendChild(lk);
       var w = el.querySelector('details.pe-why'); if (w && w.parentNode) w.parentNode.insertBefore(p, w); else el.appendChild(p);
     });
@@ -737,17 +736,15 @@
     // Transits: one card per planet, its stays over the next twelve months
     var tb = $('pe-rd-transits'); tb.innerHTML = '';
     ['Jupiter', 'Saturn', 'Rahu', 'Ketu'].forEach(function (pl) {
-      var segs = tr.filter(function (t) { return t.planet === pl; }), ul = h('ul', 'pe-transit'), pops = [];
+      var segs = tr.filter(function (t) { return t.planet === pl; }), ul = h('ul', 'pe-transit');
       segs.forEach(function (t) {
         var li = h('li', t.good ? 'good' : t.blocked.length ? 'mixed' : 'neutral');
         li.appendChild(h('b', null, monthYear(t.start) + ' – ' + monthYear(t.end)));
         li.appendChild(h('span', null, C.SIGNS[t.sign] + ', ' + t.house + (t.house === 1 ? 'st' : t.house === 2 ? 'nd' : t.house === 3 ? 'rd' : 'th') + ' from your Moon: ' +
           transitWords(t, monthYear)));
         ul.appendChild(li);
-        if (t.popular && pops.indexOf(t.popular) < 0) pops.push(t.popular);
       });
       var body = [ul];
-      pops.forEach(function (x) { body.push(h('p', 'care', x + ' (a widely used name; the classical texts treat it as an ordinary Saturn transit).')); });
       var c = item(segs.some(function (t) { return t.good; }) ? 'good' : 'neutral', pl, 'Counted from your Moon sign, ' + C.SIGNS[state.chart.planets[1].sign], body);
       c.appendChild(why([pl + ' is favourable in the ' + RULES.gochara.good[pl].join(', ') + ' from the Moon sign; ' + (pl === 'Rahu' || pl === 'Ketu' ? 'the verses give no obstruction (vedha) for Rahu and Ketu, which are treated alike (Phaladeepika XXVI.2).' : 'another slow planet in the matching obstruction (vedha) house cancels the good result.') + ' Then the verses adjust it: a benefic\'s or malefic\'s aspect, or an enemy\'s, can make it come to nothing (XXVI.30); exaltation or its own sign removes the harm (XXVI.31); debility, an enemy\'s sign or combustion removes the good or deepens the harm (XXVI.32); many Ashtakavarga points make it good (XXVI.41: read as 5 or more of 8, an engine reading). The order in which these are applied is the engine\'s choice. Beside each, Phaladeepika XXIII.11 grades the transit by the planet\'s own points: 1 loss, 2 expense, 3 or 4 fear, 5 a wish fulfilled, 6 a companion, 7 wealth or property, 8 high position. The grade is shown as the verse gives it and does not change the result.' + hardWhy(v.level)], segs.length ? segs[0].source : 'Phaladeepika XXVI', '/jyotish/transits.html'));
       tb.appendChild(c);
@@ -896,7 +893,7 @@
     var S2 = L && L.second;
     if (S2 && has(/\b(house|home|flat|apartment|property|land|plot|build|construct)\b|घर|मकान|വീട്|வீடு/)) {
       var Hm = S2.home, hb = Hm.timing && Hm.timing.best.length ? Hm.timing.best.slice().sort(function (a, c) { return c.max - a.max; })[0] : null;
-      return { text: Hm.label + ' (' + Hm.count + ').' + (Hm.buyBuild ? ' Buy or build: ' + Hm.buyBuild.label + '.' : '') + ' Where: ' + Hm.whereLabel + '.' + (hb ? ' The strongest window is around age ' + years(hb) + '.' + caveat() : ''), links: link('Your own home, in your reading', '#lq-home') };
+      return { text: Hm.label + ' (' + Hm.count + ').' + ' Where: ' + Hm.whereLabel + '.' + (hb ? ' The strongest window is around age ' + years(hb) + '.' + caveat() : ''), links: link('Your own home, in your reading', '#lq-home') };
     }
     if (S2 && has(/government|govt|sarkari|private (job|sector)|own business|business or|salaried|profession|which (job|field|career|line)|suit(s|ed)? me|field/)) {
       var F2 = S2.fields;
@@ -906,7 +903,7 @@
     if (S2 && has(/award|honou?r|politic|minister|mla|\bmp\b|power|position|officer|ias|ips|collector/)) return { text: S2.power.map(function (p) { return p.title + ': ' + p.label.toLowerCase(); }).join('; ') + '. These are tendencies the texts describe, never a promise of any office.', links: link('Honours, office and power', '#lq-power') };
     if (S2 && has(/vehicle|\bcar\b|bike|scooter|gaadi|गाड़ी|വാഹന|வாகன/)) return { text: S2.vehicles.label + ' (' + S2.vehicles.count + ').', links: link('Vehicles, in your reading', '#lq-vehicles') };
     if (S2 && has(/abroad|foreign|overseas|settle|emigrat|visa|विदेश|വിദേശ|வெளிநாடு/)) return { text: S2.abroad.label + ' (' + S2.abroad.count + ').', links: link('Living abroad, in your reading', '#lq-abroad') };
-    if (S2 && S2.karma && has(/karm|past life|previous (life|birth)|debt|rina|rinam|ऋण|कर्म|കർമ|கர்ம/)) { var Kk = S2.karma; return { text: Kk.birth + ' In your chart the karmic themes are ' + Kk.intensity.label.toLowerCase() + '. Your Atmakaraka is ' + Kk.ak.planet + ': ' + Kk.ak.lesson + '.' + (Kk.debts.length ? ' The debt it puts weight on: ' + Kk.debts[0].name.toLowerCase() + '.' : ' No single debt stands out.'), links: link('Karma and this life', '#lq-karma') }; }
+    if (S2 && S2.karma && has(/karm|past life|previous (life|birth)|debt|rina|rinam|ऋण|कर्म|കർമ|கர்ம/)) { var Kk = S2.karma; return { text: Kk.birth + ' Your Atmakaraka is ' + Kk.ak.planet + ' (' + Kk.ak.source + '). The Shatapatha Brahmana gives every person the same four debts, to the gods, the rishis, the fathers and men.', links: link('Karma and this life', '#lq-karma') }; }
     if (S2 && has(/spiritual|pilgrim|moksha|liberation|sanyas|meditat|god|temple/)) return { text: S2.spiritual.label + (S2.spiritual.gloss ? ': ' + S2.spiritual.gloss : '') + '.', links: link('The spiritual life', '#lq-spirit') };
     if (has(/career|job|work|promotion|business|growth|opportunit|नौकरी|काम|ജോലി|வேலை/)) {
       return { text: L.growth.best.length ? 'Windows of rise in work and income: ages ' + L.growth.best.map(years).join(', ') + '.' + caveat() : 'No window ahead where the traditions agree on a rise in work.', links: link('Growth, in your reading', '#lq-growth') };
@@ -1181,18 +1178,18 @@
   var LOVE_KIND = { commitment: ['Commitment', 'good'], reunion: ['Tested, then renewed', 'mixed'], romance: ['Romance', 'good'], strain: ['Strain or distance', 'bad'] };
   function loveKindLabel(k, lv) { return k === 'strain' && lv === 'reserved' ? 'A testing time' : LOVE_KIND[k][0]; }
   function paintLove(v, box, tiles, age) {
-    var c = card('', 'Love life over time', 'Romance, commitment and karmic connections, period by period'); c.id = 'lq-love'; c.classList.add('wide');
+    var c = card('', 'Love life over time', 'Romance and commitment, period by period'); c.id = 'lq-love'; c.classList.add('wide');
     box.appendChild(c);
     if (age < 18) { c.appendChild(h('p', null, 'Shown from the age of 18.')); tiles.push(['Love life', 'from age 18', 'lq-love']); return; }
     var T = window.OOWLove ? window.OOWLove.timeline({ chart: state.chart, kp: state.kp, gender: v.gender, now: Date.now() }) : null;
     if (!T || T.needsTime) { c.appendChild(h('p', null, 'The love-life timeline reads the KP cusps, which need a known birth time.')); tiles.push(['Love life', 'needs a birth time', 'lq-love']); return; }
     state.love = { T: T, answers: {} };
-    c.appendChild(h('p', 'pe-rd-note', 'Each Vimshottari sub-period from age 15 to five years ahead is read for relationships, and listed only when two traditions agree: KP Reader IV (commitment from houses 2, 7, 11 in both the period and sub-period lords; strain from 1, 6, 10, 12; romance from the 5th with the 7th or 11th), the period lords\' links to the 5th, 7th and Venus (Parashara), and Jupiter passing the partner\'s karaka (Nadi). Our back-tests found these timings no better than chance.'));
+    c.appendChild(h('p', 'pe-rd-note', 'Each Vimshottari sub-period from age 15 to five years ahead is read for relationships by KP Reader IV (commitment from houses 2, 7, 11 in both the period and sub-period lords; strain from 1, 6, 10, 12; romance from the 5th with the 7th or 11th). Where Jupiter passes the partner\'s karaka in that period, the Nadi reading is shown beside it, on its own. Our back-tests found these timings no better than chance.'));
     var past = T.periods.filter(function (p) { return p.when === 'past'; }), ahead = T.periods.filter(function (p) { return p.when !== 'past'; });
     function row(p, ul, ask) {
       var li = h('li', LOVE_KIND[p.kind][1]); li.setAttribute('data-start', p.start);
-      li.appendChild(h('b', null, monthYear(p.start) + ' – ' + monthYear(p.end) + ' · age ' + Math.floor(p.ageFrom) + (Math.floor(p.ageTo) > Math.floor(p.ageFrom) ? '–' + Math.floor(p.ageTo) : '') + ' · ' + loveKindLabel(p.kind, v.level) + (p.karmic.length ? ' · karmic' : '') + (p.when === 'now' ? ' · now' : '')));
-      li.appendChild(h('span', null, p.maha + '–' + p.antar + ' period. ' + p.on.map(function (k) { return k + ': ' + p.why[k]; }).join('. ') + '.' + (p.karmic.length ? ' Ruled by ' + p.karmic.join(' and ') + ' and tied to love: a popular reading calls a connection made now karmic, one that teaches something.' : '')));
+      li.appendChild(h('b', null, monthYear(p.start) + ' – ' + monthYear(p.end) + ' · age ' + Math.floor(p.ageFrom) + (Math.floor(p.ageTo) > Math.floor(p.ageFrom) ? '–' + Math.floor(p.ageTo) : '') + ' · ' + loveKindLabel(p.kind, v.level) + (p.when === 'now' ? ' · now' : '')));
+      li.appendChild(h('span', null, p.maha + '–' + p.antar + ' period. ' + p.on.map(function (k) { return k + ': ' + p.why[k]; }).join('. ') + '.'));
       if (ask) {
         var q = h('div', 'pe-love-ask'); q.appendChild(h('span', null, 'Did a relationship begin or matter to you then?'));
         [['yes', 'Yes'], ['no', 'No'], ['skip', 'Prefer not to say']].forEach(function (o2) {
@@ -1252,7 +1249,7 @@
     if (M && M.kind.length) { c.appendChild(h('p', null, 'Love or arranged: what the texts say')); c.appendChild(list(M.kind.map(function (k) { return k.text; }))); }
     c.appendChild(h('p', 'pe-rd-note', 'Whether a partner is sincere or faithful cannot be read from your chart, and the engine never judges another person. With your partner\'s agreement, the Match report compares both charts; at Candid level it lists the texts\' risk factors as tendencies, never as a verdict.'));
     var ml = h('a', 'pe-match-link', 'Open the Match report →'); ml.href = '/prophecy/match.html'; c.appendChild(ml);
-    c.appendChild(why(['KP Reader IV: marriage in the periods of significators of 2, 7 and 11; separation when they also signify 1, 6, 10 or 12, short and followed by reunion when the marriage houses remain; a love marriage when the 5th or 9th joins. for the period lords, an engine reading: they rule or occupy the 5th or 7th or join Venus (it borrows the form of K.N. Rao\'s connection rule, which his team states for marriage only); Bhrigu Nandi Nadi for Jupiter on the partner\'s karaka (Venus in a man\'s chart, Mars in a woman\'s; skipped otherwise). "Karmic" is a popular modern reading of Rahu, Ketu and Saturn, not a classical term.'], 'KP Reader IV; engine reading; Bhrigu Nandi Nadi', '/jyotish/matching.html'));
+    c.appendChild(why(['KP Reader IV: marriage in the periods of significators of 2, 7 and 11; separation when they also signify 1, 6, 10 or 12, short and followed by reunion when the marriage houses remain; a love marriage when the 5th or 9th joins. Shown beside it, on its own: Bhrigu Nandi Nadi for Jupiter on the partner\'s karaka (Venus in a man\'s chart, Mars in a woman\'s; skipped otherwise).'], 'KP Reader IV; Bhrigu Nandi Nadi', '/jyotish/matching.html'));
     var nx = ahead[0];
     tiles.push(['Love life', nx ? loveKindLabel(nx.kind, v.level) + ' from ' + monthYear(nx.start) : 'no period ahead stands out', 'lq-love']);
   }
@@ -1295,7 +1292,6 @@
     // Your own home
     var H = S.home, ch = card('', 'Your own home', null); ch.id = 'lq-home'; ch.classList.add('wide');
     headBadge(ch, H.verdict, H.label, H.count); ch.appendChild(voteRows(H.votes));
-    if (H.buyBuild) { ch.appendChild(h('p', null, 'Buy or build: ' + H.buyBuild.label + '.')); if (H.buyBuild.why) ch.appendChild(h('p', 'pe-rd-note', 'Engine reading from the karakas (Mars: land and building; Saturn: construction; Venus, the Moon and Mercury: a ready home and trade): ' + H.buyBuild.why + '.')); }
     ch.appendChild(h('p', null, 'Where: ' + H.whereLabel + '.'));
     if (H.place.length) ch.appendChild(list(H.place));
     if (H.timing) { ch.appendChild(h('p', null, 'When: the windows where the traditions agree')); ch.appendChild(ruler(H.timing, birth)); }
@@ -1364,26 +1360,18 @@
     if (Ka) {
       var ck = card('', 'Karma and this life', 'Is this a karmic birth? What does it ask you to repay?'); ck.id = 'lq-karma'; ck.classList.add('wide');
       ck.appendChild(h('p', null, Ka.birth));
-      ck.appendChild(meter(['Strong', 'Marked', 'Light'], Ka.intensity.grade));
-      ck.appendChild(h('p', null, 'How strongly this chart carries karmic themes: ' + Ka.intensity.label + ' (' + Ka.intensity.gloss + ').'));
-      if (Ka.intensity.factors.length) ck.appendChild(list(Ka.intensity.factors));
       var kl = h('ul', 'pe-transit');
       function kli(title, text) { var li = h('li'); li.appendChild(h('b', null, title)); li.appendChild(h('span', null, text)); kl.appendChild(li); }
-      kli('The soul\'s lesson: ' + Ka.ak.planet + ' is your Atmakaraka', cap(Ka.ak.lesson) + '. BPHS 32 calls the Atmakaraka the most important planet; the lesson attached to each planet is modern Jaimini teaching.');
-      kli('Where steady duty is asked: Saturn in the ' + ordinal(Ka.saturn.house), cap(Ka.saturn.theme) + '. Saturn is the karaka of karma and past deeds in the Nadi texts.');
-      kli('What you bring, and what you grow into: Ketu in the ' + ordinal(Ka.ketu.house) + ', Rahu in the ' + ordinal(Ka.rahu.house), 'From the past: ' + Ka.ketu.theme + '. Drawn towards: ' + Ka.rahu.theme + '. This is a popular modern reading of the nodes, not found in the classical texts.');
+      kli('Your Atmakaraka is ' + Ka.ak.planet, cap(Ka.ak.rule) + ' (' + Ka.ak.source + ').');
       ck.appendChild(kl);
-      ck.appendChild(h('p', null, 'The debts this chart puts weight on'));
-      if (Ka.debts.length) {
-        var dl = h('ul', 'pe-transit');
-        Ka.debts.forEach(function (d) { var li = h('li', 'mixed'); li.appendChild(h('b', null, d.name)); li.appendChild(h('span', null, cap(d.why.join('; ')) + '.' + (d.repay ? ' The tradition repays it by ' + d.repay + '.' : ''))); dl.appendChild(li); });
-        ck.appendChild(dl);
-      } else ck.appendChild(h('p', 'pe-rd-note', 'No single debt stands out. The Vedic texts give the same debts to every person; this chart does not stress one above the others.'));
-      if (Ka.debts.length && !Ka.repayShown) ck.appendChild(h('p', 'pe-rd-note', 'The tradition names ways to repay each debt (study, worship, honouring parents and ancestors, service to others). To see them, tick "Show traditional remedies" in step 2.'));
-      if (!Ka.known) ck.appendChild(h('p', 'pe-rd-note', 'Without a birth time the houses are counted from the Moon.'));
-      ck.appendChild(why(['Every birth follows karma: BPHS 2.8. The debts: Taittiriya Samhita 6.3.10.5 says one is born with a threefold debt, to the sages, the gods and the ancestors (the verse speaks of a Brahman; the engine applies it to everyone and reads no caste). Shatapatha Brahmana XI.5.6 names five daily sacrifices, one of them to people (gifts to guests); treating that as a fourth debt, to people, is the engine\'s reading. Which debt the chart stresses is an engine choice from the classical karakas (the Sun and Moon for the parents, Jupiter for teachers) and houses (5th learning, 7th and 11th others, 9th dharma and ancestors, 12th offering). The strength measure counts five factors: Saturn on the Lagna or Moon, the nodes on the Lagna, Sun or Moon, an afflicted Atmakaraka, Ketu with the Atmakaraka, and three or more planets in the 6th, 8th and 12th. BPHS 83, which names curses behind childlessness, is never applied here. ' + TESTED], Ka.sources.debts + '; ' + Ka.sources.ak, '/jyotish/remedies.html'));
+      ck.appendChild(h('p', null, 'The debts every person is born with (Shatapatha Brahmana I.7.2.1-5). The text gives them to everyone; the chart does not choose among them.'));
+      var dl = h('ul', 'pe-transit');
+      Ka.debts.forEach(function (d) { var li = h('li'); li.appendChild(h('b', null, d.name)); if (d.repay) li.appendChild(h('span', null, 'Discharged ' + d.repay + '.')); dl.appendChild(li); });
+      ck.appendChild(dl);
+      if (!Ka.repayShown) ck.appendChild(h('p', 'pe-rd-note', 'The text says how each debt is discharged. To see it, tick "Show traditional remedies" in step 2.'));
+      ck.appendChild(why(['Every birth follows karma: BPHS 2.8. The debts: Shatapatha Brahmana I.7.2.1-5 says whoever is born owes a debt to the gods, the rishis, the fathers and men, and says how each is discharged; Taittiriya Samhita 6.3.10.5 names the first three (it speaks of a Brahman; the engine applies it to everyone and reads no caste). The texts give these debts to every person, so the engine does not say which one a chart stresses. BPHS 83, which names curses behind childlessness, is never applied here. ' + TESTED], Ka.sources.debts + '; ' + Ka.sources.ak, '/jyotish/remedies.html'));
       box.appendChild(ck);
-      tiles.push(['Karma', Ka.intensity.label + (Ka.debts.length ? '; ' + Ka.debts[0].name.split(' (')[0].toLowerCase() : ''), 'lq-karma']);
+      tiles.push(['Karma', 'Atmakaraka ' + Ka.ak.planet + '; the four debts', 'lq-karma']);
     }
   }
 
@@ -1464,7 +1452,7 @@
     var ul = h('ul', 'pe-transit');
     soon.forEach(function (e) { var li = h('li', e.tone > 0 ? 'good' : e.tone < 0 ? 'mixed' : ''); li.appendChild(h('b', null, monthYear(Math.max(e.start, now)) + ' – ' + monthYear(e.end) + ' · age ' + Math.floor(e.age) + (Math.floor(e.endAge) > Math.floor(e.age) ? '–' + Math.floor(e.endAge) : ''))); li.appendChild(h('span', null, e.by + ' reaches ' + e.planet + ' (' + C.SIGNS[e.sign] + '): ' + e.text)); ul.appendChild(li); });
     var ct = item('', 'When Jupiter and Saturn reach your planets', 'The next twelve years', [soon.length ? ul : 'No contact in the next twelve years.']);
-    ct.appendChild(why([RULES.nadi.jupiter_rule, RULES.nadi.saturn_rule].concat(D.strict ? ['Only rules stated in R.G. Rao\'s own books are used: Saturn is timed by its transit over a natal planet; its aspects, given only in a later summary, are left out.'] : []), 'Bhrigu Nandi Nadi (R.G. Rao)', '/jyotish/nadi.html'));
+    ct.appendChild(why([RULES.nadi.jupiter_rule, RULES.nadi.saturn_rule].concat(D.strict ? ['Only rules stated in R.G. Rao\'s own books are used: Saturn is timed by its transit over a natal planet.'] : []), 'Bhrigu Nandi Nadi (R.G. Rao)', '/jyotish/nadi.html'));
     g.appendChild(ct);
     if (g.children.length % 2) g.lastChild.style.gridColumn = '1 / -1';
     body.appendChild(g);

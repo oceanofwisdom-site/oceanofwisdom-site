@@ -549,8 +549,8 @@
         }
       }
     });
-    var sat = out.filter(function (x) { return x.planet === 'Saturn'; });
-    sat.forEach(function (x) { if (has([12, 1, 2], x.house)) x.popular = 'Sade sati: ' + R.gochara.saturn.sade_sati; else if (x.house === 4) x.popular = 'Ardhashtama: ' + R.gochara.saturn.ardhashtama; else if (x.house === 8) x.popular = 'Ashtama: ' + R.gochara.saturn.ashtama_shani; });
+    // The popular names sade sati, ardhashtama and ashtama shani were removed (owner, 2026-12-12: every reading needs a
+    // named source; no classical text names these periods, which the verses treat as ordinary Saturn transits).
     return out;
   }
 
