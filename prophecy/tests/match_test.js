@@ -28,6 +28,18 @@ ok(yo.pts === null && ak.max === 32, 'horse and serpent: yoni not judged (MC cla
   ok(dn(1, 0, 0, 0).ok, 'Dina: the 27th star in the same Moon sign agrees (KP IV)');
   // bride Magha (9, Leo); the 27th from her is Ashlesha (8, Cancer): the groom's sign is the 12th, so it does not agree
   ok(!dn(9, 4, 8, 3).ok && /only with both Moons in one sign/.test(dn(9, 4, 8, 3).text), "Dina: the 27th star with the groom's Moon 12th from the bride's does not agree (KP IV, the book's own Magha-Ashlesha example)"); }
+// 5b2. Owner's decision 2026-12-12: the 2nd is good; the 22nd from either partner is avoided (vadha-vainasika)
+{ const dn = (bn, bs, gn, gs) => Mt.poruthams(moonOnly(gn, gs, 'male'), moonOnly(bn, bs, 'female'), M).items.find(x => /^Dina/.test(x.name));
+  ok(dn(0, 0, 1, 0).ok && /2nd star from the bride's: good/.test(dn(0, 0, 1, 0).text), 'Dina: the 2nd star (sampat) is shown as good');
+  // bride Ashwini (0, Aries), groom Shravana (21, Capricorn): the groom is the 22nd from her
+  const d = dn(0, 0, 21, 9);
+  ok(!d.ok && /22nd star from the bride's: bad/.test(d.text) && /vadha-vainasika/.test(d.text), 'Dina: the groom 22nd from the bride is avoided (vadha-vainasika)');
+  // the reverse: bride Ashwini, groom Ardra (6), the 7th from her; she is then the 22nd from him
+  const e = dn(0, 0, 6, 2);
+  ok(!e.ok && /22nd from the groom/.test(e.text), 'Dina: the bride 22nd from the groom (the groom 7th from her) is named as vadha-vainasika');
+  // the same couple's Tara row (MC VI.24, counted both ways) also marks the 22nd pair down: the two rows now agree
+  const t = Mt.ashtakoota(moonOnly(21, 9, 'male'), moonOnly(0, 0, 'female'), M).rows.find(r => r.id === 'tara');
+  ok(t.pts < 3, 'the Tara row marks the same 22nd pair down, so Dina and Tara agree'); }
 // 5c. Kuja dosha: KP Reader IV's house-by-sign exceptions and Raman's Aquarius (Phase 3)
 { const mk = (marsSign, lag, moon, venus, extra) => { const p = { Mars: { sign: marsSign, dignity: 'neutral' }, Moon: { sign: moon }, Venus: { sign: venus }, Jupiter: { sign: (marsSign + 1) % 12 }, Mercury: { sign: (marsSign + 1) % 12 }, Saturn: { sign: (marsSign + 1) % 12 }, Rahu: { sign: (marsSign + 3) % 12 }, Ketu: { sign: (marsSign + 9) % 12 } }; return Object.assign({ p, lagna: lag, lagnaKnown: true }, extra || {}); };
   // Mars in Gemini (2) as the 2nd from Taurus (1); the Moon and Venus also in Taurus

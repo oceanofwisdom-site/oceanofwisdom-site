@@ -67,3 +67,11 @@ The 4th and the 13th are not banned, because their reverse vadha falls in rounds
   KP's Dina table omits it only because it counts one way.
 - **The 2nd.** Sampat ("fortune") is good in every text, KP's own words included. Showing it as "moderate" is only KP's table grade.
 - **The 9th.** Kalaprakasika's list of good stars (2, 4, 6, 8) leaves out the 9th, but its Chapter XXXIII calls the 9th, parama maitra, "easy victory". KP rates it best. It should stay good.
+
+## 6. The owner's decision (2026-12-12)
+
+Keep KP Reader IV's table, with two additions, now in prophecy/js/match.js and tested in prophecy/tests/match_test.js:
+
+1. The 22nd counted from either partner's side is avoided (vadha-vainasika), so the Dina row agrees with the report's
+   own Tara row and with KP's own passage on this pair.
+2. The 2nd is shown as good.

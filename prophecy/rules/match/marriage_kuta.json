@@ -596,7 +596,7 @@
         "note": "Moderate list completed from Kalaprakasika (KP IV listed six of the eleven)."
       },
       "meaning": "Health and a long married life together (shown as 'health and companionship').",
-      "engine": "KP Reader IV's grading (the cited source) is used, with its 27th-star rule (added in Phase 3, 2026-12-11). Until then this note said Kalaprakasika's rule was used; it never was. Kalaprakasika (kalaprakasika_check.differs.dina) differs: the 2nd good, the 22nd avoided - recorded for the owner."
+      "engine": "KP Reader IV's grading (the cited source) is used, with its 27th-star rule (added in Phase 3, 2026-12-11). Until then this note said Kalaprakasika's rule was used; it never was. Kalaprakasika (kalaprakasika_check.differs.dina) differs: the 2nd good, the 22nd avoided. Owner's decision, 2026-12-12 (audits/DINA_22ND_RESEARCH.md): KP's table stays, with the 2nd shown as good and the 22nd counted from either partner avoided (vadha-vainasika, Kalaprakasika XIII and KP Reader IV, after Kasyapa)."
     },
     "vadha_7th_star_Kasyapa": {
       "source": "KP IV pp.24–26",
@@ -836,7 +836,7 @@
         "Vedha: thirteen sets, the last being Mrigashira, Chitra and Dhanishta together — confirming the engine's triple."
       ],
       "differs": {
-        "dina": "Good when the groom's star is the 2nd, 4th, 6th or 8th from the bride's; 3rd, 5th, 7th bad; in the second round avoid only the 1st quarter of the 12th, the 4th quarter of the 14th and the 3rd quarter of the 16th; the third round has no faults; avoid the 27th unless in the same sign; also avoid the 22nd from either (vadha-vainasika). KP IV's 'best 4, 6, 9 / moderate 1, 2, 8' and its third-round rejection are KP's own grading. Engine: KP Reader IV's grading (see dina.engine); this difference is for the owner to decide.",
+        "dina": "Good when the groom's star is the 2nd, 4th, 6th or 8th from the bride's; 3rd, 5th, 7th bad; in the second round avoid only the 1st quarter of the 12th, the 4th quarter of the 14th and the 3rd quarter of the 16th; the third round has no faults; avoid the 27th unless in the same sign; also avoid the 22nd from either (vadha-vainasika). KP IV's 'best 4, 6, 9 / moderate 1, 2, 8' and its third-round rejection are KP's own grading. Engine: KP Reader IV's grading with the 2nd good and the 22nd avoided from either side (owner, 2026-12-12; see dina.engine).",
         "mahendra": "4th, 7th, 10th, 13th, 16th, 19th, 22nd, 25th (KP IV also counts the same star). Engine: Kalaprakasika.",
         "yoni": "Uttara Ashadha is a cow (with Uttara Phalguni and Uttara Bhadrapada); hostile pairs: monkey–sheep, deer–elephant, horse–buffalo, cow–tiger, rat–cat, serpent–rat, serpent–mongoose, dog–deer. Same yoni: suitable; different: neutral; hostile: avoid — this three-level scale is what the South Indian porutham uses.",
         "rasi": "Groom's Moon sign counted from the bride's: 2nd bad (bride 2nd from groom good), 3rd misery (converse good), 4th poverty (converse wealth), 5th gravest (converse good), 6th loss of sons (converse good), 7th long happy life. Exceptions: the groom's sign 2nd from hers is fine if it is an even sign; the 6th is felicitous for Aries–Virgo, Sagittarius–Taurus, Libra–Pisces, Aquarius–Cancer, Leo–Capricorn, Gemini–Scorpio — the very pairs Muhurta Chintamani (quoting Narada) calls the worst 6/8. Conflict stored: the North Indian ashtakoota follows MC, the South Indian porutham follows Kalaprakasika.",

@@ -76,7 +76,14 @@
     // KP Reader IV's special rule for the 27th star ('sapta vimsadhipam tyajyam'): it agrees only when both Moons are in
     // one sign, not when the groom's Moon sign is the 12th from the bride's (Phase 3).
     var d27 = n === 27 && r.b.moon.sign !== r.g.moon.sign; if (d27) dina = 'bad';
-    out.push({ name: 'Dina (daily well-being)', ok: dina !== 'bad', text: 'the ' + n + (n % 10 === 1 && n !== 11 ? 'st' : n % 10 === 2 && n !== 12 ? 'nd' : n % 10 === 3 && n !== 13 ? 'rd' : 'th') + ' star from ' + (r.both ? 'the first person\'s' : 'the bride\'s') + ': ' + dina + (n === 27 ? (d27 ? ' (the 27th agrees only with both Moons in one sign; KP Reader IV)' : ' (both Moons in one sign; KP Reader IV)') : '') });
+    // Owner's decision, 2026-12-12 (audits/DINA_22ND_RESEARCH.md): KP Reader IV's table stays, with two additions.
+    // (1) The 2nd (sampat, 'fortune') is good: every text calls it good, KP's own words included ('Sampath the second ...
+    // auspicious'); only KP's table grades it moderate. (2) The 22nd counted from either partner is avoided
+    // (vadha-vainasika, Kalaprakasika XIII after Kasyapa; KP Reader IV pp. 24-25): it is the vadha (7th) star counted
+    // from the other side, which Muhurta Chintamani's two-way Tara count already marks down.
+    if (n === 2) dina = 'good';
+    var rn = cnt(gi, bi), d22 = n === 22 || rn === 22; if (d22) dina = 'bad';
+    out.push({ name: 'Dina (daily well-being)', ok: dina !== 'bad', text: 'the ' + n + (n % 10 === 1 && n !== 11 ? 'st' : n % 10 === 2 && n !== 12 ? 'nd' : n % 10 === 3 && n !== 13 ? 'rd' : 'th') + ' star from ' + (r.both ? 'the first person\'s' : 'the bride\'s') + ': ' + dina + (d22 ? ' (the 22nd from ' + (n === 22 ? (r.both ? 'the first person' : 'the bride') : (r.both ? 'the second person' : 'the groom')) + ': vadha-vainasika, avoided; Kalaprakasika XIII and KP Reader IV, after Kasyapa)' : '') + (n === 27 ? (d27 ? ' (the 27th agrees only with both Moons in one sign; KP Reader IV)' : ' (both Moons in one sign; KP Reader IV)') : '') });
     out.push({ name: 'Mahendra (family growth)', ok: has(M.mahendra, n), text: has(M.mahendra, n) ? 'present' : 'absent' });
     out.push({ name: 'Stree-deergha (prosperity after marriage)', ok: n >= 13, text: n >= 13 ? 'present' : 'absent (the count is below 13)' });
     var ra = groupOf(M.rajju, star(A)), rb = groupOf(M.rajju, star(B));
