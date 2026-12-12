@@ -26,10 +26,11 @@ Astro-Databank, VedAstro, Astrotheme, Astro-Seek, AstroSage, any other astrology
 "rectified" time, and any time given without a source. We do not look these up even to compare.
 
 ## Time rating (ours)
-- **A:** a stated clock time (to the minute or a stated round hour) from T1 or T2.
-- **B:** a stated clock time from T3.
+- **AA:** a stated clock time from T1, an official record. Only AA enters the test (owner's rule, 12 December 2026).
+- **A:** a stated clock time from T2, contemporary news. Kept, marked, and left out.
+- **B:** a stated clock time from T3. Kept, marked, and left out.
 - **C:** a vague time ("early morning", "about midnight"), or two sources that disagree by more than 30 minutes.
-Only A and B enter the test. C records are kept, marked, and left out.
+  Kept, marked, and left out.
 
 ## Place and time zone
 - Place: the birth town or hospital as the source gives it; coordinates from that town's public gazetteer entry
