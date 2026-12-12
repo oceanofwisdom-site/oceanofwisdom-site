@@ -109,4 +109,7 @@ ok(sexHits === 0, 'the compiled rules never name a child\'s sex (no son or daugh
   ok(all.some(S => S.work.sources.length) && all.every(S => S.work.sources.every(x => SRC[x.planet] === x.through)), 'work: planets in the 10th give the sources of income, by Brihat Jataka X.1');
   ok(all.every(S => S.work.timing.every(t => t.dasha.from <= t.dasha.to)) && all.some(S => S.work.timing.length), 'work: each source has its dasha years (Garga)');
   ok(all.every(S => !/\b(brother|wife|servant|enemy)\b/i.test(JSON.stringify(S.work.sources))), 'work: the sources are worded for everyone (sibling, spouse, people who work for you)'); }
+// BPHS 20.29 (obedience audit, 2026-12-12): the Lagna and 9th lords exchanged with Jupiter in the 7th - wealth and vehicles
+{ const S = run({ y: 1972, m: 1, d: 5, hh: 16, mi: 0, lat: 13, lon: 77.5, tz: 'Asia/Kolkata' }, 'male', 'candid');
+  ok(JSON.stringify(S.vehicles.votes).includes('BPHS 20.29'), 'vehicles: the Lagna and 9th lords exchanged with Jupiter in the 7th give wealth and vehicles (BPHS 20.29)'); }
 console.log(fails ? fails + ' FAILED' : 'ALL PASSED'); process.exit(fails ? 1 : 0);

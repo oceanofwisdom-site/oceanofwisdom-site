@@ -503,6 +503,17 @@
   }
   function h(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function monthYear(ms) { return new Date(ms).toLocaleDateString('en-GB', { month: 'short', year: 'numeric', timeZone: 'UTC' }); }
+  // One transit in words: the house verdict, an obstruction, the verses' modifiers (Phaladeepika XXVI.30-32, 41) and
+  // when in the stay the effect is felt (XXVI.25).
+  function transitWords(t, dates) {
+    var base = t.houseGood ? 'favourable by house' : 'not one of its favourable houses';
+    var bl = t.houseGood && t.blocked.length ? ', but obstructed by ' + t.blocked.join(' and ') : '';
+    var md = t.mods && t.mods.length ? ', ' + t.mods.join(', ') : '';
+    var res = { good: 'on balance favourable', nothing: 'on balance it comes to nothing', bad: 'on balance difficult', worse: 'on balance difficult, and more so' }[t.outcome] || '';
+    var felt = t.felt ? ' Felt mainly in ' + t.felt.part + ' of the sign' + (dates ? ' (' + dates(t.felt.from) + ' – ' + dates(t.felt.to) + ')' : '') + ' (Phaladeepika XXVI.25).' : '';
+    return base + bl + md + (res ? '; ' + res : '') + '.' + felt;
+  }
+  function dayMonth(ms) { return new Date(ms).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }); }
   function why(lines, source, link) {
     var d = h('details', 'pe-why'); d.appendChild(h('summary', null, 'Why?'));
     var ul = h('ul'); (lines || []).forEach(function (l) { ul.appendChild(h('li', null, l)); }); if (ul.children.length) d.appendChild(ul);
@@ -526,7 +537,9 @@
     $('pe-rd-sub').textContent = LEVEL[v.level] + ' level' + (v.remedies ? ' · remedies shown' : '');
     loadRules().then(function (R) {
       var rd = window.OOWReading.read(state.chart, R, { level: v.level, remedies: v.remedies, lagnaStable: res.lagnaStable, now: Date.now() });
-      var tr = window.OOWReading.transits(R, state.chart.planets[1].sign, Date.now(), function (ms) { return C.siderealPositions(window.Astronomy.MakeTime(new Date(ms))).lon; });
+      var tr = window.OOWReading.transits(R, state.chart.planets[1].sign, Date.now(), function (ms) { return C.siderealPositions(window.Astronomy.MakeTime(new Date(ms))).lon; }, state.chart);
+      var ftr = window.OOWReading.fastTransits(R, state.chart.planets[1].sign, Date.now(), function (ms) { return C.siderealPositions(window.Astronomy.MakeTime(new Date(ms))).lon; }, v.level, state.chart);
+      state.fastTransits = ftr;
       state.reading = rd;
       var kp = null;
       if (res.lagnaStable && window.OOWKP) { try { kp = window.OOWKP.build(state.chart, { lat: v.place.lat, lon: v.place.lon }, R); } catch (e) { kp = null; } }
@@ -637,6 +650,7 @@
         if (p.good.length) body.push(list(p.good));
         if (p.dhana) body.push(p.dhana);
       }
+      if (p.functional) body.push(p.functional);
       if (p.notes.length) body.push('The verse adds: ' + p.notes.join('; ') + '.');
       body.push(traditions(p));
       if (p.remedies.length && side === 'low') body.push('Remedies the text gives for this period: ' + p.remedies.join('; ') + '.');
@@ -646,6 +660,20 @@
       if (p.unknown && !rd.lagnaKnown) lines.push(p.unknown + ' condition' + (p.unknown === 1 ? '' : 's') + ' could not be checked without a fixed Lagna.');
       c.appendChild(why(lines, p.source + ' (' + p.maha + ' period, ' + p.antar + ' sub-period)', p.link));
       return c;
+    }
+    // The main periods (BPHS 47)
+    var mb = $('pe-rd-maha'); if (mb) { mb.innerHTML = '';
+      (rd.mahas || []).forEach(function (m) {
+        var body = [];
+        if (m.why.length) body.push(list(m.why.map(function (w) { return (w.dir === '+' ? 'Favourable: ' : 'Difficult: ') + w.text + (w.src ? ' (' + w.src + ')' : ''); })));
+        if (m.good.length) body.push(h('p', null, 'The verses give: ' + m.good.join('; ') + '.'));
+        if (m.bad.length) body.push(h('p', null, 'And, for the difficult side: ' + m.bad.join('; ') + '.'));
+        if (m.gentle) body.push(m.gentle);
+        if (m.health) body.push(h('p', m.health.kind === 'care' ? 'care' : 'health', m.health.kind === 'care' ? m.health.text : (m.health.kind === 'themes' ? 'Body areas the text links to this period: ' : 'The text names: ') + m.health.list.join(', ') + '. ' + m.health.text));
+        body.push(m.strength); body.push(m.timing);
+        var c = item(m.verdict === 'good' ? 'good' : m.verdict === 'bad' ? 'bad' : m.verdict === 'mixed' ? 'mixed' : 'neutral', m.lord + ' mahadasha' + (m.now ? ' (running now)' : ''), monthYear(m.start) + ' – ' + monthYear(m.end), body);
+        c.appendChild(why([m.general], m.source, m.link)); mb.appendChild(c);
+      });
     }
     var low = $('pe-rd-low'), opp = $('pe-rd-opp'); low.innerHTML = ''; opp.innerHTML = '';
     rd.periods.forEach(function (p, i) {
@@ -659,20 +687,38 @@
 
     // Transits: one card per planet, its stays over the next twelve months
     var tb = $('pe-rd-transits'); tb.innerHTML = '';
-    ['Jupiter', 'Saturn', 'Rahu'].forEach(function (pl) {
+    ['Jupiter', 'Saturn', 'Rahu', 'Ketu'].forEach(function (pl) {
       var segs = tr.filter(function (t) { return t.planet === pl; }), ul = h('ul', 'pe-transit'), pops = [];
       segs.forEach(function (t) {
         var li = h('li', t.good ? 'good' : t.blocked.length ? 'mixed' : 'neutral');
         li.appendChild(h('b', null, monthYear(t.start) + ' – ' + monthYear(t.end)));
         li.appendChild(h('span', null, C.SIGNS[t.sign] + ', ' + t.house + (t.house === 1 ? 'st' : t.house === 2 ? 'nd' : t.house === 3 ? 'rd' : 'th') + ' from your Moon: ' +
-          (t.good ? 'favourable' : t.blocked.length ? 'favourable by house, but obstructed by ' + t.blocked.join(' and ') : 'not one of its favourable houses')));
+          transitWords(t, monthYear)));
         ul.appendChild(li);
         if (t.popular && pops.indexOf(t.popular) < 0) pops.push(t.popular);
       });
       var body = [ul];
       pops.forEach(function (x) { body.push(h('p', 'care', x + ' (a widely used name; the classical texts treat it as an ordinary Saturn transit).')); });
       var c = item(segs.some(function (t) { return t.good; }) ? 'good' : 'neutral', pl, 'Counted from your Moon sign, ' + C.SIGNS[state.chart.planets[1].sign], body);
-      c.appendChild(why([pl + ' is favourable in the ' + RULES.gochara.good[pl].join(', ') + ' from the Moon sign; another slow planet in the matching obstruction (vedha) house cancels the good result.'], segs.length ? segs[0].source : 'Phaladeepika XXVI', '/jyotish/transits.html'));
+      c.appendChild(why([pl + ' is favourable in the ' + RULES.gochara.good[pl].join(', ') + ' from the Moon sign; ' + (pl === 'Rahu' || pl === 'Ketu' ? 'the verses give no obstruction (vedha) for Rahu and Ketu, which are treated alike (Phaladeepika XXVI.2).' : 'another slow planet in the matching obstruction (vedha) house cancels the good result.') + ' Then the verses adjust it: a benefic\'s or malefic\'s aspect, or an enemy\'s, can make it come to nothing (XXVI.30); exaltation or its own sign removes the harm (XXVI.31); debility, an enemy\'s sign or combustion removes the good or deepens the harm (XXVI.32); many Ashtakavarga points make it good (XXVI.41: read as 5 or more of 8, an engine reading). The order in which these are applied is the engine\'s choice.'], segs.length ? segs[0].source : 'Phaladeepika XXVI', '/jyotish/transits.html'));
+      tb.appendChild(c);
+    });
+
+    // The coming weeks (the Sun, Mercury, Venus) and days (the Moon): Phaladeepika XXVI, house by house from the Moon
+    var ftr = state.fastTransits || [];
+    [['The coming weeks', ['Sun', 'Mercury', 'Venus'], 'the Sun, Mercury and Venus over the next two months'], ['The coming days', ['Moon'], 'the Moon over the next week']].forEach(function (grp) {
+      var segs = ftr.filter(function (t) { return grp[1].indexOf(t.planet) >= 0; }); if (!segs.length) return;
+      var ul = h('ul', 'pe-transit');
+      segs.forEach(function (t) {
+        var li = h('li', t.good ? 'good' : t.pol === '-' ? 'mixed' : 'neutral');
+        li.appendChild(h('b', null, t.planet + ', ' + dayMonth(t.start) + ' – ' + dayMonth(t.end)));
+        var hs = t.house + (t.house === 1 ? 'st' : t.house === 2 ? 'nd' : t.house === 3 ? 'rd' : 'th');
+        li.appendChild(h('span', null, C.SIGNS[t.sign] + ', ' + hs + ' from your Moon: ' + transitWords(t, dayMonth) + (t.text ? ' The text for this house: ' + t.text + (t.outcome === 'nothing' ? ' (here it comes to nothing)' : '') : '') +
+          (t.health ? '. Health: ' + (t.health.kind === 'themes' ? 'take care of ' : '') + t.health.list.join(', ') + (t.health.kind === 'names' ? ' (not medical advice)' : '') : '') + '.'));
+        ul.appendChild(li);
+      });
+      var c = item('neutral', grp[0], 'Counted from your Moon sign, ' + C.SIGNS[state.chart.planets[1].sign] + ': ' + grp[2], [ul]);
+      c.appendChild(why(['Each planet\'s result in each house from the Moon (Phaladeepika XXVI.9-25), its favourable houses (XXVI.1-2), and a favourable transit cancelled by a planet in its obstruction (vedha) house (XXVI.3-8; none between the Sun and Saturn or the Moon and Mercury). Then the verses adjust it: a benefic\'s or malefic\'s aspect, or an enemy\'s, can make it come to nothing (XXVI.30); exaltation or its own sign removes the harm (XXVI.31); debility, an enemy\'s sign or combustion removes the good or deepens the harm (XXVI.32); many Ashtakavarga points make it good (XXVI.41: read as 5 or more of 8, an engine reading). The order in which these are applied is the engine\'s choice.'], segs[0].source, '/jyotish/transits.html'));
       tb.appendChild(c);
     });
 
@@ -846,13 +892,13 @@
       c.appendChild(h('p', 'pe-cm-sub', 'The sky, from your Moon sign'));
       var ul2 = h('ul', 'pe-cm-list'), mars = w.transits.filter(function (t) { return t.planet === 'Mars'; });
       w.transits.filter(function (t) { return t.planet !== 'Mars'; }).forEach(function (t) {
-        ul2.appendChild(h('li', t.good ? 'p' : t.blocked.length ? '' : 'm', t.planet + ' in ' + C.SIGNS[t.sign] + ' (' + t.house + (t.house === 1 ? 'st' : t.house === 2 ? 'nd' : t.house === 3 ? 'rd' : 'th') + ')' + (t.blocked.length ? ', obstructed by ' + t.blocked.join(' and ') : '') + (t.text ? ': ' + t.text : '')));
+        ul2.appendChild(h('li', t.good ? 'p' : t.blocked.length ? '' : 'm', t.planet + ' in ' + C.SIGNS[t.sign] + ' (' + t.house + (t.house === 1 ? 'st' : t.house === 2 ? 'nd' : t.house === 3 ? 'rd' : 'th') + ')' + (t.blocked.length ? ', obstructed by ' + t.blocked.join(' and ') : '') + (t.mods && t.mods.length ? ', ' + t.mods.join(', ') : '') + (t.text ? ': ' + t.text : '')));
       });
       if (mars.length) ul2.appendChild(h('li', mars.some(function (t) { return t.good; }) ? 'p' : '', 'Mars passes ' + mars.map(function (t) { return C.SIGNS[t.sign] + ' (' + t.house + ')' + (t.good ? ' +' : ''); }).join(' → ') + (mars[0].text ? '; in ' + C.SIGNS[mars[0].sign] + ': ' + mars[0].text : '')));
       c.appendChild(ul2);
       c.appendChild(voteRows(w.votes));
       if (w.health) c.appendChild(h('p', w.health.kind === 'care' ? 'care' : 'health', w.health.kind === 'care' ? w.health.text : (w.health.kind === 'themes' ? 'Body areas the texts link to these months: ' : 'Illness tendencies the texts name for these months: ') + w.health.list.join(', ') + '. ' + w.health.text));
-      c.appendChild(why(['Sub-sub-periods: ' + RULES.pratyantar.rule, 'Transits are counted from the Moon sign; a favourable transit is cancelled when another planet stands in its obstruction (vedha) house. ' + RULES.gochara_fx.when,
+      c.appendChild(why(['Sub-sub-periods: ' + RULES.pratyantar.rule, 'Transits are counted from the Moon sign; a favourable transit is cancelled when another planet stands in its obstruction (vedha) house. ' + RULES.gochara_fx.when + ' Then the verses adjust it: a benefic\'s or malefic\'s aspect, or an enemy\'s, can make it come to nothing (XXVI.30); exaltation or its own sign removes the harm (XXVI.31); debility, an enemy\'s sign or combustion removes the good or deepens the harm (XXVI.32); many Ashtakavarga points make it good (XXVI.41: read as 5 or more of 8, an engine reading). The order in which these are applied is the engine\'s choice.',
         'The traditions\' leans are worked out as on the period cards; each tradition gives one vote.'], RULES.pratyantar.source + '; Phaladeepika XXVI', '/jyotish/transits.html'));
       grid.appendChild(c);
     });

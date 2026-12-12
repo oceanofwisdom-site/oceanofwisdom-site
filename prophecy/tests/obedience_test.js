@@ -1,0 +1,59 @@
+// The obedience test (2026-12-12): for each of many births, which rules of the library apply, and is each one's own text
+// in the reading every time? Lagna, Moon sign and birth star; every planet's house and every house lord's placement;
+// the main periods and sub-periods; the Lagna's functional roles; the coming months' sub-sub-periods and slow transits;
+// the faster planets' transits. Run: node prophecy/tests/obedience_test.js [number of births, default 90]
+const P = require('path').join(__dirname, '..') + '/';
+const C = require(P + 'js/calc.js'), KP = require(P + 'js/kp.js'), Jm = require(P + 'js/jaimini.js'), Nd = require(P + 'js/nadi.js'),
+  Rd = require(P + 'js/reading.js'), Cm = require(P + 'js/coming.js'), R = require(P + 'data/reading.json');
+const now = Date.UTC(2026, 11, 12), N = +process.argv[2] || 90, AST = require(P + '../assets/sky/astronomy.browser.min.js');
+const stat = {}; const bump = (id, ok, why) => { const s = stat[id] = stat[id] || { held: 0, shown: 0, miss: [] }; s.held++; if (ok) s.shown++; else if (s.miss.length < 2) s.miss.push(why); };
+const ORD = n => n + (n === 1 ? 'st' : n === 2 ? 'nd' : n === 3 ? 'rd' : 'th');
+const places = [[13, 77.5, 'Asia/Kolkata'], [28.6, 77.2, 'Asia/Kolkata'], [19, 73, 'Asia/Kolkata'], [51.5, -0.1, 'Europe/London'], [40.7, -74, 'America/New_York'], [-33.9, 151.2, 'Australia/Sydney']];
+const nakText = t => t.replace(/\s*\((a verdict|verdicts) omitted\)/, '').replace(/^\(verdicts only[^)]*\)$/, '').trim();
+for (let i = 0; i < N; i++) {
+  const p = places[i % 6], input = { y: 1930 + (i * 7) % 78, m: 1 + (i * 5) % 12, d: 1 + (i * 11) % 28, hh: (i * 7 + (i >> 4)) % 24, mi: (i * 13) % 60, lat: p[0], lon: p[1], tz: p[2] };
+  const ch = C.chart(input), level = ['reserved', 'candid', 'explicit'][i % 3];
+  const rd = Rd.read(ch, R, { level, now, lagnaStable: true }), nat = JSON.stringify(rd.nature), areas = rd.areas;
+  const Pl = {}; ch.planets.forEach(q => Pl[q.name] = q); const lag = ch.ascendant.sign, hOf = n => (Pl[n].sign - lag + 12) % 12 + 1;
+  // Lagna, Moon sign, birth star
+  const ls = C.SIGNS[lag]; bump('lagna/' + ls, nat.includes(JSON.stringify(R.lagna.signs[ls]).slice(1, -1)), 'lagna text missing');
+  const ms = C.SIGNS[Pl.Moon.sign]; bump('moon/' + ms, nat.includes(JSON.stringify(R.moon.signs[ms]).slice(1, -1)), 'moon sign text missing');
+  const nk = Pl.Moon.nakshatra.name, key = Object.keys(R.moon.nakshatras).find(k => k === nk) || { Mula: 'Moola', Dhanishta: 'Dhanishtha' }[nk];
+  const tx = nakText(R.moon.nakshatras[key] || '');
+  if (tx) bump('moon_nak/' + key, nat.includes(JSON.stringify(tx).slice(1, -1)), 'star ' + nk + ' not shown');
+  // planets in houses and house lords, in the life-areas section
+  const byH = {}; areas.forEach(a => byH[a.house] = JSON.stringify(a.items));
+  ch.planets.forEach(q => { const k = q.name + '-' + hOf(q.name), ip = R.inHouse.placements[k]; if (ip) bump('inHouse/' + k, (byH[hOf(q.name)] || '').includes(JSON.stringify(ip.text).slice(1, -1)), 'not in house ' + hOf(q.name)); });
+  for (let h = 1; h <= 12; h++) { const L = C.SIGN_LORD[(lag + h - 1) % 12], lh = hOf(L), lp = R.lords.placements[h + '-' + lh]; if (lp) bump('lords/' + h + '-' + lh, (byH[h] || '').includes(JSON.stringify(lp.text).slice(1, -1)), 'house ' + h); }
+  // sub-periods within the ten-year horizon
+  const hz = now + 10 * 365.25 * 864e5;
+  ch.dasha.periods.forEach(md => md.antar.forEach(ad => { if (ad.end < now || ad.start > hz) return; const rule = (R.antar[md.lord] || {})[ad.lord]; if (!rule) return;
+    const per = rd.periods.find(x => x.maha === md.lord && x.antar === ad.lord && Math.abs(x.start - ad.start) < 864e5);
+    let ok = !!per; if (per && (per.verdict === 'good' || per.verdict === 'mixed')) ok = ok && JSON.stringify(per.good) === JSON.stringify(rule.good);
+    if (per && (per.verdict === 'bad' || per.verdict === 'mixed') && level !== 'reserved') ok = ok && JSON.stringify(per.bad) === JSON.stringify(rule.bad);
+    bump('antar/' + md.lord + '-' + ad.lord, ok, per ? 'lists differ (' + per.verdict + ')' : 'period missing'); }));
+  // main periods (BPHS 47)
+  ch.dasha.periods.forEach(md => { if (md.end < now || md.start > hz) return; const rule = R.maha[md.lord]; const mp = (rd.mahas || []).find(x => x.lord === md.lord && Math.abs(x.start - md.start) < 864e5);
+    let ok = !!mp; if (mp && (mp.verdict === 'good' || mp.verdict === 'mixed')) ok = ok && JSON.stringify(mp.good) === JSON.stringify(rule.good);
+    if (mp && (mp.verdict === 'bad' || mp.verdict === 'mixed') && level !== 'reserved') ok = ok && JSON.stringify(mp.bad) === JSON.stringify(rule.bad);
+    if (mp) ok = ok && /BPHS 47\.3/.test(mp.strength) && /BPHS 47\.3–4/.test(mp.timing);
+    bump('maha/' + md.lord, ok, mp ? 'lists or notes differ' : 'maha missing'); });
+  // functional roles for the Lagna (BPHS 34)
+  { const F = R.functional[C.SIGNS[lag]]; bump('functional/' + C.SIGNS[lag], nat.includes('Functional benefics: ' + F.benefic.join(', ')) && rd.periods.every(x => (F.benefic.includes(x.antar) || F.malefic.includes(x.antar)) ? /BPHS 34/.test(x.functional || '') : true), 'roles not shown'); }
+  // the faster planets (Phaladeepika XXVI)
+  const at = ms => C.siderealPositions(AST.MakeTime(new Date(ms))).lon, F2 = Rd.fastTransits(R, Pl.Moon.sign, now, at, level);
+  F2.forEach(t => { const fx = R.gochara_fx.planets[t.planet][String(t.house)]; const good = R.gochara.good[t.planet].includes(t.house);
+    bump('gochara_fx/' + t.planet + '-' + t.house, t.text === (fx.pol === '-' && level === 'reserved' ? 'a time to go steadily' : fx.text) && t.houseGood === good && (t.outcome === 'good' || t.outcome === 'bad' ? true : t.mods.length > 0 || t.blocked.length > 0), 'fast transit differs'); });
+  // coming months: sub-sub-periods and slow transits
+  if (i % 3 === 0) {
+    const kp = KP.build(ch, input, R), jm = Jm.build(ch), W = Cm.all({ chart: ch, R, now, kp, KP, jm, Jm, ndEvents: Nd.transits(Nd.build(ch, R, 'male'), 100), level });
+    W.forEach(w => { (w.periods || []).forEach(x => { const pr = R.pratyantar.pairs[x.antar + '-' + x.praty]; if (pr) bump('pratyantar/' + x.antar + '-' + x.praty, x.text === pr.text || (level === 'reserved' && pr.pol === '-'), 'text differs'); });
+      (w.transits || []).forEach(t => { const fx = (R.gochara_fx.planets[t.planet] || {})[String(t.house)]; if (fx) bump('gochara_fx/' + t.planet + '-' + t.house, t.text === fx.text || (fx.pol === '-' && level === 'reserved'), 'text differs'); }); });
+  }
+}
+const ids = Object.keys(stat), bad = ids.filter(k => stat[k].shown < stat[k].held);
+let fails = 0; const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); if (!c) fails++; };
+bad.forEach(k => ok(false, k + ' shown ' + stat[k].shown + ' of ' + stat[k].held + ' times its condition held: ' + stat[k].miss.join('; ')));
+ok(!bad.length, N + ' births: every one of the ' + ids.length + ' rules that applied was shown, every time');
+['lagna/', 'moon/', 'moon_nak/', 'inHouse/', 'lords/', 'antar/', 'maha/', 'functional/', 'pratyantar/', 'gochara_fx/'].forEach(f => ok(ids.some(k => k.startsWith(f)), 'the check reached the ' + f.slice(0, -1) + ' rules'));
+console.log(fails ? fails + ' FAILED' : 'ALL PASSED'); process.exit(fails ? 1 : 0);

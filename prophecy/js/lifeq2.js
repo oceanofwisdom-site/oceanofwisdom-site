@@ -286,6 +286,9 @@
       var l4 = k.lord(4), sc = 0, why = [];
       if (k.dig(l4) >= 3) { sc++; why.push('the 4th lord ' + l4 + ' is strong (' + V['BPHS 15.3'].source + ')'); }
       if (has([1, 4], k.houseOf(l4)) && has([1, 4], k.houseOf('Venus'))) { sc++; why.push('the 4th lord and Venus in the Lagna or 4th (' + V['XVI.13'].source + ': vehicles)'); }
+      // BPHS 20.29: the Lagna and 9th lords exchanged (each in the other's house) with Jupiter in the 7th - gains of wealth and
+      // vehicles (obedience audit, 2026-12-12: in the library, never used until now)
+      if (k.houseOf(k.lord(1)) === 9 && k.houseOf(k.lord(9)) === 1 && k.lord(1) !== k.lord(9) && k.houseOf('Jupiter') === 7) { sc++; why.push('the Lagna and 9th lords have exchanged houses and Jupiter is in the 7th (' + V['BPHS 20.29'].source + ': wealth and vehicles)'); }
       if (k.dig('Venus') <= 0) { sc--; why.push('Venus is ' + (k.P.Venus.dignity === 'debilitated' ? 'debilitated' : 'in an enemy sign')); }
       votes.push({ trad: 'Parashara', v: clamp(sc), text: why.join('; ') || 'no special verse; the 4th house reads ' + (k.rd.areas[3].tone || 'quiet') });
     }

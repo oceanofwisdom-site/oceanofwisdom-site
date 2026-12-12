@@ -188,25 +188,14 @@
           "3": 12,
           "6": 9,
           "11": 5
-        },
-        "Rahu": {
-          "3": 9,
-          "6": 12,
-          "10": 4,
-          "11": 5
-        },
-        "Ketu": {
-          "3": 9,
-          "6": 12,
-          "10": 4,
-          "11": 5
         }
       },
       "exceptions": "Sloka 3: no vedha from Saturn on the Sun (and sloka 5: none from the Sun on Saturn). Sloka 4: no vedha from Mercury on the Moon; sloka 6: none from the Moon on Mercury. They are father and son.",
       "corrections": [
         "Venus: 11th is obstructed by the 3rd and 12th by the 6th (the draft had these swapped).",
         "Rahu and Ketu: favourable in 3, 6, 10 and 11 with the Sun's vedha places (the draft had used Saturn's)."
-      ]
+      ],
+      "nodes": "Phaladeepika XXVI.3-8 gives vedha places for the seven planets only, none for Rahu and Ketu (audit 2, 2026-12-10). Rahu and Ketu entries copied from the Sun's were removed in the obedience audit, 2026-12-12; the engine never used them."
     },
     "slow_planet_weight": {
       "status": "engine-design",

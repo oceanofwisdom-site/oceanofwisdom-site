@@ -14,6 +14,8 @@ ok(!/captiv|imprison|\bjail/i.test(all), 'no imprisonment or captivity anywhere 
 ok(!/\b(sons?|daughters?)\b/i.test(all), "never a child's sex anywhere in the reading data");
 ok(!/\b(miserly|crafty|jealous|spendthrift|bad habits|deceitful|dishonest|cruel|wicked|sinful|immoral|lustful)\b/i.test(JSON.stringify([R.lords, R.inHouse, R.lagna, R.moon])), 'no verdicts on character in the descriptions');
 ok(Object.values(R.themes).every(t => R.areas[t]), 'every health theme belongs to a body area');
+ok(C.NAKS.every(n => R.moon.nakshatras[n] != null), 'every birth star the calculator names has a description in the library (same spelling)');
+ok(C.SIGNS.every(n => R.moon.signs[n] && R.lagna.signs[n]), 'every sign has a Moon-sign and a Lagna description');
 
 // 2. Levels and opt-ins
 const ch = C.chart({ y: 1988, m: 3, d: 5, hh: 7, mi: 25, lat: 10, lon: 77, tz: 'Asia/Kolkata' });
@@ -112,4 +114,31 @@ ok(tr.some(t => t.planet === 'Jupiter' && C.SIGNS[t.sign] === 'Cancer' && t.hous
   const old = K.get('aquarius_venus_mars'); K.set('aquarius_venus_mars', 'laghu_parashari');
   ok(raja(10, 'Mars', 'Venus'), 'Aquarius, switched to Laghu Parashari 68: Venus with Mars gives raja yoga'); K.set('aquarius_venus_mars', old);
   ok(raja(4, 'Mars', 'Jupiter') && !raja(0, 'Jupiter', 'Saturn') && raja(11, 'Jupiter', 'Mars'), 'Leo, Aries and Pisces stay as the general rule gives them (agreeing with Laghu Parashari)'); }
+// Transit rules of Phaladeepika XXVI.30-32 and 41, and Ashtakavarga (obedience audit, 2026-12-12)
+{ const L = o => Object.assign({ Sun: 0, Moon: 0, Mars: 0, Mercury: 0, Jupiter: 0, Venus: 0, Saturn: 0, Rahu: 0, Ketu: 180 }, o);
+  // Jupiter in the 5th from an Aries Moon (Leo, favourable), the others placed where they neither aspect it nor obstruct it
+  const base = L({ Jupiter: 125, Sun: 95, Moon: 95, Mars: 95, Mercury: 95, Venus: 95, Saturn: 95, Rahu: 95, Ketu: 275 });
+  ok(Rd.gochara(R, 'Jupiter', 5, base, null, []).outcome === 'good', 'XXVI: Jupiter in the 5th, unaspected and unobstructed, is favourable');
+  ok(Rd.gochara(R, 'Jupiter', 5, Object.assign({}, base, { Saturn: 305 }), null, []).outcome === 'nothing', 'XXVI.30: a favourable transit aspected by a malefic (Saturn opposite) comes to nothing');
+  // Jupiter in the 8th from an Aries Moon, in Scorpio: unfavourable; aspected by Venus from Taurus it comes to nothing
+  const b8 = L({ Jupiter: 215, Sun: 95, Moon: 95, Mars: 95, Mercury: 95, Venus: 95, Saturn: 95, Rahu: 95, Ketu: 275 });
+  ok(Rd.gochara(R, 'Jupiter', 8, b8, null, []).outcome === 'bad', 'XXVI: Jupiter in the 8th, unaspected, is difficult');
+  ok(Rd.gochara(R, 'Jupiter', 8, Object.assign({}, b8, { Venus: 35 }), null, []).outcome === 'nothing', 'XXVI.30: an unfavourable transit aspected by a benefic (Venus opposite) comes to nothing');
+  // Jupiter exalted in Cancer, the 4th from an Aries Moon (unfavourable): no harm
+  ok(Rd.gochara(R, 'Jupiter', 4, L({ Jupiter: 95, Sun: 200, Moon: 200, Mars: 200, Mercury: 200, Venus: 200, Saturn: 200, Rahu: 200, Ketu: 20 }), null, []).outcome === 'nothing', 'XXVI.31: an unfavourable transit in exaltation does no harm');
+  // Jupiter debilitated in Capricorn, the 11th from a Scorpio Moon (favourable): gives nothing
+  // Jupiter debilitated in Capricorn as the 11th (favourable), with every other planet in Aquarius or Leo, which do not aspect Capricorn
+  const deb = L({ Jupiter: 275, Sun: 305, Moon: 305, Mars: 305, Mercury: 305, Venus: 305, Saturn: 305, Rahu: 305, Ketu: 125 });
+  ok(R.gochara.good.Jupiter.includes(11) && Rd.gochara(R, 'Jupiter', 11, deb, null, []).outcome === 'nothing' && /debilitated, so it gives nothing/.test(Rd.gochara(R, 'Jupiter', 11, deb, null, []).mods.join()), 'XXVI.32: a favourable transit in debility gives nothing');
+  ok(Rd.gochara(R, 'Jupiter', 8, Object.assign({}, deb), null, []).outcome === 'worse', 'XXVI.32: an unfavourable transit in debility aggravates the harm');
+  // Ashtakavarga totals: every chart's points for each planet add up to the standard totals (BPHS 66)
+  const TOT = { Sun: 48, Moon: 49, Mars: 39, Mercury: 54, Jupiter: 56, Venus: 52, Saturn: 39 };
+  ok([0, 1, 2].every(k => Object.keys(TOT).every(p => { const pts = Rd.bav(R, C.chart({ y: 1970 + k * 9, m: 3 + k, d: 7, hh: 5 + k * 6, mi: 0, lat: 13, lon: 77.5, tz: 'Asia/Kolkata' }), p); return pts && pts.reduce((a, b) => a + b, 0) === TOT[p]; })), 'Ashtakavarga: each planet\'s points add up to the standard totals (48, 49, 39, 54, 56, 52, 39)');
+  // XXVI.41: with 5 or more points the transit is good even in an unfavourable house
+  const nat = C.chart({ y: 1990, m: 2, d: 20, hh: 6, mi: 30, lat: 9.93, lon: 78.12, tz: 'Asia/Kolkata' }), pts = Rd.bav(R, nat, 'Sun');
+  const hi = pts.findIndex((n, sgn) => n >= 5 && !R.gochara.good.Sun.includes(((sgn - nat.planets[1].sign + 12) % 12) + 1));
+  if (hi >= 0) { const hse = ((hi - nat.planets[1].sign + 12) % 12) + 1, lon = L({ Sun: hi * 30 + 15, Moon: ((hi + 3) % 12) * 30 + 15, Mars: ((hi + 3) % 12) * 30 + 15, Mercury: hi * 30 + 15, Jupiter: ((hi + 3) % 12) * 30 + 15, Venus: hi * 30 + 15, Saturn: ((hi + 3) % 12) * 30 + 15, Rahu: ((hi + 3) % 12) * 30 + 15, Ketu: ((hi + 9) % 12) * 30 + 15 });
+    ok(Rd.gochara(R, 'Sun', hse, lon, nat, []).outcome === 'good', 'XXVI.41: the Sun in an unfavourable house where it has ' + pts[hi] + ' Ashtakavarga points is good'); }
+  // the other node is never counted as aspecting a node
+  ok(Rd.gochara(R, 'Rahu', 3, L({ Rahu: 75, Ketu: 255, Sun: 140, Moon: 140, Mars: 140, Mercury: 140, Jupiter: 140, Venus: 140, Saturn: 140 }), null, []).outcome === 'good', 'Rahu in the 3rd is good: Ketu, always opposite, does not cancel it by aspect'); }
 console.log(fails ? fails + ' FAILED' : 'ALL PASSED'); process.exit(fails ? 1 : 0);

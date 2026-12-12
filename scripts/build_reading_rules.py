@@ -426,10 +426,16 @@ def main():
         return t.strip(' ;')
     out['pratyantar'] = {'source': pr['source'], 'rule': pr['general_rule']['rule'],
         'pairs': {k: {'pol': v.get('polarity'), 'text': no_captivity(drop_verdicts(v['effects'])), 'illness': (v.get('explicit') or {}).get('illness', [])} for k, v in pr['pairs'].items()}}
+    # Ashtakavarga (BPHS 66; Brihat Jataka IX; Phaladeepika XXIII-XXIV): the favourable places by contributor, compiled so
+    # the transit rule of Phaladeepika XXVI.41 can be applied (obedience audit, 2026-12-12).
+    av = rd('parashara', 'ashtakavarga.json')
+    out['ashtakavarga'] = {'source': av['source'], 'places': av['favourable_places'], 'points_in_transit': av['phaladeepika']['points_in_transit']['rule'],
+                           'points_source': 'Phaladeepika ' + av['phaladeepika']['points_in_transit']['source']}
     out['gochara_fx'] = {'source': gf['effects_by_house']['source'] if 'source' in gf['effects_by_house'] else gf['source'],
         'planets': {pl: {h: {'pol': x.get('polarity'), 'text': drop_verdicts(x['effect']), 'illness': [i for i in x.get('illness', []) if i != 'illness (not named)']}
                          for h, x in hs.items()} for pl, hs in gf['effects_by_house']['planets'].items()},
-        'when': gf['when_in_the_sign']['rule'], 'modifiers': [m['rule'] for m in gf['modifiers']]}
+        'when': gf['when_in_the_sign']['rule'], 'when_source': 'Phaladeepika ' + gf['when_in_the_sign']['source'],
+        'modifiers': [{'rule': m['rule'], 'source': 'Phaladeepika ' + m['source']} for m in gf['modifiers']]}
 
     # The Match report: the matching tables as stored (Muhurta Chintamani, Raman, KP Reader IV), with the
     # 'never' wording kept out (no partner's death is ever shown)

@@ -297,7 +297,28 @@
       if (has(DUSTHANA, ctx.houseOf(twelve))) add('vimala', 'The 12th lord, ' + twelve + ', is in the ' + ord(ctx.houseOf(twelve)) + ' house.');
       var dignK = C.GRAHAS.slice(0, 7).filter(function (n) { return has(['exalted', 'own', 'mt'], dig(n)) && has(KENDRA, ctx.houseOf(n)); });
       if (dignK.length >= 3) add('many_dignified', dignK.join(', ') + ' are in their own or exaltation signs and in angles.');
+      // Obedience audit, 2026-12-12: these four yogas were in the library but never computed.
+      var BEN = ['Jupiter', 'Venus', 'Mercury'], MAL = ['Sun', 'Mars', 'Saturn', 'Rahu', 'Ketu'];
+      var together = function (a, b) { return ctx.sign(a) === ctx.sign(b); };
+      // BPHS 39.33-37: the 5th and 9th lords together or in mutual aspect; or the 4th and 10th lords exchanged and aspected
+      // by the 5th and 9th lords. (The verse's first clause, a 4th or 10th lord with a 5th or 9th lord, is in the raja yoga above.)
+      var l4 = ctx.lordOf(4), l5 = ctx.lordOf(5), l9 = ctx.lordOf(9), l10x = ctx.lordOf(10), r910 = [];
+      if (l5 !== l9 && (together(l5, l9) || (ctx.aspects(l5, l9) && ctx.aspects(l9, l5)))) r910.push('the 5th lord ' + l5 + ' and the 9th lord ' + l9 + (together(l5, l9) ? ' are together' : ' aspect each other'));
+      if (l4 !== l10x && C.SIGN_LORD[ctx.sign(l4)] === l10x && C.SIGN_LORD[ctx.sign(l10x)] === l4 && [l5, l9].every(function (x) { return (ctx.aspects(x, l4) || together(x, l4)) && (ctx.aspects(x, l10x) || together(x, l10x)); })) r910.push('the 4th and 10th lords ' + l4 + ' and ' + l10x + ' have exchanged signs and the 5th and 9th lords aspect them');
+      if (r910.length) add('raja_9_10', r910.join('; ').replace(/^./, function (c) { return c.toUpperCase(); }) + '.');
+      // BPHS 39.21 and 39.48: benefics in the angles; stronger still with the malefics in the 3rd, 6th and 11th.
+      if (BEN.every(function (n) { return has(KENDRA, ctx.houseOf(n)); })) add('benefics_in_angles', 'Jupiter, Venus and Mercury are all in angles' + (['Sun', 'Mars', 'Saturn'].every(function (n) { return has([3, 6, 11], ctx.houseOf(n)); }) ? ', and the Sun, Mars and Saturn all in the 3rd, 6th or 11th (stronger still, BPHS 39.48)' : '') + '.');
+      // BPHS 36.37: benefics in the 7th and 8th from the Lagna, free from the conjunction or aspect of malefics.
+      var in78 = BEN.filter(function (n) { return has([7, 8], ctx.houseOf(n)); });
+      if (in78.length === BEN.length && !MAL.some(function (m) { return in78.some(function (n) { return together(m, n) || ctx.aspects(m, n); }); })) add('lagnadhi', 'Jupiter, Venus and Mercury are in the 7th and 8th houses, with no malefic joining or aspecting them.');
+      // BPHS 41.9-15: the Lagna in a planet's own sign with that planet in it, joined or aspected by the planets named for it.
+      var DL = { Sun: ['Mars', 'Jupiter'], Moon: ['Mercury', 'Jupiter'], Mars: ['Mercury', 'Venus', 'Saturn'], Mercury: ['Saturn', 'Jupiter'], Jupiter: ['Mercury', 'Mars'], Venus: ['Saturn', 'Mercury'], Saturn: ['Mars', 'Jupiter'] };
+      var ll = ctx.lordOf(1);
+      if (DL[ll] && ctx.houseOf(ll) === 1 && DL[ll].every(function (x) { return together(x, ll) || ctx.aspects(x, ll); })) add('dhana_lagna', ll + ', the Lagna lord, is in its own sign in the Lagna, joined or aspected by ' + DL[ll].join(' and ') + '.');
     }
+    // BPHS 37.5: Adhi yoga from the Moon - the benefics in the 6th, 7th and 8th from it (obedience audit, 2026-12-12).
+    var fromMoon = function (n) { return mod(ctx.sign(n) - ctx.sign('Moon'), 12) + 1; };
+    if (['Jupiter', 'Venus', 'Mercury'].every(function (n) { return has([6, 7, 8], fromMoon(n)); })) add('adhi', 'Jupiter, Venus and Mercury are in the 6th, 7th and 8th from the Moon.');
     // Gajakesari (full form): Jupiter in an angle from the Lagna or the Moon, joined or aspected by a benefic, not debilitated, combust or in an enemy's sign
     var jupOk = !has(['debilitated', 'enemy'], dig('Jupiter')) && !P.Jupiter.combust;
     var jupK = kendraFrom('Jupiter', ctx.sign('Moon')) || (L && has(KENDRA, ctx.houseOf('Jupiter')));
@@ -352,9 +373,16 @@
 
     // Your nature (background layers: they describe, they never time an event)
     if (ctx.lagnaKnown) out.nature.push({ title: 'Your Lagna: ' + C.SIGNS[ctx.lag], text: R.lagna.signs[C.SIGNS[ctx.lag]], source: R.lagna.source, link: LINK.nature });
+    // BPHS 34 (Santhanam), by Lagna: the functional benefics, malefics and yoga karaka; shown here and named for each
+    // period lord below (obedience audit, 2026-12-12: the tables were in the library but never used). Library-only notes
+    // (verse references) are not shown.
+    var FN = ctx.lagnaKnown ? R.functional[C.SIGNS[ctx.lag]] : null;
+    if (FN) out.nature.push({ title: 'The planets for your Lagna', text: 'Functional benefics: ' + FN.benefic.join(', ') + '; functional malefics: ' + FN.malefic.join(', ') + (FN.yoga_karaka ? '; yoga karaka: ' + FN.yoga_karaka : '') + (FN.notes && !/^\d/.test(FN.notes) ? '. ' + FN.notes.replace(/\.?$/, '.') : '.'), source: 'BPHS 34 (Santhanam), by Lagna', link: LINK.planets });
     out.nature.push({ title: 'Your Moon sign: ' + C.SIGNS[moon.sign], text: R.moon.signs[C.SIGNS[moon.sign]], source: R.moon.source, link: LINK.moon });
     var nk = R.moon.nakshatras[moon.nakshatra.name];
-    if (nk && !/omitted/.test(nk)) out.nature.push({ title: 'Your birth star: ' + moon.nakshatra.name, text: nk.replace(/\s*\(a verdict omitted\)/, ''), source: R.moon.source, link: LINK.moon });
+    // Shown unless the whole text is withheld (Ardra, Ashlesha: verdicts only); a part withheld is marked in the library
+    // and the marker is not shown. Until the obedience audit (2026-12-12) any text containing 'omitted' was hidden.
+    if (nk && !/^\(verdicts only/.test(nk)) out.nature.push({ title: 'Your birth star: ' + moon.nakshatra.name, text: nk.replace(/\s*\((a verdict|verdicts) omitted\)/, ''), source: R.moon.source, link: LINK.moon });
 
     // Strength: dignified planets and their house; yogas
     C.GRAHAS.forEach(function (n) {
@@ -386,7 +414,8 @@
         if (ad.end < now || ad.start > horizon) return;
         var rule = (R.antar[md.lord] || {})[ad.lord]; if (!rule) return;
         var j = ctx.judge(rule, ad.lord, md.lord, ad.start);
-        var per = { maha: md.lord, antar: ad.lord, start: ad.start, end: ad.end, now: ad.start <= now && now < ad.end, verdict: j.verdict, why: j.why, notes: j.notes,
+        var role = !FN ? null : FN.benefic.indexOf(ad.lord) >= 0 ? 'a functional benefic' : FN.malefic.indexOf(ad.lord) >= 0 ? 'a functional malefic' : FN.yoga_karaka && FN.yoga_karaka.indexOf(ad.lord) >= 0 ? 'the yoga karaka' : null;
+        var per = { functional: role ? ad.lord + ' is ' + role + ' for a ' + C.SIGNS[ctx.lag] + ' Lagna (BPHS 34).' : null, maha: md.lord, antar: ad.lord, start: ad.start, end: ad.end, now: ad.start <= now && now < ad.end, verdict: j.verdict, why: j.why, notes: j.notes,
           source: rule.source, general: j.general, unknown: j.unknown, link: LINK.dasha, good: [], bad: [], health: null, maraka: false, remedies: [] };
         if (j.verdict === 'good' || j.verdict === 'mixed') per.good = rule.good.slice();
         if (j.verdict === 'bad' || j.verdict === 'mixed') {
@@ -408,6 +437,30 @@
         if (ctx.lagnaKnown && (ad.lord === ctx.lordOf(5) || ad.lord === ctx.lordOf(9))) per.dhana = 'The texts expect gains of wealth in the periods of the 5th and 9th lords, according to their strength (' + R.yogas.dhana_5_9.source + ').';
         out.periods.push(per);
       });
+    });
+    // The main periods (mahadashas) running within the horizon: BPHS 47, judged by each lord's own verses (47.7-89) and,
+    // where none applies, by the general rule (47.5-6); the timing within the period by the lord's decanate (47.3-4); the
+    // effects in proportion to the lord's strength (47.3). Obedience audit, 2026-12-12: these rules were in the library but
+    // never shown.
+    out.mahas = [];
+    chart.dasha.periods.forEach(function (md) {
+      if (md.end < now || md.start > horizon) return;
+      var rule = R.maha[md.lord]; if (!rule) return;
+      var j = ctx.judge(rule, md.lord, md.lord, md.start), pl = P[md.lord];
+      var nm = md.lord === 'Sun' || md.lord === 'Moon' ? 'the ' + md.lord : md.lord;
+      var dec = Math.floor(mod(pl.lon, 30) / 10), rev = md.lord === 'Rahu' || md.lord === 'Ketu' || pl.retrograde, part = rev ? 2 - dec : dec;
+      var mp = { lord: md.lord, start: md.start, end: md.end, now: md.start <= now && now < md.end, verdict: j.verdict, why: j.why, source: rule.source, link: LINK.dasha,
+        general: R.maha_general[0].rule + ' (BPHS ' + R.maha_general[0].source + ')',
+        timing: (rule.timing && (!/^In the bad case/.test(rule.timing) || j.verdict !== 'good') ? rule.timing + ' ' : '') + 'By the decanate of ' + nm + ' (' + (dec * 10) + '–' + (dec * 10 + 10) + '° of its sign' + (rev ? (md.lord === 'Rahu' || md.lord === 'Ketu' ? ', and the nodes give their effects in reverse order' : ', retrograde, so in reverse order') : '') + '), the effects come mainly ' + ['at the start', 'in the middle', 'near the end'][part] + ' of the period (BPHS ' + R.maha_general[2].source + ').',
+        strength: R.maha_general[1].rule.replace(/\.$/, '') + ': ' + nm + ' is ' + (ctx.strong(md.lord) === true ? 'strong' : ctx.weak(md.lord) === true ? 'weak' : 'of middling strength') + ' (BPHS ' + R.maha_general[1].source + ').',
+        good: [], bad: [], health: null };
+      if (j.verdict === 'good' || j.verdict === 'mixed') mp.good = rule.good.slice();
+      if (j.verdict === 'bad' || j.verdict === 'mixed') {
+        mp.bad = level === 'reserved' ? [] : rule.bad.slice();
+        if (level === 'reserved') mp.gentle = 'The texts advise patience and care in this period.';
+        if (rule.illness.length) mp.health = level === 'reserved' ? { kind: 'care', text: 'Take good care of your health in this period.' } : level === 'candid' ? { kind: 'themes', list: themesOf(rule.illness, R), text: 'Not medical advice.' } : { kind: 'names', list: rule.illness.slice(), text: DOCTOR, source: rule.source };
+      }
+      out.mahas.push(mp);
     });
     out.low = out.periods.filter(function (p) { return p.verdict === 'bad' || p.verdict === 'mixed'; });
     out.opportunity = out.periods.filter(function (p) { return p.verdict === 'good' || p.verdict === 'mixed' || p.dhana; });
@@ -466,21 +519,23 @@
   }
 
   /* ---------- Transits of Jupiter and Saturn over the next year (Phaladeepika XXVI), counted from the Moon ---------- */
-  function transits(R, moonSign, from, siderealAt) {
+  function transits(R, moonSign, from, siderealAt, natal) {
     var out = [], step = 5 * 864e5, end = from + 366 * 864e5;
-    ['Jupiter', 'Saturn', 'Rahu'].forEach(function (pl) {
+    // Ketu beside Rahu: 'Rahu and Ketu are treated alike' (Phaladeepika XXVI.2); added in the obedience audit, 2026-12-12
+    ['Jupiter', 'Saturn', 'Rahu', 'Ketu'].forEach(function (pl) {
       var seg = null;
       for (var t = from; t <= end + step; t += step) {
         var lon = siderealAt(Math.min(t, end)), s = Math.floor(lon[pl] / 30);
         if (!seg || seg.sign !== s || t > end) {
-          if (seg) { seg.end = Math.min(t, end); out.push(seg); }
+          if (seg) { seg.end = Math.min(t, end); seg.felt = feltSpan(seg.planet, seg, siderealAt); out.push(seg); }
           if (t > end) break;
           var hFrom = mod(s - moonSign, 12) + 1, good = has(R.gochara.good[pl], hFrom);
           // Obstruction (vedha) by the other slow planets during the stay; the fast ones pass in days
           // Phaladeepika XXVI.3-8 give vedha places for the seven planets only, none for Rahu (whose would always fall on Ketu)
           var vh = good && pl !== 'Rahu' && pl !== 'Ketu' ? R.gochara.vedha[pl][String(hFrom)] : null, blocked = [];
           if (vh) ['Jupiter', 'Saturn', 'Rahu', 'Ketu'].forEach(function (o) { if (o !== pl && mod(Math.floor(lon[o] / 30) - moonSign, 12) + 1 === vh) blocked.push(o); });
-          seg = { planet: pl, sign: s, house: hFrom, start: t, good: good && !blocked.length, blocked: blocked, source: R.gochara.source, link: LINK.transit };
+          var gj = gochara(R, pl, hFrom, lon, natal, blocked);
+          seg = { planet: pl, sign: s, house: hFrom, start: t, good: gj.outcome === 'good', houseGood: good, outcome: gj.outcome, mods: gj.mods, points: gj.points, blocked: blocked, source: R.gochara.source, link: LINK.transit };
         }
       }
     });
@@ -489,5 +544,85 @@
     return out;
   }
 
-  return { read: read, transits: transits, Ctx: Ctx, HOUSE_NAMES: HOUSE_NAMES };
+  /* ---------- Judging one transit (Phaladeepika XXVI; obedience audit, 2026-12-12) ----------
+     The house from the Moon gives the first verdict (XXVI.1-2, 9-24) and an obstruction cancels a good one (XXVI.3-8,
+     passed in as 'blocked'). Then, as the verses state:
+       XXVI.32 - in a good house but debilitated, in an enemy's sign or combust: nothing; in a bad house so placed: worse.
+       XXVI.31 - in a bad house but exalted, in its own sign or moolatrikona: no harm; in a good house so placed: full good.
+       XXVI.30 - a good transit aspected by a malefic, or a bad one aspected by a benefic, comes to nothing; likewise when
+                 aspected by its enemies.
+       XXVI.41 - a sign with many Ashtakavarga points is always good. 'Many' is read as 5 or more of 8, where Phaladeepika
+                 XXIII.11's scale turns good (an engine reading); needs the birth Lagna, since the Lagna gives points too.
+     The order (XXVI.32, then 31, then 30, then 41) is the engine's; the verses do not rank them. Aspects are those of the
+     other transiting planets by sign (all the 7th; Mars also the 4th and 8th, Jupiter the 5th and 9th, Saturn the 3rd and
+     10th). The time within the sign when the effect is felt (XXVI.25) is given separately. */
+  var GO_BEN = ['Jupiter', 'Venus', 'Mercury'], GO_MAL = ['Saturn', 'Mars', 'Sun', 'Rahu', 'Ketu'];
+  var GO_SPECIAL = { Mars: [4, 8], Jupiter: [5, 9], Saturn: [3, 10] }, GO_ALL = ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn', 'Rahu', 'Ketu'];
+  var FELT = { Sun: 0, Mars: 0, Jupiter: 1, Venus: 1, Moon: 2, Saturn: 2 };
+  function bav(R, natal, pl) {
+    if (!natal || natal.ascendant.chandra || !R.ashtakavarga || !R.ashtakavarga.places[pl]) return null;
+    var pts = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], at = {}; natal.planets.forEach(function (p) { at[p.name] = p.sign; }); at.Lagna = natal.ascendant.sign;
+    Object.keys(R.ashtakavarga.places[pl]).forEach(function (c) { R.ashtakavarga.places[pl][c].forEach(function (n) { pts[mod(at[c] + n - 1, 12)]++; }); });
+    return pts;
+  }
+  function gochara(R, pl, hse, lon, natal, blocked) {
+    var houseGood = has(R.gochara.good[pl] || [], hse), s = Math.floor(lon[pl] / 30), mods = [], M = R.gochara_fx.modifiers || [];
+    var src = function (i) { return M[i] ? M[i].source : 'Phaladeepika XXVI'; };
+    var out = houseGood ? (blocked && blocked.length ? 'nothing' : 'good') : 'bad';
+    var dig = C.dignity(pl, lon[pl]), comb = !!(C.COMBUST[pl] && Math.abs(mod(lon[pl] - lon.Sun + 180, 360) - 180) <= C.COMBUST[pl][0]);
+    var weak = dig === 'debilitated' || dig === "enemy's sign" || comb, strong = dig === 'exalted' || dig === 'own sign' || dig === 'moolatrikona';
+    var PH = { debilitated: 'debilitated', "enemy's sign": "in an enemy's sign", exalted: 'exalted', 'own sign': 'in its own sign', moolatrikona: 'in its moolatrikona' };
+    var how = comb ? 'combust' : PH[dig] || dig;
+    if (houseGood && weak && out === 'good') { out = 'nothing'; mods.push('but ' + how + ', so it gives nothing (' + src(2) + ')'); }
+    else if (!houseGood && weak) { out = 'worse'; mods.push('and ' + how + ', which aggravates the harm (' + src(2) + ')'); }
+    if (!houseGood && strong) { out = 'nothing'; mods.push('but ' + PH[dig] + ', so it does no harm (' + src(1) + ')'); }
+    else if (houseGood && strong && out === 'good') mods.push(PH[dig] + ': full good (' + src(1) + ')');
+    // Rahu and Ketu always stand opposite, so the other node is not counted as aspecting a node (as for vedha, XXVI.3-8)
+    var asp = GO_ALL.filter(function (q) { if (q === pl || lon[q] == null || ((pl === 'Rahu' || pl === 'Ketu') && (q === 'Rahu' || q === 'Ketu'))) return false; var d = mod(s - Math.floor(lon[q] / 30), 12) + 1; return d === 7 || has(GO_SPECIAL[q] || [], d); });
+    var en = asp.filter(function (q) { return has(C.ENEMIES[pl] || [], q); }), ma = asp.filter(function (q) { return has(GO_MAL, q); }), be = asp.filter(function (q) { return has(GO_BEN, q); });
+    if (out === 'good' && (ma.length || en.length)) { out = 'nothing'; mods.push('but aspected by ' + uniq(ma.concat(en)).join(' and ') + ', so it comes to nothing (' + src(0) + ')'); }
+    else if ((out === 'bad' || out === 'worse') && (be.length || en.length)) { out = 'nothing'; mods.push('but aspected by ' + uniq(be.concat(en)).join(' and ') + ', so the harm comes to nothing (' + src(0) + ')'); }
+    var pts = bav(R, natal, pl), n = pts ? pts[s] : null;
+    if (n != null && n >= 5 && out !== 'good') { out = 'good'; mods.push('in a sign where it has ' + n + ' of 8 Ashtakavarga points, so it is good after all (' + src(3) + '; ' + (R.ashtakavarga.points_source || 'Phaladeepika XXIII.11') + ' for the scale)'); }
+    return { outcome: out, mods: mods, points: n, felt: FELT[pl] == null ? null : FELT[pl] };
+  }
+  // XXVI.25: the part of a stay when the effect is felt (the decanate), as dates
+  function feltSpan(pl, seg, siderealAt) {
+    if (FELT[pl] == null) return null; var a = null, b = null, step = pl === 'Moon' ? 1800e3 : 6 * 3600e3;
+    for (var t = seg.start; t < seg.end; t += step) { var dg = mod(siderealAt(t)[pl], 30); if (Math.floor(dg / 10) === FELT[pl]) { if (a === null) a = t; b = t; } }
+    return a === null ? null : { from: a, to: b, part: ['the first ten degrees', 'the middle ten degrees', 'the last ten degrees'][FELT[pl]] };
+  }
+
+  /* ---------- The coming weeks and days: the Sun, Mercury and Venus over two months, the Moon over a week ----------
+     Phaladeepika XXVI: the result of each planet in each house from the birth Moon (XXVI.9-25), its favourable houses
+     (XXVI.1-2) and the obstruction (vedha) of a favourable transit by another planet in its vedha house (XXVI.3-8), with
+     the verse's exceptions (no vedha between the Sun and Saturn, nor between the Moon and Mercury). Added in the
+     obedience audit (2026-12-12): these rules were in the library but never shown. */
+  function fastTransits(R, moonSign, from, siderealAt, level, natal) {
+    var out = [], step = 6 * 3600e3, ALL = ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn'];
+    var span = { Sun: 60, Mercury: 60, Venus: 60, Moon: 7 };
+    function house(lon, pl) { return mod(Math.floor(lon[pl] / 30) - moonSign, 12) + 1; }
+    function blockedBy(pl, hse, lon) {
+      var vh = R.gochara.vedha[pl] ? R.gochara.vedha[pl][String(hse)] : null; if (!vh) return [];
+      return ALL.filter(function (q) { return q !== pl && !((pl === 'Sun' && q === 'Saturn') || (pl === 'Saturn' && q === 'Sun') || (pl === 'Moon' && q === 'Mercury') || (pl === 'Mercury' && q === 'Moon')) && house(lon, q) === vh; });
+    }
+    ['Sun', 'Mercury', 'Venus', 'Moon'].forEach(function (pl) {
+      var end = from + span[pl] * 864e5, seg = null;
+      for (var t = from; ; t += step) {
+        var last = t >= end, lon = siderealAt(Math.min(t, end)), s = Math.floor(lon[pl] / 30);
+        if (!seg || seg.sign !== s || last) {
+          if (seg) { seg.end = Math.min(t, end); if (seg.end - seg.start >= 3600e3) { seg.felt = feltSpan(pl, seg, siderealAt); out.push(seg); } }
+          if (last) break;
+          var hse = house(lon, pl), good = has(R.gochara.good[pl] || [], hse), bl = good ? blockedBy(pl, hse, lon) : [], fx = (R.gochara_fx.planets[pl] || {})[String(hse)];
+          var gj = gochara(R, pl, hse, lon, natal, bl);
+          var text = fx ? (fx.pol === '-' && level === 'reserved' ? 'a time to go steadily' : fx.text) : '';
+          var health = fx && fx.pol === '-' && fx.illness.length ? (level === 'reserved' ? null : level === 'candid' ? { kind: 'themes', list: themesOf(fx.illness, R) } : { kind: 'names', list: fx.illness.slice() }) : null;
+          seg = { planet: pl, sign: s, house: hse, start: t, good: gj.outcome === 'good', houseGood: good, outcome: gj.outcome, mods: gj.mods, points: gj.points, blocked: bl, pol: fx ? fx.pol : '0', text: text, health: gj.outcome === 'nothing' ? null : health, source: R.gochara_fx.source + '; ' + R.gochara.source };
+        }
+      }
+    });
+    return out;
+  }
+
+  return { read: read, transits: transits, fastTransits: fastTransits, gochara: gochara, bav: bav, Ctx: Ctx, HOUSE_NAMES: HOUSE_NAMES };
 });

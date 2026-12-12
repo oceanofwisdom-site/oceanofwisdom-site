@@ -52,4 +52,11 @@ const timed = A.topics.filter(t => t.id !== 'karma').map(t => [t.id, A.answer({ 
 ok(timed.every(([, T]) => T && Array.isArray(T.best)), 'every topic but karma answers "when" (a topic without a KP rule no longer breaks the timing): ' + timed.filter(([, T]) => !T).map(([id]) => id).join(', '));
 ok(['fame', 'power'].every(id => A.answer({ kind: 'topic', topic: id, type: 'when' }, O).timing.best.every(w => w.max >= 2 && w.start >= now)), 'fame and honours: windows ahead only where two or more traditions agree');
 ok(A.answer({ kind: 'topic', topic: 'karma', type: 'when' }, O).timing == null, 'karma is read, never timed');
+// The question module's KP house sets must equal the rule library's KP groups (one source; obedience audit, 2026-12-12)
+{ const src = require('fs').readFileSync(require('path').join(__dirname, '../js/askq.js'), 'utf8');
+  const G = R.kp.groups, PAIRS = { business: 'business', competitive_exam: 'exam', transfer_or_change_of_place: 'change', selling_property: 'sell', recovering_money_owed: 'owed', promotion_or_rise: 'promotion' };
+  const setOf = id => { const m = src.match(new RegExp("\\{ id: '" + id + "'.*?kp: \\{[^}]*favour: \\[([^\\]]*)\\]")); return m ? m[1].split(',').map(Number) : null; };
+  ok(Object.keys(PAIRS).every(g => JSON.stringify(setOf(PAIRS[g])) === JSON.stringify(G[g].favour)), 'the KP house sets in the questions equal the library\'s KP groups');
+  const hm = src.match(/\{ id: 'health'.*?negate: \[([^\]]*)\]/);
+  ok(hm && JSON.stringify(hm[1].split(',').map(Number)) === JSON.stringify(G.ill_health.signifiers), 'the health question uses the library\'s illness houses (6, 8, 12)'); }
 console.log(fails ? fails + ' FAILED' : 'ALL PASSED'); process.exit(fails ? 1 : 0);

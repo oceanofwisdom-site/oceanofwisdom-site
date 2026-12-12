@@ -121,7 +121,8 @@
     "dhana_moon",
     "gajakesari_basic",
     "neecha_bhanga",
-    "raja"
+    "raja",
+    "raja_9_10"
    ],
    "periods": [
     [
@@ -212,8 +213,8 @@
    ]
   },
   "coming": [
-   "lean-bad",
-   "mixed",
+   "quiet",
+   "lean-good",
    "lean-good",
    "lean-good",
    "lean-good",
@@ -467,10 +468,10 @@
   "coming": [
    "mixed",
    "mixed",
-   "mixed",
+   "lean-good",
+   "lean-good",
    "lean-good",
    "mixed",
-   "lean-bad",
    "lean-bad",
    "lean-good"
   ],
@@ -719,9 +720,9 @@
    "mixed",
    "lean-good",
    "mixed",
-   "lean-bad",
+   "mixed",
    "lean-good",
-   "mixed"
+   "lean-good"
   ],
   "love": [
    "commitment 1967-10-27",
@@ -983,11 +984,11 @@
   "coming": [
    "lean-good",
    "lean-good",
-   "lean-bad",
-   "lean-good",
-   "lean-good",
-   "lean-good",
    "mixed",
+   "lean-good",
+   "good",
+   "lean-good",
+   "lean-good",
    "lean-bad"
   ],
   "love": [
@@ -1219,7 +1220,7 @@
    "lean-good",
    "lean-good",
    "lean-good",
-   "lean-bad",
+   "mixed",
    "lean-bad",
    "lean-bad",
    "lean-bad"
