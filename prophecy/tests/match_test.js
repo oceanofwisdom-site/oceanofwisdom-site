@@ -40,6 +40,13 @@ ok(yo.pts === null && ak.max === 32, 'horse and serpent: yoni not judged (MC cla
   // the same couple's Tara row (MC VI.24, counted both ways) also marks the 22nd pair down: the two rows now agree
   const t = Mt.ashtakoota(moonOnly(21, 9, 'male'), moonOnly(0, 0, 'female'), M).rows.find(r => r.id === 'tara');
   ok(t.pts < 3, 'the Tara row marks the same 22nd pair down, so Dina and Tara agree'); }
+// 5b3. South Indian Rasi porutham, Raman's version (owner's choice 2026-12-12): directional, with his exception
+{ const rs = (bs, gs) => Mt.poruthams(moonOnly(Math.min(26, Math.floor(gs * 2.25) + 1), gs, 'male'), moonOnly(Math.floor(bs * 2.25), bs, 'female'), M).items.find(x => /^Rasi/.test(x.name));
+  ok(rs(0, 1) && !rs(0, 1).ok && /2nd from the bride's: very unfavourable/.test(rs(0, 1).text), "Rasi: the groom's Moon 2nd from the bride's (Aries to Taurus) disagrees (Raman)");
+  ok(rs(1, 0).ok && /12th from the bride's/.test(rs(1, 0).text) && /Bhakoot above does not count direction/.test(rs(1, 0).text), "Rasi: the converse (groom 12th from the bride) agrees, and the report notes the Bhakoot differs");
+  ok(rs(0, 4).ok && /cancelled, because the sign lords Mars and Sun are friends/.test(rs(0, 4).text), 'Rasi: the 5th (Aries to Leo) is cancelled, the lords Mars and Sun being friends (Raman\'s exception)');
+  ok(!rs(1, 4).ok, "Rasi: the 4th (Taurus to Leo), lords Venus and Sun not friends, disagrees (great poverty)");
+  ok(rs(0, 6).ok && /mutually 7th/.test(rs(0, 6).text), 'Rasi: mutually 7th agrees'); }
 // 5c. Kuja dosha: KP Reader IV's house-by-sign exceptions and Raman's Aquarius (Phase 3)
 { const mk = (marsSign, lag, moon, venus, extra) => { const p = { Mars: { sign: marsSign, dignity: 'neutral' }, Moon: { sign: moon }, Venus: { sign: venus }, Jupiter: { sign: (marsSign + 1) % 12 }, Mercury: { sign: (marsSign + 1) % 12 }, Saturn: { sign: (marsSign + 1) % 12 }, Rahu: { sign: (marsSign + 3) % 12 }, Ketu: { sign: (marsSign + 9) % 12 } }; return Object.assign({ p, lagna: lag, lagnaKnown: true }, extra || {}); };
   // Mars in Gemini (2) as the 2nd from Taurus (1); the Moon and Venus also in Taurus

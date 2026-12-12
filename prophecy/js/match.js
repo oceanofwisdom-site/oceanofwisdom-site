@@ -14,6 +14,7 @@
   function mod(a, n) { return ((a % n) + n) % n; }
   function has(l, x) { return l.indexOf(x) >= 0; }
   function groupOf(groups, x) { for (var k in groups) if (has(groups[k], x)) return k; return null; }
+  function ord(n) { return n + (n % 10 === 1 && n !== 11 ? 'st' : n % 10 === 2 && n !== 12 ? 'nd' : n % 10 === 3 && n !== 13 ? 'rd' : 'th'); }
   function rel(a, b) { if (a === b) return 'same'; return has(C.FRIENDS[a] || [], b) ? 'friend' : has(C.ENEMIES[a] || [], b) ? 'enemy' : 'neutral'; }
   function cnt(from, to) { return mod(to - from, 27) + 1; }       // inclusive star count
 
@@ -91,6 +92,20 @@
       'both in ' + ra + ': ' + ({ 'pada (foot)': 'the texts link it to much wandering', 'kati (waist)': 'the texts link it to money troubles', 'nabhi (navel)': 'the texts link it to worries over children' }[ra] || 'the texts\' gravest mismatch for this factor') });
     var vd = M.vedha.some(function (p) { return (p[0] === star(A) && p[1] === star(B)) || (p[1] === star(A) && p[0] === star(B)); });
     out.push({ name: 'Vedha (mutual affliction of stars)', ok: !vd, grave: vd, text: vd ? star(A) + ' and ' + star(B) + ' afflict each other; the texts advise against it' : 'no vedha between the stars' });
+    // Rasi porutham, South Indian and directional: the groom's Moon sign counted from the bride's (Raman, Muhurtha IX,
+    // pp. 84-85; the owner's choice, 2026-12-12). Raman's exception: no fault when the two signs share a lord or their
+    // lords are friends (as Brihaspati in Prasna Marga XXI). The North Indian Bhakoot above does not count direction, so
+    // for the 8th, 9th and 12th the two systems differ; the text says so.
+    var sd = mod(r.g.moon.sign - r.b.moon.sign, 12) + 1, sl = [C.SIGN_LORD[r.b.moon.sign], C.SIGN_LORD[r.g.moon.sign]];
+    var RAS = { 1: [true, 'the same sign (Raman does not grade it; Prasna Marga XXI: fine when the stars differ)'], 2: [false, 'very unfavourable'], 3: [false, 'misery and sorrow'], 4: [false, 'great poverty'],
+      5: [false, 'unhappiness'], 6: [false, 'worries over children'], 7: [true, 'mutually 7th: health, agreement and happiness'], 8: [true, 'the children prosper'],
+      9: [true, 'enjoyment and prosperity'], 10: [true, 'wealth'], 11: [true, 'happiness'], 12: [true, 'a lasting married life'] }[sd];
+    if (sd === 1) RAS = [true, 'the same sign; Raman does not grade it, and Prasna Marga XXI calls it fine when the stars differ' + (r.b.moon.nakshatra.index === r.g.moon.nakshatra.index ? ' (here the stars are the same too: see Dina)' : ' (here they do)')];
+    var rasOk = RAS[0], rasEx = !rasOk && (sl[0] === sl[1] || (rel(sl[0], sl[1]) === 'friend' && rel(sl[1], sl[0]) === 'friend'));
+    var who = r.both ? ['the first person', 'the second person'] : ['the bride', 'the groom'];
+    out.push({ name: 'Rasi (the Moon signs, counted from ' + who[0] + ')', ok: rasOk || rasEx,
+      text: (sd === 1 ? 'both Moons are in one sign: ' : 'the Moon sign of ' + who[1] + ' is the ' + ord(sd) + ' from ' + who[0] + '\'s: ') + RAS[1] + (rasEx ? '; cancelled, because ' + (sl[0] === sl[1] ? 'both signs have the same lord' : 'the sign lords ' + sl[0] + ' and ' + sl[1] + ' are friends') : '') +
+        (has([8, 9, 12], sd) ? '. The North Indian Bhakoot above does not count direction and judges this distance differently' : '') + ' (Raman, Muhurtha IX)' });
     var la = C.SIGN_LORD[A.moon.sign], lb = C.SIGN_LORD[B.moon.sign], rr = la === lb ? 'the same lord: very good' : rel(la, lb) === 'friend' && rel(lb, la) === 'friend' ? 'friends: good' : rel(la, lb) === 'enemy' || rel(lb, la) === 'enemy' ? 'not friendly: not desirable' : 'neutral: moderate';
     out.push({ name: 'Rasyadhipati (the Moon-sign lords)', ok: !/not desirable/.test(rr), text: la + ' and ' + lb + ', ' + rr });
     return { items: out, agree: out.filter(function (x) { return x.ok; }).length, of: out.length, grave: out.filter(function (x) { return x.grave; }).map(function (x) { return x.name; }), source: M.sources.porutham };

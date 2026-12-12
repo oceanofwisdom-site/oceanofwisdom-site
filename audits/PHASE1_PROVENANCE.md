@@ -74,6 +74,16 @@ see operator errors, so Phase 3 checks the logic of every condition, not only it
 
 - `yoga/gajakesari_basic` (all three, owner 2026-12-10), `nadi/friendship_tiers` (owner's two tiers), `calc/bombay_time` (owner's research): DISPUTED -> VERIFIED as owner decisions; the other views stay switches.
 
+## 1l. South Indian rasi porutham settled (owner's choice, 2026-12-12)
+
+- The directional rasi porutham (the groom's Moon sign counted from the bride's) is given by B.V. Raman (Muhurtha IX,
+  pp. 84-85), K.S. Krishnamurti (KP Reader IV, pp. 33-34), Kalaprakasika XIII and Prasna Marga XXI (quoting Sarvartha
+  Siddhi, Madhava, Brihaspati and Muhurta Sangraha). No peer-reviewed study was found for it or for the North Indian
+  Bhakoot. It is now shown in the South Indian list in Raman's version, with his exception (one lord, or friendly
+  lords), which agrees with Brihaspati's; the report says where the North Indian Bhakoot, which does not count
+  direction, judges the same couple differently. Row `match/south_rasi_kuta` DISPUTED -> VERIFIED. No rule is DISPUTED
+  now.
+
 ## 1k. The work rule settled (owner decision C, 2026-12-12)
 
 - Brihat Jataka X.1 in Sanskrit with Bhattotpala's commentary (Sitaram Jha's edition, pp. 237-238): Bhattotpala rejects
@@ -81,8 +91,7 @@ see operator errors, so Phase 3 checks the logic of every condition, not only it
   gives in its own dasha. Phaladeepika V.1 writes 'whichever is strongest' into its verse; B.V. Raman (How to Judge a
   Horoscope II ch. XIV) lets the strongest lead and blends lords of equal strength. The engine now reads all three lords
   with the strongest leading, blends equal ones, lists planets in the 10th as sources of income and gives each its dasha
-  years (audits/WORK_RULE_RESEARCH.md). Row `life2/work` DISPUTED -> VERIFIED. The one DISPUTED row left is the
-  south Indian rasi kuta variant, which the engine does not use.
+  years (audits/WORK_RULE_RESEARCH.md). Row `life2/work` DISPUTED -> VERIFIED.
 
 ## 1j. Jaimini co-lords settled (owner decision A, 2026-12-11)
 
@@ -262,8 +271,8 @@ questions beyond the translators' own notes are not assessed.
 
 | Status | Compiled rules (reading.json) | Rules in the code | Total |
 |---|---|---|---|
-| VERIFIED | 722 | 49 | 771 |
-| DISPUTED | 1 | 0 | 1 |
+| VERIFIED | 723 | 49 | 772 |
+| DISPUTED | 0 | 0 | 0 |
 | UNVERIFIED | 0 | 1 | 1 |
 | UNSOURCED | 19 | 20 | 39 |
 | **all** | **742** | **70** | **812** |

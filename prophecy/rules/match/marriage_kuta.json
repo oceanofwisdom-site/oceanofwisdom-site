@@ -403,6 +403,12 @@
   },
   "dasa_porutham_Raman": {
     "source": "Raman chapter IX: the South Indian twelve factors (Dina, Gana, Mahendra, Stree-Deergha, Yoni, Rasi, Rasyadhipati, Vasya, Rajju, Vedha, Varna, Nadi)",
+    "rasi": {
+      "source": "Raman, Muhurtha IX, pp. 84-85",
+      "rule": "The groom's Moon sign counted from the bride's: 2nd very evil, 12th (the bride's 2nd from the groom's) a lasting married life; 3rd misery, 11th happiness; 4th great poverty, 10th wealth; 5th unhappiness, 9th prosperity; 6th loss of children (shown as worries over children), 8th the children prosper; mutually 7th health and happiness. Exception: no fault when both signs have one lord or the lords are friends.",
+      "support": "KP Reader IV pp. 33-34, Kalaprakasika XIII and Prasna Marga XXI (quoting Sarvartha Siddhi, Madhava, Brihaspati and Muhurta Sangraha) give the same directional scheme with their own exceptions; Raman's exception agrees with Brihaspati's. No peer-reviewed study was found for this or for the North Indian Bhakoot.",
+      "engine": "Shown in the South Indian list (prophecy/js/match.js, poruthams), owner's choice 2026-12-12. The North Indian Bhakoot (MC VI.31-32) does not count direction, so for the 8th, 9th and 12th the two systems differ, and the report says so."
+    },
     "rajju": {
       "groups": {
         "pada (foot)": [

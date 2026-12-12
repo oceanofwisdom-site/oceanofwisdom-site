@@ -415,5 +415,10 @@
     "value": "C",
     "rule": "Raman's synthesis with Garga's timing: all three navamsa lords of the 10th lords from the Lagna, the Moon and the Sun count (Bhattotpala on Brihat Jataka X.1); the strongest leads (Phaladeepika V.1; B.V. Raman, How to Judge a Horoscope II ch. XIV); lords of equal strength give a blend (Raman); planets in the 10th from the Lagna or the Moon are sources of income (Brihat Jataka X.1, worded for everyone); each comes forward in its own dasha (Garga, quoted by Bhattotpala), shown for working ages 16-75.",
     "research": "audits/WORK_RULE_RESEARCH.md"
+  },
+  "south_rasi_porutham": {
+    "decided": "owner, 2026-12-12",
+    "value": "raman",
+    "rule": "The South Indian Rasi porutham is shown in the porutham list, in Raman's version (Muhurtha IX pp. 84-85): directional, the groom's Moon sign counted from the bride's, with his exception for one lord or friendly lords (as Brihaspati in Prasna Marga XXI). Supported by Raman, KP Reader IV, Kalaprakasika XIII and Prasna Marga XXI; no peer-reviewed study either way."
   }
 }
