@@ -25,6 +25,9 @@ async function makeReading(page, { acc = '0', level = 'candid' } = {}) {
   await page.locator('#pe-next').click();
   await page.locator(`label:has(input[name="level"][value="${level}"])`).click();
   if (level !== 'reserved') await page.locator('label:has(#f-understand)').click();
+  if (level !== 'reserved') await page.locator('label:has(#f-adult)').click();
+  if (level === 'candid') await page.locator('label:has(#f-candid-ok)').click();
+  if (level === 'explicit') await page.locator('label:has(#f-explicit-ok)').click();
   await page.locator('#pe-next').click();
   await page.locator('#pe-next').click();
   await page.locator('#pe-ready:not([disabled])').waitFor({ timeout: 20000 });
@@ -272,4 +275,34 @@ test('the engine keeps working with the internet switched off', async ({ page, c
   await page.locator('#f-place').pressSequentially('Madurai', { delay: 30 });
   await expect(page.locator('#pe-results button').first()).toBeVisible();
   await context.setOffline(false);
+});
+
+test('report levels: a child\'s birth date gets only the safe report with PG; Candid and Explicit need their warnings ticked', async ({ page }) => {
+  test.setTimeout(120000);
+  await page.goto('/prophecy/');
+  const y = new Date().getFullYear() - 10;
+  await page.fill('#f-date', `${y}-06-15`);
+  await page.locator('#f-place').click();
+  await page.locator('#f-place').pressSequentially('Madurai', { delay: 30 });
+  await page.locator('#pe-results button').first().click();
+  await page.locator('#pe-next').click();
+  await expect(page.locator('#pe-pg')).toBeVisible();
+  await expect(page.locator('input[name="level"][value="candid"]')).toBeDisabled();
+  await expect(page.locator('input[name="level"][value="explicit"]')).toBeDisabled();
+  await page.locator('#pe-back').click();
+  await page.fill('#f-date', '1990-02-20');
+  await page.locator('#pe-next').click();
+  await expect(page.locator('#pe-pg')).toBeHidden();
+  await page.locator('label:has(input[name="level"][value="explicit"])').click();
+  await expect(page.locator('#pe-warn-explicit')).toBeVisible();
+  await expect(page.locator('#pe-warn-explicit')).toContainText('not for the faint-hearted');
+  await page.locator('label:has(#f-understand)').click();
+  await page.locator('label:has(#f-adult)').click();
+  await page.locator('#pe-next').click();
+  await expect(page.locator('#pe-error')).toContainText('Explicit warning');
+  await page.locator('label:has(input[name="level"][value="candid"])').click();
+  await expect(page.locator('#pe-warn-candid')).toBeVisible();
+  await expect(page.locator('#pe-warn-explicit')).toBeHidden();
+  await page.locator('#pe-next').click();
+  await expect(page.locator('#pe-error')).toContainText('Candid warning');
 });

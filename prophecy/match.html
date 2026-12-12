@@ -36,10 +36,26 @@
 </div>
 <fieldset class="pe-fieldset"><legend>How plainly should the report speak?</legend>
 <div class="pe-pills n3">
-<label class="pe-pill pe-level"><input type="radio" name="level" value="reserved" checked><b>Reserved</b><span>Gentle wording; no risk factors.</span></label>
-<label class="pe-pill pe-level"><input type="radio" name="level" value="candid"><b>Candid</b><span>Mismatches named plainly; the texts' risk factors for a marriage, as risks only.</span></label>
-<label class="pe-pill pe-level"><input type="radio" name="level" value="explicit"><b>Explicit · 18+</b><span>Everything the texts list, with sources.</span></label>
+<label class="pe-pill pe-level"><input type="radio" name="level" value="reserved" checked><b>Reserved · the safe report</b><span>Gentle wording; no risk factors. The only report when either person is under 18 (PG).</span></label>
+<label class="pe-pill pe-level"><input type="radio" name="level" value="candid"><b>Candid · 18+</b><span>Mismatches named plainly, in softened words; the texts' risk factors for a marriage, as risks only. A strong warning comes first.</span></label>
+<label class="pe-pill pe-level pe-level-explicit"><input type="radio" name="level" value="explicit"><b><span aria-hidden="true">⚠️</span> Explicit · 18+ only</b><span>Everything the texts list, with sources. Not for the faint-hearted. A very strong warning comes first.</span></label>
 </div></fieldset>
+<p class="pe-adults-note"><b>The Prophecy Engine is for adults (18 and over).</b> If either birth date is under 18, only the safe report is given, with parental guidance (PG).</p>
+<div class="pe-warn pe-warn-candid" id="m-warn-candid" role="note" hidden>
+<p class="pe-warn-h"><span class="pe-warn-icon" aria-hidden="true">⚠️</span><b>Please read this before you choose Candid.</b></p>
+<p><b>The Candid report names mismatches plainly</b>, in softened words. Please read it in good spirit. <b>Do not believe that everything in it is 100% true.</b> It comes from ancient astrology texts as astrology is believed in India, and astrology tools and software, this one included, can make mistakes. No chart can decide whether two people should be together.</p>
+<label class="pe-check"><input type="checkbox" id="m-candid-ok"><span>I have read this warning. I will take the Candid report in good spirit and will not treat it as 100% true.</span></label>
+</div>
+<div class="pe-warn pe-warn-explicit" id="m-warn-explicit" role="alert" hidden>
+<div class="pe-danger-row" aria-hidden="true"><span>⚠️</span><span>⛔</span><span>⚠️</span></div>
+<p class="pe-warn-h"><b>DANGER: STOP AND READ ALL OF THIS BEFORE YOU CHOOSE EXPLICIT.</b></p>
+<ul>
+<li><b>The Explicit report is for adults (18 and over) only, and not for the faint-hearted.</b> It lists every risk factor the texts give for a marriage, in the books' own terms, with sources. These words can hurt, and they can hurt the other person too.</li>
+<li><b>Please do not choose it if either of you is pregnant, unwell, grieving, anxious, has a weak heart, or is going through a hard time.</b> Choose the safe report (Reserved) instead.</li>
+<li><b>Nothing in it is proven or 100% accurate,</b> and no chart can decide whether two people should be together. Ocean of Wisdom, its support and its owner cannot be held responsible for anything in this report, or for anything anyone does or does not do because of it.</li>
+</ul>
+<label class="pe-check"><input type="checkbox" id="m-explicit-ok"><span>I have read every word of this warning, and I choose the Explicit report of my own free will.</span></label>
+</div>
 <label class="pe-check"><input type="checkbox" id="m-consent"><span><b>The second person has agreed</b> to have their chart checked with mine.</span></label>
 <label class="pe-check"><input type="checkbox" id="m-understand"><span>I understand that this is what the classical texts say, not a proven forecast, and that no chart can decide whether two people should be together.</span></label>
 <label class="pe-check" id="m-adult-row" hidden><input type="checkbox" id="m-adult"><span>I am 18 or older.</span></label>
@@ -54,6 +70,13 @@
 <img src="/images/prophecy/sri-yantra.jpg" alt="" width="96" height="96">
 <div><p class="pe-kicker" id="mt-kind"></p><h2 class="notranslate" translate="no" id="mt-names" style="font-size:clamp(24px,3vw,34px)"></h2><p class="pe-meta notranslate" translate="no" id="mt-meta"></p></div>
 <div class="pe-head-actions"><button type="button" class="pe-btn" id="mt-pdf">Download PDF</button><button type="button" class="pe-btn ghost" id="mt-edit">Change details</button></div>
+</div>
+<div class="pe-disclaimer pe-section" id="mt-disclaimer" role="note" aria-label="Disclaimer">
+<p><b>Please read this first.</b> <b>This report comes only from ancient astrology texts and scriptures, and from the research named beside each reading, as astrology is believed and practised in India.</b> <b>It is not proven, and it is not 100% accurate.</b></p>
+<p><b>Do not start, stop or change any plan or decision because of this report.</b> <b>Ocean of Wisdom, its support and its owner cannot be held responsible for anything in this report, or for anything anyone does or does not do because of it.</b></p>
+<p id="mt-disc-pg" hidden><b>PG · Parental guidance.</b> <b>A birth date here is under 18, so only the safe report is given. A parent or guardian should read it with them.</b></p>
+<p id="mt-disc-candid" hidden><span aria-hidden="true">⚠️</span> <b>Candid report, for adults (18 and over). Please read it in good spirit and do not believe it to be 100% true: astrology tools and software can make mistakes.</b></p>
+<p id="mt-disc-explicit" class="pe-disclaimer-danger" hidden><span aria-hidden="true">⚠️ ⛔ ⚠️</span> <b>The Explicit report is for adults (18 and over) only, and not for the faint-hearted.</b> It lists the texts' risk factors in their own terms, with sources, as risks only, never as a verdict on either person.</p>
 </div>
 <div class="pe-evidence"><strong style="color:#6fe0d4">What this is.</strong> What the classical matching rules say about two charts. They are a tradition, not a proven test of compatibility; in our own back-test the texts' timing rules did no better than chance. Two people decide together; no chart can do it for them. <a href="/jyotish/matching.html">How matching works</a>.</div>
 <div class="pe-grid-2 pe-section" id="mt-charts"></div>

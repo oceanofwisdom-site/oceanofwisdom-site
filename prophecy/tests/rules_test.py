@@ -671,5 +671,13 @@ check("chandra navamsa ages: Aries 28, Pisces 39, Virgo 33 (and 21), Aquarius 38
 check("tier3 gandanta themes valid", all(i in themes for i in _t3["gandanta"]["illness"]))
 check("tier3: no death wording", not _re.search(r"\b(death|die|dies|died|dead|longevity|life span)\b", json.dumps({k: v for k, v in _t3.items() if k != "not_used"}).lower()))
 
+# 25. What the texts also say (owner, 2026-12-12): every reference-only book, each with a title; no suicide, caste or child's-sex line.
+_also = json.loads((ROOT.parent / "data/texts_also_say.json").read_text(encoding="utf-8"))
+check("texts_also_say: one entry per reference-only file", len(_also["books"]) == len(list((ROOT / "reference_only").glob("*.json"))))
+check("texts_also_say: says it is not applied to anyone's chart", "not applied to anyone's chart" in _also["note"])
+_al = [l for b in _also["books"] for sc in b["sections"] for l in sc["lines"]]
+check("texts_also_say: every book titled and with lines", all(b["title"] and b["sections"] for b in _also["books"]))
+check("texts_also_say: no suicide, caste or child's-sex line", not any(_re.search(r"suicid|\bcaste|outcast|\b(sons?|daughters?)\b", l, _re.I) for l in _al), str([l for l in _al if _re.search(r"suicid|\bcaste|outcast|\b(sons?|daughters?)\b", l, _re.I)][:3]))
+
 print(f"\n{len(fails)} failure(s)")
 sys.exit(1 if fails else 0)

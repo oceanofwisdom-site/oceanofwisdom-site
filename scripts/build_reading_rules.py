@@ -540,6 +540,32 @@ def main():
                  "})(typeof self !== 'undefined' ? self : this, function () {\n  'use strict';\n  var C = " + json.dumps(sw, indent=2).replace('\n', '\n  ') + ";\n"
                  '  return { get: function (k) { return C[k]; }, set: function (k, v) { C[k] = v; }, all: C };\n});\n')
     dst = os.path.join(ROOT, 'prophecy', 'data', 'reading.json')
+    # "What the texts also say" (owner, 2026-12-12): the reference-only library, shown at the Explicit level as the
+    # books' general statements, each with its source, never applied to the visitor's chart. Loaded only when asked for.
+    # Lines that name suicide, caste or a child's sex stay out (the site's standing rules).
+    META = {'report_use', 'why', 'status', 'title', 'source', 'wording', 'report_wording', 'reportable_use', 'tagging'}
+    BAR = re.compile(r'suicid|\bcaste|outcast|\b(sons?|daughters?)\b', re.I)
+    def flat(o, key=''):
+        if isinstance(o, str): return [] if BAR.search(o) or 'omitted_verdicts' in o or 'reportable' in o else [(key + ': ' if key else '') + o]
+        if isinstance(o, list): return [x for v in o for x in flat(v, key)]
+        if isinstance(o, dict):
+            if 'rules' in o and isinstance(o['rules'], list):
+                head = (key + (' (' + o['source'] + ')' if isinstance(o.get('source'), str) else '')).strip()
+                return [x for v in o['rules'] for x in flat(v, head)]
+            return [x for k, v in o.items() if k not in META for x in flat(v, k if not key else key)]
+        return []
+    also = []
+    for fn in sorted(os.listdir(os.path.join(RULES, 'reference_only'))):
+        d = json.load(open(os.path.join(RULES, 'reference_only', fn), encoding='utf-8'))
+        sections = []
+        for k, v in d.items():
+            if k in META: continue
+            lines = [l for l in flat(v) if l.strip()]
+            if lines: sections.append({'name': k.replace('_', ' '), 'lines': lines})
+        if fn == 'omitted_verdicts.json': d['title'] = 'Verdicts on character and conduct, from several books'
+        also.append({'title': d.get('title', fn), 'source': d.get('source', ''), 'sections': sections})
+    json.dump({'note': 'The classical texts\' general statements, from the reference-only library, each with its source. They are not applied to anyone\'s chart.',
+               'books': also}, open(os.path.join(ROOT, 'prophecy', 'data', 'texts_also_say.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
     json.dump(out, open(dst, 'w'), ensure_ascii=False, separators=(',', ':'))
     rep = os.path.join(ROOT, 'prophecy', 'data', 'reading_unparsed.txt')
     with open(rep, 'w') as f:

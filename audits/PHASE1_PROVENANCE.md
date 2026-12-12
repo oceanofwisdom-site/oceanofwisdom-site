@@ -30,6 +30,18 @@ are used in the questions; farming, buying and selling, and fees are not, since 
 change-of-job-or-place question is split into a job change and moving home. See `prophecy/rules/decisions.json`
 (`handover_questions_2026_12_12`).
 
+
+## 1q. Report levels and "What the texts also say" (owner, 2026-12-12)
+
+- The engine is for adults; a birth date under 18 gets only the safe report (Reserved), marked PG.
+- Candid: softened words, after a strong warning to read it in good spirit and not as 100% true.
+- Explicit: the texts' hard readings as the books state them (Phaladeepika XXVI.33-47, Saravali 54), after a very
+  strong warning with danger icons. Where a verse speaks of danger to life, it is shown as a grave time.
+- Never applied to a chart, at any level: death, a family member's death, child loss or stillbirth, rape, and
+  killing or being hanged. These verses are shown in "What the texts also say" at Explicit, from
+  prophecy/rules/reference_only (12 books, each with its source), under a warning that none applies to the visitor.
+  Lines naming suicide, caste or a child's sex are left out.
+
 ## 1a. Six dasha rules had "or" where the verse has "and" (fixed)
 
 The rule compiler (scripts/build_reading_rules.py) read a comma as "or", so a final qualifier lost its hold on the list before it;

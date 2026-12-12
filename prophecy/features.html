@@ -36,10 +36,21 @@
 </div></fieldset>
 <fieldset class="pe-fieldset"><legend>How plainly should it be worded?</legend>
 <div class="pe-pills n3">
-<label class="pe-pill pe-level"><input type="radio" name="fx-level" value="reserved" checked><b>Reserved</b><span>Favourable readings; anything else only as an area to nurture</span></label>
-<label class="pe-pill pe-level"><input type="radio" name="fx-level" value="candid"><b>Candid</b><span>Plain words, favourable and not</span></label>
-<label class="pe-pill pe-level"><input type="radio" name="fx-level" value="explicit"><b>Explicit</b><span>Plain words with every book and verse</span></label>
+<label class="pe-pill pe-level"><input type="radio" name="fx-level" value="reserved" checked><b>Reserved · the safe report</b><span>Favourable readings; anything else only as an area to nurture</span></label>
+<label class="pe-pill pe-level"><input type="radio" name="fx-level" value="candid"><b>Candid</b><span>Plain words, favourable and not. A strong warning comes first.</span></label>
+<label class="pe-pill pe-level pe-level-explicit"><input type="radio" name="fx-level" value="explicit"><b><span aria-hidden="true">⚠️</span> Explicit</b><span>Plain words with every book and verse. A very strong warning comes first.</span></label>
 </div></fieldset>
+<div class="pe-warn pe-warn-candid" id="fx-warn-candid" role="note" hidden>
+<p class="pe-warn-h"><span class="pe-warn-icon" aria-hidden="true">⚠️</span><b>Please read this before you choose Candid.</b></p>
+<p><b>Candid names the less favourable readings plainly.</b> Please read it in good spirit. <b>Do not believe that everything in it is 100% true:</b> these are old beliefs about features, not proven, and a camera or this software can make mistakes.</p>
+<label class="pe-check"><input type="checkbox" id="fx-candid-ok"><span>I have read this warning. I will take the reading in good spirit and will not treat it as 100% true.</span></label>
+</div>
+<div class="pe-warn pe-warn-explicit" id="fx-warn-explicit" role="alert" hidden>
+<div class="pe-danger-row" aria-hidden="true"><span>⚠️</span><span>⛔</span><span>⚠️</span></div>
+<p class="pe-warn-h"><b>DANGER: STOP AND READ THIS BEFORE YOU CHOOSE EXPLICIT.</b></p>
+<p><b>Explicit gives every less favourable reading in the books' plain words, with book and verse. It is for adults only and not for the faint-hearted.</b> Nothing in it is proven or 100% accurate, and it says nothing true about your worth. If you are going through a hard time, please choose Reserved. Ocean of Wisdom, its support and its owner cannot be held responsible for anything in it, or for anything anyone does or does not do because of it.</p>
+<label class="pe-check"><input type="checkbox" id="fx-explicit-ok"><span>I have read every word of this warning, and I choose Explicit of my own free will.</span></label>
+</div>
 <label class="pe-check"><input type="checkbox" id="fx-consent"><span>This is my own face and hand, and I am 18 or older.</span></label>
 <p class="pe-rd-note">Please read only your own face and hand. The texts speak about the person whose features they are; reading someone else's, even privately, makes statements about them without their agreement.</p>
 <p class="pe-error" id="fx-start-err" role="alert" hidden></p>

@@ -110,12 +110,34 @@
 </div>
 
 <div data-panel="2" hidden>
+<p class="pe-adults-note" id="pe-adults-note"><b>The Prophecy Engine is for adults (18 and over).</b> For anyone under 18, only the safe report is given, with parental guidance (PG).</p>
+<p class="pe-pg" id="pe-pg" role="note" hidden><b>PG · Parental guidance.</b> This birth date is under 18. The Prophecy Engine is made for adults, so for a child only the safe report (Reserved) is given, and a parent or guardian should read it with them.</p>
 <fieldset class="pe-fieldset" style="margin-top:0"><legend>How plainly should your reading speak?</legend>
 <div class="pe-pills n3">
-<label class="pe-pill pe-level"><input type="radio" name="level" value="reserved" checked><b>Reserved</b><span>Gentle wording; health only as "take care" periods.</span></label>
-<label class="pe-pill pe-level"><input type="radio" name="level" value="candid"><b>Candid</b><span>Difficult periods named plainly; health as body areas, never as diagnoses.</span></label>
-<label class="pe-pill pe-level"><input type="radio" name="level" value="explicit"><b>Explicit · 18+</b><span>The texts' own lists and hard readings, with chapter and verse and clear warnings. For adults only.</span></label>
+<label class="pe-pill pe-level"><input type="radio" name="level" value="reserved" checked><b>Reserved · the safe report</b><span>Gentle wording; health only as "take care" periods. For everyone, and the only report for a child (PG).</span></label>
+<label class="pe-pill pe-level"><input type="radio" name="level" value="candid"><b>Candid · 18+</b><span>Difficult periods named plainly, in softened words; health as body areas, never as diagnoses. A strong warning comes first.</span></label>
+<label class="pe-pill pe-level pe-level-explicit"><input type="radio" name="level" value="explicit"><b><span aria-hidden="true">⚠️</span> Explicit · 18+ only</b><span>The texts' hard readings as the books state them, with chapter and verse. Not for the faint-hearted. A very strong warning comes first.</span></label>
 </div></fieldset>
+<div class="pe-warn pe-warn-candid" id="pe-warn-candid" role="note" hidden>
+<p class="pe-warn-h"><span class="pe-warn-icon" aria-hidden="true">⚠️</span><b>Please read this before you choose Candid.</b></p>
+<p><b>The Candid report names difficult periods plainly</b>, in softened words. Please read it in good spirit. <b>Do not believe that everything in it is 100% true.</b> It comes from ancient astrology texts as astrology is believed in India, and astrology tools and software, this one included, can make mistakes, for example from a birth time that is a little out.</p>
+<p>If you would rather read only gentle words, the safe report (Reserved) is there for you.</p>
+<label class="pe-check"><input type="checkbox" id="f-candid-ok"><span>I have read this warning. I will take the Candid report in good spirit and will not treat it as 100% true.</span></label>
+</div>
+<div class="pe-warn pe-warn-explicit" id="pe-warn-explicit" role="alert" hidden>
+<div class="pe-danger-row" aria-hidden="true"><svg viewBox="0 0 64 56" width="56" height="49"><path d="M32 3 61 53H3Z" fill="#c62828" stroke="#ffd54f" stroke-width="3" stroke-linejoin="round"/><rect x="29" y="18" width="6" height="20" rx="2" fill="#fff"/><circle cx="32" cy="45" r="3.4" fill="#fff"/></svg><span>⚠️</span><span>⛔</span><span>⚠️</span><svg viewBox="0 0 64 56" width="56" height="49"><path d="M32 3 61 53H3Z" fill="#c62828" stroke="#ffd54f" stroke-width="3" stroke-linejoin="round"/><rect x="29" y="18" width="6" height="20" rx="2" fill="#fff"/><circle cx="32" cy="45" r="3.4" fill="#fff"/></svg></div>
+<p class="pe-warn-h"><b>DANGER: STOP AND READ ALL OF THIS BEFORE YOU CHOOSE EXPLICIT.</b></p>
+<p><b>The Explicit report is for adults (18 and over) only. It is not for the faint-hearted.</b></p>
+<ul>
+<li><b>It gives the classical texts' hard readings as the books state them:</b> loss of money and position, quarrels, misery, illness and grave times, each with its chapter and verse. These words can be frightening.</li>
+<li><b>Please do not choose it if you are pregnant, unwell, grieving, anxious, have a weak heart, or are going through a hard time.</b> Choose the safe report (Reserved) instead.</li>
+<li><b>Nothing in it is proven, and nothing in it is 100% accurate.</b> Our own back-test on 138 documented lives found the texts' timing rules no better than chance, and astrology tools and software can make mistakes.</li>
+<li><b>Do not start, stop or change any plan, decision or treatment because of it.</b> Ocean of Wisdom, its support and its owner cannot be held responsible for anything in this report, or for anything anyone does or does not do because of it.</li>
+<li><b>If anything in it troubles you, close it and talk to someone you trust.</b> For any worry about your health, see a doctor.</li>
+</ul>
+<p><b>Think carefully before you go on. The safe report is always there for you, and choosing it is a good choice.</b></p>
+<label class="pe-check"><input type="checkbox" id="f-explicit-ok"><span>I have read every word of this warning. I am not choosing this while pregnant, unwell, grieving or in distress, and I choose the Explicit report of my own free will.</span></label>
+</div>
 <label class="pe-check"><input type="checkbox" id="f-remedies"><span>Show traditional remedies <small style="color:#a9c3cf">(prayer, conduct, charity and the like, as the texts prescribe them; never a promise)</small></span></label>
 <label class="pe-check" id="pe-understand-row"><input type="checkbox" id="f-understand"><span>I understand that this is what the classical texts say, not a forecast that has been proven or is 100% accurate, and not medical, legal or financial advice. Ocean of Wisdom, its support and its owner cannot be held responsible for anything in it.</span></label>
 <label class="pe-check" id="pe-adult-row" hidden><input type="checkbox" id="f-adult"><span>I am 18 or older.</span></label>
@@ -268,7 +290,10 @@
 <div class="pe-disclaimer" id="pe-disclaimer" role="note" aria-label="Disclaimer">
 <p><b>Please read this first.</b> <b>This report comes only from ancient astrology texts and scriptures, and from the research named beside each reading, as astrology is believed and practised in India.</b> <b>It is not proven, and it is not 100% accurate.</b></p>
 <p><b>Do not start, stop or change any plan, decision or treatment because of this report.</b> <b>Ocean of Wisdom, its support and its owner cannot be held responsible for anything in this report, or for anything anyone does or does not do because of it.</b> It is not medical, legal or financial advice. Every reading names the text it comes from: open <b>Why?</b> to see it.</p>
-<p id="pe-disclaimer-explicit" hidden><b>The Explicit report is for adults (18 and over) only.</b> It gives the texts' hard readings as the books state them, with their source. Where a verse speaks of danger to life, it is shown only as a grave time in the texts' view; this site never predicts death.</p>
+<p id="pe-disclaimer-pg" hidden><b>PG · Parental guidance.</b> <b>This chart is of someone under 18, so only the safe report is given. A parent or guardian should read it with them.</b></p>
+<p id="pe-disclaimer-reserved" hidden><b>This is the safe report:</b> gentle wording, with health only as periods to take good care of yourself.</p>
+<p id="pe-disclaimer-candid" hidden><span aria-hidden="true">⚠️</span> <b>Candid report, for adults (18 and over).</b> <b>Please read it in good spirit and do not believe it to be 100% true: astrology tools and software can make mistakes.</b></p>
+<p id="pe-disclaimer-explicit" class="pe-disclaimer-danger" hidden><span aria-hidden="true">⚠️ ⛔ ⚠️</span> <b>The Explicit report is for adults (18 and over) only, and not for the faint-hearted.</b> It gives the texts' hard readings as the books state them, with their source. Where a verse speaks of danger to life, it is shown only as a grave time in the texts' view; this site never predicts death.</p>
 </div>
 <nav class="pe-slow" id="pe-slow" aria-label="Your reading at a glance"></nav>
 <div id="pe-rd-loading" class="pe-rd-loading">Reading the texts…</div>
@@ -353,6 +378,10 @@
 <div id="pe-dis-body"><p class="pe-empty">Comparing the books for your chart…</p></div>
 </section>
 <div id="pe-rd-remedies-wrap" data-pdf="remedies" hidden><h3 class="pe-rd-h" id="rd-remedies">Traditional remedies</h3><p class="pe-rd-note">You asked to see them. They are what the classical texts prescribe, as practices of devotion and conduct; the texts promise nothing, and neither do we.</p><div class="pe-rd-grid two" id="pe-rd-remedies"></div><p class="pe-rd-note">Many people also visit the nine <a href="/sacred-india-pilgrimage-map.html#navagraha-temples">Navagraha temples</a> of the Kaveri delta, one for each graha; the Pilgrimage Atlas has how to reach them.</p></div>
+<div id="pe-also-wrap" data-pdf="also" hidden><h3 class="pe-rd-h" id="rd-also"><span class="pe-letter" aria-hidden="true">⚠️</span>What the texts also say</h3>
+<div class="pe-disclaimer pe-disclaimer-danger" role="note"><p><b>These are the books' general statements, not your reading.</b> <b>None of them is applied to your chart, and none of them is a prediction about you or anyone you know.</b> They are given as the books state them, in our own plain words, with each book's chapter and verse, so that nothing in the texts is hidden. They include the texts' verses on death, length of life, the loss of a spouse or children, birth dangers, violence and character. <b>Do not try to apply them to your own chart or anyone else's: the books themselves say each rule needs many other conditions, and our back-test found the texts' timing rules no better than chance.</b> If anything here troubles you, close it and talk to someone you trust.</p></div>
+<button type="button" class="pe-btn ghost" id="pe-also-open" aria-expanded="false">Show what the texts also say</button>
+<div id="pe-also" hidden></div></div>
 <details class="pe-method"><summary>How this reading was made</summary><ul id="pe-rd-method"></ul><p>This version reads four traditions: Parashara, Krishnamurti Paddhati (KP), Jaimini and the Nadi way. Each gives its own lean for every period; where they disagree, both sides are shown and nothing is averaged away. How each tradition’s lean is worked out from its rules is an engine choice, described on each card.</p></details>
 </div>
 </section>

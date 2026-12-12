@@ -3,13 +3,14 @@
  "decided": "Agreed with the site owner. The visitor chooses one level before the report is generated.",
  "levels": {
   "reserved": {
-   "label": "Reserved",
+   "label": "Reserved (the safe report)",
    "summary": "Fully softened report.",
    "difficult_periods": "Gentle wording only ('a time for patience', 'move carefully').",
    "illness": "Only 'take care of your health' periods; no body areas or illnesses.",
    "maraka": "Not shown.",
    "remedies": "Only if the visitor ticks 'Show traditional remedies'.",
-   "harsh_verses": "Not shown (e.g. Samudrika's harsher verses, Kemadruma wording)."
+   "harsh_verses": "Not shown (e.g. Samudrika's harsher verses, Kemadruma wording).",
+   "warning": "The disclaimer on every report, with a line saying this is the safe report."
   },
   "candid": {
    "label": "Candid",
@@ -19,7 +20,7 @@
    "maraka": "Shown as 'a period the classical texts treat with caution'.",
    "remedies": "Only if the visitor ticks 'Show traditional remedies' in the questionnaire; never shown otherwise.",
    "harsh_verses": "Summarised in plain words.",
-   "consent": "The visitor ticks 'I understand' after reading a short warning."
+   "consent": "A strong warning before Candid can be chosen: read it in good spirit, do not believe it to be 100% true, astrology tools and software can make mistakes; ticks for 'I understand', 18 or older, and the warning read. The report carries the same line in its disclaimer."
   },
   "explicit": {
    "label": "Explicit",
@@ -29,13 +30,15 @@
    "maraka": "Named as maraka periods (lords of the 2nd and 7th, BPHS ch. 44 and the dasha chapters), described as 'a serious period for health in the classical texts — a good time for a medical check-up'.",
    "remedies": "Only if the visitor ticks 'Show traditional remedies' in the questionnaire; never shown otherwise.",
    "harsh_verses": "Given in full, in close plain wording, with source.",
-   "consent": "A clear warning, an 'I understand' tick, and confirmation that the visitor is 18 or over."
+   "consent": "A very strong warning with danger icons before Explicit can be chosen (adults only, not for the faint-hearted; not if pregnant, unwell, grieving or in distress; not proven or 100% accurate; the site, its support and its owner not responsible); ticks for 'I understand', 18 or older, and the whole warning read. The report carries a red adults-only line in its disclaimer.",
+   "texts_also_say": "'What the texts also say': the reference-only library (prophecy/rules/reference_only) shown on request as the books' general statements, each with its source, under a warning that none is applied to the visitor's chart. Lines naming suicide, caste or a child's sex stay out. Built into prophecy/data/texts_also_say.json."
   }
  },
  "never_at_any_level": {
   "rule": "No prediction, direct or veiled, of the visitor's death, life span, or the death of any family member.",
   "how": "Rules and phrases about death ('premature death', 'death of father', 'danger of death', longevity calculations) are recorded in the library as studied, tagged 'not_predicted', and replaced in the report by the matching health-caution wording.",
-  "education": "Explicit reports carry a general panel, 'What the classical texts say about longevity', describing the traditional categories and methods (BPHS chapters 43–44) without applying them to the visitor's chart."
+  "education": "Explicit reports carry a general panel, 'What the classical texts say about longevity', describing the traditional categories and methods (BPHS chapters 43–44) without applying them to the visitor's chart.",
+  "applied_to_chart": "Even at Explicit, the visitor's own chart is never read for their death or a family member's, the loss of a child or a stillbirth, rape, or killing or being hanged (owner agreed, 2026-12-12); those verses appear only in 'What the texts also say'."
  },
  "tagging": {
   "rule_field": "Each report sentence the engine can produce carries 'level': the lowest level at which it may appear (reserved < candid < explicit).",
@@ -179,5 +182,9 @@
   "fluid retention (dropsy)": "kidneys and bladder",
   "intestinal inflammation": "digestion",
   "gynaecological trouble": "private health"
+ },
+ "who": {
+  "decided": "Owner, 2026-12-12",
+  "rule": "The whole engine is for adults (18 and over). A birth date under 18 gets only the safe report (Reserved), marked PG: a parent or guardian should read it with the child. Candid and Explicit need the visitor to confirm they are 18 or older."
  }
 }

@@ -10,7 +10,7 @@
     time: 'Look on the birth certificate or the hospital record; in India the municipal birth register also records it. A family horoscope written at birth usually notes the time too. If you only know it roughly, choose how sure you are and I will show which parts of the chart could change.',
     place: 'Type the name of your town or village. Over half a million Indian villages are included, with their district so that villages of the same name can be told apart; old names such as Palghat, Trivandrum or Calicut work too. If yours is not in the list, choose the nearest one (within about 50 km the chart barely changes) or open "enter coordinates" and type the latitude and longitude from any map, with the time zone used at the birthplace.',
     private: 'Nothing leaves this device. The chart is calculated here, in your browser; your details are not sent anywhere or saved. Close the page and they are gone. If you want to keep a reading, "Save on this phone" locks your answers with a passcode you choose; only that passcode opens them. It even works with your internet switched off.',
-    levels: 'Reserved keeps the wording gentle. Candid names difficult periods plainly and shows health only as body areas. Explicit gives the texts\' own lists and hard readings with chapter and verse, for adults only, under a disclaimer. No level ever predicts death or life span: where a verse speaks of danger to life, the Explicit report calls it a grave time in the texts\' view.',
+    levels: 'The engine is for adults (18 and over); for a child\'s birth date only the safe report is given, with parental guidance (PG). Reserved, the safe report, keeps the wording gentle. Candid, for adults, names difficult periods plainly in softened words, after a strong warning to read it in good spirit and not as 100% true. Explicit, for adults only, gives the texts\' own lists and hard readings with chapter and verse, after a very strong warning, under a disclaimer. No level ever predicts death or life span: where a verse speaks of danger to life, the Explicit report calls it a grave time in the texts\' view.',
     owl: null
   };
 
@@ -61,6 +61,7 @@
       status: (document.querySelector('input[name="status"]:checked') || {}).value || 'unsaid',
       level: (document.querySelector('input[name="level"]:checked') || {}).value,
       remedies: $('f-remedies').checked, understand: $('f-understand').checked, adult: $('f-adult').checked,
+      candidOk: $('f-candid-ok').checked, explicitOk: $('f-explicit-ok').checked,
       clock: clockAsked(place, date) ? $('f-clock').value : 'auto',
       ghatikas: $('f-ghati').value === '' ? null : +$('f-ghati').value, palas: +$('f-pala').value || 0 };
   }
@@ -88,6 +89,29 @@
     return best && bd < 2.25 ? C.indiaRegion(best.prov, place.lat, place.lon) : C.indiaRegion('', place.lat, place.lon);   // within about 150 km
   }
   function todayStr() { var d = new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
+  /* The whole engine is for adults (owner, 2026-12-12): a birth date under 18 gets only the safe report, with parental guidance (PG). */
+  function ageOn(date, now) {
+    if (!date) return null; var d = date.split('-'), t = now ? new Date(now) : new Date();
+    var a = t.getFullYear() - +d[0]; if (t.getMonth() + 1 < +d[1] || (t.getMonth() + 1 === +d[1] && t.getDate() < +d[2])) a--; return a;
+  }
+  function minor(date) { var a = ageOn(date); return a != null && a < 18; }
+  /* A reading never opens above what its ticks allow: a saved or edited input falls back to the safe report. */
+  function gate(v) {
+    var ok = v.level === 'reserved' || (!minor(v.date) && v.understand && v.adult && (v.level === 'candid' ? v.candidOk : v.level === 'explicit' ? v.explicitOk : false));
+    if (!ok) { v = Object.assign({}, v, { level: 'reserved' }); }
+    return v;
+  }
+  function levelPanels() {
+    var lv = (document.querySelector('input[name="level"]:checked') || {}).value, kid = minor($('f-date').value);
+    $('pe-pg').hidden = !kid;
+    document.querySelectorAll('input[name="level"]').forEach(function (r) {
+      var off = kid && r.value !== 'reserved'; r.disabled = off; r.closest('label').classList.toggle('pe-off', off);
+      if (off && r.checked) { r.checked = false; document.querySelector('input[name="level"][value="reserved"]').checked = true; lv = 'reserved'; }
+    });
+    $('pe-warn-candid').hidden = lv !== 'candid';
+    $('pe-warn-explicit').hidden = lv !== 'explicit';
+    $('pe-adult-row').hidden = lv === 'reserved';
+  }
   function error(msg) { var e = $('pe-error'); e.textContent = msg || ''; e.hidden = !msg; }
   function validate(step) {
     var v = readInput();
@@ -100,8 +124,11 @@
       if (v.clock === 'ghati' && v.acc !== 'unknown' && (v.ghatikas == null || v.ghatikas < 0 || v.ghatikas > 59 || v.palas < 0 || v.palas > 59 || v.ghatikas % 1 || v.palas % 1)) return 'Please enter the ghatikas (0 to 59) and palas (0 to 59) after sunrise, as written in the horoscope.';
     }
     if (step === 2) {
-      if (v.level !== 'reserved' && !v.understand) return 'Please tick "I understand" to continue at this level, or choose Reserved.';
-      if (v.level === 'explicit' && !v.adult) return 'The Explicit level is for adults: please confirm you are 18 or older, or choose another level.';
+      if (minor(v.date) && v.level !== 'reserved') return 'This birth date is under 18, so only the safe report (Reserved) is given, with parental guidance (PG).';
+      if (v.level !== 'reserved' && !v.understand) return 'Please tick "I understand" to continue at this level, or choose the safe report (Reserved).';
+      if (v.level !== 'reserved' && !v.adult) return 'The Candid and Explicit reports are for adults: please confirm you are 18 or older, or choose the safe report (Reserved).';
+      if (v.level === 'candid' && !v.candidOk) return 'Please read the Candid warning and tick it, or choose the safe report (Reserved).';
+      if (v.level === 'explicit' && !v.explicitOk) return 'Please read the whole Explicit warning and tick it, or choose the safe report (Reserved).';
     }
     return null;
   }
@@ -114,6 +141,7 @@
     });
     $('pe-back').hidden = step === 1;
     $('pe-next').textContent = step === 1 ? 'Next: your choices' : step === 2 ? 'Next: check and read' : 'Read my chart';
+    if (step === 2) levelPanels();
     if (step === 3) summary();
     error('');
   }
@@ -543,7 +571,11 @@
     $('pe-rd-loading').hidden = false; $('pe-rd-body').hidden = true;
     $('pe-rd-sub').textContent = LEVEL[v.level] + ' level' + (v.remedies ? ' · remedies shown' : '');
     // The disclaimer stands at the top of every report; the adults-only line at the Explicit level (owner, 2026-12-12)
+    // and a line for each level, with PG for a child's chart (owner, 2026-12-12)
     if ($('pe-disclaimer-explicit')) $('pe-disclaimer-explicit').hidden = v.level !== 'explicit';
+    if ($('pe-disclaimer-candid')) $('pe-disclaimer-candid').hidden = v.level !== 'candid';
+    if ($('pe-disclaimer-reserved')) $('pe-disclaimer-reserved').hidden = v.level !== 'reserved';
+    if ($('pe-disclaimer-pg')) $('pe-disclaimer-pg').hidden = !minor(v.date);
     loadRules().then(function (R) {
       var rd = window.OOWReading.read(state.chart, R, { level: v.level, remedies: v.remedies, lagnaStable: res.lagnaStable, now: Date.now() });
       var tr = window.OOWReading.transits(R, state.chart.planets[1].sign, Date.now(), function (ms) { return C.siderealPositions(window.Astronomy.MakeTime(new Date(ms))).lon; }, state.chart, v.level);
@@ -768,6 +800,9 @@
 
     // Remedies
     $('pe-rd-remedies-wrap').hidden = !v.remedies;
+    // What the texts also say (owner, 2026-12-12): the reference-only library at the Explicit level, never applied to the chart
+    $('pe-also-wrap').hidden = v.level !== 'explicit';
+    $('pe-also').hidden = true; $('pe-also').innerHTML = ''; $('pe-also-open').setAttribute('aria-expanded', 'false'); $('pe-also-open').textContent = 'Show what the texts also say';
     var rm = $('pe-rd-remedies'); rm.innerHTML = '';
     if (v.remedies) {
       rd.remedies.forEach(function (r) {
@@ -1532,8 +1567,30 @@
     drawSky(lon, 'The sky at your birth', new Date(state.chart.utcMs).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) + ' · the nine grahas on the sidereal zodiac', retro);
   }
 
+  function alsoSay() {
+    var box = $('pe-also'), btn = $('pe-also-open');
+    if (!box.hidden) { box.hidden = true; btn.setAttribute('aria-expanded', 'false'); btn.textContent = 'Show what the texts also say'; return; }
+    function draw(d) {
+      box.innerHTML = '';
+      d.books.forEach(function (b) {
+        var det = h('details', 'pe-method'), sum = h('summary', null, b.title); det.appendChild(sum);
+        if (b.source) det.appendChild(h('p', 'pe-rd-note', 'Source: ' + b.source + '.'));
+        b.sections.forEach(function (sc) {
+          det.appendChild(h('p', null, sc.name.charAt(0).toUpperCase() + sc.name.slice(1)));
+          var ul = h('ul'); sc.lines.forEach(function (l) { ul.appendChild(h('li', null, l)); }); det.appendChild(ul);
+        });
+        box.appendChild(det);
+      });
+      box.hidden = false; btn.setAttribute('aria-expanded', 'true'); btn.textContent = 'Hide what the texts also say';
+    }
+    if (state.also) return draw(state.also);
+    btn.disabled = true;
+    fetch('/prophecy/data/texts_also_say.json').then(function (r) { return r.json(); }).then(function (d) { state.also = d; btn.disabled = false; draw(d); },
+      function () { btn.disabled = false; box.innerHTML = ''; box.appendChild(h('p', 'pe-rd-note', 'This part could not be loaded. Please check your connection and try again.')); box.hidden = false; });
+  }
   /* ---------- Wiring ---------- */
   function showReading(v) {
+    v = gate(v);
     var res = compute(v);
     $('pe-hero').hidden = true; $('pe-form-wrap').hidden = true; $('pe-saved').hidden = true; $('pe-result').hidden = false;
     render(v, res); lastW = $('pe-chart').clientWidth; skyBirth();
@@ -1541,13 +1598,14 @@
   }
 
   /* ---------- Saved on this phone, locked with the visitor's passcode (prophecy/js/vault.js) ---------- */
-  var SAVE_FIELDS = ['name', 'date', 'time', 'acc', 'place', 'gender', 'status', 'level', 'remedies', 'understand', 'adult', 'clock', 'ghatikas', 'palas'];
+  var SAVE_FIELDS = ['name', 'date', 'time', 'acc', 'place', 'gender', 'status', 'level', 'remedies', 'understand', 'adult', 'candidOk', 'explicitOk', 'clock', 'ghatikas', 'palas'];
   function pick(v) { var o = {}; SAVE_FIELDS.forEach(function (k) { o[k] = v[k]; }); return o; }
   function setRadio(name, val) { var r = document.querySelector('input[name="' + name + '"][value="' + val + '"]'); if (r) { r.checked = true; r.dispatchEvent(new Event('change')); } }
   function fillForm(v) {
     $('f-name').value = v.name || ''; $('f-date').value = v.date; $('f-time').value = v.time;
     setRadio('acc', v.acc); setRadio('gender', v.gender); setRadio('status', v.status); setRadio('level', v.level);
     $('f-remedies').checked = !!v.remedies; $('f-understand').checked = !!v.understand; $('f-adult').checked = !!v.adult;
+    $('f-candid-ok').checked = !!v.candidOk; $('f-explicit-ok').checked = !!v.explicitOk; levelPanels();
     $('f-clock').value = v.clock || 'auto'; $('f-ghati').value = v.ghatikas == null ? '' : v.ghatikas; $('f-pala').value = v.palas || 0;
     if (v.place && v.place.manual) {
       state.place = null; $('pe-manual').open = true; $('f-lat').value = v.place.lat; $('f-lon').value = v.place.lon; $('f-tz').value = v.place.tz; $('f-place').value = '';
@@ -1629,15 +1687,16 @@
     });
     document.addEventListener('click', function (e) { if (!e.target.closest('.pe-place')) showResults([]); });
     document.querySelectorAll('input[name="level"]').forEach(function (r) {
-      r.addEventListener('change', function () { $('pe-adult-row').hidden = r.value !== 'explicit' || !r.checked; });
+      r.addEventListener('change', levelPanels);
     });
     $('pe-next').addEventListener('click', function () {
       var err = validate(state.step); if (err) return error(err);
       if (state.step < 3) return go(state.step + 1);
-      var v = readInput();
+      var v = gate(readInput());
       pause(function () { showReading(v); });
     });
     $('pe-back').addEventListener('click', function () { go(state.step - 1); });
+    $('pe-also-open').addEventListener('click', alsoSay);
     $('pe-edit').addEventListener('click', function () { skyNow(); $('pe-result').hidden = true; $('pe-hero').hidden = false; $('pe-form-wrap').hidden = false; $('pe-save').textContent = 'Save on this phone'; go(1); savedRender(); window.scrollTo({ top: 0 }); });
     setupPdf(); askSetup(); saveSetup();
     document.querySelectorAll('[data-style]').forEach(function (b) {

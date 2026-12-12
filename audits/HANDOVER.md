@@ -54,14 +54,21 @@ For the next Claude session. Read this first, then audits/OBEDIENCE_AUDIT.md and
 
 ## 3. Where things are now
 
-- **Main is at f96d995** (the owner approved 7a05377, af36ae1 and the yoga test on 2026-12-12). All four CI runs
-  passed on it: browser tests on 6 devices, site audit, pages deploy, image audit.
-- **The branch is ahead of main by:** 99bc859, Phaladeepika XXIII.11's points scale beside each transit; and the commit
-  that adds KP Reader III's sets to the questions and splits the change question (2026-12-12). All suites and the site
-  audit pass; browser tests run only in CI, on a push to main. **They wait for the owner's approval to go to main;** a
-  yes for some of them covers only those. After pushing, watch CI:
+- **Main is at 7f78b33** (the owner approved 99bc859 and 7f78b33 on 2026-12-12). All four CI runs passed on it:
+  browser tests on 6 devices, site audit, pages deploy, image audit.
+- **The branch is ahead of main by** e20194d (XXVI.33-34 hard transits), 2ddcfc9 (XXVI.35-40 star limbs), f903d72
+  (grave-time wording and the bold disclaimer), 2f0e506 (XXVI.42-47 lattas), 4700ef9 (Saravali 54 natal points) and the
+  report-levels commit (18+ and PG, the Candid and Explicit warnings, "What the texts also say"). All suites and the
+  site audit pass; browser tests run only in CI, on a push to main. **They wait for the owner's approval to go to
+  main;** a yes for some of them covers only those. After pushing, watch CI:
   `gh api "repos/oceanofwisdom-site/oceanofwisdom-site/actions/runs?head_sha=SHA"` for the runs (pages deploy, site
-  audit, image audit, browser tests).
+  audit, image audit, browser tests). The clone may be single-branch: use `git fetch origin main` and FETCH_HEAD.
+- **Report levels (owner, 2026-12-12):** the engine is for 18+; a birth date under 18 gets only the safe report
+  (Reserved) marked PG. Candid has a strong warning and tick; Explicit has a very strong warning with danger icons
+  and ticks. The hard readings appear only at Explicit. Death, a family member's death, child loss or stillbirth,
+  rape, and killing or being hanged are never applied to a chart; they are in "What the texts also say", the
+  reference-only library shown on request at Explicit with sources (prophecy/data/texts_also_say.json, built by
+  scripts/build_reading_rules.py). Lines naming suicide, caste or a child's sex stay out of it.
 
 ## 4. What has been done (in order)
 
@@ -177,29 +184,23 @@ Allowed network hosts are listed in the session's environment. oceanofwisdom.sit
 ## 7. What is left next
 
 1. **Get the owner's approval to put the branch's new commits on main,** then watch CI.
-2. **Candidates beyond the 812 still open** (the owner chose two on 2026-12-12; see OBEDIENCE_AUDIT.md):
+2. **Still open:**
    - KP Reader III's farming, buying and selling, and fees: they need a method beyond the one-cusp vote, and none is
      invented without the owner;
-   - Saravali 54's natal points;
-   - Phaladeepika XXVI.33-34, the serious transits, at the Candid level and never stating the danger to life (not
-     chosen); note that jyotish/transits.html says "our reports keep to the first" of these effects, although the
-     serious transits are not read at all; the owner may want that sentence corrected;
-   - Phaladeepika XXVI.35-48: the nakshatra limbs, latta and sarvatobhadra.
+   - Phaladeepika XXVI's sarvatobhadra: the Sastri translation gives no layout for the chakra, so it needs another
+     source, which the owner chooses;
+   - Explicit wording "as the books state it" for the remaining softened items (accidents, character, fidelity),
+     each with its source, if the owner wants it beyond what is now shown.
 3. **Older pending items:**
    - Yavanajataka: paraphrase the remaining chapters (task 42);
    - mine Saravali further;
    - gold-plan items: Tajika Nilakanthi, Bhattotpala, a fresh pre-registered Nadi marriage test;
    - audit Phases 4-8 and the Western reading W1-W5;
    - Firebase `feedback` rules (the owner must add them).
-4. **Optional checks:**
-   - Run the obedience tools again after any engine change.
-   - Done on 2026-12-12: the five yogas have their own independent test, prophecy/tests/yoga_obedience_test.js
-     (see OBEDIENCE_AUDIT.md). The yogas checked before the audit could be added to it the same way.
+4. **Optional checks:** run the obedience tools again after any engine change.
 
 ## 8. Open questions for the owner
 
-All five questions in the earlier note were answered on 2026-12-12 (see PHASE1_PROVENANCE.md 1p and
-`decisions.json`, `handover_questions_2026_12_12`). Open now:
-
 - Approval to put the branch's new commits on main.
-- Whether to correct the XXVI.33-34 sentence on jyotish/transits.html.
+- A source for the sarvatobhadra chakra's layout.
+- A reading for KP's farming, buying and selling, and fees.

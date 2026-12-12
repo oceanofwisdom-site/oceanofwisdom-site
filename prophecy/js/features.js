@@ -186,6 +186,9 @@
   /* ---------- Start ---------- */
   function begin(route) {
     if (!$('fx-consent').checked) return err('fx-start-err', 'Please confirm that this is your own face and hand and that you are 18 or older.');
+    var lv = radio('fx-level') || 'reserved';
+    if (lv === 'candid' && !$('fx-candid-ok').checked) return err('fx-start-err', 'Please read the Candid warning and tick it, or choose Reserved.');
+    if (lv === 'explicit' && !$('fx-explicit-ok').checked) return err('fx-start-err', 'Please read the whole Explicit warning and tick it, or choose Reserved.');
     err('fx-start-err', '');
     st.set = radio('fx-set') || 'both'; st.level = radio('fx-level') || 'reserved'; st.route = route; st.chosen = {}; st.suggested = {}; st.print = null;
     renderParts();
@@ -194,6 +197,7 @@
     $('fx-face').scrollIntoView({ block: 'start' });
   }
   function setup() {
+    [].forEach.call(document.querySelectorAll('input[name="fx-level"]'), function (r) { r.addEventListener('change', function () { $('fx-warn-candid').hidden = this.value !== 'candid'; $('fx-warn-explicit').hidden = this.value !== 'explicit'; }); });
     wipeCanvas($('fx-face-shot')); wipeCanvas($('fx-hand-shot'));   // empty from the start (a new canvas is 300 pixels wide)
     $('fx-go-camera').addEventListener('click', function () { begin('camera'); });
     $('fx-go-manual').addEventListener('click', function () { begin('manual'); });

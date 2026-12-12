@@ -23,6 +23,7 @@ const ENGINE_ASSETS = [
   '/prophecy/manifest.webmanifest',
   '/prophecy/engine.css',
   '/prophecy/data/reading.json',
+  '/prophecy/data/texts_also_say.json',
   '/prophecy/data/cities.json',
   '/assets/sky/astronomy.browser.min.js',
   '/assets/sky/planets.css',

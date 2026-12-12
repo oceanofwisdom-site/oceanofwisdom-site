@@ -39,7 +39,9 @@ const cities = ['Madurai', 'Chennai', 'Mumbai', 'Delhi', 'Kolkata', 'Pune', 'Lon
       await page.locator('#pe-next').click();
       await page.locator(`label:has(input[name="level"][value="${level}"])`).click();
       if (level !== 'reserved') await page.locator('label:has(#f-understand)').click();
-      if (level === 'explicit') await page.locator('label:has(#f-adult)').click().catch(() => {});
+      if (level !== 'reserved') await page.locator('label:has(#f-adult)').click().catch(() => {});
+      if (level === 'candid') await page.locator('label:has(#f-candid-ok)').click().catch(() => {});
+      if (level === 'explicit') await page.locator('label:has(#f-explicit-ok)').click().catch(() => {});
       if (i % 2 === 0) await page.locator('label:has(#f-remedies)').click().catch(() => {});
       await page.locator('#pe-next').click();
       await page.locator('#pe-next').click();
