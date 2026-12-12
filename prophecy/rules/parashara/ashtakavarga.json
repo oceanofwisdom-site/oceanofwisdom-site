@@ -494,8 +494,45 @@
     "source": "Phaladeepika (Sastri 1937) chapters XXIII–XXIV",
     "points_in_transit": {
       "source": "XXIII.11",
-      "rule": "A planet transiting a sign holding n points in its own Ashtakavarga: 1 loss, 2 expense, 3 and 4 anxiety, 5 wishes fulfilled, 6 a partner or companion, 7 wealth or property, 8 high position.",
-      "not_predicted": "0 points is read as danger to life (reference-only library)."
+      "rule": "A planet transiting a sign holding n points in its own Ashtakavarga: 1 loss, 2 expense, 3 and 4 fear, 5 a wish fulfilled, 6 a companion (the verse: gaining a damsel), 7 wealth or property, 8 high position (the verse: a kingdom or high office).",
+      "not_predicted": "0 points is read as danger to life (reference-only library).",
+      "scale": {
+        "1": {
+          "text": "loss",
+          "polarity": "-"
+        },
+        "2": {
+          "text": "expense",
+          "polarity": "-"
+        },
+        "3": {
+          "text": "fear",
+          "polarity": "-"
+        },
+        "4": {
+          "text": "fear",
+          "polarity": "-"
+        },
+        "5": {
+          "text": "a wish fulfilled",
+          "polarity": "+"
+        },
+        "6": {
+          "text": "a companion",
+          "polarity": "+"
+        },
+        "7": {
+          "text": "gain of wealth or property",
+          "polarity": "+"
+        },
+        "8": {
+          "text": "high position",
+          "polarity": "+"
+        }
+      },
+      "wording": "Sastri renders 6 points as 'acquisition of a damsel' and 8 as 'a kingdom or a high government position'; the reading says 'a companion' (worded for everyone, as the work rule's sources are) and 'high position'.",
+      "checked": "2026-12-12: the eight steps were checked against Sastri's translation (2nd ed. 1950, the wisdomlib.org text, page 299); the 1937 scan on archive.org could not be reached from the audit session. Added to the engine on the owner's choice (2026-12-12).",
+      "engine": "Shown beside every transit of the seven planets as information; it does not change the transit's outcome, which follows XXVI.1-8 and 30-32, 41 (owner's decision, 2026-12-12: keep the transit readings as they are). At the Reserved level, 1-4 points read 'a time to go steadily'."
     },
     "dignity": {
       "source": "XXIII.10 and note",

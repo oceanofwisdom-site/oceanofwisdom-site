@@ -519,7 +519,7 @@
   }
 
   /* ---------- Transits of Jupiter and Saturn over the next year (Phaladeepika XXVI), counted from the Moon ---------- */
-  function transits(R, moonSign, from, siderealAt, natal) {
+  function transits(R, moonSign, from, siderealAt, natal, level) {
     var out = [], step = 5 * 864e5, end = from + 366 * 864e5;
     // Ketu beside Rahu: 'Rahu and Ketu are treated alike' (Phaladeepika XXVI.2); added in the obedience audit, 2026-12-12
     ['Jupiter', 'Saturn', 'Rahu', 'Ketu'].forEach(function (pl) {
@@ -534,7 +534,7 @@
           // Phaladeepika XXVI.3-8 give vedha places for the seven planets only, none for Rahu (whose would always fall on Ketu)
           var vh = good && pl !== 'Rahu' && pl !== 'Ketu' ? R.gochara.vedha[pl][String(hFrom)] : null, blocked = [];
           if (vh) ['Jupiter', 'Saturn', 'Rahu', 'Ketu'].forEach(function (o) { if (o !== pl && mod(Math.floor(lon[o] / 30) - moonSign, 12) + 1 === vh) blocked.push(o); });
-          var gj = gochara(R, pl, hFrom, lon, natal, blocked);
+          var gj = gochara(R, pl, hFrom, lon, natal, blocked, level);
           seg = { planet: pl, sign: s, house: hFrom, start: t, good: gj.outcome === 'good', houseGood: good, outcome: gj.outcome, mods: gj.mods, points: gj.points, blocked: blocked, source: R.gochara.source, link: LINK.transit };
         }
       }
@@ -565,7 +565,7 @@
     Object.keys(R.ashtakavarga.places[pl]).forEach(function (c) { R.ashtakavarga.places[pl][c].forEach(function (n) { pts[mod(at[c] + n - 1, 12)]++; }); });
     return pts;
   }
-  function gochara(R, pl, hse, lon, natal, blocked) {
+  function gochara(R, pl, hse, lon, natal, blocked, level) {
     var houseGood = has(R.gochara.good[pl] || [], hse), s = Math.floor(lon[pl] / 30), mods = [], M = R.gochara_fx.modifiers || [];
     var src = function (i) { return M[i] ? M[i].source : 'Phaladeepika XXVI'; };
     var out = houseGood ? (blocked && blocked.length ? 'nothing' : 'good') : 'bad';
@@ -583,8 +583,17 @@
     if (out === 'good' && (ma.length || en.length)) { out = 'nothing'; mods.push('but aspected by ' + uniq(ma.concat(en)).join(' and ') + ', so it comes to nothing (' + src(0) + ')'); }
     else if ((out === 'bad' || out === 'worse') && (be.length || en.length)) { out = 'nothing'; mods.push('but aspected by ' + uniq(be.concat(en)).join(' and ') + ', so the harm comes to nothing (' + src(0) + ')'); }
     var pts = bav(R, natal, pl), n = pts ? pts[s] : null;
-    if (n != null && n >= 5 && out !== 'good') { out = 'good'; mods.push('in a sign where it has ' + n + ' of 8 Ashtakavarga points, so it is good after all (' + src(3) + '; ' + (R.ashtakavarga.points_source || 'Phaladeepika XXIII.11') + ' for the scale)'); }
-    return { outcome: out, mods: mods, points: n, felt: FELT[pl] == null ? null : FELT[pl] };
+    var lifted = n != null && n >= 5 && out !== 'good';
+    if (lifted) { out = 'good'; mods.push('in a sign where it has ' + n + ' of 8 Ashtakavarga points, so it is good after all (' + src(3) + '; ' + (R.ashtakavarga.points_source || 'Phaladeepika XXIII.11') + ' for the scale)'); }
+    // Phaladeepika XXIII.11's eight steps, shown beside the transit as information; they do not change its outcome. The
+    // verse's reading of 0 points is never used. Reserved level: the four low steps read 'a time to go steadily'.
+    // Added on the owner's choice, 2026-12-12.
+    var st = n != null && n >= 1 && R.ashtakavarga.scale ? R.ashtakavarga.scale[String(n)] : null, grade = null;
+    if (st) {
+      grade = { n: n, pol: st.pol, text: st.pol === '-' && level === 'reserved' ? 'a time to go steadily' : st.text };
+      mods.push((lifted ? 'and ' : 'it has ' + n + ' of 8 Ashtakavarga points here, and ') + (R.ashtakavarga.points_source || 'Phaladeepika XXIII.11') + ' reads ' + n + (n === 1 ? ' point' : ' points') + ' as ' + grade.text);
+    }
+    return { outcome: out, mods: mods, points: n, grade: grade, felt: FELT[pl] == null ? null : FELT[pl] };
   }
   // XXVI.25: the part of a stay when the effect is felt (the decanate), as dates
   function feltSpan(pl, seg, siderealAt) {
@@ -614,7 +623,7 @@
           if (seg) { seg.end = Math.min(t, end); if (seg.end - seg.start >= 3600e3) { seg.felt = feltSpan(pl, seg, siderealAt); out.push(seg); } }
           if (last) break;
           var hse = house(lon, pl), good = has(R.gochara.good[pl] || [], hse), bl = good ? blockedBy(pl, hse, lon) : [], fx = (R.gochara_fx.planets[pl] || {})[String(hse)];
-          var gj = gochara(R, pl, hse, lon, natal, bl);
+          var gj = gochara(R, pl, hse, lon, natal, bl, level);
           var text = fx ? (fx.pol === '-' && level === 'reserved' ? 'a time to go steadily' : fx.text) : '';
           var health = fx && fx.pol === '-' && fx.illness.length ? (level === 'reserved' ? null : level === 'candid' ? { kind: 'themes', list: themesOf(fx.illness, R) } : { kind: 'names', list: fx.illness.slice() }) : null;
           seg = { planet: pl, sign: s, house: hse, start: t, good: gj.outcome === 'good', houseGood: good, outcome: gj.outcome, mods: gj.mods, points: gj.points, blocked: bl, pol: fx ? fx.pol : '0', text: text, health: gj.outcome === 'nothing' ? null : health, source: R.gochara_fx.source + '; ' + R.gochara.source };

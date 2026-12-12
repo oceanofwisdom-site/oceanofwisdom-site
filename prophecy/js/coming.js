@@ -60,7 +60,7 @@
       var s = Math.floor(lonMid[pl] / 30), hse = mod(s - moon, 12) + 1, fx = (R.gochara_fx.planets[pl === 'Ketu' ? 'Rahu' : pl] || {})[String(hse)];
       var good = has(R.gochara.good[pl], hse), blocked = good ? obstructed(pl, hse, lonMid) : [];
       // Phaladeepika XXVI.30-32 and 41 (obedience audit, 2026-12-12): the same transit judge as the reading
-      var gj = Rd ? Rd.gochara(R, pl, hse, lonMid, o.chart, blocked) : { outcome: good && !blocked.length ? 'good' : good ? 'nothing' : 'bad', mods: [] };
+      var gj = Rd ? Rd.gochara(R, pl, hse, lonMid, o.chart, blocked, level) : { outcome: good && !blocked.length ? 'good' : good ? 'nothing' : 'bad', mods: [] };
       var lean = gj.outcome === 'good' ? 1 : gj.outcome === 'nothing' ? 0 : -1;
       tv += pl === 'Rahu' || pl === 'Ketu' ? lean * 0.5 : lean;
       if (fx && fx.illness.length && fx.pol === '-' && gj.outcome !== 'nothing' && gj.outcome !== 'good') w.health = w.health.concat(fx.illness);
@@ -73,7 +73,7 @@
     }
     mars.forEach(function (m) { var hse = mod(m.sign - moon, 12) + 1, fx = R.gochara_fx.planets.Mars[String(hse)];
       var good = has(R.gochara.good.Mars, hse), blocked = good ? obstructed('Mars', hse, m.lon) : [];
-      var gj = Rd ? Rd.gochara(R, 'Mars', hse, m.lon, o.chart, blocked) : { outcome: good && !blocked.length ? 'good' : good ? 'nothing' : 'bad', mods: [] };
+      var gj = Rd ? Rd.gochara(R, 'Mars', hse, m.lon, o.chart, blocked, level) : { outcome: good && !blocked.length ? 'good' : good ? 'nothing' : 'bad', mods: [] };
       w.transits.push({ planet: 'Mars', sign: m.sign, house: hse, from: m.from, good: gj.outcome === 'good', outcome: gj.outcome, mods: gj.mods, blocked: blocked, text: fx ? (fx.pol === '-' && level === 'reserved' ? 'a time to go steadily' : fx.text) : '' }); });
     var parVote = pv + tv * 0.5;
     w.votes.push({ trad: 'Parashara', v: parVote > 0.4 ? 1 : parVote < -0.4 ? -1 : 0, text: 'the sub-sub-periods (BPHS 61) and the transits from your Moon (Phaladeepika XXVI)' });

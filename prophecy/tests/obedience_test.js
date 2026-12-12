@@ -41,9 +41,15 @@ for (let i = 0; i < N; i++) {
   // functional roles for the Lagna (BPHS 34)
   { const F = R.functional[C.SIGNS[lag]]; bump('functional/' + C.SIGNS[lag], nat.includes('Functional benefics: ' + F.benefic.join(', ')) && rd.periods.every(x => (F.benefic.includes(x.antar) || F.malefic.includes(x.antar)) ? /BPHS 34/.test(x.functional || '') : true), 'roles not shown'); }
   // the faster planets (Phaladeepika XXVI)
-  const at = ms => C.siderealPositions(AST.MakeTime(new Date(ms))).lon, F2 = Rd.fastTransits(R, Pl.Moon.sign, now, at, level);
+  const at = ms => C.siderealPositions(AST.MakeTime(new Date(ms))).lon, F2 = Rd.fastTransits(R, Pl.Moon.sign, now, at, level, ch);
   F2.forEach(t => { const fx = R.gochara_fx.planets[t.planet][String(t.house)]; const good = R.gochara.good[t.planet].includes(t.house);
     bump('gochara_fx/' + t.planet + '-' + t.house, t.text === (fx.pol === '-' && level === 'reserved' ? 'a time to go steadily' : fx.text) && t.houseGood === good && (t.outcome === 'good' || t.outcome === 'bad' ? true : t.mods.length > 0 || t.blocked.length > 0), 'fast transit differs'); });
+  // Phaladeepika XXIII.11's eight steps beside each transit, from the planet's own points (added 2026-12-12). The points
+  // are counted here from the library's favourable places, not taken from the engine.
+  const ownPts = pl => { const pts = Array(12).fill(0), at2 = { Lagna: lag }; ch.planets.forEach(q => at2[q.name] = q.sign); Object.keys(R.ashtakavarga.places[pl] || {}).forEach(c => R.ashtakavarga.places[pl][c].forEach(n => pts[(at2[c] + n - 1) % 12]++)); return pts; };
+  F2.concat(Rd.transits(R, Pl.Moon.sign, now, at, ch, level)).forEach(t => { if (!R.ashtakavarga.places[t.planet]) return; const n = ownPts(t.planet)[t.sign]; if (n < 1) return;
+    const st = R.ashtakavarga.scale[String(n)], want = st.pol === '-' && level === 'reserved' ? 'a time to go steadily' : st.text;
+    bump('av_scale/' + n, t.points === n && t.mods.some(m => m.endsWith('reads ' + n + (n === 1 ? ' point' : ' points') + ' as ' + want)), 'grade for ' + n + ' points missing'); });
   // coming months: sub-sub-periods and slow transits
   if (i % 3 === 0) {
     const kp = KP.build(ch, input, R), jm = Jm.build(ch), W = Cm.all({ chart: ch, R, now, kp, KP, jm, Jm, ndEvents: Nd.transits(Nd.build(ch, R, 'male'), 100), level });
@@ -51,9 +57,10 @@ for (let i = 0; i < N; i++) {
       (w.transits || []).forEach(t => { const fx = (R.gochara_fx.planets[t.planet] || {})[String(t.house)]; if (fx) bump('gochara_fx/' + t.planet + '-' + t.house, t.text === fx.text || (fx.pol === '-' && level === 'reserved'), 'text differs'); }); });
   }
 }
+if (process.env.SHOW_IDS) console.log(Object.keys(stat).filter(k => k.startsWith(process.env.SHOW_IDS)).map(k => k + " " + stat[k].held).join(", "));
 const ids = Object.keys(stat), bad = ids.filter(k => stat[k].shown < stat[k].held);
 let fails = 0; const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); if (!c) fails++; };
 bad.forEach(k => ok(false, k + ' shown ' + stat[k].shown + ' of ' + stat[k].held + ' times its condition held: ' + stat[k].miss.join('; ')));
 ok(!bad.length, N + ' births: every one of the ' + ids.length + ' rules that applied was shown, every time');
-['lagna/', 'moon/', 'moon_nak/', 'inHouse/', 'lords/', 'antar/', 'maha/', 'functional/', 'pratyantar/', 'gochara_fx/'].forEach(f => ok(ids.some(k => k.startsWith(f)), 'the check reached the ' + f.slice(0, -1) + ' rules'));
+['lagna/', 'moon/', 'moon_nak/', 'inHouse/', 'lords/', 'antar/', 'maha/', 'functional/', 'pratyantar/', 'gochara_fx/', 'av_scale/'].forEach(f => ok(ids.some(k => k.startsWith(f)), 'the check reached the ' + f.slice(0, -1) + ' rules'));
 console.log(fails ? fails + ' FAILED' : 'ALL PASSED'); process.exit(fails ? 1 : 0);

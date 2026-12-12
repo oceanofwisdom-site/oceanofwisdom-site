@@ -430,6 +430,7 @@ def main():
     # the transit rule of Phaladeepika XXVI.41 can be applied (obedience audit, 2026-12-12).
     av = rd('parashara', 'ashtakavarga.json')
     out['ashtakavarga'] = {'source': av['source'], 'places': av['favourable_places'], 'points_in_transit': av['phaladeepika']['points_in_transit']['rule'],
+                           'scale': {k: {'text': v['text'], 'pol': v['polarity']} for k, v in av['phaladeepika']['points_in_transit']['scale'].items()},
                            'points_source': 'Phaladeepika ' + av['phaladeepika']['points_in_transit']['source']}
     out['gochara_fx'] = {'source': gf['effects_by_house']['source'] if 'source' in gf['effects_by_house'] else gf['source'],
         'planets': {pl: {h: {'pol': x.get('polarity'), 'text': drop_verdicts(x['effect']), 'illness': [i for i in x.get('illness', []) if i != 'illness (not named)']}
