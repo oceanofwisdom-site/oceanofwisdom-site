@@ -97,7 +97,8 @@ ok(tr.some(t => t.planet === 'Jupiter' && C.SIGNS[t.sign] === 'Cancer' && t.hous
   ok(mk && mk.verdict === 'good' && mk.why.some(w => w.dir === '+' && /sign of Moon, which is strong/.test(w.text) && /Uttara Kalamrita VI/.test(w.src)), 'Uttara Kalamrita VI: Ketu in the Moon\'s sign, the Moon strong - the Mercury-Ketu period leans good');
   const syd = Rd.read(C.chart({ y: 2004, m: 2, d: 29, hh: 23, mi: 59, lat: -33.87, lon: 151.21, tz: 'Australia/Sydney' }), R, { level: 'explicit', lagnaStable: true, now: NOW });
   const jk = syd.periods.find(p => p.maha === 'Jupiter' && p.antar === 'Ketu');
-  ok(jk && jk.verdict === 'mixed' && jk.why.some(w => w.dir === '−' && /sign of Venus, which is weak/.test(w.text)), 'Uttara Kalamrita VI: Ketu in a weak Venus\'s sign turns a good Jupiter-Ketu period mixed');
+  // Venus here is in a neutral sign in a house of difficulty: no longer called weak (the house test was the engine's own; HOW, 2026-12-12)
+  ok(jk && !jk.why.some(w => /sign of Venus, which is weak/.test(w.text)), 'Phaladeepika XXVI.30-32: a planet in a neutral sign is not weak, whatever its house');
   ok(pal.periods.concat(syd.periods).every(p => (p.antar === 'Rahu' || p.antar === 'Ketu') || !p.why.some(w => /Uttara Kalamrita VI/.test(w.src || ''))), 'the sign-lord rule touches only Rahu and Ketu periods'); }
 // The verses for each ascendant decide over the general raja-yoga rule (BPHS 34.19-42 with Laghu Parashari, Row 1900;
 // audits/LAGHU_PARASHARI_COMPARISON.md). A made-up chart puts the pair together in the 2nd house.

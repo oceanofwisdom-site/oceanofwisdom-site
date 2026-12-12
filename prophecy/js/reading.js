@@ -63,20 +63,19 @@
     return { exalted: 'exalted', moolatrikona: 'mt', 'own sign': 'own', "friend's sign": 'friend', "enemy's sign": 'enemy', "neutral's sign": 'neutral', debilitated: 'debilitated' }[d] || 'none';
   };
   Ctx.prototype.navSign = function (n) { return Math.floor(this.P[n].lon / (30 / 9)) % 12; };
-  // Engine design (decisions.json): 'strong' and 'weak' as the dasha verses use them, from dignity, combustion and house.
+  // 'Strong' and 'weak' as the verses use them, in the terms Phaladeepika XXVI.30-32 gives (the same the transit judge
+  // uses below): strong when exalted, in its own sign or moolatrikona; weak when debilitated, in an enemy's sign or
+  // combust. Anything else is neither. The engine's own extensions (a friend's sign in an angle or trine counted as
+  // strong, a planet in the 6th, 8th or 12th counted as weak) had no text behind them and are removed (owner,
+  // 2026-12-12: HOW).
   Ctx.prototype.strong = function (n) {
     var d = this.dig(n), p = this.P[n];
-    if (p.combust || d === 'debilitated') return false;
-    if (has(['exalted', 'mt', 'own'], d)) return true;
-    if (d === 'friend') { if (!this.lagnaKnown) return null; return has(KENDRA.concat(TRINE), this.houseOf(n)); }
-    return false;
+    if (p.combust || d === 'debilitated' || d === 'enemy') return false;
+    return has(['exalted', 'mt', 'own'], d);
   };
   Ctx.prototype.weak = function (n) {
     var d = this.dig(n);
-    if (this.P[n].combust || d === 'debilitated' || d === 'enemy') return true;
-    if (has(['exalted', 'mt', 'own'], d)) return false;
-    if (!this.lagnaKnown) return null;
-    return has(DUSTHANA, this.houseOf(n));
+    return !!(this.P[n].combust || d === 'debilitated' || d === 'enemy');
   };
 
   /* ---------- Targets ("malefics", "the 9th lord", "Saturn or Rahu") ---------- */
@@ -512,7 +511,7 @@
       'Sidereal zodiac (Lahiri), whole-sign houses, Vimshottari dasha with the balance measured by time (BPHS 46.16).',
       'Period judgements: the antardasha verses of BPHS (chapters 53–61), each condition checked against your chart; where no verse applies, the general rule of BPHS 47.5–6.',
       'Aspects: the full aspects of BPHS 26 (every planet the 7th; Mars, Jupiter and Saturn their special aspects). Rahu and Ketu aspect the 7th only, as BPHS gives them no other.',
-      '"Strong" and "weak" in the verses are read from dignity, combustion and house: an engine choice, since the verses do not define them.'
+      '"Strong" and "weak" in the verses are read as Phaladeepika XXVI.30-32 puts them: exalted, own sign or moolatrikona is strong; debilitated, an enemy\'s sign or combust is weak; anything else is neither.'
     ];
     // Saravali 54 (owner's choice, 2026-12-12): each planet's points in the sign it occupies, in its own Ashtakavarga.
     // Explicit level only; needs the Lagna. The text's death for 0 points reads as a grave time.

@@ -16,7 +16,6 @@
     "ist_start": "1906-01-01",
     "bombay_time": true,
     "jaimini_co_lords": true,
-    "jaimini_judge_points": 2,
     "nadi_enmity": "tiers",
     "western_houses": "regiomontanus",
     "western_orbs": "lilly",

@@ -16,7 +16,8 @@
 
   /* ---------- Face measurements (MediaPipe Face Landmarker's 478 points) ----------
      Only proportions, in the image's own pixels; nothing absolute and nothing that identifies a person.
-     The thresholds are an engine choice and deliberately rough: the camera only suggests, the visitor decides. */
+     The thresholds are an engine choice and deliberately rough, because the verses give no measurements: the camera only
+     pre-ticks a suggestion, the visitor decides, and nothing is read until the visitor confirms each feature. */
   var P = { top: 10, chin: 152, cheekL: 234, cheekR: 454, templeL: 54, templeR: 284, browL: 105, browR: 334, nasion: 168, noseBase: 2,
     eyeLo: 33, eyeLi: 133, eyeRi: 362, eyeRo: 263, lidL: 159, lidR: 386, lipLowIn: 14, lipLowOut: 17 };
   function measure(lm, w, h) {
@@ -72,17 +73,19 @@
   // chosen: { partId: [optionId, …] }
   function reading(D, chosen, level) {
     level = level || 'reserved';
-    var items = [], by = {};
+    var items = [], by = {}, order = [];
     D.parts.forEach(function (p) {
       (chosen[p.id] || []).forEach(function (id) {
         var o = p.options.filter(function (x) { return x.id === id; })[0]; if (!o) return;
         var text = sentence(p, o, level); if (!text) return;
         items.push({ part: p.part, kind: p.kind, book: p.book, verse: p.verse, polarity: o.polarity, area: o.area, text: text, src: o.src });
-        var a = by[o.area] = by[o.area] || { area: o.area, name: AREA[o.area] || o.area, plus: 0, minus: 0 };
-        if (o.polarity === '+') a.plus++; else if (o.polarity === '-') a.minus++;
+        // HOW (owner, 2026-12-12): no tally of favourable and unfavourable verses by area; each area lists the features
+        // the texts tie to it, and each feature's own reading stays in the list of items
+        var a = by[o.area]; if (!a) { a = by[o.area] = { area: o.area, name: AREA[o.area] || o.area, parts: [] }; order.push(o.area); }
+        if (a.parts.indexOf(p.part) < 0) a.parts.push(p.part);
       });
     });
-    var areas = Object.keys(by).map(function (k) { return by[k]; }).sort(function (a, b) { return (b.plus + b.minus) - (a.plus + a.minus); });
+    var areas = order.map(function (k) { return by[k]; });
     return { level: level, items: items, areas: areas, count: items.length };
   }
 

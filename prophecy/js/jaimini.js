@@ -21,7 +21,6 @@
   var YEAR = 360 * 864e5, CIVIL_YEAR = 365.25 * 864e5;   // dasha years are Savana years of 360 days (calc.js YEAR_DAYS)
   function mod(a, n) { return ((a % n) + n) % n; }
   function cfg(k) { var K = typeof module === 'object' && module.exports ? require('./config.js') : (typeof self !== 'undefined' ? self.OOWConfig : null); return K ? K.get(k) : undefined; }
-  function jp() { return +cfg('jaimini_judge_points') || 2; }   // switch jaimini_judge_points (engine choice)
   function has(l, x) { return l.indexOf(x) >= 0; }
   function signOf(lon) { return Math.floor(mod(lon, 360) / 30); }
 
@@ -96,8 +95,9 @@
   }
 
   /* ---------- A chara dasha sign's results (BPHS 50 as summarised by Murthy) ---------- */
-  // Engine design: each matching rule scores +1 or -1; two or more net points make the sign's period
-  // favourable or difficult, otherwise mixed. The rules themselves are the text's.
+  // Each matching rule is listed with its own direction, as the text gives it. The period is called favourable only
+  // when every rule that applies is favourable, difficult only when every one is difficult, and mixed otherwise:
+  // no points and no threshold (the old two-point rule was the engine's own; HOW, 2026-12-12).
   function judgeSign(J, s) {
     var why = [], score = 0, at = function (n) { return J.inSign(mod(s + n - 1, 12)); };
     var occ = J.inSign(s), ben = occ.filter(J.benefic), mal = occ.filter(function (n) { return !J.benefic(n); });
@@ -125,7 +125,10 @@
     if (dign.length) add(1, dign.join(', ') + ' in it in own or exaltation dignity: favourable');
     if (!occ.length) add(-1, 'the sign is empty: less favourable');
     if (has(at(2), 'Venus')) add(1, 'Venus in the 2nd: unusual wealth' + (has(at(2), 'Moon') ? '; with the Moon, land and vehicles' : ''));
-    return { sign: s, score: score, verdict: score >= jp() ? 'good' : score <= -jp() ? 'bad' : 'mixed', why: why };
+    // No points and no threshold (HOW, 2026-12-12): 'good' only when every rule that applies points to good, 'bad' only
+    // when every one points to difficulty, and 'mixed' when they point both ways or none applies. The rules are listed.
+    var np = why.filter(function (x) { return x.dir === '+'; }).length, nm = why.filter(function (x) { return x.dir === '−'; }).length;
+    return { sign: s, score: score, verdict: np && !nm ? 'good' : nm && !np ? 'bad' : 'mixed', why: why };
   }
   function periodAt(J, ms) {
     for (var i = 0; i < J.chara.length; i++) {
@@ -137,8 +140,8 @@
   function vote(J, startMs, endMs) {
     var p = periodAt(J, (startMs + endMs) / 2); if (!p) return null;
     var m = judgeSign(J, p.maha.sign), a = judgeSign(J, p.antar.sign);
-    var v = m.score + a.score;
-    return { maha: m, antar: a, vote: v >= jp() ? 1 : v <= -jp() ? -1 : 0, mahaSign: p.maha.sign, antarSign: p.antar.sign };
+    // No vote: adding the period's and sub-period's points against a threshold was the engine's own rule (HOW, 2026-12-12).
+    return { maha: m, antar: a, vote: null, mahaSign: p.maha.sign, antarSign: p.antar.sign };
   }
 
   /* ---------- Wealth: argalas on the arudha lagna and its 7th (Jaimini Sutras 1.3.22-23) ---------- */

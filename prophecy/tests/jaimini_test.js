@@ -30,7 +30,8 @@ ok(JSON.stringify(J.rashiDrishti(0)) === '[4,7,10]' && JSON.stringify(J.rashiDri
 // Readings and safety
 const ch = C.chart({ y: 1988, m: 3, d: 5, hh: 7, mi: 25, lat: 10, lon: 77, tz: 'Asia/Kolkata' }), B = J.build(ch);
 const v = J.vote(B, Date.UTC(2026, 0, 1), Date.UTC(2027, 0, 1));
-ok(v && [-1, 0, 1].includes(v.vote) && v.maha.why.length, 'a chara period gives a vote of +1, 0 or −1, with its BPHS 50 reasons');
+ok(v && v.vote === null && v.maha.why.length, 'a chara period gives its BPHS 50 reasons and no vote of the engine\'s making (HOW, 2026-12-12)');
+ok(v && ['good', 'bad', 'mixed'].includes(v.maha.verdict) && (v.maha.verdict !== 'good' || v.maha.why.every(w => w.dir !== '−')) && (v.maha.verdict !== 'bad' || v.maha.why.every(w => w.dir !== '+')), 'a sign\'s period is favourable only when no rule is difficult, and difficult only when no rule is favourable');
 const all = ['reserved', 'candid', 'explicit'].map(l => JSON.stringify([J.marriage(B, l), J.wealth(B, l), J.learning(B)])).join(' ');
 ok(!/\b(death|die|widow|longevity|imprison|adulter|affair|illicit)\b/i.test(all), 'no death, widowhood, imprisonment or fidelity wording in the Jaimini readings');
 ok(!/renunciate|married before/.test(JSON.stringify(J.marriage(B, 'reserved'))), 'Reserved: no renunciation or earlier-marriage readings');

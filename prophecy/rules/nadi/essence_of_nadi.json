@@ -57,7 +57,7 @@
   "Ketu": "tail, rope, net, chains, threads, obstacles and disputes, liberation, the ascetic, narrow lanes, roots and grasses, intuition ('wireless')"
  },
  "enmity_rao": {
-  "note": "Rao's own short enemy table in this book (the planets not listed are helpful or neutral as circumstances allow). It is narrower than the IJCRME friendship table stored in bhrigu_nandi_nadi.json. The engine uses the IJCRME table, which Rao's Core of Nadi Astrology supports where checked (e.g. Moon, Ketu, Jupiter and Mars inimical to Mercury); the two tables of Rao's own books disagree. Owner's decision (2026-12-10): two tiers - an enemy in this short table is a bitter enemy (full weight); an enemy only in the longer IJCRME / Core of Nadi table is mild friction (half weight). The tiers are an engine design, not a rule of either book.",
+  "note": "Rao's own short enemy table in this book (the planets not listed are helpful or neutral as circumstances allow). It is narrower than the IJCRME friendship table stored in bhrigu_nandi_nadi.json. The engine uses the IJCRME table, which Rao's Core of Nadi Astrology supports where checked (e.g. Moon, Ketu, Jupiter and Mars inimical to Mercury); the two tables of Rao's own books disagree. Owner's decision (2026-12-10): two tiers - an enemy in this short table is a bitter enemy (full weight); an enemy only in the longer IJCRME / Core of Nadi table is mild friction (half weight). The tiers are an engine design, not a rule of either book; since HOW (2026-12-12) they only name the kind of enmity and never weigh a reading.",
   "Sun": [
    "Saturn",
    "Rahu",

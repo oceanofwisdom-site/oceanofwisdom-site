@@ -78,9 +78,11 @@
     else look(11, 'in the 12th from it', 1);
     look(0, 'with it', 3); look(6, 'in the 7th from it', 3); look(1, 'in the 2nd from it', 2);
     look(4, 'in the 5th from it (same direction)', 2); look(8, 'in the 9th from it (same direction)', 2);
-    // Tone thresholds and the weights above (7th and conjunction 3, 2nd 2, 12th 1, trines 2) are an engine choice
-    // following rule 7's order (the 7th most, then the 2nd and 12th); the rules give no numbers.
-    var tone = score > 1 ? 'good' : score < -1 ? 'bad' : 'mixed';
+    // The weights above (7th and conjunction 3, 2nd 2, 12th 1, trines 2) and the old tone thresholds were an engine
+    // choice; the rules give no numbers. The tone no longer uses them (HOW, 2026-12-12): 'good' when every planet
+    // around the karaka is a friend, 'bad' when every one is an enemy, otherwise 'mixed'; each is listed with its place.
+    var fr = around.filter(function (x) { return x.rel > 0; }).length, en = around.filter(function (x) { return x.rel < 0; }).length;
+    var tone = fr && !en ? 'good' : en && !fr ? 'bad' : 'mixed';
     if (D.exchange && D.exchange[k]) why.unshift(k + ' exchanges signs with ' + D.exchange[k] + ', so it is read in its own sign, ' + C.SIGNS[s] + ' (rules 11-17)');
     return { karaka: k, sign: s, natalSign: D.natalSign ? D.natalSign[k] : s, exchangedWith: D.exchange ? D.exchange[k] || null : null, around: around, score: score, tone: tone, why: why };
   }
@@ -158,11 +160,11 @@
     e.text = text.replace(/\s*\(Rao's examples\)/, '').replace(/\ba son\b/g, 'a child').replace(/,? ?a daughter\b/g, '').replace(/^comforts$/, 'comforts and ease at home');
     e.tone = tone; return e;
   }
-  // Engine design: Nadi's vote for a period, from the contacts falling inside it.
+  // The contacts falling inside a period, listed. The old vote (their tones added into one sign) was the engine's own
+  // and is gone (HOW, 2026-12-12).
   function vote(events, startMs, endMs) {
     var inside = events.filter(function (e) { return e.start < endMs && e.end > startMs; });
-    var v = inside.reduce(function (a, e) { return a + e.tone; }, 0);
-    return { vote: v > 0 ? 1 : v < 0 ? -1 : 0, events: inside };
+    return { vote: null, events: inside };
   }
 
   return { relation: function (a, b) { return rel({ N: R0 }, a, b); }, setRules: function (R) { R0 = R.nadi; }, build: build, karaka: karaka, work: work, partner: partner, learning: learning, transits: transits, vote: vote };

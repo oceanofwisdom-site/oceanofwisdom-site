@@ -37,7 +37,8 @@ life.second = L2.all({ chart: ch, kp, jm, nd, ndApi: Nd, R, rd, level: 'candid',
 const O = { chart: ch, kp, jm, nd, ndApi: Nd, R, rd, level: 'candid', gender: 'male', life, now };
 const ans = cases.slice(0, 25).map(([q]) => A.answer(A.interpret(q), O));
 ok(ans.every(a => a.label && (a.votes.length >= 1 || ['power', 'karma'].includes(a.topic))), 'every answer has a label, and every vote-based answer at least one tradition\'s vote');
-ok(ans.filter(a => a.type === 'when').every(a => a.timing && a.timing.best.every(w => w.start >= now && w.max >= 2)), '"when" answers give windows ahead where two or more traditions agree');
+ok(ans.filter(a => a.type === 'when').every(a => a.timing && a.timing.best.every(w => w.start >= now && w.trad && w.systems.length === 1)), '"when" answers give each tradition\'s own windows ahead, with no agreement rule (HOW, 2026-12-12)');
+ok(ans.every(a => !/lean yes|see obstacles|traditions agree/.test(a.label + ' ' + a.count) && a.votes.every(v => v.v === undefined)), 'no answer carries a verdict, a count of traditions or a plus or minus of the engine\'s own making');
 ok(A.answer(A.interpret('When will I get a promotion in the next two years?'), O).timing.best.every(w => w.end <= now + 2.1 * 365.25 * 864e5), 'a time horizon in the question limits the windows');
 const h = A.answer(A.interpret('How is my health?'), O);
 ok(h.notes.some(n => /never a diagnosis/.test(n)), 'health answers are tendencies, never a diagnosis');
@@ -45,15 +46,15 @@ ok(/Kind of work/.test(A.answer(A.interpret('Which career suits me best?'), O).e
 const all = JSON.stringify(ans);
 ok(!/\b(son|daughter|death|die|widow|prison|jail|caste)\b/i.test(all), 'no answer mentions death, prison, caste or a child\'s sex');
 for (const [q, key] of [['Will I settle abroad?', 'abroad'], ['Will I buy a house?', 'home'], ['Will I buy a car?', 'vehicles'], ['Will I become famous?', 'fame']]) {
-  const a = A.answer(A.interpret(q), O); ok(a.label === life.second[key].label, 'the answer to "' + q + '" matches its life-question card exactly');
+  const a = A.answer(A.interpret(q), O); ok(JSON.stringify(a.votes) === JSON.stringify(life.second[key].votes), 'the answer to "' + q + '" gives the same tradition lines as its life-question card');
 }
-ok(A.answer(A.interpret('Will I become rich?'), O).label === life.wealth.label, 'the wealth answer matches the wealth card');
+ok(JSON.stringify(A.answer(A.interpret('Will I become rich?'), O).votes) === JSON.stringify(life.wealth.votes), 'the wealth answer gives the same tradition lines as the wealth card');
 const res = A.answer(A.interpret('Will I win my court case?'), Object.assign({}, O, { level: 'reserved' }));
 ok(!/obstacles here/.test(res.label), 'Reserved level: gentle wording');
 // Timing for every topic where "when" makes sense; never for karma
 const timed = A.topics.filter(t => t.id !== 'karma').map(t => [t.id, A.answer({ kind: 'topic', topic: t.id, type: 'when' }, O).timing]);
 ok(timed.every(([, T]) => T && Array.isArray(T.best)), 'every topic but karma answers "when" (a topic without a KP rule no longer breaks the timing): ' + timed.filter(([, T]) => !T).map(([id]) => id).join(', '));
-ok(['fame', 'power'].every(id => A.answer({ kind: 'topic', topic: id, type: 'when' }, O).timing.best.every(w => w.max >= 2 && w.start >= now)), 'fame and honours: windows ahead only where two or more traditions agree');
+ok(['fame', 'power'].every(id => A.answer({ kind: 'topic', topic: id, type: 'when' }, O).timing.best.every(w => w.trad && w.start >= now)), 'fame and honours: each tradition\'s own windows ahead');
 ok(A.answer({ kind: 'topic', topic: 'karma', type: 'when' }, O).timing == null, 'karma is read, never timed');
 // The question module's KP house sets must equal the rule library's KP groups (one source; obedience audit, 2026-12-12)
 { const src = require('fs').readFileSync(require('path').join(__dirname, '../js/askq.js'), 'utf8');

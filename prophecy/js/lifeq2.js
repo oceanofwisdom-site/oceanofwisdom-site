@@ -8,8 +8,9 @@
      Jaimini   - argala (BPHS 31) on the 4th and on the arudha lagna; the karakamsa (BPHS 33)
      Nadi      - Bhrigu Nandi Nadi karakas: Sun (government), Mars (land), Venus (vehicles), Saturn (work),
                  Rahu (foreign things), Ketu (religion and pilgrimage)
-   Where the engine has to combine rules (the modern field names, the grades), it says so on
-   the page. Nothing here predicts death, imprisonment, caste or a child's sex; our back-tests found none
+   The engine no longer adds the traditions together: no tallies, verdicts, grades or points of its own (owner,
+   2026-12-12: HOW). Each tradition's reading is listed with its source; where every tradition read points the same
+   way the page may say so, as a plain fact, and otherwise it says they differ. Nothing here predicts death, imprisonment, caste or a child's sex; our back-tests found none
    of these methods better than chance, and the page says that too. */
 (function (root, factory) {
   if (typeof module === 'object' && module.exports) module.exports = factory(require('./calc.js'), require('./jaimini.js'), require('./lifeq.js'));
@@ -52,10 +53,11 @@
   Kit.prototype.cuspSub = function (n) { return this.kp ? this.kp.cusps[n - 1].sub : null; };
   function ord(n) { return n + (n === 1 ? 'st' : n === 2 ? 'nd' : n === 3 ? 'rd' : 'th'); }
   function tone(a) { return a && a.tone === '+' ? 1 : a && a.tone === '−' ? -1 : 0; }
+  // The old tally (how many traditions lean yes, and a verdict from that count) was the engine's own; it is gone.
+  // The per-tradition plus and minus marks go too, because most were the engine adding several facts into one sign.
   function tally(votes) {
-    var p = votes.filter(function (x) { return x.v > 0; }).length, m = votes.filter(function (x) { return x.v < 0; }).length, n = votes.length;
-    return { plus: p, minus: m, n: n, verdict: !n ? 'unknown' : p >= Math.ceil(n / 2) && m === 0 ? 'promised' : p > m ? 'promised-delay' : m > p ? 'obstacles' : 'mixed',
-      count: p + ' of ' + n + ' traditions lean yes' + (m ? ', ' + m + ' see obstacles' : '') };
+    votes.forEach(function (x) { delete x.v; });
+    return { n: votes.length, verdict: votes.length ? 'listed' : 'unknown', count: '' };
   }
   function nadiVote(k, karaka, what) {
     if (!k.nd) return null;
@@ -89,8 +91,7 @@
     }
     var nv = nadiVote(k, 'Mars', 'land and property'); if (nv) votes.push(nv);
     var t = tally(votes);
-    var label = { promised: 'A home of your own is promised', 'promised-delay': 'A home of your own, after effort or some delay', mixed: 'Mixed: the traditions do not agree',
-      obstacles: k.level === 'reserved' ? 'The texts see delays; steady saving helps' : 'The texts see obstacles to owning property', unknown: 'Not enough to judge' }[t.verdict];
+    var label = t.verdict === 'unknown' ? 'Not enough to judge' : 'What each tradition says about a home of your own';
 
     // Buy or build was removed (owner, 2026-12-12): it was the engine's own reading of the karakas, with no text behind it.
     // Native place or away
@@ -113,7 +114,8 @@
       if (has(s4, 12) || has(s4, 9) || has(s4, 3)) { away++; place.push('KP: the 4th cusp sub-lord also signifies ' + [3, 9, 12].filter(function (h) { return has(s4, h); }).join(', ') + ' (distance from home; Reader III, change of residence 3, 9, 12)'); }
       else if (has(s4, 4) || has(s4, 2)) { nat++; place.push('KP: the 4th cusp sub-lord signifies the home houses without 3, 9 or 12'); }
     }
-    var where = nat > away ? 'native' : away > nat ? 'away' : place.length ? 'either' : null;
+    // No count of one side against the other: a lean is named only when every sign points the same way.
+    var where = nat && !away ? 'native' : away && !nat ? 'away' : place.length ? 'either' : null;
     var whereLabel = { native: 'Most likely in your native place', away: 'Most likely away from your native place, where your work takes you', either: 'Either: the signs point both ways' }[where] || 'No clear sign either way';
     return { votes: votes, verdict: t.verdict, label: label, count: t.count, where: where, whereLabel: whereLabel, place: place };
   }
@@ -146,12 +148,16 @@
     var tenth = k.known ? k.inH(10) : k.inH(10, k.sign.Moon);
     if (has(tenth, 'Sun')) { g++; pw.push('the Sun in the 10th (government and authority)'); }
     if (k.known && (k.houseOf(k.lord(7)) === 10 || k.houseOf(k.lord(10)) === 7)) { b++; pw.push('the 7th and 10th lords are linked (partnership and trade)'); }
-    var pk = g > b && g > s ? 'government' : b > g && b > s ? 'business' : s > g && s > b ? 'private' : 'mixed';
+    // No points (the old 2 for a lord and 1 for the Sun was the engine's own): a kind is named only when every
+    // indication points to it; otherwise Parashara's line says more than one kind shows (HOW, 2026-12-12).
+    var on = [g && 'government', b && 'business', s && 'private'].filter(Boolean), pk = on.length === 1 ? on[0] : 'mixed';
     votes.push({ trad: 'Parashara', kind: pk, text: pw.join('; ') });
     if (k.kp) {
       var sub = k.cuspSub(10), si = k.sig(sub), job = [2, 6, 10].filter(function (h) { return has(si, h); }), bus = [2, 7, 10].filter(function (h) { return has(si, h); });
       var gov = has(k.sig('Sun'), 10) || sub === 'Sun' || k.kp.planets[sub].star === 'Sun';
-      var kk = has(si, 6) && !has(si, 7) ? (gov ? 'government' : 'private') : has(si, 7) && !has(si, 6) ? 'business' : job.length > bus.length ? (gov ? 'government' : 'private') : bus.length > job.length ? 'business' : 'mixed';
+      // Reader III: the 6th for service, the 7th for business; with both or neither, no kind is named (the old count
+      // of houses on each side was the engine's own).
+      var kk = has(si, 6) && !has(si, 7) ? (gov ? 'government' : 'private') : has(si, 7) && !has(si, 6) ? 'business' : 'mixed';
       votes.push({ trad: 'KP', kind: kk, text: 'the 10th cusp sub-lord ' + sub + ' signifies ' + (si.filter(function (h) { return has([2, 6, 7, 10, 11], h); }).join(', ') || 'none of 2, 6, 7, 10, 11') + ' (service 2, 6, 10; business 2, 7, 10: Reader III)' + (gov ? '; the Sun signifies the 10th (government)' : '') });
     }
     if (k.nd) {
@@ -161,9 +167,11 @@
     }
     var cnt = { government: 0, private: 0, business: 0 };
     votes.forEach(function (v) { if (cnt[v.kind] !== undefined) cnt[v.kind]++; });
-    var top = Object.keys(cnt).sort(function (a, b) { return cnt[b] - cnt[a]; }), lead2 = cnt[top[0]] > cnt[top[1]] ? top[0] : 'mixed';
-    var LBL = { government: 'Government service', private: 'A salaried job in the private sector', business: 'Your own business or independent work', mixed: 'Mixed: the traditions point different ways' };
-    votes.forEach(function (v) { v.v = 0; v.text = LBL[v.kind] + ': ' + v.text; });
+    // No majority vote: a kind of work is named only when every tradition read names it (HOW, 2026-12-12).
+    var named = Object.keys(cnt).filter(function (x) { return cnt[x]; }), lead2 = named.length === 1 && votes.every(function (v) { return v.kind === named[0]; }) ? named[0] : 'mixed';
+    var LBL = { government: 'Government service', private: 'A salaried job in the private sector', business: 'Your own business or independent work', mixed: 'The traditions point different ways' };
+    var ONE = { government: LBL.government, private: LBL.private, business: LBL.business, mixed: 'More than one kind of work' };
+    votes.forEach(function (v) { v.text = ONE[v.kind] + ': ' + v.text; });
     // Brihat Jataka X.1, first half: planets in the 10th from the Lagna or the Moon give income through the father,
     // the mother, an opponent, a friend, a brother, the wife or a servant, by the planet (Sun to Saturn). Worded for
     // everyone: 'a sibling' and 'the spouse'.
@@ -210,7 +218,9 @@
       (k.R.kp.second || []).forEach(function (r) { if (r.houses.length === 2 && r.houses[0] === 2 && has(s2, r.houses[1]) && !r.illness.length) add(r.text, 1, 'KP (2nd cusp sub-lord: houses ' + r.houses.join(' and ') + ')'); });
     }
     if (k.J) { var am = k.J.karakas.AmK, e2 = W.by[am]; if (e2) add(e2.modern, 1, 'Jaimini (' + am + ' is the Amatyakaraka, the karaka of career)'); }
-    var list = Object.keys(score).sort(function (a, b) { return score[b] - score[a]; }).slice(0, 4).map(function (f) { return { field: f, score: score[f], why: uniq(why[f]) }; });
+    // No ranking by points (the weights 3 and 1 were the engine's own): every field a source names is listed, in a
+    // fixed order, with the sources that name it.
+    var list = FIELDS.map(function (f) { return f[0]; }).filter(function (f) { return score[f]; }).map(function (f) { return { field: f, why: uniq(why[f]) }; });
     var lead = W.by[wk.lead.navLord];
     return { list: list, classical: lead ? lead.text : '', modern: lead ? lead.modern : '', navLord: wk.lead.navLord, source: W.source };
   }
@@ -225,26 +235,24 @@
       if ((ben10 && k.strong(l10) && has(KT, k.houseOf(l10))) || k.houseOf(ll) === 10) { sc += 2; why.push('a benefic in the 10th with a strong 10th lord, or the Lagna lord in the 10th: widely respected and renowned (' + V['XVI.27'].source + ')'); }
       if (has(KT, k.houseOf(ll)) && k.dig(ll) >= 3) { sc++; why.push('the Lagna lord is strong in a kendra or trikona: honour and praise from those in power (' + V['XVI.2'].source + ')'); }
       var ry = rajaYogas(k); if (ry.length) { sc += ry.length >= 3 ? 2 : 1; why.push('yogas of standing: ' + ry.slice(0, 4).map(function (y) { return y.name; }).join(', ')); }
-      votes.push({ trad: 'Parashara', v: Math.min(2, sc) - (sc ? 0 : 1), text: why.join('; ') || 'no verse of renown applies' });
+      votes.push({ trad: 'Parashara', text: why.join('; ') || 'no verse of renown applies' });
     }
     if (k.kp) {
       var sa = k.sig(k.cuspSub(1)), pub = has(sa, 10) && has(sa, 11);
-      votes.push({ trad: 'KP', v: pub ? 1 : has(sa, 10) ? 0 : -1, text: 'the ascendant sub-lord ' + k.cuspSub(1) + (has(sa, 10) ? ' signifies the 10th (Reader III: honour, awards, prestige, public rise)' : ' does not signify the 10th') + (pub ? ' and the 11th' : '') });
+      votes.push({ trad: 'KP', text: 'the ascendant sub-lord ' + k.cuspSub(1) + (has(sa, 10) ? ' signifies the 10th (Reader III: honour, awards, prestige, public rise)' : ' does not signify the 10th') + (pub ? ' and the 11th' : '') });
     }
     if (k.J) {
       var a = Jm.argala(k.J, k.J.al);
-      votes.push({ trad: 'Jaimini', v: a.ben.length > a.mal.length ? 1 : a.ben.length || a.mal.length ? 0 : -1, text: 'argala on the arudha lagna, your image in the world (BPHS 31: fame and fortune): ' + (a.ben.length ? 'benefic ' + a.ben.join(', ') : '') + (a.ben.length && a.mal.length ? '; ' : '') + (a.mal.length ? 'malefic ' + a.mal.join(', ') : '') + (!a.ben.length && !a.mal.length ? 'none unobstructed' : '') });
+      votes.push({ trad: 'Jaimini', text: 'argala on the arudha lagna, your image in the world (BPHS 31: fame and fortune): ' + (a.ben.length ? 'benefic ' + a.ben.join(', ') : '') + (a.ben.length && a.mal.length ? '; ' : '') + (a.mal.length ? 'malefic ' + a.mal.join(', ') : '') + (!a.ben.length && !a.mal.length ? 'none unobstructed' : '') });
     }
     var nv = nadiVote(k, 'Sun', 'status and authority'); if (nv) votes.push(nv);
-    var tot = votes.reduce(function (s, x) { return s + x.v; }, 0), n = votes.length;
-    var g = !n ? null : tot >= n + 1 ? 0 : tot >= 1 ? 1 : tot >= -1 ? 2 : 3;
-    var GR = [['Wide public recognition', 'a name known well beyond your own field'], ['Known and respected in your field', 'a good name among those who know your work'],
-      ['Respected in your own circle', 'recognition among family, friends and colleagues'], [k.level === 'reserved' ? 'A quieter path, valued by those close to you' : 'A private life rather than public fame', 'contentment away from the spotlight']];
-    return { votes: votes, grade: g, label: g === null ? 'Not enough to judge' : GR[g][0], gloss: g === null ? '' : GR[g][1] };
+    tally(votes);   // no grade of fame: each tradition's reading is listed (HOW, 2026-12-12)
+    return { votes: votes, grade: null, label: votes.length ? 'What each tradition says about name and fame' : 'Not enough to judge', gloss: '' };
   }
   function power(k, wk) {
     var V = k.R.life2.verses, out = [];
-    function item(id, title, pts, why) { out.push({ id: id, title: title, points: pts, grade: pts >= 3 ? 'strong' : pts >= 2 ? 'some' : 'few', label: pts >= 3 ? 'Strong indications' : pts >= 2 ? 'Some indications' : 'Few indications', why: why }); }
+    // No points or grades (strong, some, few were the engine's own): each indication is listed with its source.
+    function item(id, title, pts, why) { out.push({ id: id, title: title, grade: null, label: why.length ? 'What the texts say' : 'No verse of the library applies', why: why }); }
     var ry = k.known ? rajaYogas(k) : [];
     // Government honours and awards
     var p1 = 0, w1 = [];
@@ -285,7 +293,7 @@
     var kv = kpVote(k, 4, [4, 9, 10, 11], 'vehicles', 'Reader III'); if (kv) votes.push(kv);
     var nv = nadiVote(k, 'Venus', 'comforts and vehicles'); if (nv) votes.push(nv);
     var t = tally(votes);
-    return { votes: votes, verdict: t.verdict, count: t.count, label: { promised: 'Comforts and vehicles are promised', 'promised-delay': 'Vehicles and comforts, with some effort', mixed: 'Mixed: the traditions do not agree', obstacles: k.level === 'reserved' ? 'Modest comforts, chosen with care' : 'The texts see few vehicles or comforts', unknown: 'Not enough to judge' }[t.verdict] };
+    return { votes: votes, verdict: t.verdict, count: t.count, label: t.verdict === 'unknown' ? 'Not enough to judge' : 'What each tradition says about vehicles and comforts' };
   }
   function abroad(k) {
     var V = k.R.life2.verses, votes = [];
@@ -298,15 +306,15 @@
       votes.push({ trad: 'Parashara', v: sc >= 2 ? 1 : sc === 1 ? 0 : -1, text: why.join('; ') || (ben12.length ? 'benefics (' + ben12.join(', ') + ') with the 12th or its lord: travel within your own country (' + V['BPHS 23.11–12'].source + ')' : 'the 12th and its lord show no sign of distant lands (' + V['BPHS 23.11–12'].source + ')') });
     }
     if (k.kp) {
-      var best = [9, 12].map(function (c) { return kpVote(k, c, [3, 9, 12], 'overseas', 'Reader VI'); }).sort(function (a, b) { return b.hits.length - a.hits.length; })[0];
-      votes.push(best);
+      // Both cusps are shown; the engine no longer picks the one with more houses.
+      [9, 12].forEach(function (c) { votes.push(kpVote(k, c, [3, 9, 12], 'overseas', 'Reader VI')); });
     }
     if (k.nd) {
       var comp = ['Moon', 'Saturn'].filter(function (p) { return [0, 6].some(function (o) { return k.sign.Rahu === mod(k.sign[p] + o, 12); }); });
       votes.push({ trad: 'Nadi', v: comp.length ? 1 : 0, text: comp.length ? 'Rahu (foreign things) with or opposite ' + comp.join(' and ') + ' (the mind and travel; work): life or work abroad (Bhrigu Nandi Nadi)' : 'Rahu is not with the Moon or Saturn: no special sign of foreign residence (Bhrigu Nandi Nadi)' });
     }
     var t = tally(votes);
-    return { votes: votes, verdict: t.verdict, count: t.count, label: { promised: 'Likely to live or work abroad for a time', 'promised-delay': 'Travel and work abroad is likely; a settled life abroad is less certain', mixed: 'Mixed: travel abroad, with your base most likely at home', obstacles: 'Mainly in your own country', unknown: 'Not enough to judge' }[t.verdict] };
+    return { votes: votes, verdict: t.verdict, count: t.count, label: t.verdict === 'unknown' ? 'Not enough to judge' : 'What each tradition says about living or working abroad' };
   }
   function spiritual(k) {
     var votes = [];
@@ -336,10 +344,8 @@
       votes.push({ trad: 'Jaimini', v: has(inn, 'Ketu') || inn.some(function (p) { return has(BENEFIC, p); }) ? 1 : 0, text: '12th from the karakamsa (BPHS 33): ' + (inn.length ? inn.join(', ') : 'empty') + (has(inn, 'Ketu') ? ' (Ketu there: the texts speak of liberation)' : '') });
     }
     var nv = nadiVote(k, 'Ketu', 'religion, temples and pilgrimage'); if (nv) votes.push(nv);
-    var tot = votes.reduce(function (s, x) { return s + x.v; }, 0), n = votes.length;
-    var g = !n ? null : tot >= 2 ? 0 : tot >= 0 ? 1 : 2;
-    var GR = [['A strong spiritual pull', 'pilgrimage, practice and inner life matter deeply'], ['A balanced inner life', 'faith and practice alongside worldly duties'], ['A worldly focus', 'meaning found mostly through family, work and service']];
-    return { votes: votes, grade: g, label: g === null ? 'Not enough to judge' : GR[g][0], gloss: g === null ? '' : GR[g][1] };
+    tally(votes);   // no grade: each tradition's reading is listed (HOW, 2026-12-12)
+    return { votes: votes, grade: null, label: votes.length ? 'What each tradition says about the spiritual life' : 'Not enough to judge', gloss: '' };
   }
 
   /* ---------- Varahamihira's strengths (Brihat Jataka II.19-21), for Brihat Jataka XV.1 ----------

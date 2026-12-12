@@ -1,5 +1,5 @@
-/* Ocean of Wisdom · Prophecy Engine · life questions: marriage, wealth, learning, children, growth and the
-   turning point. Each answer gathers what the four traditions say; nothing is averaged away.
+/* Ocean of Wisdom · Prophecy Engine · life questions: marriage, wealth, learning, children and growth.
+   Each answer gathers what the four traditions say, each in its own words; nothing is added up or averaged.
 
    Timing uses exactly the rules of the back-test (the v2 back-test protocol), so the
    page and the evidence report speak of the same thing:
@@ -12,8 +12,11 @@
                  Jupiter for children; Saturn on Jupiter, the Sun or Venus for career.
    K.N. Rao's parameters are used for marriage only, as his team state them. Home: the Matrikaraka (MK,
    Jaimini's karaka of mother and home) and KP's houses for owning a building (4, 11, 12: Reader III).
-   A window is a run of months in which at least two traditions fire together. In our back-test none of these
-   rules timed events better than chance; the page says so beside every window. */
+   A window is a run of months in which one tradition's own rule fires; each tradition is listed on its own.
+   The engine no longer looks for traditions agreeing, gives no verdict or grade of its own and picks no turning
+   point: no text states those ways of adding the traditions together (owner's rule, 2026-12-12: no reading
+   without a source; HOW). In our back-test none of these rules timed events better than chance; the page says
+   so beside every window. */
 (function (root, factory) {
   if (typeof module === 'object' && module.exports) module.exports = factory(require('./calc.js'), require('../../assets/sky/astronomy.browser.min.js'), require('./jaimini.js'));
   else root.OOWLife = factory(root.OOWCalc, root.Astronomy, root.OOWJaimini);
@@ -143,16 +146,24 @@
     }
     var avail = { 'K.N. Rao (Parashara)': ctx.lagnaKnown && sp.ev === 'marriage', Jaimini: !!ctx.J && !!sp.jkar, KP: !!ctx.kp && !!sp.kpset, Nadi: typeof ev === 'string' ? (ev === 'marriage' ? ctx.gender === 'male' || ctx.gender === 'female' : ev !== 'home') : !!sp.nadi };
     var used = Object.keys(avail).filter(function (k) { return avail[k]; });
-    var need = Math.min(2, used.length), out = [], cur = null;
-    months.forEach(function (m) {
-      if (m.on.length >= need && need > 0) {
-        if (cur && m.ms - cur.end <= 2.5 * MONTH) { cur.end = m.ms + MONTH; cur.max = Math.max(cur.max, m.on.length); cur.systems = uniq(cur.systems.concat(m.on)); cur.why = uniq(cur.why.concat(m.why)); cur.n++; }
-        else { cur = { start: m.ms, end: m.ms + MONTH, max: m.on.length, systems: m.on.slice(), why: m.why.slice(), n: 1 }; out.push(cur); }
-      }
+    // Each tradition on its own: a run of months in which that tradition's rule fires (gaps of up to two months
+    // joined). No agreement count and no ranking: the engine does not add the traditions together.
+    var out = [], byTrad = {};
+    used.forEach(function (k) {
+      var cur = null, list = [];
+      months.forEach(function (m) {
+        if (m.on.indexOf(k) < 0) return;
+        var w1 = m.why.filter(function (x) { return x.indexOf(k + ': ') === 0; });
+        if (cur && m.ms - cur.end <= 2.5 * MONTH) { cur.end = m.ms + MONTH; cur.why = uniq(cur.why.concat(w1)); cur.n++; }
+        else { cur = { trad: k, start: m.ms, end: m.ms + MONTH, max: 1, systems: [k], why: w1.slice(), n: 1 }; list.push(cur); }
+      });
+      list.forEach(function (w) { w.ageFrom = (w.start - ctx.birth) / YEAR; w.ageTo = (w.end - ctx.birth) / YEAR; });
+      byTrad[k] = list; out = out.concat(list);
     });
-    out.forEach(function (w) { w.ageFrom = (w.start - ctx.birth) / YEAR; w.ageTo = (w.end - ctx.birth) / YEAR; });
-    var best = out.slice().sort(function (a, b) { return b.max - a.max || b.n - a.n || a.start - b.start; }).slice(0, 3).sort(function (a, b) { return a.start - b.start; });
-    return { all: out, best: best, used: used, need: need, range: r };
+    out.sort(function (a, b) { return a.start - b.start; });
+    // "best" is now simply each tradition's next window, in date order: a list, not a choice.
+    var best = used.map(function (k) { return byTrad[k][0]; }).filter(Boolean).sort(function (a, b) { return a.start - b.start; });
+    return { all: out, best: best, byTrad: byTrad, used: used, range: r };
   }
 
   /* ---------- Marriage ---------- */
@@ -169,19 +180,16 @@
         text: 'the 7th cusp sub-lord ' + c7.sub + ' signifies ' + (fav.length ? 'the marriage houses ' + fav.join(', ') : 'none of the marriage houses') + (den.length ? ' and the denying houses ' + den.join(', ') : '') + ' (Reader IV)' });
     }
     if (ctx.J) {
+      // Jaimini's own lines on the upapada, each as the text gives it; no count of plus against minus (an engine tally).
       var jm = Jm.marriage(ctx.J, 'explicit'), plus = jm.items.filter(function (x) { return x.tone === '+'; }).length, minus = jm.items.filter(function (x) { return x.tone === '−'; }).length;
       var jt = Jm.marriage(ctx.J, level).items.filter(function (x) { return x.tone !== '·'; }).map(function (x) { return x.text; }).join(' ');
-      out.votes.push({ trad: 'Jaimini', v: plus > minus ? 1 : minus > plus ? -1 : 0, text: 'the upapada in ' + C.SIGNS[ctx.J.ul] + ': ' + (jt || (minus ? 'the texts see obstacles here' : 'no rule applies')) });
+      out.votes.push({ trad: 'Jaimini', v: plus && !minus ? 1 : minus && !plus ? -1 : 0, text: 'the upapada in ' + C.SIGNS[ctx.J.ul] + ': ' + (jt || (minus ? 'the texts see obstacles here' : 'no rule applies')) });
     }
     if (ctx.nd) {
       var pt = ctx.ndApi.partner(ctx.nd);
       if (pt) out.votes.push({ trad: 'Nadi', v: pt.reading.tone === 'good' ? 1 : pt.reading.tone === 'bad' ? -1 : 0, text: pt.karaka + ' (the partner\'s karaka) has ' + (pt.reading.tone === 'good' ? 'friendly' : pt.reading.tone === 'bad' ? 'unfriendly' : 'mixed') + ' company' });
     }
-    var p = out.votes.filter(function (x) { return x.v > 0; }).length, m = out.votes.filter(function (x) { return x.v < 0; }).length, n = out.votes.length;
-    out.verdict = !n ? 'unknown' : p > m && m === 0 ? 'promised' : p > m ? 'promised-delay' : m > p ? 'obstacles' : 'mixed';
-    out.label = { promised: 'Not denied: marriage is promised', 'promised-delay': 'Not denied, with delays or obstacles to work through', mixed: 'Mixed: the traditions do not agree',
-      obstacles: level === 'reserved' ? 'The texts see obstacles; patience helps' : 'The texts see strong obstacles (read by some as denial or long delay)', unknown: 'Not enough to judge' }[out.verdict];
-    out.count = p + ' of ' + n + ' traditions see it promised' + (m ? ', ' + m + ' see obstacles' : '');
+    // No verdict, label or count across the traditions: each speaks for itself in the rows above (HOW, 2026-12-12).
 
     // How you may meet (KP Reader IV, partner locality): the sub-lord of the 7th cusp's sub-lord, and the houses it owns
     if (ctx.kp) {
@@ -221,66 +229,40 @@
     return out;
   }
 
-  /* ---------- Wealth and learning grades (engine design: each tradition scores -1 to +2) ---------- */
+  /* ---------- Wealth and learning: what each tradition's own rule says ----------
+     The engine used to score each tradition from -1 to +2, add the scores and pick a grade. No text states that
+     sum, so it is gone (owner, 2026-12-12: HOW). Each row now gives one tradition's own reading with its source;
+     no plus or minus mark is given, because each mark was the engine weighing several facts. */
   function wealth(ctx, rd, level) {
     var votes = [];
     if (rd.lagnaKnown) {
       var y = rd.yogas.filter(function (x) { return /^(dhana_|raja|many_dignified|yavana_raja|gajakesari$)/.test(x.id); }).map(function (x) { return x.name; });
-      var a2 = rd.areas[1], a11 = rd.areas[10], t = (a2.tone === '+' ? 1 : a2.tone === '−' ? -1 : 0) + (a11.tone === '+' ? 1 : a11.tone === '−' ? -1 : 0) + Math.min(2, y.length);
-      votes.push({ trad: 'Parashara', v: Math.max(-1, Math.min(2, t)), text: (y.length ? 'wealth yogas: ' + y.join(', ') + '; ' : 'no wealth yoga; ') + 'the 2nd house reads ' + (a2.tone || 'quiet') + ', the 11th ' + (a11.tone || 'quiet') });
+      var a2 = rd.areas[1], a11 = rd.areas[10];
+      votes.push({ trad: 'Parashara', text: (y.length ? 'wealth yogas: ' + y.join(', ') + '; ' : 'no wealth yoga; ') + 'the 2nd house reads ' + (a2.tone || 'quiet') + ', the 11th ' + (a11.tone || 'quiet') + ' (BPHS)' });
     }
     if (ctx.kp) {
       var s2 = ctx.kp.sig[ctx.kp.cusps[1].sub], g = [2, 6, 10, 11].filter(function (h) { return has(s2, h); }), b = [8, 12].filter(function (h) { return has(s2, h); });
-      votes.push({ trad: 'KP', v: g.length >= 3 && !b.length ? 2 : g.length >= 2 ? 1 : g.length && b.length ? 0 : -1, text: 'the 2nd cusp sub-lord ' + ctx.kp.cusps[1].sub + ' signifies the wealth houses ' + (g.join(', ') || 'none') + (b.length ? ' and the expense houses ' + b.join(', ') : '') + ' (Reader III)' });
+      votes.push({ trad: 'KP', text: 'the 2nd cusp sub-lord ' + ctx.kp.cusps[1].sub + ' signifies the wealth houses ' + (g.join(', ') || 'none') + (b.length ? ' and the expense houses ' + b.join(', ') : '') + ' (Reader III)' });
     }
-    if (ctx.J) { var w = Jm.wealth(ctx.J, 'explicit'); votes.push({ trad: 'Jaimini', v: { plenty: 2, mixed: 0, ordinary: -1, none: 0 }[w.grade], text: w.text }); }
-    var total = votes.reduce(function (a, x) { return a + x.v; }, 0), n = votes.length;
-    var g4 = !n ? null : total >= Math.max(3, n + 1) ? 0 : total >= 2 ? 1 : total >= 0 ? 2 : 3;
-    var GR = [['Great wealth (maha-dhana)', 'in today\'s terms, very well-off'], ['Comfortable wealth', 'ample means and savings'], ['Moderate wealth', 'enough for a good life, with care'],
-      [level === 'reserved' ? 'Wealth built through steady effort' : 'Wealth comes with struggle', 'money that is earned slowly and held with discipline']];
-    return { votes: votes, grade: g4, label: g4 === null ? 'Not enough to judge' : GR[g4][0], gloss: g4 === null ? '' : GR[g4][1], total: total };
+    if (ctx.J) { var w = Jm.wealth(ctx.J, 'explicit'); votes.push({ trad: 'Jaimini', text: w.text + ' (Jaimini Sutras 1.3.22–23)' }); }
+    return { votes: votes };
   }
   function learning(ctx, rd) {
     var votes = [];
     if (rd.lagnaKnown) {
-      var a4 = rd.areas[3], a5 = rd.areas[4], t = (a4.tone === '+' ? 1 : a4.tone === '−' ? -1 : 0) + (a5.tone === '+' ? 1 : a5.tone === '−' ? -1 : 0);
+      var a4 = rd.areas[3], a5 = rd.areas[4];
       var strong = ['Mercury', 'Jupiter'].filter(function (x) { var d = (ctx.chart.planets.filter(function (p) { return p.name === x; })[0] || {}).dignity; return /exalted|own|moola/.test(d || ''); });
-      votes.push({ trad: 'Parashara', v: Math.max(-1, Math.min(2, t + strong.length)), text: 'the 4th house reads ' + (a4.tone || 'quiet') + ' and the 5th ' + (a5.tone || 'quiet') + (strong.length ? '; ' + strong.join(' and ') + ' in own or exaltation sign' : '') });
+      votes.push({ trad: 'Parashara', text: 'the 4th house reads ' + (a4.tone || 'quiet') + ' and the 5th ' + (a5.tone || 'quiet') + (strong.length ? '; ' + strong.join(' and ') + ' in own or exaltation sign' : '') + ' (BPHS)' });
     }
     if (ctx.kp) { var s4 = ctx.kp.sig[ctx.kp.cusps[3].sub], g = [4, 9, 11].filter(function (h) { return has(s4, h); });
-      votes.push({ trad: 'KP', v: [-1, 0, 1, 2][g.length], text: 'the 4th cusp sub-lord ' + ctx.kp.cusps[3].sub + ' signifies the learning houses ' + (g.join(', ') || 'none') + ' (Reader III: 4 and 9, with 11 for examinations)' }); }
-    if (ctx.J) { var l = Jm.learning(ctx.J); votes.push({ trad: 'Jaimini', v: { high: 2, good: 1, ordinary: 0, none: 0 }[l.grade], text: l.items.length ? l.items.join('; ') : 'no planet in the karakamsa or its 5th' }); }
-    if (ctx.nd) { var nl = ctx.ndApi.learning(ctx.nd); votes.push({ trad: 'Nadi', v: { good: 1, mixed: 0, bad: -1 }[nl.reading.tone], text: 'Mercury, the karaka of learning, has ' + { good: 'friendly', mixed: 'mixed', bad: 'unfriendly' }[nl.reading.tone] + ' company' }); }
-    var total = votes.reduce(function (a, x) { return a + x.v; }, 0), n = votes.length;
-    var CUT = [n + 1, 2, 0];                                   // lowest total for grades 0, 1 and 2
-    var g4 = !n ? null : total >= CUT[0] ? 0 : total >= CUT[1] ? 1 : total >= CUT[2] ? 2 : 3;
-    // The grade says how strongly the chart supports learning, in the texts' own terms (the learned, the very learned,
-    // the scholar): never a degree level, and never a ranking against other people.
-    var GR = [['Outstanding signs for learning', 'the texts see unusual ability and scholarship', 'Outstanding'],
-      ['Strong signs for learning', 'study comes well and is rewarded', 'Strong'],
-      ['Steady signs for learning', 'good results through effort, with some friction to work through', 'Steady'],
-      ['Learning through effort and experience', 'the texts see obstacles in study, so persistence and practice count most', 'Through effort']];
-    var toNext = null;
-    if (g4 !== null && g4 > 0) { var need = Math.max(1, CUT[g4 - 1] - total); toNext = { need: need, grade: GR[g4 - 1][2], text: need + ' point' + (need > 1 ? 's' : '') + ' short of ' + GR[g4 - 1][2] }; }
-    var score = g4 === null ? '' : 'Score ' + (total > 0 ? '+' : '') + total + ' from ' + n + ' tradition' + (n > 1 ? 's' : '') + ': ' + (toNext ? toNext.text : 'the top grade');
-    return { votes: votes, grade: g4, label: g4 === null ? 'Not enough to judge' : GR[g4][0], gloss: g4 === null ? '' : GR[g4][1], total: total, toNext: toNext, score: score };
+      votes.push({ trad: 'KP', text: 'the 4th cusp sub-lord ' + ctx.kp.cusps[3].sub + ' signifies the learning houses ' + (g.join(', ') || 'none') + ' (Reader III: 4 and 9, with 11 for examinations)' }); }
+    if (ctx.J) { var l = Jm.learning(ctx.J); votes.push({ trad: 'Jaimini', text: (l.items.length ? l.items.join('; ') : 'no planet in the karakamsa or its 5th') + ' (BPHS 33; Raman)' }); }
+    if (ctx.nd) { var nl = ctx.ndApi.learning(ctx.nd); votes.push({ trad: 'Nadi', text: 'Mercury, the karaka of learning, has ' + { good: 'friendly', mixed: 'mixed', bad: 'unfriendly' }[nl.reading.tone] + ' company (Bhrigu Nandi Nadi)' }); }
+    return { votes: votes };
   }
 
-  /* ---------- Turning point: the coming year with the most change (engine design, explained on the page) ---------- */
-  function turningPoint(ctx, ndEvents, now) {
-    var years = {}, birth = ctx.birth;
-    function add(ms, pts, why) { var y = new Date(ms).getUTCFullYear(); if (ms < now || ms > now + 30 * YEAR) return; (years[y] = years[y] || { year: y, score: 0, why: [] }); years[y].score += pts; years[y].why.push(why); }
-    ctx.chart.dasha.periods.forEach(function (p) { add(p.start, 3, 'a new Vimshottari mahadasha, of ' + p.lord + ', begins'); });
-    if (ctx.J) ctx.J.chara.forEach(function (d) { add(d.start, 1, 'a new Jaimini chara period, of ' + C.SIGNS[d.sign] + ', begins'); });
-    (ndEvents || []).forEach(function (e) {
-      if (e.by === 'Saturn' && e.planet === 'Saturn') add(e.start, 2, 'Saturn returns to its natal sign');
-      else if (e.by === 'Jupiter' && e.planet === 'Jupiter') add(e.start, 1, 'Jupiter returns to its natal sign');
-    });
-    var list = Object.keys(years).map(function (k) { return years[k]; }).sort(function (a, b) { return b.score - a.score || a.year - b.year; });
-    if (!list.length) return null;
-    var t = list[0]; t.age = t.year - new Date(birth).getUTCFullYear();
-    return t;
-  }
+  // The turning point (the engine's own pick of the coming year with the most change) is deleted: no text gives
+  // such a rule (owner, 2026-12-12: HOW). The dasha and chara periods it used are still shown in full on the page.
 
   function all(o) {
     var ctx = new Ctx(o.chart, o.kp, o.jm, o.gender); ctx.nd = o.nd; ctx.ndApi = o.ndApi; ctx.d9Stable = o.d9Stable === true;
@@ -293,8 +275,7 @@
       // A visitor who says they have children is not shown years for children (owner, 2026-12-12); no rule changes.
       children: age >= 16 && age < 50 && !(o.past && o.past.kids === 'yes') ? windows(ctx, 'child', now) : null,
       haveChildren: !!(o.past && o.past.kids === 'yes'),
-      growth: windows(ctx, 'career', now),
-      turning: turningPoint(ctx, o.ndEvents, now)
+      growth: windows(ctx, 'career', now)
     };
   }
   return { all: all, windows: windows, Ctx: Ctx, RANGE: RANGE };

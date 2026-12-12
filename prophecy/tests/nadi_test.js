@@ -16,7 +16,7 @@ ok(!/\b(son|daughter|death|die)\b/i.test(JSON.stringify(ev.map(e => e.text))), '
 const sat = ev.filter(e => e.by === 'Saturn' && e.planet === 'Saturn').map(e => Math.round(e.age));
 ok(sat.length >= 2 && Math.abs(sat[0] - 29.5) <= 1.5, 'Saturn returns to its natal sign at about 29–30 (' + sat.join(', ') + ')');
 const w = Nd.work(F); ok(w.fields.length >= 1 && ['good', 'bad', 'mixed'].includes(w.reading.tone), 'work is read from Saturn with its fields');
-const v = Nd.vote(ev, Date.UTC(2023, 0, 1), Date.UTC(2025, 0, 1)); ok([-1, 0, 1].includes(v.vote), 'a period gives a Nadi vote of +1, 0 or −1');
+const v = Nd.vote(ev, Date.UTC(2023, 0, 1), Date.UTC(2025, 0, 1)); ok(v.vote === null && Array.isArray(v.events), 'a period lists its Nadi contacts, with no vote of the engine\'s making (HOW, 2026-12-12)');
 // Hand-built charts for the numbered rules (signs 0 = Aries ...).
 function fake(pl) { return { utcMs: 0, planets: Object.keys(pl).map(n => ({ name: n, sign: pl[n][0], retrograde: !!pl[n][1], dignity: pl[n][2] || '' })) }; }
 // The rules found only in the IJCRME summary were removed (owner, 2026-12-12): asking for them changes nothing.

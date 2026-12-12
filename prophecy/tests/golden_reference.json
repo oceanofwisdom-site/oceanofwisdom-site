@@ -213,14 +213,14 @@
    ]
   },
   "coming": [
-   "quiet",
-   "lean-good",
-   "lean-good",
-   "lean-good",
-   "lean-good",
-   "mixed",
-   "lean-bad",
-   "lean-bad"
+   "neutral",
+   "neutral",
+   "neutral",
+   "neutral",
+   "neutral",
+   "neutral",
+   "neutral",
+   "neutral"
   ],
   "love": [
    "romance 2000-07-31",
@@ -243,15 +243,15 @@
   ],
   "life": {
    "marriage": [
-    "promised-delay",
-    "2031-03-11 Jaimini+KP+K.N. Rao (Parashara)"
+    null,
+    "2026-12-10 Jaimini",
+    "2031-03-11 KP",
+    "2032-09-09 K.N. Rao (Parashara)"
    ],
-   "wealth": 1,
-   "learning": 1,
-   "home": "promised-delay",
-   "work": "business",
-   "fame": 1,
-   "spiritual": 1,
+   "home": "listed",
+   "work": "mixed",
+   "fame": null,
+   "spiritual": null,
    "karma": "Saturn"
   }
  },
@@ -449,7 +449,7 @@
   },
   "nadi": {
    "work": "mixed",
-   "learning": "good",
+   "learning": "mixed",
    "events": [
     "Saturn>Rahu 1990-12-19",
     "Jupiter>Sun 1994-11-16",
@@ -466,14 +466,14 @@
    ]
   },
   "coming": [
-   "mixed",
-   "mixed",
-   "lean-good",
-   "lean-good",
-   "lean-good",
-   "mixed",
-   "lean-bad",
-   "lean-good"
+   "neutral",
+   "neutral",
+   "neutral",
+   "neutral",
+   "neutral",
+   "neutral",
+   "neutral",
+   "neutral"
   ],
   "love": [
    "strain 2006-07-04",
@@ -486,14 +486,12 @@
   ],
   "life": {
    "marriage": [
-    "promised"
+    null
    ],
-   "wealth": 1,
-   "learning": 1,
-   "home": "promised",
+   "home": "listed",
    "work": "mixed",
-   "fame": 1,
-   "spiritual": 0,
+   "fame": null,
+   "spiritual": null,
    "karma": "Saturn"
   }
  },
@@ -697,8 +695,8 @@
    "al": 1
   },
   "nadi": {
-   "work": "good",
-   "learning": "good",
+   "work": "mixed",
+   "learning": "mixed",
    "events": [
     "Jupiter>Moon 1953-04-13",
     "Jupiter>Ketu 1954-09-11",
@@ -715,14 +713,14 @@
    ]
   },
   "coming": [
-   "lean-bad",
-   "lean-good",
-   "mixed",
-   "lean-good",
-   "mixed",
-   "mixed",
-   "lean-good",
-   "lean-good"
+   "neutral",
+   "neutral",
+   "neutral",
+   "neutral",
+   "neutral",
+   "neutral",
+   "neutral",
+   "neutral"
   ],
   "love": [
    "commitment 1967-10-27",
@@ -735,14 +733,12 @@
   ],
   "life": {
    "marriage": [
-    "promised"
+    null
    ],
-   "wealth": 1,
-   "learning": 0,
-   "home": "promised-delay",
+   "home": "listed",
    "work": "mixed",
-   "fame": 2,
-   "spiritual": 2,
+   "fame": null,
+   "spiritual": null,
    "karma": "Jupiter"
   }
  },
@@ -964,7 +960,7 @@
    "al": 6
   },
   "nadi": {
-   "work": "good",
+   "work": "mixed",
    "learning": "mixed",
    "events": [
     "Jupiter>Ketu 1934-01-28",
@@ -982,14 +978,14 @@
    ]
   },
   "coming": [
-   "lean-good",
-   "lean-good",
-   "mixed",
-   "lean-good",
-   "good",
-   "lean-good",
-   "lean-good",
-   "lean-bad"
+   "neutral",
+   "neutral",
+   "neutral",
+   "neutral",
+   "neutral",
+   "neutral",
+   "neutral",
+   "neutral"
   ],
   "love": [
    "romance 1988-10-17",
@@ -998,14 +994,12 @@
   ],
   "life": {
    "marriage": [
-    "promised"
+    null
    ],
-   "wealth": 1,
-   "learning": 1,
-   "home": "promised-delay",
-   "work": "private",
-   "fame": 1,
-   "spiritual": 1,
+   "home": "listed",
+   "work": "mixed",
+   "fame": null,
+   "spiritual": null,
    "karma": "Moon"
   }
  },
@@ -1146,7 +1140,7 @@
     [
      "Jupiter",
      "Ketu",
-     "mixed"
+     "good"
     ],
     [
      "Jupiter",
@@ -1216,14 +1210,14 @@
    ]
   },
   "coming": [
-   "lean-good",
-   "lean-good",
-   "lean-good",
-   "lean-good",
-   "mixed",
-   "lean-bad",
-   "lean-bad",
-   "lean-bad"
+   "neutral",
+   "neutral",
+   "neutral",
+   "neutral",
+   "neutral",
+   "neutral",
+   "neutral",
+   "neutral"
   ],
   "love": [
    "romance 2018-03-15",
@@ -1234,17 +1228,15 @@
   ],
   "life": {
    "marriage": [
-    "mixed",
-    "2031-06-10 Jaimini+KP+K.N. Rao (Parashara)",
-    "2034-07-10 K.N. Rao (Parashara)+Jaimini",
-    "2035-04-10 Jaimini+Nadi"
+    null,
+    "2026-12-10 Jaimini",
+    "2031-06-10 KP",
+    "2032-05-10 K.N. Rao (Parashara)"
    ],
-   "wealth": 1,
-   "learning": 2,
-   "home": "mixed",
+   "home": "listed",
    "work": "mixed",
-   "fame": 2,
-   "spiritual": 2,
+   "fame": null,
+   "spiritual": null,
    "karma": "Mars"
   }
  },

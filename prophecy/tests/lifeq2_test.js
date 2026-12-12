@@ -30,16 +30,17 @@ const out = charts.map((c, i) => run(c, i % 2 ? 'female' : 'male', ['reserved', 
 ok(out.every(o => o.home.votes.length === 4), 'home: four traditions vote when the birth time is known');
 ok(out.every(o => o.home.buyBuild === undefined), 'home: no buy-or-build reading (no source; removed 2026-12-12)');
 ok(out.every(o => ['native', 'away', 'either', null].includes(o.home.where)), 'home: native place or away is one of the three answers, or no sign');
-ok(out.every(o => o.home.timing && o.home.timing.best.every(w => w.start >= now && w.max >= 2 && w.ageFrom >= 21)), 'home windows lie ahead, from age 21, with at least two traditions agreeing');
+ok(out.every(o => o.home.timing && o.home.timing.best.every(w => w.start >= now && w.trad && w.ageFrom >= 21)), 'home windows lie ahead, from age 21, each tradition on its own');
 ok(out.every(o => o.home.verdict !== 'promised' || o.home.votes.filter(v => v.v > 0).length >= 2), 'home is called "promised" only when at least half the traditions agree');
 ok(out.every(o => ['government', 'private', 'business', 'mixed'].includes(o.work.kind)), 'work: government, private, business or mixed');
-ok(out.every(o => o.work.votes.length >= 2 && o.work.votes.every(v => /^(Government service|A salaried job|Your own business|Mixed)/.test(v.text))), 'work: each tradition names one kind of work and why');
+ok(out.every(o => o.work.votes.length >= 2 && o.work.votes.every(v => /^(Government service|A salaried job|Your own business|More than one kind)/.test(v.text)) && (o.work.kind === 'mixed' || o.work.votes.every(v => v.kind === o.work.kind))), 'work: each tradition names one kind of work and why; a kind is named for the chart only when every tradition read names it');
 ok(out.every(o => o.fields.list.length >= 1 && o.fields.list.every(f => FIELDS.has(f.field) && f.why.length)), 'fields: one to four named fields, each with its sources');
 ok(out.every(o => o.fields.classical && o.fields.modern), 'fields: the classical line from Phaladeepika V and its modern equivalent are given');
-ok(out.every(o => o.fame.grade !== null && o.fame.votes.length === 4), 'fame: a grade from four traditions');
-ok(out.every(o => o.power.length === 3 && o.power.every(p => ['strong', 'some', 'few'].includes(p.grade))), 'power: honours, office and politics, each strong, some or few');
-ok(out.every(o => o.power.every(p => p.grade === 'few' || p.why.length >= 1)), 'power: every "some" or "strong" names its reasons');
-ok(out.every(o => o.vehicles.votes.length === 3 && o.abroad.votes.length === 3 && o.spiritual.votes.length === 3), 'vehicles, abroad and the spiritual life each have three votes');
+ok(out.every(o => o.fame.grade === null && o.fame.votes.length === 4 && o.fame.votes.every(v => v.v === undefined)), 'fame: four traditions\' readings, no grade (HOW, 2026-12-12)');
+ok(out.every(o => o.power.length === 3 && o.power.every(p => p.grade === null && p.points === undefined)), 'power: honours, office and politics, with no points or grades');
+ok(out.every(o => o.power.every(p => (p.why.length >= 1) === (p.label === 'What the texts say'))), 'power: each item lists its indications, or says no verse applies');
+ok(out.every(o => o.vehicles.votes.length === 3 && o.abroad.votes.length === 4 && o.spiritual.votes.length === 3), 'vehicles and the spiritual life have three tradition lines; abroad has four (KP\'s 9th and 12th cusps both shown)');
+ok(out.every(o => ['home', 'vehicles', 'abroad'].every(k => !o[k].count && ['listed', 'unknown'].includes(o[k].verdict))), 'home, vehicles and abroad: no count of traditions and no verdict');
 
 const reserved = run(charts[0], 'male', 'reserved');
 ok(!/obstacles to owning|few vehicles|A private life rather/.test(JSON.stringify(reserved)), 'Reserved: gentle wording, no "obstacles" or "few vehicles"');
@@ -49,7 +50,7 @@ ok(!/\b(son|daughter|death|die|dies|widow|prison|jail|imprison|captiv|caste|reli
 const noTime = run(charts[1], 'female', 'candid', false);
 ok(noTime.home.votes.length === 1 && noTime.home.votes[0].trad === 'Nadi', 'unknown birth time: only the Nadi karaka votes on the home (no Lagna, no KP, no Jaimini)');
 ok(noTime.fields.list.length >= 1 && noTime.work.votes.length >= 1, 'unknown birth time: work and fields still read from the Moon and Sun');
-ok(noTime.power.every(p => p.grade), 'unknown birth time: power items still graded');
+ok(noTime.power.every(p => Array.isArray(p.why) && p.label), 'unknown birth time: power items still listed');
 
 // Karma and this life
 ok(out.every(o => o.karma && /every birth follows karma/.test(o.karma.birth)), 'karma: never says a birth is "not karmic"');

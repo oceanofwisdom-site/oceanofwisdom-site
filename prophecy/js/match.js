@@ -167,16 +167,17 @@
   /* ---------- Business: KP partnership rules and the lords' friendship ---------- */
   function business(A, B, kpA, kpB) {
     function one(X, kp) {
-      if (!kp) return { name: X.name, text: 'Needs a birth time that fixes the house cusps.', v: 0 };
+      if (!kp) return { name: X.name, text: 'Needs a birth time that fixes the house cusps.' };
       var s7 = kp.sig[kp.cusps[6].sub], biz = [2, 7, 10].filter(function (h) { return has(kp.sig[kp.cusps[9].sub], h); });
       var cont = has(s7, 5) && has(s7, 11), brk6 = has(s7, 6), brk12 = has(s7, 12);
       var t = 'The 10th cusp sub-lord signifies the business houses ' + (biz.join(', ') || 'none') + ' of 2, 7, 10. The 7th cusp sub-lord ' + kp.cusps[6].sub + (cont ? ' signifies 5 and 11: the partnership holds even through strain' : brk6 ? ' signifies 6: the texts say the partner may end it' : brk12 ? ' signifies 12: the texts say one may leave oneself' : ' gives no clear sign on continuing');
-      return { name: X.name, text: t + ' (KP Reader III, VI).', v: (biz.length >= 2 ? 1 : 0) + (cont ? 1 : brk6 || brk12 ? -1 : 0) };
+      return { name: X.name, text: t + ' (KP Reader III, VI).' };
     }
     var a = one(A, kpA), b = one(B, kpB);
     var la = C.SIGN_LORD[A.moon.sign], lb = C.SIGN_LORD[B.moon.sign], r1 = rel(la, lb), r2 = rel(lb, la);
     var lords = la === lb ? 'the same lord: easy understanding' : r1 === 'friend' && r2 === 'friend' ? 'friends: good understanding' : r1 === 'enemy' || r2 === 'enemy' ? 'not friendly: agree on terms in writing' : 'neutral: workable';
-    return { each: [a, b], lords: la + ' and ' + lb + ', the Moon-sign lords, are ' + lords + '.', v: a.v + b.v + (r1 === 'friend' && r2 === 'friend' || la === lb ? 1 : r1 === 'enemy' || r2 === 'enemy' ? -1 : 0) };
+    // HOW: the engine no longer adds these readings into points; each text's own reading is shown.
+    return { each: [a, b], lords: la + ' and ' + lb + ', the Moon-sign lords, are ' + lords + '.' };
   }
 
   function person(chart, name, gender, lagnaKnown) {
@@ -189,7 +190,9 @@
     var kujaMatch = dA === dB ? (dA ? 'Both have an uncancelled Kuja dosha: by KP\'s rule they pair with each other.' : 'Neither has an uncancelled Kuja dosha: they match on this point.') : 'Only one has an uncancelled Kuja dosha: KP advises pairing like with like (Raman: only one factor among many).';
     var NAMES = { nadi: 'Nadi', bhakoot: 'Bhakoot, the distance between the Moon signs' };
     var grave = ak.grave.map(function (g) { return NAMES[g] || g; }).concat(po.grave);
-    var head = grave.length ? (level === 'reserved' ? 'An important factor does not agree (' + grave.join(', ') + '); the texts advise care' : 'A grave fault the texts advise against: ' + grave.join(', ')) : ak.total / ak.max >= 0.65 && po.agree >= po.of - 1 ? 'Good agreement' : ak.total / ak.max >= 0.5 ? 'Fair agreement' : 'Weak agreement';
+    // HOW (owner, 2026-12-12): no text gives a pass mark for the kutas (Muhurta Chintamani states none), so the page names
+    // only the grave faults the texts themselves name; it no longer grades the match good, fair or weak.
+    var head = grave.length ? (level === 'reserved' ? 'An important factor does not agree (' + grave.join(', ') + '); the texts advise care' : 'A grave fault the texts advise against: ' + grave.join(', ')) : 'No grave fault the texts name';
     return { kind: 'marriage', head: head, kuta: ak, poruthams: po, kuja: [kA, kB], kujaMatch: kujaMatch, kujaWeight: M.kuja_weight, harmony: harmony(A, B, level), risks: [risks(A, level), risks(B, level)] };
   }
   return { person: person, marriage: marriage, business: business, ashtakoota: ashtakoota, poruthams: poruthams, kuja: kuja, harmony: harmony };

@@ -47,7 +47,7 @@ ok(!/\b(death|die|longevity|maraka|badhaka)\b/i.test(JSON.stringify(R.kp.asc.con
 const rp = KP.rulingPlanets(Date.UTC(2026, 11, 8, 6, 0), 10, 77, 'Asia/Kolkata', R);
 ok(rp.length === 5 && rp.every(x => C.GRAHAS.includes(x.planet)), 'five ruling planets at the moment of judgement');
 const pv = KP.periodView(kp, R, 'Jupiter', 'Saturn', 'candid');
-ok(Array.isArray(pv.on) && [-1, 0, 1].includes(KP.vote(pv)), 'a period gives KP\'s areas and a vote of +1, 0 or −1');
+ok(Array.isArray(pv.on) && KP.vote(pv) === null, 'a period gives KP\'s areas, and no vote of the engine\'s making (HOW, 2026-12-12)');
 // High latitude: cusp rules are skipped
 const hi = KP.build(C.chart({ y: 1990, m: 6, d: 1, hh: 12, mi: 0, lat: 69.65, lon: 18.96, tz: 'Europe/Oslo' }), { lat: 69.65, lon: 18.96 }, R);
 ok(hi.highLatitude && KP.promises(hi, R, 'candid').length === 0, 'above 66° latitude the cusp sub-lord rules are skipped');

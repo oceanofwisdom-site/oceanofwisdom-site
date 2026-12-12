@@ -168,7 +168,8 @@
       if (ok(L7) && ok('Venus')) items.push({ tone: '0', text: 'Timing: the texts also look for marriage in the periods of the navamsa lords of your 7th lord (' + navLord(L7) + ') and of Venus (' + navLord('Venus') + ').', src: 'Phaladeepika X.14; Jataka Desa Marga 13.27-30' });
     }
     var plus = items.filter(function (x) { return x.tone === '+'; }).length, minus = items.filter(function (x) { return x.tone === '-'; }).length;
-    var lean = !items.length ? 'quiet' : plus && !minus ? 'supports' : minus && !plus ? 'cautions' : plus > minus ? 'mostly supports' : minus > plus ? 'mostly cautions' : 'mixed';
+    // HOW (owner, 2026-12-12): a direction is named only when every fact points the same way; no counting of pluses and minuses
+    var lean = !items.length ? 'quiet' : plus && !minus ? 'supports' : minus && !plus ? 'cautions' : 'mixed';
     return { facts: facts, items: items, lean: lean, unsure: unsure, L7: L7 };
   }
 
@@ -210,14 +211,17 @@
     if (dg === 'enemy') minus.push('its lord ' + lord + ' in an enemy\'s sign');
     if ([6, 8, 12].indexOf(from) >= 0) minus.push('its lord in the ' + ORD[from] + ' from it');
     if (mal.length && !ben.length) minus.push('malefics in it (' + mal.join(', ') + ') with no benefic');
-    var score = plus.length - minus.length;
-    return { sign: hs, lord: lord, lordSign: ls, lordFrom: from, lordDignity: dg, occupants: occ, plus: plus, minus: minus, grade: score >= 2 ? 'strong' : score <= -2 ? 'weak' : 'mixed', points: [lord].concat(occ) };
+    // HOW (owner, 2026-12-12): no points. Phaladeepika XV.1-5 says a house prospers with these factors and suffers with those;
+    // it gives no score. The house is called strong only when every factor found supports it, weak only when every one hurts it.
+    var grade = plus.length && !minus.length ? 'strong' : minus.length && !plus.length ? 'weak' : 'mixed';
+    return { sign: hs, lord: lord, lordSign: ls, lordFrom: from, lordDignity: dg, occupants: occ, plus: plus, minus: minus, grade: grade, points: [lord].concat(occ) };
   }
   // The career chart's own rules (Rath, Timing of Events XIII and II.7)
   function dasamsaCareer(V) {
     var D = V.D10, at = function (h) { var hs = mod(D.Lagna + h - 1, 12); return SEVEN.concat(['Rahu', 'Ketu']).filter(function (p) { return D[p] === hs; }); };
     var n6 = at(6).length, n7 = at(7).length, ll = C.SIGN_LORD[D.Lagna], llFrom = mod(D[ll] - D.Lagna, 12) + 1;
-    return { lean: n6 > n7 ? 'service' : n7 > n6 ? 'business' : null, boss: llFrom === 9 ? 'own' : llFrom === 5 ? 'service' : null, lagnaLord: ll };
+    // HOW: planets in the 6th point to service, in the 7th to business (Rath); with planets in both, no side is picked by count
+    return { lean: n6 && !n7 ? 'service' : n7 && !n6 ? 'business' : null, boss: llFrom === 9 ? 'own' : llFrom === 5 ? 'service' : null, lagnaLord: ll };
   }
   // o: { stable, unknown, level }
   function areas(V, o) {

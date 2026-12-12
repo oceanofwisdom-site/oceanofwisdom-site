@@ -538,7 +538,7 @@
   "brihat_samhita_CIII_wedding_chart": {
     "source": "Brihat Samhita CIII (Vindhyavasin's verses), tr. Sastri & Bhat 1946, slokas 1-13 - paraphrased",
     "status": "text-verified",
-    "use": "Choosing a wedding date: score each planet's house from the wedding Lagna. Written for the bride; the engine applies it to the marriage as a whole (gender-neutral).",
+    "use": "Choosing a wedding date: for each planet, the verses say whether its house from the wedding Lagna is good or bad. Written for the bride's welfare. HOW (owner, 2026-12-12): the planets are listed one by one, never added into a score, and the reading is not widened beyond what the verses say.",
     "polarity_by_house": {
       "1": {
         "Venus": "+",
@@ -650,6 +650,6 @@
     "meanings": "Good: prosperity, children, affection between the couple, harmony with in-laws. Bad: money strain, friction, separation, illness, delayed children.",
     "agrees": "Kalaprakasika's 'no planet in the 7th of the wedding chart; Jupiter, Venus or Mercury strong in the Lagna' (muhurta/kalaprakasika.json).",
     "not_used": "The verses' widowhood, death and short-life readings (e.g. the Sun or Mars in the Lagna, Rahu in the 10th) are scored only as 'bad', never stated. St. 13 (the evening hour of cow-dust, godhuli, needs no other checks) is recorded; the engine still applies its other checks.",
-    "ketu": "Ketu is not named; the engine treats it like Rahu (school-choice)."
+    "ketu": "Ketu is not named in the verses, so it is not judged (HOW, 2026-12-12; the engine no longer treats it like Rahu)."
   }
 }

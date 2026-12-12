@@ -10,7 +10,8 @@ function run(input, gender, status, level) {
 const adult = { y: 1988, m: 3, d: 5, hh: 7, mi: 25, lat: 10, lon: 77, tz: 'Asia/Kolkata' };
 const A = run(adult, 'female', 'single', 'candid');
 ok(A.marriage && A.marriage.votes.length === 4, 'marriage: four traditions vote for a woman with a known birth time');
-ok(A.marriage.timing.best.every(w => w.max >= 2 && w.start >= now), 'every marriage window lies ahead and has at least two traditions agreeing');
+ok(A.marriage.timing.best.every(w => w.start >= now && w.systems.length === 1) && A.marriage.timing.best.length <= A.marriage.timing.used.length && A.marriage.timing.need === undefined, 'marriage windows: each tradition\'s own next window ahead, at most one each, with no "two agree" rule (HOW, 2026-12-12)');
+ok(A.marriage.verdict === undefined && A.marriage.label === undefined && A.marriage.count === undefined, 'marriage: no verdict, label or count of the engine\'s own making');
 ok(A.marriage.timing.best.every(w => w.ageFrom >= 16 && w.ageTo <= 50.2), 'marriage windows lie between ages 16 and 50, as in the back-test');
 const Mm = run(adult, 'female', 'married', 'candid');
 ok(Mm.marriage && Mm.marriage.timing === null, 'married visitors get no marriage timing');
@@ -19,14 +20,13 @@ ok(O.marriage.votes.every(v => v.trad !== 'Nadi') && O.marriage.timing.used.inde
 const kid = run({ y: 2015, m: 5, d: 1, hh: 10, mi: 0, lat: 28.61, lon: 77.21, tz: 'Asia/Kolkata' }, 'male', 'unsaid', 'reserved');
 ok(kid.marriage === null && kid.children === null, 'an eleven-year-old sees no marriage or children questions');
 const Rs = run(adult, 'female', 'single', 'reserved');
-ok(!/Struggle|denial/.test(Rs.wealth.label + Rs.marriage.label), 'Reserved: no "struggle" or "denial" labels');
-ok(['Great wealth (maha-dhana)', 'Comfortable wealth', 'Moderate wealth', 'Wealth comes with struggle'].includes(A.wealth.label), 'wealth uses the four text grades');
-ok(['Outstanding signs for learning', 'Strong signs for learning', 'Steady signs for learning', 'Learning through effort and experience'].includes(A.learning.label), 'learning uses the four grades, worded as how strongly the chart supports learning');
-ok(![A, Rs].some(x => /graduate|doctorate|degree|school|classroom|average|below|above/i.test(x.learning.label + ' ' + x.learning.gloss)), 'learning grades never name a degree level or rank a person against others');
-ok(/^Score [+-]?\d+ from \d tradition/.test(A.learning.score) && (A.learning.grade === 0 ? /top grade/.test(A.learning.score) : A.learning.toNext.need >= 1 && new RegExp('short of ' + A.learning.toNext.grade).test(A.learning.score)), 'the score shows how close the call was: ' + A.learning.score);
+ok(!/Struggle|denial/.test(JSON.stringify(Rs.wealth) + JSON.stringify(Rs.marriage)), 'Reserved: no "struggle" or "denial" labels');
+ok(A.wealth.grade === undefined && A.wealth.votes.length >= 2 && A.wealth.votes.every(v => v.v === undefined && /\(/.test(v.text)), 'wealth: each tradition\'s own reading with its source, no grade or score (HOW, 2026-12-12)');
+ok(A.learning.grade === undefined && A.learning.score === undefined && A.learning.votes.every(v => v.v === undefined && /\(/.test(v.text)), 'learning: each tradition\'s own reading with its source, no grade or score');
+ok(![A, Rs].some(x => /graduate|doctorate|degree|school|classroom|average|below|above/i.test(JSON.stringify(x.learning))), 'learning never names a degree level or ranks a person against others');
 const txt = JSON.stringify(A) + JSON.stringify(Rs);
 ok(!/\b(son|daughter|death|die|widow|affair|fidelity|caste|religion)\b/i.test(txt), 'no child\'s sex, death, fidelity, caste or religion wording');
-ok(A.turning && A.turning.year >= 2026 && A.turning.why.length, 'a turning point year ahead, with its reasons');
+ok(A.turning === undefined, 'no turning point: it was the engine\'s own pick, with no text behind it (HOW, 2026-12-12)');
 // K.N. Rao parameter 1 in the navamsa: used only when the birth time fixes the D9 lagna; adds months, never removes one
 { const Jm = require('../js/jaimini.js'); let only9 = 0, removed = 0, without = 0;
   for (let k = 0; k < 12; k++) {

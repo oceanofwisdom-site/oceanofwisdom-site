@@ -121,7 +121,7 @@
   function marriage(A, B, level, R, body, a, b) {
     var m = window.OOWMatch.marriage(A, B, R.match, level);
     $('mt-sub').textContent = 'Muhurta Chintamani, Raman, KP Reader IV';
-    body.appendChild(h('span', 'pe-badge-big ' + (/grave/.test(m.head) ? 'bad' : /Good/.test(m.head) ? 'good' : 'mixed'), m.head));
+    body.appendChild(h('span', 'pe-badge-big ' + (/grave|important/.test(m.head) ? 'bad' : 'mixed'), m.head));
     var g = h('div', 'pe-rd-grid two'); g.style.marginTop = '14px';
     // Kutas, as bars
     var bars = h('div', 'mt-kutas');
@@ -131,9 +131,9 @@
       row.appendChild(h('span', 'v', r.pts === null ? 'not judged' : r.pts + ' / ' + r.max)); bars.appendChild(row);
       if (r.note && level !== 'reserved') row.appendChild(h('small', null, r.note));
     });
-    var ck = item(m.kuta.grave.length ? 'bad' : m.kuta.total / m.kuta.max >= 0.6 ? 'good' : 'mixed', 'The eight kutas: ' + m.kuta.total + ' of ' + m.kuta.max, m.kuta.max < 36 ? 'out of the points the text lets us judge' : 'out of 36', [bars]);
+    var ck = item(m.kuta.grave.length ? 'bad' : '', 'The eight kutas: ' + m.kuta.total + ' of ' + m.kuta.max, m.kuta.max < 36 ? 'out of the points the text lets us judge' : 'out of 36', [bars]);
     ck.appendChild(why(['Muhurta Chintamani gives no minimum score; any nadi or bhakoot fault and its exceptions are named.', 'Varna is shown only as a temperament grade; the old caste names behind it are never displayed.'], m.kuta.source)); g.appendChild(ck);
-    var cp = item(m.poruthams.grave.length ? 'bad' : m.poruthams.agree >= m.poruthams.of - 1 ? 'good' : 'mixed', 'South Indian poruthams: ' + m.poruthams.agree + ' of ' + m.poruthams.of + ' agree', 'Raman; KP Reader IV',
+    var cp = item(m.poruthams.grave.length ? 'bad' : '', 'South Indian poruthams: ' + m.poruthams.agree + ' of ' + m.poruthams.of + ' agree', 'Raman; KP Reader IV',
       [list(m.poruthams.items.map(function (x) { return (x.ok ? '✓ ' : '✗ ') + x.name + ': ' + x.text; }))]);
     cp.appendChild(why(['Rajju and vedha are the factors the South Indian tradition weighs most.'], m.poruthams.source)); g.appendChild(cp);
     var kd = item(m.kuja.every(function (k) { return !k.present || k.cancelled; }) ? 'good' : 'mixed', 'Kuja dosha', null,
@@ -151,10 +151,10 @@
         var ch = x[1].chart, kp = x[1].lagnaKnown ? window.OOWKP.build(ch, { lat: x[0].place.lat, lon: x[0].place.lon }, R) : null, jm = x[1].lagnaKnown ? window.OOWJaimini.build(ch) : null;
         var nd = window.OOWNadi.build(ch, R, x[0].gender), rd = window.OOWReading.read(ch, R, { level: level, lagnaStable: x[1].lagnaKnown });
         var L = window.OOWLife.all({ chart: ch, kp: kp, jm: jm, nd: nd, ndApi: window.OOWNadi, ndEvents: [], gender: x[0].gender, R: R, rd: rd, level: level, status: 'unsaid' });
-        return np(x[0].name, L.marriage ? L.marriage.label + ' (' + L.marriage.count + ').' : 'not judged.', 'li');
+        return np(x[0].name, L.marriage && L.marriage.votes.length ? L.marriage.votes.map(function (v) { return v.trad + ': ' + v.text; }).join('; ') + '.' : 'not judged.', 'li');
       } catch (e) { return np(x[0].name, 'could not be judged.', 'li'); }
     });
-    var pr = item('', 'Each chart\'s own promise of marriage', 'Four traditions, as in the life questions', [(function () { var ul = h('ul'); promise.forEach(function (li) { ul.appendChild(li); }); return ul; })()]);
+    var pr = item('', 'Each chart\'s own promise of marriage', 'What each tradition says, as in the life questions', [(function () { var ul = h('ul'); promise.forEach(function (li) { ul.appendChild(li); }); return ul; })()]);
     pr.appendChild(why(['Raman: judge the 7th house in each chart first; matching comes after.'], 'BPHS; KP Reader IV; BPHS 30; Bhrigu Nandi Nadi'));
     g.appendChild(pr);
     if (g.children.length % 2) g.lastChild.style.gridColumn = '1 / -1';
@@ -165,7 +165,7 @@
     var kpA = A.lagnaKnown ? window.OOWKP.build(A.chart, { lat: a.place.lat, lon: a.place.lon }, R) : null, kpB = B.lagnaKnown ? window.OOWKP.build(B.chart, { lat: b.place.lat, lon: b.place.lon }, R) : null;
     var z = window.OOWMatch.business(A, B, kpA, kpB), hm = window.OOWMatch.harmony(A, B, 'reserved');
     $('mt-sub').textContent = 'KP Readers III and VI; Raman';
-    body.appendChild(h('span', 'pe-badge-big ' + (z.v >= 2 ? 'good' : z.v <= -1 ? 'bad' : 'mixed'), z.v >= 2 ? 'The texts see a workable partnership' : z.v <= -1 ? 'The texts see strain; put the terms in writing' : 'Mixed: some support, some strain'));
+    body.appendChild(h('p', 'pe-rd-note', 'What each text says about this partnership. The engine does not add these readings into one verdict.'));
     var g = h('div', 'pe-rd-grid two'); g.style.marginTop = '14px';
     z.each.forEach(function (x) { var c = item('', x.name, 'KP partnership reading', [x.text]); keep(c.querySelector('h4')); c.appendChild(why([R.match.business_continue], R.match.sources.business)); g.appendChild(c); });
     var c2 = item('', 'Understanding between the two', null, [z.lords, hm.items.length ? list(hm.items.map(function (x) { return x.text.replace(/: a stable, affectionate marriage|: strong attachment/, ': a natural understanding'); })) : '']);

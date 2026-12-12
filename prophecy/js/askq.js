@@ -8,7 +8,7 @@
      KP        - the sub-lord of the topic's cusp and the houses it signifies (KP's event house groups, Readers III-VI)
      Jaimini   - argala (BPHS 31) on the topic's house, where the topic has a Jaimini karaka
      Nadi      - the topic's karaka and the company it keeps (Bhrigu Nandi Nadi)
-   and, for "when", the timing windows of the life questions (at least two traditions agreeing).
+   and, for "when", the timing windows of the life questions (each tradition's own).
    Everything runs in the visitor's browser; nothing is sent anywhere. */
 (function (root, factory) {
   if (typeof module === 'object' && module.exports) module.exports = factory(require('./calc.js'), require('./jaimini.js'), require('./lifeq.js'));
@@ -144,9 +144,11 @@
   function topic(id) { return T.filter(function (t) { return t.id === id; })[0]; }
 
   /* ---------- Answering ---------- */
+  // No tally and no verdict across the traditions, and no plus or minus per tradition: each was the engine's own way
+  // of adding facts together (owner, 2026-12-12: HOW). Each tradition's reading is listed with its source.
   function tally(votes) {
-    var p = votes.filter(function (x) { return x.v > 0; }).length, m = votes.filter(function (x) { return x.v < 0; }).length, n = votes.length;
-    return { p: p, m: m, n: n, verdict: !n ? 'unknown' : p >= Math.ceil(n / 2) && m === 0 ? 'yes' : p > m ? 'yes-effort' : m > p ? 'obstacles' : 'mixed' };
+    votes.forEach(function (x) { delete x.v; });
+    return { n: votes.length, verdict: votes.length ? 'listed' : 'unknown' };
   }
   function answer(I, o) {
     var t = topic(I.topic), out = { topic: t.id, name: t.name, type: I.type, votes: [], link: t.life || null, notes: [] };
@@ -192,12 +194,12 @@
       if (t.id === 'marriage' && L0.marriage) same = { votes: L0.marriage.votes, label: L0.marriage.label, count: L0.marriage.count, verdict: V2[L0.marriage.verdict] };
     }
     if (same) { out.votes = same.votes; out.same = true; }
-    var ty = tally(out.votes), reserved = o.level === 'reserved';
+    var ty = tally(out.votes);
     out.verdict = ty.verdict;
-    out.label = { yes: 'The texts lean yes', 'yes-effort': 'The texts lean yes, with effort or some delay', mixed: 'Mixed: the traditions do not agree', obstacles: reserved ? 'The texts see delays; patience helps' : 'The texts see obstacles here', unknown: 'Not enough to judge' }[ty.verdict];
-    out.count = ty.p + ' of ' + ty.n + ' traditions lean yes' + (ty.m ? ', ' + ty.m + ' see obstacles' : '');
-    if (same) { out.verdict = same.verdict; out.label = same.label; out.count = same.count; }
-    if (t.id === 'health') { out.label = { yes: 'The texts see good resilience', 'yes-effort': 'Good resilience, with periods that ask for care', mixed: 'Mixed: some periods ask for care', obstacles: reserved ? 'Periods that ask for care; look after yourself' : 'The texts see periods of strain on health', unknown: 'Not enough to judge' }[ty.verdict]; out.notes.push('These are tendencies only, never a diagnosis; please see a doctor for any concern.'); }
+    out.label = ty.n ? 'What each tradition says' : (same && same.label) || 'Not enough to judge';
+    out.count = '';
+    if (t.id === 'karma' && same) out.label = same.label;
+    if (t.id === 'health') out.notes.push('These are tendencies only, never a diagnosis; please see a doctor for any concern.');
     if (t.id === 'speculation') out.notes.push('This is never a tip to buy or sell anything.');
     if (t.id === 'love') out.notes.push('For your relationship periods, past and ahead, and whether your current relationship began in a period of commitment, and what a past relationship that ended means for marrying the person you love, see Love life over time above.');
     // Timing
@@ -211,7 +213,7 @@
     // What the life questions already say
     var S = o.life && o.life.second;
     if (S) {
-      if (t.id === 'field' || t.id === 'govt') { out.extra = 'Kind of work: ' + S.work.label + '. The fields that suit you best: ' + S.fields.list.slice(0, 3).map(function (x) { return x.field; }).join('; ') + '.'; }
+      if (t.id === 'field' || t.id === 'govt') { out.extra = 'Kind of work: ' + (S.work.kind === 'mixed' ? 'the traditions point different ways' : 'every tradition read points to ' + S.work.label.toLowerCase()) + '. The fields the texts name for your chart: ' + S.fields.list.map(function (x) { return x.field; }).join('; ') + '.'; }
       if (t.id === 'home') out.extra = 'Where: ' + S.home.whereLabel + '.';
       if (t.id === 'fame' && S.fame.gloss) out.extra = cap1(S.fame.gloss) + '.';
       if (t.id === 'power') out.extra = S.power.map(function (p) { return p.title + ': ' + p.label.toLowerCase(); }).join('; ') + '. Tendencies only, never a promise of office.';

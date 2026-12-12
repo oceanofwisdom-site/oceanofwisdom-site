@@ -75,18 +75,43 @@ Health shown only with two separate indications; the Candid body-area wording; t
 check of the visitor's own past; understanding the question asked; the camera thresholds for face features (the
 visitor decides). None of these says anything about the future.
 
-## 4. Waiting for the owner: the engine combining traditions
+## 4. Redrafted or removed: the engine combining traditions (HOW, 2026-12-12)
 
-These are the engine's own ways of adding the traditions together. No text states them, but removing them changes nearly
-every headline, so they wait for the owner's decision:
+These were the engine's own ways of adding the traditions together. No text states them. On the owner's word
+("Anything against the core value HOW has to be redrafted or deleted, now", 2026-12-12) they are gone. The rule now:
+each tradition's own cited reading is listed; the engine gives no votes, points, weights, grades, meters, thresholds,
+counts of agreeing traditions or turning point. A direction is named only where it is the text's own judgement, or where
+every fact the text gives points the same way; otherwise the page says mixed.
 
-- the verdicts and tallies of the life questions (promised, obstacles), and the wealth, learning, fame and spiritual
-  grades and meters
-- the turning point; the "two traditions agree" rule for marriage, children, career and home windows
-- KP vote thresholds (2 houses = yes); Parashara and Nadi scores and weights; the Jaimini 2-point threshold
-- the period-verdict cards, the coming-window votes, the strong and weak labels in the main reading
-- match grades; varga plus and minus points; the muhurta scoring step; the samudrika tally by area; the daily reading
-  rule and the transit weights by speed
+Removed:
+- the verdicts, labels and counts of the life questions (promised, obstacles, "3 of 4 traditions"), and the wealth,
+  learning, home, fame, power, vehicles, abroad and spiritual grades and meters
+- the turning point (card and asked-question answer)
+- the "two traditions agree" rule for windows: each tradition's own next window is shown instead
+- the KP vote thresholds (2 houses = yes), the Parashara share-weighting of a period and the transit weights by speed
+  (Rahu and Ketu at half) in the coming months; the coming-month tone and strip
+- the asked-question verdicts and counts
+- the marriage match grade (good, fair or weak agreement by share of 36 points: Muhurta Chintamani gives no pass mark);
+  the page now names only the grave faults the texts name
+- the business match points (KP and the Moon-sign lords added into one verdict)
+- the samudrika tally of favourable and unfavourable verses by area; each area lists the features the texts tie to it
+- the old synthesis plan in decisions.json (votes, weights by a rule's status, "strongly indicated" for five traditions)
+- the jaimini_judge_points switch (two net points for a chara period)
+- the muhurta wedding-chart score (Brihat Samhita CIII): the planets are listed one by one; Ketu, which the verses do not
+  name, is no longer treated like Rahu (this rule is stored in the library but not yet used by any page)
+
+Redrafted:
+- strong and weak planets in the main reading follow Phaladeepika XXVI.30-32 only (exalted, moolatrikona or own; combust,
+  debilitated or in an enemy's sign); the house-based extensions are removed
+- the Jaimini chara-period verdict, the Nadi karaka tone, the varga house grade (Phaladeepika XV.1-5), the varga
+  marriage lean and the dasamsa service or business lean (Rath): a direction only when every factor agrees, never by count
+- the kind of work (service or business): named only when every tradition names the same kind
+- the Nadi enmity tiers now only name the kind of enmity; they never weigh a reading
+
+Kept, and disclosed as the engine's own: the camera's rough suggestion of a face feature on the samudrika page. It is a
+measuring aid, not a reading: the verses give no measurements, and the visitor confirms or changes each feature before
+anything is read. Also kept: tradition matching (method disclosed as the engine's own; its place on the page waits for
+the owner) and the back-test scripts, which are the record of the tests.
 
 Still held: the KP readings for farming, buying and selling and fees, because they rest on the engine's choice of
 cusps.

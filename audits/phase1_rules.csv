@@ -497,7 +497,7 @@ kp/ruling_strength,prophecy/data/reading.json (compiled from prophecy/rules),KP 
 kp/source_result,prophecy/data/reading.json (compiled from prophecy/rules),KP method,KP Readers,VERIFIED,Phase 3 (2026-12-11): re-shown beside the cited text,
 kp/agents,prophecy/data/reading.json (compiled from prophecy/rules),Rahu and Ketu as agents,KP Reader II,VERIFIED,audit 1 (2026-12-09),
 kp/ayanamsa,prophecy/data/reading.json (compiled from prophecy/rules),KP ayanamsa (fit to Krishnamurti's table),KP Vol. I table,VERIFIED,audit 2 (2026-12-10) (differs from Swiss Ephemeris KP by up to 0.58 arc-minute; the book is followed),
-kp/thresholds,prophecy/data/reading.json (compiled from prophecy/rules),"KP vote thresholds (2 houses = yes, 1 = neither)",engine design,ENGINE COMBINING (owner to decide),engine design,
+kp/thresholds,prophecy/data/reading.json (compiled from prophecy/rules),"KP vote thresholds (2 houses = yes, 1 = neither)",engine design,"REMOVED (HOW, 2026-12-12)",engine design,each cusp sub-lord's own houses are listed (KP Reader); no vote and no 2-house threshold
 pratyantar/Sun-Sun,prophecy/data/reading.json (compiled from prophecy/rules),sub-sub-period results,"BPHS (Santhanam) chapter 61, slokas 2–82",VERIFIED,Phase 3 (2026-12-11): re-shown beside BPHS 61.2-82 verse by verse,
 pratyantar/Sun-Moon,prophecy/data/reading.json (compiled from prophecy/rules),sub-sub-period results,"BPHS (Santhanam) chapter 61, slokas 2–82",VERIFIED,Phase 3 (2026-12-11): re-shown beside BPHS 61.2-82 verse by verse,
 pratyantar/Sun-Mars,prophecy/data/reading.json (compiled from prophecy/rules),sub-sub-period results,"BPHS (Santhanam) chapter 61, slokas 2–82",VERIFIED,Phase 3 (2026-12-11): re-shown beside BPHS 61.2-82 verse by verse,
@@ -740,7 +740,7 @@ nadi/jupiter_contacts,prophecy/data/reading.json (compiled from prophecy/rules),
 nadi/saturn_over,prophecy/data/reading.json (compiled from prophecy/rules),Nadi (Bhrigu Nandi Nadi),"R.G. Rao, Bhrigu Nandi Nadi / Core of Nadi Astrology / Essence of Nadi Astrology",VERIFIED,audit 3 (2026-12-10),Essence: Saturn transiting over natal Jupiter
 nadi/partner_tables,prophecy/data/reading.json (compiled from prophecy/rules),Nadi (Bhrigu Nandi Nadi),"R.G. Rao, Bhrigu Nandi Nadi / Core of Nadi Astrology / Essence of Nadi Astrology",VERIFIED,Phase 3 (2026-12-11): re-shown beside the cited text,"Core of Nadi chs. 1-17 (wife from Venus, husband from Mars)"
 nadi/career_fields,prophecy/data/reading.json (compiled from prophecy/rules),Nadi (Bhrigu Nandi Nadi),"R.G. Rao, Bhrigu Nandi Nadi / Core of Nadi Astrology / Essence of Nadi Astrology",VERIFIED,Phase 3 (2026-12-11): re-shown beside the cited text - corrected,IJCRME career tables summarising Rao; cross-checked with BNN
-nadi/weights_thresholds,prophecy/data/reading.json (compiled from prophecy/rules),Nadi (Bhrigu Nandi Nadi),"R.G. Rao, Bhrigu Nandi Nadi / Core of Nadi Astrology / Essence of Nadi Astrology",ENGINE COMBINING (owner to decide),audit 2 (2026-12-10),weights 3/3/2/1/2 and tone thresholds: engine choice
+nadi/weights_thresholds,prophecy/data/reading.json (compiled from prophecy/rules),Nadi (Bhrigu Nandi Nadi),"R.G. Rao, Bhrigu Nandi Nadi / Core of Nadi Astrology / Essence of Nadi Astrology","REDRAFTED (HOW, 2026-12-12)",audit 2 (2026-12-10),"weights 3/3/2/1/2 and tone thresholds: engine choice; the karaka's company is friendly only when every planet around it is a friend, unfriendly only when every one is an enemy, else mixed; the weights no longer set the tone"
 calc/exaltation,prophecy/js/calc.js:31,exaltation signs and degrees,BPHS 3.49-50,VERIFIED,audit 1 (2026-12-09),
 calc/moolatrikona,prophecy/js/calc.js:32,"moolatrikona ranges (Moon 3-30 Taurus, Mercury 15-20 Virgo ...)",BPHS 3.51-54,VERIFIED,audit 1 (2026-12-09),fixed in audit 1
 calc/own_signs,prophecy/js/calc.js:33,own signs,BPHS 3,VERIFIED,audit 1 (2026-12-09),
@@ -774,7 +774,7 @@ reading/dasha_general,prophecy/js/reading.js:201,the dasha lord judged at the st
 reading/raja_code,prophecy/js/reading.js:221-265,"raja yoga: connections of Phaladeepika XV.30; BPHS 34.15 cancellation (3, 6, 11)","BPHS 34.2-7, 34.11-15; Phaladeepika XV.30, XX.45-47",VERIFIED,owner decision B (2026-12-10); audit 4 (Phase 1),switch raja_yoga_forms (phaladeepika | santhanam); golden test: the Chennai 1985 chart gains three links (mutual trines and angles)
 reading/node_yogakaraka,prophecy/js/reading.js (raja),"Rahu/Ketu in an angle with or aspected by a trine lord, or in a trine with an angle lord: yoga karaka",BPHS 34.16-17 (Santhanam),VERIFIED,audit 4 (Phase 1): verse read; added (was missing),the class notes agree
 reading/rahu_vedha,prophecy/js/reading.js:421,no vedha for the nodes,Phaladeepika XXVI.2-8,VERIFIED,audit 1 (2026-12-09),
-reading/strong_weak,prophecy/js/reading.js (Ctx),"'strong' / 'weak' from dignity, combustion and house",engine design,ENGINE COMBINING (owner to decide),audit 1 (2026-12-09),listed since audit 1
+reading/strong_weak,prophecy/js/reading.js (Ctx),"'strong' / 'weak' from dignity, combustion and house",engine design,"REDRAFTED (HOW, 2026-12-12)",audit 1 (2026-12-09),"listed since audit 1; strong and weak now follow Phaladeepika XXVI.30-32 only (exalted, moolatrikona, own; combust, debilitated, enemy); the house-based extensions are removed"
 kp/placidus,prophecy/js/kp.js:24,Placidus cusps,KP Vol. I (Raphael's tables),VERIFIED,audit 2 (2026-12-10),Swiss Ephemeris within 0.3 arc-minute
 kp/sub_lords,prophecy/js/kp.js:52,star lord and sub lord by Vimshottari proportions,KP Vol. I,VERIFIED,library build; side by side in Phase 3,
 kp/significators,prophecy/js/kp.js:100,significator levels,KP Reader III,VERIFIED,library build; side by side in Phase 3,
@@ -788,11 +788,11 @@ jaimini/argala,prophecy/js/jaimini.js:148,"argala and its obstruction, vipreet a
 jaimini/judge_sign,prophecy/js/jaimini.js:93,a chara period judged; two net points decide,BPHS 50 as Murthy summarises; threshold engine,VERIFIED,"owner decision A (2026-12-11); the threshold is an engine choice, labelled","the rules are BPHS 50 as Murthy summarises them; no text says how to add them up. Two net points (owner's decision A): 62% of signs read mixed (14,220 sign-charts), against 23% with one point. Labelled an engine choice in the code and the report"
 lifeq/knrao_marriage,prophecy/js/lifeq.js:65,"K.N. Rao's parameters 1, 2, 4, 6 (rashi and navamsa)","K.N. Rao's team, Astrology and Timing of Marriage",VERIFIED,audit 1 (2026-12-09); follow-up 3,
 lifeq/knrao_other_events,prophecy/js/lifeq.js:131,"K.N. Rao's parameters applied to children, career and home",engine extension,REMOVED 2026-12-12,audit 1 (2026-12-09),his team states them for marriage only
-lifeq/two_traditions,prophecy/js/lifeq.js:131,a window needs two traditions to agree,engine design,ENGINE COMBINING (owner to decide),audit 1 (2026-12-09),
+lifeq/two_traditions,prophecy/js/lifeq.js:131,a window needs two traditions to agree,engine design,"REMOVED (HOW, 2026-12-12)",audit 1 (2026-12-09),each tradition's own next window is shown; no window needs two traditions to agree
 lifeq/jupiter_over_mars_home,prophecy/js/lifeq.js,Jupiter over Mars for a home,engine design,REMOVED 2026-12-12,audit 1 (2026-12-09),
-lifeq/wealth_learning_grades,prophecy/js/lifeq.js:219-263,wealth and learning grades,engine design,ENGINE COMBINING (owner to decide),audit 1 (2026-12-09),
-lifeq/turning_point,prophecy/js/lifeq.js:264,turning point,engine design,ENGINE COMBINING (owner to decide),audit 1 (2026-12-09),
-lifeq2/grades_tally,prophecy/js/lifeq2.js:52,per-tradition votes and grades,engine design,ENGINE COMBINING (owner to decide),audit 1 (2026-12-09),
+lifeq/wealth_learning_grades,prophecy/js/lifeq.js:219-263,wealth and learning grades,engine design,"REMOVED (HOW, 2026-12-12)",audit 1 (2026-12-09),no grades or meters; each tradition's cited lines are listed
+lifeq/turning_point,prophecy/js/lifeq.js:264,turning point,engine design,"REMOVED (HOW, 2026-12-12)",audit 1 (2026-12-09),no text states a single turning point; the card and the question answer say so
+lifeq2/grades_tally,prophecy/js/lifeq2.js:52,per-tradition votes and grades,engine design,"REMOVED (HOW, 2026-12-12)",audit 1 (2026-12-09),"no votes, points, grades or counts; each tradition's cited reading is listed, and a kind of work is named only when every tradition names it"
 lifeq2/buy_or_build,prophecy/js/lifeq2.js:95,buy or build from the karakas touching the 4th,engine reading (labelled),REMOVED 2026-12-12,library build; side by side in Phase 3,
 lifeq2/native_place,prophecy/js/lifeq2.js:105,native place or away,"Phaladeepika XVI.3, V.9; KP Reader III",VERIFIED,library build; side by side in Phase 3,
 lifeq2/six_ten_link,prophecy/js/lifeq2.js:147,the 6th and 10th lords linked: service,none,REMOVED 2026-12-12,audit 2 (2026-12-10),
@@ -804,7 +804,7 @@ love/karmic,prophecy/js/love.js:25,'karmic' period,popular (labelled),REMOVED 20
 love/calibration,prophecy/js/love.js:73,which tradition matched the visitor's past,engine design (labelled: a few matches can be chance),SAFETY HOLD (does not predict),audit 2 (2026-12-10),
 askq/kp_sets,prophecy/js/askq.js,the owl's KP house sets,"KP Readers III, V, VI",VERIFIED,audit follow-up 4,two citations corrected
 askq/intent,prophecy/js/askq.js:119,understanding the question,engine design,SAFETY HOLD (does not predict),audit 1 (2026-12-09),not an astrological rule
-coming/votes,prophecy/js/coming.js:86,window tone from the votes,engine design,ENGINE COMBINING (owner to decide),audit 1 (2026-12-09),
+coming/votes,prophecy/js/coming.js:86,window tone from the votes,engine design,"REMOVED (HOW, 2026-12-12)",audit 1 (2026-12-09),"no tone for the coming months; what each tradition finds is listed, with no weights by planet speed"
 match/kuta_code,prophecy/js/match.js:29,ashtakoota points,Muhurta Chintamani VI.21,VERIFIED,audit follow-up 4,
 samudrika/hand_side,prophecy/js/samudrika.js,"a man's right hand, a woman's left","Iyer's note (a) to Brihat Samhita (70).10, 1884 (chapter XXIII in his second-part numbering)",VERIFIED,audit 4 (Phase 1),"the footnote is the translator's, not Varahamihira's verse"
 samudrika/features,prophecy/js/samudrika.js,face and body features,"Brihat Samhita (68), (70) (Iyer 1884); Cheiro",VERIFIED,library build; side by side in Phase 3,

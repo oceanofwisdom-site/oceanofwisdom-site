@@ -169,7 +169,7 @@
     var R = S.reading(D, st.chosen, st.level);
     $('fx-erased').textContent = hadMedia ? 'Your photos and face measurements have been erased from this page.' : 'No photo was used.';
     var ar = $('fx-areas'); ar.innerHTML = '';
-    R.areas.forEach(function (a) { var d = h('div', 'fx-area'); d.appendChild(h('b', null, cap(a.name))); d.appendChild(h('span', null, (a.plus ? a.plus + ' favourable' : '') + (a.plus && a.minus ? ' · ' : '') + (a.minus ? a.minus + (st.level === 'reserved' ? ' to nurture' : ' not') : ''))); ar.appendChild(d); });
+    R.areas.forEach(function (a) { var d = h('div', 'fx-area'); d.appendChild(h('b', null, cap(a.name))); d.appendChild(h('span', null, 'the texts tie it to ' + a.parts.join(', '))); ar.appendChild(d); });
     var it = $('fx-items'); it.innerHTML = '';
     if (R.items.length) it.appendChild(h('p', null, S.FRAME));
     [['face', 'Face'], ['hand', 'Palm and hand'], ['thumb', 'Thumb'], ['question', 'Voice and skin']].forEach(function (g) {

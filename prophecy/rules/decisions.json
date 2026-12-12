@@ -162,20 +162,9 @@
     ]
   },
   "synthesis": {
-    "votes": "For each life area and time window, every tradition gives one vote: favourable (+1), unfavourable (−1) or no indication (0), with the rules that produced it.",
-    "weights_by_status": {
-      "text-verified": 1.0,
-      "school-choice": 0.9,
-      "standard": 0.7,
-      "popular": 0.5
-    },
-    "labels": {
-      "strongly indicated": "at least five traditions agree in the same direction and none of the others strongly disagree",
-      "indicated": "three or four agree, the rest neutral or mixed",
-      "mixed": "traditions disagree; both sides are shown",
-      "quiet": "no tradition gives a clear indication"
-    },
-    "disagreement": "Disagreements are never averaged away: the report shows which traditions point each way and why.",
+    "rule": "HOW (owner, 2026-12-12): the engine does not add the traditions together. For each life area and time window it lists what each tradition's own cited rule says, with the book, chapter and verse. It gives no votes, points, weights, grades, thresholds or counts of agreeing traditions, and no turning point. A direction (favourable or unfavourable) is named only where it is the text's own judgement, or where every fact the text gives points the same way; otherwise it says mixed.",
+    "replaced": "The earlier plan here (one vote per tradition, weights by the status of a rule, and the labels 'strongly indicated' for five traditions agreeing and 'indicated' for three or four) was the engine's own synthesis. No text states it, so it was removed on 2026-12-12.",
+    "disagreement": "Disagreements are never averaged away: the report shows what each tradition says and why.",
     "why_button": "Every statement links to the rules (book, chapter and verse) that produced it.",
     "traditions": [
       "Parashara",
@@ -363,16 +352,10 @@
         "false": "no co-lords"
       }
     },
-    "jaimini_judge_points": {
-      "value": 2,
-      "options": {
-        "2": "two net points make a chara period favourable or difficult: an engine choice, not from a book (BPHS 50 and Murthy give the rules but no way to add them up); two independent indications, as elsewhere in the engine (owner's decision A, 2026-12-11)"
-      }
-    },
     "nadi_enmity": {
       "value": "tiers",
       "options": {
-        "tiers": "owner's two tiers: Rao's short table -1, the longer table only -0.5",
+        "tiers": "owner's two tiers: Rao's short table a bitter enemy (-1), the longer table only mild friction (-0.5). Since HOW (2026-12-12) the tiers only name the kind of enmity; the karaka's company is called friendly or unfriendly only when every planet around it agrees, so the numbers never weigh the reading",
         "ijcrme": "the longer table (IJCRME / Core of Nadi) only, -1",
         "rao_short": "Rao's short table (Essence of Nadi) only, -1"
       }

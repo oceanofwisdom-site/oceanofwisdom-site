@@ -55,5 +55,5 @@ ok(R.items.every(i => /^[A-Z][^:]+: /.test(i.text)) && /texts associate each fea
 ok(R.items.some(i => /nurturing your wealth/.test(i.text)) && !R.items.some(i => /health/.test(i.area) && i.polarity === '-'), 'Reserved: worries become "nurturing"; health worries are not shown');
 ok(C.items.some(i => /money worries/.test(i.text)) && C.items.some(i => /area of health to look after/.test(i.text)), 'Candid: plain words, health only as an area to look after');
 ok(E.items.every(i => /\((Brihat Samhita|Cheiro)/.test(i.text)) && E.items.some(i => /see a doctor/.test(i.text)), 'Explicit: every line with its book and verse; health with a doctor\'s note');
-ok(C.areas.length >= 3 && C.areas.every(a => a.plus + a.minus >= 1), 'readings are tallied by area of life');
+ok(C.areas.length >= 3 && C.areas.every(a => a.parts.length >= 1 && a.plus === undefined && a.minus === undefined), 'each area of life lists its features, with no tally of favourable and unfavourable verses (HOW)');
 console.log(fails ? fails + ' FAILED' : 'ALL PASSED'); process.exit(fails ? 1 : 0);

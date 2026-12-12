@@ -188,11 +188,9 @@
       health: !health ? null : level === 'reserved' ? 'A period to take good care of your health.' : 'The sub-lord of this period, ' + subLord + ', signifies ' + ill.join(', ') + ': a period to look after your health (KP Reader III).',
       lords: { maha: a, antar: b } };
   }
-  // Engine design (decisions.json, synthesis): KP's vote for a period, from the areas its lords activate.
-  function vote(view) {
-    var plus = view.on.length, minus = view.off.length + (view.health ? 1 : 0);
-    return plus > minus ? 1 : minus > plus ? -1 : 0;
-  }
+  // KP's vote for a period (areas brought minus areas worked against) was the engine adding KP's own findings into
+  // one sign; no KP text does that, so it is removed (owner, 2026-12-12: HOW). The areas are listed one by one instead.
+  function vote() { return null; }
 
   /* ---------- Ruling planets at the moment of judgement (Reader VI) ---------- */
   function rulingPlanets(ms, lat, lon, tz, R) {
