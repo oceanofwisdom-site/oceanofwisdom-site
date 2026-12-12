@@ -95,4 +95,18 @@ ok(sexHits === 0, 'the compiled rules never name a child\'s sex (no son or daugh
     planets: [P('Sun', sun), P('Moon', 100), P('Mars', 142, { dignity: "friend's sign" }), P('Mercury', 300), P('Jupiter', 60), P('Venus', 330), P('Saturn', 200), P('Rahu', 5), P('Ketu', 185)] });
   const off = L2.bjStrength({ chart: base(345) }).Mars.kinds, on = L2.bjStrength({ chart: base(195) }).Mars.kinds;
   ok(!off.includes('positional') && on.includes('positional'), 'Brihat Jataka II.19 (Sanskrit, Bhattotpala): a temporal friend\'s sign gives positional strength; own drekkana does not'); }
+// The work rule, owner's decision C (2026-12-12): all three 10th lords count, the strongest leads, equal ones blend;
+// planets in the 10th are sources of income (Brihat Jataka X.1); each comes forward in its own dasha (Garga).
+{ const runs = charts.map(c => run(c, 'male', 'candid'));
+  const extra = [];
+  for (let i = 0; i < 40; i++) extra.push(run({ y: 1950 + i, m: 1 + (i % 12), d: 3 + (i % 25), hh: i % 24, mi: 7, lat: 12, lon: 77, tz: 'Asia/Kolkata' }, 'male', 'candid'));
+  const all = runs.concat(extra);
+  ok(all.every(S => S.work.lords.length === 3 && new Set(S.work.lords.map(l => l.from)).size === 3), 'work: the three 10th lords (Lagna, Moon, Sun) are all read');
+  ok(all.some(S => S.fields.list.some(f => f.why.some(w => /Brihat Jataka X\.1 with Bhattotpala/.test(w)))), 'fields: the other 10th lords count too, credited to Brihat Jataka X.1 with Bhattotpala');
+  const bl = all.filter(S => S.work.blend);
+  ok(bl.length > 0 && bl.every(S => /equal strength, so their influences blend/.test(S.work.votes[0].text)), 'work: 10th lords of equal strength give a blend (Raman) - ' + bl.length + ' of ' + all.length);
+  const SRC = { Sun: 'the father', Moon: 'the mother', Mars: 'an opponent or rival', Mercury: 'a friend', Jupiter: 'a sibling', Venus: 'the spouse', Saturn: 'people who work for you' };
+  ok(all.some(S => S.work.sources.length) && all.every(S => S.work.sources.every(x => SRC[x.planet] === x.through)), 'work: planets in the 10th give the sources of income, by Brihat Jataka X.1');
+  ok(all.every(S => S.work.timing.every(t => t.dasha.from <= t.dasha.to)) && all.some(S => S.work.timing.length), 'work: each source has its dasha years (Garga)');
+  ok(all.every(S => !/\b(brother|wife|servant|enemy)\b/i.test(JSON.stringify(S.work.sources))), 'work: the sources are worded for everyone (sibling, spouse, people who work for you)'); }
 console.log(fails ? fails + ' FAILED' : 'ALL PASSED'); process.exit(fails ? 1 : 0);

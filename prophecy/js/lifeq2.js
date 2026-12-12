@@ -140,9 +140,18 @@
     // Parashara: Phaladeepika V.2 (Sun: service under a ruler), V.6 (Jupiter: royal favour); Mercury and Venus trade and
     // the arts; Saturn service and labour. With the 10th itself: the Sun there points to government, the 7th lord there to business.
     var g = 0, b = 0, s = 0, pw = [];
-    if (lead.navLord === 'Sun' || lead.navLord === 'Jupiter') { g += 2; pw.push('the strongest 10th lord, ' + lead.lord + ' (from ' + lead.from + '), is in a ' + C.SIGNS[lead.nav] + ' navamsa ruled by ' + lead.navLord + ': ' + (lead.navLord === 'Sun' ? 'service under a ruler' : 'royal favour') + ' (Phaladeepika V)'); }
-    else if (lead.navLord === 'Mercury' || lead.navLord === 'Venus') { b += 2; pw.push('the strongest 10th lord, ' + lead.lord + ', is in a navamsa ruled by ' + lead.navLord + ': trade, writing or the arts (Phaladeepika V)'); }
-    else { s += 2; pw.push('the strongest 10th lord, ' + lead.lord + ', is in a navamsa ruled by ' + lead.navLord + ': work for and with others (Phaladeepika V)'); }
+    // The owner's decision C (2026-12-12; audits/WORK_RULE_RESEARCH.md): all three navamsa lords count (Bhattotpala on
+    // Brihat Jataka X.1); the strongest leads (Phaladeepika V.1; Raman, How to Judge II ch. XIV); lords of equal strength
+    // give a blend (Raman). Strength is sign dignity, as before.
+    var KIND = function (n) { return n === 'Sun' || n === 'Jupiter' ? 'g' : n === 'Mercury' || n === 'Venus' ? 'b' : 's'; };
+    var WHAT = { g: function (n) { return n === 'Sun' ? 'service under a ruler' : 'royal favour'; }, b: function () { return 'trade, writing or the arts'; }, s: function () { return 'work for and with others'; } };
+    var tied = tl.filter(function (l) { return l.strength === lead.strength; }), kinds = uniq(tied.map(function (l) { return KIND(l.navLord); }));
+    var blend = kinds.length > 1;
+    (blend ? tied : [lead]).forEach(function (l) {
+      var kd = KIND(l.navLord); if (kd === 'g') g += 2; else if (kd === 'b') b += 2; else s += 2;
+      pw.push((blend ? 'the 10th lord ' : 'the strongest 10th lord, ') + l.lord + ' (from ' + l.from + '), is in a ' + C.SIGNS[l.nav] + ' navamsa ruled by ' + l.navLord + ': ' + WHAT[kd](l.navLord) + ' (Phaladeepika V)');
+    });
+    if (blend) pw.push('these 10th lords are of equal strength, so their influences blend and more than one line of work may show (Raman)');
     var tenth = k.known ? k.inH(10) : k.inH(10, k.sign.Moon);
     if (has(tenth, 'Sun')) { g++; pw.push('the Sun in the 10th (government and authority)'); }
     if (k.known && (k.houseOf(k.lord(7)) === 10 || k.houseOf(k.lord(10)) === 7)) { b++; pw.push('the 7th and 10th lords are linked (partnership and trade)'); }
@@ -165,7 +174,24 @@
     var top = Object.keys(cnt).sort(function (a, b) { return cnt[b] - cnt[a]; }), lead2 = cnt[top[0]] > cnt[top[1]] ? top[0] : 'mixed';
     var LBL = { government: 'Government service', private: 'A salaried job in the private sector', business: 'Your own business or independent work', mixed: 'Mixed: the traditions point different ways' };
     votes.forEach(function (v) { v.v = 0; v.text = LBL[v.kind] + ': ' + v.text; });
-    return { votes: votes, kind: lead2, label: LBL[lead2], counts: cnt, lead: lead, lords: tl };
+    // Brihat Jataka X.1, first half: planets in the 10th from the Lagna or the Moon give income through the father,
+    // the mother, an opponent, a friend, a brother, the wife or a servant, by the planet (Sun to Saturn). Worded for
+    // everyone: 'a sibling' and 'the spouse'.
+    var SRC = { Sun: 'the father', Moon: 'the mother', Mars: 'an opponent or rival', Mercury: 'a friend', Jupiter: 'a sibling', Venus: 'the spouse', Saturn: 'people who work for you' };
+    var sources = [];
+    [['the Lagna', k.known ? k.lagna : null], ['the Moon', k.sign.Moon]].forEach(function (r) {
+      if (r[1] === null) return;
+      C.GRAHAS.slice(0, 7).forEach(function (p) { if (k.sign[p] === mod(r[1] + 9, 12)) sources.push({ planet: p, from: r[0], through: SRC[p] }); });
+    });
+    // Garga, quoted by Bhattotpala: each of these gives in its own dasha. The years of each planet's Vimshottari maha dasha.
+    var yr = function (ms) { return new Date(ms).getUTCFullYear(); }, md = ((k.ch.dasha || {}).periods || []);
+    // Clipped to working ages, 16 to 75 (the engine's usual limit for timing; no life span is implied).
+    var Y = 365.25 * 864e5, a0 = k.ch.utcMs + 16 * Y, a1 = k.ch.utcMs + 75 * Y;
+    var whenOf = function (p) { var d = md.filter(function (x) { return x.lord === p; })[0]; if (!d) return null; var f = Math.max(d.start, a0), t = Math.min(d.end, a1); return f < t ? { from: yr(f), to: yr(t) } : null; };
+    var timing = uniq(sources.map(function (x) { return x.planet; }).concat(tl.map(function (l) { return l.navLord; })))
+      .map(function (p) { return { planet: p, dasha: whenOf(p) }; }).filter(function (x) { return x.dasha; })
+      .sort(function (a, b2) { return a.dasha.from - b2.dasha.from; });
+    return { votes: votes, kind: lead2, label: LBL[lead2], counts: cnt, lead: lead, lords: tl, blend: blend, sources: sources, timing: timing };
   }
   var FIELDS = [
     ['Government, administration and public service', /government|administration|ruler|authority|politic|audit|official/],
@@ -183,7 +209,7 @@
   function fields(k, wk) {
     var W = k.R.life2.work, score = {}, why = {};
     function add(text, w, src) { FIELDS.forEach(function (f) { if (f[1].test(text)) { score[f[0]] = (score[f[0]] || 0) + w; (why[f[0]] = why[f[0]] || []).push(src); } }); }
-    wk.lords.forEach(function (l, i) { var e = W.by[l.navLord]; if (e) add(e.text + ' ' + e.modern, i === 0 ? 3 : 1, (i === 0 ? 'Phaladeepika V (strongest 10th lord, ' : 'Phaladeepika V (10th lord from ' + l.from + ', ') + l.navLord + ' navamsa)'); });
+    wk.lords.forEach(function (l) { var e = W.by[l.navLord], top = l.strength === wk.lead.strength; if (e) add(e.text + ' ' + e.modern, top ? 3 : 1, (top ? (wk.blend ? 'Phaladeepika V and Raman (a 10th lord of equal top strength, from ' : 'Phaladeepika V (strongest 10th lord, from ') + l.from + ', ' : 'Brihat Jataka X.1 with Bhattotpala (10th lord from ' + l.from + ', ') + l.navLord + ' navamsa)'); });
     if (k.nd) {
       var N = k.R.nadi, sat = k.ndApi.karaka(k.nd, 'Saturn');
       if (N.saturn_in_sign[C.SIGNS[k.sign.Saturn]]) add(N.saturn_in_sign[C.SIGNS[k.sign.Saturn]], 1, 'Nadi summary, IJCRME 2022 (Saturn in ' + C.SIGNS[k.sign.Saturn] + ')');

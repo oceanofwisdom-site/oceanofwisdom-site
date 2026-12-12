@@ -409,5 +409,11 @@
     "value": "kp_with_kalaprakasika_22nd",
     "rule": "The Dina porutham keeps KP Reader IV's table, with two additions: the 2nd star (sampat) is good, and the 22nd counted from either partner is avoided (vadha-vainasika; Kalaprakasika XIII and KP Reader IV pp. 24-25, after Kasyapa). The 22nd is the vadha (7th) star counted from the other side, which Muhurta Chintamani's two-way Tara count already marks down, so the Dina and Tara rows now agree.",
     "research": "audits/DINA_22ND_RESEARCH.md"
+  },
+  "work_rule": {
+    "decided": "owner, 2026-12-12",
+    "value": "C",
+    "rule": "Raman's synthesis with Garga's timing: all three navamsa lords of the 10th lords from the Lagna, the Moon and the Sun count (Bhattotpala on Brihat Jataka X.1); the strongest leads (Phaladeepika V.1; B.V. Raman, How to Judge a Horoscope II ch. XIV); lords of equal strength give a blend (Raman); planets in the 10th from the Lagna or the Moon are sources of income (Brihat Jataka X.1, worded for everyone); each comes forward in its own dasha (Garga, quoted by Bhattotpala), shown for working ages 16-75.",
+    "research": "audits/WORK_RULE_RESEARCH.md"
   }
 }

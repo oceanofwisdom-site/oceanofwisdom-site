@@ -74,6 +74,16 @@ see operator errors, so Phase 3 checks the logic of every condition, not only it
 
 - `yoga/gajakesari_basic` (all three, owner 2026-12-10), `nadi/friendship_tiers` (owner's two tiers), `calc/bombay_time` (owner's research): DISPUTED -> VERIFIED as owner decisions; the other views stay switches.
 
+## 1k. The work rule settled (owner decision C, 2026-12-12)
+
+- Brihat Jataka X.1 in Sanskrit with Bhattotpala's commentary (Sitaram Jha's edition, pp. 237-238): Bhattotpala rejects
+  'the strongest only', because the verse names no strength and people earn in many ways, and quotes Garga: each source
+  gives in its own dasha. Phaladeepika V.1 writes 'whichever is strongest' into its verse; B.V. Raman (How to Judge a
+  Horoscope II ch. XIV) lets the strongest lead and blends lords of equal strength. The engine now reads all three lords
+  with the strongest leading, blends equal ones, lists planets in the 10th as sources of income and gives each its dasha
+  years (audits/WORK_RULE_RESEARCH.md). Row `life2/work` DISPUTED -> VERIFIED. The one DISPUTED row left is the
+  south Indian rasi kuta variant, which the engine does not use.
+
 ## 1j. Jaimini co-lords settled (owner decision A, 2026-12-11)
 
 - BPHS 46.157: Mars and Ketu both lord Scorpio, Saturn and Rahu Aquarius; 46.158-166 give the years; Raman (Studies in Jaimini Astrology 81-86) and Murthy agree. Row `jaimini/co_lords` DISPUTED -> VERIFIED. Murthy's 'Atmakaraka lord is stronger' is checked after the own-sign rules (left as is).
@@ -252,15 +262,15 @@ questions beyond the translators' own notes are not assessed.
 
 | Status | Compiled rules (reading.json) | Rules in the code | Total |
 |---|---|---|---|
-| VERIFIED | 721 | 49 | 770 |
-| DISPUTED | 2 | 0 | 2 |
+| VERIFIED | 722 | 49 | 771 |
+| DISPUTED | 1 | 0 | 1 |
 | UNVERIFIED | 0 | 1 | 1 |
 | UNSOURCED | 19 | 20 | 39 |
 | **all** | **742** | **70** | **812** |
 
 Of the VERIFIED compiled rules, 572 rested on the check made when the library was built (conditions read against the local text).
 Phase 3 (completed 2026-12-11) laid each beside its source passage: 534 confirmed, 38 fixed, none demoted (audits/PHASE3_RESHOW.md,
-audits/phase3_results.csv). The rest were re-checked in audits 1-4. The work rule stays DISPUTED for the owner. The house-lord entry 8-8 is intentionally empty: every effect in BPHS 24's verse is one the engine never
+audits/phase3_results.csv). The rest were re-checked in audits 1-4. The work rule was settled by the owner on 2026-12-12 (section 1k). The house-lord entry 8-8 is intentionally empty: every effect in BPHS 24's verse is one the engine never
 predicts (death, loss) or a character verdict.
 
 ### DISPUTED: the sources or editions conflict (the engine's choice in the note)

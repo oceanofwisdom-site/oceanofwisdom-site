@@ -94,3 +94,15 @@ A search found no peer-reviewed study of this rule. The evidence is the commenta
   - Add Garga's rule: each source comes forward in its own dasha.
 
   This uses every authority for what it is, and claims nothing more.
+
+## 9. The owner's decision (2026-12-12): C
+
+Done in prophecy/js/lifeq2.js (work, fields) and shown on the work card (prophecy/js/app.js); tested in
+prophecy/tests/lifeq2_test.js.
+
+- All three 10th lords are read. The strongest leads the kind of work.
+- Lords of equal strength give a blend, credited to Raman. This happens in 5 of the 46 test charts.
+- In the fields list the others are credited to Brihat Jataka X.1 with Bhattotpala.
+- Planets in the 10th from the Lagna or the Moon are listed as sources of income. They are worded for everyone: a
+  sibling, the spouse, people who work for you.
+- Each source and each navamsa lord is shown with its own maha dasha years, after Garga, for working ages 16-75.
