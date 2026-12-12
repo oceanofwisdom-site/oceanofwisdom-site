@@ -290,7 +290,9 @@
       marriage: age >= 16 || o.status === 'married' ? marriage(ctx, o.R, o.rd, o.level, o.status, now) : null,
       wealth: wealth(ctx, o.rd, o.level),
       learning: learning(ctx, o.rd),
-      children: age >= 16 && age < 50 ? windows(ctx, 'child', now) : null,
+      // A visitor who says they have children is not shown years for children (owner, 2026-12-12); no rule changes.
+      children: age >= 16 && age < 50 && !(o.past && o.past.kids === 'yes') ? windows(ctx, 'child', now) : null,
+      haveChildren: !!(o.past && o.past.kids === 'yes'),
       growth: windows(ctx, 'career', now),
       turning: turningPoint(ctx, o.ndEvents, now)
     };

@@ -59,11 +59,25 @@
     return { name: $('f-name').value.trim(), date: date, time: time, acc: acc, place: place,
       gender: (document.querySelector('input[name="gender"]:checked') || {}).value,
       status: (document.querySelector('input[name="status"]:checked') || {}).value || 'unsaid',
+      kids: radioVal('kids'), ownhome: radioVal('ownhome'), workfield: $('f-workfield').value || 'unsaid', livabroad: radioVal('livabroad'),
       level: (document.querySelector('input[name="level"]:checked') || {}).value,
       remedies: $('f-remedies').checked, understand: $('f-understand').checked, adult: $('f-adult').checked,
       candidOk: $('f-candid-ok').checked, explicitOk: $('f-explicit-ok').checked,
       clock: clockAsked(place, date) ? $('f-clock').value : 'auto',
       ghatikas: $('f-ghati').value === '' ? null : +$('f-ghati').value, palas: +$('f-pala').value || 0 };
+  }
+  function radioVal(name) { return (document.querySelector('input[name="' + name + '"]:checked') || {}).value || 'unsaid'; }
+  /* What has already happened (owner, 2026-12-12; audits/PAST_EVENTS_QUESTIONS_PLAN.md): four optional answers that only
+     leave out a "when" the visitor has already lived, or add a note beside the texts' verdict. They never change a rule,
+     a vote or a verdict, they are asked of adults only, and they stay on this device. */
+  function past(v) {
+    if (minor(v.date)) return { kids: 'unsaid', ownhome: 'unsaid', workfield: 'unsaid', livabroad: 'unsaid' };
+    return { kids: v.kids || 'unsaid', ownhome: v.ownhome || 'unsaid', workfield: v.workfield || 'unsaid', livabroad: v.livabroad || 'unsaid' };
+  }
+  function pastPanel() { var b = $('pe-past'); if (b) b.hidden = minor($('f-date').value); }
+  function fillWorkFields() {
+    var sel = $('f-workfield'); if (!sel || !window.OOWLife2 || sel.options.length > 2) return;
+    window.OOWLife2.FIELDS.forEach(function (f) { var o = document.createElement('option'); o.value = f; o.textContent = f; sel.appendChild(o); });
   }
   /* Old Indian clocks (calc.js birthOffsetMinutes) and ghatikas after sunrise: asked for South Asian births only. */
   var SOUTH_ASIA = ['Asia/Kolkata', 'Asia/Calcutta', 'Asia/Karachi', 'Asia/Dhaka', 'Asia/Colombo', 'Asia/Kathmandu'];
@@ -103,7 +117,7 @@
   }
   function levelPanels() {
     var lv = (document.querySelector('input[name="level"]:checked') || {}).value, kid = minor($('f-date').value);
-    $('pe-pg').hidden = !kid;
+    $('pe-pg').hidden = !kid; pastPanel();
     document.querySelectorAll('input[name="level"]').forEach(function (r) {
       var off = kid && r.value !== 'reserved'; r.disabled = off; r.closest('label').classList.toggle('pe-off', off);
       if (off && r.checked) { r.checked = false; document.querySelector('input[name="level"][value="reserved"]').checked = true; lv = 'reserved'; }
@@ -151,7 +165,10 @@
     var rows = [['Name', v.name || '(not given)'], ['Date of birth', fmtDate(v.date)], ['Time of birth', v.acc === 'unknown' ? 'Not known' : (v.clock === 'ghati' ? ghatiTxt(v) : v.time) + ', ' + acc],
       ['Place', v.place.manual ? coords(v.place.lat, v.place.lon) : placeLabel(v.place)], ['Time zone', v.place.tz],
       clockAsked(v.place, v.date) ? ['Clock', CLOCK_TXT[v.clock] || CLOCK_TXT.auto] : null,
-      ['Gender', { female: 'Female', male: 'Male', other: 'Not used' }[v.gender]], ['Married', { single: 'Not yet', married: 'Yes', unsaid: 'Not said' }[v.status]], ['Level', LEVEL[v.level]], ['Remedies', v.remedies ? 'Shown' : 'Not shown']];
+      ['Gender', { female: 'Female', male: 'Male', other: 'Not used' }[v.gender]], ['Married', { single: 'Not yet', married: 'Yes', unsaid: 'Not said' }[v.status]],
+      ['Children', { yes: 'Yes', no: 'Not yet', unsaid: 'Not said' }[past(v).kids]], ['Own home', { yes: 'Yes', no: 'Not yet', unsaid: 'Not said' }[past(v).ownhome]],
+      ['Work now', { unsaid: 'Not said', none: 'Not working now' }[past(v).workfield] || past(v).workfield], ['Living abroad', { yes: 'Yes', no: 'No', unsaid: 'Not said' }[past(v).livabroad]],
+      ['Level', LEVEL[v.level]], ['Remedies', v.remedies ? 'Shown' : 'Not shown']];
     dl.innerHTML = '';
     rows.filter(Boolean).forEach(function (r) { var d = document.createElement('div'); d.innerHTML = '<dt></dt><dd></dd>'; d.firstChild.textContent = r[0]; d.lastChild.textContent = r[1]; dl.appendChild(d); });
   }
@@ -594,8 +611,8 @@
       paintNadi(state.nd, state.ndEvents, v);
       paintDisagree({ chart: state.chart, input: res.input, R: R, rd: rd, jm: state.jm, nd: state.nd, gender: v.gender, lagnaStable: res.lagnaStable, level: v.level, now: Date.now() });
       try { state.coming = window.OOWComing.all({ chart: state.chart, R: R, level: v.level, now: Date.now(), kp: kp, KP: window.OOWKP, jm: state.jm, Jm: window.OOWJaimini, ndEvents: state.ndEvents }); paintComing(state.coming, v); } catch (e) { $('pe-coming').innerHTML = ''; $('pe-coming').appendChild(empty('The coming months could not be worked out for this chart.')); }
-      try { state.life = window.OOWLife.all({ chart: state.chart, kp: kp, jm: state.jm, nd: state.nd, ndApi: window.OOWNadi, d9Stable: d9Fixed(), ndEvents: state.ndEvents, gender: v.gender, R: R, rd: rd, level: v.level, status: v.status, now: Date.now() });
-        try { state.life.second = window.OOWLife2 ? window.OOWLife2.all({ chart: state.chart, kp: kp, jm: state.jm, nd: state.nd, ndApi: window.OOWNadi, d9Stable: d9Fixed(), R: R, rd: rd, level: v.level, gender: v.gender, remedies: !!v.remedies, now: Date.now() }) : null; } catch (e2) { state.life.second = null; }
+      try { state.life = window.OOWLife.all({ chart: state.chart, kp: kp, jm: state.jm, nd: state.nd, ndApi: window.OOWNadi, d9Stable: d9Fixed(), ndEvents: state.ndEvents, gender: v.gender, R: R, rd: rd, level: v.level, status: v.status, past: past(v), now: Date.now() });
+        try { state.life.second = window.OOWLife2 ? window.OOWLife2.all({ chart: state.chart, kp: kp, jm: state.jm, nd: state.nd, ndApi: window.OOWNadi, d9Stable: d9Fixed(), R: R, rd: rd, level: v.level, gender: v.gender, remedies: !!v.remedies, past: past(v), now: Date.now() }) : null; } catch (e2) { state.life.second = null; }
         paintLife(state.life, v); askReset(); try { vargaCardLines(); } catch (e2) { /* a divisional-chart line must never break the life questions */ } } catch (e) { $('pe-lq').innerHTML = ''; $('pe-lq').appendChild(empty('The life questions could not be worked out for this chart.')); }
       $('pe-rd-loading').hidden = true; $('pe-rd-body').hidden = false;
     }).catch(function () { $('pe-rd-loading').textContent = 'The reading could not be loaded. Please check your connection and try again.'; });
@@ -886,6 +903,7 @@
     }
     if (has(/educat|study|studies|degree|phd|graduat|exam|learning|पढ़|शिक्षा|പഠന|വിദ്യാഭ്യാസ|படிப்ப|கல்வி/)) return { text: 'The traditions together give: ' + L.learning.label + (L.learning.gloss ? ' (' + L.learning.gloss + ')' : '') + '. The texts speak of degrees of learning, not of particular degrees; the modern level is only a gloss.', links: link('Learning, in your reading', '#lq-learning') };
     if (has(/child|children|baby|son|daughter|बच्च|संतान|കുട്ടി|குழந்தை/)) {
+      if (L.haveChildren) return { text: 'You said you have children, so the engine does not show years for children. The sex of a child is never predicted.', links: link('Children, in your reading', '#lq-children') };
       var C2 = L.children; if (!C2) return { text: 'Children are shown between the ages of 16 and 50.', links: [] };
       return { text: C2.best.length ? 'The years the texts favour for children: ' + C2.best.map(years).join(', ') + ' (ages). These are years the texts favour, not a deadline or a promise; the sex of a child is never predicted.' + caveat() : 'No years ahead in which two traditions agree for children.', links: link('Children, in your reading', '#lq-children') };
     }
@@ -893,7 +911,7 @@
     var S2 = L && L.second;
     if (S2 && has(/\b(house|home|flat|apartment|property|land|plot|build|construct)\b|घर|मकान|വീട്|வீடு/)) {
       var Hm = S2.home, hb = Hm.timing && Hm.timing.best.length ? Hm.timing.best.slice().sort(function (a, c) { return c.max - a.max; })[0] : null;
-      return { text: Hm.label + ' (' + Hm.count + ').' + ' Where: ' + Hm.whereLabel + '.' + (hb ? ' The strongest window is around age ' + years(hb) + '.' + caveat() : ''), links: link('Your own home, in your reading', '#lq-home') };
+      return { text: Hm.label + ' (' + Hm.count + ').' + ' Where: ' + Hm.whereLabel + '.' + (Hm.owned ? ' You said you own your home, so no window for buying one is shown.' : '') + (hb ? ' The strongest window is around age ' + years(hb) + '.' + caveat() : ''), links: link('Your own home, in your reading', '#lq-home') };
     }
     if (S2 && has(/government|govt|sarkari|private (job|sector)|own business|business or|salaried|profession|which (job|field|career|line)|suit(s|ed)? me|field/)) {
       var F2 = S2.fields;
@@ -979,7 +997,7 @@
      as a card. Eight questions per reading; then the visitor can download the answers. Nothing leaves the device. */
   var EXAMPLES = ['When will I buy a house?', 'Will I get a government job?', 'Should I start my own business?', 'When will I get a promotion?',
     'Will I settle abroad?', 'Will I win my court case?', 'Which career suits me best?', 'What is my karmic debt?'];
-  function askCtx() { return { chart: state.chart, kp: state.kp, jm: state.jm, nd: state.nd, ndApi: window.OOWNadi, d9Stable: d9Fixed(), R: RULES, rd: state.reading, level: state.input.level, gender: state.input.gender, life: state.life, now: Date.now() }; }
+  function askCtx() { return { chart: state.chart, kp: state.kp, jm: state.jm, nd: state.nd, ndApi: window.OOWNadi, d9Stable: d9Fixed(), R: RULES, rd: state.reading, level: state.input.level, gender: state.input.gender, life: state.life, past: past(state.input), now: Date.now() }; }
   function askReset() {
     state.asked = [];
     var l = $('pe-ask-list'); if (!l) return;
@@ -1154,9 +1172,10 @@
     box.appendChild(ce); tiles.push(['Learning', E.label, 'lq-learning']);
     // Children
     var cc = card('', 'Children', 'Years the texts favour'); cc.id = 'lq-children';
-    if (!L.children) cc.appendChild(h('p', null, 'Shown between the ages of 16 and 50.'));
+    if (L.haveChildren) cc.appendChild(h('p', 'pe-rd-note', 'You said you have children, so the years the texts favour for children are not shown. The texts never decide a child\'s sex, and neither do we.'));
+    else if (!L.children) cc.appendChild(h('p', null, 'Shown between the ages of 16 and 50.'));
     else { cc.appendChild(h('p', 'pe-rd-note', 'These are the years the texts favour for children, not a deadline or a promise. The texts never decide a child\'s sex, and neither do we.')); cc.appendChild(ruler(L.children, birth)); }
-    box.appendChild(cc); tiles.push(['Children', L.children && L.children.best.length ? 'years favoured from age ' + Math.floor(L.children.best[0].ageFrom) : 'years favoured', 'lq-children']);
+    box.appendChild(cc); tiles.push(['Children', L.haveChildren ? 'you said you have children' : L.children && L.children.best.length ? 'years favoured from age ' + Math.floor(L.children.best[0].ageFrom) : 'years favoured', 'lq-children']);
     // Growth
     var cg = card('', 'Growth in work and income', 'Windows of rise'); cg.id = 'lq-growth';
     cg.appendChild(ruler(L.growth, birth));
@@ -1295,6 +1314,7 @@
     ch.appendChild(h('p', null, 'Where: ' + H.whereLabel + '.'));
     if (H.place.length) ch.appendChild(list(H.place));
     if (H.timing) { ch.appendChild(h('p', null, 'When: the windows where the traditions agree')); ch.appendChild(ruler(H.timing, birth)); }
+    else if (H.owned) ch.appendChild(h('p', 'pe-rd-note', 'You said you own your home, so no "when" is shown for buying one; the lines above are what the texts see for your home.'));
     ch.appendChild(why(['Promise: the 4th house and its lord (BPHS 15.3–4; Phaladeepika XVI.13–14), the 4th cusp sub-lord with KP\'s houses for owning a building (4, 11, 12: Reader III), argala on the 4th (Jaimini, BPHS 31) and Mars, the karaka of land (Nadi). Where: Phaladeepika XVI.3 and V.9, and KP\'s houses of distance (3, 9, 12). Timing uses the same four rules as marriage, with the 4th house, Mars and the Matrikaraka. ' + TESTED], 'BPHS 15; Phaladeepika V, XVI; KP Reader III; BPHS 31; Bhrigu Nandi Nadi', '/jyotish/houses.html'));
     box.appendChild(ch);
     var hb = H.timing && H.timing.best.length ? H.timing.best[0] : null;
@@ -1308,6 +1328,12 @@
     if (Wk.timing && Wk.timing.length) cw.appendChild(h('p', 'pe-rd-note', 'Each of these comes forward in its own dasha (Garga, quoted by Bhattotpala): ' + Wk.timing.map(function (x) { return x.planet + ' ' + x.dasha.from + '–' + x.dasha.to; }).join('; ') + '.'));
     cw.appendChild(h('p', null, 'The fields that suit you best'));
     var fl = h('ol', 'pe-fields'); F.list.forEach(function (f) { var li = h('li'); li.appendChild(h('b', null, f.field)); li.appendChild(h('span', null, ' · from ' + f.why.join('; '))); fl.appendChild(li); }); cw.appendChild(fl);
+    var yf = past(v).workfield;
+    if (yf === 'none') cw.appendChild(h('p', 'pe-rd-note', 'You said you are not working now. The fields above are what the texts point to; nothing here says when work will come.'));
+    else if (yf !== 'unsaid') {
+      var at = F.list.map(function (f) { return f.field; }).indexOf(yf);
+      cw.appendChild(h('p', 'pe-rd-note', at >= 0 ? 'You said you work in ' + yf + '. It is number ' + (at + 1) + ' of the fields the texts point to for your chart, from ' + F.list[at].why.join('; ') + '.' : 'You said you work in ' + yf + '. It is not among the fields the texts point to for your chart. Many people do well outside them; this is what the texts say, not advice to change.'));
+    }
     cw.appendChild(h('p', 'pe-rd-note', 'What the text says for your chart (' + F.navLord + ' navamsa): ' + F.classical + '. In today\'s terms: ' + F.modern + '.'));
     var tW = cardWhen(cw, 'job', 'periods for a career step (a new job or a rise), where the traditions agree', birth);
     cw.appendChild(why(['Work type: the navamsa lords of the 10th lords from the Lagna, Moon and Sun; all three count (Bhattotpala on Brihat Jataka X.1), the strongest leads (Phaladeepika V; B.V. Raman, How to Judge a Horoscope II), and lords of equal strength blend (Raman); planets in the 10th as sources of income (Brihat Jataka X.1), each coming forward in its own dasha (Garga, quoted by Bhattotpala); the Sun in the 10th and the 6th–10th and 7th–10th links (Phaladeepika V); the 10th cusp sub-lord with service houses 2, 6, 10 and business houses 2, 7, 10 (KP Reader III); and what joins Saturn, the karaka of work (Nadi). Fields: the same navamsa lords (Phaladeepika V, Brihat Jataka X), Saturn\'s sign and companions (Nadi), the 2nd cusp sub-lord (KP Reader III) and the Amatyakaraka (Jaimini). The modern field names are the rule library\'s own equivalents; the grouping into fields is an engine choice. ' + TESTED], F.source + '; KP Reader III; Bhrigu Nandi Nadi', '/jyotish/houses.html'));
@@ -1343,6 +1369,9 @@
     // Living abroad
     var Ab = S.abroad, ca = card(BADGE[Ab.verdict] || '', 'Living or working abroad', Ab.count); ca.id = 'lq-abroad';
     ca.appendChild(h('p', null, Ab.label + '.')); ca.appendChild(voteRows(Ab.votes));
+    var la = past(v).livabroad, abroadLean = Ab.verdict === 'promised' || Ab.verdict === 'promised-delay';
+    if (la === 'yes') ca.appendChild(h('p', 'pe-rd-note', 'You said you live abroad now. ' + (Ab.verdict === 'unknown' ? 'The texts give no clear verdict for your chart.' : abroadLean ? 'The texts\' verdict for your chart agrees.' : 'The texts\' verdict for your chart is "' + Ab.label + '", so here your life and the texts differ. The verdict is shown as the texts give it.')));
+    if (la === 'no' && abroadLean) ca.appendChild(h('p', 'pe-rd-note', 'You said you do not live abroad now. The texts\' verdict is about life as a whole, so it may still lie ahead, or it may not happen: the texts are not proven.'));
     var tA = cardWhen(ca, 'abroad', 'periods for travel or a move abroad', birth);
     ca.appendChild(why(['The 12th house and its lord with malefics: distant lands; with benefics: travel at home (BPHS 23.11–12); Rahu, the karaka of foreign things; KP\'s overseas houses 3, 9, 12 (Reader VI); Rahu with the Moon or Saturn (Nadi). ' + TESTED], 'BPHS 23; KP Reader VI; Bhrigu Nandi Nadi', '/jyotish/houses.html'));
     box.appendChild(ca); tiles.push(['Abroad', Ab.label.split(':')[0] + firstAge(tA), 'lq-abroad']);
@@ -1586,12 +1615,14 @@
   }
 
   /* ---------- Saved on this phone, locked with the visitor's passcode (prophecy/js/vault.js) ---------- */
-  var SAVE_FIELDS = ['name', 'date', 'time', 'acc', 'place', 'gender', 'status', 'level', 'remedies', 'understand', 'adult', 'candidOk', 'explicitOk', 'clock', 'ghatikas', 'palas'];
+  var SAVE_FIELDS = ['name', 'date', 'time', 'acc', 'place', 'gender', 'status', 'level', 'remedies', 'understand', 'adult', 'candidOk', 'explicitOk', 'clock', 'ghatikas', 'palas', 'kids', 'ownhome', 'workfield', 'livabroad'];
   function pick(v) { var o = {}; SAVE_FIELDS.forEach(function (k) { o[k] = v[k]; }); return o; }
   function setRadio(name, val) { var r = document.querySelector('input[name="' + name + '"][value="' + val + '"]'); if (r) { r.checked = true; r.dispatchEvent(new Event('change')); } }
   function fillForm(v) {
     $('f-name').value = v.name || ''; $('f-date').value = v.date; $('f-time').value = v.time;
     setRadio('acc', v.acc); setRadio('gender', v.gender); setRadio('status', v.status); setRadio('level', v.level);
+    setRadio('kids', v.kids || 'unsaid'); setRadio('ownhome', v.ownhome || 'unsaid'); setRadio('livabroad', v.livabroad || 'unsaid');
+    fillWorkFields(); $('f-workfield').value = v.workfield || 'unsaid'; if (!$('f-workfield').value) $('f-workfield').value = 'unsaid'; pastPanel();
     $('f-remedies').checked = !!v.remedies; $('f-understand').checked = !!v.understand; $('f-adult').checked = !!v.adult;
     $('f-candid-ok').checked = !!v.candidOk; $('f-explicit-ok').checked = !!v.explicitOk; levelPanels();
     $('f-clock').value = v.clock || 'auto'; $('f-ghati').value = v.ghatikas == null ? '' : v.ghatikas; $('f-pala').value = v.palas || 0;
@@ -1677,6 +1708,7 @@
     document.querySelectorAll('input[name="level"]').forEach(function (r) {
       r.addEventListener('change', levelPanels);
     });
+    fillWorkFields(); pastPanel(); $('f-date').addEventListener('change', pastPanel); $('f-date').addEventListener('input', pastPanel);
     $('pe-next').addEventListener('click', function () {
       var err = validate(state.step); if (err) return error(err);
       if (state.step < 3) return go(state.step + 1);
@@ -1709,6 +1741,10 @@
       acc: 'Be honest about how sure you are of the time. If the Lagna could change within that range, the reading says so, and rules that need it are left out rather than guessed.',
       gender: 'A few classical rules depend on gender. Choose "another identity, or prefer not to say" and those rules are simply left out.',
       status: 'If you are married, the reading speaks of married life instead of when you might marry.',
+      kids: 'If you have children, the reading leaves out the years for children. It never asks or predicts a child\'s sex.',
+      ownhome: 'If you own your home, the reading leaves out when you might buy one. What the texts see for your home stays.',
+      'f-workfield': 'Your field now is shown beside the fields the texts point to. It never moves a field up the list.',
+      livabroad: 'Your answer is shown beside the texts\' verdict on living abroad, and the page says so if they differ.',
       level: FAQ.levels,
       'f-remedies': 'Tick this only if you want the traditional remedies: prayer, conduct and charity as the texts prescribe them. They are never a promise.',
       'f-understand': 'This is the honest frame of the whole reading: what the classical texts say, not a proven forecast.'

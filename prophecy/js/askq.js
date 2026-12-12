@@ -223,8 +223,13 @@
       if (t.id === 'wealth' && L.wealth.gloss) out.extra = cap1(L.wealth.gloss) + '.';
       if (t.id === 'study' && L.learning.gloss) out.extra = cap1(L.learning.gloss) + '.';
       if (t.id === 'marriage' && L.marriage && L.marriage.kind[0]) out.extra = L.marriage.kind[0].text;
-      if (t.id === 'children' && !L.children) out.notes.push('Children are read between the ages of 16 and 50.');
+      if (t.id === 'children' && !L.children && !L.haveChildren) out.notes.push('Children are read between the ages of 16 and 50.');
     }
+    // What has already happened (owner, 2026-12-12): only a "when" the visitor has lived is left out, or a note added.
+    var P = o.past || {};
+    if (t.id === 'children' && P.kids === 'yes') { out.timing = null; out.notes.push('You said you have children, so no years for children are shown.'); }
+    if (t.id === 'home' && P.ownhome === 'yes') { out.timing = null; out.notes.push('You said you own your home, so no window for buying one is shown.'); }
+    if (t.id === 'abroad' && P.livabroad === 'yes') out.notes.push('You said you live abroad now; the answer above is what the texts say for your chart.');
     if (!known) out.notes.push('Without a birth time the Lagna, the KP cusps and the Jaimini view are not known, so fewer traditions can answer.');
     return out;
   }

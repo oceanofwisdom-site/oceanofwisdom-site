@@ -1,6 +1,6 @@
 # Plan: questions about what has already happened
 
-Status: plan only. Nothing is built and nothing goes on the live site without the owner's yes.
+Status: built on the work branch on the owner's yes (12 December 2026); tested by prophecy/tests/past_test.js. Nothing goes on the live site without the owner's separate yes.
 Written 12 December 2026, on the owner's ask of the same day.
 
 ## What this can and cannot do

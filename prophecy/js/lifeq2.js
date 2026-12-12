@@ -410,7 +410,9 @@
     var k = new Kit(o), now = o.now || Date.now(), age = (now - o.chart.utcMs) / (365.25 * 864e5);
     var wk = work(k), ctx = new L1.Ctx(o.chart, o.kp, o.jm, o.gender); ctx.nd = o.nd; ctx.ndApi = o.ndApi; ctx.d9Stable = o.d9Stable === true;
     var hm = home(k);
-    hm.timing = age < 75 ? L1.windows(ctx, 'home', now) : null;
+    // A visitor who says they own their home is not shown when they might buy one (owner, 2026-12-12); the verdict stays.
+    hm.owned = !!(o.past && o.past.ownhome === 'yes');
+    hm.timing = age < 75 && !hm.owned ? L1.windows(ctx, 'home', now) : null;
     return { home: hm, work: wk, fields: fields(k, wk), fame: fame(k), power: power(k, wk), vehicles: vehicles(k), abroad: abroad(k), spiritual: spiritual(k), karma: karma(k, o.remedies) };
   }
   return { all: all, bjStrength: function (o) { return bjStrength(new Kit(o)); }, spiritual: function (o) { return spiritual(new Kit(o)); }, FIELDS: FIELDS.map(function (f) { return f[0]; }) };
