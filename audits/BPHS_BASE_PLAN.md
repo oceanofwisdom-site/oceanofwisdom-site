@@ -27,9 +27,16 @@ made over centuries. The engine follows Santhanam's numbering throughout and say
 | Group | Chapters | Count |
 |---|---|---|
 | Used in readings | 2, 3, 6-8, 12-18, 20-24, 26, 27, 29-34, 36, 37, 39-41, 46, 47, 50, 52-61, 66, 72, 75, 79, 81-84, 97 | 52 |
-| Stored, not used | 1, 4, 5, 11, 25, 28, 35, 38, 42, 45, 48, 49, 51, 62-65, 67-69, 71, 73, 74, 76-78, 80 | 27 |
+| Stored, not used | 1, 4, 5, 11, 25, 28, 35, 38, 42, 45, 48, 49, 51, 62-65, 67-69, 71, 73, 74, 76-78, 80, 86-96 | 38 |
 | Kept out by the owner's rule on death | 9, 10, 19, 43, 44, 70, 85 | 7 |
-| Not in the library | 86-96 | 11 |
+| Not in the library | none | 0 |
+
+Correction (12 December 2026): the first count listed 86-96 as missing. They were already stored,
+in parashara/remedies_bphs.json (circumstances, three Candid effects, gandanta definitions,
+remedies) and reference_only/curses_and_births_bphs.json (the deaths and the abandonments, shown
+only in "What the texts also say"). The first count missed them because they are cited as a range
+("85-96"). On re-reading chapters 85-96 in full, three notes were brought closer to the text:
+chapter 90's effect, chapter 88's rites, and the deity named in chapter 93.
 
 Divisional charts: BPHS chapter 6 gives sixteen, D-1 to D-60 (D-1, 2, 3, 4, 7, 9, 10, 12, 16, 20,
 24, 27, 30, 40, 45, 60). The engine already casts all sixteen (varga.js) and weighs them by
@@ -38,10 +45,10 @@ later practice and would not be added under this plan.
 
 ## The steps
 
-1. **The 11 missing chapters (86-96).** Read them and store each rule in our words with chapter and
-   verse. These closing chapters deal with births at difficult times and the rites the book gives
-   for them, so their remedies go only into the opt-in remedies section, and anything about death
-   goes only into "What the texts also say" at Explicit.
+1. **Chapters 85-96 (done 12 December 2026).** Re-read in full; they were already stored, and three
+   notes were corrected. Their three reportable effects (86 amavasya, 90 solar ingress, 91 eclipse)
+   and their rites are stored but not yet in the reading; that waits on the owner's yes, like
+   step 2. Anything about death stays only in "What the texts also say" at Explicit.
 2. **The 27 stored chapters.** For each, decide with a line of reasoning in this file:
    - it gives a reading for a chart (for example nabhasa yogas, planetary states, the finer dasha
      levels, the ashtakavarga reductions, Sudarshana chakra, women's charts): bring it into the
@@ -76,6 +83,6 @@ later practice and would not be added under this plan.
 ## Order and size
 
 Each step is its own commit on the work branch, with the owner's yes before anything goes live.
-Step 1 first, since it is the only part of the book the library has never read. The book is
+Step 1 is done; step 2 comes next. The book is
 read from the archive.org copy listed in prophecy/rules/SOURCES.md; if that copy cannot be
 opened from here, the owner will be asked for one.

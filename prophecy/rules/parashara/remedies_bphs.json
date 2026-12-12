@@ -66,9 +66,9 @@
     "reportable_effects": {
       "level": "candid",
       "rules": [
-        "86: birth on amavasya — financial struggle (the text: 'always poor').",
-        "90: birth at a solar ingress (named by weekday: Ghora, Dhvankshi, Mahodari, Manda, Mandakini, Mishra, Rakshasi) — early hardship that remedies turn round.",
-        "91: birth at an eclipse — ailments, distress, money trouble."
+        "86: birth on amavasya — financial struggle (the text: 'always poor') (86.1).",
+        "90: birth at a solar ingress (named by weekday: Ghora, Dhvankshi, Mahodari, Manda, Mandakini, Mishra, Rakshasi) — the text: poor and unhappy, turning to comfort and happiness when the rites are done (90.1–2).",
+        "91: birth at a solar or lunar eclipse — ailments, distress, money trouble (91.1; its danger-to-life clause is reference-only)."
       ]
     },
     "gandanta_definitions": {
@@ -78,8 +78,9 @@
       "lagna": "the last ½ ghati of Pisces, Cancer, Scorpio and the first ½ of Aries, Leo, Sagittarius",
       "abhukta_moola": "the last 6 ghatis of Jyeshtha and the first 8 of Moola, the most sensitive"
     },
-    "remedies": "Kalasha worship, homa to the nine planets, gifts of gold, cows, sesame and food, sprinkling the child and parents (86–96); for gandantas: a bullock, a cow, or gold, and the father sees the child after the rites (92); for abhukta-moola: worship of the star's deity (Nirriti for Moola, Indra for Jyeshtha) (93–94); one cow can replace elaborate rites (94.7–9).",
-    "reference_only": "The deaths of parents, siblings and in-laws attributed to these births (87, 89, 92, 93, 94.10–13), abandoning the child (93) or the mother (96), are kept in the reference-only library and never reported."
+    "remedies": "Kalasha worship, homa to the nine planets, gifts of gold, cows, sesame and food, sprinkling the child and parents (86–96); for Bhadra karana and the inauspicious yogas: worship of Vishnu on a good day chosen by an astrologer, a ghee lamp in a Shiva temple, abhisheka of Shiva, circling a peepal 108 times, homa with Vishnu's mantra and feeding Brahmins, done when the same yoga returns (88.1–5); for gandantas: a bullock (tithi), a cow with calf (nakshatra) or gold (lagna), and the father sees the child only after the rites (92.6–11); for abhukta-moola: worship of the Moola star's deity, named in this chapter as the Rakshasa, with Indra and water as attendant deities (93.1–20); for Jyeshtha gandanta: Indra as the chief deity, Agni and the Rakshasa as attendants (94.1–6); one cow can replace the elaborate rites (94.7–9).",
+    "reference_only": "The deaths of parents, siblings and in-laws attributed to these births (87, 89, 92, 93, 94.10–13), abandoning the child (93) or the mother (96), are kept in the reference-only library and never reported.",
+    "verified": "Re-read against the Santhanam text on 12 December 2026 (chapters 85–96 in full)."
   },
   "conclusion_97": {
     "source": "97.1–25",
