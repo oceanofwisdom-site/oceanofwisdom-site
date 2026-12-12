@@ -527,7 +527,7 @@
       for (var t = from; t <= end + step; t += step) {
         var lon = siderealAt(Math.min(t, end)), s = Math.floor(lon[pl] / 30);
         if (!seg || seg.sign !== s || t > end) {
-          if (seg) { seg.end = Math.min(t, end); seg.felt = feltSpan(seg.planet, seg, siderealAt); out.push(seg); }
+          if (seg) { seg.end = Math.min(t, end); seg.felt = feltSpan(seg.planet, seg, siderealAt); seg.stars = starPath(R, seg.planet, seg, siderealAt, natal, level); out.push(seg); }
           if (t > end) break;
           var hFrom = mod(s - moonSign, 12) + 1, good = has(R.gochara.good[pl], hFrom);
           // Obstruction (vedha) by the other slow planets during the stay; the fast ones pass in days
@@ -593,16 +593,36 @@
       grade = { n: n, pol: st.pol, text: st.pol === '-' && level === 'reserved' ? 'a time to go steadily' : st.text };
       mods.push((lifted ? 'and ' : 'it has ' + n + ' of 8 Ashtakavarga points here, and ') + (R.ashtakavarga.points_source || 'Phaladeepika XXIII.11') + ' reads ' + n + (n === 1 ? ' point' : ' points') + ' as ' + grade.text);
     }
-    // Phaladeepika XXVI.33-34, the hard transits, shown beside the transit at the Candid and Explicit levels; they do not
+    // Phaladeepika XXVI.33-34, the hard transits, shown beside the transit at the Explicit level only (owner, 2026-12-12); they do not
     // change its verdict. The danger to life both verses add is never stated (site rule). Ketu takes Rahu's place (XXVI.2).
     // Added on the owner's choice, 2026-12-12.
     var HD = R.gochara_fx.hard, hard = null, hp = pl === 'Ketu' ? 'Rahu' : pl;
-    if (HD && level !== 'reserved') {
+    if (HD && level === 'explicit') {
       if (has(HD.xxvi33.planets, hp) && has(HD.xxvi33.houses, hse)) hard = { source: 'Phaladeepika XXVI.33', text: HD.xxvi33.text };
       else if (HD.xxvi34.places[hp] === hse) hard = { source: 'Phaladeepika XXVI.34', text: HD.xxvi34.text };
       if (hard) mods.push(hard.source + ' names this among the hard transits: ' + hard.text + (out === 'good' || out === 'nothing' ? ' (shown as the verse gives it, beside the verdict)' : ''));
     }
     return { outcome: out, mods: mods, points: n, grade: grade, hard: hard, felt: FELT[pl] == null ? null : FELT[pl] };
+  }
+  /* XXVI.35-40 (owner's choice, 2026-12-12): the 27 stars counted from the birth star are laid on the limbs of a figure,
+     and the star a planet passes through gives a result. Shown beside the transit at the Explicit level only, as information; it does not change
+     the verdict. A row whose reading is danger to life is never stated. */
+  var NAK = 360 / 27;
+  function limbRow(R, pl, count) { var T = R.gochara_fx.limbs && R.gochara_fx.limbs[pl]; if (!T) return null; for (var i = 0; i < T.length; i++) if (count >= T[i].a && count <= T[i].b) return { i: i, r: T[i] }; return null; }
+  function limbText(r, level) { return r.never ? 'a time for care (the verse\'s own reading here is not given on this site)' : r.pol === '-' && level === 'reserved' ? 'a time to go steadily' : r.text; }
+  function starPath(R, pl, seg, siderealAt, natal, level) {
+    if (!natal || !R.gochara_fx.limbs || level !== 'explicit') return null;
+    var birth = natal.planets[1].nakshatra.index, step = pl === 'Moon' ? 2 * 3600e3 : 6 * 3600e3, out = [], cur = null;
+    if (seg.end - seg.start > 90 * 864e5) step = 864e5;
+    for (var t = seg.start; t <= seg.end; t += step) {
+      var tt = Math.min(t, seg.end), star = Math.floor(mod(siderealAt(tt)[pl], 360) / NAK), count = mod(star - birth, 27) + 1, lr = limbRow(R, pl, count);
+      if (!lr) continue;
+      if (cur && cur.row === lr.i) { cur.to = tt; if (cur.counts.indexOf(count) < 0) cur.counts.push(count); }
+      else { cur = { row: lr.i, from: tt, to: tt, counts: [count], limb: lr.r.limb, text: limbText(lr.r, level), pol: lr.r.never ? '-' : lr.r.pol }; out.push(cur); }
+      if (t >= seg.end) break;
+    }
+    out.forEach(function (x) { delete x.row; });
+    return out;
   }
   // XXVI.25: the part of a stay when the effect is felt (the decanate), as dates
   function feltSpan(pl, seg, siderealAt) {
@@ -630,7 +650,7 @@
       for (var t = from; ; t += step) {
         var last = t >= end, lon = siderealAt(Math.min(t, end)), s = Math.floor(lon[pl] / 30);
         if (!seg || seg.sign !== s || last) {
-          if (seg) { seg.end = Math.min(t, end); if (seg.end - seg.start >= 3600e3) { seg.felt = feltSpan(pl, seg, siderealAt); out.push(seg); } }
+          if (seg) { seg.end = Math.min(t, end); if (seg.end - seg.start >= 3600e3) { seg.felt = feltSpan(pl, seg, siderealAt); seg.stars = starPath(R, pl, seg, siderealAt, natal, level); out.push(seg); } }
           if (last) break;
           var hse = house(lon, pl), good = has(R.gochara.good[pl] || [], hse), bl = good ? blockedBy(pl, hse, lon) : [], fx = (R.gochara_fx.planets[pl] || {})[String(hse)];
           var gj = gochara(R, pl, hse, lon, natal, bl, level);
@@ -643,5 +663,5 @@
     return out;
   }
 
-  return { read: read, transits: transits, fastTransits: fastTransits, gochara: gochara, bav: bav, Ctx: Ctx, HOUSE_NAMES: HOUSE_NAMES };
+  return { read: read, transits: transits, fastTransits: fastTransits, gochara: gochara, bav: bav, starPath: starPath, limbRow: limbRow, Ctx: Ctx, HOUSE_NAMES: HOUSE_NAMES };
 });

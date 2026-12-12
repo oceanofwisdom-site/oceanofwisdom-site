@@ -432,12 +432,26 @@ def main():
     out['ashtakavarga'] = {'source': av['source'], 'places': av['favourable_places'], 'points_in_transit': av['phaladeepika']['points_in_transit']['rule'],
                            'scale': {k: {'text': v['text'], 'pol': v['polarity']} for k, v in av['phaladeepika']['points_in_transit']['scale'].items()},
                            'points_source': 'Phaladeepika ' + av['phaladeepika']['points_in_transit']['source']}
+    def limb_tables(nl):
+        t = {}
+        for key, rows in nl.items():
+            if not isinstance(rows, list): continue
+            parsed = []
+            for r in rows:
+                a, _, b = r['stars'].replace('\u2013', '-').partition('-')
+                parsed.append({'a': int(a), 'b': int(b or a), 'limb': r['limb'], 'text': r['effect'], 'pol': r['polarity'], 'never': 'not predicted' in r['effect']})
+            assert sum(x['b'] - x['a'] + 1 for x in parsed) == 27, key
+            for pl in key.split(', '): t[pl] = parsed
+        return t
     out['gochara_fx'] = {'source': gf['effects_by_house']['source'] if 'source' in gf['effects_by_house'] else gf['source'],
         'planets': {pl: {h: {'pol': x.get('polarity'), 'text': drop_verdicts(x['effect']), 'illness': [i for i in x.get('illness', []) if i != 'illness (not named)']}
                          for h, x in hs.items()} for pl, hs in gf['effects_by_house']['planets'].items()},
         'when': gf['when_in_the_sign']['rule'], 'when_source': 'Phaladeepika ' + gf['when_in_the_sign']['source'],
         'modifiers': [{'rule': m['rule'], 'source': 'Phaladeepika ' + m['source']} for m in gf['modifiers']],
         # XXVI.33-34, the hard transits, without the danger to life the verses add (owner's choice, 2026-12-12)
+        # XXVI.35-40, the stars from the birth star laid on the limbs (owner's choice, 2026-12-12); a row whose reading is
+        # danger to life is marked 'never' and its reading is not shown
+        'limbs': limb_tables(gf['nakshatra_limbs']),
         'hard': {'xxvi33': gf['serious_transits']['xxvi33'], 'xxvi34': gf['serious_transits']['xxvi34'], 'level': gf['serious_transits']['level']}}
 
     # The Match report: the matching tables as stored (Muhurta Chintamani, Raman, KP Reader IV), with the

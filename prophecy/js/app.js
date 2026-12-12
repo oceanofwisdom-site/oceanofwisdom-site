@@ -511,10 +511,14 @@
     var md = t.mods && t.mods.length ? ', ' + t.mods.join(', ') : '';
     var res = { good: 'on balance favourable', nothing: 'on balance it comes to nothing', bad: 'on balance difficult', worse: 'on balance difficult, and more so' }[t.outcome] || '';
     var felt = t.felt ? ' Felt mainly in ' + t.felt.part + ' of the sign' + (dates ? ' (' + dates(t.felt.from) + ' – ' + dates(t.felt.to) + ')' : '') + ' (Phaladeepika XXVI.25).' : '';
-    return base + bl + md + (res ? '; ' + res : '') + '.' + felt;
+    var ord = function (n) { return n + (n % 10 === 1 && n !== 11 ? 'st' : n % 10 === 2 && n !== 12 ? 'nd' : n % 10 === 3 && n !== 13 ? 'rd' : 'th'); };
+    var st = t.stars && t.stars.length ? ' Its star, counted from your birth star (Phaladeepika XXVI.35-40): ' + t.stars.map(function (x) {
+      var c = x.counts.length > 1 ? 'the ' + ord(x.counts[0]) + ' to ' + ord(x.counts[x.counts.length - 1]) : 'the ' + ord(x.counts[0]);
+      return c + (dates && t.stars.length > 1 ? ' (' + dates(x.from) + ' – ' + dates(x.to) + ')' : '') + ', on the ' + x.limb + ': ' + x.text; }).join('; ') + '.' : '';
+    return base + bl + md + (res ? '; ' + res : '') + '.' + felt + st;
   }
-  // Phaladeepika XXVI.33-34 (owner's choice, 2026-12-12): named in the Why? notes at the Candid and Explicit levels
-  function hardWhy(level) { return level === 'reserved' ? '' : ' Phaladeepika XXVI.33-34 single out some transits as hard: the Sun, Mars, Jupiter or Saturn in the 12th, 8th or 1st (a fall from position and loss of money), and the Moon in the 8th, Mars in the 7th, Rahu in the 9th, Venus in the 6th, Jupiter in the 3rd, the Sun in the 5th, Saturn in the 1st or Mercury in the 4th (loss of honour and money). They are named beside the transit and do not change its verdict; the danger to life the verses add is never stated on this site.'; }
+  // Phaladeepika XXVI.33-34 and 35-40 (owner's choice, 2026-12-12): named in the Why? notes at the Explicit level only
+  function hardWhy(level) { return level !== 'explicit' ? '' : ' Phaladeepika XXVI.33-34 single out some transits as hard: the Sun, Mars, Jupiter or Saturn in the 12th, 8th or 1st (a fall from position and loss of money), and the Moon in the 8th, Mars in the 7th, Rahu in the 9th, Venus in the 6th, Jupiter in the 3rd, the Sun in the 5th, Saturn in the 1st or Mercury in the 4th (loss of honour and money). They are named beside the transit and do not change its verdict; the danger to life the verses add is never stated on this site. Each transit also shows the star the planet passes, counted from your birth star, with the reading of XXVI.35-40 for it.'; }
   function dayMonth(ms) { return new Date(ms).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }); }
   function why(lines, source, link) {
     var d = h('details', 'pe-why'); d.appendChild(h('summary', null, 'Why?'));

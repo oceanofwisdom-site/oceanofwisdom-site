@@ -51,15 +51,26 @@ for (let i = 0; i < N; i++) {
     const st = R.ashtakavarga.scale[String(n)], want = st.pol === '-' && level === 'reserved' ? 'a time to go steadily' : st.text;
     bump('av_scale/' + n, t.points === n && t.mods.some(m => m.endsWith('reads ' + n + (n === 1 ? ' point' : ' points') + ' as ' + want)), 'grade for ' + n + ' points missing'); });
   // Phaladeepika XXVI.33-34 (owner's choice, 2026-12-12), read independently from the verses: shown at Candid and Explicit
-  // beside every transit they name, never at Reserved, and never with the danger to life
+  // beside every transit they name, only at Explicit, and never with the danger to life
   const H33 = ['Saturn', 'Sun', 'Mars', 'Jupiter'], H34 = { Moon: 8, Mars: 7, Rahu: 9, Venus: 6, Jupiter: 3, Sun: 5, Saturn: 1, Mercury: 4 };
   F2.concat(Rd.transits(R, Pl.Moon.sign, now, at, ch, level)).forEach(t => { const p = t.planet === 'Ketu' ? 'Rahu' : t.planet;
     const v = H33.includes(p) && [12, 8, 1].includes(t.house) ? 'XXVI.33: a fall from position and loss of money' : H34[p] === t.house ? 'XXVI.34: loss of honour and money' : null;
     const shown = t.mods.filter(m => / names this among the hard transits/.test(m));
     if (shown.some(m => /death|life|die|danger/i.test(m))) bump('hard_never_life', false, 'danger to life stated');
     if (!v) { if (shown.length) bump('hard_none/' + p + '-' + t.house, false, 'hard transit shown where no verse names one'); return; }
-    if (level === 'reserved') { bump('hard_reserved', !shown.length, 'shown at Reserved'); return; }
+    if (level !== 'explicit') { bump('hard_not_explicit', !shown.length, 'shown below Explicit'); return; }
     bump('hard/' + v.slice(0, 7) + '/' + p + '-' + t.house, shown.length === 1 && shown[0].replace(' names this among the hard transits:', ':').startsWith('Phaladeepika ' + v), 'hard transit missing or worded wrongly'); });
+  // Phaladeepika XXVI.35-40 (owner's choice, 2026-12-12), read independently: the star at the start of each stay, counted
+  // from the birth star, falls in the first row shown; only at Explicit; danger-to-life rows never stated
+  const LB = { Sun: [1, 5, 9, 13, 19, 23, 25, 27], Moon: [2, 6, 8, 10, 15, 18, 24, 27], Mars: [2, 8, 11, 15, 17, 21, 25, 27], Mercury: [3, 6, 12, 17, 19, 27], Saturn: [1, 5, 8, 11, 15, 20, 23, 25, 27] };
+  LB.Jupiter = LB.Venus = LB.Mercury; LB.Rahu = LB.Ketu = LB.Saturn;
+  const NEVER = { Sun: [7], Mars: [0], Saturn: [8] }; NEVER.Rahu = NEVER.Ketu = NEVER.Saturn;
+  F2.concat(Rd.transits(R, Pl.Moon.sign, now, at, ch, level)).forEach(t => {
+    if (level !== 'explicit') { bump('limbs_not_explicit', !t.stars, 'star path shown below Explicit'); return; }
+    const star = Math.floor((at(t.start)[t.planet] % 360 + 360) % 360 / (360 / 27)), count = ((star - Pl.Moon.nakshatra.index) % 27 + 27) % 27 + 1;
+    const row = LB[t.planet].findIndex(b => count <= b), never = (NEVER[t.planet] || []).includes(row), x = t.stars && t.stars[0];
+    if (t.stars && t.stars.some(y => /danger|death|die\b/i.test(y.text))) bump('limbs_never_life', false, 'danger to life stated');
+    bump('limbs/' + t.planet + '-' + row, !!x && x.counts[0] === count && (never ? /not given on this site/.test(x.text) : x.text === R.gochara_fx.limbs[t.planet][row].text), 'star ' + count + ' read wrongly: ' + JSON.stringify(x)); });
   // coming months: sub-sub-periods and slow transits
   if (i % 3 === 0) {
     const kp = KP.build(ch, input, R), jm = Jm.build(ch), W = Cm.all({ chart: ch, R, now, kp, KP, jm, Jm, ndEvents: Nd.transits(Nd.build(ch, R, 'male'), 100), level });
@@ -72,5 +83,5 @@ const ids = Object.keys(stat), bad = ids.filter(k => stat[k].shown < stat[k].hel
 let fails = 0; const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); if (!c) fails++; };
 bad.forEach(k => ok(false, k + ' shown ' + stat[k].shown + ' of ' + stat[k].held + ' times its condition held: ' + stat[k].miss.join('; ')));
 ok(!bad.length, N + ' births: every one of the ' + ids.length + ' rules that applied was shown, every time');
-['lagna/', 'moon/', 'moon_nak/', 'inHouse/', 'lords/', 'antar/', 'maha/', 'functional/', 'pratyantar/', 'gochara_fx/', 'av_scale/', 'hard/XXVI.33', 'hard/XXVI.34'].forEach(f => ok(ids.some(k => k.startsWith(f)), 'the check reached the ' + f.slice(0, -1) + ' rules'));
+['lagna/', 'moon/', 'moon_nak/', 'inHouse/', 'lords/', 'antar/', 'maha/', 'functional/', 'pratyantar/', 'gochara_fx/', 'av_scale/', 'hard/XXVI.33', 'hard/XXVI.34', 'limbs/'].forEach(f => ok(ids.some(k => k.startsWith(f)), 'the check reached the ' + f.slice(0, -1) + ' rules'));
 console.log(fails ? fails + ' FAILED' : 'ALL PASSED'); process.exit(fails ? 1 : 0);
