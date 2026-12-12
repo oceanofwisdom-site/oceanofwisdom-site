@@ -431,7 +431,11 @@ def main():
     av = rd('parashara', 'ashtakavarga.json')
     out['ashtakavarga'] = {'source': av['source'], 'places': av['favourable_places'], 'points_in_transit': av['phaladeepika']['points_in_transit']['rule'],
                            'scale': {k: {'text': v['text'], 'pol': v['polarity']} for k, v in av['phaladeepika']['points_in_transit']['scale'].items()},
-                           'points_source': 'Phaladeepika ' + av['phaladeepika']['points_in_transit']['source']}
+                           'points_source': 'Phaladeepika ' + av['phaladeepika']['points_in_transit']['source'],
+                           # Saravali 54, the natal points (owner's choice, 2026-12-12)
+                           'natal54': {'source': av['saravali_54_natal_bindus']['source'].split(' - ')[0], 'general': av['saravali_54_natal_bindus']['rule'].split('General (54.2): ')[1].rstrip('.'),
+                                       'per_planet': av['saravali_54_natal_bindus']['per_planet'], 'grave': av['saravali_54_natal_bindus']['grave'],
+                                       'illness': {k: [i for i in v if i != 'illness (not named)'] for k, v in av['saravali_54_natal_bindus']['illness'].items()}}}
     def limb_tables(nl):
         t = {}
         for key, rows in nl.items():

@@ -514,6 +514,16 @@
       'Aspects: the full aspects of BPHS 26 (every planet the 7th; Mars, Jupiter and Saturn their special aspects). Rahu and Ketu aspect the 7th only, as BPHS gives them no other.',
       '"Strong" and "weak" in the verses are read from dignity, combustion and house: an engine choice, since the verses do not define them.'
     ];
+    // Saravali 54 (owner's choice, 2026-12-12): each planet's points in the sign it occupies, in its own Ashtakavarga.
+    // Explicit level only; needs the Lagna. The text's death for 0 points reads as a grave time.
+    out.natalPoints = [];
+    var N54 = R.ashtakavarga && R.ashtakavarga.natal54;
+    if (N54 && level === 'explicit' && ctx.lagnaKnown) ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn'].forEach(function (pl) {
+      var pts = bav(R, chart, pl), p = chart.planets.filter(function (q) { return q.name === pl; })[0]; if (!pts || !p) return;
+      var n = pts[p.sign], key = pl + ' ' + n, gen = (N54.general.split('; ').filter(function (x) { return x.indexOf(n + ' - ') === 0; })[0] || '').replace(n + ' - ', '');
+      var own = N54.per_planet[pl][String(n)], grave = N54.grave.indexOf(key) >= 0;
+      out.natalPoints.push({ planet: pl, sign: p.sign, points: n, general: gen, text: grave ? 'a grave time in the texts\' view: take extra care of your health and safety' : own, illness: (N54.illness[key] || []).slice(), source: N54.source });
+    });
     if (!ctx.lagnaKnown) out.method.push('Your birth time does not fix the Lagna, so every rule that needs it is left out, never guessed.');
     return out;
   }

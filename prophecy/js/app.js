@@ -636,6 +636,14 @@
     box = $('pe-rd-strength'); box.innerHTML = '';
     rd.yogas.forEach(function (y) { var c = item('good', y.name, null, ['The texts expect: ' + y.meaning + '.']); c.appendChild(why([y.why], y.source, y.link)); box.appendChild(c); });
     rd.strengths.forEach(function (st) { var c = item('good', st.title, null, [st.text || 'A graha in its own dignity gives its good results more fully (Brihat Jataka XX.11).']); c.appendChild(why(['Dignity from the exaltation, moolatrikona and own signs of BPHS 3.'], st.source, st.link)); box.appendChild(c); });
+    // Saravali 54's natal points, at the Explicit level (owner's choice, 2026-12-12)
+    if (rd.natalPoints && rd.natalPoints.length) {
+      var npl = h('ul', 'pe-transit');
+      rd.natalPoints.forEach(function (x) { npl.appendChild(h('li', x.points >= 5 ? 'good' : x.points <= 3 ? 'mixed' : 'neutral', x.planet + ': ' + x.points + ' of 8 points in ' + C.SIGNS[x.sign] + '. ' + cap(x.text) + (x.general ? ' (the general reading: ' + x.general + ')' : '') + (x.illness.length ? '. Health: ' + x.illness.join(', ') + ' (not medical advice)' : '') + '.')); });
+      var npc = item('', 'Points in your chart', 'Saravali 54', [npl]);
+      npc.appendChild(why(['Each planet\'s own Ashtakavarga gives it 0 to 8 points in each sign (BPHS 66-72; Phaladeepika XXIII). Saravali 54 reads the points in the sign the planet occupies at birth as the colour of its promise: 8 outstanding rise, 7 wishes fulfilled, 6 fame and gains, 5 happiness and friendship, 4 ordinary, 3 money loss, 2 worries, 1 low vitality, 0 many troubles; then each planet has its own reading. Where the text speaks of death, the report calls it a grave time in the texts\' view; this site never predicts death.'], rd.natalPoints[0].source, '/jyotish/transits.html'));
+      box.appendChild(npc);
+    }
     if (!box.children.length) box.appendChild(empty('No yoga from the texts the engine checks is formed in your chart, and no graha is in its own or exaltation sign.' + lagNote));
     if (box.children.length % 2) { box.lastChild.style.gridColumn = '1 / -1'; }
 

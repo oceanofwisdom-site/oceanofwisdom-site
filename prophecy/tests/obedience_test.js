@@ -80,6 +80,11 @@ for (let i = 0; i < N; i++) {
     if (lat !== Pl.Moon.nakshatra.index) return;
     const x = t.latta && t.latta[0];
     bump('latta/' + t.planet, !!x && x.from === t.start && x.text.startsWith('illness and anguish') && x.text.includes(c[2]) && !/death|die\b/i.test(x.text), 'latta missing or worded wrongly: ' + JSON.stringify(x)); });
+  // Saravali 54 (owner's choice, 2026-12-12), read independently: each planet's own points in its birth sign, only at Explicit
+  if (level !== 'explicit') bump('natal54_not_explicit', !rd.natalPoints || !rd.natalPoints.length, 'natal points shown below Explicit');
+  else ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn'].forEach(pl => { const n = ownPts(pl)[Pl[pl].sign], x = (rd.natalPoints || []).find(y => y.planet === pl);
+    const want = (pl === 'Sun' || pl === 'Mercury') && n === 0 ? /grave time/ : null, txt = R.ashtakavarga.natal54.per_planet[pl][String(n)];
+    bump('natal54/' + pl + '-' + n, !!x && x.points === n && (want ? want.test(x.text) : x.text === txt), 'natal points wrong: ' + JSON.stringify(x)); });
   // coming months: sub-sub-periods and slow transits
   if (i % 3 === 0) {
     const kp = KP.build(ch, input, R), jm = Jm.build(ch), W = Cm.all({ chart: ch, R, now, kp, KP, jm, Jm, ndEvents: Nd.transits(Nd.build(ch, R, 'male'), 100), level });
@@ -92,5 +97,5 @@ const ids = Object.keys(stat), bad = ids.filter(k => stat[k].shown < stat[k].hel
 let fails = 0; const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); if (!c) fails++; };
 bad.forEach(k => ok(false, k + ' shown ' + stat[k].shown + ' of ' + stat[k].held + ' times its condition held: ' + stat[k].miss.join('; ')));
 ok(!bad.length, N + ' births: every one of the ' + ids.length + ' rules that applied was shown, every time');
-['lagna/', 'moon/', 'moon_nak/', 'inHouse/', 'lords/', 'antar/', 'maha/', 'functional/', 'pratyantar/', 'gochara_fx/', 'av_scale/', 'hard/XXVI.33', 'hard/XXVI.34', 'limbs/', 'latta/'].forEach(f => ok(ids.some(k => k.startsWith(f)), 'the check reached the ' + f.slice(0, -1) + ' rules'));
+['lagna/', 'moon/', 'moon_nak/', 'inHouse/', 'lords/', 'antar/', 'maha/', 'functional/', 'pratyantar/', 'gochara_fx/', 'av_scale/', 'hard/XXVI.33', 'hard/XXVI.34', 'limbs/', 'latta/', 'natal54/'].forEach(f => ok(ids.some(k => k.startsWith(f)), 'the check reached the ' + f.slice(0, -1) + ' rules'));
 console.log(fails ? fails + ' FAILED' : 'ALL PASSED'); process.exit(fails ? 1 : 0);

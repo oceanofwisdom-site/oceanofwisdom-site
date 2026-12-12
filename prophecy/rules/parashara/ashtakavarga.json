@@ -822,6 +822,11 @@
         "illness (not named)"
       ]
     },
-    "not_predicted": "The text's 'death' for 0 bindus (Sun, Mercury) and the loss of children and spouse (Jupiter 0, Saturn 3) are never stated; they are reported as 'serious difficulty' or 'family strain'."
+    "not_predicted": "The text's 'death' for 0 bindus (Sun, Mercury) and the loss of children and spouse (Jupiter 0, Saturn 3) are never stated; they are reported as 'serious difficulty' or 'family strain'.",
+    "engine": "Shown at the Explicit level only (owner's choice, 2026-12-12): for each of the seven planets, the points in the sign it occupies in its own Ashtakavarga, with 54.2's general reading and the planet's own. Needs the birth Lagna. The text's death for 0 points (the Sun, Mercury) reads as a grave time in the texts' view, the owner's wording; the loss of children and spouse (Jupiter 0, Saturn 3) stays as 'family hardship' and 'family strain' while the owner decides how such verses are shown.",
+    "grave": [
+      "Sun 0",
+      "Mercury 0"
+    ]
   }
 }
