@@ -1,0 +1,258 @@
+{
+ "protocol": "PROTOCOL_V7.md",
+ "commit": "5d1e422",
+ "ran": "2026-12-12T11:50:56.236Z",
+ "people": 114,
+ "events": 165,
+ "discover": {
+  "marriage M1": {
+   "n": 48,
+   "with_placement": 6,
+   "hits": 0,
+   "expected": 0.51,
+   "lift": 0,
+   "p": 1
+  },
+  "marriage M2": {
+   "n": 48,
+   "with_placement": 5,
+   "hits": 1,
+   "expected": 0.43,
+   "lift": 2.33,
+   "p": 0.5634
+  },
+  "marriage M3": {
+   "n": 48,
+   "with_placement": 5,
+   "hits": 1,
+   "expected": 0.43,
+   "lift": 2.33,
+   "p": 0.6156
+  },
+  "marriage ANY": {
+   "n": 48,
+   "with_placement": 12,
+   "hits": 2,
+   "expected": 1.2,
+   "lift": 1.67,
+   "p": 0.7033
+  },
+  "career K1": {
+   "n": 37,
+   "with_placement": 1,
+   "hits": 0,
+   "expected": 0.05,
+   "lift": 0,
+   "p": 1
+  },
+  "career K2": {
+   "n": 38,
+   "with_placement": 2,
+   "hits": 0,
+   "expected": 0.11,
+   "lift": 0,
+   "p": 1
+  },
+  "career K3": {
+   "n": 38,
+   "with_placement": 2,
+   "hits": 0,
+   "expected": 0.11,
+   "lift": 0,
+   "p": 1
+  },
+  "career K4": {
+   "n": 38,
+   "with_placement": 5,
+   "hits": 1,
+   "expected": 0.27,
+   "lift": 3.67,
+   "p": 0.3516
+  },
+  "career K5": {
+   "n": 38,
+   "with_placement": 4,
+   "hits": 0,
+   "expected": 0.22,
+   "lift": 0,
+   "p": 1
+  },
+  "career K6": {
+   "n": 38,
+   "with_placement": 0,
+   "hits": 0,
+   "expected": 0,
+   "lift": null,
+   "p": 1
+  },
+  "career K7": {
+   "n": 37,
+   "with_placement": 3,
+   "hits": 0,
+   "expected": 0.16,
+   "lift": 0,
+   "p": 1
+  },
+  "career K8": {
+   "n": 38,
+   "with_placement": 4,
+   "hits": 0,
+   "expected": 0.22,
+   "lift": 0,
+   "p": 1
+  },
+  "career ANY": {
+   "n": 37,
+   "with_placement": 16,
+   "hits": 1,
+   "expected": 1.09,
+   "lift": 0.92,
+   "p": 0.7302
+  }
+ },
+ "confirm": {
+  "marriage M1": {
+   "n": 41,
+   "with_placement": 4,
+   "hits": 1,
+   "expected": 0.34,
+   "lift": 2.92,
+   "p": 0.5902,
+   "carried": false,
+   "passes": false
+  },
+  "marriage M2": {
+   "n": 41,
+   "with_placement": 2,
+   "hits": 1,
+   "expected": 0.17,
+   "lift": 5.83,
+   "p": 0.511,
+   "carried": false,
+   "passes": false
+  },
+  "marriage M3": {
+   "n": 41,
+   "with_placement": 2,
+   "hits": 0,
+   "expected": 0.17,
+   "lift": 0,
+   "p": 1,
+   "carried": false,
+   "passes": false
+  },
+  "marriage ANY": {
+   "n": 41,
+   "with_placement": 8,
+   "hits": 2,
+   "expected": 0.69,
+   "lift": 2.92,
+   "p": 0.5533,
+   "carried": false,
+   "passes": false
+  },
+  "career K1": {
+   "n": 38,
+   "with_placement": 4,
+   "hits": 0,
+   "expected": 0.22,
+   "lift": 0,
+   "p": 1,
+   "carried": false,
+   "passes": false
+  },
+  "career K2": {
+   "n": 38,
+   "with_placement": 3,
+   "hits": 0,
+   "expected": 0.16,
+   "lift": 0,
+   "p": 1,
+   "carried": false,
+   "passes": false
+  },
+  "career K3": {
+   "n": 38,
+   "with_placement": 2,
+   "hits": 1,
+   "expected": 0.11,
+   "lift": 9.17,
+   "p": 0.1051,
+   "carried": false,
+   "passes": false
+  },
+  "career K4": {
+   "n": 38,
+   "with_placement": 2,
+   "hits": 0,
+   "expected": 0.11,
+   "lift": 0,
+   "p": 1,
+   "carried": false,
+   "passes": false
+  },
+  "career K5": {
+   "n": 38,
+   "with_placement": 2,
+   "hits": 0,
+   "expected": 0.11,
+   "lift": 0,
+   "p": 1,
+   "carried": false,
+   "passes": false
+  },
+  "career K6": {
+   "n": 38,
+   "with_placement": 1,
+   "hits": 0,
+   "expected": 0.02,
+   "lift": 0,
+   "p": 1,
+   "carried": false,
+   "passes": false
+  },
+  "career K7": {
+   "n": 38,
+   "with_placement": 2,
+   "hits": 0,
+   "expected": 0.11,
+   "lift": 0,
+   "p": 1,
+   "carried": false,
+   "passes": false
+  },
+  "career K8": {
+   "n": 38,
+   "with_placement": 1,
+   "hits": 0,
+   "expected": 0.05,
+   "lift": 0,
+   "p": 1,
+   "carried": false,
+   "passes": false
+  },
+  "career ANY": {
+   "n": 38,
+   "with_placement": 13,
+   "hits": 1,
+   "expected": 0.87,
+   "lift": 1.15,
+   "p": 0.5454,
+   "carried": false,
+   "passes": false
+  }
+ },
+ "carried": [],
+ "confirm_threshold": null,
+ "supported": [],
+ "events_by_half": {
+  "discover": {
+   "marriage": 48,
+   "career": 38
+  },
+  "confirm": {
+   "marriage": 41,
+   "career": 38
+  }
+ }
+}
