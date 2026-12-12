@@ -1,6 +1,10 @@
 {
   "core_values": {
-    "value": ["free knowledge", "honesty", "transparency"],
+    "value": [
+      "free knowledge",
+      "honesty",
+      "transparency"
+    ],
     "note": "The owner's core values (2026-12-11): every rule, choice and page is checked against them. Claims about the site (such as how many books it uses) must be exact; where a choice is the engine's own and not a book's, it says so."
   },
   "title": "Engine design decisions (not covered by any book)",
@@ -270,7 +274,13 @@
       "Nadi rule 18: a direct planet exchanging with a retrograde one is read as retrograde",
       "Nadi rule 20, first half: a direct enemy in the 2nd has passed the karaka and does no harm",
       "Saturn's transit aspect (3rd, 7th, 11th) to natal Jupiter, Venus and the Sun as a timing trigger (Rao defines the aspects but states the trigger for transit over natal Jupiter only)"
-    ]
+    ],
+    "exception_nadi_career_tables": {
+      "decided": "owner, 2026-12-12",
+      "rule": "The Nadi career-field tables (fields by Saturn's sign and by the planets around Saturn; bhrigu_nandi_nadi.json career) run in strict textual mode although they come from A. Jagadeesan and K. Jothimani's summary (IJCRME 7(2) 2022), not from Rao's own pages. The owner's reason: the summary is drawn from R.G. Rao's work and experience. They are shown labelled as the summary.",
+      "criterion_for_secondary_sources": "Owner, 2026-12-12: a secondary source may be taken up if it is peer-reviewed work or by an author with a high citation index.",
+      "honesty_note": "Checked against that criterion, IJCRME is not indexed in Scopus or Web of Science as far as the audit knows (its '6.925 impact factor' is not a Clarivate Journal Impact Factor), and the authors are a doctoral scholar and a department head at the Vels Institute School of Vedic Astrology, not widely cited authors. The tables are kept on the owner's first reason (Rao's work underlies them), not on the criterion."
+    }
   },
   "switches": {
     "note": "One switch per disputed choice (full audit, 2026-12-10). The default is the engine's current choice. scripts/build_reading_rules.py writes these into prophecy/js/config.js, which every module reads; change a value here and rebuild.",

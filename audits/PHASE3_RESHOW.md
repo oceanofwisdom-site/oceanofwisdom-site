@@ -155,7 +155,7 @@ instead.
 - Nadi career fields: the method (Saturn the karaka of work) is Rao's, but the tables of fields by sign and by planet
   come from A. Jagadeesan and K. Jothimani's 2022 summary; Rao gives fields only inside worked charts. The report
   labelled them as Rao's; it now names the summary. The owner's strict textual mode says rules found only in that
-  summary are experimental - whether these tables should then stop running by default is put to the owner.
+  summary are experimental - the owner decided on 2026-12-12 that they keep running, labelled as the summary, because it is drawn from Rao's work. The owner also set a criterion for secondary sources (peer-reviewed, or an author with a high citation index); the audit's note in decisions.json records that IJCRME is not known to meet it, so the tables stand on the first reason.
 
 ## Phase 3 complete
 

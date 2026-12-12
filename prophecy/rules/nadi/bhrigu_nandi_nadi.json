@@ -191,7 +191,7 @@
   "venus_mercury": "Rao also follows Venus and Mercury in their 'rounds' for marriage and studies; the engine uses Jupiter and Saturn only."
  },
  "career": {
-    "fields_source": "The method (Saturn the karaka of work, the planets around it) is Rao's. The tables planet_fields, sign_fields and saturn_in_sign are from A. Jagadeesan and K. Jothimani, IJCRME 7(2) 2022 ('Industries caused by Saturn standing in the 12 zodiacs'); Rao's own books give fields only inside worked charts. Found in Phase 3 (2026-12-11); whether they should run in strict textual mode is the owner's question.",
+    "fields_source": "The method (Saturn the karaka of work, the planets around it) is Rao's. The tables planet_fields, sign_fields and saturn_in_sign are from A. Jagadeesan and K. Jothimani, IJCRME 7(2) 2022 ('Industries caused by Saturn standing in the 12 zodiacs'); Rao's own books give fields only inside worked charts. Found in Phase 3 (2026-12-11). Owner, 2026-12-12: they keep running in strict textual mode, labelled as the summary, because the summary is drawn from Rao's work (decisions.json, strict_textual_mode.exception_nadi_career_tables).",
   "method": [
    "Saturn is the karaka of work for every chart.",
    "Note Saturn's sign and its lord, and its direction (element).",
