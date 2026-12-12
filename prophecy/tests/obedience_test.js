@@ -71,6 +71,15 @@ for (let i = 0; i < N; i++) {
     const row = LB[t.planet].findIndex(b => count <= b), never = (NEVER[t.planet] || []).includes(row), x = t.stars && t.stars[0];
     if (t.stars && t.stars.some(y => /danger|death|die\b/i.test(y.text))) bump('limbs_never_life', false, 'danger to life stated');
     bump('limbs/' + t.planet + '-' + row, !!x && x.counts[0] === count && (never ? /grave time/.test(x.text) : x.text === R.gochara_fx.limbs[t.planet][row].text), 'star ' + count + ' read wrongly: ' + JSON.stringify(x)); });
+  // XXVI.42-47 (owner's choice, 2026-12-12), read independently: at the start of each stay, if the planet's latta is the
+  // birth star, a latta from that moment is shown, with the verse's reading; only at Explicit; Jupiter's as a grave time
+  const LC = { Sun: [12, 1, 'ruin of business'], Mars: [3, 1, ''], Jupiter: [6, 1, 'grave time'], Saturn: [8, 1, ''], Venus: [5, -1, 'quarrels'], Mercury: [7, -1, 'loss of position'], Rahu: [9, -1, 'misery'], Ketu: [9, -1, 'misery'], Moon: [22, -1, 'a great loss'] };
+  F2.concat(Rd.transits(R, Pl.Moon.sign, now, at, ch, level)).forEach(t => { const c = LC[t.planet]; if (!c) return;
+    if (level !== 'explicit') { bump('latta_not_explicit', !t.latta, 'latta shown below Explicit'); return; }
+    const star = Math.floor((at(t.start)[t.planet] % 360 + 360) % 360 / (360 / 27)), lat = ((star + c[1] * (c[0] - 1)) % 27 + 27) % 27;
+    if (lat !== Pl.Moon.nakshatra.index) return;
+    const x = t.latta && t.latta[0];
+    bump('latta/' + t.planet, !!x && x.from === t.start && x.text.startsWith('illness and anguish') && x.text.includes(c[2]) && !/death|die\b/i.test(x.text), 'latta missing or worded wrongly: ' + JSON.stringify(x)); });
   // coming months: sub-sub-periods and slow transits
   if (i % 3 === 0) {
     const kp = KP.build(ch, input, R), jm = Jm.build(ch), W = Cm.all({ chart: ch, R, now, kp, KP, jm, Jm, ndEvents: Nd.transits(Nd.build(ch, R, 'male'), 100), level });
@@ -83,5 +92,5 @@ const ids = Object.keys(stat), bad = ids.filter(k => stat[k].shown < stat[k].hel
 let fails = 0; const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); if (!c) fails++; };
 bad.forEach(k => ok(false, k + ' shown ' + stat[k].shown + ' of ' + stat[k].held + ' times its condition held: ' + stat[k].miss.join('; ')));
 ok(!bad.length, N + ' births: every one of the ' + ids.length + ' rules that applied was shown, every time');
-['lagna/', 'moon/', 'moon_nak/', 'inHouse/', 'lords/', 'antar/', 'maha/', 'functional/', 'pratyantar/', 'gochara_fx/', 'av_scale/', 'hard/XXVI.33', 'hard/XXVI.34', 'limbs/'].forEach(f => ok(ids.some(k => k.startsWith(f)), 'the check reached the ' + f.slice(0, -1) + ' rules'));
+['lagna/', 'moon/', 'moon_nak/', 'inHouse/', 'lords/', 'antar/', 'maha/', 'functional/', 'pratyantar/', 'gochara_fx/', 'av_scale/', 'hard/XXVI.33', 'hard/XXVI.34', 'limbs/', 'latta/'].forEach(f => ok(ids.some(k => k.startsWith(f)), 'the check reached the ' + f.slice(0, -1) + ' rules'));
 console.log(fails ? fails + ' FAILED' : 'ALL PASSED'); process.exit(fails ? 1 : 0);

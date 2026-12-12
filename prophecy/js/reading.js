@@ -527,7 +527,7 @@
       for (var t = from; t <= end + step; t += step) {
         var lon = siderealAt(Math.min(t, end)), s = Math.floor(lon[pl] / 30);
         if (!seg || seg.sign !== s || t > end) {
-          if (seg) { seg.end = Math.min(t, end); seg.felt = feltSpan(seg.planet, seg, siderealAt); seg.stars = starPath(R, seg.planet, seg, siderealAt, natal, level); out.push(seg); }
+          if (seg) { seg.end = Math.min(t, end); seg.felt = feltSpan(seg.planet, seg, siderealAt); seg.stars = starPath(R, seg.planet, seg, siderealAt, natal, level); seg.latta = lattaPath(R, seg.planet, seg, siderealAt, natal, level); out.push(seg); }
           if (t > end) break;
           var hFrom = mod(s - moonSign, 12) + 1, good = has(R.gochara.good[pl], hFrom);
           // Obstruction (vedha) by the other slow planets during the stay; the fast ones pass in days
@@ -626,6 +626,23 @@
     out.forEach(function (x) { delete x.row; });
     return out;
   }
+  /* XXVI.42-47 (owner's choice, 2026-12-12): a planet's latta is the star a set count ahead of (or behind) the star it
+     occupies; when that star is the birth star, the verse gives illness and anguish, and a reading for the planet.
+     Explicit level only; it does not change the verdict. Ketu takes Rahu's count. A reading of death reads as a grave time. */
+  function lattaPath(R, pl, seg, siderealAt, natal, level) {
+    var LT = R.gochara_fx.latta, c = LT && LT.counts[pl === 'Ketu' ? 'Rahu' : pl];
+    if (!c || !natal || level !== 'explicit') return null;
+    var birth = natal.planets[1].nakshatra.index, step = pl === 'Moon' ? 1800e3 : seg.end - seg.start > 90 * 864e5 ? 864e5 : 6 * 3600e3, out = [], cur = null;
+    for (var t = seg.start; t <= seg.end; t += step) {
+      var tt = Math.min(t, seg.end), star = Math.floor(mod(siderealAt(tt)[pl], 360) / NAK);
+      var latta = c.dir === 'forward' ? mod(star + c.n - 1, 27) : mod(star - c.n + 1, 27), hit = latta === birth;
+      if (hit) { if (cur) cur.to = tt; else { cur = { from: tt, to: tt }; out.push(cur); } } else cur = null;
+      if (t >= seg.end) break;
+    }
+    if (!out.length) return null;
+    var text = LT.general + (c.grave ? '; ' + GRAVE.charAt(0).toLowerCase() + GRAVE.slice(1).replace(/\.$/, '') : c.text ? '; ' + c.text : '');
+    return out.map(function (x) { return { from: x.from, to: x.to, count: c.n, dir: c.dir, text: text }; });
+  }
   // XXVI.25: the part of a stay when the effect is felt (the decanate), as dates
   function feltSpan(pl, seg, siderealAt) {
     if (FELT[pl] == null) return null; var a = null, b = null, step = pl === 'Moon' ? 1800e3 : 6 * 3600e3;
@@ -652,7 +669,7 @@
       for (var t = from; ; t += step) {
         var last = t >= end, lon = siderealAt(Math.min(t, end)), s = Math.floor(lon[pl] / 30);
         if (!seg || seg.sign !== s || last) {
-          if (seg) { seg.end = Math.min(t, end); if (seg.end - seg.start >= 3600e3) { seg.felt = feltSpan(pl, seg, siderealAt); seg.stars = starPath(R, pl, seg, siderealAt, natal, level); out.push(seg); } }
+          if (seg) { seg.end = Math.min(t, end); if (seg.end - seg.start >= 3600e3) { seg.felt = feltSpan(pl, seg, siderealAt); seg.stars = starPath(R, pl, seg, siderealAt, natal, level); seg.latta = lattaPath(R, pl, seg, siderealAt, natal, level); out.push(seg); } }
           if (last) break;
           var hse = house(lon, pl), good = has(R.gochara.good[pl] || [], hse), bl = good ? blockedBy(pl, hse, lon) : [], fx = (R.gochara_fx.planets[pl] || {})[String(hse)];
           var gj = gochara(R, pl, hse, lon, natal, bl, level);
@@ -665,5 +682,5 @@
     return out;
   }
 
-  return { read: read, transits: transits, fastTransits: fastTransits, gochara: gochara, bav: bav, starPath: starPath, limbRow: limbRow, Ctx: Ctx, HOUSE_NAMES: HOUSE_NAMES };
+  return { read: read, transits: transits, fastTransits: fastTransits, gochara: gochara, bav: bav, starPath: starPath, limbRow: limbRow, lattaPath: lattaPath, Ctx: Ctx, HOUSE_NAMES: HOUSE_NAMES };
 });

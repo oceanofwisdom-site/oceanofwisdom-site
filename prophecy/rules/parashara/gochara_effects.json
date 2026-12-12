@@ -868,7 +868,53 @@
   "latta": {
     "source": "XXVI.42–47",
     "rule": "Forward lattas: the 12th star from the Sun's, 3rd from Mars's, 6th from Jupiter's, 8th from Saturn's; rear lattas (counted backward): 5th from Venus's, 7th from Mercury's, 9th from Rahu's, 22nd from the Moon's. When the birth star is a latta: illness and anguish — the Sun's: business ruined; Rahu's and Ketu's: misery; Venus's: quarrels; Mercury's: loss of position; the Moon's: a great loss. Several together: the evil doubles or trebles.",
-    "not_predicted": "Jupiter's latta: the text adds death and ruin of relatives."
+    "not_predicted": "Jupiter's latta: the text adds death and ruin of relatives.",
+    "counts": {
+      "Sun": {
+        "n": 12,
+        "dir": "forward",
+        "text": "ruin of business"
+      },
+      "Mars": {
+        "n": 3,
+        "dir": "forward",
+        "text": ""
+      },
+      "Jupiter": {
+        "n": 6,
+        "dir": "forward",
+        "text": "",
+        "grave": true
+      },
+      "Saturn": {
+        "n": 8,
+        "dir": "forward",
+        "text": ""
+      },
+      "Venus": {
+        "n": 5,
+        "dir": "backward",
+        "text": "quarrels"
+      },
+      "Mercury": {
+        "n": 7,
+        "dir": "backward",
+        "text": "loss of position"
+      },
+      "Rahu": {
+        "n": 9,
+        "dir": "backward",
+        "text": "misery"
+      },
+      "Moon": {
+        "n": 22,
+        "dir": "backward",
+        "text": "a great loss"
+      }
+    },
+    "general": "illness and anguish",
+    "checked": "checked against Sastri's translation (2nd ed. 1950, the wisdomlib.org text, pages 338-339): the forward counts (Sun 12, Mars 3, Jupiter 6, Saturn 8) and the effects agree; for Venus 5, Mercury 7, the Moon 22 and Rahu 9 the 1950 English is cut off in the scan, and the backward direction follows the 1937 scan and the Sanskrit (prishtha latta).",
+    "engine": "Shown beside each transit at the Explicit level only (owner's choice, 2026-12-12), for the days when the planet's latta falls on the birth star; it does not change the verdict. Ketu takes Rahu's count (the verse names their effect together; XXVI.2). Jupiter's reading (death and ruin of relatives) is shown as a grave time in the texts' view. XXVI.47 (several together double or treble the evil) is stated in the note, and overlapping dates can be seen."
   },
   "sarvatobhadra": {
     "source": "XXVI.48 and the translator's appended extracts (Horaratna, Rajavijaya)",

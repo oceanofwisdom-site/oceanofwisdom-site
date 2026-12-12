@@ -452,6 +452,8 @@ def main():
         # XXVI.35-40, the stars from the birth star laid on the limbs (owner's choice, 2026-12-12); a row whose reading is
         # danger to life is marked 'never' and its reading is not shown
         'limbs': limb_tables(gf['nakshatra_limbs']),
+        # XXVI.42-47, the lattas (owner's choice, 2026-12-12)
+        'latta': {'counts': gf['latta']['counts'], 'general': gf['latta']['general']},
         'hard': {'xxvi33': gf['serious_transits']['xxvi33'], 'xxvi34': gf['serious_transits']['xxvi34'], 'level': gf['serious_transits']['level']}}
 
     # The Match report: the matching tables as stored (Muhurta Chintamani, Raman, KP Reader IV), with the
