@@ -1,0 +1,8538 @@
+{
+ "protocol": "PROTOCOL_V4.md",
+ "commit": "d398c0f",
+ "ran": "2026-12-12T10:43:52.744Z",
+ "people": 100,
+ "held_back_events": 245,
+ "live_rule": {
+  "chose": 0,
+  "of": 245
+ },
+ "relaxed_rule": {
+  "n": 198,
+  "observed": 98,
+  "expected": 100.88,
+  "lift": 0.97,
+  "p_luck": 0.7309,
+  "random_choice_mean_hits": 107.82,
+  "p_choosing_helps": 0.9537,
+  "unstable_choices": 3,
+  "chosen_by_tradition": {
+   "Parashara": 0,
+   "KP": 65,
+   "Jaimini": 65,
+   "Nadi": 68
+  },
+  "by_event": {
+   "marriage": {
+    "n": 76,
+    "hits": 41,
+    "expected": 42.5
+   },
+   "child": {
+    "n": 70,
+    "hits": 27,
+    "expected": 30.53
+   },
+   "career": {
+    "n": 52,
+    "hits": 30,
+    "expected": 27.85
+   }
+  }
+ },
+ "each_tradition_alone": {
+  "Parashara": {
+   "n": 86,
+   "observed": 60,
+   "expected": 61.48,
+   "lift": 0.98,
+   "p_luck": 0.6985
+  },
+  "KP": {
+   "n": 245,
+   "observed": 94,
+   "expected": 99.16,
+   "lift": 0.95,
+   "p_luck": 0.454
+  },
+  "Jaimini": {
+   "n": 245,
+   "observed": 232,
+   "expected": 227.79,
+   "lift": 1.02,
+   "p_luck": 0.2421
+  },
+  "Nadi": {
+   "n": 245,
+   "observed": 54,
+   "expected": 49.43,
+   "lift": 1.09,
+   "p_luck": 0.371
+  }
+ },
+ "cases": [
+  {
+   "id": "P001",
+   "event": "marriage",
+   "year": 2005,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.7,
+     "score": 0.3
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    }
+   ]
+  },
+  {
+   "id": "P001",
+   "event": "child",
+   "year": 2005,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.7,
+     "score": 0.3
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.8,
+     "score": 0.2
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    }
+   ]
+  },
+  {
+   "id": "P001",
+   "event": "career",
+   "year": 1998,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.7,
+     "score": 0.3
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.8,
+     "score": 0.2
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P002",
+   "event": "marriage",
+   "year": 2005,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.8,
+     "score": 0.2
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 1.3,
+     "score": -0.3
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    }
+   ]
+  },
+  {
+   "id": "P002",
+   "event": "child",
+   "year": 2008,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 2,
+     "luck": 1.4,
+     "score": 0.6
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.8,
+     "score": 0.2
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    }
+   ]
+  },
+  {
+   "id": "P002",
+   "event": "career",
+   "year": 2007,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 2,
+     "score": 0
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 1.2,
+     "score": -0.2
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    }
+   ]
+  },
+  {
+   "id": "P003",
+   "event": "child",
+   "year": 1992,
+   "shown": [
+    "career"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P003",
+   "event": "career",
+   "year": 2005,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P004",
+   "event": "child",
+   "year": 1968,
+   "shown": [
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.8,
+     "score": -0.8
+    }
+   ]
+  },
+  {
+   "id": "P004",
+   "event": "career",
+   "year": 1960,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.7,
+     "score": 0.3
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    }
+   ]
+  },
+  {
+   "id": "P005",
+   "event": "marriage",
+   "year": 1956,
+   "shown": [
+    "career"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    }
+   ]
+  },
+  {
+   "id": "P005",
+   "event": "career",
+   "year": 1965,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.2,
+     "score": 0.8
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    }
+   ]
+  },
+  {
+   "id": "P006",
+   "event": "marriage",
+   "year": 2000,
+   "shown": [
+    "career"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.7,
+     "score": 0.3
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P006",
+   "event": "career",
+   "year": 2003,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    }
+   ]
+  },
+  {
+   "id": "P007",
+   "event": "marriage",
+   "year": 1973,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    }
+   ]
+  },
+  {
+   "id": "P007",
+   "event": "child",
+   "year": 1977,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.7,
+     "score": 0.3
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    }
+   ]
+  },
+  {
+   "id": "P009",
+   "event": "marriage",
+   "year": 1966,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.4,
+     "score": 0.6
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.8,
+     "score": 0.2
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    }
+   ]
+  },
+  {
+   "id": "P009",
+   "event": "child",
+   "year": 1969,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.4,
+     "score": 0.6
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.7,
+     "score": 0.3
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P009",
+   "event": "career",
+   "year": 2006,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.7,
+     "score": 0.3
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P010",
+   "event": "child",
+   "year": 2000,
+   "shown": [
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    }
+   ]
+  },
+  {
+   "id": "P010",
+   "event": "career",
+   "year": 1994,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.2,
+     "score": 0.8
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    }
+   ]
+  },
+  {
+   "id": "P011",
+   "event": "marriage",
+   "year": 1964,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 2,
+     "luck": 0.5,
+     "score": 1.5
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1.7,
+     "score": -0.7
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.7,
+     "score": -0.7
+    }
+   ]
+  },
+  {
+   "id": "P011",
+   "event": "child",
+   "year": 1969,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.4,
+     "score": 0.6
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1.8,
+     "score": -0.8
+    }
+   ]
+  },
+  {
+   "id": "P011",
+   "event": "career",
+   "year": 1965,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.4,
+     "score": 0.6
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P013",
+   "event": "marriage",
+   "year": 1970,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.5,
+     "score": 0.5
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    }
+   ]
+  },
+  {
+   "id": "P013",
+   "event": "child",
+   "year": 1971,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.1,
+     "score": 0.9
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.3,
+     "score": 0.7
+    },
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.5,
+     "score": 0.5
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    }
+   ]
+  },
+  {
+   "id": "P013",
+   "event": "career",
+   "year": 1964,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.3,
+     "score": 0.7
+    },
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.4,
+     "score": 0.6
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 2,
+     "score": 0
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    }
+   ]
+  },
+  {
+   "id": "P014",
+   "event": "marriage",
+   "year": 2009,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.3,
+     "score": 0.7
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 1.5,
+     "score": -0.5
+    }
+   ]
+  },
+  {
+   "id": "P014",
+   "event": "child",
+   "year": 2007,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.3,
+     "score": 0.7
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    }
+   ]
+  },
+  {
+   "id": "P014",
+   "event": "career",
+   "year": 2002,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 2,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 1,
+     "score": -1
+    }
+   ]
+  },
+  {
+   "id": "P016",
+   "event": "marriage",
+   "year": 1992,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.2,
+     "score": 0.8
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.4,
+     "score": 0.6
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.8,
+     "score": 0.2
+    }
+   ]
+  },
+  {
+   "id": "P016",
+   "event": "child",
+   "year": 1993,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    },
+    {
+     "t": "Parashara",
+     "m": 0,
+     "luck": 0.7,
+     "score": -0.7
+    }
+   ]
+  },
+  {
+   "id": "P018",
+   "event": "marriage",
+   "year": 2009,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    }
+   ]
+  },
+  {
+   "id": "P018",
+   "event": "child",
+   "year": 2012,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.4,
+     "score": 0.6
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.8,
+     "score": 0.2
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    }
+   ]
+  },
+  {
+   "id": "P019",
+   "event": "marriage",
+   "year": 1978,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.3,
+     "score": 0.7
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    }
+   ]
+  },
+  {
+   "id": "P019",
+   "event": "child",
+   "year": 1984,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.4,
+     "score": 0.6
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    }
+   ]
+  },
+  {
+   "id": "P020",
+   "event": "marriage",
+   "year": 1946,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.5,
+     "score": 0.5
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.8,
+     "score": 0.2
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 1.1,
+     "score": -0.1
+    }
+   ]
+  },
+  {
+   "id": "P020",
+   "event": "child",
+   "year": 1950,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    }
+   ]
+  },
+  {
+   "id": "P020",
+   "event": "career",
+   "year": 1977,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.8,
+     "score": -0.8
+    }
+   ]
+  },
+  {
+   "id": "P021",
+   "event": "marriage",
+   "year": 1981,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    }
+   ]
+  },
+  {
+   "id": "P021",
+   "event": "child",
+   "year": 1982,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.2,
+     "score": 0.8
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.3,
+     "score": 0.7
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "Parashara",
+     "m": 0,
+     "luck": 0.6,
+     "score": -0.6
+    }
+   ]
+  },
+  {
+   "id": "P022",
+   "event": "marriage",
+   "year": 1964,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.5,
+     "score": 0.5
+    },
+    {
+     "t": "KP",
+     "m": 2,
+     "luck": 1.6,
+     "score": 0.4
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.8,
+     "score": 0.2
+    }
+   ]
+  },
+  {
+   "id": "P022",
+   "event": "child",
+   "year": 1969,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 2,
+     "luck": 1.4,
+     "score": 0.6
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.8,
+     "score": 0.2
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    }
+   ]
+  },
+  {
+   "id": "P022",
+   "event": "career",
+   "year": 1965,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.4,
+     "score": 0.6
+    },
+    {
+     "t": "KP",
+     "m": 2,
+     "luck": 1.6,
+     "score": 0.4
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 2,
+     "score": 0
+    }
+   ]
+  },
+  {
+   "id": "P023",
+   "event": "marriage",
+   "year": 1908,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.2,
+     "score": 0.8
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P023",
+   "event": "child",
+   "year": 1911,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.7,
+     "score": 0.3
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P024",
+   "event": "marriage",
+   "year": 1975,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.5,
+     "score": 0.5
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.7,
+     "score": 0.3
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    }
+   ]
+  },
+  {
+   "id": "P024",
+   "event": "child",
+   "year": 1980,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.5,
+     "score": 0.5
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.8,
+     "score": 0.2
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.7,
+     "score": -0.7
+    }
+   ]
+  },
+  {
+   "id": "P024",
+   "event": "career",
+   "year": 1984,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.4,
+     "score": 0.6
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.8,
+     "score": 0.2
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 2,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P025",
+   "event": "marriage",
+   "year": 1975,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 2,
+     "luck": 0.9,
+     "score": 1.1
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.7,
+     "score": 0.3
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P025",
+   "event": "child",
+   "year": 1980,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.8,
+     "score": 0.2
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.8,
+     "score": 0.2
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P025",
+   "event": "career",
+   "year": 1993,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.3,
+     "score": 0.7
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.8,
+     "score": 0.2
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P026",
+   "event": "child",
+   "year": 1963,
+   "shown": [
+    "career"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.4,
+     "score": 0.6
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.8,
+     "score": 0.2
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    }
+   ]
+  },
+  {
+   "id": "P026",
+   "event": "career",
+   "year": 2000,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.2,
+     "score": 0.8
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.8,
+     "score": 0.2
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    }
+   ]
+  },
+  {
+   "id": "P028",
+   "event": "child",
+   "year": 1897,
+   "shown": [
+    "career"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P028",
+   "event": "career",
+   "year": 1903,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.6,
+     "score": -0.6
+    }
+   ]
+  },
+  {
+   "id": "P029",
+   "event": "child",
+   "year": 2006,
+   "shown": [
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.8,
+     "score": 0.2
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P029",
+   "event": "career",
+   "year": 1998,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.2,
+     "score": 0.8
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.4,
+     "score": 0.6
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    }
+   ]
+  },
+  {
+   "id": "P031",
+   "event": "child",
+   "year": 1999,
+   "shown": [
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.2,
+     "score": 0.8
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    }
+   ]
+  },
+  {
+   "id": "P031",
+   "event": "career",
+   "year": 2003,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.2,
+     "score": 0.8
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.6,
+     "score": -0.6
+    },
+    {
+     "t": "Jaimini",
+     "m": 0,
+     "luck": 0.8,
+     "score": -0.8
+    }
+   ]
+  },
+  {
+   "id": "P033",
+   "event": "marriage",
+   "year": 1981,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.7,
+     "score": -0.7
+    }
+   ]
+  },
+  {
+   "id": "P033",
+   "event": "child",
+   "year": 1982,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.5,
+     "score": 0.5
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    }
+   ]
+  },
+  {
+   "id": "P034",
+   "event": "child",
+   "year": 2001,
+   "shown": [
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.3,
+     "score": 0.7
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.7,
+     "score": 0.3
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    }
+   ]
+  },
+  {
+   "id": "P034",
+   "event": "career",
+   "year": 1998,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    },
+    {
+     "t": "Jaimini",
+     "m": 0,
+     "luck": 0.9,
+     "score": -0.9
+    }
+   ]
+  },
+  {
+   "id": "P035",
+   "event": "marriage",
+   "year": 1943,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.7,
+     "score": 0.3
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.6,
+     "score": -0.6
+    }
+   ]
+  },
+  {
+   "id": "P035",
+   "event": "child",
+   "year": 1944,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.4,
+     "score": 0.6
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    }
+   ]
+  },
+  {
+   "id": "P038",
+   "event": "child",
+   "year": 1972,
+   "shown": [
+    "career"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.7,
+     "score": 0.3
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.8,
+     "score": 0.2
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    }
+   ]
+  },
+  {
+   "id": "P038",
+   "event": "career",
+   "year": 1993,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    }
+   ]
+  },
+  {
+   "id": "P039",
+   "event": "marriage",
+   "year": 1999,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.4,
+     "score": 0.6
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.7,
+     "score": 0.3
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    }
+   ]
+  },
+  {
+   "id": "P039",
+   "event": "child",
+   "year": 2003,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 2,
+     "luck": 0.4,
+     "score": 1.6
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    },
+    {
+     "t": "Parashara",
+     "m": 0,
+     "luck": 0.7,
+     "score": -0.7
+    }
+   ]
+  },
+  {
+   "id": "P039",
+   "event": "career",
+   "year": 2023,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.4,
+     "score": 0.6
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.8,
+     "score": 0.2
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    },
+    {
+     "t": "Parashara",
+     "m": 0,
+     "luck": 0.7,
+     "score": -0.7
+    }
+   ]
+  },
+  {
+   "id": "P041",
+   "event": "marriage",
+   "year": 1947,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1.8,
+     "score": -0.8
+    }
+   ]
+  },
+  {
+   "id": "P041",
+   "event": "child",
+   "year": 1948,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    },
+    {
+     "t": "Parashara",
+     "m": 0,
+     "luck": 0.7,
+     "score": -0.7
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.9,
+     "score": -0.9
+    }
+   ]
+  },
+  {
+   "id": "P041",
+   "event": "career",
+   "year": 1952,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    },
+    {
+     "t": "Parashara",
+     "m": 0,
+     "luck": 0.7,
+     "score": -0.7
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1.9,
+     "score": -0.9
+    }
+   ]
+  },
+  {
+   "id": "P042",
+   "event": "marriage",
+   "year": 1966,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.5,
+     "score": 0.5
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    }
+   ]
+  },
+  {
+   "id": "P042",
+   "event": "child",
+   "year": 1970,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    },
+    {
+     "t": "Parashara",
+     "m": 0,
+     "luck": 0.6,
+     "score": -0.6
+    }
+   ]
+  },
+  {
+   "id": "P043",
+   "event": "marriage",
+   "year": 2009,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.4,
+     "score": 0.6
+    },
+    {
+     "t": "KP",
+     "m": 2,
+     "luck": 1.6,
+     "score": 0.4
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    }
+   ]
+  },
+  {
+   "id": "P043",
+   "event": "child",
+   "year": 2009,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.4,
+     "score": 0.6
+    },
+    {
+     "t": "KP",
+     "m": 2,
+     "luck": 1.5,
+     "score": 0.5
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    }
+   ]
+  },
+  {
+   "id": "P043",
+   "event": "career",
+   "year": 2009,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 2,
+     "luck": 1.6,
+     "score": 0.4
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 2,
+     "score": 0
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    }
+   ]
+  },
+  {
+   "id": "P044",
+   "event": "marriage",
+   "year": 1986,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    }
+   ]
+  },
+  {
+   "id": "P044",
+   "event": "child",
+   "year": 1988,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    },
+    {
+     "t": "Parashara",
+     "m": 0,
+     "luck": 0.7,
+     "score": -0.7
+    }
+   ]
+  },
+  {
+   "id": "P045",
+   "event": "marriage",
+   "year": 1965,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.8,
+     "score": 0.2
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 1.2,
+     "score": -0.2
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    }
+   ]
+  },
+  {
+   "id": "P045",
+   "event": "child",
+   "year": 1968,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 2,
+     "luck": 1.2,
+     "score": 0.8
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "Parashara",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    }
+   ]
+  },
+  {
+   "id": "P045",
+   "event": "career",
+   "year": 1972,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    },
+    {
+     "t": "Parashara",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P046",
+   "event": "marriage",
+   "year": 1948,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 2,
+     "luck": 1,
+     "score": 1
+    },
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.5,
+     "score": 0.5
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.7,
+     "score": 0.3
+    }
+   ]
+  },
+  {
+   "id": "P046",
+   "event": "child",
+   "year": 1950,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 2,
+     "luck": 1,
+     "score": 1
+    },
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.5,
+     "score": 0.5
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.8,
+     "score": 0.2
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    }
+   ]
+  },
+  {
+   "id": "P046",
+   "event": "career",
+   "year": 1941,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 2,
+     "luck": 0.9,
+     "score": 1.1
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.8,
+     "score": 0.2
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.8,
+     "score": 0.2
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P047",
+   "event": "marriage",
+   "year": 1886,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P047",
+   "event": "child",
+   "year": 1895,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    },
+    {
+     "t": "Parashara",
+     "m": 0,
+     "luck": 0.6,
+     "score": -0.6
+    }
+   ]
+  },
+  {
+   "id": "P049",
+   "event": "marriage",
+   "year": 1968,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    },
+    {
+     "t": "Jaimini",
+     "m": 0,
+     "luck": 0.9,
+     "score": -0.9
+    }
+   ]
+  },
+  {
+   "id": "P049",
+   "event": "child",
+   "year": 1970,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.2,
+     "score": 0.8
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    }
+   ]
+  },
+  {
+   "id": "P051",
+   "event": "marriage",
+   "year": 1968,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.4,
+     "score": 0.6
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.8,
+     "score": 0.2
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    }
+   ]
+  },
+  {
+   "id": "P051",
+   "event": "child",
+   "year": 1970,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    },
+    {
+     "t": "Parashara",
+     "m": 0,
+     "luck": 0.6,
+     "score": -0.6
+    }
+   ]
+  },
+  {
+   "id": "P051",
+   "event": "career",
+   "year": 1998,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.3,
+     "score": 0.7
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    },
+    {
+     "t": "Parashara",
+     "m": 0,
+     "luck": 0.6,
+     "score": -0.6
+    }
+   ]
+  },
+  {
+   "id": "P052",
+   "event": "marriage",
+   "year": 1994,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    }
+   ]
+  },
+  {
+   "id": "P052",
+   "event": "child",
+   "year": 1996,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.1,
+     "score": 0.9
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "Parashara",
+     "m": 0,
+     "luck": 0.7,
+     "score": -0.7
+    }
+   ]
+  },
+  {
+   "id": "P053",
+   "event": "marriage",
+   "year": 1970,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 2,
+     "luck": 0.5,
+     "score": 1.5
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.7,
+     "score": 0.3
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    }
+   ]
+  },
+  {
+   "id": "P053",
+   "event": "child",
+   "year": 1973,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 2,
+     "luck": 0.8,
+     "score": 1.2
+    },
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.8,
+     "score": 0.2
+    },
+    {
+     "t": "Parashara",
+     "m": 0,
+     "luck": 0.6,
+     "score": -0.6
+    }
+   ]
+  },
+  {
+   "id": "P053",
+   "event": "career",
+   "year": 2000,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.4,
+     "score": 0.6
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.8,
+     "score": 0.2
+    },
+    {
+     "t": "Parashara",
+     "m": 0,
+     "luck": 0.6,
+     "score": -0.6
+    }
+   ]
+  },
+  {
+   "id": "P054",
+   "event": "marriage",
+   "year": 2001,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.7,
+     "score": 0.3
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    }
+   ]
+  },
+  {
+   "id": "P054",
+   "event": "child",
+   "year": 2001,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    }
+   ]
+  },
+  {
+   "id": "P055",
+   "event": "marriage",
+   "year": 1988,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1.8,
+     "score": -0.8
+    }
+   ]
+  },
+  {
+   "id": "P055",
+   "event": "child",
+   "year": 1988,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.5,
+     "score": 0.5
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.8,
+     "score": 0.2
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 2,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    }
+   ]
+  },
+  {
+   "id": "P055",
+   "event": "career",
+   "year": 1982,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.8,
+     "score": 0.2
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.8,
+     "score": -0.8
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1.9,
+     "score": -0.9
+    }
+   ]
+  },
+  {
+   "id": "P056",
+   "event": "marriage",
+   "year": 1988,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.6,
+     "score": -0.6
+    }
+   ]
+  },
+  {
+   "id": "P056",
+   "event": "child",
+   "year": 1977,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.5,
+     "score": 0.5
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.7,
+     "score": 0.3
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 2,
+     "score": 0
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.6,
+     "score": -0.6
+    }
+   ]
+  },
+  {
+   "id": "P056",
+   "event": "career",
+   "year": 1994,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.4,
+     "score": 0.6
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.7,
+     "score": 0.3
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    }
+   ]
+  },
+  {
+   "id": "P057",
+   "event": "marriage",
+   "year": 2014,
+   "shown": [
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P057",
+   "event": "career",
+   "year": 2016,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.1,
+     "score": 0.9
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.2,
+     "score": 0.8
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.8,
+     "score": 0.2
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    }
+   ]
+  },
+  {
+   "id": "P059",
+   "event": "marriage",
+   "year": 2018,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.2,
+     "score": 0.8
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.3,
+     "score": 0.7
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    }
+   ]
+  },
+  {
+   "id": "P059",
+   "event": "child",
+   "year": 2019,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.2,
+     "score": 0.8
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    },
+    {
+     "t": "Parashara",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    }
+   ]
+  },
+  {
+   "id": "P060",
+   "event": "marriage",
+   "year": 1969,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.4,
+     "score": 0.6
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1.6,
+     "score": -0.6
+    }
+   ]
+  },
+  {
+   "id": "P060",
+   "event": "child",
+   "year": 1976,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.7,
+     "score": 0.3
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1.9,
+     "score": -0.9
+    }
+   ]
+  },
+  {
+   "id": "P060",
+   "event": "career",
+   "year": 1968,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 2,
+     "luck": 0.9,
+     "score": 1.1
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.7,
+     "score": 0.3
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.7,
+     "score": 0.3
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P063",
+   "event": "marriage",
+   "year": 1992,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.8,
+     "score": 0.2
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P063",
+   "event": "child",
+   "year": 1993,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 2,
+     "luck": 1.2,
+     "score": 0.8
+    },
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.4,
+     "score": 0.6
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.8,
+     "score": 0.2
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    }
+   ]
+  },
+  {
+   "id": "P063",
+   "event": "career",
+   "year": 2000,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.4,
+     "score": 0.6
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.8,
+     "score": 0.2
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 1.2,
+     "score": -0.2
+    }
+   ]
+  },
+  {
+   "id": "P064",
+   "event": "marriage",
+   "year": 1971,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 1.1,
+     "score": -0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P064",
+   "event": "child",
+   "year": 1970,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 2,
+     "luck": 1.1,
+     "score": 0.9
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P064",
+   "event": "career",
+   "year": 2003,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.8,
+     "score": 0.2
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 2,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P066",
+   "event": "marriage",
+   "year": 1987,
+   "shown": [
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    }
+   ]
+  },
+  {
+   "id": "P066",
+   "event": "career",
+   "year": 2019,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.7,
+     "score": 0.3
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    }
+   ]
+  },
+  {
+   "id": "P068",
+   "event": "marriage",
+   "year": 1989,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    }
+   ]
+  },
+  {
+   "id": "P068",
+   "event": "child",
+   "year": 1988,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P070",
+   "event": "marriage",
+   "year": 1956,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.4,
+     "score": 0.6
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.7,
+     "score": 0.3
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P070",
+   "event": "child",
+   "year": 1957,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.4,
+     "score": 0.6
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.7,
+     "score": 0.3
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    }
+   ]
+  },
+  {
+   "id": "P070",
+   "event": "career",
+   "year": 1955,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.7,
+     "score": 0.3
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.8,
+     "score": 0.2
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P071",
+   "event": "marriage",
+   "year": 1953,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.8,
+     "score": 0.2
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    }
+   ]
+  },
+  {
+   "id": "P071",
+   "event": "child",
+   "year": 1957,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.3,
+     "score": 0.7
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    }
+   ]
+  },
+  {
+   "id": "P071",
+   "event": "career",
+   "year": 1957,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.4,
+     "score": 0.6
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.6,
+     "score": -0.6
+    }
+   ]
+  },
+  {
+   "id": "P073",
+   "event": "marriage",
+   "year": 1950,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    }
+   ]
+  },
+  {
+   "id": "P073",
+   "event": "child",
+   "year": 1951,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.5,
+     "score": 0.5
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    }
+   ]
+  },
+  {
+   "id": "P074",
+   "event": "marriage",
+   "year": 1991,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.2,
+     "score": 0.8
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    }
+   ]
+  },
+  {
+   "id": "P074",
+   "event": "child",
+   "year": 2013,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    }
+   ]
+  },
+  {
+   "id": "P077",
+   "event": "marriage",
+   "year": 2007,
+   "shown": [
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.3,
+     "score": 0.7
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.8,
+     "score": 0.2
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    }
+   ]
+  },
+  {
+   "id": "P077",
+   "event": "career",
+   "year": 2017,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.2,
+     "score": 0.8
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    }
+   ]
+  },
+  {
+   "id": "P078",
+   "event": "marriage",
+   "year": 1985,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.5,
+     "score": 0.5
+    },
+    {
+     "t": "KP",
+     "m": 2,
+     "luck": 1.7,
+     "score": 0.3
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    }
+   ]
+  },
+  {
+   "id": "P078",
+   "event": "child",
+   "year": 1996,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 2,
+     "luck": 1.5,
+     "score": 0.5
+    },
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.5,
+     "score": 0.5
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.8,
+     "score": 0.2
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    }
+   ]
+  },
+  {
+   "id": "P078",
+   "event": "career",
+   "year": 2007,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 2,
+     "luck": 1.5,
+     "score": 0.5
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.8,
+     "score": 0.2
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 2,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P079",
+   "event": "marriage",
+   "year": 1965,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 2,
+     "luck": 1.1,
+     "score": 0.9
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1.6,
+     "score": -0.6
+    }
+   ]
+  },
+  {
+   "id": "P079",
+   "event": "child",
+   "year": 1984,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.7,
+     "score": 0.3
+    },
+    {
+     "t": "Parashara",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 1.3,
+     "score": -0.3
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    }
+   ]
+  },
+  {
+   "id": "P079",
+   "event": "career",
+   "year": 2004,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 1.1,
+     "score": -0.1
+    },
+    {
+     "t": "Parashara",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1.9,
+     "score": -0.9
+    }
+   ]
+  },
+  {
+   "id": "P080",
+   "event": "marriage",
+   "year": 1969,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.8,
+     "score": 0.2
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.8,
+     "score": 0.2
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P080",
+   "event": "child",
+   "year": 1969,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.7,
+     "score": 0.3
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.7,
+     "score": 0.3
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    }
+   ]
+  },
+  {
+   "id": "P080",
+   "event": "career",
+   "year": 1997,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.7,
+     "score": 0.3
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.6,
+     "score": -0.6
+    }
+   ]
+  },
+  {
+   "id": "P081",
+   "event": "marriage",
+   "year": 2011,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    }
+   ]
+  },
+  {
+   "id": "P081",
+   "event": "child",
+   "year": 2019,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    }
+   ]
+  },
+  {
+   "id": "P082",
+   "event": "child",
+   "year": 2015,
+   "shown": [
+    "career"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.3,
+     "score": 0.7
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.8,
+     "score": 0.2
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    }
+   ]
+  },
+  {
+   "id": "P082",
+   "event": "career",
+   "year": 2008,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    }
+   ]
+  },
+  {
+   "id": "P084",
+   "event": "marriage",
+   "year": 1987,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.7,
+     "score": 0.3
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    }
+   ]
+  },
+  {
+   "id": "P084",
+   "event": "child",
+   "year": 1988,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.8,
+     "score": 0.2
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    }
+   ]
+  },
+  {
+   "id": "P085",
+   "event": "marriage",
+   "year": 1956,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    }
+   ]
+  },
+  {
+   "id": "P085",
+   "event": "child",
+   "year": 1968,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    },
+    {
+     "t": "Parashara",
+     "m": 0,
+     "luck": 0.7,
+     "score": -0.7
+    }
+   ]
+  },
+  {
+   "id": "P087",
+   "event": "child",
+   "year": 1917,
+   "shown": [
+    "career"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.1,
+     "score": 0.9
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    }
+   ]
+  },
+  {
+   "id": "P087",
+   "event": "career",
+   "year": 1947,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    }
+   ]
+  },
+  {
+   "id": "P088",
+   "event": "marriage",
+   "year": 1958,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.8,
+     "score": 0.2
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P088",
+   "event": "child",
+   "year": 1950,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P088",
+   "event": "career",
+   "year": 1987,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P090",
+   "event": "marriage",
+   "year": 1940,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.6,
+     "score": -0.6
+    }
+   ]
+  },
+  {
+   "id": "P090",
+   "event": "child",
+   "year": 1946,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    },
+    {
+     "t": "Parashara",
+     "m": 0,
+     "luck": 0.8,
+     "score": -0.8
+    }
+   ]
+  },
+  {
+   "id": "P090",
+   "event": "career",
+   "year": 1968,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    },
+    {
+     "t": "Parashara",
+     "m": 0,
+     "luck": 0.8,
+     "score": -0.8
+    }
+   ]
+  },
+  {
+   "id": "P091",
+   "event": "marriage",
+   "year": 1992,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.3,
+     "score": 0.7
+    },
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.4,
+     "score": 0.6
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 2,
+     "score": 0
+    }
+   ]
+  },
+  {
+   "id": "P091",
+   "event": "child",
+   "year": 1998,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.5,
+     "score": 0.5
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 2,
+     "score": 0
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P091",
+   "event": "career",
+   "year": 2004,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.3,
+     "score": 0.7
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 2,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    }
+   ]
+  },
+  {
+   "id": "P093",
+   "event": "marriage",
+   "year": 2003,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    }
+   ]
+  },
+  {
+   "id": "P093",
+   "event": "child",
+   "year": 2004,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.3,
+     "score": 0.7
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.7,
+     "score": 0.3
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    }
+   ]
+  },
+  {
+   "id": "P094",
+   "event": "marriage",
+   "year": 1966,
+   "shown": [
+    "career"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    }
+   ]
+  },
+  {
+   "id": "P094",
+   "event": "career",
+   "year": 1999,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.2,
+     "score": 0.8
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    }
+   ]
+  },
+  {
+   "id": "P095",
+   "event": "marriage",
+   "year": 1966,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.2,
+     "score": 0.8
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.8,
+     "score": 0.2
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    }
+   ]
+  },
+  {
+   "id": "P095",
+   "event": "child",
+   "year": 1964,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.8,
+     "score": 0.2
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    }
+   ]
+  },
+  {
+   "id": "P096",
+   "event": "marriage",
+   "year": 1947,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.8,
+     "score": 0.2
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    }
+   ]
+  },
+  {
+   "id": "P096",
+   "event": "child",
+   "year": 1948,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    },
+    {
+     "t": "Parashara",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    }
+   ]
+  },
+  {
+   "id": "P098",
+   "event": "marriage",
+   "year": 1997,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    },
+    {
+     "t": "Jaimini",
+     "m": 0,
+     "luck": 0.7,
+     "score": -0.7
+    }
+   ]
+  },
+  {
+   "id": "P098",
+   "event": "child",
+   "year": 1998,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.1,
+     "score": 0.9
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    }
+   ]
+  },
+  {
+   "id": "P099",
+   "event": "marriage",
+   "year": 2000,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.6,
+     "score": 0.4
+    },
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "KP",
+     "m": 2,
+     "luck": 1.7,
+     "score": 0.3
+    }
+   ]
+  },
+  {
+   "id": "P099",
+   "event": "child",
+   "year": 2006,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.5,
+     "score": 0.5
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.8,
+     "score": 0.2
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 1.5,
+     "score": -0.5
+    }
+   ]
+  },
+  {
+   "id": "P099",
+   "event": "career",
+   "year": 2020,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.8,
+     "score": 0.2
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 1.5,
+     "score": -0.5
+    }
+   ]
+  },
+  {
+   "id": "P100",
+   "event": "marriage",
+   "year": 1967,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.7,
+     "score": 0.3
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.6,
+     "score": -0.6
+    }
+   ]
+  },
+  {
+   "id": "P100",
+   "event": "child",
+   "year": 1968,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.7,
+     "score": 0.3
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    }
+   ]
+  },
+  {
+   "id": "P101",
+   "event": "marriage",
+   "year": 1988,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    }
+   ]
+  },
+  {
+   "id": "P101",
+   "event": "child",
+   "year": 1989,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    }
+   ]
+  },
+  {
+   "id": "P102",
+   "event": "marriage",
+   "year": 1956,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.2,
+     "score": 0.8
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.5,
+     "score": 0.5
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    }
+   ]
+  },
+  {
+   "id": "P102",
+   "event": "child",
+   "year": 1957,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    }
+   ]
+  },
+  {
+   "id": "P103",
+   "event": "marriage",
+   "year": 1958,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.9,
+     "score": -0.9
+    }
+   ]
+  },
+  {
+   "id": "P103",
+   "event": "child",
+   "year": 1970,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.8,
+     "score": -0.8
+    }
+   ]
+  },
+  {
+   "id": "P103",
+   "event": "career",
+   "year": 2002,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 2,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    }
+   ]
+  },
+  {
+   "id": "P106",
+   "event": "marriage",
+   "year": 1905,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.8,
+     "score": 0.2
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    }
+   ]
+  },
+  {
+   "id": "P106",
+   "event": "child",
+   "year": 1906,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    }
+   ]
+  },
+  {
+   "id": "P109",
+   "event": "marriage",
+   "year": 1986,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.8,
+     "score": 0.2
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    }
+   ]
+  },
+  {
+   "id": "P109",
+   "event": "child",
+   "year": 1989,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "Parashara",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.7,
+     "score": -0.7
+    }
+   ]
+  },
+  {
+   "id": "P109",
+   "event": "career",
+   "year": 2003,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    },
+    {
+     "t": "Parashara",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    }
+   ]
+  },
+  {
+   "id": "P110",
+   "event": "marriage",
+   "year": 1986,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    }
+   ]
+  },
+  {
+   "id": "P110",
+   "event": "child",
+   "year": 1989,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    }
+   ]
+  },
+  {
+   "id": "P111",
+   "event": "marriage",
+   "year": 1939,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    }
+   ]
+  },
+  {
+   "id": "P111",
+   "event": "child",
+   "year": 1940,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    }
+   ]
+  },
+  {
+   "id": "P111",
+   "event": "career",
+   "year": 1941,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 2,
+     "score": 0
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P113",
+   "event": "marriage",
+   "year": 2004,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.1,
+     "score": 0.9
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    },
+    {
+     "t": "Jaimini",
+     "m": 0,
+     "luck": 0.9,
+     "score": -0.9
+    }
+   ]
+  },
+  {
+   "id": "P113",
+   "event": "child",
+   "year": 2005,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.1,
+     "score": 0.9
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    },
+    {
+     "t": "Parashara",
+     "m": 0,
+     "luck": 0.9,
+     "score": -0.9
+    }
+   ]
+  },
+  {
+   "id": "P114",
+   "event": "marriage",
+   "year": 1985,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.8,
+     "score": 0.2
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P114",
+   "event": "child",
+   "year": 1985,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    },
+    {
+     "t": "Parashara",
+     "m": 0,
+     "luck": 0.9,
+     "score": -0.9
+    }
+   ]
+  },
+  {
+   "id": "P114",
+   "event": "career",
+   "year": 1994,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.4,
+     "score": 0.6
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    },
+    {
+     "t": "Parashara",
+     "m": 0,
+     "luck": 0.9,
+     "score": -0.9
+    }
+   ]
+  },
+  {
+   "id": "P115",
+   "event": "marriage",
+   "year": 1985,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.7,
+     "score": 0.3
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    }
+   ]
+  },
+  {
+   "id": "P115",
+   "event": "child",
+   "year": 1990,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.2,
+     "score": 0.8
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    }
+   ]
+  },
+  {
+   "id": "P116",
+   "event": "marriage",
+   "year": 1985,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    }
+   ]
+  },
+  {
+   "id": "P116",
+   "event": "child",
+   "year": 1994,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.2,
+     "score": 0.8
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    }
+   ]
+  },
+  {
+   "id": "P118",
+   "event": "marriage",
+   "year": 1978,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 2,
+     "luck": 1.4,
+     "score": 0.6
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.8,
+     "score": 0.2
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P118",
+   "event": "child",
+   "year": 1979,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 1.4,
+     "score": -0.4
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    },
+    {
+     "t": "Parashara",
+     "m": 0,
+     "luck": 0.6,
+     "score": -0.6
+    }
+   ]
+  },
+  {
+   "id": "P118",
+   "event": "career",
+   "year": 2012,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    },
+    {
+     "t": "Parashara",
+     "m": 0,
+     "luck": 0.6,
+     "score": -0.6
+    }
+   ]
+  },
+  {
+   "id": "P119",
+   "event": "child",
+   "year": 1966,
+   "shown": [
+    "career"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.4,
+     "score": 0.6
+    },
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.4,
+     "score": 0.6
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    }
+   ]
+  },
+  {
+   "id": "P119",
+   "event": "career",
+   "year": 2001,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.2,
+     "score": 0.8
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0,
+     "score": 0
+    }
+   ]
+  },
+  {
+   "id": "P120",
+   "event": "child",
+   "year": 1953,
+   "shown": [
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.9,
+     "score": -0.9
+    }
+   ]
+  },
+  {
+   "id": "P120",
+   "event": "career",
+   "year": 2000,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.8,
+     "score": 0.2
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    }
+   ]
+  },
+  {
+   "id": "P122",
+   "event": "marriage",
+   "year": 1951,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.5,
+     "score": 0.5
+    },
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    }
+   ]
+  },
+  {
+   "id": "P122",
+   "event": "child",
+   "year": 1953,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P122",
+   "event": "career",
+   "year": 1959,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.5,
+     "score": 0.5
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 2,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P123",
+   "event": "marriage",
+   "year": 2012,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.8,
+     "score": 0.2
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 2,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P123",
+   "event": "child",
+   "year": 2015,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 2,
+     "score": 0
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 1.2,
+     "score": -0.2
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P123",
+   "event": "career",
+   "year": 2007,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 2,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P124",
+   "event": "marriage",
+   "year": 1991,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    },
+    {
+     "t": "Jaimini",
+     "m": 0,
+     "luck": 0.8,
+     "score": -0.8
+    }
+   ]
+  },
+  {
+   "id": "P124",
+   "event": "child",
+   "year": 1992,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    },
+    {
+     "t": "Parashara",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    }
+   ]
+  },
+  {
+   "id": "P125",
+   "event": "marriage",
+   "year": 2005,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.7,
+     "score": 0.3
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    }
+   ]
+  },
+  {
+   "id": "P125",
+   "event": "child",
+   "year": 2007,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Parashara",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.6,
+     "score": -0.6
+    }
+   ]
+  },
+  {
+   "id": "P125",
+   "event": "career",
+   "year": 2013,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.3,
+     "score": 0.7
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 2,
+     "score": 0
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    },
+    {
+     "t": "Parashara",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P126",
+   "event": "marriage",
+   "year": 1919,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.5,
+     "score": 0.5
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.7,
+     "score": 0.3
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1.8,
+     "score": -0.8
+    }
+   ]
+  },
+  {
+   "id": "P126",
+   "event": "child",
+   "year": 1924,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 2,
+     "luck": 0.5,
+     "score": 1.5
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.5,
+     "score": 0.5
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    }
+   ]
+  },
+  {
+   "id": "P126",
+   "event": "career",
+   "year": 1944,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.4,
+     "score": 0.6
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1.9,
+     "score": -0.9
+    }
+   ]
+  },
+  {
+   "id": "P127",
+   "event": "marriage",
+   "year": 1977,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.8,
+     "score": 0.2
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.8,
+     "score": 0.2
+    }
+   ]
+  },
+  {
+   "id": "P127",
+   "event": "child",
+   "year": 1977,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.6,
+     "score": 0.4
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 1.2,
+     "score": -0.2
+    }
+   ]
+  },
+  {
+   "id": "P127",
+   "event": "career",
+   "year": 2004,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P129",
+   "event": "marriage",
+   "year": 1962,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    }
+   ]
+  },
+  {
+   "id": "P129",
+   "event": "child",
+   "year": 1958,
+   "shown": [
+    "marriage"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.2,
+     "score": 0.8
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 1,
+     "score": 0
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.1,
+     "score": -0.1
+    },
+    {
+     "t": "Parashara",
+     "m": 0,
+     "luck": 0.7,
+     "score": -0.7
+    }
+   ]
+  },
+  {
+   "id": "P131",
+   "event": "marriage",
+   "year": 2011,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.8,
+     "score": 0.2
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.5,
+     "score": -0.5
+    }
+   ]
+  },
+  {
+   "id": "P131",
+   "event": "child",
+   "year": 2013,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.8,
+     "score": 0.2
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 2,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.6,
+     "score": -0.6
+    }
+   ]
+  },
+  {
+   "id": "P131",
+   "event": "career",
+   "year": 2022,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.7,
+     "score": 0.3
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.8,
+     "score": 0.2
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P132",
+   "event": "child",
+   "year": 2017,
+   "shown": [
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.8,
+     "score": 0.2
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    }
+   ]
+  },
+  {
+   "id": "P132",
+   "event": "career",
+   "year": 1999,
+   "shown": [
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.1,
+     "score": 0.9
+    },
+    {
+     "t": "Jaimini",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P136",
+   "event": "marriage",
+   "year": 2004,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.5,
+     "score": 0.5
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.8,
+     "score": 0.2
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 1.2,
+     "score": -0.2
+    }
+   ]
+  },
+  {
+   "id": "P136",
+   "event": "child",
+   "year": 2007,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Nadi",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "Nadi",
+     "m": 1,
+     "luck": 0.5,
+     "score": 0.5
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "Parashara",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P136",
+   "event": "career",
+   "year": 1996,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "Parashara",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.9,
+     "score": -0.9
+    }
+   ]
+  },
+  {
+   "id": "P137",
+   "event": "marriage",
+   "year": 1958,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": null,
+   "hit": null,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 2,
+     "luck": 1.7,
+     "score": 0.3
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.7,
+     "score": 0.3
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P137",
+   "event": "child",
+   "year": 1959,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 1.4,
+     "score": -0.4
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P137",
+   "event": "career",
+   "year": 1958,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.8,
+     "score": 0.2
+    },
+    {
+     "t": "Parashara",
+     "m": 1,
+     "luck": 0.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 1.4,
+     "score": -0.4
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.4,
+     "score": -0.4
+    }
+   ]
+  },
+  {
+   "id": "P138",
+   "event": "marriage",
+   "year": 2000,
+   "shown": [
+    "child",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.7,
+     "score": 0.3
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    }
+   ]
+  },
+  {
+   "id": "P138",
+   "event": "child",
+   "year": 2000,
+   "shown": [
+    "marriage",
+    "career"
+   ],
+   "live": null,
+   "relaxed": "KP",
+   "hit": false,
+   "ranked": [
+    {
+     "t": "KP",
+     "m": 1,
+     "luck": 0.5,
+     "score": 0.5
+    },
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 2,
+     "score": 0
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    },
+    {
+     "t": "Parashara",
+     "m": 0,
+     "luck": 0.7,
+     "score": -0.7
+    }
+   ]
+  },
+  {
+   "id": "P138",
+   "event": "career",
+   "year": 2003,
+   "shown": [
+    "marriage",
+    "child"
+   ],
+   "live": null,
+   "relaxed": "Jaimini",
+   "hit": true,
+   "ranked": [
+    {
+     "t": "Jaimini",
+     "m": 2,
+     "luck": 1.9,
+     "score": 0.1
+    },
+    {
+     "t": "KP",
+     "m": 0,
+     "luck": 0.2,
+     "score": -0.2
+    },
+    {
+     "t": "Nadi",
+     "m": 0,
+     "luck": 0.3,
+     "score": -0.3
+    },
+    {
+     "t": "Parashara",
+     "m": 0,
+     "luck": 0.7,
+     "score": -0.7
+    }
+   ]
+  }
+ ]
+}
