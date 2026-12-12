@@ -56,8 +56,10 @@ For the next Claude session. Read this first, then audits/OBEDIENCE_AUDIT.md and
 
 - **Main is at 89e7455** (the South Indian Rasi porutham). CI passed on it: browser tests on 6 devices, site audit,
   deploy.
-- **The branch is one commit ahead: 7a05377,** the obedience audit and its fixes. All suites and desktop browser tests
-  pass. **It waits for the owner's approval to go to main.** After pushing it, watch CI:
+- **The branch is ahead of main by:** 7a05377, the obedience audit and its fixes; af36ae1, this note; and the commit
+  that added the yoga obedience test (2026-12-12). All suites pass; desktop browser tests passed on 7a05377 (the later
+  commits change only tests and notes, and the browser tests were not run for them). **They wait for the owner's
+  approval to go to main;** a yes for some of them covers only those. After pushing, watch CI:
   `gh api "repos/oceanofwisdom-site/oceanofwisdom-site/actions/runs?head_sha=SHA"` for three runs (pages build, site
   audit, browser tests).
 
@@ -190,7 +192,8 @@ Allowed network hosts are listed in the session's environment. oceanofwisdom.sit
    - Firebase `feedback` rules (the owner must add them).
 4. **Optional checks:**
    - Run the obedience tools again after any engine change.
-   - Extend obedience_test.js to the yogas, using an independent re-implementation of each condition.
+   - Done on 2026-12-12: the five yogas have their own independent test, prophecy/tests/yoga_obedience_test.js
+     (see OBEDIENCE_AUDIT.md). The yogas checked before the audit could be added to it the same way.
 
 ## 8. Open questions for the owner
 

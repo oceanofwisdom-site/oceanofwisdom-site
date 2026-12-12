@@ -17,7 +17,7 @@ Each one was checked three ways. The tools are kept in scripts/obedience/.
    - The real page was also run in Chromium over 36 readings, to catch what the page code reads.
    - Code rules were checked by V8 line coverage, to see whether the cited line runs.
 3. **Behaviour: is the rule's own text in the reading every time its condition holds?** This is now a permanent test,
-   prophecy/tests/obedience_test.js, run in CI on every push. It covers:
+   prophecy/tests/obedience_test.js, run in CI on every push to main and every pull request to main. It covers:
    - the Lagna, the Moon sign and the birth star;
    - every planet's house and every house lord's placement;
    - the main periods and sub-periods;
@@ -124,6 +124,25 @@ The behaviour check is the strongest of these: every rule that applied in 300 bi
 covers 579 data rules, across all the families listed above. The permanent test (prophecy/tests/obedience_test.js,
 90 births) runs on every push. The yogas are checked by their counts over 1,500 births; every yoga in the library now
 appears.
+
+**The five yogas, checked independently (added later on 2026-12-12).** prophecy/tests/yoga_obedience_test.js writes
+each of the five yoga conditions out again from the library's own condition text, with its own sign lords and its own
+aspects (BPHS 26.2-5; only the node-aspect switch is read from the engine's settings). Over 4,000 births it checks both
+ways that the reading shows each yoga exactly when its condition holds, and that the benefics-in-angles yoga names
+its stronger form (BPHS 39.48) exactly when the Sun, Mars and Saturn are all in the 3rd, 6th or 11th. All pass:
+
+| Yoga | Source | Births where it held |
+|---|---|---|
+| The 5th and 9th lords, and the exchanged 4th and 10th lords | BPHS 39.33-37 | 794 |
+| Jupiter, Venus and Mercury in angles | BPHS 39.21 | 144 (the stronger form once) |
+| Lagnadhi | BPHS 36.37 | 4 |
+| Wealth yogas of the Lagna lord | BPHS 41.9-15 | 36 |
+| Adhi, from the Moon | BPHS 37.5 | 262 |
+
+To be sure the test can fail, four deliberate mistakes were put into a scratch copy of the engine, one at a time:
+Adhi's houses narrowed to the 6th and 7th; Lagnadhi's widened to the 9th; any one named planet allowed instead of all
+for the Lagna lord's wealth yoga; and a one-way aspect allowed between the 5th and 9th lords. The test failed on each.
+The engine file was then restored unchanged.
 
 ## Beyond the 812: the wider library
 
