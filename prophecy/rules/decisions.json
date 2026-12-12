@@ -7,6 +7,15 @@
     ],
     "note": "The owner's core values (2026-12-11): every rule, choice and page is checked against them. Claims about the site (such as how many books it uses) must be exact; where a choice is the engine's own and not a book's, it says so."
   },
+  "source_policy": {
+    "decided": "owner, 2026-12-12",
+    "rule": "The engine goes by the original classical works in good translations, by the claims of renowned astrologers, and by peer-reviewed research papers. A source that is none of these (for example a journal on predatory-journal warning lists, or an uncited summary) is not used to decide a rule; where one is kept for a stated reason, the library says so plainly.",
+    "never": "The core values (free knowledge, honesty, transparency) are never sacrificed: a source is named for what it is, and no claim is made stronger than its source.",
+    "applied": [
+      "Nadi career tables: kept on the owner's reason (drawn from R.G. Rao's work), labelled as the IJCRME 2022 summary (strict_textual_mode.exception_nadi_career_tables)",
+      "Dina: the IJSR 2016 paper on Kasyapa's exceptions is not used (audits/DINA_22ND_RESEARCH.md)"
+    ]
+  },
   "title": "Engine design decisions (not covered by any book)",
   "status": "engine-design",
   "note": "These are choices about how the engine applies the rule library. None of them changes what a rule says.",
