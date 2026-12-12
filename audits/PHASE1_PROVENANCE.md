@@ -21,6 +21,15 @@ Files: `audits/phase1_rules.csv` (every rule: 742 compiled + 68 in the code, wit
 4. **BPHS 56.65-71 (Jupiter-Mars) was not missing after all:** the second local scan (archive.org BPHSEnglish, the same Santhanam
    translation, pp. 688-689) has it. Reading it found a real bug, and a search for the same pattern found five more - section 1a.
 
+## 1p. The hand-over questions settled (owner, 2026-12-12)
+
+The two transit readings are kept (5 of 8 points is "many"; the order of XXVI.30, 31, 32 and 41 is the engine's).
+BPHS 34 functional roles stay informative. Phaladeepika XXIII.11's points scale is shown beside each transit and does
+not change the result. KP Reader III's own building, regaining a position, change of residence and scholarship sets
+are used in the questions; farming, buying and selling, and fees are not, since they don't fit the cusp vote. The
+change-of-job-or-place question is split into a job change and moving home. See `prophecy/rules/decisions.json`
+(`handover_questions_2026_12_12`).
+
 ## 1a. Six dasha rules had "or" where the verse has "and" (fixed)
 
 The rule compiler (scripts/build_reading_rules.py) read a comma as "or", so a final qualifier lost its hold on the list before it;

@@ -150,12 +150,12 @@ The rule library also holds many statements that were never meant to run, and so
 for study only, by the site's own rules: death, imprisonment, a child's sex, caste, character verdicts. Others are other
 schools' variants, recorded beside the engine's choice. A few are real candidates the engine does not use yet:
 
-- **KP Reader III's other life-area house sets:** own building, regaining a position, change of residence, farming,
-  whom one buys from and sells to, fees and scholarship. (Promotion, loss of post, vehicles, study and study abroad are
-  already used.)
-- **Phaladeepika XXIII.11's eight-step scale of transit results by Ashtakavarga points,** and Saravali 54's reading of
-  natal points.
+- **KP Reader III's other life-area house sets:** own building, regaining a position, change of residence and
+  scholarship are now used (owner's choice, 2026-12-12; tested in `askq_test.js`). Farming, whom one buys from and
+  sells to, and fees are not: the book gives planets or a link between houses, which the one-cusp vote can't read.
+- **Phaladeepika XXIII.11's eight-step scale** is now shown beside each transit (owner's choice, 2026-12-12; tested in
+  `obedience_test.js`, all eight grades reached). Saravali 54's reading of natal points is not used yet.
 - **Phaladeepika XXVI.33-34 (serious transits, at the Candid level),** and the nakshatra methods of XXVI.35-48
-  (the limbs, latta and sarvatobhadra).
+  (the limbs, latta and sarvatobhadra): not chosen.
 
-These are the owner's to choose.
+The remaining items are the owner's to choose.

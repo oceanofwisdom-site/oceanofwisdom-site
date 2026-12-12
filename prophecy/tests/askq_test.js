@@ -13,7 +13,10 @@ const cases = [
   ['Is my life spiritual?', 'spiritual'], ['What is my karmic debt?', 'karma'], ['Will my love life be good?', 'love'],
   ['Will my married life be peaceful?', 'married_life'], ['When will we have a baby?', 'children', 'when'], ['How is my relationship with my brother?', 'siblings'],
   ['मेरी शादी कब होगी?', 'marriage', 'when'], ['मुझे सरकारी नौकरी कब मिलेगी?', 'govt', 'when'], ['எனக்கு எப்போது வீடு கிடைக்கும்?', 'home', 'when'],
-  ['എനിക്ക് വിദേശത്ത് ജോലി കിട്ടുമോ?', 'abroad'], ['Will I change my job next year?', 'change']
+  ['എനിക്ക് വിദേശത്ത് ജോലി കിട്ടുമോ?', 'abroad'], ['Will I change my job next year?', 'change'],
+  // the change question split in two on the owner's choice (2026-12-12), and KP Reader III's further sets
+  ['When will I get a transfer?', 'change', 'when'], ['Will I move to a new house?', 'move'], ['When will I shift to a new city?', 'move', 'when'],
+  ['Will I relocate for work?', 'move'], ['Will I get my job back?', 'regain'], ['Will I get a scholarship?', 'scholarship']
 ];
 cases.forEach(([q, id, type]) => {
   const I = A.interpret(q);
@@ -57,6 +60,9 @@ ok(A.answer({ kind: 'topic', topic: 'karma', type: 'when' }, O).timing == null, 
   const G = R.kp.groups, PAIRS = { business: 'business', competitive_exam: 'exam', transfer_or_change_of_place: 'change', selling_property: 'sell', recovering_money_owed: 'owed', promotion_or_rise: 'promotion' };
   const setOf = id => { const m = src.match(new RegExp("\\{ id: '" + id + "'.*?kp: \\{[^}]*favour: \\[([^\\]]*)\\]")); return m ? m[1].split(',').map(Number) : null; };
   ok(Object.keys(PAIRS).every(g => JSON.stringify(setOf(PAIRS[g])) === JSON.stringify(G[g].favour)), 'the KP house sets in the questions equal the library\'s KP groups');
+  const K3 = R.life2.kp3, III = { move: K3.career.transfer_or_change_of_residence, regain: K3.career.regaining_position, home: K3.home.own_building, scholarship: [4, 6, 11] };
+  ok(Object.keys(III).every(id => JSON.stringify(setOf(id)) === JSON.stringify(III[id])), 'the KP Reader III sets in the questions equal the library (moving home, regaining a position, own building, scholarship)');
+  ok(/4 and 6 \(or 4, 6, 11\)/.test(K3.study.scholarship), 'the scholarship set is the wider reading the book gives');
   const hm = src.match(/\{ id: 'health'.*?negate: \[([^\]]*)\]/);
   ok(hm && JSON.stringify(hm[1].split(',').map(Number)) === JSON.stringify(G.ill_health.signifiers), 'the health question uses the library\'s illness houses (6, 8, 12)'); }
 console.log(fails ? fails + ' FAILED' : 'ALL PASSED'); process.exit(fails ? 1 : 0);

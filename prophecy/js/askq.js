@@ -57,8 +57,15 @@
       re: /\b(job|employ(ed|ment)|work|naukri|placement|interview|hired|career)\b|नौकरी|रोजगार|ജോലി|வேலை/i },
     { id: 'promotion', name: 'Promotion and rise', house: 10, kar: 'Sun', j: 'AmK', kp: { cusp: 10, favour: [2, 6, 10, 11], negate: [1, 5, 9], src: 'KP Reader III (promotion 2, 6, 10, 11)' }, nadi: 'Sun',
       re: /\b(promot\w*|raise|hike|increment|rise in (my )?(career|position)|higher post)\b|पदोन्नति|प्रमोशन|ഉദ്യോഗക്കയറ്റ|பதவி உயர்வு/i },
-    { id: 'change', name: 'A change of job or place', house: 10, kar: 'Saturn', j: 'AmK', kp: { cusp: 10, favour: [3, 10, 12], src: 'KP Reader III (transfer or change of residence 3, 9, 12); KP Reader VI (change of work 3, 10, 12)' }, nadi: 'Saturn',
-      re: /\b(change (my )?(job|work|company)|switch (job|company)|transfer|relocat\w*|shift(ing)? (to|house|city)|quit my job|resign)\b|तबादला|ट्रांसफर|സ്ഥലംമാറ്റ|இடமாற்ற/i },
+    { id: 'change', name: 'A change of job or a transfer', house: 10, kar: 'Saturn', j: 'AmK', kp: { cusp: 10, favour: [3, 10, 12], src: 'KP Reader VI (change of work and transfer 3, 10, 12)' }, nadi: 'Saturn',
+      re: /\b(change (my )?(job|work|company)|switch (job|company)|job change|transfer(red)?|quit my job|resign)\b|तबादला|ट्रांसफर|സ്ഥലംമാറ്റ|இடமாற்ற/i },
+    // Split from 'change' on the owner's choice (2026-12-12): a change of home follows KP Reader III's own set. The 4th cusp
+    // is the engine's choice (the house of residence, as on the home card); the book gives the houses, not the cusp.
+    { id: 'move', name: 'Moving home', house: 4, kar: 'Moon', j: 'MK', kp: { cusp: 4, favour: [3, 9, 12], src: 'KP Reader III (change of residence 3, 9, 12)' }, nadi: 'Moon',
+      re: /\b(relocat\w*|shift(ing)? (to a new |my )?(house|home|flat|city|place)|mov(e|ing) (to a new |my )?(house|home|flat|city|place)|move (to|out)|change (of |my )?(house|home|residence|city|address)|new (house|home) in another (city|place))\b|घर बदल|गृह परिवर्तन|വീട് മാറ|வீடு மாற/i },
+    // KP Reader III's set for regaining a position (owner's choice, 2026-12-12)
+    { id: 'regain', name: 'Getting a position back', house: 10, kar: 'Sun', j: 'AmK', kp: { cusp: 10, favour: [10, 11], src: 'KP Reader III (regaining a position 10, 11)' }, nadi: 'Sun',
+      re: /\b(get (my|the) (job|post|position) back|regain\w*|reinstat\w*|rejoin\w*|back to (my|the) (old )?(job|post|position))\b/i },
     { id: 'govt', name: 'A government job', house: 10, kar: 'Sun', j: 'AmK', kp: { cusp: 10, favour: [2, 6, 10], src: 'KP Reader III (service 2, 6, 10), with the Sun for government' }, nadi: 'Sun', life: 'lq-work',
       re: /\b(government|govt|sarkari|public sector|civil service|ias|ips|psc|upsc|bank job|railway job)\b|सरकारी|സർക്കാർ|அரசு வேலை/i },
     { id: 'business', name: 'Business', house: 7, kar: 'Mercury', j: 'AmK', kp: { cusp: 7, favour: [2, 7, 10], src: 'KP Reader III (business 2, 7, 10)' }, nadi: 'Mercury',
@@ -73,7 +80,7 @@
       re: /\b(get (my|the) money back|money (back|owed|stuck|due)|recover (my )?money|refund|dues)\b/i },
     { id: 'speculation', name: 'Speculation and trading', house: 5, kar: 'Mercury', kp: { cusp: 5, favour: [2, 5, 11], negate: [8, 12], src: 'KP Reader III (speculation 2, 5, 11)' }, nadi: 'Mercury',
       re: /\b(stock|share market|shares|trading|invest\w*|crypto|speculat\w*|mutual fund)\b|शेयर|ഓഹരി|பங்கு/i },
-    { id: 'home', name: 'Your own home', house: 4, kar: 'Mars', j: 'MK', ev: 'home', life: 'lq-home',
+    { id: 'home', name: 'Your own home', house: 4, kar: 'Mars', j: 'MK', ev: 'home', life: 'lq-home', kp: { cusp: 4, favour: [4, 11, 12], src: 'KP Reader III (own building 4, 11, 12)' },
       re: /\b(house|home|flat|apartment|villa|property|land|plot|construct\w*|build (a|my) )\b|घर|मकान|जमीन|प्लॉट|വീട്|സ്ഥലം|வீடு|நிலம்/i },
     { id: 'sell', name: 'Selling property', house: 4, kar: 'Mars', j: 'MK', kp: { cusp: 4, favour: [3, 5, 10], src: 'KP Reader III (sale of property 3, 5, 10)' }, nadi: 'Mars',
       re: /\b(sell (my|the|our) (house|land|flat|property|plot)|sale of (my )?(house|land|property))\b|बेचना|വിൽക്ക|விற்க/i },
@@ -81,6 +88,9 @@
       re: /\b(car|vehicle|bike|scooter|motorcycle|gaadi)\b|गाड़ी|कार|വാഹന|കാർ|வாகன|கார்/i },
     { id: 'study', name: 'Studies and education', house: 4, kar: 'Mercury', j: 'PK', kp: { cusp: 4, favour: [4, 9, 11], src: 'KP Reader III (education 4, 9; with 11 for success)' }, nadi: 'Mercury', life: 'lq-learning',
       re: /\b(stud(y|ies|ying)|education|degree|college|university|school|course|graduat\w*|phd|doctorate|masters)\b|पढ़ाई|शिक्षा|डिग्री|പഠന|വിദ്യാഭ്യാസ|படிப்ப|கல்வி/i },
+    // KP Reader III's set for a scholarship (owner's choice, 2026-12-12); the wider reading 4, 6, 11 is used
+    { id: 'scholarship', name: 'A scholarship', house: 4, kar: 'Jupiter', j: 'PK', kp: { cusp: 4, favour: [4, 6, 11], src: 'KP Reader III (scholarship 4 and 6, or 4, 6, 11; Krishnamurti asks students to verify it)' }, nadi: 'Jupiter',
+      re: /\b(scholarships?|stipend|fellowship|free ?ship|fee waiver)\b|छात्रवृत्ति|സ്കോളർഷിപ്പ്|உதவித்தொகை/i },
     { id: 'exam', name: 'Exams and competitions', house: 4, kar: 'Mercury', j: 'PK', kp: { cusp: 4, favour: [4, 9, 11], src: 'KP (competitive examination 4, 9, 11)' }, nadi: 'Mercury',
       re: /\b(exam|test|entrance|neet|jee|gate|cat|competitive|rank|results?|pass)\b|परीक्षा|പരീക്ഷ|தேர்வு/i },
     { id: 'abroad_study', name: 'Studying abroad', house: 9, kar: 'Jupiter', j: 'PK', kp: { cusp: 9, favour: [9, 11, 12], src: 'KP Reader III (study away from home: 9 and 12, with 11)' }, nadi: 'Jupiter',
@@ -123,7 +133,7 @@
     var scores = T.map(function (t) { var m = s.match(new RegExp(t.re.source, 'gi')); return { t: t, n: m ? m.length : 0 }; }).filter(function (x) { return x.n; });
     // a more specific topic wins over a general one it overlaps (e.g. "sell my house" over "house")
     // Precedence, most specific first: a named person or a particular situation outranks the general topic it touches
-    var FIRST = ['karma', 'abroad_study', 'sell', 'owed', 'married_life', 'govt', 'promotion', 'change', 'field', 'exam', 'speculation', 'debt', 'pilgrimage', 'siblings', 'father', 'mother', 'abroad'];
+    var FIRST = ['karma', 'abroad_study', 'sell', 'owed', 'married_life', 'govt', 'regain', 'promotion', 'scholarship', 'move', 'change', 'field', 'exam', 'speculation', 'debt', 'pilgrimage', 'siblings', 'father', 'mother', 'abroad'];
     var rank = function (id) { var i = FIRST.indexOf(id); return i < 0 ? 99 : i; };
     scores.sort(function (a, b) { return rank(a.t.id) - rank(b.t.id) || b.n - a.n; });
     if (!scores.length) return { kind: 'unknown' };

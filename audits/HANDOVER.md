@@ -54,14 +54,14 @@ For the next Claude session. Read this first, then audits/OBEDIENCE_AUDIT.md and
 
 ## 3. Where things are now
 
-- **Main is at 89e7455** (the South Indian Rasi porutham). CI passed on it: browser tests on 6 devices, site audit,
-  deploy.
-- **The branch is ahead of main by:** 7a05377, the obedience audit and its fixes; af36ae1, this note; and the commit
-  that added the yoga obedience test (2026-12-12). All suites pass; desktop browser tests passed on 7a05377 (the later
-  commits change only tests and notes, and the browser tests were not run for them). **They wait for the owner's
-  approval to go to main;** a yes for some of them covers only those. After pushing, watch CI:
-  `gh api "repos/oceanofwisdom-site/oceanofwisdom-site/actions/runs?head_sha=SHA"` for three runs (pages build, site
-  audit, browser tests).
+- **Main is at f96d995** (the owner approved 7a05377, af36ae1 and the yoga test on 2026-12-12). All four CI runs
+  passed on it: browser tests on 6 devices, site audit, pages deploy, image audit.
+- **The branch is ahead of main by:** 99bc859, Phaladeepika XXIII.11's points scale beside each transit; and the commit
+  that adds KP Reader III's sets to the questions and splits the change question (2026-12-12). All suites and the site
+  audit pass; browser tests run only in CI, on a push to main. **They wait for the owner's approval to go to main;** a
+  yes for some of them covers only those. After pushing, watch CI:
+  `gh api "repos/oceanofwisdom-site/oceanofwisdom-site/actions/runs?head_sha=SHA"` for the runs (pages deploy, site
+  audit, image audit, browser tests).
 
 ## 4. What has been done (in order)
 
@@ -176,13 +176,14 @@ Allowed network hosts are listed in the session's environment. oceanofwisdom.sit
 
 ## 7. What is left next
 
-1. **Get the owner's approval to put 7a05377 on main,** then watch CI.
-2. **Candidates beyond the 812** (the owner chooses; see OBEDIENCE_AUDIT.md, "Beyond the 812"):
-   - KP Reader III's other life-area house sets (prophecy/rules, life2.kp3): own building, regaining a position,
-     change of residence [3, 9, 12], farming, buying and selling, fees, scholarship;
-   - Phaladeepika XXIII.11's eight-step scale of transit results by Ashtakavarga points, and Saravali 54's natal
-     points;
-   - Phaladeepika XXVI.33-34, the serious transits, at the Candid level and never stating the danger to life;
+1. **Get the owner's approval to put the branch's new commits on main,** then watch CI.
+2. **Candidates beyond the 812 still open** (the owner chose two on 2026-12-12; see OBEDIENCE_AUDIT.md):
+   - KP Reader III's farming, buying and selling, and fees: they need a method beyond the one-cusp vote, and none is
+     invented without the owner;
+   - Saravali 54's natal points;
+   - Phaladeepika XXVI.33-34, the serious transits, at the Candid level and never stating the danger to life (not
+     chosen); note that jyotish/transits.html says "our reports keep to the first" of these effects, although the
+     serious transits are not read at all; the owner may want that sentence corrected;
    - Phaladeepika XXVI.35-48: the nakshatra limbs, latta and sarvatobhadra.
 3. **Older pending items:**
    - Yavanajataka: paraphrase the remaining chapters (task 42);
@@ -197,10 +198,8 @@ Allowed network hosts are listed in the session's environment. oceanofwisdom.sit
 
 ## 8. Open questions for the owner
 
-- Approval to put 7a05377 on main.
-- Are the two engine readings in the transit verses acceptable: 5 or more of 8 Ashtakavarga points, and the order of
-  the modifiers?
-- Should the functional roles (BPHS 34) also change period verdicts, or stay informative, as now?
-- Which of the "beyond the 812" candidates to add, if any?
-- KP's change-of-place question uses Reader VI's job-change set [3, 10, 12]. Reader III's change-of-residence set
-  [3, 9, 12] is not used. Should the question split into job change and change of home?
+All five questions in the earlier note were answered on 2026-12-12 (see PHASE1_PROVENANCE.md 1p and
+`decisions.json`, `handover_questions_2026_12_12`). Open now:
+
+- Approval to put the branch's new commits on main.
+- Whether to correct the XXVI.33-34 sentence on jyotish/transits.html.
