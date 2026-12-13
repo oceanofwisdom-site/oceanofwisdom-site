@@ -423,6 +423,7 @@
 </div>
 </div>
 </main>
+<script>(function(){var shown=false;function say(m){if(shown)return;shown=true;var d=document.createElement('div');d.setAttribute('role','alert');d.style.cssText='position:fixed;left:8px;right:8px;bottom:8px;z-index:100001;background:#fff4e5;color:#5a3b00;border:2px solid #d8a51c;border-radius:12px;padding:10px 12px;font:14px/1.4 system-ui,sans-serif';d.textContent='Sorry, part of this page did not work on your device. If you write to us, please include this: '+m;document.body.appendChild(d);}window.addEventListener('error',function(e){if(e&&e.message)say(e.message+(e.lineno?' (line '+e.lineno+')':''));});window.addEventListener('unhandledrejection',function(e){var r=e&&e.reason;if(r&&r.name==='NotAllowedError')return;say(String(r&&r.message||r));});})();</script>
 <script>
 (function(){
 'use strict';
@@ -852,7 +853,7 @@ function tReset(){if(tCur){tUI(false);tCur.bar.style.width='0%';}tCur=null;cance
 function tStop(){tAudio.pause();if(tGen){tGen.stop();tGen=null;}tReset();}
 function tPlay(btn){
  if(tCur&&tCur.btn===btn){if(tGen){tStop();return;}if(!tAudio.paused){tAudio.pause();tUI(false);}else{tAudio.play().then(()=>tUI(true)).catch(()=>tUI(false));}return;}
- stopAll();const tr=TUNES[btn.dataset.c].tracks[btn.dataset.t];const li=btn.closest('li');
+ try{stopAll();}catch(_){try{tAudio.pause();}catch(__){}tCur=null;}const tr=TUNES[btn.dataset.c].tracks[btn.dataset.t];const li=btn.closest('li');
  tCur={btn,bar:li.querySelector('.tbar i'),cred:li.querySelector('.cred'),tr};tUI(true);
  if(tr.kind==='real'){tAudio.src=AUD+tr.file;tAudio.play().catch(err=>{if(!tCur||tAudio.getAttribute('src')!==AUD+tr.file)return;const cr=tCur.cred;tReset();if(cr){cr.classList.add('err');cr.textContent=(err&&err.name==='NotAllowedError')?'Your browser held back the sound. Please tap ▶ once more.':'Sorry, this recording could not be played. Please check your connection and try again.';}});}
  else{const g=playMelody(MELS[tr.mel],tr.voice);if(!g){tReset();return;}tGen=g;const me=tCur;
