@@ -109,7 +109,7 @@ test('all Classical Languages Atlas routes load with a document language and glo
 test('shared navigation dropdowns open exclusively and close with Escape or outside click', async ({ page }) => {
   await page.goto('/');
   const dropdowns = page.locator('#oow-nav .oow-nav-dd');
-  await expect(dropdowns).toHaveCount(3); // Sacred Wisdom, Gurukul, About
+  await expect(dropdowns).toHaveCount(3); // The Eight Engines, Wisdom, About
   const first = dropdowns.nth(0), second = dropdowns.nth(1);
   const menuButton = page.locator('#oow-global-brand .oow-ico-menu');
   if (await menuButton.isVisible()) {
@@ -158,49 +158,56 @@ test('shared navigation remains usable across desktop, tablet and mobile widths'
   }
 });
 
-test('homepage leads with the Prophecy Engine and still launches the Gurukul engines', async ({ page }) => {
+test('homepage circles the eight engines around the Shree Yantra, then the questions, philosophies and world culture', async ({ page }) => {
   await page.goto('/');
   const main = page.locator('#oow-page-content');
-  await expect(main.getByRole('heading', { level: 1, name: 'The Prophecy Engine' })).toBeVisible();
-  await expect(main.getByRole('link', { name: 'Begin your reading' }).first()).toHaveAttribute('href', '/prophecy/');
-  await expect(main.getByRole('link', { name: /Match two charts/ })).toHaveAttribute('href', '/prophecy/match.html');
-  for (const [label, href] of [
-    ['World Economic Power', '/world-economic-power.html'],
-    ['World Ancient Languages', '/world-ancient-languages.html'],
-    ['Building Simulator', '/millennial-building-simulator.html']
+  await expect(main.getByRole('heading', { level: 1, name: 'Eight engines of knowledge, one ocean' })).toBeVisible();
+  const nodes = main.locator('.ow-orbit a[data-engine]');
+  await expect(nodes).toHaveCount(8);
+  // The Astrology Engine panel shows first and begins a reading.
+  await expect(main.locator('#eng-astrology')).toBeVisible();
+  await expect(main.locator('#eng-astrology a[href="/prophecy/"]').first()).toBeVisible();
+  await expect(main.locator('#eng-astrology a[href="/prophecy/match.html"]')).toHaveCount(1);
+  // Choosing another engine shows its own panel.
+  await main.locator('.ow-orbit a[data-engine="economy"]').click({ force: true });
+  await expect(main.locator('#eng-economy')).toBeVisible();
+  await expect(main.locator('#eng-astrology')).toBeHidden();
+  await expect(main.locator('#eng-economy a[href="/world-economic-power.html"]').first()).toBeVisible();
+  for (const [id, href] of [
+    ['great-questions', '/who-am-i.html'],
+    ['philosophies', '/hinduism.html'],
+    ['world-culture', '/cultures-of-the-world.html']
   ]) {
-    await expect(main.locator('#gurukul').getByRole('link', { name: label, exact: true })).toHaveAttribute('href', href);
+    await expect(main.locator('#' + id + ' a[href="' + href + '"]').first()).toBeVisible();
   }
   // The audit's protected destinations remain reachable from the homepage.
-  await expect(main.locator('a[href="/calendar/"]').first()).toBeVisible();
+  await expect(main.locator('a[href="/calendar/"]').first()).toBeAttached();
   await expect(main.locator('a[href="/tools.html"]').first()).toBeVisible();
 });
 
-test('primary navigation exposes the current site sections and tradition links', async ({ page }) => {
+test('primary navigation exposes the eight engines, the wisdom pages and all tools', async ({ page }) => {
   await page.goto('/');
   const nav = page.locator('#oow-nav');
   const menuButton = page.locator('#oow-global-brand .oow-ico-menu');
   if (await menuButton.isVisible()) await menuButton.click();
-  for (const [label, href] of [
-    ['Prophecy Engine', '/prophecy/'],
-    ['Jyotish Guide', '/jyotish/'],
-    ['Calendar', '/calendar/']
-  ]) {
-    await expect(nav.getByRole('link', {name:label, exact:true})).toHaveAttribute('href', href);
+  await expect(nav.getByRole('link', {name:'All Tools', exact:true})).toHaveAttribute('href', '/tools.html');
+  const enginesButton = nav.getByRole('button', {name:'The Eight Engines'});
+  await enginesButton.click();
+  const engines = enginesButton.locator('xpath=..');
+  await expect(engines).toHaveClass(/open/);
+  for (const href of ['/prophecy/','/world-economic-power.html','/world-ancient-languages.html','/millennial-building-simulator.html','/environmental-industrial-microbiology.html','/metallurgy-minerals.html','/healing-traditions.html','/world-music-scales.html']) {
+    await expect(engines.locator(`.oow-nav-ddmenu a[href="${href}"]`).first()).toBeAttached();
   }
-  const wisdomButton = nav.getByRole('button', {name:'Sacred Wisdom'});
-  await expect(wisdomButton).toBeVisible();
+  const wisdomButton = nav.getByRole('button', {name:'Wisdom', exact:true});
   await wisdomButton.click();
   const wisdom = wisdomButton.locator('xpath=..');
   await expect(wisdom).toHaveClass(/open/);
-  for (const href of ['/sacred-calendar.html','/sacred-india-pilgrimage-map.html','/hinduism.html','/buddhism.html','/jainism.html','/sikhism.html','/islam.html','/christianity.html','/zoroastrianism.html']) {
+  for (const href of ['/who-am-i.html','/sacred-calendar.html','/sacred-india-pilgrimage-map.html','/hinduism.html','/buddhism.html','/jainism.html','/sikhism.html','/islam.html','/christianity.html','/zoroastrianism.html']) {
     await expect(wisdom.locator(`.oow-nav-ddmenu a[href="${href}"]`).first()).toBeAttached();
   }
-  const gurukulButton = nav.getByRole('button', {name:'Gurukul'});
-  await gurukulButton.click();
-  const gurukul = gurukulButton.locator('xpath=..');
-  await expect(gurukul).toHaveClass(/open/);
-  await expect(gurukul.locator('.oow-nav-ddmenu a[href="/tools.html"]')).toBeVisible();
+  // The Jyotish guide and its sources sit in the footer.
+  await expect(page.locator('.oow-footer-jy a[href="/jyotish/"]')).toBeAttached();
+  await expect(page.locator('.oow-footer-jy a[href="/jyotish/sources.html"]')).toBeAttached();
 });
 
 test('question-page scroll cues target the current main content', async ({ page }) => {

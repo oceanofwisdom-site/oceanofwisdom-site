@@ -585,6 +585,8 @@
 
   function drawReading(v, res) {
     $('pe-rd-loading').hidden = false; $('pe-rd-body').hidden = true;
+    if ($('pe-plain-body')) { $('pe-plain-body').innerHTML = '<p class="pe-rd-loading">Reading the texts…</p>'; $('pe-plain-sub').textContent = LEVEL[v.level] + ' level'; }
+    workings(false);
     $('pe-rd-sub').textContent = LEVEL[v.level] + ' level' + (v.remedies ? ' · remedies shown' : '');
     // The disclaimer stands at the top of every report; the adults-only line at the Explicit level (owner, 2026-12-12)
     // and a line for each level, with PG for a child's chart (owner, 2026-12-12)
@@ -614,6 +616,7 @@
       try { state.life = window.OOWLife.all({ chart: state.chart, kp: kp, jm: state.jm, nd: state.nd, ndApi: window.OOWNadi, d9Stable: d9Fixed(), ndEvents: state.ndEvents, gender: v.gender, R: R, rd: rd, level: v.level, status: v.status, past: past(v), now: Date.now() });
         try { state.life.second = window.OOWLife2 ? window.OOWLife2.all({ chart: state.chart, kp: kp, jm: state.jm, nd: state.nd, ndApi: window.OOWNadi, d9Stable: d9Fixed(), R: R, rd: rd, level: v.level, gender: v.gender, remedies: !!v.remedies, past: past(v), now: Date.now() }) : null; } catch (e2) { state.life.second = null; }
         paintLife(state.life, v); askReset(); try { vargaCardLines(); } catch (e2) { /* a divisional-chart line must never break the life questions */ } } catch (e) { $('pe-lq').innerHTML = ''; $('pe-lq').appendChild(empty('The life questions could not be worked out for this chart.')); }
+      paintPlain(rd, v);
       $('pe-rd-loading').hidden = true; $('pe-rd-body').hidden = false;
     }).catch(function () { $('pe-rd-loading').textContent = 'The reading could not be loaded. Please check your connection and try again.'; });
   }
@@ -663,6 +666,30 @@
       });
       d.appendChild(ul); box.appendChild(d);
     }
+  }
+
+  /* ---------- Your reading in plain words (plain.js): the short version first, for readers who do not know astrology ---------- */
+  function paintPlain(rd, v) {
+    var box = $('pe-plain-body'); if (!box) return;
+    box.innerHTML = '';
+    try { box.appendChild(window.OOWPlain.build({ rd: rd, life: state.life, level: v.level, now: Date.now(), birth: state.chart.utcMs })); }
+    catch (e) { box.appendChild(empty('The plain-words reading could not be worked out for this chart. The full workings below have every line.')); workings(true); }
+  }
+  /* ---------- The full workings: folded under the plain reading, opened by its button or by any link that points into it ---------- */
+  function workings(open) {
+    var w = $('pe-workings'), b = $('pe-workings-open'); if (!w || !b) return;
+    w.classList.toggle('pe-closed', !open);
+    b.setAttribute('aria-expanded', String(!!open));
+    b.textContent = open ? 'Hide the full workings' : 'Show the full workings';
+  }
+  function setupWorkings() {
+    var w = $('pe-workings'), b = $('pe-workings-open'); if (!w || !b) return;
+    b.addEventListener('click', function () { var open = w.classList.contains('pe-closed'); workings(open); if (open) $('pe-workings-body').scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+    function openFor(hash) { if (!hash || hash.length < 2) return; var t = null; try { t = document.querySelector(hash); } catch (e) { t = null; } if (t && w.contains(t) && w.classList.contains('pe-closed')) workings(true); }
+    document.addEventListener('click', function (e) { var a = e.target.closest && e.target.closest('a[href^="#"]'); if (a) openFor(a.getAttribute('href')); }, true);
+    window.addEventListener('hashchange', function () { openFor(location.hash); });
+    window.addEventListener('beforeprint', function () { w.classList.add('pe-printing'); });
+    window.addEventListener('afterprint', function () { w.classList.remove('pe-printing'); });
   }
 
   function paintReading(rd, tr, v) {
@@ -1067,6 +1094,7 @@
   }
   async function askSubmit(q) {
     q = String(q || '').trim(); if (!q || !state.chart) return;
+    workings(true);
     var A = window.OOWAsk, I = A.interpret(q);
     if (I.kind === 'unknown') { var id = await askAI(q); if (id) I = { kind: 'topic', topic: id, type: /\b(when|kab)\b|कब|എപ്പോൾ|எப்போது/i.test(q) ? 'when' : 'whether', horizon: null, ai: true }; }
     var r = askRun(q, q, I), box = $('pe-ask-list');
@@ -1701,7 +1729,7 @@
     $('pe-back').addEventListener('click', function () { go(state.step - 1); });
     $('pe-also-open').addEventListener('click', alsoSay);
     $('pe-edit').addEventListener('click', function () { skyNow(); $('pe-result').hidden = true; $('pe-hero').hidden = false; $('pe-form-wrap').hidden = false; $('pe-save').textContent = 'Save on this phone'; go(1); savedRender(); window.scrollTo({ top: 0 }); });
-    setupPdf(); askSetup(); saveSetup();
+    setupPdf(); setupWorkings(); askSetup(); saveSetup();
     document.querySelectorAll('[data-style]').forEach(function (b) {
       b.addEventListener('click', function () { state.style = b.dataset.style; document.querySelectorAll('[data-style]').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); }); drawChart(); drawVargas(); });
     });

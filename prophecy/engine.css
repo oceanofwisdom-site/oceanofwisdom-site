@@ -545,3 +545,38 @@ body .pe h2{font-family:'Noto Sans','Noto Sans Devanagari','Noto Sans Tamil','No
 .pe-dis-eff{margin:0 0 8px;padding-left:20px;font-size:14.5px;line-height:1.55}
 .pe-dis-eff ul{margin:4px 0 0;padding-left:18px}
 .pe-dis-eff li{margin:3px 0}
+
+/* ---------- Your reading in plain words, and the full workings folded under it (makeover, 2026-12-13) ---------- */
+.pe-plain .pl-intro{margin:0 0 18px;color:#cfe3ea;font-size:16.5px;line-height:1.6}
+.pl-body{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.pl-body>.pl-intro,.pl-body>.pl-how,.pl-body>.pl-more,.pl-body>.pl-hard{grid-column:1 / -1}
+.pl-block{background:rgba(7,37,41,.55);border:1px solid rgba(240,213,141,.25);border-radius:16px;padding:18px 20px;min-width:0}
+.pl-h{display:flex;align-items:center;gap:10px;margin:0 0 10px!important;color:#f0d58d;font:700 19px/1.3 'Noto Sans',sans-serif!important;text-wrap:balance}
+.pl-ic{font-size:22px;line-height:1}
+.pl-line{margin:0 0 12px;color:#e6edf3;font-size:16px;line-height:1.6;text-wrap:pretty}
+.pl-line:last-child{margin-bottom:0}
+.pl-line b{color:#fff3cf}
+.pl-line.good b{color:#9ff0c5}
+.pl-line.care b{color:#f6d38a}
+.pl-line.hard b{color:#ff9a8a}
+.pl-src{display:block;margin-top:3px;color:#8fb3bf;font-size:13px;line-height:1.4}
+.pl-more{margin:8px 0 0;color:#a9c3cf;font-size:14px;line-height:1.5}
+.pl-hard{border-color:rgba(255,110,90,.65);background:linear-gradient(160deg,rgba(90,20,20,.45),rgba(7,37,41,.6))}
+.pl-hard .pl-h{color:#ffb4a6}
+.pl-warn{margin:0 0 14px;padding:10px 12px;border-radius:10px;background:rgba(255,90,70,.12);border:1px solid rgba(255,110,90,.45);color:#ffd9d2;font-weight:600;font-size:15px;line-height:1.5}
+.pl-how{margin:6px 0 0;color:#a9c3cf;font-size:14.5px;line-height:1.55}
+.pl-how a{color:#6fe0d4}
+@media(max-width:860px){.pl-body{grid-template-columns:1fr}}
+.pe-workings{margin-top:22px}
+.pe-workings-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px;padding:20px 24px;border-radius:18px;border:1px dashed rgba(240,213,141,.55);background:rgba(7,37,41,.6)}
+.pe-workings-bar>div{flex:1 1 420px;min-width:0}
+.pe-workings-bar h2{margin:0 0 4px!important}
+.pe-workings-bar p{margin:0;color:#c6d3e4;font-size:15px;line-height:1.55}
+.pe-workings-body{margin-top:18px}
+.pe-workings.pe-closed>.pe-workings-body{display:none}
+@media print{
+  .pe-workings-bar{display:none!important}
+  .pe-workings.pe-closed>.pe-workings-body{display:block!important}
+  .pl-block{break-inside:avoid}
+}
+.pe-match-cta a.pe-btn,.pe-match-cta a.pe-btn:visited{color:#0a2a2e}

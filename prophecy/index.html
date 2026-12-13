@@ -231,7 +231,8 @@
 <label class="pe-pill"><input type="radio" name="pdfwhat" value="pick"><b>Only the parts I choose</b><span>Tick the sections below.</span></label>
 </div>
 <fieldset class="pe-pdf-parts" id="pe-pdf-parts" disabled><legend class="sr-only">Sections</legend>
-<label><input type="checkbox" value="chart" checked> Birth chart and Hindu calendar</label>
+<label><input type="checkbox" value="plain" checked> Your reading in plain words</label>
+<label><input type="checkbox" value="chart"> Birth chart and Hindu calendar</label>
 <label><input type="checkbox" value="grahas" checked> Your nine grahas</label>
 <label><input type="checkbox" value="dasha"> Dasha periods</label>
 <label><input type="checkbox" value="vargas"> Divisional charts</label>
@@ -250,6 +251,26 @@
 </div>
 <div class="pe-evidence"><strong style="color:#6fe0d4">What this is.</strong> Your chart and calendar are calculated exactly, on your device. What the classical texts say about it is a tradition to understand, not a proven forecast: in our own tests on 138 documented lives, the texts' timing rules did no better than chance. <a href="/jyotish/#evidence">See the evidence</a>.</div>
 <div class="pe-evidence" id="pe-r-uncertain" hidden></div>
+
+<div class="pe-disclaimer" id="pe-disclaimer" role="note" aria-label="Disclaimer">
+<p><b>Please read this first.</b> <b>This report comes only from ancient astrology texts and scriptures, and from the research named beside each reading, as astrology is believed and practised in India.</b> <b>It is not proven, and it is not 100% accurate.</b></p>
+<p><b>Do not start, stop or change any plan, decision or treatment because of this report.</b> <b>Ocean of Wisdom, its support and its owner cannot be held responsible for anything in this report, or for anything anyone does or does not do because of it.</b> It is not medical, legal or financial advice. Every reading names the text it comes from: open <b>Why?</b> to see it.</p>
+<p id="pe-disclaimer-pg" hidden><b>PG · Parental guidance.</b> <b>This chart is of someone under 18, so only the safe report is given. A parent or guardian should read it with them.</b></p>
+<p id="pe-disclaimer-reserved" hidden><b>This is the safe report:</b> gentle wording, with health only as periods to take good care of yourself.</p>
+<p id="pe-disclaimer-candid" hidden><span aria-hidden="true">⚠️</span> <b>Candid report, for adults (18 and over).</b> <b>Please read it in good spirit and do not believe it to be 100% true: astrology tools and software can make mistakes.</b></p>
+<p id="pe-disclaimer-explicit" class="pe-disclaimer-danger" hidden><span aria-hidden="true">⚠️ ⛔ ⚠️</span> <b>The Explicit report is for adults (18 and over) only, and not for the faint-hearted.</b> It gives the texts' hard readings as the books state them, with their source. Where a verse speaks of danger to life, it is shown only as a grave time in the texts' view; this site never predicts death.</p>
+</div>
+<section class="pe-card pe-section pe-plain" id="pe-plain" data-pdf="plain" aria-labelledby="pe-plain-title">
+<div class="pe-card-head"><h2 id="pe-plain-title">Your reading in plain words</h2><p id="pe-plain-sub"></p></div>
+<div id="pe-plain-body"><p class="pe-rd-loading">Reading the texts…</p></div>
+</section>
+
+<div class="pe-workings pe-closed" id="pe-workings">
+<div class="pe-workings-bar">
+<div><h2>The full workings</h2><p>Your birth chart, the Hindu calendar, the nine planets, the sixteen divisional charts, your planetary periods, each tradition's answer to the life questions, the next two years, your own questions, and the verse behind every line. For readers who know astrology.</p></div>
+<button type="button" class="pe-btn" id="pe-workings-open" aria-expanded="false" aria-controls="pe-workings-body">Show the full workings</button>
+</div>
+<div class="pe-workings-body" id="pe-workings-body">
 
 <div class="pe-grid-2 pe-section" data-pdf="chart">
 <div class="pe-card pe-flex">
@@ -308,15 +329,7 @@
 
 <section class="pe-card pe-section pe-reading" id="pe-reading" aria-labelledby="pe-rd-title">
 <div class="pe-card-head"><h2 id="pe-rd-title">Your reading</h2><p id="pe-rd-sub"></p></div>
-<p class="pe-rd-intro">What the classical Parashari texts say about your chart, line by line. Open <b>Why?</b> under any line to see the verse and the condition in your chart that it rests on.</p>
-<div class="pe-disclaimer" id="pe-disclaimer" role="note" aria-label="Disclaimer">
-<p><b>Please read this first.</b> <b>This report comes only from ancient astrology texts and scriptures, and from the research named beside each reading, as astrology is believed and practised in India.</b> <b>It is not proven, and it is not 100% accurate.</b></p>
-<p><b>Do not start, stop or change any plan, decision or treatment because of this report.</b> <b>Ocean of Wisdom, its support and its owner cannot be held responsible for anything in this report, or for anything anyone does or does not do because of it.</b> It is not medical, legal or financial advice. Every reading names the text it comes from: open <b>Why?</b> to see it.</p>
-<p id="pe-disclaimer-pg" hidden><b>PG · Parental guidance.</b> <b>This chart is of someone under 18, so only the safe report is given. A parent or guardian should read it with them.</b></p>
-<p id="pe-disclaimer-reserved" hidden><b>This is the safe report:</b> gentle wording, with health only as periods to take good care of yourself.</p>
-<p id="pe-disclaimer-candid" hidden><span aria-hidden="true">⚠️</span> <b>Candid report, for adults (18 and over).</b> <b>Please read it in good spirit and do not believe it to be 100% true: astrology tools and software can make mistakes.</b></p>
-<p id="pe-disclaimer-explicit" class="pe-disclaimer-danger" hidden><span aria-hidden="true">⚠️ ⛔ ⚠️</span> <b>The Explicit report is for adults (18 and over) only, and not for the faint-hearted.</b> It gives the texts' hard readings as the books state them, with their source. Where a verse speaks of danger to life, it is shown only as a grave time in the texts' view; this site never predicts death.</p>
-</div>
+<p class="pe-rd-intro">The disclaimer at the top of this report applies to everything here. What the classical Parashari texts say about your chart, line by line. Open <b>Why?</b> under any line to see the verse and the condition in your chart that it rests on.</p>
 <nav class="pe-slow" id="pe-slow" aria-label="Your reading at a glance"></nav>
 <div id="pe-rd-loading" class="pe-rd-loading">Reading the texts…</div>
 <div id="pe-rd-body" hidden>
@@ -407,6 +420,8 @@
 <details class="pe-method"><summary>How this reading was made</summary><ul id="pe-rd-method"></ul><p>This version reads four traditions: Parashara, Krishnamurti Paddhati (KP), Jaimini and the Nadi way. Each gives its own lean for every period; where they disagree, both sides are shown and nothing is averaged away. How each tradition’s lean is worked out from its rules is an engine choice, described on each card.</p></details>
 </div>
 </section>
+</div>
+</div>
 
 <div class="pe-match-cta pe-noprint"><div><b>Compare two charts</b><p class="pe-rd-note" style="margin:4px 0 0">For a marriage or a business partnership: kutas and poruthams, Kuja dosha and the harmony between the charts. Only with the other person's agreement.</p></div><a class="pe-btn" href="/prophecy/match.html">Open the Match report</a></div>
 <div class="pe-print-foot" aria-hidden="true"><b>About this report.</b> It states what the classical Jyotish texts say about this chart, with the verse behind every line. It is a tradition to understand, not a proven forecast, and not medical, legal or financial advice: in our own tests on 138 documented lives, the texts' timing rules did no better than chance (oceanofwisdom.site/jyotish/#evidence). It never predicts death or life span. <span id="pe-print-date"></span></div>
@@ -437,6 +452,7 @@
 <script src="/prophecy/js/askq.js" defer></script>
 <script src="/prophecy/js/love.js" defer></script>
 <script src="/prophecy/js/coming.js" defer></script>
+<script src="/prophecy/js/plain.js" defer></script>
 <script src="/prophecy/js/varga.js" defer></script>
 <script src="/prophecy/js/vault.js" defer></script>
 <script src="/prophecy/js/places.js" defer></script>

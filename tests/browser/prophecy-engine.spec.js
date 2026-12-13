@@ -1,4 +1,4 @@
-// The Prophecy Engine end to end, on every device project (desktop, laptop, Android phone and tablet, iPhone and iPad):
+// The Astrology Engine end to end, on every device project (desktop, laptop, Android phone and tablet, iPhone and iPad):
 // a full reading with the divisional charts, the phone lock, the face, palm and thumb page, and offline use.
 // Birth details here are made up.
 const { test, expect } = require('@playwright/test');
@@ -32,6 +32,8 @@ async function makeReading(page, { acc = '0', level = 'candid' } = {}) {
   await page.locator('#pe-next').click();
   await page.locator('#pe-ready:not([disabled])').waitFor({ timeout: 20000 });
   await page.evaluate(() => document.getElementById('pe-ready').click());
+  await page.locator('#pe-plain-body .pl-block').first().waitFor({ timeout: 30000 });
+  await page.locator('#pe-workings-open').click();
   await page.locator('#pe-rd-body:not([hidden])').waitFor({ timeout: 30000 });
 }
 
@@ -105,6 +107,8 @@ test('old Indian clocks: the question appears for a 1935 Kolkata birth and the c
   await page.locator('#pe-next').click();
   await page.locator('#pe-ready:not([disabled])').waitFor({ timeout: 20000 });
   await page.evaluate(() => document.getElementById('pe-ready').click());
+  await page.locator('#pe-plain-body .pl-block').first().waitFor({ timeout: 30000 });
+  await page.locator('#pe-workings-open').click();
   await page.locator('#pe-rd-body:not([hidden])').waitFor({ timeout: 30000 });
   await expect(page.locator('#pe-r-meta')).toContainText('UTC+5:53:20');
 });
@@ -122,6 +126,8 @@ test('a 1930 Mumbai birth is read in Bombay time and the Lagna on the other cloc
   await page.locator('#pe-next').click(); await page.locator('#pe-next').click();
   await page.locator('#pe-ready:not([disabled])').waitFor({ timeout: 20000 });
   await page.evaluate(() => document.getElementById('pe-ready').click());
+  await page.locator('#pe-plain-body .pl-block').first().waitFor({ timeout: 30000 });
+  await page.locator('#pe-workings-open').click();
   await page.locator('#pe-rd-body:not([hidden])').waitFor({ timeout: 30000 });
   await expect(page.locator('#pe-r-meta')).toContainText('UTC+4:51');
   await expect(page.locator('#pe-result')).toContainText('Bombay kept two clocks until 1955');
@@ -141,6 +147,8 @@ test('a 1925 Hyderabad birth gets the note with the Lagna on Hyderabad local tim
     await page.locator('#pe-next').click(); await page.locator('#pe-next').click();
     await page.locator('#pe-ready:not([disabled])').waitFor({ timeout: 20000 });
     await page.evaluate(() => document.getElementById('pe-ready').click());
+    await page.locator('#pe-plain-body .pl-block').first().waitFor({ timeout: 30000 });
+    await page.locator('#pe-workings-open').click();
     await page.locator('#pe-rd-body:not([hidden])').waitFor({ timeout: 30000 });
   }
   await reading('1925-05-10');
@@ -183,6 +191,8 @@ test('a traditional horoscope time in ghatikas after sunrise is accepted', async
   await page.locator('#pe-next').click();
   await page.locator('#pe-ready:not([disabled])').waitFor({ timeout: 20000 });
   await page.evaluate(() => document.getElementById('pe-ready').click());
+  await page.locator('#pe-plain-body .pl-block').first().waitFor({ timeout: 30000 });
+  await page.locator('#pe-workings-open').click();
   await page.locator('#pe-rd-body:not([hidden])').waitFor({ timeout: 30000 });
   await expect(page.locator('#pe-r-meta')).toContainText('12 ghatikas 30 palas after sunrise');
 });
@@ -232,6 +242,8 @@ test('a reading saved on the phone is locked with the visitor\'s passcode', asyn
   await expect(page.locator('#pe-saved-msg')).toContainText('does not open', { timeout: 20000 });
   await page.locator('.pe-saved-item input').fill('lotus-2026');
   await page.locator('.pe-saved-item button', { hasText: 'Open' }).click();
+  await page.locator('#pe-plain-body .pl-block').first().waitFor({ timeout: 30000 });
+  await page.locator('#pe-workings-open').click();
   await page.locator('#pe-rd-body:not([hidden])').waitFor({ timeout: 30000 });
   await expect(page.locator('#pe-r-meta')).toContainText('20 February 1990');
   page.on('dialog', d => d.accept());
@@ -305,4 +317,33 @@ test('report levels: a child\'s birth date gets only the safe report with PG; Ca
   await expect(page.locator('#pe-warn-explicit')).toBeHidden();
   await page.locator('#pe-next').click();
   await expect(page.locator('#pe-error')).toContainText('Candid warning');
+});
+
+test('the reading opens in plain words, after the disclaimer, with the full workings folded until asked for', async ({ page }) => {
+  test.setTimeout(120000);
+  await page.goto('/prophecy/');
+  await page.fill('#f-name', 'Test Reader'); await page.fill('#f-date', '1990-02-20'); await page.fill('#f-time', '06:30');
+  await page.locator('label:has(input[name="acc"][value="0"])').click();
+  await page.locator('label:has(input[name="gender"][value="male"])').click();
+  await page.locator('#f-place').click(); await page.locator('#f-place').pressSequentially('Madurai', { delay: 30 });
+  await page.locator('#pe-results button').first().click();
+  await page.locator('#pe-next').click();
+  await page.locator('label:has(input[name="level"][value="reserved"])').click();
+  await page.locator('#pe-next').click(); await page.locator('#pe-next').click();
+  await page.locator('#pe-ready:not([disabled])').waitFor({ timeout: 20000 });
+  await page.evaluate(() => document.getElementById('pe-ready').click());
+  const plain = page.locator('#pe-plain-body');
+  await expect(plain.locator('.pl-block').first()).toBeVisible({ timeout: 30000 });
+  await expect(page.locator('#pe-disclaimer')).toBeVisible();
+  // The disclaimer comes before the plain reading, and every plain line names its book.
+  expect(await page.evaluate(() => !!(document.getElementById('pe-disclaimer').compareDocumentPosition(document.getElementById('pe-plain')) & Node.DOCUMENT_POSITION_FOLLOWING))).toBe(true);
+  const lines = await plain.locator('.pl-line').count();
+  expect(lines).toBeGreaterThan(5);
+  await expect(plain).toContainText('From:');
+  await expect(plain).not.toContainText(/death|die\b|imprison/i);
+  // The chart and verses wait behind one button, and open with it.
+  await expect(page.locator('#pe-chart')).toBeHidden();
+  await page.locator('#pe-workings-open').click();
+  await expect(page.locator('#pe-chart')).toBeVisible();
+  await expect(page.locator('#pe-workings-open')).toHaveAttribute('aria-expanded', 'true');
 });

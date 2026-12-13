@@ -1018,6 +1018,9 @@
   }
   function flash(el) {
     if (!el) return false;
+    // A part of a report folded under "The full workings" is opened first, so the owl can show it
+    var wk = el.closest && el.closest(".pe-workings.pe-closed");
+    if (wk) { var ob = document.getElementById("pe-workings-open"); if (ob) ob.click(); }
     el.scrollIntoView({ behavior: "smooth", block: "start" });
     var box = el.closest("section") || el.parentElement || el;
     box.classList.add("owlg-hl");
