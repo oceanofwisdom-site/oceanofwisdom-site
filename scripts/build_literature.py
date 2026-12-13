@@ -6,7 +6,10 @@ each passage with its book and chapter or verse. Sources (both public domain, bo
 prophecy/rules/samudrika/):
   - Brihat Samhita (Varahamihira), tr. N. Chidambaram Iyer, 1884: chapter 68 (features of men), chapter 70 (of women),
     cross-checked against V. Subrahmanya Sastri's translation (1946);
-  - Cheiro (William John Warner), Cheiro's Language of the Hand, 1897 edition.
+  - Cheiro (William John Warner), Cheiro's Language of the Hand, 1897 edition;
+  - the owner's sources for physiognomy (2026-12-13), summarised in our own words in prophecy/rules/samudrika/puranas.json:
+    Garuda Purana, tr. Manmatha Nath Dutt (1908), chapters 63, 64 and 65; Skanda Purana, Kashi Khanda, Purvardha,
+    chapter 37, tr. G. V. Tagare (still in copyright, so nothing of it is quoted).
 What the library already left out stays out (death and life span, intimate body parts, accusations of crime,
 ethnic stereotypes). Anything that names death, killing, rape, hanging, suicide or the loss of a child is dropped
 here too, as on every other page of the site.
@@ -99,6 +102,26 @@ women_face = [f for f in face if f['applies_to'] == 'women']
 both_face = [f for f in face if f['applies_to'] == 'all']
 men_hand = [f for f in hand if f['applies_to'] in ('men', 'all')]
 women_hand = [f for f in hand if f['applies_to'] == 'women']
+
+# ---------------------------------------------------------------- Garuda and Skanda Puranas (owner's sources, 2026-12-13)
+pur = json.load(open(os.path.join(SRC, 'puranas.json')))
+
+
+def purana_section(sec):
+    out = ['<section class="lt-sec" id="%s"><h2>%s</h2><p class="lt-intro">%s</p><div class="lt-grid">' % (
+        sec['id'], e(sec['title']), e(sec['intro']))]
+    for c in sec['cards']:
+        opts_ = [{'option': m, 'result': r, 'polarity': pol} for m, r, pol in c['items']]
+        body = opts(opts_)
+        note = '<p class="lt-note">%s</p>' % e(clean(c['note'])) if c.get('note') and ok(c['note']) else ''
+        if not body and not note:
+            continue
+        out.append('<article class="lt-card"><h3>%s</h3>%s%s%s</article>' % (e(c['part']), note, body, src(c['cite'])))
+    out.append('</div></section>')
+    return ''.join(out)
+
+
+PUR = {s_['id']: purana_section(s_) for s_ in pur['sections']}
 
 # ---------------------------------------------------------------- Cheiro
 ch = json.load(open(os.path.join(SRC, 'palmistry_cheiro.json')))
@@ -199,6 +222,7 @@ CSS = """<style>
 .lt-left h2{color:#876712;font:700 20px/1.3 'Noto Sans',sans-serif;margin:0 0 6px}
 .lt-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
 .lt-cols>.lt-sec{margin-top:20px}
+.lt-part{margin:44px 0 0;padding-top:18px;border-top:2px solid rgba(216,165,28,0.35);color:#1f7fb8;font:700 15px/1.3 'Noto Sans',sans-serif;letter-spacing:.08em;text-transform:uppercase}
 @media(max-width:860px){.lt-grid,.lt-cols{grid-template-columns:1fr}}
 </style>"""
 
@@ -208,7 +232,9 @@ LINE = ("These pages set out what the books say, as literature. Ocean of Wisdom 
 LEFT = ("<section class=\"lt-left\"><h2>What these pages leave out</h2><p>Readings of death or life span; Cheiro's "
         "'hands of nations' and other remarks on peoples, which are stereotypes; his chapters on suicide, murder and insanity; "
         "the Brihat Samhita's verses on intimate parts of the body, on height and weight, and those that accuse a person of "
-        "crime or misconduct. Every passage shown names its book and verse or chapter. The same library is described on "
+        "crime or misconduct; and, from the Garuda and Skanda Puranas, the readings of widowhood, of harm to a husband or "
+        "his family, of chastity, of intimate parts of the body and of bodily functions. Where the Puranas name a son or a "
+        "daughter, these pages say a child. Every passage shown names its book and verse or chapter. The same library is described on "
         "<a href=\"/jyotish/sources.html\">every source we use</a>.</p></section>")
 
 
@@ -258,13 +284,18 @@ page('palmistry.html', 'Palmistry: what Cheiro and the Samudrika texts say about
      + '</div>')
 
 page('physiognomy.html', 'Physiognomy: Samudrika Lakshanam of men and women',
-     "What the Samudrika verses of the Brihat Samhita say about the face, head, hair, voice and skin, for men (chapter 68) and for women (chapter 70), each passage with its verse.",
+     "What the Brihat Samhita, the Garuda Purana and the Skanda Purana say about the marks of the body, for men and for women separately, each passage with its book and chapter or verse.",
      'Physiognomy',
-     "Samudrika Lakshanam, the classical Indian study of the features of the body, as Varahamihira sets it out in the <i>Brihat Samhita</i> (6th century): chapter 68 on the features of men and chapter 70 on the features of women. Translation by N. Chidambaram Iyer (1884), checked against V. Subrahmanya Sastri (1946).",
-     [('men', 'Features of men'), ('women', 'Features of women'), ('both', 'Voice and skin')],
+     "Samudrika Lakshanam, the classical Indian study of the marks of the body, from three books: Varahamihira's <i>Brihat Samhita</i> (6th century; chapter 68 on men, chapter 70 on women, tr. N. Chidambaram Iyer, 1884), the <i>Garuda Purana</i> (chapters 63 to 65, tr. Manmatha Nath Dutt, 1908) and the <i>Skanda Purana</i> (Kashi Khanda, chapter 37, tr. G. V. Tagare). The Purana passages are summarised in our own words.",
+     [('men', 'Brihat Samhita: men'), ('women', 'Brihat Samhita: women'), ('both', 'Voice and skin'),
+      ('garuda-men', 'Garuda Purana: men'), ('garuda-women', 'Garuda Purana: women'), ('skanda-women', 'Skanda Purana: women')],
      '<div class="lt-cols">'
-     + bs_section(men_face, 'Features of men', 'men', 'Brihat Samhita, chapter 68: face, forehead, brows, eyes, nose, lips, chin, cheeks, ears, teeth, head and hair.')
-     + bs_section(women_face, 'Features of women', 'women', 'Brihat Samhita, chapter 70: lips and teeth, nose and eyes, brows and forehead, ears and hair, and neck.')
+     + bs_section(men_face, 'Brihat Samhita: features of men', 'men', 'Brihat Samhita, chapter 68: face, forehead, brows, eyes, nose, lips, chin, cheeks, ears, teeth, head and hair.')
+     + bs_section(women_face, 'Brihat Samhita: features of women', 'women', 'Brihat Samhita, chapter 70: lips and teeth, nose and eyes, brows and forehead, ears and hair, and neck.')
      + '</div>'
-     + bs_section(both_face, 'For men and women: voice and skin', 'both', 'Verses of chapters 68 and 70 that apply to everyone.'))
+     + bs_section(both_face, 'For men and women: voice and skin', 'both', 'Verses of chapters 68 and 70 that apply to everyone.')
+     + '<h2 class="lt-part">The Garuda Purana</h2>'
+     + PUR['garuda-men'] + PUR['garuda-women']
+     + '<h2 class="lt-part">The Skanda Purana</h2>'
+     + PUR['skanda-women'])
 print('built palmistry.html and physiognomy.html')

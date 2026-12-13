@@ -441,7 +441,8 @@
     ".owlg-form button.mic{background:transparent;border:1px solid var(--owl-line)}.owlg.listen .owlg-form button.mic{background:#f6d8d5;border-color:#eaaaa3}" +
     ".owlg-note{font-size:11px;color:var(--owl-teal);padding:0 12px 6px}.owlg-note:empty{display:none}" +
     ".owlg-hl{outline:2px solid #d8a51c!important;outline-offset:8px;border-radius:14px;transition:outline-color 1.2s}" +
-    "@media (prefers-reduced-motion:reduce){.owlg-bird,.owlg.talk .owlg-bird,.owlg.listen .owlg-ring{animation:none}}";
+    "@media (prefers-reduced-motion:reduce){.owlg-bird,.owlg.talk .owlg-bird,.owlg.listen .owlg-ring{animation:none}}" +
+    "@media (max-width:520px){.owlg-btn,.owlg-bird{width:74px;height:74px}.owlg-tip{right:84px;bottom:42px}.owlg-panel{bottom:90px}}";
 
   // The owl: the owner's own picture (cream owl in a teal and gold ring), 2026-12-13
   var OWL_SVG = '' +
