@@ -9,7 +9,7 @@
      the site's own files are kept; never anything a visitor types, and never photos (blob: and data:
      addresses are not handled here at all).
    Bump CACHE_VERSION to invalidate old caches on deploy. */
-const CACHE_VERSION = 'oow-v9';
+const CACHE_VERSION = 'oow-v10';
 const CORE_CACHE = CACHE_VERSION + '-core';
 const RUNTIME_CACHE = CACHE_VERSION + '-runtime';
 const ENGINE_CACHE = CACHE_VERSION + '-engine';
@@ -27,6 +27,7 @@ const ENGINE_ASSETS = [
   '/assets/sky/planets.css',
   '/images/prophecy/sri-yantra.jpg',
   '/owl-guide.js',
+  '/assets/owl/owl-guide.webp',
   '/icons/apple-touch-icon.png',
   '/icons/maskable-192.png',
   '/icons/maskable-512.png',

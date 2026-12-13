@@ -19,6 +19,8 @@
   window.__owlGuideLoaded = true;
 
   var SITE = "https://www.oceanofwisdom.site";
+  // The owl's picture sits beside this script, so it loads from the same place the script came from
+  var OWL_IMG = (function () { try { var c = document.currentScript; if (c && c.src) return new URL("/assets/owl/owl-guide.webp", c.src).href; } catch (e) { } return SITE + "/assets/owl/owl-guide.webp"; })();
 
   /* ---------- What the owl knows: the site's pages ---------- */
   var PAGES = [
@@ -403,22 +405,20 @@
     ".owlg-tip{transition:opacity .3s}" +
     "@keyframes owlgFly{0%,100%{transform:rotate(-6deg) translateY(0)}50%{transform:rotate(5deg) translateY(-5px)}}" +
     "@media (prefers-reduced-motion:reduce){.owlg{transition:none;transform:none!important}.owlg.fly .owlg-bird{animation:none}}" +
-    ".owlg-btn{width:78px;height:86px;border:0;padding:0;background:none;cursor:pointer;display:block;margin-left:auto;filter:drop-shadow(0 0 10px rgba(226,178,54,0.158)) drop-shadow(0 4px 10px rgba(83,67,45,0.158));-webkit-tap-highlight-color:transparent}" +
-    ".owlg-btn:focus-visible{outline:3px solid var(--owl-gold);outline-offset:4px;border-radius:12px}" +
+    ".owlg-btn{position:relative;width:92px;height:92px;border:0;padding:0;background:none;cursor:pointer;display:block;margin-left:auto;border-radius:50%;-webkit-tap-highlight-color:transparent}" +
+    ".owlg-bird{display:block;width:92px;height:92px;border-radius:50%;background:#ffffff;box-shadow:0 0 0 3px #ffffff,0 0 0 5px rgba(31,104,112,.45),0 8px 22px rgba(23,70,78,.35),0 2px 6px rgba(83,67,45,.25)}" +
+    ".owlg-bird img{display:block;width:100%;height:100%;border-radius:50%;pointer-events:none;user-select:none;-webkit-user-drag:none}" +
+    ".owlg-btn:hover .owlg-bird{box-shadow:0 0 0 3px #ffffff,0 0 0 6px #3aa7e0,0 10px 26px rgba(23,70,78,.4),0 2px 6px rgba(83,67,45,.25)}" +
+    ".owlg-btn:focus-visible{outline:3px solid #3aa7e0;outline-offset:6px}" +
     ".owlg-bird{animation:owlgBob 3.2s ease-in-out infinite;transform-origin:50% 90%}" +
-    ".owlg-lid{transform-origin:center;transform:scaleY(0);animation:owlgBlink 5s infinite}" +
-    ".owlg-mouth{transform-origin:50px 54px;transform:scaleY(0);transition:transform .08s}" +
-    ".owlg.talk .owlg-mouth{animation:owlgTalk .26s ease-in-out infinite alternate}" +
     ".owlg.talk .owlg-bird{animation:owlgNod 0.9s ease-in-out infinite}" +
     ".owlg.listen .owlg-ring{opacity:1;animation:owlgPulse 1.2s ease-out infinite}" +
-    ".owlg-ring{opacity:0}" +
+    ".owlg-ring{position:absolute;inset:-6px;border-radius:50%;border:3px solid #3aa7e0;opacity:0;pointer-events:none}" +
     "@keyframes owlgBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}" +
     "@keyframes owlgNod{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}" +
-    "@keyframes owlgBlink{0%,94%,100%{transform:scaleY(0)}96%{transform:scaleY(1)}}" +
-    "@keyframes owlgTalk{from{transform:scaleY(.15)}to{transform:scaleY(1)}}" +
-    "@keyframes owlgPulse{from{r:44;opacity:.8}to{r:50;opacity:0}}" +
-    ".owlg-tip{position:absolute;right:84px;bottom:46px;background:var(--owl-deep);color:var(--owl-gold);border:1px solid var(--owl-line);border-radius:14px 14px 4px 14px;padding:6px 11px;font-size:13px;white-space:nowrap;box-shadow:0 4px 14px rgba(83,67,45,0.14);cursor:pointer}" +
-    ".owlg-panel{position:absolute;right:0;bottom:96px;width:min(370px,calc(100vw - 24px));max-height:min(580px,calc(100vh - 130px));display:none;flex-direction:column;background:var(--owl-card);border:1px solid var(--owl-line);border-radius:18px;box-shadow:0 14px 40px rgba(83,67,45,0.175);overflow:hidden}" +
+    "@keyframes owlgPulse{from{transform:scale(.96);opacity:.9}to{transform:scale(1.14);opacity:0}}" +
+    ".owlg-tip{position:absolute;right:102px;bottom:52px;background:var(--owl-deep);color:var(--owl-gold);border:1px solid var(--owl-line);border-radius:14px 14px 4px 14px;padding:6px 11px;font-size:13px;white-space:nowrap;box-shadow:0 4px 14px rgba(83,67,45,0.14);cursor:pointer}" +
+    ".owlg-panel{position:absolute;right:0;bottom:108px;width:min(370px,calc(100vw - 24px));max-height:min(580px,calc(100vh - 130px));display:none;flex-direction:column;background:var(--owl-card);border:1px solid var(--owl-line);border-radius:18px;box-shadow:0 14px 40px rgba(83,67,45,0.175);overflow:hidden}" +
     ".owlg.open .owlg-panel{display:flex}" +
     ".owlg-head{display:flex;align-items:center;gap:8px;padding:10px 12px;background:var(--owl-deep);border-bottom:1px solid var(--owl-line)}" +
     ".owlg-title{font-weight:700;font-size:14px;flex:1;line-height:1.2;color:var(--owl-gold)}.owlg-title small{display:block;font-weight:400;color:var(--owl-teal);font-size:11px;letter-spacing:.03em}" +
@@ -441,30 +441,12 @@
     ".owlg-form button.mic{background:transparent;border:1px solid var(--owl-line)}.owlg.listen .owlg-form button.mic{background:#f6d8d5;border-color:#eaaaa3}" +
     ".owlg-note{font-size:11px;color:var(--owl-teal);padding:0 12px 6px}.owlg-note:empty{display:none}" +
     ".owlg-hl{outline:2px solid #d8a51c!important;outline-offset:8px;border-radius:14px;transition:outline-color 1.2s}" +
-    "@media (prefers-reduced-motion:reduce){.owlg-bird,.owlg-lid,.owlg.talk .owlg-bird{animation:none}}";
+    "@media (prefers-reduced-motion:reduce){.owlg-bird,.owlg.talk .owlg-bird,.owlg.listen .owlg-ring{animation:none}}";
 
+  // The owl: the owner's own picture (cream owl in a teal and gold ring), 2026-12-13
   var OWL_SVG = '' +
-    '<svg viewBox="0 0 100 110" width="78" height="86" aria-hidden="true" focusable="false">' +
-    '<circle class="owlg-ring" cx="50" cy="52" r="46" fill="none" stroke="#f0d58d" stroke-width="3"/>' +
-    '<g class="owlg-bird">' +
-    '<ellipse cx="50" cy="74" rx="27" ry="25" fill="#f7f1e8"/>' +
-    '<ellipse cx="27" cy="74" rx="10" ry="20" fill="#e6dccb" transform="rotate(12 27 74)"/>' +
-    '<ellipse cx="73" cy="74" rx="10" ry="20" fill="#e6dccb" transform="rotate(-12 73 74)"/>' +
-    '<path d="M40 70q10 6 20 0M42 80q8 5 16 0" stroke="#dccfb8" stroke-width="1.6" fill="none" stroke-linecap="round"/>' +
-    '<ellipse cx="50" cy="40" rx="33" ry="29" fill="#f3ece1"/>' +
-    '<path d="M50 22C40 13 21 17 22 38C23 55 38 63 50 67C62 63 77 55 78 38C79 17 60 13 50 22Z" fill="#fffdf9" stroke="#e6d8c2" stroke-width="1.5"/>' +
-    '<circle cx="38" cy="40" r="8" fill="#c8803a"/><circle cx="62" cy="40" r="8" fill="#c8803a"/>' +
-    '<circle cx="38" cy="40" r="6" fill="#2b1a10"/><circle cx="62" cy="40" r="6" fill="#2b1a10"/>' +
-    '<circle cx="40.5" cy="37.5" r="2" fill="#fff"/><circle cx="64.5" cy="37.5" r="2" fill="#fff"/>' +
-    '<ellipse class="owlg-lid" cx="38" cy="40" rx="8.6" ry="8.6" fill="#f3ece1"/><ellipse class="owlg-lid" cx="62" cy="40" rx="8.6" ry="8.6" fill="#f3ece1"/>' +
-    '<ellipse class="owlg-mouth" cx="50" cy="55" rx="3.4" ry="3" fill="#8a3b2a"/>' +
-    '<path d="M46 48Q50 46 54 48L50 56Z" fill="#e8a58a"/>' +
-    '<path d="M42 96q4-4 8 0M50 96q4-4 8 0" stroke="#e8a58a" stroke-width="3" fill="none" stroke-linecap="round"/>' +
-    '</g>' +
-    '<path d="M16 99Q30 94 50 98T84 98" stroke="#f0d58d" stroke-width="5" fill="none" stroke-linecap="round"/>' +
-    '<path d="M14 99q-6-6 1-10q6-2 6 4" stroke="#6fe0d4" stroke-width="2.4" fill="none" stroke-linecap="round"/>' +
-    '<path d="M86 98q6-6-1-10q-6-2-6 4" stroke="#6fe0d4" stroke-width="2.4" fill="none" stroke-linecap="round"/>' +
-    '</svg>';
+    '<span class="owlg-ring" aria-hidden="true"></span>' +
+    '<span class="owlg-bird"><img src="' + OWL_IMG + '" width="92" height="92" alt="" decoding="async"></span>';
 
   /* ---------- Build the widget ---------- */
   var style = document.createElement("style");

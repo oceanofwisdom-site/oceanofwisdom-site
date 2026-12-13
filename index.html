@@ -104,7 +104,7 @@
 
 /* the owl */
 .hk-owl{margin-top:clamp(44px,6vw,60px);display:flex;flex-wrap:wrap;align-items:center;gap:24px 28px;background:#faf7eb;border:1px solid rgba(216,165,28,0.25);border-radius:18px;padding:clamp(22px,4vw,36px)}
-.hk-owl svg{flex:0 0 auto}
+.hk-owl svg,.hk-owl-pic{flex:0 0 auto}.hk-owl-pic{border-radius:50%;box-shadow:0 0 0 3px #fff,0 0 0 5px rgba(31,104,112,.4),0 8px 20px rgba(23,70,78,.28)}
 .hk-owl-text{flex:1 1 380px;min-width:0}
 .hk-owl h2{margin:0 0 6px;color:var(--gold);font-size:clamp(22px,2.6vw,28px)}
 .hk-owl p{margin:0;color:var(--soft);line-height:1.6}
@@ -270,7 +270,7 @@
   </section>
 
   <section class="hk-owl" aria-labelledby="owl-title">
-    <svg viewBox="0 0 100 110" width="92" height="101" aria-hidden="true"><circle cx="50" cy="52" r="46" fill="none" stroke="#d8a51c" stroke-width="3"/><ellipse cx="50" cy="74" rx="27" ry="25" fill="#f7f1e8"/><ellipse cx="50" cy="40" rx="33" ry="29" fill="#f3ece1"/><path d="M50 22C40 13 21 17 22 38C23 55 38 63 50 67C62 63 77 55 78 38C79 17 60 13 50 22Z" fill="#fffdf9" stroke="#c48b31" stroke-width="1.5"/><circle cx="38" cy="40" r="8" fill="#c8803a"/><circle cx="62" cy="40" r="8" fill="#c8803a"/><circle cx="38" cy="40" r="6" fill="#2b1a10"/><circle cx="62" cy="40" r="6" fill="#2b1a10"/><circle cx="40" cy="38" r="2" fill="#fff"/><circle cx="64" cy="38" r="2" fill="#fff"/><path d="M50 46L46 52L50 56L54 52Z" fill="#e2a23b"/></svg>
+    <img class="hk-owl-pic" src="/assets/owl/owl-guide.webp" width="96" height="96" alt="" decoding="async">
     <div class="hk-owl-text"><h2 id="owl-title">Stuck? Ask the owl.</h2><p>It explains every term, helps you fill in your details, and answers “why does my report say this?” in 25 languages, by typing or speaking.</p></div>
     <button type="button" class="hk-btn-ghost" id="hk-owl-btn">Talk to the owl</button>
   </section>
