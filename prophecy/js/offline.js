@@ -1,4 +1,4 @@
-/* Ocean of Wisdom · Prophecy Engine · works offline, installs like an app.
+/* Ocean of Wisdom · Astrology Engine · works offline, installs like an app.
    On the engine pages: registers the site's service worker, asks it to keep the engine's own files on this
    device (about 3 MB, once; the Indian village lists stay online), shows whether the engine is ready to use offline, and offers "Install the app"
    (or, on iPhone and iPad, how to add it to the Home Screen). Nothing about the visitor is stored or sent. */
@@ -39,7 +39,7 @@
 
     // Install the app
     var btn = $('pe-install'), tip = $('pe-install-tip'), deferred = null;
-    if (standalone()) { if (tip) { tip.textContent = 'You are using the Prophecy Engine as an app.'; tip.hidden = false; } return; }
+    if (standalone()) { if (tip) { tip.textContent = 'You are using the Astrology Engine as an app.'; tip.hidden = false; } return; }
     window.addEventListener('beforeinstallprompt', function (e) {
       e.preventDefault(); deferred = e;
       if (btn) btn.hidden = false;
@@ -49,7 +49,7 @@
       deferred.prompt();
       deferred.userChoice.then(function () { deferred = null; btn.hidden = true; });
     });
-    window.addEventListener('appinstalled', function () { if (btn) btn.hidden = true; if (tip) { tip.textContent = 'Installed: open the Prophecy Engine from your home screen.'; tip.hidden = false; } });
+    window.addEventListener('appinstalled', function () { if (btn) btn.hidden = true; if (tip) { tip.textContent = 'Installed: open the Astrology Engine from your home screen.'; tip.hidden = false; } });
     if (ios() && tip) { tip.textContent = 'On iPhone or iPad: tap the Share button, then "Add to Home Screen", to use it like an app.'; tip.hidden = false; }
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup); else setup();

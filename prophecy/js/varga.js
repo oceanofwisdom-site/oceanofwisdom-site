@@ -1,4 +1,4 @@
-/* Ocean of Wisdom · Prophecy Engine · the sixteen divisional charts (vargas), their stability, and Vimshopaka strength.
+/* Ocean of Wisdom · Astrology Engine · the sixteen divisional charts (vargas), their stability, and Vimshopaka strength.
    Rules: BPHS (Santhanam) chapter 6, slokas 5-41, as stored in prophecy/rules/parashara/definitions.json
    (divisional_charts); uses from chapter 7, slokas 1-8; Vimshopaka strength from chapter 7, slokas 17-32 (strength).
    Cross-checked against an independent implementation, prophecy/backtest/varga.py (prophecy/tests/varga_test.js).

@@ -1,4 +1,4 @@
-/* Ocean of Wisdom · Prophecy Engine · face, palm and thumb (Samudrika and Cheiro).
+/* Ocean of Wisdom · Astrology Engine · face, palm and thumb (Samudrika and Cheiro).
    Pure functions, no storage and no network: which features apply, rough suggestions from face measurements
    made on the visitor's device, and the reading in the visitor's chosen level. The rules come from
    prophecy/data/samudrika.json, compiled and filtered by scripts/build_samudrika.py.

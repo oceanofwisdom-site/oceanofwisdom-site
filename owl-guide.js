@@ -24,7 +24,7 @@
   var PAGES = [
     { t: "Surya Siddhanta Calendar", u: "/calendar/", d: "Panchanga, nakshatras, planetary positions and astronomical cycles.", k: "calendar panchanga panchang nakshatra tithi astronomy planets sun moon festival date पंचांग नक्षत्र तिथि ज्योतिष पञ्चाङ्ग പഞ്ചാംഗം നക്ഷത്രം பஞ்சாங்கம் நட்சத்திரம் పంచాంగం ಪಂಚಾಂಗ পঞ্জিকা" },
     { t: "Surya Siddhanta Engine", u: "/surya-siddhanta.html", d: "Sun, Moon and tithi by the classical method, beside modern astronomy.", k: "surya siddhanta sun moon tithi classical astronomy सूर्य सिद्धांत सिद्धान्त सूर्य സൂര്യസിദ്ധാന്തം சூரிய சித்தாந்தம்" },
-    { t: "Prophecy Engine", u: "/prophecy/", d: "Your birth chart and what the classical texts say about it: life questions, the next two years, the SLOW reading and four traditions, free and private.", k: "prophecy engine horoscope kundli kundali janam patri jathakam birth chart prediction future reading marriage when wealth rich career education children predict my future भविष्य कुंडली जन्मपत्री ജാതകം ഭാവി ജ്യോതിഷം ஜாதகம் எதிர்காலம் జాతకం ಜಾತಕ" },
+    { t: "Astrology Engine", u: "/prophecy/", d: "Your birth chart and what the classical texts say about it: life questions, the next two years, the SLOW reading and four traditions, free and private.", k: "astrology engine prophecy engine horoscope kundli kundali janam patri jathakam birth chart prediction future reading marriage when wealth rich career education children predict my future भविष्य कुंडली जन्मपत्री ജാതകം ഭാവി ജ്യോതിഷം ஜாதகம் எதிர்காலம் జాతకం ಜಾತಕ" },
     { t: "Match report", u: "/prophecy/match.html", d: "Two birth charts compared for marriage or business: the eight kutas, South Indian poruthams, Kuja dosha and the harmony between the charts.", k: "match matching compatibility porutham kuta guna milan ashtakoota 36 points marriage match kundli milan kuja dosha manglik mangal dosha partner business partnership जन्मपत्री मिलान गुण मिलान मांगलिक പൊരുത്തം ജാതക പൊരുത്തം பொருத்தம் திருமண பொருத்தம்" },
     { t: "Jyotish Reference Guide", u: "/jyotish/", d: "Classical Indian astrology explained topic by topic, in our own words, with references and our back-test findings.", k: "jyotish jyotisha astrology vedic horoscope kundli kundali chart birth chart dasha yoga reference guide books ज्योतिष कुंडली जन्मकुंडली ज्योतिष्य ജ്യോതിഷം ജാതകം ஜோதிடம் ஜாதகம் జ్యోతిష్యం జాతకం ಜ್ಯೋತಿಷ್ಯ ಜಾತಕ জ্যোতিষ কোষ্ঠী જ્યોતિષ ਜੋਤਿਸ਼" },
     { t: "The twelve houses and their lords", u: "/jyotish/houses.html", d: "What each house governs, house groups, functional benefics and malefics for every ascendant, and how a house is judged.", k: "house houses bhava bhavas lord lords lagna ascendant kendra trikona dusthana upachaya yogakaraka functional benefic malefic भाव लग्न केंद्र त्रिकोण ഭാവം ലഗ്നം பாவம் லக்னம் భావం ಭಾವ ভাব" },
@@ -472,7 +472,7 @@
       '<select class="owlg-lang" aria-label="Language"></select>' +
       '<button class="owlg-mute" type="button" aria-label="Voice on or off"></button>' +
       '<button class="owlg-x" type="button" aria-label="Close">✕</button></div>' +
-      // On the Prophecy Engine pages the conversation can hold a visitor's own questions: keep it out of Google's page translator.
+      // On the Astrology Engine pages the conversation can hold a visitor's own questions: keep it out of Google's page translator.
       '<div class="owlg-log' + (/^\/prophecy\//.test(location.pathname) ? ' notranslate" translate="no' : '') + '" aria-live="polite"></div>' +
       '<div class="owlg-chips notranslate" translate="no"><button type="button" class="owlg-tour"></button><button type="button" class="owlg-page"></button></div>' +
       '<div class="owlg-note notranslate" translate="no"></div>' +
@@ -1091,7 +1091,7 @@
       if (HELLO.test(q) && q.length < 25) { addMsg("o", T.greet); speak(T.greet); return; }
 
       var qEn = lang === "en" ? q : (await translate(q, lang, "en")) || q;
-      // A page can answer first from what only it knows (the Prophecy Engine answers from the visitor's own
+      // A page can answer first from what only it knows (the Astrology Engine answers from the visitor's own
       // reading, which never leaves the device); otherwise the owl searches the site as usual.
       if (typeof window.OwlGuideLocal === "function") {
         var loc = null;

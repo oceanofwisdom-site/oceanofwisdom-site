@@ -1,4 +1,4 @@
-/* Ocean of Wisdom · Prophecy Engine · page flow: questionnaire, pause, results. All on the visitor's device. */
+/* Ocean of Wisdom · Astrology Engine · page flow: questionnaire, pause, results. All on the visitor's device. */
 (function () {
   'use strict';
   var C = window.OOWCalc, N = window.OOWNames, V = window.OOWChartView;
@@ -266,7 +266,7 @@
     drawChart(); drawPanchanga(); drawKeys(); drawPlanets(); drawVargas(); drawDasha();
     drawReading(v, res);
     // The name stays out of the tab title, which Google's page translator would read; it is used only as the PDF's name.
-    document.title = 'Your chart · The Prophecy Engine'; state.printTitle = 'Prophecy Engine · ' + (v.name || 'Your chart');
+    document.title = 'Your chart · The Astrology Engine'; state.printTitle = 'Astrology Engine · ' + (v.name || 'Your chart');
     void wd;
   }
   function drawChart() { V.render($('pe-chart'), state.chart, state.style, state.lang); }
@@ -833,7 +833,7 @@
   // The PDF carries every source: open all the 'Why?' notes while printing, then put them back.
   var openedForPrint = [];
   window.addEventListener('beforeprint', function () { if (state.printTitle) document.title = state.printTitle; var pd = $('pe-print-date'); if (pd) pd.textContent = 'Printed ' + new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) + '.'; openedForPrint = [].slice.call(document.querySelectorAll('.pe-why:not([open]), .pe-method:not([open]):not(.pe-kp-tables)')); openedForPrint.forEach(function (d) { d.open = true; }); });
-  window.addEventListener('afterprint', function () { if (state.printTitle) document.title = 'Your chart · The Prophecy Engine'; openedForPrint.forEach(function (d) { d.open = false; }); openedForPrint = []; });
+  window.addEventListener('afterprint', function () { if (state.printTitle) document.title = 'Your chart · The Astrology Engine'; openedForPrint.forEach(function (d) { d.open = false; }); openedForPrint = []; });
 
   /* ---------- The owl's help mode: answers from the visitor's own reading, on this device only ---------- */
   var OWL_TERMS = [

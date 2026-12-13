@@ -24,6 +24,15 @@
     });
   }
   function fmt(n) { try { return (n || 0).toLocaleString(); } catch (e) { return String(n || 0); } }
+  // Fill every copy of a number: the corner badge and any panel on the page marked data-ov="online" or data-ov="total"
+  // (the home page shows them large). The page hears an 'oow-visitors' event once a number is in.
+  function show(kind, n, badge) {
+    var el = document.getElementById('ov-' + kind);
+    if (el) el.textContent = fmt(n);
+    [].forEach.call(document.querySelectorAll('[data-ov="' + kind + '"]'), function (x) { x.textContent = fmt(n); });
+    badge.hidden = false;
+    try { window.dispatchEvent(new CustomEvent('oow-visitors', { detail: { kind: kind, value: n } })); } catch (e) {}
+  }
 
   function makeBadge() {
     var b = document.createElement('div');
@@ -56,9 +65,7 @@
         sessionStorage.setItem('oow_counted', '1');
       }
       db.ref('stats/totalVisits').on('value', function (snap) {
-        var el = document.getElementById('ov-total');
-        if (el) el.textContent = fmt(snap.val() || 0);
-        badge.hidden = false;
+        show('total', snap.val() || 0, badge);
       });
 
       // Online now — real presence via onDisconnect.
@@ -67,9 +74,7 @@
         if (s.val()) { meRef.onDisconnect().remove(); meRef.set(Date.now()); }
       });
       db.ref('presence').on('value', function (snap) {
-        var el = document.getElementById('ov-online');
-        if (el) el.textContent = fmt(snap.numChildren());
-        badge.hidden = false;
+        show('online', snap.numChildren(), badge);
       });
     } catch (e) { /* silent — never break the page over a counter */ }
   }).catch(function () { /* offline or blocked → no badge */ });

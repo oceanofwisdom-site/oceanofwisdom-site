@@ -1,4 +1,4 @@
-/* Ocean of Wisdom · Prophecy Engine · the reading (Parashari layer).
+/* Ocean of Wisdom · Astrology Engine · the reading (Parashari layer).
    Reads the compiled rule library (/prophecy/data/reading.json, built by scripts/build_reading_rules.py)
    and the calculated chart, and returns what the classical texts say, with the rule behind every line.
 

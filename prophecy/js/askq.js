@@ -1,4 +1,4 @@
-/* Ocean of Wisdom · Prophecy Engine · the visitor's own questions.
+/* Ocean of Wisdom · Astrology Engine · the visitor's own questions.
 
    The owl passes a typed or spoken question here. interpret() finds what it is about (one of the topics below,
    in English, Hindi, Tamil or Malayalam), what kind of question it is (whether, when, which, where), who it is

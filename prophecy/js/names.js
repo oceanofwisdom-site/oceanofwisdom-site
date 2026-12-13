@@ -1,4 +1,4 @@
-/* Ocean of Wisdom · Prophecy Engine · names in four languages (English, Hindi, Tamil, Malayalam),
+/* Ocean of Wisdom · Astrology Engine · names in four languages (English, Hindi, Tamil, Malayalam),
    the same four as the Surya Siddhanta Calendar; nakshatra names follow the calendar's own table. */
 (function (root) {
   'use strict';

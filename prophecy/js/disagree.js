@@ -1,4 +1,4 @@
-/* Ocean of Wisdom · Prophecy Engine · "Where the books disagree".
+/* Ocean of Wisdom · Astrology Engine · "Where the books disagree".
    Where the classical books (or the modern almanacs) differ on a rule the engine uses, the engine follows one of them;
    the choice is a switch in config.js (from prophecy/rules/decisions.json). For one chart, this module turns each
    switch to the other view, works out again only the part of the reading it touches, and says what would change.

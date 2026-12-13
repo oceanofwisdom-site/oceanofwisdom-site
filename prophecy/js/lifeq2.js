@@ -1,4 +1,4 @@
-/* Ocean of Wisdom · Prophecy Engine · life questions, second set: your own home, the kind of work, the
+/* Ocean of Wisdom · Astrology Engine · life questions, second set: your own home, the kind of work, the
    fields that suit you, name and fame, honours and power, vehicles, living abroad and the spiritual life.
 
    As with the first set, each tradition gives its own vote from its own texts, and nothing is averaged

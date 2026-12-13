@@ -1,4 +1,4 @@
-/* Ocean of Wisdom · Prophecy Engine · the Match report page: two people's details, then the report. */
+/* Ocean of Wisdom · Astrology Engine · the Match report page: two people's details, then the report. */
 (function () {
   'use strict';
   var C = window.OOWCalc, V = window.OOWChartView, $ = function (id) { return document.getElementById(id); };
@@ -111,7 +111,7 @@
     });
     var body = $('mt-body'); body.innerHTML = '';
     if (purpose === 'marriage') marriage(A, B, level, R, body, a, b); else business(A, B, R, body, a, b);
-    document.title = 'Match report · The Prophecy Engine'; printTitle = 'Match report · ' + a.name + ' & ' + b.name;
+    document.title = 'Match report · The Astrology Engine'; printTitle = 'Match report · ' + a.name + ' & ' + b.name;
   }
 
   function why(lines, src) { var d = h('details', 'pe-why'); d.appendChild(h('summary', null, 'Why?')); var ul = h('ul'); lines.forEach(function (l) { ul.appendChild(h('li', null, l)); }); if (lines.length) d.appendChild(ul); d.appendChild(h('span', 'src', 'Source: ' + src + '.')); return d; }
@@ -180,7 +180,7 @@
     $('mt-edit').addEventListener('click', function () { $('mt-result').hidden = true; $('mt-hero').hidden = false; $('mt-form-wrap').hidden = false; window.scrollTo({ top: 0 }); });
     $('mt-pdf').addEventListener('click', function () { [].forEach.call(document.querySelectorAll('.pe-why'), function (d) { d.open = true; }); window.print(); });
     window.addEventListener('beforeprint', function () { if (printTitle) { document.title = printTitle; } });
-    window.addEventListener('afterprint', function () { if (printTitle) document.title = 'Match report · The Prophecy Engine'; });
+    window.addEventListener('afterprint', function () { if (printTitle) document.title = 'Match report · The Astrology Engine'; });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();

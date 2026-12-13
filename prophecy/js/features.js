@@ -1,4 +1,4 @@
-/* Ocean of Wisdom · Prophecy Engine · face, palm and thumb page (/prophecy/features.html).
+/* Ocean of Wisdom · Astrology Engine · face, palm and thumb page (/prophecy/features.html).
    Privacy, as the site promises:
    - the camera starts only when the visitor taps, and stops the moment the picture is taken;
    - pictures are drawn into in-page canvases and analysed in memory, never uploaded, never stored
