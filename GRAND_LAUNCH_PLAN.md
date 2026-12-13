@@ -30,11 +30,12 @@ Agreed with the site owner on 2026-12-08. This file is the working plan; update 
 - **Visible names.** In menus and headings the Court is called **Sacred Wisdom** and the pupils' wing **Gurukul**; "Court", "ministers" and "advisors" are our internal plan only.
 - **A pause before the reading.** Before the report opens, a quiet screen: the Sri Yantra revealed from its centre outwards, "तमसो मा ज्योतिर्गमय" (Brihadaranyaka Upanishad 1.3.28), an optional intention kept on the device, and an "I am ready" button that becomes active after about nine seconds.
 
-## Ads (AdSense) - proposed placement rules
+## Ads (AdSense) - placement rules (decided 2026-12-13)
 
-- Ads may appear on Gurukul pages, guide pages and Court pages other than the engine itself.
+- Google's ad code is on every page except the engine's own pages (`prophecy/`), the offline page and Google's verification file.
+- Auto ads are on, as the owner's compromise. In AdSense, `oceanofwisdom.site/prophecy/` is excluded as a second lock; vignette ads, anchor ads and Auto optimise are advised off, so no full-screen ad stands before a reading and no bar covers the owl.
 - No ads inside the Prophecy questionnaire, the report, the PDF or the owl's panel: a visitor's reading is never interrupted.
-- Before ads go live: a privacy policy page, a consent banner where the law requires one (EEA, UK), and `ads.txt`.
+- Done before ads went live: the Privacy page's AdSense disclosures, Google's certified consent message (EEA, UK, Switzerland), `ads.txt`, and the About page reworded.
 
 ## URLs
 
@@ -82,8 +83,8 @@ Home, Search, About, Contact, Image Credits, the offline page and the search-con
 | A. Foundations | 1-2 | Scaled back-test report (done: `prophecy/backtest/REPORT_V2.md`); this map (done); design direction for the engine and the new menu and homepage | done |
 | B. The guide | 3-5 | The remaining topic pages; key points for all 60+ books | done: 16 guide pages with infographics, Books at a Glance (60 entries) |
 | C. The engine | 6-14 | Questionnaire; chart calculations in the browser, checked against the Python harness on 100+ charts; rules; the traditions' votes; SLOW report at three levels; PDF; owl help mode; Match report | done: chart (3 styles), Hindu calendar, SLOW reading, KP, Jaimini, Nadi, four-tradition votes, life questions, the next two years, PDF picker, owl help mode, Match report (marriage and business); 8 test suites |
-| D. Makeover | 15-18 | Menu, homepage, the two wings, renames and order; depth and tone of the minister pages; links up to the king; languages; ads groundwork (privacy policy, consent, ads.txt); add the nine Navagraha temples to the Pilgrimage Atlas (the Remedies page will link to them) | mostly done: new menu (the king, Sacred Wisdom and Gurukul panels), five-column footer, new homepage, "Begin your reading" on the minister pages, old "Knowledge Library" links renamed to the wings, privacy page, the nine Navagraha temples (linked from Remedies and the engine). Left: ads.txt (needs the AdSense publisher ID), depth and tone of the minister pages |
-| E. Test and launch | 19-20 | Every page on phone and desktop, in all languages, accessibility and speed; merge to main; launch | tested on the work branch: 98 pages on desktop and phone (no script errors, failed files or broken links), axe accessibility fixes, engine in all four languages, 47 photos resized (41 MB to 18 MB, every page under 1 MB). Left: ads.txt (AdSense publisher ID) and the owner's approval to merge to main |
+| D. Makeover | 15-18 | Menu, homepage, the two wings, renames and order; depth and tone of the minister pages; links up to the king; languages; ads groundwork (privacy policy, consent, ads.txt); add the nine Navagraha temples to the Pilgrimage Atlas (the Remedies page will link to them) | mostly done: new menu (the king, Sacred Wisdom and Gurukul panels), five-column footer, new homepage, "Begin your reading" on the minister pages, old "Knowledge Library" links renamed to the wings, privacy page, the nine Navagraha temples (linked from Remedies and the engine). Left: depth and tone of the minister pages |
+| E. Test and launch | 19-20 | Every page on phone and desktop, in all languages, accessibility and speed; merge to main; launch | tested on the work branch: 98 pages on desktop and phone (no script errors, failed files or broken links), axe accessibility fixes, engine in all four languages, 47 photos resized (41 MB to 18 MB, every page under 1 MB). ads.txt and AdSense code added; merged to main |
 
 ## Done so far on the work branch
 

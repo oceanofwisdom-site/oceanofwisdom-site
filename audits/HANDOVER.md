@@ -38,9 +38,14 @@ For the next Claude session. Read this first, then audits/OBEDIENCE_AUDIT.md and
 
 **The site**
 - Free forever.
-- AdSense only outside the questionnaire, the report, the PDF and the owl guide; auto ads off.
-- When ads first appear, change the About sentence "carries no advertising" and the Privacy sentence "does not show
-  advertisements today". scripts/site-audit.mjs section 5b fails if ads appear while either sentence remains.
+- AdSense (owner's decision, 2026-12-13): Google's ad code is on every page except the engine's pages (prophecy/), the
+  offline page and Google's verification file. Auto ads are ON (the owner's compromise); in AdSense the owner excludes
+  oceanofwisdom.site/prophecy/ as a second lock, and was advised to turn off vignette and anchor ads and Auto optimise
+  so no full-screen ad stands before a reading and no bar covers the owl. No ad ever goes inside the questionnaire,
+  the report, the PDF or the owl's panel. Google's consent message for the EEA, UK and Switzerland is on.
+- The About and Privacy pages now say the site uses Google AdSense (the old "carries no advertising" and "does not show
+  advertisements today" sentences are gone). scripts/site-audit.mjs section 5b fails if either old sentence comes back
+  while ad code is present.
 - The name stays "Prophecy Engine".
 
 **Git**
