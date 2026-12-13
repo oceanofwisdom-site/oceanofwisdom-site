@@ -148,7 +148,7 @@ if(!document.body.hasAttribute('data-oow-no-footer')){
       '<div><h4>Palmistry and Physiognomy</h4><a href="/palmistry.html">Palmistry</a><a href="/physiognomy.html">Physiognomy</a></div>'+
       '<div><h4>Project</h4><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/image-credits.html">Image Credits</a><a href="/privacy.html">Privacy</a><a href="/contact.html#reflection">Share a reflection</a></div>'+
     '</nav></div>'+
-    '<div class="oow-footer-base"><span>© 2026 Ocean of Wisdom · Created &amp; curated by Prashob Rajamohan</span><a class="oow-footer-reflect" href="/contact.html#reflection">Share your reflection →</a></div>';
+    '<div class="oow-footer-base"><span>© 2026 Ocean of Wisdom · Created &amp; curated by Prashob Rajamohan</span></div>';
   if(existing&&existing.parentNode){existing.parentNode.replaceChild(f,existing);}else{document.body.appendChild(f);}
 }
 
