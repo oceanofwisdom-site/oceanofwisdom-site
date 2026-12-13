@@ -16,6 +16,16 @@
 
   if (!CFG.databaseURL) return; // not configured yet → no badge, site unaffected
 
+  // Count only real visitors on the live site: not automated test browsers, not copies of the site on other
+  // addresses, and not the owner's own browser once he opens any page with ?owner=1 (undo with ?owner=0).
+  try {
+    var q = new URLSearchParams(location.search).get('owner');
+    if (q === '1') localStorage.setItem('oow_owner', '1');
+    if (q === '0') localStorage.removeItem('oow_owner');
+  } catch (e) {}
+  var isOwner = false; try { isOwner = localStorage.getItem('oow_owner') === '1'; } catch (e) {}
+  var countMe = /(^|\.)oceanofwisdom\.site$/.test(location.hostname) && !navigator.webdriver && !isOwner;
+
   function loadScript(src) {
     return new Promise(function (res, rej) {
       var s = document.createElement('script');
@@ -60,7 +70,7 @@
       var badge = makeBadge();
 
       // Total visits — count once per browser session.
-      if (!sessionStorage.getItem('oow_counted')) {
+      if (countMe && !sessionStorage.getItem('oow_counted')) {
         db.ref('stats/totalVisits').transaction(function (c) { return (c || 0) + 1; });
         sessionStorage.setItem('oow_counted', '1');
       }
@@ -69,10 +79,12 @@
       });
 
       // Online now — real presence via onDisconnect.
-      var meRef = db.ref('presence').push();
-      db.ref('.info/connected').on('value', function (s) {
-        if (s.val()) { meRef.onDisconnect().remove(); meRef.set(Date.now()); }
-      });
+      if (countMe) {
+        var meRef = db.ref('presence').push();
+        db.ref('.info/connected').on('value', function (s) {
+          if (s.val()) { meRef.onDisconnect().remove(); meRef.set(Date.now()); }
+        });
+      }
       db.ref('presence').on('value', function (snap) {
         show('online', snap.numChildren(), badge);
       });
