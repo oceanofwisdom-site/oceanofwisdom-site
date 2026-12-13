@@ -169,7 +169,7 @@ test('homepage circles the eight engines around the Shree Yantra, then the quest
   await expect(main.locator('#eng-astrology a[href="/prophecy/"]').first()).toBeVisible();
   await expect(main.locator('#eng-astrology a[href="/prophecy/match.html"]')).toHaveCount(1);
   // Choosing another engine shows its own panel.
-  await main.locator('.ow-orbit a[data-engine="economy"]').click({ force: true });
+  await main.locator('.ow-orbit a[data-engine="economy"]').dispatchEvent('click'); // the ring keeps turning, so press the node itself rather than a screen point
   await expect(main.locator('#eng-economy')).toBeVisible();
   await expect(main.locator('#eng-astrology')).toBeHidden();
   await expect(main.locator('#eng-economy a[href="/world-economic-power.html"]').first()).toBeVisible();
