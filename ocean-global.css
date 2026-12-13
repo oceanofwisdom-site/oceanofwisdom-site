@@ -451,3 +451,5 @@ html.oow-embed,html.oow-embed body{background:transparent!important;min-height:0
 html.oow-embed main{margin:0 auto!important;padding:0!important;max-width:none!important}
 html.oow-embed main>.tool-card{margin:0!important;border:0!important;box-shadow:none!important}
 
+.oow-king-link a.oow-engine-cta{max-width:100%;box-sizing:border-box;white-space:normal;text-align:center}
+@media (max-width:520px){.oow-king-link{padding:16px}.oow-king-link a.oow-engine-cta{flex:1 1 100%}}

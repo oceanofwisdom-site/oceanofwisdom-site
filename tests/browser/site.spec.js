@@ -198,7 +198,7 @@ test('primary navigation exposes the eight engines, the wisdom pages and all too
   for (const href of ['/prophecy/','/world-economic-power.html','/world-ancient-languages.html','/millennial-building-simulator.html','/environmental-industrial-microbiology.html','/metallurgy-minerals.html','/healing-traditions.html','/world-music-scales.html']) {
     await expect(engines.locator(`.oow-nav-ddmenu a[href="${href}"]`).first()).toBeAttached();
   }
-  const wisdomButton = nav.getByRole('button', {name:'Wisdom', exact:true});
+  const wisdomButton = nav.getByRole('button', {name:/^Wisdom\b/});
   await wisdomButton.click();
   const wisdom = wisdomButton.locator('xpath=..');
   await expect(wisdom).toHaveClass(/open/);
