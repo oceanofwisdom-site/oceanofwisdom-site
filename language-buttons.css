@@ -19,10 +19,10 @@
   min-width:0 !important;
   min-height:clamp(64px,12.2vw,188px) !important;
   padding:10px 6px !important;
-  border:3px solid #55d5e2 !important;
+  border:3px solid #4e9b27 !important;
   border-radius:clamp(18px,2.5vw,38px) !important;
   background:transparent !important;
-  color:#55d5e2 !important;
+  color:#3a7b19 !important;
   font-family:'Noto Sans Devanagari','Noto Sans Tamil',Arial,sans-serif !important;
   font-size:clamp(1.1rem,3.6vw,3.2rem) !important;
   font-weight:700 !important;
@@ -33,14 +33,14 @@
   transition:background .2s ease,color .2s ease,border-color .2s ease,transform .2s ease !important;
 }
 :where(.lang-switcher .lang-btn:hover,.langs a:hover,.page-language button:hover,.lang-sw .lb:hover){
-  background:#55d5e2 !important;
-  border-color:#55d5e2 !important;
-  color:#103135 !important;
+  background:#66cc33 !important;
+  border-color:#4e9b27 !important;
+  color:#2f2716 !important;
 }
 :where(.lang-switcher .lang-btn.active,.langs a.active,.page-language button[aria-pressed="true"],.lang-sw .lb.active){
-  background:#d8ad43 !important;
-  border-color:#d8ad43 !important;
-  color:#14353a !important;
+  background:#3f9a1c !important;
+  border-color:#cb9c2a !important;
+  color:#ffffff!important;
 }
 @media(max-width:480px){
   :where(.lang-switcher,.langs,.page-language,.lang-sw){width:96% !important;gap:8px !important;margin:1.25rem auto 2rem !important}
@@ -55,7 +55,7 @@
 .langs a.active,.langs a[aria-current="page"],
 .page-language button[aria-pressed="true"],
 .lang-switcher .lang-btn.active,.lang-sw .lb.active{
-  background:#d8ad43 !important;border-color:#d8ad43 !important;color:#14353a !important;
+  background:#3f9a1c !important;border-color:#cb9c2a !important;color:#ffffff!important;
 }
 @media(max-width:480px){
   .langs a,.page-language button,.lang-switcher .lang-btn,.lang-sw .lb{

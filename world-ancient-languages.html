@@ -11,76 +11,76 @@
 <link rel="stylesheet" href="/classical-languages/atlas.css">
 <script src="/ocean-global.js" defer></script>
 <style>
-:root{--lang-bg:#0b3036;--lang-panel:#10434a;--lang-gold:#f0d58d;--lang-teal:#6fe0d4;--lang-ink:#edf5f2}
+:root{--lang-bg:#fbf7ed;--lang-panel:#faf6e9;--lang-gold:#876712;--lang-teal:#3a7b19;--lang-ink:#322d24}
 body{background:var(--lang-bg);color:var(--lang-ink)}
-.lang-hero{padding:44px 20px;text-align:center;background:linear-gradient(135deg,#102d39,#1b5960);border-bottom:1px solid #d8ad4366}
+.lang-hero{padding:44px 20px;text-align:center;background:linear-gradient(135deg,#faf7ec,#f8f3e3);border-bottom:1px solid rgba(203,156,42,0.4)}
 .lang-hero h1{max-width:900px;margin:12px auto;color:var(--lang-gold);font-size:clamp(2rem,5vw,3.25rem);line-height:1.15}
-.lang-hero p{max-width:820px;margin:12px auto;color:#d5e6e4}
+.lang-hero p{max-width:820px;margin:12px auto;color:#3f382d}
 .lang-main{max-width:1180px;margin:auto;padding:22px 18px 64px}
-.lang-note{padding:14px 17px;border-left:4px solid var(--lang-teal);background:#123b43;margin:16px 0;border-radius:0 10px 10px 0}
+.lang-note{padding:14px 17px;border-left:4px solid var(--lang-teal);background:#faf6ea;margin:16px 0;border-radius:0 10px 10px 0}
 .lang-actions{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
-.lang-actions a,.lang-actions button{display:inline-flex;align-items:center;justify-content:center;padding:10px 15px;border-radius:9px;text-decoration:none;font-weight:700;border:1px solid #6fe0d4;background:#164b52;color:#f3e5b5}
+.lang-actions a,.lang-actions button{display:inline-flex;align-items:center;justify-content:center;padding:10px 15px;border-radius:9px;text-decoration:none;font-weight:700;border:1px solid #4e9b27;background:#f9f4e6;color:#846b15}
 .lang-section{margin-top:34px}
 .lang-section h2{color:var(--lang-gold);font-size:1.55rem}
 .lang-filter{display:grid;grid-template-columns:minmax(0,2fr) minmax(170px,1fr);gap:12px;margin:18px 0}
-.lang-filter input,.lang-filter select{width:100%;min-width:0;padding:12px;border-radius:10px;border:1px solid #6b9b9c;background:#09272d;color:#fff;font:inherit}
+.lang-filter input,.lang-filter select{width:100%;min-width:0;padding:12px;border-radius:10px;border:1px solid #4e9b27;background:#fbf8ef;color:#29251e;font:inherit}
 .lang-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:14px}
-.lang-card[hidden]{display:none!important}.lang-card{display:flex;flex-direction:column;min-width:0;padding:17px;border:1px solid #d8ad4355;border-radius:13px;background:linear-gradient(145deg,#10454c,#12363e);color:var(--lang-ink);text-decoration:none}
+.lang-card[hidden]{display:none!important}.lang-card{display:flex;flex-direction:column;min-width:0;padding:17px;border:1px solid rgba(203,156,42,0.333);border-radius:13px;background:linear-gradient(145deg,#faf5e8,#faf6eb);color:var(--lang-ink);text-decoration:none}
 .lang-card:hover,.lang-card:focus-visible{border-color:var(--lang-teal);outline:2px solid transparent;transform:translateY(-2px)}
 .lang-card h3{margin:5px 0;color:var(--lang-gold);font-size:1.13rem}
-.lang-script{min-height:64px;display:flex;align-items:center;overflow-wrap:anywhere;font-size:1.8rem;line-height:1.55;color:#fff0bd;font-family:serif}
-.lang-meta{font-size:.88rem;color:#d4e3e0;line-height:1.55}
-.lang-stat{font-size:.82rem;color:#80e2d7;margin-top:10px}
+.lang-script{min-height:64px;display:flex;align-items:center;overflow-wrap:anywhere;font-size:1.8rem;line-height:1.55;color:#997600;font-family:serif}
+.lang-meta{font-size:.88rem;color:#403a2e;line-height:1.55}
+.lang-stat{font-size:.82rem;color:#3a7b19;margin-top:10px}
 .lang-card .open{margin-top:auto;padding-top:12px;color:var(--lang-teal);font-weight:700;font-size:.85rem}
-.lang-count{color:#c4dcda;font-size:.9rem}
-.lang-empty{display:none;padding:20px;text-align:center;color:#f1d98f}
-.lang-source{font-size:.88rem;color:#c4d7d4;line-height:1.6}
-.lang-footer{border-top:1px solid #d8ad4355;padding:22px;text-align:center;color:#c4d7d4}
+.lang-count{color:#474034;font-size:.9rem}
+.lang-empty{display:none;padding:20px;text-align:center;color:#886b11}
+.lang-source{font-size:.88rem;color:#494235;line-height:1.6}
+.lang-footer{border-top:1px solid rgba(203,156,42,0.333);padding:22px;text-align:center;color:#494235}
 .lang-visual-intro{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:22px 0 28px}
-.lang-visual-card{overflow:hidden;min-width:0;border:1px solid #d8ad4355;border-radius:15px;background:linear-gradient(145deg,#123f47,#0b3036)}
-.lang-visual-art{display:grid;place-items:center;min-height:180px;padding:16px;background:radial-gradient(circle at 50% 35%,#28616a,#0b3036 72%)}
+.lang-visual-card{overflow:hidden;min-width:0;border:1px solid rgba(203,156,42,0.333);border-radius:15px;background:linear-gradient(145deg,#faf6e9,#fbf7ed)}
+.lang-visual-art{display:grid;place-items:center;min-height:180px;padding:16px;background:radial-gradient(circle at 50% 35%,#f7f1df,#fbf7ed 72%)}
 .lang-visual-art svg{display:block;width:100%;max-width:260px;height:auto}
 .lang-visual-copy{padding:14px 16px 17px}
 .lang-visual-copy h3{margin:0 0 5px;color:var(--lang-gold);font-size:1.05rem}
-.lang-visual-copy p{margin:0;color:#d4e3e0;font-size:.88rem;line-height:1.55}
+.lang-visual-copy p{margin:0;color:#403a2e;font-size:.88rem;line-height:1.55}
 .lang-visual-label{display:inline-block;margin-bottom:7px;color:var(--lang-teal);font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
 .script-sample{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
-.script-sample-item{padding:12px;border:1px solid #d8ad4355;border-radius:10px;background:#0e3b42;text-align:center}
+.script-sample-item{padding:12px;border:1px solid rgba(203,156,42,0.333);border-radius:10px;background:#faf6eb;text-align:center}
 .script-sample-item strong{display:block;color:var(--lang-gold);font-size:.9rem}
-.script-sample-item span{display:block;margin-top:5px;color:#fff0bd;font-size:1.45rem;line-height:1.5;overflow-wrap:anywhere}
-.lang-section-intro{max-width:820px;color:#d4e3e0}
+.script-sample-item span{display:block;margin-top:5px;color:#997600;font-size:1.45rem;line-height:1.5;overflow-wrap:anywhere}
+.lang-section-intro{max-width:820px;color:#403a2e}
 @media(max-width:760px){.lang-visual-intro{grid-template-columns:1fr}.lang-visual-art{min-height:150px}}
 
 @media(max-width:600px){.lang-main{padding:16px 13px 48px}.lang-filter{grid-template-columns:1fr}.lang-hero{padding:30px 14px}}
 
 /* Guide nav */
 .guide-nav{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 10px}
-.guide-nav a{background:#0b3038;border:1px solid #2b6670;color:#cdeae6;border-radius:999px;padding:7px 13px;font-size:13px;font-weight:600;text-decoration:none}
-.guide-nav a:hover,.guide-nav a:focus-visible{background:#d8ad43;color:#092f35;border-color:#d8ad43;outline:none}
+.guide-nav a{background:#fbf7ed;border:1px solid #e6d7b3;color:#3a7b19;border-radius:999px;padding:7px 13px;font-size:13px;font-weight:600;text-decoration:none}
+.guide-nav a:hover,.guide-nav a:focus-visible{background:#d8ad43;color:#2a2314;border-color:#cb9c2a;outline:none}
 
 /* Bright white enlargeable diagram cards */
-.lang-main .diagram-card{background:#fff;border:2px solid #d8ad43;border-radius:16px;padding:14px 14px 12px;margin:16px auto;max-width:900px;box-shadow:0 12px 34px rgba(0,0,0,.4);cursor:zoom-in;position:relative}
-.lang-main .diagram-card:focus-visible{outline:3px solid #6fe0d4;outline-offset:3px}
-.lang-main .dc-title{color:#0e3d45;font-weight:800;font-size:16px;margin:2px 4px 8px}
+.lang-main .diagram-card{background:#ffffff;border:2px solid #cb9c2a;border-radius:16px;padding:14px 14px 12px;margin:16px auto;max-width:900px;box-shadow:0 12px 34px rgba(83,67,45,0.14);cursor:zoom-in;position:relative}
+.lang-main .diagram-card:focus-visible{outline:3px solid #4e9b27;outline-offset:3px}
+.lang-main .dc-title{color:#372e1b;font-weight:800;font-size:16px;margin:2px 4px 8px}
 .lang-main .diagram-card svg{display:block;width:100%;height:auto;border-radius:10px}
-.lang-main .dc-cap{color:#3a5560;font-size:12.5px;line-height:1.5;margin:8px 4px 2px}
-.lang-main .dc-cap a{color:#1f6f78}
-.lang-main .dc-zoom{position:absolute;top:12px;right:12px;background:#0e3d45;color:#fff0bd;border:1px solid #d8ad43;border-radius:999px;font-size:11.5px;padding:4px 10px;pointer-events:none;font-weight:700}
+.lang-main .dc-cap{color:#372e1b;font-size:12.5px;line-height:1.5;margin:8px 4px 2px}
+.lang-main .dc-cap a{color:#372e1b}
+.lang-main .dc-zoom{position:absolute;top:12px;right:12px;background:#faf6ea;color:#997600;border:1px solid #cb9c2a;border-radius:999px;font-size:11.5px;padding:4px 10px;pointer-events:none;font-weight:700}
 /* make intro illustrations enlargeable too */
 .lang-visual-card{cursor:zoom-in;position:relative}
-.lang-visual-card:focus-visible{outline:3px solid #6fe0d4;outline-offset:3px}
-.lang-visual-card .vz{position:absolute;top:10px;right:10px;background:#0e3d45;color:#fff0bd;border:1px solid #d8ad43;border-radius:999px;font-size:10.5px;padding:3px 8px;pointer-events:none;font-weight:700;z-index:2}
+.lang-visual-card:focus-visible{outline:3px solid #4e9b27;outline-offset:3px}
+.lang-visual-card .vz{position:absolute;top:10px;right:10px;background:#faf6ea;color:#997600;border:1px solid #cb9c2a;border-radius:999px;font-size:10.5px;padding:3px 8px;pointer-events:none;font-weight:700;z-index:2}
 
 /* Lightbox */
-#lang-lightbox{position:fixed;inset:0;background:rgba(3,18,21,.9);display:none;z-index:99999;padding:20px;overflow:auto}
+#lang-lightbox{position:fixed;inset:0;background:rgba(255,255,255,0.9);display:none;z-index:99999;padding:20px;overflow:auto}
 #lang-lightbox.open{display:flex;align-items:flex-start;justify-content:center}
-#lang-lightbox .lb-panel{background:#fff;border-radius:16px;max-width:1080px;width:100%;margin:auto;padding:20px 20px 24px;position:relative;box-shadow:0 20px 60px rgba(0,0,0,.6)}
-#lang-lightbox .lb-title{color:#0e3d45;font-weight:800;font-size:clamp(17px,3vw,23px);margin:0 48px 12px 2px}
+#lang-lightbox .lb-panel{background:#ffffff;border-radius:16px;max-width:1080px;width:100%;margin:auto;padding:20px 20px 24px;position:relative;box-shadow:0 20px 60px rgba(83,67,45,0.2)}
+#lang-lightbox .lb-title{color:#372e1b;font-weight:800;font-size:clamp(17px,3vw,23px);margin:0 48px 12px 2px}
 #lang-lightbox .lb-body svg{width:100%;height:auto;display:block}
-#lang-lightbox .lb-cap{color:#3a5560;font-size:13.5px;line-height:1.6;margin-top:14px}
-#lang-lightbox .lb-cap a{color:#1f6f78}
-#lang-lightbox .lb-close{position:absolute;top:12px;right:14px;width:40px;height:40px;border-radius:50%;background:#0e3d45;color:#fff;border:none;font-size:22px;cursor:pointer;line-height:1}
-#lang-lightbox .lb-close:focus-visible{outline:3px solid #6fe0d4;outline-offset:2px}
+#lang-lightbox .lb-cap{color:#372e1b;font-size:13.5px;line-height:1.6;margin-top:14px}
+#lang-lightbox .lb-cap a{color:#372e1b}
+#lang-lightbox .lb-close{position:absolute;top:12px;right:14px;width:40px;height:40px;border-radius:50%;background:#faf6ea;color:#29251e;border:none;font-size:22px;cursor:pointer;line-height:1}
+#lang-lightbox .lb-close:focus-visible{outline:3px solid #4e9b27;outline-offset:2px}
 #lang-lightbox .lb-body{overflow-x:auto;-webkit-overflow-scrolling:touch}
 @media(max-width:640px){#lang-lightbox .lb-panel{padding:16px 12px 20px}#lang-lightbox .lb-body svg{min-width:600px}}
 .lang-main [id]{scroll-margin-top:124px}
@@ -103,7 +103,7 @@ body{background:var(--lang-bg);color:var(--lang-ink)}
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Ocean of Wisdom">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="theme-color" content="#0e4d55">
+<meta name="theme-color" content="#ffffff">
 </head>
 <body>
 <header class="lang-hero">
@@ -120,7 +120,7 @@ body{background:var(--lang-bg);color:var(--lang-ink)}
 <a href="#india-title">🇮🇳 Indian classical atlas</a>
 <a href="#world-title">🌍 World languages</a>
 </nav>
-<p style="color:#6fe0d4;font-weight:700;margin:0 0 4px">Tap any diagram to open it large on a clean white background.</p>
+<p style="color:#3a7b19;font-weight:700;margin:0 0 4px">Tap any diagram to open it large on a clean white background.</p>
 <section class="lang-section" aria-labelledby="writing-world-title">
 <h2 id="writing-world-title">How human writing carries knowledge</h2>
 <p class="lang-section-intro">Writing systems are technologies: they preserve speech, record administration, transmit literature and make knowledge portable. These original vector illustrations are explanatory diagrams, not photographs of specific archaeological objects.</p>
@@ -130,9 +130,9 @@ body{background:var(--lang-bg);color:var(--lang-ink)}
 <div class="lang-visual-art">
 <svg viewBox="0 0 280 170" role="img" aria-labelledby="inscription-title inscription-desc"><title id="inscription-title">Schematic stone inscription</title><desc id="inscription-desc">A carved stone slab with rows of abstract inscription marks, representing epigraphic writing.</desc>
 <defs><linearGradient id="stone-grad" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#d6c49b"/><stop offset="1" stop-color="#8c8068"/></linearGradient></defs>
-<path d="M62 14 L218 14 L232 28 L232 151 L48 151 L48 28Z" fill="url(#stone-grad)" stroke="#e7d5aa" stroke-width="3"/>
+<path d="M62 14 L218 14 L232 28 L232 151 L48 151 L48 28Z" fill="url(#stone-grad)" stroke="#c49831" stroke-width="3"/>
 <path d="M65 39 H215 M65 68 H215 M65 97 H215 M65 126 H215" stroke="#74664f" stroke-width="2" opacity=".45"/>
-<g fill="none" stroke="#4d493d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M76 31l8 13 8-13m12 0v14m10-14l8 7-8 7m24-14v14m12-14l8 7-8 7m22-14l7 14 7-14"/><path d="M74 59v14m0-7h12m8-7v14m12-14l9 14m8-14l-7 7 7 7m15-14v14m12-14l9 14m10-14v14m10-14l8 7-8 7"/><path d="M76 88l8 14 8-14m12 0v14m12-14l8 7-8 7m20-14v14m12-14l8 7-8 7m18-14v14m12-14l8 14"/><path d="M75 117h13m-6-7v14m18-14l8 14 8-14m12 0v14m12-14l8 7-8 7m20-14v14m12-14l8 14"/></g>
+<g fill="none" stroke="#d3b569" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M76 31l8 13 8-13m12 0v14m10-14l8 7-8 7m24-14v14m12-14l8 7-8 7m22-14l7 14 7-14"/><path d="M74 59v14m0-7h12m8-7v14m12-14l9 14m8-14l-7 7 7 7m15-14v14m12-14l9 14m10-14v14m10-14l8 7-8 7"/><path d="M76 88l8 14 8-14m12 0v14m12-14l8 7-8 7m20-14v14m12-14l8 7-8 7m18-14v14m12-14l8 14"/><path d="M75 117h13m-6-7v14m18-14l8 14 8-14m12 0v14m12-14l8 7-8 7m20-14v14m12-14l8 14"/></g>
 </svg>
 </div><div class="lang-visual-copy"><span class="lang-visual-label">Epigraphy</span><h3>Writing on durable surfaces</h3><p>Stone, metal and pottery inscriptions can preserve names, orders, donations and public records. Their context and dating matter as much as the marks themselves.</p></div></article>
 <article class="lang-visual-card" tabindex="0" role="button" aria-label="Enlarge illustration">
@@ -140,16 +140,16 @@ body{background:var(--lang-bg);color:var(--lang-ink)}
 <div class="lang-visual-art">
 <svg viewBox="0 0 280 170" role="img" aria-labelledby="manuscript-title manuscript-desc"><title id="manuscript-title">Schematic palm-leaf manuscript</title><desc id="manuscript-desc">A bundle of palm leaves tied with cord, bearing rows of script-like marks.</desc>
 <defs><linearGradient id="leaf-grad" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#e6d39b"/><stop offset="1" stop-color="#ad965e"/></linearGradient></defs>
-<g transform="rotate(-4 140 85)"><rect x="32" y="37" width="216" height="96" rx="7" fill="#79694a" opacity=".55"/><rect x="25" y="28" width="216" height="96" rx="7" fill="url(#leaf-grad)" stroke="#f1dfa9" stroke-width="2"/><path d="M46 53H220M46 72H220M46 91H220M46 110H220" stroke="#8a774e" stroke-width="1" opacity=".45"/><g fill="none" stroke="#514832" stroke-width="2.5" stroke-linecap="round"><path d="M50 47q6-8 12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0"/><path d="M50 66q6-8 12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0"/><path d="M50 85q6-8 12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0"/><path d="M50 104q6-8 12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0"/></g><path d="M83 26v100m112-100v100" stroke="#5b3d27" stroke-width="4"/><circle cx="83" cy="76" r="5" fill="#d7b96e"/><circle cx="195" cy="76" r="5" fill="#d7b96e"/></g>
+<g transform="rotate(-4 140 85)"><rect x="32" y="37" width="216" height="96" rx="7" fill="#79694a" opacity=".55"/><rect x="25" y="28" width="216" height="96" rx="7" fill="url(#leaf-grad)" stroke="#d3a622" stroke-width="2"/><path d="M46 53H220M46 72H220M46 91H220M46 110H220" stroke="#8a774e" stroke-width="1" opacity=".45"/><g fill="none" stroke="#514832" stroke-width="2.5" stroke-linecap="round"><path d="M50 47q6-8 12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0"/><path d="M50 66q6-8 12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0"/><path d="M50 85q6-8 12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0"/><path d="M50 104q6-8 12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0"/></g><path d="M83 26v100m112-100v100" stroke="#5b3d27" stroke-width="4"/><circle cx="83" cy="76" r="5" fill="#d7b96e"/><circle cx="195" cy="76" r="5" fill="#d7b96e"/></g>
 </svg>
 </div><div class="lang-visual-copy"><span class="lang-visual-label">Manuscript studies</span><h3>Knowledge copied by hand</h3><p>Palm leaf, birch bark, paper and other supports shaped how texts were copied, stored, repaired and transmitted across generations.</p></div></article>
 <article class="lang-visual-card" tabindex="0" role="button" aria-label="Enlarge illustration">
 <span class="vz">⤢ Enlarge</span>
 <div class="lang-visual-art">
 <svg viewBox="0 0 280 170" role="img" aria-labelledby="script-title script-desc"><title id="script-title">Script families and letterforms</title><desc id="script-desc">A typographic composition of sample letterforms from Latin, Devanagari, Tamil, Arabic and Chinese writing.</desc>
-<rect x="14" y="16" width="252" height="138" rx="14" fill="#123f47" stroke="#d8ad43" stroke-opacity=".55"/>
+<rect x="14" y="16" width="252" height="138" rx="14" fill="#faf6e9" stroke="#d8ad43" stroke-opacity=".55"/>
 <g fill="#f0d58d" font-family="serif" text-anchor="middle"><text x="76" y="62" font-size="35">अ आ</text><text x="196" y="62" font-size="35">தமிழ்</text><text x="76" y="112" font-size="32">漢字</text><text x="196" y="112" font-size="34">العربية</text></g>
-<path d="M140 27v116" stroke="#6fe0d4" stroke-opacity=".5" stroke-dasharray="4 5"/>
+<path d="M140 27v116" stroke="#4e9b27" stroke-opacity=".5" stroke-dasharray="4 5"/>
 </svg>
 </div><div class="lang-visual-copy"><span class="lang-visual-label">Palaeography &amp; typography</span><h3>One world, many scripts</h3><p>Letter shapes, writing direction, ligatures and orthographic conventions vary. A script is not the same thing as the language it records.</p></div></article>
 </div>
@@ -174,31 +174,31 @@ body{background:var(--lang-bg);color:var(--lang-ink)}
 <g font-family="sans-serif">
 <!-- Logographic -->
 <g><rect x="20" y="54" width="134" height="276" rx="12" fill="#fdecea" stroke="#c0392b" stroke-width="2"/>
-<rect x="20" y="54" width="134" height="30" rx="12" fill="#c0392b"/><text x="87" y="75" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Logographic</text>
+<rect x="20" y="54" width="134" height="30" rx="12" fill="#c0392b"/><text x="87" y="75" text-anchor="middle" font-size="13" font-weight="700" fill="#29251e">Logographic</text>
 <text x="87" y="150" text-anchor="middle" font-size="40" fill="#8f2419" font-family="serif">漢字</text>
 <text x="87" y="206" text-anchor="middle" font-size="11.5" fill="#333">one sign ≈</text><text x="87" y="222" text-anchor="middle" font-size="11.5" fill="#333">a word / meaning</text>
 <text x="87" y="312" text-anchor="middle" font-size="12" font-weight="700" fill="#c0392b">Chinese</text></g>
 <!-- Syllabic -->
 <g><rect x="164" y="54" width="134" height="276" rx="12" fill="#f0ecf7" stroke="#6a4c93" stroke-width="2"/>
-<rect x="164" y="54" width="134" height="30" rx="12" fill="#6a4c93"/><text x="231" y="75" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Syllabic</text>
+<rect x="164" y="54" width="134" height="30" rx="12" fill="#6a4c93"/><text x="231" y="75" text-anchor="middle" font-size="13" font-weight="700" fill="#29251e">Syllabic</text>
 <text x="231" y="150" text-anchor="middle" font-size="40" fill="#4a3368" font-family="serif">か カ</text>
 <text x="231" y="206" text-anchor="middle" font-size="11.5" fill="#333">one sign =</text><text x="231" y="222" text-anchor="middle" font-size="11.5" fill="#333">one syllable</text>
 <text x="231" y="312" text-anchor="middle" font-size="12" font-weight="700" fill="#6a4c93">Japanese kana</text></g>
 <!-- Abugida -->
-<g><rect x="308" y="54" width="134" height="276" rx="12" fill="#e7f6f3" stroke="#2a9d8f" stroke-width="2.5"/>
-<rect x="308" y="54" width="134" height="30" rx="12" fill="#2a9d8f"/><text x="375" y="75" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Abugida</text>
+<g><rect x="308" y="54" width="134" height="276" rx="12" fill="#e7f6f3" stroke="#d3b569" stroke-width="2.5"/>
+<rect x="308" y="54" width="134" height="30" rx="12" fill="#f5edd5"/><text x="375" y="75" text-anchor="middle" font-size="13" font-weight="700" fill="#29251e">Abugida</text>
 <text x="375" y="150" text-anchor="middle" font-size="36" fill="#1b6b61" font-family="serif">क कि कु</text>
 <text x="375" y="200" text-anchor="middle" font-size="11" fill="#333">consonant carries a</text><text x="375" y="215" text-anchor="middle" font-size="11" fill="#333">built-in vowel,</text><text x="375" y="230" text-anchor="middle" font-size="11" fill="#333">changed by marks</text>
 <text x="375" y="306" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2a9d8f">Devanagari, Tamil,</text><text x="375" y="320" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2a9d8f">most Indian scripts</text></g>
 <!-- Abjad -->
 <g><rect x="452" y="54" width="134" height="276" rx="12" fill="#fbf1df" stroke="#c8871b" stroke-width="2"/>
-<rect x="452" y="54" width="134" height="30" rx="12" fill="#c8871b"/><text x="519" y="75" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Abjad</text>
+<rect x="452" y="54" width="134" height="30" rx="12" fill="#c8871b"/><text x="519" y="75" text-anchor="middle" font-size="13" font-weight="700" fill="#29251e">Abjad</text>
 <text x="519" y="150" text-anchor="middle" font-size="40" fill="#8a5a0e" font-family="serif">ب ت ث</text>
 <text x="519" y="206" text-anchor="middle" font-size="11.5" fill="#333">mainly consonants;</text><text x="519" y="222" text-anchor="middle" font-size="11.5" fill="#333">vowels often implied</text>
 <text x="519" y="312" text-anchor="middle" font-size="12" font-weight="700" fill="#c8871b">Arabic, Hebrew</text></g>
 <!-- Alphabet -->
 <g><rect x="596" y="54" width="144" height="276" rx="12" fill="#e7f2f9" stroke="#2a7fb0" stroke-width="2"/>
-<rect x="596" y="54" width="144" height="30" rx="12" fill="#2a7fb0"/><text x="668" y="75" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Alphabet</text>
+<rect x="596" y="54" width="144" height="30" rx="12" fill="#2a7fb0"/><text x="668" y="75" text-anchor="middle" font-size="13" font-weight="700" fill="#29251e">Alphabet</text>
 <text x="668" y="150" text-anchor="middle" font-size="40" fill="#1a5a80" font-family="serif">A a</text>
 <text x="668" y="206" text-anchor="middle" font-size="11" fill="#333">separate letters for</text><text x="668" y="221" text-anchor="middle" font-size="11" fill="#333">consonants and vowels</text>
 <text x="668" y="312" text-anchor="middle" font-size="12" font-weight="700" fill="#2a7fb0">Latin, Greek, Cyrillic</text></g>
@@ -216,17 +216,17 @@ body{background:var(--lang-bg);color:var(--lang-ink)}
 <svg viewBox="0 0 760 470" role="img" aria-label="Tree diagram showing Indian scripts descending from Brahmi through northern and southern branches">
 <rect x="0" y="0" width="760" height="470" rx="10" fill="#ffffff"/>
 <!-- connectors -->
-<g stroke="#c9d6da" stroke-width="2.5" fill="none">
+<g stroke="#4e9b27" stroke-width="2.5" fill="none">
 <path d="M380 86 V120 M380 120 H192 M380 120 H568 M192 120 V150 M568 120 V150"/>
 <path d="M192 196 V228 M72 228 H312 M72 228 V256 M192 228 V256 M312 228 V256"/>
 <path d="M568 196 V228 M448 228 H688 M448 228 V256 M568 228 V256 M688 228 V256"/>
 </g>
 <!-- root -->
-<g><rect x="286" y="48" width="188" height="38" rx="10" fill="#0e4d55" stroke="#d8ad43" stroke-width="2.5"/><text x="380" y="66" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="800" fill="#fff0bd">Brahmi</text><text x="380" y="80" text-anchor="middle" font-family="sans-serif" font-size="10.5" fill="#cfe9ea">c. 3rd century BCE</text></g>
+<g><rect x="286" y="48" width="188" height="38" rx="10" fill="#f9f5e7" stroke="#d8ad43" stroke-width="2.5"/><text x="380" y="66" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="800" fill="#997600">Brahmi</text><text x="380" y="80" text-anchor="middle" font-family="sans-serif" font-size="10.5" fill="#3a7b19">c. 3rd century BCE</text></g>
 <!-- branch heads -->
 <g font-family="sans-serif" font-weight="700">
 <rect x="127" y="150" width="130" height="46" rx="9" fill="#dcebf5" stroke="#2a7fb0" stroke-width="2"/><text x="192" y="170" text-anchor="middle" font-size="13" fill="#1a5a80">Northern</text><text x="192" y="186" text-anchor="middle" font-size="10" fill="#355">via Gupta, Siddhaṃ…</text>
-<rect x="503" y="150" width="130" height="46" rx="9" fill="#e4f3ec" stroke="#2a9d8f" stroke-width="2"/><text x="568" y="170" text-anchor="middle" font-size="13" fill="#1b6b61">Southern</text><text x="568" y="186" text-anchor="middle" font-size="10" fill="#355">via Kadamba, Grantha…</text>
+<rect x="503" y="150" width="130" height="46" rx="9" fill="#e4f3ec" stroke="#d3b569" stroke-width="2"/><text x="568" y="170" text-anchor="middle" font-size="13" fill="#1b6b61">Southern</text><text x="568" y="186" text-anchor="middle" font-size="10" fill="#355">via Kadamba, Grantha…</text>
 </g>
 <!-- northern leaves -->
 <g font-family="sans-serif">
@@ -236,9 +236,9 @@ body{background:var(--lang-bg);color:var(--lang-ink)}
 </g>
 <!-- southern leaves -->
 <g font-family="sans-serif">
-<g><rect x="392" y="256" width="112" height="72" rx="9" fill="#e9f6f1" stroke="#2a9d8f"/><text x="448" y="292" text-anchor="middle" font-size="19" fill="#1b6b61" font-family="serif">தமிழ்</text><text x="448" y="320" text-anchor="middle" font-size="10.5" font-weight="700" fill="#355">Tamil</text></g>
-<g><rect x="512" y="256" width="112" height="72" rx="9" fill="#e9f6f1" stroke="#2a9d8f"/><text x="568" y="277" text-anchor="middle" font-size="15" fill="#1b6b61" font-family="serif">ಕನ್ನಡ</text><text x="568" y="302" text-anchor="middle" font-size="15" fill="#1b6b61" font-family="serif">తెలుగు</text><text x="568" y="320" text-anchor="middle" font-size="10.5" font-weight="700" fill="#355">Kannada · Telugu</text></g>
-<g><rect x="632" y="256" width="112" height="72" rx="9" fill="#e9f6f1" stroke="#2a9d8f"/><text x="688" y="292" text-anchor="middle" font-size="19" fill="#1b6b61" font-family="serif">മലയാളം</text><text x="688" y="320" text-anchor="middle" font-size="10.5" font-weight="700" fill="#355">Malayalam</text></g>
+<g><rect x="392" y="256" width="112" height="72" rx="9" fill="#e9f6f1" stroke="#d3b569"/><text x="448" y="292" text-anchor="middle" font-size="19" fill="#1b6b61" font-family="serif">தமிழ்</text><text x="448" y="320" text-anchor="middle" font-size="10.5" font-weight="700" fill="#355">Tamil</text></g>
+<g><rect x="512" y="256" width="112" height="72" rx="9" fill="#e9f6f1" stroke="#d3b569"/><text x="568" y="277" text-anchor="middle" font-size="15" fill="#1b6b61" font-family="serif">ಕನ್ನಡ</text><text x="568" y="302" text-anchor="middle" font-size="15" fill="#1b6b61" font-family="serif">తెలుగు</text><text x="568" y="320" text-anchor="middle" font-size="10.5" font-weight="700" fill="#355">Kannada · Telugu</text></g>
+<g><rect x="632" y="256" width="112" height="72" rx="9" fill="#e9f6f1" stroke="#d3b569"/><text x="688" y="292" text-anchor="middle" font-size="19" fill="#1b6b61" font-family="serif">മലയാളം</text><text x="688" y="320" text-anchor="middle" font-size="10.5" font-weight="700" fill="#355">Malayalam</text></g>
 </g>
 <!-- southern notes: where the scripts came from -->
 <g font-family="sans-serif" font-size="10.5" fill="#6a7d84" text-anchor="middle">
@@ -250,7 +250,7 @@ body{background:var(--lang-bg);color:var(--lang-ink)}
 <!-- legend -->
 <g font-family="sans-serif" font-size="12" font-weight="700">
 <rect x="250" y="418" width="16" height="12" rx="3" fill="#2a7fb0"/><text x="272" y="428" fill="#0e3d45">Northern branch</text>
-<rect x="430" y="418" width="16" height="12" rx="3" fill="#2a9d8f"/><text x="452" y="428" fill="#0e3d45">Southern branch</text>
+<rect x="430" y="418" width="16" height="12" rx="3" fill="#f5edd5"/><text x="452" y="428" fill="#0e3d45">Southern branch</text>
 </g>
 </svg>
 <div class="dc-cap">A deliberately simplified genealogy: many intermediate stages (Gupta, Siddhaṃ, Śāradā, Kadamba, Grantha, Old Kannada–Telugu) are omitted, and a few relationships are debated by palaeographers. Pali and Prakrit were written in several of these scripts over time. The firm point is that these scripts share a single ancestor in Brahmi.</div>

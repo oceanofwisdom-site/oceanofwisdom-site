@@ -20,17 +20,17 @@
   function el(tag, cls, css) { var e = document.createElement(tag); if (cls) e.className = cls; if (css) e.style.cssText = css; return e; }
 
   function frameSvg(style, lagnaSign) {
-    var g = '<g stroke="#f0d58d" stroke-width="1.6" fill="none">', lag = '';
+    var g = '<g stroke="#9a7a1c" stroke-width="1.6" fill="none">', lag = '';
     if (style === 'south') {
       var c = SOUTH[lagnaSign];
       lag = '<rect class="pe-lag" x="' + (c[0] * 120 + 2) + '" y="' + (c[1] * 120 + 2) + '" width="116" height="116"/>';
-      g += '<rect x="1" y="1" width="478" height="478"/><path d="M120 0V480M360 0V480M0 120H480M0 360H480"/><rect x="120" y="120" width="240" height="240" fill="#0e3d45"/></g>';
+      g += '<rect x="1" y="1" width="478" height="478"/><path d="M120 0V480M360 0V480M0 120H480M0 360H480"/><rect x="120" y="120" width="240" height="240" fill="#fbf7ec"/></g>';
     } else if (style === 'north') {
       lag = '<polygon class="pe-lag" points="' + NORTH_POLY[0] + '"/>';
       g += '<rect x="1" y="1" width="478" height="478"/><path d="M0 0L480 480M480 0L0 480M240 0L480 240L240 480L0 240Z"/></g>';
     } else {
       lag = '<polygon class="pe-lag" points="' + EAST_POLY[lagnaSign] + '"/>';
-      g += '<rect x="1" y="1" width="478" height="478"/><path d="M160 0V480M320 0V480M0 160H480M0 320H480M0 0L160 160M480 0L320 160M0 480L160 320M480 480L320 320"/><rect x="160" y="160" width="160" height="160" fill="#0e3d45"/></g>';
+      g += '<rect x="1" y="1" width="478" height="478"/><path d="M160 0V480M320 0V480M0 160H480M0 320H480M0 0L160 160M480 0L320 160M0 480L160 320M480 480L320 320"/><rect x="160" y="160" width="160" height="160" fill="#fbf7ec"/></g>';
     }
     return '<svg viewBox="0 0 480 480" aria-hidden="true" class="pe-chart-svg">' + lag + g + '</svg>';
   }

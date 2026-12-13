@@ -342,13 +342,21 @@ def kalapurusha():
 
 FIGS = {"zodiac": zodiac_wheel, "vimshottari": vimshottari_ring, "houses-kinds": house_kinds, "aspects": aspect_wheels, "house-names": house_names, "rashi-drishti": rashi_drishti, "kp-subs": kp_subs, "nadi-directions": nadi_directions, "kalapurusha": kalapurusha}
 
+def light(markup):
+    """Recolour a figure for the white-and-gold theme (see scripts/light_theme.py)."""
+    import sys as _sys
+    _sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import light_theme
+    return light_theme.convert_html(markup, [0])
+
+
 if __name__ == "__main__":
     for page in sorted(ROOT.glob("*.html")):
         s = page.read_text(encoding="utf-8")
         new = s
         for name, fn in FIGS.items():
             new = re.sub(rf"<!--fig:{name}-->.*?<!--/fig:{name}-->",
-                         lambda m, fn=fn, name=name: f"<!--fig:{name}-->" + fn() + f"<!--/fig:{name}-->", new, flags=re.S)
+                         lambda m, fn=fn, name=name: f"<!--fig:{name}-->" + light(fn()) + f"<!--/fig:{name}-->", new, flags=re.S)
         if new != s:
             page.write_text(new, encoding="utf-8")
             print("updated", page.name)

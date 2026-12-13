@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#0e4d55">
+<meta name="theme-color" content="#ffffff">
 <title>Environmental Studies & Industrial Microbiology Through Time | Ocean of Wisdom</title>
 <meta name="description" content="A visual guide to environmental studies and microbiology: the water, carbon and nitrogen cycles, the ozone layer, cells and biodiversity, genetics and genetic engineering, plus a through-time explorer and an interactive bioprocess lab.">
 <link rel="canonical" href="https://www.oceanofwisdom.site/environmental-industrial-microbiology.html">
@@ -11,84 +11,84 @@
 <link rel="stylesheet" href="/ocean-global.css">
 <script src="/ocean-global.js" defer></script>
 <style>
-#eim{max-width:1180px;margin:auto;padding:24px clamp(15px,3vw,34px) 72px;color:#e8edf5}
-#eim h1,#eim h2,#eim h3{color:#f0d58d}
+#eim{max-width:1180px;margin:auto;padding:24px clamp(15px,3vw,34px) 72px;color:#342f26}
+#eim h1,#eim h2,#eim h3{color:#876712}
 #eim h1{font-size:clamp(30px,5vw,48px);line-height:1.1;margin:12px 0}
 #eim h2{font-size:clamp(22px,3vw,29px)}
 #eim p{line-height:1.68}
-#eim .muted{color:#bfd0d9}
-#eim .eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6fe0d4;font-weight:700}
+#eim .muted{color:#4a4236}
+#eim .eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#3a7b19;font-weight:700}
 #eim .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center;padding:22px 0 28px}
-#eim .hero-art{min-height:230px;border:1px solid #d8ad4360;border-radius:18px;background:radial-gradient(circle at 50% 40%,#386b70,#0b3038 70%);display:grid;place-items:center;padding:20px;text-align:center}
-#eim .hero-art strong{font-size:clamp(20px,3.4vw,30px);color:#f0d58d}
+#eim .hero-art{min-height:230px;border:1px solid rgba(203,156,42,0.376);border-radius:18px;background:radial-gradient(circle at 50% 40%,#f7f0db,#fbf7ed 70%);display:grid;place-items:center;padding:20px;text-align:center}
+#eim .hero-art strong{font-size:clamp(20px,3.4vw,30px);color:#876712}
 #eim .hero-art svg{width:100%;max-width:340px;height:auto;display:block}
-#eim .panel{background:#0e3d45;border:1px solid #d8ad4340;border-radius:16px;padding:18px;margin:18px 0}
+#eim .panel{background:#faf6ea;border:1px solid rgba(203,156,42,0.251);border-radius:16px;padding:18px;margin:18px 0}
 #eim .eras,#eim .cycle-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
 #eim button,#eim select,#eim input{font:inherit}
-#eim button{background:#082e34;color:#e8edf5;border:1px solid #4b8b8b;border-radius:999px;padding:10px 14px;min-height:42px;cursor:pointer}
-#eim button[aria-pressed=true],#eim button.active{background:#d8ad43;color:#092f35;border-color:#d8ad43;font-weight:700}
-#eim button:focus-visible,#eim select:focus-visible,#eim input:focus-visible{outline:3px solid #6fe0d4;outline-offset:2px}
+#eim button{background:#fbf8ee;color:#342f26;border:1px solid #e6d7b3;border-radius:999px;padding:10px 14px;min-height:42px;cursor:pointer}
+#eim button[aria-pressed=true],#eim button.active{background:#3f9a1c;color:#ffffff;border-color:#cb9c2a;font-weight:700}
+#eim button:focus-visible,#eim select:focus-visible,#eim input:focus-visible{outline:3px solid #4e9b27;outline-offset:2px}
 #eim .era-copy{min-height:200px}
 #eim .era-grid,#eim .domain-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:12px}
 #eim .era-grid{grid-template-columns:1fr 1fr}
-#eim .fact{background:#082e34;border:1px solid #2b6670;border-radius:12px;padding:13px}
-#eim .fact small{display:block;color:#6fe0d4;font-size:11px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:5px}
-#eim .fact span{color:#eaf2f4}
+#eim .fact{background:#fbf8ee;border:1px solid #e6d7b3;border-radius:12px;padding:13px}
+#eim .fact small{display:block;color:#3a7b19;font-size:11px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:5px}
+#eim .fact span{color:#342e25}
 #eim .two-col,#eim .scale-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 #eim .cycle-copy{min-height:150px;margin-top:6px}
 #eim .cycle-panel{display:none}
 #eim .cycle-panel.active{display:block}
-#eim .pill,#eim .chip{display:inline-block;background:#0b3038;border:1px solid #4b8b8b;border-radius:999px;padding:4px 10px;font-size:12px;color:#cfe3e4;margin:3px 4px 0 0}
-#eim .micro-flag{color:#6fe0d4;font-weight:700}
-#eim label{display:grid;gap:6px;color:#d5e0e8;font-size:13px}
-#eim select,#eim input[type=number]{width:100%;min-height:44px;padding:10px 12px;border:1px solid #4b8b8b;border-radius:9px;background:#082e34;color:#fff;box-sizing:border-box}
-#eim input[type=range]{width:100%;accent-color:#d8ad43}
+#eim .pill,#eim .chip{display:inline-block;background:#fbf7ed;border:1px solid #e6d7b3;border-radius:999px;padding:4px 10px;font-size:12px;color:#413b2f;margin:3px 4px 0 0}
+#eim .micro-flag{color:#3a7b19;font-weight:700}
+#eim label{display:grid;gap:6px;color:#3e382d;font-size:13px}
+#eim select,#eim input[type=number]{width:100%;min-height:44px;padding:10px 12px;border:1px solid #e6d7b3;border-radius:9px;background:#fbf8ee;color:#29251e;box-sizing:border-box}
+#eim input[type=range]{width:100%;accent-color:#846415}
 #eim .controls{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-#eim .range-val{color:#fff0bd;font-weight:700}
+#eim .range-val{color:#997600;font-weight:700}
 #eim .metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}
-#eim .metric{background:#082e34;border:1px solid #2b6670;border-radius:12px;padding:13px;min-width:0}
-#eim .metric small{display:block;color:#6fe0d4;font-size:11px;text-transform:uppercase;letter-spacing:.08em}
-#eim .metric strong{display:block;color:#fff0bd;font-size:19px;margin-top:5px;word-break:break-word}
-#eim .status{padding:10px 12px;border-left:3px solid #6fe0d4;background:#082e34;border-radius:7px;color:#d5e0e8}
-#eim .warning{border-left-color:#d8ad43}
-#eim .source{font-size:12px;color:#b7c9d2;line-height:1.6}
-#eim .source a{color:#6fe0d4}
+#eim .metric{background:#fbf8ee;border:1px solid #e6d7b3;border-radius:12px;padding:13px;min-width:0}
+#eim .metric small{display:block;color:#3a7b19;font-size:11px;text-transform:uppercase;letter-spacing:.08em}
+#eim .metric strong{display:block;color:#997600;font-size:19px;margin-top:5px;word-break:break-word}
+#eim .status{padding:10px 12px;border-left:3px solid #4e9b27;background:#fbf8ee;border-radius:7px;color:#3e382d}
+#eim .warning{border-left-color:#cb9c2a}
+#eim .source{font-size:12px;color:#4f4739;line-height:1.6}
+#eim .source a{color:#3a7b19}
 #eim .org-list{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-#eim .org{background:#082e34;border:1px solid #2b6670;border-radius:12px;padding:12px}
+#eim .org{background:#fbf8ee;border:1px solid #e6d7b3;border-radius:12px;padding:12px}
 #eim .org h3{font-size:16px;margin:0 0 5px}
 #eim ul.muted li{margin:6px 0}
 #eim .guide-nav{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 2px}
-#eim .guide-nav a{background:#082e34;border:1px solid #4b8b8b;border-radius:999px;padding:8px 13px;font-size:13px;color:#cfe3e4;text-decoration:none}
-#eim .guide-nav a:hover{border-color:#d8ad43;color:#fff0bd}
+#eim .guide-nav a{background:#fbf8ee;border:1px solid #e6d7b3;border-radius:999px;padding:8px 13px;font-size:13px;color:#413b2f;text-decoration:none}
+#eim .guide-nav a:hover{border-color:#cb9c2a;color:#997600}
 /* bright framed educational diagrams */
-#eim .diagram-card{background:#ffffff;border:2px solid #d8ad43;border-radius:16px;padding:14px 14px 12px;margin:16px auto;max-width:900px;box-shadow:0 12px 34px rgba(0,0,0,.4);cursor:zoom-in;position:relative}
-#eim .diagram-card:focus-visible{outline:3px solid #6fe0d4;outline-offset:3px}
-#eim .dc-title{color:#0e3d45;font-weight:800;font-size:16px;margin:2px 4px 8px}
+#eim .diagram-card{background:#ffffff;border:2px solid #cb9c2a;border-radius:16px;padding:14px 14px 12px;margin:16px auto;max-width:900px;box-shadow:0 12px 34px rgba(83,67,45,0.14);cursor:zoom-in;position:relative}
+#eim .diagram-card:focus-visible{outline:3px solid #4e9b27;outline-offset:3px}
+#eim .dc-title{color:#372e1b;font-weight:800;font-size:16px;margin:2px 4px 8px}
 #eim .diagram-card svg{display:block;width:100%;height:auto;border-radius:10px}
-#eim .dc-cap{color:#3a5560;font-size:12.5px;line-height:1.5;margin:8px 4px 2px}
-#eim .dc-zoom{position:absolute;top:12px;right:12px;background:#0e3d45;color:#fff0bd;border:1px solid #d8ad43;border-radius:999px;font-size:11.5px;padding:4px 10px;pointer-events:none;font-weight:700}
+#eim .dc-cap{color:#372e1b;font-size:12.5px;line-height:1.5;margin:8px 4px 2px}
+#eim .dc-zoom{position:absolute;top:12px;right:12px;background:#faf6ea;color:#997600;border:1px solid #cb9c2a;border-radius:999px;font-size:11.5px;padding:4px 10px;pointer-events:none;font-weight:700}
 #eim .twin{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 #eim .twin .diagram-card{margin:16px 0}
 /* lightbox */
-#eim-lightbox{position:fixed;inset:0;background:rgba(3,18,21,.9);display:none;z-index:99999;padding:20px;overflow:auto}
+#eim-lightbox{position:fixed;inset:0;background:rgba(255,255,255,0.9);display:none;z-index:99999;padding:20px;overflow:auto}
 #eim-lightbox.open{display:flex;align-items:flex-start;justify-content:center}
-#eim-lightbox .lb-panel{background:#fff;border-radius:16px;max-width:1080px;width:100%;margin:auto;padding:20px 20px 24px;position:relative;box-shadow:0 20px 60px rgba(0,0,0,.6)}
-#eim-lightbox .lb-title{color:#0e3d45;font-weight:800;font-size:clamp(17px,3vw,23px);margin:0 48px 12px 2px}
+#eim-lightbox .lb-panel{background:#ffffff;border-radius:16px;max-width:1080px;width:100%;margin:auto;padding:20px 20px 24px;position:relative;box-shadow:0 20px 60px rgba(83,67,45,0.2)}
+#eim-lightbox .lb-title{color:#372e1b;font-weight:800;font-size:clamp(17px,3vw,23px);margin:0 48px 12px 2px}
 #eim-lightbox .lb-body svg{width:100%;height:auto;display:block}
-#eim-lightbox .lb-cap{color:#3a5560;font-size:13.5px;line-height:1.6;margin-top:14px}
-#eim-lightbox .lb-close{position:absolute;top:12px;right:14px;width:40px;height:40px;border-radius:50%;background:#0e3d45;color:#fff;border:none;font-size:22px;cursor:pointer;line-height:1}
-#eim-lightbox .lb-close:focus-visible{outline:3px solid #6fe0d4;outline-offset:2px}
+#eim-lightbox .lb-cap{color:#372e1b;font-size:13.5px;line-height:1.6;margin-top:14px}
+#eim-lightbox .lb-close{position:absolute;top:12px;right:14px;width:40px;height:40px;border-radius:50%;background:#faf6ea;color:#29251e;border:none;font-size:22px;cursor:pointer;line-height:1}
+#eim-lightbox .lb-close:focus-visible{outline:3px solid #4e9b27;outline-offset:2px}
 #eim-lightbox .lb-body{overflow-x:auto;-webkit-overflow-scrolling:touch}
 @media(max-width:640px){#eim-lightbox .lb-panel{padding:16px 12px 20px}#eim-lightbox .lb-body svg{min-width:600px}}
 /* live bioprocess lab visual */
 #eim .lab-stage{display:grid;grid-template-columns:238px 1fr;gap:18px;margin:16px 0;align-items:stretch}
-#eim .reactor-col,#eim .readout-col{background:#082e34;border:1px solid #2b6670;border-radius:14px;padding:14px}
+#eim .reactor-col,#eim .readout-col{background:#fbf8ee;border:1px solid #e6d7b3;border-radius:14px;padding:14px}
 #eim .reactor-col{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
 #eim .reactor-col svg{max-width:190px;width:100%}
 #eim .readout-col svg{width:100%;height:auto}
-#eim .readout-col h4{margin:0 0 4px;color:#6fe0d4;font-size:11px;text-transform:uppercase;letter-spacing:.08em}
-#eim .vigour-bar{height:16px;border-radius:999px;background:#0b3038;overflow:hidden;border:1px solid #2b6670;margin:10px 0 6px}
-#eim .vigour-fill{height:100%;width:0;border-radius:999px;transition:width .5s ease,background .4s ease;background:#2fa85a}
+#eim .readout-col h4{margin:0 0 4px;color:#3a7b19;font-size:11px;text-transform:uppercase;letter-spacing:.08em}
+#eim .vigour-bar{height:16px;border-radius:999px;background:#fbf7ed;overflow:hidden;border:1px solid #e6d7b3;margin:10px 0 6px}
+#eim .vigour-fill{height:100%;width:0;border-radius:999px;transition:width .5s ease,background .4s ease;background:#d7f4e1}
 @keyframes oowrise{0%{transform:translateY(0);opacity:0}18%{opacity:.9}100%{transform:translateY(-120px);opacity:0}}
 #eim .bubble{transform-box:fill-box;transform-origin:center;animation:oowrise 2.6s ease-in infinite}
 #eim #reactorBubbles.off .bubble{animation:none;opacity:0}
@@ -131,15 +131,15 @@
 </div>
 <div class="hero-art" role="img" aria-label="Original illustration of a bioreactor feeding microbial cultures that yield industrial and environmental products">
 <svg viewBox="0 0 340 220" aria-hidden="true">
-<defs><radialGradient id="broth" cx="50%" cy="38%"><stop stop-color="#7acfc5"/><stop offset="1" stop-color="#15454f"/></radialGradient></defs>
-<rect x="126" y="40" width="88" height="140" rx="20" fill="url(#broth)" stroke="#f0d58d" stroke-width="2"/>
-<rect x="150" y="18" width="40" height="26" rx="6" fill="#0b3038" stroke="#d8ad43" stroke-width="2"/>
-<line x1="170" y1="44" x2="170" y2="150" stroke="#0b3038" stroke-width="4"/>
-<g fill="#0b3038"><ellipse cx="170" cy="150" rx="22" ry="7"/><ellipse cx="170" cy="120" rx="26" ry="7"/><ellipse cx="170" cy="90" rx="22" ry="6"/></g>
+<defs><radialGradient id="broth" cx="50%" cy="38%"><stop stop-color="#7acfc5"/><stop offset="1" stop-color="#f9f5e7"/></radialGradient></defs>
+<rect x="126" y="40" width="88" height="140" rx="20" fill="url(#broth)" stroke="#d8a51c" stroke-width="2"/>
+<rect x="150" y="18" width="40" height="26" rx="6" fill="#fbf7ed" stroke="#d8ad43" stroke-width="2"/>
+<line x1="170" y1="44" x2="170" y2="150" stroke="#d3b569" stroke-width="4"/>
+<g fill="#fbf7ed"><ellipse cx="170" cy="150" rx="22" ry="7"/><ellipse cx="170" cy="120" rx="26" ry="7"/><ellipse cx="170" cy="90" rx="22" ry="6"/></g>
 <g fill="#fff0bd"><circle cx="150" cy="105" r="4"/><circle cx="190" cy="130" r="4"/><circle cx="162" cy="160" r="3.5"/><circle cx="184" cy="95" r="3.5"/><circle cx="156" cy="135" r="3"/></g>
-<path d="M126 170q-40 0 -40-34" fill="none" stroke="#6fe0d4" stroke-width="3" stroke-dasharray="5 5"/>
-<path d="M214 170q40 0 40-34" fill="none" stroke="#6fe0d4" stroke-width="3" stroke-dasharray="5 5"/>
-<g fill="#d8ad43" stroke="#fff0bd" stroke-width="1.5"><circle cx="78" cy="128" r="9"/><circle cx="262" cy="128" r="9"/></g>
+<path d="M126 170q-40 0 -40-34" fill="none" stroke="#4e9b27" stroke-width="3" stroke-dasharray="5 5"/>
+<path d="M214 170q40 0 40-34" fill="none" stroke="#4e9b27" stroke-width="3" stroke-dasharray="5 5"/>
+<g fill="#d8ad43" stroke="#f5bd00" stroke-width="1.5"><circle cx="78" cy="128" r="9"/><circle cx="262" cy="128" r="9"/></g>
 <g fill="#eaf2f4" font-size="10" font-family="sans-serif"><text x="52" y="156">substrate</text><text x="238" y="156">product</text></g>
 </svg><strong>Fermentation → Industry</strong><span>Microbes · Processes · Environment</span></div>
 </section>
@@ -178,9 +178,9 @@
 <circle cx="350" cy="220" r="5.5" fill="#7b8a90"/>
 <text x="62" y="214" fill="#2d4850" font-family="sans-serif" font-size="13" font-weight="bold">LUCA — common ancestor</text>
 <g font-family="sans-serif" font-size="17" font-weight="bold">
-<rect x="540" y="70" width="196" height="42" rx="10" fill="#2f7fd1"/><text x="560" y="97" fill="#fff">🦠 Bacteria</text>
-<rect x="540" y="154" width="196" height="42" rx="10" fill="#d9643a"/><text x="560" y="181" fill="#fff">🌋 Archaea</text>
-<rect x="540" y="241" width="196" height="42" rx="10" fill="#2f9e57"/><text x="560" y="268" fill="#fff">🌳 Eukarya</text>
+<rect x="540" y="70" width="196" height="42" rx="10" fill="#2f7fd1"/><text x="560" y="97" fill="#29251e">🦠 Bacteria</text>
+<rect x="540" y="154" width="196" height="42" rx="10" fill="#d9643a"/><text x="560" y="181" fill="#29251e">🌋 Archaea</text>
+<rect x="540" y="241" width="196" height="42" rx="10" fill="#2f9e57"/><text x="560" y="268" fill="#29251e">🌳 Eukarya</text>
 </g>
 <text x="300" y="318" text-anchor="middle" fill="#55707a" font-family="sans-serif" font-size="13">Archaea &amp; Eukarya share a more recent branch.</text>
 </svg>
@@ -196,7 +196,7 @@
 <div class="dc-title">🔬 Prokaryotic vs eukaryotic cells</div><span class="dc-zoom">⤢ Tap to enlarge</span>
 <svg viewBox="0 0 760 320" role="img" aria-labelledby="cell-t cell-d">
 <title id="cell-t">Prokaryotic and eukaryotic cells compared</title><desc id="cell-d">A prokaryotic cell has free-floating DNA and no membrane-bound organelles; a eukaryotic cell has a nucleus and organelles.</desc>
-<text x="175" y="40" fill="#2f7fd1" font-family="sans-serif" font-size="17" font-weight="bold" text-anchor="middle">Prokaryote</text>
+<text x="175" y="40" fill="#6a604d" font-family="sans-serif" font-size="17" font-weight="bold" text-anchor="middle">Prokaryote</text>
 <text x="175" y="62" fill="#55707a" font-family="sans-serif" font-size="13" text-anchor="middle">bacteria / archaea</text>
 <rect x="40" y="86" width="270" height="170" rx="85" fill="#d7ebfa" stroke="#2f7fd1" stroke-width="3"/>
 <path d="M110 165q35-30 70 0t70 0" fill="none" stroke="#d94b5a" stroke-width="4"/>
@@ -235,7 +235,7 @@
 <div class="dc-title">💧 The water cycle</div><span class="dc-zoom">⤢ Tap to enlarge</span>
 <svg viewBox="0 0 760 430" role="img" aria-labelledby="wc-t wc-d">
 <title id="wc-t">The water cycle</title><desc id="wc-d">Water evaporates from oceans and transpires from plants, forms clouds, falls as precipitation, and returns by runoff and groundwater.</desc>
-<defs><marker id="ahW" markerWidth="10" markerHeight="10" refX="6.5" refY="3.2" orient="auto"><path d="M0 0L8 3.2L0 6.4Z" fill="#1f6fa8"/></marker>
+<defs><marker id="ahW" markerWidth="10" markerHeight="10" refX="6.5" refY="3.2" orient="auto"><path d="M0 0L8 3.2L0 6.4Z" fill="#f5edd5"/></marker>
 <linearGradient id="skyW" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe4f7"/><stop offset="1" stop-color="#eaf6fd"/></linearGradient></defs>
 <rect x="0" y="0" width="760" height="330" fill="url(#skyW)"/>
 <circle cx="78" cy="68" r="34" fill="#f2b705"/>
@@ -245,19 +245,19 @@
 <path d="M0 330 Q120 300 250 330 T520 330 T760 330 L760 360 L0 360Z" fill="#3b9fd6"/>
 <polygon points="40,330 210,330 125,205" fill="#7fae5a"/><polygon points="120,330 300,330 210,180" fill="#5f9442"/>
 <g font-size="30"><text x="600" y="326">🌳</text><text x="648" y="326">🌲</text></g>
-<g stroke="#1f6fa8" stroke-width="4" fill="none" marker-end="url(#ahW)">
+<g stroke="#d3b569" stroke-width="4" fill="none" marker-end="url(#ahW)">
 <path d="M300 330 Q320 210 420 120"/>
 <path d="M620 300 Q580 210 520 118"/>
 <path d="M470 118 Q360 150 230 210"/>
 <path d="M190 210 Q150 280 120 326"/>
 </g>
-<g font-family="sans-serif" font-size="14" font-weight="bold" fill="#13506e">
+<g font-family="sans-serif" font-size="14" font-weight="bold" fill="#f8f3e2">
 <text x="300" y="250" transform="rotate(-52 300 250)">evaporation</text>
 <text x="548" y="230">transpiration</text>
 <text x="250" y="150">precipitation</text>
 <text x="60" y="270">runoff</text>
 </g>
-<text x="380" y="400" text-anchor="middle" fill="#dff0fb" font-family="sans-serif" font-size="14" font-weight="bold">infiltration → groundwater → back to rivers &amp; sea</text>
+<text x="380" y="400" text-anchor="middle" fill="#353026" font-family="sans-serif" font-size="14" font-weight="bold">infiltration → groundwater → back to rivers &amp; sea</text>
 </svg>
 <div class="dc-cap">The sun powers evaporation; plants add water by transpiration; what falls returns through soil, rivers and groundwater.</div>
 </figure>
@@ -274,19 +274,19 @@
 <div class="dc-title">🌍 The carbon cycle</div><span class="dc-zoom">⤢ Tap to enlarge</span>
 <svg viewBox="0 0 760 420" role="img" aria-labelledby="cc-t cc-d">
 <title id="cc-t">The carbon cycle</title><desc id="cc-d">Carbon dioxide moves between the atmosphere, plants, animals, soil, oceans and fossil fuels through photosynthesis, respiration, decomposition and combustion.</desc>
-<defs><marker id="ahC" markerWidth="10" markerHeight="10" refX="6.5" refY="3.2" orient="auto"><path d="M0 0L8 3.2L0 6.4Z" fill="#4a5a62"/></marker></defs>
+<defs><marker id="ahC" markerWidth="10" markerHeight="10" refX="6.5" refY="3.2" orient="auto"><path d="M0 0L8 3.2L0 6.4Z" fill="#f6efda"/></marker></defs>
 <rect x="0" y="0" width="760" height="420" fill="#eef6fb"/>
 <rect x="0" y="330" width="760" height="90" fill="#d8c3a0"/>
-<rect x="190" y="26" width="380" height="46" rx="23" fill="#e8863c"/><text x="380" y="56" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="17" font-weight="bold">Atmospheric CO₂</text>
+<rect x="190" y="26" width="380" height="46" rx="23" fill="#e8863c"/><text x="380" y="56" text-anchor="middle" fill="#29251e" font-family="sans-serif" font-size="17" font-weight="bold">Atmospheric CO₂</text>
 <g font-size="38"><text x="120" y="330">🌳</text></g><text x="138" y="360" text-anchor="middle" fill="#2d4850" font-family="sans-serif" font-size="13" font-weight="bold">plants</text>
 <g font-size="34"><text x="372" y="330">🐄</text></g><text x="388" y="360" text-anchor="middle" fill="#2d4850" font-family="sans-serif" font-size="13" font-weight="bold">animals</text>
 <g font-size="34"><text x="580" y="330">🏭</text></g><text x="598" y="360" text-anchor="middle" fill="#2d4850" font-family="sans-serif" font-size="13" font-weight="bold">fossil fuels</text>
 <g font-size="30"><text x="672" y="180">🌊</text></g><text x="688" y="206" text-anchor="middle" fill="#2d4850" font-family="sans-serif" font-size="12" font-weight="bold">ocean</text>
 <g stroke-width="4" fill="none">
 <path d="M250 80 Q180 190 150 300" stroke="#2f9e57" marker-end="url(#ahC)"/>
-<path d="M170 300 Q250 180 300 80" stroke="#4a5a62" marker-end="url(#ahC)"/>
-<path d="M398 300 Q400 190 400 80" stroke="#4a5a62" marker-end="url(#ahC)"/>
-<path d="M590 300 Q540 190 480 80" stroke="#6b6055" marker-end="url(#ahC)"/>
+<path d="M170 300 Q250 180 300 80" stroke="#d3b569" marker-end="url(#ahC)"/>
+<path d="M398 300 Q400 190 400 80" stroke="#d3b569" marker-end="url(#ahC)"/>
+<path d="M590 300 Q540 190 480 80" stroke="#d3b569" marker-end="url(#ahC)"/>
 <path d="M500 72 Q600 120 660 160" stroke="#2f86c4" marker-end="url(#ahC)"/>
 </g>
 <g font-family="sans-serif" font-size="13" font-weight="bold">
@@ -317,12 +317,12 @@
 <defs><marker id="ahN" markerWidth="10" markerHeight="10" refX="6.5" refY="3.2" orient="auto"><path d="M0 0L8 3.2L0 6.4Z" fill="#2f7fd1"/></marker></defs>
 <rect x="0" y="0" width="760" height="400" fill="#f1f8ec"/>
 <rect x="0" y="320" width="760" height="80" fill="#cda875"/>
-<rect x="240" y="20" width="280" height="46" rx="23" fill="#2f7fd1"/><text x="380" y="50" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="16" font-weight="bold">Atmospheric N₂ (78% of air)</text>
+<rect x="240" y="20" width="280" height="46" rx="23" fill="#2f7fd1"/><text x="380" y="50" text-anchor="middle" fill="#29251e" font-family="sans-serif" font-size="16" font-weight="bold">Atmospheric N₂ (78% of air)</text>
 <g font-family="sans-serif">
-<rect x="50" y="160" width="170" height="54" rx="12" fill="#1f9e8f"/><text x="135" y="184" text-anchor="middle" fill="#fff" font-size="15" font-weight="bold">Ammonia</text><text x="135" y="203" text-anchor="middle" fill="#dff5f1" font-size="12">NH₃ / NH₄⁺</text>
-<rect x="300" y="160" width="160" height="54" rx="12" fill="#9d7bc0"/><text x="380" y="184" text-anchor="middle" fill="#fff" font-size="15" font-weight="bold">Nitrite</text><text x="380" y="203" text-anchor="middle" fill="#efe7f7" font-size="12">NO₂⁻</text>
-<rect x="540" y="160" width="170" height="54" rx="12" fill="#7b5ea8"/><text x="625" y="184" text-anchor="middle" fill="#fff" font-size="15" font-weight="bold">Nitrate</text><text x="625" y="203" text-anchor="middle" fill="#efe7f7" font-size="12">NO₃⁻</text>
-<rect x="320" y="286" width="170" height="48" rx="12" fill="#2f9e57"/><text x="405" y="316" text-anchor="middle" fill="#fff" font-size="15" font-weight="bold">🌱 Plants</text>
+<rect x="50" y="160" width="170" height="54" rx="12" fill="#f6eed7"/><text x="135" y="184" text-anchor="middle" fill="#29251e" font-size="15" font-weight="bold">Ammonia</text><text x="135" y="203" text-anchor="middle" fill="#373128" font-size="12">NH₃ / NH₄⁺</text>
+<rect x="300" y="160" width="160" height="54" rx="12" fill="#9d7bc0"/><text x="380" y="184" text-anchor="middle" fill="#29251e" font-size="15" font-weight="bold">Nitrite</text><text x="380" y="203" text-anchor="middle" fill="#efe7f7" font-size="12">NO₂⁻</text>
+<rect x="540" y="160" width="170" height="54" rx="12" fill="#7b5ea8"/><text x="625" y="184" text-anchor="middle" fill="#29251e" font-size="15" font-weight="bold">Nitrate</text><text x="625" y="203" text-anchor="middle" fill="#efe7f7" font-size="12">NO₃⁻</text>
+<rect x="320" y="286" width="170" height="48" rx="12" fill="#2f9e57"/><text x="405" y="316" text-anchor="middle" fill="#29251e" font-size="15" font-weight="bold">🌱 Plants</text>
 </g>
 <g stroke="#2f7fd1" stroke-width="3" fill="none" marker-end="url(#ahN)">
 <path d="M300 66 Q150 100 135 154"/>
@@ -331,7 +331,7 @@
 <path d="M610 214 Q500 260 492 290"/>
 <path d="M322 300 Q150 320 300 72"/>
 </g>
-<g font-family="sans-serif" font-size="12" font-weight="bold" fill="#1e5a8a">
+<g font-family="sans-serif" font-size="12" font-weight="bold" fill="#f7f0db">
 <text x="150" y="112">① fixation (bacteria)</text>
 <text x="238" y="150">② nitrification</text>
 <text x="470" y="150">③ nitrification</text>
@@ -355,16 +355,16 @@
 <div class="dc-title">🛡️ The ozone layer</div><span class="dc-zoom">⤢ Tap to enlarge</span>
 <svg viewBox="0 0 760 400" role="img" aria-labelledby="oz-t oz-d">
 <title id="oz-t">The ozone layer</title><desc id="oz-d">A layer of ozone in the stratosphere absorbs harmful ultraviolet radiation from the sun, shielding life at the surface.</desc>
-<defs><linearGradient id="atm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b2a53"/><stop offset="1" stop-color="#bfe0f5"/></linearGradient></defs>
+<defs><linearGradient id="atm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#faf5e8"/><stop offset="1" stop-color="#bfe0f5"/></linearGradient></defs>
 <rect x="0" y="0" width="760" height="400" fill="url(#atm)"/>
 <circle cx="80" cy="66" r="30" fill="#f2b705"/>
-<g stroke="#f7d774" stroke-width="3"><line x1="104" y1="84" x2="210" y2="178"/><line x1="118" y1="72" x2="270" y2="178"/><line x1="128" y1="92" x2="170" y2="178"/></g>
-<text x="160" y="140" fill="#ffe9a8" font-family="sans-serif" font-size="14" font-weight="bold" transform="rotate(40 160 140)">UV rays</text>
+<g stroke="#e7b20d" stroke-width="3"><line x1="104" y1="84" x2="210" y2="178"/><line x1="118" y1="72" x2="270" y2="178"/><line x1="128" y1="92" x2="170" y2="178"/></g>
+<text x="160" y="140" fill="#997200" font-family="sans-serif" font-size="14" font-weight="bold" transform="rotate(40 160 140)">UV rays</text>
 <rect x="30" y="178" width="700" height="48" rx="12" fill="#6b5ea8" opacity=".92"/>
-<text x="380" y="208" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="16" font-weight="bold">🛡️ Ozone layer (O₃) — stratosphere</text>
+<text x="380" y="208" text-anchor="middle" fill="#29251e" font-family="sans-serif" font-size="16" font-weight="bold">🛡️ Ozone layer (O₃) — stratosphere</text>
 <g stroke="#8ad6a0" stroke-width="3" opacity=".85"><line x1="250" y1="226" x2="210" y2="300"/><line x1="380" y1="226" x2="380" y2="300"/><line x1="500" y1="226" x2="540" y2="300"/></g>
 <text x="380" y="276" text-anchor="middle" fill="#245a37" font-family="sans-serif" font-size="13" font-weight="bold">most UV absorbed; only safe light passes</text>
-<rect x="0" y="340" width="760" height="60" fill="#3f9e5a"/><text x="380" y="378" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="15" font-weight="bold">🌍 life at the surface — protected</text>
+<rect x="0" y="340" width="760" height="60" fill="#3f9e5a"/><text x="380" y="378" text-anchor="middle" fill="#29251e" font-family="sans-serif" font-size="15" font-weight="bold">🌍 life at the surface — protected</text>
 </svg>
 <div class="dc-cap">Stratospheric ozone forms and breaks apart continuously as it absorbs ultraviolet light.</div>
 </figure>
@@ -400,10 +400,10 @@
 <div class="dc-title">🔺 Energy pyramid</div><span class="dc-zoom">⤢ Tap to enlarge</span>
 <svg viewBox="0 0 380 340" role="img" aria-labelledby="pyr-t pyr-d">
 <title id="pyr-t">Energy pyramid of a food chain</title><desc id="pyr-d">Energy flows from producers up through consumers, decreasing at each level; decomposers recycle all of it.</desc>
-<polygon points="190,34 240,98 140,98" fill="#d9443a"/><text x="190" y="86" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="12" font-weight="bold">🦅 predators</text>
-<polygon points="140,100 240,100 278,164 102,164" fill="#e8863c"/><text x="190" y="140" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="12" font-weight="bold">🦊 secondary</text>
+<polygon points="190,34 240,98 140,98" fill="#d9443a"/><text x="190" y="86" text-anchor="middle" fill="#29251e" font-family="sans-serif" font-size="12" font-weight="bold">🦅 predators</text>
+<polygon points="140,100 240,100 278,164 102,164" fill="#e8863c"/><text x="190" y="140" text-anchor="middle" fill="#29251e" font-family="sans-serif" font-size="12" font-weight="bold">🦊 secondary</text>
 <polygon points="102,166 278,166 316,230 64,230" fill="#e6c13a"/><text x="190" y="206" text-anchor="middle" fill="#4a3a06" font-family="sans-serif" font-size="12" font-weight="bold">🐇 primary</text>
-<polygon points="64,232 316,232 352,298 28,298" fill="#3f9e5a"/><text x="190" y="272" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="12" font-weight="bold">🌿 producers</text>
+<polygon points="64,232 316,232 352,298 28,298" fill="#3f9e5a"/><text x="190" y="272" text-anchor="middle" fill="#29251e" font-family="sans-serif" font-size="12" font-weight="bold">🌿 producers</text>
 <text x="190" y="322" text-anchor="middle" fill="#2f6b43" font-family="sans-serif" font-size="12" font-weight="bold">🦠 decomposers recycle every level</text>
 </svg>
 <div class="dc-cap">Only a fraction of energy passes up each step, so top predators are few.</div>
@@ -444,9 +444,9 @@
 <text x="114" y="262" text-anchor="middle" fill="#1e5a8a" font-family="sans-serif" font-size="15" font-weight="bold">DNA</text>
 <g font-family="sans-serif" font-size="14" font-weight="bold">
 <line x1="178" y1="140" x2="286" y2="140" stroke="#b97f12" stroke-width="3" marker-end="url(#ahG)"/><text x="230" y="128" text-anchor="middle" fill="#8a5f10" font-size="12">transcription</text>
-<rect x="292" y="112" width="120" height="56" rx="12" fill="#1f9e8f"/><text x="352" y="146" text-anchor="middle" fill="#fff">RNA</text>
+<rect x="292" y="112" width="120" height="56" rx="12" fill="#f6eed7"/><text x="352" y="146" text-anchor="middle" fill="#29251e">RNA</text>
 <line x1="420" y1="140" x2="528" y2="140" stroke="#b97f12" stroke-width="3" marker-end="url(#ahG)"/><text x="474" y="128" text-anchor="middle" fill="#8a5f10" font-size="12">translation</text>
-<rect x="534" y="112" width="140" height="56" rx="12" fill="#e8863c"/><text x="604" y="146" text-anchor="middle" fill="#fff">Protein</text>
+<rect x="534" y="112" width="140" height="56" rx="12" fill="#e8863c"/><text x="604" y="146" text-anchor="middle" fill="#29251e">Protein</text>
 </g>
 <g font-family="sans-serif" font-size="12"><text x="604" y="200" text-anchor="middle" fill="#55707a">proteins build &amp; run the cell</text></g>
 <g font-family="sans-serif" font-size="12" font-weight="bold">
@@ -467,11 +467,11 @@
 <title id="rdna-t">Recombinant DNA workflow</title><desc id="rdna-d">A gene is cut with restriction enzymes and joined into a plasmid, which is put into bacteria that then produce the desired protein.</desc>
 <defs><marker id="ahR" markerWidth="10" markerHeight="10" refX="6.5" refY="3.2" orient="auto"><path d="M0 0L8 3.2L0 6.4Z" fill="#2f7fd1"/></marker></defs>
 <g font-family="sans-serif" text-anchor="middle">
-<rect x="26" y="82" width="140" height="64" rx="12" fill="#d9443a"/><text x="96" y="110" fill="#fff" font-size="14" font-weight="bold">① Target gene</text><text x="96" y="130" fill="#ffe2df" font-size="11">e.g. insulin gene</text>
+<rect x="26" y="82" width="140" height="64" rx="12" fill="#d9443a"/><text x="96" y="110" fill="#29251e" font-size="14" font-weight="bold">① Target gene</text><text x="96" y="130" fill="#ffe2df" font-size="11">e.g. insulin gene</text>
 <circle cx="270" cy="110" r="46" fill="none" stroke="#7b5ea8" stroke-width="7"/><text x="270" y="178" fill="#5a4780" font-size="14" font-weight="bold">② Plasmid</text><text x="270" y="196" fill="#7b5ea8" font-size="11">circular DNA vector</text>
-<rect x="382" y="72" width="150" height="84" rx="12" fill="#1f9e8f"/><text x="457" y="100" fill="#fff" font-size="14" font-weight="bold">③ Cut &amp; paste</text><text x="457" y="120" fill="#e0f5f1" font-size="11">restriction enzyme</text><text x="457" y="137" fill="#e0f5f1" font-size="11">+ DNA ligase</text>
+<rect x="382" y="72" width="150" height="84" rx="12" fill="#f6eed7"/><text x="457" y="100" fill="#29251e" font-size="14" font-weight="bold">③ Cut &amp; paste</text><text x="457" y="120" fill="#363127" font-size="11">restriction enzyme</text><text x="457" y="137" fill="#363127" font-size="11">+ DNA ligase</text>
 <text x="650" y="66" font-size="30">🦠</text><text x="650" y="100" fill="#2d4850" font-size="14" font-weight="bold">④ Into bacteria</text><text x="650" y="118" fill="#55707a" font-size="11">transformation</text>
-<rect x="560" y="196" width="180" height="70" rx="12" fill="#e8863c"/><text x="650" y="226" fill="#fff" font-size="14" font-weight="bold">⑤ Grow &amp; harvest</text><text x="650" y="246" fill="#fff4ec" font-size="11">protein product</text>
+<rect x="560" y="196" width="180" height="70" rx="12" fill="#e8863c"/><text x="650" y="226" fill="#29251e" font-size="14" font-weight="bold">⑤ Grow &amp; harvest</text><text x="650" y="246" fill="#994000" font-size="11">protein product</text>
 </g>
 <g stroke="#2f7fd1" stroke-width="3.5" fill="none" marker-end="url(#ahR)">
 <path d="M168 112 L220 112"/>
@@ -492,9 +492,9 @@
 <h3 style="margin-top:0">Seven turning points, one continuous story</h3>
 <svg viewBox="0 0 720 150" role="img" aria-labelledby="arc-title arc-desc" style="width:100%;height:auto">
 <title id="arc-title">Timeline arc of industrial microbiology</title><desc id="arc-desc">A schematic arc marking seven eras from ancient empirical fermentation to modern synthetic biology and environmental biotechnology.</desc>
-<rect x="8" y="8" width="704" height="134" rx="12" fill="#0b3038"/>
-<path d="M40 110Q360 10 680 110" fill="none" stroke="#6fe0d4" stroke-width="3" stroke-dasharray="7 6"/>
-<g fill="#d8ad43" stroke="#fff0bd" stroke-width="2"><circle cx="40" cy="110" r="8"/><circle cx="150" cy="70" r="8"/><circle cx="255" cy="46" r="8"/><circle cx="360" cy="38" r="8"/><circle cx="465" cy="46" r="8"/><circle cx="570" cy="70" r="8"/><circle cx="680" cy="110" r="8"/></g>
+<rect x="8" y="8" width="704" height="134" rx="12" fill="#fbf7ed"/>
+<path d="M40 110Q360 10 680 110" fill="none" stroke="#4e9b27" stroke-width="3" stroke-dasharray="7 6"/>
+<g fill="#d8ad43" stroke="#f5bd00" stroke-width="2"><circle cx="40" cy="110" r="8"/><circle cx="150" cy="70" r="8"/><circle cx="255" cy="46" r="8"/><circle cx="360" cy="38" r="8"/><circle cx="465" cy="46" r="8"/><circle cx="570" cy="70" r="8"/><circle cx="680" cy="110" r="8"/></g>
 <g fill="#eaf2f4" font-size="11" font-family="sans-serif" text-anchor="middle"><text x="40" y="134">Ancient</text><text x="150" y="58">1850s</text><text x="255" y="34">1900s</text><text x="360" y="26">1940s</text><text x="465" y="34">1960s</text><text x="570" y="58">1973+</text><text x="680" y="134">Today</text></g>
 </svg><figcaption id="timeline-caption" class="source">A conceptual arc, not a scaled time axis. Dates mark widely recognised turning points; progress was gradual and overlapping, with many contributors worldwide.</figcaption>
 </figure>
@@ -538,8 +538,8 @@
 <div class="reactor-col">
 <svg id="reactorSvg" viewBox="0 0 200 270" role="img" aria-label="Animated bioreactor showing culture health">
 <defs><clipPath id="vesselClip"><rect x="52" y="70" width="96" height="170" rx="18"/></clipPath></defs>
-<rect x="84" y="14" width="32" height="26" rx="5" fill="#0b3038" stroke="#d8ad43" stroke-width="2"/>
-<rect x="46" y="64" width="108" height="182" rx="22" fill="#0b2a30" stroke="#6fe0d4" stroke-width="2.5"/>
+<rect x="84" y="14" width="32" height="26" rx="5" fill="#fbf7ed" stroke="#d8ad43" stroke-width="2"/>
+<rect x="46" y="64" width="108" height="182" rx="22" fill="#fbf8ee" stroke="#4e9b27" stroke-width="2.5"/>
 <g clip-path="url(#vesselClip)">
 <rect id="reactorLiquid" x="52" y="110" width="96" height="130" fill="#2fa85a"/>
 <g id="reactorBubbles">
@@ -551,7 +551,7 @@
 <circle class="bubble" cx="104" cy="228" r="3" fill="#eafff6" style="animation-delay:1.9s"/>
 </g>
 </g>
-<line x1="100" y1="40" x2="100" y2="200" stroke="#cfe3e4" stroke-width="4"/>
+<line x1="100" y1="40" x2="100" y2="200" stroke="#4e9b27" stroke-width="4"/>
 <g fill="#d8ad43"><rect x="78" y="150" width="44" height="7" rx="2"/><rect x="78" y="186" width="44" height="7" rx="2"/></g>
 <text x="100" y="262" id="reactorStatus" class="lamp" text-anchor="middle" fill="#2fa85a" font-family="sans-serif">Thriving</text>
 </svg>
@@ -560,14 +560,14 @@
 <div class="readout-col">
 <h4>Microbial growth curve</h4>
 <svg id="growthSvg" viewBox="0 0 320 180" role="img" aria-label="Microbial growth curve">
-<line x1="30" y1="20" x2="30" y2="160" stroke="#3c6670" stroke-width="2"/>
-<line x1="30" y1="160" x2="306" y2="160" stroke="#3c6670" stroke-width="2"/>
-<text x="16" y="92" fill="#9fc0c6" font-family="sans-serif" font-size="10" transform="rotate(-90 16 92)" text-anchor="middle">cell density</text>
-<text x="168" y="176" fill="#9fc0c6" font-family="sans-serif" font-size="10" text-anchor="middle">time →</text>
+<line x1="30" y1="20" x2="30" y2="160" stroke="#d3b569" stroke-width="2"/>
+<line x1="30" y1="160" x2="306" y2="160" stroke="#d3b569" stroke-width="2"/>
+<text x="16" y="92" fill="#5a5141" font-family="sans-serif" font-size="10" transform="rotate(-90 16 92)" text-anchor="middle">cell density</text>
+<text x="168" y="176" fill="#5a5141" font-family="sans-serif" font-size="10" text-anchor="middle">time →</text>
 <path id="growthCurve" d="M30 160 L80 156 C120 156 150 60 205 60 L300 60" stroke="#2fa85a"/>
 <g fill="#6fe0d4" font-family="sans-serif" font-size="9" text-anchor="middle"><text x="60" y="150">lag</text><text x="140" y="150">log</text><text x="250" y="150">stationary</text></g>
 </svg>
-<div style="margin-top:8px"><strong style="color:#fff0bd">Process vigour (teaching estimate): <span id="vigour-pct">0%</span></strong>
+<div style="margin-top:8px"><strong style="color:#997600">Process vigour (teaching estimate): <span id="vigour-pct">0%</span></strong>
 <div class="vigour-bar"><div class="vigour-fill" id="vigour-fill"></div></div>
 <p id="vigour-note" class="muted" style="margin:4px 0 0;font-size:13px"></p></div>
 </div>
@@ -590,17 +590,17 @@
 <div class="dc-title">🏭 Anatomy of a stirred-tank bioreactor</div><span class="dc-zoom">⤢ Tap to enlarge</span>
 <svg viewBox="0 0 420 320" role="img" aria-labelledby="reactor-title reactor-desc">
 <title id="reactor-title">Labelled stirred-tank bioreactor</title><desc id="reactor-desc">A diagram showing the motor, impeller shaft, Rushton impellers, air sparger, cooling jacket, and pH and oxygen probes of a stirred-tank bioreactor.</desc>
-<rect x="150" y="70" width="120" height="190" rx="18" fill="#dff0f2" stroke="#2f9094" stroke-width="2.5"/>
+<rect x="150" y="70" width="120" height="190" rx="18" fill="#dff0f2" stroke="#d3b569" stroke-width="2.5"/>
 <rect x="142" y="76" width="136" height="178" rx="20" fill="none" stroke="#2f86c4" stroke-width="7" opacity=".4"/>
 <rect x="110" y="140" width="200" height="110" rx="10" fill="#bfe6ea" opacity=".55"/>
-<rect x="198" y="26" width="26" height="28" rx="5" fill="#4a5a62"/>
+<rect x="198" y="26" width="26" height="28" rx="5" fill="#f6efda"/>
 <line x1="210" y1="54" x2="210" y2="220" stroke="#5b6b72" stroke-width="5"/>
 <g fill="#e8a62f"><rect x="182" y="140" width="56" height="9" rx="2"/><rect x="182" y="190" width="56" height="9" rx="2"/></g>
 <g fill="#7fd0e0"><circle cx="200" cy="236" r="4"/><circle cx="222" cy="230" r="4"/><circle cx="212" cy="242" r="3.5"/><circle cx="232" cy="238" r="3"/></g>
 <line x1="210" y1="256" x2="210" y2="286" stroke="#5b6b72" stroke-width="4"/>
 <circle cx="210" cy="290" r="6" fill="#dff0f2" stroke="#2f86c4" stroke-width="2.5"/>
 <g stroke="#b97f12" stroke-width="2" fill="none"><line x1="224" y1="40" x2="320" y2="40"/><line x1="238" y1="144" x2="330" y2="144"/><line x1="150" y1="110" x2="60" y2="110"/><line x1="150" y1="210" x2="60" y2="210"/><line x1="210" y1="290" x2="320" y2="290"/></g>
-<g fill="#2d4850" font-size="13" font-family="sans-serif" font-weight="bold"><text x="324" y="44">Motor / drive</text><text x="334" y="148">Rushton impeller</text><text x="10" y="106">pH probe</text><text x="10" y="122" fill="#55707a" font-size="11">&amp; dissolved O₂</text><text x="10" y="214">Cooling jacket</text><text x="324" y="294">Air sparger</text></g>
+<g fill="#f8f3e3" font-size="13" font-family="sans-serif" font-weight="bold"><text x="324" y="44">Motor / drive</text><text x="334" y="148">Rushton impeller</text><text x="10" y="106">pH probe</text><text x="10" y="122" fill="#55707a" font-size="11">&amp; dissolved O₂</text><text x="10" y="214">Cooling jacket</text><text x="324" y="294">Air sparger</text></g>
 </svg>
 <div class="dc-cap">Impellers mix and distribute oxygen, the sparger bubbles sterile air, the jacket removes metabolic heat, and probes feed temperature, pH and dissolved-oxygen control loops.</div>
 </figure>
@@ -663,7 +663,7 @@
 <text x="58" y="200" fill="#1e6a8a" font-family="sans-serif" font-size="13" font-weight="bold" transform="rotate(-90 58 200)" text-anchor="middle">③ air flows up</text>
 <text x="702" y="200" fill="#1e6a8a" font-family="sans-serif" font-size="13" font-weight="bold" transform="rotate(90 702 200)" text-anchor="middle">③ air flows up</text>
 <rect x="160" y="292" width="440" height="22" fill="#b8c2c6"/>
-<g stroke="#fff" stroke-width="2"><line x1="210" y1="292" x2="210" y2="314"/><line x1="290" y1="292" x2="290" y2="314"/><line x1="370" y1="292" x2="370" y2="314"/><line x1="450" y1="292" x2="450" y2="314"/><line x1="530" y1="292" x2="530" y2="314"/></g>
+<g stroke="#8d6f35" stroke-width="2"><line x1="210" y1="292" x2="210" y2="314"/><line x1="290" y1="292" x2="290" y2="314"/><line x1="370" y1="292" x2="370" y2="314"/><line x1="450" y1="292" x2="450" y2="314"/><line x1="530" y1="292" x2="530" y2="314"/></g>
 <path d="M600 308 L660 308 L660 340 L720 340" fill="none" stroke="#2f86c4" stroke-width="10"/>
 <text x="650" y="366" text-anchor="middle" fill="#2d4850" font-family="sans-serif" font-size="13" font-weight="bold">④ treated water out</text>
 </svg>
@@ -697,14 +697,14 @@
 <div class="dc-cap">Schematic cross-section. Flow is slow and gentle so the living surface layer can do its work; no chemicals are needed.</div>
 </figure>
 <p class="source"><strong>Sand filtration treats Nile water in Egypt</strong>—from large municipal plants to village-scale slow sand filters. Aid-funded plants in Minya Governorate, for example, filter Nile water through gravel and sand before light chlorination to supply tens of thousands of people with safe water. <a href="https://en.wikipedia.org/wiki/Slow_sand_filter" target="_blank" rel="noopener">Slow sand filter</a> · <a href="https://en.wikipedia.org/wiki/Trickling_filter" target="_blank" rel="noopener">Trickling filter</a>.</p>
-<div class="status" style="border-left-color:#d8ad43;background:#082e34;padding:14px 16px;margin-top:14px">
-<strong style="color:#f0d58d">🌊 An ideal for future generations — a river brought back to life by its people.</strong>
+<div class="status" style="border-left-color:#cb9c2a;background:#fbf8ee;padding:14px 16px;margin-top:14px">
+<strong style="color:#876712">🌊 An ideal for future generations — a river brought back to life by its people.</strong>
 <p class="muted" style="margin:8px 0 0">In the <strong>Arvari river basin</strong> of Alwar, Rajasthan (India), a once-seasonal river had run dry. From 1986 the villagers of Bhaonta–Koylala, helped by <strong>Rajendra Singh</strong> and the group Tarun Bharat Sangh, revived it the simplest way possible: by building hundreds of small earthen check-dams called <strong>johads</strong> to catch the monsoon rains and recharge the groundwater. Across about <strong>70 villages</strong> in the roughly 503 km² watershed, the Arvari flowed again—year-round. The communities then formed their own <strong>Arvari Sansad</strong> ("river parliament", which first met on Republic Day, 26 January 1999) to share the water fairly and ban water-hungry crops. Rajendra Singh received the Ramon Magsaysay Award in 2001, and Prince Charles visited the basin in 2003. It stands as a model of what ordinary people, working together, can do for a river—and a lesson worth carrying into the future.</p>
 <p class="source" style="margin:8px 0 0">Sources: <a href="https://www.downtoearth.org.in/environment/coming-back-to-life-19493" target="_blank" rel="noopener">Down To Earth — "Coming back to life"</a> · <a href="https://en.wikipedia.org/wiki/Arvari_River" target="_blank" rel="noopener">Arvari River</a>.</p>
 </div>
-<div style="display:flex;gap:14px;align-items:center;margin:14px 0 0;padding:12px 14px;background:#082e34;border:1px solid #2b6670;border-radius:12px">
+<div style="display:flex;gap:14px;align-items:center;margin:14px 0 0;padding:12px 14px;background:#fbf8ee;border:1px solid #e6d7b3;border-radius:12px">
 <a href="/about.html#gaia" style="flex:0 0 auto;line-height:0"><img src="/assets/gaia-cover.jpg" alt="Cover of GAIA, a short story by Prashob Rajamohan" width="58" height="87" loading="lazy" style="width:58px;height:auto;border-radius:5px"></a>
-<p class="muted" style="margin:0;font-size:14px">📖 <strong style="color:#f0d58d">A story to go with it:</strong> <em>GAIA</em> is a short work of fiction by Prashob Rajamohan, the creator of this site. It is “the story of a river that has forgotten to flow.” <a href="https://written.app/book/9ba71465-45bf-487e-abe3-831f8533330a" target="_blank" rel="noopener" style="color:#6fe0d4;font-weight:700">Read GAIA →</a></p>
+<p class="muted" style="margin:0;font-size:14px">📖 <strong style="color:#876712">A story to go with it:</strong> <em>GAIA</em> is a short work of fiction by Prashob Rajamohan, the creator of this site. It is “the story of a river that has forgotten to flow.” <a href="https://written.app/book/9ba71465-45bf-487e-abe3-831f8533330a" target="_blank" rel="noopener" style="color:#3a7b19;font-weight:700">Read GAIA →</a></p>
 </div>
 </section>
 
@@ -722,8 +722,8 @@
 <li>"Illustrative yield" entries describe the general scale or theoretical limit of a process, not a guaranteed output. Ethanol's ~0.51 g/g figure, for example, is the theoretical maximum, not a plant value.</li>
 <li>Environmental notes highlight the direction of impact (energy, water, waste, emissions), not a measured life-cycle assessment. Diagrams are schematic teaching illustrations, not to scale.</li>
 </ul>
-<p class="source" style="border-left:3px solid #d8ad43;background:#082e34;border-radius:7px;padding:12px 14px;margin:14px 0">
-<strong style="color:#f0d58d">Recommended companion reading.</strong> For a warm, story-first introduction to this whole subject, read <em>Microbe Saga</em> by <strong>Bal Phondke</strong> (pen name of Dr G. P. Phondke), published by the <a href="https://www.nbtindia.gov.in/" target="_blank" rel="noopener">National Book Trust, India</a> — Marathi original <span lang="mr">सूक्ष्मजीवाची कहाणी</span>. It traces how microbes shape food, medicine, industry and the environment, and its spirit — accessible, human and wide-ranging — guided this engine's through-time storytelling. With thanks for the recommendation.</p>
+<p class="source" style="border-left:3px solid #cb9c2a;background:#fbf8ee;border-radius:7px;padding:12px 14px;margin:14px 0">
+<strong style="color:#876712">Recommended companion reading.</strong> For a warm, story-first introduction to this whole subject, read <em>Microbe Saga</em> by <strong>Bal Phondke</strong> (pen name of Dr G. P. Phondke), published by the <a href="https://www.nbtindia.gov.in/" target="_blank" rel="noopener">National Book Trust, India</a> — Marathi original <span lang="mr">सूक्ष्मजीवाची कहाणी</span>. It traces how microbes shape food, medicine, industry and the environment, and its spirit — accessible, human and wide-ranging — guided this engine's through-time storytelling. With thanks for the recommendation.</p>
 <p class="source">Further reading: <a href="https://en.wikipedia.org/wiki/Industrial_microbiology" target="_blank" rel="noopener">Industrial microbiology</a> · <a href="https://en.wikipedia.org/wiki/Activated_sludge" target="_blank" rel="noopener">Activated sludge process</a> · <a href="https://en.wikipedia.org/wiki/Fermentation" target="_blank" rel="noopener">Fermentation</a>. Consult a current microbiology or bioprocess-engineering textbook for authoritative values.</p>
 </section>
 

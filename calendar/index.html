@@ -4,21 +4,21 @@
 <meta name="description" content="Use the Surya Siddhanta astronomical calendar to explore Hindu calendar dates, lunar phases, nakshatras, planetary positions, sunrise and sunset.">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="light">
 <title>Surya Siddhanta — Modern Astronomical Calendar</title>
 <style>
-:root{--bg:#f4f0e7;--panel:#fffdf8;--ink:#29251f;--muted:#716b60;--accent:#9b5b1b;--line:#ded5c7;--warn:#fff0d6}
-@media(prefers-color-scheme:dark){:root{--bg:#171715;--panel:#23221f;--ink:#f2eee6;--muted:#b9b1a4;--accent:#e5a65e;--line:#45413a;--warn:#40311c}}
+:root{--bg:#f4f0e7;--panel:#fffdf8;--ink:#312817;--muted:#372e1b;--accent:#9b5b1b;--line:#c48a31;--warn:#996100}
+@media(prefers-color-scheme:dark){:root{--bg:#fcf9f1;--panel:#fbf7ed;--ink:#845f15;--muted:#5d5343;--accent:#845015;--line:#e6d7b3;--warn:#f5ede3}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Noto Sans Tamil","Noto Sans Malayalam","Noto Sans Devanagari",sans-serif}
-header{padding:25px 16px 18px;text-align:center;background:linear-gradient(135deg,#3d2918,#89521f);color:#fff}
+header{padding:25px 16px 18px;text-align:center;background:linear-gradient(135deg,#f5ece5,#f6e5d5);color:#29251e}
 header h1{font-family:Georgia,serif;letter-spacing:.08em;font-size:clamp(1.4rem,5vw,2.3rem);margin:0}
-header p{margin:7px 0 0;color:#f2dfc7}
+header p{margin:7px 0 0;color:#845315}
 main{max-width:980px;margin:auto;padding:14px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:15px;margin:12px 0;box-shadow:0 2px 8px #00000008}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:15px;margin:12px 0;box-shadow:0 2px 8px rgba(83,67,45,0.011)}
 h2{font-size:1.1rem;margin:0 0 12px;color:var(--accent)}
 .row{display:flex;gap:9px;flex-wrap:wrap;align-items:center}
 input,select,button{font:inherit;border:1px solid var(--line);border-radius:9px;padding:10px;background:var(--panel);color:var(--ink)}
-button{background:var(--accent);color:white;border:0;font-weight:650;cursor:pointer}
+button{background:var(--accent);color:#29251e;border:0;font-weight:650;cursor:pointer}
 button.secondary{background:transparent;color:var(--accent);border:1px solid var(--accent)}
 input[type=text]{min-width:170px}
 input[type=number]{width:105px}
@@ -37,14 +37,14 @@ footer{padding:20px;text-align:center;color:var(--muted);font-size:.82rem}
 /* Ocean of Wisdom shared deep-navy, star-field page background */
 html {
   min-height: 100%;
-  background: #1B2A4A !important;
-  background-color: #1B2A4A !important;
+  background: #f9f5e7 !important;
+  background-color: #f9f5e7 !important;
 }
 body {
   min-height: 100vh;
   position: relative;
   isolation: isolate;
-  color: #E8E9ED;
+  color: #363127;
   background: transparent !important;
 }
 body::before {
@@ -53,18 +53,18 @@ body::before {
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  background-color: #1B2A4A;
+  background-color: #f9f5e7;
   background-image:
-    radial-gradient(2px 2px at 12% 18%, rgba(220,230,255,.48) 45%, transparent 70%),
-    radial-gradient(1.5px 1.5px at 76% 24%, rgba(220,230,255,.42) 45%, transparent 70%),
-    radial-gradient(2px 2px at 42% 62%, rgba(220,230,255,.34) 45%, transparent 70%),
-    radial-gradient(1.5px 1.5px at 88% 78%, rgba(220,230,255,.4) 45%, transparent 70%),
-    radial-gradient(1px 1px at 22% 86%, rgba(220,230,255,.38) 45%, transparent 70%),
-    radial-gradient(ellipse at 50% 48%, rgba(44,65,105,.38), transparent 72%);
+    radial-gradient(2px 2px at 12% 18%, rgba(195,150,34,0.3) 45%, transparent 70%),
+    radial-gradient(1.5px 1.5px at 76% 24%, rgba(195,150,34,0.3) 45%, transparent 70%),
+    radial-gradient(2px 2px at 42% 62%, rgba(195,150,34,0.3) 45%, transparent 70%),
+    radial-gradient(1.5px 1.5px at 88% 78%, rgba(195,150,34,0.3) 45%, transparent 70%),
+    radial-gradient(1px 1px at 22% 86%, rgba(195,150,34,0.3) 45%, transparent 70%),
+    radial-gradient(ellipse at 50% 48%, rgba(247,241,222,0.38), transparent 72%);
   background-size: 230px 260px, 310px 330px, 270px 290px, 350px 370px, 290px 310px, 100% 100%;
 }
-.small, footer { color: #D5D9E5; }
-.warning { color: #29251f; }
+.small, footer { color: #3f392e; }
+.warning { color: #312817; }
 .card { color: var(--ink); }
 /* Darken muted copy inside light calendar panels for readable contrast. */
 .card .small,
@@ -72,19 +72,19 @@ body::before {
 .card label,
 .card .metric b,
 .card th {
-  color: #51483e !important;
+  color: #372e1b !important;
 }
 .card p,
 .card li,
 .card td {
-  color: #29251f;
+  color: #312817;
 }
 .card input::placeholder {
-  color: #71685e;
+  color: #372e1b;
   opacity: 1;
 }
 
-.cal-language-switch{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:14px auto 0;padding:0 12px}.cal-language-switch button{padding:7px 14px;border:1px solid #d4a843;border-radius:999px;background:#10203a;color:#f5f0e6;font-weight:650;cursor:pointer}.cal-language-switch button[aria-pressed="true"]{background:#f0d58d;color:#114a54;box-shadow:0 0 0 2px rgba(240,213,141,.22)}
+.cal-language-switch{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:14px auto 0;padding:0 12px}.cal-language-switch button{padding:7px 14px;border:1px solid #c7992e;border-radius:999px;background:#faf7ec;color:#845f15;font-weight:650;cursor:pointer}.cal-language-switch button[aria-pressed="true"]{background:#3f9a1c;color:#ffffff;box-shadow:0 0 0 2px rgba(226,178,54,0.099)}
 </style>
 <link rel="stylesheet" href="/ocean-global.css"><script src="/ocean-global.js" defer></script><link rel="canonical" href="https://www.oceanofwisdom.site/calendar/index.html">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Surya Siddhanta — Modern Astronomical Calendar","headline":"Surya Siddhanta — Modern Astronomical Calendar","description":"Use the Surya Siddhanta astronomical calendar to explore Hindu calendar dates, lunar phases, nakshatras, planetary positions, sunrise and sunset.","inLanguage":"en","url":"https://www.oceanofwisdom.site/calendar/index.html","author":{"@type":"Person","name":"Prashob Rajamohan"},"publisher":{"@type":"Organization","name":"Ocean of Wisdom","url":"https://www.oceanofwisdom.site/"},"applicationCategory":"EducationalApplication","operatingSystem":"Any"}</script>
@@ -106,12 +106,12 @@ body::before {
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Ocean of Wisdom">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="theme-color" content="#0e4d55">
+<meta name="theme-color" content="#ffffff">
 </head>
 <body>
-<a class="oow-home-button" href="../index.html">⌂ HOME</a><style>.oow-home-button{display:inline-flex;margin:12px 16px;padding:10px 20px;border:1px solid #d4a843;border-radius:999px;background:#10203a;color:#f5f0e6;text-decoration:none;font:600 14px Arial,sans-serif}</style>
+<a class="oow-home-button" href="../index.html">⌂ HOME</a><style>.oow-home-button{display:inline-flex;margin:12px 16px;padding:10px 20px;border:1px solid #c7992e;border-radius:999px;background:#faf7ec;color:#845f15;text-decoration:none;font:600 14px Arial,sans-serif}</style>
 
-<div class="oow-page-banner" style="max-width:1200px;margin:18px auto 28px;padding:0 16px"><img src="../banner.png" alt="Ocean of Wisdom — sacred teachings and shared knowledge" style="display:block;width:100%;height:auto;max-height:300px;object-fit:cover;border-radius:14px;border:1px solid rgba(212,168,67,.45);box-shadow:0 10px 32px rgba(0,0,0,.25)"></div>
+<div class="oow-page-banner" style="max-width:1200px;margin:18px auto 28px;padding:0 16px"><img src="../banner.png" alt="Ocean of Wisdom — sacred teachings and shared knowledge" style="display:block;width:100%;height:auto;max-height:300px;object-fit:cover;border-radius:14px;border:1px solid rgba(199,153,46,0.45);box-shadow:0 10px 32px rgba(83,67,45,0.087)"></div>
 
 <header>
 <h1 id="calendarTitle">SURYA SIDDHANTA</h1>
@@ -183,7 +183,7 @@ body::before {
 
 <footer>SSMC research prototype · Extended-range model: Swiss Ephemeris (DE431-derived) plus Astronomy Engine 2.1.19 by Don Cross (MIT License): <a href="https://github.com/cosinekitty/astronomy" target="_blank" rel="noopener">source & methodology</a> · <a href="https://github.com/cosinekitty/astronomy/blob/master/LICENSE" target="_blank" rel="noopener">MIT licence</a></footer>
 
-<section id="oow-related-topics" aria-labelledby="oow-related-title" style="max-width:1080px;margin:36px auto 28px;padding:20px 22px;border:1px solid #d8ad4380;border-left:4px solid #5fd3c8;border-radius:12px;background:#114a54;color:#e8edf5;line-height:1.8"><h2 id="oow-related-title" style="margin:0 0 10px;color:#f0d58d;font-size:1.35rem">Explore related topics in depth</h2><p style="margin:0;color:#d6e0ed"><a href="/library/astronomy-science.html">Astronomy and science across civilisations</a> · <a href="/library/mathematics-history.html">History of mathematics</a> · <a href="/indian-classic-wisdom-literature.html">Indian classical astronomy and texts</a> · <a href="/ancient-indian-tools.html">Indian Interactive Tools</a> · <a href="/library/index.html">Global Knowledge Atlas</a></p></section>
+<section id="oow-related-topics" aria-labelledby="oow-related-title" style="max-width:1080px;margin:36px auto 28px;padding:20px 22px;border:1px solid rgba(203,156,42,0.502);border-left:4px solid #4e9b27;border-radius:12px;background:#f9f5e7;color:#342f26;line-height:1.8"><h2 id="oow-related-title" style="margin:0 0 10px;color:#876712;font-size:1.35rem">Explore related topics in depth</h2><p style="margin:0;color:#3c362c"><a href="/library/astronomy-science.html">Astronomy and science across civilisations</a> · <a href="/library/mathematics-history.html">History of mathematics</a> · <a href="/indian-classic-wisdom-literature.html">Indian classical astronomy and texts</a> · <a href="/ancient-indian-tools.html">Indian Interactive Tools</a> · <a href="/library/index.html">Global Knowledge Atlas</a></p></section>
 </main>
 <script>
 window.calLang="en";

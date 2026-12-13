@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#0e4d55">
+<meta name="theme-color" content="#ffffff">
 <title>Millennial Sustainable Building Simulator | Ocean of Wisdom</title>
 <meta name="description" content="Explore how climate, materials, water management and maintenance shape durable, repairable buildings. An educational building-life-cycle simulator from Ocean of Wisdom.">
 <link rel="canonical" href="https://www.oceanofwisdom.site/millennial-building-simulator.html">
@@ -12,49 +12,49 @@
 <script src="/ocean-global.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Millennial Sustainable Building Simulator","applicationCategory":"EducationalApplication","operatingSystem":"Any modern browser","description":"An educational scenario model for climate-responsive, repairable building design.","url":"https://www.oceanofwisdom.site/millennial-building-simulator.html","publisher":{"@type":"Organization","name":"Ocean of Wisdom","url":"https://www.oceanofwisdom.site/"}}</script>
 <style>
-#build{max-width:1120px;margin:auto;padding:24px clamp(16px,3vw,32px) 72px;color:#e8edf5;font-family:'Noto Sans',sans-serif}
-#build h1,#build h2,#build h3{color:#f0d58d;font-family:'Noto Serif',serif}
+#build{max-width:1120px;margin:auto;padding:24px clamp(16px,3vw,32px) 72px;color:#342f26;font-family:'Noto Sans',sans-serif}
+#build h1,#build h2,#build h3{color:#876712;font-family:'Noto Serif',serif}
 #build h1{font-size:clamp(30px,5vw,46px);line-height:1.12;margin:14px 0}
-#build .lead{max-width:850px;color:#d4e0e9;font-size:clamp(16px,2vw,19px);line-height:1.7}
-#build .crumb{font-size:13px;color:#9fb2c8}#build .crumb a{color:#6fe0d4}
-#build .panel{background:#0e3d45;border:1px solid #d8ad4340;border-radius:16px;padding:20px;margin:18px 0;min-width:0}
-#build .panel p{color:#d1dce8;line-height:1.65}
-#build .eyebrow{color:#6fe0d4;font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase}
+#build .lead{max-width:850px;color:#3e382d;font-size:clamp(16px,2vw,19px);line-height:1.7}
+#build .crumb{font-size:13px;color:#5a5141}#build .crumb a{color:#3a7b19}
+#build .panel{background:#faf6ea;border:1px solid rgba(203,156,42,0.251);border-radius:16px;padding:20px;margin:18px 0;min-width:0}
+#build .panel p{color:#3f392e;line-height:1.65}
+#build .eyebrow{color:#3a7b19;font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase}
 #build .sim-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:start}
 #build .fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-#build label{display:flex;flex-direction:column;gap:6px;color:#b9c9d8;font-size:13px}
-#build input,#build select{width:100%;box-sizing:border-box;min-height:44px;padding:10px 12px;border-radius:9px;border:1px solid #1f6269;background:#082e34;color:#f2f6fa;font:500 15px 'Noto Sans',sans-serif}
-#build input:focus-visible,#build select:focus-visible,#build button:focus-visible{outline:3px solid #6fe0d4;outline-offset:2px}
+#build label{display:flex;flex-direction:column;gap:6px;color:#4c4437;font-size:13px}
+#build input,#build select{width:100%;box-sizing:border-box;min-height:44px;padding:10px 12px;border-radius:9px;border:1px solid #e6d7b3;background:#fbf8ee;color:#2f2a22;font:500 15px 'Noto Sans',sans-serif}
+#build input:focus-visible,#build select:focus-visible,#build button:focus-visible{outline:3px solid #4e9b27;outline-offset:2px}
 #build .full{grid-column:1/-1}
-#build button{min-height:44px;border:0;border-radius:999px;padding:11px 20px;background:#d8ad43;color:#0a3339;font:700 14px 'Noto Sans',sans-serif;cursor:pointer}
-#build button:hover{background:#f0d58d}
-#build .result{background:#082e34;border:1px solid #5fd3c855;border-radius:12px;padding:14px;margin-top:14px;line-height:1.65;color:#eaf3fb}
+#build button{min-height:44px;border:0;border-radius:999px;padding:11px 20px;background:#3f9a1c;color:#ffffff;font:700 14px 'Noto Sans',sans-serif;cursor:pointer}
+#build button:hover{background:#2f7d12;color:#ffffff}
+#build .result{background:#fbf8ee;border:1px solid rgba(78,155,39,0.333);border-radius:12px;padding:14px;margin-top:14px;line-height:1.65;color:#312c24}
 #build .metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
-#build .metric{background:#102f3a;border:1px solid #5fd3c833;border-radius:11px;padding:12px}
-#build .metric span{display:block;color:#9fb2c8;font-size:11px;text-transform:uppercase;letter-spacing:.06em}
-#build .metric strong{display:block;color:#f0d58d;font-size:21px;margin-top:4px}
-#build .diagram{min-height:300px;display:grid;place-items:center;overflow:hidden;background:radial-gradient(ellipse at 50% 42%,#1d6470,#0b3038 68%);border:1px solid #d8ad4360;border-radius:14px;padding:16px}
+#build .metric{background:#faf7ec;border:1px solid rgba(78,155,39,0.2);border-radius:11px;padding:12px}
+#build .metric span{display:block;color:#5a5141;font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+#build .metric strong{display:block;color:#876712;font-size:21px;margin-top:4px}
+#build .diagram{min-height:300px;display:grid;place-items:center;overflow:hidden;background:radial-gradient(ellipse at 50% 42%,#f8f2e0,#fbf7ed 68%);border:1px solid rgba(203,156,42,0.376);border-radius:14px;padding:16px}
 #build .house{width:min(100%,440px);position:relative;display:grid;grid-template-rows:70px 150px 28px 24px;justify-items:center}
-#build .roof{width:82%;height:72px;background:linear-gradient(135deg,#b77c3c,#e2bd77);clip-path:polygon(50% 0,100% 100%,0 100%);position:relative}
-#build .walls{width:70%;background:linear-gradient(90deg,#b78a5b,#e0c18e 48%,#b78a5b);border:3px solid #72573d;display:flex;justify-content:space-evenly;align-items:center;gap:12px;padding:12px;box-sizing:border-box}
-#build .window{width:24%;height:52px;border:4px solid #72573d;background:linear-gradient(135deg,#65b7c3,#174c5b)}
-#build .door{width:20%;height:88px;align-self:end;background:#765036;border:3px solid #523923}
-#build .plinth{width:78%;background:#8c9894;border:2px solid #d3c7a5}
-#build .footing{width:86%;height:24px;background:#64716f;border:2px solid #c7b995}
-#build .diagram-caption{color:#b9c9d8;font-size:12px;text-align:center;margin-top:10px}
+#build .roof{width:82%;height:72px;background:linear-gradient(135deg,#f2e6d9,#e2bd77);clip-path:polygon(50% 0,100% 100%,0 100%);position:relative}
+#build .walls{width:70%;background:linear-gradient(90deg,#b78a5b,#e0c18e 48%,#b78a5b);border:3px solid #ddc6b0;display:flex;justify-content:space-evenly;align-items:center;gap:12px;padding:12px;box-sizing:border-box}
+#build .window{width:24%;height:52px;border:4px solid #ddc6b0;background:linear-gradient(135deg,#66cc33,#f9f4e4)}
+#build .door{width:20%;height:88px;align-self:end;background:#f1e3da;border:3px solid #ddc5b0}
+#build .plinth{width:78%;background:#8c9894;border:2px solid #c49e31}
+#build .footing{width:86%;height:24px;background:#f5ecd3;border:2px solid #c49b31}
+#build .diagram-caption{color:#4c4437;font-size:12px;text-align:center;margin-top:10px}
 #build .callouts{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:12px}
-#build .callout{padding:10px;background:#082e34;border:1px solid #5fd3c833;border-radius:9px;color:#cbd8e5;font-size:12px}
-#build .callout b{color:#6fe0d4;display:block;margin-bottom:3px}
-#build .note{font-size:12px;color:#9fb2c8;line-height:1.6}
+#build .callout{padding:10px;background:#fbf8ee;border:1px solid rgba(78,155,39,0.2);border-radius:9px;color:#423c30;font-size:12px}
+#build .callout b{color:#3a7b19;display:block;margin-bottom:3px}
+#build .note{font-size:12px;color:#5a5141;line-height:1.6}
 #build .principles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-#build .principle{padding:14px;border:1px solid #d8ad4340;border-radius:12px;background:#0e3d45}
+#build .principle{padding:14px;border:1px solid rgba(203,156,42,0.251);border-radius:12px;background:#faf6ea}
 #build .principle h3{font:700 16px 'Noto Sans',sans-serif;margin:0 0 6px}
 #build .principle p{font-size:13px;margin:0}
 #build .material-visuals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0}
-#build .material-visual{background:#082e34;border:1px solid #5fd3c855;border-radius:12px;overflow:hidden}
+#build .material-visual{background:#fbf8ee;border:1px solid rgba(78,155,39,0.333);border-radius:12px;overflow:hidden}
 #build .material-visual svg{display:block;width:100%;height:auto}
-#build .material-visual strong{display:block;padding:10px 12px;color:#f0d58d;font-size:13px}
-#build .material-visual span{display:block;padding:0 12px 12px;color:#b9c9d8;font-size:12px;line-height:1.5}
+#build .material-visual strong{display:block;padding:10px 12px;color:#876712;font-size:13px}
+#build .material-visual span{display:block;padding:0 12px 12px;color:#4c4437;font-size:12px;line-height:1.5}
 @media(max-width:560px){#build .material-visuals{grid-template-columns:1fr}}
 
 @media(max-width:760px){#build .sim-grid{grid-template-columns:1fr}#build .principles{grid-template-columns:1fr}#build .diagram{min-height:270px}}
@@ -62,31 +62,31 @@
 
 /* Guide nav */
 #build .guide-nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 auto 16px;justify-content:center}
-#build .guide-nav a{background:#0b3038;border:1px solid #2b6670;color:#cdeae6;border-radius:999px;padding:7px 13px;font-size:13px;font-weight:600;text-decoration:none}
-#build .guide-nav a:hover,#build .guide-nav a:focus-visible{background:#d8ad43;color:#092f35;border-color:#d8ad43;outline:none}
+#build .guide-nav a{background:#fbf7ed;border:1px solid #e6d7b3;color:#3a7b19;border-radius:999px;padding:7px 13px;font-size:13px;font-weight:600;text-decoration:none}
+#build .guide-nav a:hover,#build .guide-nav a:focus-visible{background:#d8ad43;color:#2a2314;border-color:#cb9c2a;outline:none}
 
 /* Bright white enlargeable diagram cards */
-#build .diagram-card{background:#fff;border:2px solid #d8ad43;border-radius:16px;padding:14px 14px 12px;margin:16px auto;max-width:900px;box-shadow:0 12px 34px rgba(0,0,0,.4);cursor:zoom-in;position:relative}
+#build .diagram-card{background:#ffffff;border:2px solid #cb9c2a;border-radius:16px;padding:14px 14px 12px;margin:16px auto;max-width:900px;box-shadow:0 12px 34px rgba(83,67,45,0.14);cursor:zoom-in;position:relative}
 #build .diagram-card.sm{max-width:none;margin:0}
-#build .diagram-card:focus-visible{outline:3px solid #6fe0d4;outline-offset:3px}
-#build .dc-title{color:#0e3d45;font-weight:800;font-size:15px;margin:2px 4px 8px}
+#build .diagram-card:focus-visible{outline:3px solid #4e9b27;outline-offset:3px}
+#build .dc-title{color:#372e1b;font-weight:800;font-size:15px;margin:2px 4px 8px}
 #build .diagram-card svg{display:block;width:100%;height:auto;border-radius:10px}
-#build .dc-cap{color:#3a5560;font-size:12px;line-height:1.5;margin:8px 4px 2px}
-#build .dc-cap a{color:#1f6f78}
-#build .dc-zoom{position:absolute;top:10px;right:10px;background:#0e3d45;color:#fff0bd;border:1px solid #d8ad43;border-radius:999px;font-size:10.5px;padding:3px 9px;pointer-events:none;font-weight:700}
+#build .dc-cap{color:#372e1b;font-size:12px;line-height:1.5;margin:8px 4px 2px}
+#build .dc-cap a{color:#372e1b}
+#build .dc-zoom{position:absolute;top:10px;right:10px;background:#faf6ea;color:#997600;border:1px solid #cb9c2a;border-radius:999px;font-size:10.5px;padding:3px 9px;pointer-events:none;font-weight:700}
 #build .mat-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0}
 @media(max-width:560px){#build .mat-cards{grid-template-columns:1fr}}
 
 /* Lightbox */
-#build-lightbox{position:fixed;inset:0;background:rgba(3,18,21,.9);display:none;z-index:99999;padding:20px;overflow:auto}
+#build-lightbox{position:fixed;inset:0;background:rgba(255,255,255,0.9);display:none;z-index:99999;padding:20px;overflow:auto}
 #build-lightbox.open{display:flex;align-items:flex-start;justify-content:center}
-#build-lightbox .lb-panel{background:#fff;border-radius:16px;max-width:1080px;width:100%;margin:auto;padding:20px 20px 24px;position:relative;box-shadow:0 20px 60px rgba(0,0,0,.6)}
-#build-lightbox .lb-title{color:#0e3d45;font-weight:800;font-size:clamp(17px,3vw,23px);margin:0 48px 12px 2px}
+#build-lightbox .lb-panel{background:#ffffff;border-radius:16px;max-width:1080px;width:100%;margin:auto;padding:20px 20px 24px;position:relative;box-shadow:0 20px 60px rgba(83,67,45,0.2)}
+#build-lightbox .lb-title{color:#372e1b;font-weight:800;font-size:clamp(17px,3vw,23px);margin:0 48px 12px 2px}
 #build-lightbox .lb-body svg{width:100%;height:auto;display:block}
-#build-lightbox .lb-cap{color:#3a5560;font-size:13.5px;line-height:1.6;margin-top:14px}
-#build-lightbox .lb-cap a{color:#1f6f78}
-#build-lightbox .lb-close{position:absolute;top:12px;right:14px;width:40px;height:40px;border-radius:50%;background:#0e3d45;color:#fff;border:none;font-size:22px;cursor:pointer;line-height:1}
-#build-lightbox .lb-close:focus-visible{outline:3px solid #6fe0d4;outline-offset:2px}
+#build-lightbox .lb-cap{color:#372e1b;font-size:13.5px;line-height:1.6;margin-top:14px}
+#build-lightbox .lb-cap a{color:#372e1b}
+#build-lightbox .lb-close{position:absolute;top:12px;right:14px;width:40px;height:40px;border-radius:50%;background:#faf6ea;color:#29251e;border:none;font-size:22px;cursor:pointer;line-height:1}
+#build-lightbox .lb-close:focus-visible{outline:3px solid #4e9b27;outline-offset:2px}
 #build-lightbox .lb-body{overflow-x:auto;-webkit-overflow-scrolling:touch}
 @media(max-width:640px){#build-lightbox .lb-panel{padding:16px 12px 20px}#build-lightbox .lb-body svg{min-width:600px}}
 #build [id]{scroll-margin-top:124px}
@@ -125,7 +125,7 @@
 <a href="#tradeoff-title">⚖️ Material trade-offs</a>
 <a href="#principles-title">📐 Design principles</a>
 </nav>
-<p style="text-align:center;color:#6fe0d4;font-weight:700;margin:-4px 0 6px">Tap any diagram to open it large on a clean white background.</p>
+<p style="text-align:center;color:#3a7b19;font-weight:700;margin:-4px 0 6px">Tap any diagram to open it large on a clean white background.</p>
 <section class="panel" aria-labelledby="material-guide-title">
 <div class="eyebrow">MATERIALS · FORM · PERFORMANCE</div>
 <h2 id="material-guide-title">Understand the building fabric</h2>
@@ -138,7 +138,7 @@
 <defs><linearGradient id="earthG" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#d7b081"/><stop offset="1" stop-color="#a9814f"/></linearGradient></defs>
 <rect x="46" y="28" width="208" height="128" rx="4" fill="url(#earthG)" stroke="#7a5a35" stroke-width="3"/>
 <g stroke="#8a6238" stroke-width="3" opacity=".8"><path d="M46 54H254M46 80H254M46 106H254M46 132H254"/></g>
-<g stroke="#f0dcae" stroke-width="2" opacity=".6"><path d="M46 41H254M46 67H254M46 93H254M46 119H254M46 145H254"/></g>
+<g stroke="#cf9c26" stroke-width="2" opacity=".6"><path d="M46 41H254M46 67H254M46 93H254M46 119H254M46 145H254"/></g>
 <text x="150" y="178" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="700" fill="#7a5a35">compacted soil lifts, layer by layer</text>
 </svg>
 <div class="dc-cap">Needs a sound plinth, generous eaves and protection from persistent wetting. Stabilisation and moisture detailing are critical.</div>
@@ -194,13 +194,13 @@
 <rect width="760" height="470" rx="10" fill="#fff"/>
 <rect x="0" y="0" width="760" height="336" fill="#eaf5fb"/>
 <!-- sun -->
-<circle cx="95" cy="72" r="26" fill="#f6c745"/><g stroke="#f6c745" stroke-width="3"><path d="M95 30V14M95 130V114M43 72H27M163 72H147M58 35 47 24M132 35 143 24M58 109 47 120"/></g>
+<circle cx="95" cy="72" r="26" fill="#f6c745"/><g stroke="#eaae0b" stroke-width="3"><path d="M95 30V14M95 130V114M43 72H27M163 72H147M58 35 47 24M132 35 143 24M58 109 47 120"/></g>
 <!-- ground -->
 <rect x="0" y="336" width="760" height="134" fill="#d9c9a8"/><rect x="0" y="336" width="760" height="134" fill="#c9b68f" opacity=".4"/>
 <line x1="0" y1="336" x2="760" y2="336" stroke="#a88f5e" stroke-width="2"/>
 <!-- footing -->
-<path d="M224 410 L240 336 L380 336 L396 410 Z" fill="#8f9a97" stroke="#5f6b68" stroke-width="2.5"/>
-<g stroke="#5f6b68" stroke-width="1.5" opacity=".6"><path d="M250 350 L240 372M290 350 L278 400M330 350 L318 400M370 350 L380 372"/></g>
+<path d="M224 410 L240 336 L380 336 L396 410 Z" fill="#8f9a97" stroke="#d3b569" stroke-width="2.5"/>
+<g stroke="#d3b569" stroke-width="1.5" opacity=".6"><path d="M250 350 L240 372M290 350 L278 400M330 350 L318 400M370 350 L380 372"/></g>
 <!-- plinth -->
 <rect x="192" y="314" width="236" height="24" rx="2" fill="#9aa6a2" stroke="#6f7d7a" stroke-width="2.5"/>
 <!-- walls -->
@@ -208,7 +208,7 @@
 <rect x="210" y="182" width="200" height="132" fill="url(#wallHatch)" opacity=".25"/>
 <defs><pattern id="wallHatch" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="16" stroke="#8a6a3f" stroke-width="1"/></pattern></defs>
 <!-- window + door -->
-<rect x="238" y="212" width="52" height="52" fill="#67b7c6" stroke="#255e6b" stroke-width="4"/><path d="M264 212V264M238 238H290" stroke="#255e6b" stroke-width="3"/>
+<rect x="238" y="212" width="52" height="52" fill="#67b7c6" stroke="#d3b569" stroke-width="4"/><path d="M264 212V264M238 238H290" stroke="#d3b569" stroke-width="3"/>
 <rect x="326" y="238" width="54" height="76" fill="#7a5436" stroke="#4e361f" stroke-width="3"/><circle cx="370" cy="278" r="3" fill="#f0d58d"/>
 <!-- roof -->
 <path d="M300 96 L452 184 L148 184 Z" fill="#c5602f" stroke="#7d3a18" stroke-width="3"/>
@@ -219,21 +219,21 @@
 <defs><marker id="da" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" fill="#2a7fb0"/></marker></defs>
 <!-- callouts -->
 <g font-family="sans-serif">
-<g stroke="#0e3d45" stroke-width="1.5"><path d="M452 186 L520 150" fill="none"/><path d="M410 248 L520 240" fill="none"/><path d="M428 326 L520 320" fill="none"/><path d="M388 392 L520 400" fill="none"/></g>
+<g stroke="#d3b569" stroke-width="1.5"><path d="M452 186 L520 150" fill="none"/><path d="M410 248 L520 240" fill="none"/><path d="M428 326 L520 320" fill="none"/><path d="M388 392 L520 400" fill="none"/></g>
 <g>
-<circle cx="520" cy="150" r="13" fill="#2a7fb0"/><text x="520" y="155" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">1</text>
+<circle cx="520" cy="150" r="13" fill="#2a7fb0"/><text x="520" y="155" text-anchor="middle" font-size="14" font-weight="700" fill="#29251e">1</text>
 <text x="540" y="146" font-size="14" font-weight="800" fill="#0e3d45">Roof &amp; drainage</text><text x="540" y="164" font-size="11.5" fill="#3a5560">eaves, falls &amp; a replaceable covering</text>
 </g>
 <g>
-<circle cx="520" cy="240" r="13" fill="#c8871b"/><text x="520" y="245" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">2</text>
+<circle cx="520" cy="240" r="13" fill="#c8871b"/><text x="520" y="245" text-anchor="middle" font-size="14" font-weight="700" fill="#29251e">2</text>
 <text x="540" y="236" font-size="14" font-weight="800" fill="#0e3d45">Wall assembly</text><text x="540" y="254" font-size="11.5" fill="#3a5560">matched to rain, heat, salt &amp; local craft</text>
 </g>
 <g>
-<circle cx="520" cy="320" r="13" fill="#2a9d8f"/><text x="520" y="325" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">3</text>
+<circle cx="520" cy="320" r="13" fill="#f5edd5"/><text x="520" y="325" text-anchor="middle" font-size="14" font-weight="700" fill="#29251e">3</text>
 <text x="540" y="316" font-size="14" font-weight="800" fill="#0e3d45">Plinth &amp; ground</text><text x="540" y="334" font-size="11.5" fill="#3a5560">controls splashback &amp; capillary moisture</text>
 </g>
 <g>
-<circle cx="520" cy="400" r="13" fill="#6a4c93"/><text x="520" y="405" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">4</text>
+<circle cx="520" cy="400" r="13" fill="#6a4c93"/><text x="520" y="405" text-anchor="middle" font-size="14" font-weight="700" fill="#29251e">4</text>
 <text x="540" y="396" font-size="14" font-weight="800" fill="#0e3d45">Foundation</text><text x="540" y="414" font-size="11.5" fill="#3a5560">soil investigation &amp; engineered load paths</text>
 </g>
 </g>
@@ -263,14 +263,14 @@
 <svg viewBox="0 0 760 440" role="img" aria-label="Scatter plot of wall materials by durability index and embodied carbon">
 <rect width="760" height="440" rx="10" fill="#fff"/>
 <!-- axes -->
-<line x1="90" y1="40" x2="90" y2="372" stroke="#9fb4bc" stroke-width="1.5"/>
-<line x1="90" y1="372" x2="712" y2="372" stroke="#9fb4bc" stroke-width="1.5"/>
+<line x1="90" y1="40" x2="90" y2="372" stroke="#4e9b27" stroke-width="1.5"/>
+<line x1="90" y1="372" x2="712" y2="372" stroke="#4e9b27" stroke-width="1.5"/>
 <!-- y gridlines: carbon 0..350 -->
 <g font-family="sans-serif" font-size="11" fill="#5a7078">
-<line x1="90" y1="372" x2="712" y2="372" stroke="#e3ecef"/><text x="82" y="376" text-anchor="end">0</text>
-<line x1="90" y1="283" x2="712" y2="283" stroke="#e3ecef"/><text x="82" y="287" text-anchor="end">100</text>
-<line x1="90" y1="194" x2="712" y2="194" stroke="#e3ecef"/><text x="82" y="198" text-anchor="end">200</text>
-<line x1="90" y1="105" x2="712" y2="105" stroke="#e3ecef"/><text x="82" y="109" text-anchor="end">300</text>
+<line x1="90" y1="372" x2="712" y2="372" stroke="#4e9b27"/><text x="82" y="376" text-anchor="end">0</text>
+<line x1="90" y1="283" x2="712" y2="283" stroke="#4e9b27"/><text x="82" y="287" text-anchor="end">100</text>
+<line x1="90" y1="194" x2="712" y2="194" stroke="#4e9b27"/><text x="82" y="198" text-anchor="end">200</text>
+<line x1="90" y1="105" x2="712" y2="105" stroke="#4e9b27"/><text x="82" y="109" text-anchor="end">300</text>
 </g>
 <text x="28" y="210" transform="rotate(-90 28 210)" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#0e3d45">embodied carbon → (kgCO₂e/m²)</text>
 <text x="400" y="406" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#0e3d45">durability index → (more durable)</text>
@@ -281,18 +281,18 @@
 <!-- points: x=90+(d-60)/35*622 ; y=372-(c/350)*297 -->
 <g font-family="sans-serif" font-weight="700">
 <!-- timber d70 c85 -->
-<circle cx="264" cy="300" r="12" fill="#4a8c3f" stroke="#fff" stroke-width="2.5"/><text x="264" y="285" text-anchor="middle" font-size="12.5" fill="#2f5e28">Timber</text>
+<circle cx="264" cy="300" r="12" fill="#4a8c3f" stroke="#8d6f35" stroke-width="2.5"/><text x="264" y="285" text-anchor="middle" font-size="12.5" fill="#2f5e28">Timber</text>
 <!-- earth d72 c95 -->
-<circle cx="299" cy="291" r="12" fill="#c8871b" stroke="#fff" stroke-width="2.5"/><text x="312" y="279" font-size="12.5" fill="#8a5a0e">Rammed earth</text>
+<circle cx="299" cy="291" r="12" fill="#c8871b" stroke="#8d6f35" stroke-width="2.5"/><text x="312" y="279" font-size="12.5" fill="#8a5a0e">Rammed earth</text>
 <!-- brick d76 c190 -->
-<circle cx="369" cy="211" r="12" fill="#c0392b" stroke="#fff" stroke-width="2.5"/><text x="385" y="208" font-size="12.5" fill="#8f2419">Fired brick</text>
+<circle cx="369" cy="211" r="12" fill="#c0392b" stroke="#8d6f35" stroke-width="2.5"/><text x="385" y="208" font-size="12.5" fill="#8f2419">Fired brick</text>
 <!-- stone d88 c125 -->
-<circle cx="578" cy="266" r="12" fill="#2a7fb0" stroke="#fff" stroke-width="2.5"/><text x="578" y="251" text-anchor="middle" font-size="12.5" fill="#1a5a80">Stone</text>
+<circle cx="578" cy="266" r="12" fill="#2a7fb0" stroke="#8d6f35" stroke-width="2.5"/><text x="578" y="251" text-anchor="middle" font-size="12.5" fill="#1a5a80">Stone</text>
 <!-- concrete d78 c330 -->
-<circle cx="404" cy="92" r="12" fill="#7a7f85" stroke="#fff" stroke-width="2.5"/><text x="420" y="89" font-size="12.5" fill="#4a4f54">Reinforced concrete</text>
+<circle cx="404" cy="92" r="12" fill="#7a7f85" stroke="#8d6f35" stroke-width="2.5"/><text x="420" y="89" font-size="12.5" fill="#4a4f54">Reinforced concrete</text>
 </g>
 <!-- sweet-spot hint -->
-<rect x="520" y="240" width="150" height="52" rx="10" fill="#e7f6f3" stroke="#2a9d8f" opacity=".9"/>
+<rect x="520" y="240" width="150" height="52" rx="10" fill="#e7f6f3" stroke="#d3b569" opacity=".9"/>
 <text x="595" y="262" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#1b6b61">durable + moderate</text>
 <text x="595" y="279" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#1b6b61">carbon (well detailed)</text>
 </svg>
@@ -316,7 +316,7 @@
 </section>
 <section class="panel">
 <div class="eyebrow">04 · Further reading on Ocean of Wisdom</div>
-<p><a href="/architectural-marvels.html" style="color:#6fe0d4">Architectural Marvels</a> · <a href="/ancient-water-engineering.html" style="color:#6fe0d4">Ancient Water Engineering</a></p>
+<p><a href="/architectural-marvels.html" style="color:#3a7b19">Architectural Marvels</a> · <a href="/ancient-water-engineering.html" style="color:#3a7b19">Ancient Water Engineering</a></p>
 <p class="note">Educational exploration only. This tool does not provide structural calculations, code compliance, cost quotations, geotechnical advice or a guarantee of a building's lifespan. Consult licensed architects and structural, geotechnical and building-services engineers.</p>
 </section>
 <div id="build-lightbox" role="dialog" aria-modal="true" aria-label="Enlarged diagram" aria-hidden="true">

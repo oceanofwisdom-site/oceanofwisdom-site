@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#0e4d55">
-<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light">
 <title>Working Tools of the Ancient World | Ocean of Wisdom</title>
 <meta name="description" content="Interactive, offline tools — a land &amp; area unit converter, a construction material estimator (bricks, concrete, plaster, paint, tiles), an electricity-bill &amp; appliance-cost calculator, amount-in-words for cheques, a trip distance &amp; fuel-cost planner, a carbon-footprint estimator, rooftop-solar sizing, a soroban abacus, a Kuttaka solver and more. All compute in your browser, no internet needed.">
 <link rel="canonical" href="https://www.oceanofwisdom.site/tools.html">
@@ -15,52 +15,52 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.oceanofwisdom.site/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://www.oceanofwisdom.site/tools.html"}]}</script>
 <style>
 .tools-intro{max-width:880px;margin:0 auto}
-.tool-group-label{max-width:900px;margin:34px auto 2px;color:#6fe0d4;font:700 13px/1 'Noto Sans',sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:0 4px}
+.tool-group-label{max-width:900px;margin:34px auto 2px;color:#3a7b19;font:700 13px/1 'Noto Sans',sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:0 4px}
 .tool-grid{max-width:900px;margin:12px auto 0;display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-.tool-card{background:#0e3d45;border:1px solid #d8ad4340;border-radius:16px;padding:20px 20px 18px;display:flex;flex-direction:column;min-width:0}
-.tool-card h2{color:#f0d58d;font-size:clamp(18px,2vw,22px);margin:0 0 4px;border:0;padding:0}
-.tool-card .tc-tag{color:#6fe0d4;font:700 11px/1 'Noto Sans',sans-serif;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
-.tool-card p.tc-desc{color:#cdd9e8;font-size:14.5px;line-height:1.55;margin:0 0 14px}
+.tool-card{background:#faf6ea;border:1px solid rgba(203,156,42,0.251);border-radius:16px;padding:20px 20px 18px;display:flex;flex-direction:column;min-width:0}
+.tool-card h2{color:#876712;font-size:clamp(18px,2vw,22px);margin:0 0 4px;border:0;padding:0}
+.tool-card .tc-tag{color:#3a7b19;font:700 11px/1 'Noto Sans',sans-serif;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
+.tool-card p.tc-desc{color:#413a2f;font-size:14.5px;line-height:1.55;margin:0 0 14px}
 .tc-fields{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
 .tc-field{display:flex;flex-direction:column;gap:4px}
 .tc-field.full{grid-column:1/-1}
-.tc-field label{color:#9fb2c8;font-size:12px;letter-spacing:.02em}
-.tc-field input,.tc-field select{background:#082e34;border:1px solid #1f5560;border-radius:9px;color:#eef3fa;padding:10px 11px;font:500 15px/1.2 'Noto Sans',sans-serif;min-height:44px;width:100%;box-sizing:border-box}
-.tc-field input:focus,.tc-field select:focus{outline:none;border-color:#5fd3c8}
-.tc-btn{align-self:flex-start;background:#d8ad43;color:#0a3339;border:0;border-radius:999px;padding:11px 22px;font:700 14px/1 'Noto Sans',sans-serif;cursor:pointer;min-height:44px}
-.tc-btn:hover,.tc-btn:focus-visible{background:#f0d58d;outline:none}
-.tc-out{margin-top:12px;padding:12px 14px;background:#082e34;border:1px solid #5fd3c833;border-radius:10px;color:#eaf3fb;font-size:14.5px;line-height:1.6;min-height:20px}
-.tc-out strong{color:#f3e4b8}
-.tc-out .err{color:#ff9a8f}
-.tc-note{margin-top:10px;color:#92a4b8;font-size:12px;line-height:1.5}
-.tool-card.calendar-card{background:linear-gradient(145deg,#12505a,#0e3d45);justify-content:space-between}
+.tc-field label{color:#5a5141;font-size:12px;letter-spacing:.02em}
+.tc-field input,.tc-field select{background:#fbf8ee;border:1px solid #e6d7b3;border-radius:9px;color:#302c23;padding:10px 11px;font:500 15px/1.2 'Noto Sans',sans-serif;min-height:44px;width:100%;box-sizing:border-box}
+.tc-field input:focus,.tc-field select:focus{outline:none;border-color:#4e9b27}
+.tc-btn{align-self:flex-start;background:#3f9a1c;color:#ffffff;border:0;border-radius:999px;padding:11px 22px;font:700 14px/1 'Noto Sans',sans-serif;cursor:pointer;min-height:44px}
+.tc-btn:hover,.tc-btn:focus-visible{background:#2f7d12;outline:none;color:#ffffff}
+.tc-out{margin-top:12px;padding:12px 14px;background:#fbf8ee;border:1px solid rgba(78,155,39,0.2);border-radius:10px;color:#312c24;font-size:14.5px;line-height:1.6;min-height:20px}
+.tc-out strong{color:#846815}
+.tc-out .err{color:#ae1100}
+.tc-note{margin-top:10px;color:#635948;font-size:12px;line-height:1.5}
+.tool-card.calendar-card{background:linear-gradient(145deg,#f9f4e6,#faf6ea);justify-content:space-between}
 .tool-card.calendar-card .tc-btn{text-decoration:none;display:inline-flex;align-items:center;gap:7px;margin-top:6px}
 .full-card{grid-column:1/-1}
 .land-fields{grid-template-columns:1fr 1fr 1fr}
 .land-table{width:100%;border-collapse:collapse;margin-top:2px}
-.land-table td{padding:7px 8px;border-bottom:1px solid #ffffff12;font-size:14.5px}
-.land-table td.u{color:#cdd9e8}
-.land-table td.v{text-align:right;color:#f3e4b8;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
-.land-table td.s{color:#9fb2c8;font-size:12px;width:1%;white-space:nowrap;padding-left:6px}
-.land-table tr.hl td{background:#5fd3c814}
-.abacus{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:clamp(2px,.65vw,6px);align-items:stretch;width:100%;max-width:100%;box-sizing:border-box;background:#0b2f36;border:2px solid #7a5a1e;border-radius:14px;padding:clamp(8px,2vw,16px);margin:4px 0 12px;overflow:hidden}
+.land-table td{padding:7px 8px;border-bottom:1px solid rgba(141,111,53,0.078);font-size:14.5px}
+.land-table td.u{color:#413a2f}
+.land-table td.v{text-align:right;color:#846815;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.land-table td.s{color:#5a5141;font-size:12px;width:1%;white-space:nowrap;padding-left:6px}
+.land-table tr.hl td{background:rgba(86,171,43,0.086)}
+.abacus{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:clamp(2px,.65vw,6px);align-items:stretch;width:100%;max-width:100%;box-sizing:border-box;background:#fbf7ed;border:2px solid #e9d1a5;border-radius:14px;padding:clamp(8px,2vw,16px);margin:4px 0 12px;overflow:hidden}
 .ab-rod{position:relative;width:auto;min-width:0;height:238px;display:flex;flex-direction:column;align-items:center}
-.ab-rod::before{content:"";position:absolute;top:6px;bottom:6px;left:50%;width:4px;transform:translateX(-50%);background:#3b2f14;border-radius:2px;z-index:0}
+.ab-rod::before{content:"";position:absolute;top:6px;bottom:6px;left:50%;width:4px;transform:translateX(-50%);background:#f6f1e5;border-radius:2px;z-index:0}
 .ab-heaven{position:relative;z-index:1;height:68px;width:100%;display:flex;flex-direction:column;align-items:center}
 .ab-earth{position:relative;z-index:1;height:150px;width:100%;display:flex;flex-direction:column;align-items:center}
-.ab-bar{height:10px;width:100%;flex:0 0 10px;background:linear-gradient(#8a6a24,#5e4717);z-index:1}
-.ab-bead{appearance:none;-webkit-appearance:none;display:block;width:min(100%,40px);height:26px;flex:0 0 26px;padding:0;border-radius:50%;background:radial-gradient(ellipse at 35% 28%,#e8c76e,#b58a2d 65%,#80601d);border:1px solid #6e5316;cursor:pointer;z-index:1;box-shadow:0 1px 2px #0007;touch-action:manipulation}
-.ab-bead.on{background:radial-gradient(ellipse at 35% 25%,#fff0b5,#e0b94e 60%,#a77b20);border-color:#f4d77e;box-shadow:0 0 0 2px #d8ad4355,inset 0 1px 2px #fff7}
-.ab-bead:hover,.ab-bead:focus-visible{filter:brightness(1.12);outline:2px solid #6fe0d4;outline-offset:2px}
+.ab-bar{height:10px;width:100%;flex:0 0 10px;background:linear-gradient(#f4ebd7,#f6eedc);z-index:1}
+.ab-bead{appearance:none;-webkit-appearance:none;display:block;width:min(100%,40px);height:26px;flex:0 0 26px;padding:0;border-radius:50%;background:radial-gradient(ellipse at 35% 28%,#e8c76e,#f5ebd6 65%,#f6ebd5);border:1px solid #ecd5a2;cursor:pointer;z-index:1;box-shadow:0 1px 2px rgba(83,67,45,0.163);touch-action:manipulation}
+.ab-bead.on{background:radial-gradient(ellipse at 35% 25%,#fff0b5,#e0b94e 60%,#f7ecd4);border-color:#e2af13;box-shadow:0 0 0 2px rgba(226,178,54,0.15),inset 0 1px 2px rgba(226,178,54,0.21)}
+.ab-bead:hover,.ab-bead:focus-visible{filter:brightness(1.12);outline:2px solid #4e9b27;outline-offset:2px}
 .ab-sp{flex:1 1 auto;min-height:0}
 @media(max-width:420px){.abacus{gap:1px;padding:7px}.ab-rod{height:218px}.ab-heaven{height:62px}.ab-earth{height:136px}.ab-bead{height:23px;flex-basis:23px}.ab-bar{height:9px;flex-basis:9px}}
 .con-grp{margin-top:2px}
 .el-head,.el-row{display:grid;grid-template-columns:1.5fr .7fr .9fr .8fr;gap:8px;align-items:center}
-.el-head{color:#6fe0d4;font:700 11px/1.2 'Noto Sans',sans-serif;letter-spacing:.05em;text-transform:uppercase;margin:10px 0 6px}
+.el-head{color:#3a7b19;font:700 11px/1.2 'Noto Sans',sans-serif;letter-spacing:.05em;text-transform:uppercase;margin:10px 0 6px}
 .el-row{margin-bottom:8px}
-.el-row label{color:#cdd9e8;font-size:13.5px}
-.el-row input{background:#082e34;border:1px solid #1f5560;border-radius:8px;color:#eef3fa;padding:8px;font:500 14px/1 'Noto Sans',sans-serif;min-height:40px;width:100%;box-sizing:border-box}
-.el-row input:focus{outline:none;border-color:#5fd3c8}
+.el-row label{color:#413a2f;font-size:13.5px}
+.el-row input{background:#fbf8ee;border:1px solid #e6d7b3;border-radius:8px;color:#302c23;padding:8px;font:500 14px/1 'Noto Sans',sans-serif;min-height:40px;width:100%;box-sizing:border-box}
+.el-row input:focus{outline:none;border-color:#4e9b27}
 @media(max-width:620px){
  .tool-grid{grid-template-columns:1fr}
  .tc-fields{grid-template-columns:1fr}
@@ -384,7 +384,7 @@
       <span class="tc-tag">Astronomy</span>
       <h2>Surya Siddhanta Engine</h2>
       <p class="tc-desc">Compute the Sun, Moon and tithi by the Surya Siddhanta's own ~1,500-year-old method and set it beside modern astronomy — offline. See where the classical model agrees and where it has drifted.</p>
-      <p class="tc-note" style="margin-top:8px">Also: the full <a href="/calendar/" style="color:#6fe0d4">panchanga &amp; sky calendar</a>.</p>
+      <p class="tc-note" style="margin-top:8px">Also: the full <a href="/calendar/" style="color:#3a7b19">panchanga &amp; sky calendar</a>.</p>
     </div>
     <a class="tc-btn" href="/surya-siddhanta.html">Open the engine →</a>
   </div>
@@ -403,7 +403,7 @@
     </div>
     <div style="display:flex;gap:10px;margin-bottom:12px;flex-wrap:wrap">
       <button class="tc-btn" id="abset" type="button">Show it</button>
-      <button class="tc-btn" id="abclr" type="button" style="background:#103c44;color:#f0d58d;border:1px solid #d8ad4355">Clear</button>
+      <button class="tc-btn" id="abclr" type="button" style="background:#faf6ea;color:#876712;border:1px solid rgba(203,156,42,0.333)">Clear</button>
     </div>
     <div class="abacus" id="abacus" role="group" aria-label="Interactive soroban abacus"></div>
     <div class="tc-out" id="about" style="font-size:22px;text-align:center;letter-spacing:.03em">0</div>
@@ -465,10 +465,10 @@
 
 </div>
 
-<section class="engine-launchpad" aria-labelledby="engine-launchpad-title" style="max-width:1080px;margin:36px auto;padding:20px;border:1px solid #d8ad4355;border-radius:16px;background:#0e3d45">
+<section class="engine-launchpad" aria-labelledby="engine-launchpad-title" style="max-width:1080px;margin:36px auto;padding:20px;border:1px solid rgba(203,156,42,0.333);border-radius:16px;background:#faf6ea">
   <p class="tool-group-label">Learning engines</p>
-  <h2 id="engine-launchpad-title" style="color:#f0d58d">Explore the world through interactive engines</h2>
-  <p style="color:#cdd9e8;line-height:1.6">Research-led explorers and simulators for understanding economies, languages, scripts and sustainable buildings.</p>
+  <h2 id="engine-launchpad-title" style="color:#876712">Explore the world through interactive engines</h2>
+  <p style="color:#413a2f;line-height:1.6">Research-led explorers and simulators for understanding economies, languages, scripts and sustainable buildings.</p>
   <div class="tool-directory-grid">
     <a class="tool-directory-card" href="/world-economic-power.html"><span class="td-tag">Engine 1 · History &amp; development</span><strong>World Economic Power &amp; Development Explorer</strong><span class="td-desc">Trace economic change from 1100 to 2100, compare economies and explore India's development pathways to 2047.</span><span class="td-open">Explore Engine 1 →</span></a>
     <a class="tool-directory-card" href="/world-ancient-languages.html"><span class="td-tag">Engine 2 · Languages &amp; scripts</span><strong>World Ancient Languages &amp; Living Scripts Engine</strong><span class="td-desc">Explore eleven Indian classical-language profiles and major world languages, their writing systems and literary heritage.</span><span class="td-open">Explore Engine 2 →</span></a>
@@ -934,7 +934,7 @@
 })();
 </script>
 <style>
-.tool-directory{max-width:1080px;margin:30px auto 48px}.tool-directory-search{width:100%;max-width:620px;display:block;margin:0 auto 28px;padding:14px 16px;border-radius:12px;border:1px solid #39717a;background:#082e34;color:#eef3fa;font:500 16px 'Noto Sans',sans-serif}.tool-directory-search:focus{outline:2px solid #6fe0d4;outline-offset:2px}.tool-directory-group{margin:28px 0 0}.tool-directory-group h2{color:#6fe0d4;font:700 13px 'Noto Sans',sans-serif;letter-spacing:.13em;text-transform:uppercase;margin:0 0 12px}.tool-directory-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.tool-directory-card{display:flex;flex-direction:column;min-height:172px;padding:18px;background:linear-gradient(145deg,#104650,#0e3d45);border:1px solid #d8ad4355;border-radius:15px;color:#eaf3fb;text-decoration:none;transition:transform .16s,border-color .16s,box-shadow .16s}.tool-directory-card:hover,.tool-directory-card:focus-visible{transform:translateY(-3px);border-color:#6fe0d4;box-shadow:0 10px 26px #0005;outline:none}.tool-directory-card .td-tag{color:#6fe0d4;font:700 10px 'Noto Sans',sans-serif;letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px}.tool-directory-card strong{color:#f0d58d;font:700 17px/1.3 'Noto Sans',sans-serif}.tool-directory-card .td-desc{color:#cdd9e8;font-size:13px;line-height:1.5;margin:8px 0 14px}.tool-directory-card .td-open{color:#6fe0d4;font-size:12px;font-weight:700;margin-top:auto}.tool-directory-empty{text-align:center;color:#cdd9e8;padding:28px;display:none}.tool-detail-return{display:inline-flex;margin:0 0 20px;padding:10px 17px;border:1px solid #d8ad4388;border-radius:999px;color:#f0d58d;text-decoration:none;font-weight:600}.tool-detail-return:hover{background:#d8ad43;color:#0a3339}.tool-detail-mode .oow-related,.tool-detail-mode .oow-pagenav{display:none}.tool-detail-mode main{max-width:900px}.tool-detail-mode .tool-card{margin:18px auto 40px;width:100%;box-sizing:border-box}.tool-detail-mode .tool-card .tc-fields{grid-template-columns:repeat(2,minmax(0,1fr))}.tool-detail-mode .tool-card .land-fields{grid-template-columns:repeat(3,minmax(0,1fr))}.tool-detail-mode .tool-card.full-card{grid-column:auto}@media(max-width:850px){.tool-directory-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:620px){.tool-directory-grid{grid-template-columns:1fr}.tool-detail-mode .tool-card .tc-fields,.tool-detail-mode .tool-card .land-fields{grid-template-columns:1fr}}
+.tool-directory{max-width:1080px;margin:30px auto 48px}.tool-directory-search{width:100%;max-width:620px;display:block;margin:0 auto 28px;padding:14px 16px;border-radius:12px;border:1px solid #e6d7b3;background:#fbf8ee;color:#302c23;font:500 16px 'Noto Sans',sans-serif}.tool-directory-search:focus{outline:2px solid #4e9b27;outline-offset:2px}.tool-directory-group{margin:28px 0 0}.tool-directory-group h2{color:#3a7b19;font:700 13px 'Noto Sans',sans-serif;letter-spacing:.13em;text-transform:uppercase;margin:0 0 12px}.tool-directory-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.tool-directory-card{display:flex;flex-direction:column;min-height:172px;padding:18px;background:linear-gradient(145deg,#faf5e8,#faf6ea);border:1px solid rgba(203,156,42,0.333);border-radius:15px;color:#312c24;text-decoration:none;transition:transform .16s,border-color .16s,box-shadow .16s}.tool-directory-card:hover,.tool-directory-card:focus-visible{transform:translateY(-3px);border-color:#4e9b27;box-shadow:0 10px 26px rgba(83,67,45,0.117);outline:none}.tool-directory-card .td-tag{color:#3a7b19;font:700 10px 'Noto Sans',sans-serif;letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px}.tool-directory-card strong{color:#876712;font:700 17px/1.3 'Noto Sans',sans-serif}.tool-directory-card .td-desc{color:#413a2f;font-size:13px;line-height:1.5;margin:8px 0 14px}.tool-directory-card .td-open{color:#3a7b19;font-size:12px;font-weight:700;margin-top:auto}.tool-directory-empty{text-align:center;color:#413a2f;padding:28px;display:none}.tool-detail-return{display:inline-flex;margin:0 0 20px;padding:10px 17px;border:1px solid rgba(203,156,42,0.533);border-radius:999px;color:#876712;text-decoration:none;font-weight:600}.tool-detail-return:hover{background:#d8ad43;color:#2d2516}.tool-detail-mode .oow-related,.tool-detail-mode .oow-pagenav{display:none}.tool-detail-mode main{max-width:900px}.tool-detail-mode .tool-card{margin:18px auto 40px;width:100%;box-sizing:border-box}.tool-detail-mode .tool-card .tc-fields{grid-template-columns:repeat(2,minmax(0,1fr))}.tool-detail-mode .tool-card .land-fields{grid-template-columns:repeat(3,minmax(0,1fr))}.tool-detail-mode .tool-card.full-card{grid-column:auto}@media(max-width:850px){.tool-directory-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:620px){.tool-directory-grid{grid-template-columns:1fr}.tool-detail-mode .tool-card .tc-fields,.tool-detail-mode .tool-card .land-fields{grid-template-columns:1fr}}
 </style>
 <script>(function(){'use strict';
 var map={'Land Unit Converter':'land-unit-converter','Construction Material Estimator':'construction-material-estimator','Electricity Bill & Appliance Cost':'electricity-bill-calculator','Amount in Words (Indian)':'amount-in-words-indian','Trip Distance & Fuel Cost':'trip-distance-fuel-cost','Carbon Footprint Estimator':'carbon-footprint-estimator','Trees & CO₂':'trees-co2','Rooftop Solar Sizing':'rooftop-solar-sizing','Water Footprint':'water-footprint','Evaporative Cooling Potential':'evaporative-cooling-potential',"Aryabhata's Kuttaka":'aryabhatas-kuttaka','Śulbasūtra Geometry':'sulbasutra-geometry','Rainwater Harvesting':'rainwater-harvesting','Soroban — the Abacus':'soroban-abacus','Babylonian Base-60':'babylonian-base-60','Maya Long Count':'maya-long-count','Julian ↔ Gregorian':'julian-gregorian-calendar',"Archimedes' Lever":'archimedes-lever'};

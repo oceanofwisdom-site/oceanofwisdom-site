@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#0e4d55">
+<meta name="theme-color" content="#ffffff">
 <title>World Economic Power & Development Explorer | Ocean of Wisdom</title>
 <meta name="description" content="Explore the rise and transformation of economic power from 1100 to 2100, compare major economies, examine colonial extraction and model India's development pathways to 2047.">
 <link rel="canonical" href="https://www.oceanofwisdom.site/world-economic-power.html">
@@ -11,73 +11,73 @@
 <link rel="stylesheet" href="/ocean-global.css">
 <script src="/ocean-global.js" defer></script>
 <style>
-#wep{max-width:1180px;margin:auto;padding:24px clamp(15px,3vw,34px) 72px;color:#e8edf5}
-#wep h1,#wep h2,#wep h3{color:#f0d58d}
+#wep{max-width:1180px;margin:auto;padding:24px clamp(15px,3vw,34px) 72px;color:#342f26}
+#wep h1,#wep h2,#wep h3{color:#876712}
 #wep h1{font-size:clamp(30px,5vw,48px);line-height:1.1;margin:12px 0}
 #wep h2{font-size:clamp(22px,3vw,29px)}
 #wep p{line-height:1.68}
-#wep .muted{color:#bfd0d9}
-#wep .eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6fe0d4;font-weight:700}
+#wep .muted{color:#4a4236}
+#wep .eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#3a7b19;font-weight:700}
 #wep .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center;padding:22px 0 28px}
-#wep .hero-art{min-height:230px;border:1px solid #d8ad4360;border-radius:18px;background:radial-gradient(circle at 50% 45%,#386b70,#0b3038 70%);display:grid;place-items:center;padding:20px;text-align:center}
-#wep .hero-art strong{font-size:clamp(23px,4vw,38px);color:#f0d58d}
+#wep .hero-art{min-height:230px;border:1px solid rgba(203,156,42,0.376);border-radius:18px;background:radial-gradient(circle at 50% 45%,#f7f0db,#fbf7ed 70%);display:grid;place-items:center;padding:20px;text-align:center}
+#wep .hero-art strong{font-size:clamp(23px,4vw,38px);color:#876712}
 #wep .hero-art svg{width:100%;max-width:360px;height:auto;display:block}
 
 /* Guide nav */
 #wep .guide-nav{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 18px}
-#wep .guide-nav a{background:#0b3038;border:1px solid #2b6670;color:#cdeae6;border-radius:999px;padding:7px 13px;font-size:13px;font-weight:600;text-decoration:none}
-#wep .guide-nav a:hover,#wep .guide-nav a:focus-visible{background:#d8ad43;color:#092f35;border-color:#d8ad43;outline:none}
+#wep .guide-nav a{background:#fbf7ed;border:1px solid #e6d7b3;color:#3a7b19;border-radius:999px;padding:7px 13px;font-size:13px;font-weight:600;text-decoration:none}
+#wep .guide-nav a:hover,#wep .guide-nav a:focus-visible{background:#d8ad43;color:#2a2314;border-color:#cb9c2a;outline:none}
 
 /* Bright white enlargeable diagram cards (shared "exhibit on a dark wall" look) */
-#wep .diagram-card{background:#ffffff;border:2px solid #d8ad43;border-radius:16px;padding:14px 14px 12px;margin:16px auto;max-width:900px;box-shadow:0 12px 34px rgba(0,0,0,.4);cursor:zoom-in;position:relative}
-#wep .diagram-card:focus-visible{outline:3px solid #6fe0d4;outline-offset:3px}
-#wep .dc-title{color:#0e3d45;font-weight:800;font-size:16px;margin:2px 4px 8px}
+#wep .diagram-card{background:#ffffff;border:2px solid #cb9c2a;border-radius:16px;padding:14px 14px 12px;margin:16px auto;max-width:900px;box-shadow:0 12px 34px rgba(83,67,45,0.14);cursor:zoom-in;position:relative}
+#wep .diagram-card:focus-visible{outline:3px solid #4e9b27;outline-offset:3px}
+#wep .dc-title{color:#372e1b;font-weight:800;font-size:16px;margin:2px 4px 8px}
 #wep .diagram-card svg{display:block;width:100%;height:auto;border-radius:10px}
-#wep .dc-cap{color:#3a5560;font-size:12.5px;line-height:1.5;margin:8px 4px 2px}
-#wep .dc-cap a{color:#1f6f78}
-#wep .dc-zoom{position:absolute;top:12px;right:12px;background:#0e3d45;color:#fff0bd;border:1px solid #d8ad43;border-radius:999px;font-size:11.5px;padding:4px 10px;pointer-events:none;font-weight:700}
+#wep .dc-cap{color:#372e1b;font-size:12.5px;line-height:1.5;margin:8px 4px 2px}
+#wep .dc-cap a{color:#372e1b}
+#wep .dc-zoom{position:absolute;top:12px;right:12px;background:#faf6ea;color:#997600;border:1px solid #cb9c2a;border-radius:999px;font-size:11.5px;padding:4px 10px;pointer-events:none;font-weight:700}
 
-#wep .panel{background:#0e3d45;border:1px solid #d8ad4340;border-radius:16px;padding:18px;margin:18px 0}
+#wep .panel{background:#faf6ea;border:1px solid rgba(203,156,42,0.251);border-radius:16px;padding:18px;margin:18px 0}
 #wep .periods,#wep .country-picks,#wep .tabs{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
 #wep button,#wep select,#wep input{font:inherit}
-#wep button{background:#082e34;color:#e8edf5;border:1px solid #4b8b8b;border-radius:999px;padding:10px 14px;min-height:42px;cursor:pointer;transition:transform .12s ease,background .15s ease}
-#wep button[aria-pressed=true],#wep button.active{background:#d8ad43;color:#092f35;border-color:#d8ad43;font-weight:700;transform:translateY(-1px)}
-#wep button:hover{border-color:#6fe0d4}
-#wep button:focus-visible,#wep select:focus-visible,#wep input:focus-visible{outline:3px solid #6fe0d4;outline-offset:2px}
+#wep button{background:#fbf8ee;color:#342f26;border:1px solid #e6d7b3;border-radius:999px;padding:10px 14px;min-height:42px;cursor:pointer;transition:transform .12s ease,background .15s ease}
+#wep button[aria-pressed=true],#wep button.active{background:#3f9a1c;color:#ffffff;border-color:#cb9c2a;font-weight:700;transform:translateY(-1px)}
+#wep button:hover{border-color:#4e9b27}
+#wep button:focus-visible,#wep select:focus-visible,#wep input:focus-visible{outline:3px solid #4e9b27;outline-offset:2px}
 #wep .period-copy{min-height:110px}
 /* colourful era ribbon */
-#wep .era-ribbon{display:flex;border-radius:10px;overflow:hidden;border:1px solid #2b6670;margin:4px 0 2px}
-#wep .era-ribbon span{flex:1;padding:8px 4px;text-align:center;font-size:11px;font-weight:700;color:#06252b;transition:flex .3s ease,filter .2s ease;cursor:pointer;line-height:1.2}
-#wep .era-ribbon span.on{flex:1.6;filter:brightness(1.12) saturate(1.1);box-shadow:inset 0 0 0 2px #fff0bd}
+#wep .era-ribbon{display:flex;border-radius:10px;overflow:hidden;border:1px solid #e6d7b3;margin:4px 0 2px}
+#wep .era-ribbon span{flex:1;padding:8px 4px;text-align:center;font-size:11px;font-weight:700;color:#211b10;transition:flex .3s ease,filter .2s ease;cursor:pointer;line-height:1.2}
+#wep .era-ribbon span.on{flex:1.6;filter:brightness(1.12) saturate(1.1);box-shadow:inset 0 0 0 2px rgba(226,178,54,0.45)}
 #wep .two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 #wep .metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
-#wep .metric{background:#082e34;border:1px solid #2b6670;border-radius:12px;padding:13px;min-width:0}
-#wep .metric small{display:block;color:#6fe0d4;font-size:11px;text-transform:uppercase;letter-spacing:.08em}
-#wep .metric strong{display:block;color:#fff0bd;font-size:20px;margin-top:5px}
-#wep label{display:grid;gap:6px;color:#d5e0e8;font-size:13px}
-#wep select,#wep input[type=number]{width:100%;min-height:44px;padding:10px 12px;border:1px solid #4b8b8b;border-radius:9px;background:#082e34;color:#fff;box-sizing:border-box}
+#wep .metric{background:#fbf8ee;border:1px solid #e6d7b3;border-radius:12px;padding:13px;min-width:0}
+#wep .metric small{display:block;color:#3a7b19;font-size:11px;text-transform:uppercase;letter-spacing:.08em}
+#wep .metric strong{display:block;color:#997600;font-size:20px;margin-top:5px}
+#wep label{display:grid;gap:6px;color:#3e382d;font-size:13px}
+#wep select,#wep input[type=number]{width:100%;min-height:44px;padding:10px 12px;border:1px solid #e6d7b3;border-radius:9px;background:#fbf8ee;color:#29251e;box-sizing:border-box}
 #wep .controls{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-#wep .status{padding:10px 12px;border-left:3px solid #6fe0d4;background:#082e34;border-radius:7px;color:#d5e0e8}
-#wep .source{font-size:12px;color:#b7c9d2;line-height:1.6}
-#wep .source a{color:#6fe0d4}
-#wep .scenario-result{font-size:clamp(22px,4vw,32px);color:#fff0bd;font-weight:700}
-#wep .warning{border-left-color:#d8ad43}
+#wep .status{padding:10px 12px;border-left:3px solid #4e9b27;background:#fbf8ee;border-radius:7px;color:#3e382d}
+#wep .source{font-size:12px;color:#4f4739;line-height:1.6}
+#wep .source a{color:#3a7b19}
+#wep .scenario-result{font-size:clamp(22px,4vw,32px);color:#997600;font-weight:700}
+#wep .warning{border-left-color:#cb9c2a}
 #wep .country-list{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-#wep .country{background:#082e34;border:1px solid #2b6670;border-radius:12px;padding:12px;transition:transform .15s ease,border-color .15s ease}
-#wep .country:hover{transform:translateY(-3px);border-color:#6fe0d4}
+#wep .country{background:#fbf8ee;border:1px solid #e6d7b3;border-radius:12px;padding:12px;transition:transform .15s ease,border-color .15s ease}
+#wep .country:hover{transform:translateY(-3px);border-color:#4e9b27}
 #wep .country h3{font-size:16px;margin:0 0 5px}
 #wep .hidden{display:none!important}
 
 /* Lightbox */
-#wep-lightbox{position:fixed;inset:0;background:rgba(3,18,21,.9);display:none;z-index:99999;padding:20px;overflow:auto}
+#wep-lightbox{position:fixed;inset:0;background:rgba(255,255,255,0.9);display:none;z-index:99999;padding:20px;overflow:auto}
 #wep-lightbox.open{display:flex;align-items:flex-start;justify-content:center}
-#wep-lightbox .lb-panel{background:#fff;border-radius:16px;max-width:1080px;width:100%;margin:auto;padding:20px 20px 24px;position:relative;box-shadow:0 20px 60px rgba(0,0,0,.6)}
-#wep-lightbox .lb-title{color:#0e3d45;font-weight:800;font-size:clamp(17px,3vw,23px);margin:0 48px 12px 2px}
+#wep-lightbox .lb-panel{background:#ffffff;border-radius:16px;max-width:1080px;width:100%;margin:auto;padding:20px 20px 24px;position:relative;box-shadow:0 20px 60px rgba(83,67,45,0.2)}
+#wep-lightbox .lb-title{color:#372e1b;font-weight:800;font-size:clamp(17px,3vw,23px);margin:0 48px 12px 2px}
 #wep-lightbox .lb-body svg{width:100%;height:auto;display:block}
-#wep-lightbox .lb-cap{color:#3a5560;font-size:13.5px;line-height:1.6;margin-top:14px}
-#wep-lightbox .lb-cap a{color:#1f6f78}
-#wep-lightbox .lb-close{position:absolute;top:12px;right:14px;width:40px;height:40px;border-radius:50%;background:#0e3d45;color:#fff;border:none;font-size:22px;cursor:pointer;line-height:1}
-#wep-lightbox .lb-close:focus-visible{outline:3px solid #6fe0d4;outline-offset:2px}
+#wep-lightbox .lb-cap{color:#372e1b;font-size:13.5px;line-height:1.6;margin-top:14px}
+#wep-lightbox .lb-cap a{color:#372e1b}
+#wep-lightbox .lb-close{position:absolute;top:12px;right:14px;width:40px;height:40px;border-radius:50%;background:#faf6ea;color:#29251e;border:none;font-size:22px;cursor:pointer;line-height:1}
+#wep-lightbox .lb-close:focus-visible{outline:3px solid #4e9b27;outline-offset:2px}
 #wep-lightbox .lb-body{overflow-x:auto;-webkit-overflow-scrolling:touch}
 @media(max-width:640px){#wep-lightbox .lb-panel{padding:16px 12px 20px}#wep-lightbox .lb-body svg{min-width:600px}}
 
@@ -113,15 +113,15 @@
 <div class="eyebrow">Engine 1 · Economic history · Development · Comparative data</div>
 <h1>World Economic Power & Development Explorer</h1>
 <p class="muted">Trace how production, trade, technology, institutions and empire reshaped economic power—from the medieval world to possible futures. Examine India's long economic history and explore development pathways towards 2047.</p>
-<p class="source">This explorer distinguishes historical estimates, modern observations and user-defined scenarios. A scenario is not a forecast. <strong style="color:#6fe0d4">Tap any diagram to open it large on a clean white background.</strong></p>
+<p class="source">This explorer distinguishes historical estimates, modern observations and user-defined scenarios. A scenario is not a forecast. <strong style="color:#3a7b19">Tap any diagram to open it large on a clean white background.</strong></p>
 </div>
 <div class="hero-art" role="img" aria-label="Original illustration showing trade routes connecting historic economic regions">
 <svg viewBox="0 0 360 220" aria-hidden="true">
-<defs><radialGradient id="globe" cx="38%" cy="32%"><stop stop-color="#7acfc5"/><stop offset="1" stop-color="#174b5a"/></radialGradient></defs>
-<circle cx="180" cy="105" r="82" fill="url(#globe)" stroke="#f0d58d" stroke-width="2"/>
+<defs><radialGradient id="globe" cx="38%" cy="32%"><stop stop-color="#7acfc5"/><stop offset="1" stop-color="#f9f4e5"/></radialGradient></defs>
+<circle cx="180" cy="105" r="82" fill="url(#globe)" stroke="#d8a51c" stroke-width="2"/>
 <path d="M104 87q26-32 56-16l17 22-20 20-5 31-28 14-20-32zM192 49l34 7 20 28-18 18-28-8-18-27zM209 124l29 2 17 26-26 26-23-20z" fill="#d8c38d" opacity=".9"/>
-<g fill="none" stroke="#f0d58d" stroke-width="2.5" stroke-dasharray="5 5"><path d="M65 54Q170-3 280 58"/><path d="M45 145Q178 210 309 132"/><path d="M90 190Q165 92 270 20"/></g>
-<g fill="#6fe0d4" stroke="#082e34" stroke-width="2"><circle cx="65" cy="54" r="7"/><circle cx="280" cy="58" r="7"/><circle cx="45" cy="145" r="7"/><circle cx="309" cy="132" r="7"/></g>
+<g fill="none" stroke="#d8a51c" stroke-width="2.5" stroke-dasharray="5 5"><path d="M65 54Q170-3 280 58"/><path d="M45 145Q178 210 309 132"/><path d="M90 190Q165 92 270 20"/></g>
+<g fill="#6fe0d4" stroke="#d3b569" stroke-width="2"><circle cx="65" cy="54" r="7"/><circle cx="280" cy="58" r="7"/><circle cx="45" cy="145" r="7"/><circle cx="309" cy="132" r="7"/></g>
 <g fill="#fff0bd" font-size="11" font-family="sans-serif"><text x="10" y="39">West</text><text x="286" y="44">East</text><text x="12" y="164">Africa</text><text x="278" y="151">Oceania</text></g>
 </svg><strong>1100 — 2100</strong><span>Trade · Production · People · Power</span></div>
 </section>
@@ -163,11 +163,11 @@
 </g>
 <!-- hub nodes -->
 <g>
-<g transform="translate(110,185)"><circle r="16" fill="#e76f51" stroke="#fff" stroke-width="3"/><text x="0" y="5" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1</text></g>
-<g transform="translate(345,168)"><circle r="18" fill="#c8871b" stroke="#fff" stroke-width="3"/><text x="0" y="6" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">2</text></g>
-<g transform="translate(610,162)"><circle r="18" fill="#c0392b" stroke="#fff" stroke-width="3"/><text x="0" y="6" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">3</text></g>
-<g transform="translate(470,302)"><circle r="15" fill="#2a9d8f" stroke="#fff" stroke-width="3"/><text x="0" y="5" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">4</text></g>
-<g transform="translate(185,330)"><circle r="14" fill="#6a4c93" stroke="#fff" stroke-width="3"/><text x="0" y="5" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">5</text></g>
+<g transform="translate(110,185)"><circle r="16" fill="#e76f51" stroke="#8d6f35" stroke-width="3"/><text x="0" y="5" text-anchor="middle" font-size="13" font-weight="700" fill="#29251e">1</text></g>
+<g transform="translate(345,168)"><circle r="18" fill="#c8871b" stroke="#8d6f35" stroke-width="3"/><text x="0" y="6" text-anchor="middle" font-size="14" font-weight="700" fill="#29251e">2</text></g>
+<g transform="translate(610,162)"><circle r="18" fill="#c0392b" stroke="#8d6f35" stroke-width="3"/><text x="0" y="6" text-anchor="middle" font-size="14" font-weight="700" fill="#29251e">3</text></g>
+<g transform="translate(470,302)"><circle r="15" fill="#f5edd5" stroke="#8d6f35" stroke-width="3"/><text x="0" y="5" text-anchor="middle" font-size="13" font-weight="700" fill="#29251e">4</text></g>
+<g transform="translate(185,330)"><circle r="14" fill="#6a4c93" stroke="#8d6f35" stroke-width="3"/><text x="0" y="5" text-anchor="middle" font-size="12" font-weight="700" fill="#29251e">5</text></g>
 </g>
 <!-- labels -->
 <g font-family="sans-serif" font-weight="700">
@@ -181,7 +181,7 @@
 <g font-family="sans-serif" font-size="12" font-weight="600">
 <rect x="210" y="128" width="78" height="22" rx="11" fill="#fff" stroke="#c8871b"/><text x="249" y="143" text-anchor="middle" fill="#8a5a0e">gold · ivory</text>
 <rect x="455" y="118" width="96" height="22" rx="11" fill="#fff" stroke="#c0392b"/><text x="503" y="133" text-anchor="middle" fill="#8f2419">silk · porcelain</text>
-<rect x="300" y="232" width="110" height="22" rx="11" fill="#fff" stroke="#2a9d8f"/><text x="355" y="247" text-anchor="middle" fill="#1b6b61">spices · textiles</text>
+<rect x="300" y="232" width="110" height="22" rx="11" fill="#fff" stroke="#d3b569"/><text x="355" y="247" text-anchor="middle" fill="#1b6b61">spices · textiles</text>
 </g>
 </svg>
 <div class="dc-cap">Conceptual route network only—not a geographic map or measured trade-volume dataset. The Indian Ocean, Silk Roads and trans-Saharan routes linked production centres whose importance shifted by century and commodity.</div>
@@ -198,13 +198,13 @@
 <rect x="196" y="40" width="430" height="300" fill="#f3e4c4" opacity=".55"/>
 <text x="411" y="60" text-anchor="middle" font-size="12" font-weight="700" fill="#9a6b16" font-family="sans-serif">era of colonial empires &amp; industrial divergence</text>
 <!-- axes -->
-<line x1="70" y1="40" x2="70" y2="340" stroke="#9fb4bc" stroke-width="1.5"/>
-<line x1="70" y1="340" x2="720" y2="340" stroke="#9fb4bc" stroke-width="1.5"/>
+<line x1="70" y1="40" x2="70" y2="340" stroke="#4e9b27" stroke-width="1.5"/>
+<line x1="70" y1="340" x2="720" y2="340" stroke="#4e9b27" stroke-width="1.5"/>
 <!-- y gridlines & labels (0..40%) -->
 <g font-family="sans-serif" font-size="11" fill="#5a7078">
-<line x1="70" y1="265" x2="720" y2="265" stroke="#e3ecef"/><text x="62" y="269" text-anchor="end">10%</text>
-<line x1="70" y1="190" x2="720" y2="190" stroke="#e3ecef"/><text x="62" y="194" text-anchor="end">20%</text>
-<line x1="70" y1="115" x2="720" y2="115" stroke="#e3ecef"/><text x="62" y="119" text-anchor="end">30%</text>
+<line x1="70" y1="265" x2="720" y2="265" stroke="#4e9b27"/><text x="62" y="269" text-anchor="end">10%</text>
+<line x1="70" y1="190" x2="720" y2="190" stroke="#4e9b27"/><text x="62" y="194" text-anchor="end">20%</text>
+<line x1="70" y1="115" x2="720" y2="115" stroke="#4e9b27"/><text x="62" y="119" text-anchor="end">30%</text>
 <text x="62" y="344" text-anchor="end">0%</text>
 </g>
 <!-- x labels -->
@@ -216,8 +216,8 @@
 <!-- China line (crimson): 22,33,17,9,4.5,4.6,18 -->
 <polyline points="70,175 196,92 300,212 408,272 512,306 616,305 720,205" fill="none" stroke="#c0392b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"><animate attributeName="stroke-dashoffset" from="100" to="0" dur="1.4s" begin="0.2s" fill="freeze"/></polyline>
 <!-- dots -->
-<g fill="#c8871b"><circle cx="70" cy="160" r="4.5"/><circle cx="512" cy="308" r="5.5" stroke="#fff" stroke-width="1.5"/><circle cx="720" cy="287" r="4.5"/></g>
-<g fill="#c0392b"><circle cx="196" cy="92" r="5.5" stroke="#fff" stroke-width="1.5"/><circle cx="512" cy="306" r="4.5"/><circle cx="720" cy="205" r="4.5"/></g>
+<g fill="#c8871b"><circle cx="70" cy="160" r="4.5"/><circle cx="512" cy="308" r="5.5" stroke="#8d6f35" stroke-width="1.5"/><circle cx="720" cy="287" r="4.5"/></g>
+<g fill="#c0392b"><circle cx="196" cy="92" r="5.5" stroke="#8d6f35" stroke-width="1.5"/><circle cx="512" cy="306" r="4.5"/><circle cx="720" cy="205" r="4.5"/></g>
 <!-- anchor callouts -->
 <g font-family="sans-serif" font-weight="700">
 <text x="88" y="152" font-size="12" fill="#8a5a0e">India ≈24% (1700)</text>
@@ -243,23 +243,23 @@
 <svg viewBox="0 0 760 440" role="img" aria-label="Hub and spoke diagram of six drivers of economic power around a central node">
 <rect x="0" y="0" width="760" height="440" rx="10" fill="#ffffff"/>
 <!-- spokes -->
-<g stroke="#c9d6da" stroke-width="2">
+<g stroke="#4e9b27" stroke-width="2">
 <line x1="380" y1="220" x2="175" y2="110"/><line x1="380" y1="220" x2="585" y2="110"/>
 <line x1="380" y1="220" x2="130" y2="300"/><line x1="380" y1="220" x2="630" y2="300"/>
 <line x1="380" y1="220" x2="300" y2="390"/><line x1="380" y1="220" x2="460" y2="390"/>
 </g>
 <!-- centre -->
-<circle cx="380" cy="220" r="62" fill="#0e4d55" stroke="#d8ad43" stroke-width="3"/>
-<text x="380" y="214" text-anchor="middle" font-size="17" font-weight="800" fill="#fff0bd" font-family="sans-serif">Economic</text>
-<text x="380" y="236" text-anchor="middle" font-size="17" font-weight="800" fill="#fff0bd" font-family="sans-serif">power</text>
+<circle cx="380" cy="220" r="62" fill="#f9f5e7" stroke="#d8ad43" stroke-width="3"/>
+<text x="380" y="214" text-anchor="middle" font-size="17" font-weight="800" fill="#997600" font-family="sans-serif">Economic</text>
+<text x="380" y="236" text-anchor="middle" font-size="17" font-weight="800" fill="#997600" font-family="sans-serif">power</text>
 <!-- six driver bubbles -->
 <g font-family="sans-serif" text-anchor="middle">
-<g transform="translate(175,110)"><circle r="52" fill="#2a9d8f"/><text y="-6" font-size="13" font-weight="700" fill="#fff">Productivity</text><text y="12" font-size="12" fill="#eafaf7">&amp; technology</text></g>
-<g transform="translate(585,110)"><circle r="52" fill="#e76f51"/><text y="-6" font-size="13" font-weight="700" fill="#fff">Institutions</text><text y="12" font-size="12" fill="#ffeee9">&amp; rule of law</text></g>
-<g transform="translate(130,300)"><circle r="50" fill="#c8871b"/><text y="-6" font-size="13" font-weight="700" fill="#fff">Energy &amp;</text><text y="12" font-size="12" fill="#fff4df">resources</text></g>
-<g transform="translate(630,300)"><circle r="50" fill="#6a4c93"/><text y="-6" font-size="13" font-weight="700" fill="#fff">Trade &amp;</text><text y="12" font-size="12" fill="#efe8f7">markets</text></g>
-<g transform="translate(300,392)"><circle r="48" fill="#2a7fb0"/><text y="-6" font-size="13" font-weight="700" fill="#fff">Human</text><text y="12" font-size="12" fill="#e4f1f9">capital</text></g>
-<g transform="translate(460,392)"><circle r="48" fill="#4a8c3f"/><text y="-6" font-size="12" font-weight="700" fill="#fff">Capital &amp;</text><text y="12" font-size="12" fill="#e9f5e6">infrastructure</text></g>
+<g transform="translate(175,110)"><circle r="52" fill="#f5edd5"/><text y="-6" font-size="13" font-weight="700" fill="#29251e">Productivity</text><text y="12" font-size="12" fill="#322d24">&amp; technology</text></g>
+<g transform="translate(585,110)"><circle r="52" fill="#e76f51"/><text y="-6" font-size="13" font-weight="700" fill="#29251e">Institutions</text><text y="12" font-size="12" fill="#ffeee9">&amp; rule of law</text></g>
+<g transform="translate(130,300)"><circle r="50" fill="#c8871b"/><text y="-6" font-size="13" font-weight="700" fill="#29251e">Energy &amp;</text><text y="12" font-size="12" fill="#996400">resources</text></g>
+<g transform="translate(630,300)"><circle r="50" fill="#6a4c93"/><text y="-6" font-size="13" font-weight="700" fill="#29251e">Trade &amp;</text><text y="12" font-size="12" fill="#efe8f7">markets</text></g>
+<g transform="translate(300,392)"><circle r="48" fill="#2a7fb0"/><text y="-6" font-size="13" font-weight="700" fill="#29251e">Human</text><text y="12" font-size="12" fill="#342f26">capital</text></g>
+<g transform="translate(460,392)"><circle r="48" fill="#4a8c3f"/><text y="-6" font-size="12" font-weight="700" fill="#29251e">Capital &amp;</text><text y="12" font-size="12" fill="#352f26">infrastructure</text></g>
 </g>
 </svg>
 <div class="dc-cap">No single factor explains why some economies grew faster than others. Historians and economists weigh these interacting drivers—together with geography, demography, empire and luck. Education and health (human capital) and inclusive institutions appear repeatedly in long-run growth research.</div>
@@ -270,8 +270,8 @@
 <div class="eyebrow">01 · Historical timeline</div><h2 id="timeline-title">How economic power changed</h2>
 <p class="muted">Choose a period to explore its economic structure. Historical labels are period-aware; modern country names are used only as geographic references.</p>
 <div class="era-ribbon" id="era-ribbon" role="group" aria-label="Era ribbon">
-<span style="background:#79c3bb" data-period="0" class="on">1100–1499</span>
-<span style="background:#6fb4d6" data-period="1">1500–1699</span>
+<span style="background:#66cc33" data-period="0" class="on">1100–1499</span>
+<span style="background:#66cc33" data-period="1">1500–1699</span>
 <span style="background:#e0a94c" data-period="2">1700–1857</span>
 <span style="background:#e0825a" data-period="3">1858–1947</span>
 <span style="background:#a98cc9" data-period="4">1947–1990</span>

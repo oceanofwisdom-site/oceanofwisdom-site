@@ -25,7 +25,7 @@
       '<label class="pe-field">Time of birth<input type="time" id="m' + i + '-time" value="12:00"></label>' +
       '<label class="pe-check" style="margin:0"><input type="checkbox" id="m' + i + '-unknown"><span>The birth time is not known</span></label>' +
       '<div class="pe-field pe-place">Place of birth<input type="text" id="m' + i + '-place" autocomplete="off" placeholder="Start typing a town" role="combobox" aria-expanded="false" aria-controls="m' + i + '-results"><ul class="pe-results notranslate" translate="no" id="m' + i + '-results" role="listbox" hidden></ul><p class="pe-placeinfo notranslate" translate="no" id="m' + i + '-info"></p></div>' +
-      '<fieldset class="pe-fieldset"><legend>Gender <small style="font-weight:400;color:#a9c3cf">· the classical tables count some factors one way; for other pairs both ways are averaged</small></legend><div class="pe-pills n3">' +
+      '<fieldset class="pe-fieldset"><legend>Gender <small style="font-weight:400;color:#5a5141">· the classical tables count some factors one way; for other pairs both ways are averaged</small></legend><div class="pe-pills n3">' +
       ['female', 'male', 'other'].map(function (g) { return '<label class="pe-pill"><input type="radio" name="m' + i + '-gender" value="' + g + '"' + (g === 'other' ? ' checked' : '') + '>' + { female: 'Female', male: 'Male', other: 'Another identity, or not said' }[g] + '</label>'; }).join('') + '</div></fieldset>';
     var inp = $('m' + i + '-place'), ul = $('m' + i + '-results');
     inp.addEventListener('input', function () {
