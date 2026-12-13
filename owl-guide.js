@@ -543,6 +543,17 @@
   var voices = [];
   function loadVoices() { if (synth) voices = synth.getVoices() || []; }
   loadVoices();
+  var keep = []; /* Chrome can drop an utterance that nothing refers to, so keep the live ones */
+  (function () {
+    if (!synth || !window.SpeechSynthesisUtterance) return;
+    var evs = ["pointerup", "touchend", "click", "keydown"], done = false;
+    function unlock() {
+      if (done) return; done = true;
+      evs.forEach(function (ev) { document.removeEventListener(ev, unlock, true); });
+      try { var u = new SpeechSynthesisUtterance(" "); u.volume = 0; synth.speak(u); } catch (e) {}
+    }
+    evs.forEach(function (ev) { document.addEventListener(ev, unlock, true); });
+  })();
   if (synth && synth.addEventListener) synth.addEventListener("voiceschanged", loadVoices);
   else if (synth && "onvoiceschanged" in synth) synth.onvoiceschanged = loadVoices;
 
@@ -603,15 +614,21 @@
           if (why === "not-allowed") note.textContent = L[lang].tap;
           else if (why === "language-unavailable" || why === "voice-unavailable") note.textContent = L[lang].noVoice.replace("{v}", L[lang].n);
         };
-        if (i === parts.length - 1) u.onend = function () { beak(false); };
+        if (i === parts.length - 1) u.onend = function () { beak(false); keep = []; };
+        keep.push(u);
         synth.speak(u);
       });
       beak(true, est + 1500);
+      /* Android sometimes stays silent with a chosen voice: try once more with the phone's own default voice */
+      setTimeout(function () {
+        if (id !== speakId || started || synth.speaking || !v) return;
+        v = null; try { synth.cancel(); } catch (e) {} setTimeout(go, 250);
+      }, 1500);
       setTimeout(function () {
         if (id === speakId && !started && !synth.speaking) note.textContent = L[lang].noSound;
-      }, 3000);
+      }, 4500);
     }
-    if (synth.speaking || synth.pending) { synth.cancel(); setTimeout(go, 80); } else go();
+    if (synth.speaking || synth.pending) { synth.cancel(); setTimeout(go, 250); } else go();
   }
   /* Speak a passage once the site's page translator has put it into the visitor's language; if it hasn't within 3 s, say the fallback */
   function speakTranslated(el, orig, prefix, fallback) {
