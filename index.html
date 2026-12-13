@@ -44,13 +44,13 @@
 @keyframes syBreath{0%,100%{opacity:.55;transform:scale(.96)}50%{opacity:1;transform:scale(1.03)}}
 @keyframes syBindu{0%,100%{r:2.5;filter:drop-shadow(0 0 3px rgba(226,178,54,0.45))}50%{r:4;filter:drop-shadow(0 0 9px rgba(226,178,54,0.45))}}
 @keyframes syTwinkle{0%,100%{opacity:0;transform:scale(.4)}45%{opacity:1;transform:scale(1.15)}60%{opacity:.85;transform:scale(1)}}
-.ow-ring{position:absolute;left:50%;top:50%;width:0;height:0;list-style:none;margin:0;padding:0;animation:owSpin 120s linear infinite}
-.ow-ring li{position:absolute;left:0;top:0;width:var(--node);height:var(--node);margin:calc(var(--node)/-2) 0 0 calc(var(--node)/-2);transform:rotate(var(--a)) translateY(-41cqw) rotate(calc(-1 * var(--a)))}
-.ow-node{position:relative;display:block;width:100%;height:100%;border-radius:50%;text-decoration:none;color:var(--ink);background:none;border:0;box-shadow:0 6px 16px rgba(83,67,45,0.28),0 0 0 2px rgba(216,165,28,0.35);animation:owSpin 120s linear infinite reverse;transition:box-shadow .2s,transform .2s}
+.ow-ring{position:absolute;left:50%;top:50%;width:0;height:0;list-style:none;margin:0;padding:0;animation:owSpin 80s linear infinite}
+.ow-ring li{position:absolute;left:0;top:0;width:var(--node);height:var(--node);margin:calc(var(--node)/-2) 0 0 calc(var(--node)/-2);transform:rotate(var(--a)) translateY(calc(-1 * min(41cqw, 50cqw - var(--node) / 2 - 4px))) rotate(calc(-1 * var(--a)))}
+.ow-node{position:relative;display:block;width:100%;height:100%;border-radius:50%;text-decoration:none;color:var(--ink);background:none;border:0;box-shadow:0 6px 16px rgba(83,67,45,0.28),0 0 0 2px rgba(216,165,28,0.35);animation:owSpin 80s linear infinite reverse;transition:box-shadow .2s,transform .2s}
 .ow-node .ow-med{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover}
 .ow-node .ow-lb{position:absolute;left:50%;bottom:calc(var(--node)*-.1);transform:translateX(-50%);white-space:nowrap;padding:2px 9px;border-radius:999px;background:#fffdf6;border:1px solid rgba(216,165,28,0.6);box-shadow:0 2px 6px rgba(83,67,45,0.18);font:700 calc(var(--node)*.12)/1.2 'Noto Sans',sans-serif;color:var(--gold)}
 .ow-node:hover,.ow-node:focus-visible,.ow-node[aria-current="true"]{box-shadow:0 8px 22px rgba(83,67,45,0.32),0 0 0 3px var(--teal);outline:none}
-.ow-orbit:hover .ow-ring,.ow-orbit:hover .ow-node,.ow-orbit:focus-within .ow-ring,.ow-orbit:focus-within .ow-node{animation-play-state:paused}
+@media(hover:hover) and (pointer:fine){.ow-orbit:hover .ow-ring,.ow-orbit:hover .ow-node{animation-play-state:paused}}.ow-orbit:has(:focus-visible) .ow-ring,.ow-orbit:has(:focus-visible) .ow-node,.ow-orbit.is-paused .ow-ring,.ow-orbit.is-paused .ow-node{animation-play-state:paused}
 @keyframes owSpin{to{transform:rotate(360deg)}}
 .ow-panels{min-width:0}
 .ow-panel{background:var(--navy2);border:1px solid rgba(216,165,28,0.3);border-radius:18px;padding:clamp(20px,3vw,30px)}
@@ -120,7 +120,7 @@
 .ow-skynow-note a{color:#876712;font-weight:600}
 @media(max-width:980px){.ow-orbit-row{grid-template-columns:1fr}.ow-panels{max-width:720px;margin:0 auto;width:100%}}
 @media(max-width:860px){.hk-today-row{grid-template-columns:1fr}.ow-tri{grid-template-columns:1fr}.ow-culture{grid-column:auto;width:100%}.ow-tri-line{display:none}}
-@media(max-width:620px){.ow-orbit{--node:74px}}
+@media(max-width:620px){.ow-orbit{--node:74px}.ow-orbit .sy{left:21%;top:21%;width:58%;height:58%}}
 @media(max-width:440px){.ow-orbit{--node:62px}.ow-node .ow-lb{font-size:9.5px}.ow-qs,.ow-paths,.ow-culture .ow-paths{grid-template-columns:1fr}.ow-live{border-radius:18px}.hk-owl{text-align:center;justify-content:center}.hk-owl .hk-btn-ghost{width:100%}}
 @media(prefers-reduced-motion:reduce){.ow-ring,.ow-node,.sy-halo,.sy-bindu,.sy-star{animation:none}.sy-star{opacity:.8}}
 /* small touches of sky blue and yellow in the white-and-gold theme */
@@ -180,7 +180,7 @@
           <li style="--a:315deg;"><a class="ow-node" href="/world-music-scales.html" data-engine="music" aria-controls="eng-music"><img class="ow-med" src="/assets/engines/music.webp" width="220" height="220" alt="" decoding="async"><span class="ow-lb">Music</span></a></li>
         </ul>
       </div>
-      <p class="ow-hint">Tap an engine to see what it holds. Hover or tap to pause the circle. Or see <a href="/tools.html">all the tools in one place</a>.</p>
+      <p class="ow-hint">Tap an engine to see what it holds. The circle rests for a moment, then turns again. Or see <a href="/tools.html">all the tools in one place</a>.</p>
     </div>
     <div class="ow-panels" id="ow-panels">
       <article class="ow-panel" id="eng-astrology" aria-labelledby="eng-astrology-t"><p class="ow-k">Engine 1 of 8</p><h2 id="eng-astrology-t"><span aria-hidden="true">🪐</span> Astrology Engine</h2><p>Your birth chart and what the classical books of Parashari, KP, Jaimini and Nadi astrology say about it, in plain words, with every line traced to its book and verse. Calculated on your own device; nothing about you is stored or sent.</p><a class="hk-btn" href="/prophecy/">Begin your reading</a><p class="ow-tools-h">Tools and companions</p><ul class="ow-tools"><li><a href="/prophecy/match.html">Match two charts</a></li><li><a href="/calendar/">Surya Siddhanta Calendar</a></li><li><a href="/sacred-calendar.html">Sacred Calendar</a></li><li><a href="/sacred-calendar.html#sky-ahead">The Sky Ahead</a></li><li><a href="/ancient-cosmology.html">Ancient Cosmology</a></li><li><a href="/tools/aryabhatas-kuttaka.html">Aryabhata&#x27;s Kuttaka</a></li><li><a href="/tools/babylonian-base-60.html">Babylonian Base-60</a></li><li><a href="/tools/julian-gregorian-calendar.html">Julian–Gregorian</a></li><li><a href="/tools/maya-long-count.html">Maya Long Count</a></li></ul></article>
@@ -252,7 +252,7 @@
   <section class="hk-today-row" aria-label="Today">
     <button class="home-fact" id="home-fact" type="button">
       <span class="hf-badge">Did you know?</span>
-      <span class="hf-text" id="hf-text">…</span>
+      <span class="hf-text" id="hf-text">Aryabhata proposed that the Earth spins on its own axis in 499 CE — over a thousand years before the idea was widely accepted in Europe.</span>
       <span class="hf-more">tap for another ↻</span>
     </button>
     <div class="home-today" id="home-today" aria-live="polite">
@@ -290,7 +290,9 @@
   }
   nodes.forEach(function(n){
     n.setAttribute('role','button');
-    n.addEventListener('click',function(e){ e.preventDefault(); show(n.getAttribute('data-engine'), true); });
+    n.addEventListener('click',function(e){ e.preventDefault(); show(n.getAttribute('data-engine'), true);
+      if(!window.matchMedia('(hover:hover) and (pointer:fine)').matches){ var o=n.closest('.ow-orbit'); if(o){ o.classList.add('is-paused'); clearTimeout(o._t); o._t=setTimeout(function(){o.classList.remove('is-paused');},4000); } if(e.detail) n.blur(); }
+    });
   });
   var start=(location.hash||'').replace('#eng-','');
   show(nodes.some(function(n){return n.getAttribute('data-engine')===start;}) ? start : 'astrology', false);

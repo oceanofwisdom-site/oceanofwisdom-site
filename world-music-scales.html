@@ -216,10 +216,10 @@
 
 <section class="hero">
 <div>
-<div class="eyebrow">Engine 7 · Music · Sound · Mathematics</div>
+<div class="eyebrow">Engine 8 · Music · Sound · Mathematics</div>
 <h1>World Music Lab: Sa Re Ga Ma Across Civilisations</h1>
 <p class="muted">India sings <strong>Sa Re Ga Ma Pa Dha Ni</strong>. China built its music on <strong>gōng shāng jué zhǐ yǔ</strong>. Arab musicians climb from <strong>Rast</strong> to <strong>Dukah</strong> and <strong>Sikah</strong>; Europe sings <strong>Do Re Mi</strong>; Greek lyre players named their strings <em>hypatē</em> to <em>nētē</em>; and Tamil poets called the notes <strong>kural, tuttam, kaikkilai…</strong> Play a live harmonium tuned to ten traditions, hear the microtones a piano cannot play, and discover the one interval almost every culture shares.</p>
-<p class="source"><strong style="color:#3a7b19">All sounds are generated live in your browser — no recordings.</strong> Tap any diagram to enlarge it.</p>
+<p class="source"><strong style="color:#3a7b19">The harmonium and scales are generated live in your browser; the world music clips are real, openly licensed recordings, credited under each one.</strong> Tap any diagram to enlarge it.</p>
 </div>
 <div class="hero-art" role="img" aria-label="Original illustration: a harmonium keyboard with note names from different traditions floating above it">
 <svg viewBox="0 0 380 220" aria-hidden="true">
@@ -554,7 +554,16 @@ function audio(){
   const len=Math.floor(ctx.sampleRate*1.8),ir=ctx.createBuffer(2,len,ctx.sampleRate);
   for(let ch=0;ch<2;ch++){const d=ir.getChannelData(ch);for(let i=0;i<len;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/len,3);}
   const conv=ctx.createConvolver();conv.buffer=ir;revIn=ctx.createGain();revIn.gain.value=0.16;revIn.connect(conv);conv.connect(comp);}
- if(ctx.state==='suspended')ctx.resume();return ctx;}
+ if(ctx.state!=='running'){try{const r=ctx.resume();if(r&&r.catch)r.catch(()=>{});}catch(_){}}return ctx;}
+/* Phones only allow sound after a finished tap (finger lifted), not on first touch. Switch the sound on at the first
+   finished tap anywhere on the page, with a silent blip, so the very next key press is heard. */
+(function(){try{if(navigator.audioSession)navigator.audioSession.type='playback';}catch(_){} /* iPhone: play even with the silent switch on */
+ const evs=['pointerup','touchend','click','keydown'];
+ function unlock(){const c=audio();if(!c)return;try{const b=c.createBuffer(1,1,22050),src=c.createBufferSource();src.buffer=b;src.connect(c.destination);src.start(0);}catch(_){}
+  if(c.state==='running')evs.forEach(ev=>document.removeEventListener(ev,unlock,true));}
+ evs.forEach(ev=>document.addEventListener(ev,unlock,true));
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden&&ctx&&ctx.state!=='running'){try{ctx.resume().catch(()=>{});}catch(_){}}});
+})();
 volEl.addEventListener('input',()=>{if(master)master.gain.value=Number(volEl.value)*0.9;});
 dvolEl.addEventListener('input',()=>{if(droneBus)droneBus.gain.value=Number(dvolEl.value)*0.8;});
 function out(node,dest){node.connect(dest||master);if(!dest||!dest._bus)node.connect(revIn);}
@@ -683,8 +692,8 @@ const held=new Map();
 function showNow(el){const c=Number(el.dataset.c),o=Number(el.dataset.o),f=freqFor(c,o);const note=gamut().find(n=>n.c===c)||{n:'',s:''};const lab=labelFor(note);const inn=inMode(c);
  const shown=tune(c),diff=shown-Math.round(shown/100)*100;
  nowEl.innerHTML='<div class="big">'+esc(lab.s&&/[^\x00-\x7F]/.test(lab.s)?lab.s:lab.n)+'</div><div class="det"><b>'+esc(lab.n)+(lab.s?' · '+esc(lab.s):'')+'</b> — '+esc(T[ti].name)+(inn?'':' <span style="color:#f1b48a">(outside this scale)</span>')+'<br>'+shown+' cents above Sa'+(tuning==='tet'?' (piano tuning)':(diff?' · '+(diff>0?'+':'')+diff+' cents from the nearest piano key':' · matches a piano key'))+'<br>'+f.toFixed(1)+' Hz · nearest piano note '+westName(f)+'</div>';}
-function press(el,id){if(held.has(id))return;const c=Number(el.dataset.c),o=Number(el.dataset.o);const v=playNote(freqFor(c,o),voiceSel.value);held.set(id,{v,el});el.classList.add('on');showNow(el);}
-function release(id){const h=held.get(id);if(!h)return;held.delete(id);h.v.stop();h.el.classList.remove('on');}
+function press(el,id){if(held.has(id))return;const c=Number(el.dataset.c),o=Number(el.dataset.o);const cold=!ctx||ctx.state!=='running';const v=playNote(freqFor(c,o),voiceSel.value);held.set(id,{v,el,cold});el.classList.add('on');showNow(el);}
+function release(id){const h=held.get(id);if(!h)return;held.delete(id);h.el.classList.remove('on');if(h.cold)setTimeout(()=>h.v.stop(),450);else h.v.stop();}
 kb.addEventListener('pointerdown',e=>{const el=e.target.closest('.k');if(!el)return;e.preventDefault();try{el.setPointerCapture(e.pointerId);}catch(_){}press(el,'p'+e.pointerId);});
 ['pointerup','pointercancel','lostpointercapture'].forEach(ev=>kb.addEventListener(ev,e=>release('p'+e.pointerId)));
 kb.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.closest('.k')&&!e.repeat){e.preventDefault();press(e.target.closest('.k'),'kbd-focus');}});
@@ -842,10 +851,10 @@ function tUI(on){if(!tCur)return;const b=tCur.btn;b.setAttribute('aria-pressed',
 function tReset(){if(tCur){tUI(false);tCur.bar.style.width='0%';}tCur=null;cancelAnimationFrame(tRaf);}
 function tStop(){tAudio.pause();if(tGen){tGen.stop();tGen=null;}tReset();}
 function tPlay(btn){
- if(tCur&&tCur.btn===btn){if(tGen){tStop();return;}if(!tAudio.paused){tAudio.pause();tUI(false);}else{tAudio.play().catch(()=>{});tUI(true);}return;}
+ if(tCur&&tCur.btn===btn){if(tGen){tStop();return;}if(!tAudio.paused){tAudio.pause();tUI(false);}else{tAudio.play().then(()=>tUI(true)).catch(()=>tUI(false));}return;}
  stopAll();const tr=TUNES[btn.dataset.c].tracks[btn.dataset.t];const li=btn.closest('li');
  tCur={btn,bar:li.querySelector('.tbar i'),cred:li.querySelector('.cred'),tr};tUI(true);
- if(tr.kind==='real'){tAudio.src=AUD+tr.file;tAudio.play().catch(err=>{if(err&&err.name==='NotAllowedError')return;});}
+ if(tr.kind==='real'){tAudio.src=AUD+tr.file;tAudio.play().catch(err=>{if(!tCur||tAudio.getAttribute('src')!==AUD+tr.file)return;const cr=tCur.cred;tReset();if(cr){cr.classList.add('err');cr.textContent=(err&&err.name==='NotAllowedError')?'Your browser held back the sound. Please tap ▶ once more.':'Sorry, this recording could not be played. Please check your connection and try again.';}});}
  else{const g=playMelody(MELS[tr.mel],tr.voice);if(!g){tReset();return;}tGen=g;const me=tCur;
   const tick=()=>{if(tCur!==me)return;const p=(ctx.currentTime-g.start)/g.total;me.bar.style.width=Math.min(100,Math.max(0,p*100))+'%';if(p>=1){tGen=null;tReset();return;}tRaf=requestAnimationFrame(tick);};tRaf=requestAnimationFrame(tick);}}
 tAudio.addEventListener('timeupdate',()=>{if(tCur&&!tGen&&tAudio.duration)tCur.bar.style.width=(tAudio.currentTime/tAudio.duration*100)+'%';});

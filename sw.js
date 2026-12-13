@@ -9,7 +9,7 @@
      the site's own files are kept; never anything a visitor types, and never photos (blob: and data:
      addresses are not handled here at all).
    Bump CACHE_VERSION to invalidate old caches on deploy. */
-const CACHE_VERSION = 'oow-v11';
+const CACHE_VERSION = 'oow-v12';
 const CORE_CACHE = CACHE_VERSION + '-core';
 const RUNTIME_CACHE = CACHE_VERSION + '-runtime';
 const ENGINE_CACHE = CACHE_VERSION + '-engine';
@@ -146,6 +146,10 @@ self.addEventListener('fetch', (event) => {
 
   const url = new URL(request.url);
   if (url.protocol !== 'https:' && url.protocol !== 'http:') return;   // never blob:, data: or anything else
+  // Sound and video go straight to the network: phones load them in parts (Range requests), which a cache
+  // cannot answer correctly, so clips would stay silent.
+  if (request.headers.has('range') || request.destination === 'audio' || request.destination === 'video' ||
+      /\.(mp3|ogg|oga|wav|m4a|aac|opus|flac|mp4|webm)$/i.test(url.pathname)) return;
   const sameOrigin = url.origin === self.location.origin;
   // Allow caching Google Fonts (used by the stylesheet); skip everything else cross-origin.
   const cacheableCrossOrigin =
