@@ -516,17 +516,24 @@
     $('pe-life-scale').innerHTML = '<span>Birth ' + yr(birth) + '</span><span>Age 25</span><span>Age 50</span><span>Age 75</span><span>Age 100</span>';
     $('pe-d-sub').textContent = 'First period: ' + N.planets[ch.dasha.firstLord][L] + ', ' + ch.dasha.balanceYears.toFixed(1) + ' years remaining at birth';
     var cur = C.currentPeriod(ch.dasha, now) || { maha: ch.dasha.periods[0], antar: null };
-    $('pe-d-now').textContent = (C.currentPeriod(ch.dasha, now) ? 'Now running: ' : 'First period: ') + N.planets[cur.maha.lord][L] + ' mahadasha, ' + yr(cur.maha.start) + '–' + yr(cur.maha.end) + ', and its sub-periods';
+    $('pe-d-now').textContent = (C.currentPeriod(ch.dasha, now) ? 'Now running: ' : 'First period: ') + N.planets[cur.maha.lord][L] + ' mahadasha, ' + yr(cur.maha.start) + '–' + yr(cur.maha.end) + ' (' + ageSpan(cur.maha.start, cur.maha.end) + '), and its sub-periods';
     var g = $('pe-antar'); g.innerHTML = '';
     cur.maha.antar.forEach(function (a) {
       var d = document.createElement('div'); if (cur.antar && a.lord === cur.antar.lord) d.className = 'now';
       d.innerHTML = '<span class="pe-ico"><span class="pl pl-' + a.lord.toLowerCase() + '" aria-hidden="true"></span></span><span><b></b><small></small></span>';
       d.querySelector('b').textContent = N.planets[cur.maha.lord][L] + ' · ' + N.planets[a.lord][L];
-      d.querySelector('small').textContent = mon(a.start) + ' – ' + mon(a.end);
+      d.querySelector('small').textContent = mon(a.start) + ' – ' + mon(a.end) + withAge(a.start, a.end);
       g.appendChild(d);
     });
   }
   function yr(ms) { return new Date(ms).getUTCFullYear(); }
+  // The ages a period covers, as a range ("age 43–50"), wherever a period is shown (owner, 2026-12-13)
+  function ageSpan(a, b) {
+    var birth = state.chart && state.chart.utcMs; if (!birth) return '';
+    var Y = 365.25 * 864e5, x = Math.max(0, Math.floor((a - birth) / Y)), y = Math.max(x, Math.floor((b - birth) / Y));
+    return 'age ' + x + (y > x ? '–' + y : '');
+  }
+  function withAge(a, b) { var r = ageSpan(a, b); return r ? ' · ' + r : ''; }
   function mon(ms) { return new Date(ms).toLocaleDateString('en-GB', { month: 'short', year: 'numeric', timeZone: 'UTC' }); }
 
   /* ---------- The reading ---------- */
@@ -717,7 +724,7 @@
     var t0 = rd.periods.length ? rd.periods[0].start : 0, t1 = rd.periods.length ? rd.periods[rd.periods.length - 1].end : 1;
     rd.periods.forEach(function (p, i) {
       var a = h('a', p.verdict + (p.now ? ' now' : '')); a.href = '#per-' + i; a.style.flex = '0 0 ' + ((p.end - p.start) / (t1 - t0) * 100).toFixed(3) + '%';
-      a.title = p.maha + '–' + p.antar + ': ' + monthYear(p.start) + ' – ' + monthYear(p.end) + ' · ' + VERDICT[p.verdict];
+      a.title = p.maha + '–' + p.antar + ': ' + monthYear(p.start) + ' – ' + monthYear(p.end) + withAge(p.start, p.end) + ' · ' + VERDICT[p.verdict];
       a.textContent = (p.end - p.start) / (t1 - t0) > 0.09 ? p.antar : p.antar.slice(0, 2); tl.appendChild(a);
     });
 
@@ -736,7 +743,7 @@
       if (p.notes.length) body.push('The verse adds: ' + p.notes.join('; ') + '.');
       body.push(traditions(p));
       if (p.remedies.length && side === 'low') body.push('Remedies the text gives for this period: ' + p.remedies.join('; ') + '.');
-      var c = item(p.verdict, p.maha + ' – ' + p.antar + (p.now ? ' (running now)' : ''), monthYear(p.start) + ' – ' + monthYear(p.end) + ' · ' + VERDICT[p.verdict], body);
+      var c = item(p.verdict, p.maha + ' – ' + p.antar + (p.now ? ' (running now)' : ''), monthYear(p.start) + ' – ' + monthYear(p.end) + withAge(p.start, p.end) + ' · ' + VERDICT[p.verdict], body);
       c.id = side === 'low' || !document.getElementById('per-' + i) ? 'per-' + i : '';
       var lines = p.why.map(function (w) { return (w.dir === '+' ? 'Favourable: ' : 'Unfavourable: ') + p.antar + ' is ' + w.text + (w.src ? ' (' + w.src + ')' : '') + '.'; });
       if (p.unknown && !rd.lagnaKnown) lines.push(p.unknown + ' condition' + (p.unknown === 1 ? '' : 's') + ' could not be checked without a fixed Lagna.');
@@ -753,7 +760,7 @@
         if (m.gentle) body.push(m.gentle);
         if (m.health) body.push(h('p', m.health.kind === 'care' ? 'care' : 'health', m.health.kind === 'care' ? m.health.text : (m.health.kind === 'themes' ? 'Body areas the text links to this period: ' : 'The text names: ') + m.health.list.join(', ') + '. ' + m.health.text));
         body.push(m.strength); body.push(m.timing);
-        var c = item(m.verdict === 'good' ? 'good' : m.verdict === 'bad' ? 'bad' : m.verdict === 'mixed' ? 'mixed' : 'neutral', m.lord + ' mahadasha' + (m.now ? ' (running now)' : ''), monthYear(m.start) + ' – ' + monthYear(m.end), body);
+        var c = item(m.verdict === 'good' ? 'good' : m.verdict === 'bad' ? 'bad' : m.verdict === 'mixed' ? 'mixed' : 'neutral', m.lord + ' mahadasha' + (m.now ? ' (running now)' : ''), monthYear(m.start) + ' – ' + monthYear(m.end) + withAge(m.start, m.end), body);
         c.appendChild(why([m.general], m.source, m.link)); mb.appendChild(c);
       });
     }
@@ -773,7 +780,7 @@
       var segs = tr.filter(function (t) { return t.planet === pl; }), ul = h('ul', 'pe-transit');
       segs.forEach(function (t) {
         var li = h('li', t.good ? 'good' : t.blocked.length ? 'mixed' : 'neutral');
-        li.appendChild(h('b', null, monthYear(t.start) + ' – ' + monthYear(t.end)));
+        li.appendChild(h('b', null, monthYear(t.start) + ' – ' + monthYear(t.end) + withAge(t.start, t.end)));
         li.appendChild(h('span', null, C.SIGNS[t.sign] + ', ' + t.house + (t.house === 1 ? 'st' : t.house === 2 ? 'nd' : t.house === 3 ? 'rd' : 'th') + ' from your Moon: ' +
           transitWords(t, monthYear)));
         ul.appendChild(li);
@@ -807,7 +814,7 @@
     if (v.level === 'reserved') {
       w.appendChild(h('p', 'pe-rd-note', 'At the Reserved level, health appears only as periods to take good care of yourself.'));
       var g = h('div', 'pe-rd-grid two');
-      rd.wellness.care.forEach(function (c) { g.appendChild(item('mixed', c.maha + ' – ' + c.antar, monthYear(c.start) + ' – ' + monthYear(c.end), ['Take good care of your health in this period.'])); });
+      rd.wellness.care.forEach(function (c) { g.appendChild(item('mixed', c.maha + ' – ' + c.antar, monthYear(c.start) + ' – ' + monthYear(c.end) + withAge(c.start, c.end), ['Take good care of your health in this period.'])); });
       if (!g.children.length) g.appendChild(empty('No period in the next ten years carries a health caution in the verses.'));
       w.appendChild(g);
     } else {
@@ -951,7 +958,7 @@
     }
     if (has(/dasha|period|now running|current/)) {
       var now = rd.periods.filter(function (p) { return p.now; })[0];
-      return now ? { text: 'You are now in the ' + now.maha + ' mahadasha, ' + now.antar + ' sub-period, until ' + monthYear(now.end) + '. The BPHS verses judge it ' + VERDICT[now.verdict].toLowerCase() + '.', links: link('The next ten years', '#rd-time') } : null;
+      return now ? { text: 'You are now in the ' + now.maha + ' mahadasha, ' + now.antar + ' sub-period, until ' + monthYear(now.end) + ' (' + ageSpan(Date.now(), now.end) + '). The BPHS verses judge it ' + VERDICT[now.verdict].toLowerCase() + '.', links: link('The next ten years', '#rd-time') } : null;
     }
     if (has(/health|ill|disease|sick/)) return { text: state.input.level === 'reserved' ? 'At the Reserved level health appears only as periods to take good care of yourself; see Wellness in your reading. This is never medical advice.' : 'Wellness in your reading lists the body areas the texts link to your chart, each with two or more separate indications. It is not medical advice: for any health concern, see a doctor.', links: link('Wellness', '#rd-well') };
     if (has(/\b(my )?(lagna|ascendant|moon sign|rashi|birth star)\b/) && mine) {
@@ -1188,11 +1195,11 @@
     if (L.haveChildren) cc.appendChild(h('p', 'pe-rd-note', 'You said you have children, so the years the texts favour for children are not shown. The texts never decide a child\'s sex, and neither do we.'));
     else if (!L.children) cc.appendChild(h('p', null, 'Shown between the ages of 16 and 50.'));
     else { cc.appendChild(h('p', 'pe-rd-note', 'These are the years the texts favour for children, not a deadline or a promise. The texts never decide a child\'s sex, and neither do we.')); cc.appendChild(ruler(L.children, birth)); }
-    box.appendChild(cc); tiles.push(['Children', L.haveChildren ? 'you said you have children' : L.children && L.children.best.length ? 'next from age ' + Math.floor(L.children.best[0].ageFrom) : 'years favoured', 'lq-children']);
+    box.appendChild(cc); tiles.push(['Children', L.haveChildren ? 'you said you have children' : L.children && L.children.best.length ? 'next at age ' + years(L.children.best[0]) : 'years favoured', 'lq-children']);
     // Growth
     var cg = card('', 'Growth in work and income', 'Windows of rise'); cg.id = 'lq-growth';
     cg.appendChild(ruler(L.growth, birth));
-    box.appendChild(cg); tiles.push(['Growth', gb ? 'next window from age ' + Math.floor(gb.ageFrom) : 'windows of rise', 'lq-growth']);
+    box.appendChild(cg); tiles.push(['Growth', gb ? 'next window at age ' + years(gb) : 'windows of rise', 'lq-growth']);
     if (L.second) paintLife2(L.second, v, box, tiles, birth);
     // The turning point was the engine's own pick, with no text behind it; it is deleted (HOW, 2026-12-12).
     tiles.forEach(function (t) { var a = h('a'); a.href = '#' + t[2]; a.appendChild(h('b', null, t[0])); a.appendChild(h('small', null, t[1])); nav.appendChild(a); });
@@ -1244,7 +1251,7 @@
       if (!inp.value) { res.textContent = 'Please choose the month and year it began.'; return; }
       var b = window.OOWLove.beginning(T, Date.parse(inp.value + '-15T00:00:00Z'), v.level);
       var nxt = ahead.filter(function (p) { return p.kind === 'commitment' || p.kind === 'reunion'; })[0];
-      res.textContent = b.text + (nxt ? ' The next period of commitment: ' + monthYear(nxt.start) + ' – ' + monthYear(nxt.end) + '.' : '') + ' This reads your chart only; it says nothing about the other person.';
+      res.textContent = b.text + (nxt ? ' The next period of commitment: ' + monthYear(nxt.start) + ' – ' + monthYear(nxt.end) + ' (' + ageSpan(nxt.start, nxt.end) + ').' : '') + ' This reads your chart only; it says nothing about the other person.';
     });
     // A relationship that ended: asked gently, read only if the visitor answers yes
     c.appendChild(h('p', null, 'Has a relationship you cared about ended before?'));
@@ -1310,7 +1317,7 @@
     else c.appendChild(h('p', 'pe-rd-note', 'No period in the next ' + (a.timing.range[1] - a.timing.range[0]) + ' years in which any tradition\'s rule is met.'));
     return a.timing;
   }
-  function firstAge(t) { var b = t && t.best && t.best.length ? t.best[0] : null; return b ? '; first window at age ' + Math.floor(b.ageFrom) : ''; }
+  function firstAge(t) { var b = t && t.best && t.best.length ? t.best[0] : null; return b ? '; first window at age ' + years(b) : ''; }
   function paintLife2(S, v, box, tiles, birth) {
     var lv = v.level;
     try { paintLove(v, box, tiles, (Date.now() - birth) / (365.25 * 864e5)); } catch (e) { }
@@ -1324,7 +1331,7 @@
     ch.appendChild(why(['Promise: the 4th house and its lord (BPHS 15.3–4; Phaladeepika XVI.13–14), the 4th cusp sub-lord with KP\'s houses for owning a building (4, 11, 12: Reader III), argala on the 4th (Jaimini, BPHS 31) and Mars, the karaka of land (Nadi). Where: Phaladeepika XVI.3 and V.9, and KP\'s houses of distance (3, 9, 12). Timing uses the same four rules as marriage, with the 4th house, Mars and the Matrikaraka. ' + TESTED], 'BPHS 15; Phaladeepika V, XVI; KP Reader III; BPHS 31; Bhrigu Nandi Nadi', '/jyotish/houses.html'));
     box.appendChild(ch);
     var hb = H.timing && H.timing.best.length ? H.timing.best[0] : null;
-    tiles.push(['Own home', 'what each tradition says' + (hb ? '; first window at age ' + Math.floor(hb.ageFrom) : ''), 'lq-home']);
+    tiles.push(['Own home', 'what each tradition says' + (hb ? '; first window at age ' + years(hb) : ''), 'lq-home']);
 
     // Kind of work, and the fields that suit you
     var Wk = S.work, F = S.fields, cw = card('', 'Kind of work, and the fields that suit you', null); cw.id = 'lq-work'; cw.classList.add('wide');
@@ -1445,7 +1452,7 @@
     var now = Jm.periodAt(J, Date.now());
     if (now) {
       var jm = Jm.judgeSign(J, now.maha.sign), ja = now.antar ? Jm.judgeSign(J, now.antar.sign) : null;
-      var c = item(jm.verdict, 'Running chara period: ' + C.SIGNS[now.maha.sign], monthYear(now.maha.start) + ' – ' + monthYear(now.maha.end) + ' (' + now.maha.years + ' years)' + (now.antar ? ' · sub-period ' + C.SIGNS[now.antar.sign] + ' until ' + monthYear(now.antar.end) : ''),
+      var c = item(jm.verdict, 'Running chara period: ' + C.SIGNS[now.maha.sign], monthYear(now.maha.start) + ' – ' + monthYear(now.maha.end) + ' (' + now.maha.years + ' years' + withAge(now.maha.start, now.maha.end).replace(' · ', ', ') + ')' + (now.antar ? ' · sub-period ' + C.SIGNS[now.antar.sign] + ' until ' + monthYear(now.antar.end) : ''),
         [list(jm.why.map(function (w) { return w.text; }).concat(ja ? ja.why.slice(0, 2).map(function (w) { return 'sub-period: ' + w.text; }) : []))]);
       c.appendChild(why(['Each sign’s period is judged by the BPHS 50 rules as Murthy summarises them; it is called favourable only when every rule that applies is favourable, difficult only when every one is difficult, and mixed otherwise; each rule is listed.'], 'BPHS 46.155–167 (chara dasha); BPHS 50 (results)', '/jyotish/jaimini.html'));
       g.appendChild(c);

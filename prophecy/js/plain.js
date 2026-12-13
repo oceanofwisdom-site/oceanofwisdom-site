@@ -13,6 +13,13 @@
   function cap(s) { s = String(s || ''); return s.charAt(0).toUpperCase() + s.slice(1); }
   function monthYear(ms) { return new Date(ms).toLocaleDateString('en-GB', { month: 'short', year: 'numeric', timeZone: 'UTC' }); }
   function span(a, b) { var x = monthYear(a), y = monthYear(b); return x === y ? x : x + ' to ' + y; }
+  // Ages across a period, as a range: "age 43-50", or "age 43" when it falls inside one year of age (owner, 2026-12-13)
+  var YEAR = 365.25 * 864e5;
+  function ageRange(birth, a, b) {
+    if (!birth) return '';
+    var x = Math.max(0, Math.floor((a - birth) / YEAR)), y = Math.max(x, Math.floor((b - birth) / YEAR));
+    return 'age ' + x + (y > x ? '\u2013' + y : '');
+  }
   function words(list, n) { list = (list || []).slice(0, n || list.length); if (list.length < 2) return list.join(''); return list.slice(0, -1).join(', ') + ' and ' + list[list.length - 1]; }
   function from(src) { return el('small', 'pl-src', 'From: ' + src); }
   // The books divide life into planetary periods (dashas); say so in plain words, with the planets named
@@ -57,6 +64,7 @@
 
   function build(o) {
     var rd = o.rd, L = o.life || {}, level = o.level, now = o.now || Date.now(), birth = o.birth;
+    function aged(a, b) { var r = ageRange(birth, a, b); return span(a, b) + (r ? ' (' + r + ')' : ''); }
     var box = el('div', 'pl-body');
 
     var intro = el('p', 'pl-intro');
@@ -92,7 +100,7 @@
     // 3. Right now
     if (nowP) {
       var b3 = block('Where you are now', '🧭');
-      line(b3, 'Until ' + monthYear(nowP.end) + ':', 'you are in ' + periodName(nowP) + ', which the books call ' + verdictWords(nowP.verdict, level) + '.', nowP.source);
+      line(b3, 'Until ' + monthYear(nowP.end) + (birth ? ' (' + ageRange(birth, Math.max(nowP.start, now), nowP.end) + ')' : '') + ':', 'you are in ' + periodName(nowP) + ', which the books call ' + verdictWords(nowP.verdict, level) + '.', nowP.source);
       if (nowP.good && nowP.good.length) line(b3, 'The good side:', 'the books expect ' + words(nowP.good, 6) + '.', null, 'good');
       if (nowP.dhana) line(b3, 'Money:', nowP.dhana, null, 'good');
       if (nowP.verdict === 'bad' || nowP.verdict === 'mixed') hardSide(nowP, level).forEach(function (t) { line(b3, level === 'reserved' ? 'Go gently:' : 'The hard side:', t, null, level === 'explicit' ? 'hard' : 'care'); });
@@ -103,7 +111,7 @@
     var goods = ahead.filter(function (p) { return p.verdict === 'good' || p.dhana; }).slice(0, 4);
     var b4 = block('Good times ahead', '🌅');
     if (goods.length) goods.forEach(function (p) {
-      line(b4, span(p.start, p.end) + ':', cap(periodName(p)) + '. ' + (p.good.length ? 'The books expect ' + words(p.good, 5) + '.' : '') + (p.dhana ? ' ' + p.dhana : ''), p.source, 'good');
+      line(b4, aged(p.start, p.end) + ':', cap(periodName(p)) + '. ' + (p.good.length ? 'The books expect ' + words(p.good, 5) + '.' : '') + (p.dhana ? ' ' + p.dhana : ''), p.source, 'good');
     });
     else b4.appendChild(el('p', 'pl-line', 'None of the periods in the next ten years is judged good by the verses the engine reads.'));
     box.appendChild(b4);
@@ -115,7 +123,7 @@
     var b5 = block(level === 'reserved' ? 'Times to go gently' : level === 'explicit' ? 'Hard times ahead, as the books state them' : 'Times to take care', level === 'explicit' ? '⚠️' : '🕯️', level === 'explicit' ? 'pl-hard' : '');
     if (level === 'explicit') b5.appendChild(el('p', 'pl-warn', 'The books\' hard readings for your chart, not softened. Death is never predicted here.'));
     if (showHard.length) showHard.forEach(function (p) {
-      var lead = span(p.start, p.end) + ':';
+      var lead = aged(p.start, p.end) + ':';
       var bits = [cap(periodName(p)) + ', ' + verdictWords(p.verdict, level) + '.'].concat(hardSide(p, level));
       line(b5, lead, bits.join(' '), p.source, level === 'explicit' ? 'hard' : 'care');
     });
@@ -129,7 +137,7 @@
     function when(label, t, src) {
       var w = next(t); if (!w) return;
       any = true;
-      line(b6, label + ':', 'the earliest window any tradition points to is ' + span(w.start, w.end) + ' (age ' + Math.floor(w.ageFrom) + '), by the ' + w.trad + ' rule. It is what the texts point to, not a promise.', src);
+      line(b6, label + ':', 'the earliest window any tradition points to is ' + aged(w.start, w.end) + ', by the ' + w.trad + ' rule. It is what the texts point to, not a promise.', src);
     }
     if (L.marriage && L.marriage.timing) when('Marriage', L.marriage.timing, 'BPHS; KP Reader IV; BPHS 30; Bhrigu Nandi Nadi');
     if (L.children && !L.haveChildren) when('Children', L.children, 'BPHS; KP; Jaimini; Bhrigu Nandi Nadi');
@@ -147,7 +155,7 @@
     var b7 = block(level === 'reserved' ? 'Looking after yourself' : 'Health, in the books\' view', '🌿');
     if (level === 'reserved') {
       var care = (w.care || []).filter(function (c) { return c.end > now; }).slice(0, 4);
-      if (care.length) line(b7, 'Periods to take good care of your health:', care.map(function (c) { return span(c.start, c.end); }).join('; ') + '.', 'BPHS antardasha verses');
+      if (care.length) line(b7, 'Periods to take good care of your health:', care.map(function (c) { return aged(c.start, c.end); }).join('; ') + '.', 'BPHS antardasha verses');
       else b7.appendChild(el('p', 'pl-line', 'No period in the next ten years carries a health caution in the verses.'));
     } else if ((w.themes || []).length) {
       line(b7, 'Parts of the body the books ask you to look after:', words(w.themes.map(function (t) { return t.theme; })) + '.', 'Phaladeepika XIV and the BPHS antardasha verses');
