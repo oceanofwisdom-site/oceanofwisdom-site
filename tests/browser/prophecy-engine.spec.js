@@ -212,7 +212,7 @@ test('the match report warns when an unknown birth time leaves the Moon\'s naksh
     await page.locator(`#m${i}-results button`).first().click();
   }
   await page.locator('label:has(#m-consent)').click();
-  await page.locator('label:has(#f-adult)').click();
+  await page.locator('label:has(#m-adult)').click();
   await page.locator('#m-go').click();
   await expect(page.locator('#mt-result')).toBeVisible({ timeout: 30000 });
   // On that day the Moon passed Ardra > Punarvasu > Pushya: both changes are named.
@@ -308,7 +308,8 @@ test('the reading opens in plain words, after one short line on its sources, wit
   const lines = await plain.locator('.pl-line').count();
   expect(lines).toBeGreaterThan(5);
   await expect(plain).toContainText('From:');
-  await expect(plain).not.toContainText(/death|die\b/i);
+  // No reading line speaks of death (the hard block's own note says death is never predicted).
+  expect((await plain.locator('.pl-line').allTextContents()).join(' ')).not.toMatch(/\bdeath\b|\bdie\b/i);
   // The chart and verses wait behind one button, and open with it.
   await expect(page.locator('#pe-chart')).toBeHidden();
   await page.locator('#pe-workings-open').click();
