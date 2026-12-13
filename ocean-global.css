@@ -481,3 +481,17 @@ body:has(#oow-global-brand [aria-expanded="true"]) .owlg-btn,body:has(#oow-globa
 #oow-header-translate .oow-translate-hint,#oow-header-translate .oow-translate-status{margin:10px 6px 0;max-width:none}
 #oow-header-translate .oow-lang-btn{font-size:14px;letter-spacing:normal;white-space:normal}
 @media(max-width:640px){#oow-header-translate .oow-lang-btn{font-size:14.5px}}
+/* No grey frame round the page: the header, banner and footer reach the edges */
+html,body{margin:0}
+/* Calm space under the banner: the empty strip no longer leaves a tall white gap */
+html body #oow-cinematic-hero .oow-star-gap:empty{min-height:clamp(20px,3vh,36px)}
+/* On phones the owl stays, but its "Ask me anything" label no longer covers the page */
+@media(max-width:640px){.owlg-tip{display:none!important}}
+/* The owl's label greets for a few seconds, then fades so it never sits over the page; it shows again on hover */
+@keyframes oowOwlTipOut{to{opacity:0;visibility:hidden}}
+.owlg-tip{animation:oowOwlTipOut .6s ease 7s forwards}
+.owlg:hover .owlg-tip,.owlg:focus-within .owlg-tip{animation:none;opacity:1;visibility:visible}
+/* The language panel holder takes no room in the header row, so the icons sit at the right edge */
+#oow-global-brand .oow-brandbar>#oow-header-translate{display:contents}
+/* A slightly smaller owl on phones */
+@media(max-width:520px){.owlg-btn,.owlg-bird{width:62px!important;height:62px!important}.owlg-panel{bottom:80px!important}}
