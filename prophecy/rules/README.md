@@ -9,7 +9,7 @@ This is the single rule library behind the Prophecy Engine. The engine reads onl
 | `parashara/` | Vedic (Parashari) | Brihat Parashara Hora Shastra; Phaladeepika (Mantreswara); Brihat Jataka (Varahamihira); Muhurta Chintamani (Daivajna Rama) |
 | `kp/` | Krishnamurti Paddhati | KP Readers I–VI (K.S. Krishnamurti) |
 | `jaimini/` | Jaimini | Jaimini Upadesa Sutras; K.N. Rao's chara dasha method; the Jaimini chapters of BPHS |
-| `samudrika/` | Face, palm and thumb | Brihat Samhita (Varahamihira), the chapters on the features of men and women; Hasta Samudrika |
+| `samudrika/` | Palmistry and Physiognomy literature pages (no readings of a person) | Brihat Samhita (Varahamihira), the chapters on the features of men and women; Hasta Samudrika |
 | `nadi/` | Nadi thumb tradition | Pattern classification and an explainer only (the leaves are private manuscripts) |
 | `chinese/` | Four Pillars (BaZi) | Yuan Hai Zi Ping; Zi Ping Zhen Quan; Tong Shu almanac |
 | `arab/` | Arab–Persian astrology | Kitab al-Tafhim (Al-Biruni); Abu Ma'shar on the revolutions of the years of nativities |

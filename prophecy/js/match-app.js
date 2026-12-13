@@ -75,18 +75,15 @@
   }
   function run(e) {
     e.preventDefault(); err('');
-    var a = read(0), b = read(1), purpose = (document.querySelector('input[name="purpose"]:checked') || {}).value, level = (document.querySelector('input[name="level"]:checked') || {}).value;
+    var a = read(0), b = read(1), purpose = (document.querySelector('input[name="purpose"]:checked') || {}).value, level = 'explicit';   // one report since 2026-12-13 (owner)
     if (!a.date || !b.date) return err('Please enter both dates of birth.');
     var td = new Date(), today = td.getFullYear() + '-' + ('0' + (td.getMonth() + 1)).slice(-2) + '-' + ('0' + td.getDate()).slice(-2);
     if (a.date > today || b.date > today) return err('A date of birth is in the future: please check both dates.');
     if (!a.place || !b.place) return err('Please choose both places of birth from the list.');
     if (!$('m-consent').checked) return err('Please confirm that the second person has agreed to have their chart checked.');
     // The engine is for adults (owner, 2026-12-12): a birth date under 18 gets only the safe report, with parental guidance (PG)
-    if ((under18(a.date) || under18(b.date)) && level !== 'reserved') return err('A birth date is under 18, so only the safe report (Reserved) is given, with parental guidance (PG).');
-    if (level !== 'reserved' && !$('m-understand').checked) return err('Please tick "I understand" to continue at this level, or choose the safe report (Reserved).');
-    if (level !== 'reserved' && !$('m-adult').checked) return err('The Candid and Explicit reports are for adults: please confirm you are 18 or older, or choose the safe report (Reserved).');
-    if (level === 'candid' && !$('m-candid-ok').checked) return err('Please read the Candid warning and tick it, or choose the safe report (Reserved).');
-    if (level === 'explicit' && !$('m-explicit-ok').checked) return err('Please read the whole Explicit warning and tick it, or choose the safe report (Reserved).');
+    if (under18(a.date) || under18(b.date)) return err('A birth date here is under 18. The Match report is for adults, so it gives no report for it.');
+    if (!$('m-adult').checked) return err('Please confirm you are both 18 or older.');
     var p = (RULES ? Promise.resolve(RULES) : fetch('/prophecy/data/reading.json').then(function (r) { return r.json(); }).then(function (d) { RULES = d; return d; }));
     p.then(function (R) { render(a, b, purpose, level, R); }).catch(function () { err('The matching rules could not be loaded. Please check your connection and try again.'); });
   }
@@ -95,8 +92,8 @@
     var ca = chartOf(a), cb = chartOf(b), Mt = window.OOWMatch;
     var A = Mt.person(ca, a.name, a.gender, !a.unknown), B = Mt.person(cb, b.name, b.gender, !b.unknown);
     $('mt-hero').hidden = true; $('mt-form-wrap').hidden = true; $('mt-result').hidden = false; window.scrollTo({ top: 0 });
-    $('mt-disc-pg').hidden = !(under18(a.date) || under18(b.date)); $('mt-disc-candid').hidden = level !== 'candid'; $('mt-disc-explicit').hidden = level !== 'explicit';
-    $('mt-kind').textContent = (purpose === 'marriage' ? 'Marriage match' : 'Business partnership') + ' · ' + { reserved: 'Reserved', candid: 'Candid', explicit: 'Explicit' }[level] + ' level';
+
+    $('mt-kind').textContent = (purpose === 'marriage' ? 'Marriage match' : 'Business partnership');
     $('mt-names').textContent = a.name + ' & ' + b.name;
     $('mt-meta').textContent = [a, b].map(function (x) { return x.name + ': ' + x.date + (x.unknown ? ' (time not known)' : ' ' + x.time) + ', ' + label(x.place); }).join(' · ');
     // The two charts, side by side
@@ -176,7 +173,7 @@
   function start() {
     personFields(0); personFields(1);
     $('mt-form').addEventListener('submit', run);
-    [].forEach.call(document.querySelectorAll('input[name="level"]'), function (r) { r.addEventListener('change', function () { $('m-adult-row').hidden = this.value === 'reserved'; $('m-warn-candid').hidden = this.value !== 'candid'; $('m-warn-explicit').hidden = this.value !== 'explicit'; }); });
+
     $('mt-edit').addEventListener('click', function () { $('mt-result').hidden = true; $('mt-hero').hidden = false; $('mt-form-wrap').hidden = false; window.scrollTo({ top: 0 }); });
     $('mt-pdf').addEventListener('click', function () { [].forEach.call(document.querySelectorAll('.pe-why'), function (d) { d.open = true; }); window.print(); });
     window.addEventListener('beforeprint', function () { if (printTitle) { document.title = printTitle; } });

@@ -1,5 +1,5 @@
 // The Astrology Engine end to end, on every device project (desktop, laptop, Android phone and tablet, iPhone and iPad):
-// a full reading with the divisional charts, the phone lock, the face, palm and thumb page, and offline use.
+// a full reading with the divisional charts, the phone lock, and offline use.
 // Birth details here are made up.
 const { test, expect } = require('@playwright/test');
 
@@ -12,7 +12,7 @@ async function noOverflow(page, what) {
   expect(d.d, 'horizontal overflow: ' + what).toBeLessThanOrEqual(d.v + 1);
 }
 
-async function makeReading(page, { acc = '0', level = 'candid' } = {}) {
+async function makeReading(page, { acc = '0' } = {}) {
   await page.goto('/prophecy/');
   await page.fill('#f-name', 'Test Reader');
   await page.fill('#f-date', '1990-02-20');
@@ -23,11 +23,7 @@ async function makeReading(page, { acc = '0', level = 'candid' } = {}) {
   await page.locator('#f-place').pressSequentially('Madurai', { delay: 30 });
   await page.locator('#pe-results button').first().click();
   await page.locator('#pe-next').click();
-  await page.locator(`label:has(input[name="level"][value="${level}"])`).click();
-  if (level !== 'reserved') await page.locator('label:has(#f-understand)').click();
-  if (level !== 'reserved') await page.locator('label:has(#f-adult)').click();
-  if (level === 'candid') await page.locator('label:has(#f-candid-ok)').click();
-  if (level === 'explicit') await page.locator('label:has(#f-explicit-ok)').click();
+  await page.locator('label:has(#f-adult)').click();
   await page.locator('#pe-next').click();
   await page.locator('#pe-next').click();
   await page.locator('#pe-ready:not([disabled])').waitFor({ timeout: 20000 });
@@ -101,7 +97,7 @@ test('old Indian clocks: the question appears for a 1935 Kolkata birth and the c
   await expect(page.locator('#f-clock')).toHaveValue('auto');
   await page.locator('label:has(input[name="gender"][value="female"])').click();
   await page.locator('#pe-next').click();
-  await page.locator('label:has(input[name="level"][value="reserved"])').click();
+  await page.locator('label:has(#f-adult)').click();
   await page.locator('#pe-next').click();
   await expect(page.locator('#pe-summary')).toContainText('The ordinary clock');
   await page.locator('#pe-next').click();
@@ -122,7 +118,7 @@ test('a 1930 Mumbai birth is read in Bombay time and the Lagna on the other cloc
   await page.locator('#pe-results button').first().click();
   await page.locator('label:has(input[name="gender"][value="male"])').click();
   await page.locator('#pe-next').click();
-  await page.locator('label:has(input[name="level"][value="reserved"])').click();
+  await page.locator('label:has(#f-adult)').click();
   await page.locator('#pe-next').click(); await page.locator('#pe-next').click();
   await page.locator('#pe-ready:not([disabled])').waitFor({ timeout: 20000 });
   await page.evaluate(() => document.getElementById('pe-ready').click());
@@ -143,7 +139,7 @@ test('a 1925 Hyderabad birth gets the note with the Lagna on Hyderabad local tim
     await page.locator('#pe-results button', { hasText: /Telangana/ }).first().click();
     await page.locator('label:has(input[name="gender"][value="male"])').click();
     await page.locator('#pe-next').click();
-    await page.locator('label:has(input[name="level"][value="reserved"])').click();
+    await page.locator('label:has(#f-adult)').click();
     await page.locator('#pe-next').click(); await page.locator('#pe-next').click();
     await page.locator('#pe-ready:not([disabled])').waitFor({ timeout: 20000 });
     await page.evaluate(() => document.getElementById('pe-ready').click());
@@ -185,7 +181,7 @@ test('a traditional horoscope time in ghatikas after sunrise is accepted', async
   await page.fill('#f-ghati', '12'); await page.fill('#f-pala', '30');
   await page.locator('label:has(input[name="gender"][value="female"])').click();
   await page.locator('#pe-next').click();
-  await page.locator('label:has(input[name="level"][value="reserved"])').click();
+  await page.locator('label:has(#f-adult)').click();
   await page.locator('#pe-next').click();
   await expect(page.locator('#pe-summary')).toContainText('12 ghatikas 30 palas after sunrise');
   await page.locator('#pe-next').click();
@@ -199,7 +195,7 @@ test('a traditional horoscope time in ghatikas after sunrise is accepted', async
 
 test('without an exact birth time the higher divisional charts are not read', async ({ page }) => {
   test.setTimeout(120000);
-  await makeReading(page, { acc: 'unknown', level: 'reserved' });
+  await makeReading(page, { acc: 'unknown' });
   await expect(page.locator('#pe-vg-areas article').first()).toContainText('Needs a birth time');
   await expect(page.locator('#lq-marriage-d9')).not.toContainText('Navamsa lagna');
   // The dasha dates come from the Moon, which moves about 13 degrees in the day: the report says how far they can move.
@@ -216,7 +212,7 @@ test('the match report warns when an unknown birth time leaves the Moon\'s naksh
     await page.locator(`#m${i}-results button`).first().click();
   }
   await page.locator('label:has(#m-consent)').click();
-  await page.locator('label:has(input[name="level"][value="reserved"])').click();
+  await page.locator('label:has(#f-adult)').click();
   await page.locator('#m-go').click();
   await expect(page.locator('#mt-result')).toBeVisible({ timeout: 30000 });
   // On that day the Moon passed Ardra > Punarvasu > Pushya: both changes are named.
@@ -252,28 +248,6 @@ test('a reading saved on the phone is locked with the visitor\'s passcode', asyn
   expect(await page.evaluate(() => localStorage.getItem('oowEngine.saved'))).toBeNull();
 });
 
-test('the face, palm and thumb page reads features on the device and contacts no other website', async ({ page }) => {
-  const errors = []; page.on('pageerror', e => errors.push(e.message));
-  await page.goto('/prophecy/features.html');
-  expect(await page.evaluate(() => fetch('https://example.com/').then(() => 'reached', () => 'blocked'))).toBe('blocked');
-  expect(await page.locator('script[src*="oow-visitors"], script[src*="oow-translate"]').count()).toBe(0);
-  await page.locator('#fx-go-manual').click();
-  await expect(page.locator('#fx-start-err')).toContainText('own face and hand');
-  await page.locator('label:has(input[name="fx-set"][value="men"])').click();
-  await page.locator('label:has(#fx-consent)').click();
-  await page.locator('#fx-go-manual').click();
-  await page.locator('#fx-part-bs0 .fx-chip', { hasText: 'long' }).first().click();
-  await page.locator('#fx-part-chh .fx-chip', { hasText: 'square' }).first().click();
-  await page.locator('#fx-make').click();
-  await expect(page.locator('#fx-items')).toContainText('Face shape (long)');
-  await expect(page.locator('#fx-erased')).toContainText('No photo was used');
-  expect(await page.locator('#fx-result img, #fx-result canvas, #fx-result video').count()).toBe(0);
-  await page.locator('#fx-erase-2').click();
-  await expect(page.locator('#fx-start')).toBeVisible();
-  await noOverflow(page, 'the face, palm and thumb page');
-  expect(errors, 'uncaught JavaScript errors').toEqual([]);
-});
-
 test('the engine keeps working with the internet switched off', async ({ page, context, browserName }) => {
   test.skip(browserName !== 'chromium', 'Playwright drives service workers only in Chromium; WebKit offline use is checked by hand');
   test.setTimeout(120000);
@@ -289,7 +263,7 @@ test('the engine keeps working with the internet switched off', async ({ page, c
   await context.setOffline(false);
 });
 
-test('report levels: a child\'s birth date gets only the safe report with PG; Candid and Explicit need their warnings ticked', async ({ page }) => {
+test('one report, for adults only: a birth date under 18 gets no reading, and an adult must say so', async ({ page }) => {
   test.setTimeout(120000);
   await page.goto('/prophecy/');
   const y = new Date().getFullYear() - 10;
@@ -299,27 +273,21 @@ test('report levels: a child\'s birth date gets only the safe report with PG; Ca
   await page.locator('#pe-results button').first().click();
   await page.locator('#pe-next').click();
   await expect(page.locator('#pe-pg')).toBeVisible();
-  await expect(page.locator('input[name="level"][value="candid"]')).toBeDisabled();
-  await expect(page.locator('input[name="level"][value="explicit"]')).toBeDisabled();
+  await page.locator('#pe-next').click();
+  await expect(page.locator('#pe-error')).toContainText('under 18');
+  await expect(page.locator('input[name="level"]')).toHaveCount(0);
   await page.locator('#pe-back').click();
   await page.fill('#f-date', '1990-02-20');
   await page.locator('#pe-next').click();
   await expect(page.locator('#pe-pg')).toBeHidden();
-  await page.locator('label:has(input[name="level"][value="explicit"])').click();
-  await expect(page.locator('#pe-warn-explicit')).toBeVisible();
-  await expect(page.locator('#pe-warn-explicit')).toContainText('not for the faint-hearted');
-  await page.locator('label:has(#f-understand)').click();
+  await page.locator('#pe-next').click();
+  await expect(page.locator('#pe-error')).toContainText('18 or older');
   await page.locator('label:has(#f-adult)').click();
   await page.locator('#pe-next').click();
-  await expect(page.locator('#pe-error')).toContainText('Explicit warning');
-  await page.locator('label:has(input[name="level"][value="candid"])').click();
-  await expect(page.locator('#pe-warn-candid')).toBeVisible();
-  await expect(page.locator('#pe-warn-explicit')).toBeHidden();
-  await page.locator('#pe-next').click();
-  await expect(page.locator('#pe-error')).toContainText('Candid warning');
+  await expect(page.locator('#pe-summary')).toBeVisible();
 });
 
-test('the reading opens in plain words, after the disclaimer, with the full workings folded until asked for', async ({ page }) => {
+test('the reading opens in plain words, after one short line on its sources, with the full workings folded until asked for', async ({ page }) => {
   test.setTimeout(120000);
   await page.goto('/prophecy/');
   await page.fill('#f-name', 'Test Reader'); await page.fill('#f-date', '1990-02-20'); await page.fill('#f-time', '06:30');
@@ -328,7 +296,7 @@ test('the reading opens in plain words, after the disclaimer, with the full work
   await page.locator('#f-place').click(); await page.locator('#f-place').pressSequentially('Madurai', { delay: 30 });
   await page.locator('#pe-results button').first().click();
   await page.locator('#pe-next').click();
-  await page.locator('label:has(input[name="level"][value="reserved"])').click();
+  await page.locator('label:has(#f-adult)').click();
   await page.locator('#pe-next').click(); await page.locator('#pe-next').click();
   await page.locator('#pe-ready:not([disabled])').waitFor({ timeout: 20000 });
   await page.evaluate(() => document.getElementById('pe-ready').click());
@@ -340,7 +308,7 @@ test('the reading opens in plain words, after the disclaimer, with the full work
   const lines = await plain.locator('.pl-line').count();
   expect(lines).toBeGreaterThan(5);
   await expect(plain).toContainText('From:');
-  await expect(plain).not.toContainText(/death|die\b|imprison/i);
+  await expect(plain).not.toContainText(/death|die\b/i);
   // The chart and verses wait behind one button, and open with it.
   await expect(page.locator('#pe-chart')).toBeHidden();
   await page.locator('#pe-workings-open').click();

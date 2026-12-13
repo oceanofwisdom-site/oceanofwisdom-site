@@ -299,7 +299,7 @@ html body{top:0!important}
 .oow-footer-social a{display:grid;place-items:center;width:100%;max-width:44px;height:auto;aspect-ratio:1;border-radius:50%;background:rgba(111,224,212,.08);border:1px solid rgba(111,224,212,.28);color:#cfe6e2;transition:background .16s ease,border-color .16s ease,color .16s ease,transform .16s ease}
 .oow-footer-social a:hover,.oow-footer-social a:focus-visible{background:#d8ad43;border-color:#d8ad43;color:#07272e;transform:translateY(-3px);outline:none}
 .oow-footer-cols{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
-.oow-footer-cols .oow-footer-jy{grid-column:span 3}
+.oow-footer-cols .oow-footer-jy{grid-column:span 2}
 .oow-footer-jy p{margin:0 0 6px;color:#a9c3cf;font-size:13.5px;line-height:1.5;max-width:620px}
 .oow-footer-jy a{display:inline-block;margin-right:18px}
 @media(max-width:1060px){.oow-footer-inner{grid-template-columns:1fr}.oow-footer-brand>p{max-width:560px}}

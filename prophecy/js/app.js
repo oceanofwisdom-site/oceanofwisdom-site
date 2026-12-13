@@ -5,12 +5,12 @@
   var $ = function (id) { return document.getElementById(id); };
   var state = { step: 1, place: null, chart: null, style: 'south', lang: 0, input: null };
   var VCOL = { Ketu: '#8a4b25', Venus: '#e9d3a0', Sun: '#f39a1e', Moon: '#c9ced8', Mars: '#d4572d', Rahu: '#7a68c4', Jupiter: '#c99a6b', Saturn: '#6f87a6', Mercury: '#8fb79a' };
-  var LEVEL = { reserved: 'Reserved', candid: 'Candid', explicit: 'Explicit' };
+  var LEVEL = { reserved: 'Reserved', candid: 'Candid', explicit: 'Explicit' };   // one report since 2026-12-13: always Explicit
   var FAQ = {
     time: 'Look on the birth certificate or the hospital record; in India the municipal birth register also records it. A family horoscope written at birth usually notes the time too. If you only know it roughly, choose how sure you are and I will show which parts of the chart could change.',
     place: 'Type the name of your town or village. Over half a million Indian villages are included, with their district so that villages of the same name can be told apart; old names such as Palghat, Trivandrum or Calicut work too. If yours is not in the list, choose the nearest one (within about 50 km the chart barely changes) or open "enter coordinates" and type the latitude and longitude from any map, with the time zone used at the birthplace.',
     private: 'Nothing leaves this device. The chart is calculated here, in your browser; your details are not sent anywhere or saved. Close the page and they are gone. If you want to keep a reading, "Save on this phone" locks your answers with a passcode you choose; only that passcode opens them. It even works with your internet switched off.',
-    levels: 'The engine is for adults (18 and over); for a child\'s birth date only the safe report is given, with parental guidance (PG). Reserved, the safe report, keeps the wording gentle. Candid, for adults, names difficult periods plainly in softened words, after a strong warning to read it in good spirit and not as 100% true. Explicit, for adults only, gives the texts\' own lists and hard readings with chapter and verse, after a very strong warning, under a disclaimer. No level ever predicts death or life span: where a verse speaks of danger to life, the Explicit report calls it a grave time in the texts\' view.',
+    levels: 'The engine is for adults (18 and over) and gives no reading for a birth date under 18. There is one report: the texts\' readings as the books state them, in plain words, with chapter and verse behind every line. It never predicts death or life span: where a verse speaks of danger to life, the report calls it a grave time in the texts\' view.',
     owl: null
   };
 
@@ -60,9 +60,8 @@
       gender: (document.querySelector('input[name="gender"]:checked') || {}).value,
       status: (document.querySelector('input[name="status"]:checked') || {}).value || 'unsaid',
       kids: radioVal('kids'), ownhome: radioVal('ownhome'), workfield: $('f-workfield').value || 'unsaid', livabroad: radioVal('livabroad'),
-      level: (document.querySelector('input[name="level"]:checked') || {}).value,
-      remedies: $('f-remedies').checked, understand: $('f-understand').checked, adult: $('f-adult').checked,
-      candidOk: $('f-candid-ok').checked, explicitOk: $('f-explicit-ok').checked,
+      level: 'explicit',
+      remedies: $('f-remedies').checked, adult: $('f-adult').checked,
       clock: clockAsked(place, date) ? $('f-clock').value : 'auto',
       ghatikas: $('f-ghati').value === '' ? null : +$('f-ghati').value, palas: +$('f-pala').value || 0 };
   }
@@ -111,20 +110,14 @@
   function minor(date) { var a = ageOn(date); return a != null && a < 18; }
   /* A reading never opens above what its ticks allow: a saved or edited input falls back to the safe report. */
   function gate(v) {
-    var ok = v.level === 'reserved' || (!minor(v.date) && v.understand && v.adult && (v.level === 'candid' ? v.candidOk : v.level === 'explicit' ? v.explicitOk : false));
-    if (!ok) { v = Object.assign({}, v, { level: 'reserved' }); }
-    return v;
+    // One report (owner, 2026-12-13): the Explicit one, for adults only. A saved or edited input that is under 18
+    // or not confirmed as an adult opens no reading.
+    if (minor(v.date) || !v.adult) return null;
+    return Object.assign({}, v, { level: 'explicit' });
   }
   function levelPanels() {
-    var lv = (document.querySelector('input[name="level"]:checked') || {}).value, kid = minor($('f-date').value);
-    $('pe-pg').hidden = !kid; pastPanel();
-    document.querySelectorAll('input[name="level"]').forEach(function (r) {
-      var off = kid && r.value !== 'reserved'; r.disabled = off; r.closest('label').classList.toggle('pe-off', off);
-      if (off && r.checked) { r.checked = false; document.querySelector('input[name="level"][value="reserved"]').checked = true; lv = 'reserved'; }
-    });
-    $('pe-warn-candid').hidden = lv !== 'candid';
-    $('pe-warn-explicit').hidden = lv !== 'explicit';
-    $('pe-adult-row').hidden = lv === 'reserved';
+    var kid = minor($('f-date').value);
+    $('pe-pg').hidden = !kid; $('pe-adult-row').hidden = kid; pastPanel();
   }
   function error(msg) { var e = $('pe-error'); e.textContent = msg || ''; e.hidden = !msg; }
   function validate(step) {
@@ -138,11 +131,8 @@
       if (v.clock === 'ghati' && v.acc !== 'unknown' && (v.ghatikas == null || v.ghatikas < 0 || v.ghatikas > 59 || v.palas < 0 || v.palas > 59 || v.ghatikas % 1 || v.palas % 1)) return 'Please enter the ghatikas (0 to 59) and palas (0 to 59) after sunrise, as written in the horoscope.';
     }
     if (step === 2) {
-      if (minor(v.date) && v.level !== 'reserved') return 'This birth date is under 18, so only the safe report (Reserved) is given, with parental guidance (PG).';
-      if (v.level !== 'reserved' && !v.understand) return 'Please tick "I understand" to continue at this level, or choose the safe report (Reserved).';
-      if (v.level !== 'reserved' && !v.adult) return 'The Candid and Explicit reports are for adults: please confirm you are 18 or older, or choose the safe report (Reserved).';
-      if (v.level === 'candid' && !v.candidOk) return 'Please read the Candid warning and tick it, or choose the safe report (Reserved).';
-      if (v.level === 'explicit' && !v.explicitOk) return 'Please read the whole Explicit warning and tick it, or choose the safe report (Reserved).';
+      if (minor(v.date)) return 'This birth date is under 18. The Astrology Engine is for adults, so it gives no reading for it.';
+      if (!v.adult) return 'Please confirm you are 18 or older.';
     }
     return null;
   }
@@ -168,7 +158,7 @@
       ['Gender', { female: 'Female', male: 'Male', other: 'Not used' }[v.gender]], ['Married', { single: 'Not yet', married: 'Yes', unsaid: 'Not said' }[v.status]],
       ['Children', { yes: 'Yes', no: 'Not yet', unsaid: 'Not said' }[past(v).kids]], ['Own home', { yes: 'Yes', no: 'Not yet', unsaid: 'Not said' }[past(v).ownhome]],
       ['Work now', { unsaid: 'Not said', none: 'Not working now' }[past(v).workfield] || past(v).workfield], ['Living abroad', { yes: 'Yes', no: 'No', unsaid: 'Not said' }[past(v).livabroad]],
-      ['Level', LEVEL[v.level]], ['Remedies', v.remedies ? 'Shown' : 'Not shown']];
+      ['Remedies', v.remedies ? 'Shown' : 'Not shown']];
     dl.innerHTML = '';
     rows.filter(Boolean).forEach(function (r) { var d = document.createElement('div'); d.innerHTML = '<dt></dt><dd></dd>'; d.firstChild.textContent = r[0]; d.lastChild.textContent = r[1]; dl.appendChild(d); });
   }
@@ -252,7 +242,7 @@
 
   function render(v, res) {
     var ch = res.chart; state.chart = ch; state.input = v;
-    $('pe-r-level').textContent = LEVEL[v.level] + ' level · Vedic chart (sidereal)';
+    $('pe-r-level').textContent = 'Vedic chart (sidereal)';
     $('pe-r-name').textContent = v.name || 'Your chart';
     var wd = N.weekdays[ch.panchanga.weekday][0];
     var off = ch.offsetMinutes, sec = Math.round(Math.abs(off) * 60), hh = Math.floor(sec / 3600), mm = Math.floor(sec / 60) % 60, ss = sec % 60;
@@ -585,9 +575,9 @@
 
   function drawReading(v, res) {
     $('pe-rd-loading').hidden = false; $('pe-rd-body').hidden = true;
-    if ($('pe-plain-body')) { $('pe-plain-body').innerHTML = '<p class="pe-rd-loading">Reading the texts…</p>'; $('pe-plain-sub').textContent = LEVEL[v.level] + ' level'; }
+    if ($('pe-plain-body')) { $('pe-plain-body').innerHTML = '<p class="pe-rd-loading">Reading the texts…</p>'; $('pe-plain-sub').textContent = ''; }
     workings(false);
-    $('pe-rd-sub').textContent = LEVEL[v.level] + ' level' + (v.remedies ? ' · remedies shown' : '');
+    $('pe-rd-sub').textContent = v.remedies ? 'Remedies shown' : '';
     // The disclaimer stands at the top of every report; the adults-only line at the Explicit level (owner, 2026-12-12)
     // and a line for each level, with PG for a child's chart (owner, 2026-12-12)
     if ($('pe-disclaimer-explicit')) $('pe-disclaimer-explicit').hidden = v.level !== 'explicit';
@@ -1281,7 +1271,7 @@
     // Love marriage signs, and what the engine will not judge
     var M = state.life && state.life.marriage;
     if (M && M.kind.length) { c.appendChild(h('p', null, 'Love or arranged: what the texts say')); c.appendChild(list(M.kind.map(function (k) { return k.text; }))); }
-    c.appendChild(h('p', 'pe-rd-note', 'Whether a partner is sincere or faithful cannot be read from your chart, and the engine never judges another person. With your partner\'s agreement, the Match report compares both charts; at Candid level it lists the texts\' risk factors as tendencies, never as a verdict.'));
+    c.appendChild(h('p', 'pe-rd-note', 'Whether a partner is sincere or faithful cannot be read from your chart, and the engine never judges another person. With your partner\'s agreement, the Match report compares both charts and lists the texts\' risk factors as tendencies, never as a verdict.'));
     var ml = h('a', 'pe-match-link', 'Open the Match report →'); ml.href = '/prophecy/match.html'; c.appendChild(ml);
     c.appendChild(why(['KP Reader IV: marriage in the periods of significators of 2, 7 and 11; separation when they also signify 1, 6, 10 or 12, short and followed by reunion when the marriage houses remain; a love marriage when the 5th or 9th joins. Shown beside it, on its own: Bhrigu Nandi Nadi for Jupiter on the partner\'s karaka (Venus in a man\'s chart, Mars in a woman\'s; skipped otherwise).'], 'KP Reader IV; Bhrigu Nandi Nadi', '/jyotish/matching.html'));
     var nx = ahead[0];
@@ -1618,7 +1608,9 @@
   }
   /* ---------- Wiring ---------- */
   function showReading(v) {
-    v = gate(v);
+    var g = gate(v);
+    if (!g) { fillForm(v); go(2); error(minor(v.date) ? 'This birth date is under 18. The Astrology Engine is for adults, so it gives no reading for it.' : 'Please confirm you are 18 or older.'); return; }
+    v = g;
     var res = compute(v);
     $('pe-hero').hidden = true; $('pe-form-wrap').hidden = true; $('pe-saved').hidden = true; $('pe-result').hidden = false;
     render(v, res); lastW = $('pe-chart').clientWidth; skyBirth();
@@ -1626,16 +1618,15 @@
   }
 
   /* ---------- Saved on this phone, locked with the visitor's passcode (prophecy/js/vault.js) ---------- */
-  var SAVE_FIELDS = ['name', 'date', 'time', 'acc', 'place', 'gender', 'status', 'level', 'remedies', 'understand', 'adult', 'candidOk', 'explicitOk', 'clock', 'ghatikas', 'palas', 'kids', 'ownhome', 'workfield', 'livabroad'];
+  var SAVE_FIELDS = ['name', 'date', 'time', 'acc', 'place', 'gender', 'status', 'level', 'remedies', 'adult', 'clock', 'ghatikas', 'palas', 'kids', 'ownhome', 'workfield', 'livabroad'];
   function pick(v) { var o = {}; SAVE_FIELDS.forEach(function (k) { o[k] = v[k]; }); return o; }
   function setRadio(name, val) { var r = document.querySelector('input[name="' + name + '"][value="' + val + '"]'); if (r) { r.checked = true; r.dispatchEvent(new Event('change')); } }
   function fillForm(v) {
     $('f-name').value = v.name || ''; $('f-date').value = v.date; $('f-time').value = v.time;
-    setRadio('acc', v.acc); setRadio('gender', v.gender); setRadio('status', v.status); setRadio('level', v.level);
+    setRadio('acc', v.acc); setRadio('gender', v.gender); setRadio('status', v.status);
     setRadio('kids', v.kids || 'unsaid'); setRadio('ownhome', v.ownhome || 'unsaid'); setRadio('livabroad', v.livabroad || 'unsaid');
     fillWorkFields(); $('f-workfield').value = v.workfield || 'unsaid'; if (!$('f-workfield').value) $('f-workfield').value = 'unsaid'; pastPanel();
-    $('f-remedies').checked = !!v.remedies; $('f-understand').checked = !!v.understand; $('f-adult').checked = !!v.adult;
-    $('f-candid-ok').checked = !!v.candidOk; $('f-explicit-ok').checked = !!v.explicitOk; levelPanels();
+    $('f-remedies').checked = !!v.remedies; $('f-adult').checked = !!v.adult; levelPanels();
     $('f-clock').value = v.clock || 'auto'; $('f-ghati').value = v.ghatikas == null ? '' : v.ghatikas; $('f-pala').value = v.palas || 0;
     if (v.place && v.place.manual) {
       state.place = null; $('pe-manual').open = true; $('f-lat').value = v.place.lat; $('f-lon').value = v.place.lon; $('f-tz').value = v.place.tz; $('f-place').value = '';
@@ -1716,14 +1707,11 @@
       if (e.key === 'Escape') { showResults([]); $('f-place').focus(); }
     });
     document.addEventListener('click', function (e) { if (!e.target.closest('.pe-place')) showResults([]); });
-    document.querySelectorAll('input[name="level"]').forEach(function (r) {
-      r.addEventListener('change', levelPanels);
-    });
-    fillWorkFields(); pastPanel(); $('f-date').addEventListener('change', pastPanel); $('f-date').addEventListener('input', pastPanel);
+    fillWorkFields(); levelPanels(); $('f-date').addEventListener('change', levelPanels); $('f-date').addEventListener('input', levelPanels);
     $('pe-next').addEventListener('click', function () {
       var err = validate(state.step); if (err) return error(err);
       if (state.step < 3) return go(state.step + 1);
-      var v = gate(readInput());
+      var v = readInput();
       pause(function () { showReading(v); });
     });
     $('pe-back').addEventListener('click', function () { go(state.step - 1); });
@@ -1756,9 +1744,8 @@
       ownhome: 'If you own your home, the reading leaves out when you might buy one. What the texts see for your home stays.',
       'f-workfield': 'Your field now is shown beside the fields the texts point to. It never moves a field up the list.',
       livabroad: 'Your answer is shown beside the texts\' verdict on living abroad, and the page says so if they differ.',
-      level: FAQ.levels,
-      'f-remedies': 'Tick this only if you want the traditional remedies: prayer, conduct and charity as the texts prescribe them. They are never a promise.',
-      'f-understand': 'This is the honest frame of the whole reading: what the classical texts say, not a proven forecast.'
+      'f-adult': FAQ.levels,
+      'f-remedies': 'Tick this only if you want the traditional remedies: prayer, conduct and charity as the texts prescribe them. They are never a promise.'
     };
     Object.keys(TIPS).forEach(function (k) {
       var els = document.getElementById(k) ? [document.getElementById(k)] : [].slice.call(document.querySelectorAll('input[name="' + k + '"]'));

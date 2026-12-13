@@ -47,7 +47,7 @@
     if (p.health) {
       if (p.health.kind === 'names') {
         var named = (p.health.list || []).filter(function (x) { return !/not named/i.test(x); });
-        out.push((named.length ? 'Illness the text names for this period: ' + words(named) + '.' : 'The text warns of illness in this period without naming one.') + ' This is a classical text, not a medical diagnosis; see a doctor for any health concern.');
+        out.push((named.length ? 'Illness the text names for this period: ' + words(named) + '.' : 'The text warns of illness in this period without naming one.') );
       }
       else if (p.health.kind === 'themes') out.push('Parts of the body the text links to this period: ' + words(p.health.list) + '. Not medical advice.');
     }
@@ -113,7 +113,7 @@
     if (hards.length < 3) hards = hards.concat(ahead.filter(function (p) { return p.verdict === 'mixed'; })).sort(function (a, b) { return a.start - b.start; });
     var showHard = level === 'explicit' ? hards : hards.slice(0, 4);
     var b5 = block(level === 'reserved' ? 'Times to go gently' : level === 'explicit' ? 'Hard times ahead, as the books state them' : 'Times to take care', level === 'explicit' ? '⚠️' : '🕯️', level === 'explicit' ? 'pl-hard' : '');
-    if (level === 'explicit') b5.appendChild(el('p', 'pl-warn', 'These are the books\' hard readings for your chart, word for word as the engine reads them, and not softened. They are a tradition, not a forecast: in our tests the texts\' timing rules did no better than chance. Death is never predicted here.'));
+    if (level === 'explicit') b5.appendChild(el('p', 'pl-warn', 'The books\' hard readings for your chart, not softened. Death is never predicted here.'));
     if (showHard.length) showHard.forEach(function (p) {
       var lead = span(p.start, p.end) + ':';
       var bits = [cap(periodName(p)) + ', ' + verdictWords(p.verdict, level) + '.'].concat(hardSide(p, level));

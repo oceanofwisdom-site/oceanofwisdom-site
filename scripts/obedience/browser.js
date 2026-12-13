@@ -24,7 +24,7 @@ const cities = ['Madurai', 'Chennai', 'Mumbai', 'Delhi', 'Kolkata', 'Pune', 'Lon
     await page.addInitScript(INIT);
     try {
       const y = 1945 + (i * 7) % 60, m = 1 + (i * 5) % 12, d = 1 + (i * 11) % 28, hh = (i * 7) % 24, mi = (i * 13) % 60;
-      const level = ['reserved', 'candid', 'explicit'][i % 3], gender = ['male', 'female', 'other'][(i >> 1) % 3], status = ['single', 'married', 'unsaid'][i % 3];
+      const level = 'explicit', gender = ['male', 'female', 'other'][(i >> 1) % 3], status = ['single', 'married', 'unsaid'][i % 3];
       const acc = i % 8 === 7 ? 'unknown' : '0';
       await page.goto('http://127.0.0.1:4173/prophecy/');
       await page.fill('#f-name', 'Audit');
@@ -37,17 +37,13 @@ const cities = ['Madurai', 'Chennai', 'Mumbai', 'Delhi', 'Kolkata', 'Pune', 'Lon
       await page.locator('#f-place').pressSequentially(cities[i % cities.length], { delay: 15 });
       await page.locator('#pe-results button').first().click();
       await page.locator('#pe-next').click();
-      await page.locator(`label:has(input[name="level"][value="${level}"])`).click();
-      if (level !== 'reserved') await page.locator('label:has(#f-understand)').click();
-      if (level !== 'reserved') await page.locator('label:has(#f-adult)').click().catch(() => {});
-      if (level === 'candid') await page.locator('label:has(#f-candid-ok)').click().catch(() => {});
-      if (level === 'explicit') await page.locator('label:has(#f-explicit-ok)').click().catch(() => {});
+      await page.locator('label:has(#f-adult)').click().catch(() => {});   // one report since 2026-12-13
       if (i % 2 === 0) await page.locator('label:has(#f-remedies)').click().catch(() => {});
       await page.locator('#pe-next').click();
       await page.locator('#pe-next').click();
       await page.locator('#pe-ready:not([disabled])').waitFor({ timeout: 20000 });
       await page.evaluate(() => document.getElementById('pe-ready').click());
-      await page.locator('#pe-rd-body:not([hidden])').waitFor({ timeout: 40000 });
+      await page.locator('#pe-plain-body .pl-block').first().waitFor({ timeout: 40000 }); await page.locator('#pe-workings-open').click();
       // open every collapsible part and every divisional-chart tab, so the page paints them all
       await page.evaluate(() => document.querySelectorAll('details').forEach(d => d.open = true));
       const tabs = await page.locator('#pe-vg-tabs button').count();
