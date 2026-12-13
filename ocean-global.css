@@ -298,9 +298,12 @@ html body{top:0!important}
 .oow-footer-social{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,44px);gap:clamp(6px,2.4vw,12px);justify-content:start}
 .oow-footer-social a{display:grid;place-items:center;width:100%;max-width:44px;height:auto;aspect-ratio:1;border-radius:50%;background:rgba(111,224,212,.08);border:1px solid rgba(111,224,212,.28);color:#cfe6e2;transition:background .16s ease,border-color .16s ease,color .16s ease,transform .16s ease}
 .oow-footer-social a:hover,.oow-footer-social a:focus-visible{background:#d8ad43;border-color:#d8ad43;color:#07272e;transform:translateY(-3px);outline:none}
-.oow-footer-cols{display:grid;grid-template-columns:repeat(5,1fr);gap:22px}
+.oow-footer-cols{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.oow-footer-cols .oow-footer-jy{grid-column:span 3}
+.oow-footer-jy p{margin:0 0 6px;color:#a9c3cf;font-size:13.5px;line-height:1.5;max-width:620px}
+.oow-footer-jy a{display:inline-block;margin-right:18px}
 @media(max-width:1060px){.oow-footer-inner{grid-template-columns:1fr}.oow-footer-brand>p{max-width:560px}}
-@media(max-width:760px){.oow-footer-cols{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:760px){.oow-footer-cols{grid-template-columns:repeat(2,1fr)}.oow-footer-cols .oow-footer-jy{grid-column:1 / -1}}
 .oow-footer-cols h4{color:#6fe0d4;font:700 12px/1.3 'Noto Sans',sans-serif;letter-spacing:.12em;text-transform:uppercase;margin:0 0 12px}
 .oow-footer-cols a{display:block;color:#b9cbd6;text-decoration:none;font-size:14px;line-height:1.2;padding:8px 0;transition:color .14s ease}
 .oow-footer-cols a:hover,.oow-footer-cols a:focus-visible{color:#f0d58d;outline:none}
@@ -343,6 +346,7 @@ html body{top:0!important}
  .oow-nav-dd.open .oow-nav-ddmenu.oow-mega{display:grid}
  .oow-mega-sw{grid-template-columns:1.05fr 1fr 1.15fr}
  .oow-mega-gk{grid-template-columns:repeat(3,1fr)}
+ .oow-mega-eng{grid-template-columns:repeat(4,1fr);row-gap:14px}
 }
 @media(min-width:861px) and (hover:hover){.oow-nav-megadd:hover .oow-nav-ddmenu.oow-mega{display:grid}}
 .oow-mega-col{display:flex;flex-direction:column;gap:1px;min-width:0}
@@ -368,6 +372,7 @@ html body{top:0!important}
  .oow-mega-king{padding:12px}
  .oow-mega-king b{font-size:18px}
  .oow-mega a small{display:none}
+ .oow-mega-eng .oow-mega-chips{display:none}
  .oow-mega .oow-mega-king span{display:block}
 }
 /* Ministers point up to the king */
@@ -379,6 +384,9 @@ html body{top:0!important}
 .oow-king-link a:hover,.oow-king-link a:focus-visible{background:#f6e2a6;outline:none}
 .oow-king-link+.oow-footer{margin-top:clamp(28px,4vw,44px)}
 @media print{.oow-king-link{display:none}}
+.oow-king-link .oow-engine-chips{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0}
+.oow-king-link .oow-engine-chips a{flex:0 0 auto;padding:6px 12px;border-radius:999px;background:transparent;border:1px solid rgba(111,224,212,.4);color:#dbe8ee;font-weight:500;font-size:13.5px}
+.oow-king-link .oow-engine-chips a:hover,.oow-king-link .oow-engine-chips a:focus-visible{background:transparent;border-color:#f0d58d;color:#f0d58d}
 /* Related-topics panels on older pages: links readable on the dark panel */
 #oow-related-topics a{color:#7fe6dc;text-decoration:underline;text-underline-offset:2px}
 #oow-related-topics a:hover,#oow-related-topics a:focus-visible{color:#f0d58d}

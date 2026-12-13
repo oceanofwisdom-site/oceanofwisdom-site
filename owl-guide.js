@@ -396,6 +396,13 @@
     ".owlg{--owl-sea:#0e4d55;--owl-card:#0e3d45;--owl-deep:#072529;--owl-gold:#f0d58d;--owl-teal:#6fe0d4;--owl-text:#e6edf3;--owl-soft:#c6d3e4;--owl-line:rgba(240,213,141,.3);" +
       "position:fixed;right:16px;bottom:16px;z-index:2147483000;font:15px/1.5 'Noto Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:var(--owl-text)}" +
     ".owlg *{box-sizing:border-box}" +
+    ".owlg{transition:transform .7s cubic-bezier(.22,.8,.3,1)}" +
+    ".owlg.open{transform:none!important}" +
+    ".owlg.fly .owlg-bird{animation:owlgFly .45s ease-in-out infinite}" +
+    ".owlg.fly .owlg-tip{opacity:0}" +
+    ".owlg-tip{transition:opacity .3s}" +
+    "@keyframes owlgFly{0%,100%{transform:rotate(-6deg) translateY(0)}50%{transform:rotate(5deg) translateY(-5px)}}" +
+    "@media (prefers-reduced-motion:reduce){.owlg{transition:none;transform:none!important}.owlg.fly .owlg-bird{animation:none}}" +
     ".owlg-btn{width:78px;height:86px;border:0;padding:0;background:none;cursor:pointer;display:block;margin-left:auto;filter:drop-shadow(0 0 10px rgba(240,213,141,.35)) drop-shadow(0 4px 10px rgba(0,0,0,.45));-webkit-tap-highlight-color:transparent}" +
     ".owlg-btn:focus-visible{outline:3px solid var(--owl-gold);outline-offset:4px;border-radius:12px}" +
     ".owlg-bird{animation:owlgBob 3.2s ease-in-out infinite;transform-origin:50% 90%}" +
@@ -1234,6 +1241,32 @@
   var lastSite;
   syncSiteLang();
   setInterval(syncSiteLang, 1500);
+
+  /* The owl travels with the reader: as the page scrolls it glides up the right-hand edge and back down near the end,
+     tilting while it flies and settling when the scrolling stops. It stays put while its panel is open, and does not move
+     at all for readers who ask their device for less motion. */
+  (function () {
+    var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (still) return;
+    var timer = 0, ticking = false;
+    function place() {
+      ticking = false;
+      if (root.classList.contains("open")) return;
+      var max = Math.max(1, document.documentElement.scrollHeight - innerHeight);
+      var p = Math.min(1, Math.max(0, (window.scrollY || 0) / max));
+      var lift = Math.min(innerHeight * (innerWidth < 700 ? 0.28 : 0.42), 380);
+      var y = -Math.sin(p * Math.PI) * lift;
+      var x = -Math.sin(p * Math.PI * 4) * (innerWidth < 700 ? 6 : 14);
+      root.style.transform = "translate(" + x.toFixed(1) + "px," + y.toFixed(1) + "px)";
+    }
+    window.addEventListener("scroll", function () {
+      root.classList.add("fly");
+      clearTimeout(timer); timer = setTimeout(function () { root.classList.remove("fly"); }, 450);
+      if (!ticking) { ticking = true; requestAnimationFrame(place); }
+    }, { passive: true });
+    window.addEventListener("resize", place);
+    place();
+  })();
 
   window.OwlGuide = {
     open: openPanel,

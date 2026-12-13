@@ -2,9 +2,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&display=swap');
 
 .pe{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:4px clamp(14px,3vw,28px) 70px;color:#e6edf3;font-size:16px;line-height:1.6}
-body .pe h1,body .pe h2,body .pe .pe-display{font-family:'Cinzel','Noto Sans','Noto Sans Devanagari','Noto Sans Tamil','Noto Sans Malayalam',serif!important;letter-spacing:.02em}
+body .pe h1,body .pe .pe-display{font-family:'Cinzel','Noto Sans','Noto Sans Devanagari','Noto Sans Tamil','Noto Sans Malayalam',serif!important;letter-spacing:.02em}
+/* Section headings in the plain reading font: the all-capitals display face made long headings wrap onto two wide-spaced lines on desktop. */
+body .pe h2{font-family:'Noto Sans','Noto Sans Devanagari','Noto Sans Tamil','Noto Sans Malayalam',system-ui,sans-serif!important;letter-spacing:0;line-height:1.25;text-wrap:balance}
+.pe h1,.pe h3{text-wrap:balance}.pe p,.pe li,.pe dd{text-wrap:pretty}
 .pe h1{margin:0;color:#f0d58d;font-size:clamp(34px,5vw,56px);line-height:1.1;text-align:center}
-.pe h2{margin:0 0 6px;color:#f0d58d;font-size:clamp(20px,2.4vw,26px);font-weight:600}
+.pe h2{margin:0 0 6px;color:#f0d58d;font-size:clamp(20px,2.2vw,25px);font-weight:700}
 .pe h3{margin:0 0 6px;color:#f0d58d;font-size:18px}
 .pe a{color:#6fe0d4}
 .pe [hidden]{display:none!important}
