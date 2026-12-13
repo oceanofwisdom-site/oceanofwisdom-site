@@ -103,7 +103,7 @@
     if (!icon || !mount) return;
     const built = buildPanel();
     mount.appendChild(built.panel);
-    function setOpen(open){ built.panel.hidden = !open; icon.setAttribute('aria-expanded', open?'true':'false'); if(open) loadGoogle(); }
+    function setOpen(open){ built.panel.hidden = !open; icon.setAttribute('aria-expanded', open?'true':'false'); document.body.classList.toggle('oow-panel-open', open); if(open) loadGoogle(); }
     icon.addEventListener('click', (e) => { e.stopPropagation(); setOpen(built.panel.hidden); });
     document.addEventListener('click', (e) => { if (!built.panel.contains(e.target) && e.target !== icon && !icon.contains(e.target)) setOpen(false); });
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setOpen(false); });

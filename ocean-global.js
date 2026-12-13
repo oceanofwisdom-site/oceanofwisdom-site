@@ -60,7 +60,7 @@ document.body.insertBefore(header,canvas.nextSibling);
 var menuBtn=header.querySelector('.oow-ico-menu');
 var nav=header.querySelector('#oow-nav');
 function setMenu(open){
-  header.classList.toggle('oow-nav-open',open);
+  header.classList.toggle('oow-nav-open',open);document.body.classList.toggle('oow-menu-open',open);
   menuBtn.setAttribute('aria-expanded',open?'true':'false');
   menuBtn.setAttribute('aria-label',open?'Close menu':'Open menu');
   menuBtn.innerHTML=open?ICON_CLOSE:ICON_MENU;

@@ -1546,7 +1546,6 @@
   function spinIcon(n) { var o = h('span', 'pl-orbit'), c = h('span', 'pl-counter'), b = h('span', 'pl pl-' + n.toLowerCase()); b.setAttribute('aria-hidden', 'true'); c.appendChild(b); o.appendChild(c); return o; }
 
   /* ---------- The sky band: fills the starry pause under the site banner (this page only) ---------- */
-  var SKY_ORDER = ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn', 'Rahu', 'Ketu'];
   function skyHost(cb, tries) {
     var gap = document.querySelector('#oow-cinematic-hero .oow-star-gap');
     if (gap) return cb(gap);
@@ -1556,35 +1555,17 @@
     skyHost(function (gap) {
       var sky = gap.querySelector('.pe-sky');
       if (!sky) { sky = document.createElement('div'); sky.className = 'pe-sky'; gap.appendChild(sky); gap.classList.add('pe-sky-gap'); }
-      var L = state.lang, html = '<p class="pe-sky-title"><b></b><span class="notranslate" translate="no"></span></p><div class="pe-sky-band notranslate" translate="no" role="img"><div class="pe-sky-lanes">';
-      var pts = SKY_ORDER.map(function (n) { return { n: n, x: lon[n] / 360 * 100 }; }).sort(function (a, b) { return a.x - b.x; });
-      // Planets close together stack upwards in up to four lanes; a fifth or more steps a little to the side.
-      var laneEnd = [-99, -99, -99, -99];
-      pts.forEach(function (p) {
-        var lane = 0; while (lane < 4 && p.x - laneEnd[lane] < 3.2) lane++;
-        if (lane === 4) { p.x += 1.6; lane = 0; while (lane < 3 && p.x - laneEnd[lane] < 1.5) lane++; }
-        laneEnd[lane] = p.x; p.lane = lane;
-      });
-      pts.forEach(function (p) {
-        html += '<span class="pe-sky-pl lane' + p.lane + '" style="left:' + p.x.toFixed(2) + '%" title="' + N.planets[p.n][0] + ' · ' + N.signs[Math.floor(lon[p.n] / 30)][0] + ' ' + V.dm(lon[p.n] % 30) + '">' +
-          '<span class="pl-orbit' + (retro[p.n] ? ' pl-retro' : '') + '"><span class="pl-counter"><span class="pl pl-' + p.n.toLowerCase() + '"></span></span></span></span>';
-      });
-      html += '</div><div class="pe-sky-signs">';
-      for (var i = 0; i < 12; i++) html += '<span><b>' + N.signs[i][L] + '</b><i>' + N.signs[i][L].slice(0, 3) + '</i></span>';
-      html += '</div></div>';
-      sky.innerHTML = html;
-      sky.querySelector('.pe-sky-title b').textContent = title;
-      sky.querySelector('.pe-sky-title span').textContent = when;
-      sky.querySelector('.pe-sky-band').setAttribute('aria-label', title + ', ' + when + ': ' + SKY_ORDER.map(function (n) { return N.planets[n][0] + ' in ' + N.signs[Math.floor(lon[n] / 30)][0]; }).join(', '));
+      var L = state.lang;
+      // the band itself is drawn by the shared /assets/sky/sky-band.js, which the home page uses too
+      window.OOWSkyBand.render(sky, { lon: lon, retro: retro, title: title, when: when,
+        signs: N.signs.map(function (s) { return s[L]; }),
+        planetName: function (n) { return N.planets[n][0]; }, signName: function (i) { return N.signs[i][0]; } });
     });
   }
   function skyNow() {
     try {
-      var now = new Date(), lon = C.siderealPositions(window.Astronomy.MakeTime(now)).lon;
-      // direction by a central difference of an hour each side (a one-day forward step misreads planets near a station)
-      var T = window.Astronomy, prev = C.siderealPositions(T.MakeTime(new Date(now.getTime() - 36e5))).lon, next = C.siderealPositions(T.MakeTime(new Date(now.getTime() + 36e5))).lon, retro = {};
-      SKY_ORDER.forEach(function (n) { retro[n] = n === 'Rahu' || n === 'Ketu' || (n !== 'Sun' && n !== 'Moon' && ((next[n] - prev[n] + 540) % 360 - 180) < 0); });
-      drawSky(lon, 'The sky now', now.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) + ' · the nine grahas on the sidereal zodiac', retro);
+      var r = window.OOWSkyBand.now(C, window.Astronomy);
+      drawSky(r.lon, 'The sky now', r.date.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) + ' · the nine grahas on the sidereal zodiac', r.retro);
     } catch (e) { /* the band is decoration; the engine works without it */ }
   }
   function skyBirth() {

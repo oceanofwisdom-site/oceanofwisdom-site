@@ -76,7 +76,7 @@ body.oow-homepage .home-language-switch{position:relative;z-index:3;margin:24px 
   padding:0!important;
   box-sizing:border-box!important;
 }
-:where(.lang-switcher .lang-btn,.langs a,.page-language button,.lang-sw .lb,.language-switcher button,.language-buttons button,.lang-buttons button,button[data-lang],a[data-lang]){
+:where(.lang-switcher .lang-btn,.langs a,.page-language button,.lang-sw .lb,.language-switcher button,.language-buttons button,.lang-buttons button,button[data-lang]:not(.oow-lang-btn),a[data-lang]){
   display:flex!important;align-items:center!important;justify-content:center!important;
   width:100%!important;min-width:0!important;min-height:clamp(110px,21.7vw,234px)!important;
   box-sizing:border-box!important;padding:10px 5px!important;
@@ -88,29 +88,29 @@ body.oow-homepage .home-language-switch{position:relative;z-index:3;margin:24px 
   white-space:normal!important;cursor:pointer!important;
   transition:background .2s ease,color .2s ease,border-color .2s ease,transform .2s ease!important;
 }
-:where(.lang-switcher .lang-btn:hover,.langs a:hover,.page-language button:hover,.lang-sw .lb:hover,.language-switcher button:hover,.language-buttons button:hover,.lang-buttons button:hover,button[data-lang]:hover,a[data-lang]:hover){
+:where(.lang-switcher .lang-btn:hover,.langs a:hover,.page-language button:hover,.lang-sw .lb:hover,.language-switcher button:hover,.language-buttons button:hover,.lang-buttons button:hover,button[data-lang]:not(.oow-lang-btn):hover,a[data-lang]:hover){
   background:#66cc33!important;border-color:#4e9b27!important;color:#2d2516!important;
 }
-:where(.lang-switcher .lang-btn.active,.langs a.active,.langs a[aria-current="page"],.page-language button[aria-pressed="true"],.page-language button.active,.lang-sw .lb.active,.language-switcher button.active,.language-buttons button.active,.lang-buttons button.active,button[data-lang][aria-pressed="true"],button[data-lang].active,a[data-lang].active){
+:where(.lang-switcher .lang-btn.active,.langs a.active,.langs a[aria-current="page"],.page-language button[aria-pressed="true"],.page-language button.active,.lang-sw .lb.active,.language-switcher button.active,.language-buttons button.active,.lang-buttons button.active,button[data-lang]:not(.oow-lang-btn)[aria-pressed="true"],button[data-lang]:not(.oow-lang-btn).active,a[data-lang].active){
   background:#3f9a1c!important;border-color:#cb9c2a!important;color:#ffffff!important;
 }
 @media(max-width:600px){
   :where(.lang-switcher,.langs,.page-language,.lang-sw,.language-switcher,.language-buttons,.lang-buttons){
     width:94%!important;gap:8px!important;margin:22px auto!important;
   }
-  :where(.lang-switcher .lang-btn,.langs a,.page-language button,.lang-sw .lb,.language-switcher button,.language-buttons button,.lang-buttons button,button[data-lang],a[data-lang]){
+  :where(.lang-switcher .lang-btn,.langs a,.page-language button,.lang-sw .lb,.language-switcher button,.language-buttons button,.lang-buttons button,button[data-lang]:not(.oow-lang-btn),a[data-lang]){
     min-height:clamp(76px,22vw,116px)!important;border-width:2px!important;
     border-radius:clamp(16px,5vw,26px)!important;padding:8px 3px!important;
     font-size:clamp(1rem,4.4vw,1.65rem)!important;
   }
 }
 @media(prefers-reduced-motion:reduce){
-  :where(.lang-switcher .lang-btn,.langs a,.page-language button,.lang-sw .lb,.language-switcher button,.language-buttons button,.lang-buttons button,button[data-lang],a[data-lang]){transition:none!important}
+  :where(.lang-switcher .lang-btn,.langs a,.page-language button,.lang-sw .lb,.language-switcher button,.language-buttons button,.lang-buttons button,button[data-lang]:not(.oow-lang-btn),a[data-lang]){transition:none!important}
 }
 
 
 /* Fit the longer Spanish label inside the same four-button grid cell */
-:where(.lang-switcher .lang-btn[data-lang="es"],.page-language button[data-lang="es"],.language-switcher button[data-lang="es"],.language-buttons button[data-lang="es"],.lang-buttons button[data-lang="es"],button[data-lang="es"]){
+:where(.lang-switcher .lang-btn[data-lang="es"],.page-language button[data-lang="es"],.language-switcher button[data-lang="es"],.language-buttons button[data-lang="es"],.lang-buttons button[data-lang="es"],button[data-lang="es"]:not(.oow-lang-btn)){
   font-size:clamp(1rem,3vw,2.45rem)!important;
   letter-spacing:-.045em!important;
   padding-left:2px!important;padding-right:2px!important;
@@ -120,7 +120,7 @@ body.oow-homepage .home-language-switch{position:relative;z-index:3;margin:24px 
   min-width:0!important;
 }
 @media(max-width:600px){
-  :where(.lang-switcher .lang-btn[data-lang="es"],.page-language button[data-lang="es"],.language-switcher button[data-lang="es"],.language-buttons button[data-lang="es"],.lang-buttons button[data-lang="es"],button[data-lang="es"]){
+  :where(.lang-switcher .lang-btn[data-lang="es"],.page-language button[data-lang="es"],.language-switcher button[data-lang="es"],.language-buttons button[data-lang="es"],.lang-buttons button[data-lang="es"],button[data-lang="es"]:not(.oow-lang-btn)){
     font-size:clamp(.82rem,3.3vw,1.25rem)!important;
     letter-spacing:-.055em!important;
   }
@@ -461,3 +461,23 @@ html,body{background-color:#ffffff!important}
 body{background-image:none!important;animation:none!important;color:var(--oow-ink)}
 #oow-starfield{display:none!important}
 ::selection{background:#f6e3a3;color:#2b261d}
+
+/* The header's language panel: a compact grid that always fits the screen and scrolls by touch (2026-12-13) */
+#oow-header-translate .oow-translate-panel{max-height:calc(100vh - 90px);max-height:calc(100dvh - 90px);overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;touch-action:pan-y;border-radius:14px;box-shadow:0 14px 34px rgba(43,38,29,0.22)}
+#oow-header-translate .oow-translate-panel .otp-inner{grid-template-columns:repeat(auto-fill,minmax(132px,1fr))}
+#oow-header-translate .oow-lang-original{grid-column:1/-1}
+.oow-lang-btn{display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.2;width:100%;box-sizing:border-box}
+@media(max-width:640px){
+ #oow-header-translate .oow-translate-panel{max-height:calc(100vh - 80px);max-height:calc(100dvh - 80px)}
+ #oow-header-translate .oow-translate-panel .otp-inner{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .oow-lang-btn{min-height:44px;font-size:14.5px}
+}
+/* The owl steps aside while a header menu or the language panel is open, so it never covers their buttons */
+body.oow-panel-open .owlg-btn,body.oow-panel-open .owlg-tip,body.oow-menu-open .owlg-btn,body.oow-menu-open .owlg-tip,
+body:has(#oow-global-brand [aria-expanded="true"]) .owlg-btn,body:has(#oow-global-brand [aria-expanded="true"]) .owlg-tip{opacity:0!important;visibility:hidden!important;pointer-events:none!important;transition:opacity .15s}
+/* Header language panel: one box holds the buttons and the note under them */
+#oow-header-translate .oow-translate-panel{background:#faf6ea;border:1px solid rgba(203,156,42,0.45);padding:10px 10px 12px;box-sizing:border-box}
+#oow-header-translate .oow-translate-panel .otp-inner{background:transparent;border:0;padding:2px}
+#oow-header-translate .oow-translate-hint,#oow-header-translate .oow-translate-status{margin:10px 6px 0;max-width:none}
+#oow-header-translate .oow-lang-btn{font-size:14px;letter-spacing:normal;white-space:normal}
+@media(max-width:640px){#oow-header-translate .oow-lang-btn{font-size:14.5px}}

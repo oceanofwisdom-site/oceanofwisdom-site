@@ -297,3 +297,51 @@ test('each of the 18 tool pages has its own introduction and shows only the tool
   expect(await page.locator('.oow-tool-frame iframe').evaluate(f => !f.contentWindow.document.getElementById('owl-guide-root') && !f.contentWindow.__owlGuideLoaded)).toBe(true);
   expect(errors).toEqual([]);
 });
+
+test('language panel lists 25 languages, fits the screen, scrolls to the last one and hides the owl', async ({ page }) => {
+  await page.goto('/');
+  const toggle = page.locator('#oow-global-brand .oow-ico-translate');
+  await toggle.click();
+  const panel = page.locator('#oow-header-translate .oow-translate-panel');
+  await expect(panel).toBeVisible();
+  const buttons = panel.locator('.oow-lang-btn');
+  await expect(buttons).toHaveCount(25);
+  const geo = await panel.evaluate((el) => {
+    const r = el.getBoundingClientRect();
+    const hint = el.querySelector('.oow-translate-hint').getBoundingClientRect();
+    const heights = [...el.querySelectorAll('.oow-lang-btn')].map((b) => b.getBoundingClientRect().height);
+    return { top: r.top, bottom: r.bottom, left: r.left, right: r.right, vw: innerWidth, vh: innerHeight,
+      overflowY: getComputedStyle(el).overflowY, hintInside: hint.left >= r.left - 1 && hint.right <= r.right + 1 && hint.top >= r.top - 1,
+      tallest: Math.max(...heights) };
+  });
+  expect(geo.bottom).toBeLessThanOrEqual(geo.vh + 1);
+  expect(geo.left).toBeGreaterThanOrEqual(-1);
+  expect(geo.right).toBeLessThanOrEqual(geo.vw + 1);
+  expect(['auto', 'scroll']).toContain(geo.overflowY);
+  expect(geo.hintInside).toBe(true);
+  expect(geo.tallest).toBeLessThan(70);
+  // Every language can be reached inside the panel.
+  const last = buttons.last();
+  await last.scrollIntoViewIfNeeded();
+  await expect(last).toBeInViewport();
+  const owl = page.locator('.owlg-btn');
+  if (await owl.count()) {
+    await expect.poll(() => owl.evaluate((el) => getComputedStyle(el).visibility)).toBe('hidden');
+  }
+  await toggle.click();
+  await expect(panel).toBeHidden();
+});
+
+test('homepage shows the engine pictures, the Shree Yantra picture and the sky now band', async ({ page }) => {
+  await page.goto('/');
+  const main = page.locator('#oow-page-content');
+  const meds = main.locator('.ow-orbit .ow-med');
+  await expect(meds).toHaveCount(8);
+  await main.locator('.ow-orbit-row').scrollIntoViewIfNeeded();
+  await expect.poll(() => meds.evaluateAll((imgs) => imgs.filter((i) => i.complete && i.naturalWidth > 0).length), { timeout: 15000 }).toBe(8);
+  await expect(main.locator('svg.sy image.sy-pic')).toHaveCount(1);
+  const sky = main.locator('#ow-skynow');
+  await sky.scrollIntoViewIfNeeded();
+  await expect(sky).toBeVisible({ timeout: 20000 });
+  await expect(sky.locator('.pl')).toHaveCount(9);
+});

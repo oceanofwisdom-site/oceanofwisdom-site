@@ -24,6 +24,13 @@
   function from(src) { return el('small', 'pl-src', 'From: ' + src); }
   // The books divide life into planetary periods (dashas); say so in plain words, with the planets named
   function periodName(p) { return 'the ' + p.maha + ' and ' + p.antar + ' period'; }
+  // The two planets of a period, as the site's own painted bodies, before the period's line (owner, 2026-12-13)
+  function who(lineEl, p) {
+    if (!lineEl || !p || !p.maha) return lineEl;
+    var w = el('span', 'pl-who'); w.setAttribute('aria-hidden', 'true');
+    [p.maha, p.antar].forEach(function (n, i) { if (!n || (i && n === p.maha)) return; var b = el('span', 'pl pl-' + String(n).toLowerCase()); b.title = n; w.appendChild(b); });
+    lineEl.insertBefore(w, lineEl.firstChild); lineEl.classList.add('pl-has-who'); return lineEl;
+  }
   var GRAVE = 'The texts treat this as a grave time. Take extra care of your health and safety.';
 
   function block(title, icon, cls) {
@@ -100,7 +107,7 @@
     // 3. Right now
     if (nowP) {
       var b3 = block('Where you are now', '🧭');
-      line(b3, 'Until ' + monthYear(nowP.end) + (birth ? ' (' + ageRange(birth, Math.max(nowP.start, now), nowP.end) + ')' : '') + ':', 'you are in ' + periodName(nowP) + ', which the books call ' + verdictWords(nowP.verdict, level) + '.', nowP.source);
+      who(line(b3, 'Until ' + monthYear(nowP.end) + (birth ? ' (' + ageRange(birth, Math.max(nowP.start, now), nowP.end) + ')' : '') + ':', 'you are in ' + periodName(nowP) + ', which the books call ' + verdictWords(nowP.verdict, level) + '.', nowP.source), nowP);
       if (nowP.good && nowP.good.length) line(b3, 'The good side:', 'the books expect ' + words(nowP.good, 6) + '.', null, 'good');
       if (nowP.dhana) line(b3, 'Money:', nowP.dhana, null, 'good');
       if (nowP.verdict === 'bad' || nowP.verdict === 'mixed') hardSide(nowP, level).forEach(function (t) { line(b3, level === 'reserved' ? 'Go gently:' : 'The hard side:', t, null, level === 'explicit' ? 'hard' : 'care'); });
@@ -111,7 +118,7 @@
     var goods = ahead.filter(function (p) { return p.verdict === 'good' || p.dhana; }).slice(0, 4);
     var b4 = block('Good times ahead', '🌅');
     if (goods.length) goods.forEach(function (p) {
-      line(b4, aged(p.start, p.end) + ':', cap(periodName(p)) + '. ' + (p.good.length ? 'The books expect ' + words(p.good, 5) + '.' : '') + (p.dhana ? ' ' + p.dhana : ''), p.source, 'good');
+      who(line(b4, aged(p.start, p.end) + ':', cap(periodName(p)) + '. ' + (p.good.length ? 'The books expect ' + words(p.good, 5) + '.' : '') + (p.dhana ? ' ' + p.dhana : ''), p.source, 'good'), p);
     });
     else b4.appendChild(el('p', 'pl-line', 'None of the periods in the next ten years is judged good by the verses the engine reads.'));
     box.appendChild(b4);
@@ -125,7 +132,7 @@
     if (showHard.length) showHard.forEach(function (p) {
       var lead = aged(p.start, p.end) + ':';
       var bits = [cap(periodName(p)) + ', ' + verdictWords(p.verdict, level) + '.'].concat(hardSide(p, level));
-      line(b5, lead, bits.join(' '), p.source, level === 'explicit' ? 'hard' : 'care');
+      who(line(b5, lead, bits.join(' '), p.source, level === 'explicit' ? 'hard' : 'care'), p);
     });
     else b5.appendChild(el('p', 'pl-line', 'None of the periods in the next ten years is judged hard by the verses the engine reads.'));
     if (level !== 'explicit' && hards.length > showHard.length) b5.appendChild(el('p', 'pl-more', 'And ' + (hards.length - showHard.length) + ' more, in the full workings below.'));
