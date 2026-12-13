@@ -463,12 +463,12 @@ body{background-image:none!important;animation:none!important;color:var(--oow-in
 ::selection{background:#f6e3a3;color:#2b261d}
 
 /* The header's language panel: a compact grid that always fits the screen and scrolls by touch (2026-12-13) */
-#oow-header-translate .oow-translate-panel{max-height:calc(100vh - 90px);max-height:calc(100dvh - 90px);overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;touch-action:pan-y;border-radius:14px;box-shadow:0 14px 34px rgba(43,38,29,0.22)}
+#oow-header-translate .oow-translate-panel{max-height:calc(100vh - 110px);max-height:calc(100dvh - 110px);overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;touch-action:pan-y;border-radius:14px;box-shadow:0 14px 34px rgba(43,38,29,0.22)}
 #oow-header-translate .oow-translate-panel .otp-inner{grid-template-columns:repeat(auto-fill,minmax(132px,1fr))}
 #oow-header-translate .oow-lang-original{grid-column:1/-1}
 .oow-lang-btn{display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.2;width:100%;box-sizing:border-box}
 @media(max-width:640px){
- #oow-header-translate .oow-translate-panel{max-height:calc(100vh - 80px);max-height:calc(100dvh - 80px)}
+ #oow-header-translate .oow-translate-panel{max-height:calc(100vh - 100px);max-height:calc(100dvh - 100px)}
  #oow-header-translate .oow-translate-panel .otp-inner{grid-template-columns:repeat(2,minmax(0,1fr))}
  .oow-lang-btn{min-height:44px;font-size:14.5px}
 }
