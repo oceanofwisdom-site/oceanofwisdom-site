@@ -1,4 +1,4 @@
-/* Ocean of Wisdom — live + total visitor counter.
+/* Ocean of Wisdom — live + total visitor counter (from 14 Dec 2026: real clicks only).
    Powered by a free Firebase Realtime Database (no server to run).
    Paste your Firebase web config into CFG below. Until databaseURL is set,
    the badge does not appear and nothing on the site is affected. */
@@ -46,25 +46,38 @@
     return b;
   }
 
-  // ── Behind the scenes: how many visits are people and how many are bots (since 14 Dec 2026) ──
-  // Not shown anywhere on the site; the owner reads the totals from the database (stats/split).
-  // Only on the real site, once per browser session, alongside the public total:
-  //  - visits:    every visit counted in the public total from now on
+  var BASE = 66766; // stats/totalVisits when counting changed to real clicks only (14 Dec 2026)
+
+  // ── Behind the scenes, for the owner's daily report (not shown on the site): stats/split in the database ──
+  //  - visits:    every visit on the real site (once per browser session)
   //  - botAgents: visits from a known bot, crawler, link previewer or automated browser
-  //  - people:    visits where someone scrolled, tapped, clicked or pressed a key (bots rarely do)
-  // visits − people − botAgents = visits that did nothing (quiet bots, or people who left at once).
-  var SPLIT_BOT = /bot|crawl|spider|slurp|mediapartners|headless|lighthouse|pagespeed|gtmetrix|pingdom|uptime|monitor|preview|prerender|facebookexternalhit|facebot|embedly|whatsapp|vkshare|quora link|outbrain|python|curl|wget|java\/|okhttp|axios|node-fetch|go-http|libwww|httpclient|phantom|puppeteer|playwright|selenium|scrapy|semrush|ahrefs|mj12|petalbot|bytespider|claude|anthropic|perplexity|ccbot|bingpreview|google-|googleother|feedfetcher/i;
-  function splitVisit(db) {
-    if (!/(^|\.)oceanofwisdom\.site$/.test(location.hostname)) return;
-    function add(k) { db.ref('stats/split/' + k).transaction(function (c) { return (c || 0) + 1; }); }
-    add('visits');
-    if (navigator.webdriver || SPLIT_BOT.test(navigator.userAgent || '')) { add('botAgents'); return; }
-    var EV = ['scroll', 'pointerdown', 'touchstart', 'keydown', 'wheel'], done = false;
+  //  - people:    visits where someone clicked, tapped or pressed a key (these are the visits the site counts)
+  // visits − people − botAgents = visits with no click (quiet bots, or people who only read or left at once).
+  var BOT = /bot|crawl|spider|slurp|mediapartners|headless|lighthouse|pagespeed|gtmetrix|pingdom|uptime|monitor|preview|prerender|facebookexternalhit|facebot|embedly|whatsapp|vkshare|quora link|outbrain|python|curl|wget|java\/|okhttp|axios|node-fetch|go-http|libwww|httpclient|phantom|puppeteer|playwright|selenium|scrapy|semrush|ahrefs|mj12|petalbot|bytespider|claude|anthropic|perplexity|ccbot|bingpreview|google-|googleother|feedfetcher/i;
+  function watchVisit(db) {
+    if (!/(^|\.)oceanofwisdom\.site$/.test(location.hostname)) return; // test runs and local copies never count
+    function add(path) { db.ref(path).transaction(function (c) { return (c || 0) + 1; }); }
+    var counted = false;
+    try { counted = !!sessionStorage.getItem('oow_click_counted'); } catch (e) {}
+    var bot = !!navigator.webdriver || BOT.test(navigator.userAgent || '');
+    if (!counted) {
+      try { if (!sessionStorage.getItem('oow_split_seen')) { sessionStorage.setItem('oow_split_seen', '1'); add('stats/split/visits'); if (bot) add('stats/split/botAgents'); } } catch (e) {}
+    }
+    if (bot) return;
+    var EV = ['pointerdown', 'touchstart', 'keydown', 'click'], done = false;
     function person(e) {
-      if (done || (e && e.isTrusted === false)) return;
+      if (done || !e || e.isTrusted !== true) return;
       done = true;
       EV.forEach(function (t) { window.removeEventListener(t, person, true); });
-      add('people');
+      if (!counted) {
+        try { sessionStorage.setItem('oow_click_counted', '1'); } catch (err) {}
+        add('stats/totalVisits');
+        add('stats/split/people');
+      }
+      var meRef = db.ref('presence').push();
+      db.ref('.info/connected').on('value', function (st) {
+        if (st.val()) { meRef.onDisconnect().remove(); meRef.set(Date.now()); }
+      });
     }
     EV.forEach(function (t) { window.addEventListener(t, person, { capture: true, passive: true }); });
   }
@@ -82,24 +95,18 @@
       try { window.dispatchEvent(new Event('oow-db')); } catch (e) {}
       var badge = makeBadge();
 
-      // Total visits — count once per browser session.
-      if (!sessionStorage.getItem('oow_counted')) {
-        db.ref('stats/totalVisits').transaction(function (c) { return (c || 0) + 1; });
-        sessionStorage.setItem('oow_counted', '1');
-        splitVisit(db);
-      }
+      // Visits: from 14 Dec 2026, a visit counts only when a person clicks, taps or presses a key on the page,
+      // on the real site, in a browser that is not a known bot or automated browser; once per browser session.
+      // The database total still holds the old count (bots, link previews and the site's own test runs included),
+      // so the site shows only what was added after BASE, the total at the moment the change went live.
       db.ref('stats/totalVisits').on('value', function (snap) {
-        show('total', snap.val() || 0, badge);
+        show('total', Math.max(0, (snap.val() || 0) - BASE), badge);
       });
-
-      // Online now — real presence via onDisconnect.
-      var meRef = db.ref('presence').push();
-      db.ref('.info/connected').on('value', function (s) {
-        if (s.val()) { meRef.onDisconnect().remove(); meRef.set(Date.now()); }
-      });
+      // Online now: only people who have clicked, tapped or typed on the page they have open.
       db.ref('presence').on('value', function (snap) {
         show('online', snap.numChildren(), badge);
       });
+      watchVisit(db);
     } catch (e) { /* silent — never break the page over a counter */ }
   }).catch(function () { /* offline or blocked → no badge */ });
 })();
