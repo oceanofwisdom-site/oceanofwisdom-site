@@ -46,7 +46,7 @@
     return b;
   }
 
-  var BASE = 66766; // stats/totalVisits when counting changed to real clicks only (14 Dec 2026)
+  var BASE = 66881; // stats/totalVisits when counting changed to real clicks only (14 Dec 2026)
 
   // ── Behind the scenes, for the owner's daily report (not shown on the site): stats/split in the database ──
   //  - visits:    every visit on the real site (once per browser session)
