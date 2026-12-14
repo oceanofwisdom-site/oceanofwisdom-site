@@ -44,6 +44,7 @@ header.innerHTML=
     '<div class="oow-mega-col"><h5>World culture</h5><a href="/cultures-of-the-world.html"><b>Cultures of the World</b><small>Nations, peoples and festivals</small></a><a href="/sacred-india-pilgrimage-map.html"><b>Pilgrimage Atlas</b><small>Sacred places across India</small></a><a href="/sacred-calendar.html"><b>Sacred Calendar</b><small>Festivals, eclipses, Jupiter and Saturn</small></a><a href="/architectural-marvels.html"><b>Architectural Marvels</b><small>Great buildings of the world</small></a></div>'+
    '</div></div>'+
   '<a href="/tools.html">All Tools</a>'+
+  '<a href="/ask/">Ask the Owl</a>'+
   '<div class="oow-nav-dd"><button type="button" class="oow-nav-ddbtn" aria-expanded="false">About</button>'+
    '<div class="oow-nav-ddmenu"><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/search.html">Search</a><a href="/image-credits.html">Image Credits</a><a href="/privacy.html">Privacy</a></div></div>'+
  '</nav>'+
@@ -140,7 +141,7 @@ if(!document.body.hasAttribute('data-oow-no-footer')){
     '<p>Eight engines of knowledge, the great questions, the world\'s philosophies and its cultures, explored through working tools and honest evidence.</p>'+
     '<div class="oow-footer-social" aria-label="Connect">'+social+'</div></div>'+
     '<nav class="oow-footer-cols" aria-label="Footer">'+
-      '<div><h4>The Eight Engines</h4>'+OOW_ENGINES.map(function(e){return '<a href="'+e.href+'">'+e.name+'</a>';}).join('')+'<a href="/tools.html">All Tools</a></div>'+
+      '<div><h4>The Eight Engines</h4>'+OOW_ENGINES.map(function(e){return '<a href="'+e.href+'">'+e.name+'</a>';}).join('')+'<a href="/tools.html">All Tools</a><a href="/ask/">Ask the Owl</a></div>'+
       '<div><h4>What Every Soul Asks</h4><a href="/who-am-i.html">Who Am I?</a><a href="/what-is-truth.html">What is Truth?</a><a href="/what-is-bliss.html">What is Bliss?</a><a href="/what-is-all-this.html">What is All This?</a><a href="/am-i-connected.html">Am I Connected?</a><a href="/i-am-that.html">I Am That</a></div>'+
       '<div><h4>Philosophies</h4><a href="/hinduism.html">Sanatana Dharma (Hinduism)</a><a href="/buddhism.html">Buddhism</a><a href="/jainism.html">Jainism</a><a href="/sikhism.html">Sikhism</a><a href="/islam.html">Islam</a><a href="/christianity.html">Christianity</a><a href="/zoroastrianism.html">Zoroastrianism</a></div>'+
       '<div><h4>World Culture</h4><a href="/cultures-of-the-world.html">Cultures of the World</a><a href="/sacred-india-pilgrimage-map.html">Pilgrimage Atlas</a><a href="/sacred-calendar.html">Sacred Calendar</a><a href="/architectural-marvels.html">Architectural Marvels</a></div>'+
