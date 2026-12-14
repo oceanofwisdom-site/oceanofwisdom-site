@@ -35,6 +35,17 @@
 <p>The equation can be solved only when the greatest common divisor of a and m also divides b. The tool finds that divisor with the extended Euclidean algorithm, which, like the kuṭṭaka, breaks the numbers down step by step through repeated division, and then lists every solution from 0 to m − 1.</p>
 <h2>Good to know</h2>
 <p>Enter whole numbers only; the modulus must be at least 1. The tool runs entirely in your browser: nothing you enter is sent anywhere.</p>
+<h2>Two worked examples</h2>
+<p><strong>7x ≡ 3 (mod 10).</strong> The greatest common divisor of 7 and 10 is 1, so there is exactly one answer from 0 to 9: x = 9, because 7 × 9 = 63, which leaves 3 after dividing by 10.</p>
+<p><strong>6x ≡ 4 (mod 10).</strong> The greatest common divisor of 6 and 10 is 2, which divides 4, so there are two answers: x = 4 (6 × 4 = 24) and x = 9 (6 × 9 = 54). Both leave 4 after dividing by 10. If the right-hand side had been 3, there would be no answer at all, because 2 does not divide 3.</p>
+<h2>What the pulveriser does</h2>
+<p>The kuṭṭaka takes a problem with large numbers and divides them into each other again and again, as in Euclid's method for the greatest common divisor, until the numbers are small enough to solve at sight. It then works back up through the chain of quotients to build the answer for the original numbers. The name “pulveriser” describes this grinding down of the numbers.</p>
+<h2>Why astronomers needed it</h2>
+<p>Indian astronomy described the planets as moving through whole numbers of revolutions in a vast cycle of days. To find how many days had passed since the start of the cycle (the <em>ahargaṇa</em>) from a planet's observed position, or to find when two cycles would line up again, astronomers had to solve exactly this kind of equation in whole numbers.</p>
+<h2>History</h2>
+<p>Āryabhaṭa gave the method in two verses of the <em>Āryabhaṭīya</em> (499 CE), in its chapter on mathematics. Bhāskara I explained it with worked examples in his commentary of 629 CE, and Brahmagupta treated it in his <em>Brāhmasphuṭasiddhānta</em> of 628. Later Indian mathematicians, Jayadeva and Bhāskara II, developed the <em>cakravāla</em> method for an even harder problem now called Pell's equation. A related remainder problem appears in the Chinese <em>Sunzi Suanjing</em>, from a few centuries earlier.</p>
+<h2>Sources and further reading</h2>
+<ul><li>K. S. Shukla and K. V. Sarma (eds. and trans.), <em>Āryabhaṭīya of Āryabhaṭa</em> (Indian National Science Academy, 1976).</li><li>Kim Plofker, <em>Mathematics in India</em> (Princeton University Press, 2009).</li></ul>
 <p><a href="/tools.html">See all 18 tools →</a></p>
 </main>
 <script>(function(){var f=document.querySelector('.oow-tool-frame iframe');if(!f)return;function fit(){try{var d=f.contentDocument,m=d&&d.querySelector('main');if(!m)return;var h=Math.ceil(m.getBoundingClientRect().height+m.offsetTop+8);if(h>200)f.style.height=h+'px';}catch(e){}}f.addEventListener('load',function(){fit();try{new ResizeObserver(fit).observe(f.contentDocument.body);}catch(e){}setTimeout(fit,400);setTimeout(fit,1500);});})();</script>

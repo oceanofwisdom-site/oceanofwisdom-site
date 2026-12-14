@@ -495,3 +495,10 @@ html body #oow-cinematic-hero .oow-star-gap:empty{min-height:clamp(20px,3vh,36px
 #oow-global-brand .oow-brandbar>#oow-header-translate{display:contents}
 /* A slightly smaller owl on phones */
 @media(max-width:520px){.owlg-btn,.owlg-bird{width:62px!important;height:62px!important}.owlg-panel{bottom:80px!important}}
+
+/* Slim banner on every page but the homepage: a band of the same night sky, so the page's own content is on the first screen */
+#oow-cinematic-hero.oow-hero-slim>img{height:clamp(56px,8vw,112px);width:100%;object-fit:cover;object-position:center 3%}
+html body #oow-cinematic-hero.oow-hero-slim .oow-star-gap,html body #oow-cinematic-hero.oow-hero-slim .oow-star-gap:empty{min-height:0!important;height:clamp(10px,2vh,20px)}
+#oow-cinematic-hero.oow-hero-slim .oow-global-scroll-cue{display:none!important}
+/* Headings no longer inherit the body's loose 1.8 line spacing (a page's own heading rule still wins) */
+:where(h1,h2,h3,h4){line-height:1.22}

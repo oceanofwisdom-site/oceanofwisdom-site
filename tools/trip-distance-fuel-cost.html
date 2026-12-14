@@ -35,6 +35,20 @@
 <p>The straight-line distance is worked out with the haversine formula, which measures the shortest path over the curved Earth. Roads wind, so it is multiplied by a road factor, about 1.3 on plains and more in the mountains. Fuel = distance ÷ mileage, and cost = fuel × price.</p>
 <h2>Good to know</h2>
 <p>It covers fuel only: tolls, parking, stops and traffic are not included, and the real road distance can differ. Check a map for the route itself. The tool runs entirely in your browser: nothing you enter is sent anywhere.</p>
+<h2>A worked example</h2>
+<p>From Delhi to Haridwar the straight-line distance is about 175 km. With the plains road factor of 1.3 the tool estimates about 227 km by road. A car that does 15 km a litre would need about 15.1 litres; at ₹100 a litre that is about ₹1,514, or about ₹378 each for four travellers, one way.</p>
+<h2>Why a road factor</h2>
+<p>Roads bend around rivers, hills, towns and property lines, so the distance you drive is longer than the straight line. Transport researchers call the ratio a circuity factor. Studies of road networks in many countries typically find values of about 1.2 to 1.4; mountain roads, such as the routes to Kedarnath or Badrinath, wind far more, which is why the tool lets you raise it.</p>
+<h2>How the straight line is measured</h2>
+<p>The Earth is round, so the shortest path between two cities is part of a great circle. The haversine formula finds it from the two latitudes and longitudes, using the Earth's mean radius of about 6,371 km. Navigators used tables of haversines for this calculation from the nineteenth century onwards, because the formula stays accurate even for short distances.</p>
+<h2>Getting the mileage right</h2>
+<ul>
+<li>The mileage printed in brochures is measured on a test cycle; on real roads most cars do noticeably less, often 10 to 25 per cent.</li>
+<li>Hills, a full load, air conditioning and heavy traffic all lower mileage.</li>
+<li>Your own figure is best: fill the tank, note the kilometres until the next fill, and divide by the litres added.</li>
+</ul>
+<h2>Sources and further reading</h2>
+<ul><li>R. W. Sinnott, “Virtues of the Haversine”, <em>Sky and Telescope</em> 68 (1984), 159.</li><li>R. H. Ballou, H. Rahardja and N. Sakai, “Selected country circuity factors for road travel distance estimation”, <em>Transportation Research Part A</em> 36 (2002), 843–848.</li></ul>
 <p><a href="/tools.html">See all 18 tools →</a> · Related: <a href="/sacred-india-pilgrimage-map.html">Pilgrimage Atlas</a></p>
 </main>
 <script>(function(){var f=document.querySelector('.oow-tool-frame iframe');if(!f)return;function fit(){try{var d=f.contentDocument,m=d&&d.querySelector('main');if(!m)return;var h=Math.ceil(m.getBoundingClientRect().height+m.offsetTop+8);if(h>200)f.style.height=h+'px';}catch(e){}}f.addEventListener('load',function(){fit();try{new ResizeObserver(fit).observe(f.contentDocument.body);}catch(e){}setTimeout(fit,400);setTimeout(fit,1500);});})();</script>
