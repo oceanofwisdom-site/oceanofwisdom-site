@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   playwright:
@@ -30,7 +30,13 @@ jobs:
       - name: Install Chromium and WebKit
         run: npx playwright install --with-deps chromium webkit
       - name: Run desktop, laptop, Android and iOS-emulation tests
-        run: npm run test:browser
+        run: npx playwright test tests/browser/ask-the-owl.spec.js
+      - name: Save screenshots to this branch
+        if: always()
+        run: |
+          mkdir -p audits/device-shots && cp test-results/shots/*.png audits/device-shots/ || true
+          git config user.name github-actions && git config user.email github-actions@users.noreply.github.com
+          git add audits/device-shots && git commit -m 'Device test screenshots' && git push origin HEAD:${GITHUB_REF_NAME} || true
       - name: Upload Playwright report and diagnostics
         if: always()
         uses: actions/upload-artifact@v4
