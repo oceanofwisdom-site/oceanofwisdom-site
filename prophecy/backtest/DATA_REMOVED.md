@@ -5,7 +5,8 @@ Astro-Databank asks for a paid licence for research use, so on 2026-12-14 the ow
 of the public code, in keeping with the site's values (Honesty, Originality, Wisdom).
 
 Removed: dataset_v2.json, dataset_v2_skipped.json, pilot_data.json, pilot_excluded.json, results_v2.json,
-results_v3.json, results_v3_rerun_2026-12-10.json and prophecy/tests/engine_reference.json.
+results_v3.json, results_v3_rerun_2026-12-10.json, results_v4.json (which listed event years by chart number)
+and prophecy/tests/engine_reference.json.
 
 What this means:
 - The engine and the site do not read any of these files, so nothing a visitor sees changes.

@@ -1,6 +1,6 @@
 # Back-test v4 report: choosing the tradition that matches a person's past
 
-Protocol: `PROTOCOL_V4.md` (committed before the run, d398c0f). Results: `results_v4.json`. Run 2026-12-12.
+Protocol: `PROTOCOL_V4.md` (committed before the run, d398c0f). Results: `results_v4.json` (taken out of the public code on 2026-12-14, see `DATA_REMOVED.md`). Run 2026-12-12.
 
 ## Result: not supported
 Choosing the tradition that matched a person's other events did **not** time their held-back event better than luck,
