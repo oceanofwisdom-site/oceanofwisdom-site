@@ -46,6 +46,29 @@
     return b;
   }
 
+  // ── Behind the scenes: how many visits are people and how many are bots (since 14 Dec 2026) ──
+  // Not shown anywhere on the site; the owner reads the totals from the database (stats/split).
+  // Only on the real site, once per browser session, alongside the public total:
+  //  - visits:    every visit counted in the public total from now on
+  //  - botAgents: visits from a known bot, crawler, link previewer or automated browser
+  //  - people:    visits where someone scrolled, tapped, clicked or pressed a key (bots rarely do)
+  // visits − people − botAgents = visits that did nothing (quiet bots, or people who left at once).
+  var SPLIT_BOT = /bot|crawl|spider|slurp|mediapartners|headless|lighthouse|pagespeed|gtmetrix|pingdom|uptime|monitor|preview|prerender|facebookexternalhit|facebot|embedly|whatsapp|vkshare|quora link|outbrain|python|curl|wget|java\/|okhttp|axios|node-fetch|go-http|libwww|httpclient|phantom|puppeteer|playwright|selenium|scrapy|semrush|ahrefs|mj12|petalbot|bytespider|claude|anthropic|perplexity|ccbot|bingpreview|google-|googleother|feedfetcher/i;
+  function splitVisit(db) {
+    if (!/(^|\.)oceanofwisdom\.site$/.test(location.hostname)) return;
+    function add(k) { db.ref('stats/split/' + k).transaction(function (c) { return (c || 0) + 1; }); }
+    add('visits');
+    if (navigator.webdriver || SPLIT_BOT.test(navigator.userAgent || '')) { add('botAgents'); return; }
+    var EV = ['scroll', 'pointerdown', 'touchstart', 'keydown', 'wheel'], done = false;
+    function person(e) {
+      if (done || (e && e.isTrusted === false)) return;
+      done = true;
+      EV.forEach(function (t) { window.removeEventListener(t, person, true); });
+      add('people');
+    }
+    EV.forEach(function (t) { window.addEventListener(t, person, { capture: true, passive: true }); });
+  }
+
   // Load compat SDKs in dependency order: database-compat requires app-compat.
   loadScript('https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js')
   .then(function () {
@@ -63,6 +86,7 @@
       if (!sessionStorage.getItem('oow_counted')) {
         db.ref('stats/totalVisits').transaction(function (c) { return (c || 0) + 1; });
         sessionStorage.setItem('oow_counted', '1');
+        splitVisit(db);
       }
       db.ref('stats/totalVisits').on('value', function (snap) {
         show('total', snap.val() || 0, badge);
