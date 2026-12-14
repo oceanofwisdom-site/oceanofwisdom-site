@@ -4,29 +4,13 @@
 const path = require('path');
 const C = require(path.join(__dirname, '../js/calc.js'));
 const A = require(path.join(__dirname, '../../assets/sky/astronomy.browser.min.js'));
-const ref = require('./engine_reference.json').charts;
 let fails = 0;
 const ok = (cond, msg) => { console.log((cond ? 'PASS ' : 'FAIL ') + msg); if (!cond) fails++; };
 const diff = (a, b) => Math.abs(((a - b + 540) % 360) - 180);
 
-// 1. Positions agree with the validated Python harness on 138 charts.
-let worst = 0, worstAsc = 0, signMiss = 0, nakMiss = 0;
-for (const r of ref) {
-  const t = A.MakeTime(new Date(r.utc + 'Z'));
-  const sp = C.siderealPositions(t).lon, asc = C.ascendant(t, r.lat, r.lon);
-  for (const k of Object.keys(r.P)) {
-    worst = Math.max(worst, diff(sp[k], r.P[k]) * 60);
-    if (Math.floor(sp[k] / 30) !== Math.floor(r.P[k] / 30)) signMiss++;
-  }
-  // A Moon within 0.05' of a nakshatra edge is beyond what two ephemerides can settle (one 1963 chart sits 0.2" from it).
-  const edge = Math.min(sp.Moon % (360 / 27), 360 / 27 - sp.Moon % (360 / 27)) * 60;
-  if (edge > 0.05 && Math.floor(sp.Moon / (360 / 27)) !== Math.floor(r.P.Moon / (360 / 27))) nakMiss++;
-  worstAsc = Math.max(worstAsc, diff(asc, r.asc) * 60);
-  if (Math.floor(asc / 30) !== Math.floor(r.asc / 30)) signMiss++;
-}
-ok(worst < 0.25, `planet positions within 0.25 arc-minute of the Python harness on ${ref.length} charts (worst ${worst.toFixed(2)}')`);
-ok(worstAsc < 0.1, `ascendant within 0.1 arc-minute (worst ${worstAsc.toFixed(3)}')`);
-ok(signMiss === 0 && nakMiss === 0, `no sign or Moon-nakshatra mismatches (${signMiss}, ${nakMiss})`);
+// 1. Positions on many charts: checked in swisseph_test.js, against Swiss Ephemeris on 302 made-up births.
+//    (This part used to compare 138 real birth charts from Astro-Databank with the Python harness. The owner had
+//    those charts taken out of the public code on 2026-12-14, so only made-up births are used now.)
 
 // 2. Worked example: a made-up birth, 5 March 1988, 07:25 IST at 10°N 77°E (values checked against the Python harness, prophecy/backtest/chart.py).
 const c = C.chart({ y: 1988, m: 3, d: 5, hh: 7, mi: 25, lat: 10, lon: 77, tz: 'Asia/Kolkata' });
