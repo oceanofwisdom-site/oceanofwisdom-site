@@ -1,0 +1,61 @@
+{
+  "slug": "how-many-solar-panels-home",
+  "engine": "environment",
+  "question": "How many solar panels does a home need?",
+  "title": "How Many Solar Panels Does a Home Need? A Simple Method",
+  "description": "Work out how many solar panels your home needs from your monthly units, local sunshine and panel wattage, with Indian government figures.",
+  "answer": "<p>Divide your monthly electricity use by what one kilowatt of panels produces in a month where you live; that gives the system size, and dividing by the wattage of one panel gives the number of panels. India's Ministry of New and Renewable Energy (MNRE) says 1 kW of rooftop solar can make 4 to 5.5 units (kWh) on a clear sunny day, and it suggests about 2 to 3 kW for a home using 150 to 300 units a month. A 3 kW system is six 500-watt panels or eight 400-watt panels.</p>",
+  "sections": [
+    {
+      "h2": "The formula",
+      "html": "<p>Three numbers do the work:</p><ul><li><strong>Monthly use</strong> in units (kWh), from your electricity bill. An average over a year is better than one month.</li><li><strong>Peak sun hours</strong>: the day's sunshine expressed as hours of full-strength sun. Our tool uses about 5 for most of India.</li><li><strong>Performance ratio</strong>: the share of output left after losses in wiring, the inverter and heat. The tool's default is 0.75.</li></ul><p>System size (kW) = monthly use ÷ (30 × peak sun hours × performance ratio). Number of panels = system size in watts ÷ watts per panel, rounded up.</p>"
+    },
+    {
+      "h2": "A worked example",
+      "html": "<p>Take a home using 250 units a month. 250 ÷ (30 × 5 × 0.75) = 250 ÷ 112.5, or about 2.2 kW. With 500-watt panels that is 4.4, so five panels; with 400-watt panels, 5.6, so six. The panels themselves cover roughly 7 square metres per kW, but MNRE advises allowing 10 to 12 square metres of shadow-free roof per kW, so plan for about 22 to 27 square metres here.</p>"
+    },
+    {
+      "h2": "What the government figures say",
+      "html": "<p>MNRE's guide to the PM Surya Ghar scheme matches capacity to use: 1 to 2 kW for 0 to 150 units a month, 2 to 3 kW for 150 to 300 units, and above 3 kW beyond that. It also notes that an average 3 kW system can generate over 300 units a month, which fits the formula above.</p>"
+    },
+    {
+      "h2": "PM Surya Ghar subsidy in brief",
+      "html": "<p>PM Surya Ghar: Muft Bijli Yojana aims to give one crore households free or low-cost electricity of up to 300 units a month through rooftop solar. MNRE's guidelines, effective from 13 February 2024, set central financial assistance at ₹30,000 per kW for the first 2 kW and ₹18,000 per kW for additional capacity up to 3 kW, with nothing extra beyond 3 kW, so the most a home can receive is ₹78,000. Special category states receive ₹33,000 and ₹19,800 per kW. Terms can change, so check the official portal before applying. This page is general information, not financial advice.</p>"
+    },
+    {
+      "h2": "What the simple sum leaves out",
+      "html": "<p>The formula ignores shading, the direction and tilt of your roof, extra heat losses, cloudy seasons and the slow ageing of panels. Use it to get a first idea, then ask an installer to survey the roof before you buy.</p>"
+    }
+  ],
+  "go_deeper": {
+    "href": "/tools/rooftop-solar-sizing.html",
+    "label": "Rooftop Solar Sizing tool",
+    "why": "Enter your own units, sunshine and roof area to see the system size, panel area, yearly output and how much of your use your roof can cover."
+  },
+  "related": [
+    {
+      "href": "/environmental-industrial-microbiology.html",
+      "label": "Environmental Studies engine"
+    },
+    {
+      "href": "/tools/electricity-bill-calculator.html",
+      "label": "Electricity Bill and Appliance Cost tool"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Ministry of New and Renewable Energy, Frequently Asked Questions: Solar Rooftop System, PIB, 28 April 2022",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/apr/doc202242850101.pdf"
+    },
+    {
+      "text": "Ministry of New and Renewable Energy, PM Surya Ghar: Muft Bijli Yojana, Redefining Solar Power and Energy Access, PIB, 12 August 2024",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/aug/doc2024812373601.pdf"
+    },
+    {
+      "text": "Ministry of New and Renewable Energy, Guidelines for PM-Surya Ghar: Muft Bijli Yojana, Central Financial Assistance to Residential Consumers",
+      "url": "https://mnre.gov.in/static/uploads/2025/07/fa89c9df8a171d9bfb30e3c7124fd12e.pdf"
+    }
+  ],
+  "checked": "2026-12-14",
+  "notes_for_reviewer": "pmsuryaghar.gov.in would not load for me (site error), so every scheme fact comes from MNRE's own guidelines PDF and MNRE's explainer on PIB; I did not link the portal because I could not open it. The '7 square metres of panel per kW' and the 5 peak sun hours and 0.75 performance ratio are the site tool's own assumptions; MNRE's 10 to 12 square metres is shadow-free roof area, which includes spacing, so I presented both. Panel wattages (400 and 500 W) are used only as worked examples, not as a claim about what is sold. Check that the subsidy figures are still current before publishing."
+}

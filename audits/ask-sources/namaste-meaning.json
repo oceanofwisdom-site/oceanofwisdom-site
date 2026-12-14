@@ -1,0 +1,69 @@
+{
+  "slug": "namaste-meaning",
+  "engine": "languages",
+  "question": "What does namaste mean?",
+  "title": "What Does Namaste Mean? The Sanskrit Behind It",
+  "description": "The literal meaning of namaste, how namas and te join in Sanskrit, where the phrase appears in the Bhagavad Gita, and what it does not mean.",
+  "answer": "<p>Namaste means, word for word, \"a bow to you\" or \"reverence to you\". It joins two Sanskrit words, <em>namas</em> (a bow, salutation, homage) and <em>te</em> (to you). It is used as a respectful hello or goodbye, traditionally with the palms joined and the head slightly bowed.</p>",
+  "sections": [
+    {
+      "h2": "The two words inside namaste",
+      "html": "<p><strong>Namas</strong> comes from the verb root <em>nam</em>, to bend or bow. Monier-Williams' Sanskrit-English Dictionary defines it as bowing, salutation, reverence and adoration, and describes the gesture of joining the palms and inclining the head. It is often used with a name in the dative case, as in <em>ramaya namah</em>, reverence to Rama. In the Vedas the same word can also mean food or a gift.</p><p><strong>Te</strong> is a short, unstressed form of the pronoun \"you\" (singular), meaning \"to you\" or \"your\". So the whole phrase is a small sentence: bow to you. The American Heritage Dictionary traces namaste into English through Hindi, Punjabi and other South Asian languages, and links <em>namas</em> to an Indo-European root <em>nem-</em>.</p>"
+    },
+    {
+      "h2": "Why it is namas-te",
+      "html": "<p>Sanskrit words change their final sounds to fit the next word, a process called sandhi. In texts the word often appears as <em>namah</em>, as at the start of Gita 11.40 (<em>namah purastad</em>). But before a word starting with t or th, a final s is kept unchanged, as William Dwight Whitney's <em>Sanskrit Grammar</em> (section 170) explains with the example <em>tatas te</em>. So <em>namah</em> plus <em>te</em> gives <em>namas te</em>, written together as namaste. The related word namaskar comes from <em>namas-kara</em>, literally the saying of namas, and so a respectful salutation.</p>"
+    },
+    {
+      "h2": "Namaste in the Bhagavad Gita",
+      "html": "<p>The phrase is old. In chapter 11 of the Bhagavad Gita, Arjuna, in awe after Krishna reveals the universal form, ends verse 39 with <em>punas ca bhuyo 'pi namo namas te</em>: \"again and yet again, a bow, a bow to you\". Verse 40 goes on to offer reverence from the front, from behind and from every side. Here namas also appears as <em>namo</em>, another sandhi form of the same word.</p><p>The same pattern runs through classical Sanskrit poetry. The classical poem <em>Kumarasambhava</em> (2.4) has <em>namas trimurtaye tubhyam</em>, \"reverence to you of three forms\", with <em>tubhyam</em>, another word for \"to you\". Dictionaries also list related verbs such as <em>namas-kri</em>, to utter namas, and <em>namaskritya</em>, having saluted reverentially.</p>"
+    },
+    {
+      "h2": "What it does and does not mean",
+      "html": "<p>The standard dictionaries give namaste a plain, respectful meaning: an act of bowing to the person in front of you. Longer explanations you may see, such as \"the divine in me honours the divine in you\", are later interpretations. They are not part of the word's grammar and the dictionaries do not give them. Many people find that reading meaningful, but the literal sense is simpler and just as warm: I bow to you.</p>"
+    }
+  ],
+  "go_deeper": {
+    "href": "/world-ancient-languages.html",
+    "label": "World Ancient Languages and Living Scripts",
+    "why": "See how Sanskrit is written in Devanagari and other Brahmi-family scripts, and explore India's eleven classical languages."
+  },
+  "related": [
+    {
+      "href": "/classical-languages/sanskrit.html",
+      "label": "Sanskrit Language Atlas"
+    },
+    {
+      "href": "/classical-languages.html",
+      "label": "Bharata Bhasha: Classical Languages Atlas"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Monier Monier-Williams, A Sanskrit-English Dictionary (1872), entry namas, scan page 469, Cologne Digital Sanskrit Dictionaries",
+      "url": "https://sanskrit-lexicon.uni-koeln.de/scans/MW72Scan/MW72Scanpdf/pg_0469.pdf"
+    },
+    {
+      "text": "Wisdom Library, namas: entries from Monier-Williams (1899), Apte and others",
+      "url": "https://www.wisdomlib.org/definition/namas"
+    },
+    {
+      "text": "The American Heritage Dictionary of the English Language, namaste",
+      "url": "https://ahdictionary.com/word/search.html?q=namaste"
+    },
+    {
+      "text": "William Dwight Whitney, Sanskrit Grammar, section 170, Wikisource",
+      "url": "https://en.wikisource.org/wiki/Page:Sanskrit_Grammar_by_Whitney_p1.djvu/86"
+    },
+    {
+      "text": "Bhagavad Gita 11.39-40, Sanskrit text, Internet Sacred Text Archive",
+      "url": "https://sacred-texts.com/hin/bgs/bgs11.htm"
+    },
+    {
+      "text": "The Bhagavadgita, chapter XI, trans. Kashinath Trimbak Telang, Sacred Books of the East vol. 8 (1882)",
+      "url": "https://sacred-texts.com/hin/sbe08/sbe0813.htm"
+    }
+  ],
+  "checked": "2026-12-14",
+  "notes_for_reviewer": "Monier-Williams has no separate entry for 'namaste'; the meaning is built from namas + te, and the AHD etymology confirms 'namas te', roughly 'obeisance to you'. The gesture (palms joined, head inclined) is from the MW 1872 entry as summarised by the fetch tool; I could not get a verbatim copy. 'namah' as the pausal form and 'namo' as another sandhi form: Whitney sec. 170b confirms s is kept before t/th; I did not open the section on -as becoming -o, so the page only says namo is another sandhi form, supported by MW compounds (namo-guru). The Gita 11.39 rendering is my own translation of the transliteration on sacred-texts. I did not find a Vedic 'namas te' I could open (e.g. Vajasaneyi Samhita 16.1, 'namas te rudra'), so none is cited. The claim that 'the divine in me...' is a later interpretation rests on its absence from MW, Apte and AHD; I did not find a source dating that gloss. Kumarasambhava 2.4 'namas trimurtaye tubhyam' is cited in Apte's entry on the Wisdom Library namas page; 'tubhyam' as the full dative of which te is the enclitic form is standard grammar (AHD gives te as enclitic dative/genitive) but I did not open a grammar section for tubhyam specifically."
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "how-much-co2-tree-absorbs",
+  "engine": "environment",
+  "question": "How much CO₂ does a tree absorb in a year?",
+  "title": "How Much CO₂ Does a Tree Absorb in a Year?",
+  "description": "How much CO₂ one tree absorbs each year, why figures range so widely with species, size and climate, and how the carbon is stored in wood.",
+  "answer": "<p>There is no single number: a tree's yearly uptake depends on its species, size, age, climate, soil and whether it survives. A widely quoted average, used by the European Commission, is that a mature tree can absorb more than 22 kg of CO₂ a year. Young trees usually take up less, and large, healthy trees can take up considerably more.</p>",
+  "sections": [
+    {
+      "h2": "Where the carbon goes",
+      "html": "<p>A tree takes carbon dioxide from the air through photosynthesis and builds the carbon into its wood, roots and leaves. The IPCC's guidelines for national greenhouse-gas inventories use 0.47 as the default share of carbon in the dry mass of forest biomass, so a little under half of dry wood is carbon.</p><p>To turn carbon back into the CO₂ it came from, multiply by 44/12, about 3.67, the ratio of the mass of a CO₂ molecule to the mass of its carbon atom. So 1 kg of dry wood holds about 0.47 kg of carbon, which was drawn from roughly 1.7 kg of CO₂.</p>"
+    },
+    {
+      "h2": "Why the figures vary so much",
+      "html": "<p>Different official sources use very different numbers because they describe different trees:</p><ul><li>The European Commission gives over 22 kg of CO₂ a year for an average mature tree.</li><li>The US Environmental Protection Agency, for medium-growth urban trees planted in open settings in the United States, uses about 0.060 tonnes (60 kg) of CO₂ per tree per year averaged over the first ten years, after allowing for trees that die.</li></ul><p>Size matters a great deal. A study in <em>Nature</em> (Stephenson and colleagues, 2014) of 403 tropical and temperate tree species found that for most species a tree's yearly growth in mass keeps rising as it gets bigger, so a single large tree can add in one year about as much carbon as a whole mid-sized tree contains.</p>"
+    },
+    {
+      "h2": "Estimate it for your trees",
+      "html": "<p>Our <a href=\"/tools/trees-co2.html\">Trees and CO₂ tool</a> uses simple typical values: about 5 kg a year for a young sapling, about 21 kg for an established tree and about 31 kg for a large mature tree. Ten established trees over ten years come to roughly 2,100 kg, or 2.1 tonnes. The tool can also work backwards: to balance one tonne of CO₂ a year at 21 kg per tree, you would need about 48 established trees. Treat any such figure as a rough guide, not a measurement.</p>"
+    },
+    {
+      "h2": "What trees can and cannot do",
+      "html": "<p>Carbon stays stored only while the tree lives and its wood does not rot or burn; decomposers return carbon to the soil and air. Survival matters too: the EPA's estimate assumes that after ten years only about 59 percent of urban trees are still alive. Whole forests are measured differently: the EPA's average for US forests is about 1 tonne of CO₂ per acre per year, with large differences between regions. Planting and protecting trees helps, but it is no substitute for cutting emissions at the source.</p>"
+    }
+  ],
+  "go_deeper": {
+    "href": "/tools/trees-co2.html",
+    "label": "Trees and CO₂ tool",
+    "why": "Enter a number of trees, their stage and the years to see the CO₂ they absorb, or how many trees it would take to balance a given amount."
+  },
+  "related": [
+    {
+      "href": "/environmental-industrial-microbiology.html",
+      "label": "Environmental Studies engine"
+    },
+    {
+      "href": "/tools/carbon-footprint-estimator.html",
+      "label": "Carbon Footprint Estimator"
+    }
+  ],
+  "sources": [
+    {
+      "text": "European Commission, Directorate-General for Environment, 3 Billion Trees pledge",
+      "url": "https://environment.ec.europa.eu/3-billion-trees_en"
+    },
+    {
+      "text": "US Environmental Protection Agency, Greenhouse Gas Equivalencies Calculator: Calculations and References (urban tree seedlings grown for 10 years)",
+      "url": "https://www.epa.gov/energy/ghg-equivalencies-calculator-calculations-and-references"
+    },
+    {
+      "text": "IPCC, 2006 Guidelines for National Greenhouse Gas Inventories, Volume 4, Chapter 4: Forest Land (carbon fraction of dry matter)",
+      "url": "https://www.ipcc-nggip.iges.or.jp/public/2006gl/pdf/4_Volume4/V4_04_Ch4_Forest_Land"
+    },
+    {
+      "text": "IPCC, 2006 Guidelines, Volume 4, Annex 2: Summary of Equations (44/12 conversion of carbon to CO₂)",
+      "url": "https://www.Ipcc-nggip.Iges.Or.Jp/public/2006gl/pdf/4_Volume4/V4_14_An2_SumEqua.pdf"
+    },
+    {
+      "text": "Stephenson, N. L. et al., Rate of tree carbon accumulation increases continuously with tree size, Nature 507, 90-93 (2014), USGS publication record",
+      "url": "https://pubs.usgs.gov/publication/70124417"
+    }
+  ],
+  "checked": "2026-12-14",
+  "notes_for_reviewer": "The EPA figure (0.060 t CO₂ per urban tree per year, a ten-year average after survival losses) is higher than the site tool's 5 kg for saplings and 21 kg for established trees. I kept it because it shows honestly how much official figures differ, but you may want to review the tool's sapling value against it. The IPCC Table 4.3 body did not come through in my fetch; I verified the 0.47 default from the chapter's worked example that cites Table 4.3. The 44/12 factor appears in IPCC equations rather than prose; the 3.67 is plain arithmetic. The decomposition line rests on the site's own carbon-cycle section of the Environmental Studies engine; the 'not a substitute for cutting emissions' line repeats the site tool page."
+}

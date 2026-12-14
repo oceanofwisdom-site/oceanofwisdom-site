@@ -1,0 +1,61 @@
+{
+  "slug": "what-is-pranayama",
+  "engine": "healing",
+  "question": "What is pranayama?",
+  "title": "What Is Pranayama? Breath in the Yoga Texts",
+  "description": "What pranayama means in the Yoga Sutras and the Hatha Yoga Pradipika, and what research on slow breathing has and has not shown.",
+  "answer": "<p>Pranayama is the yogic practice of regulating the breath. In Patanjali's Yoga Sutras it is the fourth of the eight limbs of yoga, the control of in-breath and out-breath that follows a steady posture (2.49), and the Hatha Yoga Pradipika gives its whole second chapter to it. Research on slow breathing shows small short-term changes in heart rate, heart rate variability and blood pressure, but little is known yet about lasting effects.</p><p>This page describes texts and research and is not medical advice.</p>",
+  "sections": [
+    {
+      "h2": "Pranayama in the Yoga Sutras (2.49 to 2.53)",
+      "html": "<p>Patanjali treats breath in five short sutras:</p><ul><li><strong>2.49:</strong> once posture is steady, the next step is regulating the flow of breathing in and breathing out.</li><li><strong>2.50:</strong> the breath can be turned outward, inward or held still, and it is regulated by place, time and number until it becomes long and subtle.</li><li><strong>2.51:</strong> a fourth kind goes beyond the outer and inner movements.</li><li><strong>2.52:</strong> through this, the covering that hides the inner light wears thin.</li><li><strong>2.53:</strong> the mind becomes fit to hold steady attention, which is the next stage, dharana.</li></ul><p>For Patanjali, then, breath work is a bridge from the body to the mind, not an exercise in itself.</p>"
+    },
+    {
+      "h2": "Pranayama in the Hatha Yoga Pradipika",
+      "html": "<p>The Hatha Yoga Pradipika, a much later manual, is more practical. Its second chapter, \"On Pranayama\" in Pancham Sinh's translation, starts from the link between breath and mind: when breathing is unsteady the mind is unsteady, and steadying the breath steadies the mind (2.2). It teaches that breath should be brought under control slowly, the way lions, elephants and tigers are tamed little by little (2.15).</p><p>The text makes strong claims both ways. It says that pranayama done properly removes disease, but done wrongly causes it, naming hiccups, asthma, cough and pain in the head, ears and eyes (2.16 to 2.17). It then lists eight kinds of breath retention (kumbhaka), including ujjayi, sitali, bhastrika and bhramari (2.44). These are the text's own claims, made long before modern testing.</p>"
+    },
+    {
+      "h2": "What research has found",
+      "html": "<p>Modern studies mostly look at one simple pattern: slow breathing at about six breaths a minute. A 2024 meta-analysis in the journal <em>Mindfulness</em> by Shao, Man and Lee reviewed 31 studies involving 1,133 healthy adults. It found:</p><ul><li>a small fall in heart rate and a fall in systolic blood pressure after practice;</li><li>a rise in heart rate variability (the natural beat-to-beat variation in heart rhythm) during and after practice;</li><li>a possible easing of stress and other negative feelings that fell just short of statistical significance.</li></ul><p>The authors point to real limits: few studies for many measures, results that varied a great deal between studies, most measurements taken only at rest, and just two follow-up studies to show whether effects last. These findings are about slow, paced breathing; they do not test every technique the old texts describe, such as long breath holds or forceful breathing.</p>"
+    },
+    {
+      "h2": "A note on safety",
+      "html": "<p>The NCCIH, part of the US National Institutes of Health, lists forceful breathing among the extreme practices it suggests beginners avoid, and notes that learning yoga without supervision has been linked to a higher risk of injury. The Hatha Yoga Pradipika's own warning about improper practice points the same way: in both the old and the new sources, breath work is meant to be learned gradually.</p>"
+    }
+  ],
+  "go_deeper": {
+    "href": "/healing-traditions.html",
+    "label": "Healing Traditions engine",
+    "why": "See where yoga and pranayama sit among ten healing traditions, and how to weigh old claims against modern evidence."
+  },
+  "related": [
+    {
+      "href": "/hinduism.html",
+      "label": "Sanatana Dharma (Hinduism)"
+    }
+  ],
+  "sources": [
+    {
+      "text": "The Yoga Sutras of Patanjali, tr. Charles Johnston, Book II, sutras 49-53 (sacred-texts.com)",
+      "url": "https://sacred-texts.com/book/the-yoga-sutras-of-patanjali/book-ii"
+    },
+    {
+      "text": "Patanjali, tr. James Haughton Woods, The Yoga-System of Patanjali, Harvard Oriental Series vol. 17 (1914), sutra II.49",
+      "url": "https://archive.org/details/yogasystemofpata00wooduoft"
+    },
+    {
+      "text": "Hatha Yoga Pradipika, tr. Pancham Sinh, Chapter II, On Pranayama, verses 2, 15-17, 44 (sacred-texts.com)",
+      "url": "https://sacred-texts.com/hin/hyp/hyp04.htm"
+    },
+    {
+      "text": "Shao R, Man ISC, Lee TMC. The Effect of Slow-Paced Breathing on Cardiovascular and Emotion Functions: A Meta-Analysis and Systematic Review. Mindfulness 15 (2024)",
+      "url": "https://link.springer.com/article/10.1007/s12671-023-02294-2"
+    },
+    {
+      "text": "NCCIH, Yoga: What You Need To Know (last updated August 2023)",
+      "url": "https://www.nccih.nih.gov/health/yoga-what-you-need-to-know"
+    }
+  ],
+  "checked": "2026-12-14",
+  "notes_for_reviewer": "Yoga Sutra 2.49-2.53 paraphrased mainly from Johnston (2.53: 'the mind's power to hold itself in the light'; the link to dharana is my reading, supported by 2.54 leading into withdrawal and Book III on attention). Woods checked only for II.49. Hatha Yoga Pradipika: verse numbers are as shown on the sacred-texts page; no translation year is shown there. Meta-analysis: systolic BP SMD -0.45 after practice, heart rate SMD -0.10 called 'small'; negative-emotion SMD -0.51, p = 0.06 described as 'just short of statistical significance'. 'Hatha Yoga Pradipika, a much later manual': the site's Healing Traditions page dates it to the 15th century."
+}

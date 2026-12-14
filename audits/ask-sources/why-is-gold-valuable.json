@@ -1,0 +1,41 @@
+{
+  "slug": "why-is-gold-valuable",
+  "engine": "metals",
+  "question": "Why is gold so valuable?",
+  "title": "Why Is Gold So Valuable? Chemistry, History and Money",
+  "description": "Why gold has been prized for over 6,000 years: it does not rust or tarnish, it is scarce, it is easy to shape, and it became money and reserves.",
+  "answer": "<p>Gold is valuable because of a rare mix of qualities: it does not rust or tarnish, it is scarce in the Earth's crust, and it is soft enough to hammer into almost any shape. Those qualities made it a symbol of wealth for thousands of years, and from there it became coins, a standard for money, and a reserve that central banks still hold today.</p>",
+  "sections": [
+    {
+      "h2": "Chemistry: a metal that stays the same",
+      "html": "<p>Most metals react with air and water. Iron rusts and copper turns green. Gold does not react with air, water, alkalis or almost any acid, so a gold object looks the same after thousands of years in the ground as on the day it was made. That permanence is a large part of why people trust it to hold value.</p><p>Gold is also the most malleable of all metals. It can be beaten into sheets thin enough to be used as gold leaf, and a single gram can be drawn into a very long, fine wire. And it does not corrode, which is why thin gold wires and gold-plated contacts are used in electronics.</p>"
+    },
+    {
+      "h2": "Scarcity: there is not much of it",
+      "html": "<p>Gold makes up only a tiny fraction of the Earth's crust, measured in parts per billion. The Royal Society of Chemistry estimates that about 100,000 tonnes have been mined over the past 500 years. The oceans hold a great deal of dissolved gold, but every attempt to extract it from seawater has failed to do so economically. Something that is beautiful, durable and hard to get tends to be prized.</p>"
+    },
+    {
+      "h2": "History: one of the first metals people worked",
+      "html": "<p>Gold was one of the first metals people used, mainly because it can be found as nuggets and grains in stream beds, already in metal form, with no smelting needed. The oldest large collection of gold objects known so far comes from the cemetery at Varna in Bulgaria. Radiocarbon dating published in 2018 places the cemetery's use at roughly 4600 to 4350 BCE.</p><p>In ancient India, the <em>Arthashastra</em> of Kautilya gives gold careful official attention. Book 2, Chapter 13 has a Superintendent of Gold run a goldsmiths' workshop, sets sixteen grades of purity, and explains how to test gold on a touchstone. Chapter 14 lists the ways a dishonest goldsmith could cheat, such as false balances, and the penalties for them. A state that writes rules like these treats gold as something worth protecting.</p>"
+    },
+    {
+      "h2": "From ornament to money",
+      "html": "<p>Gold has been a sign of wealth since ancient times, and in time it became money itself. The first pure gold coins were minted in Lydia, in what is now Turkey, under King Croesus in the 6th century BCE, and gold has since served as the standard for monetary systems in some countries.</p><p>Central banks still hold gold today. The Reserve Bank of India reported holding 880.52 tonnes of gold at the end of September 2026, about 14.4% of India's foreign exchange reserves. This page explains why gold is valued; it is not investment advice, and gold prices rise and fall like any other.</p>"
+    }
+  ],
+  "go_deeper": {"href": "/metallurgy-minerals.html", "label": "Metallurgy and Minerals engine", "why": "See why gold was worked thousands of years before iron or aluminium, compare it with other metals, and explore India's gold heritage from Kolar to Hutti."},
+  "related": [
+    {"href": "/world-economic-power.html", "label": "World Economic Power and Development Explorer"},
+    {"href": "/lapis-lazuli.html", "label": "Lapis Lazuli and Ancient Trade"}
+  ],
+  "sources": [
+    {"text": "Royal Society of Chemistry, Periodic Table: Gold", "url": "https://periodic-table.rsc.org/element/79/gold"},
+    {"text": "Royal Society of Chemistry, Education in Chemistry, 'Gold'", "url": "https://edu.rsc.org/elements/gold/2020010.article"},
+    {"text": "Higham, T., Slavchev, V., Gaydarska, B. and Chapman, J. (2018), 'AMS Dating of the Late Copper Age Varna Cemetery, Bulgaria', Radiocarbon 60(2): 493-516", "url": "https://www.cambridge.org/core/journals/radiocarbon/article/ams-dating-of-the-late-copper-age-varna-cemetery-bulgaria/706A7F638D010BB6C943FBDFC1062749"},
+    {"text": "Kautilya, Arthashastra, Book 2, Chapter 13 (Superintendent of Gold), tr. R. Shamasastry, on Wisdom Library", "url": "https://www.wisdomlib.org/hinduism/book/kautilya-arthashastra/d/doc366059.html"},
+    {"text": "Kautilya, Arthashastra, Book 2, Chapter 14 (The State Goldsmith), tr. R. Shamasastry, on Wisdom Library", "url": "https://www.wisdomlib.org/hinduism/book/kautilya-arthashastra/d/doc366060.html"},
+    {"text": "Reserve Bank of India, Half Yearly Report on Management of Foreign Exchange Reserves, April-September 2026", "url": "https://rbi.org.in/scripts/PublicationsView.aspx?Id=24125"}
+  ],
+  "checked": "2026-12-14",
+  "notes_for_reviewer": "RSC's two pages differ on detail: the periodic table page gives crustal abundance as 0.0013 ppm in its data table and 0.004 ppm in its podcast, so I said only 'parts per billion' range without a number (both values are about 1 to 4 parts per billion). RSC also dates Lydia's first gold coins slightly differently (periodic table page: around 640 BC; education article: first pure gold coins under Croesus, 561-547 BC); I said '6th century BCE', which fits the Croesus date. The Varna range is rounded from Higham et al. 2018 (start 4596-4516 cal BC, end 4427-4341 cal BC). Description says 'over 6,000 years', based on Varna. I did not include the US Federal Reserve hoard figure from the RSC podcast."
+}

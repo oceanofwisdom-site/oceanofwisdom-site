@@ -1,0 +1,38 @@
+{
+  "slug": "why-does-silver-tarnish",
+  "engine": "metals",
+  "question": "Why does silver tarnish but gold doesn't?",
+  "title": "Why Silver Tarnishes and Gold Doesn't",
+  "description": "Why silver darkens: it reacts with sulphur gases in the air to form silver sulfide, while gold reacts with almost nothing. Plus how tarnish is removed.",
+  "answer": "<p>Silver tarnishes because it reacts with tiny amounts of sulphur-containing gas in the air, mainly hydrogen sulfide, and forms a thin dark film of silver sulfide on its surface. Gold does not tarnish because it hardly reacts with anything: air, water and almost all acids leave it unchanged.</p>",
+  "sections": [
+    {
+      "h2": "What tarnish actually is",
+      "html": "<p>Tarnish is not dirt. It is a new chemical compound, silver sulfide, growing on the metal itself. In a sense the silver is drifting back towards the form it was mined in: silver sulfide is the mineral acanthite, a silver ore. The sulphur comes from gases in the air, most commonly hydrogen sulfide, which is present in ordinary indoor air in tiny amounts, measured in parts per trillion.</p><p>The colour changes as the film thickens. A very thin layer looks yellow, then red-brown, then blue, because light reflects off the top and bottom of the film and interferes. Once the layer is thicker than about 100 nanometres it looks black, which is the true colour of silver sulfide.</p>"
+    },
+    {
+      "h2": "What makes silver tarnish faster",
+      "html": "<ul><li><strong>Sulphur sources nearby:</strong> wool and felt, rubber (rubber bands, gloves), some paints and modelling clays, protein-based glues, and foods such as eggs. A freshly boiled egg can tarnish silver within minutes.</li><li><strong>Damp air:</strong> for the same amount of gas, tarnish forms faster as humidity rises. Conservators advise keeping silver below 50% relative humidity.</li><li><strong>Copper in the alloy:</strong> sterling silver is 92.5% silver and 7.5% copper. Copper is more reactive than silver, so sterling tarnishes faster than pure silver, and the tarnish includes copper sulfide too.</li></ul>"
+    },
+    {
+      "h2": "Why gold stays bright",
+      "html": "<p>Gold is one of the least reactive metals. It does not react with air, water, alkalis or almost any acid; it dissolves only in strong mixtures such as aqua regia, a blend of nitric and hydrochloric acids. Sulphur gases in a room cannot form a film on it, so pure gold keeps its shine for centuries. That is also why gold was among the first metals people worked: it lies in streams as shining metal rather than locked in ore.</p>"
+    },
+    {
+      "h2": "How tarnish is removed",
+      "html": "<p>There are two main approaches, and they work differently:</p><ul><li><strong>Polishing</strong> rubs the silver sulfide off. It works, but every polish takes away a little silver with it, and on silver-plated items repeated polishing can wear through the thin plating.</li><li><strong>The aluminium method</strong> uses chemistry instead. Tarnished silver is placed in hot water with baking soda and salt, touching aluminium foil. This sets up a small electrochemical cell: the sulphur moves from the silver to the aluminium, and the silver sulfide is turned back into silver metal.</li></ul><p>Museums often prefer to prevent tarnish rather than remove it, by storing silver dry and away from sulphur sources. Freshly polished silver tarnishes faster than silver that already has a light film, so frequent polishing is not the answer for valuable pieces.</p>"
+    }
+  ],
+  "go_deeper": {"href": "/metallurgy-minerals.html", "label": "Metallurgy and Minerals engine", "why": "See where gold and silver sit in the reactivity series, try the alloy builder to see what copper does to silver, and compare metals side by side."},
+  "related": [
+    {"href": "/tools.html", "label": "Working Tools of the Ancient World"}
+  ],
+  "sources": [
+    {"text": "Canadian Conservation Institute, Government of Canada, 'Understanding how silver objects tarnish'", "url": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/metal-objects/understanding-silver-tarnish.html"},
+    {"text": "Royal Society of Chemistry, Periodic Table: Gold", "url": "https://periodic-table.rsc.org/element/79/gold"},
+    {"text": "Royal Society of Chemistry, Education in Chemistry, 'Gold'", "url": "https://edu.rsc.org/elements/gold/2020010.article"},
+    {"text": "University of Wisconsin-Madison Chemistry Demo Lab, 'Electrochemistry: Removing tarnish from silver using an electrochemical cell'", "url": "https://demolab.chem.wisc.edu/electrochemistry-removing-tarnish-from-silver-using-an-electrochemical-cell/"}
+  ],
+  "checked": "2026-12-14",
+  "notes_for_reviewer": "The UW-Madison page states that silver sulfide and aluminium form an electrochemical cell giving silver and aluminium sulfide, and lists foil, salt, baking soda and boiling water; it does not explain the role of salt and soda or say that the method saves silver, so I did not claim it removes no silver. I left out whether low-karat gold jewellery can darken, as I found no source I could check for it. The thin-film interference explanation of colours and the 100 nm figure are from CCI."
+}

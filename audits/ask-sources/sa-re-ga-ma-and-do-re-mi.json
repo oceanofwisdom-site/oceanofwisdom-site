@@ -1,0 +1,61 @@
+{
+  "slug": "sa-re-ga-ma-and-do-re-mi",
+  "engine": "music",
+  "question": "How do Sa Re Ga Ma match Do Re Mi and the Western notes?",
+  "title": "Sa Re Ga Ma vs Do Re Mi: How the Notes Match",
+  "description": "How the seven svaras line up with Do Re Mi and C D E, why Sa is not a fixed pitch, and how the twelve Indian notes map to the twelve semitones.",
+  "answer": "<p>Sa Re Ga Ma Pa Dha Ni match Do Re Mi Fa Sol La Ti step for step: both are names for the seven degrees of a scale. If you put Sa on C, the plain notes are C D E F G A B. But Sa is not fixed to C: a singer or player places it wherever suits the voice or instrument, and every other note moves with it.</p>",
+  "sections": [
+    {
+      "h2": "Two sets of seven names",
+      "html": "<p>The Indian names are short forms of Sanskrit words listed in the Natyashastra (chapter 28, verse 21): Shadja (Sa), Rishabha (Re), Gandhara (Ga), Madhyama (Ma), Panchama (Pa), Dhaivata (Dha) and Nishada (Ni). The European syllables are much younger. In the 11th century Guido d'Arezzo took ut, re, mi, fa, sol, la from the opening syllables of a Latin hymn to St John. A seventh syllable, si, was added by the mid-17th century, and do replaced ut in most of Europe. In Tonic Sol-fa, John Curwen renamed the seventh step te so that every syllable starts with a different letter; you will also see it written ti.</p><table><thead><tr><th>Svara</th><th>Solfa</th><th>Note if Sa = C</th></tr></thead><tbody><tr><td>Sa</td><td>Do</td><td>C</td></tr><tr><td>Re</td><td>Re</td><td>D</td></tr><tr><td>Ga</td><td>Mi</td><td>E</td></tr><tr><td>Ma</td><td>Fa</td><td>F</td></tr><tr><td>Pa</td><td>Sol</td><td>G</td></tr><tr><td>Dha</td><td>La</td><td>A</td></tr><tr><td>Ni</td><td>Ti (Si)</td><td>B</td></tr></tbody></table>"
+    },
+    {
+      "h2": "Movable Sa, fixed Do and movable Do",
+      "html": "<p>Europe uses Do in two different ways. In fixed-do countries such as France, Italy and Belgium, Do always means the note C. In the movable-do system (Tonic Sol-fa, developed by John Curwen in the 19th century and used widely in England and other English-speaking countries, Germany and Hungary), Do is simply the home note of whatever key you are in.</p><p>Sa behaves like movable Do. Sargam names scale steps, not absolute pitches, and Sa can be set at whatever pitch suits the performer. So if you learned fixed do, remember that Sa is not always your Do: it is the home note of the moment.</p>"
+    },
+    {
+      "h2": "Twelve notes: shuddha, komal and tivra",
+      "html": "<p>Indian music adds five altered notes to the seven pure (shuddha) ones, giving twelve in all. Re, Ga, Dha and Ni can be lowered (komal); Ma can be raised (tivra). Sa and Pa never change and are called achal, fixed. Counting in semitones from Sa:</p><ul><li>Sa 0, komal Re 1, Re 2, komal Ga 3, Ga 4</li><li>Ma 5, tivra Ma 6, Pa 7</li><li>komal Dha 8, Dha 9, komal Ni 10, Ni 11, upper Sa 12</li></ul><p>With Sa on C, komal Re is D flat, komal Ga is E flat, tivra Ma is F sharp, komal Dha is A flat and komal Ni is B flat. The match is close, not exact: Indian notes are not tuned in equal temperament, and singers shade some notes slightly depending on the raga. Older theory divides the octave into 22 finer steps called shrutis.</p>"
+    },
+    {
+      "h2": "Finding Sa on a guitar, ukulele or keyboard",
+      "html": "<p>Pick any comfortable note and call it Sa. Then count up in semitones using the list above: Re is 2 steps up, Ga 4, Ma 5, Pa 7, Dha 9, Ni 11. For example, with Sa on G the shuddha notes are G, A, B, C, D, E and F sharp. A fretted instrument or keyboard plays equal-tempered notes, so it will sound slightly different from a tanpura-tuned voice, but it is a good way to start hearing sargam on a Western instrument.</p>"
+    }
+  ],
+  "go_deeper": {
+    "href": "/world-music-scales.html",
+    "label": "World Music Lab",
+    "why": "Play a live harmonium that relabels its keys in sargam, Do Re Mi and eight other traditions, choose your own Sa, and hear how pure and piano tunings differ."
+  },
+  "related": [
+    {
+      "href": "/classical-languages/sanskrit.html",
+      "label": "Sanskrit Language Atlas"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Natyashastra, chapter 28 (On instrumental music), verses 21-26, English translation (1951 edition) on Wisdom Library",
+      "url": "https://www.wisdomlib.org/hinduism/book/the-natyashastra/d/doc210187.html"
+    },
+    {
+      "text": "The Canadian Encyclopedia, Solmization",
+      "url": "https://thecanadianencyclopedia.ca/en/article/solmization-emc"
+    },
+    {
+      "text": "David Clarke, Rags Around the Clock, chapter 1, Concepts, Conventions, History and Culture, Open Book Publishers, 2024",
+      "url": "https://books.openbookpublishers.com/10.11647/obp.0313/ch1.xhtml"
+    },
+    {
+      "text": "National Institute of Open Schooling (Government of India), Hindustani Music Theory Book 1, Lesson 1",
+      "url": "https://www.nios.ac.in/media/documents/Hindustani_Music_242/hindustanimusictheorybook1/HMB1Ch1.pdf"
+    },
+    {
+      "text": "Stanford CCRMA, The 12 notes of Carnatic music (semitone positions of the svaras)",
+      "url": "https://ccrma.stanford.edu/~arvindh/cmt/the_12_notes.html"
+    }
+  ],
+  "checked": "2026-12-14",
+  "notes_for_reviewer": "The caller's note that 'guitar chords for beginners' and 'ukulele for beginners' were Google India 2026 new-interest searches was not verified by me, so it is not stated on the page; the last section serves that audience without the claim. The te/ti naming is from the Canadian Encyclopedia entry (Curwen changed si to te; ti given as an alternative). The semitone-to-svara mapping comes from the Stanford CCRMA page (a personal academic page, not an institutional reference) and matches NIOS's list of komal/tivra notes. The G example is my own arithmetic. The Natyashastra page on Wisdom Library does not name the translator (it is widely given as Manomohan Ghosh)."
+}

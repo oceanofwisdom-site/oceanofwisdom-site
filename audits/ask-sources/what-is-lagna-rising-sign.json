@@ -1,0 +1,43 @@
+{
+  "slug": "what-is-lagna-rising-sign",
+  "engine": "astrology",
+  "question": "What is the lagna (rising sign) and why does it matter in Jyotish?",
+  "title": "Lagna: What the Rising Sign Is and Why Jyotish Uses It",
+  "description": "The lagna is the zodiac sign rising in the east at birth. Why it changes every two hours or so, why birth time matters, and what the texts tie to it.",
+  "answer": "<p>The lagna, or ascendant, is the sign of the zodiac that is rising on the eastern horizon at the moment and place of birth. Because the Earth turns once a day, all twelve signs rise in turn, so the lagna changes on average about every two hours, and an accurate birth time is needed to know it. In Jyotish the lagna is the starting point of the chart: the twelve houses are counted from it.</p>",
+  "sections": [
+    {
+      "h2": "Why it changes so quickly",
+      "html": "<p>In astronomy the ascendant is the point on the ecliptic, the Sun's yearly path, that is rising at the eastern horizon. Twelve signs in roughly 24 hours gives an average of two hours each, but the signs do not rise at an even pace. As Richard Fitzpatrick's edition of Ptolemy's Almagest explains, points on the celestial equator rise at a steady 15° an hour everywhere, while points on the ecliptic do not, and their rising times depend on latitude. So at a given place some signs pass the horizon well within two hours and others take longer.</p><p>The practical result: near the boundary between two signs, a birth time that is off by a few minutes can give a different lagna. A sign seen from Chennai and from Delhi at the same instant can also differ.</p>"
+    },
+    {
+      "h2": "What the lagna decides in a chart",
+      "html": "<ul><li><strong>The houses.</strong> Brihat Parashara Hora Shastra (chapter 11) counts the twelve houses from the lagna. The first house, the lagna itself, is given physique, appearance, intellect, complexion, vigour, happiness and sorrow, and a person's innate nature.</li><li><strong>Which planets help.</strong> BPHS 34 says the same planet can be favourable for one lagna and difficult for another, because each lagna gives the planets different houses to rule. For a Taurus lagna it names Saturn as the yogakaraka, the best planet; for a Cancer lagna, Mars.</li><li><strong>Character.</strong> Phaladeepika (chapter IX, verses 1 to 12, in V. Subrahmanya Sastri's translation) describes a person born under each of the twelve lagnas. For Aries rising, for example, it lists round eyes, weak knees, a spare appetite and a restless, roving habit. Verse 13 says the same descriptions apply to the sign holding the Moon.</li></ul><p>The <a href=\"/jyotish/houses.html\">Houses and their lords</a> page sets out all twelve houses and the functional benefics for every lagna.</p>"
+    },
+    {
+      "h2": "What to do if you are unsure of your birth time",
+      "html": "<p>Use the time on a birth record if there is one. If the time is only approximate, it is worth checking whether the lagna could change within that window before reading anything into it. The Astrology Engine asks how sure you are of the time and tells you whether the lagna stays the same across your window.</p>"
+    },
+    {
+      "h2": "What the evidence says",
+      "html": "<p>Which sign is rising at a given moment is simple astronomy. What the texts say a lagna means for a person is tradition, given here as what the books teach and not as a reading of anyone's character or future. When this site tested dasha and transit timing rules against documented lives, they did no better than chance, and the house and lordship rules have not yet been tested; see the <a href=\"/jyotish/\">Jyotish Reference Guide</a>.</p>"
+    }
+  ],
+  "go_deeper": {
+    "href": "/prophecy/",
+    "label": "The Astrology Engine",
+    "why": "Work out the lagna for a birth date, time and place, check whether it holds across an uncertain birth time, and read what the classical books say about it, with sources."
+  },
+  "related": [
+    {"href": "/jyotish/houses.html", "label": "The Twelve Houses and Their Lords"},
+    {"href": "/jyotish/", "label": "Jyotish Reference Guide"}
+  ],
+  "sources": [
+    {"text": "Ptolemy, Almagest, ed. Richard Fitzpatrick (University of Texas at Austin), section on ascensions of the ecliptic and the definition of the ascendant", "url": "https://farside.ph.utexas.edu/Books/Syntaxis/Almagest/node21.html"},
+    {"text": "Phaladeepika of Mantreswara, tr. V. Subrahmanya Sastri, 2nd ed. 1950, chapter IX contents (verses 1-12 on each sign as lagna, verse 13 on the Moon sign)", "url": "https://www.wisdomlib.org/uploads/ocr/essays/phaladeepika/phaladeepika-2nd-ed-1950-by-v-subrahmanya-sastri-text.pdf"},
+    {"text": "Brihat Parashara Hora Shastra, tr. R. Santhanam, chapters 11 and 34, as cited in the site's Jyotish Reference Guide (Houses page)"},
+    {"text": "Ocean of Wisdom rule library, prophecy/data/reading.json, 'lagna' entry (Phaladeepika IX.1-20, Sastri 1937)"}
+  ],
+  "checked": "2026-12-14",
+  "notes_for_reviewer": "The Phaladeepika PDF I opened is the 1950 second edition; its contents list confirms chapter IX covers the twelve lagnas (verses 1-12) and verse 13 extends them to the Moon sign, but the OCR text read did not include the verses themselves. The Aries example comes from the site's rule library (reading.json), which cites Sastri 1937. Yogakaraka examples (Saturn for Taurus, Mars for Cancer) come from the BPHS 34 table on /jyotish/houses.html. The Chennai/Delhi line follows from Fitzpatrick's point that rising times depend on latitude and from the horizon being local; it is not a quoted claim. The engine's birth-time-window check is described from the text of /prophecy/index.html ('lagna could change within your birth-time window'). I left out any comparison with Western tropical rising signs because I did not source it."
+}

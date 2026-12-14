@@ -1,0 +1,45 @@
+{
+  "slug": "rahu-and-ketu",
+  "engine": "astrology",
+  "question": "What are Rahu and Ketu?",
+  "title": "Rahu and Ketu: The Moon's Nodes in Astronomy and Jyotish",
+  "description": "Rahu and Ketu are the two points where the Moon's path crosses the Sun's. How they cause eclipses, the churning myth, and what Jyotish texts say.",
+  "answer": "<p>Rahu and Ketu are not physical bodies. They are the two points where the Moon's tilted orbit crosses the Sun's yearly path across the sky: Rahu is the north (ascending) node and Ketu the south (descending) node. Eclipses can only happen when the Sun and Moon line up near one of these points, which is why Indian tradition tied the pair so closely to eclipses and counted them among the nine grahas.</p>",
+  "sections": [
+    {
+      "h2": "The astronomy: two crossing points",
+      "html": "<p>The Moon's orbit is tilted about 5° to the plane of the Earth's orbit, so most months the new Moon passes a little above or below the Sun and nothing happens. The two orbits meet at two points, the nodes, which always lie exactly opposite each other. NASA's eclipse pages explain that a solar eclipse needs a new Moon within about 17° of a node, and a lunar eclipse needs a full Moon near one. The Sun passes one node or the other roughly every 173 days, which gives two \"eclipse seasons\" a year.</p><p>The nodes do not stay put. Pulled by the Sun, they slide westward, against the order of the signs, by about 19.3° a year, completing a full circuit in about 18.6 years. That is why Jyotish says Rahu and Ketu always move backwards and change sign about every eighteen months.</p>"
+    },
+    {
+      "h2": "The story of the severed head",
+      "html": "<p>The best-known telling is in the Mahabharata's first book (Adi Parva, section XIX in K. M. Ganguli's translation). When the gods and demons churned the ocean for amrita, the nectar of immortality, the Danava Rahu slipped in among the gods disguised as one of them and began to drink. The Sun and the Moon recognised him and told the gods, and Narayana (Vishnu) cut off his head with his discus. The nectar had reached only his throat, so the head lived on and rose into the sky. The epic says that head has borne a grudge against the Sun and Moon ever since and swallows them at eclipses. The story and the astronomy describe the same event in two languages: the darkening of Sun or Moon near the nodes.</p>"
+    },
+    {
+      "h2": "How the classical texts treat them",
+      "html": "<ul><li>Brihat Parashara Hora Shastra lists Rahu and Ketu with the Sun, Moon and five planets as the nine grahas (chapter 3), and counts both among the natural malefics (34.8 to 10).</li><li>It gives them dignities like the planets: Rahu exalted in Taurus and Ketu in Scorpio, with Aquarius and Scorpio as their own signs; the text also records a second view (47.34 to 39).</li><li>In judging a chart, they are said to act through the lord of the sign they occupy, their placement and the planets with them (34.16).</li><li>In the Vimshottari dasha they rule periods of 18 years (Rahu) and 7 years (Ketu) (46.12 to 15).</li><li>BPHS gives them no special aspects, and they are never combust. Many modern astrologers add further aspects, but that is a school choice, not the text.</li></ul><p>The <a href=\"/jyotish/planets.html\">Planets and their states</a> page sets these rules out in full.</p>"
+    },
+    {
+      "h2": "What the evidence says",
+      "html": "<p>That the nodes exist, move backwards and govern when eclipses can occur is settled astronomy. What the texts say Rahu and Ketu bring to a person is tradition, described here as what the books teach and not as a prediction for anyone. When this site tested dasha and transit timing rules against documented lives, they did no better than chance; see the <a href=\"/jyotish/\">Jyotish Reference Guide</a> for the method and results.</p>"
+    }
+  ],
+  "go_deeper": {
+    "href": "/prophecy/",
+    "label": "The Astrology Engine",
+    "why": "See where Rahu and Ketu fall in a birth chart and what the classical books say about that placement, with the source for every line."
+  },
+  "related": [
+    {"href": "/jyotish/planets.html", "label": "The Nine Grahas and Their States"},
+    {"href": "/sacred-calendar.html", "label": "Sacred Calendar: coming sign changes and eclipses"},
+    {"href": "/calendar/", "label": "Surya Siddhanta Calendar"}
+  ],
+  "sources": [
+    {"text": "NASA Goddard Space Flight Center eclipse website, \"Periodicity of Solar Eclipses\" (orbital tilt 5.1°, 17° eclipse limit, eclipse seasons 173.3 days apart, nodal regression 19.3° a year)", "url": "https://eclipse.gsfc.nasa.gov/SEsaros/SEperiodicity.html"},
+    {"text": "European Space Agency, \"Predicting eclipses with lunar nodes\"", "url": "https://www.esa.int/media/predicting-eclipses-with-lunar-nodes"},
+    {"text": "Griffith Observatory (City of Los Angeles), \"Extreme Moon: The Major Lunar Standstill of 2024-2025\" (18.6-year cycle of the Moon's orbit)", "url": "https://griffithobservatory.lacity.gov/extreme-moon-the-major-lunar-standstills-of-2024-2025/"},
+    {"text": "The Mahabharata, Adi Parva, Astika Parva, section XIX, tr. K. M. Ganguli (1883-1896), at sacred-texts.com", "url": "https://sacred-texts.com/hin/m01/m01020.htm"},
+    {"text": "Brihat Parashara Hora Shastra, tr. R. Santhanam, chapters 3, 34, 46 and 47, as cited in the site's Jyotish Reference Guide (Planets and Dashas pages)"}
+  ],
+  "checked": "2026-12-14",
+  "notes_for_reviewer": "NASA's page gives the regression as 19.3° a year but does not state 18.6 years; the 18.6-year figure is from Griffith Observatory and agrees with 360/19.3. 'About eighteen months per sign' is the site's own wording on /sacred-calendar.html and matches 30/19.3. The nodes' backward motion is true of the mean node; the true node wobbles, and I kept the wording general. BPHS chapter 3 listing of nine grahas and description of Rahu as smoky with Ketu 'akin to Rahu' was checked against an unattributed English BPHS on archive.org (looks like Santhanam, verses 3.10 and 3.30); I did not link it because that upload is an in-copyright translation. Other BPHS verse numbers come from /jyotish/planets.html and /jyotish/dashas.html. Ganguli's section numbering (XIX) differs from the critical edition (Adi Parva 1.17); I cited Ganguli because that is the page opened. I left out the later idea that Ketu is the demon's body, since the Ganguli text only says the trunk fell to earth."
+}

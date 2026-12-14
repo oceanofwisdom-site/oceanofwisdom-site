@@ -1,0 +1,46 @@
+{
+  "slug": "what-is-a-nakshatra",
+  "engine": "astrology",
+  "question": "What is a nakshatra?",
+  "title": "What Is a Nakshatra? The 27 Lunar Mansions Explained",
+  "description": "A nakshatra is one of 27 equal parts of the Moon's path. Here is how they are measured, their names, their Vedic roots and how Jyotish uses them.",
+  "answer": "<p>A nakshatra is one of the 27 \"lunar mansions\" of Indian astronomy and astrology: equal stretches of the sky, each 13°20′ wide, that together fill the full 360° circle along which the Moon travels. The Moon goes once round the sky in about 27.3 days, so it spends a little over a day in each nakshatra. In Jyotish, the nakshatra the Moon occupies at birth is a person's birth nakshatra, and several methods start from it.</p>",
+  "sections": [
+    {
+      "h2": "How the sky is divided",
+      "html": "<p>Twenty-seven parts of 13°20′ make exactly 360°. Each nakshatra is split into four quarters (padas) of 3°20′, so nine quarters fill one zodiac sign of 30°, and every three signs hold exactly four nakshatras. The fit with the Moon is close but not exact: NASA gives the Moon's orbit around the Earth, measured against the stars, as 27.3217 days, which works out to roughly 13.2° of sky a day.</p><p>The 27, in the order Jyotish counts them today:</p><ol><li>Ashwini</li><li>Bharani</li><li>Krittika</li><li>Rohini</li><li>Mrigashira</li><li>Ardra</li><li>Punarvasu</li><li>Pushya</li><li>Ashlesha</li><li>Magha</li><li>Purva Phalguni</li><li>Uttara Phalguni</li><li>Hasta</li><li>Chitra</li><li>Swati</li><li>Vishakha</li><li>Anuradha</li><li>Jyeshtha</li><li>Mula</li><li>Purva Ashadha</li><li>Uttara Ashadha</li><li>Shravana</li><li>Dhanishta</li><li>Shatabhisha</li><li>Purva Bhadrapada</li><li>Uttara Bhadrapada</li><li>Revati</li></ol>"
+    },
+    {
+      "h2": "Where the idea comes from",
+      "html": "<p>The nakshatras are far older than horoscopes. The Taittiriya Samhita of the Black Yajurveda (4.4.10) lists them with a presiding deity for each, beginning with the Krittikas under Agni and ending with the Apabharanis under Yama: 27 entries, with no Abhijit. A hymn of the Atharvaveda (19.7) names the mansions one by one, includes Abhijit, and in its opening verse calls on \"the Twenty-eight-fold\" (Griffith's translation). So the early lists ran to 27 or 28, and they began with Krittika, not Ashwini as the later count does.</p>"
+    },
+    {
+      "h2": "How Jyotish uses them",
+      "html": "<ul><li><strong>Planetary periods.</strong> Brihat Parashara Hora Shastra (chapter 46, verses 12 to 15) gives the Vimshottari dasha: nine grahas rule in a fixed order for a fixed number of years, 120 in all. Each nakshatra is assigned to one of the nine in the same order, starting with Ketu for Ashwini, and a life's first period belongs to the lord of the Moon's nakshatra at birth.</li><li><strong>Marriage matching.</strong> The traditional eight-part comparison in Muhurta Chintamani works from the two people's Moon nakshatras and Moon signs (see <a href=\"/jyotish/matching.html\">Marriage matching</a>).</li><li><strong>Choosing a time.</strong> Muhurta texts sort the nakshatras into classes suited to different undertakings (see <a href=\"/jyotish/muhurta.html\">Muhurta</a>).</li><li><strong>Names.</strong> The household ritual manuals (Grihya sutras) describe a second, secret name based on the birth nakshatra, a practice studied by Audrius Beinorius (2023).</li></ul>"
+    },
+    {
+      "h2": "What is fact and what is tradition",
+      "html": "<p>The division itself is plain geometry: anyone can work out which nakshatra the Moon is in on a given date, and the <a href=\"/calendar/\">Surya Siddhanta Calendar</a> does so for any day. The meanings attached to a birth nakshatra are what the classical texts teach, not established facts about a person's life. When this site tested dasha and transit timing rules against documented lives, they did no better than chance; the details are in the <a href=\"/jyotish/\">Jyotish Reference Guide</a>.</p>"
+    }
+  ],
+  "go_deeper": {
+    "href": "/prophecy/",
+    "label": "The Astrology Engine",
+    "why": "Enter a birth date, time and place to see the Moon's nakshatra and pada, the Vimshottari periods built on it, and what the classical books say, with the source for every line."
+  },
+  "related": [
+    {"href": "/jyotish/", "label": "Jyotish Reference Guide"},
+    {"href": "/calendar/", "label": "Surya Siddhanta Calendar"},
+    {"href": "/jyotish/dashas.html", "label": "Dashas: the planetary periods"}
+  ],
+  "sources": [
+    {"text": "Taittiriya Samhita 4.4.10, tr. A. B. Keith, The Veda of the Black Yajus School (Harvard Oriental Series 18-19, 1914), IntraText edition", "url": "https://www.intratext.com/IXT/ENG0043/_P8X.HTM"},
+    {"text": "Atharvaveda 19.7, tr. R. T. H. Griffith (1895), at sacred-texts.com", "url": "https://sacred-texts.com/hin/av/av19007.htm"},
+    {"text": "NASA Goddard Space Flight Center, Moon Fact Sheet (orbital period 27.3217 days)", "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"},
+    {"text": "Audrius Beinorius, \"Lunar constellations (nakṣatras) and name giving tradition in ancient India\", Rocznik Orientalistyczny 76(2), 2023, pp. 5-19", "url": "https://www.ceeol.com/search/article-detail?id=1206721"},
+    {"text": "Brihat Parashara Hora Shastra 46.12-16, tr. R. Santhanam, as cited in the site's Jyotish Reference Guide (Dashas page and Sources)"},
+    {"text": "Muhurta Chintamani VI.21-34 (Daivajna Rama), as cited in the site's Jyotish Reference Guide (Marriage matching page)"}
+  ],
+  "checked": "2026-12-14",
+  "notes_for_reviewer": "BPHS and Muhurta Chintamani verse numbers are taken from the site's own Jyotish guide (jyotish/dashas.html, jyotish/matching.html); I could not open a public-domain BPHS to re-check them. The IntraText page does not print the translator's name; I identified it as Keith's 1914 translation (the standard and only complete English Taittiriya Samhita), so please confirm. Atharvaveda 19.7: the 'twenty-eight' wording is in the Griffith text; Griffith's names differ in spelling. The naming claim rests on Beinorius's abstract (secret name chosen from the nakshatra in the Grihya sutras); I did not verify the modern practice of picking a first syllable by nakshatra pada, so it is left out. The list of 27 names follows the site's own spelling on /jyotish/ (with Purva/Uttara written out)."
+}

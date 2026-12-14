@@ -1,0 +1,39 @@
+{
+  "slug": "what-is-upi",
+  "engine": "economy",
+  "question": "What is UPI and who runs it?",
+  "title": "What Is UPI and Who Runs It? NPCI Explained",
+  "description": "UPI is India's real-time bank-to-bank payment system, run by NPCI under RBI oversight. How it started in 2016 and what happens when you pay.",
+  "answer": "<p>UPI, the Unified Payments Interface, is India's real-time payment system that moves money directly between bank accounts from a mobile app, at any hour. It was built and is operated by the National Payments Corporation of India (NPCI), a not-for-profit company set up by the Reserve Bank of India (RBI) and the Indian Banks' Association, and it works under the RBI's regulatory oversight.</p>",
+  "sections": [
+    {
+      "h2": "Who is NPCI?",
+      "html": "<p>NPCI describes itself as an initiative of the RBI and the Indian Banks' Association, created under the Payment and Settlement Systems Act, 2007. It is a not-for-profit company, now governed by Section 8 of the Companies Act, 2013.</p><p>UPI is one of several systems NPCI runs. Others include RuPay cards, IMPS instant transfers, the shared ATM network (NFS), Bharat BillPay and FASTag toll collection. For UPI, NPCI is the authorised operator: it processes transactions and handles clearing and settlement between banks.</p>"
+    },
+    {
+      "h2": "When it started",
+      "html": "<p>UPI was launched by NPCI on 11 April 2016 as a pilot with 21 member banks, and was rolled out to the public in August 2016, according to the Government of India's Press Information Bureau. Its key idea was that one app could reach many bank accounts: you can link your accounts to a single app from any participating bank or payment provider and pay from them round the clock.</p>"
+    },
+    {
+      "h2": "What happens when you pay, in plain words",
+      "html": "<p>Behind a single payment, several parties each do one job:</p><ol><li><strong>You start the payment</strong> in a UPI app by entering the other person's UPI ID (it looks like name@provider) or by scanning their QR code. A dynamic QR code can carry the exact amount, so you do not type it.</li><li><strong>The app checks it is really you.</strong> Your app's provider, called the payer PSP (payment service provider), handles the first check.</li><li><strong>You confirm the name.</strong> Before you pay, the receiver's name as held by their bank is shown to you, so you can see the money is going to the right person.</li><li><strong>You enter your UPI PIN.</strong> Your own bank, the remitter bank, checks the PIN and takes the money from your account.</li><li><strong>NPCI routes and settles.</strong> NPCI passes the instruction between the banks and handles clearing and settlement.</li><li><strong>The receiver's bank credits them.</strong> The beneficiary bank adds the money to the receiver's account.</li></ol>"
+    },
+    {
+      "h2": "Two safety rules worth knowing",
+      "html": "<p>The RBI's public awareness booklet <em>BE(A)WARE</em> stresses two points that stop many frauds:</p><ul><li><strong>You never need your PIN to receive money.</strong> If anyone asks you to enter your PIN so that they can pay you, it is a scam.</li><li><strong>You never need to scan a QR code to receive money.</strong> If someone asks you to scan a code so they can pay you, treat it as a warning sign.</li></ul><p>The booklet also advises never sharing your PIN or OTP with anyone, including family and friends, because genuine banks and companies do not ask for them.</p>"
+    }
+  ],
+  "go_deeper": {"href": "/world-economic-power.html", "label": "World Economic Power and Development Explorer", "why": "See how India's place in the world economy has changed over centuries, and try the India 2047 explorer to test growth what-ifs."},
+  "related": [
+    {"href": "/tools/amount-in-words-indian.html", "label": "Amount in Words (Indian)"}
+  ],
+  "sources": [
+    {"text": "National Payments Corporation of India, About Us", "url": "https://npci.org.in/who-we-are/about-us"},
+    {"text": "National Payments Corporation of India, UPI Consolidated Circular (NPCI/UPI/CC/01, version 1.0, issued 18 September 2026)", "url": "https://www.npci.org.in/uploads/UPI_Consolidated_Circular_0641e910f7.pdf"},
+    {"text": "Press Information Bureau, Ministry of Finance, 'UPI completes 10 glorious years' (30 April 2026)", "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2257087&reg=48&lang=2"},
+    {"text": "Press Information Bureau, factsheet 'UPI: Transforming India's Payment Landscape' (24 August 2026)", "url": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=150962&reg=48&lang=1"},
+    {"text": "Reserve Bank of India, BE(A)WARE: Be Aware and Beware! (public awareness booklet)", "url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf"}
+  ],
+  "checked": "2026-12-14",
+  "notes_for_reviewer": "NPCI's UPI product page and UPI statistics page refused automated access (robots), so I could not check monthly volumes on NPCI's own site and the page gives no volume or value figures. The PIB release of 30 April 2026 gives figures (e.g. 2,264 crore transactions worth Rs 29.53 lakh crore in March 2026) but contradicts itself on which month was the record, so I left them out. Launch: PIB says 'launched on 11 April 2016 by NPCI' and the factsheet says a pilot in April 2016 with 21 banks, public rollout August 2016; I combined these. The step-by-step flow is my plain-language reading of roles in the NPCI consolidated circular (payer PSP first factor, remitter bank PIN check, beneficiary bank name, NPCI processing, clearing and settlement). I kept only steps the circular supports and did not describe confirmations or device checks in detail."
+}

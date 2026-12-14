@@ -1,0 +1,65 @@
+{
+  "slug": "what-is-a-raga",
+  "engine": "music",
+  "question": "What is a raga?",
+  "title": "What Is a Raga? Notes, Rules and Mood Explained",
+  "description": "What a raga is in Indian classical music, how it differs from a scale, the ideas of aroha, avaroha, vadi and samvadi, and why ragas have set times.",
+  "answer": "<p>A raga is a melodic framework in Indian classical music: a chosen set of notes together with rules about how to climb and descend through them, which notes to stress, and the phrases that make it recognisable. It is more than a scale, because two ragas can use the same notes and still sound clearly different. The word comes from the Sanskrit root ranj, to colour or delight, glossed in the saying <em>ranjayati iti ragah</em>, that which pleases is a raga.</p>",
+  "sections": [
+    {
+      "h2": "Where the idea comes from",
+      "html": "<p>The Natyashastra, the early treatise on drama and music attributed to Bharata, worked with melodic types called jatis. The word raga in its full musical sense first appears in Matanga's <em>Brihaddeshi</em>, which the Indira Gandhi National Centre for the Arts calls the first surviving text to describe raga. Scholars date it differently, from about the sixth century to around the tenth. Matanga said earlier writers had left the form of the raga undefined and set out to describe it. In the 13th century Sharngadeva's <em>Sangita Ratnakara</em> discussed raga independently of the scale, and it became a reference work for both Hindustani and Carnatic music.</p>"
+    },
+    {
+      "h2": "The rules that shape a raga",
+      "html": "<p>Teaching texts in Hindustani music list a few basic rules:</p><ul><li>A raga uses at least five notes, and Sa is never left out.</li><li>Ma and Pa may not both be dropped.</li><li><strong>Aroha</strong> is the set of notes going up and <strong>avaroha</strong> the notes coming down. In raga Bhupali the climb is Sa Re Ga Pa Dha Sa and the descent uses the same notes in reverse. In other ragas they differ: Bihag uses five notes going up but seven coming down.</li><li>The <strong>vadi</strong> is the most prominent note and the <strong>samvadi</strong> the next most important, usually four or five steps away. In raga Yaman, Ga is vadi and Ni samvadi. The rest are anuvadi.</li></ul><p>On top of these come characteristic phrases, ornaments and glides, which a listener learns to recognise.</p>"
+    },
+    {
+      "h2": "Raga or scale?",
+      "html": "<p>A scale is just an ordered set of notes. In Hindustani music, V. N. Bhatkhande grouped ragas under ten parent scales called thaats; a thaat is a skeleton of seven notes that is not itself sung. Many ragas can share one thaat and still be told apart by their movement, emphasis and phrases. The musicologist Harold Powers described a raga as lying somewhere between a scale and a fixed tune: more specific than one, more open than the other.</p>"
+    },
+    {
+      "h2": "Morning ragas and evening ragas",
+      "html": "<p>Hindustani music links many ragas to a time of day. Teaching texts divide day and night into eight praharas of three hours each, and Bhatkhande tied certain note patterns to certain hours, such as a flat Re in the ragas of dawn and dusk. The idea has a history of its own. Mukund Lath found no trace of it in Bharata or Matanga; the earliest link Lath found between musical forms and hours is in Nanyadeva, around the 12th century, and Carnatic music today does not follow it. David Clarke notes there is no conclusive evidence that a raga's effect depends on the clock, so the time theory is best seen as a cultural convention. It is still taken seriously: performing a raga at the wrong time can draw disapproval, though there is some leeway.</p>"
+    }
+  ],
+  "go_deeper": {
+    "href": "/world-music-scales.html",
+    "label": "World Music Lab",
+    "why": "Play ragas such as Bhupali and Yaman on a live harmonium, hear their aroha and avaroha, and compare them with scales from nine other traditions."
+  },
+  "related": [
+    {
+      "href": "/hinduism.html",
+      "label": "Sanatana Dharma (Hinduism): the Samaveda"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Indira Gandhi National Centre for the Arts, Brhaddesi of Sri Matanga, ed. and trans. Prem Lata Sharma (1992, 1994)",
+      "url": "https://ignca.gov.in/?p=33544"
+    },
+    {
+      "text": "National Institute of Open Schooling (Government of India), Hindustani Music Theory Book 1, Lessons 1-2",
+      "url": "https://www.nios.ac.in/media/documents/Hindustani_Music_242/Hindustani_Music_ThBook1_Eng.pdf"
+    },
+    {
+      "text": "David Clarke, Rags Around the Clock, chapter 1, Open Book Publishers, 2024",
+      "url": "https://books.openbookpublishers.com/10.11647/obp.0313/ch1.xhtml"
+    },
+    {
+      "text": "Mukund Lath, An Enquiry into the Raga-Time Association, Jijnasa (University of Rajasthan), via Sahapedia",
+      "url": "https://www.sahapedia.org/sites/default/files/An%20Enquiry%20into%20the%20Raga-Time%20Association%20-%20Mukund%20Lath.pdf"
+    },
+    {
+      "text": "Sumithra Vasudev, Idea of raga: exploring Carnatic music thought and culture, Seminar 736, 2020",
+      "url": "https://www.india-seminar.com/2020/736/736_sumithra_vasudev.htm"
+    },
+    {
+      "text": "Ruby K. Mangahas, The Development of Ragalaksana, PhD thesis, University of London (SOAS), 1967",
+      "url": "https://soas-repository.worktribe.com/OutputFile/410721"
+    }
+  ],
+  "checked": "2026-12-14",
+  "notes_for_reviewer": "The caller's hint said the Brihaddeshi is 'the earliest text to define raga'. IGNCA says 'first extant text to describe Raga'; NIOS says it first mentions raga 'in its true sense'; Vasudev says the word raga first appears there. I wrote 'first surviving text to describe raga'. Dating varies: IGNCA about 6th century, NIOS about 8th, Clarke (citing Bandyopadhyaya) 6th to 8th, Mangahas about 10th, so the page gives a range. The Bhupali aroha/avaroha and Yaman vadi/samvadi examples are from NIOS; Bihag from Clarke. The Harold Powers description is paraphrased from Clarke's quotation (not public domain, so not quoted). 'Flat Re for dawn and dusk ragas' paraphrases Clarke's summary of Bhatkhande (flat second with natural third and seventh). Lath gives Nanyadeva (12th c.) as the first to link musical forms with hours. I did not verify that the Sangita Ratnakara is 'built on' by both traditions beyond the site's own engine page and Vasudev; the site page says it 'became the great reference work for both'. S. K. Saxena's essay in Sangeet Natak 101-102 (1991) was also checked for aroha/avaroha and vadi/samvadi: https://icvtesting.nvli.in/system/files/indculturePDFs/JSNA%28101-102%2932-46.pdf.pdf"
+}

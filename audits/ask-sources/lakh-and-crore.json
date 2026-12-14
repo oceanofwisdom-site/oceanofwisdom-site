@@ -1,0 +1,39 @@
+{
+  "slug": "lakh-and-crore",
+  "engine": "economy",
+  "question": "How do lakh and crore work, and how do they convert to million and billion?",
+  "title": "Lakh and Crore: Converting to Million and Billion",
+  "description": "1 lakh is 100,000 and 1 crore is 10 million. How Indian digit grouping works and how to convert lakh and crore to million, billion and trillion.",
+  "answer": "<p>One lakh is one hundred thousand (1,00,000 in Indian writing, 100,000 in international writing), and one crore is ten million (1,00,00,000, or 10,000,000). So 10 lakh make a million, 100 crore make a billion, and 1 lakh crore is a trillion.</p>",
+  "sections": [
+    {
+      "h2": "The conversion table",
+      "html": "<table><thead><tr><th>Indian</th><th>Digits</th><th>International</th></tr></thead><tbody><tr><td>1 thousand (hazar)</td><td>1,000</td><td>1 thousand</td></tr><tr><td>1 lakh</td><td>1,00,000</td><td>100 thousand</td></tr><tr><td>10 lakh</td><td>10,00,000</td><td>1 million</td></tr><tr><td>1 crore</td><td>1,00,00,000</td><td>10 million</td></tr><tr><td>10 crore</td><td>10,00,00,000</td><td>100 million</td></tr><tr><td>100 crore (1 arab)</td><td>1,00,00,00,000</td><td>1 billion</td></tr><tr><td>1 lakh crore</td><td>1,00,000 crore</td><td>1 trillion</td></tr></tbody></table><p>Two quick rules of thumb: to turn lakh into million, divide by 10; to turn crore into billion, divide by 100.</p>"
+    },
+    {
+      "h2": "Where the commas go",
+      "html": "<p>The difference is in how digits are grouped. International writing groups every three digits. Indian writing groups the first three digits from the right, then every two after that. The Government of India's Standards of Weights and Measures (Numeration) Rules, 1987 set out exactly this grouping for numbers written in Indian terms: three digits next to the decimal point, then pairs.</p><p>So the same number looks like this:</p><ul><li>Indian: <strong>12,34,56,789</strong>, read as twelve crore, thirty-four lakh, fifty-six thousand, seven hundred and eighty-nine.</li><li>International: <strong>123,456,789</strong>, read as one hundred twenty-three million, four hundred fifty-six thousand, seven hundred eighty-nine.</li></ul><p>The 1987 Rules themselves show the groups separated by spaces rather than commas. In everyday use, including Reserve Bank of India releases, commas are placed between the groups, as in 1,00,000.</p>"
+    },
+    {
+      "h2": "Bigger numbers: lakh crore, arab and kharab",
+      "html": "<p>Very large sums are often written in crore, which leads to combinations like \"₹1,00,000 crore\": that is ₹1 lakh crore, or one trillion rupees. In an RBI press release of 7 December 2026, for example, a notified amount was given as 1,00,000 in a column headed \"₹ crore\".</p><p>Older Indian words exist for the next steps up. The Schedule to the 1987 Numeration Rules lists them with their English equivalents:</p><ul><li><strong>Arab:</strong> 10 to the power 9, a billion (100 crore)</li><li><strong>Kharab:</strong> 10 to the power 11, a hundred billion</li><li><strong>Neel:</strong> 10 to the power 13, ten trillion</li></ul><p>The same Schedule continues to padam and shankh. These words are part of the official list, but large official figures, like the RBI release above, are written in crore instead.</p>"
+    },
+    {
+      "h2": "Writing an amount in words",
+      "html": "<p>On Indian cheques, invoices and legal documents, amounts in words are normally written with lakh and crore. Read the number in groups from the left: crore, then lakh, then thousand, then the last three digits. For example, 4,05,20,000 is four crore, five lakh, twenty thousand.</p><p>If you want to check an amount quickly, our Amount in Words tool spells out any figure in the Indian system, with paise, and runs entirely in your browser.</p>"
+    }
+  ],
+  "go_deeper": {"href": "/tools/amount-in-words-indian.html", "label": "Amount in Words (Indian) tool", "why": "Type any rupee amount and get it written out in lakh and crore, ready to copy onto a cheque or invoice."},
+  "related": [
+    {"href": "/world-economic-power.html", "label": "World Economic Power and Development Explorer"},
+    {"href": "/tools/babylonian-base-60.html", "label": "Babylonian Base-60"}
+  ],
+  "sources": [
+    {"text": "Ministry of Food and Civil Supplies, Government of India, Standards of Weights and Measures (Numeration) Rules, 1987, G.S.R. 946(E), as amended by G.S.R. 208(E) of 2002 (Department of Consumer Affairs archive)", "url": "https://consumeraffairs.nic.in/more/archive//numeration"},
+    {"text": "Oxford Advanced Learner's Dictionary, 'lakh'", "url": "https://www.oxfordlearnersdictionaries.com/definition/english/lakh"},
+    {"text": "Oxford Advanced Learner's Dictionary, 'crore'", "url": "https://www.oxfordlearnersdictionaries.com/definition/english/crore"},
+    {"text": "Reserve Bank of India, press release, 'RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 08, 2026' (7 December 2026)", "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64145"}
+  ],
+  "checked": "2026-12-14",
+  "notes_for_reviewer": "The 1987 Numeration Rules group Indian numbers as three digits then pairs but say no dots or commas go between groups (spaces only); I said so and noted that everyday writing, including RBI releases, uses commas. The Schedule's terms (hazar, lakh, crore, arab, kharab, neel, padam, shankh) and their powers of ten come from the archived notification text; the superscripts were lost in the page text but the sequence 10^3 to 10^18 is unambiguous. The statement about cheques, invoices and legal documents rests on the site's own tool page, not an outside source. I avoided saying how common arab and kharab are today, as I found no source for that. Conversion arithmetic is my own."
+}

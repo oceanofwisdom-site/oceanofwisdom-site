@@ -1,0 +1,57 @@
+{
+  "slug": "how-brihadeeswarar-temple-built",
+  "engine": "building",
+  "question": "How was the Brihadeeswarar Temple in Thanjavur built?",
+  "title": "How Was the Brihadeeswarar Temple Built? Facts and Myths",
+  "description": "How the Chola king Rajaraja I raised the granite Brihadeeswarar Temple at Thanjavur by about 1010 CE, and which construction stories lack evidence.",
+  "answer": "<p>The Brihadeeswarar (Brihadisvara) Temple was built for the Chola king Rajaraja I and consecrated in his 25th regnal year, 1009-1010 CE. It was raised almost entirely of hard granite, laid in horizontal courses without mortar, with a tower about 60 metres high. Exactly how the builders lifted stone to the top is not recorded, so popular stories about a giant ramp and a single huge capstone need care.</p>",
+  "sections": [
+    {
+      "h2": "Who built it, and when",
+      "html": "<p>UNESCO's listing records that work may have begun around the king's 19th regnal year (about 1003-1004 CE) and that Rajaraja I, who reigned from 985 to 1012 CE, consecrated the temple in 1009-1010 CE. The temple's own inscriptions call it Dakshina Meru, the Meru of the south. Inscriptions on the base of the main tower, the great hall, the subsidiary shrines and the enclosure also record its construction, upkeep, management and land grants, which gives historians a large body of written evidence about it.</p><p>It was inscribed on the World Heritage List in 1987, and the property, now called the Great Living Chola Temples, was later extended to include the Chola temples at Gangaikondacholapuram and Darasuram.</p>"
+    },
+    {
+      "h2": "A mountain of granite",
+      "html": "<p>The art historian Crispin Branfoot describes the temple as built almost entirely of stone: hard granite laid in horizontal courses with no mortar. He cites an estimate that around 130,000 tons (about 50,000 cubic metres) of granite was needed for the whole temple, quarried upstream near Tiruchirappalli and moved by water. Moving and placing that much stone called for organisation on a royal scale, and the temple's inscriptions preserve evidence of that organisation and of how the temple was run.</p><p>Who designed it is harder to say. In interviews published with Branfoot's essay, the historian R. Champakalakshmi notes that the temple's architects (sthapatis) appear in the records under titles given by the king, not their personal names, and R. Nagaswamy names the official who supervised the building of the enclosure.</p>"
+    },
+    {
+      "h2": "The great tower",
+      "html": "<p>The tower over the sanctum, the vimana, rises 59.82 metres above the ground according to UNESCO. It has 13 storeys (talas) and is crowned by an octagonal top element, the sikhara. Branfoot notes that its height is almost exactly half the width of the courtyard.</p>"
+    },
+    {
+      "h2": "Myths and evidence",
+      "html": "<p>Two stories are repeated very often. The first is that the top was one gigantic stone. Branfoot states plainly that the capping stone is made of several pieces and is not a monolith. The second is that the stones were dragged up a ramp several kilometres long. That is a tradition, not a documented method: no surviving record explains how the stones were lifted, and the question remains open to technical and archaeological study. Honest accounts give the firm facts, the builder, the date, the granite, the height, and leave the lifting method as unknown.</p>"
+    },
+    {
+      "h2": "A living temple",
+      "html": "<p>The temple is still a place of worship, and its walls carry extensive mural paintings alongside sculpture and inscriptions. Our <a href=\"/architectural-marvels.html\">Architectural Marvels</a> page sets it beside other great monuments and how they were made.</p>"
+    }
+  ],
+  "go_deeper": {
+    "href": "/millennial-building-simulator.html",
+    "label": "Millennial Building Simulator",
+    "why": "Explore why some buildings last a thousand years, by testing how stone, climate, roofs and maintenance work together."
+  },
+  "related": [
+    {
+      "href": "/architectural-marvels.html",
+      "label": "Ancient Architectural Marvels"
+    }
+  ],
+  "sources": [
+    {
+      "text": "UNESCO World Heritage Centre, Great Living Chola Temples (property 250)",
+      "url": "https://whc.unesco.org/en/list/250/"
+    },
+    {
+      "text": "Crispin Branfoot, The Great Chola Temples: Tanjavur, Gangaikondacolapuram and Darasuram, Sahapedia, 2013, with interviews with R. Nagaswamy and R. Champakalakshmi (SOAS Research Online)",
+      "url": "https://eprints.soas.ac.uk/17701/1/index.html"
+    },
+    {
+      "text": "Indira Gandhi National Centre for the Arts, Cultural Informatics: Brhadisvara Temple",
+      "url": "https://ignca.gov.in/divisionss/cultural-informatics/brhadisvara-temple/"
+    }
+  ],
+  "checked": "2026-12-14",
+  "notes_for_reviewer": "Vimana height: UNESCO's English text gives 59.82 m (its Russian text says 61 m; Branfoot says slightly under 60 m). I used 59.82 m and 'about 60 m'. The granite and no-mortar statement comes from Branfoot; UNESCO's English text does not mention granite (only its Russian text does). The 130,000-ton figure is an estimate Branfoot quotes, and the quarry location is his. I could not find an ASI page with construction details. The ramp statement rests on the absence of any record in the sources I read and on the site's own Architectural Marvels page; I did not find a scholarly source that discusses the ramp story directly. I did not repeat any capstone weight, since none of my sources gives one."
+}

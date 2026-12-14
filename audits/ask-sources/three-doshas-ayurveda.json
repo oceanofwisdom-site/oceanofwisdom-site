@@ -1,0 +1,61 @@
+{
+  "slug": "three-doshas-ayurveda",
+  "engine": "healing",
+  "question": "What are the three doshas in Ayurveda?",
+  "title": "The Three Doshas: Vata, Pitta and Kapha Explained",
+  "description": "What vata, pitta and kapha mean in Ayurveda, their qualities in the Charaka Samhita, and what research says about dosha types today.",
+  "answer": "<p>In Ayurveda the three doshas are vata, pitta and kapha. The Charaka Samhita names them as the doshas of the body (Sutrasthana 1.57), and the classical texts describe health as these three staying in balance and illness as their imbalance. Dosha theory is a traditional framework: modern research has not yet shown that dosha \"types\" can be measured reliably.</p><p>This page describes texts and research and is not medical advice.</p>",
+  "sections": [
+    {
+      "h2": "Where the idea comes from",
+      "html": "<p>The first chapter of the Charaka Samhita's Sutrasthana sets out the basics. Verse 1.57 says vata, pitta and kapha are the doshas of the body, while rajas and tamas are the doshas of the mind. A few verses earlier (1.53) the text states its aim as the balance of the body's elements (dhatu samya). Ayurveda links each dosha to the great elements: vata to air and space, pitta to fire and water, kapha to earth and water, as our <a href=\"/healing-traditions.html\">Healing Traditions</a> page shows.</p><p>The later Ashtanga Hridaya names the same three in its first chapter and gives each a main seat in the body: vata below the navel, pitta between the navel and the heart, and kapha above the heart (Sutrasthana 1.7).</p>"
+    },
+    {
+      "h2": "The qualities of each dosha",
+      "html": "<p>Charaka describes each dosha by its qualities (gunas), in verses 1.59 to 1.61:</p><ul><li><strong>Vata:</strong> dry, cold, light, subtle, mobile, non-slimy and rough. It is the principle of movement.</li><li><strong>Pitta:</strong> slightly oily, hot, sharp, liquid, sour, mobile and pungent. It is linked with heat and transformation.</li><li><strong>Kapha:</strong> heavy, cold, soft, oily, sweet, stable and slimy. It is linked with structure and cohesion.</li></ul><p>Treatment in this system works by opposites. Charaka (1.62) says curable disorders are treated with remedies of opposite qualities, given with attention to place, dose and time.</p>"
+    },
+    {
+      "h2": "Prakriti: the idea of a body type",
+      "html": "<p>Ayurveda also holds that each person is born with a particular mix of the three, called prakriti or constitution. The Charaka Samhita (Sutrasthana 7.40) ties this mix to the state of the doshas at conception. That is the source of the popular quizzes that label someone \"a vata type\" or \"a pitta type\".</p>"
+    },
+    {
+      "h2": "What research says",
+      "html": "<p>Here it helps to separate the tradition from the evidence.</p><ul><li>A 2025 critical review in <em>Frontiers in Medicine</em> (Venkatesh and colleagues) found 64 tools for assessing prakriti. Only 20 had been through any validation, none fully met standard criteria for building and testing a scale, and the authors concluded that more work is needed before prakriti can be treated as a clinically validated, measurable construct.</li><li>The NCCIH, part of the US National Institutes of Health, says few well-designed clinical trials and systematic reviews support Ayurvedic approaches, and that some Ayurvedic preparations have been found to contain lead, mercury or arsenic.</li><li>The Merck Manual notes that high-quality research on whole medical systems like Ayurveda is hard to carry out.</li></ul><p>So the doshas are best understood as an old and carefully reasoned way of describing the body, still used by Ayurvedic practitioners, rather than as categories science has confirmed.</p>"
+    }
+  ],
+  "go_deeper": {
+    "href": "/healing-traditions.html",
+    "label": "Healing Traditions engine",
+    "why": "Compare the three doshas with the humours, qi and the Tibetan nyepa, and read an honest guide to evidence and safety across ten healing traditions."
+  },
+  "related": [
+    {
+      "href": "/hinduism.html",
+      "label": "Sanatana Dharma (Hinduism)"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Charaka Samhita, Sutrasthana 1 (Deerghanjiviteeya Adhyaya), verses 53, 57, 59-62, English translation, Charak Samhita Research, Training and Development Centre, Jamnagar",
+      "url": "https://www.carakasamhitaonline.com/index.php/Deerghanjiviteeya_Adhyaya"
+    },
+    {
+      "text": "Charak Samhita Online, article 'Dosha' (functions of each dosha; references to Charaka Sutrasthana 7.40 and Ashtanga Hridaya Sutrasthana 1.7)",
+      "url": "https://www.carakasamhitaonline.com/index.php/Dosha"
+    },
+    {
+      "text": "Venkatesh A, et al. Prakriti (constitutional typology) in Ayurveda: a critical review of Prakriti assessment tools and their scientific validity. Frontiers in Medicine 12:1656249 (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631390/"
+    },
+    {
+      "text": "NCCIH, Ayurvedic Medicine: In Depth (last updated January 2019)",
+      "url": "https://www.nccih.nih.gov/health/ayurvedic-medicine-in-depth"
+    },
+    {
+      "text": "Merck Manual Consumer Version, Ayurveda (A. Singla, reviewed October 2025)",
+      "url": "https://www.merckmanuals.com/home/special-subjects/integrative-complementary-and-alternative-medicine/ayurveda"
+    }
+  ],
+  "checked": "2026-12-14",
+  "notes_for_reviewer": "Charaka 1.53, 1.57 and 1.59-61 were read in the Charak Samhita Online English translation. The Ashtanga Hridaya seats (1.7) and Charaka 7.40 on prakriti were checked only through the Charak Samhita Online 'Dosha' article, not in a full translation of those texts. The element pairings come from the site's own Healing Traditions page. The one-line role of each dosha (movement / transformation / structure and cohesion) follows the Charak Samhita Online 'Dosha' article; only the kapha line there carries a verse reference (A.Hr. Su 11.1-3). 'Treatment by opposites' is Charaka Su 1.62-63 in the same translation. Translation used is the Charak Samhita Online (ITRA Jamnagar, CC BY-NC-SA), not a public-domain one."
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "yoga-for-beginners-yoga-sutras",
+  "engine": "healing",
+  "question": "Yoga for beginners: what do the Yoga Sutras actually teach?",
+  "title": "Yoga for Beginners: What the Yoga Sutras Teach",
+  "description": "What Patanjali's Yoga Sutras say yoga is, the eight limbs, the one line on posture, and what modern research has found about yoga.",
+  "answer": "<p>Patanjali's Yoga Sutras define yoga as the stilling of the restless movements of the mind (1.2), not as a set of stretches. They describe an eight-part path in which posture (asana) is only the third step, and their main instruction on posture is simply that it should be steady and comfortable (2.46).</p><p>This page describes texts and research and is not medical advice.</p>",
+  "sections": [
+    {
+      "h2": "Yoga starts with the mind",
+      "html": "<p>The Yoga Sutras are a compact collection of short aphorisms in four books. The second sutra of the first book gives the definition everything else builds on. In James Haughton Woods' 1914 translation: \"Yoga is the restriction of the fluctuations of mind-stuff.\" Charles Johnston's translation of the same line speaks of gaining spiritual consciousness through control of the mind's ever-changing nature. Either way, the goal named at the start is a quiet, steady mind, and the next sutra (1.3) says that in that stillness the seer rests in its own true nature.</p>"
+    },
+    {
+      "h2": "The eight limbs (2.29)",
+      "html": "<p>In Book II, sutra 29 lists the eight aids or \"limbs\" of yoga:</p><ol><li><strong>Yama:</strong> restraints in how we treat others. Sutra 2.30 names non-harming, truthfulness, not stealing, sexual restraint and not coveting.</li><li><strong>Niyama:</strong> personal observances. Sutra 2.32 names purity, serenity, fervent effort, spiritual study and, in Johnston's rendering, obedience to the Master.</li><li><strong>Asana:</strong> posture.</li><li><strong>Pranayama:</strong> regulation of the breath.</li><li><strong>Pratyahara:</strong> drawing the senses back from outer things.</li><li><strong>Dharana:</strong> holding attention on one point.</li><li><strong>Dhyana:</strong> meditation, a steady flow of attention.</li><li><strong>Samadhi:</strong> deep absorption.</li></ol><p>Ethics and self-discipline come first in this list. The physical side is one part of a larger training of attention.</p>"
+    },
+    {
+      "h2": "What the Sutras say about posture",
+      "html": "<p>Only three sutras (2.46 to 2.48) are given to asana. Sutra 2.46 asks that posture be steady and easy (Woods renders it \"stable-and-easy posture\"). Sutra 2.47 says this comes through steady, moderate effort and by setting the heart on the everlasting, and 2.48 says the fruit is the strength to stay steady through the shocks of infatuation and sorrow. These sutras name no particular poses. The long lists of postures that many beginners meet today come from later works such as the Hatha Yoga Pradipika, whose first chapter is devoted to asanas.</p><p>So for a beginner reading the source, the lesson is gentle: a seat or pose you can hold calmly without strain matters more, in Patanjali's terms, than an impressive shape.</p>"
+    },
+    {
+      "h2": "What modern research says",
+      "html": "<p>The US National Center for Complementary and Integrative Health (NCCIH) notes that yoga as practised today usually combines postures, breathing and meditation, and that styles vary so much that studies are hard to compare. Its summary of the research:</p><ul><li>For low back pain there is a large body of research, and it shows a small benefit, slightly better than no exercise.</li><li>For neck pain, tension headaches, knee osteoarthritis, sleep, and as an addition to treatment for depression, results look promising, but many studies are small and some have weaknesses.</li><li>For anxiety disorders and PTSD the evidence is weak or mixed.</li></ul><p>On safety, NCCIH describes yoga as generally safe for healthy people when practised properly with a qualified teacher. Most injuries are sprains and strains and serious injuries are rare, but injuries treated in emergency departments are more common in people aged 65 and over. NCCIH also says beginners are better off avoiding extreme practices such as headstands, shoulder stands, the lotus position and forceful breathing, and that people who are pregnant or have conditions such as high blood pressure, glaucoma or balance problems may need changes to their practice.</p>"
+    }
+  ],
+  "go_deeper": {
+    "href": "/healing-traditions.html",
+    "label": "Healing Traditions engine",
+    "why": "Follow yoga from Patanjali and the Hatha Yoga Pradipika to the International Day of Yoga, alongside nine other healing traditions and an honest look at the evidence."
+  },
+  "related": [
+    {
+      "href": "/hinduism.html",
+      "label": "Sanatana Dharma (Hinduism)"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Patanjali, Yoga Sutras with the Yoga-bhashya, tr. James Haughton Woods, The Yoga-System of Patanjali, Harvard Oriental Series vol. 17 (Harvard University Press, 1914)",
+      "url": "https://archive.org/details/yogasystemofpata00wooduoft"
+    },
+    {
+      "text": "The Yoga Sutras of Patanjali, tr. Charles Johnston, Book I and Book II (sacred-texts.com)",
+      "url": "https://sacred-texts.com/book/the-yoga-sutras-of-patanjali/book-ii"
+    },
+    {
+      "text": "Hatha Yoga Pradipika, tr. Pancham Sinh, Chapter 1, On Asanas (sacred-texts.com)",
+      "url": "https://sacred-texts.com/hin/hyp/hyp03.htm"
+    },
+    {
+      "text": "NCCIH (US National Institutes of Health), Yoga: What You Need To Know, last updated August 2023",
+      "url": "https://www.nccih.nih.gov/health/yoga-what-you-need-to-know"
+    }
+  ],
+  "checked": "2026-12-14",
+  "notes_for_reviewer": "Sutra wording was checked in Johnston (I.1-3; II.29, 30, 32, 46-54) and in Woods (I.2, II.29, II.46, II.49, read through archive.org full text). Yama and niyama lists (2.30, 2.32) are paraphrased from Johnston ('abstaining from impurity' rendered as sexual restraint; 'perfect obedience to the Master' kept as Johnston's wording). Woods' renderings of 2.30 and 2.32 were not checked. Johnston's 1912 date is not shown on the sacred-texts page, so no year is given. The '1.3 seer rests in its own nature' line follows Johnston I.3. The NCCIH depression wording ('helpful addition to depression treatment') was summarised as 'some symptoms of depression'. The 'Yoga for beginners' search-trend claim from the brief is not stated on the page because I did not verify it. The not-medical-advice line is the last paragraph of the answer field."
+}

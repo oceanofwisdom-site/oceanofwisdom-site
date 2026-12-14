@@ -1,0 +1,44 @@
+{
+  "slug": "hanuman-in-valmiki-ramayana",
+  "engine": "philosophy",
+  "question": "Who is Hanuman in Valmiki's Ramayana?",
+  "title": "Hanuman in Valmiki's Ramayana: Who He Is and What He Does",
+  "description": "Hanuman in Valmiki's Ramayana: Sugriva's minister, son of the wind god, who leaps to Lanka, finds Sita and carries the mountain of healing herbs.",
+  "answer": "<p>In Valmiki's Ramayana, Hanuman is a vanara (monkey) hero, minister to the exiled monkey prince Sugriva and son of Vayu, the wind god. He is the one who crosses the ocean to Lanka, finds the captive Sita and brings word back to Rama, and in the war he fetches a mountain of healing herbs to revive the wounded. His great deeds fill the Kishkindha, Sundara and Yuddha books.</p>",
+  "sections": [
+    {
+      "h2": "First meeting with Rama",
+      "html": "<p>Hanuman enters the story in the Kishkindha Kanda (sarga 3). Sugriva, fearing that the two armed strangers in the forest might be his brother Vali's agents, sends Hanuman to find out. Hanuman sets aside his monkey form and approaches Rama and Lakshmana as a wandering ascetic. Rama is struck by how he speaks: clear, correct and courteous, the speech of someone who has studied the Vedas and grammar thoroughly. The meeting leads to the alliance between Rama and Sugriva.</p>"
+    },
+    {
+      "h2": "Son of the wind",
+      "html": "<p>Later in the same book (sarga 66), as the monkeys stand at the southern shore wondering who could cross the sea, the bear chief Jambavan reminds Hanuman of his own origins. His mother, Anjana, was an apsara living in monkey form under a curse, and he was born of the wind god. As a child he leapt at the rising sun, taking it for a ripe fruit, and Indra's thunderbolt struck his jaw, which gave him the name Hanuman. Reminded of his strength, Hanuman resolves to make the leap. Rama had already given him a ring to show Sita as proof that he came from Rama (sarga 44).</p>"
+    },
+    {
+      "h2": "The leap to Lanka",
+      "html": "<p>The Sundara Kanda is almost entirely Hanuman's book.</p><ul><li>He springs from Mount Mahendra and flies over the ocean, a distance the text gives as a hundred yojanas. On the way the golden mountain Mainaka rises to offer him rest, the serpent-mother Surasa tests him, and the demoness Simhika seizes his shadow; he passes or overcomes each (sarga 1).</li><li>Searching Lanka, he finds Sita at last in Ravana's Ashoka grove, thin and guarded by rakshasa women (sarga 15).</li><li>He gives her Rama's ring to win her trust (sarga 36).</li><li>With his own tail set ablaze by the rakshasas, he sets fire to the city (sarga 54), then returns with the news.</li></ul>"
+    },
+    {
+      "h2": "The mountain of herbs",
+      "html": "<p>In the Yuddha Kanda (sarga 74), when a weapon of Indrajit has struck down Rama, Lakshmana and much of the army, Jambavan sends Hanuman to the Himalaya for four healing herbs. When the herbs hide themselves from him, he tears up the whole peak and carries it back to the battlefield, and their fragrance revives the fallen.</p><p>Sarga numbers here follow the traditional text used at valmikiramayan.net; the Baroda critical edition numbers them differently. Much of Hanuman's later fame as the ideal devotee, including the Hanuman Chalisa attributed to Tulsidas, grew in later centuries and is not in Valmiki's poem.</p>"
+    }
+  ],
+  "go_deeper": {
+    "href": "/hinduism.html",
+    "label": "Sanatana Dharma (Hinduism): The Eternal Path",
+    "why": "See where the Ramayana sits in Hindu thought, and how later poets such as Tulsidas, author of the Hanuman Chalisa, carried the story into everyday devotion."
+  },
+  "related": [
+    {"href": "/ask/ramayana-valmiki-seven-books.html", "label": "What happens in Valmiki's Ramayana, book by book?"},
+    {"href": "/sacred-india-pilgrimage-map.html", "label": "Sacred India pilgrimage map"}
+  ],
+  "sources": [
+    {"text": "Valmiki Ramayana, Kishkindha Kanda sarga 3, tr. Desiraju Hanumanta Rao and team, valmikiramayan.net", "url": "https://www.valmikiramayan.net/utf8/kish/sarga3/kishkindha_3_prose.htm"},
+    {"text": "Valmiki Ramayana, Kishkindha Kanda sargas 44 and 66, valmikiramayan.net mirror at sanskritdocuments.org", "url": "https://sanskritdocuments.org/sites/valmikiramayan/kish/sarga66/kishkindha_66_prose.htm"},
+    {"text": "Valmiki Ramayana, Sundara Kanda sargas 1, 15, 36 and 54, valmikiramayan.net mirror at sanskritdocuments.org", "url": "https://sanskritdocuments.org/sites/valmikiramayan/sundara/sarga1/sundara_1_prose.htm"},
+    {"text": "Valmiki Ramayana, Yuddha Kanda sarga 74, valmikiramayan.net mirror at sanskritdocuments.org", "url": "https://www.sanskritdocuments.org/sites/valmikiramayan/yuddha/sarga74/yuddha_74_prose.htm"},
+    {"text": "Velcheru Narayana Rao, \"Ramayana\", Encyclopedia of Religion (Gale), via Encyclopedia.com", "url": "https://www.encyclopedia.com/literature-and-arts/literature-other-modern-languages/asian-literature/ramayana"}
+  ],
+  "checked": "2026-12-14",
+  "notes_for_reviewer": "Pronouns: the epic itself calls Hanuman, Rama and the others he; I kept pronouns to a minimum. The related link /ask/ramayana-valmiki-seven-books.html is a sibling draft not yet in the repo. valmikiramayan.net is not public domain (copyright Desiraju Hanumanta Rao, 1998) but is free to read and was suggested in the brief; Griffith's public-domain verse translation was not checked. Sarga pages opened: Kishkindha 3, 44, 66; Sundara 1, 15, 36, 54; Yuddha 74 (sundara 15, 36, 54 and kish 44 via sanskritdocuments.org prose pages). Sarga 54 says Hanuman burns Lanka with his blazing tail; that the rakshasas set it alight happens in the sargas before, which I did not open. The second herb-mountain episode in later sargas was not checked and is not mentioned. 'Hanuman Chalisa attributed to Tulsidas' comes from the site's /hinduism.html. The trending-film context from the brief is not mentioned."
+}

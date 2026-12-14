@@ -24,6 +24,7 @@
 
   /* ---------- What the owl knows: the site's pages ---------- */
   var PAGES = [
+    { t: "Ask the Owl", u: "/ask/", d: "Short answers to questions people search for, on gold, UPI, ragas, yoga, karma, nakshatras, Varanasi and more, each with its sources and a link to the engine.", k: "ask owl question questions answer answers faq gold silver karat upi npci lakh crore raga sa re ga ma namaste om karma vastu stepwell solar tree rainwater yoga dosha pranayama turmeric haldi varanasi kashi nakshatra rahu ketu lagna ramayana hanuman kumbh" },
     { t: "Surya Siddhanta Calendar", u: "/calendar/", d: "Panchanga, nakshatras, planetary positions and astronomical cycles.", k: "calendar panchanga panchang nakshatra tithi astronomy planets sun moon festival date पंचांग नक्षत्र तिथि ज्योतिष पञ्चाङ्ग പഞ്ചാംഗം നക്ഷത്രം பஞ்சாங்கம் நட்சத்திரம் పంచాంగం ಪಂಚಾಂಗ পঞ্জিকা" },
     { t: "Surya Siddhanta Engine", u: "/surya-siddhanta.html", d: "Sun, Moon and tithi by the classical method, beside modern astronomy.", k: "surya siddhanta sun moon tithi classical astronomy सूर्य सिद्धांत सिद्धान्त सूर्य സൂര്യസിദ്ധാന്തം சூரிய சித்தாந்தம்" },
     { t: "Astrology Engine", u: "/prophecy/", d: "Your birth chart and what the classical texts say about it: life questions, the next two years, the SLOW reading and four traditions, free and private.", k: "astrology engine prophecy engine horoscope kundli kundali janam patri jathakam birth chart prediction future reading marriage when wealth rich career education children predict my future भविष्य कुंडली जन्मपत्री ജാതകം ഭാവി ജ്യോതിഷം ஜாதகம் எதிர்காலம் జాతకం ಜಾತಕ" },
@@ -1269,6 +1270,47 @@
     }, { passive: true });
     window.addEventListener("resize", place);
     place();
+  })();
+
+  /* ---------- A reflection before leaving ----------
+     When a reader seems about to leave, the owl invites them, once, to share a reflection on the contact page.
+     On a computer that is when the pointer leaves the page through the top (towards the tabs or the address bar).
+     Phones give no such sign, so there the owl asks when the reader reaches the end of the page.
+     Only after 20 seconds on the page, never while the owl's panel is open, never on the contact page or private pages,
+     and at most once a week in each browser. The text is left open to the site's page translator. */
+  (function () {
+    if (/^\/contact(\.html)?$/.test(location.pathname) || document.documentElement.hasAttribute("data-oow-private")) return;
+    var WEEK = 7 * 24 * 3600 * 1000, last = +(store.get("byeAt") || 0);
+    if (last && Date.now() - last < WEEK) return;
+    var ready = false, shown = false, card = null;
+    setTimeout(function () { ready = true; }, 20000);
+    var bs = document.createElement("style");
+    bs.textContent = ".owlg-bye{position:absolute;right:0;bottom:108px;width:min(300px,calc(100vw - 24px));background:var(--owl-card);border:1px solid var(--owl-line);border-radius:16px;box-shadow:0 10px 30px rgba(83,67,45,.22);padding:14px 14px 12px;font-size:14px;line-height:1.45}" +
+      ".owlg-bye p{margin:0 0 10px}.owlg-bye .row{display:flex;gap:8px;flex-wrap:wrap}" +
+      ".owlg-bye a.go{background:var(--owl-teal);color:#fff;text-decoration:none;border-radius:999px;padding:7px 14px;font-weight:600}" +
+      ".owlg-bye button{background:none;border:1px solid var(--owl-line);color:var(--owl-soft);border-radius:999px;padding:6px 12px;cursor:pointer;font:inherit}" +
+      ".owlg.open .owlg-bye{display:none}";
+    document.head.appendChild(bs);
+    function show() {
+      if (shown || !ready || root.classList.contains("open")) return;
+      shown = true; store.set("byeAt", String(Date.now()));
+      card = document.createElement("div");
+      card.className = "owlg-bye"; card.setAttribute("role", "dialog"); card.setAttribute("aria-label", "Share a reflection");
+      card.innerHTML = "<p>Before you go, would you share a reflection on what you read here? A line or two is enough, and it goes privately to Prashob.</p>" +
+        '<div class="row"><a class="go" href="/contact.html#reflection">Share a reflection</a><button type="button">No, thank you</button></div>';
+      card.querySelector("button").addEventListener("click", function () { card.remove(); });
+      root.appendChild(card);
+      tip.style.display = "none";
+    }
+    var desk = window.matchMedia && window.matchMedia("(hover:hover) and (pointer:fine)").matches;
+    if (desk) {
+      document.addEventListener("mouseout", function (e) { if (!e.relatedTarget && e.clientY <= 0) show(); });
+    } else {
+      window.addEventListener("scroll", function () {
+        var max = document.documentElement.scrollHeight - innerHeight;
+        if (max > 200 && (window.scrollY || 0) >= max - 40) show();
+      }, { passive: true });
+    }
   })();
 
   window.OwlGuide = {

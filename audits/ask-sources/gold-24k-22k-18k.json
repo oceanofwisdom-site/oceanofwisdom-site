@@ -1,0 +1,44 @@
+{
+  "slug": "gold-24k-22k-18k",
+  "engine": "metals",
+  "question": "What do 24K, 22K and 18K gold mean?",
+  "title": "24K, 22K and 18K Gold: What the Karat Numbers Mean",
+  "description": "What 24K, 22K and 18K mean, how karats match the fineness numbers 995, 916 and 750, and how to read India's BIS hallmark and HUID code.",
+  "answer": "<p>The karat number tells you how many parts out of 24 are pure gold. 24K is almost pure gold, 22K is 22 parts gold to 2 parts other metals (about 91.7%), and 18K is 18 parts gold to 6 parts other metals (75%). In India the same purity is stamped as a three-digit fineness, gold per thousand parts: 916 for 22K and 750 for 18K.</p>",
+  "sections": [
+    {
+      "h2": "Karats are a fraction of 24",
+      "html": "<p>The karat system divides any piece of gold into 24 equal parts by weight and counts how many of them are gold. The rest is other metals mixed in. A quick way to turn a karat into a percentage is to divide it by 24:</p><ul><li><strong>24K:</strong> 24 out of 24, close to pure gold. Bars and coins sold as 24K are typically about 99.9% gold.</li><li><strong>22K:</strong> 22 out of 24, about 91.7% gold.</li><li><strong>18K:</strong> 18 out of 24, exactly 75% gold.</li><li><strong>14K:</strong> 14 out of 24, about 58.5% gold.</li></ul><p>Fineness says the same thing in parts per thousand. That is why 22K is written 916 and 18K is written 750 on a hallmark.</p>"
+    },
+    {
+      "h2": "Why most jewellery is not 24K",
+      "html": "<p>Pure gold is very soft. It bends, scratches and wears down easily, which matters for a ring or bangle worn every day. Mixing in other metals makes it stronger and more durable. The added metals also change the colour (copper gives a pinkish rose gold; palladium or silver help make white gold) and lower the cost, because they are cheaper than gold.</p><p>So the choice is a trade-off. 22K keeps more than nine parts in ten gold and still gains some hardness. 18K and 14K contain more of the added metals, so each gram holds less gold.</p>"
+    },
+    {
+      "h2": "How to read an Indian BIS hallmark",
+      "html": "<p>In India, gold jewellery is hallmarked under the Bureau of Indian Standards (BIS) against the standard IS 1417. A gold hallmark has three parts:</p><ol><li><strong>The BIS logo</strong>, the standard mark.</li><li><strong>The purity mark</strong>, karat and fineness together, for example 22K916 or 18K750.</li><li><strong>The HUID</strong>, a six-character code made of letters and numbers that is unique to that one piece, which makes it traceable.</li></ol><p>BIS lists seven gold grades for hallmarking: 9K (375), 14K (585), 18K (750), 20K (833), 22K (916), 23K (958) and 24KS (995). Note that the top jewellery grade is marked 995, not 999.</p>"
+    },
+    {
+      "h2": "When it became compulsory, and how to check a piece",
+      "html": "<p>Hallmarking of gold jewellery became mandatory from 23 June 2021 in 256 districts, and a government note from November 2026 says coverage has since grown to 392 districts. The HUID became part of the hallmark from 1 July 2021.</p><p>You can check a piece yourself: the free BIS CARE app has a Verify HUID feature for checking the code stamped on your piece. Checking the hallmark tells you the purity, so you know how much of the weight you are paying for is gold.</p>"
+    },
+    {
+      "h2": "Gold purity in history",
+      "html": "<p>Grading gold by purity is very old. The Kautilya <em>Arthashastra</em> (Book 2, Chapter 13) describes sixteen standards of gold purity made by replacing a little gold with copper, and testing gold by its streak on a touchstone. Today's karats and hallmarks do the same job, with a code you can look up on your phone.</p>"
+    }
+  ],
+  "go_deeper": {"href": "/metallurgy-minerals.html", "label": "Metallurgy and Minerals engine", "why": "Try the gold purity calculator, see why gold was the first metal people worked, and explore India's long history with gold, from Kolar to today."},
+  "related": [
+    {"href": "/world-economic-power.html", "label": "World Economic Power and Development Explorer"},
+    {"href": "/lapis-lazuli.html", "label": "Lapis Lazuli and Ancient Trade"}
+  ],
+  "sources": [
+    {"text": "Bureau of Indian Standards, Hallmarking FAQ (grades under IS 1417, parts of the hallmark, HUID, BIS Care app)", "url": "https://www.bis.gov.in/hallmarking-overview/hallmarking-faqs/hallmarking-faq/?lang=en"},
+    {"text": "Press Information Bureau, Government of India, 'Bureau of Indian Standards Hallmarking: The Mark Behind Consumer Trust' (November 2026)", "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10390_20261105_13595101.pdf"},
+    {"text": "Royal Canadian Mint, 'What are gold karats?'", "url": "https://www.mint.ca/en/lets-talk-bullion/what-are-gold-karats"},
+    {"text": "LBMA (London Bullion Market Association), 'Purity of gold'", "url": "https://www.lbma.org.uk/wonders-of-gold/items/purity-of-gold"},
+    {"text": "Kautilya, Arthashastra, Book 2, Chapter 13, tr. R. Shamasastry, on Wisdom Library", "url": "https://www.wisdomlib.org/hinduism/book/kautilya-arthashastra/d/doc366059.html"}
+  ],
+  "checked": "2026-12-14",
+  "notes_for_reviewer": "BIS FAQ lists six grades (no 9K); the PIB November 2026 document lists seven including 9K (375). I used the newer seven. BIS's 24K jewellery grade is 24KS (995), so I did not present 999 as a BIS grade; the 99.9% figure for 24K bars is from the Royal Canadian Mint. I did not claim 22K is the most popular grade in India, as I found no official source for it. Percentages are simple arithmetic (karat/24). The 'Gold rate today' trend is not mentioned on the page."
+}

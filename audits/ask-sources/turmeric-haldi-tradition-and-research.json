@@ -1,0 +1,49 @@
+{
+  "slug": "turmeric-haldi-tradition-and-research",
+  "engine": "healing",
+  "question": "Turmeric (haldi): what do tradition and research say?",
+  "title": "Turmeric (Haldi): What Tradition and Research Say",
+  "description": "How the Charaka Samhita classes turmeric (haridra), what research on turmeric and curcumin has found, why absorption matters, and the safety notes.",
+  "answer": "<p>Turmeric, haldi in Hindi and haridra in Sanskrit, has a long place in Indian medicine: the Charaka Samhita lists it in several of its groups of remedies, including those for skin disease and for poisons. Modern research has not yet shown clearly that turmeric or its main compound, curcumin, helps with any health condition, although early results for knee osteoarthritis and a few other uses are still being studied. Turmeric as a spice in food is a different matter from concentrated supplements, some of which have been linked to liver injury.</p><p>This page describes texts and research and is not medical advice.</p>",
+  "sections": [
+    {
+      "h2": "Haridra in the Charaka Samhita",
+      "html": "<p>The fourth chapter of the Charaka Samhita's Sutrasthana (Shadvirechanashatashritiya Adhyaya) sets out fifty groups of medicines, each named for what its members are meant to do. Haridra appears in three of them:</p><ul><li><strong>Lekhaniya:</strong> substances said to reduce excess tissue (the translation calls them \"emaciating\").</li><li><strong>Kushthaghna:</strong> remedies for skin diseases.</li><li><strong>Vishaghna:</strong> antidotes to poisons.</li></ul><p>The same chapter also names daruharidra, a different plant that is easy to confuse with haridra because of the similar name. The US National Center for Complementary and Integrative Health (NCCIH) notes that Indian (Ayurvedic), Chinese, Islamic and Thai traditional medicine have all used turmeric, for problems such as indigestion, colds, skin infections, arthritis and liver complaints.</p>"
+    },
+    {
+      "h2": "What research has found",
+      "html": "<p>NCCIH's summary, last updated in April 2025, is cautious: there is not yet enough evidence to conclude that turmeric or curcumin is beneficial for any health purpose. Its main points:</p><ul><li><strong>Knee osteoarthritis:</strong> early evidence for turmeric or curcumin taken by mouth is positive, but higher-quality studies are needed.</li><li><strong>Fatty liver disease:</strong> early research suggests possible benefits, but it is unclear which measures improve consistently.</li><li><strong>Mouth sores from cancer treatment:</strong> early research suggests mouthwashes or oral forms might help.</li></ul>"
+    },
+    {
+      "h2": "Why absorption matters",
+      "html": "<p>Curcumin on its own is poorly absorbed by the body, and the amount of curcumin in products varies. NCCIH notes that combining it with piperine, a compound from black pepper, is one way to raise absorption. That is why many supplements are sold in \"high bioavailability\" forms. The catch is that these stronger forms are also the ones NCCIH links to liver harm.</p>"
+    },
+    {
+      "h2": "Safety notes from NCCIH",
+      "html": "<ul><li>Ordinary turmeric taken by mouth is likely safe in recommended amounts for up to two or three months.</li><li>It can cause nausea, acid reflux, stomach upset or diarrhoea; curcumin on the skin can cause itching or hives.</li><li>Liver damage has been reported with highly absorbable curcumin products, and NCCIH says anyone who develops signs such as tiredness, dark urine or yellowing skin should stop the product and see a health professional.</li><li>Turmeric supplements may be unsafe in pregnancy, and NCCIH advises talking to a health professional before using them alongside any medicine.</li></ul><p>Turmeric also has a place in the history of intellectual property: as our <a href=\"/healing-traditions.html\">Healing Traditions</a> page tells, a 1997 US patent on using turmeric for wound healing was revoked after India's CSIR showed the use was traditional knowledge.</p>"
+    }
+  ],
+  "go_deeper": {
+    "href": "/healing-traditions.html",
+    "label": "Healing Traditions engine",
+    "why": "Read how Ayurveda fits among ten healing traditions, how India protects traditional knowledge, and how to judge any remedy by the evidence."
+  },
+  "related": [
+    {
+      "href": "/hinduism.html",
+      "label": "Sanatana Dharma (Hinduism)"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Charaka Samhita, Sutrasthana 4 (Shadvirechanashatashritiya Adhyaya), the fifty groups of medicines, English translation, Charak Samhita Research, Training and Development Centre, Jamnagar",
+      "url": "https://www.carakasamhitaonline.com/index.php/Shadvirechanashatashritiya_Adhyaya"
+    },
+    {
+      "text": "NCCIH (US National Institutes of Health), Turmeric (last updated April 2025)",
+      "url": "https://www.nccih.nih.gov/health/turmeric"
+    }
+  ],
+  "checked": "2026-12-14",
+  "notes_for_reviewer": "Haridra's three groups were read in the Charak Samhita Online translation; the English page gives the groups in a table without verse numbers (the Sanskrit marks them as sub-groups 3, 13 and 16 of the list), so no verse numbers are given. The Ayurvedic Pharmacopoeia of India monograph was not opened. Turmeric water is not discussed because I found no checked source on it; I did not state the Google trend claim from the brief because I did not verify it. The 1997 patent fact comes from the site's Healing Traditions page. NCCIH does not list specific drug interactions, only a general caution, so none are named."
+}

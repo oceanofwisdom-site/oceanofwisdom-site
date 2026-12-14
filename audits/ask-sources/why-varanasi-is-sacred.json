@@ -1,0 +1,61 @@
+{
+  "slug": "why-varanasi-is-sacred",
+  "engine": "philosophy",
+  "question": "Why is Varanasi (Kashi) sacred?",
+  "title": "Why Is Varanasi (Kashi) Sacred?",
+  "description": "Why Hindus hold Varanasi (Kashi) sacred: Shiva's city in the Kashi Khanda, liberation at death, the Vishwanath jyotirlinga, the ghats and nearby Sarnath.",
+  "answer": "<p>For Hindus, Varanasi, also called Kashi, is the city of Shiva. The Kashi Khanda of the Skanda Purana praises it as Avimukta, the place Shiva never leaves, and teaches that Shiva whispers a liberating word into the ear of anyone who dies there. Its Kashi Vishwanath temple is counted among the twelve jyotirlingas, its ghats on the Ganga draw bathers and pilgrims, and at Sarnath, just outside the city, Buddhists remember the Buddha's first sermon.</p>",
+  "sections": [
+    {
+      "h2": "Kashi in the Puranas",
+      "html": "<p>The longest praise of the city is the Kashi Khanda, a section of the Skanda Purana. Its thirty-ninth chapter, on the appearance of the Lord of Avimukta, gathers the main beliefs (verse numbers here follow G. V. Tagare's English translation):</p><ul><li>Liberation in Kashi is said not to depend on hard yogic practice, great gifts or austerities, because Shiva does not abandon the city even in times of great calamity (verses 4 to 9).</li><li>Shiva is said to whisper a sacred syllable into the ear of a living being about to die in Kashi, a word that grants immortality (verses 18 to 19).</li><li>Reaching this holy place and its linga is said to end rebirth, and seeing the Avimukteshvara linga to free one from the bonds of karma (verses 75 to 76).</li></ul>"
+    },
+    {
+      "h2": "Liberation at death",
+      "html": "<p>From these teachings comes the belief that dying in Kashi brings moksha, release from the cycle of birth and death. Tradition holds that Kashi rests on Shiva's trident and is untouched even when the world dissolves. The city's cremation grounds, among them Manikarnika and Harishchandra ghats, are part of this picture: for believers, a death and cremation by the Ganga in Kashi is a doorway rather than an end. These are matters of faith, recorded in the Puranas and in living practice, not claims that history can test.</p>"
+    },
+    {
+      "h2": "Kashi Vishwanath and the ghats",
+      "html": "<p>The Kashi Vishwanath temple is one of the twelve jyotirlingas, the holiest shrines of Shiva, with the jyotirlinga in its sanctum. India's official tourism portal, Incredible India, notes that the temple's roots reach back to the 11th century, that it was restored in 1780 under the Maratha queen Ahilyabai Holkar, and that the Kashi Vishwanath Corridor now links the temple to the ghats. Along the river, pilgrims bathe in the Ganga, and each evening the Ganga Aarti at Dashashwamedh Ghat is led by seven priests.</p>"
+    },
+    {
+      "h2": "Sarnath: the Buddhist side of the city",
+      "html": "<p>A short drive from the city lies Sarnath, the Deer Park where, Buddhists hold, the Buddha met his first disciples and gave his first teaching after his awakening, the event remembered as setting the wheel of the Dharma in motion. In July 2026 UNESCO's World Heritage Committee inscribed the Ancient Buddhist Site of Sarnath on the World Heritage List, covering the Chaukhandi Stupa and the archaeological remains that include the Dhamek and Dharmarajika stupas, and described it as one of the four principal places of Buddhist pilgrimage. The site museum holds the Lion Capital that became India's state emblem.</p><p>Varanasi's spiritual life is wider still: the poet-saint Kabir was a weaver of the city. You can see it beside other sacred places on our <a href=\"/sacred-india-pilgrimage-map.html\">pilgrimage atlas</a>.</p>"
+    }
+  ],
+  "go_deeper": {
+    "href": "/sacred-india-pilgrimage-map.html",
+    "label": "Sacred India: Pilgrimage Atlas",
+    "why": "Find Varanasi, Sarnath and dozens of other sacred places of every faith, with how to reach them, what to see and the stories each tradition tells."
+  },
+  "related": [
+    {
+      "href": "/hinduism.html",
+      "label": "Sanatana Dharma (Hinduism)"
+    },
+    {
+      "href": "/buddhism.html",
+      "label": "Buddhism"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Skanda Purana, Kashi Khanda, Purvardha, chapter 39 (Manifestation of the Lord of Avimukta), tr. G. V. Tagare, on wisdomlib.org",
+      "url": "https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc423777.html"
+    },
+    {
+      "text": "Incredible India (Ministry of Tourism, Government of India), Kashi Vishwanath Temple",
+      "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh/varanasi/kashi-vishwanath-temple"
+    },
+    {
+      "text": "UNESCO World Heritage Committee, Decision 48 COM 8B.17, Ancient Buddhist Site of Sarnath (2026)",
+      "url": "https://whc.unesco.org/en/decisions/9171"
+    },
+    {
+      "text": "United Nations in India, Ancient Buddhist Site, Sarnath inscribed on UNESCO World Heritage List (27 July 2026)",
+      "url": "https://india.un.org/en/320067-ancient-buddhist-site-sarnath-inscribed-unesco-world-heritage-list"
+    }
+  ],
+  "checked": "2026-12-14",
+  "notes_for_reviewer": "The brief said Sarnath is on UNESCO's tentative list; it was in fact inscribed on the World Heritage List in July 2026 (48th session, decision 48 COM 8B.17), so the page says that. The site's pilgrimage atlas does not yet mention the inscription; worth updating there too. The trident belief, Manikarnika and Harishchandra as cremation ghats, the Lion Capital and Kabir come from the site's own pages (pilgrimage atlas, hinduism.html). 'Avimukta' is glossed only through the chapter's own teaching that Shiva does not leave Kashi; no dictionary meaning is given. wisdomlib dates Tagare's translation '1950', which looks wrong (the Motilal Banarsidass series is later), so no year is given. The Kashi Khanda chapter does not call the whispered word the 'Taraka mantra', so that name is not used. Not stated: the brief's Google travel-trend ranking (not verified) and the 'oldest living city' claim (debated)."
+}

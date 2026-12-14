@@ -1,0 +1,73 @@
+{
+  "slug": "karma-meaning",
+  "engine": "languages",
+  "question": "What does karma really mean?",
+  "title": "What Does Karma Really Mean? The Word and the Idea",
+  "description": "Karma comes from the Sanskrit root kṛ, to do. What the word means, and how the Upanishads, the Gita and Buddhist and Jain texts use it.",
+  "answer": "<p>Karma is a Sanskrit word whose first meaning is simply action: it comes from the verbal root <em>kṛ</em>, \"to do\". In Indian philosophy it also names the idea that what we do, and the intention behind it, shapes what we become and what follows. Hindu, Buddhist and Jain teachers all take this seriously, but they explain how it works in different ways.</p>",
+  "sections": [
+    {
+      "h2": "Where the word comes from",
+      "html": "<p>Monier-Williams' Sanskrit-English Dictionary derives <em>karman</em> (nominative <em>karma</em>) from the root <em>kṛ</em> and gives as its first senses act, action, performance and business. Further down the same entry come product or result, and finally a former act seen as leading to inevitable results, which is the sense that later became \"fate\". Apte's dictionary adds work, duty and religious rite, and notes a technical use: in Sanskrit grammar, <em>karman</em> is the object of a verb, the thing acted upon.</p><p>So before it is a doctrine, karma is an ordinary word for a deed. The philosophical meaning grew out of that plain one.</p>"
+    },
+    {
+      "h2": "As you act, so you become",
+      "html": "<p>One of the clearest early statements is in the Brihadaranyaka Upanishad (4.4.5). It teaches that a person becomes good through good deeds and bad through bad ones, and it traces a chain inside the person: as the desire is, so is the resolve, and as the resolve is, so is the deed. Action here is not only something done to the world. It also forms the one who acts.</p>"
+    },
+    {
+      "h2": "The Bhagavad Gita: no one can stop acting",
+      "html": "<p>The Gita turns the idea toward how to live. It says that nobody stays even a moment without acting, since nature keeps moving everyone to act (3.5). What binds a person, it says, is action done for any purpose other than sacrifice (3.9). Its best-known line puts the alternative simply: \"Your business is with action alone; not by any means with fruit\" (2.47, tr. K. T. Telang). The Gita asks people to keep acting, but without clinging to the result.</p>"
+    },
+    {
+      "h2": "Buddhist and Jain views",
+      "html": "<p>The Buddha placed the weight on intention. In the Nibbedhika Sutta (Anguttara Nikaya 6.63) he defines kamma, the Pali form of the word, as intention, and says that having intended, one acts through body, speech and mind.</p><p>Jain philosophy gives karma a more physical picture: a subtle kind of matter that clings to the soul through our actions and clouds its knowledge, to be stopped and shed on the path to liberation. You can read more on our <a href=\"/jainism.html\">Jainism</a> page.</p>"
+    },
+    {
+      "h2": "What karma is not",
+      "html": "<p>In everyday English, karma often means instant cosmic payback. The classical texts are broader and more demanding. They are mainly about the link between intention, action and character, and about how to act well. None of them gives a formula for predicting what will happen to a particular person, and this page offers none.</p>"
+    }
+  ],
+  "go_deeper": {
+    "href": "/world-ancient-languages.html",
+    "label": "World Ancient Languages engine",
+    "why": "See how Sanskrit and the other classical languages are written and passed down, and follow words like karma back to the scripts and texts that carry them."
+  },
+  "related": [
+    {
+      "href": "/classical-languages/sanskrit.html",
+      "label": "Sanskrit"
+    },
+    {
+      "href": "/hinduism.html",
+      "label": "Hinduism"
+    },
+    {
+      "href": "/buddhism.html",
+      "label": "Buddhism"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Monier-Williams, Sanskrit-English Dictionary, and V. S. Apte, Practical Sanskrit-English Dictionary, entries for karman, as reproduced on Wisdom Library",
+      "url": "https://www.wisdomlib.org/definition/karma"
+    },
+    {
+      "text": "Brihadaranyaka Upanishad IV.4.5, tr. F. Max Müller, The Upanishads Part II, Sacred Books of the East vol. 15",
+      "url": "https://sacred-texts.com/hin/sbe15/sbe15076.htm"
+    },
+    {
+      "text": "Bhagavad Gita, chapter II (verse 47), tr. Kashinath Trimbak Telang, Sacred Books of the East vol. 8",
+      "url": "https://sacred-texts.com/hin/sbe08/sbe0804.htm"
+    },
+    {
+      "text": "Bhagavad Gita, chapter III (verses 5 and 9), tr. K. T. Telang, Sacred Books of the East vol. 8",
+      "url": "https://sacred-texts.com/hin/sbe08/sbe0805.htm"
+    },
+    {
+      "text": "Nibbedhika Sutta, Anguttara Nikaya 6.63, tr. Thanissaro Bhikkhu, Access to Insight",
+      "url": "https://accesstoinsight.org/tipitaka/an/an06/an06.063.than"
+    }
+  ],
+  "checked": "2026-12-14",
+  "notes_for_reviewer": "Monier-Williams checked through the Wisdom Library reproduction of the entry; the Cologne digital dictionary refused automated access, so I could not open it there. Telang's translation has no verse numbers on sacred-texts; I matched the quoted passages to the standard numbering (2.47, 3.5, 3.9). The only direct quote is Gita 2.47 from Telang (public domain); the Upanishad and the Buddhist sutta are paraphrased, the sutta because Thanissaro's translation is not public domain. The Jain paragraph rests on the site's own /jainism.html page."
+}

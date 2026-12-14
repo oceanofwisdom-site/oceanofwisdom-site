@@ -25,3 +25,12 @@ Work branch: `seo-visibility-2026-12`. Nothing here is live until the owner says
 1. Google Search Console: confirm the property for https://www.oceanofwisdom.site, submit `sitemap.xml`, and check the Pages report for pages not indexed.
 2. Bing Webmaster Tools: add the site (it can import from Search Console) and submit the sitemap.
 3. Share pages where the audience already is, following each group's rules on self-promotion.
+
+## Trial: 30 "Ask the Owl" answer pages (2026-12-14)
+
+- /ask/ hub plus 30 pages across all eight engines and the philosophy pages, built from audits/ask-sources/*.json by scripts/build_ask_pages.py.
+- Each page: a direct answer, 3 to 5 short sections, a "Go deeper" link to its engine, related site pages, a numbered list of sources, and the date checked.
+- All 31 added to sitemap.xml; the hub added to the owl's page list.
+- The owl now invites a reflection once a week at most: on a computer when the pointer leaves through the top of the window, on a phone at the end of the page, after 20 seconds, linking to /contact.html#reflection.
+- Size: about 0.4 MB of HTML in all.
+- Open points for the owner: Haridwar Ardh Kumbh 2027 dates rest on a PTI report (official site unreachable from here); the EPA urban-tree figure (60 kg CO2 a year over ten years) differs from the trees tool's 5 kg sapling value; Sarnath became a World Heritage Site in July 2026 and the pilgrimage atlas doesn't say so yet; /hinduism.html and /sanatana-dharma.html are near-duplicates with separate canonicals.

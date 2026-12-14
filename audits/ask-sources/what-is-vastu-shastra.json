@@ -1,0 +1,61 @@
+{
+  "slug": "what-is-vastu-shastra",
+  "engine": "building",
+  "question": "What is Vastu Shastra?",
+  "title": "What Is Vastu Shastra? The Texts, the Grid, the Evidence",
+  "description": "Vastu Shastra is India's traditional science of building. What its Sanskrit texts teach, how the vastu-purusha grid works, and what evidence shows.",
+  "answer": "<p>Vastu Shastra is the traditional Indian body of knowledge about building: how to choose and lay out a site, size and orient a house, and plan villages, palaces and temples. Its rules come from Sanskrit treatises such as the Mayamata, the Manasara, the Samarangana Sutradhara and a chapter of Varahamihira's Brihat Samhita. It is a rich part of India's architectural heritage, but there is no good scientific evidence that following it brings wealth, luck or health.</p>",
+  "sections": [
+    {
+      "h2": "The main texts",
+      "html": "<ul><li><strong>Mayamata</strong>: a treatise on dwellings for gods and people, long valued by the traditional architects (sthapatis) of South India. It covers villages and towns, houses, mansions and palaces, temples and their images, with guidance on orientation, dimensions and materials.</li><li><strong>Manasara</strong>: a large work of about seventy chapters on architecture and sculpture, translated into English by P. K. Acharya.</li><li><strong>Samarangana Sutradhara</strong>: an encyclopedic work of nearly 7,500 verses that tradition attributes to King Bhoja of the Paramara dynasty. It belongs to the northern tradition, which traces building knowledge to the divine architect Vishvakarma.</li><li><strong>Brihat Samhita, chapter 53</strong>: Varahamihira's chapter on house-building, in a 6th-century encyclopedic work.</li></ul><p>The dates of several of these texts are uncertain, and they come from different regional schools: southern texts trace their teaching to Maya, northern ones to Vishvakarma.</p>"
+    },
+    {
+      "h2": "The vastu-purusha grid",
+      "html": "<p>The best-known idea is the site plan often called the vastu-purusha-mandala. The Brihat Samhita describes the building plot as the body of a being, the Vastupurusha, held face down by the gods, with every part of the body assigned to a deity. The plot is divided into a grid of 81 squares, or alternatively 64. Thirty-two deities sit on the outer squares, thirteen within, and Brahma at the centre. Certain vital points must not be pierced by pillars or pegs.</p>"
+    },
+    {
+      "h2": "What the rules cover",
+      "html": "<p>Read in full, the texts are practical as well as symbolic. Brihat Samhita 53 sets the breadth and length of houses according to the rank of the owner, places doors in particular squares of the grid, and gives rules for pillars, floor heights, walls and trees near the house. It also describes testing the soil of a site and the ceremonies for marking out the ground and starting work. Some door placements are said to bring prosperity and others misfortune: those are claims of the tradition, not findings of science.</p>"
+    },
+    {
+      "h2": "What the evidence says",
+      "html": "<p>Claims that a vastu layout improves health or fortune have not been established by good scientific studies. A 2022 review in <em>Global Advances in Health and Medicine</em>, written by authors connected with one commercial form of vastu, reported encouraging results but also said that some studies lacked control groups, samples were small, the research was limited, and no study had tested the full system as it is commonly practised.</p><p>The fair way to read vastu today is as history: a careful record of how Indian builders thought about sites, measurement, order and the sacred. For the safety and comfort of a real building, rely on qualified architects and engineers.</p>"
+    }
+  ],
+  "go_deeper": {
+    "href": "/millennial-building-simulator.html",
+    "label": "Millennial Building Simulator",
+    "why": "Try out how climate, materials, roofs and maintenance decide whether a building lasts, using a transparent model rather than tradition alone."
+  },
+  "related": [
+    {
+      "href": "/architectural-marvels.html",
+      "label": "Ancient Architectural Marvels"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Varahamihira, Brihat Samhita, chapter 53, On House-building, tr. N. Chidambaram Iyer (1884), Wisdom Library",
+      "url": "https://www.wisdomlib.org/hinduism/book/brihat-samhita/d/doc229297.html"
+    },
+    {
+      "text": "Indira Gandhi National Centre for the Arts, Mayamatam: Treatise of Housing, Architecture and Iconography, ed. and tr. Bruno Dagens",
+      "url": "https://ignca.gov.in/mayamatam/"
+    },
+    {
+      "text": "Manasara, English translation by Prasanna Kumar Acharya (1933), Wisdom Library",
+      "url": "https://www.wisdomlib.org/hinduism/book/manasara-english-translation"
+    },
+    {
+      "text": "Mattia Salvini, The Samaranganasutradhara: Themes and Context for the Science of Vastu, Journal of the Royal Asiatic Society 22(1), 2012 (abstract)",
+      "url": "https://www.cambridge.org/core/product/79BCFE6CE16B03B52A5B126EC381F6F6"
+    },
+    {
+      "text": "Lipman, Fergusson, Bonshek and Schneider, Managing the Built Environment for Health Promotion and Disease Prevention With Maharishi Vastu Architecture: A Review, Global Advances in Health and Medicine 11 (2022)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9087237"
+    }
+  ],
+  "checked": "2026-12-14",
+  "notes_for_reviewer": "I found no government or peer-reviewed source that states outright that vastu has no evidence, so the evidence section rests on the most supportive review I could find (by authors affiliated with Maharishi Vastu), using only the limitations they themselves state. 'Vastu-purusha-mandala' is the usual modern name; I checked the grid details in Brihat Samhita 53 only, not in the Mayamata or Manasara. I did not give dates for the Mayamata or Manasara: Acharya dated the Manasara to the 5th century or earlier, but I found no second source to confirm. The hint about light and ventilation was not used, because I could not verify where the texts discuss them; soil testing, which I did verify, is mentioned instead. No vastu page exists on the site, so there is only one related link."
+}

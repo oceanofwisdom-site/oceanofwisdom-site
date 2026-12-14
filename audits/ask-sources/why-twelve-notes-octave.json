@@ -1,0 +1,61 @@
+{
+  "slug": "why-twelve-notes-octave",
+  "engine": "music",
+  "question": "Why does an octave have 12 notes?",
+  "title": "Why Does an Octave Have 12 Notes?",
+  "description": "Why music uses twelve notes per octave: the 2:1 octave, the 3:2 fifth, the Pythagorean comma, equal temperament, and India's 22 shrutis.",
+  "answer": "<p>Because of a near coincidence in arithmetic. An octave is a 2:1 ratio of frequencies and a perfect fifth is 3:2; if you stack twelve fifths you land almost exactly on seven octaves, missing by less than a quarter of a semitone. Dividing the octave into twelve equal steps hides that small gap, so twelve became the standard grid for keyboards, guitars and much of the world's music.</p>",
+  "sections": [
+    {
+      "h2": "The octave and the fifth",
+      "html": "<p>When one note vibrates exactly twice as fast as another, the interval between them is an octave, and the higher note gets the same name: Sa and upper Sa, or C and the next C. The next simplest ratios give the perfect fifth (3:2) and the perfect fourth (4:3). Early tuning in China and Greece was built from the fifth, and in Indian music Sa and Pa are a fifth apart, as are Do and Sol in Europe.</p>"
+    },
+    {
+      "h2": "Twelve fifths, seven octaves and a small gap",
+      "html": "<p>Start on any note and keep going up by fifths, folding each new note back into one octave. Each step gives a new note. After twelve steps you are very nearly back where you began: twelve pure fifths make a ratio of about 129.7, while seven octaves make exactly 128. The leftover, about 1.4%, is called the Pythagorean comma. It equals roughly 23.5 cents, where a cent is one hundredth of a piano semitone.</p><p>Chinese theorists built scales the same way, by alternately shortening and lengthening a pipe by a third of its length (the <em>sanfen sunyi</em> method), and Greek tradition credits Pythagoras with the 3:2 ratio. Stopping after four fifths gives a five-note scale, after six a seven-note scale; going on to twelve fills the octave almost evenly.</p><p>Simple arithmetic shows why twelve is a sweet spot. If you split the octave into 5 or 7 equal steps, the closest step to a pure fifth is off by about 16 to 18 cents. With 12 equal steps it is off by only about 2 cents. Much finer divisions, such as 53 steps, come even closer, but an instrument would then need far more keys or frets.</p>"
+    },
+    {
+      "h2": "Equal temperament: sharing out the gap",
+      "html": "<p>Equal temperament keeps the octave pure and makes all twelve semitones the same size, each a ratio of about 1.059. Every fifth becomes 700 cents instead of the pure 702, a difference most listeners barely notice, and every key works equally well. The price is paid by the thirds: a pure major third (5:4) is about 386 cents, but the equal-tempered one is 400. The Ming prince Zhu Zaiyu published an exact formula for twelve equal steps in 1584.</p>"
+    },
+    {
+      "h2": "India's 22 shrutis",
+      "html": "<p>Indian theory took a different path. The Natyashastra (chapter 28, verses 24 to 26) divides the octave into 22 shrutis, finer steps shared out unevenly among the seven notes: four for Sa, three for Re, two for Ga, four each for Ma and Pa, three for Dha and two for Ni. Other views count 66 shrutis, or an unlimited number. In practice, today's Hindustani and Carnatic music both name twelve note positions, seven pure and five altered, but they are not equal-tempered, and singers place some notes slightly higher or lower depending on the raga. Twelve is a very useful grid, not the only possible one.</p>"
+    }
+  ],
+  "go_deeper": {
+    "href": "/world-music-scales.html",
+    "label": "World Music Lab",
+    "why": "Stack fifths on a live harmonium, hear the Pythagorean comma, and compare pure, piano, Indian, Arab and gamelan tunings on one ruler of cents."
+  },
+  "related": [
+    {
+      "href": "/tools.html",
+      "label": "Working Tools of the Ancient World"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Joe Wolfe, Circle of Fourths: a temperamental problem, Music Acoustics, University of New South Wales",
+      "url": "https://newt.phys.unsw.edu.au/~jw/music/circle/"
+    },
+    {
+      "text": "Sounding China, Harvard University: Zhu Zaiyu and equal temperament (1584); sanfen sunyi",
+      "url": "https://soundingchina.fas.harvard.edu/Service.html"
+    },
+    {
+      "text": "Natyashastra, chapter 28, verses 21-26, English translation (1951 edition) on Wisdom Library",
+      "url": "https://www.wisdomlib.org/hinduism/book/the-natyashastra/d/doc210187.html"
+    },
+    {
+      "text": "National Institute of Open Schooling (Government of India), Hindustani Music Theory Book 1, Lesson 1",
+      "url": "https://www.nios.ac.in/media/documents/Hindustani_Music_242/hindustanimusictheorybook1/HMB1Ch1.pdf"
+    },
+    {
+      "text": "David Clarke, Rags Around the Clock, chapter 1, Open Book Publishers, 2024",
+      "url": "https://books.openbookpublishers.com/10.11647/obp.0313/ch1.xhtml"
+    }
+  ],
+  "checked": "2026-12-14",
+  "notes_for_reviewer": "Numbers I computed myself (standard formulas): (3/2)^12 = 129.75 vs 2^7 = 128, ratio 1.01364, i.e. 23.46 cents; pure fifth 701.96 cents; pure major third 386.31 cents; best n-step fifth errors: 5-EDO 18.0, 7-EDO 16.2, 12-EDO 1.96 cents. Wolfe's page gives the same comma via fourths ((4/3)^12 = 31.6 vs 32, 1.3%) and calls it about a quarter of a semitone. 'Tuning systems in many cultures are built around' the fifth is deliberately softer than the site page's 'nearly every musical culture' claim, which I could not source. The Greek/Pythagoras credit and five- and seven-note results of stacking fifths come from the site's own World Music Lab page (repo file) and Harvard's sanfen sunyi description; Simon Stevin is mentioned on the site page but I did not verify it, so left out. 66 shrutis and 'infinite' are from NIOS Lesson 1. The related link /tools.html is the site's hub of engines and calculators; no closer existing page on tuning was found."
+}

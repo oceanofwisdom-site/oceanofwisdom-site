@@ -1,0 +1,57 @@
+{
+  "slug": "india-share-of-world-economy-history",
+  "engine": "economy",
+  "question": "Was India once the world's largest economy?",
+  "title": "Was India Once the World's Largest Economy?",
+  "description": "What Angus Maddison's estimates say about India's share of world output from year 1 to 1950, and how uncertain the early numbers are.",
+  "answer": "<p>On the best-known estimates, yes, at several points in history. Economic historian Angus Maddison put the Indian region at about 33% of world output in year 1 and about 29% in the year 1000, ahead of China, and slightly ahead of China again in 1700. These are reconstructions built largely from population guesses, not measured GDP, so the early figures are rough orders of magnitude rather than facts.</p>",
+  "sections": [
+    {
+      "h2": "What the Maddison estimates say",
+      "html": "<p>Maddison's <em>The World Economy: A Millennial Perspective</em> (OECD, 2001) is the source behind most of the numbers you see quoted. As tabulated in a 2026 working paper by the Economic Advisory Council to the Prime Minister, the shares of world output in that book (in 1990 purchasing-power dollars) are:</p><table><thead><tr><th>Year</th><th>India</th><th>China</th></tr></thead><tbody><tr><td>1</td><td>32.9%</td><td>26.2%</td></tr><tr><td>1000</td><td>28.9%</td><td>22.7%</td></tr><tr><td>1500</td><td>24.5%</td><td>25.0%</td></tr><tr><td>1600</td><td>22.6%</td><td>29.2%</td></tr><tr><td>1700</td><td>24.4%</td><td>22.3%</td></tr><tr><td>1820</td><td>16.0%</td><td>32.9%</td></tr><tr><td>1870</td><td>12.2%</td><td>17.2%</td></tr><tr><td>1950</td><td>4.2%</td><td>4.5%</td></tr></tbody></table><p>So in these estimates India leads in year 1, 1000 and 1700, while China leads in 1500, 1600 and 1820. Together the two held more than half of world output in year 1. Some versions of the table print 24.4% for 1500; the difference is rounding.</p>"
+    },
+    {
+      "h2": "Why the early numbers are so uncertain",
+      "html": "<p>Nobody recorded GDP two thousand years ago. For year 1 and the year 1000, Maddison assumed the same income per person, 450 dollars in 1990 prices, for all of Asia outside Japan. A region's share of world output in those years therefore mostly reflects how many people historians think lived there. A large share means a large population, not that each person was richer than people elsewhere.</p><p>Maddison's own text is open about this: it says that the further back the estimates go, the weaker the evidence and the more they depend on clues and conjecture. The working paper that reproduces the table also notes that the method rests on crude estimates and strong assumptions about prices. The \"India\" in these tables is also a historical region, not the present-day republic with its modern borders.</p>"
+    },
+    {
+      "h2": "What later research adds",
+      "html": "<p>The Maddison Project at the University of Groningen continues the work and revises Maddison's figures only when better evidence appears. Newer studies have looked more closely at income per person. Stephen Broadberry and Bishnupriya Gupta (University of Warwick, 2010) estimated that income per person in India fell steadily between 1600 and 1871: from about 782 dollars (1990 prices), roughly 71% of the British level in 1600, to about 526 dollars, around 14.5% of the British level, in 1871. Their work suggests the gap between India and Britain had begun opening before 1800 and kept widening up to 1871.</p>"
+    },
+    {
+      "h2": "From high share to low point",
+      "html": "<p>The robust part of the story is its shape: a large share of world output before 1800, a long fall to about 4% by 1950, and a recovery since. Exact percentages for any single early year should be read as estimates with wide margins of error. The economy engine on this site lets you compare these long-run series year by year and explains what GDP figures can and cannot tell us.</p>"
+    }
+  ],
+  "go_deeper": {
+    "href": "/world-economic-power.html",
+    "label": "World Economic Power Explorer",
+    "why": "Trace the rise, fall and return of India's and China's share of world output on an interactive chart, with the method and caveats behind each series."
+  },
+  "related": [
+    {
+      "href": "/lapis-lazuli.html",
+      "label": "Lapis Lazuli and Ancient Trade"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Angus Maddison, The World Economy: A Millennial Perspective, OECD Development Centre, 2001 (excerpt: pp. 20 and 30, Tables 1-1 to 1-3)",
+      "url": "https://www.stat.berkeley.edu/~aldous/157/Papers/world_economy.pdf"
+    },
+    {
+      "text": "Sanyal, Arora and Sharma, The World in Purchasing Power Parity, EAC-PM Working Paper EAC-PM/WP/54/2026, Table 1 (Maddison 2001 shares)",
+      "url": "https://eacpm.gov.in/wp-content/uploads/2026/07/The-World-in-PPP.pdf"
+    },
+    {
+      "text": "Stephen Broadberry and Bishnupriya Gupta, Indian GDP, 1600-1871: Some Preliminary Estimates and a Comparison with Britain, CAGE Working Paper 7, University of Warwick, 2010, Tables 12 and 13",
+      "url": "https://warwick.ac.uk/fac/soc/economics/research/centres/cage/manage/publications/07.2010_broadberry.pdf"
+    },
+    {
+      "text": "Maddison Project, Groningen Growth and Development Centre, University of Groningen",
+      "url": "https://www.rug.nl/ggdc/historicaldevelopment/maddison/?lang=en"
+    }
+  ],
+  "checked": "2026-12-14",
+  "notes_for_reviewer": "Share figures are taken from the EAC-PM working paper's reproduction of Maddison 2001 Table B-20; I could not open Table B-20 itself (the Berkeley-hosted PDF is an excerpt that stops before Appendix B, and the Groningen spreadsheets could not be downloaded here). EAC-PM gives 24.5% (1500) and 22.6% (1600); many copies print 24.4% and 22.4%. GDP levels for 1000-1700 on an IIT Kanpur notes page (cse.iitk.ac.in/users/amit/books/maddison-2001-world-economy-millennial.html) give 24.5% and 22.5% by division, so rounding differs by copy. The $450 per head for Asia excluding Japan in years 0 and 1000 is from Maddison Table 1-2, p. 30. The 71% for 1600 is my division of Broadberry and Gupta's Table 13 figures (782/1,104); their Table 12 gives 70.9. The statement that Maddison's India is a historical region (not today's republic) follows the site's own engine page; I did not find Maddison's own boundary note, so I did not say exactly which present-day countries it covers. The EAC-PM paper notes its contents are the authors' own and not an EAC-PM endorsement."
+}

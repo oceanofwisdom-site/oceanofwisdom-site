@@ -1,0 +1,65 @@
+{
+  "slug": "next-kumbh-mela",
+  "engine": "philosophy",
+  "question": "When and where is the next Kumbh Mela?",
+  "title": "Next Kumbh Mela: Nashik-Trimbakeshwar Simhastha 2027",
+  "description": "The next full Kumbh Mela is the 2027 Simhastha at Nashik and Trimbakeshwar. Official bathing dates, why Jupiter in Leo sets the timing, and the four sites.",
+  "answer": "<p>The next full Kumbh Mela is the Simhastha Kumbh at Nashik and Trimbakeshwar in Maharashtra, on the Godavari river. According to the official Nashik Trimbakeshwar Kumbh Mela Authority, the three main bathing days (Amrut Snan) are 2 August 2027, 31 August 2027, and 11 September 2027 at Nashik with 12 September 2027 at Trimbakeshwar. The festival formally opened with the flag hoisting on 31 October 2026 and closes on 24 July 2028.</p>",
+  "sections": [
+    {
+      "h2": "The official calendar",
+      "html": "<p>These dates are from the Snan Calendar on the Authority's Government of Maharashtra portal, as published in December 2026. Dates and arrangements can change, so check the portal before you travel.</p><table><thead><tr><th>Date</th><th>Event</th></tr></thead><tbody><tr><td>31 October 2026</td><td>Dhwajarohan: flag hoisting, opening the Simhastha</td></tr><tr><td>15 June 2027</td><td>Main mela period begins</td></tr><tr><td>29 July 2027</td><td>Nagar Pradakshina (procession round the city)</td></tr><tr><td>2 August 2027</td><td>First Amrut Snan</td></tr><tr><td>31 August 2027</td><td>Second Amrut Snan</td></tr><tr><td>11 September 2027</td><td>Third Amrut Snan at Ramtirth, Nashik</td></tr><tr><td>12 September 2027</td><td>Third Amrut Snan at Kushavarta Tirth, Trimbakeshwar</td></tr><tr><td>24 July 2028</td><td>Dhwajavatarana: flag lowering, closing the Simhastha</td></tr></tbody></table><p>Before that, the news agency PTI reported in April 2026 that Haridwar's Kumbh Mela Officer had announced an Ardh Kumbh (\"half Kumbh\") there in the early months of 2027. We could not open Haridwar's official Kumbh site to confirm its dates, so please check them there before you travel.</p>"
+    },
+    {
+      "h2": "Why Nashik, and why now: Jupiter in Leo",
+      "html": "<p>Each Kumbh site has its turn when Jupiter, and for some sites the Sun and Moon, stand in particular signs. The Nashik-Trimbakeshwar Simhastha takes its name from Simha, Leo: the Authority explains that it falls once every 12 years, when Jupiter enters Leo. Ujjain also holds its Simhastha with Jupiter in Leo, in its case with the Sun in Aries. The official Maha Kumbh portal links Haridwar to Jupiter in Aquarius with the Sun in Aries, and Prayagraj to the Sun in Capricorn with Jupiter in Taurus or Aries.</p><p>The 12 years come from Jupiter itself. NASA gives its orbit round the Sun as about 4,333 days, just under 12 years, so it spends roughly a year in each sign. You can see when Jupiter next changes sign on the <a href=\"/sacred-calendar.html\">Sacred Calendar</a>.</p>"
+    },
+    {
+      "h2": "The four sites and the cycle",
+      "html": "<p>The Kumbh rotates between four river cities: Prayagraj at the meeting of the Ganga and Yamuna, Haridwar on the Ganga, Ujjain on the Shipra and Nashik on the Godavari. Because the turns are staggered, a Kumbh is held somewhere about every three to four years, while each city waits about 12 years for its own. Tradition links all four to drops of amrit, the nectar of immortality, that fell during the churning of the ocean.</p><p>In 2017 UNESCO inscribed the Kumbh Mela on its Representative List of the Intangible Cultural Heritage of Humanity, describing it as the largest peaceful gathering of pilgrims on earth, open to all regardless of caste, creed or gender.</p>"
+    },
+    {
+      "h2": "Two places, one festival",
+      "html": "<p>The Simhastha unfolds at the same time at two sites about 28 km apart: Nashik, with its ghats and Panchavati, remembered as part of Rama and Sita's forest exile, and Trimbakeshwar, home of a Jyotirlinga near the source of the Godavari. Both are on the <a href=\"/sacred-india-pilgrimage-map.html\">Sacred India pilgrimage map</a>.</p>"
+    }
+  ],
+  "go_deeper": {
+    "href": "/sacred-calendar.html",
+    "label": "Sacred Calendar",
+    "why": "See the coming new and full moons, Jupiter's next sign changes, the great pilgrimage seasons and festivals, worked out live in your browser."
+  },
+  "related": [
+    {
+      "href": "/sacred-india-pilgrimage-map.html",
+      "label": "Sacred India pilgrimage map: Nashik, Ujjain, Haridwar and Prayagraj"
+    },
+    {
+      "href": "/calendar/",
+      "label": "Surya Siddhanta Calendar"
+    }
+  ],
+  "sources": [
+    {
+      "text": "Nashik Trimbakeshwar Kumbh Mela Authority, Simhastha Mahakumbh portal, Government of Maharashtra (Snan Calendar; Jupiter in Leo; two sites 28 km apart on the Godavari)",
+      "url": "https://simhasthamahakumbh.maharashtra.gov.in"
+    },
+    {
+      "text": "UNESCO Intangible Cultural Heritage, \"Kumbh Mela\", inscribed 2017 (12.COM) on the Representative List",
+      "url": "https://ich.unesco.org/en/RL/kumbh-mela-01258"
+    },
+    {
+      "text": "Maha Kumbh official portal (kumbh.gov.in), \"Astrological significance\" and \"Introduction\"",
+      "url": "https://kumbh.gov.in/en/astrologicalsignificance"
+    },
+    {
+      "text": "NASA Goddard Space Flight Center, Jupiter Fact Sheet (sidereal orbit period 4,332.589 days)",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html"
+    },
+    {
+      "text": "PTI report on the Haridwar Ardh Kumbh 2027 bathing festivals announced by the Kumbh Mela Officer, via ThePrint, 15 April 2026",
+      "url": "https://theprint.in/india/dates-announced-for-bathing-festivals-during-ardh-kumbh-mela-in-haridwar/2905092/"
+    }
+  ],
+  "checked": "2026-12-14",
+  "notes_for_reviewer": "All Nashik-Trimbakeshwar dates are copied from the official NTKMA portal's Snan Calendar (opened 14 Dec 2026); they match the schedule the Chief Minister announced in June 2025 as reported by PTI/ThePrint. Haridwar: the official site haridwarkumbh.uk.gov.in could not be opened from here, so I give no Haridwar dates and say only 'early months of 2027', which rests on the PTI report (bathing days 14 January to 20 April 2027, announced by Mela Officer Sonika Singh). Please check the official site before publishing, or cut that sentence. The kumbh.gov.in page shows no publisher in the text I could read; it is the .gov.in Maha Kumbh portal. Its astrological page gives two rules for Prayagraj (Jupiter in Aries with Sun and Moon in Capricorn; Sun in Capricorn with Jupiter in Taurus) and two for Ujjain; I summarised them rather than pick one. I did not find an official date for the next Ujjain Simhastha, so none is given. 'About every three to four years somewhere' is my reading of UNESCO's 'every four years by rotation' and kumbh.gov.in's 'four times over a course of 12 years'. The amrit-drops tradition is attributed as tradition, following the site's own pilgrimage map. 'Panchavati, remembered as part of Rama and Sita's forest exile' and 'Jyotirlinga near the source of the Godavari' follow /sacred-india-pilgrimage-map.html."
+}
