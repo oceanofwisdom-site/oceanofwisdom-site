@@ -1,4 +1,4 @@
-/* Arivu Thuli Kadal — on-demand page translator, wired to the header's Translate icon.
+/* oceanofwisdom.site — on-demand page translator, wired to the header's Translate icon.
    English-first: pages are English; non-English readers tap the globe icon and pick a
    language. Google Translate loads lazily, only when the panel is first opened. The
    control is never translated. "English (original)" reliably restores the page. */

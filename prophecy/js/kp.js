@@ -1,4 +1,4 @@
-/* Arivu Thuli Kadal · Astrology Engine · the KP layer (Krishnamurti Paddhati).
+/* oceanofwisdom.site · Astrology Engine · the KP layer (Krishnamurti Paddhati).
    Placidus cusps with Krishnamurti's own ayanamsa (fitted to the table in his book), the star lord and sub-lord
    of every cusp and planet, the significators of each house (KP Reader III), what the cusp sub-lords promise
    (Readers III and IV), and which life areas each coming period activates (Reader V: the conjoined period of

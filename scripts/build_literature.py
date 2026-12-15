@@ -226,7 +226,7 @@ CSS = """<style>
 @media(max-width:860px){.lt-grid,.lt-cols{grid-template-columns:1fr}}
 </style>"""
 
-LINE = ("These pages set out what the books say, as literature. Arivu Thuli Kadal reads no one's palm or face. "
+LINE = ("These pages set out what the books say, as literature. oceanofwisdom.site reads no one's palm or face. "
         "The texts are old, and nothing in them is proven.")
 
 LEFT = ("<section class=\"lt-left\"><h2>What these pages leave out</h2><p>Readings of death or life span; Cheiro's "
@@ -241,12 +241,12 @@ LEFT = ("<section class=\"lt-left\"><h2>What these pages leave out</h2><p>Readin
 def page(slug, title, desc, h1, lead, jump, body):
     head = """<!doctype html><html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0e4d55">
-<title>%(title)s | Arivu Thuli Kadal</title>
+<title>%(title)s | oceanofwisdom.site</title>
 <meta name="description" content="%(desc)s">
 <link rel="icon" href="/favicon.png">
 <link rel="canonical" href="https://www.oceanofwisdom.site/%(slug)s">
-<meta property="og:type" content="article"><meta property="og:site_name" content="Arivu Thuli Kadal"><meta property="og:title" content="%(title)s | Arivu Thuli Kadal"><meta property="og:description" content="%(desc)s">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"%(title)s","description":"%(desc)s","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Arivu Thuli Kadal","url":"https://www.oceanofwisdom.site/"},"mainEntityOfPage":"https://www.oceanofwisdom.site/%(slug)s"}</script>
+<meta property="og:type" content="article"><meta property="og:site_name" content="oceanofwisdom.site"><meta property="og:title" content="%(title)s | oceanofwisdom.site"><meta property="og:description" content="%(desc)s">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"%(title)s","description":"%(desc)s","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"oceanofwisdom.site","url":"https://www.oceanofwisdom.site/"},"mainEntityOfPage":"https://www.oceanofwisdom.site/%(slug)s"}</script>
 <link rel="stylesheet" href="/ocean-global.css">
 <script src="/ocean-global.js" defer></script>
 <link rel="manifest" href="/manifest.webmanifest">

@@ -1,4 +1,4 @@
-/* Arivu Thuli Kadal · Astrology Engine
+/* oceanofwisdom.site · Astrology Engine
    "Your reading in plain words": the short version of the report, for readers who do not know astrology.
    It adds nothing of its own. Every line is taken from the reading the engine has already worked out
    (reading.js for the nature, yogas and periods; lifeq.js and lifeq2.js for the life questions), keeps that line's

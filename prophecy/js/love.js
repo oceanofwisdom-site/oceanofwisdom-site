@@ -1,4 +1,4 @@
-/* Arivu Thuli Kadal · Astrology Engine · love life over time.
+/* oceanofwisdom.site · Astrology Engine · love life over time.
 
    Each Vimshottari sub-period (antardasha) from age 15 to five years ahead is read for relationships:
      KP      - KP Reader IV: marriage and commitment from houses 2, 7, 11; separation from 1, 6, 10, 12 when a

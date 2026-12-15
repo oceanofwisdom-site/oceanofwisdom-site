@@ -1,4 +1,4 @@
-/* Arivu Thuli Kadal · Astrology Engine · names in four languages (English, Hindi, Tamil, Malayalam),
+/* oceanofwisdom.site · Astrology Engine · names in four languages (English, Hindi, Tamil, Malayalam),
    the same four as the Surya Siddhanta Calendar; nakshatra names follow the calendar's own table. */
 (function (root) {
   'use strict';

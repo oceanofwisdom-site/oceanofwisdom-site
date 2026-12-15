@@ -1,4 +1,4 @@
-/* Arivu Thuli Kadal · Astrology Engine · birth chart drawing in three styles (South, North and East Indian).
+/* oceanofwisdom.site · Astrology Engine · birth chart drawing in three styles (South, North and East Indian).
    Geometry is laid out on a 480-unit square and placed in percentages, so the chart scales to any width.
    Planet bodies and their gentle orbits come from /assets/sky/planets.css. */
 (function (root) {

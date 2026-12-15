@@ -1,4 +1,4 @@
-/* Arivu Thuli Kadal · Astrology Engine · the Nadi layer (Bhrigu Nandi Nadi, as R.G. Rao applies it).
+/* oceanofwisdom.site · Astrology Engine · the Nadi layer (Bhrigu Nandi Nadi, as R.G. Rao applies it).
    The Lagna is not primary: each area of life is read from its karaka (Saturn for work, Mercury for learning,
    Venus or Mars for the partner), from the planets with it, in its 2nd and 12th, its 7th and its trines, judged
    friendly or not by the Nadi friendship table. Events are timed by the real dates when Jupiter (and, for work,

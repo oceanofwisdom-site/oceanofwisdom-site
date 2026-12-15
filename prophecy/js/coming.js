@@ -1,4 +1,4 @@
-/* Arivu Thuli Kadal · Astrology Engine · the coming two years, in eight windows of three months.
+/* oceanofwisdom.site · Astrology Engine · the coming two years, in eight windows of three months.
    For each window: the running sub-period and its sub-sub-periods (pratyantar, BPHS 61); the transits of
    Jupiter, Saturn, Rahu and Mars counted from the Moon sign (Phaladeepika XXVI) with obstruction (vedha);
    KP's areas for the sub-period and sub-sub-period lords; Jaimini's chara sub-period; and the Nadi contacts.
