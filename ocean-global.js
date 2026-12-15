@@ -33,7 +33,7 @@ const canvas=document.createElement('canvas');canvas.id='oow-starfield';canvas.s
 const header=document.createElement('header');header.id='oow-global-brand';
 header.innerHTML=
 '<div class="oow-brandbar">'+
- '<a class="oow-brand-home" href="/" aria-label="oceanofwisdom.site home"><img src="/logo-160.webp" alt="" width="160" height="160"><span class="oow-brand-word" translate="no">oceanofwisdom.site</span></a>'+
+ '<a class="oow-brand-home" href="/" aria-label="oceanofwisdom.site home"><img src="/drop-logo-160.webp" alt="" width="160" height="160"><span class="oow-brand-word" translate="no">oceanofwisdom.site</span></a>'+
  '<nav class="oow-nav" id="oow-nav" aria-label="Primary">'+
   '<div class="oow-nav-dd oow-nav-megadd"><button type="button" class="oow-nav-ddbtn" aria-expanded="false">The Eight Engines</button>'+
    /* Eight equal tiles: medallion, name, one line, up to four tools, and a clear way in (2026-12-15) */
@@ -162,7 +162,7 @@ if(!document.body.hasAttribute('data-oow-no-footer')){
   social+='<a href="/contact.html" aria-label="Contact and feedback">'+SI.mail+'</a>';
   var f=document.createElement('footer');f.className='oow-footer';
   f.innerHTML='<div class="oow-footer-inner">'+
-    '<div class="oow-footer-brand"><a class="oow-footer-logo" href="/"><img src="/logo-96.webp" alt="" width="46" height="46" loading="lazy"><span>oceanofwisdom.site</span></a>'+
+    '<div class="oow-footer-brand"><a class="oow-footer-logo" href="/"><img src="/drop-logo-96.webp" alt="" width="46" height="46" loading="lazy"><span>oceanofwisdom.site</span></a>'+
     '<p><em class="oow-foot-tag">An attempt to be a drop in the ocean of wisdom.</em> Knowledge traditions of India and the world, explored through working tools and honest evidence.</p>'+
     '<div class="oow-footer-social" aria-label="Connect">'+social+'</div></div>'+
     /* Compact footer (2026-12-15): only what the menu does not already list; links run inline, not one per line */

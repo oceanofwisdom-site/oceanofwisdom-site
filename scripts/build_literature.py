@@ -243,7 +243,7 @@ def page(slug, title, desc, h1, lead, jump, body):
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0e4d55">
 <title>%(title)s | oceanofwisdom.site</title>
 <meta name="description" content="%(desc)s">
-<link rel="icon" href="/favicon.png">
+<link rel="icon" href="/favicon-drop.png">
 <link rel="canonical" href="https://www.oceanofwisdom.site/%(slug)s">
 <meta property="og:type" content="article"><meta property="og:site_name" content="oceanofwisdom.site"><meta property="og:title" content="%(title)s | oceanofwisdom.site"><meta property="og:description" content="%(desc)s">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"%(title)s","description":"%(desc)s","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"oceanofwisdom.site","url":"https://www.oceanofwisdom.site/"},"mainEntityOfPage":"https://www.oceanofwisdom.site/%(slug)s"}</script>

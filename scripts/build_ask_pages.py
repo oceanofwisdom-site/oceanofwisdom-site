@@ -29,7 +29,7 @@ ENG = {k: (n, u) for k, n, u in ENGINES}
 
 ADS = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4412677031512976" crossorigin="anonymous"></script>'
 APP = """<link rel="manifest" href="/manifest.webmanifest">
-<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<link rel="apple-touch-icon" href="/icons/drop-apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="oceanofwisdom.site">
@@ -60,7 +60,7 @@ def head(title, desc, url, ld):
 <meta name="description" content="{esc(desc)}">
 <meta name="robots" content="max-image-preview:large">
 <title>{esc(title)}</title>
-<link rel="icon" href="/favicon.png">
+<link rel="icon" href="/favicon-drop.png">
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="oceanofwisdom.site">

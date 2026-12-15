@@ -9,7 +9,7 @@
      the site's own files are kept; never anything a visitor types, and never photos (blob: and data:
      addresses are not handled here at all).
    Bump CACHE_VERSION to invalidate old caches on deploy. */
-const CACHE_VERSION = 'oow-v19';
+const CACHE_VERSION = 'oow-v20';
 const CORE_CACHE = CACHE_VERSION + '-core';
 const RUNTIME_CACHE = CACHE_VERSION + '-runtime';
 const ENGINE_CACHE = CACHE_VERSION + '-engine';
@@ -39,9 +39,9 @@ const ENGINE_ASSETS = [
   '/assets/engines/metals.webp',
   '/assets/engines/healing.webp',
   '/assets/engines/music.webp',
-  '/icons/apple-touch-icon.png',
-  '/icons/maskable-192.png',
-  '/icons/maskable-512.png',
+  '/icons/drop-apple-touch-icon.png',
+  '/icons/drop-maskable-192.png',
+  '/icons/drop-maskable-512.png',
   '/prophecy/js/places.js',
   '/prophecy/js/app.js',
   '/prophecy/js/askq.js',
@@ -101,11 +101,11 @@ const CORE_ASSETS = [
   '/ocean-global.css',
   '/ocean-global.js',
   '/manifest.webmanifest',
-  '/icons/icon-192.png',
-  '/icons/icon-512.png',
-  '/favicon.png',
-  '/logo-160.webp',
-  '/logo-96.webp',
+  '/icons/drop-icon-192.png',
+  '/icons/drop-icon-512.png',
+  '/favicon-drop.png',
+  '/drop-logo-160.webp',
+  '/drop-logo-96.webp',
   '/ocean-wisdom-sky-strip.webp'
 ];
 
