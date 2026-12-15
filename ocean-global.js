@@ -163,18 +163,14 @@ if(!document.body.hasAttribute('data-oow-no-footer')){
   var f=document.createElement('footer');f.className='oow-footer';
   f.innerHTML='<div class="oow-footer-inner">'+
     '<div class="oow-footer-brand"><a class="oow-footer-logo" href="/"><img src="/logo-96.webp" alt="" width="46" height="46" loading="lazy"><span>Ocean of Wisdom</span></a>'+
-    '<p>Eight engines of knowledge, the great questions, the world\'s philosophies and its cultures, explored through working tools and honest evidence.</p>'+
+    '<p>Knowledge traditions of India and the world, explored through working tools and honest evidence.</p>'+
     '<div class="oow-footer-social" aria-label="Connect">'+social+'</div></div>'+
+    /* Compact footer (2026-12-15): only what the menu does not already list; links run inline, not one per line */
     '<nav class="oow-footer-cols" aria-label="Footer">'+
-      '<div><h4>The Eight Engines</h4>'+OOW_ENGINES.map(function(e){return '<a href="'+e.href+'">'+e.name+'</a>';}).join('')+'<a href="/tools.html">All Tools</a><a href="/ask/">Ask the Owl</a></div>'+
-      '<div><h4>What Every Soul Asks</h4><a href="/who-am-i.html">Who Am I?</a><a href="/what-is-truth.html">What is Truth?</a><a href="/what-is-bliss.html">What is Bliss?</a><a href="/what-is-all-this.html">What is All This?</a><a href="/am-i-connected.html">Am I Connected?</a><a href="/i-am-that.html">I Am That</a></div>'+
-      '<div><h4>Philosophies</h4><a href="/hinduism.html">Sanatana Dharma (Hinduism)</a><a href="/buddhism.html">Buddhism</a><a href="/jainism.html">Jainism</a><a href="/sikhism.html">Sikhism</a><a href="/islam.html">Islam</a><a href="/christianity.html">Christianity</a><a href="/zoroastrianism.html">Zoroastrianism</a><a href="/judaism.html">Judaism</a><a href="/taoism.html">Taoism</a><a href="/confucianism.html">Confucianism</a><a href="/sufism.html">Sufism</a><a href="/bahai-faith.html">Baha&#39;i Faith</a></div>'+
-      '<div><h4>World Culture</h4><a href="/cultures-of-the-world.html">Cultures of the World</a><a href="/sacred-india-pilgrimage-map.html">Pilgrimage Atlas</a><a href="/sacred-calendar.html">Sacred Calendar</a><a href="/architectural-marvels.html">Architectural Marvels</a></div>'+
-      '<div class="oow-footer-jy"><h4>Jyotish Guide: how our astrology reports are made</h4><p>Every line of a report comes from a named classical book, a peer-reviewed paper or a well-known astrologer. These pages show the rules, the books and what our own tests found.</p><a href="/jyotish/">Jyotish Reference Guide</a><a href="/jyotish/sources.html">Every source we use</a><a href="/jyotish/books.html">Books at a Glance</a><a href="/jyotish/#how-to-read-the-references">How to read the references</a><a href="/jyotish/#evidence">What our tests found</a></div>'+
-      '<div><h4>Palmistry and Physiognomy</h4><a href="/palmistry.html">Palmistry</a><a href="/physiognomy.html">Physiognomy</a></div>'+
-      '<div><h4>Project</h4><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/image-credits.html">Image Credits</a><a href="/privacy.html">Privacy</a></div>'+
+      '<div class="oow-footer-jy"><h4>Jyotish Guide</h4><p><a href="/jyotish/">Reference Guide</a><a href="/jyotish/sources.html">Every source we use</a><a href="/jyotish/books.html">Books at a Glance</a><a href="/jyotish/#evidence">What our tests found</a></p></div>'+
+      '<div class="oow-footer-site"><h4>Ocean of Wisdom</h4><p><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/privacy.html">Privacy</a><a href="/image-credits.html">Image Credits</a></p></div>'+
     '</nav></div>'+
-    '<div class="oow-footer-base"><span>© 2026 Ocean of Wisdom · Created &amp; curated by Prashob Rajamohan</span><a class="oow-footer-reflect" href="/contact.html#reflection">Share your reflection →</a></div>';
+    '<div class="oow-footer-base"><span class="oow-copy">© 2026 Ocean of Wisdom · <span class="oow-copy-long">Created &amp; curated </span>by <span class="oow-copy-name">Prashob Rajamohan</span></span><a class="oow-footer-reflect" href="/contact.html#reflection">Share your reflection →</a></div>';
   if(existing&&existing.parentNode){existing.parentNode.replaceChild(f,existing);}else{document.body.appendChild(f);}
 }
 

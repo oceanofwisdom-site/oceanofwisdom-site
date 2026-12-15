@@ -192,7 +192,8 @@ test('primary navigation exposes the eight engines, the wisdom pages and all too
   if (await menuButton.isVisible()) await menuButton.click();
   await expect(nav.getByRole('link', {name:'All Tools', exact:true})).toHaveAttribute('href', '/tools.html');
   await expect(nav.getByRole('link', {name:'Ask the Owl', exact:true})).toHaveAttribute('href', '/ask/');
-  await expect(page.locator('.oow-footer-cols a[href="/ask/"]')).toBeAttached();
+  // The footer no longer repeats menu links (All Tools, Ask the Owl); it keeps the Jyotish guide and the project pages.
+  await expect(page.locator('.oow-footer-cols a[href="/privacy.html"]')).toBeAttached();
   const enginesButton = nav.getByRole('button', {name:'The Eight Engines'});
   await enginesButton.click();
   const engines = enginesButton.locator('xpath=..');
