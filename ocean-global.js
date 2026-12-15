@@ -13,7 +13,7 @@ var OOW_SOCIAL={
   instagram:'https://www.instagram.com/prashob.rajamohan/',
   x:'https://x.com/PrashobRajmohan',
   threads:'https://www.threads.net/@prashob.rajamohan',
-  facebook:'',   /* paste your Facebook page/profile URL, e.g. 'https://www.facebook.com/yourpage' */
+  facebook:'https://www.oceanofwisdom.site/facebook/',   /* short link on our own domain; facebook/index.html forwards to the Page */
   amazon:'https://www.amazon.com/s?k=Prashob+Rajamohan'   /* short stories on Kindle */
 };
 try{window.OOW_SOCIAL=OOW_SOCIAL;}catch(e){}

@@ -81,8 +81,12 @@ for(const file of htmlFiles) {
     else {
       try {
         const url=new URL(canonical);
+        // A short link that forwards off the site (facebook/ -> the Facebook Page) must use https; local targets must exist.
+        if(!/(^|\.)oceanofwisdom\.site$/i.test(url.hostname)) { if(url.protocol!=="https:") fail(file+": off-site redirect must use https: "+canonical); }
+        else {
         const target=url.pathname.replace(/^\//,"") || "index.html";
         if(!existsRoute(target)) fail(file+": canonical redirect target does not exist: "+canonical);
+        }
       } catch { fail(file+": invalid canonical URL "+canonical); }
     }
   } else if(!/noindex/i.test(robots)) {
