@@ -577,3 +577,32 @@ html body #oow-cinematic-hero.oow-hero-slim .oow-star-gap,html body #oow-cinemat
  .oow-nav-dd>.oow-nav-ddbtn{position:relative}
  .oow-nav-dd>.oow-nav-ddbtn::after{content:"";position:absolute;left:-14px;right:-14px;top:100%;height:46px}
 }
+
+/* ============================================================
+   The owner's AI-made illustrations (2026-12-15): faith-page portraits, question-page portraits,
+   tradition-card headers, ocean dividers and thumbnails on the question links.
+   ============================================================ */
+/* Faith pages: a framed portrait beside the opening paragraph (desktop, tablet); centred above it on phones */
+.oow-art-float{float:right;width:min(250px,36%);margin:4px 0 18px 26px;padding:0}
+.oow-art-float img{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 10px 26px rgba(83,67,45,0.22);border:1px solid rgba(203,156,42,0.45)}
+.oow-art-float figcaption{margin-top:6px;font:400 11.5px/1.35 'Noto Sans',sans-serif;color:#6b6150;text-align:center}
+.oow-article .oow-keyfacts{clear:none}
+@media(max-width:640px){.oow-art-float{float:none;width:min(230px,66%);margin:6px auto 18px}}
+/* Question pages: a portrait under the title */
+.oow-q-art{display:block;width:min(230px,58vw);margin:22px auto 6px;border-radius:18px;box-shadow:0 12px 32px rgba(40,30,15,0.28);border:1px solid rgba(203,156,42,0.5)}
+@media(min-width:1100px){.oow-q-art{width:250px}}
+/* What is all this: a picture heading each tradition card */
+.tradition-card .oow-card-art{display:block;width:calc(100% + 4rem);max-width:none;margin:-2rem -2rem 1.2rem;height:170px;object-fit:cover;border-radius:12px 12px 0 0}
+@media(max-width:600px){.tradition-card .oow-card-art{height:190px;object-position:center 40%}}
+/* Ocean dividers between the reading and the questions */
+.oow-ocean-divider{display:block;width:100%;max-width:900px;height:clamp(90px,14vw,150px);margin:34px auto;object-fit:cover;border-radius:16px;filter:saturate(1.05);box-shadow:0 8px 24px rgba(20,40,60,0.18)}
+/* Thumbnails on the related-question links */
+.oow-topic-tag .oow-tag-thumb{width:28px;height:28px;border-radius:50%;object-fit:cover;margin:-4px 8px -4px -6px;vertical-align:middle;box-shadow:0 1px 4px rgba(0,0,0,0.2)}
+/* Refinements: smaller question portrait on phones; on wider screens the tradition-card picture sits at the
+   card's left side (so it is never stretched beyond its own size); on phones it stays a banner on top */
+@media(max-width:600px){.oow-q-art{width:min(190px,52vw);margin-top:16px}}
+@media(min-width:700px){
+ .tradition-card:has(> .oow-card-art){display:grid;grid-template-columns:clamp(170px,24%,250px) minmax(0,1fr);column-gap:1.6rem;align-items:start}
+ .tradition-card:has(> .oow-card-art) > *{grid-column:2}
+ .tradition-card > .oow-card-art{grid-column:1;grid-row:1 / span 20;width:calc(100% + 2rem);height:calc(100% + 4rem);min-height:200px;margin:-2rem 0 -2rem -2rem;border-radius:12px 0 0 12px}
+}
