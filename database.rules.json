@@ -1,0 +1,36 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "presence": {
+      ".read": true,
+      "$visitor": {
+        ".write": true,
+        ".validate": "newData.isNumber()"
+      }
+    },
+    "stats": {
+      "totalVisits": {
+        ".read": true,
+        ".write": true,
+        ".validate": "newData.isNumber() && newData.val() === (data.exists() ? data.val() : 0) + 1"
+      },
+      "split": {
+        ".read": false,
+        "$count": {
+          ".write": "$count === 'visits' || $count === 'people' || $count === 'botAgents'",
+          ".validate": "newData.isNumber() && newData.val() === (data.exists() ? data.val() : 0) + 1"
+        }
+      }
+    },
+    "feedback": {
+      ".read": true,
+      "$page": {
+        "$vote": {
+          ".write": "$vote === 'up' || $vote === 'down'",
+          ".validate": "newData.isNumber() && newData.val() === (data.exists() ? data.val() : 0) + 1"
+        }
+      }
+    }
+  }
+}

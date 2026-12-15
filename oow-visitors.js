@@ -48,7 +48,7 @@
 
   var BASE = 66881; // stats/totalVisits when counting changed to real clicks only (14 Dec 2026)
 
-  // ── Behind the scenes, for the owner's daily report (not shown on the site): stats/split in the database ──
+  // ── Behind the scenes, for the owner only (not shown on the site, and not readable by the public): stats/split ──
   //  - visits:    every visit on the real site (once per browser session)
   //  - botAgents: visits from a known bot, crawler, link previewer or automated browser
   //  - people:    visits where someone clicked, tapped or pressed a key (these are the visits the site counts)
@@ -57,11 +57,14 @@
   function watchVisit(db) {
     if (!/(^|\.)oceanofwisdom\.site$/.test(location.hostname)) return; // test runs and local copies never count
     function add(path) { db.ref(path).transaction(function (c) { return (c || 0) + 1; }); }
+    // The people-and-bots tally is locked: the site may only add one to it and cannot read it back,
+    // so it is counted with a server-side +1 that needs no read (database.rules.json).
+    function tally(k) { db.ref('stats/split/' + k).set(firebase.database.ServerValue.increment(1)); }
     var counted = false;
     try { counted = !!sessionStorage.getItem('oow_click_counted'); } catch (e) {}
     var bot = !!navigator.webdriver || BOT.test(navigator.userAgent || '');
     if (!counted) {
-      try { if (!sessionStorage.getItem('oow_split_seen')) { sessionStorage.setItem('oow_split_seen', '1'); add('stats/split/visits'); if (bot) add('stats/split/botAgents'); } } catch (e) {}
+      try { if (!sessionStorage.getItem('oow_split_seen')) { sessionStorage.setItem('oow_split_seen', '1'); tally('visits'); if (bot) tally('botAgents'); } } catch (e) {}
     }
     if (bot) return;
     var EV = ['pointerdown', 'touchstart', 'keydown', 'click'], done = false;
@@ -72,7 +75,7 @@
       if (!counted) {
         try { sessionStorage.setItem('oow_click_counted', '1'); } catch (err) {}
         add('stats/totalVisits');
-        add('stats/split/people');
+        tally('people');
       }
       var meRef = db.ref('presence').push();
       db.ref('.info/connected').on('value', function (st) {
