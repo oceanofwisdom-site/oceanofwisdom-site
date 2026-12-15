@@ -5,7 +5,7 @@ generated from sitemap.xml; regenerate it if pages are added. This folder (audit
 
 ## 0. The brand (from 15 Dec 2026)
 
-- **Name:** oceanofwisdom.site, written in lower case exactly like the web address. Do not write it as "Ocean of Wisdom" (unrelated sites, books and organisations use that phrase), and do not use the earlier trial names Thuli or oceanofwisdom.site.
+- **Name:** oceanofwisdom.site, written in lower case exactly like the web address. Do not write it as "Ocean of Wisdom" (unrelated sites, books and organisations use that phrase), and do not use the earlier trial names Thuli or Arivu Thuli Kadal.
 - **Line:** "An attempt to be a drop in the ocean of wisdom." Use it under the name in bios and on images. The idea behind it is the Tamil proverb *siru thuli peru vellam*, "small drops make a great flood".
 - **Web address:** https://www.oceanofwisdom.site/
 - **Logo:** the bronze drop medallion. Never use the old "Ocean of Wisdom" logo or banner.
