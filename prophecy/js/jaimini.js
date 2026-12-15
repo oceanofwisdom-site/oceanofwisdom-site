@@ -1,4 +1,4 @@
-/* Thuli · Astrology Engine · the Jaimini layer.
+/* Arivu Thuli Kadal · Astrology Engine · the Jaimini layer.
    Chara karakas (7, Jaimini scheme), rashi drishti, arudhas (BPHS 29), the upapada (arudha of the 12th),
    the karakamsa (BPHS 33) and chara dasha (BPHS 46.155-167, as Murthy and K.N. Rao teach it), ported from
    the back-test harness and checked against it.

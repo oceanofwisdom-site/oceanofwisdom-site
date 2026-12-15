@@ -1,4 +1,4 @@
-/* Thuli · Astrology Engine · the reading (Parashari layer).
+/* Arivu Thuli Kadal · Astrology Engine · the reading (Parashari layer).
    Reads the compiled rule library (/prophecy/data/reading.json, built by scripts/build_reading_rules.py)
    and the calculated chart, and returns what the classical texts say, with the rule behind every line.
 

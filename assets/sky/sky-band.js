@@ -1,4 +1,4 @@
-/* Thuli: "The sky now" band, shared by the Astrology Engine and the home page.
+/* Arivu Thuli Kadal: "The sky now" band, shared by the Astrology Engine and the home page.
    The nine grahas stand over the twelve sidereal signs, each painted body circling and turning
    (clockwise in direct motion, anticlockwise when retrograde; Rahu and Ketu always).
    Positions come from the engine's own calculation core (prophecy/js/calc.js, Lahiri ayanamsa). */

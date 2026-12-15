@@ -1,4 +1,4 @@
-/* Thuli · Astrology Engine · the Match report page: two people's details, then the report. */
+/* Arivu Thuli Kadal · Astrology Engine · the Match report page: two people's details, then the report. */
 (function () {
   'use strict';
   var C = window.OOWCalc, V = window.OOWChartView, $ = function (id) { return document.getElementById(id); };

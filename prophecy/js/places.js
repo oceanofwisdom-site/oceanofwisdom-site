@@ -1,4 +1,4 @@
-/* Thuli · Astrology Engine · birthplaces.
+/* Arivu Thuli Kadal · Astrology Engine · birthplaces.
    Two lists, both from open data and both searched in the visitor's browser:
    - data/cities.json: towns and cities (GeoNames, CC BY 4.0, for South Asia; city-timezones, MIT, elsewhere),
      biggest first, with old names searchable (Palghat, Trivandrum, Calicut ...);

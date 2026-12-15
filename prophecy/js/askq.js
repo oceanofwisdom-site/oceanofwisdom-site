@@ -1,4 +1,4 @@
-/* Thuli · Astrology Engine · the visitor's own questions.
+/* Arivu Thuli Kadal · Astrology Engine · the visitor's own questions.
 
    The owl passes a typed or spoken question here. interpret() finds what it is about (one of the topics below,
    in English, Hindi, Tamil or Malayalam), what kind of question it is (whether, when, which, where), who it is

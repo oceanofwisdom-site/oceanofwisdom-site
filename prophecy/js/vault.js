@@ -1,4 +1,4 @@
-/* Thuli · Astrology Engine · readings saved on the visitor's own device, locked with their passcode.
+/* Arivu Thuli Kadal · Astrology Engine · readings saved on the visitor's own device, locked with their passcode.
    Nothing is ever sent anywhere: there is no account and no server. A saved reading keeps only the answers
    to the questionnaire (never the report, the intention, photos or anything else), encrypted in the browser
    with AES-256-GCM. The key is derived from the visitor's passcode with PBKDF2-SHA-256 (310,000 rounds,

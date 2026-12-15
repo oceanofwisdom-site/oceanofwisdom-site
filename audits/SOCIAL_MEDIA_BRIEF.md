@@ -1,18 +1,18 @@
-# Social media brief: daily posts for Thuli
+# Social media brief: daily posts for Arivu Thuli Kadal
 
 For the chat that drafts the daily posts. Read all of this first. The page list at the end (section 9) is
 generated from sitemap.xml; regenerate it if pages are added. This folder (audits/) is never published.
 
 ## 0. The brand (from 15 Dec 2026)
 
-- **Name:** Thuli (துளி), Tamil for "a drop" (Malayalam: thulli). Web address unchanged: https://www.oceanofwisdom.site/.
-- **Tagline:** "Drop by drop, an ocean of wisdom." From the Tamil proverb *siru thuli peru vellam*, "small drops make a great flood".
-- **Logo:** the bronze drop medallion. Never use the old "Ocean of Wisdom" logo or banner.
-- **Say:** "Thuli (oceanofwisdom.site)". Do not present "Ocean of Wisdom" as the site's name: other, unrelated sites and books use that phrase, and Thuli is not connected with them.
+- **Name:** Arivu Thuli Kadal (அறிவுத் துளிக் கடல்): *arivu* knowledge, *thuli* drop, *kadal* sea. Always write it in full; never shorten it to "Arivu Kadal" (a Tamil publisher uses that) or "Arivu Thuli Kadal" (a fashion brand and a chiropractic brand use that).
+- **Tagline:** "An ocean of wisdom droplets." Story: the Tamil proverb *siru thuli peru vellam*, "small drops make a great flood".
+- **Web address:** unchanged, https://www.oceanofwisdom.site/.
+- **Logo:** the bronze drop medallion. Never use the old "Ocean of Wisdom" logo or banner, and do not present "Ocean of Wisdom" as the site's name: unrelated sites and books use that phrase.
 
 ## 1. The site in one paragraph
 
-Thuli (https://www.oceanofwisdom.site/) is a free, independent, one-author site by Prashob Rajamohan.
+Arivu Thuli Kadal (https://www.oceanofwisdom.site/) is a free, independent, one-author site by Prashob Rajamohan.
 It explores the knowledge traditions of India and the world, and lets visitors use some of that knowledge through
 working tools. It is free forever, with no sign-up and nothing to pay. Its three core values come before
 everything: **free knowledge, honesty, transparency**. Claims are sourced, uncertainty is stated, and where the
@@ -127,8 +127,8 @@ use and its credit; alt text; and a one-line note of the fact-check (which page 
 
 ### Astrology Engine
 
-- [Free Vedic Birth Chart (Kundli) and Reading | The Astrology Engine, Thuli](https://www.oceanofwisdom.site/prophecy/): Free Vedic birth chart (kundli) and reading in South, North or East Indian style, with your birth date in the Hindu calendar, your planets and dasha periods, each line traced to the classical texts. W
-- [Free Kundli Matching: Kutas, Porutham and Kuja Dosha | The Astrology Engine, Thuli](https://www.oceanofwisdom.site/prophecy/match.html): The Astrology Engine's Match report: two birth charts compared for marriage or for a business partnership, by the classical kutas, poruthams and Kuja dosha rules and four traditions. Free and private.
+- [Free Vedic Birth Chart (Kundli) and Reading | The Astrology Engine, Arivu Thuli Kadal](https://www.oceanofwisdom.site/prophecy/): Free Vedic birth chart (kundli) and reading in South, North or East Indian style, with your birth date in the Hindu calendar, your planets and dasha periods, each line traced to the classical texts. W
+- [Free Kundli Matching: Kutas, Porutham and Kuja Dosha | The Astrology Engine, Arivu Thuli Kadal](https://www.oceanofwisdom.site/prophecy/match.html): The Astrology Engine's Match report: two birth charts compared for marriage or for a business partnership, by the classical kutas, poruthams and Kuja dosha rules and four traditions. Free and private.
 
 ### Jyotish Reference Guide
 
@@ -146,8 +146,8 @@ use and its credit; alt text; and a one-line note of the fact-check (which page 
 - [Muhurta: Choosing the Moment — Jyotish Reference Guide](https://www.oceanofwisdom.site/jyotish/muhurta.html): Muhurta, choosing an auspicious time in Jyotish: the five limbs of the panchanga, tara bala and chandra bala, Rahu kalam, Yamaganda and Gulika by weekday, nakshatra classes, the main faults, and elect
 - [Remedies (Upayas) — Jyotish Reference Guide](https://www.oceanofwisdom.site/jyotish/remedies.html): Remedies (upayas) in Jyotish, described honestly: what Phaladeepika and BPHS prescribe for troubling grahas (conduct, prayer, worship and gifts), the nine grahas' deities, grains, metals and gems, wha
 - [Longevity, Maraka and Balarishta in Classical Jyotish — References and Context](https://www.oceanofwisdom.site/jyotish/longevity-maraka.html): What classical Jyotish teaches about longevity (ayurdaya), maraka planets and periods, and balarishta: the life-span classes, pindayu, amsayu and nisargayu, the Jaimini three-pairs method, maraka rule
-- [Books at a Glance — Key Points from 62 Books of Jyotish and Related Arts](https://www.oceanofwisdom.site/jyotish/books.html): Key points from the 62 books of Jyotish and related arts behind the Thuli reference guide — BPHS, Phaladeepika, Saravali, Brihat Jataka, KP, Jaimini, Nadi and modern authors — classified by 
-- [Sources and Bibliography — Jyotish Reference Guide](https://www.oceanofwisdom.site/jyotish/sources.html): Bibliography of the Jyotish Reference Guide: the classical texts, translations and modern books on Parashari, Jaimini, KP and Nadi astrology read chapter by chapter for Thuli, with editions 
+- [Books at a Glance — Key Points from 62 Books of Jyotish and Related Arts](https://www.oceanofwisdom.site/jyotish/books.html): Key points from the 62 books of Jyotish and related arts behind the Arivu Thuli Kadal reference guide — BPHS, Phaladeepika, Saravali, Brihat Jataka, KP, Jaimini, Nadi and modern authors — classified by 
+- [Sources and Bibliography — Jyotish Reference Guide](https://www.oceanofwisdom.site/jyotish/sources.html): Bibliography of the Jyotish Reference Guide: the classical texts, translations and modern books on Parashari, Jaimini, KP and Nadi astrology read chapter by chapter for Arivu Thuli Kadal, with editions 
 
 ### Calendars and sky
 
@@ -177,7 +177,7 @@ use and its credit; alt text; and a one-line note of the fact-check (which page 
 
 ### Languages (Bhasha Atlas)
 
-- [Bharata Bhasha — Classical Languages Atlas](https://www.oceanofwisdom.site/classical-languages.html): Explore classical languages through the Classical Languages Atlas at Thuli, with historical context, language resources and connections across India's literary traditions.
+- [Bharata Bhasha — Classical Languages Atlas](https://www.oceanofwisdom.site/classical-languages.html): Explore classical languages through the Classical Languages Atlas at Arivu Thuli Kadal, with historical context, language resources and connections across India's literary traditions.
 - [Assamese Language Atlas](https://www.oceanofwisdom.site/classical-languages/assamese.html): Explore Assamese: script, Aksharamala, literature, cultural traditions and open-access learning resources.
 - [Bengali Language Atlas](https://www.oceanofwisdom.site/classical-languages/bengali.html): Explore Bengali: script, Aksharamala, literature, cultural traditions and open-access learning resources.
 - [Language Connections and Similarities | Bharata Bhasha](https://www.oceanofwisdom.site/classical-languages/connections.html): Explore historical and linguistic connections among India's classical languages and literary traditions.
@@ -201,28 +201,28 @@ use and its credit; alt text; and a one-line note of the fact-check (which page 
 - [Sanskrit Language Atlas](https://www.oceanofwisdom.site/classical-languages/sanskrit.html): Explore Sanskrit: script, Aksharamala, literature, cultural traditions and open-access learning resources.
 - [Tamil Language Atlas](https://www.oceanofwisdom.site/classical-languages/tamil.html): Explore Tamil: script, Aksharamala, literature, cultural traditions and open-access learning resources.
 - [Telugu Language Atlas](https://www.oceanofwisdom.site/classical-languages/telugu.html): Explore Telugu: script, Aksharamala, literature, cultural traditions and open-access learning resources.
-- [11-Language Translator & Analyser | Bharata Bhasha](https://www.oceanofwisdom.site/classical-languages/translator.html): Use the Thuli multilingual translator and language analyser for Indian and classical languages.
+- [11-Language Translator & Analyser | Bharata Bhasha](https://www.oceanofwisdom.site/classical-languages/translator.html): Use the Arivu Thuli Kadal multilingual translator and language analyser for Indian and classical languages.
 
 ### Wisdom, cultures and the eight engines
 
-- [Thuli: Eight Engines of Knowledge, Great Questions and the World's Wisdom](https://www.oceanofwisdom.site/): Free and private: eight engines of knowledge around one centre, from the Astrology Engine and World Ancient Languages to Healing Traditions and the World Music Lab, with the great questions, the world
-- [About — Thuli](https://www.oceanofwisdom.site/about.html): Thuli is an independent project created and curated by Prashob Rajamohan — exploring the knowledge traditions of India and the world with curiosity, honesty, and working tools you can use.
+- [Arivu Thuli Kadal: Eight Engines of Knowledge, Great Questions and the World's Wisdom](https://www.oceanofwisdom.site/): Free and private: eight engines of knowledge around one centre, from the Astrology Engine and World Ancient Languages to Healing Traditions and the World Music Lab, with the great questions, the world
+- [About — Arivu Thuli Kadal](https://www.oceanofwisdom.site/about.html): Arivu Thuli Kadal is an independent project created and curated by Prashob Rajamohan — exploring the knowledge traditions of India and the world with curiosity, honesty, and working tools you can use.
 - [Am I Connected? Interdependence, Consciousness & the Web of Life](https://www.oceanofwisdom.site/am-i-connected.html): Am I connected? Explore Sarvam Khalvidam Brahma, Tat Tvam Asi, dependent origination, the oneness of humanity and the web of life across 12 wisdom traditions.
 - [Ancient Cosmology — Creation Myths, Cosmic Time & Early Astronomy](https://www.oceanofwisdom.site/ancient-cosmology.html): Compare ancient cosmology across India, Mesopotamia, Egypt, Greece and China: Vedic creation hymns, Mesopotamian astronomy, Egyptian maat, Greek and Chinese models of cosmic order — distinguishing cre
 - [Ancient Water Engineering](https://www.oceanofwisdom.site/ancient-water-engineering.html): A scholarly, evidence-led exploration of ancient South Asian water engineering: Dholavira, Harappan reservoirs, wells, tanks, sluices, stepwells and water governance.
-- [Ancient Architectural Marvels & Engineering Wonders](https://www.oceanofwisdom.site/architectural-marvels.html): Explore Ancient Architectural Marvels & Engineering Wonders | Thuli through original research and curated historical context at Thuli.
+- [Ancient Architectural Marvels & Engineering Wonders](https://www.oceanofwisdom.site/architectural-marvels.html): Explore Ancient Architectural Marvels & Engineering Wonders | Arivu Thuli Kadal through original research and curated historical context at Arivu Thuli Kadal.
 - [Buddhism — Gautama Buddha, the Four Noble Truths & the Path to Awakening](https://www.oceanofwisdom.site/buddhism.html): A clear, evidence-led introduction to Buddhism: the life of Gautama Buddha, the Four Noble Truths and Noble Eightfold Path, karma and rebirth, nirvana, meditation, the Theravada, Mahayana and Vajrayan
 - [Christianity — Jesus of Nazareth, the Gospels & the Churches](https://www.oceanofwisdom.site/christianity.html): An evidence-led introduction to Christianity: its first-century Jewish setting and Jesus of Nazareth, the New Testament and the formation of the canon, core teachings of love and forgiveness, the Cath
-- [Contact & Share a Reflection — Thuli](https://www.oceanofwisdom.site/contact.html): Share a reflection, ask a question, or suggest a correction. Connect with Prashob Rajamohan, creator of Thuli, on Instagram, X, Threads and more — corrections and thoughts are genuinely welc
+- [Contact & Share a Reflection — Arivu Thuli Kadal](https://www.oceanofwisdom.site/contact.html): Share a reflection, ask a question, or suggest a correction. Connect with Prashob Rajamohan, creator of Arivu Thuli Kadal, on Instagram, X, Threads and more — corrections and thoughts are genuinely welc
 - [Cultures of the World](https://www.oceanofwisdom.site/cultures-of-the-world.html): A browsable reference to the nations of the world — capital, population, major cities, languages, national animal, food and drink, and a note on culture and tradition. A growing resource under the cul
 - [Sanatana Dharma (Hinduism) — The Eternal Path](https://www.oceanofwisdom.site/hinduism.html): A comprehensive journey through Hindu philosophy - from Vedic Rishis to Upanishads, Shankaracharya to the Bhagavad Gita. The complete eternal path in one page.
 - [Tat Tvam Asi: The Meaning of I Am That Across Traditions](https://www.oceanofwisdom.site/i-am-that.html): Explore the mystical realization 'Tat Tvam Asi' (Thou Art That) - the ultimate truth of non-duality. Discover how Vedanta, Sufism, Christianity, Buddhism, Sikhism, Judaism, Taoism, Baha'i, Zoroastrian
-- [Image Credits](https://www.oceanofwisdom.site/image-credits.html): Image credits, original source records and licence information for visual materials used by Thuli.
-- [Privacy — Thuli](https://www.oceanofwisdom.site/privacy.html): What Thuli keeps and sends: your birth details never leave your device; the owl, visitor counter, translation and contact form explained plainly.
+- [Image Credits](https://www.oceanofwisdom.site/image-credits.html): Image credits, original source records and licence information for visual materials used by Arivu Thuli Kadal.
+- [Privacy — Arivu Thuli Kadal](https://www.oceanofwisdom.site/privacy.html): What Arivu Thuli Kadal keeps and sends: your birth details never leave your device; the owl, visitor counter, translation and contact form explained plainly.
 - [Islam — Prophet Muhammad, the Qur'an & the Five Pillars](https://www.oceanofwisdom.site/islam.html): An evidence-led introduction to Islam: its seventh-century Arabian origins and the Prophet Muhammad, the Qur'an, the Sunnah and hadith, tawhid and the Five Pillars, the Sunni and Shia traditions, and 
 - [Jainism — Mahavira, the Tirthankaras, Ahimsa & the Path to Liberation](https://www.oceanofwisdom.site/jainism.html): An evidence-led introduction to Jainism: Mahavira and the twenty-four Tirthankaras, ahimsa (non-violence), anekantavada, the soul (jiva) and karma, the Three Jewels and five vows, the Digambara and Sh
 - [Lapis Lazuli: The Blue Stone That Connected Ancient Civilisations](https://www.oceanofwisdom.site/lapis-lazuli.html): Evidence-led research on lapis lazuli: geology, Badakhshan, ancient trade, Mesopotamian and Egyptian objects, natural ultramarine and scientific pigment analysis.
-- [Millennial Sustainable Building Simulator](https://www.oceanofwisdom.site/millennial-building-simulator.html): Explore how climate, materials, water management and maintenance shape durable, repairable buildings. An educational building-life-cycle simulator from Thuli.
+- [Millennial Sustainable Building Simulator](https://www.oceanofwisdom.site/millennial-building-simulator.html): Explore how climate, materials, water management and maintenance shape durable, repairable buildings. An educational building-life-cycle simulator from Arivu Thuli Kadal.
 - [Sacred Calendar — Upcoming Festivals, Sky Events & Pilgrimage Seasons](https://www.oceanofwisdom.site/sacred-calendar.html): What's coming in the sacred calendar — the next new and full moon, solstice, equinox and Makar Sankranti computed live and offline, plus a guide to India's major festivals and pilgrimage seasons, link
 - [Sacred India: Pilgrimage Sites Across Faiths](https://www.oceanofwisdom.site/sacred-india-pilgrimage-map.html): Interactive map and guide to India's major pilgrimage sites — Hindu, Muslim, Sikh, Christian, Jain, Buddhist and Parsi — with how to reach, what to do, rituals and folklore.
 - [Sanatana Dharma: The Eternal Path](https://www.oceanofwisdom.site/sanatana-dharma.html): A comprehensive journey through Hindu philosophy - from Vedic Rishis to Upanishads, Shankaracharya to the Bhagavad Gita. The complete eternal path in one page.

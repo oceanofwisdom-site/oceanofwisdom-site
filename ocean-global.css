@@ -1,4 +1,4 @@
-/* Thuli — shared visual identity */
+/* Arivu Thuli Kadal — shared visual identity */
 @import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&family=Noto+Sans+Kannada:wght@400;500;600;700&family=Noto+Sans+Malayalam:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Sans+Oriya:wght@400;500;600;700&family=Noto+Sans+Gujarati:wght@400;500;600;700&family=Noto+Sans+Gurmukhi:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@400;500;600;700&family=Noto+Sans+Hebrew:wght@400;500;600;700&display=swap');
 :root{--oow-navy:#ffffff;--oow-gold:#846415;--oow-cyan:#3a7b19}
 html{background:var(--oow-navy)!important}
@@ -64,7 +64,7 @@ body.oow-homepage .home-language-switch{position:relative;z-index:3;margin:24px 
 #oow-cinematic-hero{margin-top:0!important}
 
 
-/* UNIVERSAL LANGUAGE BUTTON SYSTEM — consistent across every Thuli page */
+/* UNIVERSAL LANGUAGE BUTTON SYSTEM — consistent across every Arivu Thuli Kadal page */
 :where(.lang-switcher,.langs,.page-language,.lang-sw,.language-switcher,.language-buttons,.lang-buttons){
   display:grid!important;
   grid-template-columns:repeat(4,minmax(0,1fr))!important;
@@ -628,8 +628,13 @@ html body #oow-cinematic-hero.oow-hero-slim .oow-star-gap,html body #oow-cinemat
 @media(max-width:600px){.oow-copy-long{display:none}.oow-copy{font-size:13.5px}}
 @media(max-width:360px){.oow-copy{font-size:11.5px}}
 
-/* Thuli brand (2026-12-15): round medallion logo with the name beside it */
+/* Arivu Thuli Kadal brand (2026-12-15): round medallion logo with the name beside it */
 #oow-global-brand .oow-brand-home{display:inline-flex;align-items:center;gap:12px;text-decoration:none}
 #oow-global-brand .oow-brand-home img{width:clamp(46px,5vw,60px)!important;height:clamp(46px,5vw,60px)!important;max-width:none!important;object-fit:contain;border-radius:50%;filter:drop-shadow(0 3px 8px rgba(90,60,10,0.25))}
 #oow-global-brand .oow-brand-word{font:700 clamp(24px,2.6vw,30px)/1 'Noto Serif',Georgia,serif;color:#876712;letter-spacing:.02em}
 .oow-foot-tag{display:block;font:italic 400 15px/1.5 'Noto Serif',Georgia,serif;color:#876712;margin-bottom:4px}
+#oow-global-brand .oow-brand-word{display:inline;white-space:nowrap}
+@media(max-width:600px){#oow-global-brand .oow-brand-home{gap:8px}#oow-global-brand .oow-brand-home img{width:40px!important;height:40px!important}#oow-global-brand .oow-brand-word{font-size:clamp(15px,4.6vw,21px);letter-spacing:0}}
+@media(max-width:340px){#oow-global-brand .oow-brand-home img{width:34px!important;height:34px!important}#oow-global-brand .oow-brand-word{font-size:14px}}
+@media(max-width:420px){#oow-global-brand .oow-brandbar{padding:8px 10px;gap:6px}#oow-global-brand .oow-brand-home{gap:7px}#oow-global-brand .oow-brand-home img{width:34px!important;height:34px!important}#oow-global-brand .oow-brand-word{font-size:15.5px}.oow-ico{width:40px;height:40px;border-radius:10px}.oow-ico-group{gap:4px}}
+@media(max-width:350px){#oow-global-brand .oow-brandbar{padding:6px 8px;gap:4px}#oow-global-brand .oow-brand-home{gap:5px}#oow-global-brand .oow-brand-home img{width:30px!important;height:30px!important}#oow-global-brand .oow-brand-word{font-size:13px}.oow-ico{width:38px;height:38px}}
