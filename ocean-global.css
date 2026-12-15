@@ -502,3 +502,78 @@ html body #oow-cinematic-hero.oow-hero-slim .oow-star-gap,html body #oow-cinemat
 #oow-cinematic-hero.oow-hero-slim .oow-global-scroll-cue{display:none!important}
 /* Headings no longer inherit the body's loose 1.8 line spacing (a page's own heading rule still wins) */
 :where(h1,h2,h3,h4){line-height:1.22}
+
+/* ============================================================
+   The Eight Engines menu, redesigned (2026-12-15): eight equal tiles with the engine medallions.
+   Desktop and large laptops: 4 x 2 tiles. Small laptops: 4 x 2, compact. Tablets (in the menu drawer): 2 columns.
+   Phones: one row per engine (medallion, name, one line), tools are on each engine's page.
+   ============================================================ */
+.oow-mega-eng .oow-eng-tile{display:flex;flex-direction:column;min-width:0;border-radius:14px;border:1px solid rgba(203,156,42,0.28);background:linear-gradient(165deg,#fffdf6,#f8f2e0);transition:border-color .16s ease,box-shadow .16s ease,transform .16s ease}
+.oow-mega-eng .oow-eng-tile:hover,.oow-mega-eng .oow-eng-tile:focus-within{border-color:#d8a51c;box-shadow:0 8px 22px rgba(120,90,20,0.14);transform:translateY(-2px)}
+.oow-nav-ddmenu.oow-mega-eng a.oow-eng-head{display:flex;align-items:center;gap:12px;padding:12px 12px 8px;border-radius:14px 14px 0 0;background:none;color:inherit}
+.oow-nav-ddmenu.oow-mega-eng a.oow-eng-head:hover,.oow-nav-ddmenu.oow-mega-eng a.oow-eng-head:focus-visible{background:none}
+.oow-mega-eng .oow-eng-head img{flex:0 0 auto;width:56px;height:56px;border-radius:50%;box-shadow:0 3px 10px rgba(90,60,10,0.25)}
+.oow-mega-eng .oow-eng-head span{min-width:0}
+.oow-mega-eng .oow-eng-head b{display:block;font:700 15.5px/1.25 'Noto Sans',sans-serif;color:#6e520c}
+.oow-mega-eng .oow-eng-head small{display:block;margin-top:3px;font:400 12.5px/1.35 'Noto Sans',sans-serif;color:#544c3d}
+.oow-mega-eng .oow-eng-head:hover b,.oow-mega-eng .oow-eng-head:focus-visible b{color:#3a7b19}
+.oow-mega-eng .oow-eng-tools{list-style:none;margin:0;padding:2px 12px 4px 80px;display:flex;flex-direction:column;gap:1px}
+.oow-nav-ddmenu.oow-mega-eng .oow-eng-tools a{display:block;padding:3px 0;border-radius:0;background:none;color:#3a7b19;font:500 13px/1.3 'Noto Sans',sans-serif}
+.oow-nav-ddmenu.oow-mega-eng .oow-eng-tools a:hover,.oow-nav-ddmenu.oow-mega-eng .oow-eng-tools a:focus-visible{background:none;color:#2d2516;text-decoration:underline}
+.oow-mega-eng .oow-eng-note{margin:2px 12px 4px 80px;color:#6b6150;font:italic 400 12.5px/1.35 'Noto Sans',sans-serif}
+.oow-nav-ddmenu.oow-mega-eng a.oow-eng-more{display:flex;align-items:baseline;justify-content:space-between;gap:8px;white-space:nowrap;margin:auto 0 0;padding:9px 12px 11px 80px;border-top:1px solid rgba(203,156,42,0.18);border-radius:0 0 14px 14px;background:none;color:#876712;font:700 13px/1.3 'Noto Sans',sans-serif}
+.oow-mega-eng .oow-eng-more b{font:inherit;color:inherit}
+.oow-mega-eng .oow-eng-more span{font-weight:500;font-size:12px;color:#6b6150}
+.oow-mega-eng .oow-eng-more i{font-style:normal;display:inline-block;transition:transform .16s ease}
+.oow-nav-ddmenu.oow-mega-eng a.oow-eng-more:hover,.oow-nav-ddmenu.oow-mega-eng a.oow-eng-more:focus-visible{background:rgba(216,173,67,0.16);color:#2d2516}
+.oow-mega-eng .oow-eng-more:hover i{transform:translateX(3px)}
+/* Desktop and large laptops */
+@media(min-width:861px){
+ .oow-nav-ddmenu.oow-mega.oow-mega-eng{width:min(1120px,96vw);grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding:16px;max-height:calc(100vh - 110px);overflow:auto}
+}
+/* Small laptops (Windows 1366 x 768 and below): same 4 x 2 tiles, tighter */
+@media(min-width:861px) and (max-width:1279px){
+ .oow-mega-eng .oow-eng-head img{width:46px;height:46px}
+ .oow-mega-eng .oow-eng-head{gap:10px}
+ .oow-mega-eng .oow-eng-head b{font-size:14.5px}
+ .oow-mega-eng .oow-eng-head small{font-size:12px}
+ .oow-mega-eng .oow-eng-tools,.oow-mega-eng .oow-eng-note{padding-left:68px;margin-left:0}
+ .oow-nav-ddmenu.oow-mega-eng a.oow-eng-more{padding-left:68px}
+ .oow-mega-eng .oow-eng-tools li:nth-child(4){display:none}
+}
+@media(min-width:861px) and (max-height:820px){
+ .oow-mega-eng .oow-eng-head small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+ .oow-mega-eng .oow-eng-tools li:nth-child(n+4){display:none}
+}
+/* Tablets: inside the menu drawer, two columns of tiles */
+@media(max-width:860px){
+ .oow-nav-dd.open .oow-nav-ddmenu.oow-mega-eng{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:8px 2px 10px;background:none}
+ .oow-mega-eng .oow-eng-tile:hover{transform:none}
+ .oow-mega-eng .oow-eng-head small{display:block}
+ .oow-mega-eng .oow-eng-head img{width:48px;height:48px}
+ .oow-mega-eng .oow-eng-tools,.oow-mega-eng .oow-eng-note{padding-left:72px;margin-left:0}
+ .oow-nav-ddmenu.oow-mega-eng a.oow-eng-more{padding-left:72px}
+ .oow-mega-eng .oow-eng-tools li:nth-child(n+3){display:none}
+ .oow-nav-ddmenu.oow-mega-eng .oow-eng-tools a{padding:6px 0;font-size:14px}
+}
+/* Phones: one row per engine, easy to tap; tools are listed on each engine's own page */
+@media(max-width:599px){
+ .oow-nav-dd.open .oow-nav-ddmenu.oow-mega-eng{grid-template-columns:1fr;gap:8px}
+ .oow-mega-eng .oow-eng-tile{flex-direction:row;align-items:center;border-radius:12px}
+ .oow-nav-ddmenu.oow-mega-eng a.oow-eng-head{flex:1 1 auto;padding:10px 4px 10px 10px;border-radius:12px;min-height:56px}
+ .oow-mega-eng .oow-eng-head img{width:44px;height:44px}
+ .oow-mega-eng .oow-eng-head b{font-size:15px}
+ .oow-mega-eng .oow-eng-head small{font-size:12.5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+ .oow-mega-eng .oow-eng-tools,.oow-mega-eng .oow-eng-note{display:none}
+ .oow-nav-ddmenu.oow-mega-eng a.oow-eng-more{flex:0 0 auto;margin:0;padding:10px 14px;border:0;border-radius:12px;font-size:0}
+ .oow-mega-eng .oow-eng-more span{display:none}
+ .oow-mega-eng .oow-eng-more b{font-size:0}
+ .oow-mega-eng .oow-eng-more i{font-size:20px;color:#876712}
+}
+@media(prefers-reduced-motion:reduce){.oow-mega-eng .oow-eng-tile,.oow-mega-eng .oow-eng-more i{transition:none}.oow-mega-eng .oow-eng-tile:hover{transform:none}}
+/* Hover bridge: an invisible strip under each menu heading, so the pointer can travel down into its panel
+   without the panel closing on the way (2026-12-15) */
+@media(min-width:861px) and (hover:hover){
+ .oow-nav-dd>.oow-nav-ddbtn{position:relative}
+ .oow-nav-dd>.oow-nav-ddbtn::after{content:"";position:absolute;left:-14px;right:-14px;top:100%;height:46px}
+}

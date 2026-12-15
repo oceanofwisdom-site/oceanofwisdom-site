@@ -36,7 +36,8 @@ header.innerHTML=
  '<a class="oow-brand-home" href="/" aria-label="Ocean of Wisdom home"><img src="/logo-160.webp" alt="Ocean of Wisdom logo" width="160" height="160"></a>'+
  '<nav class="oow-nav" id="oow-nav" aria-label="Primary">'+
   '<div class="oow-nav-dd oow-nav-megadd"><button type="button" class="oow-nav-ddbtn" aria-expanded="false">The Eight Engines</button>'+
-   '<div class="oow-nav-ddmenu oow-mega oow-mega-eng">'+OOW_ENGINES.map(function(e){return '<div class="oow-mega-col"><a href="'+e.href+'"><b><span aria-hidden="true">'+e.icon+'</span> '+e.name+'</b><small>'+e.sub+'</small></a>'+(e.tools.length?'<p class="oow-mega-chips">'+e.tools.map(function(t){return '<a href="'+t[1]+'">'+t[0]+'</a>';}).join('')+'</p>':'')+'</div>';}).join('')+'</div></div>'+
+   /* Eight equal tiles: medallion, name, one line, up to four tools, and a clear way in (2026-12-15) */
+   '<div class="oow-nav-ddmenu oow-mega oow-mega-eng">'+OOW_ENGINES.map(function(e){var more=e.tools.length>4?e.tools.length-4:0;return '<div class="oow-eng-tile"><a class="oow-eng-head" href="'+e.href+'"><img src="/assets/engines/menu/'+e.id+'.webp" alt="" width="56" height="56" loading="lazy" decoding="async"><span><b>'+e.name+'</b><small>'+e.sub+'</small></span></a>'+(e.tools.length?'<ul class="oow-eng-tools">'+e.tools.slice(0,4).map(function(t){return '<li><a href="'+t[1]+'">'+t[0]+'</a></li>';}).join('')+'</ul>':'<p class="oow-eng-note">An interactive lab you can explore</p>')+'<a class="oow-eng-more" href="'+e.href+'">'+'<b>'+(e.tools.length?'Open the engine':'Open the lab')+' <i aria-hidden="true">→</i></b>'+(more?'<span>+'+more+' more</span>':'')+'</a></div>';}).join('')+'</div></div>'+
   '<div class="oow-nav-dd oow-nav-megadd"><button type="button" class="oow-nav-ddbtn" aria-expanded="false">Wisdom</button>'+
    '<div class="oow-nav-ddmenu oow-mega oow-mega-gk">'+
     '<div class="oow-mega-col"><h5>What every soul asks</h5><a href="/who-am-i.html"><b>Who am I?</b></a><a href="/what-is-truth.html"><b>What is truth?</b></a><a href="/what-is-bliss.html"><b>What is bliss?</b></a><a href="/what-is-all-this.html"><b>What is all this?</b></a><a href="/am-i-connected.html"><b>Am I connected?</b></a><a href="/i-am-that.html"><b>I am That</b></a></div>'+
@@ -76,6 +77,20 @@ header.querySelectorAll('.oow-nav-ddbtn').forEach(function(btn){
     dd.classList.toggle('open',willOpen); btn.setAttribute('aria-expanded',willOpen?'true':'false');
   });
 });
+
+/* ---- With a mouse (desktop and laptop), a panel opens on hover; a panel opened by a click closes as soon as the
+   pointer moves to another item (such as All Tools) or leaves the menu, so it can never linger under All Tools (2026-12-15).
+   Touch screens and the phone menu keep tap-to-open. ---- */
+(function(){
+  var mq=window.matchMedia?matchMedia('(hover:hover) and (pointer:fine) and (min-width:861px)'):null;
+  if(!mq)return;
+  var nav=header.querySelector('#oow-nav');if(!nav)return;
+  function closeAll(except){header.querySelectorAll('.oow-nav-dd.open').forEach(function(o){if(o!==except){o.classList.remove('open');o.querySelector('.oow-nav-ddbtn').setAttribute('aria-expanded','false');}});}
+  [].forEach.call(nav.children,function(item){
+    item.addEventListener('mouseenter',function(){if(mq.matches)closeAll(item);});
+  });
+  nav.addEventListener('mouseleave',function(){if(mq.matches)closeAll(null);});
+})();
 
 /* ---- Close things on outside click ---- */
 document.addEventListener('click',function(e){
