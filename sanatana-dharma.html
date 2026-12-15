@@ -282,11 +282,14 @@
         }
         /* Cards fill every row: a short last row stretches across instead of leaving an empty column (2026-12-15) */
         @media (min-width: 601px) {
-            .rishi-grid { display: block; columns: 2; column-gap: 1.25rem; }
-            .rishi-grid > .rishi-card { display: inline-block; width: 100%; box-sizing: border-box; margin: 0 0 1.25rem; break-inside: avoid; -webkit-column-break-inside: avoid; }
+            /* small groups (up to three cards) share the row equally, so nothing is left empty */
+            .rishi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+            /* larger groups pack into columns, so a short card never stretches beside a long one */
+            .rishi-grid:has(> .rishi-card:nth-child(4)) { display: block; columns: 2; column-gap: 1.25rem; }
+            .rishi-grid:has(> .rishi-card:nth-child(4)) > .rishi-card { display: inline-block; width: 100%; box-sizing: border-box; margin: 0 0 1.25rem; break-inside: avoid; -webkit-column-break-inside: avoid; }
             .subsection .rishi-grid > .rishi-card:last-child:nth-child(odd) { grid-column: auto; }
         }
-        @media (min-width: 901px) { .rishi-grid { columns: 3; } }
+        @media (min-width: 901px) { .rishi-grid:has(> .rishi-card:nth-child(4)) { columns: 3; } }
         .section { padding-top: 2.75rem; padding-bottom: 2.75rem; }
         @media (max-width: 900px) {
             .rishi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -599,7 +602,7 @@ html{scroll-behavior:smooth;scroll-padding-top:22px}
                           <circle cx="700" cy="112" r="10"/><circle cx="650" cy="292" r="10"/><circle cx="520" cy="325" r="10"/>
                           <circle cx="420" cy="205" r="9"/><circle cx="300" cy="150" r="10"/><circle cx="175" cy="220" r="10"/><circle cx="105" cy="82" r="10"/>
                         </g>
-                        <g fill="#f5f0e3" font-family="Arial,sans-serif" font-size="23" font-weight="600">
+                        <g fill="#5c4510" font-family="Arial,sans-serif" font-size="23" font-weight="600">
                           <text x="720" y="104">Dubhe (Kratu)</text>
                           <text x="670" y="286">Merak (Pulaha)</text>
                           <text x="540" y="355">Phecda (Pulastya)</text>
