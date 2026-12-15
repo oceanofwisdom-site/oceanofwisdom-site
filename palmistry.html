@@ -49,6 +49,30 @@
 .lt-cols>.lt-sec{margin-top:20px}
 .lt-part{margin:44px 0 0;padding-top:18px;border-top:2px solid rgba(216,165,28,0.35);color:#1f7fb8;font:700 15px/1.3 'Noto Sans',sans-serif;letter-spacing:.08em;text-transform:uppercase}
 @media(max-width:860px){.lt-grid,.lt-cols{grid-template-columns:1fr}}
+/* Phones: the same content, packed tighter (2026-12-15): smaller gaps and padding, one scrolling row of section
+   buttons, and the verdict labels kept on the line they belong to */
+@media(max-width:860px){
+ .lt{padding:18px 12px 44px;font-size:15.5px;line-height:1.55}
+ .lt-lead{font-size:16px;margin-bottom:10px}
+ .lt-line{margin-bottom:14px;padding:8px 12px;font-size:14px}
+ .lt-jump{flex-wrap:nowrap;overflow-x:auto;gap:8px;margin:0 -12px 18px;padding:2px 12px 6px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+ .lt-jump li{flex:0 0 auto}
+ .lt-jump a{padding:6px 12px;font-size:14px;white-space:nowrap}
+ .lt-sec{margin-top:24px}
+ .lt-intro{margin-bottom:10px;font-size:14.5px}
+ .lt-grid,.lt-cols{gap:10px}
+ .lt-sec>.lt-card{margin-bottom:10px}
+ .lt-card{padding:12px 13px;border-radius:12px}
+ .lt-card h3{font-size:17px;margin-bottom:5px}
+ .lt-card h4{margin:10px 0 3px;font-size:15px}
+ .lt-list{padding-left:16px;margin-bottom:4px}
+ .lt-list li{margin:0 0 3px}
+ .lt-pol{font-size:10.5px;padding:0 6px;margin-left:3px;white-space:nowrap}
+ .lt-where,.lt-note{font-size:13.5px}
+ .lt-src{font-size:12px;margin-top:4px!important}
+ .lt-cols>.lt-sec{margin-top:14px}
+ .lt-part{margin-top:30px;padding-top:12px}
+}
 /* Desktop: cards pack into two columns like a masonry wall, so a short card never stretches beside a long one,
    and the hand of a man and of a woman each use the full width (2026-12-15) */
 @media(min-width:861px){
