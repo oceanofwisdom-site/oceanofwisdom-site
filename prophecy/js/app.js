@@ -1,4 +1,4 @@
-/* Ocean of Wisdom · Astrology Engine · page flow: questionnaire, pause, results. All on the visitor's device. */
+/* Thuli · Astrology Engine · page flow: questionnaire, pause, results. All on the visitor's device. */
 (function () {
   'use strict';
   var C = window.OOWCalc, N = window.OOWNames, V = window.OOWChartView;

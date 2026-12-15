@@ -32,7 +32,7 @@ APP = """<link rel="manifest" href="/manifest.webmanifest">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Ocean of Wisdom">
+<meta name="apple-mobile-web-app-title" content="Thuli">
 <meta name="mobile-web-app-capable" content="yes">"""
 TAIL = """<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});}</script>
 <script src="/owl-guide.js" defer></script>
@@ -63,7 +63,7 @@ def head(title, desc, url, ld):
 <link rel="icon" href="/favicon.png">
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="article">
-<meta property="og:site_name" content="Ocean of Wisdom">
+<meta property="og:site_name" content="Thuli">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{url}">
@@ -103,14 +103,14 @@ def check(d):
 
 def page(d):
     slug = d["slug"]; url = f"{SITE}/ask/{slug}.html"
-    title = d["title"] + " | Ocean of Wisdom"
+    title = d["title"] + " | Thuli"
     ename, eurl = ENG[d["engine"]]
     crumbs = [("Home", "/"), ("Ask the Owl", "/ask/"), (d["question"], f"/ask/{slug}.html")]
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "Article", "@id": url + "#article", "headline": d["question"], "description": d["description"],
          "inLanguage": "en", "dateModified": d["checked"],
-         "isPartOf": {"@type": "WebSite", "name": "Ocean of Wisdom", "url": SITE + "/"},
-         "publisher": {"@type": "Organization", "name": "Ocean of Wisdom", "url": SITE + "/"},
+         "isPartOf": {"@type": "WebSite", "name": "Thuli", "url": SITE + "/"},
+         "publisher": {"@type": "Organization", "name": "Thuli", "url": SITE + "/"},
          "author": {"@type": "Person", "name": "Prashob Rajamohan"},
          "mainEntityOfPage": url,
          "citation": [s["url"] for s in d["sources"] if s.get("url")]},
@@ -131,7 +131,7 @@ def page(d):
                '<p>Or ask the owl in the corner: it reads the whole site and answers from it, in your language. '
                '<button type="button" class="ask-owl" onclick="window.OwlGuide&&OwlGuide.open()">Ask the owl 🦉</button></p></aside>\n')
     if d.get("related"):
-        out.append('<h2 id="related">Related on Ocean of Wisdom</h2>\n<ul>' +
+        out.append('<h2 id="related">Related on Thuli</h2>\n<ul>' +
                    "".join(f'<li><a href="{esc(r["href"])}">{esc(r["label"])}</a></li>' for r in d["related"]) + "</ul>\n")
     out.append('<h2 id="sources">Sources</h2>\n<ol class="ask-sources">' +
                "".join(f'<li>{esc(s["text"])}' + (f' <a href="{esc(s["url"])}" rel="noopener">{esc(re.sub(r"^https?://(www\.)?", "", s["url"]).split("/")[0])}</a>' if s.get("url") else "") + "</li>"
@@ -144,11 +144,11 @@ def page(d):
 
 def hub(ds):
     url = SITE + "/ask/"
-    title = "Ask the Owl: Questions People Search, Answered with Sources | Ocean of Wisdom"
+    title = "Ask the Owl: Questions People Search, Answered with Sources | Thuli"
     desc = "Plain answers to questions people search for, on gold, UPI, ragas, yoga, karma, nakshatras, Varanasi and more. Every claim traced to a named source."
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "CollectionPage", "@id": url + "#page", "name": "Ask the Owl", "description": desc, "inLanguage": "en", "url": url,
-         "isPartOf": {"@type": "WebSite", "name": "Ocean of Wisdom", "url": SITE + "/"},
+         "isPartOf": {"@type": "WebSite", "name": "Thuli", "url": SITE + "/"},
          "hasPart": [{"@type": "Article", "headline": d["question"], "url": f"{SITE}/ask/{d['slug']}.html"} for d in ds]},
         crumbs_ld([("Home", "/"), ("Ask the Owl", "/ask/")])]}
     out = [head(title, desc, url, ld), '<main id="oow-page-content" class="oow-article">\n',

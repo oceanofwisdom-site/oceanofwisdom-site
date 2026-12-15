@@ -1,4 +1,4 @@
-/* Ocean of Wisdom · Astrology Engine · the Match report: two charts, for marriage or for business.
+/* Thuli · Astrology Engine · the Match report: two charts, for marriage or for business.
    Marriage: the eight kutas of Muhurta Chintamani VI.21-36 (36 points), the South Indian poruthams of Raman and
    KP Reader IV (with rajju and vedha), Kuja dosha with KP's cancellations, each chart's own marriage promise, and
    Raman's cross-chart harmony. Business: KP Reader III and VI partnership rules, the Moon-sign lords' friendship

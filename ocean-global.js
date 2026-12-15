@@ -1,4 +1,4 @@
-/* Ocean of Wisdom — starfield, sticky header with 3 distinct icon controls, cinematic hero */
+/* Thuli — starfield, sticky header with 3 distinct icon controls, cinematic hero */
 (()=>{'use strict';
 /* Clear a language choice left by retired per-page translation buttons. */
 try{localStorage.removeItem('oow-language')}catch(e){}
@@ -33,7 +33,7 @@ const canvas=document.createElement('canvas');canvas.id='oow-starfield';canvas.s
 const header=document.createElement('header');header.id='oow-global-brand';
 header.innerHTML=
 '<div class="oow-brandbar">'+
- '<a class="oow-brand-home" href="/" aria-label="Ocean of Wisdom home"><img src="/logo-160.webp" alt="Ocean of Wisdom logo" width="160" height="160"></a>'+
+ '<a class="oow-brand-home" href="/" aria-label="Thuli home"><img src="/logo-160.webp" alt="" width="160" height="160"><span class="oow-brand-word" translate="no">Thuli</span></a>'+
  '<nav class="oow-nav" id="oow-nav" aria-label="Primary">'+
   '<div class="oow-nav-dd oow-nav-megadd"><button type="button" class="oow-nav-ddbtn" aria-expanded="false">The Eight Engines</button>'+
    /* Eight equal tiles: medallion, name, one line, up to four tools, and a clear way in (2026-12-15) */
@@ -123,9 +123,9 @@ addEventListener('scroll',function(){header.classList.toggle('oow-scrolled',scro
 const oowIsHome=location.pathname==='/'||location.pathname==='/index.html';
 const hero=document.createElement('section');hero.id='oow-cinematic-hero';
 if(!oowIsHome){hero.className='oow-hero-slim';hero.setAttribute('aria-hidden','true');}
-hero.innerHTML=oowIsHome?'<img src="/ocean-wisdom-hero.webp" alt="A meditator overlooking a luminous cosmic ocean at sunrise" fetchpriority="high"><div class="oow-star-gap"></div>':'<img src="/ocean-wisdom-sky-strip.webp" alt="" decoding="async" width="1600" height="210"><div class="oow-star-gap"></div>';
-const heroImage=hero.querySelector('img');heroImage.addEventListener('error',function(){if(!heroImage.dataset.fallback){heroImage.dataset.fallback='1';heroImage.src='/ocean-wisdom-hero.svg';}else{heroImage.hidden=true;}});
-header.insertAdjacentElement('afterend',hero);
+if(false)hero.innerHTML=oowIsHome?'<img src="/ocean-wisdom-hero.webp" alt="A meditator overlooking a luminous cosmic ocean at sunrise" fetchpriority="high"><div class="oow-star-gap"></div>':'<img src="/ocean-wisdom-sky-strip.webp" alt="" decoding="async" width="1600" height="210"><div class="oow-star-gap"></div>';
+const heroImage=hero.querySelector('img');if(heroImage)heroImage.addEventListener('error',function(){if(!heroImage.dataset.fallback){heroImage.dataset.fallback='1';heroImage.src='/ocean-wisdom-hero.svg';}else{heroImage.hidden=true;}});
+/* Thuli (2026-12-15): no banner on any page; the page's own content follows the header directly */
 
 function setScrollTarget(){var cands=[].slice.call(document.body.children).filter(function(el){return el!==header&&el!==canvas&&el!==hero&&!el.matches('script,style,link');});var target=cands.find(function(el){var st=getComputedStyle(el);return st.display!=='none'&&st.visibility!=='hidden'&&el.getBoundingClientRect().height>0&&el.textContent.trim().length>0;});if(!target)target=document.querySelector('main,article,[role="main"]');if(target){if(!target.id)target.id='oow-page-content';var cue=hero.querySelector('.oow-global-scroll-cue');if(cue)cue.href='#'+target.id;}}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',setScrollTarget,{once:true});else setScrollTarget();
@@ -162,15 +162,15 @@ if(!document.body.hasAttribute('data-oow-no-footer')){
   social+='<a href="/contact.html" aria-label="Contact and feedback">'+SI.mail+'</a>';
   var f=document.createElement('footer');f.className='oow-footer';
   f.innerHTML='<div class="oow-footer-inner">'+
-    '<div class="oow-footer-brand"><a class="oow-footer-logo" href="/"><img src="/logo-96.webp" alt="" width="46" height="46" loading="lazy"><span>Ocean of Wisdom</span></a>'+
-    '<p>Knowledge traditions of India and the world, explored through working tools and honest evidence.</p>'+
+    '<div class="oow-footer-brand"><a class="oow-footer-logo" href="/"><img src="/logo-96.webp" alt="" width="46" height="46" loading="lazy"><span>Thuli</span></a>'+
+    '<p><em class="oow-foot-tag">Drop by drop, an ocean of wisdom.</em> Knowledge traditions of India and the world, explored through working tools and honest evidence.</p>'+
     '<div class="oow-footer-social" aria-label="Connect">'+social+'</div></div>'+
     /* Compact footer (2026-12-15): only what the menu does not already list; links run inline, not one per line */
     '<nav class="oow-footer-cols" aria-label="Footer">'+
       '<div class="oow-footer-jy"><h4>Jyotish Guide</h4><p><a href="/jyotish/">Reference Guide</a><a href="/jyotish/sources.html">Every source we use</a><a href="/jyotish/books.html">Books at a Glance</a><a href="/jyotish/#evidence">What our tests found</a></p></div>'+
-      '<div class="oow-footer-site"><h4>Ocean of Wisdom</h4><p><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/privacy.html">Privacy</a><a href="/image-credits.html">Image Credits</a></p></div>'+
+      '<div class="oow-footer-site"><h4>Thuli</h4><p><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/privacy.html">Privacy</a><a href="/image-credits.html">Image Credits</a></p></div>'+
     '</nav></div>'+
-    '<div class="oow-footer-base"><span class="oow-copy">© 2026 oceanofwisdom.site · <span class="oow-copy-long">Created &amp; curated </span>by <span class="oow-copy-name">Prashob Rajamohan</span></span><a class="oow-footer-reflect" href="/contact.html#reflection">Share your reflection →</a></div>';
+    '<div class="oow-footer-base"><span class="oow-copy">© 2026 Thuli · <span class="oow-copy-long">oceanofwisdom.site · Created &amp; curated </span>by <span class="oow-copy-name">Prashob Rajamohan</span></span><a class="oow-footer-reflect" href="/contact.html#reflection">Share your reflection →</a></div>';
   if(existing&&existing.parentNode){existing.parentNode.replaceChild(f,existing);}else{document.body.appendChild(f);}
 }
 

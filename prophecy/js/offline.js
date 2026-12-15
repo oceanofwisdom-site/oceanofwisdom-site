@@ -1,4 +1,4 @@
-/* Ocean of Wisdom · Astrology Engine · works offline, installs like an app.
+/* Thuli · Astrology Engine · works offline, installs like an app.
    On the engine pages: registers the site's service worker, asks it to keep the engine's own files on this
    device (about 3 MB, once; the Indian village lists stay online), shows whether the engine is ready to use offline, and offers "Install the app"
    (or, on iPhone and iPad, how to add it to the Home Screen). Nothing about the visitor is stored or sent. */

@@ -1,4 +1,4 @@
-/* Ocean of Wisdom · Astrology Engine · calculation core.
+/* Thuli · Astrology Engine · calculation core.
  * Runs in the visitor's browser (and in Node for tests). Nothing is sent anywhere.
  * Sidereal (Lahiri) positions of the nine grahas, the ascendant, whole-sign houses, panchanga,
  * Vimshottari dasha and basic planetary states. Formulas match our Python back-test harness, which was

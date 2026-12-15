@@ -116,7 +116,7 @@ for(const [file,title] of engines) {
   if(!html) continue;
   if(!html.includes("<title>"+title+"</title>") && !html.includes("<title>"+title+" |")) fail(file+": unexpected or missing page title");
   if(!/<meta\b[^>]*name=["']description["'][^>]*content=["'][^"']{40,}["']/i.test(html)) fail(file+": meaningful meta description missing");
-  if(!/<link\b[^>]*rel=["']canonical["'][^>]*href=["']https:\/\/www\.oceanofwisdom\.site\//i.test(html)) fail(file+": canonical missing or not on Ocean of Wisdom domain");
+  if(!/<link\b[^>]*rel=["']canonical["'][^>]*href=["']https:\/\/www\.oceanofwisdom\.site\//i.test(html)) fail(file+": canonical missing or not on Thuli domain");
 }
 if(!errors.length) pass("all seven engine pages have titles, meaningful descriptions and canonical URLs");
 

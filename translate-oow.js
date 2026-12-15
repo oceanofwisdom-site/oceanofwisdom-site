@@ -1,4 +1,4 @@
-/* Ocean of Wisdom — accessible machine-translation controls.
+/* Thuli — accessible machine-translation controls.
    Original English remains authoritative; translated views are supplied by Google Translate.
    This script does not send form data or personal information. */
 (() => {

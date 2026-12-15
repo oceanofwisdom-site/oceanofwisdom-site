@@ -1,5 +1,5 @@
 @import url('/ocean-global.css');
-/* Ocean of Wisdom — site-wide language selector standard */
+/* Thuli — site-wide language selector standard */
 :where(.lang-switcher,.langs,.page-language,.lang-sw){
   display:grid !important;
   grid-template-columns:repeat(4,minmax(0,1fr)) !important;

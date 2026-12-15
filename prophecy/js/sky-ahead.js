@@ -1,4 +1,4 @@
-/* Ocean of Wisdom · the sky ahead.
+/* Thuli · the sky ahead.
  * The slow sky changes that Jyotish watches most closely, computed in the visitor's browser (and in Node for tests):
  * Jupiter, Saturn and Rahu–Ketu changing sidereal (Lahiri) sign, and the coming eclipses with whether they can be
  * seen from India. Uses the Astrology Engine's own calculation core (calc.js), so the dates agree with the engine.

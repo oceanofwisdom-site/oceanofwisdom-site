@@ -1,4 +1,4 @@
-/* Ocean of Wisdom — live + total visitor counter (from 14 Dec 2026: real clicks only).
+/* Thuli — live + total visitor counter (from 14 Dec 2026: real clicks only).
    Powered by a free Firebase Realtime Database (no server to run).
    Paste your Firebase web config into CFG below. Until databaseURL is set,
    the badge does not appear and nothing on the site is affected. */

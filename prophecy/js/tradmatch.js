@@ -1,4 +1,4 @@
-/* Ocean of Wisdom · Astrology Engine · which tradition matches the visitor's past (owner's idea, 2026-12-12;
+/* Thuli · Astrology Engine · which tradition matches the visitor's past (owner's idea, 2026-12-12;
    plan: audits/TRADITION_MATCH_PLAN.md).
 
    Each tradition times a past event only by its own books, exactly as the life questions do (lifeq.js):

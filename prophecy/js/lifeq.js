@@ -1,4 +1,4 @@
-/* Ocean of Wisdom · Astrology Engine · life questions: marriage, wealth, learning, children and growth.
+/* Thuli · Astrology Engine · life questions: marriage, wealth, learning, children and growth.
    Each answer gathers what the four traditions say, each in its own words; nothing is added up or averaged.
 
    Timing uses exactly the rules of the back-test (the v2 back-test protocol), so the
