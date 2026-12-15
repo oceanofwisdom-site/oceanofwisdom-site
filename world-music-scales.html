@@ -141,6 +141,7 @@
 #mus-lightbox .lb-close{position:absolute;top:12px;right:14px;width:40px;height:40px;border-radius:50%;background:#faf6ea;color:#29251e;border:none;font-size:22px;cursor:pointer;line-height:1}
 
 #mus .tunes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:6px}
+@media(min-width:761px){#mus .tunes{display:block;columns:2;column-gap:16px}#mus .tunes>*{display:flex;width:100%;box-sizing:border-box;margin:0 0 16px;break-inside:avoid;-webkit-column-break-inside:avoid}}
 #mus .tcard2{background:#fbf8ee;border:1px solid #e6d7b3;border-radius:15px;overflow:hidden;display:flex;flex-direction:column}
 #mus .tcard2 figure{margin:0;position:relative;background:#fbf9f0}
 #mus .tcard2 img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}

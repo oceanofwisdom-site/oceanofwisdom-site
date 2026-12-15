@@ -76,6 +76,7 @@ body .pe h2{font-family:'Noto Sans','Noto Sans Devanagari','Noto Sans Tamil','No
 
 /* Owl helper */
 .pe-owl{display:flex;flex-direction:column;gap:12px}
+@media(min-width:901px){.pe-grid-form{align-items:start}.pe-grid-form>.pe-owl{position:sticky;top:96px}}
 .pe-owl-head{display:flex;align-items:center;gap:12px}
 .pe-owl-pic{flex:0 0 auto;border-radius:50%;box-shadow:0 0 0 2px #fff,0 0 0 4px rgba(31,104,112,.4),0 6px 16px rgba(23,70,78,.25)}
 .pe-owl-bubble{background:#f9f5e7;border:1px solid rgba(78,155,39,0.25);border-radius:16px 16px 16px 4px;padding:14px 16px;font-size:15px}

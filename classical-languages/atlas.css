@@ -4,3 +4,9 @@
 
 /* Static information cards (not links): no clickable hover affordance */
 div.card:hover{border-color:rgba(203,156,42,0.467);transform:none}
+
+/* Cards pack into columns (masonry) on wider screens, so a short card never stretches beside a long one and a lone
+   last card does not leave a row empty (2026-12-15). Phones keep one column. */
+@media(min-width:700px){.grid{display:flex;flex-wrap:wrap;gap:16px}.grid>*{flex:1 1 245px;min-width:0;box-sizing:border-box}.grid:has(>:nth-child(8)){display:block;columns:245px;column-gap:16px}.grid:has(>:nth-child(8))>*{display:inline-block;width:100%;margin:0 0 16px;break-inside:avoid;-webkit-column-break-inside:avoid;vertical-align:top}.culture-grid{display:block!important;columns:310px;column-gap:20px}.culture-grid>*{display:inline-block;width:100%;box-sizing:border-box;margin:0 0 20px;break-inside:avoid;-webkit-column-break-inside:avoid;vertical-align:top}}
+.visual:has(.visual-sub){flex-direction:column}
+.visual small.visual-sub{display:block;margin-top:4px;font-size:13px;font-weight:600;line-height:1.35;color:#6b5a2e}
