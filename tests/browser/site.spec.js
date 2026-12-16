@@ -348,3 +348,14 @@ test('homepage shows the engine pictures, the Shree Yantra picture and the sky n
   await expect(sky).toBeVisible({ timeout: 20000 });
   await expect(sky.locator('.pl')).toHaveCount(9);
 });
+
+test('the owner can mark a browser so its visits are not counted, and take the mark off', async ({ page }) => {
+  await page.goto('/?owner-device=skip');
+  await expect(page.getByRole('status').filter({ hasText: 'no longer counted' })).toBeVisible();
+  await expect(page).toHaveURL(/\/$/);
+  expect(await page.evaluate(() => localStorage.getItem('oow_owner_device'))).toBe('1');
+  await page.goto('/ask/?owner-device=count');
+  await expect(page.getByRole('status').filter({ hasText: 'counted again' })).toBeVisible();
+  await expect(page).toHaveURL(/\/ask\/$/);
+  expect(await page.evaluate(() => localStorage.getItem('oow_owner_device'))).toBeNull();
+});

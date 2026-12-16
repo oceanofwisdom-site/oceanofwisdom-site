@@ -16,6 +16,33 @@
 
   if (!CFG.databaseURL) return; // not configured yet → no badge, site unaffected
 
+  // ── The owner's own devices ─────────────────────────────────────────
+  // Opening any page once with ?owner-device=skip marks this browser as the owner's: from then on its visits
+  // are not counted anywhere (not in the visits, not in "online", not in the people-and-bots tally).
+  // ?owner-device=count takes the mark off. The mark lives only in this browser's storage, so clearing the
+  // browser's data (or a private tab) removes it. Nothing is sent anywhere when the mark is set.
+  var OWNER_KEY = 'oow_owner_device';
+  var ownerNote = '';
+  try {
+    var q = new URLSearchParams(location.search), od = q.get('owner-device');
+    if (od === 'skip') { localStorage.setItem(OWNER_KEY, '1'); ownerNote = 'Done. Visits from this browser are no longer counted.'; }
+    else if (od === 'count') { localStorage.removeItem(OWNER_KEY); ownerNote = 'Done. Visits from this browser are counted again.'; }
+    if (od) { q.delete('owner-device'); var qs = q.toString(); history.replaceState(null, '', location.pathname + (qs ? '?' + qs : '') + location.hash); }
+  } catch (e) {}
+  var ownerDevice = false;
+  try { ownerDevice = localStorage.getItem(OWNER_KEY) === '1'; } catch (e) {}
+  if (ownerNote) {
+    var showNote = function () {
+      var n = document.createElement('div');
+      n.setAttribute('role', 'status');
+      n.textContent = ownerNote;
+      n.style.cssText = 'position:fixed;left:50%;top:16px;transform:translateX(-50%);z-index:99999;background:#fcf9f0;color:#3b2f1e;border:1px solid #cb9c2a;border-radius:12px;padding:10px 16px;font:15px/1.4 system-ui,sans-serif;box-shadow:0 6px 20px rgba(0,0,0,.15);max-width:calc(100vw - 32px)';
+      document.body.appendChild(n);
+      setTimeout(function () { n.remove(); }, 6000);
+    };
+    if (document.body) showNote(); else document.addEventListener('DOMContentLoaded', showNote, { once: true });
+  }
+
   function loadScript(src) {
     return new Promise(function (res, rej) {
       var s = document.createElement('script');
@@ -56,6 +83,7 @@
   var BOT = /bot|crawl|spider|slurp|mediapartners|headless|lighthouse|pagespeed|gtmetrix|pingdom|uptime|monitor|preview|prerender|facebookexternalhit|facebot|embedly|whatsapp|vkshare|quora link|outbrain|python|curl|wget|java\/|okhttp|axios|node-fetch|go-http|libwww|httpclient|phantom|puppeteer|playwright|selenium|scrapy|semrush|ahrefs|mj12|petalbot|bytespider|claude|anthropic|perplexity|ccbot|bingpreview|google-|googleother|feedfetcher/i;
   function watchVisit(db) {
     if (!/(^|\.)oceanofwisdom\.site$/.test(location.hostname)) return; // test runs and local copies never count
+    if (ownerDevice) return; // the owner's own browser: never counted
     function add(path) { db.ref(path).transaction(function (c) { return (c || 0) + 1; }); }
     // The people-and-bots tally is locked: the site may only add one to it and cannot read it back,
     // so it is counted with a server-side +1 that needs no read (database.rules.json).
