@@ -168,6 +168,7 @@ if(!document.body.hasAttribute('data-oow-no-footer')){
     /* Compact footer (2026-12-15): only what the menu does not already list; links run inline, not one per line */
     '<nav class="oow-footer-cols" aria-label="Footer">'+
       '<div class="oow-footer-jy"><h4>Jyotish Guide</h4><p><a href="/jyotish/">Reference Guide</a><a href="/jyotish/sources.html">Every source we use</a><a href="/jyotish/books.html">Books at a Glance</a><a href="/jyotish/#evidence">What our tests found</a></p></div>'+
+      '<div class="oow-footer-lost"><h4>Lost traditions</h4><p><a href="/ajivika.html">Ajivika: India&#39;s lost school of fate</a></p></div>'+
       '<div class="oow-footer-site"><h4>oceanofwisdom.site</h4><p><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/privacy.html">Privacy</a><a href="/image-credits.html">Image Credits</a></p></div>'+
     '</nav></div>'+
     '<div class="oow-footer-base"><span class="oow-copy">© 2026 oceanofwisdom.site · <span class="oow-copy-long">Created &amp; curated </span>by <span class="oow-copy-name">Prashob Rajamohan</span></span><a class="oow-footer-reflect" href="/contact.html#reflection">Share your reflection →</a></div>';
