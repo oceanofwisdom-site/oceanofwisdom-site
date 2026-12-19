@@ -429,7 +429,7 @@
         // Maraka (BPHS ch. 44 and the dasha chapters): lords of the 2nd and 7th. Never a prediction of death.
         if (rule.maraka && ctx.lagnaKnown && (has(ctx.owns(ad.lord), 2) || has(ctx.owns(ad.lord), 7)) && level !== 'reserved') {
           per.maraka = level === 'candid' ? 'A period the classical texts treat with caution (' + ad.lord + ' rules the ' + ctx.owns(ad.lord).filter(function (x) { return x === 2 || x === 7; }).map(ord).join(' and ') + ').'
-            : 'A maraka period in the classical texts (' + ad.lord + ' rules the ' + ctx.owns(ad.lord).filter(function (x) { return x === 2 || x === 7; }).map(ord).join(' and ') + '): The texts treat this as a grave time. Take extra care of your health and safety, and it is a good time for a medical check-up.';
+            : 'A maraka period in the classical texts (' + ad.lord + ' rules the ' + ctx.owns(ad.lord).filter(function (x) { return x === 2 || x === 7; }).map(ord).join(' and ') + '). The texts ask for care with health in such periods; a routine medical check-up is sensible. This is not a prediction: the texts count a maraka period as dangerous only within a computed life span, which this site never computes (BPHS 44).';
         }
         if (o.remedies && (j.verdict === 'bad' || j.verdict === 'mixed') && rule.remedies.length) per.remedies = rule.remedies.slice();
         // Wealth in the periods of the 5th and 9th lords (BPHS dhana yoga, R.yogas.dhana_5_9)
