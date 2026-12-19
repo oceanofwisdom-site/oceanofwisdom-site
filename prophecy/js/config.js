@@ -20,6 +20,7 @@
     "western_houses": "regiomontanus",
     "western_orbs": "lilly",
     "western_pluto": "position_only",
+    "positions_by": "aryabhata2026",
     "strict_textual_mode": true
   };
   return { get: function (k) { return C[k]; }, set: function (k, v) { C[k] = v; }, all: C };

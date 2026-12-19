@@ -32,7 +32,8 @@ ok(JSON.stringify(K.all) === before, 'every switch is back to its value after th
 const by = k => chennai.find(e => e.key === k);
 ok(by('raja_yoga_forms').differs && /Mercury \(lord of the 1st and 4th\) and Saturn .* mutual trines/.test(text(by('raja_yoga_forms'))), 'raja yoga: the mutual-trine link is found only by Phaladeepika');
 ok(/Rahu would also aspect your 3rd, 7th and 10th houses/.test(text(by('node_aspects'))), 'node aspects: Rahu in the 11th would also aspect the 3rd, 7th and 10th');
-ok(/move 8 days later/.test(text(by('dasha_balance'))), 'dasha balance: by arc moves the dates 8 days');
+const dbText = text(by('dasha_balance')); console.log('  (' + (dbText.match(/move \d+ days? (later|earlier)/) || [''])[0] + ')');
+ok(/move 15 days later/.test(dbText), 'dasha balance: by arc moves the dates 15 days later (8 with modern positions: a Moon about 1′ different moves arc-based dates by about a week)');
 ok(!by('ist_start') && !by('bombay_time'), 'clock rules are left out for a 1985 birth');
 ok(!by('gajakesari_jp_second_form').differs, 'Gaja Kesari second form makes no difference here');
 ok(chennai.findIndex(e => !e.differs) > chennai.filter(e => e.differs).length - 1, 'differing choices come first');

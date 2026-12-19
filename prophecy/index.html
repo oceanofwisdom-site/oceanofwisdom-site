@@ -144,6 +144,7 @@
 <div data-panel="2" hidden>
 <p class="pe-adults-note" id="pe-adults-note"><b>The Astrology Engine is for adults (18 and over).</b> Your reading gives the texts' readings as the books state them, in plain words, with the book behind every line.</p>
 <p class="pe-pg" id="pe-pg" role="note" hidden><b>This birth date is under 18.</b> The Astrology Engine is made for adults, so it gives no reading for a birth date under 18.</p>
+<p class="pe-rd-note pe-full" style="margin:0 0 10px;font-size:13px">The planets are calculated by <b>Aryabhata 2026</b>: the classical Indian method (mean motion with the manda and shighra corrections) with its numbers refitted to the modern sky, which it matches to within a few arc-minutes. The Lagna is worked out from sidereal time in the standard way. <a href="/calendar/index.html#a26Mode">How Aryabhata 2026 works</a></p>
 <label class="pe-check"><input type="checkbox" id="f-remedies"><span>Show traditional remedies <small style="color:#544c3d">(prayer, conduct, charity and the like, as the texts prescribe them; never a promise)</small></span></label>
 <label class="pe-check" id="pe-adult-row"><input type="checkbox" id="f-adult"><span>I am 18 or older.</span></label>
 </div>
@@ -414,6 +415,8 @@
 </main>
 <script src="/assets/sky/astronomy.browser.min.js" defer></script>
 <script src="/prophecy/js/config.js" defer></script>
+<script src="/prophecy/js/aryabhata2026.js" defer></script>
+<script src="/prophecy/js/aryabhata2026-params.js" defer></script>
 <script src="/prophecy/js/calc.js" defer></script>
 <script src="/assets/sky/sky-band.js" defer></script>
 <script src="/prophecy/js/names.js" defer></script>

@@ -6,14 +6,14 @@
 <meta name="theme-color" content="#ffffff">
 <meta name="color-scheme" content="light">
 <title>oceanofwisdom.site: Eight Engines of Knowledge, Great Questions and the World's Wisdom</title>
-<meta name="description" content="Free; your reading stays on your device. Eight engines of knowledge around one centre, from the Astrology Engine and World Ancient Languages to Healing Traditions and the World Music Lab, with the great questions, the world's philosophies and its cultures. Every claim traced to its source.">
+<meta name="description" content="Free; your reading stays on your device. Eight engines of knowledge around one centre, from the Astrology Engine and World Ancient Languages to Healing Traditions and the World Music Lab, with the great questions, the world's philosophies and its cultures. Pages name their sources, and corrections are welcome.">
 <link rel="canonical" href="https://www.oceanofwisdom.site/">
 <meta name="google-adsense-account" content="ca-pub-4412677031512976">
 <link rel="icon" href="/favicon-drop.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Noto+Sans:wght@400;600;700&family=Noto+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/ocean-global.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.oceanofwisdom.site/#org","name":"oceanofwisdom.site","url":"https://www.oceanofwisdom.site/","logo":{"@type":"ImageObject","url":"https://www.oceanofwisdom.site/drop-logo.png","width":400,"height":400},"founder":{"@type":"Person","name":"Prashob Rajamohan"}},{"@type":"WebSite","@id":"https://www.oceanofwisdom.site/#website","name":"oceanofwisdom.site","url":"https://www.oceanofwisdom.site/","description":"Free; your reading stays on your device. Eight engines of knowledge, the great questions, the world's philosophies and its cultures, with every claim traced to its source.","publisher":{"@id":"https://www.oceanofwisdom.site/#org"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://www.oceanofwisdom.site/search.html?q={search_term_string}"},"query-input":"required name=search_term_string"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.oceanofwisdom.site/#org","name":"oceanofwisdom.site","url":"https://www.oceanofwisdom.site/","logo":{"@type":"ImageObject","url":"https://www.oceanofwisdom.site/drop-logo.png","width":400,"height":400},"founder":{"@type":"Person","name":"Prashob Rajamohan"}},{"@type":"WebSite","@id":"https://www.oceanofwisdom.site/#website","name":"oceanofwisdom.site","url":"https://www.oceanofwisdom.site/","description":"Free; your reading stays on your device. Eight engines of knowledge, the great questions, the world's philosophies and its cultures, with the sources named on its pages.","publisher":{"@id":"https://www.oceanofwisdom.site/#org"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://www.oceanofwisdom.site/search.html?q={search_term_string}"},"query-input":"required name=search_term_string"}}]}</script>
 <style>
 :root{--navy:#f9f5e7;--navy2:#faf6ea;--gold:#876712;--gold2:#846415;--teal:#3a7b19;--ink:#342f26;--muted:#544c3d;--soft:#443d31}
 .home-wrap{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,32px);color:var(--ink);font-family:'Noto Sans',system-ui,sans-serif}
@@ -175,12 +175,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="oceanofwisdom.site">
 <meta property="og:title" content="oceanofwisdom.site: Eight Engines of Knowledge, Great Questions and the World's Wisdom">
-<meta property="og:description" content="Free; your reading stays on your device. Eight engines of knowledge around one centre, from the Astrology Engine and World Ancient Languages to Healing Traditions and the World Music Lab, with the great questions, the world's philosophies and its cultures. Every claim traced to its source.">
+<meta property="og:description" content="Free; your reading stays on your device. Eight engines of knowledge around one centre, from the Astrology Engine and World Ancient Languages to Healing Traditions and the World Music Lab, with the great questions, the world's philosophies and its cultures. Pages name their sources, and corrections are welcome.">
 <meta property="og:url" content="https://www.oceanofwisdom.site/">
 <meta property="og:image" content="https://www.oceanofwisdom.site/images/share/ocean-of-wisdom-share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="oceanofwisdom.site: Eight Engines of Knowledge, Great Questions and the World's Wisdom">
-<meta name="twitter:description" content="Free; your reading stays on your device. Eight engines of knowledge around one centre, from the Astrology Engine and World Ancient Languages to Healing Traditions and the World Music Lab, with the great questions, the world's philosophies and its cultures. Every claim traced to its source.">
+<meta name="twitter:description" content="Free; your reading stays on your device. Eight engines of knowledge around one centre, from the Astrology Engine and World Ancient Languages to Healing Traditions and the World Music Lab, with the great questions, the world's philosophies and its cultures. Pages name their sources, and corrections are welcome.">
 <meta name="twitter:image" content="https://www.oceanofwisdom.site/images/share/ocean-of-wisdom-share.jpg">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="apple-touch-icon" href="/icons/drop-apple-touch-icon.png">
@@ -446,7 +446,7 @@
 /* The sky now: load the calculation files only when the band is about to scroll into view. */
 (function(){
   var sec=document.getElementById('ow-skynow'),el=document.getElementById('ow-sky');if(!sec||!el)return;
-  var files=['/assets/sky/astronomy.browser.min.js','/prophecy/js/config.js','/prophecy/js/calc.js','/assets/sky/sky-band.js'],started=false;
+  var files=['/assets/sky/astronomy.browser.min.js','/prophecy/js/config.js','/prophecy/js/aryabhata2026.js','/prophecy/js/aryabhata2026-params.js','/prophecy/js/calc.js','/assets/sky/sky-band.js'],started=false;
   function load(i,done){if(i>=files.length)return done();var sc=document.createElement('script');sc.src=files[i];sc.onload=function(){load(i+1,done);};sc.onerror=function(){};document.head.appendChild(sc);}
   function draw(){try{var r=window.OOWSkyBand.now(window.OOWCalc,window.Astronomy);
     window.OOWSkyBand.render(el,{lon:r.lon,retro:r.retro,title:'The sky now',when:r.date.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})+' · the nine grahas on the sidereal zodiac'});
