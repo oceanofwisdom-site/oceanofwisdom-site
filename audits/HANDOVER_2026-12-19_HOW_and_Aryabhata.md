@@ -132,7 +132,17 @@ Commits 3fc9546, 5799cae, 65b2379 and the part-4 commit, after 7fd1b53 (the firs
 - **Fitting script:** `scripts/aryabhata2026_fit.js`.
   - It fits every number by Levenberg–Marquardt to the engine's own Lahiri positions, 1600–3026 CE, every 4.3 days.
   - It writes `prophecy/data/aryabhata2026_params.json` with the parameters and an error report (rms and largest error for each graha, for 1600–3026 and for 1900–2100).
-  - When this note was written the first fit was still running. Re-run it with `node scripts/aryabhata2026_fit.js` and check the report.
+  - **First fit result** (largest error, 1600–3026 CE; in brackets, 1900–2100). For comparison, the Surya Siddhanta as written is off by about 2.5° for the Moon and 8° for Saturn today.
+    - Sun 0.56′ (0.55′)
+    - Moon 4.1′ (2.2′)
+    - Rahu 0.00′
+    - Mercury 3.4′ (1.9′)
+    - Venus 9.6′ (4.1′)
+    - Mars 17′ (9.7′)
+    - Jupiter 21′ (15′)
+    - Saturn 45′ (18′)
+  - **Next:** for Jupiter and Saturn, add more of their mutual-perturbation terms (arguments such as λJ−λS, 2λJ−2λS and 2λJ−5λS with both sines and cosines); for Mars, add a Jupiter-perturbation term. Then re-fit.
+  - Before this result, the note read: the first fit was still running. Re-run it with `node scripts/aryabhata2026_fit.js` and check the report.
 - **Targets:** Sun under 0.01°, Moon under about 0.05°, planets under about 0.1–0.3°.
   - If a graha misses its target, add more harmonics or terms, or fit the windows separately.
   - Report the measured errors honestly, whatever they are.
