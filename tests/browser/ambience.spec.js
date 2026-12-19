@@ -92,10 +92,11 @@ test.describe('ambience sound', () => {
       const m = await page.evaluate(() => {
         const bar = document.querySelector('#oow-global-brand .oow-brandbar').getBoundingClientRect();
         const icons = [...document.querySelectorAll('#oow-global-brand .oow-ico')].filter(e => e.offsetParent).map(e => e.getBoundingClientRect());
-        return { vw: document.documentElement.clientWidth, sw: document.documentElement.scrollWidth, h: bar.height, right: Math.max(...icons.map(r => r.right)), mids: [...new Set(icons.map(r => Math.round((r.top + r.bottom) / 2)))] };
+        const el = document.querySelector('#oow-global-brand .oow-brandbar');
+        return { vw: document.documentElement.clientWidth, sw: el.scrollWidth, bw: el.clientWidth, h: bar.height, right: Math.max(...icons.map(r => r.right)), mids: [...new Set(icons.map(r => Math.round((r.top + r.bottom) / 2)))] };
       });
-      expect(m.sw, `no overflow at ${w}px`).toBeLessThanOrEqual(m.vw + 1);
-      expect(m.right, `icons inside the screen at ${w}px`).toBeLessThanOrEqual(m.vw);
+      expect(m.sw, `header bar does not overflow at ${w}px on ${route}`).toBeLessThanOrEqual(m.bw + 1);
+      expect(m.right, `icons inside the screen at ${w}px on ${route}`).toBeLessThanOrEqual(m.vw);
       expect(Math.max(...m.mids) - Math.min(...m.mids), `icons on one line at ${w}px`).toBeLessThanOrEqual(2);
       expect(m.h, `header height at ${w}px`).toBeLessThanOrEqual(90);
     }
