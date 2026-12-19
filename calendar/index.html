@@ -121,7 +121,7 @@ body::before {
 
 </header>
 <main>
-<div class="small" id="methodNote" style="border:1px solid #c48a31;border-radius:10px;padding:10px 12px;margin:10px 0;background:#fffaf0"><b>Two ways of reckoning:</b> the daily panchang, planets and eclipses on this page are calculated with modern astronomy (the Swiss Ephemeris and the Astronomy Engine library, Lahiri ayanamsa). The <a href="#ssMode">Surya Siddhanta mode</a> further down works out the Sun, Moon, tithi, nakshatra and yoga by the text&#39;s own rules, and sets the two side by side. Printed panchangs follow their own rules (some the Surya Siddhanta, others modern positions with various ayanamsas) and are made for a particular place, so they can differ from this page by some hours or a day.</div>
+<div class="small" id="methodNote" style="border:1px solid #c48a31;border-radius:10px;padding:10px 12px;margin:10px 0;background:#fffaf0"><b>Three ways of reckoning:</b> the daily panchang, planets and eclipses on this page are calculated with modern astronomy (the Swiss Ephemeris and the Astronomy Engine library, Lahiri ayanamsa). The <a href="#ssMode">Surya Siddhanta mode</a> further down works out the Sun, Moon, tithi, nakshatra and yoga by the text&#39;s own rules, and sets the two side by side. The <a href="#a26Mode">Aryabhata 2026 mode</a> keeps the classical method but recalibrates its numbers to the modern sky. Printed panchangs follow their own rules (some the Surya Siddhanta, others modern positions with various ayanamsas) and are made for a particular place, so they can differ from this page by some hours or a day.</div>
 <div class="warning" id="engineStatus">Loading Swiss Ephemeris and browser astronomy engine… Internet connection is required for calculations.</div>
 <div class="small" id="historicalNote"><b>Historical research note:</b> 10 January 5114 BCE (astronomical year -5113), about 12:30 PM at Ayodhya, is the date the author Pushkar Bhatnagar proposed for Rama’s birth in <i>Dating the Era of Lord Ram</i> (2004), from a planetarium reconstruction. It is one published proposal, not a historically established or universally accepted date. You can enter it to see the sky this calendar computes for that day; the calendar does not assume the proposal is correct. Published sources also differ in BCE/astronomical-year and Julian/Gregorian notation, and the historical date remains disputed.</div>
 <div class="warning" id="rangeNote"><b>Extended research range:</b> 13,000 BCE–3026 CE. This is an astronomical exploration window, not a claim that the Vedic texts date to 13,000 BCE. Swiss Ephemeris is designed for long-range calculations, but the available browser build and individual calculations have different limits. Historical sunrise/sunset and visibility are estimates where Earth-rotation or model uncertainty is significant.</div>
@@ -178,6 +178,18 @@ body::before {
 <p><b>Simplified:</b> exact sines are used instead of the text&#39;s 24-step sine table of radius 3438, which shifts results by at most a few minutes of arc; the later bija corrections, the local-longitude correction (deshantara) and the text&#39;s sunrise rules are not applied, so times are for the moment and time zone you choose. The text&#39;s longitudes are in its own sidereal frame; modern positions beside them use the Lahiri ayanamsa (Swiss Ephemeris when loaded, otherwise an approximation), so part of each difference is the frame.</p>
 </details>
 </section>
+<section class="card" id="a26Mode">
+<h2>Aryabhata 2026 mode: the classical method, recalibrated to today's sky</h2>
+<p class="small">The Surya Siddhanta's numbers were fixed more than a thousand years ago, and the sky has slowly drifted away from them. Indian astronomers themselves corrected their texts when that happened, with small <i>bija</i> (correction) terms; Manjula in 932 CE added a new term for the Moon, and the Kerala school checked its numbers against the sky. <b>Aryabhata 2026</b> follows that path. It keeps the classical way of working (mean motion, then the manda and shighra corrections) and refits every number by least squares to modern astronomy (the Lahiri positions this site's Astrology Engine uses) from 1600 to 3026 CE. It is this site's own model, named in honour of Aryabhata's method; it is not a text written by Aryabhata, and it cannot be more accurate than the modern astronomy it was fitted to.</p>
+<div class="ss-tablewrap"><table class="ss-table" id="a26Planets"></table></div>
+<p class="small" id="a26Note"></p>
+<h3 class="ss-h">How close it comes: the largest difference from modern astronomy</h3>
+<div class="ss-tablewrap"><table class="ss-table" id="a26Errors"></table></div>
+<details class="small"><summary>How it is calculated</summary>
+<p><b>Mean motion:</b> each graha moves evenly from an epoch (J2000), with a slow change in rate for the long run. <b>Manda:</b> the graha's own unevenness, worked out exactly from the shape of its orbit (Kepler's equation) instead of the text's sine rule. <b>Shighra:</b> for Mars, Mercury, Jupiter, Venus and Saturn, the step from the Sun-centred to the Earth-centred view, using the true distances of the planet and the Earth. <b>Bija corrections</b>, each with numbers fitted to the sky: for the Moon, Manjula's correction (the evection of Western astronomy) and 40 terms of modern lunar theory; for the planets, periodic pulls on one another, including the long "great inequality" between Jupiter and Saturn; the tilt of each orbit to the ecliptic; light-time; and aberration. Rahu is the mean node. One term uses Uranus, which Aryabhata did not know: Saturn and Uranus are close to a 1:3 ratio of periods, which moves Saturn by a few arc-minutes over some 560 years.</p>
+<p><b>Range:</b> the numbers were fitted to 1600&ndash;3026 CE. Outside that range nothing was checked, and the differences grow the further you go. The fit, its error report and its source code are open: <code>prophecy/js/aryabhata2026.js</code> and <code>scripts/aryabhata2026_fit.js</code> in the site's public code.</p>
+</details>
+</section>
 <section class="card">
 <h2 id="moonTitle">Moon phase on the selected date</h2><div id="moonPhase" class="row" style="align-items:center;gap:18px"></div></section>
 <section class="card"><h2 id="planetTitle">Planet positions & visibility</h2><div id="planetVisibility" class="grid"></div></section>
@@ -227,6 +239,8 @@ window.applyCalendarLanguage=(lang)=>{
 document.addEventListener("DOMContentLoaded",()=>document.querySelectorAll("[data-cal-lang]").forEach(b=>b.addEventListener("click",()=>window.applyCalendarLanguage(b.dataset.calLang))));
 </script>
 <script src="/calendar/surya-siddhanta.js"></script>
+<script src="/prophecy/js/aryabhata2026.js"></script>
+<script src="/prophecy/js/aryabhata2026-params.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/astronomy-engine@2.1.19/astronomy.browser.min.js"></script>
 <script>
 const $=id=>document.getElementById(id);
@@ -528,7 +542,25 @@ function renderSuryaSiddhanta(dt,tz){
  if(used==="approx")txt+="Modern positions here use an approximate Lahiri ayanamsa because the Swiss Ephemeris has not loaded.";
  c.textContent=txt;
 }
-function ssStandalone(){try{const dt=parseDateInput();if(dt)renderSuryaSiddhanta(dt,+document.getElementById("tz").value||0);}catch(e){}}
+/* ===== Aryabhata 2026 mode: uses /prophecy/js/aryabhata2026.js and its fitted numbers ===== */
+function renderAryabhata2026(dt,tz){
+ const tb=document.getElementById("a26Planets"),note=document.getElementById("a26Note"),et=document.getElementById("a26Errors");if(!tb||!window.Aryabhata2026||!window.Aryabhata2026Params)return;
+ const timeValue=(document.getElementById("birthTime")||{}).value||"12:00",[bh,bm]=timeValue.split(":").map(Number),when=localDateTime(dt,bh,bm,tz),j=when.getTime()/86400000+2440587.5;
+ const AP=window.Aryabhata2026Params,pos=Aryabhata2026.positions(j,AP.params),yr=when.getUTCFullYear(),inRange=yr>=1600&&yr<=3026;
+ const order=["Sun","Moon","Mars","Mercury","Jupiter","Venus","Saturn","Rahu","Ketu"];let rows='<tr><th>Graha</th><th>Aryabhata 2026</th><th>Modern (Lahiri)</th><th>Difference</th></tr>',used="";
+ order.forEach(n=>{let mod=n==="Ketu"?ssModern("Rahu",when,j):ssModern(n,when,j);if(mod&&n==="Ketu")mod={lon:(mod.lon+180)%360,how:mod.how};
+  let modTxt="—",dif="—";if(mod){used=mod.how;modTxt=ssSign(mod.lon);const dd=((pos[n]-mod.lon+540)%360)-180,am=Math.abs(dd)*60;dif=(dd>=0?"+":"−")+(am<60?am.toFixed(1)+"′":Math.abs(dd).toFixed(2)+"°");}
+  rows+='<tr><td>'+n+'</td><td>'+ssSign(pos[n])+'</td><td>'+modTxt+'</td><td>'+dif+'</td></tr>';});
+ tb.innerHTML=rows;
+ let txt="Calculated for "+timeValue+" (UTC"+(tz>=0?"+":"")+tz+") on this date. ";
+ txt+=inRange?"This date is inside the fitted range (1600–3026 CE).":"This date is outside the fitted range (1600–3026 CE), so the numbers were not checked here and the differences can be large.";
+ if(used==="approx")txt+=" Modern positions here use an approximate Lahiri ayanamsa because the Swiss Ephemeris has not loaded, so part of each difference is that approximation.";
+ note.textContent=txt;
+ if(et&&!et.dataset.done){const R=AP.report,f=x=>{const m=x*60;return m<60?m.toFixed(1)+"′":x.toFixed(2)+"°";};let r='<tr><th>Graha</th><th>1600–3026 CE</th><th>1900–2100 CE</th></tr>';
+  ["Sun","Moon","Mars","Mercury","Jupiter","Venus","Saturn","Rahu"].forEach(n=>{if(R[n])r+='<tr><td>'+n+(n==="Rahu"?" (and Ketu)":"")+'</td><td>'+f(R[n].maxDeg1600to3026)+'</td><td>'+f(R[n].maxDeg1900to2100)+'</td></tr>';});
+  et.innerHTML=r+'<tr><td colspan="3"><small>′ is an arc-minute: 60′ make one degree. Measured against the Astrology Engine\'s own positions every 4.3 days.</small></td></tr>';et.dataset.done="1";}
+}
+function ssStandalone(){try{const dt=parseDateInput();if(dt){const tz=+document.getElementById("tz").value||0;renderSuryaSiddhanta(dt,tz);renderAryabhata2026(dt,tz);}}catch(e){}}
 window.addEventListener("load",()=>{ssStandalone();["searchDateBtn","jumpBack100","jumpForward100"].forEach(id=>{const b=document.getElementById(id);if(b)b.addEventListener("click",()=>setTimeout(ssStandalone,0));});["birthTime","tz","dateInput"].forEach(id=>{const e=document.getElementById(id);if(e)e.addEventListener("change",ssStandalone);});});
 async function render(){
  const dt=parseDateInput();if(!dt)return;
@@ -551,7 +583,7 @@ async function render(){
   $("panchangNote").textContent=calT("panchangNote").replace("{time}",timeValue);
  }catch(e){p.innerHTML=`<div class="warning">Swiss Ephemeris error: ${String(e)}</div>`;}}
  else {p.innerHTML='<div class="warning">Waiting for Swiss Ephemeris. Reload with an internet connection if this remains.</div>';$("panchangNote").textContent=calT("panchangWaiting"); }
- try{renderSuryaSiddhanta(dt,tz);}catch(e){}
+ try{renderSuryaSiddhanta(dt,tz);}catch(e){} try{renderAryabhata2026(dt,tz);}catch(e){}
  renderMoon(localDateTime(dt,12,0,tz),tz);renderPlanets(y,mo,d,lat,lon,tz,st);renderEclipses(dt,lat,lon,tz);
 }
 function showSelectedDate(){const dt=parseDateInput();if(!dt){$("dateAlt").textContent="Invalid date. For BCE, enter e.g. 5114 BCE-01-10; for CE, enter YYYY-MM-DD.";return;}render();}

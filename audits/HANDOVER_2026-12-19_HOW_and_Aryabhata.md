@@ -282,3 +282,14 @@ The full findings are in `audits/HOW_AUDIT_2026-12-19.md` (that session's own au
 3. Work through the rest of section 5.
 4. Run all the checks and send me desktop and phone screenshots of the changed pages.
 5. Ask me before putting anything on main.
+
+## Update, 19 December 2026 (later the same day, another session)
+
+- **Aryabhata 2026 fit improved.** The model now adds a slow change of eccentricity, node and mean-motion rate for each planet, and more mutual periodic pulls (Jupiter-Saturn, Mars with Jupiter and the Earth, Venus and Mercury with the Earth, and a Saturn-Uranus 1:3 term; Uranus enters only through that term, with fixed J2000 elements). Largest difference from the engine's Lahiri positions, 1600-3026 CE (1900-2100 in brackets): Sun 0.6' (0.6'), Moon 4.1' (2.1'), Mercury 1.4' (1.0'), Venus 1.2' (1.1'), Mars 3.7' (2.6'), Jupiter 2.0' (1.5'), Saturn 4.1' (1.5'), Rahu 0 (mean node). Re-run: `node scripts/aryabhata2026_fit.js` (about 8 minutes); it writes `prophecy/data/aryabhata2026_params.json` and `prophecy/js/aryabhata2026-params.js`.
+- **Calendar:** new "Aryabhata 2026 mode" section (`#a26Mode`) under the Surya Siddhanta mode, with the nine grahas beside modern Lahiri positions, the error table, a range warning outside 1600-3026, and a plain account of the method. The method note now says three ways of reckoning.
+- **Engine "Calculate by" option:** not built yet; waiting for the owner's answer on whether visitors should get the choice.
+- **Hinduism:** hinduism.html corrected and sourced (all items in section 5 "Hinduism"), with a Sources section; sanatana-dharma.html is now a redirect to it, removed from sitemap.xml, and links (including scripts/build_ask_pages.py and the browser test route) point to /hinduism.html.
+- **Question pages:** neutral framing ("Advaita teaches..."), FAQs match the cards, al-Hallaj neutral, Islam card added to i-am-that (13 traditions now), loose translations fixed, hype headings and the false language claims removed, citations added on am-i-connected. Home card line for "What is all this?" reworded.
+- **Faith balance:** islam, christianity, bahai-faith and zoroastrianism expanded to a common outline with dates, a cited scripture quote and a bibliography; buddhism gets a Sources section, Müller's Dhammapada 1 and Nalanda from the 5th century; ancient-cosmology names Burgess and adds sources; cultures-of-the-world uses UN WPP 2024 and cites Executive Order 14224; ajivika opening hedged; charvaka's "modern scientist" line removed. Christianity's harms sentence left word for word, waiting on the owner.
+- **Checks:** site audit passed; all 26 engine tests passed. Browser tests not run in this session (Playwright isn't installed here). sw.js cache raised to oow-v24.
+- **Open questions for the owner:** the engine "Calculate by" option; Christianity's harms line; physiognomy's "wealth" verdicts; whether i-am-that keeps 13 traditions.

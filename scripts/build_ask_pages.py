@@ -23,7 +23,7 @@ ENGINES = [
     ("metals", "Metals", "/metallurgy-minerals.html"),
     ("healing", "Healing", "/healing-traditions.html"),
     ("music", "Music", "/world-music-scales.html"),
-    ("philosophy", "Philosophy and sacred places", "/sanatana-dharma.html"),
+    ("philosophy", "Philosophy and sacred places", "/hinduism.html"),
 ]
 ENG = {k: (n, u) for k, n, u in ENGINES}
 
