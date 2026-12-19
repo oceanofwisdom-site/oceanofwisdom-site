@@ -652,8 +652,8 @@ html body #oow-cinematic-hero.oow-hero-slim .oow-star-gap,html body #oow-cinemat
 .oow-amb-toast.show{opacity:1;transform:translate(-50%,0)}
 @media (prefers-reduced-motion:reduce){.oow-amb-toast{transition:none}}
 @media(max-width:600px){.oow-amb-toast{top:72px;font-size:13px}}
-/* four header icons on small phones: keep the bar on one line (all four the same size) */
+/* four header icons on small phones: keep the bar on one line (all four the same size); a page's own header{padding} (the calendar) must not narrow the site bar */
 #oow-global-brand .oow-ico{box-sizing:border-box}
-@media(max-width:420px){.oow-ico{width:38px;height:38px}.oow-ico svg{width:20px;height:20px}.oow-ico-group{gap:3px}}
+@media(max-width:420px){#oow-global-brand{padding-left:0!important;padding-right:0!important}.oow-ico{width:38px;height:38px}.oow-ico svg{width:20px;height:20px}.oow-ico-group{gap:3px}}
 @media(max-width:360px){#oow-global-brand .oow-brand-word{font-size:13.5px}.oow-ico{width:35px;height:35px;border-radius:9px}.oow-ico svg{width:19px;height:19px}}
 @media(max-width:330px){#oow-global-brand .oow-brand-home img{width:26px!important;height:26px!important}#oow-global-brand .oow-brand-word{font-size:12.5px}.oow-ico{width:33px;height:33px}.oow-ico-group{gap:2px}}

@@ -86,9 +86,9 @@ test.describe('ambience sound', () => {
   });
 
   test('the header still fits on one line with the fourth icon on a small phone', async ({ page }) => {
-    for (const w of [320, 360, 390]) {
+    for (const [w, route] of [[320, '/'], [360, '/'], [390, '/'], [390, '/calendar/'], [320, '/prophecy/']]) {
       await page.setViewportSize({ width: w, height: 700 });
-      await page.goto('/');
+      await page.goto(route);
       const m = await page.evaluate(() => {
         const bar = document.querySelector('#oow-global-brand .oow-brandbar').getBoundingClientRect();
         const icons = [...document.querySelectorAll('#oow-global-brand .oow-ico')].filter(e => e.offsetParent).map(e => e.getBoundingClientRect());
