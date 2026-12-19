@@ -98,7 +98,7 @@
 
 <div class="oow-callout tools-intro">
 <h3>How these work</h3>
-<p>Each calculator is an <strong>original, transparent implementation</strong> of a historical mathematical idea — it does not claim to reproduce every ancient worked procedure verbatim, and it never confuses the historical setting with the modern formula it uses. The mathematics is exact; the history is handled honestly.</p>
+<p>There are two kinds of tool here. The <strong>historical calculators</strong> (Ancient India and the wider ancient world) are original, transparent implementations of old mathematical ideas, written in modern notation; they do not claim to reproduce every ancient worked procedure word for word, and each says which modern formula it uses. The <strong>practical and sustainability tools</strong> are modern estimators: they multiply your numbers by published averages or rule-of-thumb factors, named on each tool, so their results are rough guides rather than exact answers. Fixed conversions, such as square feet to square metres, are exact; everything that depends on averages is an estimate.</p>
 </div>
 
 <p class="tool-group-label">Practical &amp; everyday life</p>
@@ -227,7 +227,7 @@
   <div class="tool-card full-card">
     <span class="tc-tag">Climate</span>
     <h2>Carbon Footprint Estimator</h2>
-    <p class="tc-desc">A rough annual CO₂e estimate from the biggest household sources — electricity, travel, flights and diet. It uses standard published emission factors; an educational guide, not an audit.</p>
+    <p class="tc-desc">A rough annual CO₂e estimate from the biggest household sources — electricity, travel, flights and diet. It uses a mix of published and rounded emission factors (see the note below); an educational guide, not an audit.</p>
     <div class="tc-fields">
       <div class="tc-field"><label for="cf_e">Electricity (kWh / month)</label><input id="cf_e" type="text" inputmode="decimal" value="250"></div>
       <div class="tc-field"><label for="cf_grid">Electricity grid</label><select id="cf_grid">
@@ -246,21 +246,22 @@
         <option value="0.12">Small petrol</option>
         <option value="0.17" selected>Medium petrol / diesel</option>
         <option value="0.25">Large / SUV</option>
-        <option value="0.05">Electric (grid-charged)</option>
+        <option value="ev">Electric (charged from the grid above)</option>
       </select></div>
       <div class="tc-field"><label for="cf_sf">Short flights / yr (return)</label><input id="cf_sf" type="text" inputmode="numeric" value="0"></div>
       <div class="tc-field"><label for="cf_lf">Long flights / yr (return)</label><input id="cf_lf" type="text" inputmode="numeric" value="0"></div>
       <div class="tc-field full"><label for="cf_diet">Diet</label><select id="cf_diet">
-        <option value="3.3">Heavy meat</option>
-        <option value="2.5" selected>Average (some meat)</option>
-        <option value="1.9">Low meat / pescatarian</option>
-        <option value="1.7">Vegetarian</option>
-        <option value="1.5">Vegan</option>
+        <option value="2.62">Heavy meat (100 g or more a day)</option>
+        <option value="2.05" selected>Medium meat (50–99 g a day)</option>
+        <option value="1.70">Low meat (under 50 g a day)</option>
+        <option value="1.43">Pescatarian (fish, no meat)</option>
+        <option value="1.39">Vegetarian</option>
+        <option value="1.05">Vegan</option>
       </select></div>
     </div>
     <button class="tc-btn" id="cf_btn" type="button">Estimate</button>
     <div class="tc-out" id="cf_out">Fill in what you can, then Estimate.</div>
-    <p class="tc-note">Factors: electricity by grid intensity; car per-km averages; short flight ≈ 0.5 t, long flight ≈ 1.8 t return; diet from published lifecycle studies. Real footprints vary widely — read this as a guide to what matters most.</p>
+    <p class="tc-note">Factors: electricity by grid intensity; electric car ≈ 0.15 kWh/km × that grid (≈ 0.11 kg/km on India's grid); petrol and diesel per-km figures, short flight ≈ 0.5 t and long flight ≈ 1.8 t return are this tool's own rounded estimates; diet from Scarborough et al. (2014), UK diets, per person a year. Real footprints vary widely — read this as a guide to what matters most.</p>
   </div>
 
   <div class="tool-card">
@@ -279,7 +280,7 @@
     </div>
     <button class="tc-btn" id="tr_btn" type="button">Calculate</button>
     <div class="tc-out" id="tr_out">Enter trees and years.</div>
-    <p class="tc-note">~21 kg CO₂/yr is a common average for an established tree; real uptake depends heavily on species, age and climate, and young trees absorb far less.</p>
+    <p class="tc-note">The per-tree figures are rough assumptions: ~21 kg CO₂/yr is close to an often-quoted figure for a mature tree (Arbor Day Foundation, about 48 lb); 5 and 31 kg are this tool's own guesses. Real uptake depends heavily on species, age and climate.</p>
   </div>
 
   <div class="tool-card">
@@ -299,7 +300,7 @@
     </div>
     <button class="tc-btn" id="so_btn" type="button">Size it</button>
     <div class="tc-out" id="so_out">Enter your usage and sunshine.</div>
-    <p class="tc-note">Needs ≈ 7 m² of panel per kWp. Estimate only — ignores shading, orientation, temperature losses beyond the performance ratio, and panel ageing.</p>
+    <p class="tc-note">Panels themselves cover ≈ 7 m² per kWp; roof fit uses MNRE's guide of about 10 m² of shadow-free roof per kW, which allows for spacing and access. Estimate only — ignores shading, orientation, temperature losses beyond the performance ratio, and panel ageing.</p>
   </div>
 
   <div class="tool-card">
@@ -329,7 +330,7 @@
     </div>
     <button class="tc-btn" id="ev_btn" type="button">Calculate</button>
     <div class="tc-out" id="ev_out">Enter temperature and humidity.</div>
-    <p class="tc-note">Wet-bulb via Stull's formula; practical drop assumes ~85% effectiveness for direct evaporative cooling. It adds humidity, so it suits dry heat — the climates where India's traditional cooling evolved.</p>
+    <p class="tc-note">Wet-bulb via Stull's formula (fitted for 5–99% humidity and −20 to 50 °C; values outside get a warning); practical drop assumes ~85% effectiveness for direct evaporative cooling. It adds humidity, so it suits dry heat — the climates where India's traditional cooling evolved.</p>
   </div>
 
 </div>
@@ -731,14 +732,14 @@
     // Carbon footprint
     $("cf_btn").onclick=function(){
       var o=$("cf_out");
-      var e=num($("cf_e").value),g=num($("cf_grid").value),km=num($("cf_km").value),veh=num($("cf_veh").value),
+      var e=num($("cf_e").value),g=num($("cf_grid").value),km=num($("cf_km").value),vs=$("cf_veh").value,veh=(vs==="ev")?0.15*g:num(vs),
           sf=num($("cf_sf").value),lf=num($("cf_lf").value),diet=num($("cf_diet").value);
       if([e,km,sf,lf].some(function(x){return isNaN(x)||x<0;})) return err(o,"Enter non-negative numbers (0 is fine).");
       var elec=e*12*g/1000, car=km*52*veh/1000, fly=sf*0.5+lf*1.8, total=elec+car+fly+diet;
       function t(x){return x.toFixed(2);}
       o.innerHTML="<strong>≈ "+t(total)+" tonnes CO₂e / year</strong>"
         +"<br>Electricity "+t(elec)+" t · Travel "+t(car)+" t · Flights "+t(fly)+" t · Diet "+t(diet)+" t"
-        +"<br><span style='color:#9fb2c8'>For scale: world average ≈ 4.7 t/person, India ≈ 2.0 t, a Paris-aligned target ≈ 2 t by 2030.</span>";
+        +"<br><span style='color:#9fb2c8'>For scale: fossil CO₂ per person in 2022 was ≈ 4.7 t for the world and ≈ 2.0 t for India (Global Carbon Budget 2023). UNEP's Emissions Gap Report 2020 puts a lifestyle footprint in line with the Paris 1.5 °C goal at ≈ 2–2.5 t CO₂e per person by 2030.</span>";
     };
     // Trees & CO2
     $("tr_btn").onclick=function(){
@@ -756,10 +757,10 @@
       var o=$("so_out"),kwh=num($("so_kwh").value),sun=num($("so_sun").value),roof=num($("so_roof").value),pr=num($("so_pr").value);
       if(isNaN(kwh)||kwh<=0||isNaN(sun)||sun<=0) return err(o,"Enter your monthly use and sun hours.");
       if(isNaN(pr)||pr<=0||pr>1) pr=0.75;
-      var need=kwh/(30*sun*pr), area=need*7, gen=need*365*sun*pr, co2=gen*0.71/1000;
+      var need=kwh/(30*sun*pr), area=need*7, roofNeed=need*10, gen=need*365*sun*pr, co2=gen*0.71/1000;
       var out="<strong>To cover your use: ≈ "+need.toFixed(2)+" kWp</strong>"
-        +"<br>Panel area ≈ "+area.toFixed(1)+" m² · Annual output ≈ "+Math.round(gen).toLocaleString('en-US')+" kWh · CO₂ avoided ≈ "+co2.toFixed(2)+" t/yr (India grid)";
-      if(!isNaN(roof)&&roof>0){ var fit=roof/7, fitGen=fit*365*sun*pr, cover=fitGen/(kwh*12)*100;
+        +"<br>Panel area ≈ "+area.toFixed(1)+" m² · Shadow-free roof needed ≈ "+roofNeed.toFixed(1)+" m² · Annual output ≈ "+Math.round(gen).toLocaleString('en-US')+" kWh · CO₂ avoided ≈ "+co2.toFixed(2)+" t/yr (India grid)";
+      if(!isNaN(roof)&&roof>0){ var fit=roof/10, fitGen=fit*365*sun*pr, cover=fitGen/(kwh*12)*100;
         out+="<br><span style='color:#9fb2c8'>Your "+roof+" m² roof fits ≈ "+fit.toFixed(2)+" kWp (~"+Math.round(fitGen).toLocaleString('en-US')+" kWh/yr) — about "+Math.round(cover)+"% of your use.</span>"; }
       o.innerHTML=out;
     };
@@ -786,9 +787,11 @@
              +0.00391838*Math.pow(RH,1.5)*at(0.023101*RH)-4.686035;
       var drop=0.85*(T-Tw), supply=T-drop, maxDrop=T-Tw;
       var v=drop>=8?"Excellent — strong passive cooling available":drop>=5?"Good — worthwhile cooling":drop>=2?"Limited — modest cooling":"Poor — air is too humid for evaporative cooling";
+      var outside=(RH<5||RH>99||T>50);
       o.innerHTML="<strong>Practical cooling ≈ "+drop.toFixed(1)+" °C drop → about "+supply.toFixed(1)+" °C air</strong>"
         +"<br>Wet-bulb "+Tw.toFixed(1)+" °C · theoretical maximum drop "+maxDrop.toFixed(1)+" °C"
-        +"<br><span style='color:#9fb2c8'>"+v+".</span>";
+        +"<br><span style='color:#9fb2c8'>"+v+".</span>"
+        +(outside?"<br><span style='color:#8b6a0e'>Note: Stull's formula was fitted for 5–99% humidity and −20 to 50 °C. Your values are outside that range, so treat this result as rough.</span>":"");
     };
   }
 

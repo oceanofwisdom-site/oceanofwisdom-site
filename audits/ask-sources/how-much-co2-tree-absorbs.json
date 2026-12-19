@@ -49,11 +49,13 @@
     },
     {
       "text": "IPCC, 2006 Guidelines for National Greenhouse Gas Inventories, Volume 4, Chapter 4: Forest Land (carbon fraction of dry matter)",
-      "url": "https://www.ipcc-nggip.iges.or.jp/public/2006gl/pdf/4_Volume4/V4_04_Ch4_Forest_Land"
+      "url": "https://www.ipcc-nggip.iges.or.jp/public/2006gl/pdf/4_Volume4/V4_04_Ch4_Forest_Land.pdf",
+      "link_label": "IPCC (PDF)"
     },
     {
       "text": "IPCC, 2006 Guidelines, Volume 4, Annex 2: Summary of Equations (44/12 conversion of carbon to CO₂)",
-      "url": "https://www.Ipcc-nggip.Iges.Or.Jp/public/2006gl/pdf/4_Volume4/V4_14_An2_SumEqua.pdf"
+      "url": "https://www.ipcc-nggip.iges.or.jp/public/2006gl/pdf/4_Volume4/V4_14_An2_SumEqua.pdf",
+      "link_label": "IPCC (PDF)"
     },
     {
       "text": "Stephenson, N. L. et al., Rate of tree carbon accumulation increases continuously with tree size, Nature 507, 90-93 (2014), USGS publication record",

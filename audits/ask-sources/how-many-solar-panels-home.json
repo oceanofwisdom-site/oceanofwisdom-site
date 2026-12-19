@@ -12,7 +12,7 @@
     },
     {
       "h2": "A worked example",
-      "html": "<p>Take a home using 250 units a month. 250 ÷ (30 × 5 × 0.75) = 250 ÷ 112.5, or about 2.2 kW. With 500-watt panels that is 4.4, so five panels; with 400-watt panels, 5.6, so six. The panels themselves cover roughly 7 square metres per kW, but MNRE advises allowing 10 to 12 square metres of shadow-free roof per kW, so plan for about 22 to 27 square metres here.</p>"
+      "html": "<p>Take a home using 250 units a month. 250 ÷ (30 × 5 × 0.75) = 250 ÷ 112.5, or about 2.2 kW. With 500-watt panels that is 4.4, so five panels; with 400-watt panels, 5.6, so six. Our <a href=\"/tools/rooftop-solar-sizing.html\">Rooftop Solar Sizing tool</a> assumes the panels themselves need about 7 square metres per kW; that is the tool's own rounded figure, not an official one. MNRE's rooftop FAQ asks for about 10 to 12 square metres of shadow-free roof per kW, which allows for spacing and access, so plan for about 22 to 27 square metres here.</p>"
     },
     {
       "h2": "What the government figures say",

@@ -8,7 +8,7 @@
   "sections": [
     {
       "h2": "Karats are a fraction of 24",
-      "html": "<p>The karat system divides any piece of gold into 24 equal parts by weight and counts how many of them are gold. The rest is other metals mixed in. A quick way to turn a karat into a percentage is to divide it by 24:</p><ul><li><strong>24K:</strong> 24 out of 24, close to pure gold. Bars and coins sold as 24K are typically about 99.9% gold.</li><li><strong>22K:</strong> 22 out of 24, about 91.7% gold.</li><li><strong>18K:</strong> 18 out of 24, exactly 75% gold.</li><li><strong>14K:</strong> 14 out of 24, about 58.5% gold.</li></ul><p>Fineness says the same thing in parts per thousand. That is why 22K is written 916 and 18K is written 750 on a hallmark.</p>"
+      "html": "<p>The karat system divides any piece of gold into 24 equal parts by weight and counts how many of them are gold. The rest is other metals mixed in. A quick way to turn a karat into a percentage is to divide it by 24:</p><ul><li><strong>24K:</strong> 24 out of 24, close to pure gold. Bars and coins sold as 24K are typically about 99.9% gold.</li><li><strong>22K:</strong> 22 out of 24, about 91.7% gold.</li><li><strong>18K:</strong> 18 out of 24, exactly 75% gold.</li><li><strong>14K:</strong> 14 out of 24, about 58.3% gold (hallmarked 585).</li></ul><p>Fineness says the same thing in parts per thousand. That is why 22K is written 916 and 18K is written 750 on a hallmark.</p>"
     },
     {
       "h2": "Why most jewellery is not 24K",

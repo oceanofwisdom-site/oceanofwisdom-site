@@ -308,21 +308,21 @@
 </figure>
 <p id="data-status" class="status" aria-live="polite">Loading Maddison Project Database series…</p>
 <div class="country-list" id="country-summary"></div>
-<p class="source">Dataset: Maddison Project Database 2023, as distributed in the GDP per Capita over the Long Run dataset. The series is an estimate of real GDP per person and population; early historical estimates carry substantial uncertainty. <a href="https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2023" target="_blank" rel="noopener">Maddison Project release</a> · <a href="https://github.com/datasets/gdp-per-capita-long-run" target="_blank" rel="noopener">Dataset and methodology</a>.</p>
+<p class="source">Data: Bolt and van Zanden, Maddison Project Database 2023, with minor processing by Our World in Data; loaded live from Our World in Data’s “GDP per capita – Maddison Project Database” series (constant 2011 international dollars). The series is an estimate of real GDP per person; early historical estimates carry substantial uncertainty. Original data: J. Bolt and J. L. van Zanden, “Maddison-style estimates of the evolution of the world economy: A new 2023 update”, <em>Journal of Economic Surveys</em> 39(2), 2025, 631–671. <a href="https://ourworldindata.org/grapher/gdp-per-capita-maddison-project-database" target="_blank" rel="noopener">Our World in Data chart and sources</a> · <a href="https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2023" target="_blank" rel="noopener">Maddison Project Database 2023 (University of Groningen)</a> · <a href="https://doi.org/10.1111/joes.12618" target="_blank" rel="noopener">Bolt &amp; van Zanden paper</a>.</p>
 </section>
 
 <section class="panel" aria-labelledby="india-title">
 <div class="eyebrow">03 · India 2047</div><h2 id="india-title">Explore development pathways to 2047</h2>
-<p class="muted">Set a starting GDP value and a constant annual real growth assumption to see the arithmetic outcome over a chosen period. This is a transparent compound-growth calculator, not an official projection or policy target.</p>
+<p class="muted">Set a starting real GDP value and a constant annual real growth assumption to see the arithmetic outcome over a chosen period. The default start, ₹188 lakh crore, is India’s real GDP for 2024–25 at constant 2011–12 prices (₹187.97 lakh crore, rounded), from the National Statistics Office’s Provisional Estimates of 30 May 2025 (<a href="https://pib.gov.in/PressReleasePage.aspx?PRID=2132688" target="_blank" rel="noopener">MoSPI press release via PIB</a>); at current prices the same year’s GDP was ₹330.68 lakh crore. Results are therefore in 2011–12 rupees, not future prices. This is a transparent compound-growth calculator, not an official projection or policy target.</p>
 <div class="controls">
-<label for="base-gdp">Starting GDP (₹ lakh crore)<input id="base-gdp" type="number" min="1" max="10000" step="1" value="300"></label>
+<label for="base-gdp">Starting real GDP (₹ lakh crore, 2011–12 prices)<input id="base-gdp" type="number" min="1" max="10000" step="1" value="188"></label>
 <label for="growth-rate">Assumed annual real growth (%)<input id="growth-rate" type="number" min="-5" max="20" step="0.1" value="6"></label>
 <label for="base-year">Starting year<input id="base-year" type="number" min="2020" max="2046" step="1" value="2025"></label>
 </div>
 <div class="metrics">
 <div class="metric"><small>Years modelled</small><strong id="years-out">22</strong></div>
-<div class="metric"><small>Illustrative 2047 GDP</small><strong id="gdp-out">₹1,078 lakh crore</strong></div>
-<div class="metric"><small>Implied total growth</small><strong id="growth-out">259%</strong></div>
+<div class="metric"><small>Illustrative 2047 real GDP (2011–12 prices)</small><strong id="gdp-out">₹677.5 lakh crore</strong></div>
+<div class="metric"><small>Implied total growth</small><strong id="growth-out">260.4%</strong></div>
 </div>
 <figure class="diagram-card" tabindex="0" role="button" aria-label="Enlarge chart: illustrative India GDP scenario">
 <div class="dc-title">📈 Illustrative constant-growth path to 2047</div><span class="dc-zoom">⤢ Tap to enlarge</span>
@@ -412,7 +412,7 @@ function renderCompare(){
 }
 ['compare-year','compare-metric','compare-country'].forEach(id=>document.getElementById(id).addEventListener('change',renderCompare));
 function loadCsv(){
- status.textContent='Loading Maddison Project data…';
+ status.textContent='Loading Maddison Project data from Our World in Data…';
  fetch('https://ourworldindata.org/grapher/gdp-per-capita-maddison-project-database.csv?v=1&csvType=full&useColumnShortNames=false')
  .then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.text();})
  .then(text=>{const lines=text.trim().split(/\r?\n/);const header=lines.shift().split(',');const countryIndex=header.findIndex(x=>/Entity|Country/.test(x));const codeIndex=header.findIndex(x=>/Code/.test(x));const yearIndex=header.findIndex(x=>/Year/.test(x));const valIndex=header.findIndex(x=>/GDP per capita/.test(x));if(countryIndex<0||yearIndex<0||valIndex<0)throw new Error('Unexpected dataset columns');rows=lines.map(line=>{const c=[];let q=false,v='';for(let i=0;i<line.length;i++){const ch=line[i];if(ch==='"'&&line[i+1]==='"'){v+='"';i++;}else if(ch==='"')q=!q;else if(ch===','&&!q){c.push(v);v='';}else v+=ch;}c.push(v);return {country:c[countryIndex],code:codeIndex>=0?c[codeIndex]:'',year:c[yearIndex],gdppc:c[valIndex],population:''};}).filter(x=>countries.some(n=>aliases[n].includes(x.country)));

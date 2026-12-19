@@ -67,7 +67,7 @@
     b.innerHTML = '<span class="ov-dot" aria-hidden="true"></span>' +
       '<span class="ov-online" id="ov-online">—</span> online' +
       '<span class="ov-sep">·</span>' +
-      '<span class="ov-total" id="ov-total">—</span> visits';
+      '<span class="ov-total" id="ov-total">—</span> visits since Dec 2026';
     b.hidden = true;
     document.body.appendChild(b);
     return b;
