@@ -5,11 +5,11 @@ test.describe('Engine 2 — World Ancient Languages & Living Scripts', () => {
     await page.goto('/world-ancient-languages.html');
   });
 
-  test('loads all eleven Indian classical-language links and sixteen global profiles', async ({ page }) => {
+  test('loads all eleven Indian classical-language links and seventeen global profiles', async ({ page }) => {
     await expect(page.getByRole('heading', { name: 'World Ancient Languages & Living Scripts Engine' })).toBeVisible();
     await expect(page.locator('#indian-languages .lang-card')).toHaveCount(11);
-    await expect(page.locator('#world-languages .lang-card')).toHaveCount(16);
-    await expect(page.locator('#language-count')).toHaveText('Showing 16 world-language profiles');
+    await expect(page.locator('#world-languages .lang-card')).toHaveCount(17);
+    await expect(page.locator('#language-count')).toHaveText('Showing 17 world-language profiles');
     await expect(page.getByRole('link', { name: /Open the full Bharata Bhasha Atlas/ })).toHaveAttribute('href', '/classical-languages.html');
     await expect(page.getByRole('link', { name: /Open the 11-language Bhasha tool/ })).toHaveAttribute('href', '/classical-languages/translator.html');
   });
@@ -23,7 +23,7 @@ test.describe('Engine 2 — World Ancient Languages & Living Scripts', () => {
     await expect(page.locator('#world-languages .lang-card:visible')).toContainText('Swahili');
     await search.fill('not-a-language');
     await expect(page.locator('#language-empty')).toBeVisible();
-    await expect(page.locator('#language-count')).toContainText('Showing 0 of 16');
+    await expect(page.locator('#language-count')).toContainText('Showing 0 of 17');
   });
 
   test('family filter narrows results and can be reset', async ({ page }) => {
@@ -31,7 +31,7 @@ test.describe('Engine 2 — World Ancient Languages & Living Scripts', () => {
     await expect(page.locator('#world-languages .lang-card:visible')).toHaveCount(1);
     await expect(page.locator('#world-languages .lang-card:visible')).toContainText('Japanese');
     await page.locator('#family-filter').selectOption('');
-    await expect(page.locator('#world-languages .lang-card:visible')).toHaveCount(16);
+    await expect(page.locator('#world-languages .lang-card:visible')).toHaveCount(17);
   });
 
   test('native scripts remain present in their own language cards', async ({ page }) => {
