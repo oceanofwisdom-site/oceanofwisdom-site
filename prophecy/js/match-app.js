@@ -71,7 +71,7 @@
   function under18(date) {
     var d = date.split('-'), t = new Date(), age = t.getFullYear() - +d[0];
     if (t.getMonth() + 1 < +d[1] || (t.getMonth() + 1 === +d[1] && t.getDate() < +d[2])) age--;
-    return age < 18;
+    return !(/^\d{4}-\d{2}-\d{2}$/.test(date || '') && isFinite(age) && age >= 18 && age <= 130);   // an empty or impossible date is refused too
   }
   function run(e) {
     e.preventDefault(); err('');

@@ -108,11 +108,13 @@
     var a = t.getFullYear() - +d[0]; if (t.getMonth() + 1 < +d[1] || (t.getMonth() + 1 === +d[1] && t.getDate() < +d[2])) a--; return a;
   }
   function minor(date) { var a = ageOn(date); return a != null && a < 18; }
+  /* An empty, garbled or impossible date is never treated as an adult's: no reading opens for it (HOW audit, 2026-12-19). */
+  function adultDate(date) { if (!/^\d{4}-\d{2}-\d{2}$/.test(date || '')) return false; var a = ageOn(date); return typeof a === 'number' && isFinite(a) && a >= 18 && a <= 130; }
   /* A reading never opens above what its ticks allow: a saved or edited input falls back to the safe report. */
   function gate(v) {
     // One report (owner, 2026-12-13): the Explicit one, for adults only. A saved or edited input that is under 18
     // or not confirmed as an adult opens no reading.
-    if (minor(v.date) || !v.adult) return null;
+    if (minor(v.date) || !adultDate(v.date) || !v.adult) return null;
     return Object.assign({}, v, { level: 'explicit' });
   }
   function levelPanels() {
@@ -132,6 +134,7 @@
     }
     if (step === 2) {
       if (minor(v.date)) return 'This birth date is under 18. The Astrology Engine is for adults, so it gives no reading for it.';
+      if (!adultDate(v.date)) return 'Please check the date of birth.';
       if (!v.adult) return 'Please confirm you are 18 or older.';
     }
     return null;
@@ -404,7 +407,7 @@
         c.appendChild(h('p', 'pe-rd-note', 'Its lord, ' + a.j.lord + ', is in ' + C.SIGNS[a.j.lordSign] + ' in the ' + a.key + '; the karaka ' + a.karaka.planet + ' is ' + { exalted: 'exalted', debilitated: 'debilitated', own: 'in its own sign', friend: 'in a friend\'s sign', enemy: 'in an enemy\'s sign', neutral: 'in a neutral sign' }[a.karaka.dignity] + ' there.' + (a.shaky.length ? ' Could change within your birth-time window: ' + a.shaky.join(', ') + '.' : '')));
         if (a.dasamsa) {
           var dz = a.dasamsa, lines = [];
-          if (dz.lean) lines.push((dz.lean === 'service' ? 'More planets in the 6th than the 7th: a leaning to service' : 'More planets in the 7th than the 6th: a leaning to business') + ' (TOE XIII).');
+          if (dz.lean) lines.push((dz.lean === 'service' ? 'Planets in the 6th and none in the 7th: a leaning to service' : 'Planets in the 7th and none in the 6th: a leaning to business') + ' (TOE XIII).');
           if (dz.boss) lines.push('The D10 lagna lord, ' + dz.lagnaLord + ', is in the ' + (dz.boss === 'own' ? '9th: a preference for being one\'s own boss' : '5th: a preference for service') + ' (TOE II.7).');
           lines.forEach(function (l) { c.appendChild(h('p', null, l)); });
         }

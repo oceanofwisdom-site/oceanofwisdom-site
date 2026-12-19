@@ -96,7 +96,7 @@
         line(b2, cap(String(y.meaning).replace(/\s*\([^)]*\d[^)]*\)/g, '').split(/;\s*/)[0].replace(/[.\s]+$/, '').replace(/\bdashas\b/g, 'planetary periods').replace(/\bdasha\b/g, 'planetary period')) + '.', 'The books call this a ' + y.name.replace(/\s*\(.*\)$/, '') + '.', y.source);
       });
       if ((rd.yogas || []).length > 5) b2.appendChild(el('p', 'pl-more', 'And ' + (rd.yogas.length - 5) + ' more, in the full workings below.'));
-      (rd.strengths || []).slice(0, 3).forEach(function (s) { line(b2, s.title + '.', 'A planet this strong gives its good results more fully.', s.source || 'Brihat Jataka XX.11'); });
+      (rd.strengths || []).slice(0, 3).forEach(function (s) { line(b2, s.title + '.', 'The books count a planet in its exaltation, moolatrikona or own sign as strong; the signs are those of BPHS 3.49–54.', s.source || 'BPHS 3.49–54'); });
       box.appendChild(b2);
     }
 

@@ -382,6 +382,8 @@
     // Shown unless the whole text is withheld (Ardra, Ashlesha: verdicts only); a part withheld is marked in the library
     // and the marker is not shown. Until the obedience audit (2026-12-12) any text containing 'omitted' was hidden.
     if (nk && !/^\(verdicts only/.test(nk)) out.nature.push({ title: 'Your birth star: ' + moon.nakshatra.name, text: nk.replace(/\s*\((a verdict|verdicts) omitted\)/, ''), source: R.moon.source, link: LINK.moon });
+    // Said, not silently dropped (HOW audit, 2026-12-19): for Ardra and Ashlesha the book gives only verdicts on character.
+    else if (nk) out.nature.push({ title: 'Your birth star: ' + moon.nakshatra.name, text: 'For this birth star the book gives only verdicts on a person\'s character, which this site does not apply to anyone. They are listed, with their source, under "What the texts also say".', source: R.moon.source, link: LINK.moon });
 
     // Strength: dignified planets and their house; yogas
     C.GRAHAS.forEach(function (n) {
