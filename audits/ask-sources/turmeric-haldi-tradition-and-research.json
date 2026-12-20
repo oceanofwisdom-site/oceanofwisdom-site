@@ -20,7 +20,7 @@
     },
     {
       "h2": "Safety notes from NCCIH",
-      "html": "<ul><li>Ordinary turmeric taken by mouth is likely safe in recommended amounts for up to two or three months.</li><li>It can cause nausea, acid reflux, stomach upset or diarrhoea; curcumin on the skin can cause itching or hives.</li><li>Liver damage has been reported with highly absorbable curcumin products, and NCCIH says anyone who develops signs such as tiredness, dark urine or yellowing skin should stop the product and see a health professional.</li><li>Turmeric supplements may be unsafe in pregnancy, and NCCIH advises talking to a health professional before using them alongside any medicine.</li></ul><p>Turmeric also has a place in the history of intellectual property: as our <a href=\"/healing-traditions.html\">Healing Traditions</a> page tells, a 1997 US patent on using turmeric for wound healing was revoked after India's CSIR showed the use was traditional knowledge.</p>"
+      "html": "<ul><li>Ordinary turmeric taken by mouth is likely safe in recommended amounts for up to two or three months.</li><li>It can cause nausea, acid reflux, stomach upset or diarrhoea; curcumin on the skin can cause itching or hives.</li><li>Liver damage has been reported with highly absorbable curcumin products, and NCCIH says anyone who develops signs such as tiredness, dark urine or yellowing skin should stop the product and see a health professional.</li><li>Turmeric supplements may be unsafe in pregnancy, and NCCIH advises talking to a health professional before using them alongside any medicine.</li></ul><p>Turmeric also has a place in the history of intellectual property. A US patent on using turmeric for wound healing (US 5,401,504) was granted in 1995 and revoked in 1997, after India's CSIR challenged it on the ground that the use was already traditional knowledge in India, as reported in Nature at the time. The patent office's re-examination certificate cancelling its claims was issued in April 1998. Our <a href=\"/healing-traditions.html\">Healing Traditions</a> page tells what India did next.</p>"
     }
   ],
   "go_deeper": {
@@ -42,8 +42,16 @@
     {
       "text": "NCCIH (US National Institutes of Health), Turmeric (last updated April 2025)",
       "url": "https://www.nccih.nih.gov/health/turmeric"
+    },
+    {
+      "text": "K. Jayaraman, 'US patent office withdraws patent on Indian herb', Nature 389, 6 (1997)",
+      "url": "https://www.nature.com/articles/37838"
+    },
+    {
+      "text": "US Patent 5,401,504, Use of turmeric in wound healing, granted 28 March 1995; re-examination certificate cancelling all claims, 21 April 1998 (Google Patents record of the USPTO data)",
+      "url": "https://patents.google.com/patent/US5401504"
     }
   ],
   "checked": "2026-12-14",
-  "notes_for_reviewer": "Haridra's three groups were read in the Charak Samhita Online translation; the English page gives the groups in a table without verse numbers (the Sanskrit marks them as sub-groups 3, 13 and 16 of the list), so no verse numbers are given. The Ayurvedic Pharmacopoeia of India monograph was not opened. Turmeric water is not discussed because I found no checked source on it; I did not state the Google trend claim from the brief because I did not verify it. The 1997 patent fact comes from the site's Healing Traditions page. NCCIH does not list specific drug interactions, only a general caution, so none are named."
+  "notes_for_reviewer": "Haridra's three groups were read in the Charak Samhita Online translation; the English page gives the groups in a table without verse numbers (the Sanskrit marks them as sub-groups 3, 13 and 16 of the list), so no verse numbers are given. The Ayurvedic Pharmacopoeia of India monograph was not opened. Turmeric water is not discussed because I found no checked source on it; I did not state the Google trend claim from the brief because I did not verify it. The patent facts (granted 1995, withdrawn by the USPTO on 13 August 1997 after CSIR's challenge) come from Nature 389, 6 (1997); the patent number, grant date and the April 1998 re-examination certificate come from the Google Patents record. NCCIH does not list specific drug interactions, only a general caution, so none are named."
 }

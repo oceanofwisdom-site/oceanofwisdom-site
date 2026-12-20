@@ -1,16 +1,16 @@
 {
   "core_values": {
     "value": [
-      "free knowledge",
       "honesty",
-      "transparency"
+      "originality",
+      "wisdom"
     ],
-    "note": "The owner's core values (2026-12-11): every rule, choice and page is checked against them. Claims about the site (such as how many books it uses) must be exact; where a choice is the engine's own and not a book's, it says so."
+    "note": "The owner's core values, Honesty, Originality and Wisdom ('HOW', owner's words 2026-12-12; earlier listed as free knowledge, honesty and transparency): every rule, choice and page is checked against them. Claims about the site (such as how many books it uses) must be exact; where a choice is the engine's own and not a book's, it says so."
   },
   "source_policy": {
     "decided": "owner, 2026-12-12",
     "rule": "The engine goes by the original classical works in good translations, by the claims of renowned astrologers, and by peer-reviewed research papers. A source that is none of these (for example a journal on predatory-journal warning lists, or an uncited summary) is not used to decide a rule; where one is kept for a stated reason, the library says so plainly.",
-    "never": "The core values (free knowledge, honesty, transparency) are never sacrificed: a source is named for what it is, and no claim is made stronger than its source.",
+    "never": "The core values (Honesty, Originality and Wisdom) are never sacrificed: a source is named for what it is, and no claim is made stronger than its source.",
     "applied": [
       "Nadi career tables: kept on the owner's reason (drawn from R.G. Rao's work), labelled as the IJCRME 2022 summary (strict_textual_mode.exception_nadi_career_tables)",
       "Dina: the IJSR 2016 paper on Kasyapa's exceptions is not used (audits/DINA_22ND_RESEARCH.md)"
@@ -384,6 +384,13 @@
       "options": {
         "position_only": "Pluto drawn and listed without interpretation: no text in the library covers it (owner, 2026-12-10)",
         "omit": "left out"
+      }
+    },
+    "positions_by": {
+      "value": "aryabhata2026",
+      "options": {
+        "modern": "Modern astronomy (Astronomy Engine, true positions of date, Lahiri ayanamsa): the reference Aryabhata 2026 was fitted to, kept for tests and comparison",
+        "aryabhata2026": "Aryabhata 2026 (owner's decision, 2026-12-19: 'The engine should calculate using Aryabhata model not modern'): the classical method of mean motion with manda and shighra corrections, its numbers refitted to modern astronomy for 1600-3026 CE (prophecy/js/aryabhata2026.js; largest differences about 4 arc-minutes). The Lagna is worked out the standard way (sidereal time and obliquity, Lahiri ayanamsa)."
       }
     }
   },

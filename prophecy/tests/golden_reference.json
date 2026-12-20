@@ -16,7 +16,7 @@
     ],
     [
      "Moon",
-     21.36,
+     21.35,
      "Bharani 3",
      "neutral's sign",
      "",
@@ -48,7 +48,7 @@
     ],
     [
      "Venus",
-     14.49,
+     14.48,
      "Bharani 1",
      "neutral's sign",
      "",
@@ -204,7 +204,7 @@
     "Jupiter>Sun 1989-07-06",
     "Jupiter>Mars 1989-07-06",
     "Jupiter>Mercury 1989-07-06",
-    "Saturn>Jupiter 1990-03-21",
+    "Saturn>Jupiter 1990-03-27",
     "Jupiter>Saturn 1993-10-13",
     "Jupiter>Ketu 1993-10-13",
     "Jupiter>Jupiter 1997-01-01",
@@ -272,7 +272,7 @@
     ],
     [
      "Moon",
-     40.33,
+     40.34,
      "Rohini 1",
      "moolatrikona",
      "",
@@ -280,7 +280,7 @@
     ],
     [
      "Mars",
-     40.1,
+     40.07,
      "Rohini 1",
      "neutral's sign",
      "R",
@@ -296,7 +296,7 @@
     ],
     [
      "Jupiter",
-     109.86,
+     109.85,
      "Ashlesha 1",
      "exalted",
      "R",
@@ -312,7 +312,7 @@
     ],
     [
      "Saturn",
-     268.68,
+     268.69,
      "Uttara Ashadha 1",
      "neutral's sign",
      "",
@@ -544,7 +544,7 @@
     ],
     [
      "Venus",
-     164.27,
+     164.28,
      "Hasta 2",
      "debilitated",
      "",
@@ -552,7 +552,7 @@
     ],
     [
      "Saturn",
-     170.95,
+     170.94,
      "Hasta 4",
      "friend's sign",
      "",
@@ -751,7 +751,7 @@
    "planets": [
     [
      "Sun",
-     348.62,
+     348.63,
      "Revati 1",
      "friend's sign",
      "",
@@ -759,7 +759,7 @@
     ],
     [
      "Moon",
-     21.4,
+     21.39,
      "Bharani 3",
      "neutral's sign",
      "",
@@ -767,7 +767,7 @@
     ],
     [
      "Mars",
-     319.43,
+     319.42,
      "Shatabhisha 4",
      "neutral's sign",
      "",
@@ -775,7 +775,7 @@
     ],
     [
      "Mercury",
-     349.09,
+     349.08,
      "Revati 1",
      "debilitated",
      "",
@@ -783,7 +783,7 @@
     ],
     [
      "Jupiter",
-     49,
+     49.01,
      "Rohini 3",
      "enemy's sign",
      "",
@@ -791,7 +791,7 @@
     ],
     [
      "Venus",
-     2,
+     1.99,
      "Ashwini 1",
      "neutral's sign",
      "",
@@ -799,7 +799,7 @@
     ],
     [
      "Saturn",
-     258.69,
+     258.67,
      "Purva Ashadha 2",
      "neutral's sign",
      "",
@@ -854,7 +854,7 @@
    "D4:7944563250",
    "D40:72111742062",
    "D45:84690840112",
-   "D60:24901610903",
+   "D60:34901610903",
    "D7:11822942090",
    "D9:291111863580"
   ],
@@ -1020,7 +1020,7 @@
     ],
     [
      "Moon",
-     61.52,
+     61.5,
      "Mrigashira 3",
      "friend's sign",
      "",
@@ -1028,7 +1028,7 @@
     ],
     [
      "Mars",
-     22.77,
+     22.76,
      "Bharani 3",
      "own sign",
      "",
@@ -1044,7 +1044,7 @@
     ],
     [
      "Jupiter",
-     140.53,
+     140.54,
      "Purva Phalguni 3",
      "friend's sign",
      "R",
@@ -1060,7 +1060,7 @@
     ],
     [
      "Saturn",
-     72.42,
+     72.41,
      "Ardra 2",
      "friend's sign",
      "R",

@@ -3,7 +3,8 @@
  * Sidereal (Lahiri) positions of the nine grahas, the ascendant, whole-sign houses, panchanga,
  * Vimshottari dasha and basic planetary states. Formulas match our Python back-test harness, which was
  * validated against B.V. Raman's Standard Horoscope; the engine's tests compare the two.
- * Astronomy: astronomy-engine (MIT, Don Cross), true ecliptic and equinox of date, apparent positions.
+ * Astronomy: by default the planets come from Aryabhata 2026 (prophecy/js/aryabhata2026.js, switch positions_by),
+ * the classical method refitted to astronomy-engine (MIT, Don Cross): true ecliptic and equinox of date, apparent positions.
  */
 (function (root, factory) {
   if (typeof module === 'object' && module.exports) {
@@ -84,13 +85,26 @@
     return mod(Math.atan2(hx, -hy) * 180 / Math.PI, 360);
   }
 
+  // Switch positions_by: 'aryabhata2026' (the owner's choice, 2026-12-19) or 'modern', the classical method refitted to modern astronomy
+  // (prophecy/js/aryabhata2026.js, fitted 1600-3026 CE; largest differences about 4 arc-minutes).
+  function aryabhata() {
+    if (typeof module === 'object' && module.exports) { try { return { M: require('./aryabhata2026.js'), P: require('./aryabhata2026-params.js') }; } catch (e) { return null; } }
+    return typeof self !== 'undefined' && self.Aryabhata2026 && self.Aryabhata2026Params ? { M: self.Aryabhata2026, P: self.Aryabhata2026Params } : null;
+  }
+  function usingAryabhata() { return cfg('positions_by') === 'aryabhata2026' && !!aryabhata(); }
   function siderealPositions(time) {
     var ay = trueAyanamsa(jdOf(time)), out = {};
-    ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn'].forEach(function (b) { out[b] = mod(tropical(b, time) - ay, 360); });
+    var ab = cfg('positions_by') === 'aryabhata2026' ? aryabhata() : null;
+    if (ab) {
+      var q = ab.M.positions(jdOf(time), ab.P.params);
+      ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn'].forEach(function (b) { out[b] = q[b]; });
+    } else {
+      ['Sun', 'Moon', 'Mars', 'Mercury', 'Jupiter', 'Venus', 'Saturn'].forEach(function (b) { out[b] = mod(tropical(b, time) - ay, 360); });
+    }
     // a mean node carries no nutation (mean ayanamsa); the true node is of date (true ayanamsa) - switch node_type
-    out.Rahu = cfg('node_type') === 'true' ? mod(trueNode(time) - ay, 360) : mod(meanNode(jdOf(time)) - lahiri(jdOf(time)), 360);
+    out.Rahu = cfg('node_type') === 'true' ? mod(trueNode(time) - ay, 360) : (ab ? ab.M.node(jdOf(time) - 2451545.0, ab.P.params) : mod(meanNode(jdOf(time)) - lahiri(jdOf(time)), 360));
     out.Ketu = mod(out.Rahu + 180, 360);
-    return { lon: out, ayanamsa: ay };
+    return { lon: out, ayanamsa: ay, by: ab ? 'aryabhata2026' : 'modern' };
   }
 
   function trueObliquity(time) { return A.e_tilt ? A.e_tilt(time).tobl : 23.4392911 - 0.0130042 * (jdOf(time) - 2451545.0) / 36525.0; }
@@ -321,7 +335,7 @@
     });
     return {
       utcMs: utcMs, offsetMinutes: fixed != null ? fixed : zoneOffsetMinutes(utcMs, input.tz), clockFixed: fixed != null,
-      ayanamsa: sp.ayanamsa, ascendant: { lon: asc, sign: lagna, signName: SIGNS[lagna], deg: asc % 30, nakshatra: nakshatraOf(asc), lord: SIGN_LORD[lagna] },
+      ayanamsa: sp.ayanamsa, positionsBy: sp.by, ascendant: { lon: asc, sign: lagna, signName: SIGNS[lagna], deg: asc % 30, nakshatra: nakshatraOf(asc), lord: SIGN_LORD[lagna] },
       planets: planets, dasha: vimshottari(utcMs, P.Moon, 120, input.dashaMethod || cfg('dasha_balance')),
       panchanga: panchanga(utcMs, input.lat, input.lon, zone)
     };
@@ -369,6 +383,6 @@
   }
 
   return { trueObliquity: trueObliquity, SIGNS: SIGNS, SIGN_LORD: SIGN_LORD, GRAHAS: GRAHAS, NAKS: NAKS, DASHA_ORDER: DASHA_ORDER, DASHA_YEARS: DASHA_YEARS, DASHA_YEAR_DAYS: YEAR_DAYS,
-    COMBUST: COMBUST, lahiri: lahiri, trueAyanamsa: trueAyanamsa, siderealPositions: siderealPositions, trueNode: trueNode, positionsAt: positionsAt, planetaryWars: planetaryWars, eclipticLat: eclipticLat, moonNakChanges: moonNakChanges, ascendant: ascendant, localToUtc: localToUtc, zoneOffsetMinutes: zoneOffsetMinutes, birthOffsetMinutes: birthOffsetMinutes, clockChange: clockChange, indiaRegion: indiaRegion,
+    COMBUST: COMBUST, usingAryabhata: usingAryabhata, lahiri: lahiri, trueAyanamsa: trueAyanamsa, siderealPositions: siderealPositions, trueNode: trueNode, positionsAt: positionsAt, planetaryWars: planetaryWars, eclipticLat: eclipticLat, moonNakChanges: moonNakChanges, ascendant: ascendant, localToUtc: localToUtc, zoneOffsetMinutes: zoneOffsetMinutes, birthOffsetMinutes: birthOffsetMinutes, clockChange: clockChange, indiaRegion: indiaRegion,
     nakshatraOf: nakshatraOf, dignity: dignity, EXALT: EXALT, MOOLA: MOOLA, OWN: OWN, FRIENDS: FRIENDS, ENEMIES: ENEMIES, NODE_DIGNITY: NODE_DIGNITY, vimshottari: vimshottari, panchanga: panchanga, chart: chart, currentPeriod: currentPeriod };
 });

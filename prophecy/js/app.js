@@ -254,7 +254,7 @@
     var intent = $('f-intention').value.trim();
     $('pe-r-intention').hidden = !intent; $('pe-r-intention').textContent = intent ? 'Your intention: ' + intent : '';
     $('pe-r-uncertain').hidden = !res.notes.length; $('pe-r-uncertain').textContent = res.notes.join(' ');
-    $('pe-r-ayan').textContent = 'Lahiri ayanamsa ' + V.dm(ch.ayanamsa);
+    $('pe-r-ayan').textContent = 'Lahiri ayanamsa ' + V.dm(ch.ayanamsa) + (ch.positionsBy === 'aryabhata2026' ? ' · planets by Aryabhata 2026, the classical method recalibrated to the modern sky' : ' · planets by modern astronomy (Aryabhata 2026 could not load)');
     state.varga = res.varga; state.vgKey = state.vgKey || 'D9';
     drawChart(); drawPanchanga(); drawKeys(); drawPlanets(); drawVargas(); drawDasha();
     drawReading(v, res);

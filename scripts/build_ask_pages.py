@@ -23,7 +23,7 @@ ENGINES = [
     ("metals", "Metals", "/metallurgy-minerals.html"),
     ("healing", "Healing", "/healing-traditions.html"),
     ("music", "Music", "/world-music-scales.html"),
-    ("philosophy", "Philosophy and sacred places", "/sanatana-dharma.html"),
+    ("philosophy", "Philosophy and sacred places", "/hinduism.html"),
 ]
 ENG = {k: (n, u) for k, n, u in ENGINES}
 
@@ -134,9 +134,9 @@ def page(d):
         out.append('<h2 id="related">Related on oceanofwisdom.site</h2>\n<ul>' +
                    "".join(f'<li><a href="{esc(r["href"])}">{esc(r["label"])}</a></li>' for r in d["related"]) + "</ul>\n")
     out.append('<h2 id="sources">Sources</h2>\n<ol class="ask-sources">' +
-               "".join(f'<li>{esc(s["text"])}' + (f' <a href="{esc(s["url"])}" rel="noopener">{esc(re.sub(r"^https?://(www\.)?", "", s["url"]).split("/")[0])}</a>' if s.get("url") else "") + "</li>"
+               "".join(f'<li>{esc(s["text"])}' + (f' <a href="{esc(s["url"])}" rel="noopener">{esc(s.get("link_label") or re.sub(r"^https?://(www\.)?", "", s["url"]).split("/")[0])}</a>' if s.get("url") else "") + "</li>"
                        for s in d["sources"]) + "</ol>\n")
-    out.append(f'<p class="ask-checked">Every claim on this page was checked against the sources above on {esc(d["checked"])}. '
+    out.append(f'<p class="ask-checked">Every claim on this page was checked against the sources above and the site pages linked in the text on {esc(d["checked"])}. '
                'Found a mistake? <a href="/contact.html#reflection">Tell us</a> and we will correct it.</p>\n')
     out.append("</main>\n")
     out.append(TAIL)
@@ -161,9 +161,18 @@ def hub(ds):
         group = [d for d in ds if d["engine"] == k]
         if not group:
             continue
+        if k == "philosophy":
+            # So far every question here is from Hindu texts and places; say so, and do not imply wider coverage.
+            out.append('<h2 id="philosophy">Hindu texts and sacred places</h2>\n'
+                       '<p>So far the questions in this section come only from Hindu texts and places. '
+                       'Ask the Owl does not yet answer questions on other faiths; the site has its own pages on each of them.</p>\n'
+                       '<ul class="ask-list">' +
+                       "".join(f'<li><a href="/ask/{d["slug"]}.html">{esc(d["question"])}</a></li>' for d in group) +
+                       f'</ul>\n<p><a href="{u}">Open the Sanatana Dharma (Hinduism) page →</a></p>\n')
+            continue
         out.append(f'<h2 id="{k}">{esc(n)}</h2>\n<ul class="ask-list">' +
                    "".join(f'<li><a href="/ask/{d["slug"]}.html">{esc(d["question"])}</a></li>' for d in group) +
-                   f'</ul>\n<p><a href="{u}">Open the {esc(n)} {"engine" if k != "philosophy" else "pages"} →</a></p>\n')
+                   f'</ul>\n<p><a href="{u}">Open the {esc(n)} engine →</a></p>\n')
     out.append("</main>\n")
     out.append(TAIL)
     return "".join(out)

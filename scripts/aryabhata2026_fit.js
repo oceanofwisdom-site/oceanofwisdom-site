@@ -69,6 +69,19 @@ const P = {
   Jupiter: el(34.39644051, 3034.74612775, 14.72847983, 0.04838624, 5.20288700, 1.30439695, 100.47390909),
   Saturn: el(49.95424423, 1222.49362201, 92.59887831, 0.05386179, 9.53667594, 2.48599187, 113.66242448),
   gi: { ja: 0.33, jb: 0, jc: 0, jd: 0, sa: -0.81, sb: 0, sc: 0, sd: 0 },
+  // further Jupiter-Saturn terms [kJ, kS, sine, cosine], amplitudes fitted (start at zero)
+  // Further periodic pulls [kJ, kS, sine, cosine, kU, kE, kMa, kV] (multipliers of the mean longitudes of Jupiter, Saturn,
+  // Uranus, the Earth, Mars and Venus); amplitudes start at zero and are fitted.
+  pert: {
+    Jupiter: [[1, -1, 0, 0], [2, -2, 0, 0], [3, -3, 0, 0], [1, -3, 0, 0], [2, -3, 0, 0], [3, -5, 0, 0], [2, -4, 0, 0], [0, 1, 0, 0], [0, 2, 0, 0], [3, -6, 0, 0], [4, -10, 0, 0], [4, -5, 0, 0],
+              [1, 0, 0, 0, -1], [1, 0, 0, 0, -2], [0, 1, 0, 0, -3]],
+    Saturn: [[1, -1, 0, 0], [2, -2, 0, 0], [3, -3, 0, 0], [1, -3, 0, 0], [2, -3, 0, 0], [3, -5, 0, 0], [2, -4, 0, 0], [1, 0, 0, 0], [2, 0, 0, 0], [3, -6, 0, 0], [4, -10, 0, 0], [4, -5, 0, 0], [1, -4, 0, 0], [2, -6, 0, 0],
+             [0, 1, 0, 0, -3], [0, 2, 0, 0, -6], [0, 1, 0, 0, -2], [0, 1, 0, 0, -1], [0, 2, 0, 0, -3]],
+    Mars: [[-1, 0, 0, 0, 0, 0, 1], [-2, 0, 0, 0, 0, 0, 2], [-1, 0, 0, 0, 0, 0, 2], [-2, 0, 0, 0, 0, 0, 3], [0, 0, 0, 0, 0, -1, 1], [0, 0, 0, 0, 0, -2, 2], [0, 0, 0, 0, 0, -1, 2], [0, 0, 0, 0, 0, -2, 3], [0, 0, 0, 0, 0, -3, 4], [0, 0, 0, 0, 0, -2, 4], [1, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, -4, 6]],
+    Venus: [[0, 0, 0, 0, 0, -1, 0, 1], [0, 0, 0, 0, 0, -2, 0, 2], [0, 0, 0, 0, 0, -3, 0, 2], [0, 0, 0, 0, 0, -3, 0, 3], [0, 0, 0, 0, 0, -5, 0, 3], [0, 0, 0, 0, 0, -13, 0, 8], [0, 0, 0, 0, 0, -4, 0, 4], [-1, 0, 0, 0, 0, 0, 0, 1], [0, 0, 0, 0, 0, -5, 0, 4]],
+    Mercury: [[-1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 1, 0, -1], [0, 0, 0, 0, 0, 2, 0, -2], [0, 0, 0, 0, 0, 0, 0, 1], [0, 0, 0, 0, 0, 1, 0, 0]]
+  },
+
   moon: { L0: 218.3164477 - AY, n: 13.17639648 - PREC, q: 0, D0: 297.8501921, nD: 12.19074912, Mm0: 134.9633964, nMm: 13.06499295, F0: 93.2720950, nF: 13.22935024,
           amp: [6.288774, 1.274027, 0.658314, 0.213618, -0.185116, -0.114332, 0.058793, 0.057066, 0.053322, 0.045758, -0.040923, -0.034720, -0.030383, 0.015327, -0.012528, 0.010980, 0.010675, 0.010034, 0.008548, -0.007888, -0.006766, -0.005163, 0.004987, 0.004036, 0.003994, 0.003861, 0.003665, -0.002689, -0.002602, 0.002390, -0.002348, 0.002236, -0.002120, -0.002069, 0.002048, -0.001773, -0.001595, 0.001215, -0.001110, -0.000892] },
   node: { L0: 125.0445479 - AY, n: -0.0529537648 - PREC, q: 0 }
@@ -85,17 +98,24 @@ function fit(name, keys, f, iters) {
 }
 fit('Sun', ['sun.L0', 'sun.n', 'sun.q', 'sun.M0', 'sun.nM', 'sun.e0', 'sun.e1'], i => M.sun(T[i], P).lon);
 fit('Rahu', ['node.L0', 'node.n', 'node.q'], i => M.node(T[i], P));
-const pk = g => ['L0', 'n', 'w0', 'w1', 'e', 'a', 'i', 'node'].map(k => g + '.' + k);
-fit('Mercury', pk('Mercury'), i => M.planet('Mercury', T[i], P).lon);
-fit('Venus', pk('Venus'), i => M.planet('Venus', T[i], P).lon);
-fit('Mars', pk('Mars'), i => M.planet('Mars', T[i], P).lon);
-for (let round = 0; round < 2; round++) {
-  fit('Jupiter', pk('Jupiter').concat(['gi.ja', 'gi.jb', 'gi.jc', 'gi.jd']), i => M.planet('Jupiter', T[i], P).lon);
-  fit('Saturn', pk('Saturn').concat(['gi.sa', 'gi.sb', 'gi.sc', 'gi.sd']), i => M.planet('Saturn', T[i], P).lon);
+const pk = g => ['L0', 'n', 'q', 'w0', 'w1', 'e', 'e1', 'a', 'i', 'node', 'node1'].map(k => g + '.' + k);
+['Mercury', 'Venus', 'Mars', 'Jupiter', 'Saturn'].forEach(g => Object.assign(P[g], { q: 0, e1: 0, node1: 0 }));
+const pt = g => P.pert[g].flatMap((_, k) => ['pert.' + g + '.' + k + '.2', 'pert.' + g + '.' + k + '.3']);
+fit('Mercury', pk('Mercury').concat(pt('Mercury')), i => M.planet('Mercury', T[i], P).lon);
+fit('Venus', pk('Venus').concat(pt('Venus')), i => M.planet('Venus', T[i], P).lon);
+fit('Mars', pk('Mars').concat(pt('Mars')), i => M.planet('Mars', T[i], P).lon);
+for (let round = 0; round < 3; round++) {
+  fit('Jupiter', pk('Jupiter').concat(['gi.ja', 'gi.jb', 'gi.jc', 'gi.jd'], pt('Jupiter')), i => M.planet('Jupiter', T[i], P).lon);
+  fit('Saturn', pk('Saturn').concat(['gi.sa', 'gi.sb', 'gi.sc', 'gi.sd'], pt('Saturn')), i => M.planet('Saturn', T[i], P).lon);
 }
 const mk = ['moon.L0', 'moon.n', 'moon.q', 'moon.D0', 'moon.nD', 'moon.Mm0', 'moon.nMm', 'moon.F0', 'moon.nF'].concat(P.moon.amp.map((_, k) => 'moon.amp.' + k));
 fit('Moon', mk, i => M.moon(T[i], P).lon, 30);
 
 const round = o => JSON.parse(JSON.stringify(o, (k, v) => typeof v === 'number' ? +v.toPrecision(12) : v));
 fs.writeFileSync(path.join(ROOT, 'prophecy/data/aryabhata2026_params.json'), JSON.stringify({ fitted: '1600-3026 CE against the engine\'s Lahiri positions', report, params: round(P) }, null, 1));
-console.log('written prophecy/data/aryabhata2026_params.json');
+// The same numbers for the browser (calendar and Astrology Engine), so the page needs no extra download step.
+fs.writeFileSync(path.join(ROOT, 'prophecy/js/aryabhata2026-params.js'),
+  '/* oceanofwisdom.site · Aryabhata 2026: fitted numbers and error report. Generated by scripts/aryabhata2026_fit.js; do not edit by hand. */\n' +
+  '(function (root, v) { if (typeof module === \'object\' && module.exports) module.exports = v; else root.Aryabhata2026Params = v; })(typeof self !== \'undefined\' ? self : this, ' +
+  JSON.stringify({ fitted: '1600-3026 CE against the engine\'s Lahiri positions', report, params: round(P) }) + ');\n');
+console.log('written prophecy/data/aryabhata2026_params.json and prophecy/js/aryabhata2026-params.js');

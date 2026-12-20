@@ -8,6 +8,9 @@ const A = require(path.join(__dirname, '../../assets/sky/astronomy.browser.min.j
 const C = require(path.join(__dirname, '../js/calc.js'));
 const K = require(path.join(__dirname, '../js/kp.js'));
 const ref = require('./swisseph_reference.json').charts;
+// This test checks the modern-astronomy reference that Aryabhata 2026 was fitted to, so it runs with positions_by 'modern';
+// Aryabhata 2026 itself is checked against the same charts at the end, within its own fitted accuracy.
+const CFG = require(path.join(__dirname, '../js/config.js')); CFG.set('positions_by', 'modern');
 let fails = 0;
 const ok = (cond, msg) => { console.log((cond ? 'PASS ' : 'FAIL ') + msg); if (!cond) fails++; };
 const diff = (a, b) => Math.abs(((a - b + 540) % 360) - 180);
@@ -43,5 +46,14 @@ ok(ayWorst < 0.05, `Lahiri true ayanamsa within 0.05' (worst ${ayWorst.toFixed(3
 ok(cuspWorst < 0.35, `Placidus cusps within 0.35' on ${cuspN} cusps below the polar circles (worst ${cuspWorst.toFixed(3)}')`);
 ok(signMiss === 0 && nakMiss === 0 && ascSignMiss === 0, `no sign, nakshatra or ascendant-sign disagreement (${signMiss}, ${nakMiss}, ${ascSignMiss})`);
 ok(retroMiss.length === 0, `retrograde flags agree with Swiss Ephemeris's instantaneous speed (${retroMiss.length} disagree${retroMiss.length ? ': ' + retroMiss.slice(0, 5).join(', ') : ''})`);
+// Aryabhata 2026, the engine's own calculation (owner's choice, 2026-12-19), on the same 302 charts.
+CFG.set('positions_by', 'aryabhata2026');
+const aw = {}, aat = {};
+for (const r of ref) {
+  const sp = C.siderealPositions(A.MakeTime(new Date(Date.parse(r.utc + 'Z'))));
+  if (sp.by !== 'aryabhata2026') { ok(false, 'Aryabhata 2026 did not load'); break; }
+  for (const n of Object.keys(r.P)) { const d = diff(sp.lon[n], r.P[n]) * 60; if (!(n in aw) || d > aw[n]) { aw[n] = d; aat[n] = r.name; } }
+}
+for (const k of Object.keys(aw)) ok(aw[k] < 5, `Aryabhata 2026: ${k} within 5' of Swiss Ephemeris on ${ref.length} charts (worst ${aw[k].toFixed(2)}', ${aat[k]})`);
 console.log(fails ? `\n${fails} FAILED` : '\nAll passed');
 process.exit(fails ? 1 : 0);

@@ -40,9 +40,9 @@
 
   // A planet's Sun-centred position: mean longitude, manda (Kepler) correction, then its tilted orbit.
   function helio(t, p, extra) {
-    var mean = p.L0 + p.n * t + (extra || 0), peri = p.w0 + p.w1 * t / 36525, M = (mean - peri) * D2R, e = p.e;
+    var mean = p.L0 + p.n * t + (p.q || 0) * t * t / 1e8 + (extra || 0), peri = p.w0 + p.w1 * t / 36525, M = (mean - peri) * D2R, e = p.e + (p.e1 || 0) * t / 36525;
     var E = kepler(M, e), nu = 2 * Math.atan2(Math.sqrt(1 + e) * Math.sin(E / 2), Math.sqrt(1 - e) * Math.cos(E / 2));
-    var r = p.a * (1 - e * Math.cos(E)), u = (peri + nu * R2D - p.node) * D2R, i = p.i * D2R, O = p.node * D2R;
+    var nd = p.node + (p.node1 || 0) * t / 36525, r = p.a * (1 - e * Math.cos(E)), u = (peri + nu * R2D - nd) * D2R, i = p.i * D2R, O = nd * D2R;
     return { x: r * (Math.cos(u) * Math.cos(O) - Math.sin(u) * Math.cos(i) * Math.sin(O)),
              y: r * (Math.cos(u) * Math.sin(O) + Math.sin(u) * Math.cos(i) * Math.cos(O)),
              z: r * Math.sin(u) * Math.sin(i), mean: n360(mean) };
@@ -55,9 +55,26 @@
              S: g.sa * Math.sin(a) + g.sb * Math.cos(a) + g.sc * Math.sin(b) + g.sd * Math.cos(b) };
   }
 
+  // Further terms of the same kind as the great inequality: periodic pulls between the planets, each a whole-number mix
+  // of mean longitudes with fitted sine and cosine amplitudes, held in P.pert[name] = [[kJ, kS, s, c, kU, kE, kMa, kV], ...]
+  // (J Jupiter, S Saturn, U Uranus, E the Earth, Ma Mars, V Venus; numbers left out count as zero).
+  // Uranus was unknown to Aryabhata; its mean longitude (sidereal, fixed J2000 elements, not fitted) enters only because
+  // Saturn and Uranus are close to a 1:3 ratio of periods, which leaves a slow swing of a few arc-minutes over some 560 years.
+  function mutual(name, t, P) {
+    var list = P.pert && P.pert[name]; if (!list) return 0;
+    var L = [P.Jupiter.L0 + P.Jupiter.n * t, P.Saturn.L0 + P.Saturn.n * t, 0, 0, 289.381013 + 0.01169295 * t,
+             P.sun.L0 + 180 + P.sun.n * t, P.Mars.L0 + P.Mars.n * t, P.Venus.L0 + P.Venus.n * t], sum = 0;
+    for (var k = 0; k < list.length; k++) {
+      var q = list[k], a = q[0] * L[0] + q[1] * L[1];
+      for (var j = 4; j < q.length; j++) a += (q[j] || 0) * L[j];
+      a *= D2R; sum += q[2] * Math.sin(a) + q[3] * Math.cos(a);
+    }
+    return sum;
+  }
+
   function planet(name, t, P, S) {
     S = S || sun(t, P);
-    var gi = greatInequality(t, P), extra = name === 'Jupiter' ? gi.J : name === 'Saturn' ? gi.S : 0;
+    var gi = greatInequality(t, P), extra = (name === 'Jupiter' ? gi.J : name === 'Saturn' ? gi.S : 0) + mutual(name, t, P);
     var ex = -S.r * Math.cos(S.lon * D2R), ey = -S.r * Math.sin(S.lon * D2R);   // the Earth, seen from the Sun
     var h = helio(t, P[name], extra), dx = h.x - ex, dy = h.y - ey, dz = h.z, dist = Math.sqrt(dx * dx + dy * dy + dz * dz);
     h = helio(t - dist * 0.0057755, P[name], extra);                         // light-time: where it was when the light left
