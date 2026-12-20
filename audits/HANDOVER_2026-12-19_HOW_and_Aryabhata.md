@@ -299,3 +299,18 @@ The full findings are in `audits/HOW_AUDIT_2026-12-19.md` (that session's own au
 - **Checks:** site audit passed; all 26 engine tests passed. Browser tests not run in this session (Playwright isn't installed here). sw.js cache raised to oow-v24.
 - **Open questions for the owner:** the engine "Calculate by" option; Christianity's harms line; physiognomy's "wealth" verdicts; whether i-am-that keeps 13 traditions.
 - **Later still (part 6):** the rest of section 5 is done: Ask pages (footer wording, turmeric patent 1995/1997, 14K gold 58.3%, Rajaraja to about 1014, solar roof area, Jatayu sargas 50-51, IPCC link labels; hub says Ask covers Hindu texts only so far), Pilgrimage Atlas (Xavier, Tawang, colours, Andaman retagged, Jewish and Bahá'í sites plus more Christian and Muslim sites, a Sources line on every card, now 76 sites), Sacred Calendar (24 festivals across all faiths with their date rules), science pages (biomass, energy pyramid, copper date, wootz, AYUSH, hadith, sluice study, Wikipedia links replaced), Architectural Marvels (renumbered, "Historic", Epidaurus 491, full photo credits) and the culture pages' photo credits, tools (EV factor tied to the grid, Scarborough 2014 diet figures, lentils, trees as assumptions, MNRE 10 m² roof, Stull range warning, wastage wording, honest intro), World Economic Power (OWID and Maddison credited, real-GDP base), building simulator source note, language-page placeholders and typos, home description, visits label "since Dec 2026", and 25 "Did you know?" facts softened or corrected. Site audit and all 26 engine tests passed again.
+
+
+## Owner's decisions, 20 December 2026
+
+1. **Engine:** the Aryabhata 2026 model only, for everyone (already so: `positions_by` = aryabhata2026; there is no visitor choice).
+2. **Every faith page gets a similar balancing line.** Done: an "In history: achievements and harms" section, with named sources, on Hinduism, Buddhism, Jainism, Sikhism, Islam, Judaism, Zoroastrianism, Taoism, Confucianism, Sufism and the Baha'i Faith (Christianity already had one).
+3. **Physiognomy, in the owner's words:** "should not have anything that the reference book should not say, but if the reference book has it then keep every rule, every verdict — don't synthesise and add anything imaginary or delete anything that actually exists in the reference literature."
+   - **Done:** the 46 verdicts removed on 19 December are restored (332 verdicts), and the "Before you read" context box is kept.
+   - **To do:**
+     - Check every verdict against the books: Brihat Samhita 68 and 70 (Iyer 1884; text in `Nakshatra_Knowledge_Library/raw_sources/01_Brihat_Samhita.txt`), Garuda Purana 63–65 (Dutt 1908) and Skanda Purana, Kashi Khanda 37. Rules are in `prophecy/rules/samudrika/`.
+     - Remove anything the books do not say.
+     - Restore what was left out (the "What these pages leave out" list: life span and death, widowhood, intimate parts, crime and misconduct, and the books' own words "son" and "daughter" instead of "child"), giving each with its book and verse, as reference only, under the context box.
+     - Update the "leave out" note to match.
+4. **I am That:** keep as it is (13 traditions).
+5. **All additions and deletions strictly under HOW.**
