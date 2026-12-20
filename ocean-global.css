@@ -642,3 +642,18 @@ html body #oow-cinematic-hero.oow-hero-slim .oow-star-gap,html body #oow-cinemat
 /* AI-made illustrations are labelled on the page (HOW, 2026-12-19) */
 .oow-ai-note{display:block;font:400 11.5px/1.35 'Noto Sans',sans-serif;color:#6b6150;text-align:center;margin:6px auto 10px;max-width:260px}
 .oow-ai-foot{font:400 12px/1.4 'Noto Sans',sans-serif;color:#6b6150;text-align:center;margin:10px 0 0}
+
+/* Ambience sound button (oow-ambience.js, 2026-12-19): off by default; green when playing */
+.oow-ico-amb[aria-pressed="true"]{background:#66cc33;color:#2d2516;border-color:#4e9b27}
+.oow-ico-amb.is-waiting{background:rgba(102,204,51,0.28);color:#2d2516;border-color:#4e9b27}
+@media (prefers-reduced-motion:no-preference){.oow-ico-amb.is-waiting svg{animation:oowAmbWait 1.8s ease-in-out infinite}}
+@keyframes oowAmbWait{0%,100%{opacity:1}50%{opacity:.45}}
+.oow-amb-toast{position:fixed;left:50%;top:84px;transform:translate(-50%,-8px);z-index:1003;max-width:min(92vw,460px);padding:10px 16px;border-radius:12px;background:#fcf9f0;border:1px solid rgba(203,156,42,0.55);box-shadow:0 10px 28px rgba(83,67,45,0.2);color:#3b2f1e;font:500 14px/1.45 'Noto Sans',system-ui,sans-serif;text-align:center;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
+.oow-amb-toast.show{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){.oow-amb-toast{transition:none}}
+@media(max-width:600px){.oow-amb-toast{top:72px;font-size:13px}}
+/* four header icons on small phones: keep the bar on one line (all four the same size); a page's own header{padding} (the calendar) must not narrow the site bar */
+#oow-global-brand .oow-ico{box-sizing:border-box}
+@media(max-width:420px){#oow-global-brand{padding-left:0!important;padding-right:0!important}.oow-ico{width:38px;height:38px}.oow-ico svg{width:20px;height:20px}.oow-ico-group{gap:3px}}
+@media(max-width:360px){#oow-global-brand .oow-brand-word{font-size:13.5px}.oow-ico{width:35px;height:35px;border-radius:9px}.oow-ico svg{width:19px;height:19px}}
+@media(max-width:330px){#oow-global-brand .oow-brand-home img{width:26px!important;height:26px!important}#oow-global-brand .oow-brand-word{font-size:12.5px}.oow-ico{width:33px;height:33px}.oow-ico-group{gap:2px}}

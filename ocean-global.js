@@ -21,6 +21,7 @@ try{window.OOW_SOCIAL=OOW_SOCIAL;}catch(e){}
 /* distinct, individually-coded SVG icons */
 var ICON_HOME='<svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.4 12 4l9 7.4"/><path d="M5 10v9h5v-6h4v6h5v-9"/></svg>';
 var ICON_TRANSLATE='<svg viewBox="0 0 32 24" width="27" height="23" fill="none" aria-hidden="true"><text x="1" y="18" fill="currentColor" font-family="serif" font-size="17" font-weight="700">文</text><text x="17" y="18" fill="currentColor" font-family="Arial,sans-serif" font-size="16" font-weight="700">A</text></svg>';
+var ICON_NOTE='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>';
 var ICON_MENU='<svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>';
 var ICON_CLOSE='<svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>';
 
@@ -51,6 +52,8 @@ header.innerHTML=
  '</nav>'+
  '<div class="oow-ico-group">'+
   '<a class="oow-ico oow-ico-home" href="/" aria-label="Home" title="Home">'+ICON_HOME+'</a>'+
+  /* ambience sound, off by default (oow-ambience.js, 2026-12-19) */
+  '<button class="oow-ico oow-ico-amb" type="button" aria-pressed="false" aria-label="Ambience sound is off. Switch on" title="Ambience sound: off">'+ICON_NOTE+'</button>'+
   '<button class="oow-ico oow-ico-translate" type="button" aria-label="文A Choose language" title="Language" aria-expanded="false">'+ICON_TRANSLATE+'</button>'+
   '<button class="oow-ico oow-ico-menu" type="button" aria-label="Open menu" title="Menu" aria-expanded="false" aria-controls="oow-nav">'+ICON_MENU+'</button>'+
  '</div>'+
@@ -264,6 +267,9 @@ if(!document.body.hasAttribute('data-oow-no-footer')){
   var before=document.querySelector('.oow-king-link')||document.querySelector('footer.oow-footer');
   if(before&&before.parentNode)before.parentNode.insertBefore(box,before);else document.body.appendChild(box);
 })();
+
+/* Ambience sound: a different theme on every page, made live in the browser; off until the visitor switches it on */
+if(!document.documentElement.classList.contains('oow-embed')){const as=document.createElement('script');as.src='/oow-ambience.js';as.defer=true;document.head.appendChild(as);}
 
 // Pages marked data-oow-private (the face, palm and thumb reader) load nothing from other websites:
 // no Google translator and no visitor counter there.
