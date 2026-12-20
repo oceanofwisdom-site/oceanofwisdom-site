@@ -282,3 +282,8 @@ The full findings are in `audits/HOW_AUDIT_2026-12-19.md` (that session's own au
 3. Work through the rest of section 5.
 4. Run all the checks and send me desktop and phone screenshots of the changed pages.
 5. Ask me before putting anything on main.
+6. **Later, new feature: an optional ambience button**, agreed with me on 20 December 2026. Never autoplay: browsers block it, and it drives visitors away and breaks accessibility (WCAG 1.4.2).
+   - **The button:** a small 🎵 button in the header, **off by default**. It fades in quietly, remembers the choice in local storage across pages, and has a clear stop.
+   - **A theme for each section:** a tanpura drone for Hinduism and Jyotish; a soft bell or flute for Buddhism and Jainism; the shabad style for Sikhism; a raga mood for the Music Lab; near-silence, with an occasional bell, for the Astrology Engine.
+   - **Sound:** **made live in the browser with the Web Audio API**, like the World Music Lab's harmonium, so it is original, has no files to download and raises no copyright question. If recordings are ever used: only mine or ones with a clear free licence, credited; AI-made music is labelled as AI-made.
+   - **Today (checked 20 December 2026):** no page plays music. The only sound is on the World Music Lab (`world-music-scales.html`), and only when a visitor taps: a harmonium made live in the browser, and 39 openly licensed Wikimedia Commons recordings in `assets/audio/world-music/`, each credited on its card.
