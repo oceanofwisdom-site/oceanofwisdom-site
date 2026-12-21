@@ -801,7 +801,7 @@ document.getElementById('experiments').addEventListener('click',e=>{const b=e.ta
  s+='<text x="'+x0+'" y="452" font-size="11.5" fill="#5a7078">Each row starts the same ladder on a different step (a "tonic shift").</text></g>';
  document.getElementById('palai-svg').innerHTML=s;})();
 
-(function tetra(){const rows=[['Diatonic',[0,90,294,498],['90','204','204'],'#2f8a55'],['Chromatic',[0,100,200,498],['100','100','298'],'#c8971f'],['Enharmonic',[0,50,100,498],['50','50','398'],'#c0392b']];
+(function tetra(){const rows=[['Diatonic',[0,90,294,498],['90','204','204'],'#2f8a55'],['Chromatic',[0,100,200,498],['100','100','298'],'#a27a19'],['Enharmonic',[0,50,100,498],['50','50','398'],'#c0392b']];
  const x0=80,x1=560,X=c=>x0+c/498*(x1-x0);let s='<rect width="620" height="470" rx="10" fill="#fff"/><g font-family="sans-serif"><text x="310" y="34" text-anchor="middle" font-size="13" font-weight="800" fill="#0e3d45">A tetrachord spans a perfect fourth (4 : 3, ≈ 498 cents)</text>';
  rows.forEach(([n,cs,iv,col],i)=>{const y=110+i*120;s+='<text x="'+x0+'" y="'+(y-34)+'" font-size="15" font-weight="800" fill="'+col+'">'+n+'</text><line x1="'+x0+'" y1="'+y+'" x2="'+x1+'" y2="'+y+'" stroke="#dfe8eb" stroke-width="6" stroke-linecap="round"/>';
   cs.forEach((c,j)=>{s+='<circle cx="'+X(c).toFixed(1)+'" cy="'+y+'" r="10" fill="'+col+'"/>';if(j<3){const mx=(X(c)+X(cs[j+1]))/2;s+='<text x="'+mx.toFixed(1)+'" y="'+(y+30)+'" text-anchor="middle" font-size="12" font-weight="700" fill="#22343a">'+iv[j]+'¢</text>';}});
