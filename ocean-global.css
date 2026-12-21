@@ -657,3 +657,8 @@ html body #oow-cinematic-hero.oow-hero-slim .oow-star-gap,html body #oow-cinemat
 @media(max-width:420px){#oow-global-brand{padding-left:0!important;padding-right:0!important}.oow-ico{width:38px;height:38px}.oow-ico svg{width:20px;height:20px}.oow-ico-group{gap:3px}}
 @media(max-width:360px){#oow-global-brand .oow-brand-word{font-size:13.5px}.oow-ico{width:35px;height:35px;border-radius:9px}.oow-ico svg{width:19px;height:19px}}
 @media(max-width:330px){#oow-global-brand .oow-brand-home img{width:26px!important;height:26px!important}#oow-global-brand .oow-brand-word{font-size:12.5px}.oow-ico{width:33px;height:33px}.oow-ico-group{gap:2px}}
+
+/* short explainer clips on engine pages */
+.oow-clip{max-width:320px;margin:16px auto 20px;text-align:center}
+.oow-clip video{display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:14px;background:#1a120c;box-shadow:0 4px 18px rgba(40,25,10,.18)}
+.oow-clip-cap{font:400 13px/1.45 'Noto Sans',sans-serif;color:#5a5040;margin:8px 4px 0;text-align:left}
