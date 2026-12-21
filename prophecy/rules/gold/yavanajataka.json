@@ -1,19 +1,98 @@
 {
   "report_use": "not yet: gold-library candidate (audits/GOLD_LIBRARY_PLAN.md); used only to check and settle other rules until the owner approves engine use",
   "title": "Yavanajataka of Sphujidhvaja (269/270 CE): rules paraphrased",
-  "status": "text-read",
+  "status": "text-read (all chapters bearing on the engine read, 2026-12-21)",
   "source": "Sphujidhvaja, Yavanajataka, ed. and tr. David Pingree, Harvard Oriental Series 48, vol. 2 (1978). In copyright: paraphrased in our own words, chapter and verse given; no text stored.",
   "why_gold": "The oldest datable Sanskrit horoscopy text (a versification of Yavanesvara's 2nd-century translation of a Greek work). It shows the earliest form of rules that later books (Brihat Jataka, Saravali, BPHS) repeat and change, so it can show which of two later readings is the older.",
-  "read_so_far": "chapters 10 and 22 (2026-12-11); the chapter map below. Chapters on death and life span (37-39, 42-43, 51) are not used, by the engine's rules.",
+  "read_so_far": "Chapters 10 and 22 (2026-12-11); chapters 1, 7, 8, 9, 11, 25, 40 and 41 (2026-12-21), with Pingree's commentary where needed. Not read for use, by the engine's rules: 37-39, 42-43 and 51 (life span and death); 52-72 (horary questions, thoughts, dreams, names) and 73-76 (kings' expeditions), which the engine does not read. Paraphrased in our own words from Pingree's English (HOS 48, vol. 2, 1978); no text of the edition is stored.",
   "rules": [
-    {"ref": "10.1", "rule": "A planet in the 2nd from the Moon makes sunapha; in the 12th from it (the Moon leaving it), anapha; planets on both sides, durudhara. The yogas are counted with planets only: the nodes play no part.", "bears_on": "owner's decision: the nodes are excluded from Sunapha, Anapha and Durudhara (Brihat Jataka XIII.4) - the oldest text agrees"},
-    {"ref": "10.2", "rule": "Kemadruma: none of these yogas, and no planet in the angles (cardines), the Moon being without the aspect of any planet. It is the weakest of the configurations.", "bears_on": "owner's decision A on Kemadruma (a planet in an angle cancels it) - the oldest text agrees, and adds 'unaspected'"},
-    {"ref": "10.3-6", "rule": "Sunapha: a capable, independent man of good conduct and repute. Anapha: an eloquent, enterprising man of good qualities. Durudhara: a wealthy man of comforts and good name. Kemadruma: a dependent, deprived life (shown only as a tendency, never as a verdict)."},
-    {"ref": "10.8-12", "rule": "Sunapha by planet: Jupiter - learned, royal in standing; Venus - home, land and favour; Mercury - eloquence, learning and the arts; Mars - a forceful, contentious leader; Saturn - a shrewd, prosperous townsman of uneven character."},
-    {"ref": "22.1", "rule": "Four planets in one sign: those who leave home or renounce the world, and some who reach the highest spiritual goal.", "bears_on": "the ascetic-yoga dispute: four in one sign is enough for the yoga itself"},
-    {"ref": "22.2", "rule": "The number of strong planets in the group gives the number of the native's spiritual initiations; the strongest planet (or the one with the strength of its period) decides which comes first.", "bears_on": "the ascetic-yoga dispute: strength decides the kind and number, not whether the yoga exists - the form Brihat Jataka XV.1 later tightens"},
-    {"ref": "22.3-5", "rule": "The strongest planet gives the kind of renunciate (Jupiter the most learned and righteous, and so on). The names of religious orders are left out here, by the site's rule."},
-    {"ref": "22.6", "rule": "A planet that is weak but in a friend's sign makes the native devoted to that planet's deity; one overcome or in an enemy's sign, one who rejects the orthodox path."}
+    {
+      "ref": "10.1",
+      "rule": "A planet in the 2nd from the Moon makes sunapha; in the 12th from it (the Moon leaving it), anapha; planets on both sides, durudhara. The yogas are counted with planets only: the nodes play no part.",
+      "bears_on": "owner's decision: the nodes are excluded from Sunapha, Anapha and Durudhara (Brihat Jataka XIII.4) - the oldest text agrees"
+    },
+    {
+      "ref": "10.2",
+      "rule": "Kemadruma: none of these yogas, and no planet in the angles (cardines), the Moon being without the aspect of any planet. It is the weakest of the configurations.",
+      "bears_on": "owner's decision A on Kemadruma (a planet in an angle cancels it) - the oldest text agrees, and adds 'unaspected'"
+    },
+    {
+      "ref": "10.3-6",
+      "rule": "Sunapha: a capable, independent man of good conduct and repute. Anapha: an eloquent, enterprising man of good qualities. Durudhara: a wealthy man of comforts and good name. Kemadruma: a dependent, deprived life (shown only as a tendency, never as a verdict)."
+    },
+    {
+      "ref": "10.8-12",
+      "rule": "Sunapha by planet: Jupiter - learned, royal in standing; Venus - home, land and favour; Mercury - eloquence, learning and the arts; Mars - a forceful, contentious leader; Saturn - a shrewd, prosperous townsman of uneven character."
+    },
+    {
+      "ref": "22.1",
+      "rule": "Four planets in one sign: those who leave home or renounce the world, and some who reach the highest spiritual goal.",
+      "bears_on": "the ascetic-yoga dispute: four in one sign is enough for the yoga itself"
+    },
+    {
+      "ref": "22.2",
+      "rule": "The number of strong planets in the group gives the number of the native's spiritual initiations; the strongest planet (or the one with the strength of its period) decides which comes first.",
+      "bears_on": "the ascetic-yoga dispute: strength decides the kind and number, not whether the yoga exists - the form Brihat Jataka XV.1 later tightens"
+    },
+    {
+      "ref": "22.3-5",
+      "rule": "The strongest planet gives the kind of renunciate (Jupiter the most learned and righteous, and so on). The names of religious orders are left out here, by the site's rule."
+    },
+    {
+      "ref": "22.6",
+      "rule": "A planet that is weak but in a friend's sign makes the native devoted to that planet's deity; one overcome or in an enemy's sign, one who rejects the orthodox path."
+    },
+    {
+      "ref": "1.58-60",
+      "rule": "Exaltation signs and degrees: Sun 10 Aries, Moon 3 Taurus, Mars 28 Capricorn, Mercury 15 Virgo, Jupiter 5 Cancer, Venus 27 Pisces, Saturn 20 Libra; the debilitation is the same degree in the opposite sign.",
+      "bears_on": "checks the engine's exaltation table (calc.js, from BPHS 3.49-54): identical"
+    },
+    {
+      "ref": "1.62",
+      "rule": "Moolatrikona signs: Mars Aries, Moon Taurus, Sun Leo, Mercury Virgo, Venus Libra, Jupiter Sagittarius, Saturn Aquarius.",
+      "bears_on": "same signs as BPHS and the engine"
+    },
+    {
+      "ref": "1.64-65",
+      "rule": "A planet aspects every sign except the 2nd, 6th, 11th and 12th from its own. The aspect is full on the 7th, three-quarters on the 4th and 8th, half on the 5th and 9th, a quarter on the 3rd and 10th. No special full aspects are given, and the lunar nodes are not counted as planets anywhere in the text.",
+      "bears_on": "node_aspects switch: the oldest text gives the nodes no aspects at all, so it offers no support for the 5th/9th/12th aspects of later authors; the graded aspects are the form Brihat Jataka II.13 and BPHS repeat"
+    },
+    {
+      "ref": "8.1-2",
+      "rule": "A planet works fully at its exaltation degree; in its own navamsa as if in moolatrikona; least at its debilitation degree or in an enemy's degree. Vargottama planets work best, and benefic aspect improves the result.",
+      "bears_on": "the dignity scale the engine uses: agrees in order"
+    },
+    {
+      "ref": "8.23-9.12",
+      "rule": "Royal yogas in the oldest text are made by planets in exaltation, moolatrikona, own or friends' signs and navamsas, strong and placed in the angles, with benefic aspect and malefics away from the angles. They are not built from the lords of angles and trines.",
+      "bears_on": "raja_yoga_forms switch: the kendra-trikona lord form of BPHS 34 and Phaladeepika XX is a later Parashari development; this text cannot decide between those two later forms, but shows they are not the oldest meaning of 'royal yoga'"
+    },
+    {
+      "ref": "9.19",
+      "rule": "The Moon, even in a malefic's sign, aspected in strength by Jupiter, Venus and Mercury together and by no malefic, gives outstanding speech and learning.",
+      "bears_on": "gajakesari_jp_second_form switch (Jataka Parijata VII.116): the oldest text also asks for all three benefics together, which supports the owner's choice 'all'"
+    },
+    {
+      "ref": "9.20-21",
+      "rule": "Benefics in the angles with the Moon in a benefic's sign (and the malefics in the 3rd, 9th and 11th) give wise people of good conduct; with the Moon waning, people who renounce the world.",
+      "bears_on": "background to the ascetic yogas of chapter 22"
+    },
+    {
+      "ref": "11.1-7",
+      "rule": "A planet in the 2nd from the Sun makes vesi, one in the 12th makes vasi. Here vesi is described unfavourably (a weak voice, poor standing) and vasi favourably (a clear voice, energy and strength); the results then vary by planet. No yoga for planets on both sides is named.",
+      "bears_on": "a real difference: later texts (BPHS, Jataka Parijata VII.121-124, which the engine follows) treat vesi more favourably and add ubhayachari; the engine keeps the later reading and this note records the older one"
+    },
+    {
+      "ref": "25.16-23",
+      "rule": "Livelihood is read first from the planets in the 10th place counted from the ascendant and from the Moon, by their natures and their navamsas; failing that, from the lord of the decan. Malefics in the 10th without its lord's aspect point to dependent work. The leanings show in the periods of the planets in the 10th.",
+      "bears_on": "the work rule (not yet switchable): the oldest text is closest to Brihat Jataka X (planets in the 10th decide first), not to Phaladeepika V, which the engine follows"
+    },
+    {
+      "ref": "40, 41.1-6",
+      "rule": "The periods are the natural planetary periods inherited from the Greek tradition (Valens, Hephaestio), with sub-periods shared by place from the period lord. Vimshottari is not used.",
+      "bears_on": "dasha_balance switch: the oldest text cannot settle it, because it does not use Vimshottari at all"
+    }
   ],
-  "chapter_map": "1 signs; 2 horas; 3 decans; 4 objects; 5 conception and birth; 6 the parents; 7 exaltation; 8 the strength of dignities; 9 royal yogas; 10 Moon yogas; 11 Sun yogas; 12-17 planets in signs; 18 the Moon in signs; 19 signs rising; 20 planets in the ascendant; 21-24 two to seven planets together; 25-27 planets by place from the ascendant and the Moon; 28-35 divisions (hora, decan, saptamsa, navamsa, dvadasamsa, trimsamsa); 36 yogas; 37-39 life span (not used); 40 periods; 41 strength from places and dignities; 42-43 death and after (not used); 44-50 each planet by place counted from its own position (to be read before use); 51 (not used); 52-72 questions (horary), thoughts, dreams, names; 73-76 kings and military expeditions; 77 propitiation; 78 signs and places; 79 planetary motion"
+  "chapter_map": "1 signs; 2 horas; 3 decans; 4 objects; 5 conception and birth; 6 the parents; 7 exaltation; 8 the strength of dignities; 9 royal yogas; 10 Moon yogas; 11 Sun yogas; 12-17 planets in signs; 18 the Moon in signs; 19 signs rising; 20 planets in the ascendant; 21-24 two to seven planets together; 25-27 planets by place from the ascendant and the Moon; 28-35 divisions (hora, decan, saptamsa, navamsa, dvadasamsa, trimsamsa); 36 yogas; 37-39 life span (not used); 40 periods; 41 strength from places and dignities; 42-43 death and after (not used); 44-50 each planet by place counted from its own position (to be read before use); 51 (not used); 52-72 questions (horary), thoughts, dreams, names; 73-76 kings and military expeditions; 77 propitiation; 78 signs and places; 79 planetary motion",
+  "summary_2026_12_21": "What the oldest text settles: it agrees with the engine on exaltation, moolatrikona, the dignity scale and the graded aspects; it supports the owner's decisions on Sunapha (no nodes), Kemadruma and the three-benefic Moon (9.19). What it shows but cannot settle: the kendra-trikona raja yoga, the nodes' aspects and Vimshottari are later developments. Where it differs: vesi is unfavourable here (11.2), and livelihood follows Brihat Jataka X rather than Phaladeepika V (25.16-23). No engine rule was changed: report_use stays 'not yet' until the owner decides."
 }

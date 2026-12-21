@@ -72,3 +72,22 @@ Copyright note: items uploaded to archive.org are not thereby out of copyright. 
 | Chandra Kala Nadi (Santhanam) | yes | chart-specific | only its non-nadiamsa rules | yes | nadiamsa readings no (need birth time to the second) | **not gold as a whole** (prophecy/rules/gold/chandra_kala_nadi.json); its general rules may be |
 
 Owner's decisions (2026-12-11): Gemini and Cancer raja-yoga fixes made; Aquarius by BPHS (A); Chandra Kala Nadi set aside; everything that meets the core values added to the library and the public pages (Books at a Glance, Sources).
+
+### 2026-12-21: Yavanajataka reading finished; Chandra Kala Nadi closed
+
+**Yavanajataka (Pingree 1978, vol. 2, paraphrased only).** Read for use: chapters 1, 7-11, 22, 25, 40-41 (with commentary). Not read for use: life span and death (37-39, 42-43, 51), horary (52-72) and kings' expeditions (73-76), by the engine's rules. Rules in our own words in `prophecy/rules/gold/yavanajataka.json`.
+
+| Question | What the oldest text says | Effect on the engine |
+|---|---|---|
+| Exaltation degrees, moolatrikona, dignity scale (1.58-62, 8.1-2) | Same as BPHS | Confirms the engine's tables |
+| Aspects (1.64-65) | Graded aspects on the 3rd-10th; the nodes are not planets at all | Gives no support to node aspects on the 5th, 9th and 12th; switch stays as decided (7th only) |
+| Sunapha, Kemadruma (10.1-2) | No nodes; a planet in an angle and no aspect matter | Supports the owner's decisions |
+| Moon aspected by Jupiter, Venus and Mercury (9.19) | All three together | Supports the owner's choice "all" for the second Gajakesari form |
+| Royal yogas (8.23-9.12) | From planets' own dignity in the angles, not from lords of angles and trines | The kendra-trikona raja yoga is a later form; cannot choose between BPHS and Phaladeepika |
+| Vesi / vasi (11.1-7) | Vesi unfavourable, vasi favourable; no ubhayachari | Differs from the later texts the engine follows; recorded, not changed |
+| Livelihood (25.16-23) | Planets in the 10th (from ascendant and Moon) first | Closest to Brihat Jataka X, not Phaladeepika V; the work rule stays "not yet switchable" |
+| Periods (40-41) | Natural Greek-style periods, no Vimshottari | Cannot settle the dasha-balance switch |
+
+No engine rule was changed; the owner decides whether any of these differences should become a switch.
+
+**Chandra Kala Nadi.** Closed: set aside by the owner on 2026-12-11; the survey assessment stands and no further reading is planned.

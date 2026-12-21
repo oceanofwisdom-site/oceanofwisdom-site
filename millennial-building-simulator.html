@@ -260,8 +260,8 @@
 <h2 id="tradeoff-title">Durability is not the same as low carbon</h2>
 <p>No material wins on every axis. This chart plots the model's own broad screening values for the five wall materials (see “Where the numbers come from” below): how durable each tends to be (right = more durable) against its indicative upfront embodied carbon (higher = more carbon). The point is the trade-off, not a ranking.</p>
 <figure class="diagram-card" tabindex="0" role="button" aria-label="Enlarge chart: material durability versus embodied carbon">
-<div class="dc-title">⚖️ Durability vs embodied carbon (wall material)</div><span class="dc-zoom">⤢ Tap to enlarge</span>
-<svg viewBox="0 0 760 440" role="img" aria-label="Scatter plot of wall materials by durability index and embodied carbon">
+<div class="dc-title">⚖️ Durability vs embodied carbon (wall material, model’s screening values)</div><span class="dc-zoom">⤢ Tap to enlarge</span>
+<svg viewBox="0 0 760 440" role="img" aria-label="Scatter plot of the model’s own screening values for wall materials: comparative durability score against indicative embodied carbon; not measured data">
 <rect width="760" height="440" rx="10" fill="#fff"/>
 <!-- axes -->
 <line x1="90" y1="40" x2="90" y2="372" stroke="#4e9b27" stroke-width="1.5"/>
@@ -273,8 +273,8 @@
 <line x1="90" y1="194" x2="712" y2="194" stroke="#4e9b27"/><text x="82" y="198" text-anchor="end">200</text>
 <line x1="90" y1="105" x2="712" y2="105" stroke="#4e9b27"/><text x="82" y="109" text-anchor="end">300</text>
 </g>
-<text x="28" y="210" transform="rotate(-90 28 210)" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#0e3d45">embodied carbon → (kgCO₂e/m²)</text>
-<text x="400" y="406" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#0e3d45">durability index → (more durable)</text>
+<text x="28" y="210" transform="rotate(-90 28 210)" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#0e3d45">indicative embodied carbon → (kgCO₂e/m², model value)</text>
+<text x="400" y="406" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#0e3d45">model’s comparative durability score → (not a service life)</text>
 <!-- x labels 60..95 mapped to 90..712 -->
 <g font-family="sans-serif" font-size="11" fill="#5a7078" text-anchor="middle">
 <text x="90" y="390">60</text><text x="264" y="390">70</text><text x="438" y="390">80</text><text x="612" y="390">90</text>
@@ -292,12 +292,12 @@
 <!-- concrete d78 c330 -->
 <circle cx="404" cy="92" r="12" fill="#7a7f85" stroke="#8d6f35" stroke-width="2.5"/><text x="420" y="89" font-size="12.5" fill="#4a4f54">Reinforced concrete</text>
 </g>
-<!-- sweet-spot hint -->
-<rect x="520" y="240" width="150" height="52" rx="10" fill="#e7f6f3" stroke="#d3b569" opacity=".9"/>
-<text x="595" y="262" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#1b6b61">durable + moderate</text>
-<text x="595" y="279" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="700" fill="#1b6b61">carbon (well detailed)</text>
+<!-- honesty label on the image itself -->
+<rect x="470" y="22" width="270" height="42" rx="8" fill="#fff4e0" stroke="#c8871b"/>
+<text x="605" y="39" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#7a4e00">The model’s own rounded values,</text>
+<text x="605" y="55" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#7a4e00">not measured data or a database</text>
 </svg>
-<div class="dc-cap">Screening values for the <strong>wall material only</strong>, in kgCO₂e/m²; they exclude foundations, roof, transport, end-of-life and operational energy. Real figures depend on sourcing, mix, species, workmanship and local lifecycle data — use those for real projects.</div>
+<div class="dc-cap">These are this simulator’s <strong>own rounded screening values</strong>, chosen to show relative differences; they are not taken from a database and should not be quoted as measured data (see “Where the numbers come from” below). They cover the <strong>wall material only</strong>, in kgCO₂e/m²; they exclude foundations, roof, transport, end-of-life and operational energy. Real figures depend on sourcing, mix, species, workmanship and local lifecycle data — use those for real projects.</div>
 </figure>
 </section>
 <section class="panel" aria-labelledby="principles-title">
