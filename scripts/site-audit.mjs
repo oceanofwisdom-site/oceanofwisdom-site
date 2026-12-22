@@ -103,11 +103,11 @@ pass("JSON-LD syntax checked when present; not incorrectly required on every HTM
 
 // 3. Release pages: each new engine is an indexable page with metadata and valid structured data if supplied.
 const engines=[
- ["world-economic-power.html","World Economic Power & Development Explorer"],
- ["world-ancient-languages.html","World Ancient Languages & Living Scripts Engine"],
- ["millennial-building-simulator.html","Millennial Sustainable Building Simulator"],
+ ["world-economic-power.html","World Economic History: GDP and Power, 1100 to 2100"],
+ ["world-ancient-languages.html","Ancient Languages of the World and Their Scripts"],
+ ["millennial-building-simulator.html","Sustainable Building Simulator: Climate and Materials"],
  ["environmental-industrial-microbiology.html","Environmental Studies & Industrial Microbiology Through Time"],
- ["metallurgy-minerals.html","Metallurgy & Minerals Through Time"],
+ ["metallurgy-minerals.html","Metals Explained: Gold, Silver, Copper, Iron and Steel"],
  ["healing-traditions.html","Healing Traditions of the World: Ancient to Modern Medicine"],
   ["world-music-scales.html","World Music Lab: Sa Re Ga Ma Across Civilisations"]
 ];
