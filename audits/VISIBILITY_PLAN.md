@@ -39,7 +39,7 @@ Work branch: `seo-visibility-2026-12`. Nothing here is live until the owner says
 
 Work branch: `seo-growth-2026-12-22`. Not live until the owner says yes.
 
-- Titles and descriptions of 98 pages rewritten in searchers' words and kept short enough to show whole; the table is in `scripts/seo_meta.py`. Page headings and body text unchanged. The 30 question pages' titles drop the site name where it made them too long.
+- Titles of 102 pages and descriptions of 99 rewritten in searchers' words and kept short enough to show whole; the table is in `scripts/seo_meta.py`. Page headings and body text unchanged. The 30 question pages' titles drop the site name where it made them too long.
 - Breadcrumb structured data on the pages that had none; the 18 tool pages are also marked as free web tools, the 11 culture pages as articles.
 - Plain links: a "Questions people ask" section on the home page and on 25 topic and tool pages, "More questions like this" on the question pages, all 18 tool pages linked from tools.html, the 11 culture pages from classical-languages.html.
 - `404.html`, a helpful page for mistyped or old addresses.
