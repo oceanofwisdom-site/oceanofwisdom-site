@@ -101,9 +101,13 @@ def check(d):
         f = ROOT / p.lstrip("/")
         assert f.exists() or (f / "index.html").exists(), f"{d['slug']}: link to missing page {href}"
 
-def page(d):
+def full(title):
+    """Add the site name only where the title stays short enough to show whole in search results."""
+    return title if len(title) > 40 else title + " | oceanofwisdom.site"
+
+def page(d, ds):
     slug = d["slug"]; url = f"{SITE}/ask/{slug}.html"
-    title = d["title"] + " | oceanofwisdom.site"
+    title = full(d["title"])
     ename, eurl = ENG[d["engine"]]
     crumbs = [("Home", "/"), ("Ask the Owl", "/ask/"), (d["question"], f"/ask/{slug}.html")]
     ld = {"@context": "https://schema.org", "@graph": [
@@ -133,6 +137,11 @@ def page(d):
     if d.get("related"):
         out.append('<h2 id="related">Related on oceanofwisdom.site</h2>\n<ul>' +
                    "".join(f'<li><a href="{esc(r["href"])}">{esc(r["label"])}</a></li>' for r in d["related"]) + "</ul>\n")
+    more = [x for x in ds if x["engine"] == d["engine"] and x["slug"] != d["slug"]
+            and not any(r["href"].endswith(f"/{x['slug']}.html") for r in d.get("related", []))]
+    if more:
+        out.append('<h2 id="more-questions">More questions like this</h2>\n<ul>' +
+                   "".join(f'<li><a href="/ask/{x["slug"]}.html">{esc(x["question"])}</a></li>' for x in more) + "</ul>\n")
     out.append('<h2 id="sources">Sources</h2>\n<ol class="ask-sources">' +
                "".join(f'<li>{esc(s["text"])}' + (f' <a href="{esc(s["url"])}" rel="noopener">{esc(s.get("link_label") or re.sub(r"^https?://(www\.)?", "", s["url"]).split("/")[0])}</a>' if s.get("url") else "") + "</li>"
                        for s in d["sources"]) + "</ol>\n")
@@ -144,7 +153,7 @@ def page(d):
 
 def hub(ds):
     url = SITE + "/ask/"
-    title = "Ask the Owl: Questions People Search, Answered with Sources | oceanofwisdom.site"
+    title = "Ask the Owl: Questions Answered with Named Sources"
     desc = "Plain answers to questions people search for, on gold, UPI, ragas, yoga, karma, nakshatras, Varanasi and more. Every claim traced to a named source."
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "CollectionPage", "@id": url + "#page", "name": "Ask the Owl", "description": desc, "inLanguage": "en", "url": url,
@@ -182,7 +191,7 @@ def main():
     OUT.mkdir(exist_ok=True)
     for d in ds:
         check(d)
-        (OUT / f"{d['slug']}.html").write_text(page(d), encoding="utf-8")
+        (OUT / f"{d['slug']}.html").write_text(page(d, ds), encoding="utf-8")
     (OUT / "index.html").write_text(hub(ds), encoding="utf-8")
     print(f"built {len(ds)} pages and the hub")
 

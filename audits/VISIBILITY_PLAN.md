@@ -34,3 +34,16 @@ Work branch: `seo-visibility-2026-12`. Nothing here is live until the owner says
 - The owl now invites a reflection once a week at most: on a computer when the pointer leaves through the top of the window, on a phone at the end of the page, after 20 seconds, linking to /contact.html#reflection.
 - Size: about 0.4 MB of HTML in all.
 - Open points for the owner: Haridwar Ardh Kumbh 2027 dates rest on a PTI report (official site unreachable from here); the EPA urban-tree figure (60 kg CO2 a year over ten years) differs from the trees tool's 5 kg sapling value; Sarnath became a World Heritage Site in July 2026 and the pilgrimage atlas doesn't say so yet; /hinduism.html and /sanatana-dharma.html are near-duplicates with separate canonicals.
+
+## Second round: search titles, descriptions and links (2026-12-22)
+
+Work branch: `seo-growth-2026-12-22`. Not live until the owner says yes.
+
+- Titles and descriptions of 98 pages rewritten in searchers' words and kept short enough to show whole; the table is in `scripts/seo_meta.py`. Page headings and body text unchanged. The 30 question pages' titles drop the site name where it made them too long.
+- Breadcrumb structured data on the pages that had none; the 18 tool pages are also marked as free web tools, the 11 culture pages as articles.
+- Plain links: a "Questions people ask" section on the home page and on 25 topic and tool pages, "More questions like this" on the question pages, all 18 tool pages linked from tools.html, the 11 culture pages from classical-languages.html.
+- `404.html`, a helpful page for mistyped or old addresses.
+- Share pictures of the 11 culture pages now come from this site, not from Wikimedia.
+- IndexNow (`scripts/indexnow.py`, `.github/workflows/indexnow.yml`): after each release, tells Bing and other IndexNow search engines which public pages changed. Google does not use it.
+- Sitemap dates of the changed pages set to 22 December; service worker cache `oow-v40`.
+- Not touched: `calendar/` (protected).
