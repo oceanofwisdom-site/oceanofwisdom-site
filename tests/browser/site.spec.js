@@ -289,7 +289,7 @@ test('each of the 18 tool pages has its own introduction and shows only the tool
   }
   const errors = []; page.on('pageerror', e => errors.push(e.message));
   await page.goto('/tools/rainwater-harvesting.html');
-  await expect(page.locator('h1')).toHaveText('Rainwater Harvesting');
+  await expect(page.locator('h1')).toHaveText('Rainwater Harvesting Calculator');
   const frame = page.frameLocator('.oow-tool-frame iframe');
   await expect(frame.locator('.tool-card')).toBeVisible();
   await expect(frame.locator('#oow-global-brand')).toBeHidden();
