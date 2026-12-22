@@ -403,7 +403,11 @@ html body{top:0!important}
  .oow-ico{width:40px;height:40px}
  .oow-brand-home img{width:48px;height:48px}
 }
+/* room for the Discover link (2026-12-22) */
+@media(min-width:861px) and (max-width:1060px){.oow-nav>a,.oow-nav-ddbtn{padding:9px 5px}.oow-ico-group{gap:4px}}
 @media(min-width:861px) and (max-width:940px){.oow-nav>a,.oow-nav-ddbtn{padding:9px 5px;font-size:12.5px}.oow-ico-group{gap:4px}}
+@media(min-width:861px) and (max-width:1000px){#oow-global-brand .oow-brand-word{font-size:13px;letter-spacing:.04em}#oow-global-brand .oow-brand-home{gap:8px}.oow-nav>a,.oow-nav-ddbtn{padding:9px 4px;font-size:12.5px}.oow-ico{width:38px;height:38px}}
+@media(min-width:861px) and (max-width:960px){#oow-global-brand .oow-brand-word{display:none}}
 /* Phone menu: always ends inside the screen and scrolls within itself */
 @media(max-width:860px){.oow-nav-open .oow-nav{box-sizing:border-box;max-height:calc(100vh - 116px);max-height:calc(100dvh - 116px);overscroll-behavior:contain}}
 /* Key-fact cards that lead to a section: the whole card is tappable, with a small "Read →" */
