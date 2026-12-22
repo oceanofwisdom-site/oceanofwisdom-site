@@ -448,6 +448,7 @@
     ".owlg-form button{border:0;border-radius:10px;padding:0 12px;background:#3f9a1c;color:#ffffff;font-size:16px;cursor:pointer;min-width:42px}" +
     ".owlg-form button.mic{background:transparent;border:1px solid var(--owl-line)}.owlg.listen .owlg-form button.mic{background:#f6d8d5;border-color:#eaaaa3}" +
     ".owlg-note{font-size:11px;color:var(--owl-teal);padding:0 12px 6px}.owlg-note:empty{display:none}" +
+    ".owlg-ai{font-size:10.5px;color:#645a48;padding:4px 12px 8px;background:var(--owl-deep)}" +
     ".owlg-hl{outline:2px solid #d8a51c!important;outline-offset:8px;border-radius:14px;transition:outline-color 1.2s}" +
     "@media (prefers-reduced-motion:reduce){.owlg-bird,.owlg.talk .owlg-bird,.owlg.listen .owlg-ring{animation:none}}" +
     "@media (max-width:520px){.owlg-btn,.owlg-bird{width:74px;height:74px}.owlg-tip{right:84px;bottom:42px}.owlg-panel{bottom:90px}}";
@@ -476,6 +477,8 @@
       '<div class="owlg-note notranslate" translate="no"></div>' +
       '<form class="owlg-form notranslate" translate="no"><input type="text" autocomplete="off" aria-label="Your question" placeholder="Type or speak…">' +
       '<button class="mic" type="button" aria-label="Speak">🎤</button><button type="submit" aria-label="Send">➤</button></form>' +
+      // HOW: the owl picture is AI-made, so the panel says so wherever the owl appears (2026-12-22)
+      '<div class="owlg-ai">Owl picture made with an AI image tool.</div>' +
     '</div>' +
     '<div class="owlg-tip notranslate" translate="no">Ask me anything 🦉</div>' +
     '<button class="owlg-btn notranslate" translate="no" type="button" aria-label="Open the oceanofwisdom.site guide">' + OWL_SVG + '</button>';

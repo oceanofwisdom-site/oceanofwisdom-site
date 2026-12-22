@@ -31,7 +31,6 @@
     [p.maha, p.antar].forEach(function (n, i) { if (!n || (i && n === p.maha)) return; var b = el('span', 'pl pl-' + String(n).toLowerCase()); b.title = n; w.appendChild(b); });
     lineEl.insertBefore(w, lineEl.firstChild); lineEl.classList.add('pl-has-who'); return lineEl;
   }
-  var GRAVE = 'The texts treat this as a grave time. Take extra care of your health and safety.';
 
   function block(title, icon, cls) {
     var b = el('section', 'pl-block' + (cls ? ' ' + cls : ''));
@@ -65,7 +64,9 @@
       }
       else if (p.health.kind === 'themes') out.push('Parts of the body the text links to this period: ' + words(p.health.list) + '. Not medical advice.');
     }
-    if (p.maraka) out.push(level === 'explicit' ? GRAVE : p.maraka);
+    // Maraka periods keep the check-up wording at every level: the texts count them as dangerous only within a
+    // computed life span, which this site never computes (BPHS 44). 'Grave time' is kept for verses that speak of danger to life.
+    if (p.maraka) out.push(p.maraka);
     return out;
   }
 
