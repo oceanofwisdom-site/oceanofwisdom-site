@@ -47,6 +47,7 @@ header.innerHTML=
    '</div></div>'+
   '<a href="/tools.html">All Tools</a>'+
   '<a href="/ask/">Ask the Owl</a>'+
+  '<a href="/discover.html">Discover</a>'+
   '<div class="oow-nav-dd"><button type="button" class="oow-nav-ddbtn" aria-expanded="false">About</button>'+
    '<div class="oow-nav-ddmenu"><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/search.html">Search</a><a href="/image-credits.html">Image Credits</a><a href="/privacy.html">Privacy</a></div></div>'+
  '</nav>'+
