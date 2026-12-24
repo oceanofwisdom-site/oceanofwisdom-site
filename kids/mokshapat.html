@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en" data-oow-private><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#ffffff">
+<title>Mokshapat: Play the Indian Game of Snakes and Ladders</title>
+<meta name="description" content="Play Mokshapat free: the old Indian game of virtues and vices that became Snakes and Ladders. Ladders of kindness and truth, snakes of anger and greed.">
+<link rel="icon" href="/favicon-drop.png">
+<link rel="canonical" href="https://www.oceanofwisdom.site/kids/mokshapat.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="oceanofwisdom.site">
+<meta property="og:title" content="Mokshapat: Play the Indian Game of Snakes and Ladders"><meta property="og:description" content="Play Mokshapat free: the old Indian game of virtues and vices that became Snakes and Ladders. Ladders of kindness and truth, snakes of anger and greed."><meta property="og:url" content="https://www.oceanofwisdom.site/kids/mokshapat.html">
+<meta property="og:image" content="https://www.oceanofwisdom.site/images/share/ocean-of-wisdom-share.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/icons/drop-apple-touch-icon.png">
+<!-- Kids pages: no ads, no tracking, no forms. Everything runs on this device. -->
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"Mokshapat: Play the Indian Game of Snakes and Ladders","description":"Play Mokshapat free: the old Indian game of virtues and vices that became Snakes and Ladders. Ladders of kindness and truth, snakes of anger and greed.","url":"https://www.oceanofwisdom.site/kids/mokshapat.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"oceanofwisdom.site","url":"https://www.oceanofwisdom.site/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.oceanofwisdom.site/"},{"@type":"ListItem","position":2,"name":"Kids' Corner","item":"https://www.oceanofwisdom.site/kids/"},{"@type":"ListItem","position":3,"name":"Mokshapat","item":"https://www.oceanofwisdom.site/kids/mokshapat.html"}]}]}</script>
+<link rel="stylesheet" href="/ocean-global.css">
+<script src="/ocean-global.js" defer></script>
+<style>
+.kids-lead{font-size:1.12em}
+.kids-note{border:1px solid rgba(184,140,40,.45);border-radius:14px;padding:.9em 1.1em;background:#fbf7ec;margin:1.4em 0}
+.kids-games{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1em;list-style:none;padding:0;margin:1.2em 0}
+.kids-game{border:2px solid #3f8a1c;border-radius:18px;padding:1em 1.1em;background:#fffdf7}
+.kids-game h2{margin:.1em 0 .3em;font-size:1.3em}
+.kids-btn,a.kids-btn,a.kids-btn:visited{display:inline-block;background:#3f8a1c;color:#fff!important;border:0;border-radius:999px;padding:.6em 1.3em;font:inherit;font-weight:700;text-decoration:none;cursor:pointer;min-height:44px}
+.kids-soon{border:2px dashed rgba(184,140,40,.6);border-radius:18px;padding:1em 1.1em;color:#5a5141}
+
+.mp-wrap{display:grid;gap:1em}
+@media(min-width:900px){.mp-wrap{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:start}}
+.mp-board{width:100%;height:auto;display:block;border-radius:14px;border:2px solid #b8892a;background:#fff8e6;touch-action:manipulation}
+.mp-panel{border:1px solid rgba(184,140,40,.45);border-radius:14px;padding:1em;background:#fffdf7}
+.mp-players{display:flex;flex-wrap:wrap;gap:.4em;margin:.4em 0}
+.mp-players button{font:inherit;border:1px solid rgba(184,140,40,.6);background:#fff;border-radius:999px;padding:.4em .9em;min-height:44px;cursor:pointer}
+.mp-players button[aria-pressed="true"]{background:#3f8a1c;color:#fff;border-color:#3f8a1c}
+.mp-die{font-size:3.2em;line-height:1;margin:.2em 0;min-height:1.1em}
+.mp-turn{font-weight:700;font-size:1.15em}
+.mp-msg{min-height:3.2em;background:#fbf7ec;border-radius:10px;padding:.6em .8em;margin:.6em 0}
+.mp-key{display:grid;grid-template-columns:1fr 1fr;gap:.2em 1em;font-size:.95em}
+.mp-key h3{grid-column:1/-1;margin:.6em 0 .2em}
+
+</style>
+</head>
+<body>
+<main id="oow-page-content" class="oow-article">
+<nav class="oow-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">›</span> <a href="/kids/">Kids' Corner</a> <span aria-hidden="true">›</span> <span aria-current="page">Mokshapat</span></nav>
+<h1>Mokshapat: the game of good and bad deeds</h1>
+<p class="kids-lead">Roll the die and race to square 100. Land at the foot of a ladder and a good deed lifts you up. Land on a snake's head and a bad habit pulls you down!</p>
+<div class="mp-wrap">
+<svg class="mp-board" id="mp-board" viewBox="0 0 600 600" role="img" aria-label="The Mokshapat board: 100 squares, with ladders of good deeds and snakes of bad habits"></svg>
+<div class="mp-panel">
+<p><strong>How many players?</strong></p>
+<div class="mp-players" role="group" aria-label="Number of players"><button type="button" data-n="1" aria-pressed="false">1 (play the computer)</button><button type="button" data-n="2" aria-pressed="true">2</button><button type="button" data-n="3" aria-pressed="false">3</button><button type="button" data-n="4" aria-pressed="false">4</button></div>
+<p class="mp-turn" id="mp-turn" aria-live="polite"></p>
+<div class="mp-die" id="mp-die" aria-hidden="true">🎲</div>
+<p><button type="button" class="kids-btn" id="mp-roll">Roll the die</button> <button type="button" class="kids-btn" id="mp-new" style="background:#8a6814">New game</button></p>
+<p class="mp-msg" id="mp-msg" aria-live="polite">Press “Roll the die” to start.</p>
+<div class="mp-key" id="mp-key"></div>
+</div>
+</div>
+<h2>How to play</h2>
+<ol><li>Everyone starts before square 1. Take turns to roll the die and move that many squares.</li><li>At the foot of a ladder? Climb up! At a snake's head? Slide down to its tail.</li><li>To win you must land exactly on square 100. If your roll is too big, you stay where you are.</li></ol>
+<section class="kids-note" aria-labelledby="about-h"><h2 id="about-h">Where this game comes from (for parents and teachers)</h2>
+<p>Snakes and Ladders began in India as a family of board games of virtues and vices, known by names such as Moksha Patam and <em>Gyan Chaupar</em>, the “game of knowledge”. Painted boards survive in Hindu and Jain versions, many from the 18th and 19th centuries; the top of the board stood for <em>moksha</em>, freedom, and the snakes and ladders taught that good and bad deeds carry their results. In Andhra Pradesh it is called <em>Paramapada Sopana Patamu</em>, “the ladder to the highest place”. The game reached Britain under British rule in India, and the earliest known English board was registered in 1892; the American “Chutes and Ladders” followed in 1943.</p>
+<p>The virtues and vices on this board are our own simple choice for children, not copied from any one old board. The board art is drawn for this site.</p>
+<p><strong>Sources:</strong> Andrew Topsfield, “The Indian Game of Snakes and Ladders”, <em>Artibus Asiae</em> 46:3 (1985), pp. 203–226, and “Snakes and Ladders in India: Some Further Discoveries”, <em>Artibus Asiae</em> 66:1 (2006), pp. 143–179; Irving Finkel, <em>Snakes and Ladders and Other Early Board Games</em> (1998); general reference: Wikipedia, “Snakes and ladders” (consulted 24 December 2026).</p></section>
+<p><a href="/kids/">← Back to Kids' Corner</a></p>
+</main>
+<script>
+(function(){
+var LAD={4:[14,"Sharing your snack with a friend"],9:[31,"Telling the truth"],21:[42,"Waiting your turn patiently"],28:[84,"Helping someone who is hurt"],51:[67,"Being brave and trying again"],72:[91,"Learning something new"],80:[99,"Saying thank you"]};
+var SNK={17:[7,"Getting angry"],54:[34,"Telling a lie"],62:[19,"Being greedy"],64:[60,"Showing off"],87:[24,"Being lazy"],93:[73,"Teasing others"],98:[79,"Being jealous"]};
+var COL=["#d9443a","#2a7fb0","#e0a92e","#7a5ab0"],NAMES=["Red","Blue","Yellow","Purple"];
+var NS="http://www.w3.org/2000/svg",svg=document.getElementById("mp-board");
+function xy(n){var r=Math.floor((n-1)/10),c=(n-1)%10;if(r%2)c=9-c;return [c*60+30,(9-r)*60+30];}
+function el(t,a,p){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);(p||svg).appendChild(e);return e;}
+for(var n=1;n<=100;n++){var p=xy(n);el("rect",{x:p[0]-30,y:p[1]-30,width:60,height:60,fill:((Math.floor((n-1)/10)+n)%2)?"#fff3d6":"#fde3b0",stroke:"#d9b46a","stroke-width":1});
+ var t=el("text",{x:p[0]-25,y:p[1]-14,"font-size":15,"font-weight":700,fill:"#7a5212","font-family":"Noto Sans,sans-serif"});t.textContent=n;}
+var top=xy(100);var m=el("text",{x:top[0],y:top[1]+16,"text-anchor":"middle","font-size":12,"font-weight":700,fill:"#2f6b14","font-family":"Noto Sans,sans-serif"});m.textContent="Moksha";
+Object.keys(LAD).forEach(function(a){var b=xy(+a),c=xy(LAD[a][0]),dx=c[0]-b[0],dy=c[1]-b[1],L=Math.hypot(dx,dy),ux=-dy/L*9,uy=dx/L*9;
+ el("line",{x1:b[0]+ux,y1:b[1]+uy,x2:c[0]+ux,y2:c[1]+uy,stroke:"#8a5a1a","stroke-width":5,"stroke-linecap":"round"});el("line",{x1:b[0]-ux,y1:b[1]-uy,x2:c[0]-ux,y2:c[1]-uy,stroke:"#8a5a1a","stroke-width":5,"stroke-linecap":"round"});
+ for(var k=1;k<Math.floor(L/22);k++){var f=k/Math.floor(L/22);el("line",{x1:b[0]+dx*f+ux,y1:b[1]+dy*f+uy,x2:b[0]+dx*f-ux,y2:b[1]+dy*f-uy,stroke:"#b07a2a","stroke-width":4});}});
+Object.keys(SNK).forEach(function(a,i){var h=xy(+a),t=xy(SNK[a][0]),mx=(h[0]+t[0])/2+(i%2?40:-40),my=(h[1]+t[1])/2;
+ el("path",{d:"M"+h[0]+" "+h[1]+" Q "+mx+" "+my+" "+t[0]+" "+t[1],fill:"none",stroke:"#2f8a3c","stroke-width":11,"stroke-linecap":"round",opacity:.92});
+ el("path",{d:"M"+h[0]+" "+h[1]+" Q "+mx+" "+my+" "+t[0]+" "+t[1],fill:"none",stroke:"#bfe8a0","stroke-width":3,"stroke-dasharray":"4 8","stroke-linecap":"round"});
+ el("circle",{cx:h[0],cy:h[1],r:11,fill:"#2f8a3c"});el("circle",{cx:h[0]-4,cy:h[1]-3,r:2.2,fill:"#fff"});el("circle",{cx:h[0]+4,cy:h[1]-3,r:2.2,fill:"#fff"});});
+var tokG=el("g",{}),toks=[];
+var key=document.getElementById("mp-key");key.innerHTML="<h3>🪜 Ladders of good deeds</h3>"+Object.keys(LAD).map(function(a){return "<span>"+a+" → "+LAD[a][0]+"</span><span>"+LAD[a][1]+"</span>";}).join("")+
+ "<h3>🐍 Snakes of bad habits</h3>"+Object.keys(SNK).map(function(a){return "<span>"+a+" → "+SNK[a][0]+"</span><span>"+SNK[a][1]+"</span>";}).join("");
+var N=2,pos=[],cur=0,over=false,busy=false;
+var $=function(i){return document.getElementById(i)};
+function who(i){return (N===1&&i===1)?"The computer":NAMES[i];}
+function draw(){tokG.innerHTML="";toks=[];for(var i=0;i<Math.max(N,N===1?2:N);i++){var p=pos[i]?xy(pos[i]):[-20,580],off=[[-12,12],[12,12],[-12,-4],[12,-4]][i];
+ var c=el("circle",{cx:pos[i]?p[0]+off[0]:20+i*26,cy:pos[i]?p[1]+off[1]:588-0,r:10,fill:COL[i],stroke:"#fff","stroke-width":3},tokG);}}
+function turnText(){$("mp-turn").textContent=over?"":who(cur)+"'s turn";$("mp-turn").style.color=COL[cur];}
+function reset(){var np=N===1?2:N;pos=[];for(var i=0;i<np;i++)pos.push(0);cur=0;over=false;busy=false;draw();turnText();$("mp-msg").textContent="Press “Roll the die” to start.";$("mp-roll").disabled=false;}
+var FACES=["⚀","⚁","⚂","⚃","⚄","⚅"];
+function roll(){if(over||busy)return;busy=true;var r=1+Math.floor(Math.random()*6),k=0;$("mp-roll").disabled=true;
+ var spin=setInterval(function(){$("mp-die").textContent=FACES[Math.floor(Math.random()*6)];if(++k>7){clearInterval(spin);$("mp-die").textContent=FACES[r-1];move(r);}},70);}
+function move(r){var p=pos[cur],to=p+r,msg=who(cur)+" rolled "+r+". ";
+ if(to>100){msg+="Too far! You need exactly "+(100-p)+" to reach 100. Stay on "+(p||"the start")+".";}
+ else{pos[cur]=to;msg+="Move to "+to+". ";
+  if(LAD[to]){msg+="🪜 "+LAD[to][1]+"! Climb up to "+LAD[to][0]+".";pos[cur]=LAD[to][0];}
+  else if(SNK[to]){msg+="🐍 Oh no, "+SNK[to][1].toLowerCase()+". Slide down to "+SNK[to][0]+".";pos[cur]=SNK[to][0];}}
+ draw();
+ if(pos[cur]===100){over=true;msg+=" 🎉 "+who(cur)+" reached Moksha, square 100, and wins!";$("mp-msg").textContent=msg;turnText();busy=false;return;}
+ $("mp-msg").textContent=msg;var np=N===1?2:N;cur=(cur+1)%np;turnText();busy=false;
+ if(N===1&&cur===1){setTimeout(roll,1100);}else{$("mp-roll").disabled=false;}}
+$("mp-roll").addEventListener("click",roll);$("mp-new").addEventListener("click",reset);
+document.querySelectorAll(".mp-players button").forEach(function(b){b.addEventListener("click",function(){N=+b.dataset.n;document.querySelectorAll(".mp-players button").forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false");});reset();});});
+reset();
+})();
+</script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});}</script>
+</body>
+</html>

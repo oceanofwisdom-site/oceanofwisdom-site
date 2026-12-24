@@ -17,6 +17,8 @@ SHELVES = [  # (id, heading, one line, path patterns in order of first match)
   [r"^who-am-i", r"^what-is-(all-this|truth|bliss)", r"^am-i-connected", r"^i-am-that", r"^ask/(karma|om)-meaning"]),
  ("lives", "Lives That Light the Way", "True life stories from every part of the world, each told from named sources.",
   [r"^lives/"]),
+ ("kids", "Kids' Corner", "Free games for children from India's traditional games and great stories. No ads, no sign-up.",
+  [r"^kids/"]),
  ("faiths", "Faiths and philosophies", "Twelve faiths and India's lost schools, each in its own words and with its sources.",
   [r"^(hinduism|buddhism|jainism|sikhism|islam|christianity|judaism|zoroastrianism|taoism|confucianism|sufism|bahai-faith|ajivika|charvaka)\.html",
    r"^ask/(hanuman|ramayana|why-varanasi|next-kumbh)"]),

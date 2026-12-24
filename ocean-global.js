@@ -225,7 +225,7 @@ if(!document.body.hasAttribute('data-oow-no-footer')){
 (function(){
   var html=document.documentElement, p=location.pathname;
   if(html.hasAttribute('data-oow-private')||document.body.hasAttribute('data-oow-no-footer')||document.body.hasAttribute('data-oow-no-feedback'))return;
-  if(/^\/contact(\.html)?$/.test(p)||document.querySelector('.oow-feedback')||window.self!==window.top)return;
+  if(/^\/contact(\.html)?$/.test(p)||/^\/kids\//.test(p)||document.querySelector('.oow-feedback')||window.self!==window.top)return;
   var key=(p.replace(/index\.html$/,'').replace(/\.html$/,'').replace(/^\/+|\/+$/g,'')||'home').replace(/[.#$\[\]\/]/g,'_').slice(0,100);
   var LS='oow_fb_'+key, prev=null; try{prev=localStorage.getItem(LS);}catch(e){}
   var box=document.createElement('aside');box.className='oow-feedback';box.setAttribute('aria-label','Feedback on this page');box.setAttribute('translate','no');
