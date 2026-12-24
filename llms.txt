@@ -67,7 +67,7 @@ Hub of every page by topic: https://www.oceanofwisdom.site/discover.html
 ## India's heritage, sky and calendar
 
 - [Ancient Cosmology: Creation Myths and Early Astronomy](https://www.oceanofwisdom.site/ancient-cosmology.html): How India, Mesopotamia, Egypt, Greece and China pictured the universe, keeping creation myth, philosophy and observed astronomy apart, with sources.
-- [Ancient Water Engineering in India: Dholavira to Stepwells](https://www.oceanofwisdom.site/ancient-water-engineering.html): How ancient South Asia managed water: Dholavira's reservoirs, Harappan wells and drains, irrigation tanks, sluices and stepwells, and what the evidence shows.
+- [Ancient Water Engineering in India: Dholavira to Stepwells](https://www.oceanofwisdom.site/ancient-water-engineering.html): How ancient South Asia managed water: Dholavira's reservoirs, Harappan drains, tanks and sluices, Kallanai (the Grand Anicut) and stepwells, with the evidence.
 - [Architectural Marvels: How Great Monuments Were Engineered](https://www.oceanofwisdom.site/architectural-marvels.html): How great monuments work: Thanjavur, Hampi's musical pillars, Hawa Mahal, Angkor Wat, Petra, the Pantheon, Ellora, Giza, Machu Picchu and Konark.
 - [Surya Siddhanta — Modern Astronomical Calendar](https://www.oceanofwisdom.site/calendar/index.html): Use the Surya Siddhanta astronomical calendar to explore Hindu calendar dates, lunar phases, nakshatras, planetary positions, sunrise and sunset.
 - [Festivals of India, Full Moon and Eclipse Calendar](https://www.oceanofwisdom.site/sacred-calendar.html): The next new and full moon, solstice, equinox, eclipses and Makar Sankranti worked out live, with a guide to India's great festivals and pilgrimage seasons.
@@ -75,6 +75,7 @@ Hub of every page by topic: https://www.oceanofwisdom.site/discover.html
 - [How Was the Brihadeeswarar Temple Built? Facts and Myths](https://www.oceanofwisdom.site/ask/how-brihadeeswarar-temple-built.html): How the Chola king Rajaraja I raised the granite Brihadeeswarar Temple at Thanjavur by about 1010 CE, and which construction stories lack evidence.
 - [How Did India's Stepwells Work? Water, Steps and Shade](https://www.oceanofwisdom.site/ask/how-stepwells-work.html): How India's stepwells reached groundwater as it rose and fell with the seasons, with Rani ki Vav and Chand Baori as examples, and why many ran dry.
 - [Why the Iron Pillar of Delhi Hasn't Rusted](https://www.oceanofwisdom.site/ask/iron-pillar-of-delhi-rust.html): Why the 1,600-year-old Iron Pillar in Delhi resists rust: phosphorus-rich iron builds a thin protective film, helped by Delhi's wet and dry cycles.
+- [Why Is Makar Sankranti in January, Not on the Winter Solstice?](https://www.oceanofwisdom.site/ask/why-makar-sankranti-january.html): Makar Sankranti marks the Sun entering sidereal Capricorn, about 24 days after the December solstice. Why the gap exists, and why it slowly grows.
 - [What Is Vastu Shastra? The Texts, the Grid, the Evidence](https://www.oceanofwisdom.site/ask/what-is-vastu-shastra.html): Vastu Shastra is India's traditional science of building. What its Sanskrit texts teach, how the vastu-purusha grid works, and what evidence shows.
 
 ## Languages and cultures

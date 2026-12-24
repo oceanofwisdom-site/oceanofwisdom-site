@@ -21,7 +21,7 @@ SHELVES = [  # (id, heading, one line, path patterns in order of first match)
  ("astrology", "Astrology: what the classical texts say", "A free kundli, the Jyotish guide and plain answers, every rule traced to its book.",
   [r"^prophecy/", r"^jyotish/", r"^ask/(rahu|what-is-a-nakshatra|what-is-lagna)", r"^(palmistry|physiognomy)\.html"]),
  ("heritage", "India's heritage, sky and calendar", "Pilgrim places, festivals, monuments and the engineering behind them.",
-  [r"^sacred-", r"^calendar/", r"^architectural-marvels", r"^ancient-(water|cosmology)", r"^ask/(how-stepwells|how-brihadeeswarar|iron-pillar|what-is-vastu)"]),
+  [r"^sacred-", r"^calendar/", r"^architectural-marvels", r"^ancient-(water|cosmology)", r"^ask/(how-stepwells|how-brihadeeswarar|iron-pillar|what-is-vastu|why-makar-sankranti)"]),
  ("languages", "Languages and cultures", "India's eleven classical languages, world scripts and the cultures that carry them.",
   [r"^classical-languages", r"^world-ancient-languages", r"^cultures-of-the-world", r"^ask/namaste"]),
  ("science", "Metals, nature and building", "Gold, silver and iron, trees and water, and how buildings last.",

@@ -1,0 +1,82 @@
+{
+ "slug": "why-makar-sankranti-january",
+ "engine": "astrology",
+ "question": "Why is Makar Sankranti in January, not on the winter solstice?",
+ "title": "Why Is Makar Sankranti in January, Not on the Winter Solstice?",
+ "description": "Makar Sankranti marks the Sun entering sidereal Capricorn, about 24 days after the December solstice. Why the gap exists, and why it slowly grows.",
+ "answer": "<p>Makar Sankranti marks the moment the Sun enters Makara (Capricorn) in the sidereal zodiac, the zodiac fixed to the stars that Indian calendars use. That happens on 14 or 15 January. The winter solstice, when the Sun turns north, comes about 24 days earlier, on 21 or 22 December. The two once fell together, but the slow wobble of the Earth's axis, called precession, has pulled them apart, and the gap grows by about one day every 70 years.</p>",
+ "sections": [
+  {
+   "h2": "Two ways to start Capricorn",
+   "html": "<ul><li><strong>The tropical zodiac</strong>, used in Western astrology, counts each sign from the equinoxes and solstices, so it follows the seasons. In it the Sun enters Capricorn at the December solstice.</li><li><strong>The sidereal zodiac</strong>, used by Indian calendars and Jyotish, counts from a fixed point among the stars. In it the Sun enters Makara on Makar Sankranti.</li><li>The angle between the two is the <strong>ayanamsa</strong>. India's Calendar Reform Committee (1955) adopted the Lahiri ayanamsa, which in 2026 is about 24°14′, the value the site's <a href=\"/prophecy/\">Astrology Engine</a> uses.</li><li>The Sun moves along the ecliptic by about 1° a day, a little faster in January, so a gap of about 24° is a gap of about 24 days. Worked out with the astronomy used on this site, the December 2026 solstice falls at 02:20 IST on 22 December, and the Sun enters sidereal Makara at about 21:10 IST on 14 January 2027, 23.8 days later.</li></ul>"
+  },
+  {
+   "h2": "Why the gap grows: precession",
+   "html": "<p>The Earth's axis slowly turns like the axis of a spinning top, once in about 25,800 years. As it turns, the solstices and equinoxes slide backwards against the stars by about 50.3 seconds of arc a year, or 1 degree every 71.6 years (the rate in the precession model adopted by the International Astronomical Union in 2006). So, measured against the seasons, Makar Sankranti falls about one day later every 70 years or so. In the Western tradition the discovery of precession is credited to Hipparchus in the 2nd century BCE, through Ptolemy's account in the <em>Almagest</em> (book VII, chapter 2).</p><p>Run backwards, the Lahiri value reaches zero in the late 3rd century CE. Around then the two zodiacs started their signs at the same point, and the Sun entered Makara at the winter solstice. The name Uttarayana, “the Sun's northward course”, stayed with the festival as the two drifted apart.</p>"
+  },
+  {
+   "h2": "Uttarayana: two meanings",
+   "html": "<p>In astronomy, Uttarayana is the half-year when the Sun moves north, from the December solstice to the June solstice. In the festival calendar it is also a name for Makar Sankranti itself, especially in Gujarat, where the day is famous for kite flying. Both uses are right; they simply start from different points.</p>"
+  },
+  {
+   "h2": "Why 14 January in some years and 15 in others",
+   "html": "<p>The festival follows the exact moment the Sun crosses into sidereal Makara. That moment comes about six hours later each year and moves back with each leap day, and many calendars keep the festival on the next day when the crossing falls after sunset. In 2027 the crossing comes in the evening of 14 January, so many calendars keep Makar Sankranti on 15 January. India's official almanac, the Rashtriya Panchang of the Positional Astronomy Centre (India Meteorological Department), gives the date for each year, and the <a href=\"/sacred-calendar.html\">Sacred Calendar</a> page works out the next crossing live in your browser.</p>"
+  },
+  {
+   "h2": "One festival, many names",
+   "html": "<ul><li>Pongal in Tamil Nadu, from the dish of new rice boiled with milk and jaggery</li><li>Magh Bihu, or Bhogali Bihu, in Assam</li><li>Uttarayan in Gujarat</li><li>Maghi in Punjab, the day after Lohri</li><li>Sankranti, or Pedda Panduga, in Andhra Pradesh and Telangana, and Makara Sankranti in Karnataka</li><li>Khichdi in Uttar Pradesh and Bihar, after the dish of rice and lentils</li><li>Poush Sankranti in West Bengal</li><li>In Kerala, the day is marked by the Makaravilakku at the Sabarimala temple</li></ul><p>Thailand's Songkran is a different festival: it marks the Sun entering sidereal Mesha (Aries), in April.</p>"
+  },
+  {
+   "h2": "What is astronomy and what is tradition",
+   "html": "<p>The solstice, the moment the Sun enters sidereal Makara, the ayanamsa and the rate of precession are astronomy; anyone can check them. The religious meaning of the day is what the traditions hold: worship of Surya, holy baths in rivers, gifts, and the belief that Uttarayana is an auspicious time. This page describes those beliefs; it makes no predictions.</p>"
+  }
+ ],
+ "go_deeper": {
+  "href": "/sacred-calendar.html",
+  "label": "The Sacred Calendar",
+  "why": "See the next solstice and the next Makar Sankranti worked out live from astronomy, with India's other great festivals and pilgrimage seasons."
+ },
+ "related": [
+  {
+   "href": "/ancient-cosmology.html",
+   "label": "Ancient Cosmology: the two zodiacs and precession"
+  },
+  {
+   "href": "/calendar/",
+   "label": "Surya Siddhanta Calendar"
+  },
+  {
+   "href": "/jyotish/",
+   "label": "Jyotish Reference Guide (with the two-zodiacs clip)"
+  },
+  {
+   "href": "/ask/what-is-a-nakshatra.html",
+   "label": "What is a nakshatra?"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Report of the Calendar Reform Committee (Council of Scientific and Industrial Research, New Delhi, 1955), on the Lahiri ayanamsa, as cited on the site's Ancient Cosmology page"
+  },
+  {
+   "text": "India Meteorological Department, Positional Astronomy Centre, Kolkata: Rashtriya Panchang (the official Indian almanac)"
+  },
+  {
+   "text": "N. Capitaine, P. T. Wallace and J. Chapront, \"Expressions for IAU 2000 precession quantities\", Astronomy & Astrophysics 412, 567-586 (2003), the P03 model adopted by IAU 2006 Resolution B1 (general precession in longitude 5028.796″ per century)",
+   "url": "https://doi.org/10.1051/0004-6361:20031539"
+  },
+  {
+   "text": "Ptolemy, Almagest VII.2, tr. G. J. Toomer, Ptolemy's Almagest (London: Duckworth, 1984), on Hipparchus and precession"
+  },
+  {
+   "text": "Solstice and Sun positions for 2026-2030 computed with Astronomy Engine (Don Cross), the library the site's Sacred Calendar and Astrology Engine use, with the Lahiri ayanamsa as implemented in the Astrology Engine",
+   "url": "https://github.com/cosinekitty/astronomy"
+  },
+  {
+   "text": "Regional names: general reference, Wikipedia, \"Makar Sankranti\" (consulted 24 December 2026)",
+   "url": "https://en.wikipedia.org/wiki/Makar_Sankranti"
+  }
+ ],
+ "checked": "2026-12-24",
+ "notes_for_reviewer": "Draft from the social posts chat, checked by the website chat. Numbers recomputed here: gap 23.8 days (2026-2030); Lahiri ayanamsa 24°14′ in 2026; zero point about 292 CE by the engine's formula, so the page says 'late 3rd century CE' rather than the often-quoted 285 CE; IAU 2006 rate 50.288″/yr = 1° per 71.6 yr, cycle 25,772 yr. Kerala: Makaravilakku is a Sabarimala ritual on the day, not a regional name for the festival, so it is worded that way. 2027 crossing at 21:10 IST on 14 January (after sunset), hence 15 January in many calendars; the official date is the Rashtriya Panchang's. Regional names rest on a general reference only."
+}
