@@ -1,0 +1,7 @@
+{
+  "_about": "Short, easy-to-type addresses for reels and captions. One lower-case word -> one page. Build with: python3 scripts/build_shortlinks.py",
+  "links": {
+    "temple": "/ask/how-brihadeeswarar-temple-built.html",
+    "pillar": "/ask/iron-pillar-of-delhi-rust.html"
+  }
+}
