@@ -3,6 +3,10 @@
 from the reviewed source files in audits/lives-sources/<slug>.json (see the README there).
 Run from the repository root:  python3 scripts/build_lives.py
 Then add each new page to sitemap.xml (and, if wanted, a short link in scripts/shortlinks.json).
+
+Each life also has a "home": the one engine or tool page where its story fits best (owner's plan, 24 Dec 2026).
+The life keeps its single address under /lives/; its home page shows a card that links to it, written between
+<!--lives:start--> and <!--lives:end--> markers (added before </main> the first time). Safe to run repeatedly.
 """
 import html, importlib.util, json, pathlib, re
 
@@ -36,9 +40,10 @@ STYLE = """<style>
 </style>"""
 
 def check(d):
-    for k in ("slug", "name", "years", "field", "region", "card", "title", "description", "answer", "sections", "myths", "lesson", "sources", "checked"):
+    for k in ("slug", "name", "years", "field", "region", "card", "home", "title", "description", "answer", "sections", "myths", "lesson", "sources", "checked"):
         assert d.get(k), f"{d.get('slug')}: missing {k}"
     assert d["field"] in FIELDS and d["region"] in REGIONS, d["slug"]
+    assert (ROOT / d["home"]["page"]).is_file() and d["home"]["page"].endswith(".html"), d["slug"] + ": home page missing"
     assert re.fullmatch(r"[a-z0-9-]+", d["slug"]), d["slug"]
     assert len(d["description"]) <= 160, d["slug"] + ": description over 160 characters"
     body = d["answer"] + "".join(s["html"] for s in d["sections"]) + json.dumps(d["myths"], ensure_ascii=False)
@@ -112,7 +117,8 @@ def hub(ds):
            '<ul class="lives-grid" id="lives-grid">\n']
     for d in sorted(ds, key=lambda x: x["name"]):
         out.append(f'<li class="lives-card" data-field="{d["field"]}" data-region="{d["region"]}"><a href="/lives/{d["slug"]}.html"><h3>{esc(d["name"])}</h3></a>'
-                   f'<p class="life-meta">{esc(d["years"])}</p><p>{esc(d["card"])}</p><p>{chips(d)}</p></li>\n')
+                   f'<p class="life-meta">{esc(d["years"])}</p><p>{esc(d["card"])}</p><p>{chips(d)}</p>'
+                   f'<p class="life-meta">Found on: <a href="/{esc(d["home"]["page"])}">{esc(d["home"]["label"])}</a></p></li>\n')
     out.append('</ul>\n<p class="lives-empty" id="lives-empty" hidden>No lives match both filters yet. More are on the way.</p>\n')
     out.append("""<script>(function(){var f={field:'all',region:'all'};
 function apply(){var n=0;document.querySelectorAll('#lives-grid .lives-card').forEach(function(c){var ok=(f.field==='all'||c.dataset.field===f.field)&&(f.region==='all'||c.dataset.region===f.region);c.hidden=!ok;if(ok)n++;});document.getElementById('lives-empty').hidden=n>0;}
@@ -122,6 +128,28 @@ function apply(){var n=0;document.querySelectorAll('#lives-grid .lives-card').fo
     out.append(TAIL)
     return "".join(out)
 
+STRIP_CSS = ('<style>.oow-lives-strip{border:1px solid rgba(184,140,40,.45);border-radius:14px;padding:1em 1.2em;margin:2em 0;background:#fbf7ec}'
+             '.oow-lives-strip h2{margin-top:0}.oow-lives-strip ul{list-style:none;padding:0;margin:.4em 0}.oow-lives-strip li{margin:.5em 0}</style>')
+
+def strip(lives):
+    items = "".join(f'<li><a href="/lives/{d["slug"]}.html"><strong>{esc(d["name"])}</strong></a> ({esc(d["years"])}): {esc(d["card"])}</li>' for d in lives)
+    head = "A life connected to this page" if len(lives) == 1 else "Lives connected to this page"
+    return (f'<!--lives:start-->{STRIP_CSS}<section class="oow-lives-strip" aria-labelledby="oow-lives-h"><h2 id="oow-lives-h">{head}</h2>'
+            f'<ul>{items}</ul><p>From our series <a href="/lives/">Lives That Light the Way</a>: true stories told from named sources.</p></section><!--lives:end-->')
+
+def homes(ds):
+    by = {}
+    for d in ds:
+        by.setdefault(d["home"]["page"], []).append(d)
+    for f in sorted(set(by) | {str(p.relative_to(ROOT)) for p in ROOT.rglob("*.html") if "<!--lives:start-->" in p.read_text(errors="ignore")}):
+        path = ROOT / f; s = path.read_text(encoding="utf-8")
+        block = strip(sorted(by[f], key=lambda x: x["name"])) if f in by else ""
+        if "<!--lives:start-->" in s:
+            s = re.sub(r"<!--lives:start-->.*?<!--lives:end-->", lambda m: block, s, count=1, flags=re.S)
+        elif block:
+            i = s.rindex("</main>"); s = s[:i] + block + "\n" + s[i:]
+        path.write_text(s, encoding="utf-8")
+
 def main():
     ds = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(SRC.glob("*.json"))]
     OUT.mkdir(exist_ok=True)
@@ -129,6 +157,7 @@ def main():
         check(d)
         (OUT / f"{d['slug']}.html").write_text(page(d), encoding="utf-8")
     (OUT / "index.html").write_text(hub(ds), encoding="utf-8")
+    homes(ds)
     print(f"built {len(ds)} lives and the hub")
 
 if __name__ == "__main__":

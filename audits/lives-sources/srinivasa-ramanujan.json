@@ -91,5 +91,9 @@
   }
  ],
  "checked": "2026-12-24",
- "notes_for_reviewer": "Draft from the social posts chat, checked line by line against the 1927 Collected Papers (archive.org pli.kerala.rare.28155): every quotation verified word for word, page numbers confirmed (memoir pp. xi-xix, Hardy pp. xxi-xxxvi, taxi-cab p. xxxv). Corrections: 'first Indian FRS' is the memoir's claim but Ardaseer Cursetjee was elected in 1841; money sent home was Rs 60 a month of the English scholarship to his mother (p. xvi), not his first scholarship; the failed F.A. is dated 1907 by the memoir and 1906 by Hardy. National Mathematics Day cut (no government source reached). Photo not yet added: Wikimedia Commons refused requests from this session (rate limit), so the licence of the c.1913 portrait could not be verified; add it only after verification."
+ "notes_for_reviewer": "Draft from the social posts chat, checked line by line against the 1927 Collected Papers (archive.org pli.kerala.rare.28155): every quotation verified word for word, page numbers confirmed (memoir pp. xi-xix, Hardy pp. xxi-xxxvi, taxi-cab p. xxxv). Corrections: 'first Indian FRS' is the memoir's claim but Ardaseer Cursetjee was elected in 1841; money sent home was Rs 60 a month of the English scholarship to his mother (p. xvi), not his first scholarship; the failed F.A. is dated 1907 by the memoir and 1906 by Hardy. National Mathematics Day cut (no government source reached). Photo not yet added: Wikimedia Commons refused requests from this session (rate limit), so the licence of the c.1913 portrait could not be verified; add it only after verification.",
+ "home": {
+  "page": "tools/aryabhatas-kuttaka.html",
+  "label": "Aryabhata's kuttaka (mathematics tool)"
+ }
 }
