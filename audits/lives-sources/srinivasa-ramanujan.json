@@ -1,0 +1,95 @@
+{
+ "slug": "srinivasa-ramanujan",
+ "name": "Srinivasa Ramanujan",
+ "years": "1887–1920",
+ "field": "science",
+ "region": "south-asia",
+ "card": "Lost his college scholarship, worked as a clerk, wrote to Cambridge, and was elected to the Royal Society at 30.",
+ "title": "Srinivasa Ramanujan: From a Failed College Student to the Royal Society",
+ "description": "The true story of Srinivasa Ramanujan: a lost scholarship, poverty and a clerk's job, a letter to Cambridge, and the Indians who helped him first. With sources.",
+ "answer": "<p>Srinivasa Ramanujan (1887–1920) grew up in a poor family in Kumbakonam, in today's Tamil Nadu. At college he spent every class on mathematics, lost his scholarship and later failed his examination, and for years he had no steady work while he filled notebooks with results no one around him could check. In 1912 he took a clerk's job at 30 rupees a month. In 1913 he wrote to the Cambridge mathematician G. H. Hardy, and five years later he was elected a Fellow of the Royal Society. He died at 32, and mathematicians are still working through his notebooks.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born on 22 December 1887 at Erode, in his maternal grandfather's house, and grew up in Kumbakonam, where his father was a <em>gumasta</em>, a petty accountant to a cloth merchant (memoir, p. xi; Hardy, p. xxi).</li><li>He did well at school: in 1897 he came first in the Tanjore district in the Primary Examination, and in December 1903 he passed the Matriculation and won the Subrahmanyam scholarship to the Government College, Kumbakonam (memoir, pp. xi–xii).</li><li>At college he spent every lecture, “whether devoted to English, History or Physiology”, on mathematics. He failed to be promoted, lost the scholarship, ran away for a time and came back (memoir, pp. xii–xiii). He then failed the First Examination in Arts; the memoir dates this to December 1907, Hardy to December 1906, and Hardy says the cause was weakness in English (memoir, p. xiii; Hardy, p. xxi).</li><li>Until 1909 he had “no very definite occupation”, but he kept working and writing his results in notebooks. He married in 1909, and in 1910 he went to ask for a clerk's post in a local office (memoir, p. xiii).</li><li>R. Ramachandra Rao, the Collector of Nellore, remembered their first meeting in December 1910: a visitor “with a frayed notebook under his arm. He was miserably poor.” (memoir, p. xiii)</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>In 1903 a friend borrowed for him G. S. Carr's <em>Synopsis of Pure Mathematics</em> from the college library. “It was this book that awakened his genius.” (memoir, p. xii)</li><li><strong>Indians recognised him first.</strong> V. Ramaswami Aiyar, founder of the Indian Mathematical Society, saw the notebook in 1910 and, instead of giving him a clerk's post, sent him to Madras with a letter to P. V. Seshu Aiyar. Ramachandra Rao paid his expenses for a time. On 9 February 1912 he joined the Madras Port Trust office at Rs 30 a month, where the manager, S. Narayana Aiyar, often worked on mathematics with him, and the chairman, Sir Francis Spring, took up his cause. His first work appeared in the <em>Journal of the Indian Mathematical Society</em> in 1911 (memoir, pp. xiii–xiv).</li><li>On 16 January 1913 he wrote to G. H. Hardy at Trinity College, Cambridge, enclosing “a hundred or more” theorems: “I had no University education but I have undergone the ordinary school course.” And: “Being poor, if you are convinced that there is anything of value, I would like to have my theorems published.” (memoir, p. xiv) In his second letter: “To preserve my brains, I want food and this is now my first consideration.” (memoir, p. xv)</li><li>In 1913 the University of Madras gave him a special scholarship of Rs 75 a month, and on 1 May he left the Port Trust: from then on he was a full-time mathematician (memoir, p. xv).</li><li>At first he refused to go to England, because of what the memoir calls his “caste prejudices”. The memoir says his mother then agreed after a dream in which the goddess Namagiri told her not to stand in his way (memoir, p. xvi). He arranged for Rs 60 a month of his scholarship to be sent to his mother, sailed on 17 March 1914, and reached Cambridge in April (memoir, pp. xvi–xvii).</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>Hardy wrote in 1915: “in some ways he is the most remarkable mathematician I have ever known.” (memoir, p. xvii)</li><li>He fell ill in 1917. On 28 February 1918 he was elected a Fellow of the Royal Society, at the age of 30, and on 13 October 1918 a Fellow of Trinity College (memoir, p. xvii).</li><li>He returned to India in 1919. He kept working until about four days before his death; all his work on “mock theta functions” was done on his deathbed. He died on 26 April 1920, aged 32 (memoir, p. xviii).</li><li>Hardy remembered visiting him when he was ill at Putney, in taxi-cab No. 1729, which seemed to him “rather a dull” number. Ramanujan answered that it was “a very interesting number; it is the smallest number expressible as a sum of two cubes in two different ways” (Hardy, p. xxxv): 1729 = 1³ + 12³ = 9³ + 10³.</li><li>His work is still being studied. In 1976 the mathematician George Andrews found a bundle of pages from his last year, the “lost notebook”. Bruce Berndt's edition of his earlier notebooks fills five volumes (1985–1998), and Andrews and Berndt's edition of the lost notebook fills five more (2005–2018).</li></ul>"
+  },
+  {
+   "h2": "What he believed",
+   "html": "<p>The memoir says Ramanujan had a special devotion to the goddess Namagiri of Namakkal and “used to say that the goddess of Namakkal inspired him with the formulae in dreams” (memoir, p. xii). We record this as he and his friends told it. Hardy, who knew his mathematics best, wrote that he believed Ramanujan thought, at bottom, in the same way as other mathematicians, with an extraordinary memory (Hardy, p. xxxv).</p>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "He had no education.",
+   "fact": "He did well at school, passed the Matriculation and won a college scholarship. He lost it by giving all his time to mathematics. In his own words he had “no University education” but had “undergone the ordinary school course”."
+  },
+  {
+   "myth": "A Cambridge professor discovered him by chance.",
+   "fact": "Indian mathematicians and officials recognised and supported him first, from 1910: V. Ramaswami Aiyar, P. V. Seshu Aiyar, R. Ramachandra Rao, S. Narayana Aiyar and Sir Francis Spring. His work was published in India before he wrote to Hardy, and he wrote on the advice of Seshu Aiyar and others."
+  },
+  {
+   "myth": "He was the first Indian Fellow of the Royal Society.",
+   "fact": "The 1927 memoir says so, but the Bombay shipbuilder Ardaseer Cursetjee had been elected in 1841. Ramanujan was the second Indian Fellow."
+  },
+  {
+   "myth": "He died in England.",
+   "fact": "He died in India on 26 April 1920. The sources differ on the place: the memoir by his Madras friends says Chetput, a suburb of Madras; Hardy's notice says Kumbakonam."
+  },
+  {
+   "myth": "He died of tuberculosis.",
+   "fact": "This is not settled. The memoir says he showed “a tubercular tendency” but that the doctors thought he had never been gravely affected. A 1994 study of his medical history by D. A. B. Young argued that hepatic amoebiasis, a liver infection then common in Madras, fits his illness better."
+  }
+ ],
+ "lesson": "He failed the examinations that measured him, but he never stopped the work he loved, and he kept showing it to people who could judge it. A chain of people in Kumbakonam, Madras and Cambridge each opened the next door.",
+ "related": [
+  {
+   "href": "/tools/aryabhatas-kuttaka.html",
+   "label": "Aryabhata's kuttaka: solving equations in whole numbers"
+  },
+  {
+   "href": "/tools/sulbasutra-geometry.html",
+   "label": "Sulba Sutra geometry"
+  },
+  {
+   "href": "/ancient-cosmology.html",
+   "label": "Ancient Cosmology"
+  },
+  {
+   "href": "/ask/lakh-and-crore.html",
+   "label": "Lakh and crore: India's way of counting"
+  }
+ ],
+ "sources": [
+  {
+   "text": "P. V. Seshu Aiyar and R. Ramachandra Rao, “Srinivasa Ramanujan (1887–1920)”, in Collected Papers of Srinivasa Ramanujan, ed. G. H. Hardy, P. V. Seshu Aiyar and B. M. Wilson (Cambridge University Press, 1927), pp. xi–xix. Public domain.",
+   "url": "https://archive.org/details/pli.kerala.rare.28155",
+   "link_label": "archive.org"
+  },
+  {
+   "text": "G. H. Hardy, “Srinivasa Ramanujan (1887–1920)”, obituary notice, ibid., pp. xxi–xxxvi (first printed in the Proceedings of the London Mathematical Society, 1921)."
+  },
+  {
+   "text": "D. A. B. Young, “Ramanujan's illness”, Notes and Records of the Royal Society of London 48 (1994), pp. 107–119",
+   "url": "https://doi.org/10.1098/rsnr.1994.0009",
+   "link_label": "doi.org"
+  },
+  {
+   "text": "Bruce C. Berndt, Ramanujan's Notebooks, Parts I–V (Springer, 1985–1998); George E. Andrews and Bruce C. Berndt, Ramanujan's Lost Notebook, Parts I–V (Springer, 2005–2018)"
+  },
+  {
+   "text": "Ardaseer Cursetjee, elected a Fellow of the Royal Society in 1841: general reference, Wikipedia, “Ardaseer Cursetjee” (consulted 24 December 2026)",
+   "url": "https://en.wikipedia.org/wiki/Ardaseer_Cursetjee",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-24",
+ "notes_for_reviewer": "Draft from the social posts chat, checked line by line against the 1927 Collected Papers (archive.org pli.kerala.rare.28155): every quotation verified word for word, page numbers confirmed (memoir pp. xi-xix, Hardy pp. xxi-xxxvi, taxi-cab p. xxxv). Corrections: 'first Indian FRS' is the memoir's claim but Ardaseer Cursetjee was elected in 1841; money sent home was Rs 60 a month of the English scholarship to his mother (p. xvi), not his first scholarship; the failed F.A. is dated 1907 by the memoir and 1906 by Hardy. National Mathematics Day cut (no government source reached). Photo not yet added: Wikimedia Commons refused requests from this session (rate limit), so the licence of the c.1913 portrait could not be verified; add it only after verification."
+}
