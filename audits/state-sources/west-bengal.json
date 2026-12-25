@@ -1,0 +1,81 @@
+{
+ "slug": "west-bengal",
+ "name": "West Bengal",
+ "short": "West Bengal",
+ "kind": "State",
+ "region": "East India",
+ "capital": "Kolkata",
+ "official": "Bengali and English (Nepali also official in the Darjeeling hills)",
+ "intro": "<p>West Bengal runs from the Darjeeling Himalaya in the north through the Ganges delta to the Sundarbans mangroves on the Bay of Bengal. Kolkata, its capital, has long been a centre of literature, music and social reform, and the state's songs, from Rabindra Sangeet to the Baul minstrels, are loved far beyond it.</p>",
+ "langs": [
+  [
+   "Bengali",
+   86.22
+  ],
+  [
+   "Hindi",
+   6.97
+  ],
+  [
+   "Santali",
+   2.66
+  ],
+  [
+   "Urdu",
+   1.82
+  ],
+  [
+   "Nepali",
+   1.27
+  ],
+  [
+   "Others",
+   1.06
+  ]
+ ],
+ "lang_note": "Since 2012, other languages, among them Hindi, Santali, Urdu and Odia, have additional official status where their speakers are more than one in ten of the people.",
+ "festivals": "<ul><li><strong>Durga Puja</strong>, the largest festival of the state. UNESCO added “Durga Puja in Kolkata” to its list of the Intangible Cultural Heritage of Humanity in 2021.</li><li>Rath Yatra; the <strong>Poush Mela</strong> of Shantiniketan, with folk music and Baul songs; and the <strong>Gangasagar Mela</strong>, where pilgrims bathe where the Ganges meets the sea.</li><li><strong>Eid al-Fitr</strong>, <strong>Christmas</strong>, which is celebrated very widely, and <strong>Buddha Purnima</strong>.</li></ul>",
+ "clothing": "<ul><li>Women commonly wear the sari. Every district has weaving clusters, and famous handloom saris include <strong>Tant</strong>, <strong>Jamdani</strong>, <strong>Baluchari</strong>, Garad, Tussar and Murshidabad silk.</li><li>On festivals men wear the <strong>panjabi</strong> (a long kurta) with the <strong>dhuti</strong>; women may wear the sari or salwar kameez.</li></ul>",
+ "food": "<ul><li>Rice and fish are the heart of Bengali food: <strong>hilsa</strong>, rohu, prawns and many more, cooked as <em>jhol</em>, <em>jhal</em> or <em>malai</em> curry.</li><li>Sweets made from <em>chhena</em> (fresh cheese): <strong>rosogolla</strong>, chomchom and many kinds of <strong>sandesh</strong>; and <em>pitha</em> cakes.</li><li><em>Panta bhat</em>, rice soaked overnight, is a traditional village dish.</li></ul>",
+ "weddings": "<ul><li>A married Bengali woman traditionally wears <strong>shakha pola</strong>, a pair of white shell and red coral bangles.</li><li>Muslim, Christian, Buddhist and hill communities marry by their own rites.</li></ul>",
+ "arts": "<ul><li><strong>Baul</strong> songs of the mystic minstrels, played on the one-stringed <em>ektara</em>, and folk forms such as Gombhira and Bhawaiya.</li><li><strong>Rabindra Sangeet</strong>, the songs of Rabindranath Tagore, and <strong>Nazrul Geeti</strong>, the songs of Kazi Nazrul Islam.</li><li>The masked <strong>Chhau</strong> dance of Purulia.</li></ul>",
+ "places": [
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-dakshineswar",
+   "label": "Dakshineswar and Kalighat"
+  },
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-maghen-david",
+   "label": "Maghen David Synagogue, Kolkata"
+  }
+ ],
+ "related": [
+  {
+   "href": "/classical-languages/bengali.html",
+   "label": "Bengali, a classical language"
+  },
+  {
+   "href": "/classical-languages/culture/bengali.html",
+   "label": "Bengali culture"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Office of the Registrar General & Census Commissioner, India: Census 2011, Statement C-16, “Population by mother tongue” (as tabulated in the Wikipedia articles cited)"
+  },
+  {
+   "text": "General reference: Wikipedia, “West Bengal” (consulted 25 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/West_Bengal",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "UNESCO, Representative List of the Intangible Cultural Heritage of Humanity: “Durga Puja in Kolkata” (inscribed 2021)"
+  },
+  {
+   "text": "General reference: Wikipedia, “Mangalasutra” (consulted 25 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Mangalasutra",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-25"
+}

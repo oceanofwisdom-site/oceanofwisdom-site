@@ -1,0 +1,82 @@
+{
+ "slug": "karnataka",
+ "name": "Karnataka",
+ "short": "Karnataka",
+ "kind": "State",
+ "region": "South India",
+ "capital": "Bengaluru",
+ "official": "Kannada",
+ "intro": "<p>Karnataka lies on India's south-western side, from the Arabian Sea coast across the Western Ghats to the Deccan plateau. Besides Kannada speakers, it is home to Tuluvas, Kodavas and Konkanis, each with their own language, and to smaller communities such as the Soligas and the Siddis. Its arts range from the Yakshagana theatre of the coast to the classical music of both the south and the north.</p>",
+ "langs": [
+  [
+   "Kannada",
+   66.46
+  ],
+  [
+   "Urdu",
+   10.83
+  ],
+  [
+   "Telugu",
+   5.84
+  ],
+  [
+   "Tamil",
+   3.45
+  ],
+  [
+   "Marathi",
+   3.29
+  ],
+  [
+   "Tulu",
+   2.61
+  ],
+  [
+   "Others",
+   7.52
+  ]
+ ],
+ "lang_note": "Tulu, Kodava Takk, Konkani and Beary are languages with long roots in the state; Urdu here is mostly the Deccani form.",
+ "festivals": "<ul><li><strong>Mysuru Dasara</strong>, the <em>Nada Habba</em> or state festival, with its great festivities at Mysuru.</li><li><strong>Ugadi</strong>, the Kannada New Year, and <strong>Makara Sankranti</strong>, the harvest festival.</li><li>Ganesh Chaturthi with <strong>Gauri Habba</strong>, Deepavali with <strong>Balipadyami</strong>, Rama Navami, Nagapanchami and <strong>Basava Jayanti</strong>, in memory of the reformer Basavanna.</li></ul>",
+ "clothing": "<ul><li>Women traditionally wear the <strong>saree</strong>; the women of Kodagu drape it in their own distinct style.</li><li>Men's traditional dress is the dhoti, called <strong>panche</strong> in Karnataka.</li><li>For ceremonies, the <strong>Mysore peta</strong> is the turban of the south, while the <em>pagadi</em> or <em>pataga</em> is preferred in the north.</li><li>Shirts, trousers and the salwar kameez are worn widely in towns.</li></ul>",
+ "food": "<ul><li>Rice and <strong>ragi</strong> (finger millet) are the staples in the south, <strong>jolada rotti</strong> (sorghum flatbread) in the north.</li><li>Well-known dishes: <strong>bisi bele bath</strong>, <strong>ragi mudde</strong>, uppittu, benne dose, masala dose and Maddur vade.</li><li>Sweets: <strong>Mysore pak</strong>, the karadantu of Gokak, Belagavi kunda and <strong>Dharwad pedha</strong>. Udupi cooking from the coast is popular across India.</li></ul>",
+ "weddings": "<ul><li>The mangalasutra worn by Kannadiga brides usually carries a single small bowl-shaped pendant, the <em>vati</em>; the Marathi form has two.</li><li>Among Deccani Muslim women, a distinctive arrangement of black beads, the <em>kali poth</em>, marks a married woman.</li><li>Each community keeps its own rites, so weddings on the coast, in Kodagu and on the Deccan differ widely.</li></ul>",
+ "arts": "<ul><li><strong>Yakshagana</strong>, a classical dance-drama of the coastal and hill regions, and folk dances such as Veeragase, Kamsale, Kolata and <strong>Dollu Kunitha</strong>.</li><li>Both Carnatic and Hindustani music thrive. <strong>Purandara Dasa</strong> of the 16th-century Haridasa movement is called the father of Carnatic music, and Hindustani masters such as Gangubai Hangal, Mallikarjun Mansur and Bhimsen Joshi came from Karnataka.</li><li>The Mysore style of Bharatanatyam and the Mysore school of painting.</li></ul>",
+ "places": [
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-shravanabelagola",
+   "label": "Shravanabelagola"
+  }
+ ],
+ "related": [
+  {
+   "href": "/classical-languages/kannada.html",
+   "label": "Kannada, a classical language"
+  },
+  {
+   "href": "/classical-languages/culture/kannada.html",
+   "label": "Kannada culture"
+  },
+  {
+   "href": "/jainism.html",
+   "label": "Jainism"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Office of the Registrar General & Census Commissioner, India: Census 2011, Statement C-16, “Population by mother tongue” (as tabulated in the Wikipedia articles cited)"
+  },
+  {
+   "text": "General reference: Wikipedia, “Karnataka” (consulted 25 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Karnataka",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Mangalasutra” (consulted 25 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Mangalasutra",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-25"
+}

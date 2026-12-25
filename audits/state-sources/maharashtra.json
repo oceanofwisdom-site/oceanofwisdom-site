@@ -1,0 +1,116 @@
+{
+ "slug": "maharashtra",
+ "name": "Maharashtra",
+ "short": "Maharashtra",
+ "kind": "State",
+ "region": "West India",
+ "capital": "Mumbai",
+ "official": "Marathi",
+ "intro": "<p>Maharashtra stretches from the Konkan coast and Mumbai across the Western Ghats to the Deccan plateau. It has seven UNESCO World Heritage Sites, from the Ajanta, Ellora and Elephanta caves to Mumbai's Victorian Gothic and Art Deco buildings, and it is home to more of India's Buddhists than any other state: about 77 in every 100 of them.</p>",
+ "langs": [
+  [
+   "Marathi",
+   68.93
+  ],
+  [
+   "Hindi",
+   12.89
+  ],
+  [
+   "Urdu",
+   6.71
+  ],
+  [
+   "Gujarati",
+   2.11
+  ],
+  [
+   "Bhili",
+   2.0
+  ],
+  [
+   "Khandeshi",
+   1.44
+  ],
+  [
+   "Others",
+   5.92
+  ]
+ ],
+ "lang_note": "Bhili and Khandeshi are among the state's own regional languages.",
+ "festivals": "<ul><li><strong>Ganeshotsav</strong>: Lokmanya Tilak turned Ganesh Chaturthi from a family festival into a great public celebration in 1893, starting in Pune and Mumbai.</li><li><strong>Diwali</strong>, when children build small forts, <em>killa</em>, in tribute to Chhatrapati Shivaji Maharaj.</li><li>The pilgrimage of the <strong>Varkari</strong> devotees to the temple of Lord Vitthal at <strong>Pandharpur</strong>, the sect's most important shrine.</li><li>Buddha Purnima, Eid, Christmas and the feasts of every community, from the Haji Ali Dargah to Mount Mary in Bandra.</li></ul>",
+ "clothing": "<ul><li>Women traditionally wear the sari. The <strong>nauvari</strong>, the nine-yard sari, is now rarely seen; the five-yard sari is common, and the silk <strong>Paithani</strong> is worn for weddings and religious ceremonies.</li><li>Marathi women's jewellery comes from the Maratha and Peshwa courts, such as the <strong>Kolhapuri saaj</strong> necklace.</li><li>Men wear the dhoti and the <strong>pheta</strong> turban on cultural occasions; the Gandhi cap is common among older men in villages. In towns western clothes dominate.</li></ul>",
+ "food": "<ul><li>Staples: wheat, rice, jowar and bajra, eaten as chapati or <strong>bhakri</strong> with dal (varan), <em>aamti</em>, vegetable bhaji and buttermilk or <em>sol kadhi</em>.</li><li>Festival favourites: <strong>puran poli</strong> and <strong>ukadiche modak</strong>, and thalipeeth.</li><li>Street food: <strong>vada pav</strong>, misal pav, batata vada and pav bhaji.</li></ul>",
+ "weddings": "<ul><li>The Marathi mangalasutra carries a pendant of two small bowl-shaped ornaments, the <em>vati</em>.</li><li>For the wedding many brides wear the silk <strong>Paithani</strong>.</li><li>Buddhist, Muslim, Christian, Parsi and Jewish families of the state marry by their own rites.</li></ul>",
+ "arts": "<ul><li><strong>Lavani</strong>, a popular folk dance, and the <strong>Koli</strong> dance of the fisher folk, which shows waves and casting nets.</li><li>The <em>abhangas</em>, <em>bhajans</em> and <em>kirtans</em> of the Varkari tradition.</li><li>Hindustani music, with the Sawai Gandharva Bhimsen Festival in Pune, begun by Bhimsen Joshi in the 1950s, and Mumbai's film music.</li></ul>",
+ "places": [
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-pandharpur",
+   "label": "Pandharpur"
+  },
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-nashik",
+   "label": "Nashik and Trimbakeshwar"
+  },
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-shirdi",
+   "label": "Shirdi"
+  },
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-haji-ali",
+   "label": "Haji Ali Dargah"
+  },
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-hazur-sahib",
+   "label": "Takht Sachkhand Hazur Sahib"
+  },
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-mount-mary",
+   "label": "Mount Mary Basilica, Bandra"
+  },
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-knesset-eliyahoo",
+   "label": "Knesset Eliyahoo Synagogue, Mumbai"
+  }
+ ],
+ "related": [
+  {
+   "href": "/classical-languages/marathi.html",
+   "label": "Marathi, a classical language"
+  },
+  {
+   "href": "/classical-languages/culture/marathi.html",
+   "label": "Marathi culture"
+  },
+  {
+   "href": "/buddhism.html",
+   "label": "Buddhism"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Office of the Registrar General & Census Commissioner, India: Census 2011, Statement C-16, “Population by mother tongue” (as tabulated in the Wikipedia articles cited)"
+  },
+  {
+   "text": "General reference: Wikipedia, “Maharashtra” (consulted 25 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Maharashtra",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Culture of Maharashtra” (consulted 25 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Culture_of_Maharashtra",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Ganesh Chaturthi” (consulted 25 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Ganesh_Chaturthi",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Mangalasutra” (consulted 25 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Mangalasutra",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-25"
+}

@@ -1,0 +1,102 @@
+{
+ "slug": "gujarat",
+ "name": "Gujarat",
+ "short": "Gujarat",
+ "kind": "State",
+ "region": "West India",
+ "capital": "Gandhinagar",
+ "official": "Gujarati",
+ "intro": "<p>Gujarat, on India's west coast, runs from the salt desert of the Rann of Kutch to the Saurashtra peninsula and the plains around Ahmedabad and Surat. Its ports traded across the Arabian Sea for centuries; the English East India Company set up its first base in India at Surat in 1614. Hindus, Muslims, Jains and India's Parsi Zoroastrians all have holy places here, and the stepwell of Rani ki Vav at Patan is one of its great monuments.</p>",
+ "langs": [
+  [
+   "Gujarati",
+   85.97
+  ],
+  [
+   "Hindi",
+   7.06
+  ],
+  [
+   "Sindhi",
+   1.96
+  ],
+  [
+   "Marathi",
+   1.52
+  ],
+  [
+   "Bhili",
+   1.37
+  ],
+  [
+   "Urdu",
+   0.79
+  ],
+  [
+   "Others",
+   1.33
+  ]
+ ],
+ "lang_note": "Gujarati is written in its own Gujarati script.",
+ "festivals": "<ul><li><strong>Navratri</strong>, nine nights of <strong>garba</strong> and <strong>dandiya raas</strong> dancing.</li><li><strong>Uttarayan</strong> (Makar Sankranti), when the skies fill with kites from December on, and families eat <strong>undhiyu</strong>, a dish of many vegetables (see <a href=\"/ask/why-makar-sankranti-january.html\">why it falls in January</a>).</li><li>Diwali, Holi and Janmashtami; <strong>Paryushan</strong> and Mahavir Janma Kalyanak for Jains; Eid and Tazia; the Bhavnath fair; and the <strong>Rann Utsav</strong> in Kutch.</li></ul>",
+ "clothing": "<ul><li>For garba, women wear the <strong>chaniya choli</strong>, a flared skirt and blouse.</li><li>In one of the oldest forms of garba, women wear the red <strong>patola</strong> sari.</li></ul>",
+ "food": "<ul><li>Gujarati food is mainly vegetarian. A <strong>thali</strong> brings rotli, bhakhari, thepla or rotlo with dal or kadhi, khichdi, rice and <em>shak</em> (vegetables), with pickles and chhundo.</li><li>Many dishes are sweet, salty and spicy at once.</li><li>In Saurashtra and Kutch, <strong>chhash</strong> (buttermilk) is part of every day.</li></ul>",
+ "weddings": "<ul><li>Many Gujarati brides wear a diamond pendant on a gold chain. It is an ornament, not a mangalasutra in the traditional sense.</li><li>Parsi, Jain, Muslim and Hindu communities each marry by their own rites.</li></ul>",
+ "arts": "<ul><li><strong>Garba</strong> and <strong>dandiya raas</strong>, and <strong>Bhavai</strong>, a folk theatre that is part entertainment and part ritual, dedicated to the goddess Amba.</li><li>Folk music, carried by the Barot, Gadhvi and Charan communities.</li><li><a href=\"/ask/how-stepwells-work.html\">Rani ki Vav</a>, the stepwell at Patan, and the temples of Somnath and Dwarka.</li></ul>",
+ "places": [
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-somnath",
+   "label": "Somnath"
+  },
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-dwarka",
+   "label": "Dwarka"
+  },
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-palitana",
+   "label": "Palitana (Shatrunjaya)"
+  },
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-udvada",
+   "label": "Udvada Iranshah Atash Behram"
+  },
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-navsari",
+   "label": "Navsari"
+  },
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-sanjan",
+   "label": "Sanjan"
+  }
+ ],
+ "related": [
+  {
+   "href": "/ask/how-stepwells-work.html",
+   "label": "How did India's stepwells work? (Rani ki Vav)"
+  },
+  {
+   "href": "/zoroastrianism.html",
+   "label": "Zoroastrianism"
+  },
+  {
+   "href": "/jainism.html",
+   "label": "Jainism"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Office of the Registrar General & Census Commissioner, India: Census 2011, Statement C-16, “Population by mother tongue” (as tabulated in the Wikipedia articles cited)"
+  },
+  {
+   "text": "General reference: Wikipedia, “Gujarat” (consulted 25 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Gujarat",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Mangalasutra” (consulted 25 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Mangalasutra",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-25"
+}

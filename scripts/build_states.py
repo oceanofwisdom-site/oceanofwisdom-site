@@ -88,7 +88,7 @@ def hub(ds):
            "<h1>States of India</h1>\n",
            '<p class="oow-lead">India has 28 states and 8 union territories, each with many languages, faiths and communities. '
            'These pages bring together what people speak at home, their festivals, clothing, food, weddings, arts and pilgrim places, '
-           'showing several traditions side by side and naming a source for every fact. The first four are below; more will follow.</p>\n<ul class="st-grid">\n']
+           'showing several traditions side by side and naming a source for every fact. More states will follow.</p>\n<ul class="st-grid">\n']
     for d in ds:
         top = d["langs"][0]
         out.append(f'<li class="st-card"><a href="/states/{d["slug"]}.html"><h2>{esc(d["name"])}</h2></a><p>{esc(d["kind"])} · {esc(d["region"])}</p>'
@@ -98,7 +98,7 @@ def hub(ds):
     out.append(TAIL)
     return "".join(out)
 
-ORDER = ["kerala", "tamil-nadu", "punjab", "delhi"]
+ORDER = ["kerala", "tamil-nadu", "karnataka", "maharashtra", "gujarat", "punjab", "delhi", "west-bengal"]
 
 def main():
     ds = [json.loads(p.read_text(encoding="utf-8")) for p in SRC.glob("*.json")]
