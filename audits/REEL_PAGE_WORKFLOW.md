@@ -15,3 +15,12 @@ Expected pace: about 2-3 drafts a week. First expected: "Why is Makar Sankranti 
 - One lower-case word per page, listed in scripts/shortlinks.json and built by `python3 scripts/build_shortlinks.py` into WORD/index.html.
 - Forwarding pages are noindex, canonical to the full page, and never in the sitemap.
 - Live since 24 Dec 2026: /temple, /pillar, /stepwell.
+
+## The owner's strict rule for every additional page (25 Dec 2026)
+Every additional page (states, Lives, Kids' Corner, Music tunes, Movement, stock-market history and any to come) must strictly follow HOW:
+- every fact traced to a named, valid source on the page;
+- nothing copied;
+- no hype;
+- nothing more certain than its source;
+- an AI label wherever AI made a picture or text. Each page says it was drafted with an AI assistant and checked.
+Cut anything that cannot be traced, rather than keep it.
