@@ -37,7 +37,7 @@ SHELVES = [  # (id, heading, one line, path patterns in order of first match)
  ("money", "Money, numbers and free tools", "Economic history, UPI, lakh and crore, and 18 tools that work in your browser.",
   [r"^world-economic", r"^ask/(what-is-upi|lakh-and-crore|india-share)", r"^tools"]),
 ]
-ABOUT = [r"^(about|how|contact|privacy|image-credits|editorial-policy|methodology|index|discover)\.html$", r"^ask/index\.html$"]
+ABOUT = [r"^(about|how|contact|privacy|image-credits|editorial-policy|methodology|index|discover)\.html$", r"^ask/index\.html$", r"^books/index\.html$"]
 
 def page_path(url):
     p = url.replace(SITE, "").lstrip("/")
