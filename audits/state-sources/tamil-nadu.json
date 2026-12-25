@@ -1,0 +1,112 @@
+{
+ "slug": "tamil-nadu",
+ "name": "Tamil Nadu",
+ "short": "Tamil Nadu",
+ "kind": "State",
+ "region": "South India",
+ "capital": "Chennai",
+ "official": "Tamil",
+ "intro": "<p>Tamil Nadu, the “land of the Tamils”, is India's southernmost state on the mainland, facing the Bay of Bengal. Tamil, one of the world's oldest living classical languages, is spoken at home by most of its people, and its temples, festivals and food reach back to the Sangam poems of the early centuries CE.</p>",
+ "langs": [
+  [
+   "Tamil",
+   88.35
+  ],
+  [
+   "Telugu",
+   5.87
+  ],
+  [
+   "Kannada",
+   1.78
+  ],
+  [
+   "Urdu",
+   1.75
+  ],
+  [
+   "Malayalam",
+   1.01
+  ],
+  [
+   "Others",
+   1.24
+  ]
+ ],
+ "lang_note": "Telugu, Kannada, Urdu and Malayalam speakers form long-settled communities in the state.",
+ "festivals": "<ul><li><strong>Pongal</strong>, in the Tamil month of Thai (usually 14 or 15 January): a harvest festival for the Sun, named after the dish of new rice boiled with milk and jaggery; the next day, <strong>Mattu Pongal</strong>, honours cattle.</li><li><strong>Puthandu</strong>, the Tamil New Year, on the first day of Chithirai, about 14 April.</li><li><strong>Karthigai Deepam</strong>, a festival of lamps at the full moon of Karthigai (November–December), and <strong>Thaipusam</strong> for Lord Murugan.</li><li>Christian and Muslim pilgrim festivals at Velankanni and Nagore draw people of all faiths.</li></ul>",
+ "clothing": "<ul><li>Women traditionally wear the <strong>sari</strong>; silk saris for weddings and festivals, above all the <strong>Kanchipuram silk sari</strong>, a Geographical Indication since 2005–06. Kovai Cora is a cotton sari from Coimbatore.</li><li>Young girls wear a long skirt, <strong>pavadai</strong>, with a half-sari called <strong>dhavani</strong>.</li><li>Men wear the <strong>veshti</strong>, an unstitched white cloth often with a coloured border, or the <strong>lungi</strong> in the countryside; tailored and western clothes are common in towns.</li></ul>",
+ "food": "<ul><li>Rice is the staple, served with <strong>sambar</strong>, <strong>rasam</strong> and vegetable <em>poriyal</em>, traditionally on a banana leaf and eaten with the right hand.</li><li>Breakfasts include <strong>idli</strong>, <strong>dosa</strong>, <em>uthappam</em> and <em>pongal</em>.</li><li>Several foods are Geographical Indications, among them Palani Panchamirtham and Kovilpatti Kadalai Mittai.</li></ul>",
+ "weddings": "<ul><li>As in Keralam, a central rite at a Hindu wedding is the tying of the <strong>thali</strong> (also called <em>mangalyam</em>) by the groom; its design differs from community to community.</li><li>Tamil Jains (the Nainars) also wear a nuptial chain of this kind.</li><li>Christian and Muslim families marry by their own rites, in church and by <em>nikah</em>.</li></ul>",
+ "arts": "<ul><li><strong>Bharatanatyam</strong>, one of India's classical dance forms, grew from the temple traditions of Tamil Nadu.</li><li><strong>Carnatic music</strong> is the traditional music of Tamil Nadu; the Madras Music Season, begun by the Madras Music Academy in 1927, fills Chennai's halls every December.</li><li>The temples, from Madurai's Meenakshi to Rameswaram, are among the largest works of Dravidian architecture.</li></ul>",
+ "places": [
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-madurai",
+   "label": "Madurai (Meenakshi)"
+  },
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-rameswaram",
+   "label": "Rameswaram"
+  },
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-kanyakumari",
+   "label": "Kanyakumari"
+  },
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-navagraha-suryanar",
+   "label": "The nine Navagraha temples"
+  },
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-nagore",
+   "label": "Nagore Dargah"
+  },
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-velankanni",
+   "label": "Velankanni Basilica"
+  },
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-san-thome",
+   "label": "San Thome Basilica"
+  }
+ ],
+ "related": [
+  {
+   "href": "/classical-languages/tamil.html",
+   "label": "Tamil, a classical language"
+  },
+  {
+   "href": "/classical-languages/culture/tamil.html",
+   "label": "Tamil culture"
+  },
+  {
+   "href": "/ask/why-makar-sankranti-january.html",
+   "label": "Why Pongal and Makar Sankranti fall in January"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Office of the Registrar General & Census Commissioner, India: Census 2011, Statement C-16, “Population by mother tongue” (as tabulated in the Wikipedia articles cited)"
+  },
+  {
+   "text": "General reference: Wikipedia, “Tamil Nadu” (consulted 25 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Tamil_Nadu",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Kanchipuram silk sari” (consulted 25 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Kanchipuram_silk_sari",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Puthandu” (consulted 25 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Puthandu",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Mangalasutra” (consulted 25 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Mangalasutra",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-25"
+}

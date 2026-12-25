@@ -87,6 +87,11 @@ Hub of every page by topic: https://www.oceanofwisdom.site/discover.html
 - [Why the Iron Pillar of Delhi Hasn't Rusted](https://www.oceanofwisdom.site/ask/iron-pillar-of-delhi-rust.html): Why the 1,600-year-old Iron Pillar in Delhi resists rust: phosphorus-rich iron builds a thin protective film, helped by Delhi's wet and dry cycles.
 - [Why Is Makar Sankranti in January, Not on the Winter Solstice?](https://www.oceanofwisdom.site/ask/why-makar-sankranti-january.html): Makar Sankranti marks the Sun entering sidereal Capricorn, about 24 days after the December solstice. Why the gap exists, and why it slowly grows.
 - [What Is Vastu Shastra? The Texts, the Grid, the Evidence](https://www.oceanofwisdom.site/ask/what-is-vastu-shastra.html): Vastu Shastra is India's traditional science of building. What its Sanskrit texts teach, how the vastu-purusha grid works, and what evidence shows.
+- [States of India: Languages, Festivals, Clothing and Food](https://www.oceanofwisdom.site/states/): A page for each state and union territory of India: the languages spoken at home, festivals, traditional clothing, food, weddings and pilgrim places.
+- [Keralam (Kerala): Languages, Festivals, Clothing, Food and Weddings](https://www.oceanofwisdom.site/states/kerala.html): Keralam: languages (Census 2011), festivals, traditional clothing, food, weddings, arts and pilgrim places, with sources.
+- [Tamil Nadu: Languages, Festivals, Clothing, Food and Weddings](https://www.oceanofwisdom.site/states/tamil-nadu.html): Tamil Nadu: languages (Census 2011), festivals, traditional clothing, food, weddings, arts and pilgrim places, with sources.
+- [Punjab: Languages, Festivals, Clothing, Food and Weddings](https://www.oceanofwisdom.site/states/punjab.html): Punjab: languages (Census 2011), festivals, traditional clothing, food, weddings, arts and pilgrim places, with sources.
+- [Delhi: Languages, Festivals, Clothing, Food and Weddings](https://www.oceanofwisdom.site/states/delhi.html): Delhi at a glance: the languages people speak at home (Census 2011), its festivals, traditional clothing, food, weddings, arts and pilgrim places, with sources.
 
 ## Languages and cultures
 

@@ -1,0 +1,76 @@
+{
+ "slug": "delhi",
+ "name": "Delhi",
+ "short": "Delhi",
+ "kind": "Union Territory (National Capital Territory)",
+ "region": "North India",
+ "capital": "New Delhi",
+ "official": "Hindi and English; Punjabi and Urdu as additional official languages",
+ "intro": "<p>Delhi, the National Capital Territory, has been a seat of power for many centuries, from the Delhi Sultanate and the Mughals to the capital of the Republic. After 1947 many refugees from Punjab settled here, and people from every part of India have since made it home, so it has no single tradition: its festivals, food and dress come from all of them.</p>",
+ "langs": [
+  [
+   "Hindi",
+   81.27
+  ],
+  [
+   "Punjabi",
+   5.2
+  ],
+  [
+   "Urdu",
+   5.17
+  ],
+  [
+   "Bhojpuri",
+   1.35
+  ],
+  [
+   "Bengali",
+   1.29
+  ],
+  [
+   "Others",
+   5.72
+  ]
+ ],
+ "lang_note": "Under the Delhi Official Languages Act, 2000, Punjabi and Urdu are additional official languages beside Hindi and English.",
+ "festivals": "<ul><li>National days are celebrated here on the largest scale: the <strong>Republic Day Parade</strong> on 26 January, and on Independence Day the Prime Minister speaks from the Red Fort.</li><li><strong>Phool Walon Ki Sair</strong>, the “procession of the flower-sellers”, in Mehrauli: fans made of flowers are offered both at the shrine of the 13th-century Sufi saint Khwaja Bakhtiyar Kaki and at the Yogmaya Temple, a symbol of the city's shared culture.</li><li>Diwali, Holi, Eid, Guru Nanak's birthday, Durga Puja, Christmas, Buddha Jayanti and Mahavir Jayanti are all celebrated across the city.</li></ul>",
+ "clothing": "<ul><li>There is no one Delhi dress. The salwar kameez and kurta show the strong Punjabi influence since 1947; the sari and dhoti, western clothes, and the dress of every region are all everyday sights.</li><li>Delhi is a centre of <strong>zardozi</strong>, embroidery in gold thread, sold in the 17th-century market of Chandni Chowk with its zari saris.</li></ul>",
+ "food": "<ul><li>Delhi is where <strong>Mughlai</strong> cooking grew up: kebabs, biryani, and later butter chicken and dal makhani.</li><li>Street food: <strong>chaat</strong>, gol gappe, chole bhature and jalebi, and the <strong>Paranthe Wali Gali</strong> of Chandni Chowk, a street of paratha shops since the 1870s.</li></ul>",
+ "weddings": "<ul><li>Because people from all over India live in Delhi, its weddings follow every tradition: Punjabi Hindu and Sikh weddings (including the Anand Karaj, see <a href=\"/states/punjab.html\">Punjab</a>), Muslim <em>nikah</em>, Christian church weddings and the customs of every region.</li></ul>",
+ "arts": "<ul><li>Monuments of many eras: three World Heritage Sites (the <strong>Red Fort</strong>, the <strong>Qutb Minar</strong> and <strong>Humayun's Tomb</strong>), the Jama Masjid of 1656 and the 18th-century Jantar Mantar observatory.</li><li>The <strong>Qutub Festival</strong> brings musicians and dancers from all over India to perform with the Qutb Minar behind them.</li><li>Crafts such as zardozi and <em>meenakari</em> enamel work.</li></ul>",
+ "places": [
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-delhi-mosques",
+   "label": "Jama Masjid and Nizamuddin Dargah"
+  },
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-bangla-sahib",
+   "label": "Gurudwara Bangla Sahib"
+  },
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-lotus-temple",
+   "label": "Lotus Temple (Bahá'í House of Worship)"
+  }
+ ],
+ "related": [
+  {
+   "href": "/architectural-marvels.html",
+   "label": "Architectural marvels"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Office of the Registrar General & Census Commissioner, India: Census 2011, Statement C-16, “Population by mother tongue” (as tabulated in the Wikipedia articles cited)"
+  },
+  {
+   "text": "General reference: Wikipedia, “Delhi” (consulted 25 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Delhi",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Delhi Official Languages Act, 2000 (Government of NCT of Delhi), as cited in the Wikipedia article “Delhi”"
+  }
+ ],
+ "checked": "2026-12-25"
+}
