@@ -1,0 +1,120 @@
+{
+ "slug": "rajasthan",
+ "name": "Rajasthan",
+ "short": "Rajasthan",
+ "kind": "State",
+ "region": "North-west India",
+ "capital": "Jaipur",
+ "official": "Hindi (English additional)",
+ "intro": "<p>Rajasthan is India's largest state by area, and the heart of the Thar Desert lies in its west. It is known for its forts and palaces, folk music and dance, carved temples and havelis; Jaipur's Jantar Mantar, Chittor Fort, Mehrangarh Fort and the Dilwara temples are part of its architectural heritage. Its many languages belong mostly to the Rajasthani group of Indo-Aryan languages.</p>",
+ "langs": [
+  [
+   "Rajasthani",
+   36.88
+  ],
+  [
+   "Hindi",
+   27.34
+  ],
+  [
+   "Marwari",
+   9.05
+  ],
+  [
+   "Mewari",
+   6.1
+  ],
+  [
+   "Wagdi",
+   5.54
+  ],
+  [
+   "Hadauti",
+   4.29
+  ],
+  [
+   "Dhundari",
+   2.15
+  ],
+  [
+   "Punjabi",
+   1.68
+  ],
+  [
+   "Braj Bhasha",
+   1.19
+  ],
+  [
+   "Bagri",
+   1.03
+  ],
+  [
+   "Others",
+   4.75
+  ]
+ ],
+ "lang_note": "Marwari is spoken in the Thar Desert, Mewari in Mewar, Dhundari and Shekhawati in the north-east, and Wagdi, a Bhil language, in the hills of Wagad. Many speakers of Rajasthani languages call their language Hindi, and standard Hindi is the medium of schooling.",
+ "festivals": "<ul><li>The main religious festivals include Deepawali, Holi, <strong>Gangaur</strong>, <strong>Teej</strong>, Raksha Bandhan, Goga Navami, Makar Sankranti, Ganesh Chaturthi and Janmashtami.</li><li>The <strong>Desert Festival</strong> at Jaisalmer each winter, where ballads of valour, romance and tragedy are sung, and camels play a prominent part.</li></ul>",
+ "clothing": "<ul><li>Women's traditional dress is an ankle-length skirt with a short top, the <strong>chaniya choli</strong> or ghagra, with a cloth to cover the head against heat and for modesty.</li><li>Clothes are often in bright blues, yellows and oranges, with mirror work and embroidery.</li><li>Rajasthan's textiles include block prints, tie-and-dye, and the <strong>Bagru</strong> and <strong>Sanganer</strong> prints.</li></ul>",
+ "food": "<ul><li>In the dry land, food that keeps for days and can be eaten without heating was preferred, which is why Rajasthan's <strong>pickles</strong> and dishes such as <strong>panchkuta</strong>, made from five desert plants, are well known.</li><li><strong>Dal-baati-churma</strong> is commonly served at festivities, weddings and birthdays; <strong>bajre ki roti</strong> (millet bread) with garlic chutney, Bikaneri bhujia and the <strong>ghevar</strong> and mawa kachori of Jodhpur are famous.</li><li>Ghee is poured over food as a welcome for guests. About three quarters of the state's people are vegetarian, the highest share of any Indian state.</li></ul>",
+ "weddings": "<ul><li>As in large parts of North India, a married Hindu woman's status is shown by <strong>sindoor</strong> in the parting of her hair, toe rings (<em>bichiya</em>) and glass bangles; the groom first applies the sindoor at the wedding.</li><li>Marwari brides often wear a diamond pendant on a gold chain. It is an ornament, not a mangalasutra in the traditional sense.</li><li>Jain, Muslim and other communities marry by their own rites.</li></ul>",
+ "arts": "<ul><li><strong>Ghoomar</strong>, a women's dance from Marwar with twirling skirts; the <strong>Kalbeliya</strong> dance of the Kalbeliya community, which has gained international recognition; <strong>Bhavai</strong>, danced with pots balanced on the head; and Chari, with lit lamps.</li><li>Folk music of the <strong>Manganiyar</strong> and <strong>Langa</strong> communities: ballads of heroes and love stories, and devotional songs.</li><li><strong>Kathputli</strong> string puppets, Jaipur's <strong>blue pottery</strong>, and miniature painting, as at Bundi.</li></ul>",
+ "places": [
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-pushkar",
+   "label": "Pushkar"
+  },
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-ajmer-sharif",
+   "label": "Ajmer Sharif"
+  },
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-dilwara",
+   "label": "Dilwara"
+  },
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-ranakpur",
+   "label": "Ranakpur"
+  }
+ ],
+ "related": [
+  {
+   "href": "/jainism.html",
+   "label": "Jainism"
+  },
+  {
+   "href": "/sufism.html",
+   "label": "Sufism"
+  },
+  {
+   "href": "/ancient-water-engineering.html",
+   "label": "Ancient water engineering, with stepwells"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Office of the Registrar General & Census Commissioner, India: Census 2011, Statement C-16, “Population by mother tongue” (as tabulated in the Wikipedia articles cited)"
+  },
+  {
+   "text": "General reference: Wikipedia, “Rajasthan” (consulted 25 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Rajasthan",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Culture of Rajasthan” (consulted 25 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Culture_of_Rajasthan",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Mangalasutra” (consulted 25 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Mangalasutra",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Sindoor” (consulted 25 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Sindoor",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-25"
+}

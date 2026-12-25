@@ -1,0 +1,90 @@
+{
+ "slug": "assam",
+ "name": "Assam",
+ "short": "Assam",
+ "kind": "State",
+ "region": "Northeast India",
+ "capital": "Dispur",
+ "official": "Assamese and Bodo; Bengali and Meitei in the Barak Valley",
+ "intro": "<p>Assam, in the valleys of the Brahmaputra and the Barak, has a culture often described as syncretic: it grew from the meeting of Austroasiatic, Tibeto-Burman, Indo-Aryan and Tai peoples, under kingdoms that included Kamarupa, the Chutias, the Koches, the Kacharis and the Ahoms, who ruled for about six centuries from the 13th. The 15th-century movement of the saint Srimanta Sankardeva gave the state its <em>namghar</em> prayer halls and <em>sattra</em> monasteries. Assamese is one of India's classical languages.</p>",
+ "langs": [
+  [
+   "Assamese",
+   48.38
+  ],
+  [
+   "Bengali",
+   28.92
+  ],
+  [
+   "Bodo",
+   4.51
+  ],
+  [
+   "Hindi",
+   3.21
+  ],
+  [
+   "Sadri (Nagpuri)",
+   2.29
+  ],
+  [
+   "Mising",
+   1.98
+  ],
+  [
+   "Nepali",
+   1.91
+  ],
+  [
+   "Karbi",
+   1.64
+  ],
+  [
+   "Others",
+   7.16
+  ]
+ ],
+ "lang_note": "Assamese is also widely spoken as a second language, and serves as a common language of the region; Sylheti Bengali is most common in the Barak Valley.",
+ "festivals": "<ul><li><strong>Bihu</strong>, the most important festival, is a series of three festivals, each tied to a stage in the growing of rice. Bohag (Rongali) Bihu in April begins the Assamese new year.</li><li><strong>Bwisagu</strong>, the Bodo new year in mid-April; <strong>Ali-Aye-Ligang</strong>, the Mising spring festival in February; <strong>Rongker</strong> of the Karbis; and <strong>Me-Dam-Me-Phi</strong>, when the Tai-Ahom honour their ancestors.</li><li><strong>Doul Utsav</strong>, the festival of colours of Barpeta; Durga Puja; Christmas; and the two Eids.</li></ul>",
+ "clothing": "<ul><li>The <strong>mekhela chador</strong>, often of Assam silk, is the traditional dress of Assamese women. Sualkuchi is the centre of the silk industry, and rural households across the Brahmaputra Valley weave silk at home.</li><li>The <strong>gamosa</strong>, a woven cotton or silk cloth with embroidered borders, is offered as a mark of respect, devotion and friendship, together with <em>tamulpan</em> (areca nut and betel leaf).</li><li>Each community, such as the Bodo, Mising and Karbi, weaves its own garments with distinct patterns and colours.</li></ul>",
+ "food": "<ul><li>A meal centres on rice, with dal, fish curries, meat and greens. Two defining preparations are <strong>khar</strong>, made with an alkali, and <strong>tenga</strong>, sour dishes; <strong>pitika</strong> is a mash of potato, tomato, aubergine or fish.</li><li><strong>Khorisa</strong> (fermented bamboo shoot) flavours curries and pickles, and banana flower is widely cooked.</li><li>Food is traditionally served in bell-metal dishes; <strong>narikol pitha</strong> (coconut rice cakes) is popular at Bihu.</li></ul>",
+ "weddings": "<ul><li>In Hindu weddings, as in much of India, the groom first applies <strong>sindoor</strong> to the parting of the bride's hair, and married women go on wearing it.</li><li>The Bodo, Mising, Karbi, Dimasa and other communities, and Muslim and Christian families, marry by their own rites.</li></ul>",
+ "arts": "<ul><li><strong>Sattriya</strong>, a classical dance of the Vaishnava monasteries, and <strong>Ankia Naat</strong> or Bhaona, a dance-drama performed since the 15th century, with large masks and a narrator, the <em>sutradhar</em>. Masks are still made in the monasteries of Majuli.</li><li><strong>Bihu dance</strong> and Husori at Bohag Bihu, the <strong>Bagurumba</strong> of the Bodos, and the Jhumair of the tea-garden communities.</li><li>Bell-metal and brass work at Hajo and Sarthebari, cane and bamboo craft, and Assam's travelling <strong>mobile theatres</strong>.</li></ul>",
+ "places": [
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-kamakhya",
+   "label": "Kamakhya"
+  }
+ ],
+ "related": [
+  {
+   "href": "/classical-languages/assamese.html",
+   "label": "Assamese, a classical language"
+  },
+  {
+   "href": "/classical-languages/culture/assamese.html",
+   "label": "Assamese culture"
+  },
+  {
+   "href": "/hinduism.html",
+   "label": "Hinduism"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Office of the Registrar General & Census Commissioner, India: Census 2011, Statement C-16, “Population by mother tongue” (as tabulated in the Wikipedia articles cited)"
+  },
+  {
+   "text": "General reference: Wikipedia, “Assam” (consulted 25 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Assam",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Sindoor” (consulted 25 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Sindoor",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-25"
+}

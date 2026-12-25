@@ -96,6 +96,10 @@ Hub of every page by topic: https://www.oceanofwisdom.site/discover.html
 - [Maharashtra: Languages, Festivals, Clothing, Food and Weddings](https://www.oceanofwisdom.site/states/maharashtra.html): Maharashtra: languages (Census 2011), festivals, traditional clothing, food, weddings, arts and pilgrim places, with sources.
 - [Gujarat: Languages, Festivals, Clothing, Food and Weddings](https://www.oceanofwisdom.site/states/gujarat.html): Gujarat: languages (Census 2011), festivals, traditional clothing, food, weddings, arts and pilgrim places, with sources.
 - [West Bengal: Languages, Festivals, Clothing, Food and Weddings](https://www.oceanofwisdom.site/states/west-bengal.html): West Bengal: languages (Census 2011), festivals, traditional clothing, food, weddings, arts and pilgrim places, with sources.
+- [Odisha: Languages, Festivals, Clothing, Food and Weddings](https://www.oceanofwisdom.site/states/odisha.html): Odisha: languages (Census 2011), festivals, traditional clothing, food, weddings, arts and pilgrim places, with sources.
+- [Assam: Languages, Festivals, Clothing, Food and Weddings](https://www.oceanofwisdom.site/states/assam.html): Assam at a glance: the languages people speak at home (Census 2011), its festivals, traditional clothing, food, weddings, arts and pilgrim places, with sources.
+- [Rajasthan: Languages, Festivals, Clothing, Food and Weddings](https://www.oceanofwisdom.site/states/rajasthan.html): Rajasthan: languages (Census 2011), festivals, traditional clothing, food, weddings, arts and pilgrim places, with sources.
+- [Uttar Pradesh: Languages, Festivals, Clothing, Food and Weddings](https://www.oceanofwisdom.site/states/uttar-pradesh.html): Uttar Pradesh: languages (Census 2011), festivals, traditional clothing, food, weddings, arts and pilgrim places, with sources.
 
 ## Languages and cultures
 
@@ -191,4 +195,4 @@ Hub of every page by topic: https://www.oceanofwisdom.site/discover.html
 - [Privacy](https://www.oceanofwisdom.site/privacy.html): What oceanofwisdom.site keeps and sends: your birth details never leave your device; the owl, visitor counter, translation and contact form explained plainly.
 - [Our Values, HOW: Honesty, Originality, Wisdom](https://www.oceanofwisdom.site/how.html): Our core values, HOW: Honesty, Originality and Wisdom, and what each means in practice on oceanofwisdom.site, with links to check it for yourself.
 - [Ask the Owl: Questions Answered with Named Sources](https://www.oceanofwisdom.site/ask/): Plain answers to questions people search for, on gold, UPI, ragas, yoga, karma, nakshatras, Varanasi and more. Every claim traced to a named source.
-- [Stories by Prashob Rajamohan: Short Fiction on Written and Kindle](https://www.oceanofwisdom.site/books/): Short stories by Prashob Rajamohan, the author of oceanofwisdom.site: GAIA, the story of a river that has forgotten to flow, and more on Amazon Kindle.
+- [Stories by Prashob Rajamohan: Short Fiction on Written and Kindle](https://www.oceanofwisdom.site/books/): Short stories by Prashob Rajamohan, the author of oceanofwisdom.site: GAIA on Written, and The Silent Wish and more on Amazon Kindle.

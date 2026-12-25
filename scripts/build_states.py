@@ -98,7 +98,7 @@ def hub(ds):
     out.append(TAIL)
     return "".join(out)
 
-ORDER = ["kerala", "tamil-nadu", "karnataka", "maharashtra", "gujarat", "punjab", "delhi", "west-bengal"]
+ORDER = ["kerala", "tamil-nadu", "karnataka", "maharashtra", "gujarat", "punjab", "delhi", "west-bengal", "odisha", "assam", "rajasthan", "uttar-pradesh"]
 
 def main():
     ds = [json.loads(p.read_text(encoding="utf-8")) for p in SRC.glob("*.json")]

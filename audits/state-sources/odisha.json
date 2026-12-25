@@ -1,0 +1,109 @@
+{
+ "slug": "odisha",
+ "name": "Odisha",
+ "short": "Odisha",
+ "kind": "State",
+ "region": "East India",
+ "capital": "Bhubaneswar",
+ "official": "Odia (English for correspondence with the Union)",
+ "intro": "<p>Odisha, on India's eastern coast, has a long history of Hinduism, Buddhism and Jainism. Ashoka's conquest of Kalinga made Buddhism a principal religion here, Jainism rose under King Kharavela, and a Hindu revival is marked by temples such as the Lingaraja, the Jagannath at Puri and the Sun Temple at Konark. Odia is one of India's classical languages, and many Adivasi communities in the west and south speak languages of the Munda and Dravidian families.</p>",
+ "langs": [
+  [
+   "Odia",
+   82.7
+  ],
+  [
+   "Kui",
+   2.24
+  ],
+  [
+   "Santali",
+   2.06
+  ],
+  [
+   "Urdu",
+   1.6
+  ],
+  [
+   "Telugu",
+   1.59
+  ],
+  [
+   "Hindi",
+   1.23
+  ],
+  [
+   "Bengali",
+   1.2
+  ],
+  [
+   "Mundari",
+   1.09
+  ],
+  [
+   "Others",
+   6.29
+  ]
+ ],
+ "lang_note": "Spoken Odia has many dialects, among them Sambalpuri, Cuttacki, Baleswari, Ganjami and Desiya; standard Odia is based on the Cuttack dialect. Kui, Santali, Mundari and Ho are among the major Adivasi languages.",
+ "festivals": "<ul><li>The <strong>Ratha Yatra</strong> of Puri, held each year in the month of Ashadha (June to July): Jagannath, his brother Balabhadra and his sister Subhadra are pulled by crowds of devotees in three huge wooden chariots, built new every year, to the Gundicha Temple, and return after a week.</li><li><strong>Raja Parba</strong> (Mithuna Sankranti), a three-day festival of womanhood in mid-June that welcomes the rains: women and girls rest from work, wear new saris and ride swings, and on the fourth day the grinding stone, a symbol of the Earth goddess Bhumi, is bathed and adorned.</li><li>Other processions of Jagannath through the year include the Jhulana Yatra and the Dola Yatra.</li></ul>",
+ "clothing": "<ul><li>Women wear the <strong>sari</strong>, above all the handloom <strong>Sambalpuri</strong> saris (kapta, bandha, bomkai and saptapar), whose motifs are made by tie-and-dye of the threads before weaving, as well as the salwar kameez.</li><li>Men wear western dress in towns, but the <strong>dhoti</strong>, kurta and <strong>gamucha</strong> (a thin cotton towel) on festivals and religious occasions.</li></ul>",
+ "food": "<ul><li>A typical meal is rice with <strong>dal</strong>, curries, vegetables and pickles, followed by dessert. <strong>Dalma</strong>, dal cooked with vegetables, is widely known.</li><li><strong>Pakhala</strong>, rice with water and yoghurt, fermented overnight, is popular in summer.</li><li>Sweets: <strong>chhena poda</strong>, from Nayagarh, and the <strong>Odisha rasagola</strong>, which received a Geographical Indication tag in 2019.</li><li>The kitchen of the Jagannath Temple at Puri, with its 752 wood-fired clay hearths called <em>chulas</em>, is reputed to be the largest in the world.</li></ul>",
+ "weddings": "<ul><li>In Hindu weddings, as in much of India, the groom first applies <strong>sindoor</strong>, a red powder, to the parting of the bride's hair, and married women go on wearing it.</li><li>Adivasi, Christian and Muslim communities marry by their own rites.</li></ul>",
+ "arts": "<ul><li><strong>Odissi</strong>, one of India's classical dances, draws on the <em>Gita Govinda</em> of the 12th-century poet Jayadeva. It nearly died out under British rule and was revived after Independence by gurus such as Kelucharan Mohapatra, Pankaj Charan Das and Deba Prasad Das.</li><li><strong>Gotipua</strong>, danced by boys, is kept alive in Raghurajpur near Puri, a village of craftspeople also known for <strong>Pattachitra</strong> painting.</li><li><strong>Chhau</strong> of Mayurbhanj, the <strong>Pala</strong> ballad tradition and <strong>Ravana Chhaya</strong> shadow puppetry, with flat leather puppets.</li></ul>",
+ "places": [
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-puri",
+   "label": "Puri, Jagannath"
+  }
+ ],
+ "related": [
+  {
+   "href": "/classical-languages/odia.html",
+   "label": "Odia, a classical language"
+  },
+  {
+   "href": "/classical-languages/culture/odia.html",
+   "label": "Odia culture"
+  },
+  {
+   "href": "/buddhism.html",
+   "label": "Buddhism"
+  },
+  {
+   "href": "/jainism.html",
+   "label": "Jainism"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Office of the Registrar General & Census Commissioner, India: Census 2011, Statement C-16, “Population by mother tongue” (as tabulated in the Wikipedia articles cited)"
+  },
+  {
+   "text": "General reference: Wikipedia, “Odisha” (consulted 25 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Odisha",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Culture of Odisha” (consulted 25 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Culture_of_Odisha",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Ratha Yatra (Puri)” (consulted 25 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Ratha_Yatra_(Puri)",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Raja (festival)” (consulted 25 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Raja_(festival)",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Sindoor” (consulted 25 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Sindoor",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-25"
+}

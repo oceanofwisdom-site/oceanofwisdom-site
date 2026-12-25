@@ -1,0 +1,104 @@
+{
+ "slug": "uttar-pradesh",
+ "name": "Uttar Pradesh",
+ "short": "Uttar Pradesh",
+ "kind": "State",
+ "region": "North India",
+ "capital": "Lucknow",
+ "official": "Hindi (Urdu additional)",
+ "intro": "<p>Uttar Pradesh is India's most populous state, with 199,581,477 people at the 2011 Census. On the plains of the Ganga and the Yamuna, it holds Varanasi, Ayodhya, Mathura and Vrindavan, Prayagraj, and Sarnath and Kushinagar of the Buddha. Kabir, Ravidas and Tulsidas, who wrote much of his <em>Ramcharitmanas</em> in Varanasi, lived here, and Lucknow is a major centre of Urdu literature.</p>",
+ "langs": [
+  [
+   "Hindi",
+   80.16
+  ],
+  [
+   "Bhojpuri",
+   10.93
+  ],
+  [
+   "Urdu",
+   5.42
+  ],
+  [
+   "Awadhi",
+   1.9
+  ],
+  [
+   "Others",
+   1.59
+  ]
+ ],
+ "lang_note": "Khadi Boli, from which standard Hindi and Urdu developed, is spoken in the north-west; Braj Bhasha in the south-west, Bundeli south of the Yamuna, Awadhi in the centre and Bhojpuri in the east. They form part of one large continuum of dialects rather than having clean boundaries.",
+ "festivals": "<ul><li>The <strong>Kumbh Mela</strong> at Prayagraj, on the Ganga, held every twelve years in the month of Magha (February to March).</li><li><strong>Lathmar Holi</strong> in Barsana near Mathura, held well before Holi itself; <strong>Chhath Puja</strong>, the biggest festival of eastern Uttar Pradesh; and <strong>Ramlila</strong> plays at Vijayadashami.</li><li>The Taj Mahotsav at Agra, and the Ganga Mahotsav at Kartik Purnima, fifteen days after Diwali.</li></ul>",
+ "clothing": "<ul><li>Women wear the <strong>sari</strong>, the ghagra choli and the salwar kameez; men the <strong>dhoti</strong> or lungi and the kurta-pyjama, often with a topi or pagri.</li><li>The <strong>sherwani</strong> with churidar is the formal dress for men on festive occasions.</li><li><strong>Banarasi saris</strong> are known for their brocade woven with metal thread. <strong>Zardozi</strong> is a tradition of embroidery with metal wire.</li></ul>",
+ "food": "<ul><li><strong>Mughlai</strong> cooking, from the kitchens of the Mughal Empire, and the <strong>Awadhi</strong> cuisine of Lucknow, with both vegetarian and meat dishes.</li><li><strong>Bhojpuri</strong> food, near the Bihar border, is mostly mild in spice.</li><li><strong>Gulgula</strong>, a sweet of jaggery and wheat flour, is popular in Awadh.</li></ul>",
+ "weddings": "<ul><li>As in large parts of North India, a married Hindu woman's status is shown by <strong>sindoor</strong> in the parting of her hair, toe rings (<em>bichiya</em>) and glass bangles; the groom first applies the sindoor at the wedding, in the <em>sindoor daan</em>.</li><li><strong>Sohar</strong> songs are sung to celebrate the birth of a child.</li><li>Muslim, Sikh, Jain, Buddhist and Christian families marry by their own rites.</li></ul>",
+ "arts": "<ul><li><strong>Kathak</strong>, a classical dance that owes its origin to Uttar Pradesh, with its Lucknow and Benares gharanas.</li><li>Folk theatre: <strong>Nautanki</strong> and <strong>Ramlila</strong>. Songs: <strong>kajari</strong> in the rains, the <strong>rasiya</strong> of Braj, and the thumri, ghazal and qawwali of Awadh.</li><li>Crafts: Bhadohi carpets, Khurja pottery, the black pottery of Nizamabad, Firozabad glass and Moradabad brass.</li></ul>",
+ "places": [
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-varanasi",
+   "label": "Varanasi"
+  },
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-ayodhya",
+   "label": "Ayodhya"
+  },
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-mathura-vrindavan",
+   "label": "Mathura and Vrindavan"
+  },
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-prayagraj",
+   "label": "Prayagraj"
+  },
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-sarnath",
+   "label": "Sarnath"
+  },
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-kushinagar",
+   "label": "Kushinagar"
+  }
+ ],
+ "related": [
+  {
+   "href": "/hinduism.html",
+   "label": "Hinduism"
+  },
+  {
+   "href": "/buddhism.html",
+   "label": "Buddhism"
+  },
+  {
+   "href": "/sufism.html",
+   "label": "Sufism"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Office of the Registrar General & Census Commissioner, India: Census 2011, Statement C-16, “Population by mother tongue” (as tabulated in the Wikipedia articles cited)"
+  },
+  {
+   "text": "General reference: Wikipedia, “Uttar Pradesh” (consulted 25 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Uttar_Pradesh",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Culture of Uttar Pradesh” (consulted 25 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Culture_of_Uttar_Pradesh",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Mangalasutra” (consulted 25 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Mangalasutra",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Sindoor” (consulted 25 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Sindoor",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-25"
+}
