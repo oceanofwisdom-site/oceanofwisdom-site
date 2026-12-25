@@ -28,8 +28,8 @@
  "lang_note": "Punjabi is the state's only official language. In India it is written in the Gurmukhi script.",
  "festivals": "<ul><li><strong>Vaisakhi</strong> in April: a grain harvest festival older than Sikhism, which for Sikhs also marks the founding of the Khalsa by Guru Gobind Singh on 13 April 1699.</li><li><strong>Lohri</strong> and <strong>Mela Maghi</strong> in January; and <strong>Basant</strong> and <strong>Teeyan</strong>, the festivals of spring and of the monsoon.</li><li><strong>Hola Mohalla</strong> at Anandpur Sahib, the day after Holi, started by Guru Gobind Singh with displays of martial skill.</li><li><strong>Gurpurab</strong> (the Gurus' anniversaries), <strong>Bandi Chhor Divas</strong> with Diwali, and Guru Ravidass Jayanti.</li></ul>",
  "clothing": "<ul><li>The <strong>Punjabi suit</strong>: a kurta or kurti worn over a salwar or the older <em>suthan</em>, with a dupatta.</li><li><strong>Phulkari</strong>: shawls and dupattas embroidered with flowers by women; when the embroidery covers the whole cloth it is called a <em>bagh</em>, a “garden”.</li><li>The Punjabi <strong>kurta</strong> for men, wide and knee-length, and for many Sikh men the <strong>turban</strong>.</li></ul>",
- "food": "<ul><li><strong>Sarson da saag</strong> with <strong>makki di roti</strong>, mustard greens with maize bread, especially in winter.</li><li>Tandoori dishes, lassi, and home cooking rich in ghee for special occasions.</li><li>The <strong>langar</strong>, the free community kitchen of every gurdwara, where anyone may sit down and eat, whatever their faith.</li></ul>",
- "weddings": "<ul><li>Sikh couples marry by the <strong>Anand Karaj</strong>: four hymns, the <em>laavan</em> composed by Guru Ram Das, are sung while the couple walks around the Guru Granth Sahib. The Anand Marriage Act of 1909 gave these weddings legal recognition.</li><li>Hindu Punjabi weddings are solemnised by walking around the sacred fire.</li><li>Weddings across communities are known for their songs, dances and feasts.</li></ul>",
+ "food": "<ul><li><strong>Sarson da saag</strong> with <strong>makki di roti</strong>, mustard greens with maize bread, especially in winter.</li><li>Tandoori chicken and shami kebab; some dishes are cooked only for special occasions, and restaurant cooking uses a lot of ghee.</li><li>The <strong>langar</strong>, the free community kitchen of every gurdwara, which serves meals free to everyone, regardless of religion, caste, gender or status.</li></ul>",
+ "weddings": "<ul><li>Sikh couples marry by the <strong>Anand Karaj</strong>: four hymns, the <em>laavan</em> composed by Guru Ram Das, are sung while the couple walks around the Guru Granth Sahib. The Anand Marriage Act of 1909 gave these weddings legal recognition.</li><li>Punjabi brides wear the <strong>chooda</strong>, a set of bangles, as a sign of marriage.</li><li>Weddings across communities are known for their songs, dances and feasts.</li></ul>",
  "arts": "<ul><li><strong>Bhangra</strong>, which began as a farmers' harvest dance, and <strong>Giddha</strong>, danced by women.</li><li>Folk love stories such as Heer Ranjha and Sohni Mahiwal, and the Sufi poetry of Baba Farid.</li><li>The brass and copper work of the Thatheras of Jandiala Guru, near Amritsar, is on UNESCO's list of Intangible Cultural Heritage.</li></ul>",
  "places": [
   {
@@ -79,6 +79,16 @@
   {
    "text": "General reference: Wikipedia, “Anand Karaj” (consulted 25 December 2026), and the sources it cites",
    "url": "https://en.wikipedia.org/wiki/Anand_Karaj",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Langar (Sikhism)” (consulted 25 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Langar_(Sikhism)",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Mangalasutra” (consulted 25 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Mangalasutra",
    "link_label": "en.wikipedia.org"
   }
  ],

@@ -87,7 +87,7 @@ def page(d):
     out.append('<h2 id="sources">Sources</h2>\n<ol class="ask-sources">' + "".join(
         f'<li>{esc(s["text"])}' + (f' <a href="{esc(s["url"])}" rel="noopener">{esc(s.get("link_label") or "link")}</a>' if s.get("url") else "") + "</li>"
         for s in d["sources"]) + "</ol>\n")
-    out.append(f'<p class="ask-checked">Every claim and quotation on this page was checked against the sources above on {esc(d["checked"])}. '
+    out.append(f'<p class="ask-checked">Drafted with an AI assistant. Every claim and quotation was checked against the sources above on {esc(d["checked"])}. '
                'Found a mistake? <a href="/contact.html#reflection">Tell us</a> and we will correct it.</p>\n</main>\n')
     out.append(TAIL)
     return "".join(out)

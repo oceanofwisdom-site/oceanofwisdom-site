@@ -70,7 +70,7 @@ def page(d, ds):
                '<li><a href="/sacred-india-pilgrimage-map.html">The Pilgrimage Atlas</a></li><li><a href="/states/">All states</a></li></ul>\n')
     out.append('<h2 id="sources">Sources</h2>\n<ol class="ask-sources">' + "".join(
         f'<li>{esc(s["text"])}' + (f' <a href="{esc(s["url"])}" rel="noopener">{esc(s.get("link_label") or "link")}</a>' if s.get("url") else "") + "</li>" for s in d["sources"]) + "</ol>\n")
-    out.append(f'<p class="ask-checked">Checked against the sources above on {esc(d["checked"])}. Found a mistake, or a tradition we should add? '
+    out.append(f'<p class="ask-checked">Drafted with an AI assistant and checked against the sources above by the author on {esc(d["checked"])}. Found a mistake, or a tradition we should add? '
                '<a href="/contact.html#reflection">Tell us</a> and we will correct it.</p>\n</main>\n')
     out.append(TAIL)
     return "".join(out)

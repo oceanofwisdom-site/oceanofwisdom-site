@@ -145,7 +145,7 @@ def page(d, ds):
     out.append('<h2 id="sources">Sources</h2>\n<ol class="ask-sources">' +
                "".join(f'<li>{esc(s["text"])}' + (f' <a href="{esc(s["url"])}" rel="noopener">{esc(s.get("link_label") or re.sub(r"^https?://(www\.)?", "", s["url"]).split("/")[0])}</a>' if s.get("url") else "") + "</li>"
                        for s in d["sources"]) + "</ol>\n")
-    out.append(f'<p class="ask-checked">Every claim on this page was checked against the sources above and the site pages linked in the text on {esc(d["checked"])}. '
+    out.append(f'<p class="ask-checked">Drafted with an AI assistant. Every claim on this page was checked against the sources above and the site pages linked in the text on {esc(d["checked"])}. '
                'Found a mistake? <a href="/contact.html#reflection">Tell us</a> and we will correct it.</p>\n')
     out.append("</main>\n")
     out.append(TAIL)
