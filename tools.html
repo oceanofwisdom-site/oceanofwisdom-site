@@ -199,7 +199,7 @@
     </div>
     <button class="tc-btn" id="aw_btn" type="button">In words</button>
     <div class="tc-out" id="aw_out">Enter an amount.</div>
-    <p class="tc-note">Indian numbering: thousand, lakh (1,00,000), crore (1,00,00,000). Paise shown when present.</p>
+    <p class="tc-note">Indian numbering: thousand, lakh (1,00,000), crore (1,00,00,000). Works for any whole amount up to 20 digits; paise shown when present. The international wording (million, billion, trillion) is shown below it.</p>
   </div>
 
   <div class="tool-card">
@@ -867,34 +867,51 @@
     };
   }
 
-  // ---- Amount in words (Indian lakh–crore) ----
+  // ---- Amount in words (Indian lakh–crore, with international wording) ----
+  // Exact for any whole number up to 20 digits: BigInt, so no rounding errors beyond 16 digits.
   if($("aw_btn")){
     var ONE=['','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen'];
     var TEN=['','','twenty','thirty','forty','fifty','sixty','seventy','eighty','ninety'];
     function two(n){ return n<20?ONE[n]:TEN[Math.floor(n/10)]+(n%10?'-'+ONE[n%10]:''); }
-    function inWords(num){
-      if(num===0) return 'zero';
-      var s='', cr=Math.floor(num/10000000); num%=10000000;
-      var la=Math.floor(num/100000); num%=100000;
-      var th=Math.floor(num/1000); num%=1000;
-      var hu=Math.floor(num/100); num%=100;
-      if(cr) s+=inWords(cr)+' crore ';
+    function three(n){ var h=Math.floor(n/100), r=n%100, s=''; if(h) s=ONE[h]+' hundred'; if(r) s+=(s?' and ':'')+two(r); return s; }
+    var CR=10000000n;
+    function inWords(num){ // num: BigInt >= 0, Indian system; above 99 crore the crore count is itself named (e.g. one crore crore)
+      if(num===0n) return 'zero';
+      var s='', cr=num/CR, rest=Number(num%CR);
+      var la=Math.floor(rest/100000); rest%=100000;
+      var th=Math.floor(rest/1000); rest%=1000;
+      var hu=Math.floor(rest/100); rest%=100;
+      if(cr>0n) s+=inWords(cr)+' crore ';
       if(la) s+=two(la)+' lakh ';
       if(th) s+=two(th)+' thousand ';
       if(hu) s+=ONE[hu]+' hundred ';
-      if(num){ if(s) s+='and '; s+=two(num); }
+      if(rest){ if(s) s+='and '; s+=two(rest); }
       return s.trim();
     }
+    var SCALE=['','thousand','million','billion','trillion','quadrillion','quintillion'];
+    function intlWords(num){ // short scale, as used in English internationally
+      if(num===0n) return 'zero';
+      var parts=[], i=0;
+      while(num>0n){ var g=Number(num%1000n); if(g) parts.unshift(three(g)+(SCALE[i]?' '+SCALE[i]:'')); num/=1000n; i++; }
+      return parts.join(' ');
+    }
+    function groupIndian(d){ if(d.length<=3) return d; var last=d.slice(-3), rest=d.slice(0,-3); return rest.replace(/\B(?=(\d{2})+(?!\d))/g,',')+','+last; }
+    function cap(w){ return w.charAt(0).toUpperCase()+w.slice(1); }
     $("aw_btn").onclick=function(){
-      var o=$("aw_out"), raw=String($("aw_n").value).replace(/[^0-9.]/g,'');
-      if(raw===''||isNaN(Number(raw))) return err(o,"Enter a number.");
-      var pr=raw.split('.'), rupees=Math.floor(Number(pr[0]||'0')), paise=0;
-      if(pr[1]!==undefined && pr[1]!==''){ paise=Math.round(Number('0.'+pr[1])*100); if(paise>=100){ rupees+=Math.floor(paise/100); paise%=100; } }
-      if(rupees>999999999999) return err(o,"That's beyond the supported range.");
-      var words='Rupees '+inWords(rupees);
-      if(paise>0) words+=' and '+two(paise)+' paise';
-      words+=' only';
-      o.innerHTML="<strong>"+words.charAt(0).toUpperCase()+words.slice(1)+"</strong>";
+      var o=$("aw_out"), raw=String($("aw_n").value).replace(/[\s,₹]/g,'');
+      if(!/^\d*(\.\d*)?$/.test(raw) || raw===''||raw==='.') return err(o,"Enter a number, such as 1234567.50.");
+      var pr=raw.split('.'), ip=(pr[0]||'0').replace(/^0+(?=\d)/,''), fp=(pr[1]||'');
+      if(ip.length>20) return err(o,"Please enter at most 20 digits before the decimal point.");
+      var rupees=BigInt(ip||'0'), paise=0;
+      if(fp){ var f=(fp+'00').slice(0,3); paise=Number(f.slice(0,2))+(Number(f[2])>=5?1:0); if(paise>=100){ rupees+=1n; paise-=100; } }
+      var ps=paise>0?two(paise)+' paise':'';
+      var indian=rupees===0n&&paise>0 ? ps+' only' : 'Rupees '+inWords(rupees)+(ps?' and '+ps:'')+' only';
+      var intl=rupees===0n&&paise>0 ? ps : intlWords(rupees)+(rupees===1n?' rupee':' rupees')+(ps?' and '+ps:'');
+      var LC=1000000000000n, lc='';
+      if(rupees>=LC){ var whole=rupees/LC, rem=rupees%LC; lc=(rem===0n?'':'about ')+(rem===0n?whole.toLocaleString('en-IN'):(Number(rupees/10000000000n)/100).toLocaleString('en-IN',{maximumFractionDigits:2}))+' lakh crore'; }
+      o.innerHTML="<strong>"+cap(indian)+"</strong>"
+        +"<br><span style='color:#9fb2c8'>₹"+groupIndian(rupees.toString())+(paise?'.'+String(paise).padStart(2,'0'):'')+(lc?' (that is '+lc+')':'')+"</span>"
+        +"<br><span style='color:#9fb2c8'>International wording: "+cap(intl)+"</span>";
     };
   }
 
