@@ -1,6 +1,6 @@
 # Short Stories Around the Globe: sources and copyright
 
-Counts: external: 4, held: 4, not yet sourced: 7, published: 93
+Counts: external: 4, held: 4, not yet sourced: 6, published: 94
 
 Rule: a story is published only if its text, and any translation, is in the public domain in both India (60 years after the author's or translator's death) and the USA (published before 1931, and not under restored copyright).
 
@@ -45,7 +45,7 @@ Rule: a story is published only if its text, and any translation, is in the publ
 | 37 | The Nightingale and the Rose (Oscar Wilde) | published | [Project Gutenberg eBook #902, The Happy Prince, and Other Tales](https://www.gutenberg.org/ebooks/902) |  | Public domain: first published in 1888. Oscar Wilde died in 1900, so the story is out of copyright in India (60 years after the author's death) and in the USA (where works published before 1931 are out of copyright). |
 | 38 | The Garden Party (Katherine Mansfield) | published | [Project Gutenberg eBook #1429, The Garden Party, and Other Stories](https://www.gutenberg.org/ebooks/1429) |  | Public domain: first published in 1922. Katherine Mansfield died in 1923, so the story is out of copyright in India (60 years after the author's death) and in the USA (where works published before 1931 are out of copyright). |
 | 39 | Miss Brill (Katherine Mansfield) | published | [Project Gutenberg eBook #1429, The Garden Party, and Other Stories](https://www.gutenberg.org/ebooks/1429) |  | Public domain: first published in 1920. Katherine Mansfield died in 1923, so the story is out of copyright in India (60 years after the author's death) and in the USA (where works published before 1931 are out of copyright). |
-| 40 | The Rocking-Horse Winner (D. H. Lawrence) | not yet sourced |  |  |  |
+| 40 | The Rocking-Horse Winner (D. H. Lawrence) | published | [Project Gutenberg Australia eBook 0400301, The Woman Who Rode Away and Other Stories (1928)](https://gutenberg.net.au/ebooks04/0400301h.html) |  | Public domain: first published in 1926. D. H. Lawrence died in 1930, so the story is out of copyright in India (60 years after the author's death) and in the USA (where works published before 1931 are out of copyright). |
 | 41 | The Man Who Would Be King (Rudyard Kipling) | published | [Project Gutenberg eBook #2806, The Phantom 'Rickshaw, and Other Ghost Stories](https://www.gutenberg.org/ebooks/2806) |  | Public domain: first published in 1888. Rudyard Kipling died in 1936, so the story is out of copyright in India (60 years after the author's death) and in the USA (where works published before 1931 are out of copyright). |
 | 42 | Rikki-Tikki-Tavi (Rudyard Kipling) | published | [Project Gutenberg eBook #236, The Jungle Book](https://www.gutenberg.org/ebooks/236) |  | Public domain: first published in 1894. Rudyard Kipling died in 1936, so the story is out of copyright in India (60 years after the author's death) and in the USA (where works published before 1931 are out of copyright). |
 | 43 | A Hunger Artist (Franz Kafka) | not yet sourced |  |  |  |

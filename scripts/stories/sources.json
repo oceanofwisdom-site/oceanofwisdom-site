@@ -644,5 +644,11 @@
   "site": "Wikisource",
   "url": "https://en.wikisource.org/wiki/The_True_Story_of_Ah_Q_(Leung)",
   "reason": "The only early English translation (George Kin Leung, 1926) cannot yet be shown to be out of copyright in India."
+ },
+ "the-rocking-horse-winner": {
+  "status": "published",
+  "url": "https://gutenberg.net.au/ebooks04/0400301h.html",
+  "label": "Project Gutenberg Australia eBook 0400301, The Woman Who Rode Away and Other Stories (1928)",
+  "pd_note": "Public domain: first published in 1926. D. H. Lawrence died in 1930, so the story is out of copyright in India (60 years after the author's death) and in the USA (where works published before 1931 are out of copyright)."
  }
 }
