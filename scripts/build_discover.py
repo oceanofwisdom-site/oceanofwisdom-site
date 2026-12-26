@@ -17,6 +17,8 @@ SHELVES = [  # (id, heading, one line, path patterns in order of first match)
   [r"^who-am-i", r"^what-is-(all-this|truth|bliss)", r"^am-i-connected", r"^i-am-that", r"^ask/(karma|om)-meaning"]),
  ("lives", "Lives That Light the Way", "True life stories from every part of the world, each told from named sources.",
   [r"^lives/"]),
+ ("stories", "Short Stories Around the Globe", "Classic short stories to read in full, free: world masters in English, Indian masters in their own script.",
+  [r"^short-stories/"]),
  ("kids", "Kids' Corner", "Free games for children from India's traditional games and great stories. No ads, no sign-up.",
   [r"^kids/"]),
  ("faiths", "Faiths and philosophies", "Twelve faiths and India's lost schools, each in its own words and with its sources.",
@@ -58,6 +60,7 @@ def collect():
     for u in urls:
         p = page_path(u); f = ROOT / p
         if not f.exists() or p == "discover.html": continue
+        if p.startswith("stories/"): continue  # the reading pages are listed on the collection page
         s = f.read_text(errors="ignore")
         if 'content="noindex' in s: continue
         item = {"url": u, "path": "/" + p.replace("index.html", ""), "title": title(s), "desc": meta(s, "description")}
