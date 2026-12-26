@@ -11,7 +11,7 @@ counts = {}
 for d in cat:
     s = src.get(d["slug"], {})
     st = s.get("status", "not yet sourced"); counts[st] = counts.get(st, 0) + 1
-    srcl = f'[{s["label"]}]({s["url"]})' if s.get("url") else ""
+    srcl = f"[{s.get('label') or s.get('site')}]({s['url']})" if s.get("url") else ""
     basis = (s.get("pd_note") or s.get("reason") or "").replace("|", "/")
     rows.append(f'| {d["n"]} | {d["t"]} ({d["a"]}) | {st} | {srcl} | {s.get("translator", "")} | {basis} |')
 rows[2:2] = ["Counts: " + ", ".join(f"{k}: {v}" for k, v in sorted(counts.items())), ""]
