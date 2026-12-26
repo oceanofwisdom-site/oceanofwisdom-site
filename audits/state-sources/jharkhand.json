@@ -1,0 +1,107 @@
+{
+ "slug": "jharkhand",
+ "name": "Jharkhand",
+ "short": "Jharkhand",
+ "kind": "State",
+ "region": "East India",
+ "capital": "Ranchi",
+ "official": "Hindi (with additional official languages including Bengali, Santali, Urdu and others)",
+ "intro": "<p>Jharkhand, on the Chota Nagpur plateau in eastern India, is known for its festivals, wall paintings and dances. Its people speak languages of three families: Indo-Aryan languages such as Khortha, Nagpuri and Kurmali, spoken by the Sadan communities; Austroasiatic languages such as Santali, Mundari, Ho and Bhumij; and the Dravidian languages Kurukh and Malto.</p>",
+ "langs": [
+  [
+   "Khortha",
+   23.46
+  ],
+  [
+   "Hindi",
+   21.4
+  ],
+  [
+   "Bengali",
+   9.74
+  ],
+  [
+   "Santali",
+   8.77
+  ],
+  [
+   "Nagpuri",
+   7.23
+  ],
+  [
+   "Urdu",
+   5.96
+  ],
+  [
+   "Magahi",
+   4.14
+  ],
+  [
+   "Ho",
+   3.01
+  ],
+  [
+   "Mundari",
+   2.92
+  ],
+  [
+   "Kurukh",
+   2.88
+  ],
+  [
+   "Other Hindi mother tongues",
+   2.32
+  ],
+  [
+   "Bhojpuri",
+   2.29
+  ],
+  [
+   "Kurmali",
+   1.82
+  ],
+  [
+   "Odia",
+   1.61
+  ],
+  [
+   "Others",
+   2.45
+  ]
+ ],
+ "lang_note": "In the 2011 Census, Nagpuri, Khortha, Kurmali, Magahi and Bhojpuri were counted among the 'Hindi languages', so Hindi's share includes some of their speakers.",
+ "festivals": "<ul><li><strong>Karam</strong>, a harvest festival of the Munda, Bhumij and Oraon peoples and of the Sadan communities: branches of the Karam tree are brought into the village, washed with milk and <em>handia</em>, and decorated, and the village priest, the <em>pahan</em>, prays for a good harvest.</li><li><strong>Sohrai</strong> (Bandna), a cattle festival at the new moon of Kartik, the time of Diwali, when cattle are bathed and honoured; and <strong>Sarhul</strong>, Baha, Tusu and Nawakhani, when the new grain is first eaten.</li><li>Chhath, Jitia, Durga Puja and Kali Puja; and Holi, called <strong>Phagua</strong>, which in north Jharkhand is also kept as the new year.</li></ul>",
+ "food": "<ul><li>The staples are rice, dal, vegetables and tubers, cooked with few spices. Well-known dishes: <strong>dhooska</strong>, <strong>chilka roti</strong>, arsa roti, pitha and malpua.</li><li><strong>Rugra</strong>, a wild mushroom gathered in the rains, and bamboo shoots are eaten as vegetables, and the leaves of the moringa (<em>munga</em>) and <em>koinar</em> trees as greens.</li><li><strong>Handia</strong>, a rice beer, and <em>mahua</em> liquor are part of festivals and weddings.</li></ul>",
+ "weddings": "<ul><li><strong>Domkach</strong>, a Nagpuri dance with teasing, satirical songs, is performed by the groom's family at a wedding.</li><li>Women paint <strong>Khovar</strong> murals on house walls for weddings.</li><li>Handia is drunk by men and women alike on social occasions such as weddings.</li></ul>",
+ "arts": "<ul><li>Dances: <strong>Jhumair</strong>, danced hand in hand in a circle at harvest time, to the mandar, dhol, nagara and shehnai; <strong>Paiki</strong>, a martial dance with sword and shield; the <strong>Seraikella Chhau</strong>; and the dances of the Munda and Santal peoples.</li><li><strong>Sohrai</strong> painting, done by women on courtyard and house walls at the Sohrai festival; and <strong>Godna</strong>, the tradition of tattooing.</li><li>Films in Nagpuri, Khortha, Santali, Ho and Kurukh; the first Nagpuri film, <em>Sona Kar Nagpur</em>, came out in 1994.</li></ul>",
+ "related": [
+  {
+   "href": "/states/bihar.html",
+   "label": "Bihar"
+  },
+  {
+   "href": "/states/west-bengal.html",
+   "label": "West Bengal"
+  },
+  {
+   "href": "/states/odisha.html",
+   "label": "Odisha"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Office of the Registrar General & Census Commissioner, India: Census 2011, Statement C-16, “Population by mother tongue” (as tabulated in the Wikipedia articles cited)"
+  },
+  {
+   "text": "General reference: Wikipedia, “Jharkhand” (consulted 26 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Jharkhand",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Culture of Jharkhand” (consulted 26 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Culture_of_Jharkhand",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-26"
+}

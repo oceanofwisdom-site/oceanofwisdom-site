@@ -1,0 +1,77 @@
+{
+ "slug": "chhattisgarh",
+ "name": "Chhattisgarh",
+ "short": "Chhattisgarh",
+ "kind": "State",
+ "region": "Central India",
+ "capital": "Raipur",
+ "official": "Hindi and Chhattisgarhi",
+ "intro": "<p>Chhattisgarh, in central India, was known in ancient times as Dakshina Kosala; one explanation of its present name is the thirty-six (<em>chhattis</em>) strongholds of the region. The Chinese traveller Xuanzang recorded Buddhist stupas built by Ashoka at Sirpur, its ancient capital. Called the rice bowl of India, it is home to the Gond, Baiga, Oraon and many other communities.</p>",
+ "langs": [
+  [
+   "Chhattisgarhi",
+   68.7
+  ],
+  [
+   "Hindi",
+   10.61
+  ],
+  [
+   "Gondi",
+   3.95
+  ],
+  [
+   "Halbi",
+   2.76
+  ],
+  [
+   "Odia",
+   2.68
+  ],
+  [
+   "Sadri",
+   2.53
+  ],
+  [
+   "Kurukh",
+   2.02
+  ],
+  [
+   "Bengali",
+   0.95
+  ],
+  [
+   "Others",
+   5.8
+  ]
+ ],
+ "lang_note": "Chhattisgarhi, called Khaltahi by Adivasi communities and Laria in Odia, has several dialects, the most distinct being Surgujia of the Surguja region.",
+ "festivals": "<ul><li><strong>Bastar Dussehra</strong>, with Durga Puja, and the <strong>Bastar Lokotsav</strong>.</li><li>The <strong>Madai</strong> festival, the <strong>Rajim Kumbh Mela</strong> and the Pakhanjore Mela (Nara Narayan Mela).</li></ul>",
+ "food": "<ul><li>Rice is the staple. A typical Chhattisgarhi thali has roti, <em>bhat</em> (rice), dal or kadhi, a curry, chutney and <em>bhaji</em>.</li><li>Well-known dishes: <strong>aamat</strong>, <strong>farra</strong>, <strong>chousela</strong>, bafauri, dubki kadhi, khurmi, moong bara, thethari and muthia.</li></ul>",
+ "arts": "<ul><li><strong>Pandavani</strong>, a ballad tradition in which a lead singer narrates with a group of singers and musicians, in two styles, Vedamati and Kapalik. Its best-known artist is <strong>Teejan Bai</strong>, who has received the Padma Shri, Padma Bhushan and Padma Vibhushan.</li><li><strong>Panthi</strong>, the dance of the Satnami community, performed on Maghi Purnima, the birth anniversary of Guru Ghasidas, with songs drawing on Kabir, Ramdas and Dadu, and ending in human pyramids.</li><li><strong>Raut Nacha</strong>, the cowherds' dance in worship of Krishna, from Govardhan Puja to Dev Uthani Ekadashi; and the <strong>Karma</strong> dance of the Gond, Baiga and Oraon peoples at the end of the rains.</li></ul>",
+ "related": [
+  {
+   "href": "/states/odisha.html",
+   "label": "Odisha"
+  },
+  {
+   "href": "/states/jharkhand.html",
+   "label": "Jharkhand"
+  },
+  {
+   "href": "/buddhism.html",
+   "label": "Buddhism"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Office of the Registrar General & Census Commissioner, India: Census 2011, Statement C-16, “Population by mother tongue” (as tabulated in the Wikipedia articles cited)"
+  },
+  {
+   "text": "General reference: Wikipedia, “Chhattisgarh” (consulted 26 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Chhattisgarh",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-26"
+}

@@ -1,0 +1,104 @@
+{
+ "slug": "madhya-pradesh",
+ "name": "Madhya Pradesh",
+ "short": "Madhya Pradesh",
+ "kind": "State",
+ "region": "Central India",
+ "capital": "Bhopal",
+ "official": "Hindi",
+ "intro": "<p>Madhya Pradesh, at the centre of India, has three UNESCO World Heritage Sites: the Khajuraho Group of Monuments (1986), the Buddhist Monuments at Sanchi (1989) and the Rock Shelters of Bhimbetka (2003). Its regions, among them Malwa, Nimar, Bundelkhand and Baghelkhand, each have their own speech, and in 2023 UNESCO named Gwalior a City of Music.</p>",
+ "langs": [
+  [
+   "Hindi",
+   67.96
+  ],
+  [
+   "Malvi",
+   6.44
+  ],
+  [
+   "Bundeli",
+   5.92
+  ],
+  [
+   "Bagheli",
+   3.62
+  ],
+  [
+   "Nimadi",
+   3.16
+  ],
+  [
+   "Bhili",
+   2.5
+  ],
+  [
+   "Marathi",
+   1.7
+  ],
+  [
+   "Gondi",
+   1.6
+  ],
+  [
+   "Pauri Bareli",
+   1.36
+  ],
+  [
+   "Urdu",
+   1.26
+  ],
+  [
+   "Bhilali",
+   1.03
+  ],
+  [
+   "Others",
+   3.45
+  ]
+ ],
+ "lang_note": "In rural areas many languages are counted in the Census as dialects of Hindi, although they are not all mutually intelligible: Malvi and Nimadi in the west, in Malwa and Nimar; Bundeli and Bagheli in the north and east.",
+ "festivals": "<ul><li>The <strong>Simhastha Kumbh Mela</strong>, held every 12 years at Ujjain on the Shipra, one of the most sacred rivers of Hinduism.</li><li>The <strong>Tansen Music Festival</strong>, held every year in Gwalior.</li></ul>",
+ "clothing": "<ul><li>The <strong>Chanderi sari</strong>, woven at Chanderi from pure silk, Chanderi cotton or silk-cotton, is known for its gold and silver brocade (<em>zari</em>) and its coin, floral and peacock motifs; the tradition is traced to the 13th century.</li><li><strong>Bagh print</strong>, a traditional craft of hand block printing on cloth, is named after the town of Bagh.</li></ul>",
+ "arts": "<ul><li>Hindustani music: the <strong>Gwalior</strong>, Maihar and Senia gharanas; <strong>Tansen</strong> and Baiju Bawra were born in Gwalior, and the dhrupad singers Aminuddin Dagar and the Gundecha Brothers in Indore and Ujjain.</li><li>Folk dances: Rai, Karma, Saila, Matki, Gangaur, Badhai, Baredi, Naurata, Ahiri and <strong>Bhagoria</strong>; folk singing styles include Pandwani, Alha, Faga and Nirgunia.</li><li>The playback singers Lata Mangeshkar (Indore) and Kishore Kumar (Khandwa) were born in the state.</li></ul>",
+ "places": [
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-ujjain",
+   "label": "Ujjain"
+  },
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-sanchi",
+   "label": "Sanchi"
+  }
+ ],
+ "related": [
+  {
+   "href": "/buddhism.html",
+   "label": "Buddhism"
+  },
+  {
+   "href": "/world-music-scales.html",
+   "label": "World music scales"
+  },
+  {
+   "href": "/states/chhattisgarh.html",
+   "label": "Chhattisgarh"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Office of the Registrar General & Census Commissioner, India: Census 2011, Statement C-16, “Population by mother tongue” (as tabulated in the Wikipedia articles cited)"
+  },
+  {
+   "text": "General reference: Wikipedia, “Madhya Pradesh” (consulted 26 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Madhya_Pradesh",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Chanderi sari” (consulted 26 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Chanderi_sari",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-26"
+}

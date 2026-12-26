@@ -107,6 +107,10 @@ Hub of every page by topic: https://www.oceanofwisdom.site/discover.html
 - [Bihar: Languages, Festivals, Clothing, Food and Weddings](https://www.oceanofwisdom.site/states/bihar.html): Bihar at a glance: the languages people speak at home (Census 2011), its festivals, traditional clothing, food, weddings, arts and pilgrim places, with sources.
 - [Andhra Pradesh: Languages, Festivals, Clothing, Food and Weddings](https://www.oceanofwisdom.site/states/andhra-pradesh.html): Andhra Pradesh: languages (Census 2011), festivals, traditional clothing, food, weddings, arts and pilgrim places, with sources.
 - [Telangana: Languages, Festivals, Clothing, Food and Weddings](https://www.oceanofwisdom.site/states/telangana.html): Telangana: languages (Census 2011), festivals, traditional clothing, food, weddings, arts and pilgrim places, with sources.
+- [Madhya Pradesh: Languages, Festivals and Clothing](https://www.oceanofwisdom.site/states/madhya-pradesh.html): Madhya Pradesh at a glance: the languages people speak at home (Census 2011), its festivals, clothing, arts and pilgrim places, with sources.
+- [Jharkhand: Languages, Festivals, Food and Weddings](https://www.oceanofwisdom.site/states/jharkhand.html): Jharkhand at a glance: the languages people speak at home (Census 2011), its festivals, food, weddings, arts and pilgrim places, with sources.
+- [Chhattisgarh: Languages, Festivals and Food](https://www.oceanofwisdom.site/states/chhattisgarh.html): Chhattisgarh at a glance: the languages people speak at home (Census 2011), its festivals, food, arts and pilgrim places, with sources.
+- [Haryana: Languages, Festivals, Clothing, Food and Weddings](https://www.oceanofwisdom.site/states/haryana.html): Haryana: languages (Census 2011), festivals, traditional clothing, food, weddings, arts and pilgrim places, with sources.
 
 ## Languages and cultures
 

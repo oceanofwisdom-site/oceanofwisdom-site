@@ -31,20 +31,28 @@ STYLE = """<style>
 </style>"""
 
 def check(d):
-    for k in ("slug", "name", "short", "kind", "region", "capital", "official", "intro", "langs", "places", "sources", "checked") + tuple(k for k, _ in SECTIONS):
+    # Under HOW a section with no traceable source is left out, not filled: clothing, food and weddings are optional.
+    for k in ("slug", "name", "short", "kind", "region", "capital", "official", "intro", "langs", "sources", "checked", "festivals", "arts"):
         assert d.get(k), f"{d.get('slug')}: missing {k}"
     total = sum(v for _, v in d["langs"]); assert 99 <= total <= 101, f"{d['slug']}: language shares add to {total}"
-    body = d["intro"] + "".join(d[k] for k, _ in SECTIONS)
+    body = d["intro"] + "".join(d.get(k, "") for k, _ in SECTIONS)
     assert "—" not in body and "<script" not in body.lower(), d["slug"]
-    for href in re.findall(r'href="(/[^"#]*)', body) + [p["href"].split("#")[0] for p in d["places"]] + [r["href"] for r in d.get("related", [])]:
+    for href in re.findall(r'href="(/[^"#]*)', body) + [p["href"].split("#")[0] for p in d.get("places", [])] + [r["href"] for r in d.get("related", [])]:
         f = ROOT / href.lstrip("/")
         assert f.exists() or (f / "index.html").exists() or href.startswith("/states/"), f"{d['slug']}: missing {href}"
 
 def page(d, ds):
     url = f"{SITE}/states/{d['slug']}.html"
-    title = f"{d['name']}: Languages, Festivals, Clothing, Food and Weddings"
-    desc = f"{d['short']} at a glance: the languages people speak at home (Census 2011), its festivals, traditional clothing, food, weddings, arts and pilgrim places, with sources."
-    if len(desc) > 160: desc = f"{d['short']}: languages (Census 2011), festivals, traditional clothing, food, weddings, arts and pilgrim places, with sources."
+    have = [h for k, h in (("festivals", "Festivals"), ("clothing", "Clothing"), ("food", "Food"), ("weddings", "Weddings")) if d.get(k)]
+    if all(d.get(k) for k in ("clothing", "food", "weddings")):
+        title = f"{d['name']}: Languages, Festivals, Clothing, Food and Weddings"
+        desc = f"{d['short']} at a glance: the languages people speak at home (Census 2011), its festivals, traditional clothing, food, weddings, arts and pilgrim places, with sources."
+        if len(desc) > 160: desc = f"{d['short']}: languages (Census 2011), festivals, traditional clothing, food, weddings, arts and pilgrim places, with sources."
+    else:
+        title = f"{d['name']}: Languages, " + ", ".join(have[:-1]) + (" and " + have[-1] if len(have) > 1 else have[0])
+        low = ", ".join(h.lower() for h in have)
+        desc = f"{d['short']} at a glance: the languages people speak at home (Census 2011), its {low}, arts and pilgrim places, with sources."
+        if len(desc) > 160: desc = f"{d['short']}: languages (Census 2011), {low} and arts, with sources."
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "Article", "@id": url + "#article", "headline": title, "description": desc, "inLanguage": "en", "dateModified": d["checked"],
          "about": {"@type": "AdministrativeArea", "name": d["short"], "containedInPlace": {"@type": "Country", "name": "India"}},
@@ -59,8 +67,8 @@ def page(d, ds):
            f'<div class="st-glance"><div><b>Type</b>{esc(d["kind"])}</div><div><b>Capital</b>{esc(d["capital"])}</div><div><b>Official language</b>{esc(d["official"])}</div><div><b>Region</b>{esc(d["region"])}</div></div>\n',
            f'<h2 id="languages">Languages spoken at home</h2>\n<p>Share of people by mother tongue, Census of India 2011.</p>\n<div class="st-bars" role="img" aria-label="{esc(", ".join(f"{n} {v:.2f} percent" for n, v in d["langs"]))}">{bars}</div>\n<p>{esc(d["lang_note"])}</p>\n']
     for k, h in SECTIONS:
-        out.append(f'<h2 id="{k}">{esc(h)}</h2>\n{d[k]}\n')
-    out.append('<h2 id="pilgrim-places">Pilgrim places</h2>\n<p>From the site\'s Pilgrimage Atlas, across faiths:</p>\n<ul>' +
+        if d.get(k): out.append(f'<h2 id="{k}">{esc(h)}</h2>\n{d[k]}\n')
+    if d.get("places"): out.append('<h2 id="pilgrim-places">Pilgrim places</h2>\n<p>From the site\'s Pilgrimage Atlas, across faiths:</p>\n<ul>' +
                "".join(f'<li><a href="{esc(p["href"])}">{esc(p["label"])}</a></li>' for p in d["places"]) + "</ul>\n")
     out.append('<p class="st-note">Many communities live in every state, and each keeps its own customs. This page shows several traditions side by side; none of them is the only tradition of the state.</p>\n')
     others = [x for x in ds if x["slug"] != d["slug"]]
@@ -98,7 +106,7 @@ def hub(ds):
     out.append(TAIL)
     return "".join(out)
 
-ORDER = ["kerala", "tamil-nadu", "karnataka", "maharashtra", "gujarat", "punjab", "delhi", "west-bengal", "odisha", "assam", "rajasthan", "uttar-pradesh", "bihar", "andhra-pradesh", "telangana"]
+ORDER = ["kerala", "tamil-nadu", "karnataka", "maharashtra", "gujarat", "punjab", "delhi", "west-bengal", "odisha", "assam", "rajasthan", "uttar-pradesh", "bihar", "andhra-pradesh", "telangana", "madhya-pradesh", "jharkhand", "chhattisgarh", "haryana"]
 
 def main():
     ds = [json.loads(p.read_text(encoding="utf-8")) for p in SRC.glob("*.json")]

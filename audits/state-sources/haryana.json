@@ -1,0 +1,81 @@
+{
+ "slug": "haryana",
+ "name": "Haryana",
+ "short": "Haryana",
+ "kind": "State",
+ "region": "North India",
+ "capital": "Chandigarh (shared with Punjab)",
+ "official": "Hindi (Punjabi second)",
+ "intro": "<p>Haryana, in north India, is a mainly farming state whose people speak of an inclusive society of the \"36 <em>jatis</em>\", or communities. Its herds of Murrah buffalo and Haryana cattle make milk, ghee and lassi central to daily food. Its folk music, dance and theatre, from the <em>saang</em> to the <em>ragini</em>, grew from its farming and martial traditions.</p>",
+ "langs": [
+  [
+   "Hindi",
+   47.96
+  ],
+  [
+   "Haryanvi",
+   37.17
+  ],
+  [
+   "Punjabi",
+   7.36
+  ],
+  [
+   "Bagri",
+   2.11
+  ],
+  [
+   "Mewati",
+   1.66
+  ],
+  [
+   "Urdu",
+   1.48
+  ],
+  [
+   "Others",
+   2.26
+  ]
+ ],
+ "lang_note": "Haryanvi, Bagri and Mewati were counted among the 'Hindi languages' in the Census. Punjabi became the state's second official language in 2010, and many people speak it alongside Hindi and Haryanvi.",
+ "festivals": "<ul><li><strong>Teej</strong>, which welcomes the rains, is one of Haryana's best-known festivals and an official holiday, celebrated with events organised by the state government.</li><li>Seasonal songs and dances belong to <strong>Gugga</strong> (Gogaji), Holi, <strong>Phaag</strong>, Sawan and Teej.</li></ul>",
+ "clothing": "<ul><li><strong>Phulkari</strong>, embroidery in silk thread on cotton, was made by girls and women across undivided Punjab, including present-day Haryana, into the 1950s.</li><li>Haryana is also known for <strong>shisha</strong> (mirror-work) embroidery.</li></ul>",
+ "food": "<ul><li>Haryana is called the land of rotis: wheat rotis, <strong>bajre ki roti</strong> (millet), and in the past rotis of mixed wheat, gram and barley flour; <em>gochini</em> flour is wheat and gram.</li><li>Saag, vegetables, and plenty of dairy: fresh homemade butter, called <em>nooni</em>, ghee, kheer, buttermilk (<strong>chaaj</strong>) and <strong>lassi</strong>; even thandai is called <em>kachi lassi</em>.</li><li>When a girl becomes a mother, her family traditionally sends her ghee, edible gum, laddus and dry fruits.</li></ul>",
+ "weddings": "<ul><li>Older women sing the auspicious <em>mangal geet</em> and wedding songs such as the <strong>Ban</strong>, which opens the pre-wedding festivities, and the <strong>Bhat</strong>, for the gift that a mother's brother brings to the wedding of her son or daughter.</li><li>Desi folk music is sung at weddings, with songs set to ragas such as Bhairavi and Kafi.</li></ul>",
+ "arts": "<ul><li>Folk theatre: the <strong>saang</strong>, the raslila and the <strong>ragini</strong>; saang and ragini were made popular by the poet <strong>Lakhmi Chand</strong>.</li><li>Folk dances with fast, energetic movement, among them <strong>Dhamal</strong>, Ghoomar, Jhoomar, Khoria, Loor and the Been dance.</li><li>Ballads of bravery such as the <strong>Alha-Khand</strong>, about Alha and Udal; and Punjabi Bhangra and Giddha are popular too.</li></ul>",
+ "related": [
+  {
+   "href": "/states/punjab.html",
+   "label": "Punjab"
+  },
+  {
+   "href": "/states/delhi.html",
+   "label": "Delhi"
+  },
+  {
+   "href": "/states/rajasthan.html",
+   "label": "Rajasthan"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Office of the Registrar General & Census Commissioner, India: Census 2011, Statement C-16, “Population by mother tongue” (as tabulated in the Wikipedia articles cited)"
+  },
+  {
+   "text": "General reference: Wikipedia, “Haryana” (consulted 26 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Haryana",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Teej” (consulted 26 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Teej",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Phulkari” (consulted 26 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Phulkari",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-26"
+}
