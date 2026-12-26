@@ -24,11 +24,11 @@ SRC = json.loads((ROOT / "scripts/stories/sources.json").read_text(encoding="utf
 TEXTS = ROOT / "audits/story-texts"
 esc = lambda s: html.escape(str(s), quote=True)
 
-SCRIPT = {"Bengali": "bn", "Hindi": "hi", "Urdu": "ur"}
-LANG_NAME = {"bn": "Bengali", "hi": "Hindi", "ur": "Urdu"}
+SCRIPT = {"Bengali": "bn", "Hindi": "hi", "Urdu": "ur", "Tamil": "ta", "Malayalam": "ml"}
+LANG_NAME = {"bn": "Bengali", "hi": "Hindi", "ur": "Urdu", "ta": "Tamil", "ml": "Malayalam"}
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
          '<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..600&family=Spectral:ital,wght@0,400;0,500;0,600;1,400'
-         '&family=Noto+Serif+Bengali:wght@400;600&family=Noto+Serif+Devanagari:wght@400;600&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">')
+         '&family=Noto+Serif+Bengali:wght@400;600&family=Noto+Serif+Devanagari:wght@400;600&family=Noto+Nastaliq+Urdu:wght@400;700&family=Noto+Serif+Tamil:wght@400;600&family=Noto+Serif+Malayalam:wght@400;600&display=swap" rel="stylesheet">')
 
 # Shared palette (light, dark by system setting, or chosen with the theme button).
 PALETTE = """:root{--paper:#F1EBDD;--surface:#FBF7EE;--surface-2:#F6F0E2;--ink:#232033;--muted:#6C6578;--faint:#857E91;
@@ -117,6 +117,9 @@ def paragraphs(text):
         if len(lines) == 1 and re.fullmatch(r"[\*\s\.·•⁂—\-]{3,}", lines[0]):
             out.append('<hr class="sbreak">')
             continue
+        if len(lines) == 1 and lines[0].startswith("## "):
+            out.append(f'<h2 class="part">{esc(lines[0][3:])}</h2>')
+            continue
         if len(lines) == 1 and re.fullmatch(r"(?:[IVXLC]+|\d+|[०-९]+|[০-৯]+)\.?", lines[0]):
             out.append(f'<h2 class="part">{esc(lines[0])}</h2>')
             continue
@@ -138,6 +141,7 @@ READ_CSS = """.story{max-width:65ch;margin:0 auto;padding:40px 24px 30px}
 .story h1.native{font-weight:600;line-height:1.3}
 .story h1.bn,.bn{font-family:"Noto Serif Bengali",serif}.story h1.hi,.hi{font-family:"Noto Serif Devanagari",serif}
 .story h1.ur,.ur{font-family:"Noto Nastaliq Urdu",serif;line-height:2}
+.story h1.ta,.ta{font-family:"Noto Serif Tamil",serif}.story h1.ml,.ml{font-family:"Noto Serif Malayalam",serif}
 .engtitle{font-family:"Fraunces",Georgia,serif;font-size:1.3rem;color:var(--muted);margin:8px 0 0}
 .orig{font-style:italic;color:var(--faint);margin:6px 0 0}
 .by{font-size:1.12rem;color:var(--indigo-ink);font-weight:500;margin:16px 0 0}
@@ -153,6 +157,7 @@ READ_CSS = """.story{max-width:65ch;margin:0 auto;padding:40px 24px 30px}
 .text h2.part{font-family:"Fraunces",serif;font-weight:500;font-size:1.1em;text-align:center;letter-spacing:.12em;margin:2em 0 1em;color:var(--muted)}
 .text hr.sbreak{border:0;text-align:center;margin:1.6em 0}.text hr.sbreak::after{content:"⁂";color:var(--faint)}
 .text.bn{font-family:"Noto Serif Bengali",serif;line-height:1.9}.text.hi{font-family:"Noto Serif Devanagari",serif;line-height:1.95}
+.text.ta{font-family:"Noto Serif Tamil",serif;line-height:1.95}.text.ml{font-family:"Noto Serif Malayalam",serif;line-height:1.95}
 .text.ur{font-family:"Noto Nastaliq Urdu",serif;line-height:2.4;direction:rtl;text-align:right}
 .end{text-align:center;color:var(--brass);font-size:1.4rem;margin:1.6em 0 0}
 .source{margin:34px 0 0;padding:16px 18px;background:var(--surface);border:1px solid var(--line);border-radius:12px;font-size:.92rem;color:var(--muted)}
@@ -228,6 +233,17 @@ def reading_page(d, prev, nxt):
 
 
 # ---------------------------------------------------------------- collection page
+MASTERS = """<section class="held" id="still-in-copyright"><h2>Masters still in copyright</h2>
+<p>Some of the finest Indian short stories cannot be published here yet, because their writers died too recently. In India copyright lasts until 60 years after the author's death; these stories belong to the writers' families and publishers, so please read them in their published editions.</p>
+<ul>
+<li><b>Vaikom Muhammad Basheer</b> (1908&ndash;1994), Malayalam. Known for stories such as <em>Poovan Pazham</em> and <em>Janmadinam</em>, and for <em>Balyakalasakhi</em> and <em>Pathummayude Aadu</em>. In copyright in India until the end of 2054.</li>
+<li><b>Thakazhi Sivasankara Pillai</b> (1912&ndash;1999), Malayalam. Known for the story <em>Vellappokkathil</em> (In the Flood) and the novel <em>Chemmeen</em>. In copyright until the end of 2059.</li>
+<li><b>M. T. Vasudevan Nair</b> (1933&ndash;2024), Malayalam. Known for stories such as <em>Sherlock</em> and <em>Vanaprastham</em>. In copyright until the end of 2084.</li>
+<li><b>Saadat Hasan Manto</b> (1912&ndash;1955), Urdu, and <b>Premchand</b>'s late stories <em>Kafan</em> and <em>Idgah</em>: these are free in India, but still protected in the USA, where this site is served from, until 2028&ndash;2050. We will add them as each becomes free.</li>
+</ul>
+<p class="src">Dates and titles: Wikipedia articles &ldquo;Vaikom Muhammad Basheer&rdquo;, &ldquo;Thakazhi Sivasankara Pillai&rdquo;, &ldquo;M. T. Vasudevan Nair&rdquo; and &ldquo;Saadat Hasan Manto&rdquo; (consulted 26 December 2026), and the sources they cite.</p></section>"""
+
+
 def collection(pub, hold):
     rows = []
     for d in pub:
@@ -253,7 +269,7 @@ def collection(pub, hold):
                      f'<p>These belong to the list of 108, but we have not published them, because they are still in copyright in India or in the USA (where this site is served from), or because we could not find an English translation that is itself out of copyright.</p>'
                      f'<ul>{items}</ul></section>')
     body = COLLECTION_BODY.replace("@@COUNT@@", str(len(rows))).replace("@@WORLD@@", str(len(rows) - n_ind)) \
-        .replace("@@INDIA@@", str(n_ind)).replace("@@COUNTRIES@@", str(countries)).replace("@@HELD@@", held_html) \
+        .replace("@@INDIA@@", str(n_ind)).replace("@@COUNTRIES@@", str(countries)).replace("@@HELD@@", held_html + MASTERS) \
         .replace("@@DATA@@", json.dumps(rows, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
     return head(title, desc, url, ld, COLLECTION_CSS) + "<body>\n" + topbar(back=False) + body
 
@@ -295,6 +311,7 @@ select.sel{font:inherit;font-size:.92rem;padding:9px 30px 9px 12px;color:var(--i
 .title-block{display:flex;flex-direction:column;gap:2px}
 .native{margin:0;font-size:1.5rem;line-height:1.25;font-weight:600}
 .native.bn{font-family:"Noto Serif Bengali",serif}.native.hi{font-family:"Noto Serif Devanagari",serif}
+.native.ta{font-family:"Noto Serif Tamil",serif;font-size:1.35rem}.native.ml{font-family:"Noto Serif Malayalam",serif;font-size:1.35rem}
 .native.ur{font-family:"Noto Nastaliq Urdu",serif;direction:rtl;line-height:2;font-size:1.7rem}
 .eng{font-family:"Fraunces",Georgia,serif;font-weight:500;font-size:1.22rem;line-height:1.2;margin:0;letter-spacing:-.005em}
 .sub{font-size:.92rem;color:var(--faint);margin:0;font-style:italic}
@@ -308,7 +325,7 @@ select.sel{font:inherit;font-size:.92rem;padding:9px 30px 9px 12px;color:var(--i
 .empty h3{font-family:"Fraunces",serif;font-weight:500;color:var(--ink);margin:0 0 8px;font-size:1.3rem}
 .held{border-top:1px solid var(--line);padding:26px 0 10px;color:var(--muted);font-size:.95rem}
 .held h2{font-family:"Fraunces",serif;font-weight:500;color:var(--ink);font-size:1.3rem;margin:0 0 8px}
-.held ul{padding-left:1.2em;margin:10px 0 0}.held li{margin:0 0 6px}
+.held ul{padding-left:1.2em;margin:10px 0 0}.held .src{font-size:.85rem;color:var(--faint)}.held li{margin:0 0 6px}
 footer{border-top:1px solid var(--line);padding:30px 0 60px;color:var(--faint);font-size:.9rem}
 footer p{margin:0 0 8px;max-width:72ch}footer b{color:var(--muted)}footer a{font-weight:500}
 @media (max-width:560px){.controls-inner{gap:9px}.chips{order:3;width:100%}}"""
@@ -437,6 +454,7 @@ render();
 </body>
 </html>
 """
+
 
 
 def main():

@@ -14,7 +14,7 @@
 <script>(function(){var r=document.documentElement,k='oow-story-theme';try{var t=localStorage.getItem(k);if(t)r.setAttribute('data-theme',t)}catch(e){}
 window.oowToggleTheme=function(){var dark=r.getAttribute('data-theme')?r.getAttribute('data-theme')==='dark':matchMedia('(prefers-color-scheme:dark)').matches;
 var t=dark?'light':'dark';r.setAttribute('data-theme',t);try{localStorage.setItem(k,t)}catch(e){}}})();</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..600&family=Spectral:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+Bengali:wght@400;600&family=Noto+Serif+Devanagari:wght@400;600&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..600&family=Spectral:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+Bengali:wght@400;600&family=Noto+Serif+Devanagari:wght@400;600&family=Noto+Nastaliq+Urdu:wght@400;700&family=Noto+Serif+Tamil:wght@400;600&family=Noto+Serif+Malayalam:wght@400;600&display=swap" rel="stylesheet">
 <style>:root{--paper:#F1EBDD;--surface:#FBF7EE;--surface-2:#F6F0E2;--ink:#232033;--muted:#6C6578;--faint:#857E91;
 --line:#DED3BE;--line-strong:#CBBFA6;--indigo:#38408C;--indigo-ink:#2B3170;--indigo-soft:#E4E3F2;--brass:#8A6620;--brass-soft:#F0E4CB;
 --shadow:0 1px 2px rgba(40,34,20,.05),0 8px 24px rgba(40,34,20,.07);color-scheme:light}
@@ -44,6 +44,7 @@ a{color:var(--indigo-ink)}
 .story h1.native{font-weight:600;line-height:1.3}
 .story h1.bn,.bn{font-family:"Noto Serif Bengali",serif}.story h1.hi,.hi{font-family:"Noto Serif Devanagari",serif}
 .story h1.ur,.ur{font-family:"Noto Nastaliq Urdu",serif;line-height:2}
+.story h1.ta,.ta{font-family:"Noto Serif Tamil",serif}.story h1.ml,.ml{font-family:"Noto Serif Malayalam",serif}
 .engtitle{font-family:"Fraunces",Georgia,serif;font-size:1.3rem;color:var(--muted);margin:8px 0 0}
 .orig{font-style:italic;color:var(--faint);margin:6px 0 0}
 .by{font-size:1.12rem;color:var(--indigo-ink);font-weight:500;margin:16px 0 0}
@@ -59,6 +60,7 @@ a{color:var(--indigo-ink)}
 .text h2.part{font-family:"Fraunces",serif;font-weight:500;font-size:1.1em;text-align:center;letter-spacing:.12em;margin:2em 0 1em;color:var(--muted)}
 .text hr.sbreak{border:0;text-align:center;margin:1.6em 0}.text hr.sbreak::after{content:"⁂";color:var(--faint)}
 .text.bn{font-family:"Noto Serif Bengali",serif;line-height:1.9}.text.hi{font-family:"Noto Serif Devanagari",serif;line-height:1.95}
+.text.ta{font-family:"Noto Serif Tamil",serif;line-height:1.95}.text.ml{font-family:"Noto Serif Malayalam",serif;line-height:1.95}
 .text.ur{font-family:"Noto Nastaliq Urdu",serif;line-height:2.4;direction:rtl;text-align:right}
 .end{text-align:center;color:var(--brass);font-size:1.4rem;margin:1.6em 0 0}
 .source{margin:34px 0 0;padding:16px 18px;background:var(--surface);border:1px solid var(--line);border-radius:12px;font-size:.92rem;color:var(--muted)}
@@ -213,7 +215,7 @@ a{color:var(--indigo-ink)}
 </div>
 <p class="end" aria-hidden="true">❦</p>
 <aside class="source" aria-label="About this text"><p><strong>Source of this text:</strong> <a href="https://www.gutenberg.org/ebooks/13415" rel="noopener">Project Gutenberg eBook #13415, The Lady with the Dog and Other Stories</a>.</p><p>Translated from the Russian by Constance Garnett (1917).</p><p>Public domain: the original was first published in 1899, and Anton Chekhov died in 1904. The English translation, by Constance Garnett (1861–1946), was published long enough ago, and its translator died long enough ago, to be out of copyright in both countries too.</p></aside>
-<nav class="pager" aria-label="More stories"><a class="prev" href="/stories/the-tell-tale-heart/"><small>← Previous</small>The Tell-Tale Heart</a><a class="next" href="/stories/the-dead/"><small>Next →</small>The Dead</a></nav>
+<nav class="pager" aria-label="More stories"><a class="prev" href="/stories/the-most-dangerous-game/"><small>← Previous</small>The Most Dangerous Game</a><a class="next" href="/stories/the-dead/"><small>Next →</small>The Dead</a></nav>
 <p class="back"><a href="/short-stories/">← Back to all the stories</a></p>
 </article></main>
 <script>(function(){var k='oow-story-size',el=document.getElementById('storytext'),v=1;try{v=parseFloat(localStorage.getItem(k))||1}catch(e){}

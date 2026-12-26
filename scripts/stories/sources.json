@@ -545,5 +545,54 @@
  "idgah-eidgah": {
   "status": "held",
   "reason": "Out of copyright in India since 1997 (Premchand died in 1936), but under the US rule that restored copyright in foreign works it stays protected there until the end of 2028, 95 years after its 1933 publication."
+ },
+ "the-story-of-an-hour": {
+  "status": "published",
+  "url": "https://en.wikisource.org/wiki/The_Story_of_an_Hour",
+  "label": "Wikisource, “The Story of an Hour”, as first printed in Vogue, 6 December 1894",
+  "pd_note": "Public domain: first published in 1894. Kate Chopin died in 1904, so the story is out of copyright in India (60 years after the author's death) and in the USA (where works published before 1931 are out of copyright)."
+ },
+ "the-most-dangerous-game": {
+  "status": "published",
+  "url": "https://en.wikisource.org/wiki/O._Henry_Memorial_Award_Prize_Stories_of_1924/The_Most_Dangerous_Game",
+  "label": "Wikisource, O. Henry Memorial Award Prize Stories of 1924 (Doubleday, Page & Co.), pages 71–92",
+  "pd_note": "Public domain: first published in 1924. Richard Connell died in 1949, so the story is out of copyright in India (60 years after the author's death) and in the USA (where works published before 1931 are out of copyright). The story first appeared in Collier’s in January 1924."
+ },
+ "the-celebrated-jumping-frog-of-calaveras-county": {
+  "status": "published",
+  "url": "https://en.wikisource.org/wiki/The_Celebrated_Jumping_Frog_of_Calaveras_County",
+  "label": "Wikisource, from The Celebrated Jumping Frog of Calaveras County and Other Sketches (1867)",
+  "pd_note": "Public domain: first published in 1865. Mark Twain died in 1910, so the story is out of copyright in India (60 years after the author's death) and in the USA (where works published before 1931 are out of copyright)."
+ },
+ "the-dream-of-a-ridiculous-man": {
+  "status": "published",
+  "url": "https://en.wikisource.org/wiki/The_Dream_of_a_Ridiculous_Man",
+  "label": "Wikisource, “The Dream of a Ridiculous Man”, translated by Constance Garnett",
+  "translator": "Constance Garnett",
+  "translated": 1916,
+  "pd_note": "Public domain: the original was first published in 1877, and Fyodor Dostoevsky died in 1881. The English translation, by Constance Garnett (1861–1946), was published in 1916, so it is out of copyright in the USA (before 1931) and in India (more than 60 years after the translator's death)."
+ },
+ "god-sees-the-truth-but-waits": {
+  "status": "published",
+  "url": "https://en.wikisource.org/wiki/Twenty-three_Tales/God_Sees_the_Truth,_but_Waits",
+  "label": "Wikisource, Twenty-three Tales (1906), translated by Louise and Aylmer Maude",
+  "translator": "Louise and Aylmer Maude",
+  "translated": 1906,
+  "pd_note": "Public domain: the original was first published in 1872, and Leo Tolstoy died in 1910. The English translation, by Louise and Aylmer Maude (1855–1939 and 1858–1938), was published in 1906, so it is out of copyright in the USA (before 1931) and in India (more than 60 years after the translator's death)."
+ },
+ "the-last-lesson": {
+  "status": "published",
+  "url": "https://www.gutenberg.org/ebooks/10577",
+  "label": "Project Gutenberg eBook #10577, International Short Stories: French",
+  "translator": "a translator not named in this edition",
+  "translated": 1910,
+  "pd_note": "Public domain: the original was first published in 1873, and Alphonse Daudet died in 1897. The English translation was published without the translator's name in 1910; Project Gutenberg lists it as public domain in the USA, and in India an anonymous work is out of copyright 60 years after publication. In some translations it is called “The Last Class”."
+ },
+ "the-horla": {
+  "status": "published",
+  "url": "https://en.wikisource.org/wiki/The_Horla",
+  "label": "Wikisource, “The Horla”, from The Lock and Key Library: The World’s Best Mystery and Detective Stories (1907)",
+  "pd_note": "Public domain: the original was first published in 1887, and Guy de Maupassant died in 1893. This English translation was printed without the translator's name in an anthology of 1907, so it is out of copyright in the USA (before 1931), and in India an anonymous work is out of copyright 60 years after publication.",
+  "translator": "a translator not named in this edition"
  }
 }
