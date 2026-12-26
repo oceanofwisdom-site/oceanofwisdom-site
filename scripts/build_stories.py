@@ -156,6 +156,7 @@ READ_CSS = """.story{max-width:65ch;margin:0 auto;padding:40px 24px 30px}
 .text p.verse{margin-left:1.4em}
 .text h2.part{font-family:"Fraunces",serif;font-weight:500;font-size:1.1em;text-align:center;letter-spacing:.12em;margin:2em 0 1em;color:var(--muted)}
 .text hr.sbreak{border:0;text-align:center;margin:1.6em 0}.text hr.sbreak::after{content:"⁂";color:var(--faint)}
+.text.bn p,.text.hi p,.text.ur p,.text.ta p,.text.ml p{hyphens:manual}
 .text.bn{font-family:"Noto Serif Bengali",serif;line-height:1.9}.text.hi{font-family:"Noto Serif Devanagari",serif;line-height:1.95}
 .text.ta{font-family:"Noto Serif Tamil",serif;line-height:1.95}.text.ml{font-family:"Noto Serif Malayalam",serif;line-height:1.95}
 .text.ur{font-family:"Noto Nastaliq Urdu",serif;line-height:2.4;direction:rtl;text-align:right}
@@ -239,9 +240,10 @@ MASTERS = """<section class="held" id="still-in-copyright"><h2>Masters still in 
 <li><b>Vaikom Muhammad Basheer</b> (1908&ndash;1994), Malayalam. Known for stories such as <em>Poovan Pazham</em> and <em>Janmadinam</em>, and for <em>Balyakalasakhi</em> and <em>Pathummayude Aadu</em>. In copyright in India until the end of 2054.</li>
 <li><b>Thakazhi Sivasankara Pillai</b> (1912&ndash;1999), Malayalam. Known for the story <em>Vellappokkathil</em> (In the Flood) and the novel <em>Chemmeen</em>. In copyright until the end of 2059.</li>
 <li><b>M. T. Vasudevan Nair</b> (1933&ndash;2024), Malayalam. Known for stories such as <em>Sherlock</em> and <em>Vanaprastham</em>. In copyright until the end of 2084.</li>
-<li><b>Saadat Hasan Manto</b> (1912&ndash;1955), Urdu, and <b>Premchand</b>'s late stories <em>Kafan</em> and <em>Idgah</em>: these are free in India, but still protected in the USA, where this site is served from, until 2028&ndash;2050. We will add them as each becomes free.</li>
+<li><b>Saadat Hasan Manto</b> (1912&ndash;1955), Urdu, and <b>Premchand</b>'s late stories <em>Kafan</em> and <em>Idgah</em>: free in India, but still protected in the USA, where this site is served from, until 2028&ndash;2050. Their cards above open them on other websites; we will host them as each becomes free.</li>
+<li><b>Kalki Krishnamurthy</b>'s <em>Ponniyin Selvan</em> (1950&ndash;1954), Tamil: free in India since 2015, but a serialised novel of that decade stays protected in the USA until about 2045&ndash;2049.</li>
 </ul>
-<p class="src">Dates and titles: Wikipedia articles &ldquo;Vaikom Muhammad Basheer&rdquo;, &ldquo;Thakazhi Sivasankara Pillai&rdquo;, &ldquo;M. T. Vasudevan Nair&rdquo; and &ldquo;Saadat Hasan Manto&rdquo; (consulted 26 December 2026), and the sources they cite.</p></section>"""
+<p class="src">Dates and titles: Wikipedia articles &ldquo;Vaikom Muhammad Basheer&rdquo;, &ldquo;Thakazhi Sivasankara Pillai&rdquo;, &ldquo;M. T. Vasudevan Nair&rdquo; and &ldquo;Saadat Hasan Manto&rdquo; and &ldquo;Ponniyin Selvan&rdquo; (consulted 26 December 2026), and the sources they cite.</p></section>"""
 
 
 def collection(pub, hold):
@@ -270,7 +272,8 @@ def collection(pub, hold):
         held_html = (f'<section class="held" id="not-yet"><h2>Not yet published here ({len(hold)})</h2>'
                      f'<p>These belong to the list of 108, but we have not published them, because they are still in copyright in India or in the USA (where this site is served from), or because we could not find an English translation that is itself out of copyright.</p>'
                      f'<ul>{items}</ul></section>')
-    body = COLLECTION_BODY.replace("@@COUNT@@", str(len(rows))).replace("@@WORLD@@", str(len(rows) - n_ind)) \
+    n_x = sum(1 for r in rows if r.get("x"))
+    body = COLLECTION_BODY.replace("@@HERE@@", str(len(rows) - n_x)).replace("@@ELSE@@", str(n_x)).replace("@@COUNT@@", str(len(rows))).replace("@@WORLD@@", str(len(rows) - n_ind)) \
         .replace("@@INDIA@@", str(n_ind)).replace("@@COUNTRIES@@", str(countries)).replace("@@HELD@@", held_html + MASTERS) \
         .replace("@@DATA@@", json.dumps(rows, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
     return head(title, desc, url, ld, COLLECTION_CSS) + "<body>\n" + topbar(back=False) + body
@@ -337,9 +340,10 @@ COLLECTION_BODY = """<header class="hero">
   <div class="wrap">
     <p class="eyebrow">A Free Reading Collection &middot; World &amp; Bhasha</p>
     <h1 class="title">Short Stories Around the Globe</h1>
-    <p class="lede">Celebrated short stories from the masters of the world and of India. World authors in English; Indian authors in their own language and script, with no translation. Every story here is in the public domain, and every text comes from a source named on its page.</p>
+    <p class="lede">A hundred and eight celebrated short stories from the masters of the world and of India. World authors in English; Indian authors in their own language and script, with no translation. @@HERE@@ of them are here to read in full, each in the public domain and each from a source named on its page. The other @@ELSE@@, still in copyright or not yet available in a clean public-domain text, open on another website that publishes them lawfully.</p>
     <div class="stats">
       <div class="stat"><b>@@COUNT@@</b><span>Stories</span></div>
+      <div class="stat"><b>@@HERE@@</b><span>Read here</span></div>
       <div class="stat"><b>@@WORLD@@</b><span>World</span></div>
       <div class="stat"><b>@@INDIA@@</b><span>Indian</span></div>
       <div class="stat"><b>@@COUNTRIES@@</b><span>Countries</span></div>
@@ -380,7 +384,7 @@ COLLECTION_BODY = """<header class="hero">
 
 <footer>
   <div class="wrap">
-    <p><b>About this collection.</b> A list of 108 celebrated short stories, chosen for their lasting fame and readership; the numbers show the list's order, not a ranking by sales. We publish a story only when its text, and any translation of it, is in the public domain both in India and in the USA. Each reading page names the edition the text was taken from.</p>
+    <p><b>About this collection.</b> A list of 108 celebrated short stories, chosen for their lasting fame and readership; the numbers show the list's order, not a ranking by sales. We host a story only when its text, and any translation of it, is in the public domain both in India and in the USA; each reading page names the edition the text was taken from. Cards marked &ldquo;Elsewhere&rdquo; open another website, and say why.</p>
     <p>Indian titles appear in their original Bengali, Hindi and Urdu scripts; stories from other countries are given in English, in older translations that are themselves out of copyright. The short notes on the cards were drafted with an AI assistant; the stories are the authors' own words.</p>
     <p><a href="/">Home</a> &middot; <a href="/discover.html">Discover every topic</a> &middot; <a href="/books/">Stories by the author of this site</a> &middot; <a href="/about.html">About</a> &middot; <a href="/privacy.html">Privacy</a></p>
   </div>
@@ -428,7 +432,7 @@ function cardHTML(d){
     <div class="card-top"><span class="num">${pad(d.n)}</span>${badge}</div>
     <div class="title-block">${titleBlock}</div>
     <p class="byline">${esc(d.a)} &middot; ${esc(d.c)}</p>
-    <p class="why">${esc(d.w)}</p>${d.x?`<p class="xnote">Still in copyright, so not hosted here. ${esc(d.xr)}</p>`:""}
+    <p class="why">${esc(d.w)}</p>${d.x?`<p class="xnote">Not hosted here. ${esc(d.xr)}</p>`:""}
     <div class="card-foot"><span class="yr">${d.y}</span><span class="read">${d.x?'Read on '+esc(d.x)+' <span class="arw">&#8599;</span>':'Read <span class="arw">&rarr;</span>'}</span></div>
   </a>`;
 }

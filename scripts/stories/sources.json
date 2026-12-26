@@ -527,20 +527,28 @@
   "pd_note": "Public domain: first published in 1925. Rudyard Kipling died in 1936, so the story is out of copyright in India (60 years after the author's death) and in the USA (where works published before 1931 are out of copyright)."
  },
  "toba-tek-singh": {
-  "status": "held",
-  "reason": "Manto died in 1955, so this story has been out of copyright in India since 2016. In the USA, though, copyright in works from other countries that were still protected at home in 1996 was restored for 95 years from publication; for this 1955 story that runs to the end of 2050."
+  "status": "external",
+  "site": "Rekhta",
+  "url": "https://www.rekhta.org/stories/toba-tek-singh-saadat-hasan-manto-stories?lang=ur",
+  "reason": "Free in India since 2016 (Manto died in 1955), but still in copyright in the USA, where this site is served from, until the end of 2050."
  },
  "thanda-gosht-cold-meat": {
-  "status": "held",
-  "reason": "Out of copyright in India since 2016 (Manto died in 1955), but under the US rule that restored copyright in foreign works it stays protected there until the end of 2045, 95 years after its 1950 publication."
+  "status": "external",
+  "site": "Rekhta",
+  "url": "https://www.rekhta.org/stories/thanda-gosht-saadat-hasan-manto-stories?lang=ur",
+  "reason": "Free in India since 2016 (Manto died in 1955), but still in copyright in the USA, where this site is served from, until the end of 2045."
  },
  "khol-do": {
-  "status": "held",
-  "reason": "Out of copyright in India since 2016 (Manto died in 1955), but under the US rule that restored copyright in foreign works it stays protected there until the end of 2043, 95 years after its 1948 publication."
+  "status": "external",
+  "site": "Rekhta",
+  "url": "https://www.rekhta.org/stories/khol-do-saadat-hasan-manto-stories?lang=ur",
+  "reason": "Free in India since 2016 (Manto died in 1955), but still in copyright in the USA, where this site is served from, until the end of 2043."
  },
  "kafan-the-shroud": {
-  "status": "held",
-  "reason": "Premchand died in 1936, so it has been out of copyright in India since 1997. But it was still protected in India in 1996, so under the US rule that restored copyright in foreign works it stays protected there until the end of 2031, 95 years after its 1936 publication."
+  "status": "external",
+  "site": "Rekhta",
+  "url": "https://www.rekhta.org/stories/kafan-premchand-stories?lang=hi",
+  "reason": "Free in India since 1997, but still in copyright in the USA, where this site is served from, until the end of 2031."
  },
  "idgah-eidgah": {
   "status": "external",
@@ -650,5 +658,41 @@
   "url": "https://gutenberg.net.au/ebooks04/0400301h.html",
   "label": "Project Gutenberg Australia eBook 0400301, The Woman Who Rode Away and Other Stories (1928)",
   "pd_note": "Public domain: first published in 1926. D. H. Lawrence died in 1930, so the story is out of copyright in India (60 years after the author's death) and in the USA (where works published before 1931 are out of copyright)."
+ },
+ "a-hunger-artist": {
+  "status": "external",
+  "site": "German Wikisource",
+  "url": "https://de.wikisource.org/wiki/Ein_Hungerk%C3%BCnstler",
+  "reason": "No English translation is out of copyright yet, so this opens Kafka’s German original on German Wikisource."
+ },
+ "in-the-penal-colony": {
+  "status": "external",
+  "site": "German Wikisource",
+  "url": "https://de.wikisource.org/wiki/In_der_Strafkolonie",
+  "reason": "No English translation is out of copyright yet, so this opens Kafka’s German original on German Wikisource."
+ },
+ "a-country-doctor": {
+  "status": "external",
+  "site": "German Wikisource",
+  "url": "https://de.wikisource.org/wiki/Ein_Landarzt",
+  "reason": "No English translation is out of copyright yet, so this opens Kafka’s German original on German Wikisource."
+ },
+ "diary-of-a-madman": {
+  "status": "external",
+  "site": "Wikisource",
+  "url": "https://en.wikisource.org/wiki/Translation%3ACall_to_Arms_%28Lu_Xun%29/A_Madman%27s_Diary",
+  "reason": "No early English translation can be shown to be out of copyright; Wikisource offers its own translation under a free licence."
+ },
+ "poos-ki-raat": {
+  "status": "external",
+  "site": "Rekhta",
+  "url": "https://www.rekhta.org/stories/poos-ki-raat-premchand-stories?lang=hi",
+  "reason": "This story is in the public domain, but it is not yet on Wikisource or Project Gutenberg, the sources we copy from; Rekhta publishes it."
+ },
+ "haircut": {
+  "status": "external",
+  "site": "the Internet Archive",
+  "url": "https://archive.org/details/lovenestothersto0000ring",
+  "reason": "This story is in the public domain, but we have not found a clean transcription yet; the Internet Archive has a scan of the 1926 book it first appeared in, The Love Nest and Other Stories."
  }
 }
