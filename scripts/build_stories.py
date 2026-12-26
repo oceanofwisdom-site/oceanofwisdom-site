@@ -246,10 +246,12 @@ MASTERS = """<section class="held" id="still-in-copyright"><h2>Masters still in 
 
 def collection(pub, hold):
     rows = []
-    for d in pub:
+    ext = [d for d in CAT if SRC.get(d["slug"], {}).get("status") == "external"]
+    for d in sorted(pub + ext, key=lambda x: x["n"]):
         sc = script_of(d)
         rows.append({"n": d["n"], "t": d["t"], "o": d["o"], "a": d["a"], "c": d["c"], "p": LANG_NAME.get(sc, "English"),
-                     "y": d["y"], "w": d["w"], "r": "India" if sc else "World", "sc": sc, "u": f"/stories/{d['slug']}/"})
+                     "y": d["y"], "w": d["w"], "r": "India" if sc else "World", "sc": sc, "u": f"/stories/{d['slug']}/",
+                     **({"x": SRC[d["slug"]]["site"], "u": SRC[d["slug"]]["url"], "xr": SRC[d["slug"]]["reason"]} if SRC.get(d["slug"], {}).get("status") == "external" else {})})
     n_ind = sum(1 for r in rows if r["r"] == "India")
     countries = len({c.strip() for r in rows for c in r["c"].split("/")})
     url = SITE + "/short-stories/"
@@ -307,7 +309,8 @@ select.sel{font:inherit;font-size:.92rem;padding:9px 30px 9px 12px;color:var(--i
 .card-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .num{font-family:"Fraunces",serif;font-size:.95rem;font-weight:600;color:var(--brass);font-variant-numeric:tabular-nums}
 .badge{font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;font-weight:600;padding:4px 9px;border-radius:6px;white-space:nowrap;background:var(--indigo-soft);color:var(--indigo-ink)}
-.badge.ind{background:var(--brass-soft);color:var(--brass)}
+.badge.ind{background:var(--brass-soft);color:var(--brass)}.badge.xb{background:transparent;border:1px dashed var(--line-strong);color:var(--muted)}
+.card.ext{border-style:dashed}.xnote{margin:0;font-size:.82rem;color:var(--faint);font-style:italic}
 .title-block{display:flex;flex-direction:column;gap:2px}
 .native{margin:0;font-size:1.5rem;line-height:1.25;font-weight:600}
 .native.bn{font-family:"Noto Serif Bengali",serif}.native.hi{font-family:"Noto Serif Devanagari",serif}
@@ -419,13 +422,14 @@ function cardHTML(d){
   const titleBlock = d.sc
     ? `<h3 class="native ${d.sc}"${d.sc==="ur"?' dir="rtl"':''} lang="${d.sc}">${esc(d.o)}</h3><p class="sub">${esc(d.t)}</p>`
     : `<h3 class="eng">${esc(d.t)}</h3>` + (d.o && d.o!==d.t ? `<p class="sub">${esc(d.o)}</p>` : "");
-  const badge = d.sc ? `<span class="badge ind">${esc(d.p)}</span>` : `<span class="badge">English</span>`;
-  return `<a class="card ${d.r==="India"?"india":""}" href="${esc(d.u)}" aria-label="Read ${esc(d.t)} by ${esc(d.a)}">
+  const badge = (d.x ? `<span class="badge xb">Elsewhere</span> ` : "") + (d.sc ? `<span class="badge ind">${esc(d.p)}</span>` : `<span class="badge">English</span>`);
+  const ext = d.x ? ` target="_blank" rel="noopener" title="${esc(d.xr)}"` : "";
+  return `<a class="card ${d.r==="India"?"india":""}${d.x?" ext":""}" href="${esc(d.u)}"${ext} aria-label="Read ${esc(d.t)} by ${esc(d.a)}${d.x?" on "+esc(d.x)+" (opens another website)":""}">
     <div class="card-top"><span class="num">${pad(d.n)}</span>${badge}</div>
     <div class="title-block">${titleBlock}</div>
     <p class="byline">${esc(d.a)} &middot; ${esc(d.c)}</p>
-    <p class="why">${esc(d.w)}</p>
-    <div class="card-foot"><span class="yr">${d.y}</span><span class="read">Read <span class="arw">&rarr;</span></span></div>
+    <p class="why">${esc(d.w)}</p>${d.x?`<p class="xnote">Still in copyright, so not hosted here. ${esc(d.xr)}</p>`:""}
+    <div class="card-foot"><span class="yr">${d.y}</span><span class="read">${d.x?'Read on '+esc(d.x)+' <span class="arw">&#8599;</span>':'Read <span class="arw">&rarr;</span>'}</span></div>
   </a>`;
 }
 function render(){

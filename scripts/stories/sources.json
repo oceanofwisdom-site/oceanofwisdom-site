@@ -543,8 +543,10 @@
   "reason": "Premchand died in 1936, so it has been out of copyright in India since 1997. But it was still protected in India in 1996, so under the US rule that restored copyright in foreign works it stays protected there until the end of 2031, 95 years after its 1936 publication."
  },
  "idgah-eidgah": {
-  "status": "held",
-  "reason": "Out of copyright in India since 1997 (Premchand died in 1936), but under the US rule that restored copyright in foreign works it stays protected there until the end of 2028, 95 years after its 1933 publication."
+  "status": "external",
+  "site": "Hindi Wikisource",
+  "url": "https://hi.wikisource.org/wiki/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%AE%E0%A4%9A%E0%A4%82%E0%A4%A6_%E0%A4%95%E0%A5%80_%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B7%E0%A5%8D%E0%A4%A0_%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%82/%E0%A4%88%E0%A4%A6%E0%A4%97%E0%A4%BE%E0%A4%B9",
+  "reason": "Free in India since 1997, but still in copyright in the USA, where this site is served from, until the end of 2028."
  },
  "the-story-of-an-hour": {
   "status": "published",
@@ -594,5 +596,53 @@
   "label": "Wikisource, “The Horla”, from The Lock and Key Library: The World’s Best Mystery and Detective Stories (1907)",
   "pd_note": "Public domain: the original was first published in 1887, and Guy de Maupassant died in 1893. This English translation was printed without the translator's name in an anthology of 1907, so it is out of copyright in the USA (before 1931), and in India an anonymous work is out of copyright 60 years after publication.",
   "translator": "a translator not named in this edition"
+ },
+ "the-metamorphosis": {
+  "status": "external",
+  "site": "Project Gutenberg",
+  "url": "https://www.gutenberg.org/ebooks/5200",
+  "reason": "No English translation is out of copyright yet; Project Gutenberg shares David Wyllie’s translation with his permission."
+ },
+ "in-a-grove": {
+  "status": "external",
+  "site": "Wikisource",
+  "url": "https://en.wikisource.org/wiki/In_a_Grove",
+  "reason": "The English translation by Takashi Kojima (1952) is not yet out of copyright in India; Wikisource hosts it as public domain in the USA."
+ },
+ "kabuliwala": {
+  "status": "published",
+  "url": "https://bn.wikisource.org/wiki/%E0%A6%97%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A6%97%E0%A7%81%E0%A6%9A%E0%A7%8D%E0%A6%9B_%28%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A5%E0%A6%AE_%E0%A6%96%E0%A6%A3%E0%A7%8D%E0%A6%A1%29/%E0%A6%95%E0%A6%BE%E0%A6%AC%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B2%E0%A6%BE",
+  "label": "বাংলা উইকিসংকলন (Bengali Wikisource): গল্পগুচ্ছ, প্রথম খণ্ড (Galpaguchchha, volume 1)",
+  "pd_note": "Public domain: Rabindranath Tagore wrote this story in 1892 (Bengali year 1299); he died in 1941, so it has been out of copyright in India since 2002, and as a work first published in 1892 it is out of copyright in the USA (before 1931)."
+ },
+ "the-postmaster": {
+  "status": "published",
+  "url": "https://bn.wikisource.org/wiki/%E0%A6%97%E0%A6%B2%E0%A7%8D%E0%A6%AA%E0%A6%97%E0%A7%81%E0%A6%9A%E0%A7%8D%E0%A6%9B_%28%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A5%E0%A6%AE_%E0%A6%96%E0%A6%A3%E0%A7%8D%E0%A6%A1%29/%E0%A6%AA%E0%A7%8B%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A7%8D%E2%80%8C%E0%A6%AE%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0",
+  "label": "বাংলা উইকিসংকলন (Bengali Wikisource): গল্পগুচ্ছ, প্রথম খণ্ড (Galpaguchchha, volume 1)",
+  "pd_note": "Public domain: Rabindranath Tagore wrote this story in 1891; he died in 1941, so it has been out of copyright in India since 2002, and as a work first published in 1891 it is out of copyright in the USA (before 1931)."
+ },
+ "the-hungry-stones": {
+  "status": "published",
+  "url": "https://bn.wikisource.org/wiki/%E0%A6%97%E0%A6%B2%E0%A7%8D%E0%A6%AA-%E0%A6%A6%E0%A6%B6%E0%A6%95/%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%81%E0%A6%A7%E0%A6%BF%E0%A6%A4_%E0%A6%AA%E0%A6%BE%E0%A6%B7%E0%A6%BE%E0%A6%A3",
+  "label": "বাংলা উইকিসংকলন (Bengali Wikisource): গল্প-দশক (Galpa-Dashak, 1895), pages 165–188",
+  "pd_note": "Public domain: Rabindranath Tagore wrote this story in 1895; he died in 1941, so it has been out of copyright in India since 2002, and as a work first published in 1895 it is out of copyright in the USA (before 1931)."
+ },
+ "namak-ka-daroga-the-salt-inspector": {
+  "status": "published",
+  "url": "https://hi.wikisource.org/wiki/%E0%A4%B8%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%B8%E0%A4%B0%E0%A5%8B%E0%A4%9C/%E0%A4%A8%E0%A4%AE%E0%A4%95_%E0%A4%95%E0%A4%BE_%E0%A4%A6%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%97%E0%A4%BE",
+  "label": "हिंदी विकिस्रोत (Hindi Wikisource): सप्तसरोज (Saptasaroj, 1917)",
+  "pd_note": "Public domain: Premchand published this story in the collection Saptasaroj (1917); he died in 1936, so it has been out of copyright in India since 1997, and as a work first published before 1931 it is out of copyright in the USA."
+ },
+ "shatranj-ke-khiladi-the-chess-players": {
+  "status": "published",
+  "url": "https://hi.wikisource.org/wiki/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%AE%E0%A4%9A%E0%A4%82%E0%A4%A6_%E0%A4%95%E0%A5%80_%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B7%E0%A5%8D%E0%A4%A0_%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%82/%E0%A4%B6%E0%A4%A4%E0%A4%B0%E0%A4%82%E0%A4%9C_%E0%A4%95%E0%A5%87_%E0%A4%96%E0%A4%BF%E0%A4%B2%E0%A4%BE%E0%A4%A1%E0%A4%BC%E0%A5%80",
+  "label": "हिंदी विकिस्रोत (Hindi Wikisource): प्रेमचंद की सर्वश्रेष्ठ कहानियाँ (Saraswati Press, Banaras, 1950)",
+  "pd_note": "Public domain: Premchand published this story in 1924; he died in 1936, so it has been out of copyright in India since 1997, and as a work first published before 1931 it is out of copyright in the USA. The text here is from a 1950 collection of his stories."
+ },
+ "the-true-story-of-ah-q": {
+  "status": "external",
+  "site": "Wikisource",
+  "url": "https://en.wikisource.org/wiki/The_True_Story_of_Ah_Q_(Leung)",
+  "reason": "The only early English translation (George Kin Leung, 1926) cannot yet be shown to be out of copyright in India."
  }
 }
