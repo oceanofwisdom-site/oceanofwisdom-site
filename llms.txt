@@ -100,6 +100,9 @@ Hub of every page by topic: https://www.oceanofwisdom.site/discover.html
 - [Assam: Languages, Festivals, Clothing, Food and Weddings](https://www.oceanofwisdom.site/states/assam.html): Assam at a glance: the languages people speak at home (Census 2011), its festivals, traditional clothing, food, weddings, arts and pilgrim places, with sources.
 - [Rajasthan: Languages, Festivals, Clothing, Food and Weddings](https://www.oceanofwisdom.site/states/rajasthan.html): Rajasthan: languages (Census 2011), festivals, traditional clothing, food, weddings, arts and pilgrim places, with sources.
 - [Uttar Pradesh: Languages, Festivals, Clothing, Food and Weddings](https://www.oceanofwisdom.site/states/uttar-pradesh.html): Uttar Pradesh: languages (Census 2011), festivals, traditional clothing, food, weddings, arts and pilgrim places, with sources.
+- [Bihar: Languages, Festivals, Clothing, Food and Weddings](https://www.oceanofwisdom.site/states/bihar.html): Bihar at a glance: the languages people speak at home (Census 2011), its festivals, traditional clothing, food, weddings, arts and pilgrim places, with sources.
+- [Andhra Pradesh: Languages, Festivals, Clothing, Food and Weddings](https://www.oceanofwisdom.site/states/andhra-pradesh.html): Andhra Pradesh: languages (Census 2011), festivals, traditional clothing, food, weddings, arts and pilgrim places, with sources.
+- [Telangana: Languages, Festivals, Clothing, Food and Weddings](https://www.oceanofwisdom.site/states/telangana.html): Telangana: languages (Census 2011), festivals, traditional clothing, food, weddings, arts and pilgrim places, with sources.
 
 ## Languages and cultures
 

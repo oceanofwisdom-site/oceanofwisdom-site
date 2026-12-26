@@ -1,0 +1,99 @@
+{
+ "slug": "bihar",
+ "name": "Bihar",
+ "short": "Bihar",
+ "kind": "State",
+ "region": "East India",
+ "capital": "Patna",
+ "official": "Hindi (Urdu additional)",
+ "intro": "<p>Bihar, divided by the Ganga flowing from west to east, is India's second most populous state. It played a central role in the history of Buddhism: according to Buddhist tradition the Buddha attained enlightenment at Bodh Gaya, where the Mahabodhi Temple is a UNESCO World Heritage Site, and Nalanda and Vikramashila were great centres of learning that drew students from across Asia. The main native languages are Maithili, Magahi and Bhojpuri.</p>",
+ "langs": [
+  [
+   "Hindi",
+   25.62
+  ],
+  [
+   "Bhojpuri",
+   24.93
+  ],
+  [
+   "Other Hindi mother tongues",
+   14.31
+  ],
+  [
+   "Maithili",
+   12.58
+  ],
+  [
+   "Magahi",
+   10.9
+  ],
+  [
+   "Urdu",
+   8.45
+  ],
+  [
+   "Surjapuri",
+   1.79
+  ],
+  [
+   "Others",
+   1.42
+  ]
+ ],
+ "lang_note": "Most people speak one of the Bihari languages, but the Census counted most of them as forms of Hindi, and many educated speakers name Hindi as their language. So these numbers understate Bhojpuri, Maithili and Magahi.",
+ "festivals": "<ul><li><strong>Chhath</strong>, the biggest festival, is kept twice a year: Chaiti Chhath in summer and Kartik Chhath about a week after Deepawali. Worshippers fast, often for 42 hours or more without water, and offer <em>arghya</em> to the Sun at sunset and at dawn on river banks, carrying fruit and <em>thekua</em> in bamboo baskets.</li><li>Durga Puja, Holi (called <strong>Fagua</strong>), Teej, <strong>Jivitputrika</strong>, Buddha Purnima, Karma Puja in Magadh and <strong>Sama Chakeva</strong> of Mithila.</li><li>The <strong>Sonepur Mela</strong>, a month-long cattle fair held where the Gandak meets the Ganga, beginning about two weeks after Deepawali.</li></ul>",
+ "clothing": "<ul><li>Bhagalpur is known for sericulture and silk weaving; its silk is <strong>tussar</strong> (tussah) silk.</li><li>Mithila painting, once done only on walls, is now also painted on cloth.</li></ul>",
+ "food": "<ul><li>Well-known dishes: <strong>litti</strong> with <strong>chokha</strong>, kadhi bari, ghugni, khichdi, Champaran meat, <em>machhak jhor</em> (fish curry) and <strong>makhana</strong> (fox nuts).</li><li>Food follows the seasons: wood-apple sharbat and watermelon in summer, sesame and poppy-seed dishes in winter. Dahi, <em>mattha</em> (spiced buttermilk) and ghee are eaten through the year.</li><li>Sweets: <strong>khaja</strong>, <strong>tilkut</strong>, anarasa, and halwa of poppy seed and makhana.</li></ul>",
+ "weddings": "<ul><li>In Hindu weddings the groom first applies <strong>sindoor</strong> to the parting of the bride's hair, and married women go on wearing it.</li><li>Walls are painted for weddings: Mithila painting, and <strong>Kohbar</strong> painting on the walls of the room of a newly married couple.</li><li>In the north, a basket called <em>pauti</em>, woven of <strong>sikki</strong> grass, goes with the bride when she leaves home. <strong>Jhoomar</strong> is danced at weddings in Magadh.</li></ul>",
+ "arts": "<ul><li><strong>Mithila</strong> (Madhubani) painting, practised mainly by women; Bhojpuri painting, of which <strong>Pidiya</strong> has a Geographical Indication tag; and the <strong>Patna Kalam</strong> school of watercolours on paper and mica, from the 18th to the 20th century.</li><li><strong>Bidesiya</strong>, a dance-drama on social themes credited to Bhikhari Thakur, and dances such as Jhijhiya, Domkach and Jat-Jatin.</li><li>The poet <strong>Vidyapati</strong>, the shehnai master Bismillah Khan, and the dhrupad singers of the Darbhanga and Bettiah gharanas.</li></ul>",
+ "places": [
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-bodh-gaya",
+   "label": "Bodh Gaya"
+  },
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-rajgir-nalanda",
+   "label": "Rajgir and Nalanda"
+  },
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-patna-sahib",
+   "label": "Patna Sahib"
+  }
+ ],
+ "related": [
+  {
+   "href": "/buddhism.html",
+   "label": "Buddhism"
+  },
+  {
+   "href": "/jainism.html",
+   "label": "Jainism"
+  },
+  {
+   "href": "/sikhism.html",
+   "label": "Sikhism"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Office of the Registrar General & Census Commissioner, India: Census 2011, Statement C-16, “Population by mother tongue” (as tabulated in the Wikipedia articles cited)"
+  },
+  {
+   "text": "General reference: Wikipedia, “Bihar” (consulted 26 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Bihar",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Bihari culture” (consulted 26 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Bihari_culture",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Sindoor” (consulted 26 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Sindoor",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-26"
+}

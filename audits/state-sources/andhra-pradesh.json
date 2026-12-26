@@ -1,0 +1,70 @@
+{
+ "slug": "andhra-pradesh",
+ "name": "Andhra Pradesh",
+ "short": "Andhra Pradesh",
+ "kind": "State",
+ "region": "South India",
+ "capital": "Amaravati",
+ "official": "Telugu (Urdu second)",
+ "intro": "<p>Andhra Pradesh lies on India's south-east coast, where the Godavari and the Krishna reach the Bay of Bengal. The Andhras are mentioned in the <em>Aitareya Brahmana</em>, and the Satavahanas ruled most of the Deccan from the 1st to the 3rd century CE. Andhra State was carved out of Madras State in 1953, joined the Telugu-speaking regions of Hyderabad State in 1956, and Telangana was separated from it in 2014. Telugu, one of India's classical languages, is the official language.</p>",
+ "langs": [
+  [
+   "Telugu",
+   89.21
+  ],
+  [
+   "Urdu",
+   6.55
+  ],
+  [
+   "Tamil",
+   1.04
+  ],
+  [
+   "Others",
+   3.2
+  ]
+ ],
+ "lang_note": "Kannada and Odia are spoken by smaller groups, and Lambadi and other languages by Adivasi communities. These shares are for the state as it has been since 2014.",
+ "festivals": "<ul><li><strong>Sankranti</strong>, the main harvest festival, traditionally lasts four days; homes are decorated with <em>muggulu</em>, geometric designs in rice powder.</li><li><strong>Ugadi</strong>, the Telugu new year in March or April, when a <em>pachadi</em> of raw mango, neem flowers, jaggery, tamarind and pepper is shared, its mix of tastes standing for life's different experiences, and the year's almanac is read aloud.</li><li>Vijayadashami, Deepavali, Vinayaka Chaturthi, Mahashivratri and Vaikunta Ekadasi; Eid, and <strong>Rottela Panduga</strong> at the Bara Shaheed Dargah; Good Friday, Easter and Christmas.</li></ul>",
+ "clothing": "<ul><li>Men's traditional dress is the <strong>panche</strong>, an unstitched white cloth often with coloured borders. Women wear the <strong>sari</strong>, and silk saris for weddings; young girls wear the <strong>half-sari</strong>, a long skirt with a cloth over the blouse.</li><li><strong>Kalamkari</strong> textile art, with natural dyes: hand-painted at Srikalahasti, block-printed at Pedana. Dharmavaram silk saris and Kalamkari have Geographical Indication tags.</li></ul>",
+ "food": "<ul><li>Rice is the staple, eaten with <strong>pappu</strong> (dal with vegetables such as gongura or tomato), <strong>charu</strong> (a thin tamarind soup), pulusu stews, chutney-like <em>pachadi</em> and pickles of mango, gooseberry or lemon, ending with curd or buttermilk.</li><li><strong>Pulihora</strong>, tamarind rice, is offered in temples; <strong>gongura</strong> leaves, chillies and tamarind give the food its tang.</li><li>Sweets: <strong>pootharekulu</strong>, ariselu and khaaja. The Tirupati laddu and the Bandar laddu have Geographical Indication tags.</li></ul>",
+ "weddings": "<ul><li>Telugu brides receive the <strong>mangalasutra</strong>; in Andhra Pradesh and Telangana it carries two coin-sized gold discs separated by two or three beads, and the <em>Lakshmi tali</em>, with images of the goddess Lakshmi, is common.</li><li>The <strong>sannai</strong> (a reed pipe) and the <strong>dolu</strong> drum are played at weddings and other functions.</li><li>Muslim and Christian families marry by their own rites.</li></ul>",
+ "arts": "<ul><li><strong>Kuchipudi</strong>, a classical dance named after its home village in Krishna district; Andhra Natyam; and the women's stick dance Kolannalu.</li><li><strong>Tholu bommalata</strong> shadow puppets, <strong>Burra katha</strong> and Harikatha storytelling. The Carnatic composers Annamacharya, Kshetrayya, Tyagaraja and Bhadrachala Ramadasu came from the region.</li><li>Kondapalli toys, Etikoppaka lacquered wooden toys and the limestone carvings of Durgi have Geographical Indication tags.</li></ul>",
+ "places": [
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-tirupati",
+   "label": "Tirupati"
+  }
+ ],
+ "related": [
+  {
+   "href": "/classical-languages/telugu.html",
+   "label": "Telugu, a classical language"
+  },
+  {
+   "href": "/classical-languages/culture/telugu.html",
+   "label": "Telugu culture"
+  },
+  {
+   "href": "/states/telangana.html",
+   "label": "Telangana"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Office of the Registrar General & Census Commissioner, India: Census 2011, Statement C-16, “Population by mother tongue” (as tabulated in the Wikipedia articles cited)"
+  },
+  {
+   "text": "General reference: Wikipedia, “Andhra Pradesh” (consulted 26 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Andhra_Pradesh",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Mangalasutra” (consulted 26 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Mangalasutra",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-26"
+}

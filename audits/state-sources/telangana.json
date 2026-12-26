@@ -1,0 +1,93 @@
+{
+ "slug": "telangana",
+ "name": "Telangana",
+ "short": "Telangana",
+ "kind": "State",
+ "region": "South India",
+ "capital": "Hyderabad",
+ "official": "Telugu (Urdu second)",
+ "intro": "<p>Telangana, on the Deccan Plateau, became a state in 2014 after a long movement, from the Telugu-speaking regions of the former Hyderabad State. The Kakatiyas ruled from Warangal, where the Kakatiya arch, the <em>Kala Thoranam</em>, is now the state's symbol; their Ramappa Temple is a UNESCO World Heritage Site. The Qutb Shahis founded Hyderabad, with the Charminar and Golconda Fort. Besides Telugu and Urdu, Adivasi languages such as Gondi, Kolami, Koya and Lambadi are spoken.</p>",
+ "langs": [
+  [
+   "Telugu",
+   75.51
+  ],
+  [
+   "Urdu",
+   12.32
+  ],
+  [
+   "Lambadi",
+   5.55
+  ],
+  [
+   "Marathi",
+   1.77
+  ],
+  [
+   "Hindi",
+   1.52
+  ],
+  [
+   "Others",
+   3.33
+  ]
+ ],
+ "lang_note": "Before 1948 Urdu was the official language of Hyderabad State, and was spoken by many educated people in the region.",
+ "festivals": "<ul><li><strong>Bathukamma</strong>, a nine-day flower festival of women in September or October: seasonal flowers are stacked in seven layers in the shape of a temple tower, in honour of the goddess Gauramma.</li><li><strong>Bonalu</strong>, in the month of Ashada (July to August), a thanksgiving to the goddess Mahakali celebrated especially in Hyderabad and Secunderabad; women carry decorated pots, and <em>Pothuraju</em> dancers lead the way.</li><li>The <strong>Sammakka Saralamma Jatara</strong>, Dasara, Ugadi, Sankranti, Eid ul-Fitr, Bakrid and <strong>Peerla Panduga</strong>.</li></ul>",
+ "clothing": "<ul><li>At Bathukamma, women dress in traditional <strong>saris</strong> with jewellery, and girls wear the <strong>langa-oni</strong> or half-sari.</li></ul>",
+ "food": "<ul><li>On the dry Deccan, millets and flatbreads are central: <strong>jonna rotte</strong> (sorghum) and <strong>sajja rotte</strong> (pearl millet), with curries (<em>koora</em>), tamarind <em>pulusu</em> and fried <em>vepudu</em>.</li><li><strong>Sakinalu</strong>, a fried snack of rice flour and sesame, is made at Sankranti.</li><li><strong>Hyderabadi cuisine</strong>, developed under the Qutb Shahis and the Nizams, gives the Hyderabadi biryani and haleem.</li></ul>",
+ "weddings": "<ul><li>Telugu brides receive the <strong>mangalasutra</strong>; in Andhra Pradesh and Telangana it carries two coin-sized gold discs separated by two or three beads, and the <em>Lakshmi tali</em>, with images of the goddess Lakshmi, is common.</li><li>Muslim, Christian and Lambadi families marry by their own rites.</li></ul>",
+ "arts": "<ul><li><strong>Perini Shivatandavam</strong>, a warriors' dance before Shiva that flourished under the Kakatiyas and has been revived; Gussadi and Kolatam; Burra katha and Tholu bommalata.</li><li><strong>Cheriyal</strong> scroll paintings, <strong>Nirmal</strong> paintings with their golden hues, and the Golconda and Hyderabad styles of Deccan painting.</li><li>Karimnagar silver filigree.</li></ul>",
+ "places": [
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-mecca-masjid",
+   "label": "Mecca Masjid, Hyderabad"
+  }
+ ],
+ "related": [
+  {
+   "href": "/classical-languages/telugu.html",
+   "label": "Telugu, a classical language"
+  },
+  {
+   "href": "/classical-languages/culture/telugu.html",
+   "label": "Telugu culture"
+  },
+  {
+   "href": "/states/andhra-pradesh.html",
+   "label": "Andhra Pradesh"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Office of the Registrar General & Census Commissioner, India: Census 2011, Statement C-16, “Population by mother tongue” (as tabulated in the Wikipedia articles cited)"
+  },
+  {
+   "text": "General reference: Wikipedia, “Telangana” (consulted 26 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Telangana",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Culture of Telangana” (consulted 26 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Culture_of_Telangana",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Bathukamma” (consulted 26 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Bathukamma",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Bonalu” (consulted 26 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Bonalu",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Mangalasutra” (consulted 26 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Mangalasutra",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-26"
+}
