@@ -25,7 +25,7 @@
   ],
   "go_deeper": {
     "href": "/hinduism.html",
-    "label": "Sanatana Dharma (Hinduism): The Eternal Path",
+    "label": "Hinduism (Sanatana Dharma): Texts, Thinkers, Traditions",
     "why": "See where the Ramayana sits in Hindu thought, and how later poets such as Tulsidas, author of the Hanuman Chalisa, carried the story into everyday devotion."
   },
   "related": [
@@ -39,6 +39,6 @@
     {"text": "Valmiki Ramayana, Yuddha Kanda sarga 74, valmikiramayan.net mirror at sanskritdocuments.org", "url": "https://www.sanskritdocuments.org/sites/valmikiramayan/yuddha/sarga74/yuddha_74_prose.htm"},
     {"text": "Velcheru Narayana Rao, \"Ramayana\", Encyclopedia of Religion (Gale), via Encyclopedia.com", "url": "https://www.encyclopedia.com/literature-and-arts/literature-other-modern-languages/asian-literature/ramayana"}
   ],
-  "checked": "2026-12-14",
+  "checked": "2026-12-27",
   "notes_for_reviewer": "Pronouns: the epic itself calls Hanuman, Rama and the others he; I kept pronouns to a minimum. The related link /ask/ramayana-valmiki-seven-books.html is a sibling draft not yet in the repo. valmikiramayan.net is not public domain (copyright Desiraju Hanumanta Rao, 1998) but is free to read and was suggested in the brief; Griffith's public-domain verse translation was not checked. Sarga pages opened: Kishkindha 3, 44, 66; Sundara 1, 15, 36, 54; Yuddha 74 (sundara 15, 36, 54 and kish 44 via sanskritdocuments.org prose pages). Sarga 54 says Hanuman burns Lanka with his blazing tail; that the rakshasas set it alight happens in the sargas before, which I did not open. The second herb-mountain episode in later sargas was not checked and is not mentioned. 'Hanuman Chalisa attributed to Tulsidas' comes from the site's /hinduism.html. The trending-film context from the brief is not mentioned."
 }

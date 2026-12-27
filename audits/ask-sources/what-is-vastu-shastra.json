@@ -3,7 +3,7 @@
   "engine": "building",
   "question": "What is Vastu Shastra?",
   "title": "What Is Vastu Shastra? The Texts, the Grid, the Evidence",
-  "description": "Vastu Shastra is India's traditional science of building. What its Sanskrit texts teach, how the vastu-purusha grid works, and what evidence shows.",
+  "description": "Vastu Shastra is India's traditional body of building knowledge. What its Sanskrit texts teach, how the vastu-purusha grid works, and what evidence shows.",
   "answer": "<p>Vastu Shastra is the traditional Indian body of knowledge about building: how to choose and lay out a site, size and orient a house, and plan villages, palaces and temples. Its rules come from Sanskrit treatises such as the Mayamata, the Manasara, the Samarangana Sutradhara and a chapter of Varahamihira's Brihat Samhita. It is a rich part of India's architectural heritage, but there is no good scientific evidence that following it brings wealth, luck or health.</p>",
   "sections": [
     {
@@ -12,7 +12,7 @@
     },
     {
       "h2": "The vastu-purusha grid",
-      "html": "<p>The best-known idea is the site plan often called the vastu-purusha-mandala. The Brihat Samhita describes the building plot as the body of a being, the Vastupurusha, held face down by the gods, with every part of the body assigned to a deity. The plot is divided into a grid of 81 squares, or alternatively 64. Thirty-two deities sit on the outer squares, thirteen within, and Brahma at the centre. Certain vital points must not be pierced by pillars or pegs.</p>"
+      "html": "<p>The best-known idea is the site plan often called the vastu-purusha-mandala. The Brihat Samhita describes the building plot as the body of a being, the Vastupurusha, held face down by the gods, with every part of the body assigned to a deity. The plot is divided into a grid of 81 squares, or alternatively 64. Forty-five deities are placed on it: thirty-two on the outer squares and thirteen within, Brahma at the centre among them (Brihat Samhita 53.42). Certain vital points must not be pierced by pillars or pegs.</p>"
     },
     {
       "h2": "What the rules cover",
@@ -56,6 +56,6 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9087237"
     }
   ],
-  "checked": "2026-12-14",
+  "checked": "2026-12-27",
   "notes_for_reviewer": "I found no government or peer-reviewed source that states outright that vastu has no evidence, so the evidence section rests on the most supportive review I could find (by authors affiliated with Maharishi Vastu), using only the limitations they themselves state. 'Vastu-purusha-mandala' is the usual modern name; I checked the grid details in Brihat Samhita 53 only, not in the Mayamata or Manasara. I did not give dates for the Mayamata or Manasara: Acharya dated the Manasara to the 5th century or earlier, but I found no second source to confirm. The hint about light and ventilation was not used, because I could not verify where the texts discuss them; soil testing, which I did verify, is mentioned instead. No vastu page exists on the site, so there is only one related link."
 }

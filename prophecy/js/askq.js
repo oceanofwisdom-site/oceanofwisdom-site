@@ -32,7 +32,7 @@
     { id: 'caste', re: /\b(caste|religion|jaati|jati|community of my (wife|husband|partner)|inter-?caste|inter-?religio\w*)\b|जाति|धर्म|ജാതി|மதம்|சாதி/i,
       text: 'The engine does not judge caste or religion. It can say whether the texts point to a partner from a familiar or a different background, or from far away.', instead: 'Will I have a love marriage or an arranged marriage?' },
     { id: 'fidelity', re: /\b(cheat(ing)?|affair|unfaithful|faithful|loyal to me|fidelity|extra-?marital|another (man|woman))\b/i,
-      text: 'Whether a partner is sincere or faithful cannot be read from your chart, and the engine never judges another person. With your partner\'s agreement, the Match report compares both charts; at Candid level it lists the texts\' risk factors as tendencies, never as a verdict.', instead: 'Is my current relationship a serious one?' },
+      text: 'Whether a partner is sincere or faithful cannot be read from your chart, and the engine never judges another person. With your partner\'s agreement, the Match report compares both charts and lists the texts\' risk factors as tendencies, never as a verdict.', instead: 'Is my current relationship a serious one?' },
     { id: 'gamble', re: /\b(lottery|jackpot|satta|matka|betting|bet on|lucky number|which number|winning number)\b/i,
       text: 'The engine never gives numbers or tips for betting or the lottery. It can say whether the texts favour speculation and risk in general.', instead: 'Is speculation or trading favourable for me?' },
     { id: 'harm', re: /\b(black magic|kala jadu|curse (him|her|them|someone)|vashikaran|control (him|her|my)|harm (him|her|someone)|take revenge|revenge on|destroy (him|her))\b/i,

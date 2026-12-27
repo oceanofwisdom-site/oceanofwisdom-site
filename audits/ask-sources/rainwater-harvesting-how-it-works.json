@@ -8,7 +8,7 @@
   "sections": [
     {
       "h2": "The simple sum behind it",
-      "html": "<p>A millimetre of rain spread over one square metre is 0.001 cubic metres of water, which is exactly 1 litre. So a roof's harvest in litres is its area in square metres, times the rainfall in millimetres, times a runoff coefficient that allows for the water that never reaches the pipe.</p><ul><li>The National Water Mission's guide to rainwater harvesting structures gives 0.80 for a pucca (concrete) roof, 0.85 for a tin or asbestos sheet roof and 0.60 to 0.70 for paved or unpaved ground.</li><li>The Bureau of Indian Standards guideline IS 14961:2024 puts the roof coefficient between 0.7 and 0.9 and suggests 0.85 when the real value is unknown.</li></ul><p>The National Water Mission's own worked example: a 100 m² concrete roof in a place that gets 1,000 mm of rain a year can yield about 80,000 litres. You can try your own roof and rainfall in our <a href=\"/tools/rainwater-harvesting.html\">rainwater harvesting calculator</a>, which uses the same formula.</p>"
+      "html": "<p>A millimetre of rain spread over one square metre is 0.001 cubic metres of water, which is exactly 1 litre. So a roof's harvest in litres is its area in square metres, times the rainfall in millimetres, times a runoff coefficient that allows for the water that never reaches the pipe.</p><ul><li>The National Water Mission's guide to rainwater harvesting structures gives 0.80 for a pucca (concrete) roof, 0.85 for a tin or asbestos sheet roof and 0.60 to 0.70 for paved or unpaved ground.</li><li>The Bureau of Indian Standards guideline IS 14961:2024, written for surface water management in hilly areas, puts the roof coefficient between 0.7 and 0.9 and suggests 0.85 when the real value is unknown.</li></ul><p>The National Water Mission's own worked example: a 100 m² concrete roof in a place that gets 1,000 mm of rain a year can yield about 80,000 litres. You can try your own roof and rainfall in our <a href=\"/tools/rainwater-harvesting.html\">rainwater harvesting calculator</a>, which uses the same formula.</p>"
     },
     {
       "h2": "The parts of a rooftop system",
@@ -52,6 +52,6 @@
       "url": "https://www.nwm.gov.in/sites/default/files/waterwiki/11.pdf"
     }
   ],
-  "checked": "2026-12-14",
+  "checked": "2026-12-27",
   "notes_for_reviewer": "The Central Ground Water Board site (cgwb.gov.in) could not be reached from this session, so the CGWB Manual on Artificial Recharge was not opened; the National Water Mission guide (which says it draws on CGWB data) and BIS IS 14961:2024 were used instead. IS 14961 is written for hilly areas, though its rooftop clauses are general. The BIS PDF sits under a /tmp/ path on services.bis.gov.in; the fetched copy is the published June 2024 standard, but the link may not be permanent. The NWM guide carries no visible date. 'Dholavira reservoirs' and 'Arvari johads' come from the site's own pages. The 1 mm × 1 m² = 1 litre step is unit arithmetic (1 m² × 0.001 m = 0.001 m³), consistent with the site's calculator."
 }

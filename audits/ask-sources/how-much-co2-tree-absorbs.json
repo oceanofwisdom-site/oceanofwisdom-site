@@ -62,6 +62,6 @@
       "url": "https://pubs.usgs.gov/publication/70124417"
     }
   ],
-  "checked": "2026-12-14",
+  "checked": "2026-12-19",
   "notes_for_reviewer": "The EPA figure (0.060 t CO₂ per urban tree per year, a ten-year average after survival losses) is higher than the site tool's 5 kg for saplings and 21 kg for established trees. I kept it because it shows honestly how much official figures differ, but you may want to review the tool's sapling value against it. The IPCC Table 4.3 body did not come through in my fetch; I verified the 0.47 default from the chapter's worked example that cites Table 4.3. The 44/12 factor appears in IPCC equations rather than prose; the 3.67 is plain arithmetic. The decomposition line rests on the site's own carbon-cycle section of the Environmental Studies engine; the 'not a substitute for cutting emissions' line repeats the site tool page."
 }

@@ -25,7 +25,7 @@
   ],
   "go_deeper": {
     "href": "/hinduism.html",
-    "label": "Sanatana Dharma (Hinduism): The Eternal Path",
+    "label": "Hinduism (Sanatana Dharma): Texts, Thinkers, Traditions",
     "why": "The Ramayana section places Valmiki's poem among the Vedas, Upanishads, Puranas and the many regional Ramayanas, from Tulsidas to Kamban."
   },
   "related": [
@@ -39,6 +39,6 @@
     {"text": "Velcheru Narayana Rao, \"Ramayana\", Encyclopedia of Religion (Gale), via Encyclopedia.com", "url": "https://www.encyclopedia.com/literature-and-arts/literature-other-modern-languages/asian-literature/ramayana"},
     {"text": "Robert P. Goldman (tr.), The Ramayana of Valmiki, Volume I: Balakanda, Princeton University Press (based on the Baroda critical edition)", "url": "https://press.princeton.edu/books/ebook/9781400884551/the-ramayana-of-valmiki-an-epic-of-ancient-india-volume-i"}
   ],
-  "checked": "2026-12-14",
+  "checked": "2026-12-27",
   "notes_for_reviewer": "The link /ask/hanuman-in-valmiki-ramayana.html points to a sibling draft, not yet in the repo; drop it if that page is not published. Volume editors come from the CiNii record (https://ci.nii.ac.jp/ncid/BA10564447, opened); the NYPL record gives 1960-75 and the Oriental Institute under the authority of M.S. University of Baroda. I could not open Goldman's introduction itself or Brockington, so the 'later additions' point rests on the Encyclopedia of Religion entry (Rao, citing Jacobi); the Princeton page only confirms the translation follows the critical edition. Bala 4.2: the translation reads '600 chapters'; the commentary there gives other counts, so I left the chapter count out. Uttara Kanda summary rests on the Encyclopedia of Religion entry; I did not check Uttara sargas. The site's /hinduism.html dates the poem to 500-400 BCE; the Encyclopedia.com excerpts give 750-500 BCE (Rao, for the current form), c. 300 BCE and the 200s BCE, so I said dates are unsettled rather than repeat the site's date. The trending-film context from the brief is not mentioned on the page because I did not verify it."
 }
