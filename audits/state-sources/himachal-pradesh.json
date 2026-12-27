@@ -1,0 +1,113 @@
+{
+ "slug": "himachal-pradesh",
+ "name": "Himachal Pradesh",
+ "short": "Himachal Pradesh",
+ "kind": "State",
+ "region": "North India (Western Himalaya)",
+ "capital": "Shimla",
+ "official": "Hindi (Sanskrit additional)",
+ "intro": "<p>Himachal Pradesh, in the Western Himalaya, is called <em>Dev Bhoomi</em>, the land of gods, and <em>Veer Bhoomi</em>, the land of the brave. Hill areas of Punjab were merged into it in 1966, and it became a full state in 1971. Its people include Gaddis, Gurjars, Kinnauris, Pangawalas and Lahaulas, and its many Pahari languages differ from valley to valley. The Kalka–Shimla railway is part of the UNESCO World Heritage Site of the Mountain Railways of India.</p>",
+ "langs": [
+  [
+   "Mahasu Pahari",
+   31.9
+  ],
+  [
+   "Kangri",
+   16.25
+  ],
+  [
+   "Hindi",
+   15.68
+  ],
+  [
+   "Mandeali",
+   9.05
+  ],
+  [
+   "Punjabi",
+   4.42
+  ],
+  [
+   "Bilaspuri",
+   4.31
+  ],
+  [
+   "Kullui",
+   2.86
+  ],
+  [
+   "Gaddi",
+   2.23
+  ],
+  [
+   "Chambeali",
+   1.81
+  ],
+  [
+   "Sirmauri",
+   1.56
+  ],
+  [
+   "Nepali",
+   1.3
+  ],
+  [
+   "Kinnauri",
+   1.2
+  ],
+  [
+   "Other Hindi mother tongues",
+   1.18
+  ],
+  [
+   "Churahi",
+   1.1
+  ],
+  [
+   "Others",
+   5.15
+  ]
+ ],
+ "lang_note": "Hindi is the language of government and is widely spoken as a common language; most people's mother tongue is one of the Western Pahari languages.",
+ "festivals": "<ul><li><strong>Kullu Dussehra</strong>, the <strong>Shivratri Fair</strong> of Mandi, the Minjar Fair and Mani Mahesh yatra of Chamba, the Renuka fair of Sirmaur and the <strong>Lavi trade fair</strong> of Rampur.</li><li>Temple fairs in almost every region, such as those of Jwalamukhi, Naina Devi and Chintpurni, and Fulaich in Kinnaur and Ladarcha in Spiti.</li><li><strong>Sair</strong>, a festival of the end of the harvest in mid-September, kept mainly in Shimla, Kangra, Mandi, Kullu and Solan.</li></ul>",
+ "clothing": "<ul><li>The colourful <strong>Himachali cap</strong> is a famous craft of the state, and <strong>Kullu</strong> is known for its shawls; the <strong>pashmina</strong> shawl is in demand across India.</li><li>The traditional dress of Brahmin men included a kurta, pyjama, a long coat, a waistcoat, a turban and a hand towel; today most people wear western-style clothes.</li></ul>",
+ "food": "<ul><li>Daily food is like that of the rest of north India: dal, rice, vegetables and bread, with rajma and <strong>siddu</strong>. Meat is more popular than in other north Indian states.</li><li>Local specialities include <em>manee</em>, <em>madeera</em>, <em>pateer</em>, <em>chouck</em>, <em>bhagjery</em> and a chutney of sesame (<em>til</em>).</li></ul>",
+ "arts": "<ul><li><strong>Nati</strong> is the main dance of the state; others include Dangi of Chamba, the Gee and Burah dances of Sirmaur, Losar Shona Chuksam of Kinnaur and Shunto of Lahaul and Spiti. Hardly any festival passes without dancing.</li><li>Crafts: shawls, carpets, leatherwork, metalware such as ritual vessels and idols, woodwork, and bamboo work by the Dom community.</li><li>Houses of clay brick with slate roofs, and in some places timber.</li></ul>",
+ "places": [
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-dharamshala",
+   "label": "Dharamshala"
+  }
+ ],
+ "related": [
+  {
+   "href": "/states/punjab.html",
+   "label": "Punjab"
+  },
+  {
+   "href": "/states/uttarakhand.html",
+   "label": "Uttarakhand"
+  },
+  {
+   "href": "/buddhism.html",
+   "label": "Buddhism"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Office of the Registrar General & Census Commissioner, India: Census 2011, Statement C-16, “Population by mother tongue” (as tabulated in the Wikipedia articles cited)"
+  },
+  {
+   "text": "General reference: Wikipedia, “Himachal Pradesh” (consulted 27 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Himachal_Pradesh",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Culture of Himachal Pradesh” (consulted 27 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Culture_of_Himachal_Pradesh",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-27"
+}

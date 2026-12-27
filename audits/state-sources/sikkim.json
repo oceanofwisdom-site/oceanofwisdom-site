@@ -1,0 +1,81 @@
+{
+ "slug": "sikkim",
+ "name": "Sikkim",
+ "short": "Sikkim",
+ "kind": "State",
+ "region": "Northeast India (Eastern Himalaya)",
+ "capital": "Gangtok",
+ "official": "Nepali, Sikkimese (Bhutia), Lepcha, Limbu and eight more",
+ "intro": "<p>Sikkim, in the Eastern Himalaya, is India's least populous and second-smallest state, and home to Kangchenjunga, the highest peak in India; about 35% of it lies in Khangchendzonga National Park, a UNESCO World Heritage Site. The kingdom of Sikkim was founded by the Namgyal dynasty in the 17th century and ruled by Buddhist priest-kings, the Chogyals, until it joined India after a referendum in 1975.</p>",
+ "langs": [
+  [
+   "Nepali",
+   62.6
+  ],
+  [
+   "Sikkimese (Bhutia)",
+   6.86
+  ],
+  [
+   "Limbu",
+   6.34
+  ],
+  [
+   "Lepcha",
+   6.27
+  ],
+  [
+   "Hindi",
+   5.58
+  ],
+  [
+   "Sherpa",
+   2.24
+  ],
+  [
+   "Tamang",
+   1.92
+  ],
+  [
+   "Bhojpuri",
+   1.63
+  ],
+  [
+   "Rai",
+   1.22
+  ],
+  [
+   "Bengali",
+   1.14
+  ],
+  [
+   "Others",
+   4.2
+  ]
+ ],
+ "lang_note": "Twelve languages are official: Nepali, Sikkimese, Lepcha, Limbu, Newar, Rai, Gurung, Magar, Sherpa, Tamang, Sunwar and Bhujel. Nepali, the common language, and English are the main working languages of government. These shares are from the Census 2011 abstract of languages.",
+ "festivals": "<ul><li>Hindu festivals such as <strong>Tihar</strong> (Diwali) and <strong>Dashain</strong> (Dussehra), Maghe Sankranti and Bhimsen Puja, and the festivals of local communities, such as <strong>Sakela</strong> and Chasok Tangnam.</li><li>Buddhist festivals: <strong>Losar</strong>, the Tibetan new year, when most offices close for a week, and Saga Dawa, Lhabab Duechen, Drukpa Teshi and Bhumchu.</li><li>Eid ul-Fitr and Muharram, and Christmas.</li></ul>",
+ "food": "<ul><li>The cooking of the Lepcha, Limbu, Magar and Bhutia peoples draws on the region's great variety of plants: in the 8th century Padmasambhava wrote of 155 kinds of fruit and 360 edible plants there.</li><li>Noodle dishes such as <strong>thukpa</strong>, thenthuk and gyathuk, and <strong>momos</strong>, steamed dumplings served with soup; and <strong>tongba</strong>, a millet drink.</li></ul>",
+ "arts": "<ul><li>Nepali rock and Lepcha music are popular, alongside Western rock and Indian pop.</li></ul>",
+ "related": [
+  {
+   "href": "/buddhism.html",
+   "label": "Buddhism"
+  },
+  {
+   "href": "/states/west-bengal.html",
+   "label": "West Bengal"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Office of the Registrar General & Census Commissioner, India: Census 2011, Statement 1, “Abstract of speakers' strength of languages and mother tongues” (as tabulated in the Wikipedia article cited)"
+  },
+  {
+   "text": "General reference: Wikipedia, “Sikkim” (consulted 27 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Sikkim",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-27"
+}

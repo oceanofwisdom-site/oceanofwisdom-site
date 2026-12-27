@@ -1,0 +1,80 @@
+{
+ "slug": "uttarakhand",
+ "name": "Uttarakhand",
+ "short": "Uttarakhand",
+ "kind": "State",
+ "region": "North India (Central Himalaya)",
+ "capital": "Dehradun (winter), Gairsain (summer)",
+ "official": "Hindi (Sanskrit second)",
+ "intro": "<p>Uttarakhand, called Uttaranchal until 2007, lies in the central Himalaya, divided into Garhwal and Kumaon. The Ganga and the Yamuna rise here, in the Gangotri and Yamunotri glaciers, and forest covers about 45% of the land; the state has two capitals, Dehradun in winter and Gairsain in summer.</p>",
+ "langs": [
+  [
+   "Hindi",
+   43.37
+  ],
+  [
+   "Garhwali",
+   23.03
+  ],
+  [
+   "Kumaoni",
+   19.94
+  ],
+  [
+   "Jaunsari",
+   1.35
+  ],
+  [
+   "Others",
+   12.31
+  ]
+ ],
+ "lang_note": "Garhwali is spoken mostly in the west and Kumaoni in the east; Jaunsari (counted with Jaunpuri) in Dehradun district. Smaller languages include Buksa and Rana Tharu, and Sino-Tibetan languages of the north such as Jad, Byangsi, Darmiya and Raji.",
+ "festivals": "<ul><li>The <strong>Kumbh Mela</strong> at Haridwar, one of the four places where it is held, and <strong>Ramman</strong>, the masked festival-theatre of Saloor Dungra village in Chamoli: both are on UNESCO's list of intangible cultural heritage.</li><li><strong>Kumaoni Holi</strong>, sung as Baithki, Khari and Mahila Holi from Vasant Panchami for almost a month; and the <strong>Almora Dussehra</strong>, begun in 1936, when fifteen effigies of Ravana's family are paraded and burnt.</li><li><strong>Phool Dei</strong>, the spring festival, when children go from house to house leaving flowers and rice on doorsteps; and <strong>Harela</strong>, when seedlings of the rainy-season grains are grown in pots and then placed on the head.</li></ul>",
+ "food": "<ul><li>Wheat and vegetables are the staples, cooked in ghee or mustard oil, with few tomatoes and little milk. Coarse grains suit the hills: buckwheat (<em>kuttu</em>), <em>mandua</em> and <em>jhangora</em>.</li><li>Dishes include <strong>bhatt</strong> (black soybean dal) of Kumaon, <strong>chaisu</strong> of Garhwal, <em>jholi</em> (kadhi), <em>kap</em> and <em>phana</em>; <em>jakhya</em> seeds are used as spice.</li><li><strong>Bal mithai</strong>, a fudge-like sweet, and sweets such as <em>swal</em>, <em>ghughut</em>, <em>arsa</em>, <em>mishri</em> and <em>gulgula</em>.</li></ul>",
+ "weddings": "<ul><li><strong>Aipan</strong>, a Kumaoni ritual art with a Geographical Indication tag, is drawn mainly by women in white rice paste on brick-red walls for marriages, Diwali and other ceremonies.</li></ul>",
+ "arts": "<ul><li><strong>Likhai</strong> wood carving on temple and house doors in Kumaon; <strong>Garhwali miniature painting</strong> of the 17th to 19th centuries, whose master is Mola Ram; and <em>jyuti patta</em> wall paintings.</li><li>Dances such as <strong>Chholiya</strong>, Barada Nati of Jaunsar-Bawar, Langvir Nritya, Jhora-Chanchri and Pandav; and <strong>Jagar</strong>, sung ballads that call on the gods.</li><li>Folk songs to the dhol, damau and ransingha; <em>Bedu Pako Baro Masa</em> is loved as the people's anthem.</li></ul>",
+ "places": [
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-haridwar-rishikesh",
+   "label": "Haridwar and Rishikesh"
+  },
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-kedarnath",
+   "label": "Kedarnath"
+  },
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-badrinath",
+   "label": "Badrinath"
+  },
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-hemkund-sahib",
+   "label": "Hemkund Sahib"
+  }
+ ],
+ "related": [
+  {
+   "href": "/states/himachal-pradesh.html",
+   "label": "Himachal Pradesh"
+  },
+  {
+   "href": "/states/uttar-pradesh.html",
+   "label": "Uttar Pradesh"
+  },
+  {
+   "href": "/hinduism.html",
+   "label": "Hinduism"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Office of the Registrar General & Census Commissioner, India: Census 2011, Statement C-16, “Population by mother tongue” (as tabulated in the Wikipedia articles cited)"
+  },
+  {
+   "text": "General reference: Wikipedia, “Uttarakhand” (consulted 27 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Uttarakhand",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-27"
+}

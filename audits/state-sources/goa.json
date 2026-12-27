@@ -1,0 +1,71 @@
+{
+ "slug": "goa",
+ "name": "Goa",
+ "short": "Goa",
+ "kind": "State",
+ "region": "West India (Konkan coast)",
+ "capital": "Panaji",
+ "official": "Konkani (Marathi may also be used)",
+ "intro": "<p>Goa, on the Konkan coast between the Western Ghats and the Arabian Sea, is India's smallest state by area. It was under Portuguese rule for about 451 years, until December 1961, and its culture mixes Indian and Portuguese traditions; the churches and convents of Old Goa recall a city once among the greatest in Asia.</p>",
+ "langs": [
+  [
+   "Konkani",
+   66.09
+  ],
+  [
+   "Marathi",
+   10.88
+  ],
+  [
+   "Hindi",
+   8.64
+  ],
+  [
+   "Kannada",
+   4.65
+  ],
+  [
+   "Urdu",
+   2.82
+  ],
+  [
+   "Others",
+   6.92
+  ]
+ ],
+ "lang_note": "The Official Language Act of 1987 made Konkani in the Devanagari script the official language, while allowing Marathi for any official purpose. Portuguese was the official language under Portuguese rule.",
+ "festivals": "<ul><li>Christmas, Easter and the <strong>Goa Carnival</strong>; Diwali, <strong>Shigmo</strong>, <strong>Chavoth</strong>, Samvatsar Padvo and Dasara.</li><li>The International Film Festival of India has been held in Goa every November and December since 2004.</li></ul>",
+ "food": "<ul><li>Rice with fish curry, <strong>xit kodi</strong> in Konkani, is the staple, with coconut, chilli, spices and, in Catholic cooking, vinegar. Goan cooking is divided into Catholic and Hindu styles.</li><li>Pork dishes such as <strong>vindalho</strong>, xacuti, chouriço and sorpotel for Catholic feasts; <strong>khatkhate</strong>, a stew of at least five vegetables, for festivals of both faiths; rice cakes such as sannas, and rice pancakes such as polle and amboli.</li><li><strong>Bebinca</strong>, a layered baked sweet, at Christmas; and <strong>feni</strong>, distilled from cashew fruit or toddy-palm sap.</li></ul>",
+ "arts": "<ul><li>Songs and dances: <strong>mando</strong>, <strong>fugdi</strong>, dekhnni, corridinho, dulpod and fado.</li><li>Theatre: <strong>tiatr</strong>, in Roman-script Konkani, natak, and <strong>zagor</strong> (<em>jagor</em>), the night-long dance-drama of the Kunbi and Gauda communities, sometimes performed by Hindus and Christians together, and the masked Perni Jagor.</li><li>Classical singers Kesarbai Kerkar, Mogubai Kurdikar, Kishori Amonkar and Jitendra Abhisheki came from Goa. The first Konkani film, <em>Mogacho Anvddo</em>, came out on 24 April 1950, now Konkani Film Day.</li></ul>",
+ "places": [
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-bom-jesus",
+   "label": "Basilica of Bom Jesus, Old Goa"
+  }
+ ],
+ "related": [
+  {
+   "href": "/states/maharashtra.html",
+   "label": "Maharashtra"
+  },
+  {
+   "href": "/states/karnataka.html",
+   "label": "Karnataka"
+  },
+  {
+   "href": "/christianity.html",
+   "label": "Christianity"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Office of the Registrar General & Census Commissioner, India: Census 2011, Statement C-16, “Population by mother tongue” (as tabulated in the Wikipedia articles cited)"
+  },
+  {
+   "text": "General reference: Wikipedia, “Goa” (consulted 27 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Goa",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-27"
+}
