@@ -22,7 +22,7 @@ META = {
 "contact.html": ("Contact and Share a Reflection", "Share a reflection, ask a question or suggest a correction to oceanofwisdom.site. Every correction is welcome."),
 "how.html": ("Our Values, HOW: Honesty, Originality, Wisdom", None),
 # questions
-"who-am-i.html": ("Who Am I? The Self in 12 Spiritual Traditions", "How twelve traditions answer “Who am I?”: Vedanta, Buddhism, Islam, Christianity, Judaism, Sikhism, Taoism and more, with sources and where they differ."),
+"who-am-i.html": ("Who Am I? The Self in 12 Traditions", "How twelve traditions answer “Who am I?”: Vedanta, Buddhism, Islam, Christianity, Judaism, Sikhism, Taoism and more, with sources and where they differ."),
 "i-am-that.html": ("Tat Tvam Asi: Meaning of “I Am That” Across Traditions", "What Tat Tvam Asi (Thou Art That, Chandogya Upanishad 6.8.7) means in Advaita Vedanta, and how thirteen traditions see the self and the divine."),
 "am-i-connected.html": ("Am I Connected? Interdependence in 12 Traditions", None),
 "what-is-all-this.html": ("What Is All This? Ultimate Reality Across Traditions", "How Vedic, Taoist, Islamic, Buddhist, Jewish and other traditions describe ultimate reality: Brahman, the Tao, Allah, Ein Sof, Sunyata, and where they disagree."),
