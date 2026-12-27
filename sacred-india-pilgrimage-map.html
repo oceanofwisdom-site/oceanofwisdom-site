@@ -31,6 +31,7 @@
 .navagraha-note h2{margin:0 0 6px;color:#876712;font-size:clamp(20px,2.4vw,26px)}
 .navagraha-note p{margin:0}
 .navagraha-note a{color:#3a7b19;font-weight:600}
+.navagraha-group{border:1px solid rgba(203,156,42,0.3);border-radius:16px;background:#fbf7ed;padding:4px 14px}.navagraha-group>summary{cursor:pointer;padding:12px 4px;font-weight:700;color:#876712;min-height:44px;display:flex;align-items:center}.navagraha-group[open]>summary{border-bottom:1px solid rgba(203,156,42,0.25);margin-bottom:12px}.navagraha-cards{display:grid;gap:18px;padding-bottom:14px}
 .sacred-count{max-width:980px;margin:6px auto 2px;text-align:center;color:#5a5141;font-size:13px}
 .leaflet-popup-content{font:14px/1.4 'Noto Sans',sans-serif}
 .leaflet-popup-content a{color:#372e1b;font-weight:700;text-decoration:none}
@@ -346,6 +347,8 @@
 <div class="pc-field pc-src"><h3>Sources</h3><p>Temple and its theerthams: Tamil Nadu Hindu Religious and Charitable Endowments Department (hrce.tn.gov.in), which administers the temple. Char Dham: Diana L. Eck, <em>India: A Sacred Geography</em> (Harmony, 2012).</p></div>
 </article>
 <aside class="navagraha-note" id="navagraha-temples"><h2>The Navagraha temples</h2><p>Nine temples in the Kaveri delta around Kumbakonam, each linked with one of the nine grahas of Jyotish: the Sun, the Moon, Mars, Mercury, Jupiter, Venus, Saturn, Rahu and Ketu. Many pilgrims visit all nine in two or three days, usually beginning at Suryanar Kovil. To read what each graha means in a birth chart, see <a href="/jyotish/planets.html">The Nine Grahas</a> in the Jyotish guide, or <a href="/prophecy/">begin a reading</a>.</p></aside>
+<details class="navagraha-group" id="navagraha-group"><summary>Show the nine Navagraha temples</summary>
+<div class="navagraha-cards">
 <article class="pilgrim-card" id="site-navagraha-suryanar" data-religion="hindu" data-region="south">
 <div class="pc-head">
 <span class="pc-tag" style="--rel:#8a460f">Hindu</span>
@@ -463,6 +466,8 @@
 <div class="pc-field pc-folk"><h3>Folklore &amp; mythology</h3><p>The story says the serpent Vasuki, worn out after being used as the rope to churn the ocean, rested here and was blessed by Shiva.</p></div>
 <div class="pc-field pc-src"><h3>Sources</h3><p>Temple: Tamil Nadu Hindu Religious and Charitable Endowments Department (hrce.tn.gov.in), which administers the temple. Distances are approximate road distances.</p></div>
 </article>
+</div>
+</details>
 <article class="pilgrim-card" id="site-kanyakumari" data-religion="hindu" data-region="south">
 <div class="pc-head">
 <span class="pc-tag" style="--rel:#8a460f">Hindu</span>
@@ -1138,7 +1143,7 @@
     var c = document.getElementById('sacred-count');
     if(c) c.textContent = shown + ' of ' + SITES.length + ' sites shown';
     var nn = document.getElementById('navagraha-temples');
-    if(nn){ var any=[].some.call(document.querySelectorAll('.pilgrim-card[id^="site-navagraha-"]'),function(c){return c.style.display!=='none';}); nn.style.display = any ? '' : 'none'; }
+    if(nn){ var any=[].some.call(document.querySelectorAll('.pilgrim-card[id^="site-navagraha-"]'),function(c){return c.style.display!=='none';}); nn.style.display = any ? '' : 'none'; var ng=document.getElementById('navagraha-group'); if(ng) ng.style.display = any ? '' : 'none'; }
   }
   // region lives on the card; mirror onto marker lookup
   var regionBy = {};
@@ -1170,6 +1175,7 @@
       m.bindPopup('<strong>'+s.name+'</strong><br>'+s.place+'<br><a href="#site-'+s.id+'">Read guide →</a>');
       m.on('click', function(){
         var card = document.getElementById('site-'+s.id);
+        if(card){ var dg=card.closest('details'); if(dg) dg.open=true; }
         if(card){ card.scrollIntoView({behavior:'smooth',block:'start'}); card.classList.remove('flash'); void card.offsetWidth; card.classList.add('flash'); }
       });
       markerById[s.id] = m;
@@ -1199,5 +1205,6 @@
 </script>
 <script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});}</script>
 <script src="/owl-guide.js" defer></script>
+<script>(function(){function op(){var h=location.hash;if(h&&h.indexOf('#site-navagraha-')===0){var c=document.getElementById(h.slice(1));if(c){var d=c.closest('details');if(d){d.open=true;c.scrollIntoView({block:'start'});}}}}window.addEventListener('hashchange',op);if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',op);else op();})();</script>
 </body>
 </html>
