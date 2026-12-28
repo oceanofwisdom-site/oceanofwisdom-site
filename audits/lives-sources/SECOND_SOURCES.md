@@ -19,11 +19,39 @@ Where the two sources disagree, the page now says so.
 | Sun Yat-sen | P. M. A. Linebarger, The Political Doctrines of Sun Yat-sen (1937) | Agrees: physician taught by James Cantlie; Kidnapped in London (1897); died 1925. |
 | B. R. Ambedkar | Ambedkar, Castes in India (Columbia seminar, 9 May 1916) and The Problem of the Rupee (London, 1923) | Agrees: Columbia study under Goldenweiser's seminar; London thesis with thanks to Edwin Cannan. |
 
-## Still on one source (46)
+## Done with Encyclopedia.com references (36), 28 Dec 2026
 
-All other live life pages. The usual independent references are not reachable from the
-build environment: Britannica answers with a bot check, the Internet Archive's file servers
-are not on the allowed list, and the Wikimedia API is rate-limited. Public-domain books on
-Project Gutenberg cover only some of the older lives. To finish, the owner would need to allow
-one or more reference hosts (for example www.nobelprize.org, www.encyclopedia.com,
-www.iranicaonline.org), or supply sources.
+Second references are the Gale, Oxford and Macmillan reference works that Encyclopedia.com publishes
+(each page names the work). Facts that agree are not listed. Where the two sources differ, the page
+now says so in its myth-and-fact section:
+
+| Person | Difference now stated on the page |
+|---|---|
+| Anandibai Joshi | Birthplace Kalyan (Wikipedia) or Poona (Dictionary of Women Worldwide) |
+| Kalpana Chawla | Birth 17 Mar 1962 (Wikipedia) or 1 Jul 1961 (DWW) |
+| J. C. Bose | Birthplace Munshiganj or Mymensingh (Dictionary of Scientific Biography); illness probably kala-azar |
+| Lata Mangeshkar | Father's death: heart disease (Wikipedia) or alcoholism (Encyclopedia of India) |
+| Aruna Asaf Ali | Bharat Ratna 1997 or 1998 |
+| Hideyo Noguchi | One entry gives his birth year as 1887 (others 1876) |
+| Chiune Sugihara | Death 1986 or 1985; vice-consul or consul-general |
+| Qiu Jin | Birthplace Fuzhou or Xiamen; to Japan 1903 or 1904 |
+| Kitasato Shibasaburō | Birth 1853 or 1852 |
+| Forough Farrokhzad | Birth 29 Dec 1934 or 5 Jan 1935; breakdown 1955 or 1954 |
+| Ravi Shankar | First marriage 1941 or 1945; separated 1962 or divorced 1958 |
+
+Additions: Begum Rokeya's night-time lessons with her brother (Women in World History);
+Lu Xun's death in Shanghai (Reference Guide to Short Fiction). The Contemporary Authors entry on
+Lu Xun was not used because it contains clear errors (it gives the wrong date of death and names
+his brother's wife as his).
+
+All agree on the core story: Savitribai Phule, Ambedkar, Gandhi, Vivekananda, Kalam, C. V. Raman,
+Kamaladevi Chattopadhyay, Muthulakshmi Reddy, Kamala Das, Homi Bhabha, Ghalib, Chien-Shiung Wu,
+Higuchi Ichiyō, Junko Tabei, Bruce Lee, Akira Kurosawa, Satyajit Ray, Naguib Mahfouz, Umm Kulthum,
+Huda Sha'arawi, Zaha Hadid, Hassan Fathy, Ibn al-Haytham.
+
+## Still on one source (11)
+
+Sree Narayana Guru, Dhyan Chand, E. K. Janaki Ammal, Verghese Kurien, Asima Chatterjee, Vaikom
+Muhammad Basheer, Raja Ravi Varma, Rukmini Devi Arundale, Laurie Baker, Lin Huiyin, Ahilyabai Holkar.
+None has an entry on Encyclopedia.com, Project Gutenberg or the other reachable sites. Britannica and
+the Encyclopaedia Iranica answer with a bot check; the Internet Archive's book servers are not allowed.

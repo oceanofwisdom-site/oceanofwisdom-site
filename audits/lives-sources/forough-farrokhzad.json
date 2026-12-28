@@ -30,6 +30,10 @@
   {
    "myth": "Her death is fully understood.",
    "fact": "The official account is that she swerved to avoid a school bus, but the exact circumstances have been much debated."
+  },
+  {
+   "myth": "Her dates are certain.",
+   "fact": "Sources differ: Wikipedia gives her birth as 29 December 1934 and her breakdown as 1955; Women in World History gives 5 January 1935 and 1954."
   }
  ],
  "lesson": "Loss and illness came early, and she wrote her way through them with a courage that shocked and moved her readers. Her care reached the people others turned away from.",
@@ -39,6 +43,11 @@
    "text": "General reference: Wikipedia, “Forough Farrokhzad” (consulted 28 December 2026), and the sources it cites",
    "url": "https://en.wikipedia.org/wiki/Forough_Farrokhzad",
    "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Women in World History: A Biographical Encyclopedia, entry on Forough Farrokhzad, as published on Encyclopedia.com (consulted 28 December 2026)",
+   "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/farrokhzad-forugh-1935-1967",
+   "link_label": "encyclopedia.com"
   }
  ],
  "checked": "2026-12-28",
@@ -46,5 +55,5 @@
   "page": "world-ancient-languages.html",
   "label": "World Ancient Languages & Living Scripts"
  },
- "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named. Second source checked 28 Dec 2026."
 }

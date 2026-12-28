@@ -39,6 +39,11 @@
    "text": "General reference: Wikipedia, “Bruce Lee” (consulted 28 December 2026), and the sources it cites",
    "url": "https://en.wikipedia.org/wiki/Bruce_Lee",
    "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: St. James Encyclopedia of Popular Culture, entry on Bruce Lee, as published on Encyclopedia.com (consulted 28 December 2026)",
+   "url": "https://www.encyclopedia.com/media/encyclopedias-almanacs-transcripts-and-maps/lee-bruce-1940-1973",
+   "link_label": "encyclopedia.com"
   }
  ],
  "checked": "2026-12-28",
@@ -46,5 +51,5 @@
   "page": "taoism.html",
   "label": "Taoism"
  },
- "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named. Second source checked 28 Dec 2026."
 }

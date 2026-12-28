@@ -30,6 +30,10 @@
   {
    "myth": "Freedom fighters were all treated the same in jail.",
    "fact": "She was kept back as a “vagrant” when political prisoners were released in 1931, and was put in solitary confinement after protesting about prison conditions."
+  },
+  {
+   "myth": "The year of her Bharat Ratna is certain.",
+   "fact": "Sources differ: Wikipedia gives 1997; the Dictionary of Women Worldwide gives 1998. It also dates her election as Delhi's first mayor to 1958."
   }
  ],
  "lesson": "Prison tried to isolate her and the law tried to call her a vagrant. On the day the leaders were taken away, she stepped forward and raised the flag.",
@@ -39,6 +43,11 @@
    "text": "General reference: Wikipedia, “Aruna Asaf Ali” (consulted 28 December 2026), and the sources it cites",
    "url": "https://en.wikipedia.org/wiki/Aruna_Asaf_Ali",
    "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Dictionary of Women Worldwide, entry on Aruna Asaf Ali, as published on Encyclopedia.com (consulted 28 December 2026)",
+   "url": "https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/ali-aruna-asaf-c-1909-1996",
+   "link_label": "encyclopedia.com"
   }
  ],
  "checked": "2026-12-28",
@@ -46,5 +55,5 @@
   "page": "world-ancient-languages.html",
   "label": "World Ancient Languages & Living Scripts"
  },
- "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named. Second source checked 28 Dec 2026."
 }

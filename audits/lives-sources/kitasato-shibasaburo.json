@@ -30,6 +30,10 @@
   {
    "myth": "He shared the first Nobel Prize with Behring.",
    "fact": "He was nominated, but the 1901 prize went to Behring alone."
+  },
+  {
+   "myth": "His birth year is certain.",
+   "fact": "Sources differ: Wikipedia gives 29 January 1853; Science and Its Times gives 1852."
   }
  ],
  "lesson": "He was left out of the prize and lost control of his institute, and answered by building another. Credit is not always fair, but work can still be lasting.",
@@ -39,6 +43,11 @@
    "text": "General reference: Wikipedia, “Kitasato Shibasaburō” (consulted 28 December 2026), and the sources it cites",
    "url": "https://en.wikipedia.org/wiki/Kitasato_Shibasaburō",
    "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Science and Its Times, entry on Kitasato Shibasaburō, as published on Encyclopedia.com (consulted 28 December 2026)",
+   "url": "https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/shibasaburo-kitasato",
+   "link_label": "encyclopedia.com"
   }
  ],
  "checked": "2026-12-28",
@@ -46,5 +55,5 @@
   "page": "environmental-industrial-microbiology.html",
   "label": "Environmental & Industrial Microbiology"
  },
- "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named. Second source checked 28 Dec 2026."
 }

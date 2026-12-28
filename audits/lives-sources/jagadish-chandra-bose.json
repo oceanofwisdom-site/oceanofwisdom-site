@@ -30,6 +30,10 @@
   {
    "myth": "Bose proved that plants feel pain like people.",
    "fact": "His instruments recorded real responses, such as the quivering of injured plants, which he interpreted as a power of feeling. That interpretation was his; the measurements were the lasting contribution."
+  },
+  {
+   "myth": "He was born in Munshiganj.",
+   "fact": "Sources differ: Wikipedia says Munshiganj; the Dictionary of Scientific Biography says Mymensingh, where his father was then a deputy magistrate. It also names the illness that ended his medical studies in London as recurrent fever, probably kala-azar."
   }
  ],
  "lesson": "He answered an insult with patience rather than surrender: he worked without pay until the rules changed. And he did world-class work in a tiny room.",
@@ -39,6 +43,11 @@
    "text": "General reference: Wikipedia, “Jagadish Chandra Bose” (consulted 28 December 2026), and the sources it cites",
    "url": "https://en.wikipedia.org/wiki/Jagadish_Chandra_Bose",
    "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Complete Dictionary of Scientific Biography, entry on Jagadish Chandra Bose, as published on Encyclopedia.com (consulted 28 December 2026)",
+   "url": "https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/bose-jagadischandra",
+   "link_label": "encyclopedia.com"
   }
  ],
  "checked": "2026-12-28",
@@ -46,5 +55,5 @@
   "page": "environmental-industrial-microbiology.html",
   "label": "Environmental & Industrial Microbiology"
  },
- "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named. Second source checked 28 Dec 2026."
 }

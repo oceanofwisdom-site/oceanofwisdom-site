@@ -30,6 +30,10 @@
   {
    "myth": "She flew mainly as a symbol.",
    "fact": "On her first flight she was a mission specialist, robotic arm operator and backup flight engineer; on her second she was flight engineer, helping the pilot at liftoff and checking the shuttle's systems before re-entry."
+  },
+  {
+   "myth": "Her date of birth is certain.",
+   "fact": "Sources differ: Wikipedia gives 17 March 1962; the Dictionary of Women Worldwide gives 1 July 1961."
   }
  ],
  "lesson": "She was told twice that her dream was for someone else. She did not argue; she qualified, one course and one licence at a time.",
@@ -39,6 +43,11 @@
    "text": "General reference: Wikipedia, “Kalpana Chawla” (consulted 28 December 2026), and the sources it cites",
    "url": "https://en.wikipedia.org/wiki/Kalpana_Chawla",
    "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Dictionary of Women Worldwide, entry on Kalpana Chawla, as published on Encyclopedia.com (consulted 28 December 2026)",
+   "url": "https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/chawla-kalpana-1961-2003",
+   "link_label": "encyclopedia.com"
   }
  ],
  "checked": "2026-12-28",
@@ -46,5 +55,5 @@
   "page": "ancient-cosmology.html",
   "label": "Ancient Cosmology"
  },
- "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named. Second source checked 28 Dec 2026."
 }

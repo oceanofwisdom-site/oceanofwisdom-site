@@ -19,7 +19,7 @@
   },
   {
    "h2": "What he achieved",
-   "html": "<ul><li><em>Diary of a Madman</em> and <em>The True Story of Ah Q</em>, written in fresh, direct vernacular about ordinary country people, were part of the movement to reform written Chinese so that universal education would be possible.</li><li>He founded journals and societies to support young writers and translations of foreign literature.</li><li>After the government executed twenty-four young writers, he turned firmly against it. He kept writing through tuberculosis until his death on 19 October 1936.</li></ul>"
+   "html": "<ul><li><em>Diary of a Madman</em> and <em>The True Story of Ah Q</em>, written in fresh, direct vernacular about ordinary country people, were part of the movement to reform written Chinese so that universal education would be possible.</li><li>He founded journals and societies to support young writers and translations of foreign literature.</li><li>After the government executed twenty-four young writers, he turned firmly against it. He kept writing through tuberculosis until his death in Shanghai on 19 October 1936.</li></ul>"
   }
  ],
  "myths": [
@@ -39,6 +39,11 @@
    "text": "General reference: Wikipedia, “Lu Xun” (consulted 28 December 2026), and the sources it cites",
    "url": "https://en.wikipedia.org/wiki/Lu_Xun",
    "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Reference Guide to Short Fiction and Encyclopedia of World Biography, entry on Lu Xun, as published on Encyclopedia.com (consulted 28 December 2026)",
+   "url": "https://www.encyclopedia.com/people/literature-and-arts/asian-literature-biographies/lu-xun",
+   "link_label": "encyclopedia.com"
   }
  ],
  "checked": "2026-12-28",
@@ -46,5 +51,5 @@
   "page": "world-ancient-languages.html",
   "label": "World Ancient Languages & Living Scripts"
  },
- "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named. Second source checked 28 Dec 2026."
 }

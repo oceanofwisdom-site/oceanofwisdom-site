@@ -30,6 +30,10 @@
   {
    "myth": "His research was beyond reproach.",
    "fact": "His syphilis skin test was tried on hospital patients who did not know they were being experimented on and could not consent. Consent was not yet customary in medicine then; today such testing would be unethical."
+  },
+  {
+   "myth": "All references agree on his life dates.",
+   "fact": "They do not. Most give 1876–1928; the Science and Its Times entry gives 1887–1928. That entry confirms that he was the first to show the syphilis germ in the brains of patients with late-stage syphilis, and that he died of yellow fever while researching it in Africa."
   }
  ],
  "lesson": "A hand that could not farm became a hand that held a microscope, because a teacher cared. His story also reminds us that great scientists make great mistakes.",
@@ -39,6 +43,11 @@
    "text": "General reference: Wikipedia, “Hideyo Noguchi” (consulted 28 December 2026), and the sources it cites",
    "url": "https://en.wikipedia.org/wiki/Hideyo_Noguchi",
    "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Science and Its Times, entry on Hideyo Noguchi, as published on Encyclopedia.com (consulted 28 December 2026)",
+   "url": "https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/hideyo-noguchi",
+   "link_label": "encyclopedia.com"
   }
  ],
  "checked": "2026-12-28",
@@ -46,5 +55,5 @@
   "page": "healing-traditions.html",
   "label": "Healing Traditions"
  },
- "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named. Second source checked 28 Dec 2026."
 }

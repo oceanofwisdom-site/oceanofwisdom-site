@@ -30,6 +30,10 @@
   {
    "myth": "She confessed under torture.",
    "fact": "She was tortured but refused to admit her part in the plot."
+  },
+  {
+   "myth": "Her birthplace is certain.",
+   "fact": "Sources differ: Wikipedia says Fuzhou; Women in World History says Xiamen, and notes that some sources give her birth year as 1877, 1878 or 1879. It dates her departure for Japan to 1904, not 1903."
   }
  ],
  "lesson": "She knew the cage from the inside. She broke out of it herself and spent her short life trying to open it for every woman in China.",
@@ -39,6 +43,11 @@
    "text": "General reference: Wikipedia, “Qiu Jin” (consulted 28 December 2026), and the sources it cites",
    "url": "https://en.wikipedia.org/wiki/Qiu_Jin",
    "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Women in World History: A Biographical Encyclopedia, entry on Qiu Jin, as published on Encyclopedia.com (consulted 28 December 2026)",
+   "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/qiu-jin-c-1875-1907",
+   "link_label": "encyclopedia.com"
   }
  ],
  "checked": "2026-12-28",
@@ -46,5 +55,5 @@
   "page": "confucianism.html",
   "label": "Confucianism"
  },
- "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named. Second source checked 28 Dec 2026."
 }

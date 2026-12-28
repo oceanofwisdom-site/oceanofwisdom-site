@@ -39,6 +39,11 @@
    "text": "General reference: Wikipedia, “Hassan Fathy” (consulted 28 December 2026), and the sources it cites",
    "url": "https://en.wikipedia.org/wiki/Hassan_Fathy",
    "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: A Dictionary of Architecture and Landscape Architecture (Oxford), entry on Hassan Fathy, as published on Encyclopedia.com (consulted 28 December 2026)",
+   "url": "https://www.encyclopedia.com/education/dictionaries-thesauruses-pictures-and-press-releases/fathy-hassan",
+   "link_label": "encyclopedia.com"
   }
  ],
  "checked": "2026-12-28",
@@ -46,5 +51,5 @@
   "page": "millennial-building-simulator.html",
   "label": "Millennial Sustainable Building Simulator"
  },
- "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named. Second source checked 28 Dec 2026."
 }

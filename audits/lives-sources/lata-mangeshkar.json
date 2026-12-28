@@ -30,6 +30,10 @@
   {
    "myth": "Her voice was praised from the start.",
    "fact": "An early song was cut from its film, and a producer turned her down because he thought her voice too thin."
+  },
+  {
+   "myth": "We know exactly why her father died.",
+   "fact": "Sources differ: Wikipedia says heart disease; the Encyclopedia of India says his life was cut short by alcoholism."
   }
  ],
  "lesson": "She carried a family at thirteen and was told her voice was not enough. A mentor's faith and her own discipline did the rest.",
@@ -39,6 +43,11 @@
    "text": "General reference: Wikipedia, “Lata Mangeshkar” (consulted 28 December 2026), and the sources it cites",
    "url": "https://en.wikipedia.org/wiki/Lata_Mangeshkar",
    "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Encyclopedia of India, entry on Lata Mangeshkar, as published on Encyclopedia.com (consulted 28 December 2026)",
+   "url": "https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/mangeshkar-lata",
+   "link_label": "encyclopedia.com"
   }
  ],
  "checked": "2026-12-28",
@@ -46,5 +55,5 @@
   "page": "world-music-scales.html",
   "label": "World Music Scales"
  },
- "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named. Second source checked 28 Dec 2026."
 }

@@ -15,7 +15,7 @@
   },
   {
    "h2": "The turn",
-   "html": "<ul><li>Her brother Ibrahim Saber taught her and her sister Karimunnesa English and Bengali.</li><li>Her husband encouraged her to keep studying and writing, and on his advice she made Bengali the main language of her work.</li><li>Five months after his death she opened the Sakhawat Memorial Girls' High School, with five students.</li></ul>"
+   "html": "<ul><li>Her brother Ibrahim Saber taught her and her sister Karimunnesa English and Bengali. According to Women in World History, she was kept in purdah from the age of five, and her brother studied with her at night.</li><li>Her husband encouraged her to keep studying and writing, and on his advice she made Bengali the main language of her work.</li><li>Five months after his death she opened the Sakhawat Memorial Girls' High School, with five students.</li></ul>"
   },
   {
    "h2": "What she achieved",
@@ -39,6 +39,11 @@
    "text": "General reference: Wikipedia, “Begum Rokeya” (consulted 28 December 2026), and the sources it cites",
    "url": "https://en.wikipedia.org/wiki/Begum_Rokeya",
    "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Women in World History: A Biographical Encyclopedia, entry on Begum Rokeya, as published on Encyclopedia.com (consulted 28 December 2026)",
+   "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/hossain-rokeya-sakhawat-1880-1932",
+   "link_label": "encyclopedia.com"
   }
  ],
  "checked": "2026-12-28",
@@ -46,5 +51,5 @@
   "page": "classical-languages/bengali.html",
   "label": "Bengali (Bhasha Atlas)"
  },
- "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named. Second source checked 28 Dec 2026."
 }

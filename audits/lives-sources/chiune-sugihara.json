@@ -30,6 +30,10 @@
   {
    "myth": "He was praised by his government at the time.",
    "fact": "He acted against his ministry's instructions, and after the war he was pushed out of the foreign service."
+  },
+  {
+   "myth": "All references agree on his life dates.",
+   "fact": "They do not. Wikipedia gives his death as 31 July 1986; the Encyclopaedia Judaica gives 1985 and calls him consul-general rather than vice-consul. It also records that he spent two sleepless nights before deciding to issue the visas."
   }
  ],
  "lesson": "Three times he was told no, and he weighed his career against other people's lives. He chose the lives, and paid the price quietly.",
@@ -39,6 +43,11 @@
    "text": "General reference: Wikipedia, “Chiune Sugihara” (consulted 28 December 2026), and the sources it cites",
    "url": "https://en.wikipedia.org/wiki/Chiune_Sugihara",
    "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Encyclopaedia Judaica, entry on Chiune Sugihara, as published on Encyclopedia.com (consulted 28 December 2026)",
+   "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/sugihara-chiune-sempodeg",
+   "link_label": "encyclopedia.com"
   }
  ],
  "checked": "2026-12-28",
@@ -46,5 +55,5 @@
   "page": "cultures-of-the-world.html",
   "label": "Cultures of the World"
  },
- "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named. Second source checked 28 Dec 2026."
 }

@@ -30,6 +30,10 @@
   {
    "myth": "Musical greatness came to him naturally.",
    "fact": "He started his serious training at 18, after giving up dancing, and spent seven demanding years under a strict teacher."
+  },
+  {
+   "myth": "The dates of his first marriage are certain.",
+   "fact": "Sources differ: Wikipedia says he married Annapurna Devi in 1941 and separated in 1962; Contemporary Musicians gives 1945 and a divorce in 1958. It also describes his training at Maihar: twelve hours of practice a day, sometimes until his fingers bled."
   }
  ],
  "lesson": "He walked away from a stage he already knew, at eighteen, to begin again as a beginner. Seven years of discipline came before the fame.",
@@ -39,6 +43,11 @@
    "text": "General reference: Wikipedia, “Ravi Shankar” (consulted 28 December 2026), and the sources it cites",
    "url": "https://en.wikipedia.org/wiki/Ravi_Shankar",
    "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Contemporary Musicians, entry on Ravi Shankar, as published on Encyclopedia.com (consulted 28 December 2026)",
+   "url": "https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/ravi-shankar",
+   "link_label": "encyclopedia.com"
   }
  ],
  "checked": "2026-12-28",
@@ -46,5 +55,5 @@
   "page": "world-music-scales.html",
   "label": "World Music Scales"
  },
- "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named. Second source checked 28 Dec 2026."
 }

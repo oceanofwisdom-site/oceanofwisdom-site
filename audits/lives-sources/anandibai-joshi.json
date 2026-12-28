@@ -30,6 +30,10 @@
   {
    "myth": "Her husband was simply an enlightened supporter.",
    "fact": "Gopalrao pushed for her education when few men did, but historians also record that his obsession became abusive."
+  },
+  {
+   "myth": "Her birthplace is certain.",
+   "fact": "Sources differ: Wikipedia says she was born in Kalyan; the Dictionary of Women Worldwide says Poona (Pune). It also dates her marriage, at nine, to 31 March 1874."
   }
  ],
  "lesson": "A grief no mother should know became a purpose. She crossed an ocean, alone and ill, so that other women would not have to choose between a male doctor and no doctor.",
@@ -39,6 +43,11 @@
    "text": "General reference: Wikipedia, “Anandi Gopal Joshi” (consulted 28 December 2026), and the sources it cites",
    "url": "https://en.wikipedia.org/wiki/Anandi_Gopal_Joshi",
    "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Dictionary of Women Worldwide, entry on Anandibai Joshi, as published on Encyclopedia.com (consulted 28 December 2026)",
+   "url": "https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/joshi-anandibai-1865-1887",
+   "link_label": "encyclopedia.com"
   }
  ],
  "checked": "2026-12-28",
@@ -46,5 +55,5 @@
   "page": "healing-traditions.html",
   "label": "Healing Traditions"
  },
- "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named. Second source checked 28 Dec 2026."
 }

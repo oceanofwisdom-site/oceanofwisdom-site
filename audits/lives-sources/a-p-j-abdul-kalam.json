@@ -39,6 +39,11 @@
    "text": "General reference: Wikipedia, “A. P. J. Abdul Kalam” (consulted 28 December 2026), and the sources it cites",
    "url": "https://en.wikipedia.org/wiki/A._P._J._Abdul_Kalam",
    "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Encyclopedia of India, entry on A. P. J. Abdul Kalam, as published on Encyclopedia.com (consulted 28 December 2026)",
+   "url": "https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/abdul-kalam-avul-pakir-jainulabdeen-p-j",
+   "link_label": "encyclopedia.com"
   }
  ],
  "checked": "2026-12-28",
@@ -46,5 +51,5 @@
   "page": "metallurgy-minerals.html",
   "label": "Metallurgy & Minerals"
  },
- "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named. Second source checked 28 Dec 2026."
 }
