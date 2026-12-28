@@ -1,0 +1,50 @@
+{
+ "slug": "chien-shiung-wu",
+ "name": "Chien-Shiung Wu",
+ "years": "1912–1997",
+ "field": "science",
+ "region": "east-asia",
+ "card": "Unable to get a university post despite top recommendations, she proved a basic law of physics wrong, yet the Nobel Prize went to two male colleagues.",
+ "title": "Chien-Shiung Wu: From a Closed Door to Overturning a Law of Physics",
+ "description": "Chien-Shiung Wu: a girl from Liuhe, no faculty job despite glowing references, the parity experiment, and a Nobel Prize that went to others. With sources.",
+ "answer": "<p>Chien-Shiung Wu (1912–1997) grew up in Liuhe, China, where her father ran a school for girls. In 1936 she sailed to the United States for graduate study; she would not see her family again for decades. Despite recommendations from the Nobel laureate Ernest Lawrence, she could not get a university post after her PhD. In 1956–57 her experiment showed that nature does not always treat left and right alike, overturning the law of conservation of parity. Her colleagues Lee and Yang, who proposed the idea, won the 1957 Nobel Prize; she did not.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>She was born on 31 May 1912 in Liuhe, Jiangsu. Her father encouraged her love of science and founded the Ming De School for girls, where she began her education.</li><li>In August 1936 she sailed for America. Because of the war, she was able to visit her remaining family only in the 1970s.</li><li>She chose Berkeley partly because she was shocked to learn that women at Michigan could not even use the front entrance.</li><li>After her PhD in 1940, despite the recommendations of Ernest Lawrence and Emilio Segrè, she could not obtain a faculty post and stayed on as a postdoctoral fellow.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>During the war she became the first woman on the physics faculty at Princeton, and in March 1944 joined the Manhattan Project at Columbia University, working on the separation of uranium isotopes by gaseous diffusion.</li><li>In the mid-1950s the theorists Tsung-Dao Lee and Chen-Ning Yang questioned whether parity was always conserved, and she designed an experiment to test it.</li></ul>"
+  },
+  {
+   "h2": "What she achieved",
+   "html": "<ul><li>The Wu experiment proved that parity is not conserved in beta decay.</li><li>Lee and Yang won the 1957 Nobel Prize in Physics; Wu was not included. She received the first Wolf Prize in Physics in 1978.</li><li>In 1964 she spoke out against gender discrimination in science, asking whether atoms or DNA had any preference for masculine or feminine treatment. She died in New York on 16 February 1997.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "She shared the 1957 Nobel Prize.",
+   "fact": "The prize went to Lee and Yang alone, although her experiment proved their idea; she was later the first recipient of the Wolf Prize in Physics."
+  },
+  {
+   "myth": "Her talent opened every door.",
+   "fact": "After her PhD, even strong references from leading physicists did not get her a university post, and she remained a postdoctoral fellow until the war."
+  }
+ ],
+ "lesson": "Closed doors did not stop her experiments. She let the results speak, and spoke up for the women who came after her.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Chien-Shiung Wu” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Chien-Shiung_Wu",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "metallurgy-minerals.html",
+  "label": "Metallurgy & Minerals"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

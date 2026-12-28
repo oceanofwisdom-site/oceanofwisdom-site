@@ -1,0 +1,50 @@
+{
+ "slug": "akira-kurosawa",
+ "name": "Akira Kurosawa",
+ "years": "1910–1998",
+ "field": "arts",
+ "region": "east-asia",
+ "card": "He lost the brother who taught him to love film, was fired from a Hollywood project and, unable to find funding, nearly ended his life in 1971; then he made films again.",
+ "title": "Akira Kurosawa: From Despair in 1971 to a Master of World Cinema",
+ "description": "The true story of Akira Kurosawa: a brother lost, Rashomon's surprise prize, a Hollywood firing, a crisis in 1971, and late masterpieces. With sources.",
+ "answer": "<p>Akira Kurosawa (1910–1998) wanted to be a painter. His older brother Heigo, a narrator of silent films, taught him to watch cinema closely, and Heigo's death by suicide in 1933 was something Kurosawa called the story he did not want to tell. He entered films in 1936; <em>Rashomon</em> won the Golden Lion at Venice in 1951 and opened the West to Japanese cinema. After a Hollywood studio dismissed him and he could not raise money for new films, he tried to take his own life in 1971. He survived, made films again, and received an honorary Academy Award in 1990.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born on 23 March 1910. After the Great Kanto earthquake of 1923, Heigo made the 13-year-old look at the devastation and the dead, rather than turn away.</li><li>Heigo took his own life in 1933, and four months later his eldest brother also died, leaving him the only surviving son.</li><li>He was dismissed by 20th Century Fox from the Pearl Harbor film <em>Tora! Tora! Tora!</em>, which he had been working on.</li><li>Unable to secure funding for new work and reportedly in poor health, he attempted suicide on 22 December 1971. He survived and recovered, unsure whether he would ever direct again.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>He moved in with Heigo as a young man and, with his guidance, watched films, theatre and circus avidly. He gave up painting and joined the film industry in 1936, working for years as an assistant director and screenwriter.</li><li>In 1973 the Soviet studio Mosfilm approached him, which led to <em>Dersu Uzala</em>, adapted from Vladimir Arsenyev's memoir, which premiered in 1975 and did well.</li><li>Later the director George Lucas, an admirer, persuaded 20th Century Fox, the studio that had dismissed him, to produce <em>Kagemusha</em>.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li><em>Rashomon</em> (1950) won the Golden Lion at Venice in 1951, astonishing a film world largely unaware of Japanese cinema.</li><li>He directed 30 feature films over six decades, including <em>Seven Samurai</em> (1954), <em>Throne of Blood</em>, <em>Yojimbo</em> and <em>Red Beard</em>, and made 16 films with the actor Toshiro Mifune.</li><li>He accepted the Academy Honorary Award in 1990 and died on 6 September 1998.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "His success came early and never faltered.",
+   "fact": "After years as an assistant, he had a sudden international success with <em>Rashomon</em>, but by the late 1960s he was dismissed from a Hollywood film and could not raise money, and he nearly ended his life."
+  },
+  {
+   "myth": "He worked only for Japanese studios.",
+   "fact": "His late film <em>Dersu Uzala</em> was a Soviet production, and <em>Kagemusha</em> was backed by an American studio through admirers such as George Lucas and Francis Ford Coppola."
+  }
+ ],
+ "lesson": "He reached the bottom and came back to make some of his finest work. If you are in that place, please reach out to someone; help and new chapters are possible.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Akira Kurosawa” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Akira_Kurosawa",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "cultures-of-the-world.html",
+  "label": "Cultures of the World"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

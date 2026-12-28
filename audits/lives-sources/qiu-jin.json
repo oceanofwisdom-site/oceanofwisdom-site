@@ -1,0 +1,50 @@
+{
+ "slug": "qiu-jin",
+ "name": "Qiu Jin",
+ "years": "1875–1907",
+ "field": "service",
+ "region": "east-asia",
+ "card": "Her feet were bound and her marriage unhappy; she pawned her jewels, left for Japan, came home a revolutionary and was beheaded at 31.",
+ "title": "Qiu Jin: From Bound Feet and an Unhappy Marriage to Martyr of a Republic",
+ "description": "The true story of Qiu Jin: bound feet, an arranged marriage, study in Japan, a school in Shaoxing, and execution in 1907 for a planned uprising. With sources.",
+ "answer": "<p>Qiu Jin (1875–1907) grew up in a wealthy family in Zhejiang, where she learned poetry, riding and the sword. Her feet were bound, and at 21 she was married to a merchant's son with whom she was unhappy. In 1903 she left her husband and children and went to study in Tokyo, where she joined revolutionary circles. Back home she ran the Datong School in Shaoxing, wrote against foot-binding and oppressive marriage, and plotted with her cousin Xu Xilin to overthrow the Qing dynasty. After the plot failed she was arrested, tortured and beheaded on 15 July 1907.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>She was born in Fuzhou and grew up in Shaoxing. Her feet were bound when she was a girl.</li><li>In 1896 her father arranged her marriage to Wang Tingjun, son of a wealthy merchant; she was unhappy, finding her husband interested only in pleasure.</li><li>In a poem she wrote of pawning her jewels to cross the sea and of parting from her children.</li><li>In 1907 Xu Xilin was executed after trying to assassinate the governor of Anhui. She was arrested the next day, tortured, and refused to confess.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>Her family supported her education; she wrote poetry from an early age and learned to ride and use a sword, skills usually reserved for men.</li><li>In 1903 she went to Tokyo at her own expense to study, and helped found a women's group promoting women's education.</li><li>In early 1906 she returned and became principal of the Datong School in Shaoxing, founded by Xu Xilin both to give women a modern education and to promote opposition to the Qing government; she used it to organise a women's army.</li></ul>"
+  },
+  {
+   "h2": "What she achieved",
+   "html": "<ul><li>In a manifesto addressed to China's women, she described her own suffering from bound feet and an oppressive marriage, and found an overwhelmingly sympathetic response.</li><li>With Xu Xilin she worked to unite secret societies against the Qing dynasty. She was beheaded at dawn on 15 July 1907, the day after her arrest.</li><li>She is regarded in China as a national heroine and a martyr of republicanism and feminism; women trained in schools like hers took part in the revolution of 1911.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "She was born free of the customs she fought.",
+   "fact": "Her own feet were bound and her marriage was arranged; she wrote against both from personal experience."
+  },
+  {
+   "myth": "She confessed under torture.",
+   "fact": "She was tortured but refused to admit her part in the plot."
+  }
+ ],
+ "lesson": "She knew the cage from the inside. She broke out of it herself and spent her short life trying to open it for every woman in China.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Qiu Jin” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Qiu_Jin",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "confucianism.html",
+  "label": "Confucianism"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

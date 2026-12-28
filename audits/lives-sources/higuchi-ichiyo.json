@@ -1,0 +1,50 @@
+{
+ "slug": "higuchi-ichiyo",
+ "name": "Higuchi Ichiyō",
+ "years": "1872–1896",
+ "field": "arts",
+ "region": "east-asia",
+ "card": "Her father died in debt, her fiancé left her, and her little shop failed; she wrote her way out of poverty and died of tuberculosis at 24.",
+ "title": "Higuchi Ichiyō: From Poverty and a Failed Shop to Japan's First Modern Woman Writer",
+ "description": "Higuchi Ichiyō: a father's debts, a broken engagement, sewing and laundry for a living, a failed shop, and stories that made her famous. With sources.",
+ "answer": "<p>Higuchi Ichiyō (1872–1896), born Natsuko Higuchi in Tokyo, studied classical poetry as a girl. When she was 17 her father died after a failed business, leaving the family poor; her fiancé broke off their engagement. She, her mother and sister lived by sewing and laundry, then opened a small shop near Tokyo's pleasure quarter that failed. Determined to support her family by writing, she produced, in her last two years, stories such as <em>Takekurabe</em> (Child's Play) that made her famous. She died of tuberculosis at 24 and is regarded as Japan's first professional woman writer of modern literature.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>She was born on 2 May 1872. Her eldest brother died in 1887, and in 1889 her father died after a failed business investment, leaving the family in serious financial difficulty.</li><li>Her fiancé soon broke off their engagement.</li><li>She, her mother and her younger sister Kuniko moved to the Hongō district and earned a living by sewing and laundry.</li><li>In 1893 they moved to a poor neighbourhood near the Yoshiwara district and opened a stationery shop, which failed.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>From 1886 she studied waka poetry at the Haginoya school of Utako Nakajima, with weekly lessons and monthly competitions.</li><li>Seeing a classmate succeed with a novel, she decided to become a novelist to support her family, and found an adviser in the writer Tōsui Nakarai.</li><li>She kept a diary of hundreds of pages, where she could express herself despite her timidity and her family's poverty.</li></ul>"
+  },
+  {
+   "h2": "What she achieved",
+   "html": "<ul><li>Her mature stories of 1894–1896, among them <em>Ōtsugomori</em> (The Last Day of the Year), <em>Nigorie</em> (Troubled Waters), <em>Jūsan'ya</em> (The Thirteenth Night) and <em>Takekurabe</em>, drew on life near the pleasure quarter and on the plight of women, and made her famous in Tokyo's literary world.</li><li>She left 21 short stories, poems and her diaries. She is regarded as Japan's first professional woman writer of modern literature, and her portrait was put on the 5,000-yen note.</li><li>Like her father and brother, she caught tuberculosis, and she died on 23 November 1896, aged 24.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "She wrote for many years before becoming famous.",
+   "fact": "Her great stories came in a burst of about two years, from 1894 to 1896, just before her early death."
+  },
+  {
+   "myth": "Her stories were drawn from a comfortable life.",
+   "fact": "Her best work came from living in poverty near Tokyo's pleasure quarter, and shows special awareness of suffering."
+  }
+ ],
+ "lesson": "Poverty pressed on every side, so she made writing her work. In two short years she turned hardship into stories that still move readers.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Higuchi Ichiyō” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Higuchi_Ichiyō",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "world-ancient-languages.html",
+  "label": "World Ancient Languages & Living Scripts"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

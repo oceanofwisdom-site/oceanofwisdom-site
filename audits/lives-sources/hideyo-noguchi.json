@@ -1,0 +1,50 @@
+{
+ "slug": "hideyo-noguchi",
+ "name": "Hideyo Noguchi",
+ "years": "1876–1928",
+ "field": "medicine",
+ "region": "east-asia",
+ "card": "A burn at age two left his hand fused; surgery paid for by his teachers made him want to be a doctor, and he died of the disease he was studying.",
+ "title": "Hideyo Noguchi: From a Burned Hand to the Laboratory, and the Mistakes Too",
+ "description": "Hideyo Noguchi: a crippled hand, a teacher who raised money for surgery, syphilis research, errors on yellow fever, and death in Accra. With sources.",
+ "answer": "<p>Hideyo Noguchi (1876–1928) was born to a poor farming family in Fukushima. At two he fell into an open hearth and his left hand, left untreated, fused into a clump. His schoolteacher raised money for an operation, and watching the surgeon made him decide to become a doctor. At the Rockefeller Institute in New York he did important work on syphilis, but his claim that yellow fever was caused by a bacterium was wrong, his institute tested patients without consent, and he died of yellow fever in Accra in 1928.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born Seisaku Noguchi on 9 November 1876 in Inawashiro. His mother farmed to support the family.</li><li>At two, while left with his grandmother, he fell into the open hearth. There was no doctor; his left hand was left untreated and the fingers fused, with his thumb stuck to his wrist. His mother feared he could never farm, and promised him an education.</li><li>He saw his mother for the last time on a visit home; she died in 1918.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>His teacher Sakae Kobayashi saw his talent and collected money for surgery at a clinic in Aizuwakamatsu, which let him use the hand again. He decided to become a doctor and was apprenticed to the surgeon.</li><li>With help from his benefactors, among them Kobayashi and Morinosuke Chiwaki, he travelled to the United States and joined the Rockefeller Institute.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>He was the first in the United States to confirm <em>Treponema pallidum</em> as the cause of syphilis, and found it in the brains of patients with late-stage syphilis, establishing the connection between the infection and the paralysis of late syphilis.</li><li>He was nominated several times for the Nobel Prize between 1913 and 1927. Japan put his face on the 1,000-yen note, and the Hideyo Noguchi Africa Prize is named after him.</li><li>He travelled in the Americas and to Africa to research yellow fever, and died of it in Accra, in the Gold Coast, on 21 May 1928.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "All his discoveries were right.",
+   "fact": "His claim that yellow fever was caused by a bacterium was controversial and wrong; after his death it was shown to be a virus."
+  },
+  {
+   "myth": "His research was beyond reproach.",
+   "fact": "His syphilis skin test was tried on hospital patients who did not know they were being experimented on and could not consent. Consent was not yet customary in medicine then; today such testing would be unethical."
+  }
+ ],
+ "lesson": "A hand that could not farm became a hand that held a microscope, because a teacher cared. His story also reminds us that great scientists make great mistakes.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Hideyo Noguchi” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Hideyo_Noguchi",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "healing-traditions.html",
+  "label": "Healing Traditions"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

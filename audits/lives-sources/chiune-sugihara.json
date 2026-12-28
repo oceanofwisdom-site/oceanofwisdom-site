@@ -1,0 +1,50 @@
+{
+ "slug": "chiune-sugihara",
+ "name": "Chiune Sugihara",
+ "years": "1900–1986",
+ "field": "service",
+ "region": "east-asia",
+ "card": "Told three times by Tokyo not to, he wrote transit visas for Jewish refugees day and night, then lost his career and sold light bulbs door to door.",
+ "title": "Chiune Sugihara: From Disobeying Orders to Saving Thousands of Lives",
+ "description": "The true story of Chiune Sugihara: a diplomat who ignored his orders in 1940 to give visas to Jewish refugees, and paid for it with his career. With sources.",
+ "answer": "<p>Chiune Sugihara (1900–1986) was a Japanese vice-consul in Kaunas, Lithuania, in 1940, when Jewish refugees from Poland and Lithuania crowded outside his consulate. Three times he asked Tokyo whether he could issue them transit visas, and three times he was told no. He issued them anyway, more than 2,100 in six weeks, and kept writing even from the window of his departing train. After the war he was dismissed from the foreign service and supported his family with menial jobs. Today the descendants of those he helped are estimated at tens of thousands.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born on 1 January 1900. His father wanted him to become a doctor, but he deliberately failed the entrance exam by writing only his name, and went to Waseda University instead.</li><li>In 1940 most refugees seeking his visas did not meet Japan's rules. He asked the Foreign Ministry three times, and each time the answer was that no visa could be issued without a destination visa beyond Japan.</li><li>When Soviet troops entered Romania, he and his family were held in a prison camp for eighteen months. In 1947 the foreign office asked him to resign; his wife and others said he was told it was because of “that incident” in Lithuania.</li><li>Back in Japan he took menial jobs, at one point selling light bulbs door to door, and his youngest son died aged seven.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>Knowing the refugees were in danger if they stayed, he decided to ignore his orders, an unusual act of disobedience for so junior an official.</li><li>From 18 July to 28 August 1940 he issued more than 2,100 transit visas, and persuaded Soviet officials to let the refugees cross the country by the Trans-Siberian Railway. Witnesses say he went on writing visas as his train left Kaunas, throwing them out of the window to the crowd.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>The refugees reached Japan through Vladivostok and Kobe; the total number saved is disputed, with estimates around 6,000, because family visas covered several people.</li><li>In 1984 Yad Vashem named him Righteous Among the Nations, the only Japanese national so honoured.</li><li>He died on 31 July 1986. The descendants of those who received his visas are estimated at between 40,000 and 100,000.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "He saved exactly 6,000 people.",
+   "fact": "The total is disputed. He issued more than 2,100 visas, and many covered whole families, so estimates are around 6,000."
+  },
+  {
+   "myth": "He was praised by his government at the time.",
+   "fact": "He acted against his ministry's instructions, and after the war he was pushed out of the foreign service."
+  }
+ ],
+ "lesson": "Three times he was told no, and he weighed his career against other people's lives. He chose the lives, and paid the price quietly.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Chiune Sugihara” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Chiune_Sugihara",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "cultures-of-the-world.html",
+  "label": "Cultures of the World"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

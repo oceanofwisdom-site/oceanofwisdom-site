@@ -1,0 +1,50 @@
+{
+ "slug": "kitasato-shibasaburo",
+ "name": "Kitasato Shibasaburō",
+ "years": "1853–1931",
+ "field": "medicine",
+ "region": "east-asia",
+ "card": "He helped discover antitoxin serum but the first Nobel Prize went to his partner alone; when his institute was taken over, he resigned and built his own.",
+ "title": "Kitasato Shibasaburō: From a Shared Discovery Without the Prize to His Own Institute",
+ "description": "Kitasato Shibasaburō: a village boy, work with Robert Koch, the tetanus bacillus, a Nobel that went to his partner, and his own institute. With sources.",
+ "answer": "<p>Kitasato Shibasaburō (1853–1931) was the son of a village head in Kumamoto, raised under strict discipline. Studying under Robert Koch in Berlin, in 1889 he became the first to grow the tetanus germ in pure culture, and with Emil von Behring developed serum therapy. When the first Nobel Prize in medicine was given in 1901, it went to Behring alone. His work on the plague in Hong Kong in 1894 is still disputed. When the government merged his institute into Tokyo Imperial University in 1914, he resigned in protest and founded the Kitasato Institute.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born on 29 January 1853 in Oguni, in today's Kumamoto Prefecture. His parents were strict about his education and sent him to live with a relative under rigid discipline.</li><li>He was nominated for the first Nobel Prize in Physiology or Medicine in 1901, but it was awarded to Emil von Behring alone for their joint work.</li><li>His reports on plague in 1894 were vague and partly contradictory, and some historians give the French scientist Alexandre Yersin sole credit.</li><li>In 1914 his Institute for Infectious Diseases was absorbed into Tokyo Imperial University.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>He studied at Kumamoto Medical School and in Tokyo, then from 1885 to 1891 under Robert Koch in Berlin.</li><li>In 1889 he became the first person to grow the tetanus bacillus in pure culture, and in 1890 he and Behring developed serum therapy for tetanus and announced diphtheria antitoxin serum.</li><li>When his institute was taken over, he resigned in protest and founded his own, which he led for the rest of his life.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>His work with Behring showed the value of antitoxins in preventing disease, the basis of serum therapy.</li><li>In Hong Kong in 1894 he identified a bacterium as the cause of bubonic plague, at almost the same time as Yersin.</li><li>The Kitasato Institute became the forerunner of Kitasato University. He died on 13 June 1931, and his portrait is on the 1,000-yen note issued in 2024.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "He discovered the plague germ alone.",
+   "fact": "Yersin found the same organism working separately, days later; because Kitasato's first reports were unclear and later ones inaccurate, some historians credit Yersin alone."
+  },
+  {
+   "myth": "He shared the first Nobel Prize with Behring.",
+   "fact": "He was nominated, but the 1901 prize went to Behring alone."
+  }
+ ],
+ "lesson": "He was left out of the prize and lost control of his institute, and answered by building another. Credit is not always fair, but work can still be lasting.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Kitasato Shibasaburō” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Kitasato_Shibasaburō",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "environmental-industrial-microbiology.html",
+  "label": "Environmental & Industrial Microbiology"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

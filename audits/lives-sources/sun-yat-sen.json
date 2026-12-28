@@ -1,0 +1,50 @@
+{
+ "slug": "sun-yat-sen",
+ "name": "Sun Yat-sen",
+ "years": "1866–1925",
+ "field": "service",
+ "region": "east-asia",
+ "card": "A peasant's son turned doctor, he saw uprising after uprising fail, was kidnapped in London, and lived in exile before the Qing dynasty fell in 1911.",
+ "title": "Sun Yat-sen: From Failed Uprisings and Exile to Father of the Chinese Republic",
+ "description": "The true story of Sun Yat-sen: a poor village boy, a doctor turned revolutionary, failed uprisings, a London kidnapping and the 1911 revolution. With sources.",
+ "answer": "<p>Sun Yat-sen (1866–1925) was born to a poor farming family in Guangdong. Educated in Hawaii and Hong Kong, he qualified as a doctor in 1892, then turned to revolution when his petition for reform was rejected. His first uprising, in 1895, was betrayed and failed, and he spent years in exile; in 1896 Qing agents seized him in London, meaning to ship him home for execution, until a public campaign freed him. When the Qing dynasty fell in 1911 he became provisional president, but he soon stepped aside, and he died in 1925 with his work unfinished.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born on 12 November 1866 in the village of Cuiheng; his father owned very little land.</li><li>In 1894 his petition for reform to the senior official Li Hongzhang was rejected.</li><li>On 26 October 1895 the first Guangzhou uprising was betrayed; more than 70 members, including his childhood friend Lu Haodong, were captured, and he went into exile.</li><li>On 11 October 1896 he was detained at the Chinese Legation in London, where agents planned to smuggle him back to China for execution.</li><li>After 1912 the Second Revolution he led against Yuan Shikai failed, and he fled to Japan.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>His elder brother supported him in Honolulu, where he went to school. He studied medicine under the missionary John Kerr and at the Hong Kong College of Medicine for Chinese, where he was one of only two of twelve students to graduate, in 1892.</li><li>In London his former teacher James Cantlie campaigned through the newspapers, and he was released after 12 days.</li><li>Abroad he founded the Revive China Society and the Tongmenghui and raised support for revolution.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>After the Wuchang uprising of 10 October 1911, provincial representatives elected him provisional president on 29 December 1911.</li><li>He stepped down in 1912 in favour of Yuan Shikai, who secured the Qing emperor's abdication.</li><li>His Three Principles of the People, nationalism, democracy and the people's livelihood, shaped modern Chinese politics. He died in Beijing on 12 March 1925, and is honoured both in Taiwan as “Father of the Nation” and in mainland China as “Forerunner of the Revolution”.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "He personally led the 1911 uprising that toppled the Qing.",
+   "fact": "The Wuchang uprising of 10 October 1911 was led by Huang Xing; Sun was chosen as provisional president afterwards."
+  },
+  {
+   "myth": "He ruled China for many years.",
+   "fact": "He was provisional president for only a few months and stepped down in 1912; his later attempts to regain power met repeated setbacks."
+  }
+ ],
+ "lesson": "He failed again and again before he succeeded, and even success was brief. His ideas, more than his offices, became his legacy.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Sun Yat-sen” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Sun_Yat-sen",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "world-economic-power.html",
+  "label": "World Economic Power"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

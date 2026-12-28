@@ -1,0 +1,50 @@
+{
+ "slug": "lu-xun",
+ "name": "Lu Xun",
+ "years": "1881–1936",
+ "field": "arts",
+ "region": "east-asia",
+ "card": "His grandfather was jailed, his father died after costly quack cures, and his first book sold 41 copies; he left medicine to write modern China's sharpest stories.",
+ "title": "Lu Xun: From a Ruined Family and a Failed Book to the Father of Modern Chinese Fiction",
+ "description": "The true story of Lu Xun: a family ruined by scandal, a father lost to quack cures, a book that sold 41 copies, and stories in plain Chinese. With sources.",
+ "answer": "<p>Lu Xun (1881–1936), born Zhou Shuren in Shaoxing, saw his family fall: his grandfather was jailed in a bribery scandal and his father, after years of illness and costly quack remedies, died when Lu Xun was a boy. He went to Japan to study medicine, but a lantern slide of Chinese onlookers watching an execution convinced him that his country needed writers more than doctors. His first literary venture sold 41 copies. In 1918 his story <em>Diary of a Madman</em>, written in everyday vernacular Chinese, helped launch the New Culture Movement.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born on 25 September 1881 into a once-wealthy family. In 1893 his father was caught trying to bribe an examination official; his grandfather was sentenced to death for it, a sentence commuted to prison, and the family paid heavy bribes for years to keep him alive.</li><li>His father turned to drink and opium. Local doctors prescribed expensive quack cures, such as crickets and the skin of a drum, and he died in 1896, aged 35.</li><li>At medical school in Sendai he found the studies tedious and hard, partly because of his imperfect Japanese. A book of translated stories he published with his brother sold only 41 of 1,500 copies, and money troubles forced him home.</li><li>His mother tricked him into coming home in 1906 for an arranged marriage with Zhu An, with whom he had little in common.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>In class at Sendai a lantern slide showed a Chinese man about to be executed by Japanese soldiers while Chinese onlookers watched. He later wrote that this made him leave medicine to heal what he saw as his country's spiritual illness through literature.</li><li>Back in China he taught and worked at the Ministry of Education. In 1918 he published <em>Diary of a Madman</em> under the pen name Lu Xun.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li><em>Diary of a Madman</em> and <em>The True Story of Ah Q</em>, written in fresh, direct vernacular about ordinary country people, were part of the movement to reform written Chinese so that universal education would be possible.</li><li>He founded journals and societies to support young writers and translations of foreign literature.</li><li>After the government executed twenty-four young writers, he turned firmly against it. He kept writing through tuberculosis until his death on 19 October 1936.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "He was a trained doctor.",
+   "fact": "He studied at Sendai Medical School for less than two years and left medicine to write."
+  },
+  {
+   "myth": "His success began with his first book.",
+   "fact": "His first literary venture, a volume of translated stories, sold only 41 of 1,500 printed copies. It was written in classical Chinese, which ordinary people found hard to read."
+  }
+ ],
+ "lesson": "He watched his family fall and his first book fail. He decided that the best medicine he could offer was the truth, told in words ordinary people could read.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Lu Xun” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Lu_Xun",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "world-ancient-languages.html",
+  "label": "World Ancient Languages & Living Scripts"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

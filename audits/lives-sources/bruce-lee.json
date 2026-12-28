@@ -1,0 +1,50 @@
+{
+ "slug": "bruce-lee",
+ "name": "Bruce Lee",
+ "years": "1940–1973",
+ "field": "sport",
+ "region": "east-asia",
+ "card": "Sent abroad at 18 after one street fight too many, he washed dishes in Seattle, faced stereotypes in Hollywood, and changed how the world saw Asian heroes.",
+ "title": "Bruce Lee: From Street Fights and Dishwashing to a Global Icon",
+ "description": "Bruce Lee: street fights in Hong Kong, a move to America with little, dishwashing, Hollywood setbacks, and films that changed cinema. With sources.",
+ "answer": "<p>Bruce Lee (1940–1973), born in San Francisco and raised in Hong Kong, got into so many street fights as a teenager that his parents sent him to the United States at 18. In Seattle he lived in relative poverty, worked as a dishwasher, studied philosophy at the University of Washington and began teaching martial arts. American television gave him a sidekick role, and a series concept he worked on was made without him. Back in Hong Kong his films broke records, and he became a worldwide icon before dying suddenly at 32.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born on 27 November 1940 in San Francisco while his father, a Cantonese opera singer, was on tour, and grew up in Hong Kong as a child film actor.</li><li>His fights grew more frequent in his late teens; after one, his mother had to sign at a police station that she would take responsibility for him. In April 1959 his parents sent him to the United States.</li><li>In Seattle he lived in relative poverty and worked as a dishwasher in a Chinese restaurant.</li><li>A television concept he helped develop was, according to his collaborators, retooled as the series <em>Kung Fu</em> without credit to him; the studio said it had developed the idea separately.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>He had trained in Wing Chun under Ip Man in Hong Kong. In America he began teaching what he called Jun Fan Gung Fu, opened schools in Seattle and Oakland, and drew attention at the 1964 Long Beach karate championships.</li><li>He studied drama and Asian and Western philosophy, which became lifelong interests.</li><li>His role as Kato in <em>The Green Hornet</em> (1966–67) introduced him to American audiences, and in 1971 he returned to Hong Kong for his first lead role in <em>The Big Boss</em>.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>His films, including <em>Enter the Dragon</em> (1973), were commercial successes that raised Hong Kong martial-arts cinema to new popularity around the world.</li><li>He became an icon for Chinese audiences and for Asian Americans, and is credited with helping to change how Asians were shown in American films.</li><li>He developed his own fighting philosophy, and still influences combat sports today. He died in Hong Kong on 20 July 1973, aged 32, after doctors diagnosed swelling of the brain.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "He was only a fighter, not a thinker.",
+   "fact": "He studied philosophy and drama at university, and wrote and spoke about martial arts as a way of life without fixed limits."
+  },
+  {
+   "myth": "Hollywood welcomed him from the start.",
+   "fact": "His early American roles were supporting ones, and a series idea he worked on went ahead without him; his breakthrough as a leading man came in Hong Kong."
+  }
+ ],
+ "lesson": "He turned a reckless temper into discipline, and a stereotype into a hero. He kept learning, from Wing Chun to philosophy, all his short life.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Bruce Lee” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Bruce_Lee",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "taoism.html",
+  "label": "Taoism"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

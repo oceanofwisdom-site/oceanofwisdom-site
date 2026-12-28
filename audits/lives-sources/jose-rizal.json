@@ -1,0 +1,50 @@
+{
+ "slug": "jose-rizal",
+ "name": "José Rizal",
+ "years": "1861–1896",
+ "field": "service",
+ "region": "east-asia",
+ "card": "His mother was jailed for two and a half years on a false charge; he wrote novels exposing colonial abuse, was exiled, and was shot at 35.",
+ "title": "José Rizal: From His Mother's Wrongful Jailing to the Pen That Woke a Nation",
+ "description": "The true story of José Rizal: a mother jailed on a false charge, novels against colonial abuse, exile in Dapitan, and execution in 1896. With sources.",
+ "answer": "<p>José Rizal (1861–1896) was a Filipino eye doctor, writer and reformer under Spanish colonial rule. When he was a boy, his mother was jailed for two and a half years on an accusation brought by a rich relative. He studied in Europe and wrote two novels, <em>Noli Me Tángere</em> (1887) and <em>El filibusterismo</em> (1891), that exposed colonial abuses. He was exiled to Dapitan, where he built a school, a hospital and a water supply, and in 1896 was tried for rebellion and shot in Manila. He is popularly regarded as the national hero of the Philippines.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born on 19 June 1861 in Calamba, the seventh child of Francisco Mercado and Teodora Alonso, who taught him the alphabet at three.</li><li>Just before he went to study in Manila, a wealthy cousin of his mother accused her of trying to poison him. The local official put her in prison, and the case dragged on for two and a half years before she was freed.</li><li>In 1892, days after he founded the reform society La Liga Filipina, he was arrested for allegedly possessing a seditious document and banished to Dapitan on Mindanao.</li><li>Arrested again in 1896 when the revolution broke out, he was tried for rebellion and executed on 30 December 1896, aged 35.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>He studied medicine and became an ophthalmologist, studying and working in Europe.</li><li>In Germany he finished his first novel, <em>Noli Me Tángere</em>, published in Spanish in 1887, followed by <em>El filibusterismo</em> in 1891. He became a leading member of the Propaganda Movement, which campaigned for reforms in the colony.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>His two novels are regarded together as a national epic of the Philippines, and his poems and essays shaped Filipino national feeling.</li><li>In four years of exile in Dapitan he built a school, a hospital and a water supply system, taught and farmed.</li><li>The revolution of 1896 was inspired by his writings, though he did not plan or lead it. The Rizal Monument in Manila stands near the place where he was shot.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "He led the 1896 revolution.",
+   "fact": "He was not involved in planning or conducting it, and from prison he issued a statement disowning the revolution as it then stood; he did approve of its goal, and his writings inspired it."
+  },
+  {
+   "myth": "He has been officially proclaimed the national hero by law.",
+   "fact": "He is popularly considered the national hero, and a national heroes committee has recommended it, but no law or proclamation officially names any Filipino as national hero."
+  }
+ ],
+ "lesson": "He fought injustice with novels, a clinic and a school, not with guns. He was killed for it, and his words outlived the empire that silenced him.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “José Rizal” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/José_Rizal",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "world-ancient-languages.html",
+  "label": "World Ancient Languages & Living Scripts"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

@@ -1,0 +1,50 @@
+{
+ "slug": "lin-huiyin",
+ "name": "Lin Huiyin",
+ "years": "1904–1955",
+ "field": "work",
+ "region": "east-asia",
+ "card": "Refused an architecture degree because she was a woman, she surveyed China's ancient buildings through war and tuberculosis, bedridden in a farmhouse.",
+ "title": "Lin Huiyin: From a Degree Denied to Saving China's Ancient Buildings",
+ "description": "Lin Huiyin: refused an architecture degree for being a woman, years of war and illness, and the survey of thousands of ancient buildings. With sources.",
+ "answer": "<p>Lin Huiyin (1904–1955) was an architect and poet, known as the first woman architect of modern China. At the University of Pennsylvania she completed the requirements for a degree in architecture in 1927, but as a woman she was given a fine-arts degree instead. With her husband Liang Sicheng she surveyed thousands of ancient buildings across China, and in 1937 found a Tang-dynasty temple hall still standing. During the war she lived bedridden with tuberculosis in a dilapidated farmhouse in Sichuan, where she learned of her younger brother's death in combat. She helped design the national emblem of the People's Republic of China.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>She was born in 1904 into a wealthy family, which let her get an education when few women could.</li><li>In 1927 Pennsylvania refused her the Bachelor of Architecture degree because she was a woman; she was given a Bachelor of Fine Arts.</li><li>When war came in 1937 she and her family fled with the Architecture Society to Changsha, Kunming and in 1940 to Lizhuang in Sichuan, where they lived in a low, dilapidated farmhouse.</li><li>The hard conditions brought back her lung disease. Bedridden with tuberculosis, she learned that her younger brother, an air-force pilot, had been killed defending Sichuan.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>She travelled in Europe with her father in 1920, and in 1924 she and Liang Sicheng enrolled at the University of Pennsylvania; she also studied stage design at Yale.</li><li>Back in China they taught architecture and, from 1930 to 1945, surveyed 2,738 ancient buildings in 190 counties, often travelling to remote provinces.</li></ul>"
+  },
+  {
+   "h2": "What she achieved",
+   "html": "<ul><li>In 1937 she and Liang found the main hall of the Foguang Temple on Mount Wutai, a building of the Tang dynasty.</li><li>Their research brought many ancient structures national and international recognition.</li><li>After 1949 she helped design the national emblem of the People's Republic and the Monument to the People's Heroes. She died of tuberculosis in Beijing on 1 April 1955. In 2024 Pennsylvania awarded her the architecture degree it had refused.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "She was mainly the wife of a famous architect.",
+   "fact": "She was an architect, writer and poet in her own right, and worked side by side with Liang Sicheng on surveys and papers."
+  },
+  {
+   "myth": "She was given the degree she earned.",
+   "fact": "She met the requirements in 1927 but was refused the architecture degree because she was a woman; the university corrected this only after her death, awarding it in 2024."
+  }
+ ],
+ "lesson": "She was denied a title, not a calling. Through war and illness she kept measuring and drawing, so that China's old buildings would not be forgotten.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Lin Huiyin” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Lin_Huiyin",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "millennial-building-simulator.html",
+  "label": "Millennial Sustainable Building Simulator"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}
