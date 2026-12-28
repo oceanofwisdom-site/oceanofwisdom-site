@@ -1,0 +1,94 @@
+{
+ "slug": "jammu-and-kashmir",
+ "name": "Jammu and Kashmir",
+ "short": "Jammu and Kashmir",
+ "kind": "Union Territory",
+ "region": "North India",
+ "capital": "Srinagar (May–October) and Jammu (November–April)",
+ "official": "Kashmiri, Dogri, Hindi, Urdu and English",
+ "intro": "<p>Jammu and Kashmir joins the mostly Muslim Kashmir Valley and the mostly Hindu Jammu region. It was a state with special status under Article 370 of the Constitution until 2019, when it was reorganised as a union territory and Ladakh was made a separate one. Tourism is a pillar of its economy, from Srinagar, its Mughal gardens and Gulmarg to the Hindu pilgrimages to Vaishno Devi and Amarnath.</p>",
+ "langs": [
+  [
+   "Kashmiri",
+   52.87
+  ],
+  [
+   "Dogri",
+   20.48
+  ],
+  [
+   "Gujari",
+   9.53
+  ],
+  [
+   "Pahari",
+   7.98
+  ],
+  [
+   "Hindi",
+   2.28
+  ],
+  [
+   "Punjabi",
+   1.76
+  ],
+  [
+   "Others",
+   5.1
+  ]
+ ],
+ "lang_note": "Kashmiri is spoken mainly in the Kashmir Valley and the upper Chenab valley, Dogri across the plains of the Jammu division, and Gujari and Pahari along the Pir Panjal range. Urdu is widely understood and serves as a common language in the Kashmir region. Under the Jammu and Kashmir Official Languages Act, 2020, Kashmiri, Dogri, Hindi, Urdu and English are the official languages. These shares are from the Census 2011 mother-tongue tables.",
+ "festivals": "<ul><li><strong>Eid ul-Fitr</strong> and <strong>Eid ul-Adha</strong>, the great feasts of the Kashmir Valley, and the <strong>urs</strong> of its Sufi saints: for those of Hazrat Sheikh Dawood and of Raeshmol Saheb, many people give up meat for the days of the festival.</li><li><strong>Navreh</strong>, the Kashmiri new year, and the pilgrimages to <strong>Vaishno Devi</strong> and <strong>Amarnath</strong>.</li></ul>",
+ "food": "<ul><li><strong>Wazwan</strong>, the formal banquet of Kashmir: up to thirty-six courses, mostly of meat, cooked overnight under a master chef called a <i>waza</i> and shared by four guests from one large copper plate. It is prepared for weddings and for Eid.</li><li><strong>Noon chai</strong>, a pink salted tea made with black tea, milk, salt and soda, and <i>haakh</i>, collard greens eaten with rice.</li></ul>",
+ "arts": "<ul><li><strong>Pashmina</strong>, the fine wool of the Changthangi goat, and the Kashmir shawl woven from it: under the Mughals pashmina shawls were given as robes of honour, and they became heirlooms carried in dowries.</li></ul>",
+ "places": [
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-vaishno-devi",
+   "label": "Vaishno Devi"
+  },
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-amarnath",
+   "label": "Amarnath"
+  }
+ ],
+ "related": [
+  {
+   "href": "/states/ladakh.html",
+   "label": "Ladakh"
+  },
+  {
+   "href": "/states/himachal-pradesh.html",
+   "label": "Himachal Pradesh"
+  },
+  {
+   "href": "/sufism.html",
+   "label": "Sufism"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Office of the Registrar General & Census Commissioner, India: Census 2011, Statement C-16, “Population by mother tongue” (as tabulated in the Wikipedia article cited)"
+  },
+  {
+   "text": "General reference: Wikipedia, “Jammu and Kashmir (union territory)” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Jammu_and_Kashmir_(union_territory)",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Kashmiri cuisine” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Kashmiri_cuisine",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Wazwan” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Wazwan",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Pashmina (material)” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Pashmina_(material)",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28"
+}
