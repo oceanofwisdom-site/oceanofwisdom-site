@@ -1,0 +1,68 @@
+{
+ "slug": "puducherry",
+ "name": "Puducherry",
+ "short": "Puducherry",
+ "kind": "Union Territory",
+ "region": "South India",
+ "capital": "Puducherry",
+ "official": "Tamil, Telugu (Yanam), Malayalam (Mahé), English and French",
+ "intro": "<p>Puducherry is made of four small, separate districts that were once French India: Puducherry (Pondichéry), the old capital of French India, and Karaikal, which lie within Tamil Nadu; Yanam, within Andhra Pradesh; and Mahé, within Kerala. The French settled in Pondicherry in 1674 and handed the territories to India in 1954; the name changed from Pondicherry to Puducherry in 2006.</p>",
+ "langs": [
+  [
+   "Tamil",
+   88.22
+  ],
+  [
+   "Telugu",
+   5.96
+  ],
+  [
+   "Malayalam",
+   3.84
+  ],
+  [
+   "Others",
+   1.98
+  ]
+ ],
+ "lang_note": "Tamil, Telugu (in Yanam), Malayalam (in Mahé), English and French are official. French stayed an official language under the Treaty of Cession of 1956, and the representative assembly voted in 1963 to keep it. These shares are from the Census 2011 mother-tongue tables.",
+ "festivals": "<ul><li>The <strong>car festival</strong> of the Sengazhuneer Amman temple at Veerampattinam, one of the oldest temples of Pondicherry, held on the fifth Friday of the Tamil month of Aadi and famous across the region.</li><li>Pilgrimages to the Sri Manakula Vinayagar temple of Ganesha, which stood before the French arrived, and to the Saturn shrine of <strong>Thirunallar</strong> in Karaikal, one of the Navagraha temples.</li></ul>",
+ "arts": "<ul><li>The old town of Pondicherry keeps its colonial buildings, churches and temples, French-style avenues and the town plan that divided it by a canal into a French Quarter and an Indian Quarter.</li><li>The <strong>Sri Aurobindo Ashram</strong>, founded by the freedom fighter and philosopher Sri Aurobindo, and <strong>Auroville</strong>, the experimental “universal township” founded in 1968 by Mirra Alfassa, “the Mother”, and designed by the architect Roger Anger.</li><li>Pondicherry counts the Tamil poet <strong>Bharathidasan</strong> among its notable people.</li></ul>",
+ "places": [
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-navagraha-thirunallar",
+   "label": "Thirunallar (Saturn), one of the Navagraha temples"
+  }
+ ],
+ "related": [
+  {
+   "href": "/states/tamil-nadu.html",
+   "label": "Tamil Nadu"
+  },
+  {
+   "href": "/states/kerala.html",
+   "label": "Keralam"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Office of the Registrar General & Census Commissioner, India: Census 2011, Statement C-16, “Population by mother tongue” (as tabulated in the Wikipedia article cited)"
+  },
+  {
+   "text": "General reference: Wikipedia, “Puducherry (union territory)” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Puducherry_(union_territory)",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Pondicherry” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Pondicherry",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Auroville” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Auroville",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28"
+}
