@@ -1,0 +1,72 @@
+{
+ "slug": "tripura",
+ "name": "Tripura",
+ "short": "Tripura",
+ "kind": "State",
+ "region": "Northeast India",
+ "capital": "Agartala",
+ "official": "Bengali, Kokborok and English",
+ "intro": "<p>Tripura, India's third-smallest state, is bordered by Bangladesh on three sides and by Assam and Mizoram. For centuries it was ruled by the Manikya dynasty as the Tripuri kingdom; it became a princely state under British rule, merged with India in 1949, and became a full state in 1972. Forests cover more than half the state, and it is home to 19 tribal communities alongside a Bengali majority.</p>",
+ "langs": [
+  [
+   "Bengali",
+   63.43
+  ],
+  [
+   "Kokborok (Tripuri)",
+   25.88
+  ],
+  [
+   "Chakma",
+   2.29
+  ],
+  [
+   "Mogh",
+   0.97
+  ],
+  [
+   "Meitei",
+   0.64
+  ],
+  [
+   "Kuki-Chin languages",
+   0.62
+  ],
+  [
+   "Bishnupriya Manipuri",
+   0.6
+  ],
+  [
+   "Others",
+   5.53
+  ]
+ ],
+ "lang_note": "Bengali, Kokborok and English are the official languages. The Tripuri Maharajas were great patrons of Bengali literature, and Bengali replaced Kokborok as the language of the court. These shares are from the Census 2011 mother-tongue tables.",
+ "festivals": "<ul><li><strong>Durga Puja</strong>, Kali Puja, Dolyatra and Ashokastami, the worship of the Chaturdasha (“fourteen”) deities, and <strong>Kharchi Puja</strong>; Hindus hold Tripura Sundari to be the patron goddess of Tripura.</li><li>Festivals that join regional traditions, such as <strong>Garia Puja</strong>, Ganga Puja and Ker Puja, and the Chakma festival of <strong>Bizhu</strong> on the last day of Chaitra.</li></ul>",
+ "arts": "<ul><li><strong>Hojagiri</strong>, the dance of the Reang people, performed by girls balanced on earthen pitchers; and Tripuri dances such as Goria, performed at Garia Puja, Mamita, Lebang and Mosak Sulmani.</li><li>Bamboo and cane crafts, from furniture and mats to fans and baskets, and local instruments such as the sarinda and chongpreng (string instruments) and the sumui flute.</li><li>The stone carvings and rock sculptures of <strong>Unakoti</strong>, Pilak and Devtamura, and the water palace of <strong>Neermahal</strong>.</li></ul>",
+ "related": [
+  {
+   "href": "/states/west-bengal.html",
+   "label": "West Bengal"
+  },
+  {
+   "href": "/states/assam.html",
+   "label": "Assam"
+  },
+  {
+   "href": "/hinduism.html",
+   "label": "Hinduism"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Office of the Registrar General & Census Commissioner, India: Census 2011, Statement C-16, “Population by mother tongue” (as tabulated in the Wikipedia article cited)"
+  },
+  {
+   "text": "General reference: Wikipedia, “Tripura” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Tripura",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28"
+}

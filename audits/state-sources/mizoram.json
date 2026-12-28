@@ -1,0 +1,72 @@
+{
+ "slug": "mizoram",
+ "name": "Mizoram",
+ "short": "Mizoram",
+ "kind": "State",
+ "region": "Northeast India",
+ "capital": "Aizawl",
+ "official": "Mizo and English",
+ "intro": "<p>Mizoram, in Northeast India between Bangladesh and Myanmar, is one of India's most forested states, with about 85% of its land under forest. Annexed by the British in 1895 as the Lushai Hills District of Assam, it became a union territory in 1972 and a state in 1987. It has the highest share of Scheduled Tribes of any Indian state, the Mizo forming the majority, and its people mostly follow Christianity, which spread under British rule.</p>",
+ "langs": [
+  [
+   "Mizo",
+   73.13
+  ],
+  [
+   "Chakma",
+   8.51
+  ],
+  [
+   "Mara",
+   3.84
+  ],
+  [
+   "Kokborok",
+   2.99
+  ],
+  [
+   "Hakha Chin",
+   2.62
+  ],
+  [
+   "Paite",
+   2.04
+  ],
+  [
+   "Hmar",
+   1.65
+  ],
+  [
+   "Bengali",
+   1.37
+  ],
+  [
+   "Others",
+   3.85
+  ]
+ ],
+ "lang_note": "Mizo, written in the Latin-based Mizo alphabet, is the most widely spoken language and, with English, the official language of the state. These shares are from the Census 2011 mother-tongue tables.",
+ "festivals": "<ul><li>The traditional community festivals, called <strong>kut</strong>, follow the seasons and the work of jhum (shifting) cultivation: <strong>Chapchar Kut</strong> in spring (February or March), after the forest is cleared and before planting; <strong>Thalfavang Kut</strong>, after the weeding; and Mim Kut and Pawl Kut.</li><li>Chapchar Kut was revived in 1973. Mizoram is a dry state, so it is now celebrated with music and community dancing, alongside the Christian festivals that most of the state keeps.</li></ul>",
+ "arts": "<ul><li><strong>Cheraw</strong>, the bamboo dance: men tap pairs of bamboo poles open and shut in rhythm while women step in and out between them.</li><li>Other traditional dances revived at the festivals: <strong>Chai Lam</strong>, the circle dance of Chapchar Kut; <strong>Khuallam</strong>, once danced to celebrate a successful hunt; and <strong>Chheih Lam</strong>, sung with impromptu, often humorous verses.</li></ul>",
+ "related": [
+  {
+   "href": "/states/manipur.html",
+   "label": "Manipur"
+  },
+  {
+   "href": "/christianity.html",
+   "label": "Christianity"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Office of the Registrar General & Census Commissioner, India: Census 2011, Statement C-16, “Population by mother tongue” (as tabulated in the Wikipedia article cited)"
+  },
+  {
+   "text": "General reference: Wikipedia, “Mizoram” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Mizoram",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28"
+}

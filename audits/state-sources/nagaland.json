@@ -1,0 +1,108 @@
+{
+ "slug": "nagaland",
+ "name": "Nagaland",
+ "short": "Nagaland",
+ "kind": "State",
+ "region": "Northeast India",
+ "capital": "Kohima",
+ "official": "English",
+ "intro": "<p>Nagaland is a mountainous state in Northeast India, home to 17 major tribes, each distinct in customs, language and dress, with a long tradition of folklore handed down by word of mouth. It was a district of Assam, known as the Naga Hills, until 1957, and became India's 16th state on 1 December 1963. The Dzukou Valley lies in the south of the state.</p>",
+ "langs": [
+  [
+   "Konyak",
+   12.33
+  ],
+  [
+   "Ao",
+   11.67
+  ],
+  [
+   "Lotha",
+   8.96
+  ],
+  [
+   "Angami",
+   7.67
+  ],
+  [
+   "Chokri",
+   4.6
+  ],
+  [
+   "Sangtam",
+   3.83
+  ],
+  [
+   "Bengali",
+   3.77
+  ],
+  [
+   "Yimkhiungrü",
+   3.74
+  ],
+  [
+   "Chang",
+   3.31
+  ],
+  [
+   "Khiamniungan",
+   3.12
+  ],
+  [
+   "Rengma",
+   3.11
+  ],
+  [
+   "Zeliang",
+   3.05
+  ],
+  [
+   "Phom",
+   2.71
+  ],
+  [
+   "Nepali",
+   2.71
+  ],
+  [
+   "Kuzhami",
+   1.73
+  ],
+  [
+   "Hindi",
+   1.59
+  ],
+  [
+   "Pochury",
+   1.08
+  ],
+  [
+   "Others",
+   21.02
+  ]
+ ],
+ "lang_note": "In 1967 the Nagaland Assembly made English the official language, and it is the medium of education. Nagamese, a creole based on Assamese, is widely spoken as a common language. These shares are from the Census 2011 mother-tongue tables.",
+ "festivals": "<ul><li>The <strong>Hornbill Festival</strong>, launched by the Government of Nagaland in December 2000, is held each year at the Kisama Heritage Village, about 12 km south of Kohima. All the state's ethnic groups take part, with songs and dances, crafts, food, indigenous games and music.</li><li>Each people keeps its own festivals, most tied to the farming year: <strong>Sekrenyi</strong> of the Angami (February), <strong>Moatsü</strong> of the Ao (May), <strong>Aoleang</strong> of the Konyak (April), <strong>Tokhü Emong</strong> of the Lotha (November) and <strong>Tülüni</strong> of the Sümi (July), among many others.</li><li>The state also celebrates the Christian festivals, above all Christmas.</li></ul>",
+ "arts": "<ul><li>Traditional arts include painting, wood carving and sculpture, shown each year at the Hornbill Festival, along with an exhibition of traditional Naga morungs.</li><li>Indigenous sports include <strong>kene</strong>, Naga wrestling, and <strong>aki kiti</strong>, the kick-fighting of the Sümi Nagas, once used to settle disputes without bloodshed.</li></ul>",
+ "related": [
+  {
+   "href": "/states/assam.html",
+   "label": "Assam"
+  },
+  {
+   "href": "/christianity.html",
+   "label": "Christianity"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Office of the Registrar General & Census Commissioner, India: Census 2011, Statement C-16, “Population by mother tongue” (as tabulated in the Wikipedia article cited)"
+  },
+  {
+   "text": "General reference: Wikipedia, “Nagaland” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Nagaland",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28"
+}

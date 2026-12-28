@@ -1,0 +1,116 @@
+{
+ "slug": "manipur",
+ "name": "Manipur",
+ "short": "Manipur",
+ "kind": "State",
+ "region": "Northeast India",
+ "capital": "Imphal",
+ "official": "Meitei (Manipuri)",
+ "intro": "<p>Manipur is a state in Northeast India bordering Myanmar. It is mostly hills around the Imphal Valley, home of the Meitei (Manipuri) people and once the seat of a kingdom, while the surrounding hills are home to Naga and Kuki-Zo communities. A princely state under British rule, Manipur merged with India in 1949. It is the home of Manipuri dance, and the Keibul Lamjao National Park on Loktak Lake, the world's only floating national park, is on UNESCO's tentative list of World Heritage Sites.</p>",
+ "langs": [
+  [
+   "Meitei (Manipuri)",
+   53.3
+  ],
+  [
+   "Thadou",
+   9.16
+  ],
+  [
+   "Tangkhul",
+   6.41
+  ],
+  [
+   "Poula",
+   4.74
+  ],
+  [
+   "Rongmei",
+   3.83
+  ],
+  [
+   "Mao",
+   3.12
+  ],
+  [
+   "Nepali",
+   2.23
+  ],
+  [
+   "Paite",
+   1.92
+  ],
+  [
+   "Hmar",
+   1.72
+  ],
+  [
+   "Liangmai",
+   1.59
+  ],
+  [
+   "Vaiphei",
+   1.39
+  ],
+  [
+   "Kuki",
+   1.32
+  ],
+  [
+   "Maram",
+   1.12
+  ],
+  [
+   "Bengali",
+   1.07
+  ],
+  [
+   "Anal",
+   0.93
+  ],
+  [
+   "Zou",
+   0.91
+  ],
+  [
+   "Maring",
+   0.9
+  ],
+  [
+   "Others",
+   4.34
+  ]
+ ],
+ "lang_note": "Meitei, also called Manipuri, is the official language and the common language of the state. Almost all the languages of Manipur belong to the Tibeto-Burman family, among them the Kuki-Chin languages, the largest being Thadou, and Naga languages such as Tangkhul, Poula, Rongmei and Mao. These shares are from the Census 2011 mother-tongue tables.",
+ "festivals": "<ul><li><strong>Yaoshang</strong> (February or March), Manipur's name for Holi and one of its biggest festivals, and <strong>Cheiraoba</strong> (March or April), the Meitei new year, when families cook a feast, offer it to the deity, and climb a hilltop.</li><li><strong>Ningol Chakouba</strong> (November), when married Meitei women are invited with their children to a feast at their parents' home.</li><li><strong>Kut</strong>, the harvest festival of the Kuki-Chin-Mizo peoples on 1 November, now a state holiday celebrated by all.</li></ul>",
+ "food": "<ul><li><strong>Chak-hao</strong>, the black rice of Manipur, received a Geographical Indication tag in 2020.</li></ul>",
+ "arts": "<ul><li><strong>Manipuri dance</strong> (Jagoi), one of India's classical dance forms, best known for the Raslila, the dance drama of Radha and Krishna; it is also danced to other themes, such as the regional deities honoured at Lai Haraoba.</li><li>Modern polo grew out of <strong>sagol kangjei</strong>, the horse-and-stick game of Manipur: British officers watched it played in 1859, adopted its rules and carried it to Calcutta and England. Imphal Polo Ground is counted the oldest polo ground in the world.</li></ul>",
+ "related": [
+  {
+   "href": "/states/nagaland.html",
+   "label": "Nagaland"
+  },
+  {
+   "href": "/states/assam.html",
+   "label": "Assam"
+  },
+  {
+   "href": "/hinduism.html",
+   "label": "Hinduism"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Office of the Registrar General & Census Commissioner, India: Census 2011, Statement C-16, “Population by mother tongue” (as tabulated in the Wikipedia article cited)"
+  },
+  {
+   "text": "General reference: Wikipedia, “Manipur” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Manipur",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "UNESCO World Heritage Centre, Tentative Lists: “Keibul Lamjao Conservation Area”"
+  }
+ ],
+ "checked": "2026-12-28"
+}
