@@ -1,0 +1,79 @@
+{
+ "slug": "meghalaya",
+ "name": "Meghalaya",
+ "short": "Meghalaya",
+ "kind": "State",
+ "region": "Northeast India",
+ "capital": "Shillong",
+ "official": "English, Khasi and Garo",
+ "intro": "<p>Meghalaya, “the abode of clouds”, was carved out of Assam as a state on 21 January 1972 from the Khasi and Jaintia Hills and the Garo Hills. It is the wettest region of India, and about 70% of it is forested. Most of its people follow a matrilineal system, tracing lineage and inheritance through women: among the Khasi and Jaintia the youngest daughter inherits the family property and cares for her parents, and Meghalaya has one of the world's last surviving matrilineal cultures.</p>",
+ "langs": [
+  [
+   "Khasi",
+   33.82
+  ],
+  [
+   "Garo",
+   31.6
+  ],
+  [
+   "Pnar",
+   10.69
+  ],
+  [
+   "Bengali",
+   6.44
+  ],
+  [
+   "Nepali",
+   1.85
+  ],
+  [
+   "War",
+   1.73
+  ],
+  [
+   "Hindi",
+   1.62
+  ],
+  [
+   "Hajong",
+   1.4
+  ],
+  [
+   "Assamese",
+   1.34
+  ],
+  [
+   "Others",
+   9.51
+  ]
+ ],
+ "lang_note": "English, Khasi and Garo are the official languages. Pnar is the language of the Jaintia Hills. These shares are from the Census 2011 mother-tongue tables.",
+ "festivals": "<ul><li>Meghalaya is a Christian-majority state, and <strong>Christmas</strong> is celebrated across it, above all in Shillong and Cherrapunji.</li><li>Khasi festivals, in which dance is central, such as <strong>Shad Suk Mynsiem</strong> and the Pom-Blang Nongkrem; and <strong>Behdienkhlam</strong> of the Jaintia Hills.</li><li><strong>Wangala</strong> and the other Garo festivals, many tied to the stages of jhum cultivation; the Hajong festivals; and Nûlding Kût, the January “renewal of life” festival of the Biates.</li></ul>",
+ "arts": "<ul><li><strong>Living root bridges</strong>: Khasi and Jaintia villagers train the aerial roots of the rubber fig (<i>Ficus elastica</i>) across streams until they grow into working bridges. Many have been lost to landslides and floods or replaced by steel, and the practice is fading. UNESCO has placed the living root bridge cultural landscapes on its tentative list of World Heritage Sites.</li><li>Dance is part of the rites of passage of Khasi life, performed by the village, by groups of villages and by the <i>hima</i>, a wider union of villages.</li></ul>",
+ "related": [
+  {
+   "href": "/states/assam.html",
+   "label": "Assam"
+  },
+  {
+   "href": "/christianity.html",
+   "label": "Christianity"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Office of the Registrar General & Census Commissioner, India: Census 2011, Statement C-16, “Population by mother tongue” (as tabulated in the Wikipedia article cited)"
+  },
+  {
+   "text": "General reference: Wikipedia, “Meghalaya” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Meghalaya",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "UNESCO World Heritage Centre, Tentative Lists: “Jingkieng Jri: Living Root Bridge Cultural Landscapes” (2022)"
+  }
+ ],
+ "checked": "2026-12-28"
+}
