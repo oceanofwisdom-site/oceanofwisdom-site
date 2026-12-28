@@ -15,11 +15,11 @@
   },
   {
    "h2": "The turn",
-   "html": "<ul><li>Waiting about three months for a ship in Bombay, he stayed with a Quaker friend of Gandhi's, attended Gandhi's talks and prayer meetings and became friends with him. He later said Gandhi taught him that the people most in need of buildings were ordinary villagers and city dwellers.</li><li>He returned to India in 1945 as an architect for a leprosy mission and married the doctor Elizabeth Jacob in 1948.</li></ul>"
+   "html": "<ul><li>Waiting about three months for a ship in Bombay, he stayed with a Quaker friend of Gandhi's, attended Gandhi's talks and prayer meetings and became friends with him. He later said Gandhi taught him that the people most in need of buildings were ordinary villagers and city dwellers.</li><li>He returned to India in 1945 as an architect for a leprosy mission and married the doctor Elizabeth Jacob in 1948, after the couple waited out opposition from friends and family to their mixed marriage.</li></ul>"
   },
   {
    "h2": "What he achieved",
-   "html": "<ul><li>The Bakers lived in Pithoragarh for sixteen years, where he built schools, chapels and hospitals with local labour, brick and lime, before moving to Kerala in 1963.</li><li>From Thiruvananthapuram he led COSTFORD, an organisation for low-cost housing, and became known for buildings that save material and energy and let in light and air, earning the name “Gandhi of architecture”.</li><li>He received the Padma Shri and a United Nations Roll of Honour, became an Indian citizen in the late 1980s, the only honour he actively sought, and died on 1 April 2007.</li></ul>"
+   "html": "<ul><li>The Bakers lived in Pithoragarh for sixteen years, where he built schools, chapels and hospitals with local labour, brick and lime, before moving to Kerala in 1963.</li><li>From Thiruvananthapuram he led COSTFORD, an organisation for low-cost housing, and became known for buildings that save material and energy and let in light and air, earning the name “Gandhi of architecture”.</li><li>He received the Padma Shri and a United Nations Roll of Honour, became an Indian citizen around 1988–90, the only honour he actively sought, and died on 1 April 2007.</li></ul>"
   }
  ],
  "myths": [
@@ -29,7 +29,7 @@
   },
   {
    "myth": "He was Indian by birth.",
-   "fact": "He was born in Birmingham, England, and became an Indian citizen only in the late 1980s, after more than forty years of work in India."
+   "fact": "He was born in Birmingham, England, and became an Indian citizen only around 1988–90, after more than forty years of work in India."
   }
  ],
  "lesson": "A breakdown sent him home, and a delay changed his life. He spent it building for the people most architects never build for.",
@@ -39,6 +39,11 @@
    "text": "General reference: Wikipedia, “Laurie Baker” (consulted 28 December 2026), and the sources it cites",
    "url": "https://en.wikipedia.org/wiki/Laurie_Baker",
    "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Gautam Bhatia, Laurie Baker: Life, Works and Writings (1991)",
+   "url": "https://archive.org/details/laurie-baker-life-works-and-writings-gautam-bhatia-l-l-h-baker-1-1991",
+   "link_label": "archive.org"
   }
  ],
  "checked": "2026-12-28",
@@ -46,5 +51,5 @@
   "page": "millennial-building-simulator.html",
   "label": "Millennial Sustainable Building Simulator"
  },
- "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named. Second source checked 28 Dec 2026."
 }

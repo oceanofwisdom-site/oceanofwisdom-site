@@ -49,9 +49,21 @@ Kamaladevi Chattopadhyay, Muthulakshmi Reddy, Kamala Das, Homi Bhabha, Ghalib, C
 Higuchi Ichiyō, Junko Tabei, Bruce Lee, Akira Kurosawa, Satyajit Ray, Naguib Mahfouz, Umm Kulthum,
 Huda Sha'arawi, Zaha Hadid, Hassan Fathy, Ibn al-Haytham.
 
-## Still on one source (11)
+## Done with Internet Archive texts (9), 28 Dec 2026
 
-Sree Narayana Guru, Dhyan Chand, E. K. Janaki Ammal, Verghese Kurien, Asima Chatterjee, Vaikom
-Muhammad Basheer, Raja Ravi Varma, Rukmini Devi Arundale, Laurie Baker, Lin Huiyin, Ahilyabai Holkar.
-None has an entry on Encyclopedia.com, Project Gutenberg or the other reachable sites. Britannica and
-the Encyclopaedia Iranica answer with a bot check; the Internet Archive's book servers are not allowed.
+| Person | Second source | Result |
+|---|---|---|
+| Raja Ravi Varma | Ravi Varma, the Indian Artist (Madras, early 1900s) | **Disagreement stated.** It says his uncle taught him watercolour and the court painter Ramaswami Naik refused to teach him oils; he watched Jensen in 1868. Chicago: two medals, not three. Added: his elders saw his early drawing as a nuisance. |
+| Laurie Baker | Gautam Bhatia, Laurie Baker: Life, Works and Writings (1991) | Added the opposition to his mixed marriage; citizenship now "around 1988–90". Rest agrees. |
+| E. K. Janaki Ammal | Botanical Survey of India obituary (1985) | **Disagreement stated:** D.Sc. or PhD from Michigan. Coimbatore from 1934 and the cane SG 63-32 confirmed. |
+| Sree Narayana Guru | J. Indira and Rajeev Srinivasan, Sri Narayana Guru: A Short Biography (2003) | SNDP Yogam formally founded 15 May 1903; birth date 20 or 26 Aug 1856 stated. |
+| Dhyan Chand | Dilip D'Souza, Hockey's Magician (2016) | Agrees. |
+| Asima Chatterjee | Swati Basak, IJRHAL 3:5 (2015) | Agrees. |
+| Ahilyabai Holkar | Sir John Malcolm, A Memoir of Central India, vol. 1 (1824), pp. 157–192 | Agrees. |
+| Verghese Kurien | Remembering Dr V. Kurien (NDDB, c. 2013) | Agrees. |
+| Rukmini Devi Arundale | Report of the Committee for the Prevention of Cruelty to Animals (1957) | Agrees on her animal-welfare bill; does not cover her dance. |
+
+## Still on one source (2)
+
+Vaikom Muhammad Basheer and Lin Huiyin. No independent text was found on any reachable site
+(the only English biography of Lin Huiyin on the Internet Archive is lending-only).

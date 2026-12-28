@@ -30,6 +30,10 @@
   {
    "myth": "Her recognition came easily because her work was good.",
    "fact": "Her talent was recognised abroad, but at Coimbatore prejudice about her caste and her being a single woman caused her irreconcilable problems with male colleagues."
+  },
+  {
+   "myth": "Her doctorate was a PhD.",
+   "fact": "Sources differ: Wikipedia says a PhD from Michigan in 1931; the Botanical Survey of India's obituary calls it a D.Sc. The obituary confirms her sugarcane work at Coimbatore from 1934, including the sweet cane SG 63-32."
   }
  ],
  "lesson": "She refused the path laid out for her and the prejudice she met at work. She took her science where it was welcome, and brought it home when she could.",
@@ -39,6 +43,11 @@
    "text": "General reference: Wikipedia, “E. K. Janaki Ammal” (consulted 28 December 2026), and the sources it cites",
    "url": "https://en.wikipedia.org/wiki/E._K._Janaki_Ammal",
    "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "“In Memoriam: Dr E. K. Janaki Ammal (1897–1984)”, Bulletin of the Botanical Survey of India (Nelumbo), vol. 27 (1985), pp. 265–268",
+   "url": "https://archive.org/details/nelumbo-2455-376x-27-1-4-265-268",
+   "link_label": "archive.org"
   }
  ],
  "checked": "2026-12-28",
@@ -46,5 +55,5 @@
   "page": "environmental-industrial-microbiology.html",
   "label": "Environmental & Industrial Microbiology"
  },
- "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named. Second source checked 28 Dec 2026."
 }
