@@ -1,0 +1,50 @@
+{
+ "slug": "ibn-al-haytham",
+ "name": "Ibn al-Haytham",
+ "years": "c. 965–c. 1040",
+ "field": "science",
+ "region": "middle-east",
+ "card": "Promising the caliph he could control the Nile, he found it impossible and, the story goes, feigned madness to escape punishment, writing his great Book of Optics in confinement.",
+ "title": "Ibn al-Haytham: From a Failed Nile Plan to the Book of Optics",
+ "description": "Ibn al-Haytham: a plan to tame the Nile that proved impossible, years in hiding from the caliph, and the Book of Optics that shaped science. With sources.",
+ "answer": "<p>Ibn al-Haytham (c. 965–c. 1040), known in Europe as Alhazen, was born in Basra and moved to Cairo. He drew up plans to regulate the Nile floods with a dam near Aswan, but his field work showed the scheme was impractical. Having angered the caliph al-Hakim, he is said to have been forced into hiding until 1021; legend says he feigned madness and was kept under house arrest. During these years he wrote his <em>Book of Optics</em>, which argued from experiments how light and vision work and was later read by Kepler, Descartes and Huygens.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born around 965 in Basra. As a young man he trained for a government post, but grew dissatisfied with the quarrels between rival schools of thought.</li><li>In Egypt he studied the Nile floods and planned a dam near today's Aswan, but his own field work showed the plan could not work.</li><li>He later failed in an administrative task, and incurred the anger of the caliph al-Hakim. He is said to have been forced into hiding until the caliph died in 1021, and his property was confiscated.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>He concluded that truth is one, and set out to seek truth that could be demonstrated, in mathematics and the natural sciences.</li><li>According to legend he feigned madness and was kept under house arrest; during this time he wrote his seven-volume <em>Book of Optics</em> (1011–1021).</li><li>After al-Hakim's death his possessions were returned, and he lived in Cairo near al-Azhar, supporting himself by writing and teaching.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>The <em>Book of Optics</em> explained that we see because light reflects from objects into our eyes, and argued that vision takes place in the brain and is shaped by experience.</li><li>He gave a full statement of the law of reflection and insisted that a hypothesis must be supported by experiments or mathematical reasoning. The historian A. I. Sabra writes that in his <em>Optics</em> a distinct concept of experiment appeared for the first time.</li><li>His work, translated into Latin, was cited during the Scientific Revolution by Galileo, Descartes, Kepler and Huygens. He died around 1040.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "We know for certain that he pretended to be mad.",
+   "fact": "The story that he feigned madness comes from legend, and medieval chroniclers disagree on the details of his life before Cairo."
+  },
+  {
+   "myth": "He was simply the first scientist.",
+   "fact": "He is sometimes called the world's “first true scientist”, a strong claim; what is clear is that he insisted on experiment and proof, centuries before the European Renaissance."
+  }
+ ],
+ "lesson": "His grand plan failed, and he faced a dangerous ruler. In hiding, he did his greatest work by asking how we really know what we see.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Ibn al-Haytham” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Ibn_al-Haytham",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "ancient-cosmology.html",
+  "label": "Ancient Cosmology"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

@@ -1,0 +1,50 @@
+{
+ "slug": "ibn-battuta",
+ "name": "Ibn Battuta",
+ "years": "1304–1369",
+ "field": "sport",
+ "region": "middle-east",
+ "card": "He set out alone at 21, was robbed, kidnapped and nearly killed in India, lost ships to storms, and came home to find his mother dead of the plague.",
+ "title": "Ibn Battuta: From a Young Pilgrim Alone to the Greatest Traveller of His Age",
+ "description": "Ibn Battuta: a 21-year-old pilgrim, illness, robbery and kidnapping, a judge in Delhi and the Maldives, and three decades of travel. With sources.",
+ "answer": "<p>Ibn Battuta (1304–1368/69) left his home in Tangier in June 1325, aged 21, to make the pilgrimage to Mecca. He did not come home for almost 25 years. He travelled across Africa, Arabia, Persia, Central Asia, India, South-East Asia and China, served as a judge in Delhi and the Maldives, was robbed and kidnapped, survived storms and pirates, and returned in 1349 to learn that his mother had died. Near the end of his life he dictated <em>The Rihla</em>, one of the great travel books of the medieval world, though some of its details are doubted.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born in Tangier on 24 February 1304 into a family of legal scholars. He set out alone at 21 on a journey that would normally take sixteen months.</li><li>He arrived for one pilgrimage weak and exhausted, ill with diarrhoea.</li><li>In India he was kidnapped and robbed by rebels on the way to the coast. Later, leading the sultan's embassy to China, his party was attacked by bandits; separated from his companions, he was robbed and nearly killed, and was afraid to return to Delhi as a failure.</li><li>A storm sank one of his expedition's ships, and his ship nearly sank leaving Sri Lanka, only for its rescuers to be attacked by pirates.</li><li>He travelled home through lands struck by the Black Death, and in 1349 learned that his mother had died a few months before.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>On the strength of his studies in Mecca, Sultan Muhammad bin Tughluq of Delhi appointed him a qadi, a judge, a post he held for about six years.</li><li>When things went wrong he did not give up: he sailed to the Maldives, where he also served as a judge, and then went on towards China.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>Over about 30 years, from 1325 to 1354, he visited much of Africa, Asia and the Iberian Peninsula, from Mogadishu and Kilwa to Sumatra and China.</li><li>His dictated account, <em>The Rihla</em>, records cities, rulers and customs, from the planning of Kilwa to a sati ceremony he witnessed in India.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "Every detail of the Rihla is reliable.",
+   "fact": "Scholars doubt some parts: it is unclear whether he really visited Sanaa, his route through Anatolia is confused, and his account of China contains errors, such as confusing the Yellow River with the Grand Canal."
+  },
+  {
+   "myth": "He travelled in comfort as an honoured guest.",
+   "fact": "He was often a guest of rulers, but he was also ill, robbed, kidnapped and shipwrecked along the way."
+  }
+ ],
+ "lesson": "He went for one pilgrimage and kept going for most of his life. Curiosity carried him through dangers that would have sent most travellers home.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Ibn Battuta” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Ibn_Battuta",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "cultures-of-the-world.html",
+  "label": "Cultures of the World"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

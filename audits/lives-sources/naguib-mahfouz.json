@@ -1,0 +1,50 @@
+{
+ "slug": "naguib-mahfouz",
+ "name": "Naguib Mahfouz",
+ "years": "1911–2006",
+ "field": "arts",
+ "region": "middle-east",
+ "card": "A civil servant who wrote at night, he saw his greatest novel banned and was stabbed in the neck at 82, after which he could write for only minutes a day.",
+ "title": "Naguib Mahfouz: From a Clerk's Desk and a Banned Book to the Nobel Prize",
+ "description": "The true story of Naguib Mahfouz: decades as a civil servant, a banned novel and death threats, the 1988 Nobel Prize, and a stabbing at 82. With sources.",
+ "answer": "<p>Naguib Mahfouz (1911–2006) spent most of his working life as an Egyptian civil servant while writing novels and stories in his own time. His allegorical novel <em>Children of Gebelawi</em> (1959) was condemned as blasphemous and banned across most of the Arab world. In 1988 he became the first and only Egyptian to win the Nobel Prize in Literature. Death threats followed, and in 1994, aged 82, he was stabbed in the neck outside his Cairo home. He survived, but could write for only a few minutes a day for the rest of his life.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born in Cairo on 11 December 1911, the son of a civil servant; his mother could not read but took him to the Egyptian Museum and the Pyramids.</li><li>After studying philosophy he worked in the civil service from 1934 until 1971, writing alongside a full-time job.</li><li><em>Children of Gebelawi</em>, which retold the stories of the prophets through ordinary Egyptians, was condemned as blasphemous and banned throughout the Arab world except Lebanon until 2006.</li><li>After death threats, on 14 October 1994 an extremist stabbed him in the neck. The damage to the nerves of his right arm meant he could write for only a few minutes a day, and he lived under guard.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>He studied philosophy at Cairo University, then decided to stop his studies and become a professional writer.</li><li>His early novels were historical, part of a planned series of thirty that he never completed; he then turned to the streets of modern Cairo.</li><li>He read widely, from detective stories and Russian classics to Proust, Kafka and Joyce.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li><em>The Cairo Trilogy</em>, following three generations of a Cairo family from the First World War to after 1952, is his most famous work.</li><li>In 1988 he won the Nobel Prize in Literature, praised for an Egyptian art of storytelling that speaks to all humanity; before the prize, few of his novels were known in the West.</li><li>He is regarded, with Taha Hussein, as one of the first Egyptian writers to explore existentialism. He died on 30 August 2006.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "He was a full-time writer all his life.",
+   "fact": "For 37 years he was a civil servant, including as a censor and in the ministry of culture, writing in his own time."
+  },
+  {
+   "myth": "Fame protected him.",
+   "fact": "The Nobel Prize brought him world fame, but also death threats; even under police protection he was attacked and badly injured."
+  }
+ ],
+ "lesson": "He wrote steadily for decades while doing an ordinary job. Even after violence took away the use of his writing hand, he did not stop.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Naguib Mahfouz” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Naguib_Mahfouz",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "world-ancient-languages.html",
+  "label": "World Ancient Languages & Living Scripts"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

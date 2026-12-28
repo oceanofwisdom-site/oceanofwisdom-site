@@ -64,7 +64,7 @@ Columns: name | field | region | home page. 47 women, 61 men.
 53. Jalal al-Din Rumi | faith | middle-east | sufism.html
 54. Huda Sha'arawi | service | middle-east | islam.html
 55. Zaha Hadid | work | middle-east | millennial-building-simulator.html
-56. Ahmed Zewail | science | middle-east | metallurgy-minerals.html
+56. Ahmed Zewail | science | middle-east | metallurgy-minerals.html (on hold: the source read so far documents no low point; needs a better source)
 57. Hassan Fathy | work | middle-east | millennial-building-simulator.html
 58. Forough Farrokhzad | arts | middle-east | world-ancient-languages.html
 59. Ibn al-Haytham | science | middle-east | ancient-cosmology.html

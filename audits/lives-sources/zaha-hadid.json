@@ -1,0 +1,50 @@
+{
+ "slug": "zaha-hadid",
+ "name": "Zaha Hadid",
+ "years": "1950–2016",
+ "field": "work",
+ "region": "middle-east",
+ "card": "For years her bold designs were praised but unbuilt; she won the Cardiff opera house competition and lost the project, yet became the first woman to win the Pritzker Prize.",
+ "title": "Zaha Hadid: From Unbuilt Designs to the First Woman to Win the Pritzker Prize",
+ "description": "Zaha Hadid: years of designs that stayed on paper, the lost Cardiff opera house, and the first woman to win architecture's top prize. With sources.",
+ "answer": "<p>Zaha Hadid (1950–2016) was born in Baghdad, studied mathematics in Beirut and architecture in London. For years her radical, colourful designs were widely published but stayed unbuilt. In 1994 her design for an opera house in Cardiff was chosen as the best by the competition jury, but the funding body refused to support it and the project went to another architect. One of her first buildings, a fire station in Germany, opened only in 1993. In 2004 she became the first woman to win the Pritzker Architecture Prize, and she went on to design buildings around the world.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>She was born on 31 October 1950 in Baghdad. She studied mathematics at the American University of Beirut and in 1972 moved to London to study at the Architectural Association.</li><li>Her early reputation rested on lectures and published designs that were largely unbuilt, such as The Peak in Hong Kong (1983).</li><li>In 1994 her design for the Cardiff opera house was chosen by the jury, but the Millennium Commission, the funding body, refused to back it and gave the project to another architect, a particularly discouraging blow.</li><li>When she won the Pritzker Prize in 2004 she had completed only four buildings.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>She studied with Rem Koolhaas and Elia Zenghelis, who called her the most outstanding pupil he had taught, and worked at their office in Rotterdam.</li><li>The engineer Peter Rice supported and encouraged her in her early years, and she taught at schools from Harvard to Hamburg.</li><li>Among her first built works was the Vitra Fire Station in Weil am Rhein (1993), and she won the competition for the Contemporary Arts Center in Cincinnati, becoming the first woman to design an art museum in the United States.</li></ul>"
+  },
+  {
+   "h2": "What she achieved",
+   "html": "<ul><li>In 2004 she became the first woman to receive the Pritzker Architecture Prize; she also won the Stirling Prize in 2010 and 2011.</li><li>In February 2016 she became the first woman to receive the Royal Gold Medal of the Royal Institute of British Architects in her own right.</li><li>She died of a heart attack in Miami on 31 March 2016, aged 65; buildings she designed, such as Daxing International Airport in Beijing, were still being built.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "Her talent was recognised and built from the start.",
+   "fact": "For years her designs stayed on paper, and she lost the Cardiff opera house even after winning the competition."
+  },
+  {
+   "myth": "She was beyond criticism.",
+   "fact": "One critic saw her as embodying the era of “starchitects”, in both its extravagance and its promise."
+  }
+ ],
+ "lesson": "She was told no by those who held the money, again and again. She kept drawing the buildings she believed in until the world caught up.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Zaha Hadid” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Zaha_Hadid",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "millennial-building-simulator.html",
+  "label": "Millennial Sustainable Building Simulator"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

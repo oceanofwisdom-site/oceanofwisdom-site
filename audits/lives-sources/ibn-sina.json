@@ -1,0 +1,50 @@
+{
+ "slug": "ibn-sina",
+ "name": "Ibn Sina (Avicenna)",
+ "years": "c. 980–1037",
+ "field": "medicine",
+ "region": "middle-east",
+ "card": "His homeland's kingdom fell, he moved from court to court, was forced to serve as vizier, went into hiding and spent four months in a fortress prison, and still wrote the Canon of Medicine.",
+ "title": "Ibn Sina (Avicenna): From Exile and a Fortress Prison to the Canon of Medicine",
+ "description": "The true story of Ibn Sina: a fallen kingdom, years moving between courts, hiding and prison, and the Canon of Medicine used for six centuries. With sources.",
+ "answer": "<p>Ibn Sina (c. 980–1037), known in Europe as Avicenna, grew up near Bukhara, memorised the Qur'an by ten and was a court physician at seventeen. When the Samanid kingdom fell in 999 he spent years moving from court to court across Iran, was pressed into service as a vizier, went into hiding, and was held for four months in a fortress. Through all this he wrote some 450 works, including <em>The Canon of Medicine</em>, which became a standard text in European universities and was still used as late as 1650.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born in the village of Afshana near Bukhara, the son of a Samanid official.</li><li>His father died when he was about 21, and around 999 the Samanid kingdom he served was overthrown.</li><li>In Hamadan the ruler Shams al-Dawla forced him to become his vizier; at times he clashed with the ruler's troops.</li><li>After the ruler's death he went into hiding. Suspected of secretly writing to a rival ruler, he was arrested and held for four months in the fortress of Fardajan.</li><li>He suffered from colic throughout his life and died of it in 1037 while travelling with his patron near Isfahan.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>He studied the Qur'an and literature first, learned arithmetic from an Indian greengrocer, and then studied logic, Euclid and Ptolemy with the scholar al-Natili, who told him to continue on his own.</li><li>At seventeen he became a physician to the Samanid ruler Nuh II, and had access to the great libraries of the region.</li><li>When Ala al-Dawla took Hamadan he was freed, and in Isfahan he found what the historian Peter Adamson calls the most stable period of his life.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>Of some 450 works he is believed to have written, about 240 survive, including 150 on philosophy and 40 on medicine, mostly in Arabic with some in Persian.</li><li><em>The Canon of Medicine</em>, finished during his unsettled years, became a standard text at medieval European universities and was used as late as 1650.</li><li><em>The Book of Healing</em>, a vast encyclopedia of philosophy and science, made him one of the leading philosophers of the Islamic world.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "He worked in peace in a single great academy.",
+   "fact": "He moved between rulers and cities, served as a vizier against his will, hid, and was imprisoned, writing much of his work along the way."
+  },
+  {
+   "myth": "He was self-taught from the start.",
+   "fact": "He had teachers, including al-Natili, and most likely others such as the physicians Qumri and Abu Sahl al-Masihi, although his autobiography names only al-Natili."
+  }
+ ],
+ "lesson": "Kingdoms rose and fell around him, and he kept writing on the road. Knowledge, for him, was the one thing that could travel safely.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Avicenna” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Avicenna",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "healing-traditions.html",
+  "label": "Healing Traditions"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

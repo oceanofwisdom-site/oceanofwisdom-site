@@ -1,0 +1,50 @@
+{
+ "slug": "rumi",
+ "name": "Jalal al-Din Rumi",
+ "years": "1207–1273",
+ "field": "faith",
+ "region": "middle-east",
+ "card": "Driven from his homeland by the Mongols as a child, he found and then lost his beloved teacher Shams, and turned his grief into some of the world's best-loved poems.",
+ "title": "Rumi: From Refugee and Grief to the World's Best-Loved Mystic Poet",
+ "description": "The true story of Rumi: a family fleeing the Mongols, a scholar's life in Konya, the friend he lost, and the Masnavi and Divan born of grief. With sources.",
+ "answer": "<p>Jalal al-Din Rumi (1207–1273) was born in the region of Balkh. As the Mongols advanced, his family fled west, through Iran, Baghdad and Damascus, and settled in Konya when he was about 19. He was expected to follow his father as a religious scholar, until the wandering dervish Shams of Tabriz arrived and changed his life. When Shams mysteriously disappeared, Rumi went searching for him as far as Damascus. Out of that grief came the <em>Divan of Shams Tabrizi</em> and later the <em>Masnavi</em>, one of the greatest poems in Persian.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born on 30 September 1207; his father, Baha al-Din Walad, was a preacher and jurist.</li><li>The advancing Mongols forced the family to leave their home and move west when he was young.</li><li>His deep friendship with Shams made him neglect his duties. Then Shams disappeared without explanation.</li><li>Rumi went in search of him, travelling again to Damascus, and fell into a long, intense grief.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>He studied in his father's tradition and was influenced by the Persian poets Attar and Sanai.</li><li>Shams's arrival in Konya turned him from a respected scholar into a mystic and poet.</li><li>His grief became the <em>Divan of Shams Tabrizi</em>, a great collection of lyric poems.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>His <em>Masnavi</em>, often called “the Qur'an in Persian”, is considered one of the greatest poems in the Persian language, and many Muslims regard it as among the most important works of Islamic literature.</li><li>After his death his son Sultan Walad and his followers founded the Mevlevi Order, known for the whirling Sama ceremony.</li><li>He died in Konya on 17 December 1273; Christians and Jews joined the city's Muslims in mourning. Today he is among the most widely read poets in the world.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "Rumi was a free spirit outside religion.",
+   "fact": "He was an Islamic scholar and Sufi, and his work is rooted in the Qur'an; many Muslims regard the Masnavi as second only to the Qur'an."
+  },
+  {
+   "myth": "He was mourned only by his own community.",
+   "fact": "When he died, Christians and Jews of Konya joined the crowds that followed his body through the city."
+  }
+ ],
+ "lesson": "He lost his home as a child and his dearest friend as a man. Instead of closing his heart, he opened it, and wrote poems that people still turn to in their own grief.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Rumi” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Rumi",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "sufism.html",
+  "label": "Sufism"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

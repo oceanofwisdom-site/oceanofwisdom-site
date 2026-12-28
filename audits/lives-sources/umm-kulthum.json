@@ -1,0 +1,50 @@
+{
+ "slug": "umm-kulthum",
+ "name": "Umm Kulthum",
+ "years": "1904–1975",
+ "field": "arts",
+ "region": "middle-east",
+ "card": "A village imam's daughter who first sang dressed as a boy, because singing was not thought proper for girls, she became the voice of the Arab world.",
+ "title": "Umm Kulthum: From a Girl Disguised as a Boy to the Voice of the Arab World",
+ "description": "Umm Kulthum: a village girl who sang disguised as a boy, rumours that drove her family home, and a voice millions mourned in 1975. With sources.",
+ "answer": "<p>Umm Kulthum (1904–1975) was born in a Nile Delta village, the daughter of a rural imam. Singing was thought unacceptable for country girls, so her father dressed her as a boy when she sang religious songs with the family. She moved to Cairo in 1923, where rumours about her reputation at one point drove her father to take the family home. She went on to become one of the most celebrated singers in Arab history, and more than four million people joined her funeral in Cairo in 1975.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>She was born Fatima Ibrahim el-Beltagi on 4 May 1904 in Tamay ez-Zahayra, in the Dakahlia province.</li><li>She learned to sing by listening to her father teach her brother. When she joined the family group at 12, she performed in a boy's cloak and Bedouin head covering, to ease her father's worries about her reputation.</li><li>In Cairo a newspaper editor hinted that she had secretly married one of her hosts' visitors; her conservative father was so upset he took the whole family back to their village.</li><li>Ill health later kept her from singing at the celebrations after the 1973 war.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>The composer and oud player Zakariyya Ahmad took her to Cairo, and she settled there in 1923.</li><li>In 1924 she met the poet Ahmed Rami, who wrote 137 songs for her and introduced her to French and Arabic literature.</li><li>She put aside her boy's clothes, signed record contracts, and by the end of the 1920s was one of Cairo's highest-paid performers. In 1934 she sang for the first broadcast of Egyptian state radio.</li></ul>"
+  },
+  {
+   "h2": "What she achieved",
+   "html": "<ul><li>She worked with leading poets and composers such as Riad El Sunbati and Mohammed Abdel Wahab, and her music was seen as deeply Egyptian, rooted in its rural and classical traditions.</li><li>After the 1967 war she gave concerts across the Arab world and Europe to raise funds for Egypt.</li><li>She died on 3 February 1975; more than four million people joined her funeral in Cairo, the largest gathering in Egypt's history.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "She grew up in a musical family that encouraged girls to perform.",
+   "fact": "Her father taught her, but hid her as a boy on stage because singing was thought improper for country girls."
+  },
+  {
+   "myth": "Her rise was smooth.",
+   "fact": "Rumours about her reputation drove her family back to their village at one point, and she had to win over Cairo's critics before she became a star."
+  }
+ ],
+ "lesson": "She began disguised so that she could sing at all. In the end she did not need to hide anything: her voice spoke for a whole people.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Umm Kulthum” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Umm_Kulthum",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "world-music-scales.html",
+  "label": "World Music Scales"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

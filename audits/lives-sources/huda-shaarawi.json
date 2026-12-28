@@ -1,0 +1,50 @@
+{
+ "slug": "huda-shaarawi",
+ "name": "Huda Sha'arawi",
+ "years": "1879–1947",
+ "field": "service",
+ "region": "middle-east",
+ "card": "Married at 13 to her guardian and secluded in the harem, she led the first women's street protest in Egypt and founded the Egyptian Feminist Union.",
+ "title": "Huda Sha'arawi: From the Harem to the Egyptian Feminist Union",
+ "description": "Huda Sha'arawi: married at 13 to her guardian, years in seclusion, the women's protests of 1919, and the Egyptian Feminist Union. With sources.",
+ "answer": "<p>Huda Sha'arawi (1879–1947) was born in Minya to a wealthy Egyptian family and spent her childhood secluded in the harem. After her father's death she was placed under the guardianship of her older cousin Ali Sha'arawi, and at 13 she was married to him. A separation from him gave her time to study. She helped lead the first women's street demonstration in the revolution of 1919, founded the Egyptian Feminist Union in 1923. After returning from a women's congress in Rome, she publicly removed her face veil.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>She was born on 23 June 1879 in Minya, and spent her childhood and early adulthood secluded in an upper-class household.</li><li>After her father's death her eldest cousin, Ali Sha'arawi, became her guardian, and at 13 she was married to him.</li><li>Women of her class were confined to the home or harem, a system she came to see as backward.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>She had been educated alongside her brothers. A later separation from her husband, the scholar Margot Badran writes, gave her time for formal education and an unexpected taste of independence.</li><li>In the 1919 revolution, while her husband was a leader of the Wafd party, she helped lead the first women's street demonstration and became president of the Wafdist Women's Central Committee.</li></ul>"
+  },
+  {
+   "h2": "What she achieved",
+   "html": "<ul><li>In 1923 she founded the Egyptian Feminist Union and became its first president.</li><li>Returning from an international women's suffrage congress in Rome, she removed her veil and mantle in public; the women who met her applauded, and some did the same.</li><li>Her memoir, published in English as <em>Harem Years</em>, describes her early life. She died on 12 December 1947.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "Removing her veil was a solitary act.",
+   "fact": "It was part of a wider movement of women, influenced by the feminist Eugénie Le Brun; other feminist thinkers, such as Malak Hifni Nasif, took a different view."
+  },
+  {
+   "myth": "She was against her husband's politics.",
+   "fact": "She worked with him during the 1919 revolution; he kept her informed so she could take his place if he were arrested."
+  }
+ ],
+ "lesson": "She grew up behind walls and spent her life opening doors. She did it with other women, not alone.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Huda Sha'arawi” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Huda_Sha'arawi",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "islam.html",
+  "label": "Islam"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

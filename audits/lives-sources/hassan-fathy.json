@@ -1,0 +1,50 @@
+{
+ "slug": "hassan-fathy",
+ "name": "Hassan Fathy",
+ "years": "1900–1989",
+ "field": "work",
+ "region": "middle-east",
+ "card": "His village of mud-brick houses for the poor was halted and called impractical; he wrote that it had failed, and his book about it inspired builders worldwide.",
+ "title": "Hassan Fathy: From a Halted Village to Architecture for the Poor",
+ "description": "Hassan Fathy: an architect who revived mud-brick building, the unfinished village of New Gourna, and a book that changed housing for the poor. With sources.",
+ "answer": "<p>Hassan Fathy (1900–1989) was an Egyptian architect who believed that the poor should be housed with the materials and wisdom of their own land. After studying village houses in Nubia in 1941, he designed New Gourna near Luxor, a village of mud-brick houses with Nubian vaults and courtyards, planned after consulting the families who would live there. Construction was halted and the village was never completed, and his ideas were dismissed as impractical. He described the experiment as a failure in his book <em>Architecture for the Poor</em>, which made his ideas widely known.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born in Alexandria on 23 March 1900 to a middle-class family from Upper Egypt.</li><li>New Gourna was built to resettle a village that lay within the archaeological zone of the Valley of the Kings. Construction was halted and the village was never finished.</li><li>Because of this, his method of mud-brick building came to be seen as even more eccentric and impractical, and he himself called the Gourna experiment a failure.</li><li>Some critics also argued that the domes he used were traditionally for tombs rather than homes.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>He began teaching at the College of Fine Arts in Cairo in 1930 and designed his first mud-brick buildings in the late 1930s.</li><li>On a trip to Nubia in 1941 he studied traditional courtyards and vaulted roofs, and used them at Gourna, trying to consult every family about their needs.</li><li>He wrote about the project frankly, including what went wrong and why the true cost of building is so hard to know.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>New Gourna won him international critical acclaim, and <em>Architecture for the Poor</em> set out his ideas of low-cost building with local materials.</li><li>He helped shape the Aga Khan Award for Architecture, which gave him its Chairman's Award in 1980; that year he also received the Balzan Prize and the Right Livelihood Award.</li><li>He designed an adobe mosque and school at Dar al-Islam in New Mexico. New Gourna is still lived in, though about 40% of its buildings have been lost. He died in Cairo on 30 November 1989.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "New Gourna was a complete success.",
+   "fact": "It was never finished, and Fathy himself called it a failure; yet it became a community that still stands today."
+  },
+  {
+   "myth": "Mud brick is a primitive material with no place in modern design.",
+   "fact": "Fathy argued it was cheap, local and suited to the climate, and his buildings and book helped revive interest in earth architecture."
+  }
+ ],
+ "lesson": "He called his own project a failure, honestly, and explained why. That honesty is what made his ideas useful to everyone who came after.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Hassan Fathy” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Hassan_Fathy",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "millennial-building-simulator.html",
+  "label": "Millennial Sustainable Building Simulator"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}
