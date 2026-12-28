@@ -1,0 +1,86 @@
+{
+ "slug": "andaman-and-nicobar-islands",
+ "name": "Andaman and Nicobar Islands",
+ "short": "Andaman and Nicobar",
+ "kind": "Union Territory",
+ "region": "East India (Bay of Bengal)",
+ "capital": "Sri Vijaya Puram (formerly Port Blair)",
+ "official": "Hindi and English",
+ "intro": "<p>The Andaman and Nicobar Islands are 836 islands, 31 of them inhabited, between the Bay of Bengal and the Andaman Sea; Indira Point on Great Nicobar is the southernmost point of India. The first peoples are the Andamanese (the Great Andamanese, Onge, Jarawa and Sentinelese) and, in the Nicobars, the Shompen and the Nicobarese. Most of today's islanders descend from settlers who came from the mainland, many after the 1960s. In 2011 about 70% of the people were Hindu, 22% Christian and 9% Muslim.</p>",
+ "langs": [
+  [
+   "Bengali",
+   28.5
+  ],
+  [
+   "Tamil",
+   15.2
+  ],
+  [
+   "Telugu",
+   13.2
+  ],
+  [
+   "Hindi",
+   12.9
+  ],
+  [
+   "Nicobarese languages",
+   7.6
+  ],
+  [
+   "Malayalam",
+   7.2
+  ],
+  [
+   "Sadri",
+   5.5
+  ],
+  [
+   "Kurukh",
+   4.0
+  ],
+  [
+   "Others",
+   5.9
+  ]
+ ],
+ "lang_note": "Hindi is the official language, with English as an additional official language. The Andamanese speak about a dozen endangered Andamanese languages of two unrelated families, Great Andamanese and Ongan; the Nicobarese speak five Austroasiatic Nicobarese languages, and the Shompen their own language.",
+ "festivals": "<ul><li>The <strong>Island Tourism Festival</strong>, ten days of dance, drama, exhibitions, art and water sports hosted each year by the islands' administration.</li><li><strong>Block Mela</strong> in Diglipur in January and February, showing rural life and its progress.</li><li><strong>Vivekananda Mela</strong> and <strong>Subhash Mela</strong> in January, held each year on the birth anniversaries of Swami Vivekananda and Subhash Chandra Bose.</li></ul>",
+ "arts": "<ul><li>Crafts from coconut shell, such as table lamps, bowls and jewellery; working wooden crossbows; and cane and bamboo work.</li><li>The <strong>Cellular Jail</strong> in Sri Vijaya Puram, built by the British between 1896 and 1906, where many Indian freedom fighters were imprisoned, was declared a National Memorial in 1979.</li></ul>",
+ "places": [
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-andaman",
+   "label": "Andaman Islands (Sri Vijaya Puram)"
+  }
+ ],
+ "related": [
+  {
+   "href": "/states/west-bengal.html",
+   "label": "West Bengal, home of the largest language on the islands"
+  },
+  {
+   "href": "/states/tamil-nadu.html",
+   "label": "Tamil Nadu, home of the second-largest"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Ministry of Tourism, Government of India, Incredible India: “Andaman and Nicobar Islands”",
+   "url": "https://www.incredibleindia.gov.in/en/andaman-and-nicobar-islands",
+   "link_label": "incredibleindia.gov.in"
+  },
+  {
+   "text": "General reference: Wikipedia, “Andaman and Nicobar Islands” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Andaman_and_Nicobar_Islands",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Cellular Jail” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Cellular_Jail",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "lang_caption": "Share of people by mother tongue, from the figures given in the Wikipedia article cited."
+}

@@ -125,6 +125,9 @@ Hub of every page by topic: https://www.oceanofwisdom.site/discover.html
 - [Ladakh: Languages, Festivals and Food](https://www.oceanofwisdom.site/states/ladakh.html): Ladakh at a glance: the languages people speak at home (Census 2011), its festivals, food and arts, with sources.
 - [Chandigarh: Languages, Festivals](https://www.oceanofwisdom.site/states/chandigarh.html): Chandigarh at a glance: the languages people speak at home (Census 2011), its festivals and arts, with sources.
 - [Puducherry: Languages, Festivals](https://www.oceanofwisdom.site/states/puducherry.html): Puducherry at a glance: the languages people speak at home (Census 2011), its festivals, arts and pilgrim places, with sources.
+- [Lakshadweep: Languages, Festivals and Food](https://www.oceanofwisdom.site/states/lakshadweep.html): Lakshadweep at a glance: the languages people speak at home (Census 2011), its festivals, food, arts and pilgrim places, with sources.
+- [Andaman and Nicobar Islands: Languages, Festivals](https://www.oceanofwisdom.site/states/andaman-and-nicobar-islands.html): Andaman and Nicobar at a glance: the languages people speak at home (Census 2011), its festivals, arts and pilgrim places, with sources.
+- [Dadra and Nagar Haveli and Daman and Diu: Languages, Festivals and Food](https://www.oceanofwisdom.site/states/dadra-and-nagar-haveli-and-daman-and-diu.html): Dadra and Nagar Haveli and Daman and Diu at a glance: the languages people speak at home (Census 2011), its festivals, food and arts, with sources.
 
 ## Languages and cultures
 

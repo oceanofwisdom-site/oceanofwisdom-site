@@ -1,0 +1,49 @@
+{
+ "slug": "lakshadweep",
+ "name": "Lakshadweep",
+ "short": "Lakshadweep",
+ "kind": "Union Territory",
+ "region": "South India (Arabian Sea)",
+ "capital": "Kavaratti",
+ "official": "English",
+ "intro": "<p>Lakshadweep is an archipelago of 36 islands in the Arabian Sea off the Malabar coast, ten of them inhabited, administered as a single district from Kavaratti. Most of its people descend from settlers from the Malabar coast and are close in culture to the Mappilas of Keralam; local tradition holds that Islam was brought to the islands by Ubaidullah in 661 CE, and about 97% of the people are Muslim. Minicoy, the southernmost island, is home to the Mahl people, who also live in the Maldives.</p>",
+ "lang_main": "Jeseri (Malayalam)",
+ "lang_note": "English is the official language. Jeseri, a dialect of Malayalam, is spoken on the Amindivi and Laccadive islands, and Mahl, a dialect of Dhivehi, on Minicoy. Malayalam, in the Malayalam script, has been the link language on all the islands since British times; earlier the Arabi Malayalam script was used. We have not yet found a published table of Census 2011 language shares for the territory, so none is shown.",
+ "festivals": "<ul><li>The most widely celebrated festivals, in the Lakshadweep administration's own order: <strong>Independence Day</strong> and <strong>Republic Day</strong>, which are celebrated for days, then <strong>Milad-un-Nabi</strong>, <strong>Eid ul-Fitr</strong>, <strong>Bakrid</strong> and <strong>Muharram</strong>.</li></ul>",
+ "food": "<ul><li><strong>Kilanji</strong>, a paper-thin crêpe of rice and egg eaten with coconut milk, banana and jaggery, and fried octopus.</li><li><strong>Mus kavaab</strong> of Minicoy, a tuna curry with chilli, coriander and cardamom.</li></ul>",
+ "arts": "<ul><li><strong>Kolkali</strong> and <strong>Parichakali</strong> are the two popular folk arts of the islands, except on Minicoy, where the <strong>Lava</strong> dance is the favourite.</li><li><strong>Oppana</strong>, sung at weddings by a lead singer followed by a group of women.</li></ul>",
+ "places": [
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-lakshadweep",
+   "label": "Hazrat Ubaidullah Shrine, Andrott"
+  }
+ ],
+ "related": [
+  {
+   "href": "/states/kerala.html",
+   "label": "Keralam, the nearest state, whose Malabar coast most islanders trace their roots to"
+  },
+  {
+   "href": "/islam.html",
+   "label": "Islam"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Administration of the Union Territory of Lakshadweep, “Culture & Heritage”",
+   "url": "https://lakshadweep.gov.in/about-lakshadweep/culture-heritage/",
+   "link_label": "lakshadweep.gov.in"
+  },
+  {
+   "text": "Ministry of Tourism, Government of India, Incredible India: “Lakshadweep”",
+   "url": "https://www.incredibleindia.gov.in/en/lakshadweep",
+   "link_label": "incredibleindia.gov.in"
+  },
+  {
+   "text": "General reference: Wikipedia, “Lakshadweep” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Lakshadweep",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28"
+}

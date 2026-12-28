@@ -1,0 +1,95 @@
+{
+ "slug": "dadra-and-nagar-haveli-and-daman-and-diu",
+ "name": "Dadra and Nagar Haveli and Daman and Diu",
+ "short": "Dadra and Nagar Haveli and Daman and Diu",
+ "kind": "Union Territory",
+ "region": "West India",
+ "capital": "Daman",
+ "official": "Hindi and Gujarati",
+ "intro": "<p>Dadra and Nagar Haveli and Daman and Diu joins four separate pieces of former Portuguese India beside Gujarat: Dadra and Nagar Haveli, enclaves between Gujarat and Maharashtra, came under Indian rule in 1961, as did Daman, on the Gujarat coast, and the island of Diu. The two former territories were merged on 26 January 2020, with Daman as the capital; Silvassa is the largest town. More than half the people of Dadra and Nagar Haveli belong to Scheduled Tribes, among them the Warli and Dhodia.</p>",
+ "lang_caption": "Share of people by mother tongue in the former territory of Daman and Diu, Census of India 2011 (no merged figures for the present territory were found).",
+ "langs": [
+  [
+   "Gujarati",
+   50.83
+  ],
+  [
+   "Hindi",
+   36.31
+  ],
+  [
+   "Marathi",
+   4.53
+  ],
+  [
+   "Bengali",
+   2.15
+  ],
+  [
+   "Odia",
+   1.82
+  ],
+  [
+   "Nepali",
+   0.58
+  ],
+  [
+   "Malayalam",
+   0.51
+  ],
+  [
+   "Assamese",
+   0.49
+  ],
+  [
+   "Others",
+   2.78
+  ]
+ ],
+ "lang_note": "In Dadra and Nagar Haveli, Gujarati, Hindi and Marathi are spoken alongside Bhili and Konkani varieties and the tribal languages Varli and Dhodia. Portuguese, the old official language, survives mostly at home and in church, and Daman and Diu Portuguese was spoken by about 10,000 to 12,000 people in Daman.",
+ "festivals": "<ul><li><strong>Nariyal Poornima</strong> in August, with water sports in the creek between Moti and Nani Daman and a Coconut Food Festival.</li><li><strong>Christmas</strong> in Daman, when houses are lit with coloured lamps and visitors come to see the Portuguese dances.</li><li>The <strong>DNH &amp; DD Monsoon Festival</strong>, opening with a cultural parade and offering Warli art workshops, rural homestays and regional food.</li></ul>",
+ "food": "<ul><li>Goan-style fish curry and rice, and Damanese dishes such as chicken xacuti, butter-garlic prawns and fried squid.</li></ul>",
+ "arts": "<ul><li><strong>Warli painting</strong> of Dadra and Nagar Haveli, sold in Silvassa's Kilvani Road market; mat weaving in Daman; and tortoise-shell and ivory carving in Diu.</li><li>Dances: the <strong>Mando</strong> of Diu, a song and dance of love accompanied by the <i>ghumol</i> drum and sometimes a violin, and the Verdigao and Vira dances; in Dadra and Nagar Haveli, the <strong>Tarpa</strong>, <strong>Bhawada</strong>, Dhol, and Tur and Thali dances.</li></ul>",
+ "related": [
+  {
+   "href": "/states/gujarat.html",
+   "label": "Gujarat, which surrounds the territory and shares its main language"
+  },
+  {
+   "href": "/states/goa.html",
+   "label": "Goa, with which Daman and Diu were governed until 1987"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Office of the Registrar General & Census Commissioner, India: Census 2011, Statement C-16, “Population by mother tongue” (Daman and Diu, as tabulated in the Wikipedia article cited)"
+  },
+  {
+   "text": "Ministry of Tourism, Government of India, Incredible India: “Dadra and Nagar Haveli and Daman and Diu”",
+   "url": "https://www.incredibleindia.gov.in/en/dadra-and-nagar-haveli-and-daman-and-diu",
+   "link_label": "incredibleindia.gov.in"
+  },
+  {
+   "text": "Ministry of Tourism, Government of India, Utsav: “DNH & DD Monsoon Festival”",
+   "url": "https://utsav.gov.in/view-event/dnh-dd-monsoon-festival",
+   "link_label": "utsav.gov.in"
+  },
+  {
+   "text": "General reference: Wikipedia, “Dadra and Nagar Haveli and Daman and Diu” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Dadra_and_Nagar_Haveli_and_Daman_and_Diu",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Daman and Diu” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Daman_and_Diu",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Dadra and Nagar Haveli” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Dadra_and_Nagar_Haveli",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "lang_main": "Gujarati (51% in Daman and Diu)"
+}

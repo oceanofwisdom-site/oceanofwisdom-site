@@ -32,9 +32,12 @@ STYLE = """<style>
 
 def check(d):
     # Under HOW a section with no traceable source is left out, not filled: clothing, food and weddings are optional.
-    for k in ("slug", "name", "short", "kind", "region", "capital", "official", "intro", "langs", "sources", "checked", "festivals", "arts"):
+    for k in ("slug", "name", "short", "kind", "region", "capital", "official", "intro", "lang_note", "sources", "checked", "festivals", "arts"):
         assert d.get(k), f"{d.get('slug')}: missing {k}"
-    total = sum(v for _, v in d["langs"]); assert 99 <= total <= 101, f"{d['slug']}: language shares add to {total}"
+    # Census shares are shown only where a source gives them; otherwise the page says which language is main (lang_main).
+    assert d.get("langs") or d.get("lang_main"), f"{d['slug']}: no language shares and no lang_main"
+    if d.get("langs"):
+        total = sum(v for _, v in d["langs"]); assert 99 <= total <= 101, f"{d['slug']}: language shares add to {total}"
     body = d["intro"] + "".join(d.get(k, "") for k, _ in SECTIONS)
     assert "—" not in body and "<script" not in body.lower(), d["slug"]
     for href in re.findall(r'href="(/[^"#]*)', body) + [p["href"].split("#")[0] for p in d.get("places", [])] + [r["href"] for r in d.get("related", [])]:
@@ -62,12 +65,12 @@ def page(d, ds):
          "citation": [s["url"] for s in d["sources"] if s.get("url")]},
         crumbs_ld([("Home", "/"), ("States of India", "/states/"), (d["short"], f"/states/{d['slug']}.html")])]}
     bars = "".join(f'<div class="st-bar"><span>{esc(n)}</span><span class="st-track"><span class="st-fill" style="width:{v}%;background:{COLORS[i % len(COLORS)]}"></span></span><span class="st-pct">{v:.2f}%</span></div>'
-                   for i, (n, v) in enumerate(d["langs"]))
+                   for i, (n, v) in enumerate(d.get("langs", [])))
     out = [head(title, desc, url, ld).replace("</head>", STYLE + "\n</head>", 1), '<main id="oow-page-content" class="oow-article">\n',
            '<nav class="oow-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">›</span> <a href="/states/">States of India</a></nav>\n',
            f"<h1>{esc(d['name'])}</h1>\n", f'<div class="oow-lead">{d["intro"]}</div>\n',
            f'<div class="st-glance"><div><b>Type</b>{esc(d["kind"])}</div><div><b>Capital</b>{esc(d["capital"])}</div><div><b>Official language</b>{esc(d["official"])}</div><div><b>Region</b>{esc(d["region"])}</div></div>\n',
-           f'<h2 id="languages">Languages spoken at home</h2>\n<p>Share of people by mother tongue, Census of India 2011.</p>\n<div class="st-bars" role="img" aria-label="{esc(", ".join(f"{n} {v:.2f} percent" for n, v in d["langs"]))}">{bars}</div>\n<p>{esc(d["lang_note"])}</p>\n']
+           (f'<h2 id="languages">Languages spoken at home</h2>\n<p>{esc(d.get("lang_caption", "Share of people by mother tongue, Census of India 2011."))}</p>\n<div class="st-bars" role="img" aria-label="{esc(", ".join(f"{n} {v:.2f} percent" for n, v in d["langs"]))}">{bars}</div>\n' if d.get("langs") else '<h2 id="languages">Languages spoken at home</h2>\n') + f'<p>{esc(d["lang_note"])}</p>\n']
     for k, h in SECTIONS:
         if d.get(k): out.append(f'<h2 id="{k}">{esc(h)}</h2>\n{d[k]}\n')
     if d.get("places"): out.append('<h2 id="pilgrim-places">Pilgrim places</h2>\n<p>From the site\'s Pilgrimage Atlas, across faiths:</p>\n<ul>' +
@@ -100,9 +103,9 @@ def hub(ds):
            'These pages bring together what people speak at home, their festivals, clothing, food, weddings, arts and pilgrim places, '
            'showing several traditions side by side and naming a source for every fact. More states will follow.</p>\n<ul class="st-grid">\n']
     for d in ds:
-        top = d["langs"][0]
+        top = d["langs"][0] if d.get("langs") else None
         out.append(f'<li class="st-card"><a href="/states/{d["slug"]}.html"><h2>{esc(d["name"])}</h2></a><p>{esc(d["kind"])} · {esc(d["region"])}</p>'
-                   f'<p>Capital: {esc(d["capital"])}</p><p>Most spoken at home: {esc(top[0])} ({top[1]:.0f}%)</p></li>\n')
+                   f'<p>Capital: {esc(d["capital"])}</p><p>Most spoken at home: {esc(d["lang_main"]) if d.get("lang_main") else esc(top[0]) + f" ({top[1]:.0f}%)"}</p></li>\n')
     out.append('</ul>\n<p class="st-note">A clickable map will be added once it can follow the official outline of India published by the Survey of India.</p>\n'
                '<p>See also the <a href="/sacred-india-pilgrimage-map.html">Pilgrimage Atlas</a> and <a href="/cultures-of-the-world.html">Cultures of the World</a>.</p>\n</main>\n')
     out.append(TAIL)
