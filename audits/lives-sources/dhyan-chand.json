@@ -1,0 +1,50 @@
+{
+ "slug": "dhyan-chand",
+ "name": "Dhyan Chand",
+ "years": "1905–1979",
+ "field": "sport",
+ "region": "south-asia",
+ "card": "With only six years of school and no early interest in hockey, an army private became the 'Wizard' who won three Olympic golds.",
+ "title": "Dhyan Chand: From an Army Private to Hockey's Wizard",
+ "description": "The true story of Dhyan Chand: six years of schooling, an army sepoy at 17, three Olympic golds, and the myths of the magnet and Hitler's offer. With sources.",
+ "answer": "<p>Dhyan Chand (1905–1979) had to leave school after six years because his soldier father kept being transferred, and as a boy he cared more for wrestling than hockey. He joined the British Indian Army as a sepoy at 17 and learned the game in regimental matches. He went on to win Olympic gold in 1928, 1932 and 1936, scoring 37 goals in 12 Olympic matches, and is widely regarded as the greatest field hockey player in history. His birthday, 29 August, is India's National Sports Day.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born in Allahabad on 29 August 1905. His father's army postings moved the family from city to city, and his schooling ended after six years.</li><li>He enlisted as a sepoy on his 17th birthday in 1922, and for four years played only army and regimental games.</li><li>The hockey federation was short of money before the 1928 Olympics, and the team lost a warm-up match to a Bombay side and left with a quiet send-off. Before Berlin in 1936 the army again refused him leave, the team lost 4–1 to a Delhi side, travelled third class and lost a practice match to Germany 4–1.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>He was picked for an army tour of New Zealand, and his stick-work in the 1928 trials won him a place as centre-forward in the Olympic team.</li><li>In Amsterdam in 1928 he was top scorer with 14 goals in five matches, and India won its first Olympic gold.</li><li>He was made captain for a 1935 tour, on which India won all 48 matches and he scored 201 goals in the 23 he played.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>He won three Olympic golds, in 1928, 1932 and 1936; in the 1936 final India beat Germany 8–1.</li><li>He played internationally from 1926 to 1949 and, by his own count in his autobiography <em>Goal</em>, scored 570 goals in 185 matches.</li><li>He retired from the army in 1956 after 34 years and received the Padma Bhushan that year, then coached at the National Institute of Sports, Patiala, from 1961 to 1969. He died on 3 December 1979. India's highest sporting award is named after him.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "Hitler offered him German citizenship and a colonel's rank, and he refused.",
+   "fact": "The story is widely told, but the source gives it only as something “reported”, with no record of the offer. It is best treated as a story, not a proven fact."
+  },
+  {
+   "myth": "He scored four goals in the 1936 final.",
+   "fact": "Newspapers said four. In his autobiography he said three, and the International Hockey Federation's records also credit him with three of the eight."
+  }
+ ],
+ "lesson": "He was not a child prodigy and had little schooling. He learned in the barracks, after duty, and let his play speak; when the record later said four goals, he said three.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Dhyan Chand” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Dhyan_Chand",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "world-economic-power.html",
+  "label": "World Economic Power"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

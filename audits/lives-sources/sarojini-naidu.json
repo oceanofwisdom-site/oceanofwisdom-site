@@ -1,0 +1,50 @@
+{
+ "slug": "sarojini-naidu",
+ "name": "Sarojini Naidu",
+ "years": "1879–1949",
+ "field": "arts",
+ "region": "south-asia",
+ "card": "A poet whose marriage across caste was called scandalous, she became the first Indian woman to lead the Congress and was jailed twice for freedom.",
+ "title": "Sarojini Naidu: From a Scandalous Marriage to the Head of the Congress",
+ "description": "Sarojini Naidu: a poet, a marriage across caste, two spells in British jails, and the first Indian woman president of the Congress. With sources.",
+ "answer": "<p>Sarojini Naidu (1879–1949) was a poet from Hyderabad who studied in London and Cambridge and wrote in English, a choice she sometimes struggled to square with her nationalism. Her marriage across caste lines in 1898 was called scandalous. She became a powerful speaker for women's rights and independence, the first Indian woman president of the Indian National Congress in 1925, led the salt campaign after Gandhi's arrest in 1930, was jailed twice, and in 1947 became the first Indian woman to be appointed governor of a state.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>She was born in Hyderabad on 13 February 1879, the eldest of eight children of Aghorenath Chattopadhyay, principal of Nizam College, and the poet Barada Sundari Devi.</li><li>In 1898 she married Govindaraju Naidu, a doctor she had met in England, across caste lines, a marriage that has been called groundbreaking and scandalous. Both families accepted it, and it was long and happy.</li><li>Her poems followed English Romantic traditions, which she was sometimes challenged to reconcile with her Indian nationalist politics.</li><li>The British jailed her in 1932, and again in 1942 for the Quit India Movement, this time for 21 months.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>She passed her matriculation at twelve with the highest rank and studied at King's College, London, and Girton College, Cambridge, on a scholarship from the Nizam.</li><li>Urged by Gopal Krishna Gokhale, she entered public life in 1902 and from 1904 became a popular orator for independence and women's education; in 1906 she told a Calcutta conference that women were the true nation-builders.</li><li>She met Gandhi in 1914 and credited him with a new commitment to political action. She returned her Kaisar-i-Hind medal after the Jallianwala Bagh massacre of 1919.</li></ul>"
+  },
+  {
+   "h2": "What she achieved",
+   "html": "<ul><li>With Muthulakshmi Reddy and Annie Besant she helped found the Women's Indian Association in 1917 and pressed British ministers for votes for women.</li><li>On 30 September 1925 she became the first Indian woman president of the Indian National Congress. In 1930 she and other women persuaded Gandhi to let women join the Salt March, and when he was arrested he made her leader of the campaign.</li><li>Her poetry, from <em>The Golden Threshold</em> (1905) to <em>The Broken Wing</em> (1917), earned her the name “Nightingale of India”. In 1947 she became Governor of the United Provinces, and she died in office in Lucknow on 2 March 1949.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "She was only a poet who entered politics late.",
+   "fact": "She was speaking for independence and women's education from 1904, more than twenty years before she led the Congress."
+  },
+  {
+   "myth": "Women joined the Salt March from the start.",
+   "fact": "Gandhi at first did not want women on the march, because of the hardship and risk of arrest. Naidu, Kamaladevi Chattopadhyay and Khurshed Naoroji persuaded him to change his mind."
+  }
+ ],
+ "lesson": "She turned a gift for words into a public voice, and paid for it with prison. She argued that a country's freedom could not be separated from the freedom of its women.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Sarojini Naidu” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Sarojini_Naidu",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "world-ancient-languages.html",
+  "label": "World Ancient Languages & Living Scripts"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

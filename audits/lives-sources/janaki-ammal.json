@@ -1,0 +1,50 @@
+{
+ "slug": "janaki-ammal",
+ "name": "E. K. Janaki Ammal",
+ "years": "1897–1984",
+ "field": "science",
+ "region": "south-asia",
+ "card": "She chose science over marriage and met deep prejudice at Coimbatore as a single woman of a caste called backward, yet bred better Indian sugarcane.",
+ "title": "E. K. Janaki Ammal: From Prejudice at Coimbatore to Sweetening India's Sugarcane",
+ "description": "Janaki Ammal: she chose study over marriage, faced caste and gender hostility, and bred better sugarcane and studied plant chromosomes. With sources.",
+ "answer": "<p>Edavalath Kakkat Janaki Ammal (1897–1984) of Thalassery chose a life of study over the arranged marriages her sisters entered, rare for a woman then. She earned a PhD in botany from the University of Michigan in 1931. At the Sugarcane Breeding Station in Coimbatore she helped develop hybrids suited to Indian conditions, but as a single woman from a caste considered backward she faced serious problems with male colleagues. She went to England, co-wrote the <em>Chromosome Atlas of Cultivated Plants</em>, and came home to reorganise the Botanical Survey of India.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>She was born in Thalassery, Kerala, on 4 November 1897. Her sisters entered arranged marriages; she chose scholarship instead, an uncommon choice for a woman of her time.</li><li>At Coimbatore, her position as a single woman from a caste considered backward created irreconcilable problems with her male peers.</li><li>In 1939 she went to a genetics congress in Edinburgh and was stranded in Britain by the Second World War.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>After degrees from Queen Mary's College and Presidency College in Madras, she won a Barbour Scholarship to the University of Michigan, took a master's in 1926 and a PhD in 1931.</li><li>Stranded in Britain, she spent six years at the John Innes Institute as a cytologist with C. D. Darlington. In 1946 the Royal Horticultural Society made her its first woman scientist, at Wisley.</li></ul>"
+  },
+  {
+   "h2": "What she achieved",
+   "html": "<ul><li>At Coimbatore she produced sugarcane hybrids, including intergeneric crosses, and helped show that the <em>Saccharum spontaneum</em> sugarcane originated in India; she is called the woman who sweetened India's sugarcane.</li><li>With Darlington she published the <em>Chromosome Atlas of Cultivated Plants</em> (1945). A magnolia she raised at Wisley is named 'Janaki Ammal'.</li><li>The Indian government invited her to reorganise the Botanical Survey of India, and she became first director of its Central Botanical Laboratory at Allahabad. She received the Padma Shri in 1977, campaigned for native plants and forests such as Silent Valley, and died in February 1984, months before Silent Valley became a national park.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "She single-handedly saved Silent Valley.",
+   "fact": "She was one of its advocates. The campaign to save the forest from a hydroelectric project involved many people, and it was declared a national park after her death."
+  },
+  {
+   "myth": "Her recognition came easily because her work was good.",
+   "fact": "Her talent was recognised abroad, but at Coimbatore prejudice about her caste and her being a single woman caused her irreconcilable problems with male colleagues."
+  }
+ ],
+ "lesson": "She refused the path laid out for her and the prejudice she met at work. She took her science where it was welcome, and brought it home when she could.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “E. K. Janaki Ammal” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/E._K._Janaki_Ammal",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "environmental-industrial-microbiology.html",
+  "label": "Environmental & Industrial Microbiology"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

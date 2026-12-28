@@ -1,0 +1,50 @@
+{
+ "slug": "begum-rokeya",
+ "name": "Begum Rokeya",
+ "years": "1880–1932",
+ "field": "service",
+ "region": "south-asia",
+ "card": "Her family preferred Arabic and Persian for its girls; her brother taught her Bengali and English, and she founded a school for Muslim girls with five pupils.",
+ "title": "Begum Rokeya: From a Brother's Lessons to a School for Muslim Girls",
+ "description": "The true story of Begum Rokeya: a girl taught Bengali and English by her brother, widowed young, who began a girls' school with five pupils. With sources.",
+ "answer": "<p>Rokeya Sakhawat Hossain (1880–1932), known as Begum Rokeya, grew up in a zamindar family in Rangpur that preferred Arabic and Persian for its daughters' education. Her elder brother Ibrahim taught her Bengali and English. Married at 16 to a supportive older husband, she wrote <em>Sultana's Dream</em>, a story of a land ruled by women. After he died in 1909, she opened a girls' school with five pupils, moved it to Calcutta when her in-laws took away property, and ran it in the face of hostility until her death.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>She was born in 1880 in Pairaband, Rangpur, in today's Bangladesh. Her family preferred Arabic and Persian as the languages of education and communication, not Bengali, the language of most people around them.</li><li>She was married at 16, in 1898, to Sakhawat Hossain, a 38-year-old deputy magistrate in Bhagalpur. He died in 1909.</li><li>A property dispute with her husband's family forced her to move her new school from Bhagalpur to Calcutta in 1911. She faced hostile criticism and social obstacles for the rest of her life.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>Her brother Ibrahim Saber taught her and her sister Karimunnesa English and Bengali.</li><li>Her husband encouraged her to keep studying and writing, and on his advice she made Bengali the main language of her work.</li><li>Five months after his death she opened the Sakhawat Memorial Girls' High School, with five students.</li></ul>"
+  },
+  {
+   "h2": "What she achieved",
+   "html": "<ul><li>In Calcutta her school became the first aimed mainly at Muslim girls; she is said to have gone from house to house persuading parents to send their daughters.</li><li>She wrote <em>Sultana's Dream</em>, a feminist science-fiction story of Ladyland, ruled by women, essays such as <em>Matichur</em>, and <em>Abarodhbasini</em>, a bold critique of extreme purdah.</li><li>In 1916 she founded the Muslim Women's Association. She died on 9 December 1932, and Bangladesh marks Rokeya Day on her birthday and death day, 9 December.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "She opposed her own faith.",
+   "fact": "She criticised the extreme purdah that confined women and argued that education was the precondition of women's freedom; she worked within her community, founding a Muslim girls' school and a Muslim women's association."
+  },
+  {
+   "myth": "Her husband stood in her way.",
+   "fact": "He encouraged her studies and her writing, and her school was founded in his memory."
+  }
+ ],
+ "lesson": "She learned in a language her family did not want her to have, then gave that gift to other girls. Five pupils were enough to begin.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Begum Rokeya” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Begum_Rokeya",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "classical-languages/bengali.html",
+  "label": "Bengali (Bhasha Atlas)"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

@@ -1,0 +1,50 @@
+{
+ "slug": "jagadish-chandra-bose",
+ "name": "Jagadish Chandra Bose",
+ "years": "1858–1937",
+ "field": "science",
+ "region": "south-asia",
+ "card": "Paid a third of what European professors got, he refused his salary for three years in protest and still did pioneering work on radio waves and plants.",
+ "title": "Jagadish Chandra Bose: From a Refused Salary to Pioneering Science",
+ "description": "J. C. Bose: illness ended his medical studies, unequal pay at Presidency College, and pioneering work on microwaves and plant life. With sources.",
+ "answer": "<p>Jagadish Chandra Bose (1858–1937) went to London to study medicine but had to give it up through ill health. As a physics professor at Presidency College, Calcutta, he was offered a third of a European colleague's pay, so he refused his salary and worked unpaid for three years. In a small room with little equipment he produced radio waves only millimetres long, was the first to use semiconductor junctions to detect radio waves, built instruments to record tiny responses in plants, and in 1917 founded the Bose Institute.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born on 30 November 1858 in Munshiganj, in today's Bangladesh. His father, a Brahmo civil servant, sent him first to a Bengali-language school so that he would learn in his own language before English.</li><li>He went to London to study medicine but had to stop because of ill health, possibly made worse by the chemicals in the dissection rooms.</li><li>When he joined Presidency College in January 1885, the principal and the Director of Education were reluctant to appoint him. An Indian professor got two-thirds of a European's pay, and because his post was called temporary it was halved again.</li><li>His department felt he should only teach, and that research meant neglecting his duties.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>He studied natural sciences at Christ's College, Cambridge, where his teachers included Lord Rayleigh and Francis Darwin.</li><li>In protest at the unequal pay he refused his salary and taught unpaid for three years. He was popular with students for his experiments, and did away with the roll call.</li><li>From November 1894 he worked on radio waves in a room of about 20 feet square at the college.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>He shortened radio waves to about 5 millimetres to study their light-like behaviour, and was the first to use semiconductor junctions to detect radio waves. In 1895, at Calcutta Town Hall, he sent waves through walls to ring a bell and fire gunpowder.</li><li>He invented the crescograph and other recorders sensitive enough to register tiny movements in plants, and wrote books such as <em>Response in the Living and Non-Living</em> (1902). He also wrote early Bengali science fiction.</li><li>He founded the Bose Institute in Calcutta in 1917 and directed it until his death on 23 November 1937.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "Bose invented the radio before Marconi.",
+   "fact": "His work studied the nature of radio waves, not how to send messages; Marconi was building a wireless telegraph system at the same time. Bose was also generally critical of patents and filed one only under pressure from colleagues."
+  },
+  {
+   "myth": "Bose proved that plants feel pain like people.",
+   "fact": "His instruments recorded real responses, such as the quivering of injured plants, which he interpreted as a power of feeling. That interpretation was his; the measurements were the lasting contribution."
+  }
+ ],
+ "lesson": "He answered an insult with patience rather than surrender: he worked without pay until the rules changed. And he did world-class work in a tiny room.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Jagadish Chandra Bose” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Jagadish_Chandra_Bose",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "environmental-industrial-microbiology.html",
+  "label": "Environmental & Industrial Microbiology"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

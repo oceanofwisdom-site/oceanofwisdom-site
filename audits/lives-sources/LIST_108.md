@@ -18,7 +18,7 @@ Columns: name | field | region | home page. 47 women, 61 men.
 11. Kalpana Chawla | sport | south-asia | ancient-cosmology.html
 12. Sarojini Naidu | arts | south-asia | world-ancient-languages.html
 13. Sree Narayana Guru | faith | south-asia | classical-languages/malayalam.html
-14. M. S. Subbulakshmi | arts | south-asia | world-music-scales.html
+14. M. S. Subbulakshmi | arts | south-asia | world-music-scales.html (on hold: the source read so far documents no low point; needs a better source)
 15. Dhyan Chand | sport | south-asia | world-economic-power.html
 16. Jagadish Chandra Bose | science | south-asia | environmental-industrial-microbiology.html
 17. Satyajit Ray | arts | south-asia | classical-languages/bengali.html
@@ -26,7 +26,7 @@ Columns: name | field | region | home page. 47 women, 61 men.
 19. Kamaladevi Chattopadhyay | service | south-asia | cultures-of-the-world.html
 20. E. K. Janaki Ammal | science | south-asia | environmental-industrial-microbiology.html
 21. Verghese Kurien | work | south-asia | environmental-industrial-microbiology.html
-22. Abdul Sattar Edhi | service | south-asia | islam.html
+22. Abdul Sattar Edhi | service | south-asia | islam.html (on hold: the source read so far documents no low point; needs a better source)
 23. Begum Rokeya | service | south-asia | classical-languages/bengali.html
 24. Ravi Shankar | arts | south-asia | world-music-scales.html
 25. Asima Chatterjee | science | south-asia | healing-traditions.html

@@ -1,0 +1,50 @@
+{
+ "slug": "verghese-kurien",
+ "name": "Verghese Kurien",
+ "years": "1921–2012",
+ "field": "work",
+ "region": "south-asia",
+ "card": "He wanted to be a metallurgist and was sent, unwilling, to a small government creamery; there he helped farmers build India's milk cooperatives.",
+ "title": "Verghese Kurien: From an Unwanted Posting to India's White Revolution",
+ "description": "Verghese Kurien: an engineer posted unwillingly to a creamery at Anand who helped farmers' cooperatives make India the largest milk producer. With sources.",
+ "answer": "<p>Verghese Kurien (1921–2012) was an engineer from Kozhikode who wanted to study metallurgy, but the government gave him a scholarship in dairy engineering instead. In 1949 he was sent to run a small government creamery at Anand in Gujarat. There he began helping Tribhuvandas Patel's farmers' cooperative fix its machines, and stayed. The cooperative model he built with the farmers was copied across India under Operation Flood, and India became the world's largest milk producer in 1998.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born in Calicut on 26 November 1921, the son of a government civil surgeon. He wanted to join the army as an engineer but went to work at the Tata Steel Technical Institute instead.</li><li>He applied for a government scholarship in metallurgical engineering and was given one in dairy engineering. In the United States he studied metallurgical and nuclear engineering anyway, thinking them more useful.</li><li>In 1949 the government posted him to its experimental creamery at Anand. A foreign company making condensed milk in India told him Indians could not handle the technology.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>At Anand he spent his evenings helping Tribhuvandas Patel repair the equipment of the cooperative Patel had set up in 1946 to protect small dairy farmers from exploitation.</li><li>With the farmers he set up the Kaira District Cooperative Milk Producers' Union in 1950, which collected milk directly from villages and cut out middlemen. His colleague H. M. Dalaya developed a way to make milk powder and condensed milk from buffalo milk, which was plentiful in India.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>In 1965 Prime Minister Lal Bahadur Shastri asked him to copy the Anand model across India, and he became head of the new National Dairy Development Board.</li><li>He led Operation Flood from 1970 to 1996, linking village cooperatives in milk sheds to the cities; India became the world's largest milk producer in 1998, and he is called the father of the White Revolution.</li><li>He received the Ramon Magsaysay Award (1964), the World Food Prize (1989) and the Padma Vibhushan (1999). He resigned as chairman of the dairy federation in 2006 after losing the board's support, and died on 9 September 2012.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "He founded the first milk cooperative at Anand.",
+   "fact": "Tribhuvandas Patel had already started the Kaira cooperative in 1946. Kurien joined the farmers' effort, built it up with them and spread the model nationwide."
+  },
+  {
+   "myth": "He chose dairying as his calling.",
+   "fact": "He wanted metallurgy and was given a dairy scholarship; his posting to Anand was not his choice."
+  }
+ ],
+ "lesson": "He was sent where he did not want to go and found his life's work there, by helping with what was in front of him. The farmers' own organisation, not one man, was the engine.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Verghese Kurien” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Verghese_Kurien",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "environmental-industrial-microbiology.html",
+  "label": "Environmental & Industrial Microbiology"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

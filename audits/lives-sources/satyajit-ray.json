@@ -1,0 +1,50 @@
+{
+ "slug": "satyajit-ray",
+ "name": "Satyajit Ray",
+ "years": "1921–1992",
+ "field": "arts",
+ "region": "south-asia",
+ "card": "His father died when he was two. Turned down by producers, he shot his first film over two and a half years with his own savings.",
+ "title": "Satyajit Ray: From His Own Savings to One of Cinema's Greatest Directors",
+ "description": "The true story of Satyajit Ray: a father lost at two, producers who said no, Pather Panchali shot on his savings, and an honorary Oscar. With sources.",
+ "answer": "<p>Satyajit Ray (1921–1992) lost his father, the writer Sukumar Ray, at the age of two, and worked as a commercial artist in an advertising agency. After seeing <em>Bicycle Thieves</em> in London he decided to make films. When producers would not fund his first film, <em>Pather Panchali</em>, he began shooting in 1952 with his own savings and an amateur cast, and it took two and a half years to finish. It won eleven international prizes, and Ray went on to make 36 films and receive an honorary Academy Award.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born in Calcutta on 2 May 1921. His father died when he was two, and he grew up in his grandfather Upendrakishore Ray Chowdhury's house, where the family printing press made the children's magazine <em>Sandesh</em>.</li><li>Before films, he earned his living as a commercial artist.</li><li>Producer after producer refused to finance <em>Pather Panchali</em>. He began shooting in late 1952 with his own savings, an inexperienced crew and mostly amateur actors, and filming stretched over two and a half years.</li><li>He turned down money from anyone who wanted to change the script, and ignored official advice to give the film a happy ending.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>During six months in London he watched 99 films; after Vittorio De Sica's <em>Bicycle Thieves</em> he walked out determined to become a filmmaker. Meeting the French director Jean Renoir in India also drew him in.</li><li>Monroe Wheeler of New York's Museum of Modern Art saw his unfinished footage in 1954 and urged him to finish it for an exhibition, and a loan from the West Bengal government let him complete it.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li><em>Pather Panchali</em> (1955) won eleven international prizes, including a Cannes award in 1956. With <em>Aparajito</em> and <em>Apur Sansar</em> it forms the Apu Trilogy.</li><li>He directed 36 films, including <em>Charulata</em> (1964), and wrote, composed and designed for them himself. He also created the detective Feluda and the scientist Professor Shonku for young readers.</li><li>Gravely ill in 1992, he accepted an honorary Academy Award by video link and received the Bharat Ratna. He died on 23 April 1992.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "His first film was praised by everyone.",
+   "fact": "Some critics were harsh at first: François Truffaut was reported to have dismissed it, a reaction he later withdrew, and Bosley Crowther of The New York Times criticised its loose structure."
+  },
+  {
+   "myth": "He trained at a film school.",
+   "fact": "He had a degree in economics from Presidency College and was a commercial artist. He taught himself by watching films, and made <em>Pather Panchali</em> from his own drawings and notes, without a full script."
+  }
+ ],
+ "lesson": "When nobody would back his vision, he paid for it himself and refused to dilute it. Patience over two and a half years turned savings and amateurs into a classic.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Satyajit Ray” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Satyajit_Ray",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "classical-languages/bengali.html",
+  "label": "Bengali (Bhasha Atlas)"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}
