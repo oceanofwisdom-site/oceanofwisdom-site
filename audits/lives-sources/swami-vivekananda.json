@@ -1,0 +1,50 @@
+{
+ "slug": "swami-vivekananda",
+ "name": "Swami Vivekananda",
+ "years": "1863–1902",
+ "field": "faith",
+ "region": "south-asia",
+ "card": "His father's death left the family bankrupt and him jobless; he became a wandering monk and then spoke for India's faiths at Chicago in 1893.",
+ "title": "Swami Vivekananda: From a Bankrupt Family to the Parliament of Religions",
+ "description": "The true story of Swami Vivekananda: his father's death and the family's debts, Ramakrishna, years as a wandering monk, and Chicago in 1893. With sources.",
+ "answer": "<p>Swami Vivekananda (1863–1902), born Narendranath Datta in Calcutta, was a gifted student who questioned everything, including his teacher Ramakrishna. When his father died suddenly in 1884, the family was left bankrupt and he could not find work. He became a monk, wandered across India seeing the poverty of ordinary people, and in 1893 spoke at the Parliament of the World's Religions in Chicago, where he became famous for his message of tolerance and acceptance. He founded the Ramakrishna Mission and died at 39.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born on 12 January 1863 into a well-off family in Calcutta; his father was an attorney at the Calcutta High Court.</li><li>His father's sudden death in 1884 left the family bankrupt. Creditors pressed for their loans, relatives threatened to evict them from their home, and he became one of the poorest students in his college. He looked for work and found none, and he doubted the existence of God.</li><li>At first he rejected much of what Ramakrishna taught, calling his visions hallucinations, but he kept coming back to him.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>He asked Ramakrishna to pray to the goddess Kali for money for his family; Ramakrishna told him to go to the temple and pray himself. Three times he went, and each time he prayed only for knowledge and devotion. He then accepted Ramakrishna as his guru.</li><li>After Ramakrishna's death in 1886 he took the vows of a sannyasin and travelled across India as a wandering monk, seeing at first hand the hard lives of the poor. He wanted to start social service work but had no money.</li><li>In 1893 he went to the United States for the Parliament of the World's Religions in Chicago.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>On 11 September 1893 he opened his short speech in Chicago with “Sisters and brothers of America!” and received a two-minute standing ovation from a crowd of seven thousand. American newspapers called him the greatest figure at the Parliament.</li><li>He lectured across the United States and Britain, bringing Vedanta and Yoga to Western audiences, and back in India founded the Ramakrishna Math and Mission for spiritual and social service.</li><li>He died at Belur Math on 4 July 1902, aged 39, after a day of meditation and teaching.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "His Chicago speech was a long lecture.",
+   "fact": "His famous opening speech on 11 September 1893 was short; the historian Sailendra Nath Dhar called it “only a short speech” that voiced the spirit of the Parliament. He spoke several more times in the following days."
+  },
+  {
+   "myth": "He accepted Ramakrishna at first sight.",
+   "fact": "For years he argued with Ramakrishna, rejected his worship of Kali and his visions, and ridiculed Advaita; he accepted him as his guru only after his father's death and much doubt."
+  }
+ ],
+ "lesson": "Loss took away his family's security and his own certainty. He used the hard years to look at India's poor with his own eyes, and turned what he saw into service.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Swami Vivekananda” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Swami_Vivekananda",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "hinduism.html",
+  "label": "Hinduism (Sanatana Dharma)"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

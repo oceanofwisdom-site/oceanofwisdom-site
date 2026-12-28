@@ -1,0 +1,50 @@
+{
+ "slug": "a-p-j-abdul-kalam",
+ "name": "A. P. J. Abdul Kalam",
+ "years": "1931–2015",
+ "field": "science",
+ "region": "south-asia",
+ "card": "A boatman's son who sold newspapers as a boy and missed becoming a pilot by one place, he led India's rockets and became the 'People's President'.",
+ "title": "A. P. J. Abdul Kalam: From a Newspaper Boy in Rameswaram to President of India",
+ "description": "A. P. J. Abdul Kalam: a poor boyhood in Rameswaram, a missed chance to fly, India's first satellite launcher, and the presidency. With sources.",
+ "answer": "<p>Avul Pakir Jainulabdeen Abdul Kalam (1931–2015) grew up in a family in Rameswaram that had lost its fortune, and as a boy delivered newspapers to help. He narrowly missed his dream of becoming an Air Force pilot. As an engineer he led India's first satellite launch vehicle, which put the Rohini satellite into orbit in 1980, and its missile programme. In 2002 he was elected President of India with support from both main parties, and he died in 2015 while giving a lecture to students.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born on 15 October 1931 in Rameswaram, in today's Tamil Nadu, to a Tamil Muslim family; his father owned a boat that ferried Hindu pilgrims and was imam of a local mosque.</li><li>The family's trading business had failed after the Pamban Bridge opened in 1914, and by the time he was born it was poor. As a boy he delivered newspapers to add to the family's income.</li><li>His school marks were average, though his teachers saw a hardworking, eager pupil. At the Madras Institute of Technology his dean threatened to cancel his scholarship unless a late project was finished in three days; he finished it.</li><li>He dreamed of flying fighter planes, but came ninth in the selection when the Air Force had only eight places.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>He graduated in physics from St Joseph's College, Tiruchirappalli, in 1954 and in aerospace engineering from the Madras Institute of Technology in 1960, and joined the Defence Research and Development Organisation, designing small hovercraft and unsure of his job.</li><li>He then worked under the space scientist Vikram Sarabhai and moved to the Indian Space Research Organisation, where in 1969 he became project director of India's first satellite launch vehicle.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>His launch vehicle, the SLV, put the Rohini satellite into near-earth orbit in July 1980. He later led the Integrated Guided Missile Development Programme, which developed the Agni and Prithvi missiles despite rising costs and delays, and he played a central part in the Pokhran-II nuclear tests of 1998.</li><li>He received the Bharat Ratna in 1997 and in 2002 was elected President of India with the support of both the ruling BJP and the opposition Congress; he became known as the “People's President”.</li><li>After his term he taught and wrote. He collapsed while lecturing at IIM Shillong and died on 27 July 2015, aged 83.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "He was a nuclear physicist.",
+   "fact": "He was an aerospace engineer whose own work was on rockets and missiles. His part in the 1998 nuclear tests was organisational, technical and political."
+  },
+  {
+   "myth": "He was a born top student.",
+   "fact": "His school marks were average; his teachers praised his hard work and his love of mathematics, and he nearly lost a scholarship over a late project."
+  }
+ ],
+ "lesson": "He lost the career he dreamed of by a single place, and found a bigger one on the ground. Average marks did not decide his life; steady, eager work did.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “A. P. J. Abdul Kalam” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/A._P._J._Abdul_Kalam",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "metallurgy-minerals.html",
+  "label": "Metallurgy & Minerals"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

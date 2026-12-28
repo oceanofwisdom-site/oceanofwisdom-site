@@ -1,0 +1,50 @@
+{
+ "slug": "anandibai-joshi",
+ "name": "Anandibai Joshi",
+ "years": "1865–1887",
+ "field": "medicine",
+ "region": "south-asia",
+ "card": "Married at nine, she lost her baby for want of a doctor at fourteen, crossed the ocean alone and became one of India's first women doctors.",
+ "title": "Anandibai Joshi: From a Child Bride's Grief to a Medical Degree in America",
+ "description": "The true story of Anandibai Joshi: married at nine, a baby lost for want of care, a voyage to Philadelphia and a medical degree in 1886. With sources.",
+ "answer": "<p>Anandibai Joshi (1865–1887) was married at nine to a widower twenty years older. At fourteen she gave birth to a son who lived only ten days, for lack of medical care, and she resolved to become a doctor. She sailed to America, studied at the Woman's Medical College of Pennsylvania and graduated in March 1886, one of the first two Indian women to earn a degree in Western medicine. She came home to lead a women's hospital ward but died of tuberculosis weeks before her 22nd birthday.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>She was born Yamuna on 31 March 1865 in Kalyan, the fifth of nine children, and under family pressure was married at nine to Gopalrao Joshi, a postal clerk and widower twenty years older, who renamed her Anandi.</li><li>At fourteen she gave birth to a boy who died after ten days for lack of medical care.</li><li>Gopalrao supported women's education, unusual at the time, but his obsession with her studies turned abusive: he flew into a rage when he found her cooking instead of reading. Missionary schools would not take her, so the couple moved to Calcutta, where she learned Sanskrit and English.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>Her son's death decided her: she would become a doctor. In 1880 Gopalrao wrote to the American missionary Royal Wilder, who published the letter; Theodicia Carpenter of New Jersey read it in a dentist's waiting room and wrote to Anandibai, and became her host.</li><li>In 1883 she spoke at Serampore College Hall about the persecution the couple faced and the need for women doctors in India, and sailed for New York.</li><li>She wrote to the Woman's Medical College of Pennsylvania that her suffering countrywomen would rather die than be treated by a male physician, and the dean, Rachel Bodley, admitted her.</li></ul>"
+  },
+  {
+   "h2": "What she achieved",
+   "html": "<ul><li>She struggled with the cold, the food and loneliness, kept her Hindu customs, and caught tuberculosis, but graduated on 11 March 1886 at the age of 21, with a thesis on obstetrics that drew on Ayurvedic texts and American textbooks. Queen Victoria sent a message of congratulation.</li><li>She returned to India on 16 November 1886 to great celebration and was appointed physician-in-charge of the women's ward at the Albert Edward Hospital in Kolhapur.</li><li>Her illness worsened, and she died in Pune on 26 February 1887, weeks before turning 22.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "She was India's first woman doctor in practice.",
+   "fact": "She was one of the first Indian women to earn a degree in Western medicine, both in 1886. Kadambini Ganguly, who graduated the same year, was the first Indian woman doctor to actually practise; Anandibai fell ill before she could."
+  },
+  {
+   "myth": "Her husband was simply an enlightened supporter.",
+   "fact": "Gopalrao pushed for her education when few men did, but historians also record that his obsession became abusive."
+  }
+ ],
+ "lesson": "A grief no mother should know became a purpose. She crossed an ocean, alone and ill, so that other women would not have to choose between a male doctor and no doctor.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Anandi Gopal Joshi” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Anandi_Gopal_Joshi",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "healing-traditions.html",
+  "label": "Healing Traditions"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

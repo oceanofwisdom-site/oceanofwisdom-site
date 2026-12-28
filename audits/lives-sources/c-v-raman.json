@@ -1,0 +1,50 @@
+{
+ "slug": "c-v-raman",
+ "name": "C. V. Raman",
+ "years": "1888–1970",
+ "field": "science",
+ "region": "south-asia",
+ "card": "Told he was too frail to study in England, he became a government accountant, did physics at night and won the Nobel Prize for the Raman effect.",
+ "title": "C. V. Raman: From a Night-Time Researcher to the Nobel Prize in Physics",
+ "description": "The true story of C. V. Raman: too frail to study abroad, an accountant doing physics in his own time, and the discovery of the Raman effect. With sources.",
+ "answer": "<p>Chandrasekhara Venkata Raman (1888–1970), a teacher's son from Tiruchirappalli, was a brilliant student, but a doctor certified that he would not survive the English climate, so he could not go to England to do research. He took a job as an accountant in the government's finance service in Calcutta and did experiments in his own time at a small research society. In 1928 he and his student K. S. Krishnan discovered that light scattered by a substance changes its wavelength, the Raman effect, and in 1930 he won the Nobel Prize in Physics.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born on 7 November 1888 in Tiruchirappalli; his father was a schoolteacher earning, as Raman later joked, ten rupees a month.</li><li>He was often ill and was thought a weakling. His physics teacher wanted him to do research in England, but the doctor who examined him certified that he would die of tuberculosis if he went.</li><li>Instead he followed his brother into the Indian Finance Service, coming first in the entrance examination in 1907, and was posted to Calcutta as an Assistant Accountant General. A transfer to Rangoon was cut short when his father died.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>In Calcutta he found the Indian Association for the Cultivation of Science, India's first research institute, which had no regular researchers. Its secretary Amrita Lal Sircar and Ashutosh Mukherjee let him work there in his own time, at what he called “very unusual hours”.</li><li>His 1907 article in <em>Nature</em> was the first paper ever to come out of the institute, which then began its own journal in 1909, with Raman its main contributor.</li><li>His work there ranged from the acoustics of musical instruments to why the sea is blue.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>In January and February 1928 his student K. S. Krishnan and he found that light passing through liquids gave a faint extra line of changed wavelength. They called it “modified scattering”, published it in <em>Nature</em> on 31 March 1928, and Raman built a spectrograph to measure it. It became known as the Raman effect.</li><li>In 1930 he received the Nobel Prize in Physics, the first Asian to win a Nobel Prize in physics.</li><li>The Raman effect became a basic tool of molecular physics, used to study the structure and symmetry of molecules.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "He discovered the Raman effect alone.",
+   "fact": "K. S. Krishnan first noticed the new scattering and co-wrote almost all the 1928 papers; Raman later admitted Krishnan was a co-discoverer, though he treated him with hostility. In Moscow, Grigory Landsberg and Leonid Mandelstam observed the effect independently in 1928."
+  },
+  {
+   "myth": "He studied abroad before making his discovery.",
+   "fact": "A doctor ruled him too frail to go to England. All his great work was done in India, first in the evenings while he worked as a government accountant."
+  }
+ ],
+ "lesson": "Barred from the path everyone expected, he built a laboratory life inside an office job. But the story is also a warning: the credit he denied his student is part of it too.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “C. V. Raman” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/C._V._Raman",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "metallurgy-minerals.html",
+  "label": "Metallurgy & Minerals"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

@@ -1,0 +1,50 @@
+{
+ "slug": "kalpana-chawla",
+ "name": "Kalpana Chawla",
+ "years": "1962–2003",
+ "field": "sport",
+ "region": "south-asia",
+ "card": "Told that aerospace was 'only for guys', she went from Karnal to NASA, flew twice in space and died when Columbia broke up on its way home.",
+ "title": "Kalpana Chawla: From 'Only Guys Do That' to Two Flights in Space",
+ "description": "The true story of Kalpana Chawla: told engineering was not for girls, the first woman of Indian origin in space, and the Columbia disaster. With sources.",
+ "answer": "<p>Kalpana Chawla (1962–2003) fell in love with aeroplanes in Karnal at the age of three. Her father said aerospace engineering was only for boys, and some of her professors told her to study something else. She became the first woman to take aerospace engineering at Punjab Engineering College, earned a PhD in the United States, and in 1997 became the first woman of Indian origin to fly in space. On her second flight, in 2003, the Space Shuttle Columbia broke up on re-entry, killing all seven astronauts.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>She was born on 17 March 1962 in Karnal; her parents had come to India as refugees at Partition. She chose her own name, Kalpana, meaning imagination, when she started school.</li><li>When she decided at 12 to become an aerospace engineer, her father dismissed it, saying only boys did that, and suggested she become a doctor or teacher.</li><li>At Punjab Engineering College she was one of four women on the course and the first woman to take aerospace engineering; some professors told her it was unsuitable for women. Her father at first opposed her going to the United States too.</li><li>On her first space flight, a satellite she released went wrong and she was criticised in the press, until NASA's investigation cleared her.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>She won a scholarship to the University of Texas at Arlington, and her father, once he understood her achievements, helped her get the visa. She earned her master's in 1984 and a PhD from the University of Colorado Boulder in 1988, and learned to fly planes, seaplanes and gliders, becoming a flight instructor.</li><li>From 1988 she researched fluid dynamics at NASA's Ames Research Center. She became a US citizen, and in December 1994 NASA selected her for astronaut training.</li></ul>"
+  },
+  {
+   "h2": "What she achieved",
+   "html": "<ul><li>On 19 November 1997 she flew on Columbia's STS-87, the first woman of Indian origin in space, working on microgravity experiments.</li><li>Her second flight, STS-107, launched on 16 January 2003 after 13 delays; the crew carried out more than 80 experiments.</li><li>On 1 February 2003, 16 minutes before landing, Columbia broke up over Texas: foam that struck the wing at launch had let hot gas in on re-entry. All seven crew died. She had spent more than 30 days in space.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "She was blamed for the satellite failure on her first flight.",
+   "fact": "NASA's investigation first spoke of crew error, but she was cleared: the investigators named insufficient training, software interface errors and poor communication with ground control as the causes."
+  },
+  {
+   "myth": "She flew mainly as a symbol.",
+   "fact": "On her first flight she was a mission specialist, robotic arm operator and backup flight engineer; on her second she was flight engineer, helping the pilot at liftoff and checking the shuttle's systems before re-entry."
+  }
+ ],
+ "lesson": "She was told twice that her dream was for someone else. She did not argue; she qualified, one course and one licence at a time.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Kalpana Chawla” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Kalpana_Chawla",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "ancient-cosmology.html",
+  "label": "Ancient Cosmology"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

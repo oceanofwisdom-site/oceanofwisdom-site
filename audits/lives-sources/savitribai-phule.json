@@ -1,0 +1,50 @@
+{
+ "slug": "savitribai-phule",
+ "name": "Savitribai Phule",
+ "years": "1831–1897",
+ "field": "service",
+ "region": "south-asia",
+ "card": "Married at nine and unable to read, she learned at home, trained as a teacher and opened girls' schools in Pune against stones and abuse.",
+ "title": "Savitribai Phule: From an Unlettered Child Bride to India's Pioneer Teacher",
+ "description": "The true story of Savitribai Phule: married at nine, taught to read at home, and a founder of India's first girls' schools in Pune. With sources.",
+ "answer": "<p>Savitribai Phule (1831–1897) was married at the age of nine and could not read. Taught at home by her husband, Jyotirao Phule, and Sagunabai Kshirsagar, she trained as a teacher and in 1848 helped open a school for girls in Pune. Opponents threw stones and dung at her on the way to class. With Jyotirao she went on to open 18 schools, and she is widely called India's first formally trained woman teacher.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>She was born on 3 January 1831 in Naigaon, in Satara district, into the Mali community, and in 1840, at the age of nine, she was married to Jyotirao Phule, then thirteen.</li><li>She could not read or write when she married.</li><li>Teaching girls, and children of the castes then treated as untouchable, was fiercely opposed. She is said to have carried a spare sari to school, because people pelted her with stones and cow dung on the way.</li><li>In 1849 Jyotirao's father asked the couple to leave his house, because their work was held to be a sin according to the <em>Manusmriti</em>.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>Jyotirao and Sagunabai Kshirsagar taught her to read and write at home and on the farm; she then studied with Sakharam Yeshwant Paranjpe and Keshav Shivram Bhavalkar and passed school examinations in 1846–47.</li><li>She took two teacher-training courses, one at a school run by the American missionary Cynthia Farrar in Ahmednagar and one at a Normal School in Pune.</li><li>In January 1848 she, Jyotirao and Sagunabai opened a school for girls at Bhide Wada in Pune, teaching mathematics, science and social studies.</li><li>When the couple had to leave home, their friend Usman Sheikh took them in, and there she worked with his sister <strong>Fatima Sheikh</strong>, who trained with her and is remembered as the first Muslim woman teacher of India.</li></ul>"
+  },
+  {
+   "h2": "What she achieved",
+   "html": "<ul><li>By the end of 1851 the Phules ran three girls' schools in Pune with about 150 pupils; in all they opened 18 schools for children of many castes.</li><li>In 1863 they opened the Balhatya Pratibandhak Griha, a home where pregnant widows could give birth safely, and ran it until the mid-1880s. In 1873 she helped found the Satyashodhak Samaj and led its women's wing.</li><li>She published poetry, including <em>Kavya Phule</em> (1854).</li><li>In 1897, when bubonic plague reached Pune, she and her son Yashwant opened a clinic. She caught the disease while carrying a sick boy to hospital and died on 10 March 1897.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "She was the first woman teacher in India.",
+   "fact": "She is widely called India's first formally trained woman teacher and headmistress. She did not work alone: Sagunabai Kshirsagar taught alongside her, and Fatima Sheikh trained and taught with her."
+  },
+  {
+   "myth": "All the Phule schools kept running.",
+   "fact": "By 1858 the first three Phule schools had closed, after European donations dried up during the Rebellion of 1857, government support was withdrawn and Jyotirao left the management committee."
+  }
+ ],
+ "lesson": "She was refused learning as a girl and abused for giving it to others, yet she kept walking to school. What she built was shared work: a husband, an aunt and a Muslim friend each carried part of it.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Savitribai Phule” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Savitribai_Phule",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "world-ancient-languages.html",
+  "label": "World Ancient Languages & Living Scripts"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

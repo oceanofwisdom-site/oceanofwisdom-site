@@ -1,0 +1,50 @@
+{
+ "slug": "rabindranath-tagore",
+ "name": "Rabindranath Tagore",
+ "years": "1861–1941",
+ "field": "arts",
+ "region": "south-asia",
+ "card": "He hated school and left college after a day; after losing his wife and two children he became the first Nobel laureate from outside Europe.",
+ "title": "Rabindranath Tagore: From a Boy Who Fled the Classroom to the Nobel Prize",
+ "description": "Rabindranath Tagore: a boy who avoided school, grief at Santiniketan, Gitanjali and the Nobel Prize, and the knighthood he gave back. With sources.",
+ "answer": "<p>Rabindranath Tagore (1861–1941) avoided classrooms all his life: his time at Presidency College in Calcutta lasted a single day, and he left a law course in London. At Santiniketan, where he founded a school in 1901, his wife and two of his children died. In 1913 his English <em>Gitanjali</em> won him the Nobel Prize in Literature, the first for anyone outside Europe. He wrote and composed the national anthems of India and Bangladesh and founded Visva-Bharati.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born on 7 May 1861 at Jorasanko in Calcutta, the youngest of 13 surviving children. His mother died when he was small and his father travelled widely, so he was raised mostly by servants.</li><li>He disliked formal education: he was tutored at home, his time at Presidency College lasted one day, and in England he left both a school in Brighton and law at University College London.</li><li>Kadambari Devi, his sister-in-law and close friend, died by suicide in 1884, soon after his marriage, and he was distraught for years. At Santiniketan his wife and two of his children died, and his father died in 1905.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>He wrote poetry from the age of eight. At sixteen he published poems as the work of an invented old poet, Bhanusimha, and experts accepted them as lost classics.</li><li>In 1901 he moved to Santiniketan and founded an experimental school among gardens and trees, where teaching was meant to stir curiosity rather than explain everything.</li><li>In 1912 he translated his <em>Gitanjali</em> into English and shared it in London with W. B. Yeats and Ezra Pound.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>In November 1913 he learned he had won the Nobel Prize in Literature, the first Indian and first non-European to win any Nobel Prize.</li><li>He wrote and composed the national anthems of India and Bangladesh and reshaped Bengali literature, music and art.</li><li>He was knighted in 1915 and renounced the knighthood after the Jallianwala Bagh massacre of 1919. In 1921 he and the agricultural economist Leonard Elmhirst set up the Institute for Rural Reconstruction, and in the 1930s he campaigned against untouchability.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "His Nobel medal is still kept at Santiniketan.",
+   "fact": "It was stolen from the vault of Visva-Bharati University on 25 March 2004. The Swedish Academy then gave the university two replicas, one in gold and one in bronze."
+  },
+  {
+   "myth": "A great poet must have been a great student.",
+   "fact": "He loathed formal schooling and avoided it; he learned at home and on his own, from Sanskrit and Kalidasa to Shakespeare."
+  }
+ ],
+ "lesson": "Grief came to him again and again at Santiniketan, and he answered it with work: a school, songs, and a university open to the world. He trusted curiosity more than classrooms.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Rabindranath Tagore” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Rabindranath_Tagore",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "classical-languages/bengali.html",
+  "label": "Bengali (Bhasha Atlas)"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

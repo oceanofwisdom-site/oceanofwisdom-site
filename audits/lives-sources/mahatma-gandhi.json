@@ -1,0 +1,50 @@
+{
+ "slug": "mahatma-gandhi",
+ "name": "Mahatma Gandhi",
+ "years": "1869–1948",
+ "field": "service",
+ "region": "south-asia",
+ "card": "A shy lawyer who froze in court, he was thrown off a train in South Africa and turned that night into a lifetime of nonviolent resistance.",
+ "title": "Mahatma Gandhi: From a Failed Lawyer to the Leader of Nonviolent Resistance",
+ "description": "The true story of Mahatma Gandhi: a failed law practice, a night at Pietermaritzburg station, 21 years in South Africa and the Salt March. With sources.",
+ "answer": "<p>Mohandas Karamchand Gandhi (1869–1948) trained as a barrister in London but failed to make a living in Bombay, too shy to cross-examine witnesses. In South Africa, where he went in 1893 for one lawsuit, he was thrown off a train for refusing to leave a first-class carriage. He stayed 21 years and first used nonviolent resistance there. Back in India from 1915, he led the long campaign for independence, the end of untouchability and amity between faiths, and was killed in 1948.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born on 2 October 1869 in Porbandar, in today's Gujarat, and was married at 13 to Kasturbai. At school he was an average pupil, shy and tongue-tied.</li><li>He was called to the bar in London in June 1891 and came home to learn that his mother had died while he was away. His law practice in Bombay failed because he could not bring himself to cross-examine witnesses.</li><li>In South Africa in 1893 he met discrimination at once: he was beaten on a stagecoach, kicked off footpaths, and thrown off a train at Pietermaritzburg for refusing to leave the first-class compartment.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>He spent that night shivering in the station, weighing whether to go home or stand up for his rights. He chose to protest, and boarded the train the next day.</li><li>When his case ended in 1894, the farewell party the Indian community held for him became a committee to fight a bill to take away their vote. He helped found the Natal Indian Congress that year and stayed in South Africa for 21 years, where he first used organised nonviolent resistance.</li><li>When a mob of white settlers attacked him in Durban in 1897, he refused to press charges.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>Back in India in 1915, he organised peasants and workers against unjust land taxes, and from 1921 led the Indian National Congress in nationwide campaigns for self-rule, women's rights, religious amity and an end to untouchability.</li><li>In March and April 1930 he led the Salt March from Ahmedabad to Dandi to break the British salt law; Britain jailed at least 60,000 people in the campaign that followed.</li><li>He wore hand-spun cloth and lived simply in a self-sufficient community. On 30 January 1948 he was shot dead in the garden of Birla House, Delhi, by Nathuram Godse, a Hindu nationalist. More than a million people followed his funeral procession.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "He was always a saint.",
+   "fact": "The historians Ashwin Desai and Goolam Vahed show that his early views in South Africa set Indians apart from Africans; his life was more complex than the later image. In later years he and his colleagues worked against racism."
+  },
+  {
+   "myth": "He was a natural, confident lawyer.",
+   "fact": "His first practice in Bombay failed because he was too shy to cross-examine witnesses; he went to South Africa for a single lawsuit and a one-year contract."
+  }
+ ],
+ "lesson": "A night of humiliation on a cold platform became a choice: not to go home, and not to hit back. His method grew out of failure, and he kept testing and changing it all his life.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Mahatma Gandhi” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "world-ancient-languages.html",
+  "label": "World Ancient Languages & Living Scripts"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}
