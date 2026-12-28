@@ -14,7 +14,7 @@ Columns: name | field | region | home page. 47 women, 61 men.
 7. A. P. J. Abdul Kalam | science | south-asia | metallurgy-minerals.html
 8. C. V. Raman | science | south-asia | metallurgy-minerals.html
 9. Anandibai Joshi | medicine | south-asia | healing-traditions.html
-10. Mother Teresa | service | south-asia | christianity.html
+10. Ahilyabai Holkar | service | south-asia | hinduism.html (replaces Mother Teresa, owner choice 28 Dec 2026)
 11. Kalpana Chawla | sport | south-asia | ancient-cosmology.html
 12. Sarojini Naidu | arts | south-asia | world-ancient-languages.html
 13. Sree Narayana Guru | faith | south-asia | classical-languages/malayalam.html
