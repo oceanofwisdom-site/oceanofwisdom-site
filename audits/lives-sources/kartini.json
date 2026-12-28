@@ -39,6 +39,11 @@
    "text": "General reference: Wikipedia, “Kartini” (consulted 28 December 2026), and the sources it cites",
    "url": "https://en.wikipedia.org/wiki/Kartini",
    "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Letters of a Javanese Princess, translated by Agnes Louise Symmers, introduction: born 21 April 1879; kept at home from twelve and a half; married the Regent of Rembang in 1903; died 17 September 1904, four days after her son's birth",
+   "url": "https://www.gutenberg.org/ebooks/34647",
+   "link_label": "gutenberg.org"
   }
  ],
  "checked": "2026-12-28",
@@ -46,5 +51,5 @@
   "page": "world-ancient-languages.html",
   "label": "World Ancient Languages & Living Scripts"
  },
- "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named. Second source checked 28 Dec 2026; differences between the sources are stated on the page."
 }

@@ -39,6 +39,11 @@
    "text": "General reference: Wikipedia, “Rabindranath Tagore” (consulted 28 December 2026), and the sources it cites",
    "url": "https://en.wikipedia.org/wiki/Rabindranath_Tagore",
    "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Rabindranath Tagore, My Reminiscences (New York: Macmillan, 1917): raised under servants (ch. 4, p. 25); the Normal School (ch. 5, p. 30); the Bhanu Singha poems (ch. 21, p. 135); school in Brighton and lodgings in London (ch. 25, p. 157)",
+   "url": "https://www.gutenberg.org/ebooks/22217",
+   "link_label": "gutenberg.org"
   }
  ],
  "checked": "2026-12-28",
@@ -46,5 +51,5 @@
   "page": "classical-languages/bengali.html",
   "label": "Bengali (Bhasha Atlas)"
  },
- "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named. Second source checked 28 Dec 2026; differences between the sources are stated on the page."
 }

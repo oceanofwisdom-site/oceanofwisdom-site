@@ -30,6 +30,10 @@
   {
    "myth": "He was self-taught from the start.",
    "fact": "He had teachers, including al-Natili, and most likely others such as the physicians Qumri and Abu Sahl al-Masihi, although his autobiography names only al-Natili."
+  },
+  {
+   "myth": "His birth year is certain.",
+   "fact": "It is not. Modern accounts give about 980; the medieval biography translated by Bernard Carra de Vaux gives the year 375 of the Islamic calendar (about 985) and says he died in 428 (1037) aged 58. Carra de Vaux's account also confirms his arrest and confinement in the fortress of Fardajan, where he wrote his allegory Hayy ibn Yaqzan."
   }
  ],
  "lesson": "Kingdoms rose and fell around him, and he kept writing on the road. Knowledge, for him, was the one thing that could travel safely.",
@@ -39,6 +43,11 @@
    "text": "General reference: Wikipedia, “Avicenna” (consulted 28 December 2026), and the sources it cites",
    "url": "https://en.wikipedia.org/wiki/Avicenna",
    "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Bernard Carra de Vaux, Avicenne (Paris: Félix Alcan), chapter on his life, in French",
+   "url": "https://www.gutenberg.org/ebooks/28702",
+   "link_label": "gutenberg.org"
   }
  ],
  "checked": "2026-12-28",
@@ -46,5 +55,5 @@
   "page": "healing-traditions.html",
   "label": "Healing Traditions"
  },
- "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named. Second source checked 28 Dec 2026; differences between the sources are stated on the page."
 }

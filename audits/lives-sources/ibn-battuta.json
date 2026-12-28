@@ -1,7 +1,7 @@
 {
  "slug": "ibn-battuta",
  "name": "Ibn Battuta",
- "years": "1304–1369",
+ "years": "1304–c. 1369",
  "field": "sport",
  "region": "middle-east",
  "card": "He set out alone at 21, was robbed, kidnapped and nearly killed in India, lost ships to storms, and came home to find his mother dead of the plague.",
@@ -30,6 +30,10 @@
   {
    "myth": "He travelled in comfort as an honoured guest.",
    "fact": "He was often a guest of rulers, but he was also ill, robbed, kidnapped and shipwrecked along the way."
+  },
+  {
+   "myth": "We know exactly when he died.",
+   "fact": "Not quite. Wikipedia gives 1368 or 1369; William Boulting's account in Four Pilgrims gives his dates as 1304–77. His birth date, 24 February 1304, and his departure from Tangier on 14 June 1325 agree in both."
   }
  ],
  "lesson": "He went for one pilgrimage and kept going for most of his life. Curiosity carried him through dangers that would have sent most travellers home.",
@@ -39,6 +43,11 @@
    "text": "General reference: Wikipedia, “Ibn Battuta” (consulted 28 December 2026), and the sources it cites",
    "url": "https://en.wikipedia.org/wiki/Ibn_Battuta",
    "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "William Boulting, Four Pilgrims (London: Kegan Paul, Trench, Trubner), part III, “Mohammed ibn Abd Allah, better known as Ibn Batûta”",
+   "url": "https://www.gutenberg.org/ebooks/63894",
+   "link_label": "gutenberg.org"
   }
  ],
  "checked": "2026-12-28",
@@ -46,5 +55,5 @@
   "page": "cultures-of-the-world.html",
   "label": "Cultures of the World"
  },
- "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named. Second source checked 28 Dec 2026; differences between the sources are stated on the page."
 }

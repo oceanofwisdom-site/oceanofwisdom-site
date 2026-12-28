@@ -39,6 +39,11 @@
    "text": "General reference: Wikipedia, “José Rizal” (consulted 28 December 2026), and the sources it cites",
    "url": "https://en.wikipedia.org/wiki/José_Rizal",
    "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Austin Craig, Lineage, Life and Labors of José Rizal, Philippine Patriot (Manila, 1913): born in Calamba, 19 June 1861, seventh child; studied eye surgery to treat his mother's sight; executed 30 December 1896",
+   "url": "https://www.gutenberg.org/ebooks/6867",
+   "link_label": "gutenberg.org"
   }
  ],
  "checked": "2026-12-28",
@@ -46,5 +51,5 @@
   "page": "world-ancient-languages.html",
   "label": "World Ancient Languages & Living Scripts"
  },
- "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named. Second source checked 28 Dec 2026; differences between the sources are stated on the page."
 }

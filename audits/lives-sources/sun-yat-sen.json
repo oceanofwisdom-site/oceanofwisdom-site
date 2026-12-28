@@ -39,6 +39,11 @@
    "text": "General reference: Wikipedia, “Sun Yat-sen” (consulted 28 December 2026), and the sources it cites",
    "url": "https://en.wikipedia.org/wiki/Sun_Yat-sen",
    "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Paul M. A. Linebarger, The Political Doctrines of Sun Yat-sen (Baltimore: Johns Hopkins Press, 1937): a physician taught by James Cantlie in Hong Kong; author of Kidnapped in London (1897); died 1925",
+   "url": "https://www.gutenberg.org/ebooks/39356",
+   "link_label": "gutenberg.org"
   }
  ],
  "checked": "2026-12-28",
@@ -46,5 +51,5 @@
   "page": "world-economic-power.html",
   "label": "World Economic Power"
  },
- "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named. Second source checked 28 Dec 2026; differences between the sources are stated on the page."
 }

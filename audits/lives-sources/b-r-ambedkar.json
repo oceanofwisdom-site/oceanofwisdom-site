@@ -39,6 +39,16 @@
    "text": "General reference: Wikipedia, “B. R. Ambedkar” (consulted 28 December 2026), and the sources it cites",
    "url": "https://en.wikipedia.org/wiki/B._R._Ambedkar",
    "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "B. R. Ambedkar, Castes in India: Their Mechanism, Genesis and Development, read at Dr A. A. Goldenweiser's anthropology seminar, Columbia University, 9 May 1916",
+   "url": "https://www.gutenberg.org/ebooks/63231",
+   "link_label": "gutenberg.org"
+  },
+  {
+   "text": "B. R. Ambedkar, The Problem of the Rupee (London: P. S. King, 1923), whose preface thanks his teacher Edwin Cannan of the University of London",
+   "url": "https://www.gutenberg.org/ebooks/63132",
+   "link_label": "gutenberg.org"
   }
  ],
  "checked": "2026-12-28",
@@ -46,5 +56,5 @@
   "page": "world-economic-power.html",
   "label": "World Economic Power"
  },
- "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named. Second source checked 28 Dec 2026; differences between the sources are stated on the page."
 }

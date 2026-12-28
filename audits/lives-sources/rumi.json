@@ -11,7 +11,7 @@
  "sections": [
   {
    "h2": "The hard years",
-   "html": "<ul><li>He was born on 30 September 1207; his father, Baha al-Din Walad, was a preacher and jurist.</li><li>The advancing Mongols forced the family to leave their home and move west when he was young.</li><li>His deep friendship with Shams made him neglect his duties. Then Shams disappeared without explanation.</li><li>Rumi went in search of him, travelling again to Damascus, and fell into a long, intense grief.</li></ul>"
+   "html": "<ul><li>He was born on 30 September 1207; his father, Baha al-Din Walad, was a preacher and jurist.</li><li>His family left their home and moved west when he was young. Wikipedia links this to the advancing Mongols; F. Hadland Davis (1907) records an older account that his father had given offence to the ruler, or had made him jealous.</li><li>His deep friendship with Shams made him neglect his duties. Then Shams disappeared without explanation.</li><li>Rumi went in search of him, travelling again to Damascus, and fell into a long, intense grief.</li></ul>"
   },
   {
    "h2": "The turn",
@@ -39,6 +39,11 @@
    "text": "General reference: Wikipedia, “Rumi” (consulted 28 December 2026), and the sources it cites",
    "url": "https://en.wikipedia.org/wiki/Rumi",
    "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "F. Hadland Davis, The Persian Mystics: Jalálu'd-dín Rúmí (London: John Murray, 1907), chapter “The Life and Work of Jalálu'd-dín Rúmí”",
+   "url": "https://www.gutenberg.org/ebooks/45159",
+   "link_label": "gutenberg.org"
   }
  ],
  "checked": "2026-12-28",
@@ -46,5 +51,5 @@
   "page": "sufism.html",
   "label": "Sufism"
  },
- "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named. Second source checked 28 Dec 2026; differences between the sources are stated on the page."
 }

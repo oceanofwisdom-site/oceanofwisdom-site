@@ -11,11 +11,11 @@
  "sections": [
   {
    "h2": "The hard years",
-   "html": "<ul><li>She was born in Hyderabad on 13 February 1879, the eldest of eight children of Aghorenath Chattopadhyay, principal of Nizam College, and the poet Barada Sundari Devi.</li><li>In 1898 she married Govindaraju Naidu, a doctor she had met in England, across caste lines, a marriage that has been called groundbreaking and scandalous. Both families accepted it, and it was long and happy.</li><li>Her poems followed English Romantic traditions, which she was sometimes challenged to reconcile with her Indian nationalist politics.</li><li>The British jailed her in 1932, and again in 1942 for the Quit India Movement, this time for 21 months.</li></ul>"
+   "html": "<ul><li>She was born in Hyderabad on 13 February 1879, the eldest of eight children of Aghorenath Chattopadhyay, principal of Nizam College, and the poet Barada Sundari Devi.</li><li>Before she was fifteen she fell in love with Dr Govindarajulu Naidu, who was not a Brahmin. According to Arthur Symons, who knew her, the caste difference roused opposition from both families, and in 1895 she was sent to England against her will. She married him in December 1898, to the scandal of much of India; the marriage was long and happy.</li><li>Her poems followed English Romantic traditions, which she was sometimes challenged to reconcile with her Indian nationalist politics.</li><li>The British jailed her in 1932, and again in 1942 for the Quit India Movement, this time for 21 months.</li></ul>"
   },
   {
    "h2": "The turn",
-   "html": "<ul><li>She passed her matriculation at twelve with the highest rank and studied at King's College, London, and Girton College, Cambridge, on a scholarship from the Nizam.</li><li>Urged by Gopal Krishna Gokhale, she entered public life in 1902 and from 1904 became a popular orator for independence and women's education; in 1906 she told a Calcutta conference that women were the true nation-builders.</li><li>She met Gandhi in 1914 and credited him with a new commitment to political action. She returned her Kaisar-i-Hind medal after the Jallianwala Bagh massacre of 1919.</li></ul>"
+   "html": "<ul><li>She passed her matriculation at twelve with the highest rank and, from 1895 to 1898, studied at King's College, London, and Girton College, Cambridge, on a scholarship from the Nizam, until her health broke down.</li><li>Urged by Gopal Krishna Gokhale, she entered public life in 1902 and from 1904 became a popular orator for independence and women's education; in 1906 she told a Calcutta conference that women were the true nation-builders.</li><li>She met Gandhi in 1914 and credited him with a new commitment to political action. She returned her Kaisar-i-Hind medal after the Jallianwala Bagh massacre of 1919.</li></ul>"
   },
   {
    "h2": "What she achieved",
@@ -30,6 +30,10 @@
   {
    "myth": "Women joined the Salt March from the start.",
    "fact": "Gandhi at first did not want women on the march, because of the hardship and risk of arrest. Naidu, Kamaladevi Chattopadhyay and Khurshed Naoroji persuaded him to change his mind."
+  },
+  {
+   "myth": "Her families welcomed her marriage across caste.",
+   "fact": "Accounts differ. Wikipedia says both families approved; Arthur Symons, writing in 1905 from his friendship with her, says the caste difference roused opposition on both sides and that she was sent to England partly because of it."
   }
  ],
  "lesson": "She turned a gift for words into a public voice, and paid for it with prison. She argued that a country's freedom could not be separated from the freedom of its women.",
@@ -39,6 +43,11 @@
    "text": "General reference: Wikipedia, “Sarojini Naidu” (consulted 28 December 2026), and the sources it cites",
    "url": "https://en.wikipedia.org/wiki/Sarojini_Naidu",
    "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Arthur Symons, “Sarojini Naidu”, introduction to The Golden Threshold (1905), reprinted in Figures of Several Centuries (London: Constable, 1916), pp. 376 onward",
+   "url": "https://www.gutenberg.org/ebooks/21407",
+   "link_label": "gutenberg.org"
   }
  ],
  "checked": "2026-12-28",
@@ -46,5 +55,5 @@
   "page": "world-ancient-languages.html",
   "label": "World Ancient Languages & Living Scripts"
  },
- "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named. Second source checked 28 Dec 2026; differences between the sources are stated on the page."
 }
