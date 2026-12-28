@@ -661,4 +661,5 @@ html body #oow-cinematic-hero.oow-hero-slim .oow-star-gap,html body #oow-cinemat
 /* short explainer clips on engine pages */
 .oow-clip{max-width:320px;margin:16px auto 20px;text-align:center}
 .oow-clip video{display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:14px;background:#1a120c;box-shadow:0 4px 18px rgba(40,25,10,.18)}
+.oow-clip-text{font:400 13px/1.45 'Noto Sans',sans-serif;color:#4a4236;margin:6px 4px 0;text-align:left}.oow-clip-text summary{cursor:pointer;color:#3a7b19;font-weight:600;min-height:32px}.oow-clip-text ol{margin:6px 0 0;padding-left:20px}.oow-clip-text li{margin:3px 0}
 .oow-clip-cap{font:400 13px/1.45 'Noto Sans',sans-serif;color:#5a5040;margin:8px 4px 0;text-align:left}
