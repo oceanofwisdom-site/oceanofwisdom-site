@@ -1,0 +1,135 @@
+{
+ "slug": "arunachal-pradesh",
+ "name": "Arunachal Pradesh",
+ "short": "Arunachal Pradesh",
+ "kind": "State",
+ "region": "Northeast India (Eastern Himalaya)",
+ "capital": "Itanagar",
+ "official": "English",
+ "intro": "<p>Arunachal Pradesh, in the Eastern Himalaya, was known as the North-East Frontier Agency until 1972 and became a state on 20 February 1987. With about 17 people per square kilometre it is the least densely populated state in India, and one of the most diverse: about 23 major tribes and 100 sub-tribes live there, with mainly Monpa people in the west, Tani peoples in the centre, Mishmi and Tai peoples in the east and Naga peoples in the south-east. No single religion has a majority: in 2011 about 30% of the people were Christian, 29% Hindu, 12% Buddhist, and 26% followed indigenous faiths such as Donyi-Polo.</p>",
+ "langs": [
+  [
+   "Nyishi",
+   20.74
+  ],
+  [
+   "Adi",
+   17.35
+  ],
+  [
+   "Nepali",
+   6.89
+  ],
+  [
+   "Tagin",
+   4.54
+  ],
+  [
+   "Bhotia",
+   4.52
+  ],
+  [
+   "Wancho",
+   4.23
+  ],
+  [
+   "Assamese",
+   3.89
+  ],
+  [
+   "Bengali",
+   3.66
+  ],
+  [
+   "Hindi",
+   3.45
+  ],
+  [
+   "Chakma",
+   3.4
+  ],
+  [
+   "Apatani",
+   3.21
+  ],
+  [
+   "Mishmi",
+   3.04
+  ],
+  [
+   "Tangsa",
+   2.64
+  ],
+  [
+   "Nocte",
+   2.19
+  ],
+  [
+   "Bhojpuri",
+   2.04
+  ],
+  [
+   "Sadri",
+   1.04
+  ],
+  [
+   "Others",
+   13.17
+  ]
+ ],
+ "lang_note": "Most people speak Tani languages of the Tibeto-Burman family, such as Nyishi, Adi, Tagin and Apatani; Monpa and other Bodic languages are spoken in the west, and several small languages of the state are barely documented and highly endangered. English is the official language. These shares are from the Census 2011 mother-tongue tables.",
+ "festivals": "<ul><li>Farming festivals of the Tani peoples: <strong>Nyokum</strong> of the Nyishi, which calls on the Nyokum goddess for good harvests; <strong>Solung</strong> of the Adi, five days in early September at the end of the sowing season; and <strong>Mopin</strong> of the Galo, around 5 April, the Galo new year.</li><li><strong>Torgya</strong>, held each January at Tawang Monastery by the Monpa, with masked and costumed dances meant to drive away harm for the year ahead, and <strong>Losar</strong>, the Tibetan new year.</li></ul>",
+ "food": "<ul><li><strong>Khaw Tai</strong>, the Khamti rice of Arunachal Pradesh, received a Geographical Indication tag in 2023, the first rice from the state to do so.</li></ul>",
+ "arts": "<ul><li>The <strong>ponung</strong> dance of the Adi, performed at Solung.</li><li>The masked dances of Torgya at Tawang, such as the Pha Chan, each telling a story, with costumes and masks of animals such as cows, tigers and monkeys.</li></ul>",
+ "places": [
+  {
+   "href": "/sacred-india-pilgrimage-map.html#site-tawang",
+   "label": "Tawang Monastery"
+  }
+ ],
+ "related": [
+  {
+   "href": "/states/assam.html",
+   "label": "Assam"
+  },
+  {
+   "href": "/states/nagaland.html",
+   "label": "Nagaland"
+  },
+  {
+   "href": "/buddhism.html",
+   "label": "Buddhism"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Office of the Registrar General & Census Commissioner, India: Census 2011, Statement C-16, “Population by mother tongue” (as tabulated in the Wikipedia article cited)"
+  },
+  {
+   "text": "General reference: Wikipedia, “Arunachal Pradesh” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Arunachal_Pradesh",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Nyokum” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Nyokum",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Solung” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Solung",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Mopin” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Mopin",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Torgya” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Torgya",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28"
+}
