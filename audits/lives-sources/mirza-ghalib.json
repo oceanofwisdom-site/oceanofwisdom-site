@@ -1,0 +1,50 @@
+{
+ "slug": "mirza-ghalib",
+ "name": "Mirza Ghalib",
+ "years": "1797–1869",
+ "field": "arts",
+ "region": "south-asia",
+ "card": "He lost his father at five, his guardian at nine and all seven of his children in infancy, saw his city and his emperor fall in 1857, and wrote Urdu's greatest ghazals.",
+ "title": "Mirza Ghalib: From a Lifetime of Loss to Urdu's Greatest Poet",
+ "description": "Mirza Ghalib: an orphaned boy, seven children who did not survive, money troubles, the fall of Delhi in 1857, and timeless ghazals and letters. With sources.",
+ "answer": "<p>Mirza Asadullah Beg Khan (1797–1869), known as Ghalib, lost his father in battle when he was five and the uncle who raised him four years later. Married at thirteen, he moved to Delhi; none of his seven children lived beyond infancy, and his younger brother, mentally ill from youth, died in the chaos of 1857. He spent years trying to secure a family pension that was never fully restored, and lived to see the Mughal court he served swept away. Out of this came ghazals in Urdu and Persian, and letters that changed Urdu prose.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born in Agra. His father died in battle at Alwar in 1803, when Ghalib was a little over five, and the uncle who raised him died in 1806 after falling from an elephant.</li><li>In 1810, at thirteen, he married Umrao Begum. None of their seven children survived infancy; in a letter he called his marriage a second imprisonment, after the first imprisonment that was life itself.</li><li>His younger brother Mirza Yousuf, who had schizophrenia from a young age, died in Delhi during the turmoil of 1857.</li><li>He depended on a family pension and travelled as far as Calcutta to petition for it, but despite many attempts he never had it fully restored.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>He began composing poetry at eleven. He spoke Urdu as his first language, with Persian and Turkish also spoken at home.</li><li>In Delhi the poet-emperor Bahadur Shah Zafar gave him titles in 1850, made him his poetry tutor in 1854 and appointed him royal historian.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>His Persian poems are at least five times longer than his Urdu ones, but his fame rests on his Urdu ghazals, which explore love, loss and the idea that life is a continuous struggle that ends only with life itself.</li><li>His letters, written as if talking to a friend, broke from the ornate style of earlier Urdu letters and helped create simple, popular Urdu prose.</li><li>He lived through the defeat of 1857 and the end of the Mughal court, and wrote about it. He died in Delhi on 15 February 1869; his house in Ballimaran is now a museum.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "His ghazals are love poems to a real woman.",
+   "fact": "Urdu ghazals of his time are mostly poems about love, using the idea of a lover and beloved, rather than love poems to a real person; this freed the poet from the demands of realism."
+  },
+  {
+   "myth": "He wrote only in Urdu.",
+   "fact": "He wrote much more in Persian than in Urdu, though it is his Urdu poetry that made him famous."
+  }
+ ],
+ "lesson": "Loss followed him from childhood to old age, and the world he knew collapsed around him. He made that grief into verse that still speaks to people today.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Ghalib” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Ghalib",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "world-ancient-languages.html",
+  "label": "World Ancient Languages & Living Scripts"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

@@ -1,0 +1,50 @@
+{
+ "slug": "ravi-shankar",
+ "name": "Ravi Shankar",
+ "years": "1920–2012",
+ "field": "arts",
+ "region": "south-asia",
+ "card": "A teenage dancer whose parents died while he toured Europe, he gave up the stage at 18 to spend seven years under a strict guru, and took the sitar to the world.",
+ "title": "Ravi Shankar: From a Dancer Starting Over to the World's Best-Known Sitar Player",
+ "description": "Ravi Shankar: a boy dancer abroad, parents lost, seven years of strict training in Maihar, and Indian classical music for the world. With sources.",
+ "answer": "<p>Ravi Shankar (1920–2012) spent his boyhood touring Europe and America with his brother Uday Shankar's dance troupe. By the time he returned, both his parents had died, and war was making touring hard. At 18 he gave up dancing and went to live in the home of the strict court musician Allauddin Khan at Maihar, studying the sitar for seven years. He went on to compose for films, including Satyajit Ray's Apu Trilogy, and to bring Indian classical music to audiences around the world. He received the Bharat Ratna in 1999.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born in Benares on 7 April 1920, the youngest of seven brothers. At ten he went to Paris with his brother Uday Shankar's dance group and grew up touring Europe and the United States.</li><li>His parents had both died by the time he came back from the European tour, and the coming war made touring difficult.</li><li>In 1938, at 18, he gave up a dance career he knew to start again as a music student. His teacher was strict, and the training lasted seven years.</li><li>His marriage to his teacher's daughter, the musician Annapurna Devi, ended in separation in 1962.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>He first heard Allauddin Khan, the court musician of Maihar, at a concert in Calcutta in 1934; Khan toured Europe with the dance group and taught him on the road.</li><li>In Maihar he lived with Khan's family in the traditional gurukul way, learning sitar and surbahar, many ragas and styles, and studying with Khan's children Ali Akbar Khan and Annapurna Devi. He made his debut on the sitar in December 1939, in a duet with Ali Akbar Khan.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>After finishing his training in 1944 he composed music, including the score for Satyajit Ray's Apu Trilogy, and was music director of All India Radio in New Delhi.</li><li>He later toured Europe and America; his work with the violinist Yehudi Menuhin and the guitarist George Harrison helped bring Indian instruments into Western music in the 1960s, and he wrote works for sitar and orchestra.</li><li>He received the Bharat Ratna in 1999 and died on 11 December 2012.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "He was part of the hippie and rock scene of the 1960s.",
+   "fact": "He played at rock festivals such as Woodstock, but disliked the venue, and in the late 1960s distanced himself from the hippie movement and its drug culture."
+  },
+  {
+   "myth": "Musical greatness came to him naturally.",
+   "fact": "He started his serious training at 18, after giving up dancing, and spent seven demanding years under a strict teacher."
+  }
+ ],
+ "lesson": "He walked away from a stage he already knew, at eighteen, to begin again as a beginner. Seven years of discipline came before the fame.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Ravi Shankar” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Ravi_Shankar",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "world-music-scales.html",
+  "label": "World Music Scales"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

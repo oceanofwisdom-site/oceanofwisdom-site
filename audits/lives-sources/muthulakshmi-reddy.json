@@ -1,0 +1,55 @@
+{
+ "slug": "muthulakshmi-reddy",
+ "name": "Muthulakshmi Reddy",
+ "years": "1886–1968",
+ "field": "medicine",
+ "region": "south-asia",
+ "card": "Admitted to a men's college behind a screen, she became one of India's first women doctors, worked to end the devadasi system and founded a cancer hospital.",
+ "title": "Muthulakshmi Reddy: From Behind a Classroom Screen to a Cancer Hospital",
+ "description": "Muthulakshmi Reddy: a devadasi's daughter taught behind a screen, one of India's first women doctors, a legislator and founder of a cancer hospital.",
+ "answer": "<p>Muthulakshmi Reddy (1886–1968) was the daughter of a college principal who had been shunned by his family for marrying a devadasi. She was taken out of school at puberty, and when she applied to the men's college in Pudukkottai the principal objected; the Maharaja admitted her, and she studied behind a screen. She became one of India's first women doctors, the first woman legislator in British India, and a campaigner against the devadasi system, and after watching her sister die of cancer she founded the Adyar Cancer Institute.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>She was born on 30 July 1886 in Pudukkottai. Her mother, Chandrammal, had been dedicated as a devadasi as a girl; her father, S. Narayanaswami Iyer, principal of Maharaja's College, was cut off by his family for marrying her.</li><li>At puberty she had to leave school, though her tutoring continued at home, and she refused the search for a bridegroom.</li><li>When she applied to Maharaja's College the principal and other students' parents objected to her gender and background. She was admitted on probation, a screen separated her from the boys, and they could leave only after she had gone.</li><li>A cousin died in childbirth, and the child's father took no responsibility because of the devadasi system; later she watched her younger sister die of cancer, with radiation treatment available only far away.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>The Maharaja of Pudukkottai overruled the objections, admitted her and gave her a scholarship.</li><li>She entered Madras Medical College in 1907 and qualified in 1912 with several gold medals, becoming one of the first women doctors in India and a house surgeon at the government hospital for women and children in Madras.</li><li>She came under the influence of Annie Besant and Gandhi, and in 1926 was appointed to the Madras Legislative Council.</li></ul>"
+  },
+  {
+   "h2": "What she achieved",
+   "html": "<ul><li>As the first woman legislator in British India she moved a bill in 1926 to abolish the devadasi system, led the campaign for women's votes, and resigned in 1930 in protest at Gandhi's arrest. She was also the first woman deputy president of a legislative council.</li><li>She opened the Avvai Home in 1931 for girls without homes, with free board and lodging.</li><li>She founded the Adyar Cancer Institute; Nehru laid its foundation stone in 1952 and it opened in 1954. She received the Padma Bhushan in 1956 and died on 22 July 1968.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "She was the first woman doctor in India.",
+   "fact": "She was one of the first women doctors in India, qualifying in 1912. Others had qualified before her, among them Anandibai Joshi and Kadambini Ganguly in 1886."
+  },
+  {
+   "myth": "The cancer hospital was quick and easy to found.",
+   "fact": "She announced the idea in 1935 and did not succeed at first; the foundation stone was laid only in 1952."
+  }
+ ],
+ "lesson": "She turned the wounds of her own family into laws and hospitals for others. Many of her firsts came against open objection.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Muthulakshmi Reddy” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Muthulakshmi_Reddy",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Anandi Gopal Joshi” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Anandi_Gopal_Joshi",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "healing-traditions.html",
+  "label": "Healing Traditions"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

@@ -1,0 +1,50 @@
+{
+ "slug": "homi-j-bhabha",
+ "name": "Homi J. Bhabha",
+ "years": "1909–1966",
+ "field": "science",
+ "region": "south-asia",
+ "card": "Sent to Cambridge to become an engineer, he chose physics instead; stranded in India by war, he built the country's great research institutes.",
+ "title": "Homi J. Bhabha: From a Physicist Stranded by War to Founder of India's Science Institutes",
+ "description": "Homi J. Bhabha: pushed towards engineering, physics at Cambridge, stranded in India by war, and founder of TIFR and the Trombay centre. With sources.",
+ "answer": "<p>Homi Jehangir Bhabha (1909–1966) was sent to Cambridge in 1927 to study engineering so that he could join a steel works at home, but he was drawn to theoretical physics and earned a doctorate in 1935. On a holiday in India in 1939, the Second World War stopped him returning to Europe. He stayed, worked under C. V. Raman at the Indian Institute of Science, and went on to found the Tata Institute of Fundamental Research and the atomic research centre at Trombay. He died in an air crash on Mont Blanc in 1966.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born in Bombay on 30 October 1909 into a prominent Parsi family. His father and his uncle Dorabji Tata wanted him to take an engineering degree at Cambridge and come back to work as a metallurgist.</li><li>He passed his school examinations at fifteen but was too young for a college abroad, so he first studied at Elphinstone College.</li><li>In 1939, while he was in India, the Second World War broke out and he could not return to his research in Europe; at first he described himself as only “at present” at the Indian Institute of Science.</li><li>On 24 January 1966 he died, aged 56, when Air India Flight 101 crashed on Mont Blanc.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>Within a year at Cambridge he wrote to his father of his wish to do physics. He moved into physics research, winning studentships that took him to Niels Bohr's institute in Copenhagen and to work with Enrico Fermi; he received his doctorate in 1935.</li><li>Stranded in India, he became a reader at the Indian Institute of Science under C. V. Raman and headed its cosmic ray unit. By 1944 he had decided to stay and build science in India.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>He described the scattering of electrons by positrons, now called Bhabha scattering.</li><li>In 1945, with a grant from the Sir Dorabji Tata Trust, he founded the Tata Institute of Fundamental Research, and he later set up the Atomic Energy Establishment at Trombay, renamed the Bhabha Atomic Research Centre after him.</li><li>Working closely with Prime Minister Nehru after independence, he was instrumental in establishing India's nuclear energy programme.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "He studied physics because his family wanted him to.",
+   "fact": "His family wanted him to be an engineer and join a steel works; he chose physics instead of their plan."
+  },
+  {
+   "myth": "He planned all along to return and build Indian science.",
+   "fact": "He came home for a holiday and was stranded by the war; at first he thought of his stay as temporary, and only by 1944 had he decided to stay."
+  }
+ ],
+ "lesson": "An accident of war kept him at home, and he made it a beginning. He spent the rest of his life building places where others could do great science.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Homi J. Bhabha” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Homi_J._Bhabha",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "metallurgy-minerals.html",
+  "label": "Metallurgy & Minerals"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

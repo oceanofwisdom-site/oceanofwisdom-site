@@ -1,0 +1,50 @@
+{
+ "slug": "laurie-baker",
+ "name": "Laurie Baker",
+ "years": "1917–2007",
+ "field": "arts",
+ "region": "south-asia",
+ "card": "Worn out by wartime work with leprosy patients in China, he waited for a ship home in Bombay, met Gandhi, and spent 50 years building cheap, beautiful homes in India.",
+ "title": "Laurie Baker: From a War-Worn Medic to the 'Gandhi of Architecture'",
+ "description": "Laurie Baker: a Quaker who served in China's war, a chance stay in Bombay with Gandhi, and fifty years of low-cost buildings in India. With sources.",
+ "answer": "<p>Laurie Baker (1917–2007) was a British architect and Quaker who refused to fight in the Second World War and served instead in the Friends Ambulance Unit, ending up in China caring for civilians and leprosy patients. Exhausted, he was sent home in 1943, but while he waited three months for a ship in Bombay he met Gandhi, who told him to build for ordinary people. He came back to India in 1945 with a leprosy mission, married the doctor Elizabeth Jacob, worked for sixteen years in the Himalayas and then in Kerala, and became known for cheap, energy-efficient buildings of local brick and lime.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born on 2 March 1917 in Birmingham into a Methodist family, became a Quaker as a teenager, and qualified as an architect in 1937.</li><li>As a conscientious objector in the Second World War he served with the Friends Ambulance Unit, first with naval casualties and then in China as an anaesthetist with a surgical team caring for civilian casualties of the war with Japan.</li><li>In China he ended up caring for abandoned people with leprosy. The war took its toll on him, and in 1943 he was ordered back to England to recover.</li><li>In Pithoragarh, where he and his wife built a home and hospital on land no one wanted, their first years were lonely.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>Waiting about three months for a ship in Bombay, he stayed with a Quaker friend of Gandhi's, attended Gandhi's talks and prayer meetings and became friends with him. He later said Gandhi taught him that the people most in need of buildings were ordinary villagers and city dwellers.</li><li>He returned to India in 1945 as an architect for a leprosy mission and married the doctor Elizabeth Jacob in 1948.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>The Bakers lived in Pithoragarh for sixteen years, where he built schools, chapels and hospitals with local labour, brick and lime, before moving to Kerala in 1963.</li><li>From Thiruvananthapuram he led COSTFORD, an organisation for low-cost housing, and became known for buildings that save material and energy and let in light and air, earning the name “Gandhi of architecture”.</li><li>He received the Padma Shri and a United Nations Roll of Honour, became an Indian citizen in the late 1980s, the only honour he actively sought, and died on 1 April 2007.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "He brought a European style to India.",
+   "fact": "He revived regional building practices and local materials, influenced by Gandhi and by his years in the Himalayas."
+  },
+  {
+   "myth": "He was Indian by birth.",
+   "fact": "He was born in Birmingham, England, and became an Indian citizen only in the late 1980s, after more than forty years of work in India."
+  }
+ ],
+ "lesson": "A breakdown sent him home, and a delay changed his life. He spent it building for the people most architects never build for.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Laurie Baker” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Laurie_Baker",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "millennial-building-simulator.html",
+  "label": "Millennial Sustainable Building Simulator"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

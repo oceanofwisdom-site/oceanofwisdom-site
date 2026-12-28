@@ -1,0 +1,50 @@
+{
+ "slug": "asima-chatterjee",
+ "name": "Asima Chatterjee",
+ "years": "1917–2006",
+ "field": "science",
+ "region": "south-asia",
+ "card": "In an age when few girls studied, she became the first woman to earn a DSc at an Indian university, and paid out of her own pocket to keep her research going.",
+ "title": "Asima Chatterjee: From Scarce Funds to Medicines from Indian Plants",
+ "description": "Asima Chatterjee: the first woman DSc from an Indian university, research on a shoestring, loss in 1967, and an anti-epileptic drug. With sources.",
+ "answer": "<p>Asima Chatterjee (1917–2006) grew up in Calcutta when girls were rarely pushed to study, but her doctor father supported her. She studied chemistry at the University of Calcutta and in 1944 became the first woman to earn a Doctorate of Science from an Indian university. As a researcher she often had to pay from her own pocket to send samples abroad and could barely pay her students. In 1967 she lost her father and her husband within four months, and was ill herself, yet she returned to work and developed medicines from Indian plants, among them the anti-epileptic drug Ayush-56.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>She was born in Calcutta on 23 September 1917, the eldest child in a middle-class family, at a time when few girls went on to higher studies.</li><li>Government funding for science was scarce. She had to spend her own money to send samples abroad for analysis, struggled to get chemicals and reagents, and could barely pay her students' salaries.</li><li>In 1967 her father and her husband died within four months of each other, and she suffered a serious health scare at the same time.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>Her father, a doctor who loved botany, supported her education, and her interest in the medicinal properties of plants grew from his.</li><li>She graduated in chemistry with honours from the University of Calcutta in 1936, took a master's in organic chemistry in 1938, and worked for her doctorate with Prafulla Chandra Ray and Satyendra Nath Bose. Postdoctoral research took her to the University of Wisconsin and Caltech.</li><li>After the losses of 1967, with steady support from her co-workers, she returned to her laboratory within a few months.</li></ul>"
+  },
+  {
+   "h2": "What she achieved",
+   "html": "<ul><li>In 1944 she became the first woman to receive a Doctorate of Science from an Indian university.</li><li>Her work on alkaloids, including the vinca alkaloids and those of <em>Rauwolfia</em>, helped work out the structures of many plant compounds.</li><li>From the plant <em>Marsilea minuta</em> she developed the anti-epileptic drug Ayush-56, which is still made, and with her team worked on anti-malarial drugs from plants. She also wrote widely on the medicinal plants of the subcontinent. She died on 22 November 2006.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "Plant medicine and laboratory chemistry are opposites.",
+   "fact": "Her life's work joined them: she used modern organic chemistry to isolate and understand the active compounds in traditional medicinal plants."
+  },
+  {
+   "myth": "Pioneering scientists always had generous funding.",
+   "fact": "She often paid from her own pocket to send samples abroad and could barely pay her students; her results came despite scarce resources."
+  }
+ ],
+ "lesson": "She did not wait for good conditions. With little money and a great loss, she kept going, and her colleagues kept her going.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Asima Chatterjee” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Asima_Chatterjee",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "healing-traditions.html",
+  "label": "Healing Traditions"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

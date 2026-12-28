@@ -1,0 +1,50 @@
+{
+ "slug": "vaikom-muhammad-basheer",
+ "name": "Vaikom Muhammad Basheer",
+ "years": "1908–1994",
+ "field": "arts",
+ "region": "south-asia",
+ "card": "He left school for the freedom struggle, went to jail, and wandered for years doing any work to avoid starving before becoming Malayalam's best-loved storyteller.",
+ "title": "Vaikom Muhammad Basheer: From Prison and Wandering to the Beypore Sultan",
+ "description": "Vaikom Muhammad Basheer: prison in the freedom struggle, years of wandering and hunger, mental illness, and stories in everyday Malayalam. With sources.",
+ "answer": "<p>Vaikom Muhammad Basheer (1908–1994) left school as a boy to join the freedom movement and was jailed after the Salt Satyagraha of 1930. Wanted again for a revolutionary journal, he left Kerala and for about seven years wandered India and beyond, working as a cook, newspaper seller, watchman and more, sometimes close to death from hunger. He was jailed again in the 1940s, and later twice treated for mental illness. He wrote in the plain Malayalam people spoke, and became one of the most loved writers in the language.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born on 21 January 1908 at Thalayolaparambu near Vaikom, the eldest son of a timber merchant. Inspired after seeing Gandhi at Vaikom, he left school in the fifth form to join the independence struggle.</li><li>In 1930 his group was arrested before it could join the Salt Satyagraha, and he spent three months in Kannur prison. After his release a warrant was issued for his revolutionary journal <em>Ujjivanam</em>, and he left Kerala.</li><li>For about seven years he travelled India and parts of Asia and Africa, taking any work that kept him from starving: loom fitter, fortune teller, cook, fruit seller, watchman, shepherd. At times, with no food or water, he came close to death.</li><li>He came home to find his father's business bankrupt. In 1941–42 he was arrested again and later sentenced to two and a half years. In later life he was twice admitted to mental hospitals.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>He wrote stories in police lock-ups, and turned the tales he heard from prisoners and policemen into fiction. In jail in Thiruvananthapuram he wrote <em>Premalekhanam</em>.</li><li><em>Balyakalasakhi</em> was published in 1944 with an introduction by M. P. Paul, which, a critic friend later said, did much to launch his career. He published his books himself at first and carried them door to door to sell.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>He wrote in everyday spoken Malayalam and refused to let publishers “correct” it into standard prose.</li><li>His stories, among them <em>Pathummayude Aadu</em>, written while he was being treated in hospital, <em>Ntuppuppakkoranendarnnu</em> and <em>Mathilukal</em>, gave dignity and humour to thieves, gamblers and the poor.</li><li>He received the Padma Shri in 1982 and the Sahitya Akademi Fellowship, and died at Beypore, where he was known as the “Beypore Sultan”, on 5 July 1994.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "He did not know Malayalam grammar.",
+   "fact": "He joked about it, but the source notes he had a thorough knowledge of the language; he chose to write the way people speak."
+  },
+  {
+   "myth": "He learned his craft from Western books.",
+   "fact": "He said he started writing with no idea of literature and only later read Western writers, mainly to study their craft; his material came from his own life."
+  }
+ ],
+ "lesson": "Prison, hunger and illness were not the end of his story; they became his stories. He wrote the way people talk, and people answered by loving him.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Vaikom Muhammad Basheer” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Vaikom_Muhammad_Basheer",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "classical-languages/malayalam.html",
+  "label": "Malayalam (Bhasha Atlas)"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}
