@@ -1,0 +1,87 @@
+{
+ "slug": "chandigarh",
+ "name": "Chandigarh",
+ "short": "Chandigarh",
+ "kind": "Union Territory",
+ "region": "North India",
+ "capital": "Chandigarh",
+ "official": "English and Hindi",
+ "intro": "<p>Chandigarh, at the foot of the Shivalik hills, is a city and union territory that serves as the shared capital of Punjab and Haryana. It was built after Partition, when Lahore went to Pakistan and East Punjab needed a new capital: the Swiss-French architect Le Corbusier drew its master plan, and its first phases were built in the 1950s and 1960s. When Punjab was divided in 1966, Chandigarh became a union territory and the capital of both new states.</p>",
+ "langs": [
+  [
+   "Hindi",
+   67.76
+  ],
+  [
+   "Punjabi",
+   22.02
+  ],
+  [
+   "Bhojpuri",
+   2.27
+  ],
+  [
+   "Haryanvi",
+   1.06
+  ],
+  [
+   "Urdu",
+   1.0
+  ],
+  [
+   "Western Pahari",
+   0.93
+  ],
+  [
+   "Nepali",
+   0.62
+  ],
+  [
+   "Bengali",
+   0.59
+  ],
+  [
+   "Tamil",
+   0.53
+  ],
+  [
+   "Telugu",
+   0.41
+  ],
+  [
+   "Others",
+   2.81
+  ]
+ ],
+ "lang_note": "English and Hindi are the official languages of the Chandigarh administration. These shares are from the Census 2011 mother-tongue tables.",
+ "festivals": "<ul><li>The Punjabi festivals of <strong>Lohri</strong>, <strong>Basant</strong> and <strong>Vaisakhi</strong>, and the <strong>Ramlila</strong> staged by many associations during Navratri for over 50 years.</li><li>The city's own events: the <strong>Rose Festival</strong> each February in the Zakir Hussain Rose Garden, the Mango Festival in the monsoon, and the Chandigarh Carnival in the last week of November.</li></ul>",
+ "arts": "<ul><li>The <strong>Capitol Complex</strong>, with the Palace of Assembly, the Secretariat and the Open Hand Monument, was the culmination of Le Corbusier's career; UNESCO inscribed it in 2016 as part of a World Heritage Site of his buildings around the world.</li><li>The <strong>Rock Garden</strong>, a sculpture park that the public works employee and artist Nek Chand built in secret from 1957 out of stones and the city's waste. Opened in 1976, it was saved by public protests when the authorities tried to demolish it.</li></ul>",
+ "related": [
+  {
+   "href": "/states/punjab.html",
+   "label": "Punjab"
+  },
+  {
+   "href": "/states/haryana.html",
+   "label": "Haryana"
+  },
+  {
+   "href": "/architectural-marvels.html",
+   "label": "Architectural Marvels"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Office of the Registrar General & Census Commissioner, India: Census 2011, Statement C-16, “Population by mother tongue” (as tabulated in the Wikipedia article cited)"
+  },
+  {
+   "text": "General reference: Wikipedia, “Chandigarh” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Chandigarh",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "UNESCO World Heritage List: “The Architectural Work of Le Corbusier, an Outstanding Contribution to the Modern Movement” (inscribed 2016)"
+  }
+ ],
+ "checked": "2026-12-28"
+}

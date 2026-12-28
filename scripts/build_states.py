@@ -43,15 +43,17 @@ def check(d):
 
 def page(d, ds):
     url = f"{SITE}/states/{d['slug']}.html"
+    pp = ", arts and pilgrim places" if d.get("places") else " and arts"
+    unit = "union territory" if d["kind"].lower().startswith("union territory") else "state"
     have = [h for k, h in (("festivals", "Festivals"), ("clothing", "Clothing"), ("food", "Food"), ("weddings", "Weddings")) if d.get(k)]
     if all(d.get(k) for k in ("clothing", "food", "weddings")):
         title = f"{d['name']}: Languages, Festivals, Clothing, Food and Weddings"
-        desc = f"{d['short']} at a glance: the languages people speak at home (Census 2011), its festivals, traditional clothing, food, weddings, arts and pilgrim places, with sources."
-        if len(desc) > 160: desc = f"{d['short']}: languages (Census 2011), festivals, traditional clothing, food, weddings, arts and pilgrim places, with sources."
+        desc = f"{d['short']} at a glance: the languages people speak at home (Census 2011), its festivals, traditional clothing, food, weddings{pp}, with sources."
+        if len(desc) > 160: desc = f"{d['short']}: languages (Census 2011), festivals, traditional clothing, food, weddings{pp}, with sources."
     else:
         title = f"{d['name']}: Languages, " + ", ".join(have[:-1]) + (" and " + have[-1] if len(have) > 1 else have[0])
         low = ", ".join(h.lower() for h in have)
-        desc = f"{d['short']} at a glance: the languages people speak at home (Census 2011), its {low}, arts and pilgrim places, with sources."
+        desc = f"{d['short']} at a glance: the languages people speak at home (Census 2011), its {low}{pp}, with sources."
         if len(desc) > 160: desc = f"{d['short']}: languages (Census 2011), {low} and arts, with sources."
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "Article", "@id": url + "#article", "headline": title, "description": desc, "inLanguage": "en", "dateModified": d["checked"],
@@ -70,7 +72,7 @@ def page(d, ds):
         if d.get(k): out.append(f'<h2 id="{k}">{esc(h)}</h2>\n{d[k]}\n')
     if d.get("places"): out.append('<h2 id="pilgrim-places">Pilgrim places</h2>\n<p>From the site\'s Pilgrimage Atlas, across faiths:</p>\n<ul>' +
                "".join(f'<li><a href="{esc(p["href"])}">{esc(p["label"])}</a></li>' for p in d["places"]) + "</ul>\n")
-    out.append('<p class="st-note">Many communities live in every state, and each keeps its own customs. This page shows several traditions side by side; none of them is the only tradition of the state.</p>\n')
+    out.append(f'<p class="st-note">Many communities live in every state and union territory, and each keeps its own customs. This page shows several traditions side by side; none of them is the only tradition of the {unit}.</p>\n')
     others = [x for x in ds if x["slug"] != d["slug"]]
     out.append('<h2 id="related">Related on oceanofwisdom.site</h2>\n<ul>' +
                "".join(f'<li><a href="{esc(r["href"])}">{esc(r["label"])}</a></li>' for r in d.get("related", [])) +

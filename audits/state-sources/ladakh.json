@@ -1,0 +1,77 @@
+{
+ "slug": "ladakh",
+ "name": "Ladakh",
+ "short": "Ladakh",
+ "kind": "Union Territory",
+ "region": "North India (Trans-Himalaya)",
+ "capital": "Leh (with Kargil)",
+ "official": "Ladakhi, Purgi, Urdu, Hindi and English",
+ "intro": "<p>Ladakh, the only cold desert in India, lies in the upper Indus valley between the Karakoram and the Great Himalaya, with its people living along the river valleys of the Indus, Nubra, Changthang and Zanskar. Once at the crossroads of trade routes into Tibet and Central Asia, it was part of the state of Jammu and Kashmir until it became a union territory on 31 October 2019. Muslims, mostly Shia, make up about 46% of its people and Buddhists, mostly Tibetan Buddhists, about 40%.</p>",
+ "langs": [
+  [
+   "Ladakhi",
+   40.4
+  ],
+  [
+   "Purgi",
+   33.6
+  ],
+  [
+   "Hindi",
+   8.93
+  ],
+  [
+   "Shina",
+   5.05
+  ],
+  [
+   "Balti",
+   3.58
+  ],
+  [
+   "Other Tibetic languages",
+   2.33
+  ],
+  [
+   "Punjabi",
+   1.0
+  ],
+  [
+   "Others",
+   5.11
+  ]
+ ],
+ "lang_note": "Ladakhi, also called Bhoti, is a Tibetic language usually written in the Tibetan script. Under the Ladakh Official Languages Regulation, 2025, Ladakhi, Purgi, Urdu, Hindi and English are the official languages. These shares are from the Census 2011 mother-tongue tables.",
+ "festivals": "<ul><li>The monastery festivals, with masked <strong>cham</strong> dances: <strong>Hemis Tsechu</strong> at Hemis Monastery, the Phyang Tsedup, and Dosmoche in the twelfth month of the Tibetan calendar.</li><li><strong>Losar</strong>, the Tibetan new year, and <strong>Saka Dawa</strong>.</li><li>The <strong>Sindhu Darshan Festival</strong>, held each year on Guru Purnima on the banks of the Indus.</li></ul>",
+ "food": "<ul><li>Dishes shared with Tibet, such as <strong>thukpa</strong>, a noodle soup, and <strong>tsampa</strong> (in Ladakhi, <i>ngampe</i>), roasted barley flour.</li><li>Dishes of Ladakh's own: <strong>skyu</strong>, a rich pasta stew with root vegetables and meat, and <strong>chutagi</strong>, made with leafy greens.</li></ul>",
+ "arts": "<ul><li>Dances such as the <strong>khatok chenmo</strong>, led by a respected member of the family, <strong>shondol</strong> and <strong>jabro</strong>; some tell of the fight between good and evil.</li><li>Music on the linyu (flute), the stringed damnyan, and the surna and daman; monastic music is built around chanting, and Morup Namgyal recorded a large archive of Ladakhi folk songs over 30 years at All India Radio, Leh.</li></ul>",
+ "related": [
+  {
+   "href": "/states/himachal-pradesh.html",
+   "label": "Himachal Pradesh"
+  },
+  {
+   "href": "/buddhism.html",
+   "label": "Buddhism"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Office of the Registrar General & Census Commissioner, India: Census 2011, Statement C-16, “Population by mother tongue” (as tabulated in the Wikipedia article cited)"
+  },
+  {
+   "text": "General reference: Wikipedia, “Ladakh” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Ladakh",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Culture of Ladakh” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Culture_of_Ladakh",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Government of India, The Ladakh Official Languages Regulation, 2025 (Gazette of India)"
+  }
+ ],
+ "checked": "2026-12-28"
+}
