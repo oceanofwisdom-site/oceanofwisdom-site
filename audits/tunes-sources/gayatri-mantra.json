@@ -1,0 +1,98 @@
+{
+ "slug": "gayatri-mantra",
+ "name": "Gayatri Mantra",
+ "maker": "Rig Veda 3.62.10 (words)",
+ "year": "Vedic period",
+ "region": "south-asia",
+ "kind": "devotional",
+ "card": "The Rig Veda's prayer for a guided mind, played here by its own accent marks: low, level and falling tones.",
+ "home": {
+  "page": "hinduism.html",
+  "label": "Hinduism (Sanatana Dharma)"
+ },
+ "title": "Gayatri Mantra: Its Words, Meaning and the Pitch of Its Vedic Accents",
+ "description": "The Gayatri Mantra from the Rig Veda: its words with their Vedic accent marks, their meaning, and a simple rendering of the accents you can play and learn.",
+ "answer": "<p>The Gayatri Mantra is a verse of the Rig Veda (3.62.10) dedicated to Savitr, a solar deity, asking that our thoughts be guided. In recitation it is preceded by Om and the words bhur bhuvah svah. Its 24 syllables fall into three lines of eight. Vedic texts are printed with accent marks that tell the reciter which syllables are low, level or falling in pitch, and the tune of the chant comes from those marks. Below, the page plays a simple rendering of the marks as printed on Wikipedia.</p>",
+ "melody": {
+  "sa": 57,
+  "sa_name": "A",
+  "bpm": 72,
+  "composed": true,
+  "notice": "<strong>The Vedic accents, played simply.</strong> This is not a new tune. Each syllable is given the pitch its accent mark asks for, as printed with the mantra on Wikipedia: a syllable marked below is sung low, an unmarked syllable at the level reciting tone, and a syllable marked with a stroke above rises a step and falls back. Long syllables last two beats, short ones one. Real Vedic recitation is richer than this and differs from school to school.",
+  "setting": "Our rendering of the printed accent marks (Wikipedia, Gayatri Mantra, citing Carpenter and the Cologne Rig Veda edition): low tone for the anudatta mark, the reciting tone for unmarked syllables, and a rise and fall for the svarita mark. Prepared for this site with an AI assistant.",
+  "intro": "Om bhur bhuvah svah, then the three lines of the mantra.",
+  "phrases": [
+   {
+    "lyric": "Om bhur bhuvah svah",
+    "tokens": "S - - - S - S .N - .N - -"
+   },
+   {
+    "lyric": "tat savitur varenyam",
+    "tokens": "S - R+S .N S - S R -S .N -"
+   },
+   {
+    "lyric": "bhargo devasya dhimahi",
+    "tokens": "S - R -S .N - S - R+S S - S S -"
+   },
+   {
+    "lyric": "dhiyo yo nah prachodayat",
+    "tokens": "S .N - S - R -S S .N - S R -S - -"
+   }
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "sections": [
+  {
+   "h2": "The words",
+   "html": "<p>With their accent marks, as given on Wikipedia (citing the Cologne Rig Veda edition):</p><p lang=\"sa\">ॐ भूर्भुव॒: स्व॒:<br>तत्स॑वि॒तुर्वरे॑ण्यं॒<br>भर्गो॑ दे॒वस्य॑ धीमहि।<br>धियो॒ यो न॑: प्रचो॒दया॑त्॥</p><p>In our own words: may we receive the glorious light of the god Savitr, who will guide our thoughts.</p>"
+  },
+  {
+   "h2": "How the accents work",
+   "html": "<ul><li>Vedic Sanskrit has three accents. Wikipedia describes udatta as raised, anudatta as not raised, or low, and svarita as a high falling tone.</li><li>In printed Rig Veda texts, the svarita is marked by a small stroke above a syllable, and an anudatta just before an accented syllable is marked by a line below it.</li><li>Wikipedia notes that the mantra is preceded in recitation by Om and the three great utterances bhur bhuvah svah, as the Taittiriya Aranyaka describes.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "The Gayatri Mantra has a composer's tune.",
+   "fact": "Its traditional melody comes from the accent marks of the Vedic text, not from a composer."
+  },
+  {
+   "myth": "Om bhur bhuvah svah is part of the Rig Veda verse.",
+   "fact": "Wikipedia notes that this opening is added in recitation; the verse itself begins tat savitur varenyam."
+  }
+ ],
+ "lesson": "The prayer does not ask for wealth or victory, only for a mind that is guided well. It is a fitting wish for the start of any day.",
+ "related": [
+  {
+   "href": "/hinduism.html",
+   "label": "Hinduism on oceanofwisdom.site"
+  },
+  {
+   "href": "/world-music-scales.html",
+   "label": "World Music Scales: hear a real chanted recording of the Gayatri Mantra"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Words with accent marks and background: Wikipedia, “Gayatri Mantra” (consulted 29 December 2026), citing Carpenter and the Cologne Rig Veda edition (rv03.062.10)",
+   "url": "https://en.wikipedia.org/wiki/Gayatri_Mantra",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "How the accents are marked and sounded: Wikipedia, “Vedic accent” (consulted 29 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Vedic_accent",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-29",
+ "free_check": "A verse of the Rig Veda, thousands of years old; free everywhere. The setting on this page is our own; no recording is used."
+}

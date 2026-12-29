@@ -139,7 +139,8 @@ def page(d):
            f"<h1>{esc(d['name'])}</h1>\n", f'<p class="tune-meta">{esc(d["maker"])} · {esc(str(d["year"]))} · {chips(d)}</p>\n',
            f'<div class="ask-answer oow-lead">{d["answer"]}</div>\n',
            '<h2 id="hear-the-tune">Hear the tune</h2>\n<div class="tune-box">\n',
-           (f'<p class="tune-composed"><strong>A new melody, set for this site.</strong> Nobody today knows exactly how this song was first sung. This melody was composed for this site, with the help of an AI assistant, in the raga named below, using the words as printed in the source named below. It is not a traditional or famous tune.</p>\n' if d["melody"].get("composed") else "") +
+           (f'<p class="tune-composed">{d["melody"]["notice"]}</p>\n' if d["melody"].get("notice") else
+            f'<p class="tune-composed"><strong>A new melody, set for this site.</strong> Nobody today knows exactly how this song was first sung. This melody was composed for this site, with the help of an AI assistant, in the raga named below, using the words as printed in the source named below. It is not a traditional or famous tune.</p>\n' if d["melody"].get("composed") else "") +
            f'<p>{esc(d["melody"]["intro"])} It lasts about {secs} seconds.</p>\n',
            '<div class="tune-controls"><button type="button" id="tune-play">▶ Play</button>'
            '<button type="button" class="alt" id="tune-slow">Play slowly</button>'
