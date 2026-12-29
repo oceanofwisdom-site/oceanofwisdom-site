@@ -113,6 +113,9 @@ def check(d):
     assert (ROOT / d["home"]["page"]).is_file(), d["slug"] + ": home page missing"
     m = d["melody"]
     assert m.get("score") or (m.get("composed") and m.get("setting")), d["slug"] + ": name the printed score, or mark the melody as composed and describe the setting"
+    # Owner's rule, 29 Dec 2026: no melodies made up for this site. Only a printed score of the real tune,
+    # or a reading of a text's own accent marks (the Gayatri Mantra), may be played.
+    assert not m.get("composed") or m.get("accent_reading"), d["slug"] + ": made-up melodies are not allowed; use the real tune from a printed score"
     body = d["answer"] + "".join(s["html"] for s in d["sections"]) + json.dumps(d["myths"], ensure_ascii=False)
     assert "—" not in body and "<script" not in body.lower(), d["slug"] + ": em dash or script"
     for href in re.findall(r'href="(/[^"#]*)', body) + [r["href"] for r in d.get("related", [])]:

@@ -222,3 +222,8 @@ Balance: South Asia 30 · East and South-East Asia 14 · Middle East and Central
 
 Nine batches of 12, region by region, starting with South Asia. Tunes without a printed score or a clear
 copyright position are swapped out and reported, as with the four lives replaced on 29 Dec 2026.
+
+
+## Owner's rule, 29 December 2026: no made-up melodies
+
+The owner judged that melodies composed for this site are not close to the real tunes and must not be published. The 14 composed pages were taken off the live site; their source files are kept in audits/tunes-sources/withdrawn/ for their checked words and sources only. From now on a tune page plays a melody only if it is the real tune, typed note by note from an old printed notation (or, like the Gayatri Mantra, read from the text's own accent marks), or if it uses a free recording from Wikimedia Commons. Protected recordings are never copied onto the site, with or without a credit line: a courtesy credit does not give permission. For protected tunes the page links to, or embeds through the rights-holder's own official channel, the rights-holder's own recording, with a credit to them. The builder now refuses composed melodies.
