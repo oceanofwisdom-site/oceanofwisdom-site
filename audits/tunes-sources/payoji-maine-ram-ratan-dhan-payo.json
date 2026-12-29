@@ -1,0 +1,97 @@
+{
+ "slug": "payoji-maine-ram-ratan-dhan-payo",
+ "name": "Payoji Maine Ram Ratan Dhan Payo",
+ "maker": "Mirabai (words)",
+ "year": "16th century",
+ "region": "south-asia",
+ "kind": "devotional",
+ "card": "Mirabai's joyful bhajan about the priceless jewel of Ram's name, given by her guru, set to a new melody in raga Shri Ranjani.",
+ "home": {
+  "page": "world-music-scales.html",
+  "label": "World Music Scales"
+ },
+ "title": "Payoji Maine Ram Ratan Dhan Payo: Mirabai's Bhajan, Words and a Melody",
+ "description": "Mirabai's bhajan Payoji Maine Ram Ratan Dhan Payo: the words as printed in 1935, their meaning, and a new melody in raga Shri Ranjani to play and learn.",
+ "answer": "<p>Payoji Maine Ram Ratan Dhan Payo (I have found the treasure of the jewel of Ram's name) is a bhajan in the name of the 16th-century poet-saint Mirabai. She sings that her true guru, in his kindness, gave her a priceless gift: the name of God. A 1935 collection of bhajans prints it in raga Shri Ranjani and Tintal. The melody below is a new setting in that raga, made for this site.</p>",
+ "melody": {
+  "sa": 62,
+  "sa_name": "D",
+  "bpm": 112,
+  "composed": true,
+  "setting": "Melody composed for this site with an AI assistant in raga Shri Ranjani, as the 1935 Bhajan Sangrah names it for this bhajan (song 574), using the notes Sa, Re, flattened ga, Ma, Dha and flattened ni, with no Pa, and counted in Tintal, sixteen beats to a cycle. Another collection, the Marwadi Bhajan Sagar of 1930, gives raga Sarang instead. It is not the famous modern tune.",
+  "intro": "The opening line, then the first verse, then the opening line again.",
+  "phrases": [
+   {
+    "label": "Refrain",
+    "lyric": "Payo ji mhe to Ram ratan dhan payo",
+    "tokens": "S g M D | n - D M | g M D - | M g R S"
+   },
+   {
+    "label": "Verse",
+    "lyric": "vastu amolak di mhare satguru",
+    "tokens": "M D n S' | n S' R' S' | n D M D | n D M g"
+   },
+   {
+    "lyric": "kirpa kar apnayo",
+    "tokens": "M D n D | M g R S | g M D M | g R S -"
+   }
+  ],
+  "order": [
+   0,
+   0,
+   1,
+   2,
+   0
+  ]
+ },
+ "sections": [
+  {
+   "h2": "The words",
+   "html": "<p>The opening lines as printed in Bhajan Sangrah (1935), song 574, page 229:</p><p lang=\"hi\">पायो जी म्हे तो राम रतन धन पायो ।<br>[व]स्तु अमोलक दी म्हारे सतगुरु, किरपा कर अपनायो ॥</p><p>The first letter of the second line is cut off at the edge of the scanned page; we have supplied it in brackets.</p><p>In our own words: I have found it, the wealth of the jewel of Ram's name. My true guru gave me a priceless thing and, in his kindness, made it mine.</p>"
+  },
+  {
+   "h2": "About the song",
+   "html": "<ul><li>Songs in Mirabai's name were handed down by singers for centuries, and their words differ from book to book. We follow the 1935 printing.</li><li>The two old books we read give different ragas for it: Shri Ranjani in the 1935 Bhajan Sangrah, Sarang in the 1930 Marwadi Bhajan Sagar. This shows that the song has long been sung in more than one way.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "This is the tune Mirabai sang.",
+   "fact": "Nobody knows how she sang it. This melody is new, composed for this site in the raga a 1935 book gives for the song."
+  },
+  {
+   "myth": "The song has always had one raga.",
+   "fact": "Two collections printed five years apart give it two different ragas, Shri Ranjani and Sarang."
+  }
+ ],
+ "lesson": "Mirabai sings of a gift worth more than any wealth, received from a teacher's kindness. It is a reminder that the most valuable things in life are often not things at all.",
+ "related": [
+  {
+   "href": "/lives/mirabai.html",
+   "label": "Mirabai: her life story"
+  },
+  {
+   "href": "/world-music-scales.html",
+   "label": "World Music Scales: hear raga scales"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Words, raga and tala: Bhajan Sangrah (1935), song 574, page 229, as scanned by the Digital Library of India (consulted 29 December 2026)",
+   "url": "https://archive.org/details/in.ernet.dli.2015.545790",
+   "link_label": "archive.org"
+  },
+  {
+   "text": "Second printing with a different raga (Sarang): Marwadi Bhajan Sagar (1930), as scanned by the Digital Library of India (consulted 29 December 2026)",
+   "url": "https://archive.org/details/in.ernet.dli.2015.540884",
+   "link_label": "archive.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Mirabai” (consulted 29 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Mirabai",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-29",
+ "free_check": "Words in the name of Mirabai, about five hundred years old; free everywhere. The melody on this page is new, composed for this site; no recording is used."
+}
