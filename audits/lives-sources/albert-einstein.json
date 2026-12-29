@@ -1,0 +1,55 @@
+{
+ "slug": "albert-einstein",
+ "name": "Albert Einstein",
+ "years": "1879–1955",
+ "field": "science",
+ "region": "europe",
+ "card": "A slow-talking child who failed part of his entrance exam, he could not find a teaching job for two years and took a post as a patent clerk, where he changed physics.",
+ "title": "Albert Einstein: From a Patent Clerk Without a Job Offer to Relativity",
+ "description": "Albert Einstein: slow to talk, a failed entrance exam, two years without a teaching post, the patent office, 1905, and exile from Nazi Germany. Two sources.",
+ "answer": "<p>Albert Einstein (1879–1955) was so slow to learn to talk that his parents worried about him. He disliked his school's rote learning, and at sixteen failed the general part of the entrance exam to the Zurich Polytechnic, though he excelled in mathematics and physics. After graduating he spent almost two years applying for teaching posts without success and took a job at the Swiss Patent Office. There, in 1905, he published papers on light, atoms and relativity that changed physics. He won the 1921 Nobel Prize, and in 1933, when Hitler came to power, he left Germany for good.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born in Ulm on 14 March 1879 to a secular Jewish family; he was very slow to start talking.</li><li>He found his Munich school's strict rote learning harmful to creativity, and left it at the end of 1894 to join his family in Italy.</li><li>In 1895 he failed the general part of the Zurich Polytechnic entrance exam, though he did very well in physics and mathematics.</li><li>After graduating he applied for teaching posts for almost two years without success. His first child, Lieserl, born before his marriage to Mileva Marić, is a mystery: what became of her is unknown.</li><li>In 1933, while he was in the United States, the Nazis came to power, and he decided not to return to Germany.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>He finished school in Aarau, Switzerland, and trained as a mathematics and physics teacher at the Polytechnic.</li><li>He became a Swiss citizen and took a post at the Swiss Patent Office in Bern, doing much of his greatest work in his spare time.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>In 1905 he published four landmark papers: on the photoelectric effect, on Brownian motion, on special relativity, and on the equivalence of mass and energy.</li><li>His general theory of relativity was confirmed in part by observations of the eclipse of 1919. He received the 1921 Nobel Prize in Physics for the law of the photoelectric effect.</li><li>He settled in the United States, signed the 1939 letter warning President Roosevelt of a possible German atomic bomb, declined an offer of the presidency of Israel, and died on 18 April 1955.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "He failed mathematics at school.",
+   "fact": "He failed the general part of an entrance exam at sixteen but did very well in mathematics and physics, and later received top grades in them."
+  },
+  {
+   "myth": "The year of his diploma is certain.",
+   "fact": "Sources differ: Wikipedia says he graduated from the Polytechnic in 1900; his Nobel biography says he gained his diploma in 1901."
+  }
+ ],
+ "lesson": "He was turned away by schools and universities and found time to think in an ordinary office job. Imagination, not position, made his discoveries.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Albert Einstein” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Albert_Einstein",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Albert Einstein, Biographical, from Nobel Lectures, Physics 1901–1921 (Nobel Foundation): born Ulm 14 March 1879; Polytechnic in Zurich from 1896; diploma and Swiss citizenship in 1901; unable to find a teaching post, took a job at the Swiss Patent Office",
+   "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/",
+   "link_label": "nobelprize.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "ancient-cosmology.html",
+  "label": "Ancient Cosmology"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

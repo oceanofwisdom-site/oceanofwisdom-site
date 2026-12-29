@@ -1,0 +1,55 @@
+{
+ "slug": "leonardo-da-vinci",
+ "name": "Leonardo da Vinci",
+ "years": "1452–1519",
+ "field": "arts",
+ "region": "europe",
+ "card": "Born outside marriage, he saw the bronze for his great horse turned into cannon, fled when Milan fell, and left much of his work unfinished, yet changed art and science.",
+ "title": "Leonardo da Vinci: From a Child Born Outside Marriage to the Renaissance Genius",
+ "description": "Leonardo da Vinci: an illegitimate child, a dismissed court case, a giant horse never cast, unfinished works, and notebooks full of science. Two sources.",
+ "answer": "<p>Leonardo da Vinci (1452–1519) was born outside marriage to a notary and a young peasant woman near Vinci in Tuscany, and trained in Verrocchio's workshop in Florence. In Milan he spent years preparing a giant bronze horse for Ludovico Sforza, but in 1494 the bronze was given away to make cannon, and in 1499 Milan fell to the French. He left fewer than 25 major works, many unfinished, but they include the Mona Lisa and The Last Supper, and his notebooks record studies of anatomy, flight, water and machines.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born on 15 April 1452 in or near Vinci, the illegitimate son of the notary Piero da Vinci; by 1457 he lived in his paternal grandfather's household.</li><li>In 1476, aged 24, he and three other young men were charged with sodomy; the charges were dismissed for lack of evidence.</li><li>He made a full model and casting plans for a huge bronze horse for Ludovico Sforza, but in November 1494 the metal was given to make cannon against the French, and in 1499 Sforza lost Milan.</li><li>The Battle of Anghiari mural in Florence was left unfinished, and in old age his right hand was reported to be paralysed.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>Around 14 he joined the workshop of Andrea del Verrocchio, the leading Florentine artist, where he learned painting, sculpture, metal casting and drawing from nature.</li><li>In 1482 he went to Milan, offering himself to Ludovico Sforza as an engineer as well as an artist, and stayed until 1499.</li><li>In 1517 King Francis I invited him to France, where he spent his last years.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>His paintings include The Last Supper, the most reproduced religious painting, and the Mona Lisa, often called the world's most famous painting.</li><li>His notebooks are filled with drawings and notes on anatomy, astronomy, botany, flight and machines.</li><li>He died in France on 2 May 1519.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "We know where he was born.",
+   "fact": "Not for certain. The tradition, recorded by a local historian, says the hamlet of Anchiano near Vinci; the Renaissance student encyclopedia states it as fact, while Wikipedia calls it uncertain."
+  },
+  {
+   "myth": "Stories about his early life are well documented.",
+   "fact": "Much of what is told about his childhood comes from Giorgio Vasari's Lives of the Artists (1550), which Wikipedia calls frequently apocryphal, such as the story that Verrocchio gave up painting after seeing his pupil's angel."
+  }
+ ],
+ "lesson": "Many of his grand plans failed for reasons beyond his control. He kept observing and recording, and his notebooks have taught the world for five centuries.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Leonardo da Vinci” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Renaissance: An Encyclopedia for Students, entry on Leonardo da Vinci, as published on Encyclopedia.com (consulted 29 December 2026): born at Anchiano near Vinci; apprentice to Verrocchio; years in Milan under Ludovico Sforza; left Milan in 1500; France from 1517",
+   "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/leonardo-da-vinci-1452-1519-italian-artist-and-scientist",
+   "link_label": "encyclopedia.com"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "millennial-building-simulator.html",
+  "label": "Millennial Sustainable Building Simulator"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

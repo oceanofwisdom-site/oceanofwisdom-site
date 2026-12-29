@@ -1,0 +1,55 @@
+{
+ "slug": "vincent-van-gogh",
+ "name": "Vincent van Gogh",
+ "years": "1853–1890",
+ "field": "arts",
+ "region": "europe",
+ "card": "Dismissed as an art dealer, failed at theology, dismissed as a preacher, poor and mentally ill, he sold almost nothing in life and painted about 860 oil paintings in ten years.",
+ "title": "Vincent van Gogh: From Repeated Failure to One of the Most Loved Painters",
+ "description": "Vincent van Gogh: dismissed from an art firm and a mission, poverty, mental illness, his brother Theo's support, and art that changed painting. Two sources.",
+ "answer": "<p>Vincent van Gogh (1853–1890) was a pastor's son from Zundert in the Netherlands. He was dismissed from the art dealers Goupil, failed the entrance exam to study theology, and was dismissed from a mission among Belgian coal miners. Only then, supported by his brother Theo, did he turn to art. In about ten years he made some 2,100 works, including around 860 oil paintings, most in his last two years. He suffered from mental illness and poverty, was treated in hospitals in Arles and Saint-Rémy, and died at 37 after shooting himself. In his lifetime he was considered a failure.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born on 30 March 1853 at Groot-Zundert, the son of a clergyman. Working for the art dealers Goupil in The Hague, London and Paris, he became depressed in London and was dismissed in Paris in 1876.</li><li>He prepared for the theology entrance exam in Amsterdam and failed it in 1878.</li><li>As a missionary among the coal miners of the Borinage he lived so humbly that church authorities dismissed him; his father even considered having him committed to an asylum.</li><li>In Arles in 1888, after a confrontation with Paul Gauguin, he cut off part of his own left ear and was hospitalised. He later spent time in the asylum at Saint-Rémy, and on 27 July 1890, in Auvers-sur-Oise, he shot himself; he died two days later.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>Among the miners he began to draw, and in 1881 he set out to teach himself to be an artist.</li><li>His brother Theo, an art dealer, supported him with money and encouragement from 1881 to the end, and they exchanged hundreds of letters.</li><li>In Paris from 1886 he met Impressionist and avant-garde painters, and his colours became brighter; in Arles in 1888 his style became fully his own.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>In just over a decade he created about 2,100 artworks, including around 860 oil paintings.</li><li>He was little known in life, but in the early twentieth century painters such as the Fauves and German Expressionists drew on his style, and he became one of the most famous artists in history.</li><li>His more than 600 letters to Theo, published by Theo's widow Johanna van Gogh-Bonger, are a rich record of his thoughts on art.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "He died in a mental hospital.",
+   "fact": "He had left the asylum at Saint-Rémy and was lodging at an inn, the Auberge Ravoux, in Auvers-sur-Oise. An early English edition of his letters (Ludovici, 1912) wrongly says he spent his last days in a hospital there."
+  },
+  {
+   "myth": "He was always a painter.",
+   "fact": "He tried art dealing, teaching, theology and preaching first, and failed or was dismissed from each before he turned to art in his late twenties."
+  }
+ ],
+ "lesson": "He failed at almost everything before he found his work, and suffered greatly in mind. If you are struggling, please reach out to someone; help is there, and so is tomorrow.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Vincent van Gogh” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Vincent_van_Gogh",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Anthony M. Ludovici (translator and editor), The Letters of a Post-Impressionist (London, 1912), preface: born 1853 at Groot-Zundert, son of a clergyman; worked for Goupil until his twenty-third year; evangelist among Belgian miners; supported by his brother Theo from 1881 to 1890",
+   "url": "https://www.gutenberg.org/ebooks/40393",
+   "link_label": "gutenberg.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "cultures-of-the-world.html",
+  "label": "Cultures of the World"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

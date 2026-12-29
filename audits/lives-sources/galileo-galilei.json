@@ -1,0 +1,55 @@
+{
+ "slug": "galileo-galilei",
+ "name": "Galileo Galilei",
+ "years": "1564–1642",
+ "field": "science",
+ "region": "europe",
+ "card": "He left university without a degree, struggled with family debts, was tried by the Inquisition and forced to recant, and spent his last years under house arrest and blind.",
+ "title": "Galileo Galilei: From a Dropout and a Trial to the Father of Modern Science",
+ "description": "The true story of Galileo: a medical student who left without a degree, family debts, the telescope, a trial by the Inquisition, and house arrest. Two sources.",
+ "answer": "<p>Galileo Galilei (1564–1642) was sent to the University of Pisa to study medicine but turned to mathematics and left without a degree. He struggled to pay his sisters' dowries and support his family. With telescopes he improved himself, he saw the moons of Jupiter, the phases of Venus and craters on the Moon, and he argued that the Earth goes round the Sun. In 1633 the Roman Inquisition found him vehemently suspect of heresy and forced him to recant. He spent the rest of his life under house arrest near Florence, went blind in 1638, and still published his great book on motion.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born in Pisa on 15 February 1564, the eldest of six children of the musician Vincenzo Galilei.</li><li>He enrolled at Pisa to study medicine at his father's urging, switched to mathematics, and left after four years without a degree.</li><li>After his father died in 1591 he had to support his family, and his share of his sisters' dowries became a burden; his own two daughters became nuns, as he thought them unmarriageable.</li><li>In 1633 the Inquisition tried him for defending the view that the Earth moves; under threat of torture he recanted, and was sentenced to house arrest. His daughter Maria Celeste died in 1634, and he went completely blind in 1638.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>A geometry lecture he happened to attend made him persuade his father to let him study mathematics.</li><li>In 1589 he became professor of mathematics at Pisa.</li><li>In 1609, hearing of the Dutch telescope, he built his own and turned it to the sky.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>He observed the four largest moons of Jupiter, the phases of Venus, Saturn's rings, lunar craters and sunspots, evidence that helped the case for a Sun-centred system.</li><li>His <em>Dialogue Concerning the Two Chief World Systems</em> (1632) defended that system; under house arrest he wrote <em>Two New Sciences</em> (1638), on motion and the strength of materials, its manuscript smuggled to Holland for printing.</li><li>He died at Arcetri on 8 January 1642 and is buried in Santa Croce, Florence.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "He was a lone rebel the Church always opposed.",
+   "fact": "The Pope and the Jesuits had strongly supported him until his 1632 Dialogue appeared to mock Pope Urban VIII."
+  },
+  {
+   "myth": "The year he enrolled at Pisa is certain.",
+   "fact": "Sources differ: Wikipedia says 1580; the Renaissance student encyclopedia says 1581."
+  }
+ ],
+ "lesson": "He paid a heavy price for following the evidence, and he never stopped working. Even blind and confined, he wrote the book that founded modern physics.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Galileo Galilei” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Galileo_Galilei",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Renaissance: An Encyclopedia for Students, entry on Galileo Galilei, as published on Encyclopedia.com (consulted 29 December 2026): left the university without a degree after four years; Two New Sciences smuggled to Holland and printed in 1638; eleven years of house arrest at Arcetri",
+   "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/galilei-galileo-1564-1642-italian-scientist",
+   "link_label": "encyclopedia.com"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "ancient-cosmology.html",
+  "label": "Ancient Cosmology"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

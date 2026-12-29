@@ -1,0 +1,55 @@
+{
+ "slug": "alan-turing",
+ "name": "Alan Turing",
+ "years": "1912–1954",
+ "field": "science",
+ "region": "europe",
+ "card": "He lost his closest friend as a teenager, helped break Germany's Enigma codes, then was prosecuted for being gay, forced into hormone treatment and lost his security clearance.",
+ "title": "Alan Turing: From Codebreaker to Persecution and a Late Pardon",
+ "description": "Alan Turing: a lonely schoolboy, a friend's death, the Turing machine, Enigma at Bletchley Park, prosecution in 1952 and a pardon in 2013. Two sources.",
+ "answer": "<p>Alan Turing (1912–1954) was a schoolboy whose love of science was not valued by some of his teachers, and whose closest friend, Christopher Morcom, died in 1930. In 1936 he described the Turing machine, the idea behind every modern computer. In the Second World War he led the work at Bletchley Park on German naval Enigma codes. In 1952 he was prosecuted for a relationship with a man, given probation on condition of chemical castration, and lost his security clearance. He died of cyanide poisoning in 1954; the inquest ruled suicide, a verdict some have questioned. Britain apologised in 2009 and pardoned him in 2013.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born on 23 June 1912 in Maida Vale, London; his father worked in the Indian Civil Service, and he and his brother were left with a retired army couple while their parents travelled.</li><li>At Sherborne School some teachers looked down on his devotion to mathematics and science.</li><li>His close friend Christopher Morcom died in February 1930.</li><li>In 1952, after acknowledging a sexual relationship with a man, he was prosecuted for gross indecency, then a crime; he accepted probation conditional on chemical castration and lost his security clearance.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>At Cambridge he took up the problem of whether there is a definite method for deciding mathematical questions, and in 1936 answered it with his idea of a universal computing machine.</li><li>At Bletchley Park, Britain's wartime codebreaking centre, he headed Hut 8 on German naval messages and improved on the Polish bomba method for breaking Enigma.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>His Turing machine is regarded as the foundation of theoretical computer science, and his universal machine pointed directly to the stored-program computer.</li><li>His 1950 paper Computing Machinery and Intelligence asked whether machines can think, and is one of the most cited in philosophy.</li><li>He died on 7 June 1954. After a public campaign, Prime Minister Gordon Brown apologised in 2009, Queen Elizabeth II granted a pardon in 2013, and a 2017 law pardoned other men convicted under the same laws.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "We know for certain how he died.",
+   "fact": "The inquest ruled suicide by cyanide poisoning, but his family and biographers have variously accepted, questioned or disputed that verdict."
+  },
+  {
+   "myth": "He broke Enigma alone.",
+   "fact": "His methods built on the pre-war work of Polish codebreakers and were carried out by many people at Bletchley Park."
+  }
+ ],
+ "lesson": "He helped save countless lives and was then punished for who he loved. His story asks us to judge people by their work and character, and to put right old injustices.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Alan Turing” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Alan_Turing",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Encyclopedia of Philosophy, entry on Alan M. Turing, as published on Encyclopedia.com (consulted 29 December 2026): born London 23 June 1912; died near Manchester 7 June 1954; the universal machine of 1936; Computing Machinery and Intelligence (1950)",
+   "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/turing-alan-m-1912-1954",
+   "link_label": "encyclopedia.com"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "tools.html",
+  "label": "Tools"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

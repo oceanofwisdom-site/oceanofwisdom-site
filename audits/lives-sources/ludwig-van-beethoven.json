@@ -1,0 +1,55 @@
+{
+ "slug": "ludwig-van-beethoven",
+ "name": "Ludwig van Beethoven",
+ "years": "1770–1827",
+ "field": "arts",
+ "region": "europe",
+ "card": "His drunken father drilled him to tears, his mother died when he was 16, and in his thirties he began to go deaf, yet he wrote some of the greatest music ever composed.",
+ "title": "Ludwig van Beethoven: From Deafness and Despair to the Ninth Symphony",
+ "description": "Beethoven: a harsh, drinking father, his mother's early death, growing deafness, the Heiligenstadt Testament, and the Ninth Symphony. Two sources.",
+ "answer": "<p>Ludwig van Beethoven (1770–1827) was born in Bonn and trained by his father, whose harsh lessons often reduced him to tears and who sank into alcoholism. His mother died when he was sixteen, and at eighteen he became responsible for supporting the family. In Vienna he became a celebrated pianist, but from his late twenties his hearing failed. In 1802 he wrote a letter to his brothers, now called the Heiligenstadt Testament, about thoughts of suicide and his decision to live for his art. He went on composing as he became deaf, and his Ninth Symphony was first performed in 1824.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was baptised in Bonn on 17 December 1770. His father, his first teacher, drilled him harshly and even passed him off as younger than he was to promote him as a child prodigy.</li><li>His mother died in July 1787. His father's alcoholism forced him to retire in 1789, and half his pension was paid to Ludwig to support the family.</li><li>In his late twenties, soon after his first successes in Vienna, he began to lose his hearing. In October 1802, at Heiligenstadt, he wrote to his brothers of thinking of suicide because of his deafness, and of his resolve to go on for his art.</li><li>From 1815 he fought a long legal battle with his sister-in-law over the custody of his nephew Karl.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>His teacher Christian Gottlob Neefe made him court organist, and in 1792 he moved to Vienna and studied with Haydn.</li><li>He became a leading pianist in Vienna, supported by patrons such as Prince Lichnowsky.</li><li>As his deafness grew he kept writing, relying on conversation books to communicate.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>His works span the classical style of Haydn and Mozart and a bold new personal style: the Moonlight Sonata, the opera Fidelio and his symphonies.</li><li>The Missa solemnis and the Ninth Symphony were first performed in 1824.</li><li>He died in Vienna on 26 March 1827, aged 56.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "We know what made him deaf.",
+   "fact": "No. Wikipedia says the cause was probably otosclerosis, possibly with nerve damage; Baker's Biographical Dictionary of Musicians argues his last illness was syphilis. His autopsy found serious liver damage."
+  },
+  {
+   "myth": "He was born on 16 December.",
+   "fact": "His birth date is not recorded; only his baptism on 17 December 1770 is. In the region, babies were usually baptised within a day of birth."
+  }
+ ],
+ "lesson": "He was ready to give up, and he wrote down why he did not. His music grew deeper as the world around him grew silent.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Ludwig van Beethoven” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Ludwig_van_Beethoven",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Baker's Biographical Dictionary of Musicians, entry on Ludwig van Beethoven, as published on Encyclopedia.com (consulted 29 December 2026): baptised 17 December 1770; deafness reaching a crisis in 1802; the Heiligenstadt Testament; died Vienna 26 March 1827",
+   "url": "https://www.encyclopedia.com/people/literature-and-arts/music-history-composers-and-performers-biographies/ludwig-van-beethoven",
+   "link_label": "encyclopedia.com"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "world-music-scales.html",
+  "label": "World Music Scales"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

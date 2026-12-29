@@ -1,0 +1,55 @@
+{
+ "slug": "anne-frank",
+ "name": "Anne Frank",
+ "years": "1929–1945",
+ "field": "arts",
+ "region": "europe",
+ "card": "A Jewish girl forced into hiding for two years, she kept a diary and rewrote it in the hope it would be published; she died in a camp at 15, and her words reached the world.",
+ "title": "Anne Frank: From Two Years in Hiding to the World's Best-Known Diary",
+ "description": "Anne Frank: a family who fled the Nazis, two years hidden in the Secret Annex, arrest, death at Bergen-Belsen, and the diary her father published. Two sources.",
+ "answer": "<p>Anne Frank (1929–1945) was born in Frankfurt to a Jewish family that moved to Amsterdam after Hitler came to power. When the Germans occupied the Netherlands and persecution grew, the family hid from July 1942 in a secret annex behind a bookcase in her father's workplace. There she kept a diary, and in 1944, after hearing a radio appeal to keep war diaries, began to revise it for publication. The family was arrested on 4 August 1944. Anne and her sister Margot died at Bergen-Belsen in early 1945. Her father, the only survivor, published her diary in 1947.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>She was born on 12 June 1929 in Frankfurt. After the Nazis took power in 1933 the family left Germany for Amsterdam.</li><li>In July 1942, as the persecution of Jews in the occupied Netherlands increased, the family went into hiding in the Secret Annex, where they stayed for two years.</li><li>On 4 August 1944 they were arrested and sent to Westerbork and then Auschwitz-Birkenau; who or what led to the raid has never been settled.</li><li>In November 1944 Anne and Margot were moved to Bergen-Belsen, where they died, probably of typhus, in early 1945.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>In hiding she wrote regularly about daily life in the annex and about her wish to become a writer.</li><li>In March 1944 she heard a radio broadcast from London by the Dutch minister Gerrit Bolkestein, calling for wartime diaries to be kept as a record, and began to rewrite her diary for publication.</li></ul>"
+  },
+  {
+   "h2": "What she achieved",
+   "html": "<ul><li>Her diary was saved by her father's employees Miep Gies and Bep Voskuijl; Otto Frank, the family's only survivor, published it in 1947 as <em>Het Achterhuis</em>.</li><li>Published in English in 1952 as <em>The Diary of a Young Girl</em>, it has been translated into more than 70 languages and is one of the best-known books in the world.</li><li>It has become one of the most widely read accounts of the Holocaust.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "Her date of death is known.",
+   "fact": "It is not. The Red Cross estimated March 1945, and the Dutch authorities set 31 March as the official date; later evidence from witnesses suggests February 1945."
+  },
+  {
+   "myth": "The diary is a single, untouched text.",
+   "fact": "It exists in more than one version, because she revised it herself in 1944 with publication in mind."
+  }
+ ],
+ "lesson": "She was given no future, so she wrote one in words. Her diary keeps millions of readers from forgetting what hatred can do.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Anne Frank” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Anne_Frank",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Reference Guide to Holocaust Literature, entry on Anne Frank, as published on Encyclopedia.com (consulted 29 December 2026): born Frankfurt 12 June 1929; died of typhus at Bergen-Belsen, March 1945; she revised her diary after a radio broadcast of 28 March 1944",
+   "url": "https://www.encyclopedia.com/arts/encyclopedias-almanacs-transcripts-and-maps/frank-annelies-marie",
+   "link_label": "encyclopedia.com"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "judaism.html",
+  "label": "Judaism"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

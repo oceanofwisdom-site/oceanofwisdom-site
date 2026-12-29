@@ -1,0 +1,55 @@
+{
+ "slug": "florence-nightingale",
+ "name": "Florence Nightingale",
+ "years": "1820–1910",
+ "field": "medicine",
+ "region": "europe",
+ "card": "Her wealthy family was horrified that she wanted to nurse; she refused marriage to follow her calling, served in a filthy war hospital and founded modern nursing.",
+ "title": "Florence Nightingale: From a Family's Opposition to the Founder of Modern Nursing",
+ "description": "Florence Nightingale: a calling her family opposed, the Crimean War hospital at Scutari, statistics, and the first nursing school. Two sources.",
+ "answer": "<p>Florence Nightingale (1820–1910) was born to a rich English family who expected her to marry. At sixteen she felt a call from God to service, and she decided it was nursing, a choice that horrified her family, because nurses then had a low reputation. She turned down marriage and trained herself. In 1854 she led nurses to the British military hospital at Scutari in the Crimean War, where thousands died of disease. She used statistics and diagrams to press for sanitary reform, and in 1860 founded the first secular nursing school, at St Thomas' Hospital in London.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>She was born on 12 May 1820 in Florence, Italy, during her parents' European tour, and grew up between houses in Derbyshire, Hampshire and London.</li><li>Her family was horrified by her wish to nurse; at the time nurses were thought of as low and disreputable, and young women of her class were expected to stay at home.</li><li>She turned down her suitors, including the poet and politician Richard Monckton Milnes after a nine-year courtship, believing marriage would get in the way of her calling.</li><li>At Scutari in the winter of 1854–55 more than four thousand British soldiers died, most from diseases such as typhus, cholera and dysentery rather than wounds.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>On 7 February 1837 she felt the first of several calls from God to service, and taught herself nursing despite her family's opposition.</li><li>In 1853 she became superintendent of a women's hospital in London, and in October 1854 she was sent to Scutari with 38 volunteer nurses.</li><li>After the government's Sanitary Commission arrived in 1855 and cleaned up the hospital's sewers and ventilation, she became a lifelong advocate of sanitation.</li></ul>"
+  },
+  {
+   "h2": "What she achieved",
+   "html": "<ul><li>She became famous as the Lady with the Lamp, making rounds among the wounded at night.</li><li>She pioneered the use of statistical graphics, such as her polar area diagram, to argue for reform of army and hospital health.</li><li>In 1860 she founded the nursing school at St Thomas' Hospital, the first secular nursing school in the world. She died in London on 13 August 1910.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "She cut the death rate at Scutari from 42% to 2% on her own.",
+   "fact": "That claim, from an early Dictionary of National Biography entry, is disputed. Deaths were highest in her first winter there, and the big improvement followed the Sanitary Commission's work on the sewers and ventilation in 1855; she herself at first blamed poor food and supplies."
+  },
+  {
+   "myth": "Everyone at the time admired her.",
+   "fact": "Her family opposed her career, and the Jamaican nurse Mary Seacole recorded being rebuffed by one of Nightingale's colleagues when she tried to join her group."
+  }
+ ],
+ "lesson": "She chose a despised job over comfort, and then used numbers, not just compassion, to change how hospitals were built and run.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Florence Nightingale” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Florence_Nightingale",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Women in World History: A Biographical Encyclopedia, entry on Florence Nightingale, as published on Encyclopedia.com (consulted 29 December 2026): born Florence 12 May 1820; her family horrified at her choice of nursing; suitors refused; died London 13 August 1910",
+   "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/nightingale-florence-1820-1910",
+   "link_label": "encyclopedia.com"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "healing-traditions.html",
+  "label": "Healing Traditions"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

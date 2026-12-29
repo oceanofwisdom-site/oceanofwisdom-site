@@ -1,0 +1,55 @@
+{
+ "slug": "louis-pasteur",
+ "name": "Louis Pasteur",
+ "years": "1822–1895",
+ "field": "medicine",
+ "region": "europe",
+ "card": "A tanner's son with average marks, he lost three children to typhoid and was half-paralysed by a stroke at 45, yet went on to prove germs spread disease.",
+ "title": "Louis Pasteur: From Grief and a Stroke to the Germ Theory and Vaccines",
+ "description": "The true story of Louis Pasteur: a poor tanner's son, three children lost, a stroke that left him half-paralysed, and the rabies vaccine. Two sources.",
+ "answer": "<p>Louis Pasteur (1822–1895) was the son of a poor tanner in Dole, France, and an average student who earned a mediocre grade in chemistry. Three of his five children died of typhoid. In 1868, aged 45, a stroke paralysed his left side for life and left him unable to do most experiments himself. Working through his assistants, he went on to disprove spontaneous generation, develop pasteurisation, make vaccines against anthrax and rabies, and help establish that germs cause disease.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born on 27 December 1822 in Dole, Jura, to a poor tanner's family. At school he was an average pupil, more interested in fishing and sketching, and passed his science degree with a mediocre grade in chemistry.</li><li>He and his wife Marie had five children; three of them died of typhoid.</li><li>On 19 October 1868 a cerebral haemorrhage completely paralysed his left side. He partly recovered but was left with lifelong weakness that impaired his speech and kept him from most experiments; later strokes followed in 1887 and probably 1894.</li><li>His ideas met fierce opposition, notably from Félix Pouchet, who defended spontaneous generation.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>His fermentation experiments showed that microbes from outside, not the air itself, made broths and grape juice ferment; he won the Academy's Alhumbert Prize in 1862 for disproving spontaneous generation.</li><li>After his stroke he relied heavily on assistants such as Émile Roux and Charles Chamberland, and kept close control of his laboratory.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>He developed pasteurisation for wine, beer and milk, and found a practical remedy for a silkworm disease that was ruining French farmers.</li><li>He developed vaccines against anthrax and, in 1885, rabies; on 6 July 1885 he treated nine-year-old Joseph Meister, who had been bitten by a rabid dog.</li><li>His work did much to establish the germ theory of disease. He died on 28 September 1895.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "He worked entirely alone.",
+   "fact": "After his stroke in 1868 he could do few experiments himself and depended on assistants; his anthrax work also drew on methods from the veterinarian Henry Toussaint."
+  },
+  {
+   "myth": "He was open about all his methods.",
+   "fact": "The Dictionary of Scientific Biography notes that he was highly secretive about the direction of his work, even with trusted assistants, and won public support through dramatic demonstrations."
+  }
+ ],
+ "lesson": "Grief and paralysis would have stopped many people. He changed how he worked, relying on a team, and kept asking where disease came from.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Louis Pasteur” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Louis_Pasteur",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Complete Dictionary of Scientific Biography, entry on Louis Pasteur, as published on Encyclopedia.com (consulted 29 December 2026): the stroke of 19 October 1868 that paralysed his left side; later strokes; the treatment of Joseph Meister on 6 July 1885; his secrecy about his work",
+   "url": "https://www.encyclopedia.com/people/science-and-technology/chemistry-biographies/louis-pasteur",
+   "link_label": "encyclopedia.com"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "environmental-industrial-microbiology.html",
+  "label": "Environmental & Industrial Microbiology"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}
