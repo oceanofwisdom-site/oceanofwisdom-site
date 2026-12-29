@@ -21,8 +21,13 @@ before the first batch is written.
      Internet Archive), a reference work (Encyclopedia.com, Baker's, Grove where reachable), or for
      anthems the government's own published text.
    The notes we play must come from a named printed score. If no score can be found, the tune waits.
-4. **Melodies that vary are labelled.** Folk and devotional tunes are sung many ways. The page says
-   which printed version we followed and that other versions exist.
+4. **The popular melody, on every page (owner's rule, 29 Dec 2026).** Every one of the 108 pages plays
+   the song's well-known melody, the one people recognise, because without it a visitor cannot tell
+   what the song or its raga sounds like. A raga or scale player may be added as an extra, never instead
+   of the melody. No page goes live with only a scale. Folk and devotional tunes are sung many ways; the
+   page follows the most widely known version that a public-domain printed score supports, and says so.
+   If the popular melody of a song is still protected, that song is not given a melody-less page: the
+   owner decides between linking to the rights-holder's own official recording or swapping the song.
 5. **Myth and fact on every page.** Examples:
    - whether Mozart wrote Twinkle Twinkle (he did not; he wrote variations on a French song);
    - who really wrote Now Is the Hour;
@@ -35,6 +40,10 @@ before the first batch is written.
    with care, never as entertainment only.
 8. **AI label.** The footer says the page was drafted with an AI assistant and checked against the named
    sources. It also says the sound is the site's own tone generator, not a recording.
+9. **US copyright for Indian songs.** Many Indian works still protected in India in 1996 had their US
+   copyright restored. So a melody must be free in India and in the US, where the site is hosted; for
+   example Tagore's songs of 1905 and 1911 are free in both, but a tune by a composer who died in the
+   1950s may be free in India and still protected in the US. Each page records this check.
 
 ## 2. What each tune page has
 
@@ -181,12 +190,12 @@ Balance: South Asia 24 · East and South-East Asia 14 · Middle East and Central
 
 ### Copyright notes on the owner's choices (checked 29 Dec 2026)
 
-- **Enna Thavam Seithanai** is credited to Papanasam Sivan, who died on 1 October 1973 (Wikipedia). India protects a composer's work for 60 years from the year after death, so the melody stays protected until the end of 2033. The site cannot play its tune before then. Options: a page with its story, meaning and the raga Kapi scale (scales are free), or wait, or swap it out.
-- **Annamacharya** (Brahmam Okkate): the words are 500 years old and free, but Annamacharya's own tunes were lost. Wikipedia's list credits the tunes sung today to 20th-century musicians such as Nedunuri Krishnamurthy (died 2014), so those melodies are still protected. Options: as for Enna Thavam, or use another Telugu song whose tune is traditional.
-- **Achamillai Achamillai**: Bharati's words (he died in 1921) are free. A public-domain tune still has to be found in print; if none is found, the page plays only its raga's scale and says so.
-- **Vande Mataram**: the words are free, but the All India Radio tune is widely credited to Ravi Shankar and is protected. The page will use an early tune, such as Jadunath Bhattacharya's or Tagore's 1896 setting, if a printed score is found.
+- **Enna Thavam Seithanai** is credited to Papanasam Sivan, who died on 1 October 1973 (Wikipedia). In India his music is protected until the end of 2033, and so are his words. Because every page must play the popular melody, a scale-only page is no longer an option. Owner to decide: link to the rights-holder's official recording, or swap the song.
+- **Annamacharya (Brahmam Okkate):** the words are 500 years old and free, but the tune everyone knows comes from a 20th-century musician; Wikipedia credits Annamacharya tunes to musicians such as Nedunuri Krishnamurthy (died 2014), so it is protected. Same decision as for Enna Thavam.
+- **Vande Mataram:** the words are free. The tune most people know, the All India Radio version, is widely credited to Ravi Shankar (died 2012) and is protected. Same decision: official recording link, or an older free tune such as Tagore's 1896 setting, which fewer people know.
+- **Achamillai Achamillai:** Bharati's words (he died in 1921) are free. A public-domain printed tune must be found and checked against the tune people sing today.
 - **Hanuman Chalisa**: the famous 1974 and 1992 recordings are protected, but Wikipedia says they follow traditional melodies in raga Mishra Khamaj. The page will play only that traditional melody, from a public-domain printed source, and will not imitate any recording.
-- **Ek Onkar (Mul Mantar)** and **Aigiri Nandini** are sacred texts. They will be presented with care, as worship rather than entertainment, using traditional chant melodies.
+- **Ek Onkar (Mul Mantar)** and **Aigiri Nandini** are sacred texts. They will be presented with care, as worship rather than entertainment, using the traditional melody people know, from a printed source.
 - **Telugu and Kannada:** Tyagaraja's kritis are in Telugu, so Seetha Kalyana Vaibhogame and Endaro Mahanubhavulu count as Telugu songs. Ramadasu, Purandara Dasa and Kanaka Dasa have traditional tunes. Famous Telugu and Kannada poems that are recited rather than sung, such as Vemana's verses and Basavanna's vachanas, could be added as spoken-poem pages if the owner wishes.
 
 ## 4. Checks before each tune is written
