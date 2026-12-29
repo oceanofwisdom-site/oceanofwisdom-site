@@ -27,7 +27,8 @@ before the first batch is written.
    of the melody. No page goes live with only a scale. Folk and devotional tunes are sung many ways; the
    page follows the most widely known version that a public-domain printed score supports, and says so.
    If the popular melody of a song is still protected, that song is not given a melody-less page: the
-   owner decides between linking to the rights-holder's own official recording or swapping the song.
+   page links to the rights-holder's own official recording (owner's decision, 29 Dec 2026), after the link
+   is checked to be the rights-holder's own channel or site.
 5. **Myth and fact on every page.** Examples:
    - whether Mozart wrote Twinkle Twinkle (he did not; he wrote variations on a French song);
    - who really wrote Now Is the Hour;
@@ -190,9 +191,9 @@ Balance: South Asia 24 · East and South-East Asia 14 · Middle East and Central
 
 ### Copyright notes on the owner's choices (checked 29 Dec 2026)
 
-- **Enna Thavam Seithanai** is credited to Papanasam Sivan, who died on 1 October 1973 (Wikipedia). In India his music is protected until the end of 2033, and so are his words. Because every page must play the popular melody, a scale-only page is no longer an option. Owner to decide: link to the rights-holder's official recording, or swap the song.
-- **Annamacharya (Brahmam Okkate):** the words are 500 years old and free, but the tune everyone knows comes from a 20th-century musician; Wikipedia credits Annamacharya tunes to musicians such as Nedunuri Krishnamurthy (died 2014), so it is protected. Same decision as for Enna Thavam.
-- **Vande Mataram:** the words are free. The tune most people know, the All India Radio version, is widely credited to Ravi Shankar (died 2012) and is protected. Same decision: official recording link, or an older free tune such as Tagore's 1896 setting, which fewer people know.
+- **Enna Thavam Seithanai** is credited to Papanasam Sivan, who died on 1 October 1973 (Wikipedia). In India his music is protected until the end of 2033, and so are his words. Because every page must play the popular melody, a scale-only page is no longer an option. Owner's decision (29 Dec 2026): the page tells the song's story and meaning and links to the rights-holder's own official recording, so visitors hear the real tune there. The site does not play or copy the tune or reproduce the protected words.
+- **Annamacharya (Brahmam Okkate):** the words are 500 years old and free, but the tune everyone knows comes from a 20th-century musician; Wikipedia credits Annamacharya tunes to musicians such as Nedunuri Krishnamurthy (died 2014), so it is protected. Same as Enna Thavam (owner's decision): link to the rights-holder's official recording.
+- **Vande Mataram:** the words are free. The tune most people know, the All India Radio version, is widely credited to Ravi Shankar (died 2012) and is protected. Owner's decision: link to the rights-holder's official recording of the popular tune; the free words may be shown.
 - **Achamillai Achamillai:** Bharati's words (he died in 1921) are free. A public-domain printed tune must be found and checked against the tune people sing today.
 - **Hanuman Chalisa**: the famous 1974 and 1992 recordings are protected, but Wikipedia says they follow traditional melodies in raga Mishra Khamaj. The page will play only that traditional melody, from a public-domain printed source, and will not imitate any recording.
 - **Ek Onkar (Mul Mantar)** and **Aigiri Nandini** are sacred texts. They will be presented with care, as worship rather than entertainment, using the traditional melody people know, from a printed source.
