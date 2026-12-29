@@ -1,0 +1,102 @@
+{
+ "slug": "lalitha-sahasranamam",
+ "name": "Lalitha Sahasranamam",
+ "maker": "From the Brahmanda Purana (words)",
+ "year": "ancient",
+ "region": "south-asia",
+ "kind": "devotional",
+ "card": "The thousand names of the goddess Lalita; its first eight names set to a new melody in raga Kalyani.",
+ "home": {
+  "page": "hinduism.html",
+  "label": "Hinduism (Sanatana Dharma)"
+ },
+ "title": "Lalitha Sahasranamam: Its First Names, Their Meaning and a Melody",
+ "description": "Lalitha Sahasranamam, the thousand names of the goddess Lalita: its first eight names as in a 1925 edition, their meanings, and a new melody in Kalyani.",
+ "answer": "<p>The Lalitha Sahasranamam is a hymn of a thousand names of the goddess Lalita. Its opening names call her the auspicious Mother, the great Queen, seated on the lion throne, born from the fire of pure consciousness to fulfil the purposes of the gods. The scholar Bhaskararaya wrote a well-known commentary on it, and the 1925 edition we follow places the hymn in the Brahmanda Purana. The melody below sets its first eight names to a new tune made for this site.</p>",
+ "melody": {
+  "sa": 60,
+  "sa_name": "C",
+  "bpm": 92,
+  "composed": true,
+  "setting": "Melody composed for this site with an AI assistant in raga Kalyani (Yaman in the North: all natural notes except a raised Ma), which we chose; no source we found names a raga. It is not a traditional tune.",
+  "intro": "The first eight names, sung twice.",
+  "phrases": [
+   {
+    "lyric": "Shrimata, Shrimaharajni",
+    "tokens": ".N R G - | m G R S"
+   },
+   {
+    "lyric": "Shrimat-simhasaneshvari",
+    "tokens": "G m P D | P m G -"
+   },
+   {
+    "lyric": "Chidagnikunda-sambhuta",
+    "tokens": "P D N S' | N D P -"
+   },
+   {
+    "lyric": "Devakarya-samudyata",
+    "tokens": "m G R G | R S - -"
+   },
+   {
+    "lyric": "Udyadbhanu-sahasrabha",
+    "tokens": "G m P D | N S' N D"
+   },
+   {
+    "lyric": "Chaturbahu-samanvita",
+    "tokens": "P m G m | G R S -"
+   },
+   {
+    "lyric": "Ragasvarupa-pashadhya",
+    "tokens": ".N R G m | P m G R | S - - -"
+   }
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "sections": [
+  {
+   "h2": "The first eight names",
+   "html": "<p>As listed and explained in the Lalita Sahasranama with Bhaskararaya's commentary, translated by R. Ananthakrishna Sastry (second edition, 1925), names 1 to 8, given here in our own English:</p><ol><li>Shrimata: the auspicious Mother.</li><li>Shrimaharajni: the great Queen.</li><li>Shrimat-simhasaneshvari: the ruler on the lion throne.</li><li>Chidagnikunda-sambhuta: born from the fire-altar of consciousness.</li><li>Devakarya-samudyata: who came forth to fulfil the purposes of the gods.</li><li>Udyadbhanu-sahasrabha: shining like a thousand rising suns.</li><li>Chaturbahu-samanvita: who has four arms.</li><li>Ragasvarupa-pashadhya: who holds the noose that is desire.</li></ol>"
+  },
+  {
+   "h2": "About the hymn",
+   "html": "<ul><li>The 1925 edition explains that Vasini and the other goddesses of speech composed the hymn at Lalita's command, and that its names are pleasing to her.</li><li>Its translator gives Bhaskararaya's commentary name by name, with its many layers of meaning.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "This is the traditional chant.",
+   "fact": "It is a new melody made for this site. The hymn is recited and sung in many ways."
+  }
+ ],
+ "lesson": "The names picture the divine as a mother and a queen, gentle and powerful at once. Reciting them is a way of seeing both qualities as one.",
+ "related": [
+  {
+   "href": "/hinduism.html",
+   "label": "Hinduism on oceanofwisdom.site"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Names and meanings: Lalita Sahasranama with Bhaskararaya's commentary, translated by R. Ananthakrishna Sastry, second edition (1925), names 1 to 8, as scanned on the Internet Archive (consulted 29 December 2026)",
+   "url": "https://archive.org/details/pli.kerala.rare.25882",
+   "link_label": "archive.org"
+  }
+ ],
+ "checked": "2026-12-29",
+ "free_check": "An ancient Sanskrit text; the 1925 edition is also out of copyright in the United States. The English meanings are in our own words. The melody on this page is new, composed for this site; no recording is used."
+}

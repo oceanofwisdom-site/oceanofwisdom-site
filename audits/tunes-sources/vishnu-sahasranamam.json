@@ -1,0 +1,84 @@
+{
+ "slug": "vishnu-sahasranamam",
+ "name": "Vishnu Sahasranamam",
+ "maker": "From the Mahabharata (words)",
+ "year": "ancient",
+ "region": "south-asia",
+ "kind": "devotional",
+ "card": "The thousand names of Vishnu; its first nine names set to a simple new chant in raga Shankarabharanam.",
+ "home": {
+  "page": "hinduism.html",
+  "label": "Hinduism (Sanatana Dharma)"
+ },
+ "title": "Vishnu Sahasranamam: Its First Names, Their Meaning and a Simple Chant",
+ "description": "Vishnu Sahasranamam, the thousand names of Vishnu: its first nine names as listed in a 1927 edition, their meanings, and a new chant in Shankarabharanam.",
+ "answer": "<p>The Vishnu Sahasranamam is a hymn of a thousand names of Vishnu. The 1927 edition we follow says it comes from the 149th chapter of the Anushasana Parva of the Mahabharata, in a dialogue between Bhishma and Yudhishthira, and that it is recited across India by people of every walk of life. Each name describes a quality of the divine: the first names say that Vishnu is the universe, the all-pervading one, and the lord of past, present and future. The chant below sets its first nine names to a simple new melody made for this site.</p>",
+ "melody": {
+  "sa": 57,
+  "sa_name": "A",
+  "bpm": 96,
+  "composed": true,
+  "setting": "A simple chant composed for this site with an AI assistant in raga Shankarabharanam (the seven natural notes), which we chose; no source we found names a raga. It keeps close to a reciting tone so the names can be learned easily. It is not a traditional tune.",
+  "intro": "The first nine names, chanted twice.",
+  "phrases": [
+   {
+    "lyric": "Vishvam, Vishnuh, Vashatkarah",
+    "tokens": "S - G G | G M G R"
+   },
+   {
+    "lyric": "Bhuta-bhavya-bhavat-prabhuh",
+    "tokens": "G G M P | M G R -"
+   },
+   {
+    "lyric": "Bhutakrit, Bhutabhrit, Bhavah",
+    "tokens": "S S G G | G M G R"
+   },
+   {
+    "lyric": "Bhutatma, Bhutabhavanah",
+    "tokens": "G G M G | R - S -"
+   }
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "sections": [
+  {
+   "h2": "The first nine names",
+   "html": "<p>As listed and explained in The Vishnu Sahasranama with the commentary of Sankaracharya, translated by R. Ananthakrishna Sastry (1927), names 1 to 9, given here in our own English:</p><ol><li>Vishvam: the universe, or its cause.</li><li>Vishnuh: the all-pervading one.</li><li>Vashatkarah: the one for whom the offering cry vashat is made.</li><li>Bhuta-bhavya-bhavat-prabhuh: lord of the past, the future and the present.</li><li>Bhutakrit: the maker of beings.</li><li>Bhutabhrit: the sustainer of beings.</li><li>Bhavah: pure existence.</li><li>Bhutatma: the self of all beings.</li><li>Bhutabhavanah: the one who brings beings forth and nourishes them.</li></ol>"
+  },
+  {
+   "h2": "About the hymn",
+   "html": "<ul><li>The 1927 edition gives Adi Shankara's commentary on each name, and lists many other commentaries on the hymn, among them those of Ramanuja and Vidyaranya.</li><li>It describes the hymn as 142 verses taken from the Mahabharata.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "This is the traditional chant.",
+   "fact": "It is a simple new chant made for this site. The hymn is recited in many ways in different families and temples."
+  }
+ ],
+ "lesson": "Each name is a small meditation on one quality of the divine. Repeating them slowly turns the mind towards what is vast and steady.",
+ "related": [
+  {
+   "href": "/hinduism.html",
+   "label": "Hinduism on oceanofwisdom.site"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Names and meanings: The Vishnu Sahasranama with the Bhashya of Sri Sankaracharya, translated by R. Ananthakrishna Sastry (1927), names 1 to 9, as scanned on the Internet Archive (consulted 29 December 2026)",
+   "url": "https://archive.org/details/Vishnu.Sahasranama.with.the.Bhasya.of.Sankaracharya",
+   "link_label": "archive.org"
+  }
+ ],
+ "checked": "2026-12-29",
+ "free_check": "An ancient Sanskrit text; the 1927 edition is also out of copyright in the United States. The English meanings are in our own words. The melody on this page is new, composed for this site; no recording is used."
+}
