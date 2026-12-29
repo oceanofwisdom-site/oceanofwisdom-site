@@ -1,0 +1,109 @@
+{
+ "slug": "hanuman-chalisa",
+ "name": "Hanuman Chalisa",
+ "maker": "Tulsidas (words)",
+ "year": "16th century",
+ "region": "south-asia",
+ "kind": "devotional",
+ "card": "Tulsidas's forty verses in praise of Hanuman, the opening sung to a new melody in raga Mishra Khamaj.",
+ "home": {
+  "page": "hinduism.html",
+  "label": "Hinduism (Sanatana Dharma)"
+ },
+ "title": "Hanuman Chalisa: Its Opening Words, Meaning and a Melody in Mishra Khamaj",
+ "description": "The Hanuman Chalisa by Tulsidas: its opening dohas and chaupais as printed, their meaning, and a new melody in raga Mishra Khamaj to play and learn.",
+ "answer": "<p>The Hanuman Chalisa (forty verses on Hanuman) is a devotional hymn in Awadhi credited to the poet Tulsidas. After two opening couplets (dohas) asking the guru's blessing and Hanuman's strength, its forty verses (chaupais) praise Hanuman's devotion to Ram, his courage and his kindness. Wikipedia notes that it is one of the best-selling Hindu religious books, and that its best-known recordings follow traditional melodies in raga Mishra Khamaj. The melody below is a new setting in that raga, made for this site.</p>",
+ "melody": {
+  "sa": 60,
+  "sa_name": "C",
+  "bpm": 96,
+  "composed": true,
+  "setting": "Melody composed for this site with an AI assistant in raga Mishra Khamaj (both natural Ni and flattened ni), the raga Wikipedia says the traditional melodies of the Chalisa use, and counted in eight beats. It does not copy any recording or any traditional tune.",
+  "intro": "The first opening doha, then the first two chaupais, then the first chaupai again.",
+  "phrases": [
+   {
+    "label": "Doha",
+    "lyric": "Shriguru charan saroj raj",
+    "tokens": "S - G M | P - P - | D P M G | M - - -"
+   },
+   {
+    "lyric": "nij manu mukuru sudhari",
+    "tokens": "G M P D | n D P M | G R S - | - - - -"
+   },
+   {
+    "lyric": "Baranau Raghubar bimal jasu",
+    "tokens": "P D n D | P M G M | P D P M | G - - -"
+   },
+   {
+    "lyric": "jo dayaku phal chari",
+    "tokens": "G M G R | S R G M | G R S - | - - - -"
+   },
+   {
+    "label": "Chaupai",
+    "lyric": "Jai Hanuman gyan gun sagar",
+    "tokens": "S G M P | D - P - | M G M P | G - - -"
+   },
+   {
+    "lyric": "Jai Kapis tihun lok ujagar",
+    "tokens": "G M P D | n D P M | G R S R | S - - -"
+   },
+   {
+    "lyric": "Ram doot atulit bal dhama",
+    "tokens": "S G M P | D N S' - | n D P M | G - - -"
+   },
+   {
+    "lyric": "Anjani-putra Pavansut nama",
+    "tokens": "G M P D | n D P M | G R S R | S - - -"
+   }
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   4,
+   5
+  ]
+ },
+ "sections": [
+  {
+   "h2": "The words",
+   "html": "<p>The opening, as printed in the Gita Press edition of the Shri Hanuman Chalisa (with Hindi commentary), pages 5 to 8:</p><p lang=\"hi\">श्रीगुरु चरन सरोज रज निज मनु मुकुरु सुधारि।<br>बरनउँ रघुबर बिमल जसु जो दायकु फल चारि॥<br>बुद्धिहीन तनु जानिके सुमिरौं पवन-कुमार।<br>बल बुधि बिद्या देहु मोहिं हरहु कलेस बिकार॥<br>जय हनुमान ज्ञान गुन सागर। जय कपीस तिहुँ लोक उजागर॥<br>राम दूत अतुलित बल धामा। अंजनि-पुत्र पवनसुत नामा॥</p><p>In our own words: cleaning the mirror of my mind with the dust of my guru's lotus feet, I describe the pure glory of Ram, which grants the four fruits of life. Knowing myself to be weak in mind, I remember Hanuman, son of the wind: give me strength, wisdom and learning, and take away my troubles and faults. Victory to Hanuman, ocean of wisdom and virtue, lord of the monkeys, who lights up the three worlds; messenger of Ram, home of matchless strength, known as Anjani's son and son of the wind.</p>"
+  },
+  {
+   "h2": "About the hymn",
+   "html": "<ul><li>It is written in Awadhi. Wikipedia says it was authored by Tulsidas, a poet-saint who lived in the 16th century.</li><li>Wikipedia also says it is one of the best-selling Hindu religious books and has been sung by many bhajan, classical and folk singers.</li><li>Its famous recordings of 1974 and 1992 are still protected; this page does not copy them.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "There is one official tune.",
+   "fact": "It is sung in many ways. Wikipedia says the best-known recordings follow traditional melodies in raga Mishra Khamaj; our melody is a new one in that raga."
+  }
+ ],
+ "lesson": "The hymn asks first for a clear mind and humility, and only then for strength. Courage that begins with humility is the kind Hanuman stands for.",
+ "related": [
+  {
+   "href": "/hinduism.html",
+   "label": "Hinduism on oceanofwisdom.site"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Words: Shri Hanuman Chalisa, with Hindi commentary (Gita Press, Gorakhpur, publication 1094), pages 5 to 8, as scanned on the Internet Archive (consulted 29 December 2026)",
+   "url": "https://archive.org/details/hanuman-chalisa-h-1095-gitapress",
+   "link_label": "archive.org"
+  },
+  {
+   "text": "General reference and raga: Wikipedia, “Hanuman Chalisa” (consulted 29 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Hanuman_Chalisa",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-29",
+ "free_check": "Words by Tulsidas, 16th century; free everywhere. We quote only Tulsidas's words, not the edition's commentary. The melody on this page is new, composed for this site; no recording is used."
+}

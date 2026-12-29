@@ -1,0 +1,106 @@
+{
+ "slug": "aathichudi",
+ "name": "Aathichudi",
+ "maker": "Avvaiyar (words)",
+ "year": "about the 12th century",
+ "region": "south-asia",
+ "kind": "folk",
+ "card": "Avvaiyar's short Tamil lines of wisdom, one for each letter, set to a new, easy melody in raga Mohanam for children.",
+ "home": {
+  "page": "classical-languages/tamil.html",
+  "label": "Tamil (Bhasha Atlas)"
+ },
+ "title": "Aathichudi: Avvaiyar's Tamil Lines of Wisdom, Sung to a Melody",
+ "description": "Avvaiyar's Aathichudi, the Tamil alphabet of good habits: its first lines, their meaning, and a new, easy melody in raga Mohanam to sing and learn.",
+ "answer": "<p>Aathichudi is a collection of 109 single-line sayings by the Tamil poet Avvaiyar, arranged in the order of the Tamil alphabet. Each line teaches a good habit in a few simple words: wish to do right, anger cools, never stop learning. Wikipedia places this Avvaiyar in the 12th century, at the Chola court. The melody below is a new, easy setting made for this site in raga Mohanam, so children can sing the lines as they learn their letters.</p>",
+ "melody": {
+  "sa": 62,
+  "sa_name": "D",
+  "bpm": 104,
+  "composed": true,
+  "setting": "Melody composed for this site with an AI assistant in raga Mohanam (Sa, Re, Ga, Pa, Dha: five notes), which we chose because it is simple and bright; no source we found names a raga for Aathichudi. Counted in Adi tala, eight beats, one line of the poem to each cycle.",
+  "intro": "The first eight lines, one for each of the first eight vowels.",
+  "phrases": [
+   {
+    "lyric": "Aram seya virumbu",
+    "tokens": "S R G P | G R S -"
+   },
+   {
+    "lyric": "Aaruvathu sinam",
+    "tokens": "G P D P | G R S -"
+   },
+   {
+    "lyric": "Iyalvathu karavel",
+    "tokens": "S R G P | D P G -"
+   },
+   {
+    "lyric": "Eevathu vilakkel",
+    "tokens": "G P D S' | D P G -"
+   },
+   {
+    "lyric": "Udaiyathu vilambel",
+    "tokens": "P D S' D | P G R -"
+   },
+   {
+    "lyric": "Ookkamathu kaividel",
+    "tokens": "G R S R | G - S -"
+   },
+   {
+    "lyric": "En ezhuthu igazhel",
+    "tokens": "S R G P | G R S -"
+   },
+   {
+    "lyric": "Erpathu igazhchi",
+    "tokens": "G P D P | G R S -"
+   }
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   0,
+   1
+  ]
+ },
+ "sections": [
+  {
+   "h2": "The words",
+   "html": "<p>The first eight lines in Tamil, as given in Wikipedia's article on Avvaiyar:</p><p lang=\"ta\">அறம் செய விரும்பு<br>ஆறுவது சினம்<br>இயல்வது கரவேல்<br>ஈவது விலக்கேல்<br>உடையது விளம்பேல்<br>ஊக்கமது கைவிடேல்<br>எண் எழுத்து இகழேல்<br>ஏற்பது இகழ்ச்சி</p><p>Printed versions differ slightly in spelling: Wikipedia's article on Aathichudi gives the first line as அறம் செய்ய விரும்பு.</p><p>In our own words: wish to do what is right. Anger should cool. Do not hold back help you are able to give. Do not stop giving. Do not boast of what you own. Never give up your effort. Do not look down on numbers and letters. Begging brings shame.</p>"
+  },
+  {
+   "h2": "About Avvaiyar",
+   "html": "<ul><li>Avvaiyar is an honorific, meaning a respected elderly woman, and Wikipedia lists at least three Tamil poets known by it. The author of Aathichudi lived, Wikipedia says, at the Chola court in the 12th century; her own name is not known.</li><li>Besides Aathichudi she is known for Kondrai Vendhan, Nalvazhi and Moodurai, all short poems of moral teaching.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "There was only one Avvaiyar.",
+   "fact": "Wikipedia lists at least three Tamil poets known by the title Avvaiyar; the author of Aathichudi is placed in the 12th century."
+  },
+  {
+   "myth": "This is how Aathichudi is traditionally sung.",
+   "fact": "It is often recited or sung in many simple ways. This melody is new, made for this site."
+  }
+ ],
+ "lesson": "Each line is only a few words long, yet together they make a whole way of living. Good habits, like letters, are learned one at a time.",
+ "related": [
+  {
+   "href": "/classical-languages/tamil.html",
+   "label": "Tamil in the Bhasha Atlas"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Words and background: Wikipedia, “Avvaiyar (12th-century poet)”, “Athichudi” and “Avvaiyar” (consulted 29 December 2026), and the sources they cite",
+   "url": "https://en.wikipedia.org/wiki/Athichudi",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-29",
+ "free_check": "Words by Avvaiyar, about the 12th century; free everywhere. The melody on this page is new, composed for this site; no recording is used."
+}
