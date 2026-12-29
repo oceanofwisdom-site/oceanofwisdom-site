@@ -1,0 +1,55 @@
+{
+ "slug": "george-washington-carver",
+ "name": "George Washington Carver",
+ "years": "about 1864–1943",
+ "field": "science",
+ "region": "americas",
+ "card": "Born enslaved and kidnapped as a baby, he never knew his birthday, was barred from school and turned away by a college for his race, then taught poor farmers to save their soil.",
+ "title": "George Washington Carver: From a Kidnapped Enslaved Baby to a Teacher of Farmers",
+ "description": "George Washington Carver: born enslaved, kidnapped as a baby, refused by a college, the first Black student at Iowa State, and Tuskegee. Two sources.",
+ "answer": "<p>George Washington Carver (about 1864–1943) was born into slavery in Diamond, Missouri, and never knew his birth date. His father died before he was born, and as a week-old baby he was kidnapped with his mother and sister by raiders; only he was found and brought back. Black children were barred from the local school, and a Kansas college accepted him and then refused him when it saw he was Black. He became the first Black student at Iowa State, and from 1896 at the Tuskegee Institute taught poor farmers to restore worn-out soil by growing peanuts, sweet potatoes and other crops in rotation with cotton.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born into slavery in the early 1860s; his father died before he was born, and as a baby he was kidnapped with his mother and sister. Only he was recovered.</li><li>Raised by his former owners Moses and Susan Carver, he was barred from the public school because he was Black.</li><li>Highland University in Kansas accepted him, then refused to let him attend when he arrived, because of his race.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>Susan Carver taught him to read and write; he took a bank loan to pay for his education.</li><li>At Simpson College his art teacher, seeing his skill at painting plants, urged him to study botany. In 1891 he became the first Black student at Iowa State, earning a bachelor's degree in 1894 and a master's in 1896.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>In 1896 Booker T. Washington brought him to the Tuskegee Institute, where he taught crop rotation and soil care to poor farmers, and in 1906 began a movable school that took lessons to them.</li><li>He wrote more than forty practical bulletins, and in 1921 testified before Congress on the value of the peanut, which made him famous.</li><li>He died at Tuskegee on 5 January 1943, and was later added to the National Inventors Hall of Fame.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "He single-handedly created the American peanut industry.",
+   "fact": "The reference work Pollution A to Z says an American peanut industry developed as a result of his work, but Wikipedia calls the claim a myth spread by a 1932 magazine article, and quotes a 1929 biographer who found that little had yet been done to use his discoveries commercially."
+  },
+  {
+   "myth": "He said he had discovered every peanut use he described.",
+   "fact": "According to the historian Barry Mackintosh, cited by Wikipedia, he did not openly claim that, but he did nothing to stop audiences believing it."
+  }
+ ],
+ "lesson": "He was stolen as a baby and shut out of school, and he spent his life helping the poorest farmers. He wanted science to serve people who had nothing.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “George Washington Carver” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/George_Washington_Carver",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Pollution A to Z, entry on George Washington Carver, as published on Encyclopedia.com (consulted 29 December 2026): born into slavery in Diamond Grove, Missouri, sometime between 1860 and 1864; his parents lost to raiders; Iowa State's first African-American graduate, BS 1894, MS 1896; Tuskegee from 1896; movable school 1906; died 5 January 1943",
+   "url": "https://www.encyclopedia.com/environment/educational-magazines/carver-george-washington-farmer-agriculturalfood-scientist-educator-1805-1943",
+   "link_label": "encyclopedia.com"
+  }
+ ],
+ "checked": "2026-12-29",
+ "home": {
+  "page": "environmental-industrial-microbiology.html",
+  "label": "Environmental & Industrial Microbiology"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

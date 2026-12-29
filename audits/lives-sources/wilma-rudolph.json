@@ -1,0 +1,55 @@
+{
+ "slug": "wilma-rudolph",
+ "name": "Wilma Rudolph",
+ "years": "1940–1994",
+ "field": "sport",
+ "region": "americas",
+ "card": "Born premature, she had pneumonia, scarlet fever and polio, wore a leg brace for years, and with weekly treatments and family massages learned to walk, then won three Olympic golds.",
+ "title": "Wilma Rudolph: From a Leg Brace to the Fastest Woman in the World",
+ "description": "Wilma Rudolph: born premature, polio and a leg brace, weekly hospital trips, family massages, and three gold medals at the 1960 Olympics. Two sources.",
+ "answer": "<p>Wilma Rudolph (1940–1994) was born premature, the twentieth of twenty-two children, in Tennessee. As a child she had pneumonia and scarlet fever, and polio weakened her left leg; she wore a brace for years. Because local medical care for Black families was scarce, she and her mother travelled by bus each week to a hospital in Nashville, and her family massaged her leg four times a day. She learned to walk without the brace, became a star at basketball and running, and at the 1960 Rome Olympics became the first American woman to win three track and field golds at one Games.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>She was born prematurely on 23 June 1940 in Saint Bethlehem, Tennessee; her father worked as a railway porter and her mother as a maid.</li><li>She had pneumonia and scarlet fever, and polio at about five left her left leg and foot weak and turned inward.</li><li>Little medical care was open to Black residents of Clarksville, so for two years she and her mother made weekly bus trips to Meharry Medical College in Nashville.</li><li>She wore a leg brace until about twelve and an orthopaedic shoe after that.</li><li>She became pregnant in her last year of high school, and her daughter was born in 1958. She died of brain and throat cancer on 12 November 1994.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>Doctors at Meharry fitted her brace and prescribed massage and heat; her family massaged her leg several times a day, and she practised walking in secret without the brace.</li><li>At Burt High School she excelled at basketball and running, and at sixteen she won a relay bronze at the 1956 Melbourne Olympics.</li></ul>"
+  },
+  {
+   "h2": "What she achieved",
+   "html": "<ul><li>At the 1960 Rome Olympics she won the 100 metres, 200 metres and 4 × 100 metres relay, and was hailed as the fastest woman in the world.</li><li>She refused to attend a segregated homecoming celebration in Clarksville, and the parade became her town's first integrated event.</li><li>She graduated from Tennessee State University in 1963 and became a teacher and coach.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "She took off her brace for good at twelve.",
+   "fact": "Sources differ in the details: Wikipedia says she wore it until twelve; Women in World History says she took it off in public at nine and a half and sent it back to the hospital by twelve."
+  },
+  {
+   "myth": "She overcame polio alone.",
+   "fact": "Her mother's weekly trips, doctors at a Black medical college and family members massaging her leg every day made her recovery possible."
+  }
+ ],
+ "lesson": "She was told she might never walk, and her whole family helped her prove otherwise. Patient care and stubborn effort can carry a child a very long way.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Wilma Rudolph” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Wilma_Rudolph",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Women in World History: A Biographical Encyclopedia, entry on Wilma Rudolph, as published on Encyclopedia.com (consulted 29 December 2026): born St. Bethlehem, Tennessee, 23 June 1940; polio left her left leg crooked and partly paralysed; brace fitted by two doctors at Meharry; took it off in public at nine and a half; died 12 November 1994",
+   "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/rudolph-wilma-1940-1994",
+   "link_label": "encyclopedia.com"
+  }
+ ],
+ "checked": "2026-12-29",
+ "home": {
+  "page": "healing-traditions.html",
+  "label": "Healing Traditions"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

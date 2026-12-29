@@ -89,6 +89,26 @@ Huda Sha'arawi, Zaha Hadid, Hassan Fathy, Ibn al-Haytham.
 | Lise Meitner | Women in World History | Year she entered university, 1901 or 1902; birth date |
 | Hildegard of Bingen | New Catholic Encyclopedia | Her age when enclosed; number of siblings |
 
+
+## Americas batch (14), written with two sources from the start
+
+| Life | Second source | Disagreement stated on the page |
+|---|---|---|
+| Abraham Lincoln | Encyclopedia of the American Constitution | Ann Rutledge as first love is a view of some historians |
+| Harriet Tubman | Women in World History | 13 missions and about 70 people, or 19 trips and up to 300; birth year 1821 or 1822; the 40,000 dollar reward legend |
+| Martin Luther King Jr. | Nobel biography | None found; the 1991 dissertation finding stated |
+| Helen Keller | Women in World History | None found |
+| Frederick Douglass | His own Narrative (1845), Project Gutenberg | His birth date, which he did not know |
+| Frida Kahlo | Women in World History | Her claimed birth year 1910; cause of death |
+| Pablo Neruda | Nobel biography | Cause of death; his abandoned daughter and the Ceylon passage stated |
+| Gabriela Mistral | Nobel biography | How close she was to Romelio Ureta |
+| Jesse Owens | St. James Encyclopedia of Popular Culture | Whether Hitler snubbed him; five or six world records in 1935 |
+| George Washington Carver | Pollution A to Z | Whether he created the peanut industry (source says yes, Wikipedia calls it a myth); the source's heading gives a wrong birth year, 1805, its text says 1860 to 1864 |
+| Rosa Parks | Women in World History | None found |
+| Katherine Johnson | Contemporary Black Biography | None found |
+| Wilma Rudolph | Women in World History | When she stopped wearing her brace |
+| Rachel Carson | Women in World History | Silent Spring dated 1961 or 1962 |
+
 ## Still on one source (2)
 
 Vaikom Muhammad Basheer and Lin Huiyin. No independent text was found on any reachable site

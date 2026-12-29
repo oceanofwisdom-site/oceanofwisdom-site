@@ -1,0 +1,55 @@
+{
+ "slug": "frida-kahlo",
+ "name": "Frida Kahlo",
+ "years": "1907–1954",
+ "field": "arts",
+ "region": "americas",
+ "card": "Polio at six left her with a thin leg; a bus crash at eighteen broke her spine and pelvis. Bedridden, she began to paint herself with a mirror over her bed.",
+ "title": "Frida Kahlo: From a Shattering Bus Crash to Painting Her Own Life",
+ "description": "Frida Kahlo: polio, a terrible bus crash at eighteen, painting in bed with a mirror, a stormy marriage, many operations and lasting fame. Two sources.",
+ "answer": "<p>Frida Kahlo (1907–1954) grew up in Coyoacán, Mexico City. Polio at six left her right leg thinner and shorter. At eighteen, on her way home from school, her bus was hit by a trolley car; a metal handrail pierced her, and her spine, pelvis and leg were broken. Stuck in bed for months, she began to paint, using a special easel and a mirror placed above her. She married the painter Diego Rivera, divorced him and remarried him. She lived with pain and many operations, and lost a leg the year before she died. Her self-portraits made her one of the best-known artists of the twentieth century.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>She was born on 6 July 1907 in Coyoacán. Polio at six made her right leg grow shorter and thinner than the left.</li><li>In 1925, aged eighteen, she was badly injured when a trolley car crushed the bus she was riding; her pelvis was fractured, her spine broken in three places and her right leg in eleven, and she lived in pain for the rest of her life.</li><li>Her marriage to Diego Rivera was troubled by his affairs, including one with her younger sister Cristina; they divorced in 1939 and remarried in 1940.</li><li>She had a failed pregnancy in Detroit and many operations, and in August 1953 her right leg was amputated at the knee because of gangrene.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>She had been a promising student headed for medical school, but while confined to bed after the crash her mother had an easel made so she could paint lying down, and her father lent her his oil paints.</li><li>With a mirror above the easel she painted herself, the subject, she said, she knew best.</li></ul>"
+  },
+  {
+   "h2": "What she achieved",
+   "html": "<ul><li>André Breton arranged her first solo exhibition in New York in 1938, followed by one in Paris in 1939, where the Louvre bought her painting The Frame, the first work by a Mexican artist in its collection.</li><li>She taught art and painted portraits, self-portraits and scenes drawn from Mexican folk art; her first solo exhibition in Mexico came in 1953.</li><li>She died on 13 July 1954. Her family home, the Blue House, is now the Frida Kahlo Museum.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "She was born in 1910.",
+   "fact": "She was born in 1907. She said 1910, the year the Mexican Revolution began, to call herself a daughter of the revolution."
+  },
+  {
+   "myth": "We know how she died.",
+   "fact": "The official cause was a pulmonary embolism, but no autopsy was done, and some who were close to her suspected an overdose of painkillers."
+  }
+ ],
+ "lesson": "She turned her pain into pictures, and painted what she knew best, herself. She showed that even a broken body can make whole and honest art.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Frida Kahlo” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Frida_Kahlo",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Women in World History: A Biographical Encyclopedia, entry on Frida Kahlo, as published on Encyclopedia.com (consulted 29 December 2026): born Coyoacán 6 July 1907; injured in a bus accident in 1925, impaled on a handrail; married Diego Rivera in 1929, divorced 1939, remarried 1940; first solo exhibition New York 1938; right leg amputated; died 13 July 1954",
+   "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/kahlo-frida-1907-1954",
+   "link_label": "encyclopedia.com"
+  }
+ ],
+ "checked": "2026-12-29",
+ "home": {
+  "page": "cultures-of-the-world.html",
+  "label": "Cultures of the World"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

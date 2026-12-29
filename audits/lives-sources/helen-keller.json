@@ -1,0 +1,55 @@
+{
+ "slug": "helen-keller",
+ "name": "Helen Keller",
+ "years": "1880–1968",
+ "field": "service",
+ "region": "americas",
+ "card": "An illness at 19 months left her deaf and blind; she lived in silence and darkness until a teacher spelled words into her hand, and she went on to graduate from college.",
+ "title": "Helen Keller: From Darkness and Silence to Author and Activist",
+ "description": "The true story of Helen Keller: deaf and blind at 19 months, the word water at the pump, Anne Sullivan, Radcliffe College, and a life of activism. Two sources.",
+ "answer": "<p>Helen Keller (1880–1968) was born in Tuscumbia, Alabama. At 19 months an illness left her deaf and blind. She forgot the few words she knew and could communicate only with home-made signs. In March 1887 a young teacher, Anne Sullivan, arrived, and within weeks Helen understood, as water ran over one hand, that the letters spelled into the other meant water. She learned to read, write and speak, and in 1904 graduated from Radcliffe College, the first deafblind person to earn a bachelor's degree. She became an author, a socialist and a campaigner for people with disabilities.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>She was born on 27 June 1880. At 19 months an illness, possibly meningitis, rubella or scarlet fever, left her permanently deaf and blind.</li><li>Until she was nearly seven she could communicate only through more than sixty home signs, some shared with a playmate, and her family struggled to reach her.</li><li>At eleven a story she wrote, The Frost King, was found to follow an earlier story by Margaret Canby closely, and an inquiry upheld the charge.</li><li>Her teacher and companion Anne Sullivan died in 1936.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>On the advice of Alexander Graham Bell, her parents contacted the Perkins Institute for the Blind, which sent Anne Sullivan, herself visually impaired, to teach her; she arrived on 5 March 1887.</li><li>A month later, at the water pump, Helen grasped that the finger-spelled word stood for the water on her hand, and began to learn words rapidly.</li></ul>"
+  },
+  {
+   "h2": "What she achieved",
+   "html": "<ul><li>She studied at Perkins and other schools, entered Radcliffe College in 1900, and graduated in 1904, the first deafblind person to earn a Bachelor of Arts.</li><li>She wrote books including The Story of My Life (1903), worked for the American Foundation for the Blind and toured Europe for it.</li><li>She joined the Socialist Party in 1909, supported women's suffrage and helped found the American Civil Liberties Union in 1920. She died on 1 June 1968.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "She was only a symbol of courage, with no politics.",
+   "fact": "She was a socialist, a pacifist, a suffragist and a founder of the ACLU, and held strong views throughout her life."
+  },
+  {
+   "myth": "Her breakthrough came the day her teacher arrived.",
+   "fact": "Sullivan arrived in March 1887; the moment at the water pump came about a month later, after weeks of patient work."
+  }
+ ],
+ "lesson": "She was cut off from the world, and one patient teacher opened a way back in. Then she spent her life opening ways for others.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Helen Keller” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Helen_Keller",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Women in World History: A Biographical Encyclopedia, entry on Helen Keller, as published on Encyclopedia.com (consulted 29 December 2026): born 27 June 1880; stricken by an undiagnosed illness at 19 months; first learned to communicate in 1887 at the water pump; graduated cum laude from Radcliffe in 1904; died 1 June 1968",
+   "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/keller-helen-1880-1968",
+   "link_label": "encyclopedia.com"
+  }
+ ],
+ "checked": "2026-12-29",
+ "home": {
+  "page": "world-ancient-languages.html",
+  "label": "World Ancient Languages & Living Scripts"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

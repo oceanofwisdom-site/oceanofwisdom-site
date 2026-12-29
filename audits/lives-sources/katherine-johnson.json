@@ -1,0 +1,55 @@
+{
+ "slug": "katherine-johnson",
+ "name": "Katherine Johnson",
+ "years": "1918–2020",
+ "field": "science",
+ "region": "americas",
+ "card": "Her county had no school for Black students past eighth grade, she worked in a segregated office and was widowed with three daughters; her sums sent astronauts to space.",
+ "title": "Katherine Johnson: From a Segregated Office to the Maths Behind Spaceflight",
+ "description": "Katherine Johnson: no high school for Black pupils in her county, a segregated office, widowhood, and the maths for John Glenn's orbit. Two sources.",
+ "answer": "<p>Katherine Johnson (1918–2020) grew up in White Sulphur Springs, West Virginia, where Black children could not go to public school beyond eighth grade, so her family moved each school year to let her study. She finished high school at fourteen and college at eighteen. In 1953 she joined the aeronautics agency that became NASA, working in a segregated office labelled Colored Computers. Her first husband died of a brain tumour in 1956, leaving her with three daughters. She calculated the flight paths for the first American astronauts, and John Glenn asked that she check the electronic computer's numbers before his orbit in 1962.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>She was born on 26 August 1918. Her county did not offer public schooling for Black students beyond eighth grade, so her family spent each school year in Institute, West Virginia.</li><li>In 1939 she became one of the first Black students at West Virginia University's graduate school, but left after the first session to focus on her family.</li><li>At the laboratory in Virginia, she and the other Black women computers had to work, eat and use washrooms separately; their office was labelled Colored Computers.</li><li>Her husband James Goble died of an inoperable brain tumour in 1956.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>Teachers at West Virginia State, among them Angie Turner King, mentored her, and in 1937 she graduated with highest honours in mathematics and French.</li><li>In 1952 a relative told her the National Advisory Committee for Aeronautics was hiring, and in 1953 she joined its computing section at Langley.</li></ul>"
+  },
+  {
+   "h2": "What she achieved",
+   "html": "<ul><li>She calculated trajectories and launch windows for Project Mercury, including Alan Shepard's flight in 1961, and helped calculate the path of Apollo 11 to the Moon in 1969.</li><li>Before John Glenn's 1962 orbital flight he asked that she personally check the electronic computer's calculations.</li><li>She retired in 1986, received the Presidential Medal of Freedom in 2015, and died on 24 February 2020, aged 101.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "NASA's computers did all the work.",
+   "fact": "Early computing relied on human computers like her; even after electronic computers arrived, John Glenn wanted her to check their numbers."
+  },
+  {
+   "myth": "She began her career at NASA.",
+   "fact": "She joined its predecessor, the National Advisory Committee for Aeronautics, in 1953, five years before NASA was created."
+  }
+ ],
+ "lesson": "She was given a separate desk and the hardest problems, and she solved them. Careful work speaks for itself, even when the world is slow to listen.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Katherine Johnson” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Katherine_Johnson",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Contemporary Black Biography, entry on Katherine Johnson, as published on Encyclopedia.com (consulted 29 December 2026): born White Sulphur Springs 26 August 1918; the town had no high school, so the family moved to Institute each September; BS in mathematics and French, 1937; helped design the tracking system for Glenn's 1962 flight",
+   "url": "https://www.encyclopedia.com/education/news-wires-white-papers-and-books/johnson-katherine-coleman-goble",
+   "link_label": "encyclopedia.com"
+  }
+ ],
+ "checked": "2026-12-29",
+ "home": {
+  "page": "ancient-cosmology.html",
+  "label": "Ancient Cosmology"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

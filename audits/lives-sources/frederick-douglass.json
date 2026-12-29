@@ -1,0 +1,55 @@
+{
+ "slug": "frederick-douglass",
+ "name": "Frederick Douglass",
+ "years": "1818–1895",
+ "field": "service",
+ "region": "americas",
+ "card": "Born enslaved, he barely knew his mother, was forbidden to learn to read, was sent to a slave-breaker who beat him, escaped in disguise, and became a great voice for freedom.",
+ "title": "Frederick Douglass: From an Enslaved Boy Who Taught Himself to Read to a Voice for Freedom",
+ "description": "Frederick Douglass: separated from his mother, secret reading lessons, a slave-breaker, escape in 1838, his Narrative and a life of abolition. Two sources.",
+ "answer": "<p>Frederick Douglass (1818–1895) was born into slavery in Talbot County, Maryland, and never knew his exact birthday. He was separated from his mother as a baby, and she died when he was about seven. In Baltimore his owner's wife began teaching him the alphabet until her husband stopped it, and he taught himself the rest. At sixteen he was sent to Edward Covey, a man known for breaking enslaved people, and finally fought back against his beatings. In 1838 he escaped by train, dressed as a sailor. His Narrative of 1845 became a bestseller, and he became one of the great leaders of the fight against slavery.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born Frederick Augustus Washington Bailey in Talbot County, Maryland, probably in February 1818; he wrote that he had no accurate knowledge of his age.</li><li>He was parted from his mother as an infant and saw her only a few times, at night; she died when he was about seven, and he was not allowed to be with her.</li><li>When he was about twelve, Sophia Auld began teaching him to read, but her husband forbade it, believing literacy would make enslaved people want freedom.</li><li>In 1833 he was hired out to Edward Covey, who beat him repeatedly; at about sixteen he fought back, and wrote that he was never really whipped again.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>He kept learning in secret and even ran a Sunday school for other enslaved people.</li><li>On 3 September 1838, in a sailor's uniform and with papers borrowed from a free Black seaman, and helped by money from Anna Murray, he escaped north by train. They married and settled in New Bedford, Massachusetts.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>He became a leading abolitionist speaker; his Narrative of the Life of Frederick Douglass, an American Slave (1845) was a bestseller.</li><li>On a speaking tour of Britain and Ireland, supporters raised money to buy his legal freedom from his owner.</li><li>He wrote three autobiographies, founded an antislavery newspaper, the North Star, supported women's rights and was the only Black person at the Seneca Falls convention of 1848, and died on 20 February 1895.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "He knew his own birthday.",
+   "fact": "He did not. He chose 14 February because his mother had called him her little valentine; later research suggests February 1818."
+  },
+  {
+   "myth": "Escaping made him legally free.",
+   "fact": "Under US law he remained his owner's property until British supporters raised funds to buy his freedom during his tour of Britain and Ireland."
+  }
+ ],
+ "lesson": "He was denied his mother, his name and his letters, and he took back all three. Learning to read was the first door he opened to freedom.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Frederick Douglass” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Frederick_Douglass",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Frederick Douglass, Narrative of the Life of Frederick Douglass, an American Slave (Boston, 1845), his own account, chapters 1, 7 and 10: born in Tuckahoe, Talbot County, with no accurate knowledge of his age; his mother died when he was about seven; hired to Edward Covey to be broken",
+   "url": "https://www.gutenberg.org/ebooks/23",
+   "link_label": "gutenberg.org"
+  }
+ ],
+ "checked": "2026-12-29",
+ "home": {
+  "page": "world-ancient-languages.html",
+  "label": "World Ancient Languages & Living Scripts"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

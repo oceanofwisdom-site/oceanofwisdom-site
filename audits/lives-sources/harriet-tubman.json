@@ -1,0 +1,55 @@
+{
+ "slug": "harriet-tubman",
+ "name": "Harriet Tubman",
+ "years": "about 1822–1913",
+ "field": "service",
+ "region": "americas",
+ "card": "Born enslaved, whipped as a child and left with lifelong pain after an overseer's weight struck her head, she escaped in 1849 and went back again and again to free others.",
+ "title": "Harriet Tubman: From an Enslaved Child to Leading Others to Freedom",
+ "description": "Harriet Tubman: born enslaved, sisters sold away, a head injury, escape in 1849, the Underground Railroad and the Combahee Ferry raid. Two sources.",
+ "answer": "<p>Harriet Tubman (about 1822–1913) was born Araminta Ross into slavery in Maryland. Three of her sisters were sold away, and as a child she was whipped and beaten. As a teenager she was struck on the head by a heavy metal weight an overseer threw at another man, and she suffered painful headaches and spells for the rest of her life. In 1849 she escaped to Philadelphia, then returned many times to lead family and others to freedom along the Underground Railroad. In the Civil War she served the Union Army as a scout and spy and helped lead the raid at Combahee Ferry.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>She was born into slavery in Dorchester County, Maryland, probably in March 1822; her owner sold three of her older sisters, separating them from the family for ever.</li><li>As a child she was made to look after a baby and was whipped when it cried; she carried the scars all her life.</li><li>As a teenager she was hit on the head by a heavy weight thrown by an overseer; afterwards she had severe headaches and strange visions. Historians have suggested epilepsy or narcolepsy.</li><li>In later life she struggled for years to get a pension for her war service; she was finally granted a widow's pension in 1895.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>Fearing she would be sold after her owner's death, she escaped in 1849, travelling by night and following the North Star to Pennsylvania.</li><li>She soon went back to Maryland to rescue her family, and was called Moses for leading people out of slavery.</li></ul>"
+  },
+  {
+   "h2": "What she achieved",
+   "html": "<ul><li>Using the network of safe houses and helpers known as the Underground Railroad, she guided many enslaved people to freedom, and after the Fugitive Slave Act of 1850 led some on to Canada.</li><li>In the Civil War she worked as a cook, nurse, scout and spy, and helped guide the Combahee Ferry raid, which freed more than 700 people.</li><li>She settled in Auburn, New York, cared for her ageing parents, and died on 10 March 1913.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "We know how many trips she made and how many people she freed.",
+   "fact": "Sources differ sharply. Wikipedia gives about 13 missions and about 70 people; Women in World History says 19 trips and as many as 300 people. Her birth year is also given as 1821 or 1822."
+  },
+  {
+   "myth": "A reward of 40,000 dollars was offered for her capture.",
+   "fact": "This is a legend. Wikipedia says the figure was made up later, in support of her pension claim, and was never a real reward."
+  }
+ ],
+ "lesson": "She carried pain in her body all her life and still went back, again and again, into danger for others. Freedom meant most to her when it was shared.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Harriet Tubman” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Harriet_Tubman",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Women in World History: A Biographical Encyclopedia, entry on Harriet Tubman, as published on Encyclopedia.com (consulted 29 December 2026): born Araminta Ross in 1821 in Dorchester County, Maryland; escaped 1849; returned 19 times to guide as many as 300 people; nurse, scout and spy for the Union Army",
+   "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/tubman-harriet-1821-1913",
+   "link_label": "encyclopedia.com"
+  }
+ ],
+ "checked": "2026-12-29",
+ "home": {
+  "page": "christianity.html",
+  "label": "Christianity"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

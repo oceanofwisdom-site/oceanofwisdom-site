@@ -1,0 +1,55 @@
+{
+ "slug": "abraham-lincoln",
+ "name": "Abraham Lincoln",
+ "years": "1809–1865",
+ "field": "service",
+ "region": "americas",
+ "card": "Born in a log cabin, he lost his mother at nine and his sister at eighteen, had under a year of schooling, failed in business, lost a Senate race, and led a nation through war.",
+ "title": "Abraham Lincoln: From a Frontier Log Cabin to Ending Slavery in America",
+ "description": "Abraham Lincoln: a frontier childhood, a mother and sister lost, less than a year of school, debts, defeats, the Civil War and the end of slavery. Two sources.",
+ "answer": "<p>Abraham Lincoln (1809–1865) was born in a one-room log cabin in Kentucky and grew up on the frontier. His mother died when he was nine and his sister when he was eighteen. He had less than a year of formal schooling and taught himself. A store he part-owned fell into debt; he lost elections, including the 1858 Senate race against Stephen Douglas. Two of his sons died young, one in the White House. Elected president in 1860, he led the Union through the Civil War, issued the Emancipation Proclamation and pushed for the amendment that ended slavery. He was assassinated in 1865.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born on 12 February 1809 in a log cabin near Hodgenville, Kentucky. His mother Nancy died of milk sickness in October 1818, when he was nine, and his sister Sarah died in childbirth in 1828.</li><li>He went to school only now and then, less than twelve months in all by the age of fifteen.</li><li>A store he ran with a partner in New Salem, Illinois, went into debt. When Ann Rutledge, a young woman he loved, died in 1835, he sank into a deep depression.</li><li>He lost his first election, in 1832, and in 1858 lost the Senate race to Stephen Douglas, when the state legislature re-elected Douglas.</li><li>His son Eddie died in 1850 and his son Willie died of a fever in the White House in 1862.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>He educated himself and became a lawyer, a state legislator and a one-term congressman.</li><li>His 1858 debates with Douglas over slavery brought him to national attention, and in 1860 he was elected the first Republican president.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>He led the United States through the Civil War, which began a month after he took office, and kept the Union together.</li><li>On 1 January 1863 he issued the Emancipation Proclamation, and he pushed for the Thirteenth Amendment, which abolished slavery in 1865. His Gettysburg Address of November 1863 is one of the best-known speeches in American history.</li><li>On 14 April 1865, days after the Confederate surrender, he was shot by John Wilkes Booth, and died the next day.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "The Emancipation Proclamation freed all enslaved people.",
+   "fact": "It declared free the enslaved people in the states in rebellion; it was the Thirteenth Amendment of 1865 that abolished slavery throughout the country."
+  },
+  {
+   "myth": "Ann Rutledge was certainly his first love.",
+   "fact": "Some historians, such as Michael Burlingame, believe so, but this is a view held by some historians rather than a settled fact."
+  }
+ ],
+ "lesson": "He knew grief, debt and defeat long before he knew success. He used what he had learned from loss to hold a divided country together.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Abraham Lincoln” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Abraham_Lincoln",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Encyclopedia of the American Constitution, entry on Abraham Lincoln, as published on Encyclopedia.com (consulted 29 December 2026): a single term in the House, 1847–1849; opposed Douglas's re-election to the Senate in 1858, the two debating across the state; his election in 1860 triggered secession",
+   "url": "https://www.encyclopedia.com/politics/encyclopedias-almanacs-transcripts-and-maps/lincoln-abraham-1809-1865",
+   "link_label": "encyclopedia.com"
+  }
+ ],
+ "checked": "2026-12-29",
+ "home": {
+  "page": "world-economic-power.html",
+  "label": "World Economic Power"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

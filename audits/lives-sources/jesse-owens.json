@@ -1,0 +1,55 @@
+{
+ "slug": "jesse-owens",
+ "name": "Jesse Owens",
+ "years": "1913–1980",
+ "field": "sport",
+ "region": "americas",
+ "card": "A sharecropper's son who worked odd jobs, he had to live off campus because he was Black, won four Olympic golds, then came home to segregation, hard jobs and bankruptcy.",
+ "title": "Jesse Owens: From a Sharecropper's Son to Four Olympic Golds",
+ "description": "Jesse Owens: a sharecropper's son, menial jobs, segregation at college, four gold medals in Berlin in 1936, and a hard life after. Two sources.",
+ "answer": "<p>Jesse Owens (1913–1980) was the youngest of ten children of an Alabama sharecropper. When he was nine the family moved to Cleveland, where he delivered groceries and worked in a shoe-repair shop. At Ohio State he had to live off campus with other Black athletes, but on one afternoon in 1935 he set several world records in under an hour. At the 1936 Berlin Olympics he won four gold medals. Back home he was made to ride a freight elevator to a reception in his honour, ran races against horses for money, went bankrupt, and was convicted of tax evasion. Late in life he was honoured by the nation.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born on 12 September 1913 in Oakville, Alabama, the youngest of ten children of a sharecropper.</li><li>In Cleveland he did menial jobs while his father and brother worked in a steel mill.</li><li>At Ohio State University he was forced to live off campus with other African-American athletes.</li><li>After the Olympics he was not allowed through the main doors of the hotel holding a reception for him and had to use a freight elevator, and the president did not invite him to the White House.</li><li>To earn a living he ran races against horses, ran a dry-cleaning business and worked as a petrol station attendant; he went bankrupt and in 1966 was convicted of tax evasion.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>At East Technical High School in Cleveland he equalled a world record, and he entered Ohio State in 1933 once his father found work.</li><li>At the 1935 Big Ten Championships in Ann Arbor, despite a back injury, he set several world records within about 45 minutes.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>At the 1936 Berlin Olympics he won gold in the 100 metres, 200 metres, long jump and 4 × 100 metres relay, the most successful athlete of the Games.</li><li>He won eight individual NCAA titles, a record.</li><li>He received the Presidential Medal of Freedom in 1976 and, after his death from lung cancer on 31 March 1980, the Congressional Gold Medal in 1990.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "Hitler refused to shake his hand.",
+   "fact": "Sources differ. The St. James Encyclopedia of Popular Culture says Hitler refused to congratulate him; Wikipedia says Hitler did not publicly congratulate any medal winners after the first day, and Owens himself said it was his own president who snubbed him."
+  },
+  {
+   "myth": "The number of records that day is certain.",
+   "fact": "Wikipedia says five world records and one tie; the St. James Encyclopedia says six world records."
+  }
+ ],
+ "lesson": "He beat the best in the world and came home to closed doors. He kept going and earned, at last, the honour he had been denied.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Jesse Owens” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Jesse_Owens",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: St. James Encyclopedia of Popular Culture, entry on Jesse Owens, as published on Encyclopedia.com (consulted 29 December 2026): son of Alabama sharecroppers; moved to Cleveland at nine; six world records on the afternoon of 25 May 1935; four gold medals at Berlin in 1936",
+   "url": "https://www.encyclopedia.com/media/encyclopedias-almanacs-transcripts-and-maps/owens-jesse-1913-1980",
+   "link_label": "encyclopedia.com"
+  }
+ ],
+ "checked": "2026-12-29",
+ "home": {
+  "page": "cultures-of-the-world.html",
+  "label": "Cultures of the World"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

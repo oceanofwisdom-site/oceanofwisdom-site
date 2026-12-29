@@ -1,0 +1,55 @@
+{
+ "slug": "rachel-carson",
+ "name": "Rachel Carson",
+ "years": "1907–1964",
+ "field": "science",
+ "region": "americas",
+ "card": "Money troubles ended her doctorate, her father's sudden death left her to support her family, and she wrote Silent Spring while fighting cancer and attacks from chemical companies.",
+ "title": "Rachel Carson: From Family Hardship to Silent Spring",
+ "description": "Rachel Carson: a farm girl, a doctorate abandoned for money, a family to support, a book that sold poorly, cancer, and Silent Spring. Two sources.",
+ "answer": "<p>Rachel Carson (1907–1964) grew up on a farm near Springdale, Pennsylvania. She earned a master's degree in zoology but had to leave her doctorate to find work during the Great Depression. Her father's sudden death in 1935 and her sister's in 1937 left her the sole provider for her mother and two nieces. Her first book sold poorly. Her second, The Sea Around Us, became a bestseller. In 1962 she published Silent Spring, about the harm done by pesticides such as DDT, while undergoing treatment for cancer and facing fierce attacks from chemical companies. She died in 1964; the book changed America's pesticide policy.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>She was born on 27 May 1907 near Springdale. Money troubles delayed her start at Johns Hopkins, where she worked in a laboratory to pay her fees.</li><li>In 1934 she left her doctoral studies to help support her family during the Great Depression; her father died suddenly in 1935, and her older sister in 1937, leaving her the sole earner for her mother and two nieces.</li><li>In 1957 one of those nieces died, and she adopted the niece's five-year-old son, Roger.</li><li>While writing Silent Spring she had a mastectomy and then radiation treatment for spreading cancer, and chemical companies attacked her work and threatened legal action.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>Writing radio scripts for the US Bureau of Fisheries led to a full-time post in 1936; she was the second woman hired there as a professional.</li><li>The Sea Around Us (1951) became a bestseller and let her become a full-time writer.</li></ul>"
+  },
+  {
+   "h2": "What she achieved",
+   "html": "<ul><li>Silent Spring brought the dangers of pesticides to an unprecedented share of the American public and led to a reversal in national policy, including a nationwide ban on DDT.</li><li>Her books on the sea advanced marine conservation and helped begin the modern environmental movement.</li><li>She died on 14 April 1964 and was later awarded the Presidential Medal of Freedom.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "Silent Spring came out in 1962.",
+   "fact": "Wikipedia gives 1962, the year the book was published after being serialised in The New Yorker; Women in World History lists it as 1961."
+  },
+  {
+   "myth": "Her critics' charge that she was a hysterical alarmist was fair.",
+   "fact": "When she appeared on television, calm and precise, she seemed nothing like the picture her critics drew, and the broadcast spurred a congressional review and the release of a pesticide report by the President's Science Advisory Committee."
+  }
+ ],
+ "lesson": "She wrote her most important book while ill and under attack. Careful science, explained clearly, can change how a whole country treats the living world.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Rachel Carson” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Rachel_Carson",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Women in World History: A Biographical Encyclopedia, entry on Rachel Carson, as published on Encyclopedia.com (consulted 29 December 2026): born Springdale, Pennsylvania, 27 May 1907; died of cancer at Silver Spring, Maryland, 14 April 1964; lists Under the Sea Wind (1941), The Sea Around Us (1951), The Edge of the Sea (1955) and Silent Spring (1961)",
+   "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/carson-rachel-1907-1964",
+   "link_label": "encyclopedia.com"
+  }
+ ],
+ "checked": "2026-12-29",
+ "home": {
+  "page": "environmental-industrial-microbiology.html",
+  "label": "Environmental & Industrial Microbiology"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

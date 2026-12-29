@@ -1,0 +1,55 @@
+{
+ "slug": "martin-luther-king-jr",
+ "name": "Martin Luther King Jr.",
+ "years": "1929–1968",
+ "field": "service",
+ "region": "americas",
+ "card": "He grew up under segregation, was jailed again and again, saw his house bombed, was stabbed and watched by the FBI, and led a movement of nonviolence until he was killed.",
+ "title": "Martin Luther King Jr.: From Segregation and Jail to the Dream of Equal Rights",
+ "description": "Martin Luther King Jr.: segregated schools, the Montgomery bus boycott, a bombed home, a stabbing, Birmingham Jail, and the Nobel Peace Prize. Two sources.",
+ "answer": "<p>Martin Luther King Jr. (1929–1968) was a Baptist minister from Atlanta who grew up under racial segregation. In 1955 he led the Montgomery bus boycott; during it he was arrested and his house was bombed. In 1958 he was stabbed in the chest. He was arrested more than twenty times, wrote his Letter from Birmingham Jail from a cell in 1963, and the FBI spied on him and sent him a threatening anonymous letter. He led the March on Washington, won the 1964 Nobel Peace Prize and helped win new civil rights laws. He was assassinated in Memphis in 1968.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born on 15 January 1929 in Atlanta and attended segregated schools; as a boy he was told by a shop clerk that he and his father had to sit at the back.</li><li>During the Montgomery bus boycott he was arrested and his house was bombed.</li><li>In 1958 a mentally ill woman stabbed him in the chest with a letter opener while he was signing copies of his book in a Harlem department store.</li><li>He was arrested more than twenty times and assaulted at least four times; from 1963 the FBI investigated him, recorded him in secret, and in 1964 mailed him an anonymous letter he took as urging him to kill himself.</li><li>On 4 April 1968 he was shot dead on a motel balcony in Memphis, where he had gone to support striking sanitation workers.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>He finished high school at fifteen, studied at Morehouse College and earned a doctorate from Boston University in 1955.</li><li>As a young pastor in Montgomery, Alabama, he was chosen to lead the bus boycott in December 1955, and took his ideals from Christianity and his methods from Gandhi.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>He was the first president of the Southern Christian Leadership Conference, led the 1963 protests in Birmingham and gave his I Have a Dream speech at the March on Washington that August.</li><li>He received the 1964 Nobel Peace Prize, then the youngest man to receive it, and gave the prize money to the movement.</li><li>The movement helped win the Civil Rights Act of 1964, the Voting Rights Act of 1965 and the Fair Housing Act of 1968; a national holiday in his honour was first observed in 1986.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "He was admired by everyone in his lifetime.",
+   "fact": "He was widely opposed; the FBI treated him as a radical and spied on him for years."
+  },
+  {
+   "myth": "His record is spotless.",
+   "fact": "A 1991 academic inquiry found that parts of his doctoral dissertation were plagiarised. His achievements stand, and so does that finding."
+  }
+ ],
+ "lesson": "He met hatred and violence with a firm refusal to hate back. Nonviolence was not weakness in his hands; it moved a nation.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Martin Luther King Jr.” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr.",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Martin Luther King Jr., Biographical, from Nobel Lectures, Peace 1951–1970 (Nobel Foundation): born Atlanta 15 January 1929; high school finished at fifteen; during the boycott he was arrested and his home bombed; arrested upwards of twenty times and assaulted at least four times; assassinated in Memphis 4 April 1968",
+   "url": "https://www.nobelprize.org/prizes/peace/1964/king/biographical/",
+   "link_label": "nobelprize.org"
+  }
+ ],
+ "checked": "2026-12-29",
+ "home": {
+  "page": "christianity.html",
+  "label": "Christianity"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

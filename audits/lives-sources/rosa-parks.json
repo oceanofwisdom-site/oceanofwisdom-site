@@ -1,0 +1,55 @@
+{
+ "slug": "rosa-parks",
+ "name": "Rosa Parks",
+ "years": "1913–2005",
+ "field": "service",
+ "region": "americas",
+ "card": "She grew up amid Klan violence, left school to care for her family, and after refusing to give up her bus seat in 1955 she was arrested, fired and threatened, and had to leave her city.",
+ "title": "Rosa Parks: From a Segregated Bus Seat to a Symbol of the Civil Rights Movement",
+ "description": "Rosa Parks: a childhood under segregation, years of NAACP work, arrest on a Montgomery bus in 1955, the boycott, losing her job and moving north. Two sources.",
+ "answer": "<p>Rosa Parks (1913–2005) grew up in Alabama under segregation, at a time of Ku Klux Klan violence. She left school to care for her sick grandmother and mother, and later worked as a seamstress. As secretary of the Montgomery branch of the NAACP she investigated cases of racial and sexual violence. On 1 December 1955 she refused a bus driver's order to give up her seat to a white passenger and was arrested and fined. Her arrest sparked the 381-day Montgomery bus boycott. She and her husband lost their jobs, received death threats and moved to Detroit in 1957, where she kept working for civil rights.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>She was born on 4 February 1913 in Tuskegee, Alabama, and grew up in Pine Level with her grandparents while Klan violence grew across the South.</li><li>She left her studies to care for her ailing grandmother and mother.</li><li>She had to try three times, between 1943 and 1945, before she was allowed to register to vote.</li><li>After her arrest she was fined; in January 1956 she was fired, her husband Raymond also lost his job, and the boycott organisers received regular death threats.</li><li>Struggling for money, the couple moved to Detroit in 1957.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>In 1943 she joined the Montgomery NAACP and became its secretary, investigating cases such as that of Recy Taylor.</li><li>On 1 December 1955, travelling home from work, she refused to give up her seat; local leaders, looking for a strong test case against segregation, rallied behind her.</li></ul>"
+  },
+  {
+   "h2": "What she achieved",
+   "html": "<ul><li>The bus boycott led by Martin Luther King Jr. lasted 381 days and ended when the courts ruled bus segregation unconstitutional.</li><li>In Detroit she played a key part in John Conyers's 1964 campaign for Congress, kept up her civil rights work, and in 1987 co-founded the Rosa and Raymond Parks Institute for Self Development.</li><li>She received the Presidential Medal of Freedom and the Congressional Gold Medal; when she died on 24 October 2005 she lay in state in the rotunda of the US Capitol.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "She stayed seated because she was tired.",
+   "fact": "She said this was not true: she was no more tired than usual after work, only tired of giving in."
+  },
+  {
+   "myth": "She was the first to refuse.",
+   "fact": "Others had refused before her, including the fifteen-year-old student Claudette Colvin, who was also arrested."
+  }
+ ],
+ "lesson": "Her quiet refusal took years of courage to prepare and cost her dearly. One person saying no to injustice can move many others to stand with her.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Rosa Parks” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Rosa_Parks",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Women in World History: A Biographical Encyclopedia, entry on Rosa Parks, as published on Encyclopedia.com (consulted 29 December 2026): born Tuskegee 4 February 1913; secretary of the local NAACP; registered to vote after repeated efforts in 1945; a seamstress arrested on 1 December 1955 on the Cleveland Avenue bus",
+   "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/parks-rosa-1913",
+   "link_label": "encyclopedia.com"
+  }
+ ],
+ "checked": "2026-12-29",
+ "home": {
+  "page": "christianity.html",
+  "label": "Christianity"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}
