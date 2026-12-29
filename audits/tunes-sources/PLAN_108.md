@@ -93,7 +93,7 @@ Balance: South Asia 24 · East and South-East Asia 14 · Middle East and Central
 13. Omanathinkal Kidavo (Irayimman Thampi, Malayalam lullaby)
 14. Moko Kahan Dhundhe Re Bande (Kabir)
 15. Payoji Maine Ram Ratan Dhan Payo (Mirabai)
-16. Dama Dam Mast Qalandar (Sufi qawwali, traditional)
+16. Bullha Ki Jana Main Kaun (Bulleh Shah's kafi; replaces Dama Dam Mast Qalandar, whose sung words and tune date from the 1950s and may still be protected)
 17. Ek Onkar, the Mul Mantar (Guru Nanak)
 18. Aigiri Nandini, the Mahishasura Mardini Stotram
 19. Hanuman Chalisa (Tulsidas; the traditional Mishra Khamaj melody)

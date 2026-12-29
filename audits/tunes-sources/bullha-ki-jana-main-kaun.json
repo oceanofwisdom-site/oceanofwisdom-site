@@ -1,0 +1,99 @@
+{
+ "slug": "bullha-ki-jana-main-kaun",
+ "name": "Bullha Ki Jana Main Kaun",
+ "maker": "Bulleh Shah (words)",
+ "year": "18th century",
+ "region": "south-asia",
+ "kind": "devotional",
+ "card": "Bulleh Shah's Sufi kafi that asks who am I, beyond every label of faith and place, set to a new melody in raga Kafi.",
+ "home": {
+  "page": "sufism.html",
+  "label": "Sufism"
+ },
+ "title": "Bullha Ki Jana Main Kaun: Bulleh Shah's Kafi, Its Words and a Melody",
+ "description": "Bulleh Shah's Sufi kafi Bullha Ki Jana Main Kaun: the Punjabi words as printed in 1938, their meaning, and a new melody in raga Kafi to play and learn.",
+ "answer": "<p>Bullha Ki Jana Main Kaun (Bullha, what do I know of who I am?) is a kafi, a Sufi song form, by the Punjabi poet Bulleh Shah (1680 to 1757). In verse after verse he refuses every label: he is not the believer in the mosque nor the unbeliever, not Hindu nor Muslim, not of Arabia nor of Lahore, until only the One remains. Wikipedia counts him among the greatest Punjabi poets. The melody below is a new setting made for this site, in raga Kafi.</p>",
+ "melody": {
+  "sa": 62,
+  "sa_name": "D",
+  "bpm": 100,
+  "composed": true,
+  "setting": "Melody composed for this site with an AI assistant in raga Kafi (flattened ga and ni, all other notes natural), counted in eight beats. Lajwanti Rama Krishna notes that kafis are sung in the ragas of the Panjabi musical system but names none for this song, so the raga is our choice; Kafi shares its name with the song form. It is not a traditional or famous tune.",
+  "intro": "The refrain, the first verse, and the refrain again.",
+  "phrases": [
+   {
+    "label": "Refrain",
+    "lyric": "Bullha ki jana mai kaun",
+    "tokens": "S R g M | P - M g | R - S - | - - - -"
+   },
+   {
+    "label": "Verse",
+    "lyric": "na mai moman vice masita,",
+    "tokens": "M P D n | S' - n D | P M P D | P - - -"
+   },
+   {
+    "lyric": "na mai vice kufar dia rita",
+    "tokens": "P D n S' | R' S' n D | P M g R | S - - -"
+   },
+   {
+    "lyric": "na mai paka vice palita,",
+    "tokens": "M P D n | S' - n D | P D n D | P - - -"
+   },
+   {
+    "lyric": "na mai musa na phiraun",
+    "tokens": "P M g M | P - g R | S - - - | - - - -"
+   }
+  ],
+  "order": [
+   0,
+   0,
+   1,
+   2,
+   3,
+   4,
+   0,
+   0
+  ]
+ },
+ "sections": [
+  {
+   "h2": "The words",
+   "html": "<p>The first verse, in Punjabi in the Roman letters used by Lajwanti Rama Krishna in Panjabi Sufi Poets (1938), from the chapter on Bullhe Shah:</p><p>Bullha kijana mai kaun<br>na mai moman vice masita, na mai vice kufar dia rita<br>na mai paka vice palita, na mai musa na phiraun<br>bullha kijana mai kaun</p><p>In our own words: Bullha, what do I know of who I am? I am not the believer in the mosque, nor one who follows unbelieving ways; not among the pure, nor among the impure; I am not Moses, nor Pharaoh. Bullha, what do I know of who I am?</p><p>The later verses go on in the same way: not of water or earth, fire or air; not of Arabia or Lahore; neither Hindu nor Muslim; until the poet knows himself only as the first and the last, with no other beside.</p>"
+  },
+  {
+   "h2": "About the poet",
+   "html": "<ul><li>Bulleh Shah was a Punjabi philosopher, reformer and poet. Wikipedia gives his dates as 1680 to 1757; Rama Krishna's 1938 book gives 1680 to 1758.</li><li>Wikipedia Wikipedia says he wrote more than 150 kafis and is called the poet of the people.</li><li>The kafi is the verse form he used most, popular in Punjabi and Sindhi poetry. Many singers, from street singers to famous Sufi vocalists, have set his kafis to music.</li><li>His kafis were first published together in 1889, in a collection called Qanun-i-Ishq; Rama Krishna cites this kafi from it.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "This is the tune Bulleh Shah sang.",
+   "fact": "Nobody knows how he sang it. This melody is new, composed for this site."
+  },
+  {
+   "myth": "The song belongs to one religion.",
+   "fact": "Its whole point is to step beyond such labels: the poet says he is neither Hindu nor Muslim, and seeks only the One."
+  }
+ ],
+ "lesson": "Bulleh Shah asks the oldest question, who am I, and refuses the easy answers of religion, nation and status. It is a song for anyone who wants to look past labels.",
+ "related": [
+  {
+   "href": "/sufism.html",
+   "label": "Sufism on oceanofwisdom.site"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Words and background: Lajwanti Rama Krishna, Panjabi Sufi Poets, A.D. 1460 to 1900 (Oxford University Press, 1938), chapter on Bullhe Shah, citing Qanun-i-Ishq, volume II, pages 266 to 267, kafi 114 (consulted 29 December 2026)",
+   "url": "https://archive.org/details/punjabi-sufi-poets-signed",
+   "link_label": "archive.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Bulleh Shah” (consulted 29 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Bulleh_Shah",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-29",
+ "free_check": "Words by Bulleh Shah, who died in the 18th century; free everywhere. We quote only the original Punjabi lines; the meaning is in our own words, not the 1938 book's translation. The melody on this page is new, composed for this site; no recording is used."
+}
