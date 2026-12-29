@@ -1,0 +1,138 @@
+{
+ "slug": "amar-shonar-bangla",
+ "name": "Amar Shonar Bangla",
+ "maker": "Rabindranath Tagore, on a Baul melody",
+ "year": 1905,
+ "region": "south-asia",
+ "kind": "anthem",
+ "card": "Tagore's song of love for Bengal, built on a Baul melody, now the national anthem of Bangladesh.",
+ "home": {
+  "page": "classical-languages/bengali.html",
+  "label": "Bengali (Bhasha Atlas)"
+ },
+ "title": "Amar Shonar Bangla: Hear Tagore's Tune and Its True Story",
+ "description": "Hear Amar Shonar Bangla, Tagore's song that became Bangladesh's anthem, played from the published notation, with its story, notes and sources.",
+ "answer": "<p>Amar Shonar Bangla (My Golden Bengal) is a Bengali song by Rabindranath Tagore, first printed in 1905, at the time of the first partition of Bengal. Its melody comes from a Baul song, Ami Kothay Pabo Tare, by the singer Gagan Harkara. In 1971 its first ten lines were adopted as the national anthem of Bangladesh. The refrain below is played from the notation printed in volume 46 of Swarabitan, the collected notations of Tagore's songs.</p>",
+ "melody": {
+  "sa": 62,
+  "sa_name": "D",
+  "bpm": 160,
+  "intro": "This is the opening of the song, the part sung as the anthem, played as printed in Swarabitan, with its repeats.",
+  "score": "Swarabitan, volume 46 (Visva-Bharati, 1955 edition), song 3, pages 9 to 10; the volume names Indira Devi Chaudhurani and Shailajaranjan Majumdar as its notators. A notation was first published in September 1905.",
+  "phrases": [
+   {
+    "label": "Start",
+    "lyric": "Amar",
+    "tokens": "M M"
+   },
+   {
+    "lyric": "shonar Bangla, ami",
+    "tokens": "G G+M -G | R -S -R+S I .n+S+.n -.D - | - .D .n"
+   },
+   {
+    "lyric": "tomay bhalobashi",
+    "tokens": "S S+R -G | R S -R+S I .n S - | - -R -G"
+   },
+   {
+    "lyric": "(held) amar",
+    "tokens": "-R -S - | - M M"
+   },
+   {
+    "lyric": "(held) chi-",
+    "tokens": "-R -S - | - - - I - - S"
+   },
+   {
+    "lyric": "-rodin tomar akash",
+    "tokens": "S S - I R+M M - | P P"
+   },
+   {
+    "lyric": "(held) chi-",
+    "tokens": "- I - - S"
+   },
+   {
+    "lyric": "(held)",
+    "tokens": "-"
+   },
+   {
+    "lyric": "tomar batash, amar prane, ogo",
+    "tokens": "P P -D | P M - I P P+D -n | D P - I - - - | - S' S'"
+   },
+   {
+    "lyric": "amar prane bajay bashi",
+    "tokens": "^P:S' n - | ^P:D P -D+P I ^M:P G - | G G+M -P | - -"
+   }
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   1,
+   2,
+   4,
+   5,
+   6,
+   5,
+   7,
+   8,
+   9
+  ]
+ },
+ "sections": [
+  {
+   "h2": "The story",
+   "html": "<ul><li>Wikipedia says the exact year of the song is not known for certain, though its words appeared in print in September 1905, in Bangadarshan and Baul, at the time of the first partition of Bengal.</li><li>Its melody is derived from the Baul singer Gagan Harkara's song Ami Kothay Pabo Tare.</li><li>A notation of the song was printed with its words in a music journal in the same month, according to Wikipedia. It is printed as song 3 in volume 46 of Swarabitan, the notation we follow here.</li><li>In 1971, during the Bangladesh Liberation War, the first ten lines were adopted as the national anthem of Bangladesh.</li></ul>"
+  },
+  {
+   "h2": "What the words say",
+   "html": "<p>In our own words: my golden Bengal, I love you. Your sky and your breeze play a flute in my heart. In spring the scent of your mango groves drives me wild, and in autumn I see a sweet smile on your ripe fields. When your face is sad, mother, my eyes fill with tears.</p>"
+  },
+  {
+   "h2": "How the tune is built",
+   "html": "<ul><li>Wikipedia says the melody is set to Dadra tala, a cycle of six beats; the printed notation is counted in groups of three.</li><li>The opening line dips below Sa to the low ni and dha before rising, and the line Amar prane bajay bashi climbs to the high Sa. These are our readings of the printed notation.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "Tagore made up the tune himself.",
+   "fact": "Its melody is derived from a Baul song, Ami Kothay Pabo Tare, by Gagan Harkara."
+  },
+  {
+   "myth": "The whole song is the anthem.",
+   "fact": "Only the first ten lines of the poem are sung as Bangladesh's national anthem."
+  },
+  {
+   "myth": "We know it was written in 1905.",
+   "fact": "Its words were printed in 1905, but Wikipedia notes that with no original manuscript the exact year of writing cannot be confirmed."
+  }
+ ],
+ "lesson": "A wandering singer's melody and a poet's words became the voice of a nation. Love for one's land can be sung simply, with no anger in it.",
+ "related": [
+  {
+   "href": "/tunes/ekla-chalo-re.html",
+   "label": "Ekla Chalo Re, another 1905 Tagore song"
+  },
+  {
+   "href": "/lives/rabindranath-tagore.html",
+   "label": "Rabindranath Tagore: his life story"
+  },
+  {
+   "href": "/classical-languages/bengali.html",
+   "label": "Bengali in the Bhasha Atlas"
+  }
+ ],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Amar Sonar Bangla” (consulted 29 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Amar_Sonar_Bangla",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Score and words: Rabindranath Tagore, Swarabitan, volume 46, notation by Indira Devi Chaudhurani (Visva-Bharati, 1955 edition), song 3, pages 8 to 10, as scanned by the Digital Library of India (consulted 29 December 2026)",
+   "url": "https://archive.org/details/in.ernet.dli.2015.336646",
+   "link_label": "archive.org"
+  }
+ ],
+ "checked": "2026-12-29",
+ "free_check": "Words by Rabindranath Tagore (died 1941), melody adapted by him from a Baul song by Gagan Harkara; first published in 1905. Free in India, where the term for Tagore's works ended in 2001, and in the United States, where works published before 1931 are in the public domain. The notes here are our own re-typing of the melody; no recording is used."
+}
