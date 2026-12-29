@@ -18,7 +18,7 @@ Columns: name | field | region | home page. 47 women, 61 men.
 11. Kalpana Chawla | sport | south-asia | ancient-cosmology.html
 12. Sarojini Naidu | arts | south-asia | world-ancient-languages.html
 13. Sree Narayana Guru | faith | south-asia | classical-languages/malayalam.html
-14. M. S. Subbulakshmi | arts | south-asia | world-music-scales.html (on hold: the source read so far documents no low point; needs a better source)
+14. Mirabai | arts | south-asia | world-music-scales.html (replaces M. S. Subbulakshmi, whose sources documented no low point)
 15. Dhyan Chand | sport | south-asia | world-economic-power.html
 16. Jagadish Chandra Bose | science | south-asia | environmental-industrial-microbiology.html
 17. Satyajit Ray | arts | south-asia | classical-languages/bengali.html
@@ -26,7 +26,7 @@ Columns: name | field | region | home page. 47 women, 61 men.
 19. Kamaladevi Chattopadhyay | service | south-asia | cultures-of-the-world.html
 20. E. K. Janaki Ammal | science | south-asia | environmental-industrial-microbiology.html
 21. Verghese Kurien | work | south-asia | environmental-industrial-microbiology.html
-22. Abdul Sattar Edhi | service | south-asia | islam.html (on hold: the source read so far documents no low point; needs a better source)
+22. Abdul Ghaffar Khan | service | south-asia | islam.html (replaces Abdul Sattar Edhi, whose sources documented no low point)
 23. Begum Rokeya | service | south-asia | classical-languages/bengali.html
 24. Ravi Shankar | arts | south-asia | world-music-scales.html
 25. Asima Chatterjee | science | south-asia | healing-traditions.html
@@ -64,7 +64,7 @@ Columns: name | field | region | home page. 47 women, 61 men.
 53. Jalal al-Din Rumi | faith | middle-east | sufism.html
 54. Huda Sha'arawi | service | middle-east | islam.html
 55. Zaha Hadid | work | middle-east | millennial-building-simulator.html
-56. Ahmed Zewail | science | middle-east | metallurgy-minerals.html (on hold: the source read so far documents no low point; needs a better source)
+56. Ibn Rushd (Averroes) | science | middle-east | ancient-cosmology.html (replaces Ahmed Zewail, whose sources documented no low point)
 57. Hassan Fathy | work | middle-east | millennial-building-simulator.html
 58. Forough Farrokhzad | arts | middle-east | world-ancient-languages.html
 59. Ibn al-Haytham | science | middle-east | ancient-cosmology.html
@@ -123,5 +123,5 @@ Columns: name | field | region | home page. 47 women, 61 men.
 ## Oceania (4)
 105. Edmund Hillary | sport | oceania | cultures-of-the-world.html
 106. Kate Sheppard | service | oceania | world-economic-power.html
-107. Fred Hollows | medicine | oceania | healing-traditions.html (on hold: no second source on any reachable site; his autobiography on the Internet Archive is lending-only)
+107. Elizabeth Kenny | medicine | oceania | healing-traditions.html (replaces Fred Hollows, for whom no second source could be reached)
 108. Albert Namatjira | arts | oceania | cultures-of-the-world.html

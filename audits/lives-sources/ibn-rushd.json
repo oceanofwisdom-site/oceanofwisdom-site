@@ -1,0 +1,55 @@
+{
+ "slug": "ibn-rushd",
+ "name": "Ibn Rushd (Averroes)",
+ "years": "1126–1198",
+ "field": "science",
+ "region": "middle-east",
+ "card": "A judge, physician and philosopher who explained Aristotle to the world, he fell from favour in old age, was tried, saw his books ordered burned, and was banished.",
+ "title": "Ibn Rushd (Averroes): From Banishment and Burned Books to the Great Commentator",
+ "description": "Ibn Rushd (Averroes): a family of judges in Córdoba, a caliph's physician, commentaries on Aristotle, a trial, burned books and exile. Two sources.",
+ "answer": "<p>Ibn Rushd (1126–1198), known in Europe as Averroes, was born in Córdoba into a family of judges. He studied law, medicine and philosophy, served as a judge in Seville and Córdoba, and became physician to the Almohad caliph. At the caliph's request he wrote long commentaries explaining Aristotle, and a medical encyclopedia that became a textbook in Europe. In 1195 his fortune turned: a tribunal in Córdoba condemned his teachings, ordered his works burned and banished him to nearby Lucena. According to one account the caliph soon pardoned him; he died in Marrakesh in 1198. Translated into Latin and Hebrew, his work helped revive the study of Aristotle in Europe.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born on 14 April 1126 in Córdoba; his grandfather and father had both been chief judges, but his father lost the post when the Almohads replaced the Almoravids in 1146.</li><li>His patron the caliph Abu Yaqub died in 1184; the new caliph at first kept him in favour.</li><li>In 1195, under pressure from conservative scholars and for political reasons, he was tried in Córdoba; the tribunal condemned his teachings, ordered his works burned and banished him to Lucena.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>In 1169 the philosopher Ibn Tufayl introduced him to the caliph, who complained that Aristotle was hard to understand; Ibn Tufayl suggested Ibn Rushd explain him, and so began his great commentaries.</li><li>In 1153 in Marrakesh he observed the star Canopus, which cannot be seen from Spain, as evidence that the Earth is round.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>He wrote more than 100 books on philosophy, law, medicine and astronomy; his commentaries earned him the name The Commentator in Europe.</li><li>His medical encyclopedia, the Kulliyat, translated into Latin as the Colliget, was used as a textbook in Europe for centuries.</li><li>He died in Marrakesh on 11 December 1198; his ideas started a movement in Europe called Averroism.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "We know exactly what happened to him in 1195.",
+   "fact": "Wikipedia describes a trial, burned books and banishment to Lucena. The Encyclopedia of Philosophy is more cautious: it says he is supposed to have retired, possibly under a cloud, to a village outside Seville, and that details are not available."
+  },
+  {
+   "myth": "He was punished for being a philosopher.",
+   "fact": "Modern scholars mostly see political reasons: the caliph needed the support of conservative scholars for his wars, and some accounts say Ibn Rushd had offended him."
+  }
+ ],
+ "lesson": "He spent his life reasoning carefully, and lost favour when politics turned. The ideas survived the fire and crossed into other languages and faiths.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Averroes” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Averroes",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Encyclopedia of Philosophy, entry on Averroes, as published on Encyclopedia.com (consulted 29 December 2026): born in Córdoba into a family of judges; in Marrakech in 1153 he observed Canopus; judge of Seville from 1169; physician to the caliph from 1182 until about 1195, when he retired under a cloud; died in Marrakech",
+   "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/averroes-c-1126-c-1198",
+   "link_label": "encyclopedia.com"
+  }
+ ],
+ "checked": "2026-12-29",
+ "home": {
+  "page": "ancient-cosmology.html",
+  "label": "Ancient Cosmology"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

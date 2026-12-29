@@ -1,0 +1,55 @@
+{
+ "slug": "elizabeth-kenny",
+ "name": "Elizabeth Kenny",
+ "years": "1880–1952",
+ "field": "medicine",
+ "region": "oceania",
+ "card": "A bush girl without formal nursing training, she treated polio in a way doctors said was dangerous, was criticised by a Royal Commission, and saw her method taken up abroad.",
+ "title": "Elizabeth Kenny: From a Self-Taught Bush Nurse to Changing Polio Care",
+ "description": "Elizabeth Kenny: a broken wrist, a doctor's anatomy books, no formal training, a new polio treatment and a critical Royal Commission. Two sources.",
+ "answer": "<p>Elizabeth Kenny (1880–1952) grew up on farms in rural Australia. At seventeen she broke her wrist and, while recovering at a doctor's home, studied his anatomy books and skeleton. She had no formal nurse training, but nursed in the bush and on troopships in the First World War, where she earned the title Sister. Treating polio, she used hot compresses and gentle movement instead of the splints and casts doctors relied on. A Queensland Royal Commission in 1938 called abandoning splints a grievous error. In 1940 she went to the United States, where doctors in Minneapolis tested her method, and her principles became the basis of physiotherapy for polio.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>She was born on 20 September 1880 in Warialda, New South Wales, to a farming family. A fall from a horse at seventeen broke her wrist.</li><li>She had no formal nursing qualifications; after the war she was for a time unable to work as a nurse because of this.</li><li>Her method went against the medical rule of keeping polio-affected limbs still in splints, and many doctors were hostile.</li><li>A Queensland Royal Commission, reporting in 1938, said her rejection of immobilisation was a grievous error and dangerous, though it praised her clinic.</li><li>In her late sixties she developed Parkinson's disease; she died on 30 November 1952.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>The doctor Aeneas McDonnell, who treated her wrist, became her lifelong mentor; she studied his anatomy books while recovering.</li><li>In 1940 the New South Wales government sent her to America with her adopted daughter Mary; at Minneapolis doctors were impressed and asked her to stay.</li></ul>"
+  },
+  {
+   "h2": "What she achieved",
+   "html": "<ul><li>Her approach of hot packs and passive movement became a foundation of physiotherapy for polio, and helped thousands of children.</li><li>The Sister Kenny Foundation was set up in Minneapolis to support her work, and in the United States she was voted among the most admired women of her time.</li><li>A 1946 film, Sister Kenny, told a romanticised version of her life.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "She was a trained, certified nurse.",
+   "fact": "Women in World History says she completed a nurse training course in 1911; Wikipedia describes her as self-trained, and says she later could not work as a nurse for lack of qualifications."
+  },
+  {
+   "myth": "Everything in her autobiography is accurate.",
+   "fact": "She wrote that she briefly served as matron of a military hospital near Brisbane, but a 1955 check of army records found no evidence of this."
+  }
+ ],
+ "lesson": "She trusted what she saw in her patients when experts said she was wrong. Careful observation, honestly tested, can change medicine, even if the healer has no diploma.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Elizabeth Kenny” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Elizabeth_Kenny",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Women in World History: A Biographical Encyclopedia, entry on Elizabeth Kenny, as published on Encyclopedia.com (consulted 29 December 2026): born in Warialda 20 September 1880; without formal medical training; a broken wrist led her to the home of Dr Aeneas McDonnell and his anatomy books; promoted to sister in 1916; moved to the United States in 1940; died in Brisbane 30 November 1952",
+   "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/kenny-elizabeth-1880-1952",
+   "link_label": "encyclopedia.com"
+  }
+ ],
+ "checked": "2026-12-29",
+ "home": {
+  "page": "healing-traditions.html",
+  "label": "Healing Traditions"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

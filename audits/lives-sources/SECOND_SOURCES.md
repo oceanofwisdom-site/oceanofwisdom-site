@@ -118,8 +118,18 @@ Huda Sha'arawi, Zaha Hadid, Hassan Fathy, Ibn al-Haytham.
 | Kate Sheppard | Women in World History | Birth year 1847 or 1848 |
 | Albert Namatjira | Encyclopedia of World Biography | How much of his sentence he served |
 
-Fred Hollows is on hold: no independent source could be reached (his autobiography on the
-Internet Archive is lending-only), so no page was written.
+Fred Hollows was dropped: no independent source could be reached (his autobiography on the
+Internet Archive is lending-only), so no page was written. Elizabeth Kenny replaces him.
+
+
+## Replacements for the four on-hold lives
+
+| Life (replaces) | Second source | Disagreement stated on the page |
+|---|---|---|
+| Mirabai (Subbulakshmi) | Women in World History | Poisoning stories are legend per Wikipedia, stated as fact by the source; death 1546, 1547 or 1573 |
+| Abdul Ghaffar Khan (Edhi) | Encyclopedia of India | Second wife's death, 1924 or 1926 |
+| Ibn Rushd (Zewail) | Encyclopedia of Philosophy | Trial, book-burning and banishment to Lucena (Wikipedia) or a quiet retirement near Seville with no details known (source) |
+| Elizabeth Kenny (Hollows) | Women in World History | Whether she completed nurse training in 1911 or was self-trained; her claimed hospital service not found in army records |
 
 ## Still on one source (2)
 
