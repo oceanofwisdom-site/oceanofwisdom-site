@@ -24,6 +24,13 @@ before the first batch is written.
    Owner's decision (29 Dec 2026): where no printed score can be found, a page may instead play a freely
    licensed or public-domain recording from Wikimedia Commons, credited by name with its licence, after
    checking that the tune itself is free to use.
+   Owner's decision (29 Dec 2026): where neither a printed score nor a free recording exists, the site may
+   set the song's own words to a melody it composes in the raga a named source gives for that song (or,
+   if no source names one, in a raga we choose and say we chose). Nobody today knows exactly how the old
+   poet-saints sang, so this is honest provided the page says plainly: a melody set for this site, with an
+   AI assistant, in raga X; the words as printed in a named source; not a claim about how the song was
+   first sung or how it is usually sung today. Words must be public domain and checked against that
+   source. An old printed setting (such as Paluskar's 1921 notations) is always preferred to composing.
 4. **The popular melody, on every page (owner's rule, 29 Dec 2026).** Every one of the 108 pages plays
    the song's well-known melody, the one people recognise, because without it a visitor cannot tell
    what the song or its raga sounds like. A raga or scale player may be added as an extra, never instead
