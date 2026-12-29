@@ -109,6 +109,18 @@ Huda Sha'arawi, Zaha Hadid, Hassan Fathy, Ibn al-Haytham.
 | Wilma Rudolph | Women in World History | When she stopped wearing her brace |
 | Rachel Carson | Women in World History | Silent Spring dated 1961 or 1962 |
 
+
+## Oceania batch (3 of 4), written with two sources from the start
+
+| Life | Second source | Disagreement stated on the page |
+|---|---|---|
+| Edmund Hillary | Contemporary Authors (obituary) | Knighted 1953 (Wikipedia) or 1959 (Contemporary Authors) |
+| Kate Sheppard | Women in World History | Birth year 1847 or 1848 |
+| Albert Namatjira | Encyclopedia of World Biography | How much of his sentence he served |
+
+Fred Hollows is on hold: no independent source could be reached (his autobiography on the
+Internet Archive is lending-only), so no page was written.
+
 ## Still on one source (2)
 
 Vaikom Muhammad Basheer and Lin Huiyin. No independent text was found on any reachable site

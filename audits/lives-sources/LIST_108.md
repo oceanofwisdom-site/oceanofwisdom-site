@@ -123,5 +123,5 @@ Columns: name | field | region | home page. 47 women, 61 men.
 ## Oceania (4)
 105. Edmund Hillary | sport | oceania | cultures-of-the-world.html
 106. Kate Sheppard | service | oceania | world-economic-power.html
-107. Fred Hollows | medicine | oceania | healing-traditions.html
+107. Fred Hollows | medicine | oceania | healing-traditions.html (on hold: no second source on any reachable site; his autobiography on the Internet Archive is lending-only)
 108. Albert Namatjira | arts | oceania | cultures-of-the-world.html

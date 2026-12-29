@@ -1,0 +1,55 @@
+{
+ "slug": "albert-namatjira",
+ "name": "Albert Namatjira",
+ "years": "1902–1959",
+ "field": "arts",
+ "region": "oceania",
+ "card": "Raised in a mission dormitory apart from his parents, he became Australia's first famous Aboriginal painter, was cheated over land, jailed for sharing alcohol with kin, and died soon after.",
+ "title": "Albert Namatjira: From a Mission Boy and Camel Driver to a Great Australian Painter",
+ "description": "Albert Namatjira: a mission childhood, years as a camel driver, watercolour lessons, fame, citizenship, a prison sentence and an early death. Two sources.",
+ "answer": "<p>Albert Namatjira (1902–1959) was a Western Arrernte man born at Hermannsburg Mission in Central Australia, where he was raised in a dormitory, separated from his parents. As a young man he was shunned for some years and worked as a camel driver. In 1936 the painter Rex Battarbee taught him watercolour, and from 1938 his landscapes sold out across Australia. In 1957 he became the first Northern Territory Aboriginal person granted full citizenship, which let him buy alcohol but not legally share it with his kin. In 1958 he was convicted of supplying liquor and sentenced to hard labour. He died in 1959, aged 57.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born Elea Namatjira on 28 July 1902 at Hermannsburg Mission, and grew up in the mission dormitory, separated from his parents.</li><li>From 1928 he was ostracised for several years and worked as a camel driver, travelling widely across Central Australia.</li><li>A land lease he was granted was later refused, and he was cheated when he tried to build a house in Alice Springs.</li><li>Citizenship let him drink but not share alcohol with other Aboriginal people, though his custom required him to share with kin. After drinking at his camp ended in the death of a young woman, he was charged with supplying liquor and sentenced to six months, reduced to three on appeal.</li><li>He died of heart disease in Alice Springs hospital on 8 August 1959, months after his release.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>In 1934 he saw an exhibition of watercolours by Rex Battarbee and John Gardner at the mission, and it showed him his own country in a new way.</li><li>In 1936 he guided Battarbee by camel through the ranges, and Battarbee taught him to paint.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>His first solo exhibition, in Melbourne in 1938, was followed by sell-out shows in Sydney and Adelaide; reproductions of his paintings hung in homes all over Australia.</li><li>He received the Queen's Coronation Medal in 1953 and met Queen Elizabeth II in 1954; his work inspired the Hermannsburg School of painters.</li><li>His treatment led many Australians to examine how Aboriginal people were treated by law, and he is remembered as one of the country's most important artists.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "He served his full prison sentence.",
+   "fact": "Sources differ. The Encyclopedia of World Biography says he served three months; Wikipedia says public outcry meant he instead spent less than two months under detention at Papunya, a native reserve."
+  },
+  {
+   "myth": "His paintings simply copied Western art.",
+   "fact": "He learned watercolour technique from Battarbee, but he painted his own Arrernte country, which he knew through its stories, and he chose not to sell the sacred designs of his people."
+  }
+ ],
+ "lesson": "He showed his country's beauty to a nation that did not treat him as an equal. His life asks us to give everyone the same rights and respect we give their art.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Albert Namatjira” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Albert_Namatjira",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Encyclopedia of World Biography, entry on Albert Namatjira, as published on Encyclopedia.com (consulted 29 December 2026): born 1902 in Central Australia; saw Battarbee and Gardner's watercolours at the mission in 1934; first one-man show in Melbourne in 1938; citizenship in 1957; sentenced to six months' hard labour, reduced to three on appeal; died in 1959 within four months of release",
+   "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/albert-namatjira",
+   "link_label": "encyclopedia.com"
+  }
+ ],
+ "checked": "2026-12-29",
+ "home": {
+  "page": "cultures-of-the-world.html",
+  "label": "Cultures of the World"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

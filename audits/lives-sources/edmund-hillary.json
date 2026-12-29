@@ -1,0 +1,55 @@
+{
+ "slug": "edmund-hillary",
+ "name": "Edmund Hillary",
+ "years": "1919–2008",
+ "field": "sport",
+ "region": "oceania",
+ "card": "A small, shy boy who kept bees for a living, he was badly burnt in the war, failed on Cho Oyu, reached Everest's summit, and later lost his wife and daughter in a plane crash.",
+ "title": "Edmund Hillary: From a Shy Beekeeper to Everest and the Sherpa Schools",
+ "description": "The true story of Edmund Hillary: a shy boy, a beekeeper, war burns, Everest with Tenzing Norgay, a family tragedy and schools for the Sherpas. Two sources.",
+ "answer": "<p>Edmund Hillary (1919–2008) grew up in Tuakau, New Zealand, a boy smaller than his classmates and shy, who spent long hours commuting to school. He worked as a beekeeper with his father and brother and climbed in the winters. In 1945 he was badly burnt in an accident while serving with the air force. After a failed attempt on Cho Oyu in 1952, on 29 May 1953 he and Tenzing Norgay became the first climbers confirmed to reach the summit of Everest. He later reached the South Pole overland, and from 1960 built schools and hospitals for the Sherpa people. In 1975 his wife and youngest daughter were killed in a plane crash in Nepal.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born on 20 July 1919 in Auckland. At school he was smaller than his peers and shy, and the long train journey each day kept him from after-school activities.</li><li>He made his living as a beekeeper with his father and brother, tending hundreds of hives and suffering many bee stings a day.</li><li>He first withdrew his application to the air force on grounds of religious conscience; when he did serve, as a navigator, he was badly burnt in an accident in 1945.</li><li>An attempt on Cho Oyu in 1952 failed.</li><li>On 31 March 1975 his wife Louise and their daughter Belinda were killed in a plane crash on their way to join him at Phaphlu, where he was helping to build a hospital.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>In 1939 he climbed Mount Ollivier near Aoraki / Mount Cook, and through climbing he made, he said, his first real friends.</li><li>He joined the British reconnaissance of Everest in 1951 and the ninth British expedition, led by John Hunt, in 1953.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>On 29 May 1953 he and Tenzing Norgay reached the summit of Everest; he was knighted within days.</li><li>With the Commonwealth Trans-Antarctic Expedition he reached the South Pole overland by tractor in 1958, and later reached the North Pole.</li><li>From 1960 his Himalayan Trust helped build many schools and hospitals in Nepal. He died on 11 January 2008 and was given a state funeral.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "Tenzing Norgay was his guide.",
+   "fact": "Tenzing was a fellow climber, and the two reached the top as a team; Tenzing later wrote that Hillary stepped onto the summit first and he followed."
+  },
+  {
+   "myth": "He was knighted in 1959.",
+   "fact": "The Contemporary Authors obituary says 1959, but Wikipedia records his appointment as a Knight Commander of the Order of the British Empire on 6 June 1953, a week after the climb."
+  }
+ ],
+ "lesson": "He was an ordinary, shy man who did one extraordinary thing, and then spent decades giving back to the people of the mountains. He showed that a great achievement is best used to help others.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Edmund Hillary” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Edmund_Hillary",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Contemporary Authors, obituary notice for Edmund Hillary, as published on Encyclopedia.com (consulted 29 December 2026): born Auckland 20 July 1919; died after a heart attack in Auckland 11 January 2008; mountaineer, beekeeper and author; reached the summit with Tenzing Norgay in 1953; founded the Himalayan Trust",
+   "url": "https://www.encyclopedia.com/arts/educational-magazines/hillary-edmund-1919-2008-edmund-percival-hillary-sir-edmund-hillary",
+   "link_label": "encyclopedia.com"
+  }
+ ],
+ "checked": "2026-12-29",
+ "home": {
+  "page": "cultures-of-the-world.html",
+  "label": "Cultures of the World"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

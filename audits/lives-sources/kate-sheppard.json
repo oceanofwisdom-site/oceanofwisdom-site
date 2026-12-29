@@ -1,0 +1,55 @@
+{
+ "slug": "kate-sheppard",
+ "name": "Kate Sheppard",
+ "years": "1848–1934",
+ "field": "service",
+ "region": "oceania",
+ "card": "Her father died when she was a girl, her campaign's petitions failed twice and powerful men worked against it, and she outlived her only son, yet she won women the vote.",
+ "title": "Kate Sheppard: From Failed Petitions to the First Country Where Women Vote",
+ "description": "Kate Sheppard: a father lost young, emigration to New Zealand, petitions that failed in 1891 and 1892, and votes for women in 1893. Two sources.",
+ "answer": "<p>Kate Sheppard (1848–1934) was born in Liverpool to Scottish parents; her father died when she was about fourteen. In 1868 her widowed mother moved the family to Christchurch, New Zealand. Through the Women's Christian Temperance Union she led the campaign for women's votes, writing pamphlets, organising meetings and collecting signatures. Petitions and bills failed in 1891 and 1892, blocked by opponents in Parliament and fought by the liquor industry. In 1893 a petition with about 30,000 signatures succeeded, and New Zealand became the first country to establish universal suffrage, with women voting alongside men. Her only son died in 1910.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>She was born Catherine Wilson Malcolm in Liverpool; her father died in 1862, in his early forties.</li><li>In 1891 a petition of about 10,000 signatures was presented, but an opponent's amendment was designed to make the bill fail in the upper house, and it did.</li><li>In 1892 a new bill passed the lower house, but the upper house demanded that women vote only by post, and it failed again. The liquor industry was among her strongest opponents.</li><li>Her only son Douglas died of pernicious anaemia in 1910, aged 29, and her only grandchild died of tuberculosis in 1930. Failing health slowed her in later life.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>In Christchurch she joined church and social groups, and the Women's Christian Temperance Union put her in charge of its work on the vote.</li><li>She wrote pamphlets such as Ten Reasons Why the Women of New Zealand Should Vote, lobbied politicians and wrote to newspapers.</li></ul>"
+  },
+  {
+   "h2": "What she achieved",
+   "html": "<ul><li>The 1893 petition, with about 30,000 signatures, led Parliament to extend the vote to women in 1893, making New Zealand the first country to establish universal suffrage.</li><li>She edited The White Ribbon, the first newspaper in New Zealand run by women, and was the first president of the National Council of Women in 1896.</li><li>She died on 13 July 1934. Since 1991 her portrait has been on the New Zealand ten-dollar note.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "Her birth year is certain.",
+   "fact": "Wikipedia gives 10 March 1848; Women in World History gives 1847."
+  },
+  {
+   "myth": "She won the vote in one try.",
+   "fact": "It took three national petitions and several failed bills; Women in World History notes that the last petition was reportedly signed by about one in four adult women."
+  }
+ ],
+ "lesson": "Twice she was defeated, and twice she began again. Patient organising, one signature at a time, changed the law for a whole nation and then the world.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Kate Sheppard” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Kate_Sheppard",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Women in World History: A Biographical Encyclopedia, entry on Kate Sheppard, as published on Encyclopedia.com (consulted 29 December 2026): born Catherine Wilson Malcolm in 1847 in Liverpool; moved at 21 with her widowed mother to Christchurch; one son; three petitions submitted to Parliament, the last signed by about one in four adult women; died in Christchurch in 1934",
+   "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/sheppard-kate-1847-1934",
+   "link_label": "encyclopedia.com"
+  }
+ ],
+ "checked": "2026-12-29",
+ "home": {
+  "page": "world-economic-power.html",
+  "label": "World Economic Power"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}
