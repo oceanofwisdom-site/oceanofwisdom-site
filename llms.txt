@@ -321,6 +321,22 @@ Hub of every page by topic: https://www.oceanofwisdom.site/discover.html
 - [Lakh and Crore: Converting to Million and Billion](https://www.oceanofwisdom.site/ask/lakh-and-crore.html): 1 lakh is 100,000 and 1 crore is 10 million. How Indian digit grouping works and how to convert lakh and crore to million, billion and trillion.
 - [What Is UPI and Who Runs It? NPCI Explained](https://www.oceanofwisdom.site/ask/what-is-upi.html): UPI is India's real-time bank-to-bank payment system, run by NPCI under RBI oversight. How it started in 2016 and what happens when you pay.
 
+## More
+
+- [Famous Tunes of the World: Hear Them, Learn Them, Know Their Story](https://www.oceanofwisdom.site/tunes/): Famous tunes from every part of the world, each played in your browser from a public-domain score, with its true story and named sources.
+- [Aathichudi: Avvaiyar's Tamil Lines of Wisdom, Sung to a Melody](https://www.oceanofwisdom.site/tunes/aathichudi.html): Avvaiyar's Aathichudi, the Tamil alphabet of good habits: its first lines, their meaning, and a new, easy melody in raga Mohanam to sing and learn.
+- [Amar Shonar Bangla: Hear Tagore's Tune and Its True Story](https://www.oceanofwisdom.site/tunes/amar-shonar-bangla.html): Hear Amar Shonar Bangla, Tagore's song that became Bangladesh's anthem, played from the published notation, with its story, notes and sources.
+- [Beet Gaye Din Bhajan Bina Re: Kabir's Bhajan, Words and a Melody in Bhairavi](https://www.oceanofwisdom.site/tunes/beet-gaye-din-bhajan-bina-re.html): Kabir's bhajan Beet Gaye Din Bhajan Bina Re: the words as printed in 1921, their meaning, and a new melody in raga Bhairavi you can play and learn.
+- [Bullha Ki Jana Main Kaun: Bulleh Shah's Kafi, Its Words and a Melody](https://www.oceanofwisdom.site/tunes/bullha-ki-jana-main-kaun.html): Bulleh Shah's Sufi kafi Bullha Ki Jana Main Kaun: the Punjabi words as printed in 1938, their meaning, and a new melody in raga Kafi to play and learn.
+- [Ek Onkar, the Mul Mantar: Its Words, Meaning and a Simple Melody](https://www.oceanofwisdom.site/tunes/ek-onkar-mul-mantar.html): The Mul Mantar, Ik Onkar, the opening of the Guru Granth Sahib: its words in Gurmukhi and English letters, its meaning, and a simple new melody.
+- [Ekla Chalo Re: Hear Tagore's Tune and Learn Its True Story](https://www.oceanofwisdom.site/tunes/ekla-chalo-re.html): Hear Ekla Chalo Re, Tagore's 1905 song of walking alone, played from the published notation, with its story, notes to sing, and sources.
+- [Gayatri Mantra: Its Words, Meaning and the Pitch of Its Vedic Accents](https://www.oceanofwisdom.site/tunes/gayatri-mantra.html): The Gayatri Mantra from the Rig Veda: its words with their Vedic accent marks, their meaning, and a simple rendering of the accents you can play and learn.
+- [Hanuman Chalisa: Its Opening Words, Meaning and a Melody in Mishra Khamaj](https://www.oceanofwisdom.site/tunes/hanuman-chalisa.html): The Hanuman Chalisa by Tulsidas: its opening dohas and chaupais as printed, their meaning, and a new melody in raga Mishra Khamaj to play and learn.
+- [Lalitha Sahasranamam: Its First Names, Their Meaning and a Melody](https://www.oceanofwisdom.site/tunes/lalitha-sahasranamam.html): Lalitha Sahasranamam, the thousand names of the goddess Lalita: its first eight names as in a 1925 edition, their meanings, and a new melody in Kalyani.
+- [Omanathinkal Kidavo: Kerala's Lullaby, Its Words and a Melody in Kurinji](https://www.oceanofwisdom.site/tunes/omanathinkal-kidavo.html): Omanathinkal Kidavo, the Malayalam lullaby by Irayimman Thampi: its words, meaning and story, and a new melody in raga Kurinji to play and learn.
+- [Payoji Maine Ram Ratan Dhan Payo: Mirabai's Bhajan, Words and a Melody](https://www.oceanofwisdom.site/tunes/payoji-maine-ram-ratan-dhan-payo.html): Mirabai's bhajan Payoji Maine Ram Ratan Dhan Payo: the words as printed in 1935, their meaning, and a new melody in raga Shri Ranjani to play and learn.
+- [Vishnu Sahasranamam: Its First Names, Their Meaning and a Simple Chant](https://www.oceanofwisdom.site/tunes/vishnu-sahasranamam.html): Vishnu Sahasranamam, the thousand names of Vishnu: its first nine names as listed in a 1927 edition, their meanings, and a new chant in Shankarabharanam.
+
 ## Optional
 
 - [oceanofwisdom.site: Philosophy, Astrology, Languages, Culture](https://www.oceanofwisdom.site/): Free knowledge with its sources named: world philosophies, Vedic astrology, ancient languages, music, metals, healing traditions, culture and 18 working tools.
