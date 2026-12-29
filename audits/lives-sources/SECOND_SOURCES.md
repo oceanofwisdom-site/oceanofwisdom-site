@@ -63,6 +63,32 @@ Huda Sha'arawi, Zaha Hadid, Hassan Fathy, Ibn al-Haytham.
 | Verghese Kurien | Remembering Dr V. Kurien (NDDB, c. 2013) | Agrees. |
 | Rukmini Devi Arundale | Report of the Committee for the Prevention of Cruelty to Animals (1957) | Agrees on her animal-welfare bill; does not cover her dance. |
 
+
+## Europe batch (20), written with two sources from the start
+
+| Life | Second source | Disagreement stated on the page |
+|---|---|---|
+| Marie Curie | Nobel biography; Women in World History | Why she left Warsaw for Paris |
+| Louis Pasteur | Complete Dictionary of Scientific Biography | Reliance on assistants and on Toussaint's work |
+| Florence Nightingale | Women in World History | The 42% to 2% death-rate claim |
+| Beethoven | Baker's Biographical Dictionary of Musicians | Cause of deafness; only the baptism date is recorded |
+| Leonardo da Vinci | Renaissance: An Encyclopedia for Students | Exact birthplace; Vasari's stories |
+| Galileo Galilei | Renaissance: An Encyclopedia for Students | Year he enrolled at Pisa, 1580 or 1581 |
+| Alan Turing | Encyclopedia of Philosophy | The inquest verdict on his death |
+| Anne Frank | Reference Guide to Holocaust Literature | Date of death, March or February 1945 |
+| Albert Einstein | Nobel biography | Year of diploma, 1900 or 1901 |
+| Vincent van Gogh | Ludovici, Letters of a Post-Impressionist (1912), preface | The preface wrongly places his death in a hospital |
+| Michael Faraday | Encyclopedia of Philosophy | None found |
+| Ada Lovelace | Science and Its Times | Debate over her share of the first program |
+| Rosalind Franklin | Women in World History | None found |
+| Charles Darwin | Encyclopedia of Philosophy | None found; his orthodox outlook when he sailed |
+| Maria Montessori | Encyclopedia of Education | First woman doctor in Italy, or one of the first |
+| Alexander Fleming | Nobel biography | None found; the claim he gave up on penicillin |
+| Irena Sendler | Encyclopedia of World Biography | The figure of 2,500 children |
+| Fridtjof Nansen | Nobel biography | None found |
+| Lise Meitner | Women in World History | Year she entered university, 1901 or 1902; birth date |
+| Hildegard of Bingen | New Catholic Encyclopedia | Her age when enclosed; number of siblings |
+
 ## Still on one source (2)
 
 Vaikom Muhammad Basheer and Lin Huiyin. No independent text was found on any reachable site

@@ -1,0 +1,55 @@
+{
+ "slug": "lise-meitner",
+ "name": "Lise Meitner",
+ "years": "1878–1968",
+ "field": "science",
+ "region": "europe",
+ "card": "Barred from university as a girl, she worked unpaid in a basement woodshop, fled the Nazis in 1938, explained nuclear fission, and was left out of the Nobel Prize for it.",
+ "title": "Lise Meitner: From an Unpaid Guest in a Basement to Explaining Nuclear Fission",
+ "description": "Lise Meitner: closed universities, unpaid work in a basement lab, escape from Nazi Germany, the physics of fission, and a Nobel she never got. Two sources.",
+ "answer": "<p>Lise Meitner (1878–1968) grew up in Vienna when girls could not attend public universities. When that changed, she became only the second woman to earn a doctorate in physics there. In Berlin she worked with the chemist Otto Hahn for years without pay, at first allowed only into a basement woodworking shop. As a woman of Jewish birth she lost her post under the Nazis and fled Germany in 1938. That winter, with her nephew Otto Frisch, she explained that Hahn's results meant the uranium nucleus had split, and named it fission. Hahn alone received the Nobel Prize for it.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>She was born in Vienna in November 1878 into a Jewish family; the only career then open to women was teaching, and girls could not enter public universities until 1897.</li><li>In Berlin she worked unpaid, as a guest, in a basement woodworking shop with its own entrance, and was not allowed into the rest of the institute.</li><li>The Nazi race laws cost her her positions, and after Germany annexed Austria in 1938 she lost her citizenship. In July 1938 she escaped to the Netherlands, and later settled in Stockholm.</li><li>The 1944 Nobel Prize in Chemistry for nuclear fission went to Hahn alone, though she was nominated many times.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>After passing the school-leaving exam as an outside candidate in 1901, she studied physics at the University of Vienna and earned her doctorate in 1906.</li><li>In 1907 she went to Berlin to hear Max Planck's lectures and began a long collaboration with Otto Hahn.</li></ul>"
+  },
+  {
+   "h2": "What she achieved",
+   "html": "<ul><li>She became head of the physics department at the Kaiser Wilhelm Institute for Chemistry, and the first woman in Germany to hold the title of professor.</li><li>In late 1938, with Otto Frisch, she gave the correct physical explanation of nuclear fission, published in <em>Nature</em> in February 1939.</li><li>She declined an offer to work on the Allied atomic bomb project. She died on 27 October 1968 in Cambridge, and element 109, meitnerium, is named after her.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "Her birthday is certain.",
+   "fact": "The Vienna Jewish community's register gives 17 November 1878, but all her other documents, and her own use, give 7 November."
+  },
+  {
+   "myth": "She entered the University of Vienna in 1901.",
+   "fact": "Wikipedia says October 1901; Women in World History says 1902. Sources differ."
+  }
+ ],
+ "lesson": "She was shut out again and again, of a university, of a building, of her country, and of a prize. She kept doing honest science and refused to build weapons.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Lise Meitner” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Lise_Meitner",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Women in World History: A Biographical Encyclopedia, entry on Lise Meitner, as published on Encyclopedia.com (consulted 29 December 2026): born Vienna 7 November 1878; her father insisted she first get a teaching diploma; entered the University of Vienna in 1902; the first woman in Germany to hold the title professor; died Cambridge 27 October 1968",
+   "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/meitner-lise-1878-1968",
+   "link_label": "encyclopedia.com"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "metallurgy-minerals.html",
+  "label": "Metallurgy & Minerals"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

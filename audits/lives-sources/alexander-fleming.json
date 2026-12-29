@@ -1,0 +1,55 @@
+{
+ "slug": "alexander-fleming",
+ "name": "Alexander Fleming",
+ "years": "1881–1955",
+ "field": "medicine",
+ "region": "europe",
+ "card": "A farmer's son who lost his father at seven and worked four years as a shipping clerk, he discovered penicillin, then saw his paper ignored and could not purify the drug.",
+ "title": "Alexander Fleming: From a Shipping Clerk to the Discovery of Penicillin",
+ "description": "The true story of Alexander Fleming: a Scottish farm boy, a shipping office, medical school by chance, a mouldy dish in 1928, and years of neglect. Two sources.",
+ "answer": "<p>Alexander Fleming (1881–1955) was born on a Scottish farm; his father died when he was seven. He worked for four years in a London shipping office until money left by an uncle let him study medicine. In September 1928 he noticed that a mould growing on a dish of bacteria had killed them, and named the substance penicillin. His 1929 paper attracted little attention, and neither he nor the chemists he asked could purify it. Only in 1940 did Howard Florey and Ernst Chain's team at Oxford turn it into a usable drug. The three shared the 1945 Nobel Prize.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born on 6 August 1881 at Lochfield farm near Darvel, Ayrshire; his father died when he was seven.</li><li>After school he moved to London and spent four years working in a shipping office.</li><li>His 1929 paper on penicillin drew little attention, and attempts to purify it, including with chemists at the London School of Hygiene, failed.</li><li>For more than ten years he kept the mould alive and sent it to others, looking for a chemist who could make the drug.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>At twenty an uncle's legacy let him enter St Mary's Hospital Medical School in London in 1901, and he joined its research department, partly because the rifle club captain wanted to keep him in the team.</li><li>In 1921 he discovered lysozyme, a natural antibacterial substance, and in 1928, back from holiday, he spotted a mould killing bacteria on one of his culture plates.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>He named penicillin in March 1929 and published his discovery that year.</li><li>Once Florey, Chain and their team purified it, from 1940, penicillin went on to save huge numbers of lives; Fleming shared the 1945 Nobel Prize in Physiology or Medicine with them.</li><li>He was modest about his part, speaking of the Fleming myth and crediting Florey and Chain for making a practical medicine. He died on 11 March 1955.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "Fleming made penicillin into a medicine.",
+   "fact": "He discovered it; the Oxford team led by Florey and Chain purified it and proved its use from 1940."
+  },
+  {
+   "myth": "He gave up on penicillin in the early 1930s.",
+   "fact": "This is a common claim, but Wikipedia notes he kept growing and distributing the mould and kept seeking a chemist to purify it until 1940."
+  }
+ ],
+ "lesson": "He noticed what others might have thrown away, and kept the discovery alive for years when no one else cared. Then he gave others the credit they had earned.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Alexander Fleming” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Alexander_Fleming",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Sir Alexander Fleming, Biographical, from Nobel Lectures, Physiology or Medicine 1942–1962 (Nobel Foundation): born at Lochfield near Darvel, Ayrshire, 6 August 1881; four years in a shipping office before St Mary's Medical School; discovered lysozyme in 1921 and penicillin in 1928",
+   "url": "https://www.nobelprize.org/prizes/medicine/1945/fleming/biographical/",
+   "link_label": "nobelprize.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "environmental-industrial-microbiology.html",
+  "label": "Environmental & Industrial Microbiology"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

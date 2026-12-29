@@ -1,0 +1,55 @@
+{
+ "slug": "ada-lovelace",
+ "name": "Ada Lovelace",
+ "years": "1815–1852",
+ "field": "science",
+ "region": "europe",
+ "card": "Her father left when she was a month old, she was paralysed by measles at 13, and she died at 36, yet her notes on a machine never built are called the first computer program.",
+ "title": "Ada Lovelace: From Illness and a Broken Home to the First Computer Program",
+ "description": "Ada Lovelace: a father who left, paralysis after measles, Babbage's Analytical Engine, the Bernoulli numbers program, and an early death. Two sources.",
+ "answer": "<p>Ada Lovelace (1815–1852) was the only legitimate child of the poet Lord Byron, who left the family when she was a month old and died when she was eight. She was often ill as a child and was paralysed for a time after measles at thirteen. Encouraged by her mother, she studied mathematics, and at eighteen met Charles Babbage, who was designing a mechanical computer, the Analytical Engine. She translated an article about it and added long notes, including a method for calculating Bernoulli numbers, often called the first published computer program. She died of cancer at 36.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>She was born on 10 December 1815. Five weeks later her mother left Lord Byron and took her to her parents' home; Byron left England for good and died in 1824.</li><li>She was often ill as a child, and in June 1829 was paralysed after a bout of measles.</li><li>In 1851 a gambling scheme with friends went disastrously wrong, leaving her thousands of pounds in debt.</li><li>She died of cancer on 27 November 1852, aged 36.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>Her mother had her taught mathematics and science, and she later studied with Augustus De Morgan.</li><li>On 5 June 1833 she met Charles Babbage at one of his evening gatherings, brought by her tutor Mary Somerville, and became fascinated by his Analytical Engine.</li></ul>"
+  },
+  {
+   "h2": "What she achieved",
+   "html": "<ul><li>She translated Luigi Menabrea's article on the Analytical Engine and added seven long notes, including a method for calculating Bernoulli numbers on the machine.</li><li>She saw that such a machine could go beyond calculation, an idea she called poetical science.</li><li>The programming language Ada is named after her.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "Everyone agrees she wrote the first computer program.",
+   "fact": "She is often called the first programmer, but her contribution has been debated by historians; what is clear is that her published notes included the Bernoulli method and a vision of computing beyond numbers."
+  },
+  {
+   "myth": "Babbage's engine was built in her lifetime.",
+   "fact": "The Analytical Engine was never built, and it did not influence the invention of electronic computers, though it anticipated their essential features."
+  }
+ ],
+ "lesson": "She grew up without her father and with long illness, and found in mathematics a world of her own. She looked at a machine of gears and imagined what it could become.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Ada Lovelace” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Ada_Lovelace",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Science and Its Times, entry on Augusta Ada Byron, Countess of Lovelace, as published on Encyclopedia.com (consulted 29 December 2026): taught herself geometry; helped in advanced studies by Augustus De Morgan; translated and annotated Babbage's work; underappreciated in her lifetime",
+   "url": "https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/augusta-ada-byron-countess-lovelace",
+   "link_label": "encyclopedia.com"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "tools.html",
+  "label": "Tools"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

@@ -1,0 +1,55 @@
+{
+ "slug": "maria-montessori",
+ "name": "Maria Montessori",
+ "years": "1870–1952",
+ "field": "service",
+ "region": "europe",
+ "card": "Discouraged, harassed and made to dissect bodies alone at night, she became one of Italy's first women doctors, gave up her son to a wet nurse, and built a new way of teaching.",
+ "title": "Maria Montessori: From a Harassed Medical Student to a New Way of Teaching Children",
+ "description": "Maria Montessori: a father who disapproved, harassment at medical school, a son raised by others, the first Children's House, and exile. Two sources.",
+ "answer": "<p>Maria Montessori (1870–1952) wanted first to be an engineer, then a doctor, at a time when teaching was thought the only proper career for women. Her father disapproved, a professor discouraged her, and at the University of Rome some students and teachers harassed her; she had to dissect bodies alone, after hours. She graduated in medicine in 1896. Her son Mario, born in 1898 outside marriage, was given to a wet nurse in the countryside. In 1907 she opened her first Children's House in a poor district of Rome, and her method spread around the world.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>She was born on 31 August 1870 in Chiaravalle, Italy. Her father loved her but disagreed with her choice to continue her education and wanted her to be a teacher.</li><li>At medical school she met hostility and harassment from some students and professors because she was a woman, and because it was thought improper for her to study naked bodies with men, she did her dissections alone, after hours.</li><li>Her only child, Mario, was born on 31 March 1898 from her relationship with a fellow doctor, Giuseppe Montesano; his family insisted the birth be kept secret, and she had to place the baby with a wet nurse in the countryside. She was reunited with him in his teens.</li><li>Mussolini's government at first supported her schools, then ended Montessori activities in Italy in 1936, and her opposition to fascism forced her into exile.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>After graduating she worked with children with intellectual disabilities, and studied how they learned.</li><li>In 1906 she was asked to care for the children of working families in a new housing block in the poor San Lorenzo district of Rome; the first Casa dei Bambini, or Children's House, opened on 6 January 1907.</li></ul>"
+  },
+  {
+   "h2": "What she achieved",
+   "html": "<ul><li>Her method, with teaching materials such as letters cut from sandpaper for learning to read and write, spread so quickly that by 1912 there were Montessori schools in Paris and many other cities.</li><li>Schools and societies following her ideas were set up across Europe, the Americas, Asia and Australia.</li><li>She died on 6 May 1952 and is remembered as a pioneer of early childhood education.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "She was the first woman doctor in Italy.",
+   "fact": "The Encyclopedia of Education says so, but Wikipedia says only that she was one of the first women to attend medical school in Italy, so the claim of first is not settled."
+  },
+  {
+   "myth": "Her schools were always opposed by Mussolini.",
+   "fact": "He supported Montessori education in the 1920s, before his government shut it down in Italy in 1936."
+  }
+ ],
+ "lesson": "She was told her path was not for women and did it anyway, at a heavy personal cost. She trusted that children, given the right setting, want to learn.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Maria Montessori” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Maria_Montessori",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Encyclopedia of Education, entry on Maria Montessori, as published on Encyclopedia.com (consulted 29 December 2026): graduated in 1896 from the University of Rome medical school despite years of opposition from her father, teachers and male students; the first Children's House was in a very poor district of Rome",
+   "url": "https://www.encyclopedia.com/people/social-sciences-and-law/education-biographies/maria-montessori",
+   "link_label": "encyclopedia.com"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "world-ancient-languages.html",
+  "label": "World Ancient Languages & Living Scripts"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

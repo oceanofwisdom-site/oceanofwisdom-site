@@ -1,0 +1,55 @@
+{
+ "slug": "rosalind-franklin",
+ "name": "Rosalind Franklin",
+ "years": "1920–1958",
+ "field": "science",
+ "region": "europe",
+ "card": "Her X-ray photograph of DNA was shown to rivals without her permission; three men later won the Nobel Prize, and she had died of cancer at 37 before it was awarded.",
+ "title": "Rosalind Franklin: From an Overlooked Scientist to a Key Discoverer of DNA's Structure",
+ "description": "Rosalind Franklin: X-ray images of DNA, Photo 51 shown without her permission, a move to Birkbeck, virus research, and death at 37. Two sources.",
+ "answer": "<p>Rosalind Franklin (1920–1958) was a chemist and X-ray crystallographer. At King's College London from 1951 her X-ray images of DNA, especially Photo 51, taken with her student Raymond Gosling, revealed key features of its structure. Her colleague Maurice Wilkins showed the photograph to James Watson without her permission, and Watson and Francis Crick used it in building their double-helix model of 1953. She moved to Birkbeck, did important work on viruses, and died of ovarian cancer at 37 in 1958. Watson, Crick and Wilkins received the Nobel Prize in 1962.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>She was born on 25 July 1920 in Notting Hill, London, into a wealthy family; her father asked her to give up her university scholarship to a refugee student.</li><li>Cambridge did not yet give women full degrees when she graduated in 1941; it began awarding them in 1947.</li><li>At King's College she clashed with her director John Randall and her colleague Maurice Wilkins; Wilkins showed Photo 51 to Watson without her permission. She left for Birkbeck College in 1953.</li><li>She died of ovarian cancer in London on 16 April 1958, aged 37, the day before she was due to present her virus work in Brussels.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>At Cambridge she studied natural sciences, then researched the structure of coal for the British Coal Utilisation Research Association, earning her PhD in 1945.</li><li>In Paris from 1947 she became an accomplished X-ray crystallographer under Jacques Mering.</li></ul>"
+  },
+  {
+   "h2": "What she achieved",
+   "html": "<ul><li>Her X-ray work at King's revealed key properties of DNA that made the correct double-helix description possible, and she published evidence of the double helix in its A form in <em>Nature</em>.</li><li>At Birkbeck she showed how the protein coat of the tobacco mosaic virus is built, work her colleague Aaron Klug continued to a Nobel Prize in 1982.</li><li>Her work on coal and graphite was appreciated in her lifetime.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "She was fully credited in her lifetime.",
+   "fact": "Her contribution to the DNA structure was largely unrecognised while she lived, and James Watson's 1968 memoir gave an incomplete and unflattering picture of her that others later corrected."
+  },
+  {
+   "myth": "She was denied the Nobel Prize while alive.",
+   "fact": "The 1962 prize came four years after her death. Watson later said that, had she lived, she should have received a Nobel Prize in Chemistry."
+  }
+ ],
+ "lesson": "Her careful work was used by others before she was ready to publish it. She did not stop; she moved on and did more fine science until illness ended her life.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Rosalind Franklin” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Rosalind_Franklin",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Women in World History: A Biographical Encyclopedia, entry on Rosalind Franklin, as published on Encyclopedia.com (consulted 29 December 2026): born London 25 July 1920; Cambridge; PhD 1945; Paris 1947; King's College 1951; Birkbeck; died London 16 April 1958",
+   "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/franklin-rosalind-1920-1958",
+   "link_label": "encyclopedia.com"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "environmental-industrial-microbiology.html",
+  "label": "Environmental & Industrial Microbiology"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

@@ -1,0 +1,55 @@
+{
+ "slug": "hildegard-of-bingen",
+ "name": "Hildegard of Bingen",
+ "years": "1098–1179",
+ "field": "faith",
+ "region": "europe",
+ "card": "A sickly child given to a monastery as a girl, she hid her visions for decades and fell ill when she hesitated to write them, then became a writer, composer and abbess.",
+ "title": "Hildegard of Bingen: From a Sickly Child in a Cell to Abbess, Writer and Composer",
+ "description": "Hildegard of Bingen: a sickly child given to a convent, visions kept secret for years, illness, a fight with an abbot, and her music. Two sources.",
+ "answer": "<p>Hildegard of Bingen (about 1098–1179) was a sickly child who said she had visions from a very young age. Her parents gave her to the Benedictine monastery at Disibodenberg, where she was enclosed with the visionary Jutta. She told almost no one of her visions, and when at 42 she felt commanded to write them down, she hesitated and fell ill. Her first book, <em>Scivias</em>, was read to Pope Eugenius III, who blessed it. She fought her abbot to move her nuns to their own house at Rupertsberg, and left more surviving chants than any other composer of the Middle Ages.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>She was born around 1098, sickly from birth, and is traditionally said to have been her parents' tenth child.</li><li>As a girl she was given to the monastery at Disibodenberg and enclosed with Jutta, who taught her to read and write; when she arrived, and how old she was, is debated.</li><li>She kept her visions secret for years. In 1141, when she believed she was commanded to write them down, she still held back and became physically ill.</li><li>When Abbot Kuno refused to let her nuns move, she fell so ill she could not leave her bed; he gave way only then. Near the end of her life she defied the clergy of Mainz, who wanted to dig up an excommunicated man buried at her convent.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>When Jutta died in 1136 the nuns elected Hildegard as their leader.</li><li>She began to write her visions with the help of the monk Volmar, and in 1148 parts of her unfinished <em>Scivias</em> were read to Pope Eugenius III, who sent her his blessing.</li></ul>"
+  },
+  {
+   "h2": "What she achieved",
+   "html": "<ul><li>She founded the convents of Rupertsberg in 1150 and Eibingen in 1165, travelled to preach, and wrote widely on theology, medicine and nature.</li><li>She wrote both the words and music of her chants, and more survive by her than by any other composer of the Middle Ages.</li><li>She died on 17 September 1179. In 2012 Pope Benedict XVI declared her a saint for the whole Church and named her a Doctor of the Church.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "She entered the monastery at eight.",
+   "fact": "Her own account says she was eight, but records show Jutta was enclosed in 1112, when Hildegard would have been about 14; some scholars think she came at eight and was enclosed six years later."
+  },
+  {
+   "myth": "She was the youngest of ten children.",
+   "fact": "That is the tradition, but there are records of only seven older siblings."
+  }
+ ],
+ "lesson": "She was told to be quiet and stay hidden, and for years she was. When she finally spoke, she wrote, healed, built and sang with a voice that still carries.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Hildegard of Bingen” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Hildegard_of_Bingen",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: New Catholic Encyclopedia, entry on St. Hildegard of Bingen, as published on Encyclopedia.com (consulted 29 December 2026): born Böckelheim 1098; sickly from birth; given to Jutta at eight and clothed as a nun at 15; abbess at 38 on Jutta's death in 1136; died Rupertsberg 17 September 1179",
+   "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/hildegard-bingen-st",
+   "link_label": "encyclopedia.com"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "world-music-scales.html",
+  "label": "World Music Scales"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

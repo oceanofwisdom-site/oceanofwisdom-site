@@ -1,0 +1,55 @@
+{
+ "slug": "irena-sendler",
+ "name": "Irena Sendler",
+ "years": "1910–2008",
+ "field": "service",
+ "region": "europe",
+ "card": "She lost her father to typhus caught from his patients, smuggled Jewish children out of the Warsaw Ghetto, was arrested and beaten, and escaped on the day of her execution.",
+ "title": "Irena Sendler: From the Warsaw Ghetto to Saving Jewish Children",
+ "description": "Irena Sendler: a doctor's daughter, a social worker in occupied Warsaw, children smuggled from the Ghetto, arrest, beatings and escape. Two sources.",
+ "answer": "<p>Irena Sendler (1910–2008) was the daughter of a Polish doctor who treated poor patients, including Jews, for free, and who died of typhus caught from them. As a Warsaw social worker during the German occupation, she worked with many others to smuggle Jewish children out of the Warsaw Ghetto and hide them with Polish families and in convents and orphanages, recording their names on lists buried in jars. In October 1943 the Gestapo arrested her. She was beaten and sentenced to death, but the underground council Żegota bribed officials to free her. In 1965 Israel recognised her as Righteous Among the Nations.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>She was born on 15 February 1910 in Warsaw and grew up in Otwock; her father died of typhus in February 1917, when she was seven.</li><li>At university she opposed the separate seating forced on Jewish students, said she was disciplined for it, and was later refused work in Warsaw schools.</li><li>In October 1943 she was arrested by the Gestapo, held in Pawiak prison, interrogated and beaten, and sentenced to death.</li><li>On the day she was to be executed, Żegota bribed German officials and she escaped.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>Working for the city's social welfare department, she could enter the Ghetto, and carried papers listing her as a nurse.</li><li>She joined Żegota, the Polish Council to Aid Jews, and from October 1943 headed its children's section.</li></ul>"
+  },
+  {
+   "h2": "What she achieved",
+   "html": "<ul><li>With dozens of helpers she brought Jewish children out of the Ghetto, gave them false identities and found them shelter.</li><li>Under arrest and torture she never gave away the children's names or hiding places.</li><li>After the war she kept up her social work in Warsaw. Israel's Yad Vashem recognised her as Righteous Among the Nations in 1965, and she died on 12 May 2008.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "She saved exactly 2,500 children herself.",
+   "fact": "The Encyclopedia of World Biography gives the figure 2,500, and she repeated it in later life, but Wikipedia notes that her own earlier account named two dozen co-workers and that no list of 2,500 names has ever been found. The exact number is not known."
+  },
+  {
+   "myth": "She worked alone.",
+   "fact": "She worked with many others in Żegota and the city welfare offices; the scale of the rescue was the work of many people."
+  }
+ ],
+ "lesson": "She risked her life, and nearly lost it, for children who were not her own. Courage in the dark was the work of many hands, and she was one of them.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Irena Sendler” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Irena_Sendler",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Encyclopedia of World Biography, entry on Irena Sendler, as published on Encyclopedia.com (consulted 29 December 2026): born Warsaw 15 February 1910; grew up partly in Otwock; her father a physician who treated Jews; smuggled children out of the Warsaw Ghetto, often with forged nurse's papers; credits her with 2,500 children",
+   "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/sendler-irena",
+   "link_label": "encyclopedia.com"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "judaism.html",
+  "label": "Judaism"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

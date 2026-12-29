@@ -1,0 +1,55 @@
+{
+ "slug": "fridtjof-nansen",
+ "name": "Fridtjof Nansen",
+ "years": "1861–1930",
+ "field": "sport",
+ "region": "europe",
+ "card": "He crossed Greenland on skis, failed to reach the North Pole and survived a winter in a stone hut, then spent his last years helping millions of refugees and famine victims.",
+ "title": "Fridtjof Nansen: From the Arctic Ice to Helping the World's Refugees",
+ "description": "Fridtjof Nansen: skiing across Greenland, the Fram, a failed dash for the Pole, a winter in a hut, and the Nansen passport for refugees. Two sources.",
+ "answer": "<p>Fridtjof Nansen (1861–1930) was a Norwegian skier and zoologist. In 1888 he led the first crossing of Greenland's ice cap, choosing to start from the uninhabited east so there could be no retreat. On his Fram expedition of 1893–1896 he and Hjalmar Johansen left the ship to try for the North Pole, turned back at a record 86°14′ north, and spent eight months in a hut of stone and moss before a chance meeting with a British expedition. Later, as the League of Nations' High Commissioner for Refugees, he created the Nansen passport and won the 1922 Nobel Peace Prize.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born on 10 October 1861 near Christiania (now Oslo); an older sibling had died in infancy, and his mother died suddenly in 1877.</li><li>On the Fram expedition he and Johansen left the ship in March 1895 to try for the Pole, but their food would not last; they turned back, lost track of their longitude when they forgot to wind their watches, and had to winter in a hut they built from stones and moss.</li><li>In June 1896 they met the British explorer Frederick Jackson by chance and were brought home.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>He began skiing at two and became an accomplished skier and skater; in 1882 he sailed on a sealer to Greenland, and the Arctic captured him.</li><li>In 1888 he defended his doctorate on the nervous system of marine creatures and led the first crossing of Greenland's interior on skis.</li><li>In 1921 the League of Nations made him its High Commissioner for Refugees.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>His Fram expedition reached a record northern latitude; afterwards he turned to oceanography, made many research cruises and helped develop modern oceanographic equipment.</li><li>He created the Nansen passport for stateless people, recognised by more than 50 countries, and received the 1922 Nobel Peace Prize for his work for those displaced by the First World War.</li><li>He died on 13 May 1930; the Nansen International Office for Refugees carried on his work and won the Nobel Peace Prize in 1938.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "He reached the North Pole.",
+   "fact": "He did not. He turned back at 86°14′ north, then the farthest north anyone had reached."
+  },
+  {
+   "myth": "His refugee work was done alone.",
+   "fact": "He worked with League of Nations staff, among them Vidkun Quisling, who later became notorious as a wartime collaborator."
+  }
+ ],
+ "lesson": "He learned on the ice to go on when the way back is closed. He turned that same stubborn courage to helping people who had lost their homes.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Fridtjof Nansen” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Fridtjof_Nansen",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Fridtjof Nansen, Biographical, from Nobel Lectures, Peace 1901–1925 (Nobel Foundation): born at Store Frøen near Oslo, 10 October 1861; zoology at the University of Oslo from 1881; sealer voyage to Greenland 1882; crossed Greenland from the uninhabited east so there could be no retreat",
+   "url": "https://www.nobelprize.org/prizes/peace/1922/nansen/biographical/",
+   "link_label": "nobelprize.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "cultures-of-the-world.html",
+  "label": "Cultures of the World"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

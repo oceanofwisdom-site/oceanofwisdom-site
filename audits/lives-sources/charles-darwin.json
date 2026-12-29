@@ -1,0 +1,55 @@
+{
+ "slug": "charles-darwin",
+ "name": "Charles Darwin",
+ "years": "1809–1882",
+ "field": "science",
+ "region": "europe",
+ "card": "He gave up medicine because surgery distressed him, was seasick for five years at sea, was ill for most of his life and lost his beloved daughter, yet explained evolution.",
+ "title": "Charles Darwin: From a Failed Medical Student to the Theory of Evolution",
+ "description": "Charles Darwin: a mother lost at eight, medicine abandoned, seasickness on the Beagle, lifelong illness, Annie's death, and the Origin of Species. Two sources.",
+ "answer": "<p>Charles Darwin (1809–1882) lost his mother when he was eight. Sent to Edinburgh to study medicine, he found the lectures dull and surgery distressing and neglected his studies, annoying his father, who sent him to Cambridge to train for the church. Instead he sailed on HMS Beagle from 1831 to 1836, badly seasick but filling notebooks. Back home he was ill for much of his life, and in 1851 his ten-year-old daughter Annie died. In 1858 Alfred Russel Wallace sent him an essay with the same idea he had been working on, and in 1859 he published <em>On the Origin of Species</em>.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born on 12 February 1809 in Shrewsbury; his mother died in July 1817, when he was eight.</li><li>At Edinburgh medical school from 1825 he found the lectures dull and surgery distressing, and neglected his studies, which annoyed his father.</li><li>On the Beagle he suffered badly from seasickness.</li><li>From the late 1830s he was repeatedly laid low by stomach pains, vomiting, palpitations and other symptoms, especially under stress; the cause was never found.</li><li>In 1851 his beloved daughter Annie died aged ten, a devastating blow to him and his wife Emma; two other children died in infancy.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>At Cambridge, where he was meant to prepare to become a country parson, he collected beetles and befriended the botanist John Henslow.</li><li>In 1831 he joined the five-year voyage of HMS Beagle, which made him an established geologist and naturalist; doubts about fixed species began on the Galápagos Islands in 1835.</li><li>In 1858 Wallace's essay led to a joint presentation of their theory of natural selection.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li><em>On the Origin of Species</em> (1859) set out the theory of evolution by natural selection with a mass of evidence.</li><li>He wrote on coral reefs, barnacles, orchids and earthworms, despite constant illness.</li><li>He died on 19 April 1882 and was buried in Westminster Abbey.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "He came up with the idea of natural selection alone.",
+   "fact": "Alfred Russel Wallace reached the same idea independently, and their papers were presented together in 1858."
+  },
+  {
+   "myth": "He set out on the Beagle to prove evolution.",
+   "fact": "According to the Encyclopedia of Philosophy, his outlook when he embarked was orthodox, and he accepted the fixity of species; his doubts came later from what he saw."
+  }
+ ],
+ "lesson": "He failed at the path chosen for him and suffered in body and in grief. Patient observation over decades turned his doubts into one of the great ideas of science.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Charles Darwin” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Charles_Darwin",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Encyclopedia of Philosophy, entry on Charles Robert Darwin, as published on Encyclopedia.com (consulted 29 December 2026): born Shrewsbury; unattracted by medicine at Edinburgh and theology at Cambridge; friendship with Henslow; doubts began at the Galápagos in 1835; recurrent illness",
+   "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/darwin-charles-robert-1809-1882",
+   "link_label": "encyclopedia.com"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "environmental-industrial-microbiology.html",
+  "label": "Environmental & Industrial Microbiology"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

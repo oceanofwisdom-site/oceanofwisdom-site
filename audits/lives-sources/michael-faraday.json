@@ -1,0 +1,55 @@
+{
+ "slug": "michael-faraday",
+ "name": "Michael Faraday",
+ "years": "1791–1867",
+ "field": "science",
+ "region": "europe",
+ "card": "A blacksmith's son with only basic schooling, he became a bookbinder's apprentice, taught himself science from the books he bound, and discovered electromagnetic induction.",
+ "title": "Michael Faraday: From a Bookbinder's Apprentice to the Father of Electricity",
+ "description": "Michael Faraday: a poor boy with little schooling, an apprenticeship to a bookbinder, a job with Humphry Davy, and electromagnetic induction. Two sources.",
+ "answer": "<p>Michael Faraday (1791–1867) was the son of a London blacksmith and had only the most basic schooling. At fourteen he was apprenticed to a bookbinder and read the books that passed through his hands. In 1812 he attended lectures by the chemist Humphry Davy, sent him a 300-page book of notes, and was taken on as his assistant. Though he never learned more than simple algebra, he discovered electromagnetic induction, built the first electric motors and laid foundations of modern electricity. He turned down a knighthood and burial in Westminster Abbey.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born on 22 September 1791 in Newington Butts, Surrey, into a poor family; his father was a blacksmith.</li><li>With only a basic school education he had to teach himself, and his mathematics never went beyond the simplest algebra.</li><li>He and Davy were both injured in an explosion of nitrogen trichloride soon after he joined him.</li><li>In 1821 he published his results on electric rotation without acknowledging his work with Davy and William Wollaston, who had tried and failed to build such a motor. He had a nervous breakdown in 1839.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>At fourteen he became apprentice to the bookbinder George Riebau and, over seven years, read widely, including books of science.</li><li>In 1812 he attended Davy's lectures and sent him a bound book of his notes; in 1813, after Davy injured his eyes, he hired Faraday as his assistant at the Royal Institution.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>He discovered electromagnetic induction, diamagnetism and the laws of electrolysis, and his electromagnetic rotation devices were the basis of electric motor technology.</li><li>His idea of lines of force was later put into equations by James Clerk Maxwell, who considered his way of thinking deeply mathematical.</li><li>He gave public lectures, including the Christmas lectures, turned down a knighthood on religious grounds, and died at Hampton Court on 25 August 1867.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "Great science needs advanced mathematics.",
+   "fact": "Faraday's mathematics went no further than simple algebra; he reasoned in pictures of lines of force, which Maxwell later turned into equations."
+  },
+  {
+   "myth": "He was always generous with credit.",
+   "fact": "In 1821, in his excitement, he published his motor results without acknowledging Davy and Wollaston."
+  }
+ ],
+ "lesson": "No school opened its doors to him, so he made the books he was binding his school. Curiosity and hard work took him further than formal training could.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Michael Faraday” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Michael_Faraday",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Encyclopedia of Philosophy, entry on Michael Faraday, as published on Encyclopedia.com (consulted 29 December 2026): from a poor family with no formal schooling beyond the elementary level; a bookbinder's apprentice who took notes on Davy's lectures and became his assistant",
+   "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/faraday-michael-1791-1867",
+   "link_label": "encyclopedia.com"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "metallurgy-minerals.html",
+  "label": "Metallurgy & Minerals"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}
