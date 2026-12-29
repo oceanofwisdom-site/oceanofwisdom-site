@@ -1,0 +1,124 @@
+{
+ "slug": "ekla-chalo-re",
+ "name": "Ekla Chalo Re",
+ "maker": "Rabindranath Tagore",
+ "year": 1905,
+ "region": "south-asia",
+ "kind": "patriotic",
+ "card": "Tagore's song of courage: if no one answers your call, walk on alone. Played from the 1906 notation.",
+ "home": {
+  "page": "classical-languages/bengali.html",
+  "label": "Bengali (Bhasha Atlas)"
+ },
+ "title": "Ekla Chalo Re: Hear Tagore's Tune and Learn Its True Story",
+ "description": "Hear Ekla Chalo Re, Tagore's 1905 song of walking alone, played from the published notation, with its story, notes to sing, and sources.",
+ "answer": "<p>Ekla Chalo Re (If no one answers your call, walk on alone) is a Bengali song written by Rabindranath Tagore in 1905, during the Swadeshi movement against the partition of Bengal. It urges a person to keep going even when everyone else turns away, and it became one of Mahatma Gandhi's favourite songs. The tune below is played from the notation made by Tagore's niece Indira Devi, first published in 1906 and later printed in volume 46 of Swarabitan, the collected notations of Tagore's songs.</p>",
+ "melody": {
+  "sa": 62,
+  "sa_name": "D",
+  "bpm": 168,
+  "intro": "This is the refrain (sthayi), the part everyone knows, played as printed in Swarabitan, with its repeats.",
+  "score": "Swarabitan, volume 46 (Visva-Bharati, 1955 edition), song 15, pages 52 to 53; notation by Indira Devi Chaudhurani, first published in Sangeet-Vignan Prakashika in 1906.",
+  "phrases": [
+   {
+    "label": "Start",
+    "lyric": "Jodi tor",
+    "tokens": ".N .N .N -"
+   },
+   {
+    "lyric": "d'ak shune keu na ashe, tobe ekla cholo",
+    "tokens": "S - S | R R - I ^M:P - - | M - - I G+M -G - | R S - I R - G | G R -G+R"
+   },
+   {
+    "lyric": "re, jodi tor",
+    "tokens": "S - .N | .N .N -"
+   },
+   {
+    "lyric": "re, tobe",
+    "tokens": "S - - | - M M"
+   },
+   {
+    "lyric": "ekla cholo, ekla cholo, ekla cholo, ekla cholo",
+    "tokens": "M - P | P P - I ^M:P - P | ^P:n n -D I P - M | G ^M:S - I R - G | G R -G+R"
+   },
+   {
+    "lyric": "re, tobe",
+    "tokens": "S -R -M | M P -"
+   },
+   {
+    "lyric": "re",
+    "tokens": "S - - -"
+   }
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   1,
+   3,
+   4,
+   5,
+   4,
+   2,
+   1,
+   6
+  ]
+ },
+ "sections": [
+  {
+   "h2": "The story",
+   "html": "<ul><li>Tagore wrote the song in 1905 at Giridih, in today's Jharkhand. It was one of 22 protest songs he wrote in the Swadeshi period, and with Amar Sonar Bangla it became a key song of the movement against the 1905 partition of Bengal.</li><li>It first appeared, under the title Eka (Alone), in the September 1905 issue of the magazine Bhandar, and was included that year in his song collection Baul. In 1941 it was placed in the Swadesh (Homeland) section of Gitabitan, the complete collection of his songs.</li><li>Its notation was prepared by Tagore's niece Indira Devi and first published in 1906; it was later included in volume 46 of Swarabitan.</li><li>Tagore himself recorded the song some time between 1905 and 1908, but that cylinder record is now lost.</li></ul>"
+  },
+  {
+   "h2": "What the words say",
+   "html": "<p>In our own words: if you call and no one comes, walk on alone. If everyone turns their face away in fear, open your heart and speak your mind alone. If no one looks back on the hard road, tread the thorns with bleeding feet. If no one holds up a light on a stormy night, set your own heart alight and walk on.</p>"
+  },
+  {
+   "h2": "How the tune is built",
+   "html": "<ul><li>As printed, the tune is counted in groups of three beats, two groups to each bar line.</li><li>The refrain climbs from the low Ni up to Sa on the words Jodi tor, and the chorus line ekla cholo uses the flattened ni above Pa before falling back to Sa. These observations are our reading of the printed notation.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "Tagore made up the tune from nothing.",
+   "fact": "According to Wikipedia, the song was based on and influenced by a popular Vaishnava kirtan, Harinaam Diye Jagat Matale Amar Ekla Nitai Re."
+  },
+  {
+   "myth": "It is Gandhi's song.",
+   "fact": "Tagore wrote it in 1905; Wikipedia says it was a favourite of Mahatma Gandhi."
+  },
+  {
+   "myth": "We can hear Tagore's own recording.",
+   "fact": "Tagore recorded it some time between 1905 and 1908, but that record is lost."
+  }
+ ],
+ "lesson": "Sometimes doing the right thing means going on without company. The song gives courage to anyone who has to stand alone for what they believe.",
+ "related": [
+  {
+   "href": "/lives/rabindranath-tagore.html",
+   "label": "Rabindranath Tagore: his life story"
+  },
+  {
+   "href": "/lives/mahatma-gandhi.html",
+   "label": "Mahatma Gandhi: his life story"
+  },
+  {
+   "href": "/classical-languages/bengali.html",
+   "label": "Bengali in the Bhasha Atlas"
+  }
+ ],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Ekla Chalo Re” (consulted 29 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Ekla_Chalo_Re",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Score and words: Rabindranath Tagore, Swarabitan, volume 46, notation by Indira Devi Chaudhurani (Visva-Bharati, 1955 edition), song 15, pages 51 to 54, as scanned by the Digital Library of India (consulted 29 December 2026)",
+   "url": "https://archive.org/details/in.ernet.dli.2015.336646",
+   "link_label": "archive.org"
+  }
+ ],
+ "checked": "2026-12-29",
+ "free_check": "Words and tune by Rabindranath Tagore, who died in 1941; first published in 1905, with the notation first published in 1906. Free in India, where the term for his works ended in 2001, and in the United States, where works published before 1931 are in the public domain. The notation here is our own re-typing of the melody; no recording is used."
+}
