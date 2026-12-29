@@ -321,13 +321,6 @@ Hub of every page by topic: https://www.oceanofwisdom.site/discover.html
 - [Lakh and Crore: Converting to Million and Billion](https://www.oceanofwisdom.site/ask/lakh-and-crore.html): 1 lakh is 100,000 and 1 crore is 10 million. How Indian digit grouping works and how to convert lakh and crore to million, billion and trillion.
 - [What Is UPI and Who Runs It? NPCI Explained](https://www.oceanofwisdom.site/ask/what-is-upi.html): UPI is India's real-time bank-to-bank payment system, run by NPCI under RBI oversight. How it started in 2016 and what happens when you pay.
 
-## More
-
-- [Famous Tunes of the World: Hear Them, Learn Them, Know Their Story](https://www.oceanofwisdom.site/tunes/): Famous tunes from every part of the world, each played in your browser from a public-domain score, with its true story and named sources.
-- [Amar Shonar Bangla: Hear Tagore's Tune and Its True Story](https://www.oceanofwisdom.site/tunes/amar-shonar-bangla.html): Hear Amar Shonar Bangla, Tagore's song that became Bangladesh's anthem, played from the published notation, with its story, notes and sources.
-- [Ekla Chalo Re: Hear Tagore's Tune and Learn Its True Story](https://www.oceanofwisdom.site/tunes/ekla-chalo-re.html): Hear Ekla Chalo Re, Tagore's 1905 song of walking alone, played from the published notation, with its story, notes to sing, and sources.
-- [Gayatri Mantra: Its Words, Meaning and the Pitch of Its Vedic Accents](https://www.oceanofwisdom.site/tunes/gayatri-mantra.html): The Gayatri Mantra from the Rig Veda: its words with their Vedic accent marks, their meaning, and a simple rendering of the accents you can play and learn.
-
 ## Optional
 
 - [oceanofwisdom.site: Philosophy, Astrology, Languages, Culture](https://www.oceanofwisdom.site/): Free knowledge with its sources named: world philosophies, Vedic astrology, ancient languages, music, metals, healing traditions, culture and 18 working tools.

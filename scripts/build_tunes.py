@@ -237,7 +237,10 @@ def main():
     for d in ds:
         check(d)
         (OUT / f"{d['slug']}.html").write_text(page(d), encoding="utf-8")
-    (OUT / "index.html").write_text(hub(ds), encoding="utf-8")
+    if ds:
+        (OUT / "index.html").write_text(hub(ds), encoding="utf-8")
+    elif (OUT / "index.html").exists():
+        (OUT / "index.html").unlink()  # no tunes live: no hub page either
     homes(ds)
     print(f"built {len(ds)} tunes and the hub")
 
