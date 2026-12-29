@@ -1,0 +1,119 @@
+{
+ "slug": "beet-gaye-din-bhajan-bina-re",
+ "name": "Beet Gaye Din Bhajan Bina Re",
+ "maker": "Kabir (words)",
+ "year": "15th century",
+ "region": "south-asia",
+ "kind": "devotional",
+ "card": "Kabir's warning that a life can slip by without devotion, set to a new melody in raga Bhairavi.",
+ "home": {
+  "page": "world-music-scales.html",
+  "label": "World Music Scales"
+ },
+ "title": "Beet Gaye Din Bhajan Bina Re: Kabir's Bhajan, Words and a Melody in Bhairavi",
+ "description": "Kabir's bhajan Beet Gaye Din Bhajan Bina Re: the words as printed in 1921, their meaning, and a new melody in raga Bhairavi you can play and learn.",
+ "answer": "<p>Beet Gaye Din Bhajan Bina Re (The days have gone by without devotion) is a bhajan, a devotional song, in the name of the 15th-century poet-saint Kabir. It tells how childhood went in play and youth in pride, while the mind's craving never ended, and closes with Kabir's line that the saints have crossed over. Vishnu Digambar Paluskar printed it in 1921 in a form of raga Bhairavi, in tala Keherwa. The melody below is a new setting in that raga, made for this site.</p>",
+ "melody": {
+  "sa": 62,
+  "sa_name": "D",
+  "bpm": 104,
+  "composed": true,
+  "setting": "Melody composed for this site with an AI assistant in raga Bhairavi as Paluskar describes it for this bhajan (Sangit Balprakash, 1921, page 38: ga, dha and ni very flat, all other notes natural), counted in Keherwa, eight beats to a cycle. Paluskar's own 1921 notation is a different, older setting.",
+  "intro": "The refrain, the first verse, then the refrain again.",
+  "phrases": [
+   {
+    "label": "Refrain",
+    "lyric": "Beet gaye din",
+    "tokens": "S R g M | P - P -"
+   },
+   {
+    "lyric": "bhajan bina re",
+    "tokens": "d P M g | R g S -"
+   },
+   {
+    "lyric": "Beet gaye din",
+    "tokens": "S R g M | P d n S'"
+   },
+   {
+    "lyric": "bhajan bina re",
+    "tokens": "n d P M | g R S -"
+   },
+   {
+    "label": "Verse",
+    "lyric": "Baal avastha",
+    "tokens": "M P d n | S' - S' -"
+   },
+   {
+    "lyric": "khel gamayo",
+    "tokens": "n S' R' S' | n d P -"
+   },
+   {
+    "lyric": "jab javani",
+    "tokens": "P d n d | P M g -"
+   },
+   {
+    "lyric": "tab maan kiyo re",
+    "tokens": "M g R g | S - - -"
+   }
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "sections": [
+  {
+   "h2": "The words",
+   "html": "<p>As printed by Paluskar in 1921 (Sangit Balprakash, page 38), in Hindi:</p><p lang=\"hi\">बीत गये दीन भजन बिनारे ।<br>बाल अवस्था खेल गमायो । जब जवानी तब मान कियारे ॥<br>लाहे कारण मूल गमायो । अजहून मिटि तेरी मनकी तृष्णारे ॥<br>कहत कबीर सुनो भाई साधो । पार उतर गये सन्त जनारे ॥</p><p>In our own words: the days have slipped away without devotion. Childhood was lost in play, and in youth came pride. Chasing profit, you lost even what you began with, and still the craving in your mind has not ended. Kabir says, listen, good people: the saints have already crossed over.</p>"
+  },
+  {
+   "h2": "About the song",
+   "html": "<ul><li>Songs in Kabir's name were passed on by singers for centuries, and the words vary from book to book. We follow the version Paluskar printed.</li><li>Vishnu Digambar Paluskar founded the Gandharva Mahavidyalaya, a school of Indian classical music, in 1901. In his 1921 book Sangit Balprakash he printed this bhajan with its notation, naming the raga as Chhayalag Bhairavi (Bhairavi with a shade of another raga) and the tala as Keherwa.</li></ul>"
+  },
+  {
+   "h2": "How the melody is built",
+   "html": "<ul><li>Our melody uses only the notes Paluskar gives for this raga: Sa, natural Re, flattened ga, Ma, Pa, flattened dha and flattened ni.</li><li>The refrain stays low and gentle; the verse rises to the upper Sa and Re before falling back.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "This is the tune Kabir sang.",
+   "fact": "Nobody knows how Kabir sang his songs. This melody is new, composed for this site in the raga a 1921 book gives for the song."
+  },
+  {
+   "myth": "Kabir's songs have one fixed text.",
+   "fact": "His songs were handed down orally, and printed versions differ in their words."
+  }
+ ],
+ "lesson": "Kabir's bhajan is a gentle nudge: time passes quickly, so spend some of it on what truly matters.",
+ "related": [
+  {
+   "href": "/world-music-scales.html",
+   "label": "World Music Scales: hear raga scales"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Words, raga and tala: Vishnu Digambar Paluskar, Sangit Balprakash (1921), page 38, as scanned by the Digital Library of India (consulted 29 December 2026)",
+   "url": "https://archive.org/details/in.ernet.dli.2015.379474",
+   "link_label": "archive.org"
+  },
+  {
+   "text": "General reference: Wikipedia, “Kabir” (consulted 29 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Kabir",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-29",
+ "free_check": "Words in the name of Kabir, centuries old; printed in 1921 by Paluskar, who died in 1931. Free in India and the United States. The melody on this page is new, composed for this site, so it raises no copyright question; no recording is used."
+}

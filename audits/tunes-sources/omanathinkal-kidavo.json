@@ -1,0 +1,82 @@
+{
+ "slug": "omanathinkal-kidavo",
+ "name": "Omanathinkal Kidavo",
+ "maker": "Irayimman Thampi (words)",
+ "year": "early 19th century",
+ "region": "south-asia",
+ "kind": "lullaby",
+ "card": "Kerala's best-loved lullaby, written in 1813 for a baby king, set to a new melody in raga Kurinji.",
+ "home": {
+  "page": "classical-languages/malayalam.html",
+  "label": "Malayalam (Bhasha Atlas)"
+ },
+ "title": "Omanathinkal Kidavo: Kerala's Lullaby, Its Words and a Melody in Kurinji",
+ "description": "Omanathinkal Kidavo, the Malayalam lullaby by Irayimman Thampi: its words, meaning and story, and a new melody in raga Kurinji to play and learn.",
+ "answer": "<p>Omanathinkal Kidavo (Are you the darling baby moon?) is a Malayalam lullaby that Irayimman Thampi composed in 1813 for the birth of Swathi Thirunal, the baby king of Travancore. Each line compares the baby to something precious: a lotus, the full moon's light, a parrot's babble. Wikipedia says it was composed in raga Kurinji and Adi tala, though today it is most often sung in Navaroj or Nilambari. The melody below is a new setting in Kurinji, made for this site.</p>",
+ "melody": {
+  "sa": 62,
+  "sa_name": "D",
+  "bpm": 76,
+  "composed": true,
+  "setting": "Melody composed for this site with an AI assistant in raga Kurinji, the raga Wikipedia says the lullaby was first composed in, and counted in Adi tala, eight beats to a cycle. Kurinji moves between the low Ni and Dha, which suits a soothing lullaby. It is not the traditional tune.",
+  "intro": "The first two couplets, sung slowly as a lullaby.",
+  "phrases": [
+   {
+    "lyric": "Omanathinkal kidavo",
+    "tokens": "S - .N S | R G M - | G R S .N | S - - -"
+   },
+   {
+    "lyric": "nalla komala thamara poovo",
+    "tokens": "G M P D | P M G - | R G M G | R S - -"
+   },
+   {
+    "lyric": "Poovil niranja madhuvo",
+    "tokens": "M P D - | P M G R | G M P - | M G R -"
+   },
+   {
+    "lyric": "paripoornendu thante nilavo",
+    "tokens": "S R G M | G R S .N | S - - - | - - - -"
+   }
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   0,
+   1
+  ]
+ },
+ "sections": [
+  {
+   "h2": "The words",
+   "html": "<p>The first two couplets, in Malayalam as given on Wikipedia:</p><p lang=\"ml\">ഓമനത്തിങ്കള്‍ക്കിടാവോ നല്ല കോമളത്താമരപ്പൂവോ<br>പൂവില്‍ നിറഞ്ഞ മധുവോ പരിപൂര്‍ണേന്ദു തന്‍റെ നിലാവോ</p><p>In our own words: are you the darling child of the moon, a soft and lovely lotus flower? Are you the honey that fills the flower, the light of the full moon?</p>"
+  },
+  {
+   "h2": "The story",
+   "html": "<ul><li>Wikipedia says Thampi wrote it at the request of the ruler, Maharani Gowri Lakshmi Bayi, to put the baby Swathi Thirunal to sleep. His birth was long awaited: without a male heir, the kingdom faced annexation by the British.</li><li>The poem's relief shows in lines that call the baby a treasure from God and the fruit of the tree of good fortune.</li><li>It never mentions sleep; Wikipedia notes that the raga itself is meant to bring it. It remains one of the most popular lullabies in Malayalam.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "There is one right tune for it.",
+   "fact": "Wikipedia says it was first composed in raga Kurinji but is most often sung today in Navaroj or Nilambari. Our melody is a new setting in Kurinji."
+  }
+ ],
+ "lesson": "A lullaby is a parent's wonder put into words. These lines show how every child can be someone's whole world.",
+ "related": [
+  {
+   "href": "/classical-languages/malayalam.html",
+   "label": "Malayalam in the Bhasha Atlas"
+  }
+ ],
+ "sources": [
+  {
+   "text": "General reference, words and raga: Wikipedia, “Omanathinkal Kidavo” (consulted 29 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Omanathinkal_Kidavo",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-29",
+ "free_check": "Words by Irayimman Thampi, who died in the 19th century; free in India and the United States. The melody on this page is new, composed for this site, so it raises no copyright question; no recording is used."
+}

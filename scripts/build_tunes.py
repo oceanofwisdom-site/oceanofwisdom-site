@@ -44,6 +44,7 @@ STYLE = """<style>
 .tune-phrase .sg{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.92em;color:#4a4232;overflow-wrap:anywhere}
 .tune-phrase .lb{font-size:.8em;color:#7a6a45;text-transform:uppercase;letter-spacing:.04em}
 .tune-key{font-size:.9em;color:#5a5141}
+.tune-composed{border-left:4px solid #b8892a;background:#fbf7ec;padding:.6em .9em;border-radius:0 10px 10px 0}
 .tune-myths{display:grid;gap:.8em;margin:1em 0}
 .tune-myth{border:1px solid rgba(184,140,40,.4);border-radius:12px;padding:.8em 1em;background:#fffdf7}
 .tune-myth p{margin:.3em 0}.tune-myth .m{color:#8a3b12;font-weight:700}.tune-myth .f{color:#2f6b14}
@@ -109,7 +110,8 @@ def check(d):
     assert d["region"] in REGIONS and d["kind"] in KINDS, d["slug"]
     assert len(d["description"]) <= 160, d["slug"] + ": description over 160 characters"
     assert (ROOT / d["home"]["page"]).is_file(), d["slug"] + ": home page missing"
-    assert d["melody"].get("score"), d["slug"] + ": the printed score for the melody must be named"
+    m = d["melody"]
+    assert m.get("score") or (m.get("composed") and m.get("setting")), d["slug"] + ": name the printed score, or mark the melody as composed and describe the setting"
     body = d["answer"] + "".join(s["html"] for s in d["sections"]) + json.dumps(d["myths"], ensure_ascii=False)
     assert "—" not in body and "<script" not in body.lower(), d["slug"] + ": em dash or script"
     for href in re.findall(r'href="(/[^"#]*)', body) + [r["href"] for r in d.get("related", [])]:
@@ -137,6 +139,7 @@ def page(d):
            f"<h1>{esc(d['name'])}</h1>\n", f'<p class="tune-meta">{esc(d["maker"])} · {esc(str(d["year"]))} · {chips(d)}</p>\n',
            f'<div class="ask-answer oow-lead">{d["answer"]}</div>\n',
            '<h2 id="hear-the-tune">Hear the tune</h2>\n<div class="tune-box">\n',
+           (f'<p class="tune-composed"><strong>A new melody, set for this site.</strong> Nobody today knows exactly how this song was first sung. This melody was composed for this site, with the help of an AI assistant, in the raga named below, using the words as printed in the source named below. It is not a traditional or famous tune.</p>\n' if d["melody"].get("composed") else "") +
            f'<p>{esc(d["melody"]["intro"])} It lasts about {secs} seconds.</p>\n',
            '<div class="tune-controls"><button type="button" id="tune-play">▶ Play</button>'
            '<button type="button" class="alt" id="tune-slow">Play slowly</button>'
@@ -150,7 +153,10 @@ def page(d):
                'Lower-case names (re, ga, dha, ni) are komal, the flattened notes. A dot before a name means the lower octave, a dot after it the upper octave. '
                '– means the note is held for one more beat; two names joined together share one beat; a name in brackets is a quick grace note. '
                f'Here Sa is played as {esc(d["melody"]["sa_name"])}.</p>\n')
-    out.append(f'<p class="tune-key">Notes typed by us from: {esc(d["melody"]["score"])}</p>\n</div>\n')
+    if d["melody"].get("composed"):
+        out.append(f'<p class="tune-key"><strong>About this melody:</strong> {esc(d["melody"]["setting"])}</p>\n</div>\n')
+    else:
+        out.append(f'<p class="tune-key">Notes typed by us from: {esc(d["melody"]["score"])}</p>\n</div>\n')
     out.append('<script type="application/json" id="tune-data">' + json.dumps(data, separators=(",", ":")) + '</script>\n<script src="/tunes/player.js" defer></script>\n')
     for s in d["sections"]:
         sid = re.sub(r"[^a-z0-9]+", "-", s["h2"].lower()).strip("-")
@@ -166,8 +172,10 @@ def page(d):
         f'<li>{esc(s["text"])}' + (f' <a href="{esc(s["url"])}" rel="noopener">{esc(s.get("link_label") or "link")}</a>' if s.get("url") else "") + "</li>"
         for s in d["sources"]) + "</ol>\n")
     out.append(f'<p class="ask-checked">Free to use: {esc(d["free_check"])}</p>\n')
-    out.append(f'<p class="ask-checked">Drafted with an AI assistant. Every claim was checked against the sources named above on {esc(d["checked"])}. '
-               'The melody is played by this page\'s own tone generator from notes we typed in from the printed score named above; it is not a recording. '
+    how = ("The melody was composed for this site with an AI assistant, in the raga named above; it is played by this page's own tone generator and is not a recording. "
+           if d["melody"].get("composed") else
+           "The melody is played by this page's own tone generator from notes we typed in from the printed score named above; it is not a recording. ")
+    out.append(f'<p class="ask-checked">Drafted with an AI assistant. Every claim was checked against the sources named above on {esc(d["checked"])}. ' + how +
                'Quotation marks are used only for names and titles, or for words checked word for word in a source with its page. '
                'Found a mistake? <a href="/contact.html#reflection">Tell us</a> and we will correct it.</p>\n</main>\n')
     out.append(TAIL)

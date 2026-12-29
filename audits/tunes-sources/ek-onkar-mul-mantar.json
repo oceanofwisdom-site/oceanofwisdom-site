@@ -1,0 +1,100 @@
+{
+ "slug": "ek-onkar-mul-mantar",
+ "name": "Ek Onkar (the Mul Mantar)",
+ "maker": "Guru Nanak (words)",
+ "year": "16th century",
+ "region": "south-asia",
+ "kind": "devotional",
+ "card": "The opening words of the Guru Granth Sahib, the root of Sikh belief, set simply to a new melody for learning.",
+ "home": {
+  "page": "sikhism.html",
+  "label": "Sikhism"
+ },
+ "title": "Ek Onkar, the Mul Mantar: Its Words, Meaning and a Simple Melody",
+ "description": "The Mul Mantar, Ik Onkar, the opening of the Guru Granth Sahib: its words in Gurmukhi and English letters, its meaning, and a simple new melody.",
+ "answer": "<p>The Mul Mantar (root verse) is the opening verse of the Guru Granth Sahib, the Sikh scripture. Its twelve words, Wikipedia says, are the most widely known among Sikhs and sum up Guru Nanak's essential teaching. It begins Ik Onkar, often translated There is one god, and describes the One as truth by name, the creator, without fear and without hate, timeless in form, beyond birth, self-existent and known by the Guru's grace. The simple melody below was made for this site to help with learning the words; it is not a kirtan tune of any tradition.</p>",
+ "melody": {
+  "sa": 60,
+  "sa_name": "C",
+  "bpm": 66,
+  "composed": true,
+  "setting": "A plain, chant-like melody composed for this site with an AI assistant, using only the seven natural notes (raga Bilawal), which we chose. No source we found names a raga for the Mul Mantar. It is offered with respect, for learning the words, and does not replace the kirtan of the gurdwara.",
+  "intro": "The Mul Mantar, sung slowly twice.",
+  "phrases": [
+   {
+    "lyric": "Ik Onkar, Sat Nam",
+    "tokens": "S - R G | G - - - | G M P - | P - - -"
+   },
+   {
+    "lyric": "Karta Purakh",
+    "tokens": "P D P M | G - - -"
+   },
+   {
+    "lyric": "Nirbhau Nirvair",
+    "tokens": "G M G R | S - - -"
+   },
+   {
+    "lyric": "Akal Murat",
+    "tokens": "S R G M | P - - -"
+   },
+   {
+    "lyric": "Ajuni Saibhang",
+    "tokens": "P M G R | G - - -"
+   },
+   {
+    "lyric": "Gur Prasad",
+    "tokens": "R G R S | S - - -"
+   }
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "sections": [
+  {
+   "h2": "The words",
+   "html": "<p>In Gurmukhi, as given on Wikipedia:</p><p lang=\"pa\">ੴ ਸਤਿ ਨਾਮੁ ਕਰਤਾ ਪੁਰਖੁ ਨਿਰਭਉ ਨਿਰਵੈਰੁ ਅਕਾਲ ਮੂਰਤਿ ਅਜੂਨੀ ਸੈਭੰ ਗੁਰ ਪ੍ਰਸਾਦਿ॥</p><p>In our own words: there is one God, whose name is truth, the creator, without fear and without hatred, timeless in form, never born, self-existent, known through the Guru's grace.</p>"
+  },
+  {
+   "h2": "About the Mul Mantar",
+   "html": "<ul><li>It stands at the very start of the Guru Granth Sahib and is repeated before many hymns in the scripture.</li><li>Wikipedia says it existed in many versions in the 16th century before Guru Arjan gave it its final form in the 17th century.</li><li>Its first two words, Ik Onkar, are translated in several ways, such as There is one god or One reality is.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "This melody is how the Mul Mantar is sung in the gurdwara.",
+   "fact": "It is not. It is a simple new melody made for this site to help with learning the words."
+  },
+  {
+   "myth": "The Mul Mantar has always had exactly the same form.",
+   "fact": "Wikipedia notes that it existed in many versions before Guru Arjan gave it its final form."
+  }
+ ],
+ "lesson": "In a few words, the Mul Mantar describes a God who is without fear or hatred. It is an invitation to live without them too.",
+ "related": [
+  {
+   "href": "/sikhism.html",
+   "label": "Sikhism on oceanofwisdom.site"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Words and history: Wikipedia, “Mul Mantar” (consulted 29 December 2026), and the sources it cites, including Eleanor Nesbitt and Pashaura Singh",
+   "url": "https://en.wikipedia.org/wiki/Mul_Mantar",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-29",
+ "free_check": "Scripture of the 16th century; free in India and the United States. The melody on this page is new, composed for this site, so it raises no copyright question; no recording is used."
+}
