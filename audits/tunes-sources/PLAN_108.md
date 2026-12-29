@@ -21,6 +21,9 @@ before the first batch is written.
      Internet Archive), a reference work (Encyclopedia.com, Baker's, Grove where reachable), or for
      anthems the government's own published text.
    The notes we play must come from a named printed score. If no score can be found, the tune waits.
+   Owner's decision (29 Dec 2026): where no printed score can be found, a page may instead play a freely
+   licensed or public-domain recording from Wikimedia Commons, credited by name with its licence, after
+   checking that the tune itself is free to use.
 4. **The popular melody, on every page (owner's rule, 29 Dec 2026).** Every one of the 108 pages plays
    the song's well-known melody, the one people recognise, because without it a visitor cannot tell
    what the song or its raga sounds like. A raga or scale player may be added as an extra, never instead
