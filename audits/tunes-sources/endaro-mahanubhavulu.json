@@ -1,0 +1,101 @@
+{
+ "slug": "endaro-mahanubhavulu",
+ "name": "Endaro Mahanubhavulu",
+ "maker": "Tyagaraja (words and original melody)",
+ "year": "before 1847",
+ "region": "south-asia",
+ "kind": "classical",
+ "card": "Tyagaraja's salute to all the great souls, one of his five gems, with a short new melody in Sri raga.",
+ "home": {
+  "page": "classical-languages/telugu.html",
+  "label": "Telugu (Bhasha Atlas)"
+ },
+ "title": "Endaro Mahanubhavulu: Tyagaraja's Telugu Song, Its Meaning and Raga",
+ "description": "Endaro Mahanubhavulu, Tyagaraja's Telugu kriti in Sri raga: its opening words, what they mean, and a short new melody in the same raga to hear.",
+ "answer": "<p>Endaro Mahanubhavulu (so many great souls) is a Telugu song by Tyagaraja (1767 to 1847), one of the Trinity of Carnatic music. It is one of his Pancharatna Kritis, the five gems, and is set in Sri raga and Adi tala. Its opening line salutes all the great souls of the world, and its verses describe the devotees who see God in their hearts and know music deeply. The melody below is a short new one in Sri raga, made for this site; it is not Tyagaraja's own melody.</p>",
+ "melody": {
+  "sa": 60,
+  "sa_name": "C",
+  "bpm": 84,
+  "composed": true,
+  "notice": "<strong>A new melody, not Tyagaraja's.</strong> Tyagaraja set these words to a melody of his own, which musicians have handed down and sing in many versions. The melody on this page is not his: it is a short, simple new melody in the same raga, made for this site with the help of an AI assistant, so you can hear the raga with his words. Listen to a concert performance to hear the real composition.",
+  "setting": "A short melody composed for this site with an AI assistant in Sri raga, the raga Tyagaraja chose, following its scale as Wikipedia gives it: rising Sa Ri Ma Pa Ni Sa, falling Sa Ni Pa Dha Ni Pa Ma Ri Ga Ri Sa (komal Ga and Ni). Eight beats to a line, as in Adi tala.",
+  "intro": "The pallavi, then the anupallavi, then the pallavi again.",
+  "phrases": [
+   {
+    "label": "Pallavi",
+    "lyric": "Endaro mahanubhavulu",
+    "tokens": "S R M P | n - P - | M R g R | S - - -"
+   },
+   {
+    "lyric": "andariki vandanamulu",
+    "tokens": "R M P n | S' - n P | D n P M | R g R S"
+   },
+   {
+    "label": "Anupallavi",
+    "lyric": "Chanduru varnuni andachandamunu",
+    "tokens": "P n S' - | S' R' S' n | P - n P | M - - -"
+   },
+   {
+    "lyric": "hridayaravindamuna juchi",
+    "tokens": "M P n S' | n P D n | P M R - | g R S -"
+   },
+   {
+    "lyric": "brahmananda manubhavinchuva",
+    "tokens": "S R M P | n S' n P | M R g R | S - - -"
+   }
+  ],
+  "order": [
+   0,
+   1,
+   0,
+   1,
+   2,
+   3,
+   4,
+   0,
+   1
+  ]
+ },
+ "sections": [
+  {
+   "h2": "The words",
+   "html": "<p>The pallavi and anupallavi, as given on Wikipedia:</p><p lang=\"te\">ఎందరో మహానుభావులు అందరీకీ వందనములు<br>చందురు వర్ణుని అందచందమును హృదయారవిందమున జూచి బ్రహ్మానందమనుభవించువా</p><p>In our own words: so many great souls there are; my salutations to all of them. Those who see in the lotus of their heart the beauty of the Lord, fair as the moon, and taste the highest joy.</p>"
+  },
+  {
+   "h2": "About the song",
+   "html": "<ul><li>Sri raga, Wikipedia notes, is derived from Kharaharapriya, the 22nd melakarta (parent scale).</li><li>The pallavi and anupallavi were used in the Malayalam film Devadoothan; that film version is a separate, protected work.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "The melody on this page is Tyagaraja's.",
+   "fact": "No. Tyagaraja's own melody is handed down by musicians; ours is a short new melody in the same raga, made for this site."
+  }
+ ],
+ "lesson": "A great composer begins his greatest song by bowing to everyone else. Respect for others' greatness is itself a mark of greatness.",
+ "related": [
+  {
+   "href": "/classical-languages/telugu.html",
+   "label": "Telugu in the Bhasha Atlas"
+  },
+  {
+   "href": "/world-music-scales.html",
+   "label": "World Music Scales: ragas and other scales"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Words, raga and tala: Wikipedia, “Endaro Mahanubhavulu” (consulted 29 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Endaro_Mahanubhavulu",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Tyagaraja's dates: Wikipedia, “Tyagaraja” (consulted 29 December 2026)",
+   "url": "https://en.wikipedia.org/wiki/Tyagaraja",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-29",
+ "free_check": "Words by Tyagaraja, who died in 1847; free everywhere. The English meaning is in our own words. The melody on this page is new, composed for this site; no recording is used."
+}

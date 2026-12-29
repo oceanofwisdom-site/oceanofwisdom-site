@@ -1,0 +1,82 @@
+{
+ "slug": "aigiri-nandini",
+ "name": "Aigiri Nandini (Mahishasura Mardini Stotram)",
+ "maker": "Traditionally credited to Adi Shankara (words)",
+ "year": "date uncertain",
+ "region": "south-asia",
+ "kind": "devotional",
+ "card": "The hymn to Durga, slayer of the buffalo demon, with its rolling refrain jaya jaya he; its first verse to a new melody in raga Durga.",
+ "home": {
+  "page": "hinduism.html",
+  "label": "Hinduism (Sanatana Dharma)"
+ },
+ "title": "Aigiri Nandini: The First Verse of the Mahishasura Mardini Stotram, with a Melody",
+ "description": "Aigiri Nandini, the hymn to Durga as slayer of Mahishasura: its first verse, what it means, and a new melody in raga Durga to play and learn.",
+ "answer": "<p>Aigiri Nandini is the opening of the Mahishasura Mardini Stotram, a Sanskrit hymn of 21 verses praising the goddess Durga, who slays the buffalo demon Mahishasura. Wikipedia says its authorship is attributed to Adi Shankara and that it draws on the Devi Mahatmya. Its first verse ends with the refrain jaya jaya he mahishasuramardini, victory to you, slayer of Mahishasura. The melody below sets the first verse to a new tune made for this site.</p>",
+ "melody": {
+  "sa": 62,
+  "sa_name": "D",
+  "bpm": 132,
+  "composed": true,
+  "setting": "Melody composed for this site with an AI assistant in raga Durga (Sa, Re, Ma, Pa, Dha), which we chose for its name; no source we found names a raga for this hymn.",
+  "intro": "The first verse, then its refrain again.",
+  "phrases": [
+   {
+    "lyric": "Aigiri nandini nanditamedini vishvavinodini nandinute",
+    "tokens": "S - R M | P - M P | D - P M | R - M R | S - R M | P - D P | M - R M | R - - -"
+   },
+   {
+    "lyric": "girivaravindhyashirodhinivasini vishnuvilasini jishnunute",
+    "tokens": "M - P D | S' - D P | M - P D | S' - R' S' | D - P M | P - D P | M - R M | P - - -"
+   },
+   {
+    "lyric": "bhagavati he shitikanthakutumbini bhurikutumbini bhurikrite",
+    "tokens": "D - S' D | P - M P | D - P M | R - M P | M - R S | R - M P | D - P M | R - - -"
+   },
+   {
+    "label": "Refrain",
+    "lyric": "jaya jaya he mahishasuramardini ramyakapardini shailasute",
+    "tokens": "S' - S' - | D - S' - | D - P M | P - D P | M - R M | P - M R | S - R M | S - - -"
+   }
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   3
+  ]
+ },
+ "sections": [
+  {
+   "h2": "The words",
+   "html": "<p>The first verse, in the transliteration given on Wikipedia:</p><p lang=\"sa-Latn\"><em>aigiri nandini nanditamēdini viśvavinōdini nandinutē<br>girivaravindhyaśirōdhinivāsini viṣṇuvilāsinijiṣṇunutē<br>bhagavati hē śitikaṇṭhakuṭumbini bhūrikuṭumbini bhūrikṛtē<br>jaya jaya hē mahiṣāsuramardini ramyakapardini śailasutē</em></p><p>In our own words: daughter of the mountain, who gladdens the earth and delights the whole world, praised by Nandi; who lives on the high peak of the Vindhya hills, who delights Vishnu and is praised by Indra; O goddess, wife of the blue-throated Shiva, mother of a vast family, giver of plenty: victory, victory to you, slayer of Mahishasura, with your lovely braided hair, daughter of the mountain.</p>"
+  },
+  {
+   "h2": "About the hymn",
+   "html": "<ul><li>Mahishasura Mardini means the slayer of the demon Mahisha, a name of Durga.</li><li>Wikipedia says the hymn is mentioned in the Shivarahasya Purana and draws on the Devi Mahatmya, recalling Durga's victories over Mahishasura, Raktabija, and Chanda and Munda.</li><li>In the Devi Mahatmya's story, the gods' combined energies take the form of Durga to defeat Mahishasura.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "Adi Shankara certainly wrote it.",
+   "fact": "Wikipedia says the authorship is attributed to him; it is a traditional attribution."
+  }
+ ],
+ "lesson": "The hymn praises a goddess who is gentle and fierce at once: the mountain's beloved daughter and the destroyer of a tyrant. Strength and kindness belong together.",
+ "related": [
+  {
+   "href": "/hinduism.html",
+   "label": "Hinduism on oceanofwisdom.site"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Words and background: Wikipedia, “Mahishasura Mardini Stotra” (consulted 29 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Mahishasura_Mardini_Stotra",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-29",
+ "free_check": "An old Sanskrit hymn; free everywhere. The English meaning is in our own words. The melody on this page is new, composed for this site; no recording is used."
+}

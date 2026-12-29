@@ -1,0 +1,115 @@
+{
+ "slug": "shiva-tandava-stotram",
+ "name": "Shiva Tandava Stotram",
+ "maker": "Traditionally credited to Ravana (words)",
+ "year": "date unknown",
+ "region": "south-asia",
+ "kind": "devotional",
+ "card": "The hymn of Shiva's dance, credited to Ravana; its first two verses set to a new melody that follows their short-long beat.",
+ "home": {
+  "page": "classical-languages/sanskrit.html",
+  "label": "Sanskrit (Bhasha Atlas)"
+ },
+ "title": "Shiva Tandava Stotram: Its First Verses, Meaning and a New Melody",
+ "description": "The Shiva Tandava Stotram, credited to Ravana: its first two verses as printed in 1916, their meaning, and a new melody in Hindolam that keeps their rhythm.",
+ "answer": "<p>The Shiva Tandava Stotram is a Sanskrit hymn praising the dance (tandava) of Shiva. Tradition credits it to Ravana, the king of Lanka, who was a devotee of Shiva. Wikipedia notes that each line has 16 syllables in which short and long syllables alternate, which gives the hymn its driving beat. The melody below follows that beat exactly, one beat for a short syllable and two for a long one, on a new tune made for this site.</p>",
+ "melody": {
+  "sa": 62,
+  "sa_name": "D",
+  "bpm": 168,
+  "composed": true,
+  "setting": "Melody composed for this site with an AI assistant in raga Hindolam (Sa, komal Ga, Ma, komal Dha, komal Ni), which we chose; no source we found names a raga. The rhythm is taken from the words: each line alternates a short syllable (one beat) with a long one (two beats).",
+  "intro": "Verses 1 and 2 as printed in the 1916 edition, sung to the same tune.",
+  "phrases": [
+   {
+    "label": "Verse 1",
+    "lyric": "Jatakatahasambhrama-bhramannilimpanirjhari",
+    "tokens": "S g - M d - n S' - n d - M g - M d - n d - M g -"
+   },
+   {
+    "lyric": "vilolavichivallari-virajamanamurdhani",
+    "tokens": "g M - d n - S' n - d M - g M - d M - g S - g S -"
+   },
+   {
+    "lyric": "dhagaddhagaddhagajjvalal-lalatapattapavake",
+    "tokens": "M d - n S' - n S' - n d - n S' - n d - M d - M g -"
+   },
+   {
+    "lyric": "kishorachandrashekhare ratih pratikshanam mama",
+    "tokens": "g M - d M - g M - g S - .n S - g M - g S - .n S -"
+   },
+   {
+    "label": "Verse 2",
+    "lyric": "Dharadharendranandini-vilasabandhubandhura",
+    "tokens": "S g - M d - n S' - n d - M g - M d - n d - M g -"
+   },
+   {
+    "lyric": "sphuraddigantasantati-pramodamanamanase",
+    "tokens": "g M - d n - S' n - d M - g M - d M - g S - g S -"
+   },
+   {
+    "lyric": "kripakatakshadhorani-niruddhadurdharapadi",
+    "tokens": "M d - n S' - n S' - n d - n S' - n d - M d - M g -"
+   },
+   {
+    "lyric": "kvachichchidambare mano vinodametu vastuni",
+    "tokens": "g M - d M - g M - g S - .n S - g M - g S - .n S -"
+   }
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "sections": [
+  {
+   "h2": "The words",
+   "html": "<p>Verses 1 and 2, as printed in the Brihat Stotra Ratnakar (Bombay, 1916), page 112, under the title Ravana-krita Shiva-tandava-stotram:</p><p lang=\"sa\">जटाकटाहसंभ्रमभ्रमन्निलिंपनिर्झरीविलोलवीचिवल्लरीविराजमानमूर्धनि ।<br>धगद्धगद्धगज्ज्वलल्ललाटपट्टपावके किशोरचंद्रशेखरे रतिः प्रतिक्षणं मम ॥१॥<br>धराधरेंद्रनंदिनीविलासबंधुबंधुरस्फुरद्दिगंतसंततिप्रमोदमानमानसे ।<br>कृपाकटाक्षधोरणीनिरुद्धदुर्धरापदि क्वचिच्चिदंबरे मनो विनोदमेतु वस्तुनि ॥२॥</p><p>In our own words: on whose head the heavenly river whirls in the great bowl of his matted hair, its waves swaying like creepers; on whose forehead fire blazes, crackling; who wears the young moon as a crown: may my delight be in him at every moment. May my mind find its joy in him, the sky of pure consciousness, companion in play of the mountain king's daughter, in whom beings of every direction rejoice, and whose glance of grace holds back even the hardest troubles.</p>"
+  },
+  {
+   "h2": "About the hymn",
+   "html": "<ul><li>Wikipedia counts 17 four-line verses. Editions differ in how many verses they print and in their order: the 1916 edition we follow opens with the verse above and prints fewer verses, and it does not include the verse beginning jatatavi-galaj-jala-pravaha.</li><li>Wikipedia notes that the ninth and tenth verses end with lists of Shiva's names as the destroyer, and that sound effects and repeated sounds are used often, as in dhagad-dhagad-dhagaj-jvalal (the crackle of fire).</li><li>Parts of the hymn have been set as songs in several Indian films; those settings are separate, protected works.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "Every version of the hymn has the same verses.",
+   "fact": "Editions differ. Wikipedia counts 17 verses; the 1916 edition used here prints fewer, in a different order."
+  },
+  {
+   "myth": "Ravana's authorship is a historical fact.",
+   "fact": "It is a traditional attribution. Wikipedia describes the authorship as traditionally attributed to Ravana."
+  }
+ ],
+ "lesson": "The hymn imagines the whole universe as a dance. Even its sounds dance, short and long, short and long: rhythm can carry meaning as much as words do.",
+ "related": [
+  {
+   "href": "/classical-languages/sanskrit.html",
+   "label": "Sanskrit in the Bhasha Atlas"
+  },
+  {
+   "href": "/hinduism.html",
+   "label": "Hinduism on oceanofwisdom.site"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Words: Brihat Stotra Ratnakar (Nirnaya Sagar Press, Bombay, 1916), pages 112 to 114, as scanned on the Internet Archive (consulted 29 December 2026)",
+   "url": "https://archive.org/details/brihat-stotra-ratnakar-pg-338-339-missing-1916-nirnay-sagar-press",
+   "link_label": "archive.org"
+  },
+  {
+   "text": "Background, verse count and metre: Wikipedia, “Shiva Tandava Stotra” (consulted 29 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Shiva_Tandava_Stotra",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-29",
+ "free_check": "An old Sanskrit hymn; the 1916 printing is also out of copyright in the United States. The English meaning is in our own words. The melody on this page is new, composed for this site; no recording is used."
+}

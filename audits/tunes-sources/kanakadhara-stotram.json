@@ -1,0 +1,107 @@
+{
+ "slug": "kanakadhara-stotram",
+ "name": "Kanakadhara Stotram",
+ "maker": "Traditionally credited to Adi Shankara (words)",
+ "year": "date uncertain",
+ "region": "south-asia",
+ "kind": "devotional",
+ "card": "The hymn to Lakshmi that, legend says, brought a shower of gold to a poor home; its first two verses to a new melody.",
+ "home": {
+  "page": "hinduism.html",
+  "label": "Hinduism (Sanatana Dharma)"
+ },
+ "title": "Kanakadhara Stotram: Its First Verses, the Legend and a New Melody",
+ "description": "The Kanakadhara Stotram to Lakshmi, credited to Adi Shankara: its first two verses as printed in 1916, the legend of the stream of gold, and a new melody.",
+ "answer": "<p>The Kanakadhara Stotram is a Sanskrit hymn to Lakshmi, the goddess of fortune, traditionally credited to Adi Shankara. Its name means the stream of gold. Wikipedia tells the legend that when Shankara recited it, Lakshmi showered a stream of gold into the hut of a poor Brahmin who had helped him. The 1916 edition we follow gives the same story in a footnote, citing the Shankaravijaya. The melody below is new, made for this site; its long and short notes follow the long and short syllables of the verse.</p>",
+ "melody": {
+  "sa": 60,
+  "sa_name": "C",
+  "bpm": 120,
+  "composed": true,
+  "setting": "Melody composed for this site with an AI assistant in raga Shuddha Dhanyasi (Sa, komal Ga, Ma, Pa, komal Ni), which we chose; no source we found names a raga. Each long syllable of the verse is held for two beats and each short one for one beat.",
+  "intro": "Verses 1 and 2 as printed in the 1916 edition, sung to the same tune.",
+  "phrases": [
+   {
+    "label": "Verse 1",
+    "lyric": "Angam hareh pulakabhushanam ashrayanti",
+    "tokens": "S - g - M P - n P M P - g M P - M g - S -"
+   },
+   {
+    "lyric": "bhringanganeva mukulabharanam tamalam",
+    "tokens": "g - M - P n - S' n P M - P n P - M g - M -"
+   },
+   {
+    "lyric": "angikritakhilavibhutir apangalila",
+    "tokens": "P - n - S' n - P M P n - S' n P - M P - g -"
+   },
+   {
+    "lyric": "mangalyadastu mama mangaladevatayah",
+    "tokens": "g - M - P M - g S g M - P M g - M g - S -"
+   },
+   {
+    "label": "Verse 2",
+    "lyric": "Mugdha muhur vidadhati vadane murareh",
+    "tokens": "S - g - M P - n P M P - g M P - M g - S -"
+   },
+   {
+    "lyric": "prematrapapranihitani gatagatani",
+    "tokens": "g - M - P n - S' n P M - P n P - M g - M -"
+   },
+   {
+    "lyric": "mala drishor madhukariva mahotpale ya",
+    "tokens": "P - n - S' n - P M P n - S' n P - M P - g -"
+   },
+   {
+    "lyric": "sa me shriyam dishatu sagarasambhavayah",
+    "tokens": "g - M - P M - g S g M - P M g - M g - S -"
+   }
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ]
+ },
+ "sections": [
+  {
+   "h2": "The words",
+   "html": "<p>Verses 1 and 2, as printed in the Brihat Stotra Ratnakar (Bombay, 1916), page 169, under the title Shri Kanaka (Lakshmi) Stava, composed by Shankara:</p><p lang=\"sa\">अङ्गं हरेः पुलकभूषणमाश्रयन्ती भृङ्गाङ्गनेव मुकुलाभरणं तमालम् ।<br>अङ्गीकृताखिलविभूतिरपाङ्गलीला मङ्गल्यदाऽस्तु मम मङ्गलदेवतायाः ॥१॥<br>मुग्धा मुहुर्विदधती वदने मुरारेः प्रेमत्रपाप्रणिहितानि गतागतानि ।<br>माला दृशोर्मधुकरीव महोत्पले या सा मे श्रियं दिशतु सागरसंभवायाः ॥२॥</p><p>In our own words: as a bee is drawn to a dark tamala tree covered in buds, so the glance of the goddess of good fortune rests on Vishnu, whose body thrills with joy; may that playful sidelong glance, which holds all riches, bring me blessing. Her gaze turns again and again to Vishnu's face, coming and going with love and shyness, like a bee hovering at a great blue lotus: may the glance of Lakshmi, born of the ocean, grant me good fortune.</p>"
+  },
+  {
+   "h2": "The legend",
+   "html": "<ul><li>The footnote in the 1916 edition says that Shankara, while still a young student, composed the hymn in his own village of Kaladi to relieve the hardship of a poor Brahmin housewife, as told in the Shankaravijaya.</li><li>Wikipedia gives the legend that Lakshmi then showered a stream of gold within the hut.</li><li>Wikipedia says the hymn has 22 verses.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "Shankara's authorship is a recorded fact.",
+   "fact": "It is a traditional attribution; Wikipedia says the hymn is attributed by tradition to Adi Shankara."
+  }
+ ],
+ "lesson": "In the legend, the hymn is sung not for the singer but for a poor woman who gave what little she had. The wish it carries is for blessing to reach those in need.",
+ "related": [
+  {
+   "href": "/hinduism.html",
+   "label": "Hinduism on oceanofwisdom.site"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Words: Brihat Stotra Ratnakar (Nirnaya Sagar Press, Bombay, 1916), page 169, as scanned on the Internet Archive (consulted 29 December 2026)",
+   "url": "https://archive.org/details/brihat-stotra-ratnakar-pg-338-339-missing-1916-nirnay-sagar-press",
+   "link_label": "archive.org"
+  },
+  {
+   "text": "Background and legend: Wikipedia, “Kanakadhara Stotra” (consulted 29 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Kanakadhara_Stotra",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-29",
+ "free_check": "An old Sanskrit hymn; the 1916 printing is also out of copyright in the United States. The English meaning is in our own words. The melody on this page is new, composed for this site; no recording is used."
+}

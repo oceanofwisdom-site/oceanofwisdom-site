@@ -1,0 +1,106 @@
+{
+ "slug": "vatapi-ganapatim",
+ "name": "Vatapi Ganapatim",
+ "maker": "Muthuswami Dikshitar (words and original melody)",
+ "year": "before 1835",
+ "region": "south-asia",
+ "kind": "classical",
+ "card": "Dikshitar's Sanskrit song to Ganesha, often the first piece of a Carnatic concert, with a short new melody in raga Hamsadhvani.",
+ "home": {
+  "page": "classical-languages/sanskrit.html",
+  "label": "Sanskrit (Bhasha Atlas)"
+ },
+ "title": "Vatapi Ganapatim: Dikshitar's Song to Ganesha, Its Meaning and Raga",
+ "description": "Vatapi Ganapatim, Muthuswami Dikshitar's Sanskrit kriti to Ganesha in raga Hamsadhvani: its words, their meaning, and a short new melody in the raga.",
+ "answer": "<p>Vatapi Ganapatim is a Sanskrit song (kriti) to Ganesha by Muthuswami Dikshitar (1775 to 1835), one of the Trinity of Carnatic music. It is set in raga Hamsadhvani, and its last line even names the raga. Wikipedia calls it Dikshitar's best-known piece and notes that it is traditionally sung first in many Carnatic concerts in Chennai. The melody below is a short new one in Hamsadhvani, made for this site; it is not Dikshitar's own melody.</p>",
+ "melody": {
+  "sa": 60,
+  "sa_name": "C",
+  "bpm": 88,
+  "composed": true,
+  "notice": "<strong>A new melody, not Dikshitar's.</strong> Dikshitar set these words to a melody of his own, which musicians have handed down and sing in many versions. The melody on this page is not his: it is a short, simple new melody in the same raga, made for this site with the help of an AI assistant, so you can hear the raga with his words. Listen to a concert performance to hear the real composition.",
+  "setting": "A short melody composed for this site with an AI assistant in raga Hamsadhvani (Sa, Ri, Ga, Pa, Ni: five notes, all natural), the raga Dikshitar chose. Eight beats to a line. Dikshitar's own melody was printed in notation in 1896 and in 1904 (see below); we have not copied those settings.",
+  "intro": "The pallavi, the first lines of the anupallavi, and the closing line that names the raga.",
+  "phrases": [
+   {
+    "label": "Pallavi",
+    "lyric": "Vatapi ganapatim bhajeham",
+    "tokens": "G - P - | N S' N P | G P G R | S - - -"
+   },
+   {
+    "lyric": "varanasyam varapradam shri",
+    "tokens": "S R G P | N - P G | R G R S | .N S - -"
+   },
+   {
+    "label": "Anupallavi",
+    "lyric": "bhutadi-samsevita-charanam",
+    "tokens": "P N S' - | R' S' N P | G P N P | G - - -"
+   },
+   {
+    "lyric": "bhuta-bhautika-prapancha-bharanam",
+    "tokens": "G P N S' | G' R' S' N | P G R G | S - - -"
+   },
+   {
+    "lyric": "vitaraginam vinata-yoginam",
+    "tokens": "S R G P | N P G R | G P G R | S - - -"
+   },
+   {
+    "lyric": "vishvakaranam vighnavaranam",
+    "tokens": "P N S' R' | S' N P G | R G R S | .N S - -"
+   },
+   {
+    "label": "Closing line",
+    "lyric": "hamsadhvani bhushita herambam",
+    "tokens": "G P N S' | N P G R | S R G - | R - S -"
+   }
+  ],
+  "order": [
+   0,
+   1,
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   0
+  ]
+ },
+ "sections": [
+  {
+   "h2": "The words",
+   "html": "<p>The pallavi, the anupallavi and the closing line, in the transliteration given on Wikipedia:</p><p lang=\"sa-Latn\"><em>vātāpi gaṇapatiṃ bhajē'ham<br>vāraṇāsyaṃ varapradaṃ śrī<br>bhūtādi-saṃsēvita-caraṇam<br>bhūta-bhautika-prapañca-bharaṇam<br>vītarāgiṇaṃ vinata-yoginam<br>viśvakāraṇaṃ vighnavāraṇam<br>…<br>haṃsadhvani bhūṣita hērambam</em></p><p>In our own words: I worship Ganapati of Vatapi, the elephant-faced giver of boons, whose feet are served by all beings, who upholds the world of the elements, who is free of desire and honoured by yogis, the cause of the universe and the remover of obstacles. The last line calls him Heramba, adorned by the raga Hamsadhvani.</p>"
+  },
+  {
+   "h2": "About the song",
+   "html": "<ul><li>Wikipedia says Hamsadhvani was created by Dikshitar's father, Ramaswami Dikshitar.</li><li>Dikshitar's songs were passed on orally. Wikipedia says the first two sections were printed in Western staff notation by A. M. Chinnaswami Mudaliar in 1896, and the whole song by Subbarama Dikshitar in his Sangita Sampradaya Pradarshini of 1904.</li><li>Wikipedia also notes that every performance differs, because improvisation matters so much in Carnatic music.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "The melody on this page is Dikshitar's.",
+   "fact": "No. Dikshitar's melody is handed down by musicians and was printed in 1896 and 1904; ours is a short new melody in the same raga, made for this site."
+  }
+ ],
+ "lesson": "Concerts begin with a prayer to the remover of obstacles. Starting any work with a quiet moment of humility is a good habit.",
+ "related": [
+  {
+   "href": "/classical-languages/sanskrit.html",
+   "label": "Sanskrit in the Bhasha Atlas"
+  },
+  {
+   "href": "/world-music-scales.html",
+   "label": "World Music Scales: ragas and other scales"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Words, raga, history and printed notations: Wikipedia, “Vatapi Ganapatim” (consulted 29 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Vatapi_Ganapatim",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-29",
+ "free_check": "Words by Muthuswami Dikshitar, who died in 1835; free everywhere. The English meaning is in our own words. The melody on this page is new, composed for this site; no recording is used."
+}
