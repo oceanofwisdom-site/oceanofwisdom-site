@@ -1,0 +1,55 @@
+{
+ "slug": "miriam-makeba",
+ "name": "Miriam Makeba",
+ "years": "1932–2008",
+ "field": "arts",
+ "region": "africa",
+ "card": "Her mother was jailed when she was 18 days old; banned from home for 30 years, refused entry even for her mother's funeral, she sang against apartheid to the world.",
+ "title": "Miriam Makeba: From a Childhood in Poverty to Mama Africa",
+ "description": "Miriam Makeba: a mother jailed, a father lost at six, domestic work, 30 years of exile, a revoked visa and a voice against apartheid. Two sources.",
+ "answer": "<p>Miriam Makeba (1932–2008) was born near Johannesburg. When she was 18 days old her mother was jailed for six months for brewing beer, and her father died when she was six, so she worked as a child. After appearing in the anti-apartheid film <em>Come Back, Africa</em> in 1959, she was not allowed to return home, and South Africa even barred her from her mother's funeral. She became one of the first African singers known worldwide, won a Grammy, spoke against apartheid at the United Nations, and lived in exile for about 30 years before returning in 1990.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>She was born on 4 March 1932 in Prospect township; her mother was a domestic worker, and was imprisoned for six months for selling homemade beer when Miriam was 18 days old.</li><li>Her father died when she was six, and she had to work as a child, including as a domestic worker. A first marriage at 17 was brief and reportedly abusive.</li><li>After the 1959 Venice premiere of <em>Come Back, Africa</em> her passport was invalidated, and when her mother died she was not allowed back for the funeral.</li><li>After she married the Black Power activist Stokely Carmichael in 1968 she lost support in the United States, and her visa was revoked while she was abroad, so the couple moved to Guinea.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>She toured southern Africa in the 1950s with the Manhattan Brothers and the Black Mountain Brothers, and her small role in <em>Come Back, Africa</em> brought her to Venice, London and New York.</li><li>In London she met Harry Belafonte, who became her mentor and helped her make her first solo records in the United States.</li></ul>"
+  },
+  {
+   "h2": "What she achieved",
+   "html": "<ul><li>She and Belafonte won a Grammy in 1966 for <em>An Evening with Belafonte/Makeba</em>, and her song <em>Pata Pata</em> (1967) became a worldwide hit.</li><li>She testified against apartheid at the United Nations, served as a delegate for Guinea, and won the Dag Hammarskjöld Peace Prize in 1986.</li><li>She returned to South Africa in 1990 and died of a heart attack after a concert in Italy on 9 November 2008.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "She left South Africa by choice and stayed away.",
+   "fact": "She meant to return after Venice, but the government invalidated her passport and barred her even from her mother's funeral."
+  },
+  {
+   "myth": "Her fame protected her everywhere.",
+   "fact": "After her marriage to Stokely Carmichael, concerts were cancelled and her American visa was revoked while she was abroad."
+  }
+ ],
+ "lesson": "She was shut out of her own country and then out of her adopted one. Wherever she landed, she kept singing for the people left behind.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Miriam Makeba” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Miriam_Makeba",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Women in World History: A Biographical Encyclopedia, entry on Miriam Makeba, as published on Encyclopedia.com (consulted 29 December 2026): passport invalidated after the 1959 Venice premiere; about 30 years in exile; Dag Hammarskjöld Peace Prize 1986",
+   "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/makeba-miriam-1932",
+   "link_label": "encyclopedia.com"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "world-music-scales.html",
+  "label": "World Music Scales"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

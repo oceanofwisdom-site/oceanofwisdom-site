@@ -1,0 +1,55 @@
+{
+ "slug": "nelson-mandela",
+ "name": "Nelson Mandela",
+ "years": "1918–2013",
+ "field": "service",
+ "region": "africa",
+ "card": "Sentenced to life, he broke rocks and dug lime on Robben Island until the glare damaged his eyes; after 27 years he walked out and led his country to democracy.",
+ "title": "Nelson Mandela: From 27 Years in Prison to President of a Free South Africa",
+ "description": "Nelson Mandela: a life sentence, 18 years on Robben Island, release in 1990, the 1994 election and the Truth and Reconciliation Commission. Two sources.",
+ "answer": "<p>Nelson Mandela (1918–2013) was a lawyer and leader of the African National Congress who fought apartheid in South Africa. After the ANC was banned he argued for an armed wing, and in 1964 he was sentenced to life imprisonment. He spent 27 years in prison, 18 of them on Robben Island, where he broke rocks and worked in a lime quarry. Released in 1990, he negotiated the end of apartheid, became South Africa's first democratically elected president in 1994, and put reconciliation at the centre of his presidency. He shared the Nobel Peace Prize in 1993.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born on 18 July 1918 at Mvezo, in the Transkei, into the Thembu royal family; his father was a local chief who lost his post in 1926.</li><li>He was arrested in 1962 and sentenced to five years with hard labour. In the Rivonia Trial he and his comrades were charged with sabotage and conspiracy; the prosecution asked for death, and on 12 June 1964 he was sentenced to life imprisonment.</li><li>On Robben Island he was harassed by guards, broke rocks into gravel and then worked in a lime quarry; he was not allowed sunglasses, and the glare permanently damaged his eyesight. As the lowest class of prisoner he could have one visit and one letter every six months.</li><li>He stayed on Robben Island until 1982, then in Pollsmoor and Victor Verster prisons.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>He studied at Fort Hare and the University of the Witwatersrand, worked as a lawyer in Johannesburg, and joined the ANC in 1944, helping found its Youth League.</li><li>In prison his reputation grew steadily; he became the best-known symbol of resistance to apartheid, and he refused to compromise his position to win his own freedom.</li><li>Under growing pressure at home and abroad, President F. W. de Klerk released him on 11 February 1990.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>He and de Klerk negotiated an end to apartheid, and in 1993 they shared the Nobel Peace Prize.</li><li>In the multiracial election of 1994 he led the ANC to victory and became the first black and democratically elected president of South Africa. His government adopted a new constitution and set up the Truth and Reconciliation Commission to examine past abuses.</li><li>He stepped down after one term in 1999 and died on 5 December 2013.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "He was committed to nonviolence throughout.",
+   "fact": "After the ANC was banned in 1960 he argued for an armed wing, which became Umkhonto we Sizwe in 1961; his conviction in 1964 was for sabotage and conspiracy."
+  },
+  {
+   "myth": "He spent all 27 years on Robben Island.",
+   "fact": "He was on Robben Island from 1964 to 1982, then held in Pollsmoor and Victor Verster prisons until 1990."
+  }
+ ],
+ "lesson": "Prison took 27 years of his life and could not take his purpose. When he came out, he chose reconciliation over revenge.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Nelson Mandela” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Nelson_Mandela",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Nelson Mandela, Biographical, from Les Prix Nobel 1993 (Nobel Foundation): arrested 1962; life sentence 12 June 1964; Robben Island 1964–82, then Pollsmoor; released 11 February 1990",
+   "url": "https://www.nobelprize.org/prizes/peace/1993/mandela/biographical/",
+   "link_label": "nobelprize.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "world-economic-power.html",
+  "label": "World Economic Power"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

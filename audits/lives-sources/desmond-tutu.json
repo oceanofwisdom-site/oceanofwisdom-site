@@ -1,0 +1,55 @@
+{
+ "slug": "desmond-tutu",
+ "name": "Desmond Tutu",
+ "years": "1931–2021",
+ "field": "faith",
+ "region": "africa",
+ "card": "A sickly child with polio and tuberculosis, too poor to study medicine, he quit teaching over apartheid's schools and became the conscience of South Africa.",
+ "title": "Desmond Tutu: From a Sickly Child to the Archbishop Who Faced Apartheid",
+ "description": "Desmond Tutu: polio, 18 months in hospital with tuberculosis, a medical place he could not afford, and the fight against apartheid. Two sources.",
+ "answer": "<p>Desmond Tutu (1931–2021) grew up poor in Klerksdorp, South Africa. As a child he had polio, which weakened his right hand, and at 16 he spent 18 months in hospital with tuberculosis. He won a place to study medicine but his parents could not pay the fees, so he trained as a teacher. When apartheid's Bantu Education laws took hold, he left teaching for the church. As a bishop and archbishop he led church opposition to apartheid, his passport was taken from him, and he won the Nobel Peace Prize in 1984. After 1994 he chaired the Truth and Reconciliation Commission.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born on 7 October 1931 in Klerksdorp into a poor family of mixed Xhosa and Tswana heritage. He was sickly from birth; polio left his right hand weak, and he was once hospitalised with serious burns.</li><li>In 1947 he caught tuberculosis and spent 18 months in hospital at Rietfontein.</li><li>He was admitted to study medicine at the University of the Witwatersrand, but his parents could not afford the fees.</li><li>As an outspoken church leader he had his passport confiscated in 1980, and again later; he was arrested at a protest march and held overnight.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>In hospital he was visited regularly by the priest Trevor Huddleston, who a biographer calls the greatest single influence on his life.</li><li>He trained at Pretoria Bantu Normal College and taught, but after the 1953 Bantu Education Act he turned to the church, studied theology and was ordained.</li><li>He studied for a master's in theology in England from 1962 and then taught theology in southern Africa.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>As general secretary of the South African Council of Churches and then Bishop of Johannesburg (1985) and Archbishop of Cape Town (1986), the first black African in both posts, he campaigned for equal rights, an end to pass laws and a common education system.</li><li>He received the Nobel Peace Prize in 1984.</li><li>Under President Mandela he chaired the Truth and Reconciliation Commission, and later spoke out on many causes, including against leaders of his own country. He died on 26 December 2021.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "His ordination date is certain.",
+   "fact": "Sources differ: Wikipedia says he was ordained a priest in 1961; his Nobel biography says 1960."
+  },
+  {
+   "myth": "He only criticised the apartheid government.",
+   "fact": "After 1994 he also criticised Presidents Thabo Mbeki and Jacob Zuma, and campaigned on issues from gay rights to the Iraq War."
+  }
+ ],
+ "lesson": "Illness and poverty closed the doors he first wanted. He walked through the one that opened, and held it open for a whole country.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Desmond Tutu” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Desmond_Tutu",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Desmond Tutu, Biographical, from Les Prix Nobel 1984 (Nobel Foundation): born Klerksdorp 1931; trained as a teacher at Pretoria Bantu Normal College; ordained 1960; theological study in England 1962–66",
+   "url": "https://www.nobelprize.org/prizes/peace/1984/tutu/biographical/",
+   "link_label": "nobelprize.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "christianity.html",
+  "label": "Christianity"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

@@ -1,0 +1,55 @@
+{
+ "slug": "wangari-maathai",
+ "name": "Wangari Maathai",
+ "years": "1940–2011",
+ "field": "service",
+ "region": "africa",
+ "card": "Divorced by a husband who called her too strong-minded, jailed and mocked by her government, she started a movement that planted trees across Kenya.",
+ "title": "Wangari Maathai: From a Village in Nyeri to the Nobel Peace Prize for Trees",
+ "description": "Wangari Maathai: a village girl, a doctorate, a bitter divorce and a jail cell, the Green Belt Movement and the 2004 Nobel Peace Prize. Two sources.",
+ "answer": "<p>Wangari Maathai (1940–2011) grew up in the village of Ihithe in central Kenya and won a scholarship to study in the United States. In 1971 she became the first woman in East and Central Africa to earn a doctorate. In 1977 she began the Green Belt Movement, paying rural women to grow seedlings and plant trees. That same year her marriage broke down; her husband's divorce suit called her cruel, and she was briefly jailed after criticising the judge. She opposed the government over land and parks, and in 2004 became the first African woman to win the Nobel Peace Prize.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>She was born on 1 April 1940 in Ihithe, in Nyeri District. During the Mau Mau uprising her mother was forced to move to an emergency village.</li><li>She and her husband separated in 1977; he sued for divorce in 1979, reportedly saying she was too strong-minded for a woman and that he could not control her, and the judge ruled in his favour.</li><li>When she criticised the judge in an interview she was charged with contempt, sentenced to six months, and spent three days in Lang'ata Women's Prison before her lawyer secured her release.</li><li>When she fought a planned 60-storey tower in Nairobi's Uhuru Park in 1989, the government dismissed her in the press as a crazy woman.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>She was one of the Kenyan students sent to American universities in the Kennedy Airlift, studied biology at Mount St Scholastica College and took a master's at Pittsburgh.</li><li>After studies in Germany she earned a PhD in veterinary anatomy from the University of Nairobi in 1971, where she went on to teach.</li><li>On World Environment Day, 5 June 1977, the National Council of Women of Kenya planted seven trees in Nairobi, the first event of the Green Belt Movement.</li></ul>"
+  },
+  {
+   "h2": "What she achieved",
+   "html": "<ul><li>The Green Belt Movement paid women small sums for seedlings they grew from local seed, joining tree planting to jobs and women's rights, and later spread its methods to other African countries.</li><li>In 2002 she was elected to parliament with 98% of the vote and became Assistant Minister for the Environment.</li><li>In 2004 she became the first African woman to win the Nobel Peace Prize. She died of ovarian cancer on 25 September 2011.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "She was mainly a tree planter.",
+   "fact": "She joined tree planting to democracy, human rights and women's livelihoods, and confronted the government over public land."
+  },
+  {
+   "myth": "The Green Belt Movement was an instant success.",
+   "fact": "It began with seven trees in 1977, while her own life was in turmoil, and grew slowly by paying rural women for each seedling."
+  }
+ ],
+ "lesson": "They called her too strong-minded and crazy. She answered by planting, one seedling and one village at a time.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Wangari Maathai” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Wangari_Maathai",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Wangari Maathai, Biographical, from Les Prix Nobel 2004 (Nobel Foundation): born Nyeri 1940; first woman in East and Central Africa with a doctorate (PhD, Nairobi, 1971); elected to parliament 2002 with 98% of the vote",
+   "url": "https://www.nobelprize.org/prizes/peace/2004/maathai/biographical/",
+   "link_label": "nobelprize.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "environmental-industrial-microbiology.html",
+  "label": "Environmental & Industrial Microbiology"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

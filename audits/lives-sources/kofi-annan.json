@@ -1,0 +1,55 @@
+{
+ "slug": "kofi-annan",
+ "name": "Kofi Annan",
+ "years": "1938–2018",
+ "field": "service",
+ "region": "africa",
+ "card": "As the UN's head of peacekeeping he failed to stop the Rwanda genocide, and later said he should have done more; he went on to lead the UN and share the Nobel Prize.",
+ "title": "Kofi Annan: From the Failures of Rwanda to the Nobel Peace Prize",
+ "description": "The true story of Kofi Annan: a Ghanaian student, a career inside the UN, the failures of Rwanda and Srebrenica, and the Nobel Peace Prize of 2001. Two sources.",
+ "answer": "<p>Kofi Annan (1938–2018) was born in Kumasi, Ghana, studied in the United States and Switzerland, and joined the United Nations in 1962. He was its head of peacekeeping when genocide swept Rwanda in 1994 and when Srebrenica fell in 1995, and the UN did not stop either. The force commander in Rwanda later accused him of holding troops back; Annan said he could and should have done more. As Secretary-General from 1997 he reformed the UN and asked when the world must intervene to protect civilians. He and the UN shared the Nobel Peace Prize in 2001.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born on 8 April 1938 in Kumasi, with a twin sister, Efua.</li><li>He was under-secretary-general for peacekeeping from March 1992 to December 1996, years that included the Rwandan genocide and the massacre at Srebrenica.</li><li>The Canadian general Roméo Dallaire, who commanded UN troops in Rwanda, wrote that Annan was overly passive and ignored his pleas for help. In 2004 Annan said he could and should have done more to sound the alarm.</li><li>As Secretary-General he faced calls to resign over the Oil-for-Food programme in Iraq; an investigation largely cleared him of personal corruption.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>He studied economics in Kumasi and, with a Ford Foundation grant, at Macalester College in Minnesota, then in Geneva and later as a Sloan Fellow at MIT.</li><li>He joined the World Health Organization in Geneva in 1962 and spent his career inside the UN system, in refugees, budget, human resources and peacekeeping.</li><li>On 13 December 1996 he was chosen as Secretary-General, the first elected from the UN's own staff.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>As Secretary-General from 1997 to 2006 he reformed the UN's administration, campaigned against HIV/AIDS and launched the Global Compact with business.</li><li>Haunted by Rwanda and Srebrenica, he pressed the world to accept a responsibility to protect civilians from mass atrocities.</li><li>He and the United Nations shared the 2001 Nobel Peace Prize. He later founded the Kofi Annan Foundation and died on 18 August 2018.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "He had no responsibility for the UN's failures in the 1990s.",
+   "fact": "He was head of peacekeeping at the time, and he himself said he should have done more over Rwanda."
+  },
+  {
+   "myth": "He was a politician appointed from outside.",
+   "fact": "He was the first Secretary-General elected from the UN's own staff, after 34 years inside the organisation."
+  }
+ ],
+ "lesson": "He did not hide from his greatest failure. He named it, and spent his remaining years trying to make sure the world would act next time.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Kofi Annan” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Kofi_Annan",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Kofi Annan, Biographical, from Les Prix Nobel 2001 (Nobel Foundation): born Kumasi 8 April 1938; Macalester College 1961; joined the UN in 1962; head of peacekeeping March 1992–December 1996; first Secretary-General elected from the staff",
+   "url": "https://www.nobelprize.org/prizes/peace/2001/annan/biographical/",
+   "link_label": "nobelprize.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "world-economic-power.html",
+  "label": "World Economic Power"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

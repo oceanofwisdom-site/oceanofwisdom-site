@@ -1,0 +1,55 @@
+{
+ "slug": "chinua-achebe",
+ "name": "Chinua Achebe",
+ "years": "1930–2013",
+ "field": "arts",
+ "region": "africa",
+ "card": "He nearly lost his only manuscript to a London typing service, saw publishers dismiss African fiction, lived through Biafra's war, and wrote on after a crash paralysed him.",
+ "title": "Chinua Achebe: From a Nearly Lost Manuscript to Things Fall Apart",
+ "description": "Chinua Achebe: his only manuscript nearly lost, publishers who doubted African fiction, the Biafran war, paralysis, and Things Fall Apart. Two sources.",
+ "answer": "<p>Chinua Achebe (1930–2013) grew up in Ogidi in Igbo country, Nigeria, between Igbo tradition and colonial Christianity. Angered by European novels that showed Africans as savages, he wrote his own. In 1957 he posted his only handwritten copy of <em>Things Fall Apart</em> to a London typing agency, which left it lying in a corner for months. Some publishers rejected it, saying African fiction had no market. Published in 1958, it became the most widely read African novel. He supported Biafra in Nigeria's civil war, and after a car crash in 1990 left him paralysed he kept teaching and writing in the United States.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born on 16 November 1930 near Ogidi; his father was an early Christian convert and church teacher.</li><li>At university he switched from medicine to English, history and theology, which cost him his scholarship.</li><li>He sent his only handwritten manuscript, with a £22 fee, to a London typing service, which ignored it for months until his boss, Angela Beattie, visited the office in London and angrily demanded to know why; he later said that if it had been lost he would probably have given up. Several publishers then rejected it, claiming African fiction would not sell.</li><li>When Biafra broke away in 1967 he supported it and travelled abroad seeking aid as the civil war devastated the region. In 1990 a car crash left him paralysed from the waist down.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>He decided to write after reading Joyce Cary's <em>Mister Johnson</em>, with its Nigerian characters drawn as savages or buffoons.</li><li>Heinemann hesitated but published <em>Things Fall Apart</em> in 1958, to good reviews in Britain.</li><li>He went on to edit Heinemann's African Writers Series, which launched writers such as Ngũgĩ wa Thiong'o and Flora Nwapa.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li><em>Things Fall Apart</em> is the most widely studied, translated and read African novel; with <em>No Longer at Ease</em> and <em>Arrow of God</em> it forms his African Trilogy.</li><li>His 1975 lecture calling Joseph Conrad's <em>Heart of Darkness</em> racist became a landmark of postcolonial criticism.</li><li>He taught at Bard College for nineteen years and then at Brown University, won the Man Booker International Prize in 2007, and died on 21 March 2013.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "He liked being called the father of modern African literature.",
+   "fact": "He was often called that, but he firmly rejected the title."
+  },
+  {
+   "myth": "Things Fall Apart was an easy book to publish.",
+   "fact": "His only manuscript was nearly lost, and some publishers turned it down because they thought African fiction had no market."
+  }
+ ],
+ "lesson": "He nearly lost the book that made him, and some said no one would read it. He wrote his people's story in his own way, and the world read it.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Chinua Achebe” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Chinua_Achebe",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Contemporary Authors, New Revision Series, entry on Chinua Achebe, as published on Encyclopedia.com (consulted 29 December 2026): born 16 November 1930 in Ogidi; worked for the Nigerian Broadcasting Corporation; a car crash left him paralysed from the waist down",
+   "url": "https://www.encyclopedia.com/arts/educational-magazines/achebe-albert-chinualumogu-1930",
+   "link_label": "encyclopedia.com"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "world-ancient-languages.html",
+  "label": "World Ancient Languages & Living Scripts"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

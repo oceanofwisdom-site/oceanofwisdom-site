@@ -1,0 +1,55 @@
+{
+ "slug": "albert-luthuli",
+ "name": "Albert Luthuli",
+ "years": "1898–1967",
+ "field": "service",
+ "region": "africa",
+ "card": "Deposed as chief, banned again and again, tried for treason, he led nonviolent resistance to apartheid and became the first African to win the Nobel Peace Prize.",
+ "title": "Albert Luthuli: From a Deposed Chief to Africa's First Nobel Peace Laureate",
+ "description": "Albert Luthuli: a teacher and chief removed by the government, repeated bans, the treason trial, nonviolent resistance and the Nobel Prize. Two sources.",
+ "answer": "<p>Albert Luthuli (1898–1967) lost his father as a baby, trained as a teacher and taught at Adams College, then became chief of the Umvoti reserve at Groutville. In 1952 he helped lead the Defiance Campaign against apartheid laws; the government removed him as chief when he refused to leave the ANC, which elected him its president-general. He was banned repeatedly, confined to his district and charged in the Treason Trial, yet he held to nonviolence. In 1961 he received the 1960 Nobel Peace Prize, the first African to win it.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born in 1898 at a mission near Bulawayo, in what is now Zimbabwe; his father died when he was about six months old, and his mother raised him.</li><li>In 1952 the government told him to choose between being a chief and a member of the ANC. He refused, and was removed as chief.</li><li>He received four banning orders that barred him from meetings and confined him to Groutville; he was arrested in December 1956 and was among the accused in the Treason Trial.</li><li>The ANC was banned in 1960, and many of his allies were jailed or exiled.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>With his mother's support he trained as a teacher and from 1922 taught at Adams College, one of its first African teachers; he led the African teachers' association from 1933.</li><li>He hesitated for two years before accepting the elders' call to become chief, then served 5,000 people for seventeen years.</li><li>He joined the ANC in 1944 and was elected its president-general in 1952.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>He led the ANC's nonviolent campaigns, including the 1960 anti-pass campaign, while banned.</li><li>In 1961 he was awarded the Nobel Peace Prize for 1960, the first African to receive it.</li><li>He died on 21 July 1967 near his home at Groutville.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "We know how he died.",
+   "fact": "Accounts differ. The official account at the time, repeated in his Nobel biography, is that a freight train struck him on a bridge over the Umvoti River; Wikipedia, citing the historian Scott Couper, says he was murdered."
+  },
+  {
+   "myth": "He became chief in 1935.",
+   "fact": "Sources differ: Wikipedia says he was elected chief in 1935; his Nobel biography says he accepted the call in early 1936 after two years of hesitation."
+  }
+ ],
+ "lesson": "He was offered a choice between his position and his conscience, and chose conscience. He held to nonviolence even when it brought him nothing but bans.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Albert Luthuli” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Albert_Luthuli",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Albert Lutuli, Biographical, Nobel Foundation: born 1898; teacher; chief at Groutville from early 1936 until removed by the government in 1952; joined the ANC in 1944; died in July 1967 after being struck by a freight train",
+   "url": "https://www.nobelprize.org/prizes/peace/1960/lutuli/biographical/",
+   "link_label": "nobelprize.org"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "christianity.html",
+  "label": "Christianity"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

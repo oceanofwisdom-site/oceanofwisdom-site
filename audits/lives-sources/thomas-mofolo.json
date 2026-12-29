@@ -1,0 +1,55 @@
+{
+ "slug": "thomas-mofolo",
+ "name": "Thomas Mofolo",
+ "years": "1876–1948",
+ "field": "arts",
+ "region": "africa",
+ "card": "His great novel Chaka was held back by missionary publishers for years; he stopped writing, lost money on a farm under apartheid-era land law, and died poor.",
+ "title": "Thomas Mofolo: From a Suppressed Manuscript to Africa's First Great Novelist",
+ "description": "Thomas Mofolo: a Basotho writer whose novel Chaka was held back for years, who gave up writing, lost his farm and died in poverty. Two sources.",
+ "answer": "<p>Thomas Mofolo (1876–1948), from Basutoland (now Lesotho), worked at the mission book depot in Morija, where he wrote <em>Moeti oa Bochabela</em> (1907), the first novel in Sesotho. His masterpiece, <em>Chaka</em>, a retelling of the life of the Zulu king Shaka, troubled the missionary press, which held it back for years until 1925. Mofolo stopped writing literature, worked as a labour recruiter and trader, lost money on a farm bought in breach of South Africa's Natives Land Act, suffered a stroke, and died in poverty. He is often regarded as the first great African novelist.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born at Ha Khojane in Basutoland, the third child of Christian parents; no full biography of him has been published.</li><li>The missionaries who ran the press were reluctant to release <em>Chaka</em>, and its publication was delayed by many years. Another manuscript met disapproval, was never published and is now lost.</li><li>In 1933 he bought a farm across the border in South Africa, but the sale broke the Natives Land Act, and he had to bear all the costs.</li><li>He suffered a stroke in 1941, never fully recovered, and died in poverty in Teyateyaneng in 1948.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>He studied at Morija's Bible School and from 1898 worked at the Morija Sesuto Book Depot, the centre of publishing in Basutoland, where he read widely.</li><li>Missionaries encouraged him to write, and his Christian allegory <em>Moeti oa Bochabela</em> (The Traveller of the East) became the first novel in Sesotho.</li><li>To write <em>Chaka</em> he travelled to Natal, visited Shaka's grave and gathered oral histories.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>His three books, written between 1905 and 1910 in Sesotho, were widely translated.</li><li><em>Chaka</em> (1925), about the rise and fall of the Zulu king, is regarded as a classic of African literature.</li><li>He is often called the first African novelist, and the greatest to write in an African language.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "We know why he left Morija in 1910.",
+   "fact": "Accounts differ: Wikipedia says he left after an adulterous relationship; the Gale Contextual Encyclopedia of World Literature says he was discouraged by the missionaries' doubts about Chaka. The Gale entry also gives both 1875 and 1876 as his birth year."
+  },
+  {
+   "myth": "His fame came during his life.",
+   "fact": "Chaka was held back for years, he gave up literary writing, and he died poor; his reputation grew mainly after his death."
+  }
+ ],
+ "lesson": "He wrote a masterpiece and had to wait years to see it printed. His story is a reminder that recognition can come late, and that the work can still be worth doing.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Thomas Mofolo” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Thomas_Mofolo",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Gale Contextual Encyclopedia of World Literature, entry on Thomas Mofolo, as published on Encyclopedia.com (consulted 29 December 2026): born in Kojane, Basutoland; Moeti oa Bochabela (1907) the first novel in Sesotho; Chaka (1925); gave up writing after the missionaries' doubts; died 1948 in Teyateyaneng",
+   "url": "https://www.encyclopedia.com/arts/encyclopedias-almanacs-transcripts-and-maps/mofolo-thomas",
+   "link_label": "encyclopedia.com"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "world-ancient-languages.html",
+  "label": "World Ancient Languages & Living Scripts"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}

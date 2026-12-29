@@ -1,0 +1,55 @@
+{
+ "slug": "abebe-bikila",
+ "name": "Abebe Bikila",
+ "years": "1932–1973",
+ "field": "sport",
+ "region": "africa",
+ "card": "His new shoes gave him blisters, so he ran the Rome marathon barefoot and won; four years later he won again weeks after surgery, before a crash paralysed him.",
+ "title": "Abebe Bikila: From Barefoot in Rome to a Champion in a Wheelchair",
+ "description": "Abebe Bikila: a shepherd's son, a barefoot Olympic win in Rome, gold again in Tokyo after surgery, and a car crash that paralysed him. Two sources.",
+ "answer": "<p>Abebe Bikila (1932–1973) was a shepherd's son from Ethiopia who joined the Imperial Guard, where a Swedish coach spotted his talent. At the 1960 Rome Olympics his new shoes did not fit, so he ran the marathon barefoot and won, the first Ethiopian Olympic champion. In 1964 he had his appendix removed about six weeks before the Tokyo Olympics and still won again, the first person to defend the Olympic marathon title. In 1969 a car crash left him paralysed; he took up archery and table tennis at the games that led to the Paralympics, and died in 1973 at 41.</p>",
+ "sections": [
+  {
+   "h2": "The hard years",
+   "html": "<ul><li>He was born on 7 August 1932 in Jato, in Shewa, the son of a shepherd.</li><li>In Rome the shoes he bought gave him blisters, so he decided to run without them.</li><li>He had an appendectomy in September 1964, weeks before the Tokyo marathon, and was not expected to compete.</li><li>Leg injuries from 1967 stopped him finishing his last two marathons. On 22 March 1969 his car overturned and he was paralysed; doctors in England could not restore his movement.</li></ul>"
+  },
+  {
+   "h2": "The turn",
+   "html": "<ul><li>Around 1952 he joined the Imperial Guard in Addis Ababa, where the Swedish coach Onni Niskanen noticed him and trained him for the marathon in the high mountains.</li><li>He won his first marathon in Addis Ababa in July 1960 and was entered for Rome two months later.</li></ul>"
+  },
+  {
+   "h2": "What he achieved",
+   "html": "<ul><li>He won the 1960 Olympic marathon barefoot in Rome, finishing at night by the Arch of Constantine, and the 1964 marathon in Tokyo, wearing shoes.</li><li>He was the first Ethiopian Olympic gold medallist and the first athlete to defend the Olympic marathon title.</li><li>After the crash he competed in archery and table tennis at the 1970 Stoke Mandeville Games, a forerunner of the Paralympics. He died of a brain haemorrhage on 25 October 1973 and received a state funeral.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "He always ran barefoot.",
+   "fact": "He ran barefoot in Rome because new shoes hurt him; he won in Tokyo wearing shoes."
+  },
+  {
+   "myth": "Accounts of his accident agree.",
+   "fact": "They differ: Wikipedia says his car overturned and left him paralysed from the neck down; the Encyclopedia of World Biography says it collided with another vehicle and left him paralysed from the waist down."
+  }
+ ],
+ "lesson": "Pain came at the worst moments, blisters in Rome and surgery before Tokyo, and he ran anyway. When he could no longer run, he found another way to compete.",
+ "related": [],
+ "sources": [
+  {
+   "text": "General reference: Wikipedia, “Abebe Bikila” (consulted 28 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Abebe_Bikila",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Second reference: Encyclopedia of World Biography, entry on Abebe Bikila, as published on Encyclopedia.com (consulted 29 December 2026): a shepherd's son and imperial bodyguard trained by Onni Niskanen; ran barefoot in Rome; appendix surgery six weeks before Tokyo",
+   "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/abebe-bikila",
+   "link_label": "encyclopedia.com"
+  }
+ ],
+ "checked": "2026-12-28",
+ "home": {
+  "page": "cultures-of-the-world.html",
+  "label": "Cultures of the World"
+ },
+ "notes_for_reviewer": "Written from the Wikipedia article(s) listed, paraphrased; no quotation is used unless a source with a page is named."
+}
