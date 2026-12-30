@@ -1,0 +1,337 @@
+{
+ "slug": "hall-of-the-mountain-king",
+ "name": "In the Hall of the Mountain King",
+ "maker": "Edvard Grieg",
+ "year": "1875",
+ "region": "europe",
+ "kind": "classical",
+ "card": "Grieg's creeping, ever-faster theme for the troll king's hall in Ibsen's play Peer Gynt.",
+ "home": {
+  "page": "world-music-scales.html",
+  "label": "World Music Scales"
+ },
+ "title": "In the Hall of the Mountain King: Hear Grieg's Theme and Its Story",
+ "description": "Hear the theme of In the Hall of the Mountain King, written by Edvard Grieg in 1875 for Ibsen's play Peer Gynt, with its story and sources.",
+ "answer": "<p>In the Hall of the Mountain King is orchestral music written by the Norwegian composer Edvard Grieg in 1875 for Henrik Ibsen's play Peer Gynt. It plays in the scene where Peer enters the hall of the troll king. Its theme is one of the most recognisable in all music and has been arranged by many artists.</p>",
+ "melody": {
+  "type": "western",
+  "events": [
+   [
+    0.0,
+    0.5,
+    59
+   ],
+   [
+    0.5,
+    0.5,
+    61
+   ],
+   [
+    1.0,
+    0.5,
+    62
+   ],
+   [
+    1.5,
+    0.5,
+    64
+   ],
+   [
+    2.0,
+    0.5,
+    66
+   ],
+   [
+    2.5,
+    0.5,
+    62
+   ],
+   [
+    3.0,
+    1.0,
+    66
+   ],
+   [
+    4.0,
+    0.5,
+    65
+   ],
+   [
+    4.5,
+    0.5,
+    61
+   ],
+   [
+    5.0,
+    1.0,
+    65
+   ],
+   [
+    6.0,
+    0.5,
+    64
+   ],
+   [
+    6.5,
+    0.5,
+    60
+   ],
+   [
+    7.0,
+    1.0,
+    64
+   ],
+   [
+    8.0,
+    0.5,
+    59
+   ],
+   [
+    8.5,
+    0.5,
+    61
+   ],
+   [
+    9.0,
+    0.5,
+    62
+   ],
+   [
+    9.5,
+    0.5,
+    64
+   ],
+   [
+    10.0,
+    0.5,
+    66
+   ],
+   [
+    10.5,
+    0.5,
+    62
+   ],
+   [
+    11.0,
+    0.5,
+    66
+   ],
+   [
+    11.5,
+    0.5,
+    71
+   ],
+   [
+    12.0,
+    0.5,
+    69
+   ],
+   [
+    12.5,
+    0.5,
+    66
+   ],
+   [
+    13.0,
+    0.5,
+    62
+   ],
+   [
+    13.5,
+    0.5,
+    66
+   ],
+   [
+    14.0,
+    2.0,
+    69
+   ],
+   [
+    16.0,
+    0.5,
+    71
+   ],
+   [
+    16.5,
+    0.5,
+    73
+   ],
+   [
+    17.0,
+    0.5,
+    74
+   ],
+   [
+    17.5,
+    0.5,
+    76
+   ],
+   [
+    18.0,
+    0.5,
+    78
+   ],
+   [
+    18.5,
+    0.5,
+    74
+   ],
+   [
+    19.0,
+    1.0,
+    78
+   ],
+   [
+    20.0,
+    0.5,
+    77
+   ],
+   [
+    20.5,
+    0.5,
+    73
+   ],
+   [
+    21.0,
+    1.0,
+    77
+   ],
+   [
+    22.0,
+    0.5,
+    76
+   ],
+   [
+    22.5,
+    0.5,
+    72
+   ],
+   [
+    23.0,
+    1.0,
+    76
+   ],
+   [
+    24.0,
+    0.5,
+    71
+   ],
+   [
+    24.5,
+    0.5,
+    73
+   ],
+   [
+    25.0,
+    0.5,
+    74
+   ],
+   [
+    25.5,
+    0.5,
+    76
+   ],
+   [
+    26.0,
+    0.5,
+    78
+   ],
+   [
+    26.5,
+    0.5,
+    74
+   ],
+   [
+    27.0,
+    0.5,
+    78
+   ],
+   [
+    27.5,
+    0.5,
+    83
+   ],
+   [
+    28.0,
+    0.5,
+    81
+   ],
+   [
+    28.5,
+    0.5,
+    78
+   ],
+   [
+    29.0,
+    0.5,
+    74
+   ],
+   [
+    29.5,
+    0.5,
+    78
+   ],
+   [
+    30.0,
+    0.5,
+    81
+   ],
+   [
+    30.5,
+    0.5,
+    66
+   ],
+   [
+    31.0,
+    0.5,
+    68
+   ],
+   [
+    31.5,
+    0.5,
+    70
+   ]
+  ],
+  "time": [
+   4,
+   4
+  ],
+  "bpm": 120,
+  "phrase_bars": 4,
+  "score": "the theme in the Mutopia Project score of In the Hall of the Mountain King, typeset from the edition of The University Society, 1918, played two octaves higher than written so it is easy to hear",
+  "intro": "The theme, twice, as it first creeps in."
+ },
+ "sections": [
+  {
+   "h2": "About the music",
+   "html": "<ul><li>It was first part of Grieg's music for the play, Op. 23, and later became the last piece of his Peer Gynt Suite No. 1, Op. 46.</li><li>The Norwegian name of the troll king is Dovregubben: Dovre is a mountain region of Norway, and gubben means the old man.</li><li>The theme starts low and quiet and is repeated again and again, getting louder and faster.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "The mountain king is a human king.",
+   "fact": "He is a troll king, Dovregubben, a figure in Ibsen's play."
+  }
+ ],
+ "lesson": "A short theme repeated with growing energy can grip any listener. Steady repetition, done with purpose, builds power.",
+ "related": [
+  {
+   "href": "/world-music-scales.html",
+   "label": "World Music Scales on oceanofwisdom.site"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Wikipedia, “In the Hall of the Mountain King” (consulted 29 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/In_the_Hall_of_the_Mountain_King",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Score: In the Hall of the Mountain King, typeset from the edition of The University Society, 1918, Mutopia Project (consulted 29 December 2026)",
+   "url": "https://www.mutopiaproject.org/ftp/GriegE/O46/Dans_l_antre_du_roi_de_la_montagne/Dans_l_antre_du_roi_de_la_montagne.ly",
+   "link_label": "mutopiaproject.org"
+  }
+ ],
+ "checked": "2026-12-30",
+ "free_check": "Composed by Grieg in 1875; free everywhere."
+}

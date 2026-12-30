@@ -1,0 +1,277 @@
+{
+ "slug": "air-on-the-g-string",
+ "name": "Air on the G String",
+ "maker": "Johann Sebastian Bach",
+ "year": "early 1730s",
+ "region": "europe",
+ "kind": "classical",
+ "card": "The slow, singing Air from Bach's Orchestral Suite No. 3, played here as Bach wrote it, in D major.",
+ "home": {
+  "page": "world-music-scales.html",
+  "label": "World Music Scales"
+ },
+ "title": "Air on the G String: Hear Bach's Air and Why It Has That Name",
+ "description": "Hear the opening of Bach's Air from his Orchestral Suite No. 3 in D major, and why a later arrangement gave it the name Air on the G String.",
+ "answer": "<p>The Air on the G String is the popular name of the second movement of Johann Sebastian Bach's Orchestral Suite No. 3 in D major, BWV 1068. The name comes from an arrangement made by the violinist August Wilhelmj in 1871: he moved the music down to C major so that the violin's melody could be played entirely on its lowest string, the G string. This page plays the melody as Bach wrote it, in D major.</p>",
+ "melody": {
+  "type": "western",
+  "events": [
+   [
+    0.0,
+    4.5,
+    78
+   ],
+   [
+    4.5,
+    0.25,
+    83
+   ],
+   [
+    4.75,
+    0.25,
+    79
+   ],
+   [
+    5.0,
+    0.25,
+    76
+   ],
+   [
+    5.25,
+    0.25,
+    74
+   ],
+   [
+    5.5,
+    0.25,
+    73
+   ],
+   [
+    5.75,
+    0.25,
+    74
+   ],
+   [
+    6.0,
+    1.0,
+    73
+   ],
+   [
+    7.0,
+    1.0,
+    69
+   ],
+   [
+    8.0,
+    2.25,
+    81
+   ],
+   [
+    10.25,
+    0.25,
+    78
+   ],
+   [
+    10.5,
+    0.25,
+    72
+   ],
+   [
+    10.75,
+    0.25,
+    71
+   ],
+   [
+    11.0,
+    0.25,
+    76
+   ],
+   [
+    11.25,
+    0.25,
+    75
+   ],
+   [
+    11.5,
+    0.25,
+    81
+   ],
+   [
+    11.75,
+    0.25,
+    79
+   ],
+   [
+    12.0,
+    2.25,
+    79
+   ],
+   [
+    14.25,
+    0.25,
+    76
+   ],
+   [
+    14.5,
+    0.25,
+    71
+   ],
+   [
+    14.75,
+    0.25,
+    69
+   ],
+   [
+    15.0,
+    0.25,
+    74
+   ],
+   [
+    15.25,
+    0.25,
+    73
+   ],
+   [
+    15.5,
+    0.25,
+    79
+   ],
+   [
+    15.75,
+    0.25,
+    78
+   ],
+   [
+    16.0,
+    1.5,
+    78
+   ],
+   [
+    17.5,
+    0.25,
+    80
+   ],
+   [
+    17.75,
+    0.25,
+    81
+   ],
+   [
+    18.0,
+    0.5,
+    74
+   ],
+   [
+    18.5,
+    0.125,
+    74
+   ],
+   [
+    18.625,
+    0.125,
+    76
+   ],
+   [
+    18.75,
+    0.5,
+    78
+   ],
+   [
+    19.25,
+    0.25,
+    76
+   ],
+   [
+    19.5,
+    0.25,
+    76
+   ],
+   [
+    19.75,
+    0.25,
+    74
+   ],
+   [
+    20.0,
+    0.25,
+    73
+   ],
+   [
+    20.25,
+    0.25,
+    71
+   ],
+   [
+    20.5,
+    0.125,
+    71
+   ],
+   [
+    20.625,
+    0.125,
+    73
+   ],
+   [
+    20.75,
+    0.75,
+    74
+   ],
+   [
+    21.5,
+    0.25,
+    73
+   ],
+   [
+    21.75,
+    0.25,
+    71
+   ],
+   [
+    22.0,
+    2.0,
+    69
+   ]
+  ],
+  "time": [
+   4,
+   4
+  ],
+  "bpm": 50,
+  "phrase_bars": 4,
+  "score": "the first violin part of the Mutopia Project score of the Air, BWV 1068, a new edition made from the Bach-Gesellschaft edition",
+  "intro": "The opening bars of the melody."
+ },
+ "sections": [
+  {
+   "h2": "About the music",
+   "html": "<ul><li>Bach wrote the Air in the early 1730s, as part of a suite of five movements; only the strings and the bass instruments play in this one.</li><li>Wilhelmj's arrangement grew popular in the late 1800s and early 1900s.</li><li>The melody begins with one long held note, then unfolds slowly over it.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "Bach wrote it to be played on the G string.",
+   "fact": "The name comes from August Wilhelmj's arrangement of 1871; Bach's original is in D major and was not written for one string."
+  }
+ ],
+ "lesson": "A quiet, slow piece has lasted three centuries. Calm and patience can move people as much as speed and noise.",
+ "related": [
+  {
+   "href": "/world-music-scales.html",
+   "label": "World Music Scales on oceanofwisdom.site"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Wikipedia, “Air on the G String” (consulted 29 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Air_on_the_G_String",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Score: Air from the Orchestral Suite No. 3, a new edition from the Bach-Gesellschaft edition, Mutopia Project (consulted 29 December 2026)",
+   "url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1068/bach_air_bmv_1068/bach_air_bmv_1068.ly",
+   "link_label": "mutopiaproject.org"
+  }
+ ],
+ "checked": "2026-12-30",
+ "free_check": "Composed by Bach in the early 1730s; free everywhere."
+}

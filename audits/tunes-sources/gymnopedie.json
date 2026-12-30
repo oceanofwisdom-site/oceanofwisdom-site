@@ -1,0 +1,102 @@
+{
+ "slug": "gymnopedie",
+ "name": "Gymnopédie No. 1",
+ "maker": "Erik Satie",
+ "year": "1888",
+ "region": "europe",
+ "kind": "classical",
+ "card": "The slow, calm first Gymnopédie by Erik Satie, published in 1888.",
+ "home": {
+  "page": "world-music-scales.html",
+  "label": "World Music Scales"
+ },
+ "title": "Gymnopédie No. 1: Hear Satie's Calm Melody and Its Story",
+ "description": "Hear the opening melody of Erik Satie's Gymnopédie No. 1, a calm piano piece published in 1888, with its story and named sources.",
+ "answer": "<p>The Gymnopédies are three piano pieces by the French composer Erik Satie, finished by 2 April 1888. The first and third were published in 1888 and the second in 1895. They are known for their gentle, melancholy mood and are among Satie's best-known works; they are often seen as a forerunner of ambient music.</p>",
+ "melody": {
+  "type": "western",
+  "events": [
+   [
+    0.0,
+    1.0,
+    78
+   ],
+   [
+    1.0,
+    1.0,
+    81
+   ],
+   [
+    2.0,
+    1.0,
+    79
+   ],
+   [
+    3.0,
+    1.0,
+    78
+   ],
+   [
+    4.0,
+    1.0,
+    73
+   ],
+   [
+    5.0,
+    1.0,
+    71
+   ],
+   [
+    6.0,
+    1.0,
+    73
+   ],
+   [
+    7.0,
+    1.0,
+    74
+   ],
+   [
+    8.0,
+    3.0,
+    69
+   ]
+  ],
+  "time": [
+   3,
+   4
+  ],
+  "bpm": 66,
+  "phrase_bars": 4,
+  "score": "the melody score printed in the Wikipedia article “Gymnopédies” (consulted 29 December 2026)",
+  "intro": "The opening phrase of the melody."
+ },
+ "sections": [
+  {
+   "h2": "About the music",
+   "html": "<ul><li>Each piece lasts about three minutes.</li><li>The melody floats slowly above a calm rocking accompaniment.</li><li>This page plays only the opening phrase of the melody.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "Gymnopédie is a single piece.",
+   "fact": "It is one of a set of three, the Trois Gymnopédies."
+  }
+ ],
+ "lesson": "Music does not need to be loud or fast to be loved. Stillness has its own beauty.",
+ "related": [
+  {
+   "href": "/world-music-scales.html",
+   "label": "World Music Scales on oceanofwisdom.site"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Wikipedia, “Gymnopédies” (consulted 29 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Gymnop%C3%A9dies",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-30",
+ "free_check": "Composed by Satie and published in 1888; free everywhere."
+}

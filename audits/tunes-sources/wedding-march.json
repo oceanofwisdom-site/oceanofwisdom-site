@@ -1,0 +1,292 @@
+{
+ "slug": "wedding-march",
+ "name": "Wedding March",
+ "maker": "Felix Mendelssohn",
+ "year": "1842",
+ "region": "europe",
+ "kind": "classical",
+ "card": "Mendelssohn's joyful march from his music for A Midsummer Night's Dream, played at weddings ever since.",
+ "home": {
+  "page": "world-music-scales.html",
+  "label": "World Music Scales"
+ },
+ "title": "Wedding March: Hear Mendelssohn's March and How It Reached Weddings",
+ "description": "Hear the opening of Mendelssohn's Wedding March of 1842, written for Shakespeare's A Midsummer Night's Dream, and how it became a wedding tradition.",
+ "answer": "<p>Mendelssohn's Wedding March, in C major, was written in 1842 as part of his music for Shakespeare's play A Midsummer Night's Dream. It is one of the most often used wedding marches, usually played on a church organ as the couple leaves. It became popular at weddings after Victoria, the Princess Royal, chose it for her marriage to Prince Frederick William of Prussia in 1858.</p>",
+ "melody": {
+  "type": "western",
+  "events": [
+   [
+    0.0,
+    0.3333,
+    60
+   ],
+   [
+    0.3333,
+    0.3333,
+    60
+   ],
+   [
+    0.6667,
+    0.3333,
+    60
+   ],
+   [
+    1.0,
+    2.0,
+    60
+   ],
+   [
+    4.0,
+    0.3333,
+    60
+   ],
+   [
+    4.3333,
+    0.3333,
+    60
+   ],
+   [
+    4.6667,
+    0.3333,
+    60
+   ],
+   [
+    5.0,
+    2.0,
+    60
+   ],
+   [
+    8.0,
+    0.3333,
+    60
+   ],
+   [
+    8.3333,
+    0.3333,
+    60
+   ],
+   [
+    8.6667,
+    0.3333,
+    60
+   ],
+   [
+    9.0,
+    1.0,
+    64
+   ],
+   [
+    10.0,
+    0.3333,
+    64
+   ],
+   [
+    10.3333,
+    0.3333,
+    64
+   ],
+   [
+    10.6667,
+    0.3333,
+    64
+   ],
+   [
+    11.0,
+    1.0,
+    64
+   ],
+   [
+    12.0,
+    0.3333,
+    64
+   ],
+   [
+    12.3333,
+    0.3333,
+    64
+   ],
+   [
+    12.6667,
+    0.3333,
+    64
+   ],
+   [
+    13.0,
+    1.0,
+    67
+   ],
+   [
+    14.0,
+    0.3333,
+    67
+   ],
+   [
+    14.3333,
+    0.3333,
+    67
+   ],
+   [
+    14.6667,
+    0.3333,
+    67
+   ],
+   [
+    15.0,
+    1.0,
+    67
+   ],
+   [
+    17.0,
+    1.0,
+    84
+   ],
+   [
+    18.0,
+    1.5,
+    83
+   ],
+   [
+    19.5,
+    0.5,
+    78
+   ],
+   [
+    20.0,
+    1.0,
+    81
+   ],
+   [
+    21.0,
+    1.0,
+    79
+   ],
+   [
+    22.0,
+    1.0,
+    77
+   ],
+   [
+    23.0,
+    1.0,
+    74
+   ],
+   [
+    24.0,
+    2.0,
+    72
+   ],
+   [
+    26.0,
+    1.0,
+    74
+   ],
+   [
+    27.0,
+    0.75,
+    67
+   ],
+   [
+    27.75,
+    0.25,
+    74
+   ],
+   [
+    28.0,
+    1.0,
+    76
+   ],
+   [
+    30.5,
+    0.5,
+    72
+   ],
+   [
+    31.0,
+    0.5,
+    76
+   ],
+   [
+    31.5,
+    0.5,
+    79
+   ],
+   [
+    32.0,
+    2.0,
+    84
+   ],
+   [
+    34.0,
+    1.5,
+    83
+   ],
+   [
+    35.5,
+    0.5,
+    78
+   ],
+   [
+    36.0,
+    1.0,
+    81
+   ],
+   [
+    37.0,
+    1.0,
+    79
+   ],
+   [
+    38.0,
+    1.0,
+    77
+   ],
+   [
+    39.0,
+    1.0,
+    74
+   ]
+  ],
+  "time": [
+   4,
+   4
+  ],
+  "bpm": 116,
+  "phrase_bars": 4,
+  "score": "the top line of the Mutopia Project score of the Wedding March, typeset from the Durand & Cie. edition (licensed CC BY-SA 4.0; we use only its notes, which are the composer's public-domain melody)",
+  "intro": "The opening trumpet call and the start of the march."
+ },
+ "sections": [
+  {
+   "h2": "About the music",
+   "html": "<ul><li>The first known use at a wedding was at St Peter's Church, Tiverton, England, on 2 June 1847.</li><li>It belongs to Mendelssohn's incidental music for the play, Op. 61.</li><li>It opens with a trumpet call of quick repeated notes before the grand tune begins.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "Mendelssohn wrote it for weddings.",
+   "fact": "He wrote it in 1842 as music for a play, Shakespeare's A Midsummer Night's Dream; weddings adopted it later."
+  }
+ ],
+ "lesson": "Music written for a play found a second life at countless weddings. A good thing can serve purposes its maker never imagined.",
+ "related": [
+  {
+   "href": "/world-music-scales.html",
+   "label": "World Music Scales on oceanofwisdom.site"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Wikipedia, “Wedding March (Mendelssohn)” (consulted 29 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Wedding_March_(Mendelssohn)",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Score: Wedding March from A Midsummer Night's Dream, typeset from the Durand & Cie. edition, Paris, plate D. & F. 9516 (CC BY-SA 4.0), Mutopia Project (consulted 29 December 2026)",
+   "url": "https://www.mutopiaproject.org/ftp/Mendelssohn-BartholdyF/O61/Sommernachtstraum-wedding-march/Sommernachtstraum-wedding-march.ly",
+   "link_label": "mutopiaproject.org"
+  }
+ ],
+ "checked": "2026-12-30",
+ "free_check": "Composed by Mendelssohn in 1842; the melody is free everywhere."
+}

@@ -1,0 +1,242 @@
+{
+ "slug": "blue-danube",
+ "name": "The Blue Danube",
+ "maker": "Johann Strauss II",
+ "year": "1866",
+ "region": "europe",
+ "kind": "classical",
+ "card": "Strauss's famous Viennese waltz, a mild success at first and loved worldwide ever since.",
+ "home": {
+  "page": "world-music-scales.html",
+  "label": "World Music Scales"
+ },
+ "title": "The Blue Danube: Hear Strauss's Waltz and Its Story",
+ "description": "Hear the opening waltz theme of The Blue Danube by Johann Strauss II, composed in 1866, with the story of its first performances.",
+ "answer": "<p>The Blue Danube, Op. 314, is a waltz by the Austrian composer Johann Strauss II, composed in 1866. It was first performed on 15 February 1867 by the Vienna Men's Choral Association, with words, and it was only a mild success. Strauss then made a version for orchestra alone for the Paris World's Fair of 1867, which became a great success. It is one of the most popular pieces of classical music.</p>",
+ "melody": {
+  "type": "western",
+  "events": [
+   [
+    0.0,
+    1.0,
+    60
+   ],
+   [
+    1.0,
+    1.0,
+    60
+   ],
+   [
+    2.0,
+    1.0,
+    64
+   ],
+   [
+    3.0,
+    1.0,
+    67
+   ],
+   [
+    4.0,
+    2.0,
+    67
+   ],
+   [
+    6.0,
+    1.0,
+    79
+   ],
+   [
+    7.0,
+    2.0,
+    79
+   ],
+   [
+    9.0,
+    1.0,
+    76
+   ],
+   [
+    10.0,
+    2.0,
+    76
+   ],
+   [
+    12.0,
+    1.0,
+    60
+   ],
+   [
+    13.0,
+    1.0,
+    60
+   ],
+   [
+    14.0,
+    1.0,
+    64
+   ],
+   [
+    15.0,
+    1.0,
+    67
+   ],
+   [
+    16.0,
+    2.0,
+    67
+   ],
+   [
+    18.0,
+    1.0,
+    79
+   ],
+   [
+    19.0,
+    2.0,
+    79
+   ],
+   [
+    21.0,
+    1.0,
+    77
+   ],
+   [
+    22.0,
+    2.0,
+    77
+   ],
+   [
+    24.0,
+    1.0,
+    59
+   ],
+   [
+    25.0,
+    1.0,
+    59
+   ],
+   [
+    26.0,
+    1.0,
+    62
+   ],
+   [
+    27.0,
+    1.0,
+    69
+   ],
+   [
+    28.0,
+    2.0,
+    69
+   ],
+   [
+    30.0,
+    1.0,
+    81
+   ],
+   [
+    31.0,
+    2.0,
+    81
+   ],
+   [
+    33.0,
+    1.0,
+    77
+   ],
+   [
+    34.0,
+    2.0,
+    77
+   ],
+   [
+    36.0,
+    1.0,
+    59
+   ],
+   [
+    37.0,
+    1.0,
+    59
+   ],
+   [
+    38.0,
+    1.0,
+    62
+   ],
+   [
+    39.0,
+    1.0,
+    69
+   ],
+   [
+    40.0,
+    2.0,
+    69
+   ],
+   [
+    42.0,
+    1.0,
+    81
+   ],
+   [
+    43.0,
+    2.0,
+    81
+   ],
+   [
+    45.0,
+    1.0,
+    76
+   ],
+   [
+    46.0,
+    2.0,
+    76
+   ]
+  ],
+  "time": [
+   3,
+   4
+  ],
+  "bpm": 165,
+  "phrase_bars": 4,
+  "score": "the melody line of the Mutopia Project score of The Blue Danube by Christian Mondrup (licensed CC BY-SA 4.0; we use only its notes, which are the composer's public-domain melody)",
+  "intro": "The first waltz theme."
+ },
+ "sections": [
+  {
+   "h2": "About the music",
+   "html": "<ul><li>The first words were written by the choir's poet, Joseph Weyl; another text was later written by Franz von Gernerth.</li><li>The orchestral version is by far the most often played today.</li><li>Wikipedia tells that Brahms once wrote its first bars in an autograph book and added, jokingly, that sadly they were not by Brahms.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "The Blue Danube was a hit from its very first performance.",
+   "fact": "Its first performance, by a choir in 1867, was only a mild success; the orchestral version made it famous."
+  }
+ ],
+ "lesson": "A first try that is only a mild success can still become a masterpiece. Improving your work after a slow start is worth it.",
+ "related": [
+  {
+   "href": "/world-music-scales.html",
+   "label": "World Music Scales on oceanofwisdom.site"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Wikipedia, “The Blue Danube” (consulted 29 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/The_Blue_Danube",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Score: The Blue Danube, by Christian Mondrup from the Werner Icking Music Archive (CC BY-SA 4.0), Mutopia Project (consulted 29 December 2026)",
+   "url": "https://www.mutopiaproject.org/ftp/StraussJJ/O314/blue_danube/blue_danube.ly",
+   "link_label": "mutopiaproject.org"
+  }
+ ],
+ "checked": "2026-12-30",
+ "free_check": "Composed by Strauss in 1866; the melody is free everywhere."
+}

@@ -96,7 +96,29 @@ def parse(tokens, sa, t0, ev):
         shown.append(("(" + label(grace) + ")" if grace else "") + "".join(label(p) for p in parts))
     return t - t0, " ".join(shown)
 
+WNAMES = {"sharp": ["C", "C♯", "D", "D♯", "E", "F", "F♯", "G", "G♯", "A", "A♯", "B"],
+          "flat": ["C", "D♭", "D", "E♭", "E", "F", "G♭", "G", "A♭", "A", "B♭", "B"]}
+
+def western(d):
+    """Melodies read from a public-domain staff score: events [start, length, midi] in quarter notes."""
+    mel = d["melody"]; ev = [list(e) for e in mel["events"]]
+    bar = mel["time"][0] * 4 / mel["time"][1]; per = bar * mel.get("phrase_bars", 4)
+    end = max(a + l for a, l, m in ev); phrases, rows, k = [], [], 0
+    while k * per < end - 1e-6:
+        lo, hi = k * per, (k + 1) * per
+        names = WNAMES[mel.get("spell", "sharp")]
+        notes = [names[m % 12] for a, l, m in ev if lo - 1e-6 <= a < hi - 1e-6]
+        if notes:
+            first = min(a for a, l, m in ev if lo - 1e-6 <= a < hi - 1e-6)
+            phrases.append([round(first, 4)])
+            b0 = k * mel.get("phrase_bars", 4) + 1
+            rows.append(("", f"Bars {b0} to {b0 + mel.get('phrase_bars', 4) - 1}", " ".join(notes)))
+        k += 1
+    return {"sa": 60, "bpm": mel["bpm"], "events": [[round(a, 4), round(l, 4), m] for a, l, m in ev], "phrases": phrases}, rows, end
+
 def melody(d):
+    if d["melody"].get("type") == "western":
+        return western(d)
     mel = d["melody"]; sa = mel["sa"]; ev, phrases, rows, t = [], [], [], 0.0
     for idx in mel["order"]:
         p = mel["phrases"][idx]
@@ -148,19 +170,24 @@ def page(d):
            f'<p>{esc(d["melody"]["intro"])} It lasts about {secs} seconds.</p>\n',
            '<div class="tune-controls"><button type="button" id="tune-play">▶ Play</button>'
            '<button type="button" class="alt" id="tune-slow">Play slowly</button>'
-           '<button type="button" class="alt" id="tune-stop" disabled>■ Stop</button>'
-           '<label><input type="checkbox" id="tune-drone" checked> Drone (Sa and Pa)</label></div>\n',
+           '<button type="button" class="alt" id="tune-stop" disabled>■ Stop</button>' +
+           ('</div>\n' if d["melody"].get("type") == "western" else '<label><input type="checkbox" id="tune-drone" checked> Drone (Sa and Pa)</label></div>\n'),
            '<p class="tune-status" id="tune-status" role="status" aria-live="polite">Press play. The sound is made by this page; no recording is used.</p>\n',
            '<ol class="tune-phrases">\n']
     for lb, ly, sg in rows:
         out.append(f'<li class="tune-phrase">{f"<div class=lb>{esc(lb)}</div>" if lb else ""}<div class="ly">{esc(ly)}</div><div class="sg">{esc(sg)}</div></li>\n')
-    out.append('</ol>\n<p class="tune-key">How to read the notes: Sa Re Ga Ma Pa Dha Ni are the seven notes. '
+    if d["melody"].get("type") == "western":
+        out.append('</ol>\n<p class="tune-key">How to read the notes: the letters are the note names, C D E F G A B; ♯ means sharp (a little higher) and ♭ flat (a little lower). '
+                   'Each line shows the notes of four bars of the melody, played one at a time.</p>\n')
+        out.append(f'<p class="tune-key">Notes taken from: {esc(d["melody"]["score"])}</p>\n</div>\n')
+    else:
+      out.append('</ol>\n<p class="tune-key">How to read the notes: Sa Re Ga Ma Pa Dha Ni are the seven notes. '
                'Lower-case names (re, ga, dha, ni) are komal, the flattened notes. A dot before a name means the lower octave, a dot after it the upper octave. '
                '– means the note is held for one more beat; two names joined together share one beat; a name in brackets is a quick grace note. '
                f'Here Sa is played as {esc(d["melody"]["sa_name"])}.</p>\n')
-    if d["melody"].get("composed"):
+      if d["melody"].get("composed"):
         out.append(f'<p class="tune-key"><strong>About this melody:</strong> {esc(d["melody"]["setting"])}</p>\n</div>\n')
-    else:
+      else:
         out.append(f'<p class="tune-key">Notes typed by us from: {esc(d["melody"]["score"])}</p>\n</div>\n')
     out.append('<script type="application/json" id="tune-data">' + json.dumps(data, separators=(",", ":")) + '</script>\n<script src="/tunes/player.js" defer></script>\n')
     for s in d["sections"]:
@@ -177,7 +204,9 @@ def page(d):
         f'<li>{esc(s["text"])}' + (f' <a href="{esc(s["url"])}" rel="noopener">{esc(s.get("link_label") or "link")}</a>' if s.get("url") else "") + "</li>"
         for s in d["sources"]) + "</ol>\n")
     out.append(f'<p class="ask-checked">Free to use: {esc(d["free_check"])}</p>\n')
-    how = ("The melody was composed for this site with an AI assistant, in the raga named above; it is played by this page's own tone generator and is not a recording. "
+    how = ("The melody is played by this page's own tone generator from the notes of the public-domain score named above; it is not a recording. "
+           if d["melody"].get("type") == "western" else
+           "The melody was composed for this site with an AI assistant, in the raga named above; it is played by this page's own tone generator and is not a recording. "
            if d["melody"].get("composed") else
            "The melody is played by this page's own tone generator from notes we typed in from the printed score named above; it is not a recording. ")
     out.append(f'<p class="ask-checked">Drafted with an AI assistant. Every claim was checked against the sources named above on {esc(d["checked"])}. ' + how +
@@ -199,7 +228,7 @@ def hub(ds):
            '<nav class="oow-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">›</span> <span aria-current="page">Famous Tunes of the World</span></nav>\n',
            "<h1>Famous Tunes of the World</h1>\n",
            '<p class="oow-lead">Well-loved tunes from every part of the world. Each page plays the melody people know, '
-           'made in your browser from notes we typed in from a named public-domain printed score, and tells the tune\'s true story from named sources. '
+           'made in your browser from the notes of a named public-domain score, and tells the tune\'s true story from named sources. '
            'Where a famous tune is still under copyright, the page links to the rights-holder\'s own recording instead of playing it. New tunes are added as the series grows.</p>\n',
            '<ul class="tunes-grid">\n']
     for d in sorted(ds, key=lambda x: x["name"]):
@@ -213,10 +242,11 @@ STRIP_CSS = ('<style>.oow-tunes-strip{border:1px solid rgba(184,140,40,.45);bord
              '.oow-tunes-strip h2{margin-top:0}.oow-tunes-strip ul{list-style:none;padding:0;margin:.4em 0}.oow-tunes-strip li{margin:.5em 0}</style>')
 
 def strip(ts):
+    more = len(ts) - 6; ts = ts[:6]
     items = "".join(f'<li><a href="/tunes/{d["slug"]}.html"><strong>{esc(d["name"])}</strong></a> ({esc(d["maker"])}, {esc(str(d["year"]))}): {esc(d["card"])}</li>' for d in ts)
     h = "A tune to hear from this page" if len(ts) == 1 else "Tunes to hear from this page"
     return (f'<!--tunes:start-->{STRIP_CSS}<section class="oow-tunes-strip" aria-labelledby="oow-tunes-h"><h2 id="oow-tunes-h">{h}</h2>'
-            f'<ul>{items}</ul><p>From our series <a href="/tunes/">Famous Tunes of the World</a>: each tune played from a public-domain score, with its story.</p></section><!--tunes:end-->')
+            f'<ul>{items}</ul>' + (f'<p>And {more} more tunes in the series.</p>' if more > 0 else '') + '<p>From our series <a href="/tunes/">Famous Tunes of the World</a>: each tune played from a public-domain score, with its story.</p></section><!--tunes:end-->')
 
 def homes(ds):
     by = {}

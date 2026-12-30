@@ -1,0 +1,287 @@
+{
+ "slug": "silent-night",
+ "name": "Silent Night",
+ "maker": "Franz Xaver Gruber (music); Joseph Mohr (words)",
+ "year": "1818",
+ "region": "europe",
+ "kind": "devotional",
+ "card": "The Christmas carol by Gruber and Mohr from 1818, one of the most recorded songs in the world.",
+ "home": {
+  "page": "world-music-scales.html",
+  "label": "World Music Scales"
+ },
+ "title": "Silent Night: Hear the Carol and Know Its True Story",
+ "description": "Hear Silent Night, the Christmas carol composed in 1818 by Franz Xaver Gruber to words by Joseph Mohr, with its true story and sources.",
+ "answer": "<p>Silent Night is a Christmas carol composed in 1818 by the Austrian schoolteacher Franz Xaver Gruber, to words by the Austrian Catholic priest Joseph Mohr. It is one of the most popular Christmas carols, with more than 137,000 known recordings. In 2011 Austria declared it part of its national intangible cultural heritage.</p>",
+ "melody": {
+  "type": "western",
+  "events": [
+   [
+    0.0,
+    0.75,
+    67
+   ],
+   [
+    0.75,
+    0.25,
+    69
+   ],
+   [
+    1.0,
+    0.5,
+    67
+   ],
+   [
+    1.5,
+    1.5,
+    64
+   ],
+   [
+    3.0,
+    0.75,
+    67
+   ],
+   [
+    3.75,
+    0.25,
+    69
+   ],
+   [
+    4.0,
+    0.5,
+    67
+   ],
+   [
+    4.5,
+    1.5,
+    64
+   ],
+   [
+    6.0,
+    1.0,
+    74
+   ],
+   [
+    7.0,
+    0.5,
+    74
+   ],
+   [
+    7.5,
+    1.5,
+    71
+   ],
+   [
+    9.0,
+    1.0,
+    72
+   ],
+   [
+    10.0,
+    0.5,
+    72
+   ],
+   [
+    10.5,
+    1.5,
+    67
+   ],
+   [
+    12.0,
+    1.0,
+    69
+   ],
+   [
+    13.0,
+    0.5,
+    69
+   ],
+   [
+    13.5,
+    0.75,
+    72
+   ],
+   [
+    14.25,
+    0.25,
+    71
+   ],
+   [
+    14.5,
+    0.5,
+    69
+   ],
+   [
+    15.0,
+    0.75,
+    67
+   ],
+   [
+    15.75,
+    0.25,
+    69
+   ],
+   [
+    16.0,
+    0.5,
+    67
+   ],
+   [
+    16.5,
+    1.5,
+    64
+   ],
+   [
+    18.0,
+    1.0,
+    69
+   ],
+   [
+    19.0,
+    0.5,
+    69
+   ],
+   [
+    19.5,
+    0.75,
+    72
+   ],
+   [
+    20.25,
+    0.25,
+    71
+   ],
+   [
+    20.5,
+    0.5,
+    69
+   ],
+   [
+    21.0,
+    0.75,
+    67
+   ],
+   [
+    21.75,
+    0.25,
+    69
+   ],
+   [
+    22.0,
+    0.5,
+    67
+   ],
+   [
+    22.5,
+    1.5,
+    64
+   ],
+   [
+    24.0,
+    1.0,
+    74
+   ],
+   [
+    25.0,
+    0.5,
+    74
+   ],
+   [
+    25.5,
+    0.75,
+    77
+   ],
+   [
+    26.25,
+    0.25,
+    74
+   ],
+   [
+    26.5,
+    0.5,
+    71
+   ],
+   [
+    27.0,
+    1.5,
+    72
+   ],
+   [
+    28.5,
+    1.0,
+    76
+   ],
+   [
+    30.0,
+    0.75,
+    72
+   ],
+   [
+    30.75,
+    0.25,
+    67
+   ],
+   [
+    31.0,
+    0.5,
+    64
+   ],
+   [
+    31.5,
+    0.75,
+    67
+   ],
+   [
+    32.25,
+    0.25,
+    65
+   ],
+   [
+    32.5,
+    0.5,
+    62
+   ],
+   [
+    33.0,
+    2.5,
+    60
+   ]
+  ],
+  "time": [
+   6,
+   8
+  ],
+  "bpm": 76,
+  "phrase_bars": 4,
+  "score": "the melody score printed in the Wikipedia article “Silent Night” (consulted 29 December 2026), the version usually sung today",
+  "intro": "The whole carol melody, once through."
+ },
+ "sections": [
+  {
+   "h2": "About the music",
+   "html": "<ul><li>It was first recorded in 1905.</li><li>Its first edition was printed in 1833; the version usually sung today differs slightly from Gruber's original.</li><li>This page plays the version usually sung today.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "Nobody knows who wrote Silent Night.",
+   "fact": "The music is by Franz Xaver Gruber and the words by Joseph Mohr, in 1818."
+  }
+ ],
+ "lesson": "A simple song made for one village church became one of the world's best-known songs. Sincerity carries further than grandeur.",
+ "related": [
+  {
+   "href": "/world-music-scales.html",
+   "label": "World Music Scales on oceanofwisdom.site"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Wikipedia, “Silent Night” (consulted 29 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Silent_Night",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-30",
+ "free_check": "Composed in 1818; free everywhere."
+}

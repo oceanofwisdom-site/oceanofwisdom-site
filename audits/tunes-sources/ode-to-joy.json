@@ -1,0 +1,367 @@
+{
+ "slug": "ode-to-joy",
+ "name": "Ode to Joy",
+ "maker": "Ludwig van Beethoven (music); Friedrich Schiller (poem)",
+ "year": "1824",
+ "region": "europe",
+ "kind": "classical",
+ "card": "Beethoven's famous melody from the last movement of his Ninth Symphony, set to Schiller's poem.",
+ "home": {
+  "page": "world-music-scales.html",
+  "label": "World Music Scales"
+ },
+ "title": "Ode to Joy: Hear Beethoven's Melody and Know Its Story",
+ "description": "Hear the melody of Ode to Joy from Beethoven's Ninth Symphony, completed in 1824, with the story of Schiller's poem and named sources.",
+ "answer": "<p>Ode to Joy is a poem written by the German poet Friedrich Schiller in the summer of 1785. It is best known today for the melody Ludwig van Beethoven set it to in the last movement of his Ninth Symphony, completed in 1824. Beethoven's melody, without Schiller's words, was later adopted as the Anthem of Europe by the Council of Europe in 1972 and then by the European Union.</p>",
+ "melody": {
+  "type": "western",
+  "events": [
+   [
+    0.0,
+    1.0,
+    71
+   ],
+   [
+    1.0,
+    1.0,
+    71
+   ],
+   [
+    2.0,
+    1.0,
+    72
+   ],
+   [
+    3.0,
+    1.0,
+    74
+   ],
+   [
+    4.0,
+    1.0,
+    74
+   ],
+   [
+    5.0,
+    1.0,
+    72
+   ],
+   [
+    6.0,
+    1.0,
+    71
+   ],
+   [
+    7.0,
+    1.0,
+    69
+   ],
+   [
+    8.0,
+    1.0,
+    67
+   ],
+   [
+    9.0,
+    1.0,
+    67
+   ],
+   [
+    10.0,
+    1.0,
+    69
+   ],
+   [
+    11.0,
+    1.0,
+    71
+   ],
+   [
+    12.0,
+    1.5,
+    71
+   ],
+   [
+    13.5,
+    0.5,
+    69
+   ],
+   [
+    14.0,
+    2.0,
+    69
+   ],
+   [
+    16.0,
+    1.0,
+    71
+   ],
+   [
+    17.0,
+    1.0,
+    71
+   ],
+   [
+    18.0,
+    1.0,
+    72
+   ],
+   [
+    19.0,
+    1.0,
+    74
+   ],
+   [
+    20.0,
+    1.0,
+    74
+   ],
+   [
+    21.0,
+    1.0,
+    72
+   ],
+   [
+    22.0,
+    1.0,
+    71
+   ],
+   [
+    23.0,
+    1.0,
+    69
+   ],
+   [
+    24.0,
+    1.0,
+    67
+   ],
+   [
+    25.0,
+    1.0,
+    67
+   ],
+   [
+    26.0,
+    1.0,
+    69
+   ],
+   [
+    27.0,
+    1.0,
+    71
+   ],
+   [
+    28.0,
+    1.5,
+    69
+   ],
+   [
+    29.5,
+    0.5,
+    67
+   ],
+   [
+    30.0,
+    2.0,
+    67
+   ],
+   [
+    32.0,
+    1.0,
+    69
+   ],
+   [
+    33.0,
+    1.0,
+    69
+   ],
+   [
+    34.0,
+    1.0,
+    71
+   ],
+   [
+    35.0,
+    1.0,
+    67
+   ],
+   [
+    36.0,
+    1.0,
+    69
+   ],
+   [
+    37.0,
+    0.5,
+    71
+   ],
+   [
+    37.5,
+    0.5,
+    72
+   ],
+   [
+    38.0,
+    1.0,
+    71
+   ],
+   [
+    39.0,
+    1.0,
+    67
+   ],
+   [
+    40.0,
+    1.0,
+    69
+   ],
+   [
+    41.0,
+    0.5,
+    71
+   ],
+   [
+    41.5,
+    0.5,
+    72
+   ],
+   [
+    42.0,
+    1.0,
+    71
+   ],
+   [
+    43.0,
+    1.0,
+    69
+   ],
+   [
+    44.0,
+    1.0,
+    67
+   ],
+   [
+    45.0,
+    1.0,
+    69
+   ],
+   [
+    46.0,
+    1.0,
+    62
+   ],
+   [
+    47.0,
+    2.0,
+    71
+   ],
+   [
+    49.0,
+    1.0,
+    71
+   ],
+   [
+    50.0,
+    1.0,
+    72
+   ],
+   [
+    51.0,
+    1.0,
+    74
+   ],
+   [
+    52.0,
+    1.0,
+    74
+   ],
+   [
+    53.0,
+    1.0,
+    72
+   ],
+   [
+    54.0,
+    1.0,
+    71
+   ],
+   [
+    55.0,
+    1.0,
+    69
+   ],
+   [
+    56.0,
+    1.0,
+    67
+   ],
+   [
+    57.0,
+    1.0,
+    67
+   ],
+   [
+    58.0,
+    1.0,
+    69
+   ],
+   [
+    59.0,
+    1.0,
+    71
+   ],
+   [
+    60.0,
+    1.5,
+    69
+   ],
+   [
+    61.5,
+    0.5,
+    67
+   ],
+   [
+    62.0,
+    2.0,
+    67
+   ]
+  ],
+  "time": [
+   4,
+   4
+  ],
+  "bpm": 116,
+  "phrase_bars": 4,
+  "score": "the melody score printed in the Wikipedia article “Ode to Joy” (consulted 29 December 2026)",
+  "intro": "The main melody, played twice through in its four parts."
+ },
+ "sections": [
+  {
+   "h2": "About the music",
+   "html": "<ul><li>Schiller's poem was first published in 1786, in the German magazine Thalia; a revised version followed in 1808.</li><li>Beethoven did not use the whole poem, and he added some sections of his own.</li><li>The melody moves mostly by step, one note to the next, which makes it easy to sing.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "Beethoven wrote the words of Ode to Joy.",
+   "fact": "The words are Friedrich Schiller's poem of 1785; Beethoven wrote the music and chose which parts of the poem to use."
+  }
+ ],
+ "lesson": "A tune that moves step by step, with no big leaps, is one almost anyone can sing. Great things can be simple.",
+ "related": [
+  {
+   "href": "/world-music-scales.html",
+   "label": "World Music Scales on oceanofwisdom.site"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Wikipedia, “Ode to Joy” (consulted 29 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Ode_to_Joy",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-30",
+ "free_check": "Composed by Beethoven and completed in 1824; free everywhere."
+}

@@ -1,0 +1,297 @@
+{
+ "slug": "canon-in-d",
+ "name": "Canon in D",
+ "maker": "Johann Pachelbel",
+ "year": "date unknown, before 1706",
+ "region": "europe",
+ "kind": "classical",
+ "card": "Pachelbel's canon, forgotten for centuries and loved again since a recording of 1968.",
+ "home": {
+  "page": "world-music-scales.html",
+  "label": "World Music Scales"
+ },
+ "title": "Canon in D: Hear Pachelbel's Canon and Its Surprising Story",
+ "description": "Hear the opening of Pachelbel's Canon in D, written for three violins and continuo, and how it was rediscovered in the twentieth century.",
+ "answer": "<p>Pachelbel's Canon, also called the Canon in D, is a piece by the German composer Johann Pachelbel (1653 to 1706) for three violins and a bass part. It is a true canon: the three violins play the same melody, each starting a little after the one before, over a bass line that repeats throughout. Nobody knows when or why it was written, and the oldest surviving copy dates from 1838 to 1842.</p>",
+ "melody": {
+  "type": "western",
+  "events": [
+   [
+    0.0,
+    1.0,
+    78
+   ],
+   [
+    1.0,
+    1.0,
+    76
+   ],
+   [
+    2.0,
+    1.0,
+    74
+   ],
+   [
+    3.0,
+    1.0,
+    73
+   ],
+   [
+    4.0,
+    1.0,
+    71
+   ],
+   [
+    5.0,
+    1.0,
+    69
+   ],
+   [
+    6.0,
+    1.0,
+    71
+   ],
+   [
+    7.0,
+    1.0,
+    73
+   ],
+   [
+    8.0,
+    1.0,
+    74
+   ],
+   [
+    9.0,
+    1.0,
+    73
+   ],
+   [
+    10.0,
+    1.0,
+    71
+   ],
+   [
+    11.0,
+    1.0,
+    69
+   ],
+   [
+    12.0,
+    1.0,
+    67
+   ],
+   [
+    13.0,
+    1.0,
+    66
+   ],
+   [
+    14.0,
+    1.0,
+    67
+   ],
+   [
+    15.0,
+    1.0,
+    64
+   ],
+   [
+    16.0,
+    0.5,
+    62
+   ],
+   [
+    16.5,
+    0.5,
+    66
+   ],
+   [
+    17.0,
+    0.5,
+    69
+   ],
+   [
+    17.5,
+    0.5,
+    67
+   ],
+   [
+    18.0,
+    0.5,
+    66
+   ],
+   [
+    18.5,
+    0.5,
+    62
+   ],
+   [
+    19.0,
+    0.5,
+    66
+   ],
+   [
+    19.5,
+    0.5,
+    64
+   ],
+   [
+    20.0,
+    0.5,
+    62
+   ],
+   [
+    20.5,
+    0.5,
+    59
+   ],
+   [
+    21.0,
+    0.5,
+    62
+   ],
+   [
+    21.5,
+    0.5,
+    69
+   ],
+   [
+    22.0,
+    0.5,
+    67
+   ],
+   [
+    22.5,
+    0.5,
+    71
+   ],
+   [
+    23.0,
+    0.5,
+    69
+   ],
+   [
+    23.5,
+    0.5,
+    67
+   ],
+   [
+    24.0,
+    0.5,
+    66
+   ],
+   [
+    24.5,
+    0.5,
+    62
+   ],
+   [
+    25.0,
+    0.5,
+    64
+   ],
+   [
+    25.5,
+    0.5,
+    73
+   ],
+   [
+    26.0,
+    0.5,
+    74
+   ],
+   [
+    26.5,
+    0.5,
+    78
+   ],
+   [
+    27.0,
+    0.5,
+    81
+   ],
+   [
+    27.5,
+    0.5,
+    69
+   ],
+   [
+    28.0,
+    0.5,
+    71
+   ],
+   [
+    28.5,
+    0.5,
+    67
+   ],
+   [
+    29.0,
+    0.5,
+    69
+   ],
+   [
+    29.5,
+    0.5,
+    66
+   ],
+   [
+    30.0,
+    0.5,
+    62
+   ],
+   [
+    30.5,
+    0.5,
+    74
+   ],
+   [
+    31.0,
+    0.75,
+    74
+   ],
+   [
+    31.75,
+    0.25,
+    73
+   ]
+  ],
+  "time": [
+   4,
+   4
+  ],
+  "bpm": 66,
+  "phrase_bars": 4,
+  "score": "the melody score printed in the Wikipedia article “Pachelbel's Canon” (consulted 29 December 2026), first violin part",
+  "intro": "The first violin's melody, from its entry."
+ },
+ "sections": [
+  {
+   "h2": "About the music",
+   "html": "<ul><li>It was first paired with a gigue, a quick dance, in the same key of D major.</li><li>It fell out of fashion for centuries; a 1968 recording by the Jean-François Paillard chamber orchestra made it popular again.</li><li>It is often played at weddings, and its chord pattern has been used in many pop songs.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "The Canon has always been famous.",
+   "fact": "It was almost forgotten for centuries and became popular only after a recording of 1968."
+  }
+ ],
+ "lesson": "A work can wait for centuries before people notice it. Patience and good craft can outlast fashion.",
+ "related": [
+  {
+   "href": "/world-music-scales.html",
+   "label": "World Music Scales on oceanofwisdom.site"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Wikipedia, “Pachelbel's Canon” (consulted 29 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Pachelbel%27s_Canon",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-30",
+ "free_check": "Composed by Pachelbel, who died in 1706; free everywhere."
+}

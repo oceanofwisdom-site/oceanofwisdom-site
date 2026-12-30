@@ -1,0 +1,417 @@
+{
+ "slug": "greensleeves",
+ "name": "Greensleeves",
+ "maker": "Traditional English",
+ "year": "16th century",
+ "region": "europe",
+ "kind": "folk",
+ "card": "The old English folk song, registered as a ballad in 1580 and still sung today.",
+ "home": {
+  "page": "world-music-scales.html",
+  "label": "World Music Scales"
+ },
+ "title": "Greensleeves: Hear the Old English Tune and Its True Story",
+ "description": "Hear Greensleeves, the traditional English folk song registered as a ballad in London in 1580, and why the story about Henry VIII is a myth.",
+ "answer": "<p>Greensleeves is a traditional English folk song. A ballad of that name was registered in London by Richard Jones in September 1580, and the tune appears in several manuscripts of the late 1500s and early 1600s, including lute books. Who wrote it is not known.</p>",
+ "melody": {
+  "type": "western",
+  "events": [
+   [
+    0.0,
+    0.5,
+    64
+   ],
+   [
+    0.5,
+    1.0,
+    67
+   ],
+   [
+    1.5,
+    0.5,
+    69
+   ],
+   [
+    2.0,
+    0.75,
+    71
+   ],
+   [
+    2.75,
+    0.25,
+    72
+   ],
+   [
+    3.0,
+    0.5,
+    71
+   ],
+   [
+    3.5,
+    1.0,
+    69
+   ],
+   [
+    4.5,
+    0.5,
+    66
+   ],
+   [
+    5.0,
+    0.75,
+    62
+   ],
+   [
+    5.75,
+    0.25,
+    64
+   ],
+   [
+    6.0,
+    0.5,
+    66
+   ],
+   [
+    6.5,
+    1.0,
+    67
+   ],
+   [
+    7.5,
+    0.5,
+    64
+   ],
+   [
+    8.0,
+    0.75,
+    64
+   ],
+   [
+    8.75,
+    0.25,
+    63
+   ],
+   [
+    9.0,
+    0.5,
+    64
+   ],
+   [
+    9.5,
+    1.5,
+    66
+   ],
+   [
+    11.0,
+    1.0,
+    59
+   ],
+   [
+    12.0,
+    0.5,
+    64
+   ],
+   [
+    12.5,
+    1.0,
+    67
+   ],
+   [
+    13.5,
+    0.5,
+    69
+   ],
+   [
+    14.0,
+    0.75,
+    71
+   ],
+   [
+    14.75,
+    0.25,
+    72
+   ],
+   [
+    15.0,
+    0.5,
+    71
+   ],
+   [
+    15.5,
+    1.0,
+    69
+   ],
+   [
+    16.5,
+    0.5,
+    66
+   ],
+   [
+    17.0,
+    0.75,
+    62
+   ],
+   [
+    17.75,
+    0.25,
+    64
+   ],
+   [
+    18.0,
+    0.5,
+    66
+   ],
+   [
+    18.5,
+    0.75,
+    67
+   ],
+   [
+    19.25,
+    0.25,
+    66
+   ],
+   [
+    19.5,
+    0.5,
+    64
+   ],
+   [
+    20.0,
+    0.75,
+    63
+   ],
+   [
+    20.75,
+    0.25,
+    61
+   ],
+   [
+    21.0,
+    0.5,
+    63
+   ],
+   [
+    21.5,
+    1.5,
+    64
+   ],
+   [
+    23.0,
+    1.0,
+    64
+   ],
+   [
+    24.5,
+    1.5,
+    74
+   ],
+   [
+    26.0,
+    0.75,
+    74
+   ],
+   [
+    26.75,
+    0.25,
+    73
+   ],
+   [
+    27.0,
+    0.5,
+    71
+   ],
+   [
+    27.5,
+    1.0,
+    69
+   ],
+   [
+    28.5,
+    0.5,
+    66
+   ],
+   [
+    29.0,
+    0.75,
+    62
+   ],
+   [
+    29.75,
+    0.25,
+    64
+   ],
+   [
+    30.0,
+    0.5,
+    66
+   ],
+   [
+    30.5,
+    1.0,
+    67
+   ],
+   [
+    31.5,
+    0.5,
+    64
+   ],
+   [
+    32.0,
+    0.75,
+    64
+   ],
+   [
+    32.75,
+    0.25,
+    63
+   ],
+   [
+    33.0,
+    0.5,
+    64
+   ],
+   [
+    33.5,
+    1.0,
+    66
+   ],
+   [
+    34.5,
+    0.5,
+    63
+   ],
+   [
+    35.0,
+    1.0,
+    59
+   ],
+   [
+    36.5,
+    1.5,
+    74
+   ],
+   [
+    38.0,
+    0.75,
+    74
+   ],
+   [
+    38.75,
+    0.25,
+    72
+   ],
+   [
+    39.0,
+    0.5,
+    71
+   ],
+   [
+    39.5,
+    1.0,
+    69
+   ],
+   [
+    40.5,
+    0.5,
+    66
+   ],
+   [
+    41.0,
+    0.75,
+    62
+   ],
+   [
+    41.75,
+    0.25,
+    64
+   ],
+   [
+    42.0,
+    0.5,
+    66
+   ],
+   [
+    42.5,
+    0.75,
+    67
+   ],
+   [
+    43.25,
+    0.25,
+    66
+   ],
+   [
+    43.5,
+    0.5,
+    64
+   ],
+   [
+    44.0,
+    0.75,
+    63
+   ],
+   [
+    44.75,
+    0.25,
+    61
+   ],
+   [
+    45.0,
+    0.5,
+    63
+   ],
+   [
+    45.5,
+    1.5,
+    64
+   ],
+   [
+    47.0,
+    1.0,
+    64
+   ]
+  ],
+  "time": [
+   6,
+   8
+  ],
+  "bpm": 90,
+  "phrase_bars": 4,
+  "score": "the melody of the Mutopia Project score of Greensleeves (placed in the public domain)",
+  "intro": "The whole tune, once through."
+ },
+ "sections": [
+  {
+   "h2": "About the music",
+   "html": "<ul><li>The 1580 registration was made at the London Stationers' Company.</li><li>The tune is found in sources such as Ballet's lute book and the Thysius lute book.</li><li>It moves gently in groups of three beats.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "King Henry VIII wrote Greensleeves.",
+   "fact": "Wikipedia calls this a common myth; the song is traditional and its author is unknown."
+  }
+ ],
+ "lesson": "A famous story can stick to a song even when it is not true. Checking sources matters, even for well-loved tales.",
+ "related": [
+  {
+   "href": "/world-music-scales.html",
+   "label": "World Music Scales on oceanofwisdom.site"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Wikipedia, “Greensleeves” (consulted 29 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Greensleeves",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Score: Greensleeves (placed in the public domain), Mutopia Project (consulted 29 December 2026)",
+   "url": "https://www.mutopiaproject.org/ftp/Traditional/greensleeves/greensleeves.ly",
+   "link_label": "mutopiaproject.org"
+  }
+ ],
+ "checked": "2026-12-30",
+ "free_check": "A traditional tune from the 1500s; free everywhere."
+}

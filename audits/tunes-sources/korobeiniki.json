@@ -1,0 +1,312 @@
+{
+ "slug": "korobeiniki",
+ "name": "Korobeiniki",
+ "maker": "Traditional Russian; words after Nikolay Nekrasov",
+ "year": "19th century",
+ "region": "europe",
+ "kind": "folk",
+ "card": "The lively Russian folk song of a peddler and a girl, based on Nekrasov's poem of 1861.",
+ "home": {
+  "page": "world-music-scales.html",
+  "label": "World Music Scales"
+ },
+ "title": "Korobeiniki: Hear the Russian Folk Song and Its True Story",
+ "description": "Hear Korobeiniki, the nineteenth-century Russian folk song based on Nikolay Nekrasov's poem of 1861, with its true story and sources.",
+ "answer": "<p>Korobeiniki (the peddlers) is a nineteenth-century Russian folk song about a meeting between a peddler and a girl, who bargain over his goods. It is based on a poem of the same name by Nikolay Nekrasov, first printed in the magazine Sovremennik in 1861. Its rising speed and dance style quickly made it a popular folk song. Outside Russia it is widely known from a video game.</p>",
+ "melody": {
+  "type": "western",
+  "events": [
+   [
+    0.0,
+    1.5,
+    64
+   ],
+   [
+    1.5,
+    0.5,
+    68
+   ],
+   [
+    2.0,
+    1.0,
+    71
+   ],
+   [
+    3.0,
+    0.5,
+    68
+   ],
+   [
+    3.5,
+    0.5,
+    64
+   ],
+   [
+    4.0,
+    1.5,
+    69
+   ],
+   [
+    5.5,
+    0.5,
+    72
+   ],
+   [
+    6.0,
+    1.0,
+    76
+   ],
+   [
+    7.0,
+    0.5,
+    74
+   ],
+   [
+    7.5,
+    0.5,
+    72
+   ],
+   [
+    8.0,
+    1.5,
+    71
+   ],
+   [
+    9.5,
+    0.5,
+    72
+   ],
+   [
+    10.0,
+    1.0,
+    74
+   ],
+   [
+    11.0,
+    1.0,
+    76
+   ],
+   [
+    12.0,
+    1.0,
+    72
+   ],
+   [
+    13.0,
+    1.0,
+    69
+   ],
+   [
+    14.0,
+    2.0,
+    69
+   ],
+   [
+    16.0,
+    1.5,
+    77
+   ],
+   [
+    17.5,
+    0.5,
+    79
+   ],
+   [
+    18.0,
+    1.0,
+    81
+   ],
+   [
+    19.0,
+    0.5,
+    79
+   ],
+   [
+    19.5,
+    0.5,
+    77
+   ],
+   [
+    20.0,
+    1.5,
+    76
+   ],
+   [
+    21.5,
+    0.5,
+    77
+   ],
+   [
+    22.0,
+    1.0,
+    76
+   ],
+   [
+    23.0,
+    0.5,
+    74
+   ],
+   [
+    23.5,
+    0.5,
+    72
+   ],
+   [
+    24.0,
+    1.5,
+    71
+   ],
+   [
+    25.5,
+    0.5,
+    72
+   ],
+   [
+    26.0,
+    1.0,
+    74
+   ],
+   [
+    27.0,
+    1.0,
+    76
+   ],
+   [
+    28.0,
+    1.0,
+    72
+   ],
+   [
+    29.0,
+    1.0,
+    69
+   ],
+   [
+    30.0,
+    2.0,
+    69
+   ],
+   [
+    32.0,
+    1.5,
+    77
+   ],
+   [
+    33.5,
+    0.5,
+    79
+   ],
+   [
+    34.0,
+    1.0,
+    81
+   ],
+   [
+    35.0,
+    0.5,
+    79
+   ],
+   [
+    35.5,
+    0.5,
+    77
+   ],
+   [
+    36.0,
+    1.5,
+    76
+   ],
+   [
+    37.5,
+    0.5,
+    77
+   ],
+   [
+    38.0,
+    1.0,
+    76
+   ],
+   [
+    39.0,
+    0.5,
+    74
+   ],
+   [
+    39.5,
+    0.5,
+    72
+   ],
+   [
+    40.0,
+    1.5,
+    71
+   ],
+   [
+    41.5,
+    0.5,
+    72
+   ],
+   [
+    42.0,
+    1.0,
+    74
+   ],
+   [
+    43.0,
+    1.0,
+    76
+   ],
+   [
+    44.0,
+    1.0,
+    72
+   ],
+   [
+    45.0,
+    1.0,
+    69
+   ],
+   [
+    46.0,
+    2.0,
+    69
+   ]
+  ],
+  "time": [
+   4,
+   4
+  ],
+  "bpm": 132,
+  "phrase_bars": 4,
+  "score": "the melody score printed in the Wikipedia article “Korobeiniki” (consulted 29 December 2026)",
+  "intro": "The melody once through."
+ },
+ "sections": [
+  {
+   "h2": "About the music",
+   "html": "<ul><li>Early musical settings were published in 1898.</li><li>Varvara Panina recorded it for several record companies from 1905 on.</li><li>This page plays the folk melody as Wikipedia prints it; its opening differs a little from the version heard in games.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "Korobeiniki was composed for a video game.",
+   "fact": "It is a nineteenth-century Russian folk song based on a poem of 1861."
+  }
+ ],
+ "lesson": "A folk song from a nineteenth-century poem found new listeners in a new age. Old culture can feel fresh to each generation.",
+ "related": [
+  {
+   "href": "/world-music-scales.html",
+   "label": "World Music Scales on oceanofwisdom.site"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Wikipedia, “Korobeiniki” (consulted 29 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Korobeiniki",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-30",
+ "free_check": "A traditional folk tune from the 1800s; free everywhere."
+}

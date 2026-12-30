@@ -1,0 +1,147 @@
+{
+ "slug": "eine-kleine-nachtmusik",
+ "name": "Eine kleine Nachtmusik",
+ "maker": "Wolfgang Amadeus Mozart",
+ "year": "1787",
+ "region": "europe",
+ "kind": "classical",
+ "card": "The bright opening of Mozart's serenade, whose German title means a little night music.",
+ "home": {
+  "page": "world-music-scales.html",
+  "label": "World Music Scales"
+ },
+ "title": "Eine kleine Nachtmusik: Hear Mozart's Opening Theme",
+ "description": "Hear the opening theme of Eine kleine Nachtmusik, Mozart's Serenade No. 13 in G major of 1787, with its story and named sources.",
+ "answer": "<p>Eine kleine Nachtmusik is Mozart's Serenade No. 13 in G major, K. 525, written in 1787 for a small group of string players. The German title means a little night music, and it is one of his most famous works. Why he wrote it is not known.</p>",
+ "melody": {
+  "type": "western",
+  "events": [
+   [
+    0.0,
+    1.0,
+    79
+   ],
+   [
+    1.5,
+    0.5,
+    74
+   ],
+   [
+    2.0,
+    1.0,
+    79
+   ],
+   [
+    3.5,
+    0.5,
+    74
+   ],
+   [
+    4.0,
+    0.5,
+    79
+   ],
+   [
+    4.5,
+    0.5,
+    74
+   ],
+   [
+    5.0,
+    0.5,
+    79
+   ],
+   [
+    5.5,
+    0.5,
+    83
+   ],
+   [
+    6.0,
+    1.0,
+    86
+   ],
+   [
+    8.0,
+    1.0,
+    84
+   ],
+   [
+    9.5,
+    0.5,
+    81
+   ],
+   [
+    10.0,
+    1.0,
+    84
+   ],
+   [
+    11.5,
+    0.5,
+    81
+   ],
+   [
+    12.0,
+    0.5,
+    84
+   ],
+   [
+    12.5,
+    0.5,
+    81
+   ],
+   [
+    13.0,
+    0.5,
+    78
+   ],
+   [
+    13.5,
+    0.5,
+    81
+   ],
+   [
+    14.0,
+    1.0,
+    74
+   ]
+  ],
+  "time": [
+   4,
+   4
+  ],
+  "bpm": 130,
+  "phrase_bars": 4,
+  "score": "the melody score printed in the Wikipedia article “Eine kleine Nachtmusik” (consulted 29 December 2026)",
+  "intro": "The opening bars of the first movement."
+ },
+ "sections": [
+  {
+   "h2": "About the music",
+   "html": "<ul><li>The piece as we have it has four movements: Allegro, Romance, Menuetto and Finale.</li><li>Another movement is now believed to be lost.</li><li>The opening rises in leaps through the notes of a G major chord, like a call to attention.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "Eine kleine Nachtmusik has always had four movements.",
+   "fact": "Scholars now believe there was another movement, which is lost."
+  }
+ ],
+ "lesson": "Mozart wrote it with no known occasion in mind, yet it is played everywhere today. Good work does not need a grand reason to exist.",
+ "related": [
+  {
+   "href": "/world-music-scales.html",
+   "label": "World Music Scales on oceanofwisdom.site"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Wikipedia, “Eine kleine Nachtmusik” (consulted 29 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Eine_kleine_Nachtmusik",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-30",
+ "free_check": "Composed by Mozart in 1787; free everywhere."
+}

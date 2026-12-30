@@ -1,0 +1,432 @@
+{
+ "slug": "fur-elise",
+ "name": "Für Elise",
+ "maker": "Ludwig van Beethoven",
+ "year": "published 1867",
+ "region": "europe",
+ "kind": "classical",
+ "card": "Beethoven's well-loved piano piece, whose Elise has never been identified.",
+ "home": {
+  "page": "world-music-scales.html",
+  "label": "World Music Scales"
+ },
+ "title": "Für Elise: Hear Beethoven's Piano Melody and Its Mystery",
+ "description": "Hear the opening of Für Elise, Beethoven's Bagatelle in A minor, published after his death, with the mystery of who Elise was.",
+ "answer": "<p>Für Elise is the popular name of Beethoven's Bagatelle No. 25 in A minor, a short piece for solo piano and one of his most popular compositions. It was not published during his lifetime: it was discovered by Ludwig Nohl about 40 years after Beethoven's death. Nobody knows who Elise was.</p>",
+ "melody": {
+  "type": "western",
+  "events": [
+   [
+    0.0,
+    0.25,
+    76
+   ],
+   [
+    0.25,
+    0.25,
+    75
+   ],
+   [
+    0.5,
+    0.25,
+    76
+   ],
+   [
+    0.75,
+    0.25,
+    75
+   ],
+   [
+    1.0,
+    0.25,
+    76
+   ],
+   [
+    1.25,
+    0.25,
+    71
+   ],
+   [
+    1.5,
+    0.25,
+    74
+   ],
+   [
+    1.75,
+    0.25,
+    72
+   ],
+   [
+    2.0,
+    0.5,
+    69
+   ],
+   [
+    2.75,
+    0.25,
+    60
+   ],
+   [
+    3.0,
+    0.25,
+    64
+   ],
+   [
+    3.25,
+    0.25,
+    69
+   ],
+   [
+    3.5,
+    0.5,
+    71
+   ],
+   [
+    4.25,
+    0.25,
+    64
+   ],
+   [
+    4.5,
+    0.25,
+    68
+   ],
+   [
+    4.75,
+    0.25,
+    71
+   ],
+   [
+    5.0,
+    0.5,
+    72
+   ],
+   [
+    5.75,
+    0.25,
+    64
+   ],
+   [
+    6.0,
+    0.25,
+    76
+   ],
+   [
+    6.25,
+    0.25,
+    75
+   ],
+   [
+    6.5,
+    0.25,
+    76
+   ],
+   [
+    6.75,
+    0.25,
+    75
+   ],
+   [
+    7.0,
+    0.25,
+    76
+   ],
+   [
+    7.25,
+    0.25,
+    71
+   ],
+   [
+    7.5,
+    0.25,
+    74
+   ],
+   [
+    7.75,
+    0.25,
+    72
+   ],
+   [
+    8.0,
+    0.5,
+    69
+   ],
+   [
+    8.75,
+    0.25,
+    60
+   ],
+   [
+    9.0,
+    0.25,
+    64
+   ],
+   [
+    9.25,
+    0.25,
+    69
+   ],
+   [
+    9.5,
+    0.5,
+    71
+   ],
+   [
+    10.25,
+    0.25,
+    64
+   ],
+   [
+    10.5,
+    0.25,
+    72
+   ],
+   [
+    10.75,
+    0.25,
+    71
+   ],
+   [
+    11.0,
+    1.0,
+    69
+   ],
+   [
+    12.0,
+    0.25,
+    76
+   ],
+   [
+    12.25,
+    0.25,
+    75
+   ],
+   [
+    12.5,
+    0.25,
+    76
+   ],
+   [
+    12.75,
+    0.25,
+    75
+   ],
+   [
+    13.0,
+    0.25,
+    76
+   ],
+   [
+    13.25,
+    0.25,
+    71
+   ],
+   [
+    13.5,
+    0.25,
+    74
+   ],
+   [
+    13.75,
+    0.25,
+    72
+   ],
+   [
+    14.0,
+    0.5,
+    69
+   ],
+   [
+    14.75,
+    0.25,
+    60
+   ],
+   [
+    15.0,
+    0.25,
+    64
+   ],
+   [
+    15.25,
+    0.25,
+    69
+   ],
+   [
+    15.5,
+    0.5,
+    71
+   ],
+   [
+    16.25,
+    0.25,
+    64
+   ],
+   [
+    16.5,
+    0.25,
+    68
+   ],
+   [
+    16.75,
+    0.25,
+    71
+   ],
+   [
+    17.0,
+    0.5,
+    72
+   ],
+   [
+    17.75,
+    0.25,
+    64
+   ],
+   [
+    18.0,
+    0.25,
+    76
+   ],
+   [
+    18.25,
+    0.25,
+    75
+   ],
+   [
+    18.5,
+    0.25,
+    76
+   ],
+   [
+    18.75,
+    0.25,
+    75
+   ],
+   [
+    19.0,
+    0.25,
+    76
+   ],
+   [
+    19.25,
+    0.25,
+    71
+   ],
+   [
+    19.5,
+    0.25,
+    74
+   ],
+   [
+    19.75,
+    0.25,
+    72
+   ],
+   [
+    20.0,
+    0.5,
+    69
+   ],
+   [
+    20.75,
+    0.25,
+    60
+   ],
+   [
+    21.0,
+    0.25,
+    64
+   ],
+   [
+    21.25,
+    0.25,
+    69
+   ],
+   [
+    21.5,
+    0.5,
+    71
+   ],
+   [
+    22.25,
+    0.25,
+    64
+   ],
+   [
+    22.5,
+    0.25,
+    72
+   ],
+   [
+    22.75,
+    0.25,
+    71
+   ],
+   [
+    23.0,
+    0.5,
+    69
+   ],
+   [
+    23.75,
+    0.25,
+    71
+   ],
+   [
+    24.0,
+    0.25,
+    72
+   ],
+   [
+    24.25,
+    0.25,
+    74
+   ],
+   [
+    24.5,
+    0.75,
+    76
+   ]
+  ],
+  "time": [
+   3,
+   8
+  ],
+  "bpm": 72,
+  "phrase_bars": 8,
+  "score": "the right-hand part of the Mutopia Project score of Für Elise, typeset from the Breitkopf & Härtel edition of 1888 (placed in the public domain by its typesetter)",
+  "intro": "The opening section, played as the score has it, with its repeat."
+ },
+ "sections": [
+  {
+   "h2": "About the music",
+   "html": "<ul><li>Its catalogue numbers are WoO 59 and Bia 515.</li><li>Researchers have suggested several women as Elise, among them Therese Malfatti, Elisabeth Röckel and Elise Barensfeld.</li><li>The opening rocks between two neighbouring notes, E and D sharp, before the melody falls away.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "We know who Elise was.",
+   "fact": "Her identity is unknown; researchers have suggested Therese Malfatti, Elisabeth Röckel and Elise Barensfeld."
+  }
+ ],
+ "lesson": "A small piece, never published by its composer, became one of his best loved. Some works find their audience long after their maker is gone.",
+ "related": [
+  {
+   "href": "/world-music-scales.html",
+   "label": "World Music Scales on oceanofwisdom.site"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Wikipedia, “Für Elise” (consulted 29 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/F%C3%BCr_Elise",
+   "link_label": "en.wikipedia.org"
+  },
+  {
+   "text": "Score: Für Elise, typeset from the Breitkopf & Härtel edition of 1888, Mutopia Project (consulted 29 December 2026)",
+   "url": "https://www.mutopiaproject.org/ftp/BeethovenLv/WoO59/fur_Elise_WoO59/fur_Elise_WoO59.ly",
+   "link_label": "mutopiaproject.org"
+  }
+ ],
+ "checked": "2026-12-30",
+ "free_check": "Composed by Beethoven, published in 1867; the score we used is in the public domain."
+}

@@ -1,0 +1,263 @@
+{
+ "slug": "scarborough-fair",
+ "name": "Scarborough Fair",
+ "maker": "Traditional English",
+ "year": "printed 1891",
+ "region": "europe",
+ "kind": "folk",
+ "card": "The old Yorkshire ballad of impossible tasks, played in the version printed by Frank Kidson in 1891.",
+ "home": {
+  "page": "world-music-scales.html",
+  "label": "World Music Scales"
+ },
+ "title": "Scarborough Fair: Hear the 1891 Tune and the Ballad's Story",
+ "description": "Hear Scarborough Fair as printed by Frank Kidson in 1891, the traditional English ballad of impossible tasks, with its true story.",
+ "answer": "<p>Scarborough Fair is a traditional ballad from the north of England. In it, a singer sets a series of impossible tasks for a former lover who lives in Scarborough, in Yorkshire. It was sung to several melodies. This page plays the version printed by Frank Kidson in his book Traditional Tunes (1891), which he said he collected in Whitby.</p>",
+ "melody": {
+  "type": "western",
+  "events": [
+   [
+    0.0,
+    0.5,
+    67
+   ],
+   [
+    0.5,
+    0.5,
+    69
+   ],
+   [
+    1.0,
+    0.5,
+    67
+   ],
+   [
+    1.5,
+    0.5,
+    65
+   ],
+   [
+    2.0,
+    0.5,
+    67
+   ],
+   [
+    2.5,
+    0.5,
+    69
+   ],
+   [
+    3.0,
+    0.75,
+    70
+   ],
+   [
+    3.75,
+    0.25,
+    72
+   ],
+   [
+    4.0,
+    0.5,
+    70
+   ],
+   [
+    4.5,
+    1.0,
+    69
+   ],
+   [
+    6.0,
+    1.0,
+    67
+   ],
+   [
+    7.0,
+    0.5,
+    69
+   ],
+   [
+    7.5,
+    0.5,
+    70
+   ],
+   [
+    8.0,
+    0.5,
+    69
+   ],
+   [
+    8.5,
+    0.5,
+    67
+   ],
+   [
+    9.0,
+    0.5,
+    67
+   ],
+   [
+    9.5,
+    0.5,
+    70
+   ],
+   [
+    10.0,
+    0.5,
+    72
+   ],
+   [
+    10.5,
+    1.0,
+    74
+   ],
+   [
+    11.5,
+    0.5,
+    67
+   ],
+   [
+    12.0,
+    1.0,
+    74
+   ],
+   [
+    13.0,
+    0.5,
+    74
+   ],
+   [
+    13.5,
+    0.5,
+    76
+   ],
+   [
+    14.0,
+    0.5,
+    74
+   ],
+   [
+    14.5,
+    0.5,
+    72
+   ],
+   [
+    15.0,
+    0.5,
+    74
+   ],
+   [
+    15.5,
+    0.5,
+    67
+   ],
+   [
+    16.0,
+    0.5,
+    67
+   ],
+   [
+    16.5,
+    0.5,
+    65
+   ],
+   [
+    17.0,
+    0.5,
+    67
+   ],
+   [
+    17.5,
+    0.5,
+    69
+   ],
+   [
+    18.0,
+    0.5,
+    70
+   ],
+   [
+    18.5,
+    0.5,
+    72
+   ],
+   [
+    19.0,
+    0.5,
+    70
+   ],
+   [
+    19.5,
+    0.5,
+    69
+   ],
+   [
+    20.0,
+    0.5,
+    69
+   ],
+   [
+    20.5,
+    0.5,
+    67
+   ],
+   [
+    21.0,
+    0.5,
+    62
+   ],
+   [
+    21.5,
+    0.5,
+    64
+   ],
+   [
+    22.0,
+    0.5,
+    66
+   ],
+   [
+    22.5,
+    1.5,
+    67
+   ]
+  ],
+  "time": [
+   3,
+   8
+  ],
+  "bpm": 72,
+  "phrase_bars": 8,
+  "score": "the melody score printed in the Wikipedia article “Scarborough Fair (ballad)” (consulted 29 December 2026), from Frank Kidson's Traditional Tunes (1891), page 43",
+  "intro": "The tune once through, as Kidson printed it.",
+  "spell": "flat"
+ },
+ "sections": [
+  {
+   "h2": "About the music",
+   "html": "<ul><li>The ballad was most common in Yorkshire and Northumbria, often sung in the Dorian mode.</li><li>The melody best known today is different: it was collected from Mark Anderson, a retired lead miner, by Ewan MacColl in 1947.</li><li>Simon & Garfunkel's famous 1966 recording uses that later melody, which they learned from Martin Carthy; it is not played here.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "Simon & Garfunkel wrote Scarborough Fair.",
+   "fact": "It is a traditional ballad; they recorded an arrangement in 1966, using a melody they learned from Martin Carthy."
+  }
+ ],
+ "lesson": "Folk songs change as they pass from singer to singer. Every version keeps the song alive.",
+ "related": [
+  {
+   "href": "/world-music-scales.html",
+   "label": "World Music Scales on oceanofwisdom.site"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Wikipedia, “Scarborough Fair (ballad)” (consulted 29 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Scarborough_Fair_(ballad)",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-30",
+ "free_check": "A traditional tune printed in 1891; free everywhere."
+}

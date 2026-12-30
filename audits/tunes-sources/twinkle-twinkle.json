@@ -1,0 +1,267 @@
+{
+ "slug": "twinkle-twinkle",
+ "name": "Twinkle, Twinkle, Little Star",
+ "maker": "French melody; words by Jane Taylor",
+ "year": "1761 (tune), 1806 (words)",
+ "region": "europe",
+ "kind": "lullaby",
+ "card": "The English lullaby sung to a French tune first published in 1761.",
+ "home": {
+  "page": "world-music-scales.html",
+  "label": "World Music Scales"
+ },
+ "title": "Twinkle, Twinkle, Little Star: Hear the Tune and Its True Story",
+ "description": "Hear Twinkle, Twinkle, Little Star, the English lullaby sung to a French melody first published in 1761, with the true story of its words.",
+ "answer": "<p>Twinkle, Twinkle, Little Star is an English lullaby. Its words come from The Star, a poem by Jane Taylor first published in 1806 in Rhymes for the Nursery, a book of poems by Jane and her sister Ann. It is sung to the French melody Ah! vous dirai-je, maman, first published in 1761 and later arranged by several composers, among them Mozart.</p>",
+ "melody": {
+  "type": "western",
+  "events": [
+   [
+    0.0,
+    1.0,
+    60
+   ],
+   [
+    1.0,
+    1.0,
+    60
+   ],
+   [
+    2.0,
+    1.0,
+    67
+   ],
+   [
+    3.0,
+    1.0,
+    67
+   ],
+   [
+    4.0,
+    1.0,
+    69
+   ],
+   [
+    5.0,
+    1.0,
+    69
+   ],
+   [
+    6.0,
+    2.0,
+    67
+   ],
+   [
+    8.0,
+    1.0,
+    65
+   ],
+   [
+    9.0,
+    1.0,
+    65
+   ],
+   [
+    10.0,
+    1.0,
+    64
+   ],
+   [
+    11.0,
+    1.0,
+    64
+   ],
+   [
+    12.0,
+    1.0,
+    62
+   ],
+   [
+    13.0,
+    1.0,
+    62
+   ],
+   [
+    14.0,
+    2.0,
+    60
+   ],
+   [
+    16.0,
+    1.0,
+    67
+   ],
+   [
+    17.0,
+    1.0,
+    67
+   ],
+   [
+    18.0,
+    1.0,
+    65
+   ],
+   [
+    19.0,
+    1.0,
+    65
+   ],
+   [
+    20.0,
+    1.0,
+    64
+   ],
+   [
+    21.0,
+    1.0,
+    64
+   ],
+   [
+    22.0,
+    2.0,
+    62
+   ],
+   [
+    24.0,
+    1.0,
+    67
+   ],
+   [
+    25.0,
+    1.0,
+    67
+   ],
+   [
+    26.0,
+    1.0,
+    65
+   ],
+   [
+    27.0,
+    1.0,
+    65
+   ],
+   [
+    28.0,
+    1.0,
+    64
+   ],
+   [
+    29.0,
+    1.0,
+    64
+   ],
+   [
+    30.0,
+    2.0,
+    62
+   ],
+   [
+    32.0,
+    1.0,
+    60
+   ],
+   [
+    33.0,
+    1.0,
+    60
+   ],
+   [
+    34.0,
+    1.0,
+    67
+   ],
+   [
+    35.0,
+    1.0,
+    67
+   ],
+   [
+    36.0,
+    1.0,
+    69
+   ],
+   [
+    37.0,
+    1.0,
+    69
+   ],
+   [
+    38.0,
+    2.0,
+    67
+   ],
+   [
+    40.0,
+    1.0,
+    65
+   ],
+   [
+    41.0,
+    1.0,
+    65
+   ],
+   [
+    42.0,
+    1.0,
+    64
+   ],
+   [
+    43.0,
+    1.0,
+    64
+   ],
+   [
+    44.0,
+    1.0,
+    62
+   ],
+   [
+    45.0,
+    1.0,
+    62
+   ],
+   [
+    46.0,
+    2.0,
+    60
+   ]
+  ],
+  "time": [
+   4,
+   4
+  ],
+  "bpm": 100,
+  "phrase_bars": 4,
+  "score": "the melody score printed in the Wikipedia article “Twinkle, Twinkle, Little Star” (consulted 29 December 2026)",
+  "intro": "The whole tune, once through."
+ },
+ "sections": [
+  {
+   "h2": "About the music",
+   "html": "<ul><li>The English poem has five verses, but only the first is widely known.</li><li>Mozart wrote twelve variations on the French tune.</li><li>The tune leaps up at the start and then steps gently back down.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "It is an English tune.",
+   "fact": "The words are English, but the melody is French and was published in 1761."
+  }
+ ],
+ "lesson": "A French tune and an English poem met and became one song that children everywhere know. Good things travel and join together.",
+ "related": [
+  {
+   "href": "/world-music-scales.html",
+   "label": "World Music Scales on oceanofwisdom.site"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Wikipedia, “Twinkle, Twinkle, Little Star” (consulted 29 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Twinkle,_Twinkle,_Little_Star",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-30",
+ "free_check": "The tune was published in 1761 and the words in 1806; free everywhere."
+}
