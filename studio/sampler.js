@@ -144,6 +144,7 @@
     var l = bufs[inst]; if (!l) return false;
     var best = l[0]; for (var i = 1; i < l.length; i++) if (Math.abs(l[i][0] - midi) < Math.abs(best[0] - midi)) best = l[i];
     var s = ctx.createBufferSource(), g = ctx.createGain(), set = SET[inst];
+    g.gain.value = 0;                                  // silent before its start time (a gain node starts at 1, which can let one loud sample through)
     s.buffer = best[1]; s.playbackRate.value = Math.pow(2, (midi - best[0]) / 12);
     var level = Math.max(0.05, Math.min(1.2, vel)) * 0.55, end;
     g.gain.setValueAtTime(0.0001, t); g.gain.linearRampToValueAtTime(level, t + 0.004);
@@ -164,5 +165,6 @@
     var s = ctx.createBufferSource(), g = ctx.createGain(); s.buffer = d; g.gain.value = Math.max(0.05, vel) * 0.6;
     s.connect(g); g.connect(out); s.start(t); return true;
   }
-  G.OceanSampler = { SET: SET, DRUMS: DRUMS, load: load, has: has, play: play, drum: drum };
+  function notes(inst) { return bufs[inst] || null; }                // [[midi, AudioBuffer], ...] for the performance engine (perform.js)
+  G.OceanSampler = { SET: SET, DRUMS: DRUMS, load: load, has: has, play: play, drum: drum, notes: notes };
 })(typeof window !== "undefined" ? window : this);
