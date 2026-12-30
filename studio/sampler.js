@@ -1,6 +1,6 @@
 /* Ocean Studio sampler: plays real recordings of instruments.
-   The recordings are notes from the MuseScore_General soundfont (MIT licence; see samples/NOTICE.txt),
-   one recording every four semitones; the notes between are played by speeding up or slowing down the nearest
+   Most recordings are notes from the MuseScore_General soundfont (MIT licence; see samples/NOTICE.txt and
+   samples/CREDITS.txt; bansuri, tabla and dholak are CC0 recordings from Freesound), mostly one recording every four semitones; the notes between are played by speeding up or slowing down the nearest
    recording a little, the way every sampler works. Instruments with no free recording yet fall back to the
    page's own synthesised imitation (engine.js). */
 (function (G) {
@@ -78,18 +78,6 @@
     choir: { name: "Choir (aah)", mode: "hold", rel: 0.35 },
     oohs: { name: "Voices (ooh)", mode: "hold", rel: 0.35 }
   };
-  var NOTES = {
-    piano: [20, 108], epiano: [28, 104], guitar: [40, 84], steelguitar: [40, 84], strings: [28, 100], violin: [52, 104], flute: [60, 96],
-    sitar: [48, 84], shehnai: [60, 92], harmonium: [36, 96], santoor: [48, 96], bass: [28, 68],
-    harpsichord: [28, 92], clavinet: [28, 92], celesta: [60, 108], musicbox: [60, 108], organ: [36, 96], rockorgan: [36, 96], churchorgan: [24,
-    96], accordion: [40, 92], harmonica: [60, 96], glockenspiel: [76, 108], vibraphone: [52, 92], marimba: [44, 96], xylophone: [64, 108],
-    bells: [60, 80], steeldrums: [52, 88], timpani: [36, 60], kalimba: [48, 84], jazzguitar: [40, 88], cleanguitar: [40, 88], overdrive: [40,
-    88], distortion: [40, 88], banjo: [48, 84], acousticbass: [28, 68], fretless: [28, 68], viola: [48, 92], cello: [36, 84], contrabass: [28,
-    68], pizzicato: [28, 96], harp: [24, 104], fiddle: [52, 96], trumpet: [52, 84], mutedtrumpet: [52, 84], trombone: [40, 80], tuba: [28, 68],
-    frenchhorn: [32, 80], brass: [36, 84], sopranosax: [56, 88], altosax: [48, 84], tenorsax: [44, 76], barisax: [36, 72], clarinet: [48, 92],
-    oboe: [56, 92], englishhorn: [52, 84], bassoon: [32, 72], piccolo: [72, 108], recorder: [60, 96], panflute: [60, 96], shakuhachi: [52, 92],
-    whistle: [72, 108], ocarina: [60, 96], bagpipe: [52, 80], koto: [52, 92], shamisen: [48, 88], choir: [40, 84], oohs: [40, 84]
-  };
   var DRUMS = { kick: "drums/36", snare: "drums/38", clap: "drums/39", hat: "drums/42", openhat: "drums/46", crash: "drums/49",
     na: "tabla/na", tin: "tabla/tin", ke: "tabla/ke", ge: "tabla/ge", dha: "tabla/dha", tun: "tabla/tun", dboom: "dholak/boom", dslap: "dholak/slap" };
   var COMBO = { dhin: ["tun", "ge"] };              // a stroke on both drums at once
@@ -120,22 +108,35 @@
     var OAC = G.OfflineAudioContext || G.webkitOfflineAudioContext, nb = new OAC(1, n, sr).createBuffer(1, n, sr);
     nb.getChannelData(0).set(out); return nb;
   }
+  /* Each instrument's notes come in one file (samples/<instrument>.mp3): the original note recordings joined byte for byte.
+     samples/index.json says where each note starts; each note is decoded from its own bytes, exactly as recorded. */
+  var index = null;
+  function getIndex() { if (!index) index = fetch(BASE + "index.json").then(function (r) { if (!r.ok) throw new Error("no index"); return r.json(); }).catch(function (e) { index = null; throw e; }); return index; }
+  function bundle(name) {
+    return Promise.all([getIndex(), fetch(BASE + name + ".mp3").then(function (r) { if (!r.ok) throw new Error("missing " + name); return r.arrayBuffer(); })]).then(function (x) {
+      var e = x[0][name], ab = x[1]; if (!e) throw new Error("not in index: " + name);
+      return Promise.all(Object.keys(e.notes).map(function (k) { var p = e.notes[k]; return decode(ab.slice(p[0], p[0] + p[1])).then(function (b) { return [k, b]; }); }))
+        .then(function (l) { return { notes: l, tuning: e.tuning || {} }; });
+    });
+  }
   function load(inst) {
     if (bufs[inst]) return Promise.resolve(true);
     if (loading[inst]) return loading[inst];
     if (inst === "drums") {
-      loading.drums = Promise.all(Object.keys(DRUMS).map(function (k) { return fetchBuf(BASE + DRUMS[k] + ".mp3").then(function (b) { return [k, b]; }); }))
-        .then(function (list) { var m = {}; list.forEach(function (x) { m[x[0]] = x[1]; }); bufs.drums = m; return true; }).catch(function () { delete loading.drums; return false; });
+      var kits = {}; Object.keys(DRUMS).forEach(function (k) { kits[DRUMS[k].split("/")[0]] = 1; });
+      loading.drums = Promise.all(Object.keys(kits).map(function (kit) { return bundle(kit).then(function (r) { return [kit, r.notes]; }); }))
+        .then(function (list) {
+          var got = {}, m = {}; list.forEach(function (x) { x[1].forEach(function (n) { got[x[0] + "/" + n[0]] = n[1]; }); });
+          Object.keys(DRUMS).forEach(function (k) { if (got[DRUMS[k]]) m[k] = got[DRUMS[k]]; });
+          bufs.drums = m; return true;
+        }).catch(function () { delete loading.drums; return false; });
       return loading.drums;
     }
     if (!SET[inst]) return Promise.resolve(false);
-    var r = NOTES[inst], list = SET[inst].list ? SET[inst].list.slice() : [];
-    if (!list.length) for (var m = r[0]; m <= r[1]; m += 4) list.push(m);
-    var tuning = SET[inst].tuned ? fetch(BASE + inst + "/tuning.json").then(function (x) { return x.json(); }).catch(function () { return {}; }) : Promise.resolve({});
-    loading[inst] = tuning.then(function (tu) { return Promise.all(list.map(function (m) { return fetchBuf(BASE + inst + "/" + m + ".mp3").then(function (b) {
-        return [m + (tu[m] || 0) / 100, SET[inst].mode === "hold" ? extend(b, 8) : b]; }); })); })      // a recording slightly sharp or flat is corrected here
-      .then(function (l) { bufs[inst] = l; return true; })
-      .catch(function () { delete loading[inst]; return false; });
+    loading[inst] = bundle(inst).then(function (r) {                   // a recording slightly sharp or flat is corrected here (tuning, in cents)
+        bufs[inst] = r.notes.map(function (n) { return [+n[0] + (r.tuning[n[0]] || 0) / 100, SET[inst].mode === "hold" ? extend(n[1], 8) : n[1]]; });
+        return true;
+      }).catch(function () { delete loading[inst]; return false; });
     return loading[inst];
   }
   function has(inst) { return !!bufs[inst]; }
