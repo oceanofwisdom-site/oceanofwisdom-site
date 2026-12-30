@@ -1,7 +1,7 @@
 oceanofwisdom.site Music Lab: where the recorded sounds come from
 
 1. MuseScore_General soundfont (MIT licence)
-   Piano, electric piano, guitars, strings, violin, flute, sitar, shehnai, reed organ (harmonium),
+   Piano, electric piano, guitars, strings, violin, flute, sitar, shehnai,
    hammered dulcimer (santoor-like), bass, drum kit, and these: Harpsichord, Clavinet, Celesta, Music box, Drawbar organ, Rock organ, Church pipe organ, Accordion, Harmonica, Glockenspiel, Vibraphone, Marimba, Xylophone, Tubular bells, Steel drums, Timpani, Kalimba, Electric guitar (jazz), Electric guitar (clean), Electric guitar (overdriven), Electric guitar (distortion), Banjo, Double bass (plucked), Fretless bass, Viola, Cello, Double bass (bowed), Strings plucked (pizzicato), Harp, Fiddle, Trumpet, Trumpet (muted), Trombone, Tuba, French horn, Brass section, Soprano saxophone, Alto saxophone, Tenor saxophone, Baritone saxophone, Clarinet, Oboe, Cor anglais (English horn), Bassoon, Piccolo, Recorder, Pan flute, Shakuhachi, Tin whistle, Ocarina, Bagpipe, Koto, Shamisen, Choir (aah), Voices (ooh).
    Drum kit and hand percussion, each a single recorded hit from the soundfont's drum kit (GM keys 35-81): Bass drum (kick), Snare drum, Hi-hat, Tom-toms, Crash cymbal, Ride cymbal, China cymbal, Splash cymbal, Tambourine, Cowbell, Vibraslap, Bongos, Congas, Timbales, Agogo bells, Cabasa, Maracas, Samba whistle, Guiro, Claves, Wood block, Cuica, Triangle; and the Japanese taiko drum (program 116).
    Each folder holds that instrument's notes, copied unchanged from the npm package @nice2dev/assets-audio-gm 1.0.0. Notes rendered from the soundfont; see NOTICE.txt
@@ -130,6 +130,50 @@ oceanofwisdom.site Music Lab: where the recorded sounds come from
      https://freesound.org/people/JensZygar/sounds/486629/  (Gong Brilliant Paiste 32")
    Changes made: start trimmed, shortened, faded at the end, evened in loudness and re-encoded; slightly sharp or flat notes are retuned by the page.
 
+   Castanets, by PhonosUPF:
+     https://freesound.org/people/PhonosUPF/sounds/496599/  (castanets attack)
+     https://freesound.org/people/PhonosUPF/sounds/496600/  (castanets attack 2)
+   Jaw harp twangs, by 3bagbrew:
+     https://freesound.org/people/3bagbrew/sounds/95613/  (jaw_harp9.mp3)
+     https://freesound.org/people/3bagbrew/sounds/95611/  (jaw_harp7.mp3)
+     https://freesound.org/people/3bagbrew/sounds/95610/  (jaw_harp6.mp3)
+     https://freesound.org/people/3bagbrew/sounds/95607/  (jaw_harp3.mp3)
+   Musical saw notes, by Rgoldkind:
+     https://freesound.org/people/Rgoldkind/sounds/323579/  (sing 9.aif)
+     https://freesound.org/people/Rgoldkind/sounds/323577/  (sing 3.aif)
+     https://freesound.org/people/Rgoldkind/sounds/323582/  (sing 6.aif)
+     https://freesound.org/people/Rgoldkind/sounds/323578/  (sing 20.aif)
+     https://freesound.org/people/Rgoldkind/sounds/323575/  (sing 5.aif)
+     https://freesound.org/people/Rgoldkind/sounds/323576/  (sing 4.aif)
+   Irish bodhran strokes, cut from one recording, by Teh_Bucket:
+     https://freesound.org/people/Teh_Bucket/sounds/521586/  (bodhran hits.wav)
+   Nepali madal strokes, by pbimal:
+     https://freesound.org/people/pbimal/sounds/532813/  (maadal-01-dhin.wav)
+     https://freesound.org/people/pbimal/sounds/532810/  (maadal-01-taang.wav)
+     https://freesound.org/people/pbimal/sounds/532811/  (maadal-01-taak.wav)
+     https://freesound.org/people/pbimal/sounds/532812/  (maadal-01-kha.wav)
+     https://freesound.org/people/pbimal/sounds/536025/  (maadal-02-naa.wav)
+     https://freesound.org/people/pbimal/sounds/536027/  (maadal-02-dhing.wav)
+   Shaker (from the VSCO 2 Community Edition samples), by sgossner:
+     https://freesound.org/people/sgossner/sounds/375633/  (Shaker (shake2.wav))
+     https://freesound.org/people/sgossner/sounds/375635/  (Shaker (shake4.wav))
+     https://freesound.org/people/sgossner/sounds/375637/  (Shaker (shake6.wav))
+   Log drum (from the VSCO 2 Community Edition samples), by sgossner:
+     https://freesound.org/people/sgossner/sounds/375686/  (Log Drum (slitdrum2_ppp_1.wav))
+     https://freesound.org/people/sgossner/sounds/375699/  (Log Drum (slitdrum3_p_2.wav))
+   Indian harmonium notes (replacing the soundfont reed organ), by cabled_mess:
+     https://freesound.org/people/cabled_mess/sounds/523884/  (Harmonium-G#2)
+     https://freesound.org/people/cabled_mess/sounds/523880/  (Harmonium-D#3)
+     https://freesound.org/people/cabled_mess/sounds/523882/  (Harmonium-F3)
+     https://freesound.org/people/cabled_mess/sounds/523888/  (Harmonium-G3)
+     https://freesound.org/people/cabled_mess/sounds/523887/  (Harmonium-G#3)
+     https://freesound.org/people/cabled_mess/sounds/523878/  (Harmonium-C3)
+     https://freesound.org/people/cabled_mess/sounds/523879/  (Harmonium-D#4)
+     https://freesound.org/people/cabled_mess/sounds/523885/  (Harmonium-F4)
+     https://freesound.org/people/cabled_mess/sounds/523881/  (Harmonium-G4)
+     https://freesound.org/people/cabled_mess/sounds/523886/  (Harmonium-G#4)
+   (The same changes as above.)
+
 7. More Freesound recordings under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): credit to the recorders named here.
    Ukulele notes, by iainmccurdy:
      https://freesound.org/people/iainmccurdy/sounds/697061/  (Ukulele_61_C#4.wav)
@@ -145,3 +189,23 @@ oceanofwisdom.site Music Lab: where the recorded sounds come from
    Didgeridoo, by InspectorJ:
      https://freesound.org/people/InspectorJ/sounds/398272/  (Didgeridoo, A.wav)
    Changes made: start trimmed, shortened, faded at the end, evened in loudness and re-encoded; slightly sharp or flat notes are retuned by the page.
+   Melodica notes, by fese:
+     https://freesound.org/people/fese/sounds/23033/  (melodica-c3.wav)
+     https://freesound.org/people/fese/sounds/23036/  (melodica-e3.wav)
+     https://freesound.org/people/fese/sounds/23038/  (melodica-g3.wav)
+     https://freesound.org/people/fese/sounds/23031/  (melodica-b3.wav)
+     https://freesound.org/people/fese/sounds/23034/  (melodica-c4.wav)
+     https://freesound.org/people/fese/sounds/23037/  (melodica-e4.wav)
+     https://freesound.org/people/fese/sounds/23039/  (melodica-g4.wav)
+     https://freesound.org/people/fese/sounds/23032/  (melodica-b4.wav)
+     https://freesound.org/people/fese/sounds/23035/  (melodica-c5.wav)
+   Udu strokes, by AncientOracle:
+     https://freesound.org/people/AncientOracle/sounds/476882/  (Low Strike high shadow.wav)
+     https://freesound.org/people/AncientOracle/sounds/476883/  (Pong Pop.wav)
+     https://freesound.org/people/AncientOracle/sounds/476881/  (Medium Hit 1.wav)
+     https://freesound.org/people/AncientOracle/sounds/476878/  (High Hit 1.wav)
+   Darbuka strokes, by Schalkalwis:
+     https://freesound.org/people/Schalkalwis/sounds/36606/  (Darbuka#1 002.aif)
+     https://freesound.org/people/Schalkalwis/sounds/36610/  (Darbuka#2 001.aif)
+     https://freesound.org/people/Schalkalwis/sounds/36611/  (Darbuka#2 002.aif)
+   (The same changes as above.)

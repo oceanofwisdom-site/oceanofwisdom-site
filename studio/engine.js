@@ -179,7 +179,7 @@
     santoor:     { name: "Hammered dulcimer", fam: "strings", rec: "santoor", play: piano },
     sarangi:     { hide: true, name: "Indian sarangi-like (made by this page)", fam: "indian", play: sarangi },
     shehnai:     { name: "Indian shehnai", fam: "indian", rec: "shehnai", play: shehnai },
-    harmonium:   { name: "Harmonium (reed organ)", fam: "indian", rec: "harmonium", play: strings },
+    harmonium:   { name: "Indian harmonium", fam: "indian", rec: "harmonium", play: strings },
     synth:       { hide: true, name: "Synth keys", fam: "keys", play: synth },
     bass:        { name: "Bass guitar", fam: "guitar", rec: "bass", play: bass },
     drone:       { hide: true, name: "Drone", fam: "keys", play: drone },
@@ -279,6 +279,16 @@
     singingbowl: { name: "Singing bowl", fam: "percussion", rec: "singingbowl", strokes: [["Strike", "wooden mallet"], ["Ring", "short ring"]] },
     gong: { name: "Gong", fam: "percussion", rec: "gong", strokes: [["Gong", "soft mallet"], ["Tam-tam", "orchestral gong"]] },
     didgeridoo: { name: "Didgeridoo", fam: "wind", rec: "didgeridoo", strokes: [["Drone", "hold the pad"]] },
+    melodica: { name: "Melodica", fam: "wind", rec: "melodica", range: [55, 88] },
+    musicalsaw: { name: "Musical saw", fam: "strings", rec: "musicalsaw", range: [62, 80] },
+    jawharp: { name: "Jaw harp", fam: "wind", rec: "jawharp", strokes: [["Twang 1", "pluck"], ["Twang 2", "pluck"], ["Twang 3", "pluck"], ["Twang 4", "pluck"]] },
+    castanets: { name: "Castanets", fam: "latin", rec: "castanets", strokes: [["Click", "fingers"], ["Click 2", "fingers"]] },
+    bodhran: { name: "Irish bodhran", fam: "latin", rec: "bodhran", strokes: [["Low", "tipper, centre"], ["Open", "tipper"], ["Rim", "tipper, edge"]] },
+    udu: { name: "Udu (clay pot drum)", fam: "latin", rec: "udu", strokes: [["Low", "hand on the hole"], ["Pong", "hand on the hole"], ["Medium", "fingers"], ["High", "fingers"]] },
+    darbuka: { name: "Darbuka", fam: "latin", rec: "darbuka", strokes: [["Low (doum)", "centre"], ["High (tek)", "edge"], ["High soft (ka)", "edge, other hand"]] },
+    shaker: { name: "Shaker", fam: "latin", rec: "shaker", strokes: [["Shake 1", "hand"], ["Shake 2", "hand"], ["Shake 3", "hand"]] },
+    logdrum: { name: "Log drum (slit drum)", fam: "latin", rec: "logdrum", strokes: [["Low", "mallet"], ["High", "mallet"]] },
+    madal: { name: "Nepali madal", fam: "indian", rec: "madal", strokes: [["Dhin", "both heads"], ["Taang", "right head"], ["Taak", "muted"], ["Kha", "left head, muted"], ["Naa", "right head, ringing"], ["Dhing", "both, ringing"]] },
     koto: { name: "Japanese koto", fam: "world", rec: "koto" },
     shamisen: { name: "Japanese shamisen", fam: "world", rec: "shamisen" },
     choir: { hide: true, name: "Choir (aah)", fam: "voices", rec: "choir" },
@@ -301,8 +311,8 @@
       var need = {}; (insts || []).forEach(function (k) { var I = INSTRUMENTS[k]; if (I && I.rec) need[I.rec] = 1; else if (k === "drums") need.drums = 1; });
       return Promise.all(Object.keys(need).map(function (k) { return S().load(k); }));
     },
-    FAMILIES: [["indian", "Indian"], ["keys", "Keys and organs"], ["guitar", "Guitars and bass"], ["strings", "Strings"], ["wind", "Woodwind and pipes"],
-      ["brass", "Brass"], ["percussion", "Bells and tuned percussion"], ["drums", "Drum kit"], ["latin", "Hand percussion"], ["voices", "Voices"], ["world", "China and Japan"]],
+    FAMILIES: [["indian", "India and Nepal"], ["keys", "Keys and organs"], ["guitar", "Guitars and bass"], ["strings", "Strings"], ["wind", "Woodwind and pipes"],
+      ["brass", "Brass"], ["percussion", "Bells and tuned percussion"], ["drums", "Drum kit"], ["latin", "Hand drums and percussion"], ["voices", "Voices"], ["world", "China and Japan"]],
     offered: function () { return Object.keys(INSTRUMENTS).filter(function (k) { return !INSTRUMENTS[k].hide; }); },
     recorded: function (inst) { var I = INSTRUMENTS[inst]; return !!(I && I.rec); }
   };
