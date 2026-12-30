@@ -166,23 +166,79 @@
      used for instruments with no free recording yet, and for a moment while a recording loads. */
   var pluckOf = function (k) { return function (c, o, m, t, d, v) { pluck(c, o, k, m, t, d, v); }; };
   var INSTRUMENTS = {
-    piano:       { name: "Piano", rec: "piano", play: piano },
-    epiano:      { name: "Electric piano", rec: "epiano", play: piano },
-    guitar:      { name: "Guitar (nylon)", rec: "guitar", play: pluckOf("guitar") },
-    steelguitar: { name: "Guitar (steel)", rec: "steelguitar", play: pluckOf("guitar") },
-    strings:     { name: "Strings", rec: "strings", play: strings },
-    violin:      { name: "Violin", rec: "violin", play: strings },
-    flute:       { name: "Flute", rec: "flute", play: bansuri },
-    bansuri:     { name: "Bansuri", rec: "bansuri", play: bansuri },
-    sitar:       { name: "Sitar", rec: "sitar", play: pluckOf("sitar") },
-    veena:       { name: "Veena-like (made by this page)", play: pluckOf("veena") },
-    santoor:     { name: "Santoor-like (hammered dulcimer)", rec: "santoor", play: piano },
-    sarangi:     { name: "Sarangi-like (made by this page)", play: sarangi },
-    shehnai:     { name: "Shehnai", rec: "shehnai", play: shehnai },
-    harmonium:   { name: "Harmonium (reed organ)", rec: "harmonium", play: strings },
-    synth:       { name: "Synth keys", play: synth },
-    bass:        { name: "Bass", rec: "bass", play: bass },
-    drone:       { name: "Drone", play: drone }
+    piano:       { name: "Piano", fam: "keys", rec: "piano", play: piano },
+    epiano:      { name: "Electric piano", fam: "keys", rec: "epiano", play: piano },
+    guitar:      { name: "Guitar (nylon)", fam: "guitar", rec: "guitar", play: pluckOf("guitar") },
+    steelguitar: { name: "Guitar (steel)", fam: "guitar", rec: "steelguitar", play: pluckOf("guitar") },
+    strings:     { name: "Strings", fam: "strings", rec: "strings", play: strings },
+    violin:      { name: "Violin", fam: "strings", rec: "violin", play: strings },
+    flute:       { name: "Flute", fam: "wind", rec: "flute", play: bansuri },
+    bansuri:     { name: "Bansuri", fam: "indian", rec: "bansuri", play: bansuri },
+    sitar:       { name: "Sitar", fam: "indian", rec: "sitar", play: pluckOf("sitar") },
+    veena:       { name: "Veena-like (made by this page)", fam: "indian", play: pluckOf("veena") },
+    santoor:     { name: "Santoor-like (hammered dulcimer)", fam: "indian", rec: "santoor", play: piano },
+    sarangi:     { name: "Sarangi-like (made by this page)", fam: "indian", play: sarangi },
+    shehnai:     { name: "Shehnai", fam: "indian", rec: "shehnai", play: shehnai },
+    harmonium:   { name: "Harmonium (reed organ)", fam: "indian", rec: "harmonium", play: strings },
+    synth:       { name: "Synth keys", fam: "keys", play: synth },
+    bass:        { name: "Bass", fam: "guitar", rec: "bass", play: bass },
+    drone:       { name: "Drone", fam: "keys", play: drone },
+    /* recordings only: these have no imitation made by the page, so they wait for their recording to load */
+    harpsichord: { name: "Harpsichord", fam: "keys", rec: "harpsichord" },
+    clavinet: { name: "Clavinet", fam: "keys", rec: "clavinet" },
+    celesta: { name: "Celesta", fam: "keys", rec: "celesta" },
+    musicbox: { name: "Music box", fam: "keys", rec: "musicbox" },
+    organ: { name: "Drawbar organ", fam: "keys", rec: "organ" },
+    rockorgan: { name: "Rock organ", fam: "keys", rec: "rockorgan" },
+    churchorgan: { name: "Church pipe organ", fam: "keys", rec: "churchorgan" },
+    accordion: { name: "Accordion", fam: "keys", rec: "accordion" },
+    harmonica: { name: "Harmonica", fam: "wind", rec: "harmonica" },
+    glockenspiel: { name: "Glockenspiel", fam: "percussion", rec: "glockenspiel" },
+    vibraphone: { name: "Vibraphone", fam: "percussion", rec: "vibraphone" },
+    marimba: { name: "Marimba", fam: "percussion", rec: "marimba" },
+    xylophone: { name: "Xylophone", fam: "percussion", rec: "xylophone" },
+    bells: { name: "Tubular bells", fam: "percussion", rec: "bells" },
+    steeldrums: { name: "Steel drums", fam: "percussion", rec: "steeldrums" },
+    timpani: { name: "Timpani", fam: "percussion", rec: "timpani" },
+    kalimba: { name: "Kalimba", fam: "percussion", rec: "kalimba" },
+    jazzguitar: { name: "Electric guitar (jazz)", fam: "guitar", rec: "jazzguitar" },
+    cleanguitar: { name: "Electric guitar (clean)", fam: "guitar", rec: "cleanguitar" },
+    overdrive: { name: "Electric guitar (overdriven)", fam: "guitar", rec: "overdrive" },
+    distortion: { name: "Electric guitar (distortion)", fam: "guitar", rec: "distortion" },
+    banjo: { name: "Banjo", fam: "guitar", rec: "banjo" },
+    acousticbass: { name: "Double bass (plucked)", fam: "guitar", rec: "acousticbass" },
+    fretless: { name: "Fretless bass", fam: "guitar", rec: "fretless" },
+    viola: { name: "Viola", fam: "strings", rec: "viola" },
+    cello: { name: "Cello", fam: "strings", rec: "cello" },
+    contrabass: { name: "Double bass (bowed)", fam: "strings", rec: "contrabass" },
+    pizzicato: { name: "Strings plucked (pizzicato)", fam: "strings", rec: "pizzicato" },
+    harp: { name: "Harp", fam: "strings", rec: "harp" },
+    fiddle: { name: "Fiddle", fam: "strings", rec: "fiddle" },
+    trumpet: { name: "Trumpet", fam: "brass", rec: "trumpet" },
+    mutedtrumpet: { name: "Trumpet (muted)", fam: "brass", rec: "mutedtrumpet" },
+    trombone: { name: "Trombone", fam: "brass", rec: "trombone" },
+    tuba: { name: "Tuba", fam: "brass", rec: "tuba" },
+    frenchhorn: { name: "French horn", fam: "brass", rec: "frenchhorn" },
+    brass: { name: "Brass section", fam: "brass", rec: "brass" },
+    sopranosax: { name: "Soprano saxophone", fam: "wind", rec: "sopranosax" },
+    altosax: { name: "Alto saxophone", fam: "wind", rec: "altosax" },
+    tenorsax: { name: "Tenor saxophone", fam: "wind", rec: "tenorsax" },
+    barisax: { name: "Baritone saxophone", fam: "wind", rec: "barisax" },
+    clarinet: { name: "Clarinet", fam: "wind", rec: "clarinet" },
+    oboe: { name: "Oboe", fam: "wind", rec: "oboe" },
+    englishhorn: { name: "Cor anglais (English horn)", fam: "wind", rec: "englishhorn" },
+    bassoon: { name: "Bassoon", fam: "wind", rec: "bassoon" },
+    piccolo: { name: "Piccolo", fam: "wind", rec: "piccolo" },
+    recorder: { name: "Recorder", fam: "wind", rec: "recorder" },
+    panflute: { name: "Pan flute", fam: "wind", rec: "panflute" },
+    shakuhachi: { name: "Shakuhachi", fam: "wind", rec: "shakuhachi" },
+    whistle: { name: "Tin whistle", fam: "wind", rec: "whistle" },
+    ocarina: { name: "Ocarina", fam: "wind", rec: "ocarina" },
+    bagpipe: { name: "Bagpipe", fam: "wind", rec: "bagpipe" },
+    koto: { name: "Koto", fam: "world", rec: "koto" },
+    shamisen: { name: "Shamisen", fam: "world", rec: "shamisen" },
+    choir: { name: "Choir (aah)", fam: "voices", rec: "choir" },
+    oohs: { name: "Voices (ooh)", fam: "voices", rec: "oohs" }
   };
   var S = function () { return G.OceanSampler; };
   G.OceanEngine = {
@@ -190,7 +246,7 @@
     play: function (ctx, out, inst, midi, t, dur, vel) {
       var I = INSTRUMENTS[inst] || INSTRUMENTS.piano, v = vel == null ? 0.8 : vel, d = Math.max(0.05, dur);
       if (I.rec && S() && S().has(I.rec) && S().play(ctx, out, I.rec, midi, t, d, v)) return;
-      I.play(ctx, out, midi, t, d, v);
+      if (I.play) I.play(ctx, out, midi, t, d, v); else if (I.rec && S()) S().load(I.rec);   // no stand-in sound: silent until the recording is in
     },
     drum: function (ctx, out, name, t, vel) { var v = vel == null ? 0.8 : vel; if (S() && S().drum(ctx, out, name, t, v)) return; if (DRUMS[name]) DRUMS[name](ctx, out, t, v); },
     /* Load the recordings a song needs before it is played or saved. */
@@ -199,6 +255,8 @@
       var need = {}; (insts || []).forEach(function (k) { var I = INSTRUMENTS[k]; if (I && I.rec) need[I.rec] = 1; else if (k === "drums") need.drums = 1; });
       return Promise.all(Object.keys(need).map(function (k) { return S().load(k); }));
     },
+    FAMILIES: [["indian", "Indian"], ["keys", "Keys and organs"], ["guitar", "Guitars and bass"], ["strings", "Strings"], ["wind", "Woodwind and pipes"],
+      ["brass", "Brass"], ["percussion", "Bells and percussion"], ["voices", "Voices"], ["world", "Japan"]],
     recorded: function (inst) { var I = INSTRUMENTS[inst]; return !!(I && I.rec); }
   };
 })(typeof window !== "undefined" ? window : this);

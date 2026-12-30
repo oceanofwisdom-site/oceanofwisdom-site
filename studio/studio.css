@@ -13,6 +13,7 @@ header.st p{margin:0;color:var(--mute)}
 label.f{display:flex;flex-direction:column;gap:3px;font-size:.85em;color:var(--mute);min-width:150px;flex:1}
 select,input[type=range],textarea,input[type=text]{font:inherit;color:var(--ink);background:var(--panel2);border:1px solid rgba(255,255,255,.15);border-radius:10px;padding:.45em .6em;min-height:44px}
 textarea{width:100%;min-height:44px;resize:vertical}
+.fam{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
 .inst{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:8px}
 .inst button,.btn{font:inherit;min-height:46px;border-radius:12px;border:1px solid rgba(255,255,255,.16);background:var(--panel2);color:var(--ink);padding:.4em .7em;cursor:pointer;touch-action:manipulation}
 .inst button[aria-pressed=true]{background:linear-gradient(135deg,#6b4cff,#c34ad9);border-color:transparent;box-shadow:0 0 18px rgba(195,74,217,.45)}

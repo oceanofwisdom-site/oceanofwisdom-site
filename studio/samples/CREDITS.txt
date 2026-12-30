@@ -2,7 +2,8 @@ Ocean Studio: where the recorded sounds come from
 
 1. MuseScore_General soundfont (MIT licence)
    Piano, electric piano, guitars, strings, violin, flute, sitar, shehnai, reed organ (harmonium),
-   hammered dulcimer (santoor-like), bass and drum kit. Notes rendered from the soundfont; see NOTICE.txt
+   hammered dulcimer (santoor-like), bass, drum kit, and these: Harpsichord, Clavinet, Celesta, Music box, Drawbar organ, Rock organ, Church pipe organ, Accordion, Harmonica, Glockenspiel, Vibraphone, Marimba, Xylophone, Tubular bells, Steel drums, Timpani, Kalimba, Electric guitar (jazz), Electric guitar (clean), Electric guitar (overdriven), Electric guitar (distortion), Banjo, Double bass (plucked), Fretless bass, Viola, Cello, Double bass (bowed), Strings plucked (pizzicato), Harp, Fiddle, Trumpet, Trumpet (muted), Trombone, Tuba, French horn, Brass section, Soprano saxophone, Alto saxophone, Tenor saxophone, Baritone saxophone, Clarinet, Oboe, Cor anglais (English horn), Bassoon, Piccolo, Recorder, Pan flute, Shakuhachi, Tin whistle, Ocarina, Bagpipe, Koto, Shamisen, Choir (aah), Voices (ooh).
+   Each folder holds that instrument's notes, copied unchanged from the npm package @nice2dev/assets-audio-gm 1.0.0. Notes rendered from the soundfont; see NOTICE.txt
    for the authors, acknowledgements and the full licence text.
 
 2. Freesound recordings, each released under CC0 1.0 (public domain dedication).

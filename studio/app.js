@@ -24,6 +24,18 @@
   function beatNow() { return (ctx.currentTime - recStart) * song.bpm / 60; }
 
   /* ---------- controls ---------- */
+  /* Instruments are grouped in families; one family's buttons show at a time, so a phone screen stays short. */
+  var famOf = function (k) { return (E.INSTRUMENTS[k] || {}).fam || "keys"; }, curFam = famOf(song.inst);
+  function showFam(f) {
+    curFam = f;
+    [].forEach.call($("fam").children, function (x) { x.setAttribute("aria-pressed", String(x.dataset.f === f)); });
+    [].forEach.call($("inst").children, function (x) { x.hidden = famOf(x.dataset.k) !== f; });
+  }
+  E.FAMILIES.forEach(function (fv) {
+    var n = Object.keys(E.INSTRUMENTS).filter(function (k) { return k !== "bass" && k !== "drone" && famOf(k) === fv[0]; }).length;
+    var c = document.createElement("button"); c.type = "button"; c.className = "chip"; c.dataset.f = fv[0]; c.textContent = fv[1] + " (" + n + ")";
+    c.addEventListener("click", function () { showFam(fv[0]); }); $("fam").appendChild(c);
+  });
   Object.keys(E.INSTRUMENTS).forEach(function (k) {
     if (k === "bass" || k === "drone") return;
     var b = document.createElement("button"); b.type = "button"; b.textContent = E.INSTRUMENTS[k].name; b.dataset.k = k;
@@ -33,6 +45,7 @@
       if (E.recorded(k)) { status("Loading the recorded " + E.INSTRUMENTS[k].name.toLowerCase() + " sound…"); E.ensure([k]).then(function () { status(E.INSTRUMENTS[k].name + " is ready. Play the keys."); preview(); }); } else preview(); });
     $("inst").appendChild(b);
   });
+  showFam(curFam);
   Object.keys(M.SCALES).forEach(function (k) { var o = new Option(M.SCALES[k].name, k); $("scale").add(o); });
   M.KEYS.forEach(function (kv) { $("key").add(new Option(kv[0], kv[1])); });
   Object.keys(M.STYLES).forEach(function (k) { $("style").add(new Option(M.STYLES[k].name, k)); });
@@ -342,7 +355,7 @@
   function afterLoad(msg) {
     song.mix = song.mix || {}; if (song.echo == null) song.echo = 0;
     ["scale", "key", "bpm", "style"].forEach(function (id) { $(id).value = id === "key" ? song.sa : id === "bpm" ? song.bpm : id === "style" ? song.style : song.scale; });
-    $("bpmv").textContent = song.bpm; [].forEach.call($("inst").children, function (x) { x.setAttribute("aria-pressed", String(x.dataset.k === song.inst)); });
+    $("bpmv").textContent = song.bpm; [].forEach.call($("inst").children, function (x) { x.setAttribute("aria-pressed", String(x.dataset.k === song.inst)); }); showFam(famOf(song.inst));
     save(); buildKeys(); buildLyrics(); drawRoll(); chips(); mixer(); status(msg + " Press Play loop to hear it."); $("again").disabled = false;
   }
   var shared = false;
