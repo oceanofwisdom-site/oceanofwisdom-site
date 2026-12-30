@@ -59,3 +59,89 @@ oceanofwisdom.site Music Lab: where the recorded sounds come from
      https://commons.wikimedia.org/wiki/File:Drishyakala_Chenda_Melam.ogg
    The files were fetched from the Internet Archive's copy of Wikimedia Commons uploads and checked to be
    identical to the Commons originals (SHA-1 checksums match).
+
+6. More Freesound recordings, each released under CC0 1.0 (public domain dedication), checked on each sound's page on 30 December 2026.
+   Chinese erhu notes, by tarane468:
+     https://freesound.org/people/tarane468/sounds/467479/  (001-Erhu D4.wav)
+     https://freesound.org/people/tarane468/sounds/467478/  (002-Erhu-F4.wav)
+     https://freesound.org/people/tarane468/sounds/467477/  (003-Erhu-G#4.wav)
+     https://freesound.org/people/tarane468/sounds/467476/  (004-Erhu-B4.wav)
+     https://freesound.org/people/tarane468/sounds/569839/  (#3 Erhu C4.wav)
+     https://freesound.org/people/tarane468/sounds/467483/  (005-Erhu-D5.wav)
+     https://freesound.org/people/tarane468/sounds/569838/  (#4 Erhu E4.wav)
+     https://freesound.org/people/tarane468/sounds/467482/  (006-Erhu-F5.wav)
+     https://freesound.org/people/tarane468/sounds/467481/  (007-Erhu-G#5.wav)
+     https://freesound.org/people/tarane468/sounds/467480/  (008-Erhu-B5.wav)
+     https://freesound.org/people/tarane468/sounds/467484/  (009-Erhu-D6.wav)
+   Chinese dizi notes (the uploader says some semitones in the pack were pitch-shifted by them), by Hypnotriod:
+     https://freesound.org/people/Hypnotriod/sounds/384939/  (Flute Dizi C_068_G#5.wav)
+     https://freesound.org/people/Hypnotriod/sounds/384937/  (Flute Dizi C_070_A#5.wav)
+     https://freesound.org/people/Hypnotriod/sounds/384944/  (Flute Dizi C_071_B5.wav)
+     https://freesound.org/people/Hypnotriod/sounds/384943/  (Flute Dizi C_072_C6.wav)
+     https://freesound.org/people/Hypnotriod/sounds/384941/  (Flute Dizi C_074_D6.wav)
+     https://freesound.org/people/Hypnotriod/sounds/384946/  (Flute Dizi C_075_D#6.wav)
+     https://freesound.org/people/Hypnotriod/sounds/384945/  (Flute Dizi C_076_E6.wav)
+     https://freesound.org/people/Hypnotriod/sounds/384956/  (Flute Dizi C_077_F6.wav)
+     https://freesound.org/people/Hypnotriod/sounds/384955/  (Flute Dizi C_078_F#6.wav)
+     https://freesound.org/people/Hypnotriod/sounds/384954/  (Flute Dizi C_079_G6.wav)
+     https://freesound.org/people/Hypnotriod/sounds/384953/  (Flute Dizi C_080_G#6.wav)
+     https://freesound.org/people/Hypnotriod/sounds/384959/  (Flute Dizi C_082_A#6.wav)
+     https://freesound.org/people/Hypnotriod/sounds/384957/  (Flute Dizi C_084_C7.wav)
+     https://freesound.org/people/Hypnotriod/sounds/384962/  (Flute Dizi C_085_C#7.wav)
+   Indian tanpura notes, by luckylittleraven:
+     https://freesound.org/people/luckylittleraven/sounds/416597/  (Tanpura note Low C sharp.wav)
+     https://freesound.org/people/luckylittleraven/sounds/416598/  (Tanpura note G sharp.wav)
+     https://freesound.org/people/luckylittleraven/sounds/416606/  (Tanpura note A sharp.wav)
+     https://freesound.org/people/luckylittleraven/sounds/416605/  (Tanpura note C sharp.wav)
+   Steel tongue drum notes, by hollandm:
+     https://freesound.org/people/hollandm/sounds/692569/  (C3 - steel tongue drum)
+     https://freesound.org/people/hollandm/sounds/692570/  (D3 - steel tongue drum)
+     https://freesound.org/people/hollandm/sounds/692571/  (E3 - steel tongue drum)
+     https://freesound.org/people/hollandm/sounds/692829/  (F3 - steel tongue drum)
+     https://freesound.org/people/hollandm/sounds/692568/  (G3 - steel tongue drum)
+     https://freesound.org/people/hollandm/sounds/692561/  (A3 - steel tongue drum)
+     https://freesound.org/people/hollandm/sounds/692562/  (Bb3 - steel tongue drum)
+     https://freesound.org/people/hollandm/sounds/692563/  (C4 - steel tongue drum)
+     https://freesound.org/people/hollandm/sounds/692564/  (D4 - steel tongue drum)
+     https://freesound.org/people/hollandm/sounds/692565/  (E4 - steel tongue drum)
+   Handbells, by radwoc:
+     https://freesound.org/people/radwoc/sounds/370002/  (chromatic handbells 12 tones c1.wav)
+     https://freesound.org/people/radwoc/sounds/369999/  (chromatic handbells 12 tones d1.wav)
+     https://freesound.org/people/radwoc/sounds/370004/  (chromatic handbells 12 tones e1.wav)
+     https://freesound.org/people/radwoc/sounds/370006/  (chromatic handbells 12 tones f1.wav)
+     https://freesound.org/people/radwoc/sounds/370007/  (chromatic handbells 12 tones g1.wav)
+     https://freesound.org/people/radwoc/sounds/369997/  (chromatic handbells 12 tones a1.wav)
+     https://freesound.org/people/radwoc/sounds/369996/  (chromatic handbells 12 tones b1.wav)
+     https://freesound.org/people/radwoc/sounds/370001/  (chromatic handbells 12 tones c2.wav)
+   Djembe strokes, by domingus:
+     https://freesound.org/people/domingus/sounds/54020/  (DJEMBE_LO_KING.wav)
+     https://freesound.org/people/domingus/sounds/54021/  (DJEMBE_MID_1.wav)
+     https://freesound.org/people/domingus/sounds/54014/  (DJEMBE_HI_1.wav)
+     https://freesound.org/people/domingus/sounds/54025/  (DJEMBE_TICK.wav)
+   Wind chimes, by Anthousai:
+     https://freesound.org/people/Anthousai/sounds/398494/  (wind chimes - single 01.wav)
+     https://freesound.org/people/Anthousai/sounds/398493/  (wind chimes - single 02.wav)
+     https://freesound.org/people/Anthousai/sounds/398492/  (wind chimes - single 03.wav)
+     https://freesound.org/people/Anthousai/sounds/398496/  (wind chimes - single 04.wav)
+   Singing bowl, by Tpkmusic, inoshirodesign:
+     https://freesound.org/people/inoshirodesign/sounds/271370/  (singing bowl strike sound)
+     https://freesound.org/people/Tpkmusic/sounds/841989/  (Sing bowl ring)
+   Gong, by JensZygar:
+     https://freesound.org/people/JensZygar/sounds/486629/  (Gong Brilliant Paiste 32")
+   Changes made: start trimmed, shortened, faded at the end, evened in loudness and re-encoded; slightly sharp or flat notes are retuned by the page.
+
+7. More Freesound recordings under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): credit to the recorders named here.
+   Ukulele notes, by iainmccurdy:
+     https://freesound.org/people/iainmccurdy/sounds/697061/  (Ukulele_61_C#4.wav)
+     https://freesound.org/people/iainmccurdy/sounds/697064/  (Ukulele_64_E4.wav)
+     https://freesound.org/people/iainmccurdy/sounds/697067/  (Ukulele_67_G4.wavUkulele_)
+     https://freesound.org/people/iainmccurdy/sounds/697070/  (Ukulele_70_A#4.wav)
+     https://freesound.org/people/iainmccurdy/sounds/697073/  (Ukulele_73_C#5.wav)
+     https://freesound.org/people/iainmccurdy/sounds/697076/  (Ukulele_76_E5.wav)
+     https://freesound.org/people/iainmccurdy/sounds/697079/  (Ukulele_79_G5.wav)
+     https://freesound.org/people/iainmccurdy/sounds/697081/  (Ukulele_81_A5.wav)
+   Orchestral tam-tam (on the Gong pads), by pjcohen:
+     https://freesound.org/people/pjcohen/sounds/413625/  (Orchestral_Concert_TamTam_Gong_02.wav)
+   Didgeridoo, by InspectorJ:
+     https://freesound.org/people/InspectorJ/sounds/398272/  (Didgeridoo, A.wav)
+   Changes made: start trimmed, shortened, faded at the end, evened in loudness and re-encoded; slightly sharp or flat notes are retuned by the page.

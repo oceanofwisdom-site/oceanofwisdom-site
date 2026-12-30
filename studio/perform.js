@@ -115,10 +115,10 @@
   }
   /* Which instruments are played with joined notes (held, sustained sounds); plucked and struck ones are not. */
   var FAMILY = {};
-  "flute bansuri piccolo recorder panflute shakuhachi whistle ocarina".split(" ").forEach(function (k) { FAMILY[k] = "flute"; });
+  "flute bansuri piccolo recorder panflute shakuhachi whistle ocarina dizi".split(" ").forEach(function (k) { FAMILY[k] = "flute"; });
   "shehnai nadaswaram oboe englishhorn clarinet bassoon sopranosax altosax tenorsax barisax harmonica bagpipe".split(" ").forEach(function (k) { FAMILY[k] = "reed"; });
   "trumpet mutedtrumpet trombone tuba frenchhorn brass".split(" ").forEach(function (k) { FAMILY[k] = "brass"; });
-  "strings violin viola cello contrabass fiddle".split(" ").forEach(function (k) { FAMILY[k] = "bowed"; });
+  "strings violin viola cello contrabass fiddle erhu".split(" ").forEach(function (k) { FAMILY[k] = "bowed"; });
   "choir oohs".split(" ").forEach(function (k) { FAMILY[k] = "voice"; });
   function family(inst) { var S = G.OceanSampler; return FAMILY[inst] && S && S.has(inst) ? FAMILY[inst] : null; }
 

@@ -268,6 +268,17 @@
     cuica: { name: "Cuica", fam: "latin", rec: "cuica", strokes: [["Muted", "rub"], ["Open", "rub"]] },
     triangle: { name: "Triangle", fam: "latin", rec: "triangle", strokes: [["Muted", "beater"], ["Open", "beater"]] },
     taiko: { name: "Japanese taiko drum", fam: "world", rec: "taiko", strokes: [["Low", "bachi sticks"], ["Mid", "bachi sticks"], ["High", "bachi sticks"]] },
+    erhu: { name: "Chinese erhu", fam: "world", rec: "erhu", range: [62, 88] },
+    dizi: { name: "Chinese dizi (bamboo flute)", fam: "world", rec: "dizi", range: [67, 88] },
+    ukulele: { name: "Ukulele", fam: "guitar", rec: "ukulele", range: [60, 84] },
+    tanpura: { name: "Indian tanpura", fam: "indian", rec: "tanpura", range: [36, 52] },
+    tonguedrum: { name: "Steel tongue drum", fam: "percussion", rec: "tonguedrum", range: [58, 78] },
+    handbells: { name: "Handbells", fam: "percussion", rec: "handbells", range: [83, 98] },
+    djembe: { name: "Djembe", fam: "latin", rec: "djembe", strokes: [["Bass", "palm, centre"], ["Tone", "fingers, edge"], ["Slap", "sharp, edge"], ["Tick", "rim"]] },
+    windchimes: { name: "Wind chimes", fam: "latin", rec: "windchimes", strokes: [["Chime 1", "brush"], ["Chime 2", "brush"], ["Chime 3", "brush"], ["Chime 4", "brush"]] },
+    singingbowl: { name: "Singing bowl", fam: "percussion", rec: "singingbowl", strokes: [["Strike", "wooden mallet"], ["Ring", "short ring"]] },
+    gong: { name: "Gong", fam: "percussion", rec: "gong", strokes: [["Gong", "soft mallet"], ["Tam-tam", "orchestral gong"]] },
+    didgeridoo: { name: "Didgeridoo", fam: "wind", rec: "didgeridoo", strokes: [["Drone", "hold the pad"]] },
     koto: { name: "Japanese koto", fam: "world", rec: "koto" },
     shamisen: { name: "Japanese shamisen", fam: "world", rec: "shamisen" },
     choir: { hide: true, name: "Choir (aah)", fam: "voices", rec: "choir" },
@@ -291,7 +302,7 @@
       return Promise.all(Object.keys(need).map(function (k) { return S().load(k); }));
     },
     FAMILIES: [["indian", "Indian"], ["keys", "Keys and organs"], ["guitar", "Guitars and bass"], ["strings", "Strings"], ["wind", "Woodwind and pipes"],
-      ["brass", "Brass"], ["percussion", "Bells and tuned percussion"], ["drums", "Drum kit"], ["latin", "Hand percussion"], ["voices", "Voices"], ["world", "Japan"]],
+      ["brass", "Brass"], ["percussion", "Bells and tuned percussion"], ["drums", "Drum kit"], ["latin", "Hand percussion"], ["voices", "Voices"], ["world", "China and Japan"]],
     offered: function () { return Object.keys(INSTRUMENTS).filter(function (k) { return !INSTRUMENTS[k].hide; }); },
     recorded: function (inst) { var I = INSTRUMENTS[inst]; return !!(I && I.rec); }
   };
