@@ -4,129 +4,161 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<title>oceanofwisdom.site Music Lab: Feel Like a Music Director</title>
-<meta name="claude:search" content="A music studio in the browser: pick an instrument voice such as piano, bansuri, veena-like or sitar-like sounds, play a keyboard that shows only the notes of a chosen mood or raga, record a loop, add chords and a rhythm with Magic Assist, write lyrics and download the tune as an MP3 or ringtone. Dark stage look with glowing keys. Also called a tune maker, ringtone maker or beat maker.">
+<title>Music Lab · oceanofwisdom.site</title>
+<meta name="claude:search" content="A music studio in the browser with a glowing keyboard: pick one of about seventy recorded instruments, from Indian bansuri and sitar to piano, violin and trumpet, play only the notes of a chosen mood or raga, record a loop, or let the Lab compose a tune from your words. Polish it, change its style with one tap, add lyrics and your voice, and download an MP3 or ringtone with no watermark. Dark night-stage look. Also called a tune maker, ringtone maker or beat maker.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="studio.css">
 </head>
-<body>
-<div class="wrap">
-<header class="st"><p class="site">oceanofwisdom.site</p><h1>Music Lab</h1><p>Feel like a music director: play, record, polish and download your own tune.</p></header>
-<p class="test">Private test version (Steps 1, 2 and 3). Not published on oceanofwisdom.site yet.</p>
+<body class="lab">
+<div class="glow" aria-hidden="true"></div>
 
-<section class="panel" aria-labelledby="h-sound">
-  <h2 id="h-sound">1. Choose your sound</h2>
-  <div class="chips fam" id="fam" role="group" aria-label="Instrument family"></div>
-  <div class="inst" id="inst" role="group" aria-label="Instrument"></div>
-  <div class="row" style="margin-top:10px">
-    <label class="f">Mood or scale<select id="scale"></select></label>
-    <label class="f">Backing style<select id="style"></select></label>
-    <label class="f">Key (Sa)<select id="key"></select></label>
-    <label class="f">Speed: <span id="bpmv">96</span> beats a minute<input type="range" id="bpm" min="60" max="150" value="96"></label>
-  </div>
+<header class="top wrap">
+  <a class="site" href="/">oceanofwisdom.site</a>
+  <span class="badge">Private test</span>
+</header>
+
+<section class="intro wrap">
+  <h1>Music Lab</h1>
+  <p class="tag">Play it. Polish it. Take it home.</p>
+  <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 </section>
 
-<section class="panel hero" aria-labelledby="h-quick">
-  <h2 id="h-quick">2. No music training? Let the studio make a tune for you</h2>
-  <p class="note">Pick a mood, an instrument and a backing above, then press the button. You can type your own words too; the tune is shaped to fit them roughly.</p>
-  <label class="f">Your words (optional)<textarea id="words" rows="2" maxlength="300" placeholder="For example: Happy birthday, dear Meera, may your day be bright"></textarea></label>
-  <div class="row" style="margin-top:8px">
-    <button class="btn gold big" id="make">✨ Make my tune</button>
-    <button class="btn" id="again" disabled>↻ Try another</button>
-  </div>
-  <p class="note">The tune is made in a moment by music rules running on this page (not artificial intelligence): it walks the notes of your mood's scale in short, singable steps, repeats its first line the way songs do, and ends at home on Sa. Then it is polished and given chords and drums.</p>
-</section>
+<main class="wrap">
 
-<section class="panel" aria-labelledby="h-play">
-  <h2 id="h-play">3. Or play it yourself</h2>
-  <div class="row" style="margin-bottom:8px"><label><input type="checkbox" id="goodonly" checked> Every note sounds good: show only the notes of this scale</label></div>
-  <div class="keys" id="keys" aria-label="Keyboard"></div>
-  <p class="note">Tap the keys (on a computer you can also use the letter keys shown on them). Press several at once for a chord, or slide your finger across them.</p>
-  <div class="row" style="margin-top:8px">
+<!-- The stage: instrument, settings, keyboard, transport -->
+<section class="stage" aria-label="Instrument and keyboard">
+  <div class="fam scroller" id="fam" role="group" aria-label="Instrument family"></div>
+  <div class="inst scroller" id="inst" role="group" aria-label="Instrument"></div>
+
+
+  <div class="board">
+    <div class="keys" id="keys" aria-label="Keyboard"></div>
+  </div>
+  <div class="under">
+    <label class="toggle"><input type="checkbox" id="goodonly" checked><span></span>Only notes that sound good</label>
+    <label class="toggle"><input type="checkbox" id="metro" checked><span></span>Click track</label>
+  </div>
+
+  <div class="transport">
     <button class="btn rec" id="rec">● Record</button>
-    <button class="btn" id="play">▶ Play loop</button>
+    <button class="btn play" id="play">▶ Play</button>
     <button class="btn" id="stop" disabled>■ Stop</button>
-    <button class="btn" id="undo">↶ Undo last note</button>
-    <button class="btn" id="clear">Clear</button>
-    <label><input type="checkbox" id="metro" checked> Click track</label>
+    <button class="btn ghost" id="undo" aria-label="Undo last note">↶ Undo</button>
+    <button class="btn ghost" id="clear">Clear</button>
   </div>
-  <div class="roll" id="roll" aria-hidden="true"></div>
-  <p class="status" id="status" role="status" aria-live="polite">Press Record. You get one bar of clicks to count you in.</p>
+  <div class="screen">
+    <div class="roll" id="roll" aria-hidden="true"></div>
+    <p class="status" id="status" role="status" aria-live="polite">Tap the keys, or press Record.</p>
+  </div>
+  <div class="dials">
+    <label class="dial">Mood<select id="scale"></select></label>
+    <label class="dial">Key<select id="key"></select></label>
+    <label class="dial">Backing<select id="style"></select></label>
+    <label class="dial wide"><span>Speed <b id="bpmv">96</b></span><input type="range" id="bpm" min="60" max="150" value="96" aria-label="Speed in beats a minute"></label>
+  </div>
 </section>
 
-<section class="panel" aria-labelledby="h-magic">
-  <h2 id="h-magic">4. Polish my tune</h2>
-  <button class="btn gold" id="magic">✨ Polish</button>
-  <p class="note">Polish uses simple music rules, not artificial intelligence. It moves any note that is off the scale to the nearest scale note, lines up your timing to the nearest half beat, folds back any jump bigger than an octave, gives the strong beats a natural accent, ends your tune on Sa, and picks a chord for each bar from your scale's own notes, with the drums and bass of your backing style.</p>
-  <div class="assist" id="assist" hidden></div>
-</section>
-
-<section class="panel" aria-labelledby="h-rock">
-  <h2 id="h-rock">Rockstar touches</h2>
-  <p class="note">Try your tune in another style with one tap:</p>
-  <div class="row" id="chips" role="group" aria-label="Backing style"></div>
-  <h3 class="sub">Mixer</h3>
-  <div class="mix" id="mix"></div>
-  <h3 class="sub">Sing or hum over your tune (optional)</h3>
+<!-- For people who would rather not play -->
+<section class="compose" aria-labelledby="h-make">
+  <div>
+    <h2 id="h-make">Can't play? The Lab will compose.</h2>
+    <p class="soft">Type a line if you like. Your tune is ready in a second.</p>
+  </div>
+  <textarea id="words" rows="2" maxlength="300" placeholder="Happy birthday, dear Meera, may your day be bright" aria-label="Your words (optional)"></textarea>
   <div class="row">
-    <button class="btn rec" id="vrec">🎤 Record my voice</button>
-    <button class="btn" id="vclear" disabled>Remove my voice</button>
+    <button class="btn gold big" id="make">✨ Make my tune</button>
+    <button class="btn ghost" id="again" disabled>↻ Another</button>
   </div>
-  <p class="status" id="vstatus" role="status" aria-live="polite">Your tune plays once while you sing. Your voice stays on this device: it is never uploaded, and it is forgotten when you close the page.</p>
-  <h3 class="sub">Save and share</h3>
-  <div class="row">
-    <input type="text" id="sname" maxlength="40" placeholder="Name your tune" aria-label="Name your tune">
-    <button class="btn" id="ssave">Save on this device</button>
-    <button class="btn" id="sshare">Copy a share link</button>
-  </div>
-  <p class="status" id="sstatus" role="status" aria-live="polite"></p>
-  <ul class="saved" id="saved"></ul>
-  <p class="note">Saved tunes stay in this browser only. A share link holds the notes of your tune inside the link itself, so friends can open it, play it and remix it; nothing is stored on any server. A recorded voice is not saved or shared.</p>
+  <p class="fine">Made by music rules on this page, not by AI.</p>
 </section>
 
-<section class="panel" aria-labelledby="h-lyr">
-  <h2 id="h-lyr">5. Your lyrics</h2>
-  <p class="note">Write a line for each part of your tune. The line lights up while that part plays.</p>
-  <div class="lyr" id="lyr"></div>
-</section>
+<div class="cards">
 
-<section class="panel" aria-labelledby="h-dl">
-  <h2 id="h-dl">6. Listen, then download (no watermark)</h2>
-  <div class="row">
-    <label class="f">Length<select id="len"><option value="15">15 seconds</option><option value="20">20 seconds</option><option value="30" selected>30 seconds (ringtone length)</option></select></label>
-  </div>
-  <div class="row" style="margin-top:8px">
-    <button class="btn gold" id="listen">▶ Listen first</button>
-    <button class="btn" id="dl-mp3">⬇ MP3 (also an Android ringtone)</button>
-    <button class="btn" id="dl-m4r">⬇ iPhone ringtone (M4R)</button>
-    <button class="btn" id="dl-wav">⬇ WAV</button>
-  </div>
-  <p class="status" id="dlstatus" role="status" aria-live="polite"></p>
-  <p class="note" id="left"></p>
-  <div class="warn" style="margin-top:10px">
-    <strong>On an iPhone?</strong> Some things work differently in Safari: an iPhone ringtone file (M4R) can be made only where the browser has a built-in AAC encoder, the sound may start only after you tap a button, and a ringtone is set through Apple's free GarageBand app or a computer.
-    <a href="iphone.html">Open the simple iPhone page</a> to make an MP3 clip in a few taps, with the ringtone steps.
-  </div>
-</section>
+  <section class="card" aria-labelledby="h-polish">
+    <h2 id="h-polish">Polish</h2>
+    <p class="soft">Fixes off notes and timing, adds chords, drums and bass.</p>
+    <button class="btn gold" id="magic">✨ Polish my tune</button>
+    <div class="assist" id="assist" hidden></div>
+  </section>
 
-<section class="panel hero" aria-labelledby="h-reel">
-  <h2 id="h-reel">7. Put your tune on a video</h2>
-  <p class="note">Open a clip from your phone, add your tune and words, and save an upright, square or wide video with no watermark. Your video never leaves your device.</p>
-  <a class="btn gold big" href="reel.html" style="display:inline-flex;align-items:center;text-decoration:none">🎬 Open the Reel Maker</a>
-</section>
+  <section class="card" aria-labelledby="h-style">
+    <h2 id="h-style">Style</h2>
+    <p class="soft">One tap, a whole new feel.</p>
+    <div class="chips" id="chips" role="group" aria-label="Backing style"></div>
+    <details class="more"><summary>Mixer</summary><div class="mix" id="mix"></div></details>
+  </section>
 
-<section class="panel" aria-labelledby="h-about">
-  <h2 id="h-about">How this studio works</h2>
-  <ul class="note">
-    <li>Piano, electric piano, both guitars, strings, violin, flute, sitar, shehnai, harmonium (a reed organ), santoor-like (a hammered dulcimer), bass, the drum kit and 55 more instruments (harpsichord, clavinet, celesta, music box, drawbar organ, rock organ, church pipe organ, accordion, harmonica, glockenspiel, vibraphone, marimba, xylophone, tubular bells, steel drums, timpani, kalimba, electric guitar (jazz), electric guitar (clean), electric guitar (overdriven), electric guitar (distortion), banjo, double bass (plucked), fretless bass, viola, cello, double bass (bowed), strings plucked (pizzicato), harp, fiddle, trumpet, trumpet (muted), trombone, tuba, French horn, brass section, soprano saxophone, alto saxophone, tenor saxophone, baritone saxophone, clarinet, oboe, Cor anglais (English horn), bassoon, piccolo, recorder, pan flute, shakuhachi, tin whistle, ocarina, bagpipe, koto, shamisen, choir (aah), voices (ooh)) play recorded notes of those instruments, one recorded note every few keys, from the MuseScore_General soundfont by Frank Wen, Michael Cowgill and S. Christian Collins, shared under the MIT licence (<a href="samples/NOTICE.txt">notice and licence</a>).</li>
-    <li>The bansuri notes and the tabla and dholak strokes are real recordings shared on Freesound under CC0 (free for any use): bansuri by PhonosUPF; tabla strokes by mmiron (pack "tabla bols"), subodh3012 and Sycopation; dholak by curesforbrokenhearts and iyankc (<a href="samples/CREDITS.txt">full list with links</a>).</li>
-    <li>Flutes, reeds, brass, bowed strings and voices are also <em>played</em> the way a player plays them, by this page's own code: notes that follow straight on are joined in one breath or bow with a short glide between them, a held note gets a gentle vibrato after a moment, and each phrase swells a little. The sound is the recording; the playing is made by the page.</li>
-    <li>Veena, sarangi and synth keys are imitations made by this page from sound waves and maths, because we have not yet found free recordings of single veena or sarangi notes; they are labelled "made by this page".</li>
-    <li>Nothing you play, write or download leaves your device. The music file is made in your browser and saved straight to your phone or computer. Your tune is kept in this browser only, so you can come back to it.</li>
-    <li>MP3 files are made with the LAME MP3 encoder (lamejs), used under the GNU Lesser General Public License; see <a href="vendor/LAME-LICENSE.txt">its licence note</a>, <a href="https://www.gnu.org/licenses/lgpl-3.0.html" rel="noopener">the LGPL</a> and <a href="https://github.com/zhuker/lamejs" rel="noopener">the lamejs source code</a> and <a href="https://lame.sourceforge.io/" rel="noopener">the LAME project</a>.</li>
-    <li>You own what you compose here. Please don't use the studio to copy songs that belong to other people.</li>
-  </ul>
-</section>
+  <section class="card" aria-labelledby="h-lyr">
+    <h2 id="h-lyr">Lyrics</h2>
+    <p class="soft">Each line lights up as it plays.</p>
+    <div class="lyr" id="lyr"></div>
+  </section>
+
+  <section class="card" aria-labelledby="h-voice">
+    <h2 id="h-voice">Your voice</h2>
+    <p class="soft">Sing or hum over your tune.</p>
+    <div class="row">
+      <button class="btn rec" id="vrec">🎤 Record my voice</button>
+      <button class="btn ghost" id="vclear" disabled>Remove</button>
+    </div>
+    <p class="status" id="vstatus" role="status" aria-live="polite">Stays on this device. Never uploaded.</p>
+  </section>
+
+
+  <section class="card" aria-labelledby="h-save">
+    <h2 id="h-save">Save &amp; share</h2>
+    <div class="row">
+      <input type="text" id="sname" maxlength="40" placeholder="Name your tune" aria-label="Name your tune">
+    </div>
+    <div class="row">
+      <button class="btn" id="ssave">Save here</button>
+      <button class="btn" id="sshare">Copy share link</button>
+    </div>
+    <p class="status" id="sstatus" role="status" aria-live="polite"></p>
+    <ul class="saved" id="saved"></ul>
+  </section>
+
+  <a class="card reel" href="reel.html">
+    <h2>Put it on a video</h2>
+    <p class="soft">Add your tune and words to a clip. Upright, square or wide. Your video stays on your phone.</p>
+    <span class="btn gold">🎬 Open Reel Maker</span>
+  </a>
+
+  <section class="card wide take" aria-labelledby="h-dl">
+    <h2 id="h-dl">Take it home</h2>
+    <p class="soft">No watermark. Hear it first.</p>
+    <div class="row">
+      <label class="dial">Length<select id="len"><option value="15">15 s</option><option value="20">20 s</option><option value="30" selected>30 s · ringtone</option></select></label>
+      <button class="btn gold" id="listen">▶ Listen first</button>
+    </div>
+    <div class="row dl">
+      <button class="btn" id="dl-mp3">⬇ MP3 · Android ringtone</button>
+      <button class="btn" id="dl-m4r">⬇ iPhone ringtone</button>
+      <button class="btn ghost" id="dl-wav">⬇ WAV</button>
+    </div>
+    <p class="status" id="dlstatus" role="status" aria-live="polite"></p>
+    <p class="fine" id="left"></p>
+    <p class="fine">On an iPhone? <a href="iphone.html">Use the simple iPhone page</a>, with the ringtone steps.</p>
+  </section>
 </div>
+
+<details class="about">
+  <summary>How the Lab works, and where the sounds come from</summary>
+  <ul>
+    <li><b>Recorded instruments.</b> Piano, electric piano, guitars, strings, violin, flute, sitar, shehnai, harmonium (a reed organ), santoor-like (a hammered dulcimer), bass, the drum kit and 55 more instruments (harpsichord, clavinet, celesta, music box, drawbar organ, rock organ, church pipe organ, accordion, harmonica, glockenspiel, vibraphone, marimba, xylophone, tubular bells, steel drums, timpani, kalimba, electric guitars, banjo, double bass, fretless bass, viola, cello, pizzicato strings, harp, fiddle, trumpet, muted trumpet, trombone, tuba, French horn, brass section, four saxophones, clarinet, oboe, cor anglais, bassoon, piccolo, recorder, pan flute, shakuhachi, tin whistle, ocarina, bagpipe, koto, shamisen, choir and voices) play recorded notes from the MuseScore_General soundfont by Frank Wen, Michael Cowgill and S. Christian Collins, MIT licence (<a href="samples/NOTICE.txt">notice and licence</a>). There is one recording every few keys; the notes between are the nearest recording, slightly retuned.</li>
+    <li><b>Indian recordings.</b> The bansuri notes and the tabla and dholak strokes are real recordings shared free (CC0) on Freesound: bansuri by PhonosUPF; tabla by mmiron, subodh3012 and Sycopation; dholak by curesforbrokenhearts and iyankc (<a href="samples/CREDITS.txt">full list with links</a>).</li>
+    <li><b>How it is played.</b> Flutes, reeds, brass, bowed strings and voices are played the way a player plays them, by this page's own code: notes that follow straight on are joined with a short glide, held notes get a gentle vibrato, and phrases swell a little. The sound is the recording; the playing is made by the page.</li>
+    <li><b>Made by this page.</b> Veena, sarangi and synth keys are imitations made from sound waves, because we have not yet found free recordings of single veena or sarangi notes. They are labelled "made by this page".</li>
+    <li><b>Compose and Polish.</b> Both use simple music rules on this page, not artificial intelligence. Compose walks the notes of your mood in short, singable steps, repeats its first line as songs do, and ends on Sa. Polish moves off-scale notes to the nearest scale note, lines your timing up to the nearest half beat, folds back jumps bigger than an octave, ends on Sa and picks a chord for each bar from your scale's own notes.</li>
+    <li><b>Private by design.</b> Nothing you play, write, sing or download leaves your device. Saved tunes stay in this browser. A share link carries your tune's notes inside the link itself; nothing is stored on a server, and a recorded voice is never shared.</li>
+    <li><b>MP3 files</b> are made with the LAME encoder (lamejs), used under the GNU Lesser General Public License: <a href="vendor/LAME-LICENSE.txt">licence note</a>, <a href="https://www.gnu.org/licenses/lgpl-3.0.html" rel="noopener">the LGPL</a>, <a href="https://github.com/zhuker/lamejs" rel="noopener">lamejs source</a>, <a href="https://lame.sourceforge.io/" rel="noopener">the LAME project</a>.</li>
+    <li><b>Your music is yours.</b> Please don't use the Lab to copy songs that belong to other people.</li>
+  </ul>
+</details>
+
+</main>
 <script src="engine.js"></script>
 <script src="sampler.js"></script>
 <script src="perform.js"></script>
@@ -134,5 +166,6 @@
 <script src="vendor/lame.min.js"></script>
 <script src="export.js"></script>
 <script src="app.js"></script>
+<script src="fx.js"></script>
 </body>
 </html>
