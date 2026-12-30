@@ -63,8 +63,9 @@
           if (c.tones.indexOf(pc) >= 0) sc += w * (pc === c.root ? 1.3 : 1); else sc -= w * 0.4;
           if (Math.abs(n.t - b * 4) < 0.01 && c.tones.indexOf(pc) >= 0) sc += 0.5;   // the note on the first beat counts more
         });
-        if (c.degree === 0) sc += (b === 0 || b === bars - 1) ? 0.8 : 0.2;          // begin and end at home
-        if (out.length && out[out.length - 1].root === c.root) sc -= 0.15;           // gentle preference for movement
+        if (c.degree === 0 && (b === 0 || b === bars - 1)) sc += 0.8;               // begin and end at home
+        if (out.length && out[out.length - 1].root === c.root) sc -= 0.7;            // prefer a change of chord from bar to bar
+        if (out.length > 1 && out[out.length - 2].root === c.root) sc -= 0.3;
         if (sc > bestScore) { bestScore = sc; best = c; }
       });
       out.push(best);
@@ -107,5 +108,63 @@
     }
     return ev;
   }
-  G.OceanMusic = { SCALES: SCALES, SARGAM: SARGAM, WEST: WEST, KEYS: KEYS, STYLES: STYLES, inScale: inScale, nearest: nearest, tidy: tidy, chords: chords, arrange: arrange };
+  /* ---------- The tune helper: makes a new tune from music rules, for visitors who would rather not play ----------
+     A small random-number generator with a seed, so "Try another" gives a new tune and the same seed gives the same tune. */
+  function rng(seed) { var s = seed >>> 0 || 1; return function () { s ^= s << 13; s >>>= 0; s ^= s >> 17; s ^= s << 5; s >>>= 0; return s / 4294967296; }; }
+  var RHYTHMS = [                                     // one bar each, lengths in beats; every one adds up to 4
+    [1, 1, 1, 1], [1, 0.5, 0.5, 1, 1], [0.5, 0.5, 1, 0.5, 0.5, 1], [1.5, 0.5, 1, 1], [1, 1, 2], [0.5, 0.5, 0.5, 0.5, 2],
+    [2, 1, 1], [1, 0.5, 0.5, 2], [0.75, 0.25, 1, 1, 1], [1.5, 0.5, 2]
+  ];
+  function compose(scale, sa, seed, opts) {
+    opts = opts || {};
+    var r = rng(seed), S = SCALES[scale].notes, n = S.length, notes = [];
+    function pitch(deg) { var o = Math.floor(deg / n); return sa + S[((deg % n) + n) % n] + 12 * o; }
+    function pick(a) { return a[Math.floor(r() * a.length)]; }
+    function phrase(startDeg, endDeg, t0, bars) {
+      var deg = startDeg, out = [], t = t0;
+      for (var b = 0; b < bars; b++) {
+        var rh = pick(b === bars - 1 ? [[1, 1, 2], [2, 2], [1, 0.5, 0.5, 2], [1.5, 0.5, 2]] : RHYTHMS);
+        for (var i = 0; i < rh.length; i++) {
+          var last = b === bars - 1 && i === rh.length - 1;
+          if (last) deg = endDeg;
+          else if (out.length) {                          // mostly small steps, sometimes a leap, a little pull back to the middle
+            var step = pick([-1, -1, 1, 1, 1, -2, 2, 0, 3, -3]);
+            if (deg > n + 3) step = -Math.abs(step); if (deg < 0) step = Math.abs(step);
+            deg += step;
+          }
+          out.push({ t: t, d: rh[i] * 0.95, m: pitch(deg), v: i === 0 ? 0.9 : 0.78 }); t += rh[i];
+        }
+      }
+      return out;
+    }
+    // A shape that sounds like a song: phrase A, an answer that ends away from home, A again, and a last line that comes home to Sa.
+    var a = phrase(pick([0, 2, 4]), pick([1, 3, 4]), 0, 2);
+    var b = phrase(pick([2, 4, 5]), pick([4, 1]), 8, 2);
+    var a2 = a.map(function (x) { return { t: x.t + 16, d: x.d, m: x.m, v: x.v }; });
+    var c = phrase(pick([4, 5, 7]), 0, 24, 2);
+    notes = a.concat(b, a2, c);
+    if (opts.syllables && opts.syllables > 0) {        // fit the number of notes to the visitor's words, roughly
+      var want = Math.min(48, Math.max(12, opts.syllables));
+      while (notes.length < want) { var k = Math.floor(r() * notes.length), x = notes[k]; if (x.d >= 0.9) { x.d = x.d / 2 - 0.02; notes.splice(k + 1, 0, { t: x.t + x.d + 0.02, d: x.d, m: x.m, v: x.v * 0.95 }); } else if (notes.every(function (y) { return y.d < 0.9; })) break; }
+    }
+    return notes;
+  }
+  /* Polish: the finishing rules applied to any tune, the visitor's own or the helper's. */
+  function polish(notes, sa, scale) {
+    var r = tidy(notes, sa, scale, 0.5), out = r.notes, leaps = 0, ended = false;
+    for (var i = 1; i < out.length; i++) {             // a jump of more than an octave is folded back
+      while (out[i].m - out[i - 1].m > 12) { out[i].m -= 12; leaps++; }
+      while (out[i - 1].m - out[i].m > 12) { out[i].m += 12; leaps++; }
+    }
+    out.forEach(function (n) { n.v = (Math.abs(n.t % 4) < 0.01 ? 0.9 : Math.abs(n.t % 2) < 0.01 ? 0.82 : 0.74); });   // a natural accent on the strong beats
+    if (out.length) {                                    // finish at home: the last note becomes the nearest Sa
+      var L = out[out.length - 1], pc = ((L.m - sa) % 12 + 12) % 12;
+      if (pc !== 0) { L.m = L.m - pc + (pc > 6 ? 12 : 0); ended = true; }
+      L.d = Math.max(L.d, 2);
+    }
+    return { notes: out, moved: r.moved, timed: r.timed, leaps: leaps, ended: ended };
+  }
+  function syllables(text) { var m = (text || "").toLowerCase().match(/[aeiouyāīūēō\u0900-\u0dff]+/g); return m ? m.length : 0; }
+
+  G.OceanMusic = { compose: compose, polish: polish, syllables: syllables, SCALES: SCALES, SARGAM: SARGAM, WEST: WEST, KEYS: KEYS, STYLES: STYLES, inScale: inScale, nearest: nearest, tidy: tidy, chords: chords, arrange: arrange };
 })(typeof window !== "undefined" ? window : this);

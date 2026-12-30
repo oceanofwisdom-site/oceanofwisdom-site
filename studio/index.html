@@ -18,29 +18,34 @@
   <div class="inst" id="inst" role="group" aria-label="Instrument"></div>
   <div class="row" style="margin-top:10px">
     <label class="f">Mood or scale<select id="scale"></select></label>
+    <label class="f">Backing style<select id="style"></select></label>
     <label class="f">Key (Sa)<select id="key"></select></label>
     <label class="f">Speed: <span id="bpmv">96</span> beats a minute<input type="range" id="bpm" min="60" max="150" value="96"></label>
   </div>
+</section>
+
+<section class="panel hero" aria-labelledby="h-quick">
+  <h2 id="h-quick">2. No music training? Let the studio make a tune for you</h2>
+  <p class="note">Pick a mood, an instrument and a backing above, then press the button. You can type your own words too; the tune is shaped to fit them roughly.</p>
+  <label class="f">Your words (optional)<textarea id="words" rows="2" maxlength="300" placeholder="For example: Happy birthday, dear Meera, may your day be bright"></textarea></label>
   <div class="row" style="margin-top:8px">
-    <label><input type="checkbox" id="goodonly" checked> Every note sounds good: show only the notes of this scale</label>
+    <button class="btn gold big" id="make">✨ Make my tune</button>
+    <button class="btn" id="again" disabled>↻ Try another</button>
   </div>
+  <p class="note">The tune is made in a moment by music rules running on this page (not artificial intelligence): it walks the notes of your mood's scale in short, singable steps, repeats its first line the way songs do, and ends at home on Sa. Then it is polished and given chords and drums.</p>
 </section>
 
 <section class="panel" aria-labelledby="h-play">
-  <h2 id="h-play">2. Play</h2>
+  <h2 id="h-play">3. Or play it yourself</h2>
+  <div class="row" style="margin-bottom:8px"><label><input type="checkbox" id="goodonly" checked> Every note sounds good: show only the notes of this scale</label></div>
   <div class="keys" id="keys" aria-label="Keyboard"></div>
   <p class="note">Tap the keys (on a computer you can also use the letter keys shown on them). Press several at once for a chord, or slide your finger across them.</p>
-</section>
-
-<section class="panel" aria-labelledby="h-rec">
-  <h2 id="h-rec">3. Record and loop</h2>
-  <div class="row">
+  <div class="row" style="margin-top:8px">
     <button class="btn rec" id="rec">● Record</button>
     <button class="btn" id="play">▶ Play loop</button>
     <button class="btn" id="stop" disabled>■ Stop</button>
     <button class="btn" id="undo">↶ Undo last note</button>
     <button class="btn" id="clear">Clear</button>
-    <button class="btn" id="demo">Try a demo tune</button>
     <label><input type="checkbox" id="metro" checked> Click track</label>
   </div>
   <div class="roll" id="roll" aria-hidden="true"></div>
@@ -48,12 +53,9 @@
 </section>
 
 <section class="panel" aria-labelledby="h-magic">
-  <h2 id="h-magic">4. Magic Assist</h2>
-  <div class="row">
-    <label class="f">Backing style<select id="style"></select></label>
-    <button class="btn gold" id="magic">✨ Magic Assist</button>
-  </div>
-  <p class="note">Magic Assist uses simple music rules, not artificial intelligence. It moves any note that is off the scale to the nearest scale note, lines up your timing to the nearest half beat, and picks a chord for each bar from your scale's own notes, with the drums and bass of the style you choose.</p>
+  <h2 id="h-magic">4. Polish my tune</h2>
+  <button class="btn gold" id="magic">✨ Polish</button>
+  <p class="note">Polish uses simple music rules, not artificial intelligence. It moves any note that is off the scale to the nearest scale note, lines up your timing to the nearest half beat, folds back any jump bigger than an octave, gives the strong beats a natural accent, ends your tune on Sa, and picks a chord for each bar from your scale's own notes, with the drums and bass of your backing style.</p>
   <div class="assist" id="assist" hidden></div>
 </section>
 
@@ -64,19 +66,20 @@
 </section>
 
 <section class="panel" aria-labelledby="h-dl">
-  <h2 id="h-dl">6. Download (no watermark)</h2>
+  <h2 id="h-dl">6. Listen, then download (no watermark)</h2>
   <div class="row">
-    <label class="f">Song length<select id="reps"><option value="1">Once through</option><option value="2" selected>Twice</option><option value="4">Four times</option></select></label>
+    <label class="f">Length<select id="len"><option value="15">15 seconds</option><option value="20">20 seconds</option><option value="30" selected>30 seconds (ringtone length)</option></select></label>
   </div>
   <div class="row" style="margin-top:8px">
-    <button class="btn gold" id="dl-mp3">⬇ Song (MP3)</button>
-    <button class="btn" id="dl-ring">⬇ Ringtone, 30 seconds (MP3, for Android)</button>
+    <button class="btn gold" id="listen">▶ Listen first</button>
+    <button class="btn" id="dl-mp3">⬇ MP3 (also an Android ringtone)</button>
     <button class="btn" id="dl-m4r">⬇ iPhone ringtone (M4R)</button>
-    <button class="btn" id="dl-wav">⬇ Song (WAV)</button>
+    <button class="btn" id="dl-wav">⬇ WAV</button>
   </div>
   <p class="status" id="dlstatus" role="status" aria-live="polite"></p>
+  <p class="note" id="left"></p>
   <div class="warn" style="margin-top:10px">
-    <strong>On an iPhone?</strong> Some things work differently in Safari: an iPhone ringtone file (M4R) can be made only where the browser has a built-in AAC encoder, the sound may start only after you tap a key, and a ringtone is set through Apple's free GarageBand app or a computer.
+    <strong>On an iPhone?</strong> Some things work differently in Safari: an iPhone ringtone file (M4R) can be made only where the browser has a built-in AAC encoder, the sound may start only after you tap a button, and a ringtone is set through Apple's free GarageBand app or a computer.
     <a href="iphone.html">Open the simple iPhone page</a> to make an MP3 clip in a few taps, with the ringtone steps.
   </div>
 </section>

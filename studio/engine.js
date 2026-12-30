@@ -65,7 +65,8 @@
     var fr = f(midi), master = ctx.createGain(), decay = Math.max(0.8, 4.5 - (midi - 40) * 0.05);
     master.gain.value = vel * 0.55; master.connect(out);
     var end = t + Math.min(dur + 0.25, decay);
-    for (var n = 1; n <= 8; n++) {
+    var top = vel < 0.45 ? 4 : 8;                      // quiet chord notes need fewer overtones
+    for (var n = 1; n <= top; n++) {
       var pf = fr * n * Math.sqrt(1 + 0.0004 * n * n); if (pf > 9000) break;
       var o = osc(ctx, "sine", pf, t, end + 0.3), g = ctx.createGain(), a = 1 / Math.pow(n, 1.3);
       g.gain.setValueAtTime(0.0001, t); g.gain.linearRampToValueAtTime(a, t + 0.004);
@@ -89,7 +90,7 @@
   function strings(ctx, out, midi, t, dur, vel) {
     var fr = f(midi), g = ctx.createGain(), lp = ctx.createBiquadFilter(); lp.type = "lowpass"; lp.frequency.value = Math.min(5000, fr * 6);
     var end = env(g, t, 0.18, vel * 0.13, dur, 0.35);
-    [-9, 0, 9].forEach(function (c) { var o = osc(ctx, "sawtooth", fr, t, end); o.detune.value = c; vibrato(ctx, o, t, end, 5.3, 7, 0.35); o.connect(lp); });
+    (vel < 0.55 ? [-7, 7] : [-9, 0, 9]).forEach(function (c) { var o = osc(ctx, "sawtooth", fr, t, end); o.detune.value = c; if (vel >= 0.55) vibrato(ctx, o, t, end, 5.3, 7, 0.35); o.connect(lp); });
     lp.connect(g); g.connect(out);
   }
   function bansuri(ctx, out, midi, t, dur, vel) {

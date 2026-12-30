@@ -5,12 +5,11 @@
   "use strict";
   var E = G.OceanEngine, M = G.OceanMusic, SR = 44100;
 
-  function render(song, seconds, opts) {
-    opts = opts || {};
-    var spb = 60 / song.bpm, loopBeats = Math.max(4, Math.ceil(song.length / 4) * 4), ev = M.arrange(song);
-    var total = seconds || Math.max(4, loopBeats * spb * (opts.repeats || 1));
-    var len = Math.ceil((total + (opts.tail == null ? 1.2 : opts.tail)) * SR);
-    var OAC = G.OfflineAudioContext || G.webkitOfflineAudioContext, ctx = new OAC(2, len, SR);
+  /* Render one pass of the loop (plus its echoes and ringing notes), then repeat it in memory to the length asked for.
+     Rendering once and copying is much quicker than rendering every repeat, which matters on phones. */
+  function renderOnce(song, secs, voice) {
+    var spb = 60 / song.bpm, ev = M.arrange(song), tail = 2.5;
+    var len = Math.ceil((secs + tail) * SR), OAC = G.OfflineAudioContext || G.webkitOfflineAudioContext, ctx = new OAC(2, len, SR);
     var comp = ctx.createDynamicsCompressor(); comp.threshold.value = -14; comp.ratio.value = 3; comp.connect(ctx.destination);
     var master = ctx.createGain(); master.gain.value = 0.9; master.connect(comp);
     var buses = {}, mix = song.mix || {};
@@ -20,21 +19,35 @@
       dl.delayTime.value = spb * 0.75; fb.gain.value = 0.3; wet.gain.value = song.echo;
       buses.melody.connect(dl); dl.connect(fb); fb.connect(dl); dl.connect(wet); wet.connect(master);
     }
-    var t0 = 0.05, loops = Math.ceil(total / (loopBeats * spb));
-    for (var r = 0; r < loops; r++) {
-      ev.forEach(function (e) {
-        var t = t0 + (r * loopBeats + e.t) * spb; if (t > total) return;
-        if (e.kind === "drum") E.drum(ctx, buses.drums, e.name, t, e.v);
-        else E.play(ctx, buses[e.track] || master, e.inst, e.m, t, e.d * spb, e.v);
-      });
-    }
-    if (opts.voice) {                                    // the visitor's own recorded voice (Step 2), mixed in
-      var vs = ctx.createBufferSource(); vs.buffer = opts.voice; vs.connect(buses.voice); vs.start(t0);
-    }
-    if (seconds) {                                       // fade out the end of a fixed-length clip, such as a ringtone
-      master.gain.setValueAtTime(0.9, Math.max(0, seconds - 1.5)); master.gain.linearRampToValueAtTime(0.0001, seconds);
-    }
-    return ctx.startRendering().then(function (buf) { return seconds ? trim(buf, seconds) : buf; });
+    ev.forEach(function (e) {
+      var t = 0.02 + e.t * spb; if (t > secs) return;
+      if (e.kind === "drum") E.drum(ctx, buses.drums, e.name, t, e.v);
+      else E.play(ctx, buses[e.track] || master, e.inst, e.m, t, e.d * spb, e.v);
+    });
+    if (voice) { var vs = ctx.createBufferSource(); vs.buffer = voice; vs.connect(buses.voice); vs.start(0.02); }
+    return ctx.startRendering();
+  }
+  function render(song, seconds, opts) {
+    opts = opts || {};
+    var spb = 60 / song.bpm, loopSecs = Math.max(4, Math.ceil(song.length / 4) * 4) * spb;
+    var total = seconds || loopSecs * (opts.repeats || 1);
+    var once = Math.min(loopSecs, total);
+    return renderOnce(song, once, opts.voice).then(function (buf) {
+      var n = Math.ceil(total * SR), OAC = G.OfflineAudioContext || G.webkitOfflineAudioContext;
+      var out = new OAC(2, n, SR).createBuffer(2, n, SR), L = Math.round(loopSecs * SR);
+      for (var c = 0; c < 2; c++) {
+        var src = buf.getChannelData(c), dst = out.getChannelData(c);
+        for (var start = 0; start < n; start += L) {                // lay the loop down again and again; its ringing tail overlaps the next pass
+          var m = Math.min(src.length, n - start);
+          for (var i = 0; i < m; i++) dst[start + i] += src[i];
+          if (opts.voice) break;                                     // a recorded voice is not repeated
+        }
+        var fade = Math.min(n, Math.round((seconds ? 1.5 : 0.4) * SR));   // a gentle fade at the very end
+        for (i = 0; i < fade; i++) dst[n - 1 - i] *= i / fade;
+        for (i = 0; i < n; i++) if (dst[i] > 1) dst[i] = 1; else if (dst[i] < -1) dst[i] = -1;
+      }
+      return out;
+    });
   }
   function trim(buf, secs) {
     var n = Math.min(buf.length, Math.ceil(secs * buf.sampleRate)), OAC = G.OfflineAudioContext || G.webkitOfflineAudioContext;
