@@ -45,3 +45,4 @@
 .kg-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .kg-stage svg [tabindex]:focus{outline:none}
 .kg-stage svg [tabindex]:focus-visible{outline:3px solid #2a7fb0;outline-offset:2px}
+[hidden]{display:none!important}
