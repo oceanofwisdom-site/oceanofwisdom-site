@@ -1,0 +1,218 @@
+{
+ "slug": "minuet-in-g",
+ "name": "Minuet in G",
+ "maker": "Christian Petzold (long credited to J. S. Bach)",
+ "year": "1720",
+ "region": "europe",
+ "kind": "classical",
+ "card": "The gentle minuet from the 1725 Notebook for Anna Magdalena Bach, now known to be by Christian Petzold.",
+ "home": {
+  "page": "world-music-scales.html",
+  "label": "World Music Scales"
+ },
+ "title": "Minuet in G: Hear the Famous Minuet and Who Really Wrote It",
+ "description": "Hear the Minuet in G from the 1725 Notebook for Anna Magdalena Bach, long credited to J. S. Bach but written by Christian Petzold.",
+ "answer": "<p>The Minuet in G major, BWV Anh. 114, is a short harpsichord piece from a suite written by Christian Petzold in 1720. Because it appears in the 1725 Notebook for Anna Magdalena Bach, it was long thought to be by Johann Sebastian Bach. It is one of the best-known pieces of music and is often among the first that piano learners play.</p>",
+ "melody": {
+  "type": "western",
+  "events": [
+   [
+    0.0,
+    1.0,
+    74
+   ],
+   [
+    1.0,
+    0.5,
+    67
+   ],
+   [
+    1.5,
+    0.5,
+    69
+   ],
+   [
+    2.0,
+    0.5,
+    71
+   ],
+   [
+    2.5,
+    0.5,
+    72
+   ],
+   [
+    3.0,
+    1.0,
+    74
+   ],
+   [
+    4.0,
+    1.0,
+    67
+   ],
+   [
+    5.0,
+    1.0,
+    67
+   ],
+   [
+    6.0,
+    1.0,
+    76
+   ],
+   [
+    7.0,
+    0.5,
+    72
+   ],
+   [
+    7.5,
+    0.5,
+    74
+   ],
+   [
+    8.0,
+    0.5,
+    76
+   ],
+   [
+    8.5,
+    0.5,
+    78
+   ],
+   [
+    9.0,
+    1.0,
+    79
+   ],
+   [
+    10.0,
+    1.0,
+    67
+   ],
+   [
+    11.0,
+    1.0,
+    67
+   ],
+   [
+    12.0,
+    1.0,
+    72
+   ],
+   [
+    13.0,
+    0.5,
+    74
+   ],
+   [
+    13.5,
+    0.5,
+    72
+   ],
+   [
+    14.0,
+    0.5,
+    71
+   ],
+   [
+    14.5,
+    0.5,
+    69
+   ],
+   [
+    15.0,
+    1.0,
+    71
+   ],
+   [
+    16.0,
+    0.5,
+    72
+   ],
+   [
+    16.5,
+    0.5,
+    71
+   ],
+   [
+    17.0,
+    0.5,
+    69
+   ],
+   [
+    17.5,
+    0.5,
+    67
+   ],
+   [
+    18.0,
+    1.0,
+    66
+   ],
+   [
+    19.0,
+    0.5,
+    67
+   ],
+   [
+    19.5,
+    0.5,
+    69
+   ],
+   [
+    20.0,
+    0.5,
+    71
+   ],
+   [
+    20.5,
+    0.5,
+    67
+   ],
+   [
+    21.0,
+    3.0,
+    69
+   ]
+  ],
+  "time": [
+   3,
+   4
+  ],
+  "bpm": 112,
+  "phrase_bars": 4,
+  "spell": "sharp",
+  "score": "the melody score printed in the Wikipedia article “Minuets in G major and G minor” (consulted 30 December 2026), the first eight bars",
+  "intro": "The first eight bars, as the score gives them."
+ },
+ "sections": [
+  {
+   "h2": "About the music",
+   "html": "<ul><li>It is paired with a Minuet in G minor, BWV Anh. 115.</li><li>A 1965 pop song that sold millions of copies was based on it.</li><li>It moves in three beats to a bar, the rhythm of the minuet dance.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "Johann Sebastian Bach wrote the Minuet in G.",
+   "fact": "It was written by Christian Petzold; it was credited to Bach because it was copied into the notebook of his wife, Anna Magdalena."
+  }
+ ],
+ "lesson": "A piece copied into a family notebook was credited to the wrong person for centuries. Careful research can give credit back where it belongs.",
+ "related": [
+  {
+   "href": "/world-music-scales.html",
+   "label": "World Music Scales on oceanofwisdom.site"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Wikipedia, “Minuets in G major and G minor” (consulted 30 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Minuets_in_G_major_and_G_minor",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-30",
+ "free_check": "Written in 1720; free everywhere."
+}

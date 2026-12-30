@@ -1,0 +1,3 @@
+% Melody score block 0 from the English Wikipedia article source (consulted 30 December 2026)
+{\language "english" \new PianoStaff \transpose c c                                          
+<< \new Staff\relative c'{\set Staff.midiInstrument=  #"reed organ" \clef treble  \key g \major\time 4/4 \tempo 4=90 r2 r4 d8 g8  b4 b8 b8 b4 a8 b8  a4 g2   b8 b8 b4 g8 b d4 c8 b   a2. d8 c   b4 b8 a g4 a8 b  d4 c4 ~c4 e,8 e8 d4 fs8 g8 a4 b8 a g1 } \addlyrics{From this val -- ley they say you are go -- ing. We will miss your bright eyes and sweet smile, for they say you are ta -- king the sun -- shine, that has bright -- ened our path -- way a while.} \new ChordNames  {\chordmode {\clef treble g,2 g,  g d:7  g, g,  g g:7 d:7 c  g g:7  c c           d:7 g   c  g   }  }>>}

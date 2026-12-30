@@ -1,0 +1,153 @@
+{
+ "slug": "alouette",
+ "name": "Alouette",
+ "maker": "Traditional French-Canadian",
+ "year": "19th century",
+ "region": "americas",
+ "kind": "folk",
+ "card": "The playful Quebec children's song, known around the world even by people who speak no French.",
+ "home": {
+  "page": "world-music-scales.html",
+  "label": "World Music Scales"
+ },
+ "title": "Alouette: Hear the Quebec Children's Song and Its Story",
+ "description": "Hear Alouette, the popular Quebec children's song in French, which soldiers carried home from France after the First World War.",
+ "answer": "<p>Alouette is a popular children's song from Quebec, in French. Its words are usually understood to be about plucking the feathers of a lark, alouette in French, one part at a time. Many Allied soldiers learned it in France during the First World War and took it home, so it is now known by speakers of many languages.</p>",
+ "melody": {
+  "type": "western",
+  "events": [
+   [
+    0.0,
+    1.5,
+    67
+   ],
+   [
+    1.5,
+    0.5,
+    69
+   ],
+   [
+    2.0,
+    1.0,
+    71
+   ],
+   [
+    3.0,
+    1.0,
+    71
+   ],
+   [
+    4.0,
+    0.5,
+    69
+   ],
+   [
+    4.5,
+    0.5,
+    67
+   ],
+   [
+    5.0,
+    0.5,
+    69
+   ],
+   [
+    5.5,
+    0.5,
+    71
+   ],
+   [
+    6.0,
+    1.0,
+    67
+   ],
+   [
+    7.0,
+    1.0,
+    62
+   ],
+   [
+    8.0,
+    1.5,
+    67
+   ],
+   [
+    9.5,
+    0.5,
+    69
+   ],
+   [
+    10.0,
+    1.0,
+    71
+   ],
+   [
+    11.0,
+    1.0,
+    71
+   ],
+   [
+    12.0,
+    0.5,
+    69
+   ],
+   [
+    12.5,
+    0.5,
+    67
+   ],
+   [
+    13.0,
+    0.5,
+    69
+   ],
+   [
+    13.5,
+    0.5,
+    71
+   ],
+   [
+    14.0,
+    2.0,
+    67
+   ]
+  ],
+  "time": [
+   4,
+   4
+  ],
+  "bpm": 112,
+  "phrase_bars": 4,
+  "spell": "sharp",
+  "score": "the melody score printed in the Wikipedia article “Alouette (song)” (consulted 30 December 2026)",
+  "intro": "The refrain."
+ },
+ "sections": [
+  {
+   "h2": "About the music",
+   "html": "<ul><li>Each verse adds one more body part, so the song grows longer as it goes, a game for children.</li><li>In Quebec French the word alouette is sung with more syllables than in standard French, as the first four notes show.</li><li>This page plays the short refrain.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "Alouette is a song from France.",
+   "fact": "It is a children's song from Quebec, in Canada, though soldiers in France helped spread it."
+  }
+ ],
+ "lesson": "A simple counting game in song has crossed oceans and languages. Play is a language everyone shares.",
+ "related": [
+  {
+   "href": "/world-music-scales.html",
+   "label": "World Music Scales on oceanofwisdom.site"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Wikipedia, “Alouette (song)” (consulted 30 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Alouette_(song)",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-30",
+ "free_check": "A traditional children's song; free everywhere."
+}

@@ -1,0 +1,173 @@
+{
+ "slug": "michael-row",
+ "name": "Michael, Row the Boat Ashore",
+ "maker": "African American spiritual",
+ "year": "1860s",
+ "region": "americas",
+ "kind": "devotional",
+ "card": "The spiritual first written down on St. Helena Island, South Carolina, during the American Civil War.",
+ "home": {
+  "page": "world-music-scales.html",
+  "label": "World Music Scales"
+ },
+ "title": "Michael, Row the Boat Ashore: Hear the Spiritual and Its Story",
+ "description": "Hear Michael, Row the Boat Ashore, the African American spiritual first noted during the Civil War on St. Helena Island, South Carolina.",
+ "answer": "<p>Michael, Row the Boat Ashore is a traditional African American spiritual. It was first written down during the American Civil War on St. Helena Island, one of the Sea Islands of South Carolina. Its simple call and its answer, hallelujah, made it easy for a group to sing together.</p>",
+ "melody": {
+  "type": "western",
+  "events": [
+   [
+    0.0,
+    1.0,
+    60
+   ],
+   [
+    1.0,
+    1.0,
+    64
+   ],
+   [
+    2.0,
+    1.5,
+    67
+   ],
+   [
+    3.5,
+    0.5,
+    64
+   ],
+   [
+    4.0,
+    1.0,
+    67
+   ],
+   [
+    5.0,
+    1.0,
+    69
+   ],
+   [
+    6.0,
+    2.0,
+    67
+   ],
+   [
+    8.0,
+    1.0,
+    64
+   ],
+   [
+    9.0,
+    1.0,
+    67
+   ],
+   [
+    10.0,
+    4.0,
+    69
+   ],
+   [
+    14.0,
+    2.0,
+    67
+   ],
+   [
+    16.0,
+    1.0,
+    64
+   ],
+   [
+    17.0,
+    1.0,
+    67
+   ],
+   [
+    18.0,
+    1.5,
+    67
+   ],
+   [
+    19.5,
+    0.5,
+    64
+   ],
+   [
+    20.0,
+    1.0,
+    65
+   ],
+   [
+    21.0,
+    1.0,
+    64
+   ],
+   [
+    22.0,
+    2.0,
+    62
+   ],
+   [
+    24.0,
+    1.0,
+    60
+   ],
+   [
+    25.0,
+    1.0,
+    62
+   ],
+   [
+    26.0,
+    2.0,
+    64
+   ],
+   [
+    28.0,
+    2.0,
+    62
+   ],
+   [
+    30.0,
+    2.0,
+    60
+   ]
+  ],
+  "time": [
+   4,
+   4
+  ],
+  "bpm": 100,
+  "phrase_bars": 4,
+  "spell": "sharp",
+  "score": "the melody score printed in the Wikipedia article “Michael, Row the Boat Ashore” (consulted 30 December 2026)",
+  "intro": "The melody once through."
+ },
+ "sections": [
+  {
+   "h2": "About the music",
+   "html": "<ul><li>It is also known by other names, such as Michael, Row That Gospel Boat.</li><li>A 1960 recording by the folk band The Highwaymen briefly reached number one in the United States in 1961.</li><li>The tune rises and falls over just a few notes.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "It was written by a folk band in 1960.",
+   "fact": "It is a traditional spiritual first noted in the 1860s; the 1960 recording made it famous again."
+  }
+ ],
+ "lesson": "A song sung by people in hard times has been passed on for more than 150 years. Hope can travel through music.",
+ "related": [
+  {
+   "href": "/world-music-scales.html",
+   "label": "World Music Scales on oceanofwisdom.site"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Wikipedia, “Michael, Row the Boat Ashore” (consulted 30 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Michael,_Row_the_Boat_Ashore",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-30",
+ "free_check": "A traditional song from the 1860s; free everywhere."
+}

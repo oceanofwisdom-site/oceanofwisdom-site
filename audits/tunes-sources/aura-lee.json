@@ -1,0 +1,178 @@
+{
+ "slug": "aura-lee",
+ "name": "Aura Lee",
+ "maker": "George R. Poulton (music); W. W. Fosdick (words)",
+ "year": "1861",
+ "region": "americas",
+ "kind": "popular",
+ "card": "The American Civil War song of 1861 whose melody was later used for a famous 1956 hit.",
+ "home": {
+  "page": "world-music-scales.html",
+  "label": "World Music Scales"
+ },
+ "title": "Aura Lee: Hear the 1861 Song and Its Story",
+ "description": "Hear Aura Lee, the American Civil War song of 1861 by George R. Poulton and W. W. Fosdick, whose melody was reused in 1956.",
+ "answer": "<p>Aura Lee, sometimes spelled Aura Lea, is an American song from the time of the Civil War about a young woman. The music is by George R. Poulton, an Englishman who came to the United States as a boy, and the words are by W. W. Fosdick. It was published in 1861. Its melody was later used for a famous hit song of 1956.</p>",
+ "melody": {
+  "type": "western",
+  "events": [
+   [
+    0.0,
+    0.75,
+    62
+   ],
+   [
+    0.75,
+    0.25,
+    67
+   ],
+   [
+    1.0,
+    0.5,
+    66
+   ],
+   [
+    1.5,
+    0.5,
+    67
+   ],
+   [
+    2.0,
+    0.5,
+    69
+   ],
+   [
+    2.5,
+    0.5,
+    64
+   ],
+   [
+    3.0,
+    1.0,
+    69
+   ],
+   [
+    4.0,
+    0.5,
+    67
+   ],
+   [
+    4.5,
+    0.5,
+    66
+   ],
+   [
+    5.0,
+    0.5,
+    64
+   ],
+   [
+    5.5,
+    0.5,
+    66
+   ],
+   [
+    6.0,
+    1.5,
+    67
+   ],
+   [
+    8.0,
+    0.75,
+    62
+   ],
+   [
+    8.75,
+    0.25,
+    67
+   ],
+   [
+    9.0,
+    0.5,
+    66
+   ],
+   [
+    9.5,
+    0.5,
+    67
+   ],
+   [
+    10.0,
+    0.5,
+    69
+   ],
+   [
+    10.5,
+    0.5,
+    64
+   ],
+   [
+    11.0,
+    1.0,
+    69
+   ],
+   [
+    12.0,
+    0.5,
+    67
+   ],
+   [
+    12.5,
+    0.5,
+    66
+   ],
+   [
+    13.0,
+    0.5,
+    64
+   ],
+   [
+    13.5,
+    0.5,
+    66
+   ],
+   [
+    14.0,
+    2.0,
+    67
+   ]
+  ],
+  "time": [
+   2,
+   4
+  ],
+  "bpm": 70,
+  "phrase_bars": 8,
+  "spell": "sharp",
+  "score": "the melody score printed in the Wikipedia article “Aura Lea” (consulted 30 December 2026)",
+  "intro": "The verse once through."
+ },
+ "sections": [
+  {
+   "h2": "About the music",
+   "html": "<ul><li>Poulton came to the United States with his family in 1838.</li><li>The 1956 song uses the same melody with new words; this page plays only the 1861 tune.</li><li>The tune moves gently in two beats to a bar.</li></ul>"
+  }
+ ],
+ "myths": [
+  {
+   "myth": "The melody was written in 1956.",
+   "fact": "It is George R. Poulton's melody of 1861; the 1956 hit reused it."
+  }
+ ],
+ "lesson": "A tune from 1861 found new life nearly a century later. Good melodies can be reborn.",
+ "related": [
+  {
+   "href": "/world-music-scales.html",
+   "label": "World Music Scales on oceanofwisdom.site"
+  }
+ ],
+ "sources": [
+  {
+   "text": "Wikipedia, “Aura Lea” (consulted 30 December 2026), and the sources it cites",
+   "url": "https://en.wikipedia.org/wiki/Aura_Lea",
+   "link_label": "en.wikipedia.org"
+  }
+ ],
+ "checked": "2026-12-30",
+ "free_check": "Published in 1861; free everywhere."
+}
