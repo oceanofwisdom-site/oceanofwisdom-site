@@ -1,0 +1,182 @@
+/* Ocean Studio sound engine.
+   Every instrument here is made by this page from simple sound waves and maths (no recordings are used),
+   so the same code can play live and render a downloadable file in an OfflineAudioContext.
+   play(ctx, out, inst, midi, time, dur, vel) schedules one note. */
+(function (G) {
+  "use strict";
+  var cache = typeof WeakMap !== "undefined" ? new WeakMap() : null;
+  function f(m) { return 440 * Math.pow(2, (m - 69) / 12); }
+  function store(ctx) {
+    if (!cache) return {};
+    var s = cache.get(ctx); if (!s) { s = {}; cache.set(ctx, s); } return s;
+  }
+  function noiseBuf(ctx) {
+    var s = store(ctx); if (s.noise) return s.noise;
+    var n = ctx.sampleRate, b = ctx.createBuffer(1, n, ctx.sampleRate), d = b.getChannelData(0), seed = 12345;
+    for (var i = 0; i < n; i++) { seed = (seed * 1103515245 + 12345) & 0x7fffffff; d[i] = seed / 0x3fffffff - 1; }
+    s.noise = b; return b;
+  }
+  function env(g, t, a, peak, hold, rel) {           // attack, hold until t+hold, then release
+    g.gain.setValueAtTime(0.0001, t);
+    g.gain.linearRampToValueAtTime(peak, t + a);
+    g.gain.setValueAtTime(peak, Math.max(t + a, t + hold));
+    g.gain.exponentialRampToValueAtTime(0.0001, Math.max(t + a, t + hold) + rel);
+    return Math.max(t + a, t + hold) + rel;
+  }
+  function osc(ctx, type, fr, t, end) {
+    var o = ctx.createOscillator(); o.type = type; o.frequency.setValueAtTime(fr, t); o.start(t); o.stop(end + 0.05); return o;
+  }
+  function vibrato(ctx, o, t, end, rate, cents, delay) {
+    var l = ctx.createOscillator(), lg = ctx.createGain(); l.frequency.value = rate;
+    lg.gain.setValueAtTime(0, t); lg.gain.linearRampToValueAtTime(cents, t + (delay || 0.25));
+    l.connect(lg); lg.connect(o.detune); l.start(t); l.stop(end + 0.05);
+  }
+  /* Plucked strings: the Karplus-Strong method, a short burst of noise fed round a delay line. */
+  function pluckBuf(ctx, midi, kind) {
+    var s = store(ctx), key = kind + midi; if (s[key]) return s[key];
+    var sr = ctx.sampleRate, fr = f(midi), N = Math.max(2, Math.round(sr / fr));
+    var secs = kind === "guitar" ? 2.2 : 3.2, len = Math.floor(sr * secs);
+    var b = ctx.createBuffer(1, len, sr), d = b.getChannelData(0), ring = new Float32Array(N), seed = midi * 7919 + 17;
+    for (var i = 0; i < N; i++) { seed = (seed * 1103515245 + 12345) & 0x7fffffff; ring[i] = seed / 0x3fffffff - 1; }
+    if (kind !== "guitar") for (i = 0; i < N; i++) ring[i] = ring[i] * 0.6 + (i < N / 2 ? 0.4 : -0.4); // brighter, like a metal string
+    var damp = kind === "guitar" ? 0.994 : kind === "veena" ? 0.9975 : 0.9965, p = 0, prev = 0;
+    for (i = 0; i < len; i++) {
+      var cur = ring[p], nx = ring[(p + 1) % N], v = damp * 0.5 * (cur + nx);
+      ring[p] = v; p = (p + 1) % N;
+      var y = cur;
+      if (kind === "sitar") { y = cur + 0.35 * Math.tanh(4 * (cur - prev)); }      // the buzzing bridge (jawari)
+      else if (kind === "veena") { y = cur + 0.12 * Math.tanh(3 * (cur - prev)); }
+      prev = cur; d[i] = y * 0.6;
+    }
+    s[key] = b; return b;
+  }
+  function pluck(ctx, out, kind, midi, t, dur, vel) {
+    var src = ctx.createBufferSource(); src.buffer = pluckBuf(ctx, midi, kind);
+    var g = ctx.createGain(), lp = ctx.createBiquadFilter(); lp.type = "lowpass";
+    lp.frequency.value = kind === "guitar" ? 3200 : 6000;
+    if (kind === "veena") {                          // a small slide into the note, like a veena player's meend
+      src.detune.setValueAtTime(-60, t); src.detune.linearRampToValueAtTime(0, t + 0.07);
+    }
+    var hold = Math.min(dur + 0.6, src.buffer.duration - 0.2);
+    g.gain.setValueAtTime(vel, t); g.gain.setValueAtTime(vel, t + hold); g.gain.exponentialRampToValueAtTime(0.0001, t + hold + 0.25);
+    src.connect(lp); lp.connect(g); g.connect(out); src.start(t); src.stop(t + hold + 0.3);
+  }
+  function piano(ctx, out, midi, t, dur, vel) {
+    var fr = f(midi), master = ctx.createGain(), decay = Math.max(0.8, 4.5 - (midi - 40) * 0.05);
+    master.gain.value = vel * 0.55; master.connect(out);
+    var end = t + Math.min(dur + 0.25, decay);
+    for (var n = 1; n <= 8; n++) {
+      var pf = fr * n * Math.sqrt(1 + 0.0004 * n * n); if (pf > 9000) break;
+      var o = osc(ctx, "sine", pf, t, end + 0.3), g = ctx.createGain(), a = 1 / Math.pow(n, 1.3);
+      g.gain.setValueAtTime(0.0001, t); g.gain.linearRampToValueAtTime(a, t + 0.004);
+      g.gain.exponentialRampToValueAtTime(a * 0.25, t + decay / (n * 0.7 + 0.6));
+      g.gain.setValueAtTime(a * 0.25, end); g.gain.exponentialRampToValueAtTime(0.0001, end + 0.25);
+      o.connect(g); g.connect(master);
+    }
+    var nb = ctx.createBufferSource(), ng = ctx.createGain(), bp = ctx.createBiquadFilter();  // the hammer's soft knock
+    nb.buffer = noiseBuf(ctx); bp.type = "bandpass"; bp.frequency.value = Math.min(4000, fr * 3); bp.Q.value = 1.2;
+    ng.gain.setValueAtTime(0.12, t); ng.gain.exponentialRampToValueAtTime(0.0001, t + 0.04);
+    nb.connect(bp); bp.connect(ng); ng.connect(master); nb.start(t); nb.stop(t + 0.06);
+  }
+  function synth(ctx, out, midi, t, dur, vel) {
+    var fr = f(midi), g = ctx.createGain(), lp = ctx.createBiquadFilter(); lp.type = "lowpass"; lp.Q.value = 6;
+    lp.frequency.setValueAtTime(400, t); lp.frequency.exponentialRampToValueAtTime(4000, t + 0.05);
+    lp.frequency.exponentialRampToValueAtTime(1200, t + 0.4);
+    var end = env(g, t, 0.01, vel * 0.22, dur, 0.18);
+    [-8, 8].forEach(function (c) { var o = osc(ctx, "sawtooth", fr, t, end); o.detune.value = c; o.connect(lp); });
+    lp.connect(g); g.connect(out);
+  }
+  function strings(ctx, out, midi, t, dur, vel) {
+    var fr = f(midi), g = ctx.createGain(), lp = ctx.createBiquadFilter(); lp.type = "lowpass"; lp.frequency.value = Math.min(5000, fr * 6);
+    var end = env(g, t, 0.18, vel * 0.13, dur, 0.35);
+    [-9, 0, 9].forEach(function (c) { var o = osc(ctx, "sawtooth", fr, t, end); o.detune.value = c; vibrato(ctx, o, t, end, 5.3, 7, 0.35); o.connect(lp); });
+    lp.connect(g); g.connect(out);
+  }
+  function bansuri(ctx, out, midi, t, dur, vel) {
+    var fr = f(midi), g = ctx.createGain(), end = env(g, t, 0.07, vel * 0.32, dur, 0.15);
+    var o = osc(ctx, "triangle", fr, t, end), o2 = osc(ctx, "sine", fr * 2, t, end), g2 = ctx.createGain(); g2.gain.value = 0.18;
+    o.detune.setValueAtTime(-25, t); o.detune.linearRampToValueAtTime(0, t + 0.06);
+    vibrato(ctx, o, t, end, 4.8, 12, 0.3); o.connect(g); o2.connect(g2); g2.connect(g);
+    var nb = ctx.createBufferSource(), bp = ctx.createBiquadFilter(), ng = ctx.createGain();   // breath
+    nb.buffer = noiseBuf(ctx); nb.loop = true; bp.type = "bandpass"; bp.frequency.value = Math.min(6000, fr * 2.5); bp.Q.value = 2;
+    ng.gain.setValueAtTime(0.0001, t); ng.gain.linearRampToValueAtTime(0.05 * vel, t + 0.05); ng.gain.linearRampToValueAtTime(0.02 * vel, t + 0.2);
+    ng.gain.setValueAtTime(0.02 * vel, end - 0.1); ng.gain.linearRampToValueAtTime(0.0001, end);
+    nb.connect(bp); bp.connect(ng); ng.connect(out); nb.start(t); nb.stop(end + 0.05); g.connect(out);
+  }
+  function formants(ctx, src, out, list) {
+    list.forEach(function (fq) { var bp = ctx.createBiquadFilter(); bp.type = "bandpass"; bp.frequency.value = fq[0]; bp.Q.value = fq[1];
+      var g = ctx.createGain(); g.gain.value = fq[2]; src.connect(bp); bp.connect(g); g.connect(out); });
+  }
+  function sarangi(ctx, out, midi, t, dur, vel) {
+    var fr = f(midi), g = ctx.createGain(), end = env(g, t, 0.12, vel * 0.5, dur, 0.25);
+    var o = osc(ctx, "sawtooth", fr, t, end); o.detune.setValueAtTime(-45, t); o.detune.linearRampToValueAtTime(0, t + 0.12);
+    vibrato(ctx, o, t, end, 6, 18, 0.2);
+    formants(ctx, o, g, [[650, 3, 0.9], [1500, 4, 0.6], [2900, 5, 0.35]]); g.connect(out);
+  }
+  function shehnai(ctx, out, midi, t, dur, vel) {
+    var fr = f(midi), g = ctx.createGain(), end = env(g, t, 0.04, vel * 0.42, dur, 0.12);
+    var o = osc(ctx, "square", fr, t, end); vibrato(ctx, o, t, end, 6.5, 14, 0.15);
+    var hp = ctx.createBiquadFilter(); hp.type = "highpass"; hp.frequency.value = 350; o.connect(hp);
+    formants(ctx, hp, g, [[1200, 4, 0.8], [2600, 6, 0.5]]); g.connect(out);
+  }
+  function bass(ctx, out, midi, t, dur, vel) {
+    var fr = f(midi), g = ctx.createGain(), lp = ctx.createBiquadFilter(); lp.type = "lowpass"; lp.frequency.value = 700;
+    var end = env(g, t, 0.01, vel * 0.5, dur * 0.9, 0.1);
+    var o = osc(ctx, "sine", fr, t, end), o2 = osc(ctx, "sawtooth", fr, t, end), g2 = ctx.createGain(); g2.gain.value = 0.25;
+    o.connect(lp); o2.connect(g2); g2.connect(lp); lp.connect(g); g.connect(out);
+  }
+  function drone(ctx, out, midi, t, dur, vel) {         // tanpura-like hum for the devotional style
+    var fr = f(midi), g = ctx.createGain(), end = env(g, t, 0.6, vel * 0.07, dur, 0.8);
+    [1, 2, 3, 4, 5].forEach(function (n) { var o = osc(ctx, "sine", fr * n, t, end), gg = ctx.createGain(); gg.gain.value = 1 / n; o.connect(gg); gg.connect(g); });
+    g.connect(out);
+  }
+  /* Drums and Indian percussion, each made from a tuned tone and/or filtered noise. */
+  function hit(ctx, out, t, fr0, fr1, glide, decay, level, type) {
+    var o = ctx.createOscillator(), g = ctx.createGain(); o.type = type || "sine";
+    o.frequency.setValueAtTime(fr0, t); o.frequency.exponentialRampToValueAtTime(fr1, t + glide);
+    g.gain.setValueAtTime(level, t); g.gain.exponentialRampToValueAtTime(0.0001, t + decay);
+    o.connect(g); g.connect(out); o.start(t); o.stop(t + decay + 0.05);
+  }
+  function noise(ctx, out, t, type, fq, q, decay, level) {
+    var nb = ctx.createBufferSource(), fl = ctx.createBiquadFilter(), g = ctx.createGain();
+    nb.buffer = noiseBuf(ctx); fl.type = type; fl.frequency.value = fq; fl.Q.value = q;
+    g.gain.setValueAtTime(level, t); g.gain.exponentialRampToValueAtTime(0.0001, t + decay);
+    nb.connect(fl); fl.connect(g); g.connect(out); nb.start(t); nb.stop(t + decay + 0.05);
+  }
+  var DRUMS = {
+    kick: function (c, o, t, v) { hit(c, o, t, 150, 45, 0.12, 0.35, 0.9 * v); },
+    snare: function (c, o, t, v) { hit(c, o, t, 220, 160, 0.05, 0.12, 0.3 * v); noise(c, o, t, "highpass", 1500, 0.7, 0.18, 0.4 * v); },
+    hat: function (c, o, t, v) { noise(c, o, t, "highpass", 7000, 0.8, 0.05, 0.22 * v); },
+    openhat: function (c, o, t, v) { noise(c, o, t, "highpass", 6500, 0.8, 0.25, 0.18 * v); },
+    clap: function (c, o, t, v) { [0, 0.012, 0.024].forEach(function (d) { noise(c, o, t + d, "bandpass", 1200, 1.5, 0.12, 0.35 * v); }); },
+    // tabla: the small right drum (dayan) rings at a pitch; the big left drum (bayan) booms and slides up
+    na: function (c, o, t, v) { hit(c, o, t, 760, 740, 0.05, 0.35, 0.35 * v); hit(c, o, t, 1520, 1500, 0.05, 0.12, 0.12 * v); noise(c, o, t, "bandpass", 3000, 2, 0.03, 0.15 * v); },
+    tin: function (c, o, t, v) { hit(c, o, t, 760, 750, 0.05, 0.18, 0.25 * v); },
+    ge: function (c, o, t, v) { hit(c, o, t, 85, 120, 0.25, 0.5, 0.7 * v); },
+    ke: function (c, o, t, v) { noise(c, o, t, "lowpass", 900, 1, 0.06, 0.35 * v); },
+    dha: function (c, o, t, v) { DRUMS.na(c, o, t, v); DRUMS.ge(c, o, t, v); },
+    dhin: function (c, o, t, v) { DRUMS.tin(c, o, t, v); DRUMS.ge(c, o, t, v * 0.8); },
+    // dholak: a deep boom on one side, a sharp slap on the other
+    dboom: function (c, o, t, v) { hit(c, o, t, 110, 70, 0.15, 0.4, 0.8 * v); },
+    dslap: function (c, o, t, v) { hit(c, o, t, 420, 380, 0.03, 0.1, 0.25 * v); noise(c, o, t, "bandpass", 2500, 1.5, 0.05, 0.25 * v); },
+    shaker: function (c, o, t, v) { noise(c, o, t, "bandpass", 6000, 1.2, 0.07, 0.12 * v); }
+  };
+  var INSTRUMENTS = {
+    piano: { name: "Piano", play: piano },
+    synth: { name: "Synth keys", play: synth },
+    guitar: { name: "Guitar", play: function (c, o, m, t, d, v) { pluck(c, o, "guitar", m, t, d, v); } },
+    strings: { name: "Strings", play: strings },
+    bansuri: { name: "Bansuri flute", play: bansuri },
+    veena: { name: "Veena-like pluck", play: function (c, o, m, t, d, v) { pluck(c, o, "veena", m, t, d, v); } },
+    sitar: { name: "Sitar-like pluck", play: function (c, o, m, t, d, v) { pluck(c, o, "sitar", m, t, d, v); } },
+    sarangi: { name: "Sarangi-like bow", play: sarangi },
+    shehnai: { name: "Shehnai-like reed", play: shehnai },
+    bass: { name: "Bass", play: bass },
+    drone: { name: "Drone", play: drone }
+  };
+  G.OceanEngine = {
+    INSTRUMENTS: INSTRUMENTS, DRUMS: DRUMS,
+    play: function (ctx, out, inst, midi, t, dur, vel) { (INSTRUMENTS[inst] || INSTRUMENTS.piano).play(ctx, out, midi, t, Math.max(0.05, dur), vel == null ? 0.8 : vel); },
+    drum: function (ctx, out, name, t, vel) { if (DRUMS[name]) DRUMS[name](ctx, out, t, vel == null ? 0.8 : vel); }
+  };
+})(typeof window !== "undefined" ? window : this);

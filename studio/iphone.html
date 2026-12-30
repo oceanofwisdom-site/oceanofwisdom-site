@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ocean Studio for iPhone: Make an MP3 Clip</title>
+<meta name="claude:search" content="A simple page for iPhone that makes a short MP3 clip from a ready-made studio tune or the visitor's own tune, with step-by-step instructions for turning it into an iPhone ringtone with GarageBand.">
+<link rel="stylesheet" href="studio.css">
+</head>
+<body>
+<div class="wrap">
+<header class="st"><h1>Ocean Studio for iPhone</h1><p>Make an MP3 clip in three taps.</p></header>
+<p class="test">Private test version. Not published on oceanofwisdom.site yet. <a href="index.html">Back to the full studio</a></p>
+
+<section class="panel" aria-labelledby="h1">
+  <h2 id="h1">1. Pick a tune</h2>
+  <label class="f">Tune<select id="tune"></select></label>
+  <p class="note" id="tunenote"></p>
+</section>
+<section class="panel" aria-labelledby="h2">
+  <h2 id="h2">2. Pick the length</h2>
+  <label class="f">Length<select id="len"><option value="15">15 seconds</option><option value="20">20 seconds</option><option value="30" selected>30 seconds (the longest an iPhone ringtone can be)</option></select></label>
+</section>
+<section class="panel" aria-labelledby="h3">
+  <h2 id="h3">3. Download</h2>
+  <div class="row"><button class="btn" id="listen">▶ Listen first</button><button class="btn gold" id="go">⬇ Download MP3</button></div>
+  <p class="status" id="st" role="status" aria-live="polite"></p>
+  <p class="note">The clip is made on your iPhone and saved to the Files app (in Downloads). It is not uploaded anywhere, and it has no watermark.</p>
+</section>
+
+<section class="panel" aria-labelledby="h4">
+  <h2 id="h4">Make it your ringtone</h2>
+  <p class="note">An iPhone cannot set a downloaded MP3 as a ringtone directly. These steps use Apple's free GarageBand app. Apple sometimes changes the app, so the buttons may look a little different.</p>
+  <ol>
+    <li>Download your clip above. Safari saves it in the Files app, in the Downloads folder.</li>
+    <li>Open GarageBand (free from the App Store) and start a new song with the Audio Recorder.</li>
+    <li>Tap the tracks view button, then the loop button at the top right. Choose Files, then Browse items from the Files app, and pick your clip.</li>
+    <li>Drag the clip onto the first track, at the very start.</li>
+    <li>Tap the down arrow at the top left and choose My Songs. Press and hold your song, tap Share, then Ringtone, give it a name and tap Export.</li>
+    <li>Choose Use sound as, then Standard Ringtone. You can also pick it later in Settings, Sounds and Haptics, Ringtone.</li>
+  </ol>
+  <details><summary>With a computer instead</summary>
+    <p class="note">If the full studio could make an M4R ringtone file in your browser, connect your iPhone to a computer and drag the M4R file onto the iPhone in Finder (on a Mac) or in Apple's Devices app (on Windows).</p>
+  </details>
+</section>
+
+<section class="panel"><p class="note">Every sound here is made by this page from simple sound waves; no recordings are used. MP3 files are made with the LAME MP3 encoder (lamejs), used under the GNU Lesser General Public License; see <a href="vendor/LAME-LICENSE.txt">its licence note</a>, <a href="https://www.gnu.org/licenses/lgpl-3.0.html" rel="noopener">the LGPL</a> and <a href="https://github.com/zhuker/lamejs" rel="noopener">the lamejs source code</a>.</p></section>
+</div>
+<script src="engine.js"></script>
+<script src="music.js"></script>
+<script src="vendor/lame.min.js"></script>
+<script src="export.js"></script>
+<script>
+(function () {
+  "use strict";
+  var M = window.OceanMusic, X = window.OceanExport, E = window.OceanEngine, $ = function (i) { return document.getElementById(i); };
+  /* Three ready-made tunes, written for this studio (our own melodies, free to use as ringtones). */
+  function demo(scale, style, inst, sa, bpm, shape) {
+    var S = M.SCALES[scale].notes, notes = [];
+    shape.forEach(function (p) { var i = p[1], o = Math.floor(i / S.length); notes.push({ t: p[0], d: p[2], m: sa + S[((i % S.length) + S.length) % S.length] + 12 * o, v: 0.85 }); });
+    return { inst: inst, scale: scale, sa: sa, bpm: bpm, style: style, notes: notes, length: 16, lyrics: [] };
+  }
+  var A = [[0, 0, 1], [1, 2, 1], [2, 4, 2], [4, 3, 1], [5, 2, 1], [6, 1, 2], [8, 2, 1], [9, 4, 1], [10, 5, 1], [11, 4, 1], [12, 2, 2], [14, 0, 2]];
+  var B = [[0, 4, 1.5], [1.5, 3, 0.5], [2, 2, 2], [4, 1, 1], [5, 2, 1], [6, 0, 2], [8, 4, 1], [9, 5, 1], [10, 6, 2], [12, 4, 1], [13, 2, 1], [14, 0, 2]];
+  var tunes = [
+    { name: "Sunrise (happy, film-song backing, bansuri flute)", song: demo("happy", "film", "bansuri", 62, 92, A) },
+    { name: "Night drive (lo-fi, piano)", song: demo("sad", "lofi", "piano", 57, 80, B) },
+    { name: "Temple bells (devotional, veena-like pluck)", song: demo("devotional", "devotional", "veena", 60, 76, A) }
+  ];
+  var mine = null; try { mine = JSON.parse(localStorage.getItem("ocean-studio-song-v1")); } catch (e) {}
+  if (mine && mine.notes && mine.notes.length) tunes.unshift({ name: "My tune from the studio", song: mine });
+  tunes.forEach(function (t, i) { $("tune").add(new Option(t.name, i)); });
+  function note() { $("tunenote").textContent = tunes[+$("tune").value].name === "My tune from the studio" ? "This is the tune you last made in the full studio on this iPhone." : "A short tune made for this studio, free for you to use."; }
+  $("tune").addEventListener("change", note); note();
+  var ctx = null, src = null;
+  $("listen").addEventListener("click", function () {
+    var AC = window.AudioContext || window.webkitAudioContext; if (!ctx) ctx = new AC(); if (ctx.state !== "running") ctx.resume();
+    if (src) { try { src.stop(); } catch (e) {} src = null; $("listen").textContent = "▶ Listen first"; return; }
+    $("st").textContent = "Preparing…";
+    X.render(tunes[+$("tune").value].song, +$("len").value).then(function (buf) {
+      src = ctx.createBufferSource(); src.buffer = buf; src.connect(ctx.destination); src.start();
+      $("listen").textContent = "■ Stop"; $("st").textContent = "Playing.";
+      src.onended = function () { src = null; $("listen").textContent = "▶ Listen first"; $("st").textContent = ""; };
+    });
+  });
+  $("go").addEventListener("click", function () {
+    $("go").disabled = true; $("st").textContent = "Making your MP3 on this iPhone…";
+    X.render(tunes[+$("tune").value].song, +$("len").value).then(X.mp3).then(function (b) {
+      return X.save(b, "ocean-studio-clip-" + $("len").value + "s.mp3").then(function () { $("st").textContent = "Done. Look for it in the Files app, in Downloads."; });
+    }).catch(function (e) { $("st").textContent = "Sorry, the MP3 could not be made: " + e.message; }).then(function () { $("go").disabled = false; });
+  });
+})();
+</script>
+</body>
+</html>
