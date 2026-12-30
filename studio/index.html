@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Play 108 real recorded instruments on a keyboard in your browser, from bansuri and tabla to cello and taiko, and make a tune you can download. Free, and nothing leaves your device.">
+<link rel="canonical" href="https://www.oceanofwisdom.site/studio/">
+<title>Music Lab · oceanofwisdom.site</title>
+<meta name="claude:search" content="A music studio in the browser with a glowing keyboard: pick one of about seventy recorded instruments, from Indian bansuri and sitar to piano, violin and trumpet, play only the notes of a chosen mood or raga, record a loop, or let the Lab compose a tune from your words. Polish it, change its style with one tap, add lyrics and your voice, and download an MP3 or ringtone with no watermark. Dark night-stage look. Also called a tune maker, ringtone maker or beat maker.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="studio.css">
+</head>
+<body class="lab">
+<div class="glow" aria-hidden="true"></div>
+
+<header class="top wrap">
+  <a class="site" href="/">oceanofwisdom.site</a>
+</header>
+
+<section class="intro wrap">
+  <h1>Music Lab</h1>
+  <p class="tag">Play it. Polish it. Take it home.</p>
+  <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</section>
+
+<main class="wrap">
+
+<!-- The stage: instrument, settings, keyboard, transport -->
+<section class="stage" aria-label="Instrument and keyboard">
+  <div class="fam scroller" id="fam" role="group" aria-label="Instrument family"></div>
+  <div class="inst scroller" id="inst" role="group" aria-label="Instrument"></div>
+
+
+  <div class="board">
+    <div class="keys" id="keys" aria-label="Keyboard"></div>
+  </div>
+  <div class="under">
+    <label class="toggle"><input type="checkbox" id="goodonly" checked><span></span>Only notes that sound good</label>
+    <label class="toggle"><input type="checkbox" id="metro" checked><span></span>Click track</label>
+  </div>
+
+  <div class="transport">
+    <button class="btn rec" id="rec">● Record</button>
+    <button class="btn play" id="play">▶ Play</button>
+    <button class="btn" id="stop" disabled>■ Stop</button>
+    <button class="btn ghost" id="undo" aria-label="Undo last note">↶ Undo</button>
+    <button class="btn ghost" id="clear">Clear</button>
+  </div>
+  <div class="screen">
+    <div class="roll" id="roll" aria-hidden="true"></div>
+    <p class="status" id="status" role="status" aria-live="polite">Tap the keys, or press Record.</p>
+  </div>
+  <div class="dials">
+    <label class="dial">Mood<select id="scale"></select></label>
+    <label class="dial">Key<select id="key"></select></label>
+    <label class="dial">Backing<select id="style"></select></label>
+    <label class="dial wide"><span>Speed <b id="bpmv">96</b></span><input type="range" id="bpm" min="60" max="150" value="96" aria-label="Speed in beats a minute"></label>
+  </div>
+</section>
+
+<!-- For people who would rather not play -->
+<section class="compose" aria-labelledby="h-make">
+  <div>
+    <h2 id="h-make">Can't play? The Lab will compose.</h2>
+    <p class="soft">Type a line if you like. Your tune is ready in a second.</p>
+  </div>
+  <textarea id="words" rows="2" maxlength="300" placeholder="Happy birthday, dear Meera, may your day be bright" aria-label="Your words (optional)"></textarea>
+  <div class="row">
+    <button class="btn gold big" id="make">✨ Make my tune</button>
+    <button class="btn ghost" id="again" disabled>↻ Another</button>
+  </div>
+  <p class="fine">Made by music rules on this page, not by AI.</p>
+</section>
+
+<div class="cards">
+
+  <section class="card" aria-labelledby="h-polish">
+    <h2 id="h-polish">Polish</h2>
+    <p class="soft">Fixes off notes and timing, adds chords, drums and bass.</p>
+    <button class="btn gold" id="magic">✨ Polish my tune</button>
+    <div class="assist" id="assist" hidden></div>
+  </section>
+
+  <section class="card" aria-labelledby="h-style">
+    <h2 id="h-style">Style</h2>
+    <p class="soft">One tap, a whole new feel.</p>
+    <div class="chips" id="chips" role="group" aria-label="Backing style"></div>
+    <details class="more"><summary>Mixer</summary><div class="mix" id="mix"></div></details>
+  </section>
+
+  <section class="card" aria-labelledby="h-lyr">
+    <h2 id="h-lyr">Lyrics</h2>
+    <p class="soft">Each line lights up as it plays.</p>
+    <div class="lyr" id="lyr"></div>
+  </section>
+
+  <section class="card" aria-labelledby="h-voice">
+    <h2 id="h-voice">Your voice</h2>
+    <p class="soft">Sing or hum over your tune.</p>
+    <div class="row">
+      <button class="btn rec" id="vrec">🎤 Record my voice</button>
+      <button class="btn ghost" id="vclear" disabled>Remove</button>
+    </div>
+    <p class="status" id="vstatus" role="status" aria-live="polite">Stays on this device. Never uploaded.</p>
+  </section>
+
+
+  <section class="card" aria-labelledby="h-save">
+    <h2 id="h-save">Save &amp; share</h2>
+    <div class="row">
+      <input type="text" id="sname" maxlength="40" placeholder="Name your tune" aria-label="Name your tune">
+    </div>
+    <div class="row">
+      <button class="btn" id="ssave">Save here</button>
+      <button class="btn" id="sshare">Copy share link</button>
+    </div>
+    <p class="status" id="sstatus" role="status" aria-live="polite"></p>
+    <ul class="saved" id="saved"></ul>
+  </section>
+
+  <a class="card reel" href="reel.html">
+    <h2>Put it on a video</h2>
+    <p class="soft">Add your tune and words to a clip. Upright, square or wide. Your video stays on your phone.</p>
+    <span class="btn gold">🎬 Open Reel Maker</span>
+  </a>
+
+  <section class="card wide take" aria-labelledby="h-dl">
+    <h2 id="h-dl">Take it home</h2>
+    <p class="soft">No watermark. Hear it first.</p>
+    <div class="row">
+      <label class="dial">Length<select id="len"><option value="15">15 s</option><option value="20">20 s</option><option value="30" selected>30 s · ringtone</option></select></label>
+      <button class="btn gold" id="listen">▶ Listen first</button>
+    </div>
+    <div class="row dl">
+      <button class="btn" id="dl-mp3">⬇ MP3 · Android ringtone</button>
+      <button class="btn" id="dl-m4r">⬇ iPhone ringtone</button>
+      <button class="btn ghost" id="dl-wav">⬇ WAV</button>
+    </div>
+    <p class="status" id="dlstatus" role="status" aria-live="polite"></p>
+    <p class="fine" id="left"></p>
+    <p class="fine">On an iPhone? <a href="iphone.html">Use the simple iPhone page</a>, with the ringtone steps.</p>
+  </section>
+</div>
+
+<details class="about">
+  <summary>How the Lab works, and where the sounds come from</summary>
+  <ul>
+    <li><b>Recorded instruments.</b> Piano, electric piano, guitars, strings, violin, flute, sitar, shehnai, hammered dulcimer, bass, the drum kit and 55 more instruments (harpsichord, clavinet, celesta, music box, drawbar organ, rock organ, church pipe organ, accordion, harmonica, glockenspiel, vibraphone, marimba, xylophone, tubular bells, steel drums, timpani, kalimba, electric guitars, banjo, double bass, fretless bass, viola, cello, pizzicato strings, harp, fiddle, trumpet, muted trumpet, trombone, tuba, French horn, brass section, four saxophones, clarinet, oboe, cor anglais, bassoon, piccolo, recorder, pan flute, shakuhachi, tin whistle, ocarina, bagpipe, koto, shamisen, the strings, brass and voices used in the backing, and the drum kit, hand percussion and taiko drum pads) play recorded notes from the MuseScore_General soundfont by Frank Wen, Michael Cowgill and S. Christian Collins, MIT licence (<a href="samples/NOTICE.txt">notice and licence</a>). There is one recording every few keys; the notes between are the nearest recording, slightly retuned.</li>
+    <li><b>Indian recordings.</b> The bansuri notes, the tabla, dholak and mridangam strokes are real recordings shared free (CC0) on Freesound: bansuri by PhonosUPF; tabla by mmiron, subodh3012 and Sycopation; dholak by curesforbrokenhearts and iyankc; mridangam by ajaysm; the shankhu (conch) by rsn267. The dhol strokes are cut from a recording by Johnny Kalsi (CC BY 3.0), the Kerala maddalam strokes from a Kathakali recording by Xavier Serra (CC BY 4.0) the edakka from a recording by prasad86 (CC BY 4.0) and the nadaswaram notes from a Bengaluru street performance recorded by Subhashish Panigrahi (CC BY 4.0), all shared on Freesound; the Kerala chenda strokes come from chenda melam recordings by Alexabraham22da on Wikimedia Commons (CC BY-SA 3.0, so these sounds may be reused on the same terms) (<a href="samples/CREDITS.txt">full list with links</a>). </li>
+    <li><b>World and other recordings.</b> The erhu (tarane468), dizi (Hypnotriod), tanpura (luckylittleraven), steel tongue drum (hollandm), handbells (radwoc), djembe (domingus), wind chimes (Anthousai), singing bowl (inoshirodesign, Tpkmusic) gong (JensZygar), Indian harmonium (cabled_mess), Nepali madal (pbimal), castanets (PhonosUPF), jaw harp (3bagbrew), musical saw (Rgoldkind), Irish bodhran (Teh_Bucket), and the shaker and log drum (sgossner, from the VSCO 2 Community Edition) are real recordings shared free (CC0) on Freesound; the ukulele is by Iain McCurdy, the tam-tam by pjcohen, the didgeridoo by InspectorJ, the melodica by fese, the udu by AncientOracle and the darbuka by Schalkalwis (each CC BY 4.0) (<a href="samples/CREDITS.txt">full list with links</a>). On the drums each key plays one stroke; the stroke names were matched to the sounds by this page, so a player may name some of them differently.</li>
+    <li><b>How it is played.</b> Flutes, reeds, brass, bowed strings and voices are played the way a player plays them, by this page's own code: notes that follow straight on are joined with a short glide, held notes get a gentle vibrato, and phrases swell a little. The sound is the recording; the playing is made by the page.</li>
+    <li><b>Only real instruments on the keyboard.</b> Each instrument appears once, and every one plays a real recording. Imitations made from sound waves (veena, sarangi), repeated versions (for example extra electric guitar tones), sections (strings, brass) and voices are not offered as instruments. A few of these still sound quietly inside the backing styles: the synth chords in Dance, the drone in Devotional and Tabla theka (both made by this page), and the recorded string section.</li>
+    <li><b>Compose and Polish.</b> Both use simple music rules on this page, not artificial intelligence. Compose walks the notes of your mood in short, singable steps, repeats its first line as songs do, and ends on Sa. Polish moves off-scale notes to the nearest scale note, lines your timing up to the nearest half beat, folds back jumps bigger than an octave, ends on Sa and picks a chord for each bar from your scale's own notes.</li>
+    <li><b>Private by design.</b> Nothing you play, write, sing or download leaves your device. Saved tunes stay in this browser. A share link carries your tune's notes inside the link itself; nothing is stored on a server, and a recorded voice is never shared.</li>
+    <li><b>MP3 files</b> are made with the LAME encoder (lamejs), used under the GNU Lesser General Public License: <a href="vendor/LAME-LICENSE.txt">licence note</a>, <a href="https://www.gnu.org/licenses/lgpl-3.0.html" rel="noopener">the LGPL</a>, <a href="https://github.com/zhuker/lamejs" rel="noopener">lamejs source</a>, <a href="https://lame.sourceforge.io/" rel="noopener">the LAME project</a>.</li>
+    <li><b>Your music is yours.</b> Please don't use the Lab to copy songs that belong to other people.</li>
+  </ul>
+</details>
+
+</main>
+<script src="engine.js"></script>
+<script src="sampler.js"></script>
+<script src="perform.js"></script>
+<script src="music.js"></script>
+<script src="vendor/lame.min.js"></script>
+<script src="export.js"></script>
+<script src="app.js"></script>
+<script src="fx.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Add your Music Lab tune to a video on your own device and save it as a reel.">
+<link rel="canonical" href="https://www.oceanofwisdom.site/studio/reel.html">
+<title>oceanofwisdom.site Music Lab Reel Maker: Add Your Tune to a Video</title>
+<meta name="claude:search" content="A reel maker that runs in the browser: open a video clip from your own phone or computer, trim it, choose an upright, square or wide frame, add a tune from the studio and words on screen, then save the finished video with no watermark. The video never leaves the device.">
+<link rel="stylesheet" href="studio.css">
+</head>
+<body>
+<div class="wrap">
+<header class="st"><p class="site">oceanofwisdom.site · Music Lab</p><h1>Reel Maker</h1><p>Add your tune to your own video and save it, with no watermark.</p></header>
+<p class="note"><a href="index.html">Back to the Music Lab</a></p>
+
+<section class="panel" aria-labelledby="r1">
+  <h2 id="r1">1. Pick your video</h2>
+  <input type="file" id="file" accept="video/*" aria-label="Choose a video from your device">
+  <p class="note">Your video is opened on this device only. It is never uploaded anywhere. Please use only videos you made or have the right to use.</p>
+  <video id="src" playsinline preload="auto" hidden></video>
+  <div class="row" id="trimrow" hidden>
+    <label class="f">Start at: <span id="tsv">0.0</span> s<input type="range" id="ts" min="0" max="0" step="0.1" value="0"></label>
+    <label class="f">Length: <span id="tlv">15</span> s<input type="range" id="tl" min="3" max="60" step="1" value="15"></label>
+  </div>
+</section>
+
+<section class="panel" aria-labelledby="r2">
+  <h2 id="r2">2. Frame and music</h2>
+  <div class="row">
+    <label class="f">Frame<select id="frame">
+      <option value="9x16">Upright 9:16 (Reels, Shorts, Stories, WhatsApp status)</option>
+      <option value="1x1">Square 1:1 (feeds)</option>
+      <option value="16x9">Wide 16:9 (YouTube)</option>
+    </select></label>
+    <label class="f">Fit<select id="fit"><option value="fill">Fill the frame (crop the edges)</option><option value="fit">Show the whole video (soft edges)</option></select></label>
+  </div>
+  <div class="row" style="margin-top:8px">
+    <label class="f">Music<select id="music"></select></label>
+    <label class="f">Music volume<input type="range" id="mv" min="0" max="1.5" step="0.05" value="1"></label>
+    <label class="f">Original sound<input type="range" id="ov" min="0" max="1.5" step="0.05" value="0.3"></label>
+  </div>
+  <button class="btn" id="fresh" hidden>↻ Make a different tune</button>
+</section>
+
+<section class="panel" aria-labelledby="r3">
+  <h2 id="r3">3. Words on screen (optional)</h2>
+  <label class="f">Caption<textarea id="cap" rows="2" maxlength="120" placeholder="Your words appear near the bottom"></textarea></label>
+  <label><input type="checkbox" id="uselyr"> Show my lyrics from the studio instead, line by line</label>
+</section>
+
+<section class="panel hero" aria-labelledby="r4">
+  <h2 id="r4">4. Make and save</h2>
+  <div class="row">
+    <button class="btn gold big" id="make" disabled>🎬 Make my video</button>
+    <button class="btn" id="save" disabled>⬇ Save video</button>
+  </div>
+  <progress id="prog" max="100" value="0" hidden style="width:100%;height:14px;margin-top:8px"></progress>
+  <p class="status" id="st" role="status" aria-live="polite">Pick a video first.</p>
+  <canvas id="cv" width="360" height="640" style="max-width:100%;max-height:70vh;border-radius:12px;background:#000;display:block;margin:8px auto"></canvas>
+  <video id="out" controls playsinline hidden style="max-width:100%;max-height:70vh;display:block;margin:8px auto;border-radius:12px"></video>
+  <p class="note" id="fmtnote"></p>
+</section>
+
+<section class="panel" aria-labelledby="r5">
+  <h2 id="r5">Good to know</h2>
+  <ul class="note">
+    <li>The video is made on your device as it plays, so a 30-second reel takes about 30 seconds to make. Keep this page open and on screen while it works.</li>
+    <li>MP4 (H.264 video with AAC sound) is the format YouTube, Instagram, Facebook and WhatsApp all accept. Where the browser has built-in H.264 and AAC encoders (Chrome and Edge on most computers and Android phones, and recent Safari), this page encodes the video itself and writes a true MP4 file; otherwise Safari records MP4 directly. A browser that cannot record MP4 makes a WebM file instead; the page tells you if that happens, and WhatsApp and Instagram may not accept WebM.</li>
+    <li>Reels can be up to 60 seconds long here. Very large or very long videos may be slow on older phones.</li>
+    <li>Nothing is added to your video: no watermark and no logo.</li>
+  </ul>
+</section>
+</div>
+<script src="engine.js"></script>
+<script src="sampler.js"></script>
+<script src="perform.js"></script>
+<script src="music.js"></script>
+<script src="vendor/lame.min.js"></script>
+<script src="export.js"></script>
+<script src="mp4.js"></script>
+<script src="reel.js"></script>
+</body>
+</html>
