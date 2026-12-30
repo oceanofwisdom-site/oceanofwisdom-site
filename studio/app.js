@@ -70,25 +70,48 @@
       box.appendChild(k);
     });
   }
-  function noteOn(m, src) {
+  /* Wind, bowed and sung instruments are played like a player plays them (perform.js): a key pressed while another
+     is held glides from it in the same breath or bow, and a held note gets its vibrato. Other instruments ring freely. */
+  var P = window.OceanPerform;
+  function legato() { return P && P.family(song.inst); }
+  function sounding() { var best = null; Object.keys(held).forEach(function (k) { var h = held[k]; if (h.voice && !h.faded && (!best || h.at > best.at)) best = h; }); return best; }
+  function noteOn(m, src, from) {
     if (!audio() || held[src]) return;
-    var g = ctx.createGain(); g.gain.value = 1; g.connect(live);
-    E.play(ctx, g, song.inst, m, ctx.currentTime + 0.005, 6, 0.85);
-    held[src] = { m: m, g: g, t: recording ? beatNow() : 0 };
+    var h = { m: m, t: recording ? beatNow() : 0, at: ctx.currentTime };
+    if (legato()) {
+      var prev = from || sounding(); if (prev && prev.voice && !prev.faded) prev.faded = true;
+      h.voice = P.live(ctx, live, song.inst, m, 0.85, prev ? prev.voice : null);
+    } else {
+      var g = ctx.createGain(); g.gain.value = 1; g.connect(live); h.g = g;
+      E.play(ctx, g, song.inst, m, ctx.currentTime + 0.005, 6, 0.85);
+    }
+    held[src] = h;
     var el = document.querySelector('.key[data-m="' + m + '"]'); if (el) el.classList.add("down");
   }
-  function noteOff(src) {
-    var h = held[src]; if (!h) return; delete held[src];
-    h.g.gain.setTargetAtTime(0, ctx.currentTime, 0.06); setTimeout(function () { try { h.g.disconnect(); } catch (e) {} }, 800);
+  function release(h, glideBack) {
+    if (h.voice) {
+      var back = glideBack ? sounding() || null : null, waiting = null;
+      if (!back && glideBack) Object.keys(held).forEach(function (k) { if (!waiting || held[k].at > waiting.at) waiting = held[k]; });
+      if (waiting && waiting.voice && !h.faded) { waiting.voice = P.live(ctx, live, song.inst, waiting.m, 0.85, h.voice); waiting.faded = false; waiting.at = ctx.currentTime; }
+      else if (!h.faded) h.voice.stop();
+    } else if (h.g) { h.g.gain.setTargetAtTime(0, ctx.currentTime, 0.06); var gg = h.g; setTimeout(function () { try { gg.disconnect(); } catch (e) {} }, 800); }
+  }
+  function noteOff(src, keepSound) {
+    var h = held[src]; if (!h) return null; delete held[src];
+    if (!keepSound) release(h, true);
     var el = document.querySelector('.key[data-m="' + h.m + '"]'); if (el) el.classList.remove("down");
     if (recording && h.t >= 0) { var d = Math.max(0.25, beatNow() - h.t); song.notes.push({ t: h.t, d: d, m: h.m, v: 0.85 }); history.push(1); drawRoll(); }
+    return h;
   }
   var keysEl = $("keys");
   keysEl.addEventListener("pointerdown", function (e) { var k = e.target.closest(".key"); if (!k) return; e.preventDefault(); try { keysEl.setPointerCapture(e.pointerId); } catch (x) {} noteOn(+k.dataset.m, "p" + e.pointerId); });
   keysEl.addEventListener("pointermove", function (e) {               // slide a finger across keys to play them in turn
     var src = "p" + e.pointerId, h = held[src]; if (!h) return;
     var el = document.elementFromPoint(e.clientX, e.clientY), k = el && el.closest && el.closest(".key");
-    if (k && +k.dataset.m !== h.m) { noteOff(src); noteOn(+k.dataset.m, src); }
+    if (k && +k.dataset.m !== h.m) {
+      if (legato()) { var prev = noteOff(src, true); noteOn(+k.dataset.m, src, prev); }   // a slide is one breath: glide on
+      else { noteOff(src); noteOn(+k.dataset.m, src); }
+    }
   });
   ["pointerup", "pointercancel"].forEach(function (ev) { keysEl.addEventListener(ev, function (e) { noteOff("p" + e.pointerId); }); });
   document.addEventListener("keydown", function (e) {
@@ -140,12 +163,16 @@
     playing = true; $("stop").disabled = false; $("play").disabled = true;
     var ev = M.arrange(song), spb = 60 / song.bpm, loopB = song.length, start = ctx.currentTime + 0.1, sched = 0;
     ev.sort(function (a, b) { return a.t - b.t; });
-    var idx = 0, loop = 0, buses = liveBuses = makeBuses(), voiceLoop = -1;
+    var idx = 0, loop = 0, buses = liveBuses = makeBuses(), voiceLoop = -1, melLoop = -1;
+    var phrased = legato() ? P.fromSong(song.notes) : null;            // wind, bowed and sung melodies are played as phrases
+    if (phrased) ev = ev.filter(function (e) { return e.track !== "melody"; });
     status("Playing in a loop. Press Stop to end.");
     timer = setInterval(function () {
       var horizon = ctx.currentTime + 0.25;
       while (true) {
         if (voice && voiceLoop < loop) { voiceLoop = loop; var vt = start + loop * loopB * spb; if (vt >= ctx.currentTime - 0.05) { var vs = ctx.createBufferSource(); vs.buffer = voice; vs.connect(buses.voice); vs.start(Math.max(vt, ctx.currentTime)); } }
+        if (phrased && phrased.length && melLoop < loop) { var mt = start + loop * loopB * spb; if (mt <= horizon) { melLoop = loop; P.perform(ctx, buses.melody, song.inst, phrased, spb, P.family(song.inst), Math.max(mt, ctx.currentTime)); } }
+        if (!ev.length) { if (ctx.currentTime > start + (loop + 1) * loopB * spb - 0.3) loop++; break; }
         if (idx >= ev.length) { idx = 0; loop++; }
         var e = ev[idx], t = start + (loop * loopB + e.t) * spb; if (t > horizon) break;
         if (t >= ctx.currentTime - 0.05) { if (e.kind === "drum") E.drum(ctx, buses.drums, e.name, t, e.v); else E.play(ctx, buses[e.track], e.inst, e.m, t, e.d * spb, e.v); }

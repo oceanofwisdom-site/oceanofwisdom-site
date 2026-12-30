@@ -19,6 +19,12 @@
       dl.delayTime.value = spb * 0.75; fb.gain.value = 0.3; wet.gain.value = song.echo;
       buses.melody.connect(dl); dl.connect(fb); fb.connect(dl); dl.connect(wet); wet.connect(master);
     }
+    var P = G.OceanPerform, fam = P && P.family(song.inst);
+    if (fam) {                                         // wind, bowed and sung melodies are played as phrases (perform.js)
+      ev = ev.filter(function (e) { return e.track !== "melody"; });
+      var ph = P.fromSong(song.notes.filter(function (n) { return 0.02 + n.t * spb <= secs; }));
+      if (ph.length) P.perform(ctx, buses.melody, song.inst, ph, spb, fam, 0.02);
+    }
     ev.forEach(function (e) {
       var t = 0.02 + e.t * spb; if (t > secs) return;
       if (e.kind === "drum") E.drum(ctx, buses.drums, e.name, t, e.v);
