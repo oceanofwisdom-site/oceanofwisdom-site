@@ -123,6 +123,7 @@
       cur.choices.forEach(function (c) {
         var b = K.el("button", { type: "button", class: "kg-choice" }, ch, c.label || c);
         if (c.html) b.innerHTML = c.html;
+        if (String(c.label != null ? c.label : c).length <= 3 && !/^\d+$/.test(String(c.label != null ? c.label : c))) b.style.fontSize = "2.2em";
         b.addEventListener("click", function () {
           if (!next.hidden) return;
           var val = c.value != null ? c.value : (c.label || c);
