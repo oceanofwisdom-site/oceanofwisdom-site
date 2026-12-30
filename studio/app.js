@@ -41,7 +41,7 @@
     var b = document.createElement("button"); b.type = "button"; b.textContent = E.INSTRUMENTS[k].name; b.dataset.k = k;
     b.setAttribute("aria-pressed", String(song.inst === k));
     if (E.recorded(k)) b.classList.add("recorded");
-    b.addEventListener("click", function () { song.inst = k; save(); [].forEach.call($("inst").children, function (x) { x.setAttribute("aria-pressed", String(x.dataset.k === k)); });
+    b.addEventListener("click", function () { var wasDrum = !!(E.INSTRUMENTS[song.inst] || {}).strokes; song.inst = k; save(); if (wasDrum || E.INSTRUMENTS[k].strokes) buildKeys(); [].forEach.call($("inst").children, function (x) { x.setAttribute("aria-pressed", String(x.dataset.k === k)); });
       if (E.recorded(k)) { status("Loading the recorded " + E.INSTRUMENTS[k].name.replace(/^(?!Indian|Japanese)[A-Z](?=[a-z])/, function (c) { return c.toLowerCase(); }) + " sound…"); E.ensure([k]).then(function () { status(E.INSTRUMENTS[k].name + " is ready. Play the keys."); preview(); }); } else preview(); });
     $("inst").appendChild(b);
   });
@@ -60,6 +60,16 @@
   var KEYMAP = "asdfghjkl;'qwertyuiop[]".split("");
   function buildKeys() {
     var box = $("keys"); box.innerHTML = ""; var only = $("goodonly").checked, list = [];
+    var I = E.INSTRUMENTS[song.inst] || {}, gl = $("goodonly").closest("label"); if (gl) gl.hidden = !!I.strokes;
+    if (I.strokes) {                                                  // a drum: one key for each recorded stroke
+      var n = I.strokes.length;
+      I.strokes.forEach(function (st, i) {
+        var k = document.createElement("button"); k.type = "button"; k.className = "key drum"; k.dataset.m = n * 12 + i; if (KEYMAP[i]) k.dataset.kb = KEYMAP[i];
+        k.innerHTML = "<b>" + st[0] + "</b><small>" + st[1] + "</small>" + (KEYMAP[i] ? "<kbd>" + KEYMAP[i].toUpperCase() + "</kbd>" : "");
+        k.setAttribute("aria-label", st[0] + ", " + st[1]); box.appendChild(k);
+      });
+      return;
+    }
     for (var m = song.sa; m <= song.sa + 24; m++) { var ok = M.inScale(m, song.sa, song.scale); if (ok || !only) list.push({ m: m, ok: ok }); }
     list.forEach(function (it, i) {
       var pc = ((it.m - song.sa) % 12 + 12) % 12, k = document.createElement("button"); k.type = "button";

@@ -9,16 +9,20 @@ import json, os, shutil, sys
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "studio", "samples")
 
 def main(remove=False):
-    index = {}
+    ip = os.path.join(ROOT, "index.json")
+    index = json.load(open(ip)) if os.path.exists(ip) else {}   # keep instruments bundled earlier (their folders are gone)
     for inst in sorted(os.listdir(ROOT)):
         d = os.path.join(ROOT, inst)
         if not os.path.isdir(d):
             continue
         names = sorted((f for f in os.listdir(d) if f.endswith(".mp3")), key=lambda f: (not f[:-4].isdigit(), int(f[:-4]) if f[:-4].isdigit() else 0, f))
+        # stroke files are named <order>-<name>.mp3; the key in the index is the order number
         entry, pos, out = {"notes": {}}, 0, bytearray()
         for f in names:
             b = open(os.path.join(d, f), "rb").read()
-            entry["notes"][f[:-4]] = [pos, len(b)]
+            key = f[:-4].split("-")[0] if "-" in f else f[:-4]
+            entry["notes"][key] = [pos, len(b)]
+            if "-" in f: entry.setdefault("names", {})[key] = f[:-4].split("-", 1)[1]
             out += b
             pos += len(b)
         t = os.path.join(d, "tuning.json")

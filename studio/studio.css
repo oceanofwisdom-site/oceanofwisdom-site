@@ -64,6 +64,12 @@ input[type=range]{accent-color:var(--pink);min-height:44px}
 .key.down{background:var(--grad);color:#15112b;transform:translateY(3px);box-shadow:0 1px 0 #a79fc4,0 0 28px rgba(255,111,181,.75)}
 .key.down small{color:#3a2c4e}
 @media (max-width:600px){.keys{grid-template-columns:repeat(5,minmax(0,1fr))}.key{min-height:96px}}
+/* drums: round pads like a drum's skin */
+.keys:has(.drum){grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:12px;padding:6px}
+.key.drum{min-height:0;aspect-ratio:1;border-radius:50%;justify-content:center;background:radial-gradient(circle at 50% 42%,#f7ecd6 0 38%,#e6d2ab 39% 60%,#6b3f22 61% 64%,#3a2214 65%);color:#3a2214;box-shadow:0 5px 0 #24150c,0 8px 18px rgba(0,0,0,.45)}
+.key.drum b{font-size:18px}.key.drum small{color:#7a5a3c}
+.key.drum.down{background:radial-gradient(circle at 50% 42%,#fff7e2 0 38%,#ffcf5c 39% 60%,#ff6fb5 61% 64%,#3a2214 65%);box-shadow:0 1px 0 #24150c,0 0 30px rgba(255,207,92,.8)}
+@media (max-width:600px){.keys:has(.drum){grid-template-columns:repeat(3,minmax(0,1fr))}}
 .under{display:flex;flex-wrap:wrap;gap:6px 18px;margin:10px 2px 4px}
 .toggle{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--mute);cursor:pointer;min-height:40px}
 .toggle input{position:absolute;opacity:0;width:1px;height:1px}

@@ -25,4 +25,12 @@ oceanofwisdom.site Music Lab: where the recorded sounds come from
    Tabla bayan stroke (ge), by Sycopation, cut from "duggi-8":   https://freesound.org/people/Sycopation/sounds/738147/
    Dholak bass skin, by curesforbrokenhearts:   https://freesound.org/people/curesforbrokenhearts/sounds/536872/
    Dholak slap, by iyankc, cut from "DHOLAK-085-01":   https://freesound.org/people/iyankc/sounds/479246/
+   Mridangam strokes (CC0), cut from two recordings by ajaysm:
+     https://freesound.org/people/ajaysm/sounds/194579/  (Mridangam Jati: the bass stroke)
+     https://freesound.org/people/ajaysm/sounds/176276/  (Mridangam-Khanda: the other strokes)
    Licences checked on each sound's Freesound page on 30 December 2026.
+
+3. Freesound recording under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/): credit as the uploader asks.
+   Dhol strokes, cut from "Dhol Bounce 3" by Johnny Kalsi (Freesound user Johnnydhol):
+     https://freesound.org/people/Johnnydhol/sounds/169109/
+   Changes made: single strokes cut out, shortened, faded at the end and evened in loudness.

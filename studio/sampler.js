@@ -21,6 +21,10 @@
     santoor:     { name: "Santoor-like (hammered dulcimer)", mode: "ring", rel: 0.4 },
     bass:        { name: "Bass", mode: "ring", rel: 0.15 },
     bansuri:     { name: "Bansuri", mode: "hold", rel: 0.2, list: [59, 63, 67, 70, 74, 77, 82], tuned: true },
+    /* Indian drums played from the keys: each key is one recorded stroke (numbered in the order shown on the keys) */
+    mridangam: { name: "Indian mridangam", mode: "ring", rel: 0.06 },
+    dhol: { name: "Indian dhol", mode: "ring", rel: 0.06 },
+    tablakb: { name: "Indian tabla", mode: "ring", rel: 0.06, bundle: "tabla", order: ["ge", "ke", "na", "tin", "tun", "dha"] },
     /* more instruments from the same MuseScore_General soundfont */
     harpsichord: { name: "Harpsichord", mode: "ring", rel: 0.2 },
     clavinet: { name: "Clavinet", mode: "ring", rel: 0.15 },
@@ -133,8 +137,10 @@
       return loading.drums;
     }
     if (!SET[inst]) return Promise.resolve(false);
-    loading[inst] = bundle(inst).then(function (r) {                   // a recording slightly sharp or flat is corrected here (tuning, in cents)
-        bufs[inst] = r.notes.map(function (n) { return [+n[0] + (r.tuning[n[0]] || 0) / 100, SET[inst].mode === "hold" ? extend(n[1], 8) : n[1]]; });
+    var set = SET[inst];
+    loading[inst] = bundle(set.bundle || inst).then(function (r) {     // a recording slightly sharp or flat is corrected here (tuning, in cents)
+        if (set.order) { var by = {}; r.notes.forEach(function (n) { by[n[0]] = n[1]; }); bufs[inst] = set.order.map(function (k, i) { return [i, by[k]]; }).filter(function (x) { return x[1]; }); return true; }
+        bufs[inst] = r.notes.map(function (n) { return [+n[0] + (r.tuning[n[0]] || 0) / 100, set.mode === "hold" ? extend(n[1], 8) : n[1]]; });
         return true;
       }).catch(function () { delete loading[inst]; return false; });
     return loading[inst];
