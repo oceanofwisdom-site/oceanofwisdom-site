@@ -187,6 +187,8 @@
     mridangam: { name: "Indian mridangam", fam: "indian", rec: "mridangam", strokes: [["Thom", "bass"], ["Nam", "ring"], ["Ta", "bright"], ["Tham", "both"], ["Tha", "left slap"]] },
     tabla: { name: "Indian tabla", fam: "indian", rec: "tablakb", strokes: [["Ge", "bass"], ["Ke", "flat"], ["Na", "ring"], ["Tin", "soft ring"], ["Tun", "open"], ["Dha", "both"]] },
     dhol: { name: "Indian dhol", fam: "indian", rec: "dhol", strokes: [["Dagga", "bass stick"], ["Tilli", "thin stick"], ["Tilli", "soft"], ["Both", "both sides"]] },
+    maddalam: { name: "Kerala maddalam", fam: "indian", rec: "maddalam", strokes: [["Long ring", "open"], ["Deep", "low"], ["Bright", "sharp"], ["Muted", "closed"]] },
+    edakka: { name: "Kerala edakka", fam: "indian", rec: "edakka", range: [45, 69] },
     /* recordings only: these have no imitation made by the page, so they wait for their recording to load */
     harpsichord: { name: "Harpsichord", fam: "keys", rec: "harpsichord" },
     clavinet: { name: "Clavinet", fam: "keys", rec: "clavinet" },
@@ -250,6 +252,7 @@
     play: function (ctx, out, inst, midi, t, dur, vel) {
       var I = INSTRUMENTS[inst] || INSTRUMENTS.piano, v = vel == null ? 0.8 : vel, d = Math.max(0.05, dur);
       if (I.strokes) { var n = I.strokes.length; midi = ((Math.round(midi) % n) + n) % n; }   // a drum: the note picks the stroke
+      if (I.range) { while (midi > I.range[1]) midi -= 12; while (midi < I.range[0]) midi += 12; }   // kept within the instrument's own range
       if (I.rec && S() && S().has(I.rec) && S().play(ctx, out, I.rec, midi, t, d, v)) return;
       if (I.play) I.play(ctx, out, midi, t, d, v); else if (I.rec && S()) S().load(I.rec);   // no stand-in sound: silent until the recording is in
     },

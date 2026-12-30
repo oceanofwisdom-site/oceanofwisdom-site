@@ -34,3 +34,12 @@ oceanofwisdom.site Music Lab: where the recorded sounds come from
    Dhol strokes, cut from "Dhol Bounce 3" by Johnny Kalsi (Freesound user Johnnydhol):
      https://freesound.org/people/Johnnydhol/sounds/169109/
    Changes made: single strokes cut out, shortened, faded at the end and evened in loudness.
+
+4. Freesound recordings under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+   Kerala maddalam strokes, cut from "kerala-6.wav" by Xavier Serra (Freesound user xserra): a maddalam
+   percussion solo at a Kathakali performance near Munnar, Kerala, recorded 29 December 2013:
+     https://freesound.org/people/xserra/sounds/320235/
+   Kerala edakka stroke, cut from "Edakka.wav" by Freesound user prasad86:
+     https://freesound.org/people/prasad86/sounds/679005/
+   Changes made: single strokes cut out, shortened, faded at the end and evened in loudness; the edakka
+   stroke is retuned slightly and played higher or lower to make the notes of the keyboard.

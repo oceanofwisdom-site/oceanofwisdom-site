@@ -24,6 +24,8 @@
     /* Indian drums played from the keys: each key is one recorded stroke (numbered in the order shown on the keys) */
     mridangam: { name: "Indian mridangam", mode: "ring", rel: 0.06 },
     dhol: { name: "Indian dhol", mode: "ring", rel: 0.06 },
+    maddalam: { name: "Kerala maddalam", mode: "ring", rel: 0.06 },
+    edakka: { name: "Kerala edakka", mode: "ring", rel: 0.08 },
     tablakb: { name: "Indian tabla", mode: "ring", rel: 0.06, bundle: "tabla", order: ["ge", "ke", "na", "tin", "tun", "dha"] },
     /* more instruments from the same MuseScore_General soundfont */
     harpsichord: { name: "Harpsichord", mode: "ring", rel: 0.2 },
