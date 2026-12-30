@@ -27,6 +27,7 @@
     maddalam: { name: "Kerala maddalam", mode: "ring", rel: 0.06 },
     edakka: { name: "Kerala edakka", mode: "ring", rel: 0.08 },
     shankhu: { name: "Shankhu (conch)", mode: "ring", rel: 0.3 },
+    nadaswaram: { name: "Nadaswaram", mode: "hold", rel: 0.15 },
     tablakb: { name: "Indian tabla", mode: "ring", rel: 0.06, bundle: "tabla", order: ["ge", "ke", "na", "tin", "tun", "dha"] },
     /* more instruments from the same MuseScore_General soundfont */
     harpsichord: { name: "Harpsichord", mode: "ring", rel: 0.2 },

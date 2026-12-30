@@ -43,5 +43,8 @@ oceanofwisdom.site Music Lab: where the recorded sounds come from
      https://freesound.org/people/xserra/sounds/320235/
    Kerala edakka stroke, cut from "Edakka.wav" by Freesound user prasad86:
      https://freesound.org/people/prasad86/sounds/679005/
-   Changes made: single strokes cut out, shortened, faded at the end and evened in loudness; the edakka
+   Nadaswaram notes, cut from "Nadaswaram and Kole Basava, Bengaluru, India - 01" by Subhashish Panigrahi
+   (Freesound user psubhashish), a street performance with a decorated ox (Kole Basava / Gangireddu):
+     https://freesound.org/people/psubhashish/sounds/683487/
+   Changes made: single strokes and notes cut out, shortened, faded at the end and evened in loudness; the edakka
    stroke is retuned slightly and played higher or lower to make the notes of the keyboard.

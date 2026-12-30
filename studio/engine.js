@@ -189,6 +189,7 @@
     dhol: { name: "Indian dhol", fam: "indian", rec: "dhol", strokes: [["Dagga", "bass stick"], ["Tilli", "thin stick"], ["Tilli", "soft"], ["Both", "both sides"]] },
     maddalam: { name: "Kerala maddalam", fam: "indian", rec: "maddalam", strokes: [["Long ring", "open"], ["Deep", "low"], ["Bright", "sharp"], ["Muted", "closed"]] },
     edakka: { name: "Kerala edakka", fam: "indian", rec: "edakka", range: [45, 69] },
+    nadaswaram: { name: "South Indian nadaswaram", fam: "indian", rec: "nadaswaram" },
     shankhu: { name: "Shankhu (conch)", fam: "indian", rec: "shankhu", strokes: [["Blow", "hold the pad"]] },
     /* recordings only: these have no imitation made by the page, so they wait for their recording to load */
     harpsichord: { name: "Harpsichord", fam: "keys", rec: "harpsichord" },

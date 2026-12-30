@@ -116,7 +116,7 @@
   /* Which instruments are played with joined notes (held, sustained sounds); plucked and struck ones are not. */
   var FAMILY = {};
   "flute bansuri piccolo recorder panflute shakuhachi whistle ocarina".split(" ").forEach(function (k) { FAMILY[k] = "flute"; });
-  "shehnai oboe englishhorn clarinet bassoon sopranosax altosax tenorsax barisax harmonica bagpipe".split(" ").forEach(function (k) { FAMILY[k] = "reed"; });
+  "shehnai nadaswaram oboe englishhorn clarinet bassoon sopranosax altosax tenorsax barisax harmonica bagpipe".split(" ").forEach(function (k) { FAMILY[k] = "reed"; });
   "trumpet mutedtrumpet trombone tuba frenchhorn brass".split(" ").forEach(function (k) { FAMILY[k] = "brass"; });
   "strings violin viola cello contrabass fiddle".split(" ").forEach(function (k) { FAMILY[k] = "bowed"; });
   "choir oohs".split(" ").forEach(function (k) { FAMILY[k] = "voice"; });
