@@ -11,7 +11,7 @@
 <body>
 <div class="wrap">
 <header class="st"><h1>Ocean Studio</h1><p>Feel like a music director: play, record, polish and download your own tune.</p></header>
-<p class="test">Private test version (Step 1). Not published on oceanofwisdom.site yet.</p>
+<p class="test">Private test version (Steps 1 and 2). Not published on oceanofwisdom.site yet.</p>
 
 <section class="panel" aria-labelledby="h-sound">
   <h2 id="h-sound">1. Choose your sound</h2>
@@ -57,6 +57,29 @@
   <button class="btn gold" id="magic">✨ Polish</button>
   <p class="note">Polish uses simple music rules, not artificial intelligence. It moves any note that is off the scale to the nearest scale note, lines up your timing to the nearest half beat, folds back any jump bigger than an octave, gives the strong beats a natural accent, ends your tune on Sa, and picks a chord for each bar from your scale's own notes, with the drums and bass of your backing style.</p>
   <div class="assist" id="assist" hidden></div>
+</section>
+
+<section class="panel" aria-labelledby="h-rock">
+  <h2 id="h-rock">Rockstar touches</h2>
+  <p class="note">Try your tune in another style with one tap:</p>
+  <div class="row" id="chips" role="group" aria-label="Backing style"></div>
+  <h3 class="sub">Mixer</h3>
+  <div class="mix" id="mix"></div>
+  <h3 class="sub">Sing or hum over your tune (optional)</h3>
+  <div class="row">
+    <button class="btn rec" id="vrec">🎤 Record my voice</button>
+    <button class="btn" id="vclear" disabled>Remove my voice</button>
+  </div>
+  <p class="status" id="vstatus" role="status" aria-live="polite">Your tune plays once while you sing. Your voice stays on this device: it is never uploaded, and it is forgotten when you close the page.</p>
+  <h3 class="sub">Save and share</h3>
+  <div class="row">
+    <input type="text" id="sname" maxlength="40" placeholder="Name your tune" aria-label="Name your tune">
+    <button class="btn" id="ssave">Save on this device</button>
+    <button class="btn" id="sshare">Copy a share link</button>
+  </div>
+  <p class="status" id="sstatus" role="status" aria-live="polite"></p>
+  <ul class="saved" id="saved"></ul>
+  <p class="note">Saved tunes stay in this browser only. A share link holds the notes of your tune inside the link itself, so friends can open it, play it and remix it; nothing is stored on any server. A recorded voice is not saved or shared.</p>
 </section>
 
 <section class="panel" aria-labelledby="h-lyr">

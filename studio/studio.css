@@ -46,3 +46,12 @@ details summary{cursor:pointer;color:var(--gold2)}
 @media (max-width:600px){.keys{grid-template-columns:repeat(5,1fr)}.key{min-height:72px}header.st h1{font-size:1.45em}}
 .hero{background:linear-gradient(135deg,#2b1f55,#3a1d4a);border-color:rgba(255,138,216,.4)}
 .btn.big{font-size:1.15em;padding:.6em 1.4em;min-height:56px}
+h3.sub{font-size:.95em;color:var(--gold2);margin:1em 0 .4em}
+.chip{font:inherit;min-height:44px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:var(--panel2);color:var(--ink);padding:.3em 1em;cursor:pointer}
+.chip[aria-pressed=true]{background:linear-gradient(135deg,#ff8ad8,#ffd77a);color:#1b1306;border-color:transparent}
+.mix{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.mix label{display:flex;flex-direction:column;font-size:.85em;color:var(--mute)}
+.mix input{width:100%}
+.saved{list-style:none;padding:0;margin:.5em 0;display:grid;gap:6px}
+.saved li{display:flex;gap:8px;align-items:center;flex-wrap:wrap;background:var(--panel2);border-radius:10px;padding:.4em .6em}
+.saved li span{flex:1;min-width:120px}

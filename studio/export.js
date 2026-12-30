@@ -7,7 +7,7 @@
 
   /* Render one pass of the loop (plus its echoes and ringing notes), then repeat it in memory to the length asked for.
      Rendering once and copying is much quicker than rendering every repeat, which matters on phones. */
-  function renderOnce(song, secs, voice) {
+  function renderOnce(song, secs) {
     var spb = 60 / song.bpm, ev = M.arrange(song), tail = 2.5;
     var len = Math.ceil((secs + tail) * SR), OAC = G.OfflineAudioContext || G.webkitOfflineAudioContext, ctx = new OAC(2, len, SR);
     var comp = ctx.createDynamicsCompressor(); comp.threshold.value = -14; comp.ratio.value = 3; comp.connect(ctx.destination);
@@ -24,15 +24,20 @@
       if (e.kind === "drum") E.drum(ctx, buses.drums, e.name, t, e.v);
       else E.play(ctx, buses[e.track] || master, e.inst, e.m, t, e.d * spb, e.v);
     });
-    if (voice) { var vs = ctx.createBufferSource(); vs.buffer = voice; vs.connect(buses.voice); vs.start(0.02); }
     return ctx.startRendering();
+  }
+  function resample(b) {                              // bring a recorded voice to this file's sample rate
+    var OAC = G.OfflineAudioContext || G.webkitOfflineAudioContext, c = new OAC(2, Math.ceil(b.duration * SR), SR), s = c.createBufferSource();
+    s.buffer = b; s.connect(c.destination); s.start(0); return c.startRendering();
   }
   function render(song, seconds, opts) {
     opts = opts || {};
     var spb = 60 / song.bpm, loopSecs = Math.max(4, Math.ceil(song.length / 4) * 4) * spb;
     var total = seconds || loopSecs * (opts.repeats || 1);
     var once = Math.min(loopSecs, total);
-    return renderOnce(song, once, opts.voice).then(function (buf) {
+    var voiceP = opts.voice ? resample(opts.voice) : Promise.resolve(null);
+    return Promise.all([renderOnce(song, once), voiceP]).then(function (pair) {
+      var buf = pair[0], vb = pair[1], vg = song.mix && song.mix.voice != null ? song.mix.voice : 1;
       var n = Math.ceil(total * SR), OAC = G.OfflineAudioContext || G.webkitOfflineAudioContext;
       var out = new OAC(2, n, SR).createBuffer(2, n, SR), L = Math.round(loopSecs * SR);
       for (var c = 0; c < 2; c++) {
@@ -40,8 +45,8 @@
         for (var start = 0; start < n; start += L) {                // lay the loop down again and again; its ringing tail overlaps the next pass
           var m = Math.min(src.length, n - start);
           for (var i = 0; i < m; i++) dst[start + i] += src[i];
-          if (opts.voice) break;                                     // a recorded voice is not repeated
         }
+        if (vb) { var vs = vb.getChannelData(Math.min(c, vb.numberOfChannels - 1)), vm = Math.min(vs.length, n - 882); for (i = 0; i < vm; i++) dst[882 + i] += vs[i] * vg; }   // the voice, once, from the start
         var fade = Math.min(n, Math.round((seconds ? 1.5 : 0.4) * SR));   // a gentle fade at the very end
         for (i = 0; i < fade; i++) dst[n - 1 - i] *= i / fade;
         for (i = 0; i < n; i++) if (dst[i] > 1) dst[i] = 1; else if (dst[i] < -1) dst[i] = -1;

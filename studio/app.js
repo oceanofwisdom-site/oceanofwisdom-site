@@ -6,6 +6,7 @@
   var $ = function (id) { return document.getElementById(id); };
   var STORE = "ocean-studio-song-v1";
   var song = load() || { inst: "piano", scale: "happy", sa: 60, bpm: 96, style: "none", notes: [], length: 16, lyrics: [], chords: null };
+  var voice = null, liveBuses = null;
   var ctx = null, live = null, held = {}, recording = false, recStart = 0, playing = false, timer = null, history = [];
 
   function load() { try { return JSON.parse(localStorage.getItem(STORE)); } catch (e) { return null; } }
@@ -120,12 +121,12 @@
     stopAll(); playing = true; $("stop").disabled = false; $("play").disabled = true;
     var ev = M.arrange(song), spb = 60 / song.bpm, loopB = song.length, start = ctx.currentTime + 0.1, sched = 0;
     ev.sort(function (a, b) { return a.t - b.t; });
-    var idx = 0, loop = 0, buses = {};
-    ["melody", "chords", "bass", "drums"].forEach(function (k) { var g = ctx.createGain(); g.gain.value = 1; g.connect(live); buses[k] = g; });
+    var idx = 0, loop = 0, buses = liveBuses = makeBuses(), voiceLoop = -1;
     status("Playing in a loop. Press Stop to end.");
     timer = setInterval(function () {
       var horizon = ctx.currentTime + 0.25;
       while (true) {
+        if (voice && voiceLoop < loop) { voiceLoop = loop; var vt = start + loop * loopB * spb; if (vt >= ctx.currentTime - 0.05) { var vs = ctx.createBufferSource(); vs.buffer = voice; vs.connect(buses.voice); vs.start(Math.max(vt, ctx.currentTime)); } }
         if (idx >= ev.length) { idx = 0; loop++; }
         var e = ev[idx], t = start + (loop * loopB + e.t) * spb; if (t > horizon) break;
         if (t >= ctx.currentTime - 0.05) { if (e.kind === "drum") E.drum(ctx, buses.drums, e.name, t, e.v); else E.play(ctx, buses[e.track], e.inst, e.m, t, e.d * spb, e.v); }
@@ -209,9 +210,9 @@
   function need() { if (!song.notes.length) { dl("Make a tune with the ✨ button, or record one first."); return false; } return true; }
   function name(ext) { return "ocean-studio-tune-" + new Date().toISOString().slice(0, 10) + ext; }
   function clip() {                                   // the exact clip that will be downloaded, made once and reused
-    var secs = +$("len").value, key = JSON.stringify([song.notes, song.inst, song.style, song.scale, song.sa, song.bpm, song.chords, secs]);
+    var secs = +$("len").value, key = JSON.stringify([song.notes, song.inst, song.style, song.scale, song.sa, song.bpm, song.chords, song.mix, song.echo, secs, voice ? voice.length : 0]);
     if (cache.key === key && cache.buf) return Promise.resolve(cache.buf);
-    return X.render(song, secs).then(function (buf) { cache = { key: key, buf: buf }; return buf; });
+    return X.render(song, secs, { voice: voice }).then(function (buf) { cache = { key: key, buf: buf }; return buf; });
   }
   function stopListen() { if (src) { try { src.stop(); } catch (e) {} src = null; } $("listen").textContent = "▶ Listen first"; }
   $("listen").addEventListener("click", function () {
@@ -243,6 +244,105 @@
   showLeft();
   if (X.preview()) $("dl-wav").hidden = true;
   document.addEventListener("visibilitychange", function () { if (document.hidden) { stopAll(); stopListen(); } });
+
+  /* ---------- Step 2: rockstar touches ---------- */
+  var MIXK = [["melody", "Your tune"], ["chords", "Chords"], ["bass", "Bass"], ["drums", "Drums"], ["voice", "Your voice"]];
+  song.mix = song.mix || {}; if (song.echo == null) song.echo = 0;
+  function makeBuses() {
+    var b = {}; MIXK.forEach(function (k) { var g = ctx.createGain(); g.gain.value = song.mix[k[0]] == null ? 1 : song.mix[k[0]]; g.connect(live); b[k[0]] = g; });
+    var dl = ctx.createDelay(1.5), fb = ctx.createGain(), wet = ctx.createGain();
+    dl.delayTime.value = 60 / song.bpm * 0.75; fb.gain.value = 0.3; wet.gain.value = song.echo; b.melody.connect(dl); dl.connect(fb); fb.connect(dl); dl.connect(wet); wet.connect(live); b.echo = wet;
+    return b;
+  }
+  function chips() {
+    var box = $("chips"); box.innerHTML = "";
+    Object.keys(M.STYLES).forEach(function (k) { if (k === "none") return;
+      var c = document.createElement("button"); c.type = "button"; c.className = "chip"; c.textContent = M.STYLES[k].name.split(" (")[0]; c.setAttribute("aria-pressed", String(song.style === k));
+      c.addEventListener("click", function () { song.style = k; $("style").value = k; save(); chips(); if (song.notes.length) { $("play").click(); status("Now in the " + M.STYLES[k].name + " style."); } });
+      box.appendChild(c); });
+  }
+  $("style").addEventListener("change", chips);
+  function mixer() {
+    var box = $("mix"); box.innerHTML = "";
+    MIXK.concat([["echo", "Echo on your tune"]]).forEach(function (k) {
+      var l = document.createElement("label"), v = k[0] === "echo" ? song.echo : (song.mix[k[0]] == null ? 1 : song.mix[k[0]]);
+      l.textContent = k[1]; var r = document.createElement("input"); r.type = "range"; r.min = 0; r.max = k[0] === "echo" ? 0.6 : 1.5; r.step = 0.05; r.value = v; r.id = "mix-" + k[0];
+      r.addEventListener("input", function () { var x = +this.value; if (k[0] === "echo") song.echo = x; else song.mix[k[0]] = x;
+        if (liveBuses && ctx) { var g = k[0] === "echo" ? liveBuses.echo : liveBuses[k[0]]; if (g) g.gain.setTargetAtTime(x, ctx.currentTime, 0.03); } save(); });
+      l.appendChild(r); box.appendChild(l); });
+  }
+  /* Voice: recorded with the browser's own recorder while the tune plays once, kept in memory only. */
+  var vrec = null;
+  $("vrec").addEventListener("click", function () {
+    if (vrec) { vrec.stop(); return; }
+    if (!song.notes.length) { $("vstatus").textContent = "Make or record a tune first, then sing over it."; return; }
+    if (!audio() || !navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || !window.MediaRecorder) { $("vstatus").textContent = "Sorry, this browser cannot record from the microphone."; return; }
+    navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } }).then(function (stream) {
+      var chunks = [], rec = new MediaRecorder(stream); vrec = rec;
+      rec.ondataavailable = function (e) { if (e.data && e.data.size) chunks.push(e.data); };
+      rec.onstop = function () {
+        stream.getTracks().forEach(function (t) { t.stop(); }); vrec = null; stopAll(); $("vrec").textContent = "🎤 Record my voice";
+        new Blob(chunks).arrayBuffer().then(function (ab) { return new Promise(function (res, rej) { ctx.decodeAudioData(ab, res, rej); }); })
+          .then(function (buf) { voice = buf; $("vclear").disabled = false; $("vstatus").textContent = "Got it: " + buf.duration.toFixed(1) + " seconds of your voice. Press Play loop to hear it with the tune; it is included in your download."; })
+          .catch(function () { $("vstatus").textContent = "Sorry, the recording could not be read. Please try again."; });
+      };
+      voice = null; $("play").click(); rec.start(); $("vrec").textContent = "■ Stop recording";
+      $("vstatus").textContent = "Recording… sing along now. It stops by itself at the end of the tune.";
+      setTimeout(function () { if (vrec === rec) rec.stop(); }, (song.length * 60 / song.bpm + 0.3) * 1000);
+    }).catch(function () { $("vstatus").textContent = "The microphone was not allowed, so nothing was recorded."; });
+  });
+  $("vclear").addEventListener("click", function () { voice = null; this.disabled = true; $("vstatus").textContent = "Your voice is removed."; });
+  /* Saved tunes on this device, and share links that carry the tune inside the link. */
+  var SAVED = "ocean-studio-saved-v1";
+  function savedList() { try { return JSON.parse(localStorage.getItem(SAVED)) || []; } catch (e) { return []; } }
+  function drawSaved() {
+    var box = $("saved"); box.innerHTML = "";
+    savedList().forEach(function (it, i) {
+      var li = document.createElement("li"), sp = document.createElement("span"); sp.textContent = it.name + " · " + it.date; li.appendChild(sp);
+      [["Open", function () { stopAll(); song = JSON.parse(JSON.stringify(it.song)); afterLoad("Opened " + it.name + "."); }],
+       ["Delete", function () { var l = savedList(); l.splice(i, 1); try { localStorage.setItem(SAVED, JSON.stringify(l)); } catch (e) {} drawSaved(); }]].forEach(function (b) {
+        var bt = document.createElement("button"); bt.type = "button"; bt.className = "btn"; bt.textContent = b[0]; bt.addEventListener("click", b[1]); li.appendChild(bt); });
+      box.appendChild(li); });
+  }
+  $("ssave").addEventListener("click", function () {
+    if (!song.notes.length) { $("sstatus").textContent = "Make or record a tune first."; return; }
+    var l = savedList(), nm = ($("sname").value || "My tune").trim().slice(0, 40);
+    l.unshift({ name: nm, date: new Date().toLocaleDateString(), song: JSON.parse(JSON.stringify(song)) }); l = l.slice(0, 20);
+    try { localStorage.setItem(SAVED, JSON.stringify(l)); $("sstatus").textContent = "Saved on this device."; } catch (e) { $("sstatus").textContent = "Sorry, this browser would not save it."; }
+    drawSaved();
+  });
+  function pack() {
+    var o = { i: song.inst, s: song.scale, k: song.sa, b: song.bpm, y: song.style, L: song.length, l: song.lyrics, x: song.mix, e: song.echo,
+      n: song.notes.map(function (n) { return [Math.round(n.t * 100) / 100, Math.round(n.d * 100) / 100, n.m]; }) };
+    var bytes = new TextEncoder().encode(JSON.stringify(o)), bin = ""; bytes.forEach(function (c) { bin += String.fromCharCode(c); });
+    return btoa(bin).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+  }
+  function unpack(t) {
+    var bin = atob(t.replace(/-/g, "+").replace(/_/g, "/")), bytes = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    var o = JSON.parse(new TextDecoder().decode(bytes));
+    if (!M.SCALES[o.s] || !E.INSTRUMENTS[o.i] || !Array.isArray(o.n)) throw new Error("bad link");
+    return { inst: o.i, scale: o.s, sa: +o.k || 60, bpm: Math.min(150, Math.max(60, +o.b || 96)), style: M.STYLES[o.y] ? o.y : "none", length: Math.min(64, +o.L || 16),
+      lyrics: Array.isArray(o.l) ? o.l.map(String).slice(0, 32) : [], mix: o.x || {}, echo: +o.e || 0, chords: null,
+      notes: o.n.slice(0, 400).map(function (a) { return { t: +a[0], d: +a[1], m: Math.min(108, Math.max(24, +a[2])), v: 0.85 }; }) };
+  }
+  $("sshare").addEventListener("click", function () {
+    if (!song.notes.length) { $("sstatus").textContent = "Make or record a tune first."; return; }
+    var url = location.href.split("#")[0] + "#tune=" + pack();
+    var done = function () { $("sstatus").textContent = "Link copied. Send it to a friend: it opens your tune in Ocean Studio, ready to remix."; };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, function () { $("sstatus").textContent = "Copy this link: " + url; });
+    else $("sstatus").textContent = "Copy this link: " + url;
+  });
+  function afterLoad(msg) {
+    song.mix = song.mix || {}; if (song.echo == null) song.echo = 0;
+    ["scale", "key", "bpm", "style"].forEach(function (id) { $(id).value = id === "key" ? song.sa : id === "bpm" ? song.bpm : id === "style" ? song.style : song.scale; });
+    $("bpmv").textContent = song.bpm; [].forEach.call($("inst").children, function (x) { x.setAttribute("aria-pressed", String(x.dataset.k === song.inst)); });
+    save(); buildKeys(); buildLyrics(); drawRoll(); chips(); mixer(); status(msg + " Press Play loop to hear it."); $("again").disabled = false;
+  }
+  var shared = false;
+  if (/^#tune=/.test(location.hash)) { try { song = unpack(location.hash.slice(6)); shared = true; } catch (e) { status("That share link could not be read."); } }
+  chips(); mixer(); drawSaved();
   buildKeys(); buildLyrics(); drawRoll();
-  if (song.notes.length) { status("Your last tune is back (" + song.notes.length + " notes). Press Play loop to hear it."); $("again").disabled = false; }
+  if (shared) afterLoad("A friend's tune is open. Remix it any way you like.");
+  else if (song.notes.length) { status("Your last tune is back (" + song.notes.length + " notes). Press Play loop to hear it."); $("again").disabled = false; }
 })();
