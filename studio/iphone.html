@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Ocean Studio for iPhone: Make an MP3 Clip</title>
+<title>oceanofwisdom.site Music Lab for iPhone: Make an MP3 Clip</title>
 <meta name="claude:search" content="A simple page for iPhone that makes a short MP3 clip from a ready-made studio tune or the visitor's own tune, with step-by-step instructions for turning it into an iPhone ringtone with GarageBand.">
 <link rel="stylesheet" href="studio.css">
 </head>
 <body>
 <div class="wrap">
-<header class="st"><h1>Ocean Studio for iPhone</h1><p>Make an MP3 clip in three taps.</p></header>
+<header class="st"><h1>oceanofwisdom.site Music Lab for iPhone</h1><p>Make an MP3 clip in three taps.</p></header>
 <p class="test">Private test version. Not published on oceanofwisdom.site yet. <a href="index.html">Back to the full studio</a></p>
 
 <section class="panel" aria-labelledby="h1">
@@ -101,7 +101,7 @@
     if (used() >= MAX) { showLeft(); return; }
     $("go").disabled = true; $("st").textContent = "Making your MP3 on this iPhone…";
     X.render(tunes[+$("tune").value].song, +$("len").value).then(X.mp3).then(function (b) {
-      return X.save(b, "ocean-studio-clip-" + $("len").value + "s.mp3").then(function () { try { sessionStorage.setItem(KEY, String(used() + 1)); } catch (e) {} showLeft(); $("st").textContent = "Done. Look for it in the Files app, in Downloads."; });
+      return X.save(b, "oceanofwisdom-music-lab-clip-" + $("len").value + "s.mp3").then(function () { try { sessionStorage.setItem(KEY, String(used() + 1)); } catch (e) {} showLeft(); $("st").textContent = "Done. Look for it in the Files app, in Downloads."; });
     }).catch(function (e) { $("st").textContent = "Sorry, the MP3 could not be made: " + e.message; }).then(function () { $("go").disabled = false; });
   });
 })();

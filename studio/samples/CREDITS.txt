@@ -1,4 +1,4 @@
-Ocean Studio: where the recorded sounds come from
+oceanofwisdom.site Music Lab: where the recorded sounds come from
 
 1. MuseScore_General soundfont (MIT licence)
    Piano, electric piano, guitars, strings, violin, flute, sitar, shehnai, reed organ (harmonium),

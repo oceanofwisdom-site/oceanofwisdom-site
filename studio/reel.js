@@ -1,4 +1,4 @@
-/* Ocean Studio Reel Maker. The visitor's video is opened with a local object URL, drawn frame by frame onto a canvas
+/* oceanofwisdom.site Music Lab Reel Maker. The visitor's video is opened with a local object URL, drawn frame by frame onto a canvas
    in the chosen frame, mixed with a tune made on this page, and recorded with the browser's own MediaRecorder.
    Nothing is uploaded: the finished file is made and saved on the device. */
 (function () {
@@ -212,7 +212,7 @@
   });
   $("save").addEventListener("click", function () {
     if (!result) return;
-    var name = "ocean-studio-reel-" + $("frame").value + "-" + new Date().toISOString().slice(0, 10) + "." + resultExt;
+    var name = "oceanofwisdom-music-lab-reel-" + $("frame").value + "-" + new Date().toISOString().slice(0, 10) + "." + resultExt;
     X.save(result, name).then(function () { status("Saved, with no watermark: " + name); }).catch(function (e) { status(e && e.code === "declined" ? "Saving was cancelled." : "Sorry, it could not be saved: " + (e && e.message)); });
   });
   document.addEventListener("visibilitychange", function () { if (document.hidden && busy) status("Please keep this page on screen while the video is being made."); });

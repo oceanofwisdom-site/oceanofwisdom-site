@@ -1,4 +1,4 @@
-/* Ocean Studio MP4 writer: puts H.264 video and AAC sound, already encoded by the browser (WebCodecs), into one
+/* oceanofwisdom.site Music Lab MP4 writer: puts H.264 video and AAC sound, already encoded by the browser (WebCodecs), into one
    standard .mp4 file that YouTube, Instagram, Facebook and WhatsApp accept. Written for this site; no outside code. */
 (function (G) {
   "use strict";
@@ -30,7 +30,7 @@
     var adur = af.length * 1024, sr = audio ? audio.sampleRate : 44100;
     var movieMs = Math.max(Math.round(vdur / VTS * 1000), audio ? Math.round(adur / sr * 1000) : 0);
     function videoTrak(off) {
-      var name = new Array(32).fill(0); var nm = str("Ocean Studio"); name[0] = nm.length; nm.forEach(function (c, k) { name[k + 1] = c; });
+      var name = new Array(32).fill(0); var nm = str("oceanofwisdom.site Music Lab"); name[0] = nm.length; nm.forEach(function (c, k) { name[k + 1] = c; });
       var avc1 = box("avc1", [[0, 0, 0, 0, 0, 0], u16(1), u16(0), u16(0), u32(0), u32(0), u32(0), u16(video.width), u16(video.height),
         u32(0x00480000), u32(0x00480000), u32(0), u16(1), name, u16(0x18), u16(0xffff), box("avcC", [Array.prototype.slice.call(video.avcC)])]);
       var stbl = box("stbl", [full("stsd", 0, 0, [u32(1), avc1]), stts(vdurs), full("stss", 0, 0, [u32(keys.length)].concat(keys.map(u32))),

@@ -1,4 +1,4 @@
-/* Ocean Studio performance engine: plays a melody the way a player would on a real instrument, using the
+/* oceanofwisdom.site Music Lab performance engine: plays a melody the way a player would on a real instrument, using the
    recorded notes (sampler.js) as the sound and adding the playing on top:
    - notes in one breath or one bow stroke are joined (legato), and the pitch glides between them (meend);
    - grace notes (kan) are short touches of a neighbouring note before the main one;

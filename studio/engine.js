@@ -1,4 +1,4 @@
-/* Ocean Studio sound engine.
+/* oceanofwisdom.site Music Lab sound engine.
    Every instrument here is made by this page from simple sound waves and maths (no recordings are used),
    so the same code can play live and render a downloadable file in an OfflineAudioContext.
    play(ctx, out, inst, midi, time, dur, vel) schedules one note. */
@@ -173,12 +173,12 @@
     strings:     { name: "Strings", fam: "strings", rec: "strings", play: strings },
     violin:      { name: "Violin", fam: "strings", rec: "violin", play: strings },
     flute:       { name: "Flute", fam: "wind", rec: "flute", play: bansuri },
-    bansuri:     { name: "Bansuri", fam: "indian", rec: "bansuri", play: bansuri },
-    sitar:       { name: "Sitar", fam: "indian", rec: "sitar", play: pluckOf("sitar") },
-    veena:       { name: "Veena-like (made by this page)", fam: "indian", play: pluckOf("veena") },
+    bansuri:     { name: "Indian bansuri", fam: "indian", rec: "bansuri", play: bansuri },
+    sitar:       { name: "Indian sitar", fam: "indian", rec: "sitar", play: pluckOf("sitar") },
+    veena:       { name: "Indian veena-like (made by this page)", fam: "indian", play: pluckOf("veena") },
     santoor:     { name: "Santoor-like (hammered dulcimer)", fam: "indian", rec: "santoor", play: piano },
-    sarangi:     { name: "Sarangi-like (made by this page)", fam: "indian", play: sarangi },
-    shehnai:     { name: "Shehnai", fam: "indian", rec: "shehnai", play: shehnai },
+    sarangi:     { name: "Indian sarangi-like (made by this page)", fam: "indian", play: sarangi },
+    shehnai:     { name: "Indian shehnai", fam: "indian", rec: "shehnai", play: shehnai },
     harmonium:   { name: "Harmonium (reed organ)", fam: "indian", rec: "harmonium", play: strings },
     synth:       { name: "Synth keys", fam: "keys", play: synth },
     bass:        { name: "Bass", fam: "guitar", rec: "bass", play: bass },
@@ -231,12 +231,12 @@
     piccolo: { name: "Piccolo", fam: "wind", rec: "piccolo" },
     recorder: { name: "Recorder", fam: "wind", rec: "recorder" },
     panflute: { name: "Pan flute", fam: "wind", rec: "panflute" },
-    shakuhachi: { name: "Shakuhachi", fam: "wind", rec: "shakuhachi" },
+    shakuhachi: { name: "Japanese shakuhachi", fam: "wind", rec: "shakuhachi" },
     whistle: { name: "Tin whistle", fam: "wind", rec: "whistle" },
     ocarina: { name: "Ocarina", fam: "wind", rec: "ocarina" },
     bagpipe: { name: "Bagpipe", fam: "wind", rec: "bagpipe" },
-    koto: { name: "Koto", fam: "world", rec: "koto" },
-    shamisen: { name: "Shamisen", fam: "world", rec: "shamisen" },
+    koto: { name: "Japanese koto", fam: "world", rec: "koto" },
+    shamisen: { name: "Japanese shamisen", fam: "world", rec: "shamisen" },
     choir: { name: "Choir (aah)", fam: "voices", rec: "choir" },
     oohs: { name: "Voices (ooh)", fam: "voices", rec: "oohs" }
   };

@@ -1,4 +1,4 @@
-/* Ocean Studio export: renders the song on this device (OfflineAudioContext) and saves it as
+/* oceanofwisdom.site Music Lab export: renders the song on this device (OfflineAudioContext) and saves it as
    WAV, MP3 (with the LAME encoder, see the credit on the page) or M4A/M4R (with the browser's own AAC encoder).
    Nothing is uploaded; the file is made in the browser and handed straight to the visitor. */
 (function (G) {

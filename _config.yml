@@ -7,7 +7,7 @@ exclude:
   - test-results/
   - scripts/
   - audits/
-  - studio/   # Ocean Studio: private test version, not published until the owner approves it
+  - studio/   # oceanofwisdom.site Music Lab: private test version, not published until the owner approves it
   - Nakshatra_Knowledge_Library/
   - prophecy/tests/
   - prophecy/backtest/

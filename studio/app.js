@@ -1,4 +1,4 @@
-/* Ocean Studio page logic: keyboard, recording, loop playback, Magic Assist, lyrics, downloads.
+/* oceanofwisdom.site Music Lab page logic: keyboard, recording, loop playback, Magic Assist, lyrics, downloads.
    The tune is kept only in this browser (localStorage); nothing is sent anywhere. */
 (function () {
   "use strict";
@@ -42,7 +42,7 @@
     b.setAttribute("aria-pressed", String(song.inst === k));
     if (E.recorded(k)) b.classList.add("recorded");
     b.addEventListener("click", function () { song.inst = k; save(); [].forEach.call($("inst").children, function (x) { x.setAttribute("aria-pressed", String(x.dataset.k === k)); });
-      if (E.recorded(k)) { status("Loading the recorded " + E.INSTRUMENTS[k].name.toLowerCase() + " sound…"); E.ensure([k]).then(function () { status(E.INSTRUMENTS[k].name + " is ready. Play the keys."); preview(); }); } else preview(); });
+      if (E.recorded(k)) { status("Loading the recorded " + E.INSTRUMENTS[k].name.replace(/^(?!Indian|Japanese)[A-Z](?=[a-z])/, function (c) { return c.toLowerCase(); }) + " sound…"); E.ensure([k]).then(function () { status(E.INSTRUMENTS[k].name + " is ready. Play the keys."); preview(); }); } else preview(); });
     $("inst").appendChild(b);
   });
   showFam(curFam);
@@ -254,7 +254,7 @@
   function showLeft() { var l = Math.max(0, MAX - used()); $("left").textContent = l ? "You can download " + l + " more tune" + (l === 1 ? "" : "s") + " on this visit (up to " + MAX + " each visit, each up to 30 seconds)." : "You have downloaded " + MAX + " tunes on this visit. Come back any time to make more."; }
   function busy(on) { ["listen", "dl-mp3", "dl-m4r", "dl-wav"].forEach(function (id) { $(id).disabled = on || (id === "dl-m4r" && !aac); }); }
   function need() { if (!song.notes.length) { dl("Make a tune with the ✨ button, or record one first."); return false; } return true; }
-  function name(ext) { return "ocean-studio-tune-" + new Date().toISOString().slice(0, 10) + ext; }
+  function name(ext) { return "oceanofwisdom-music-lab-tune-" + new Date().toISOString().slice(0, 10) + ext; }
   function clip() {                                   // the exact clip that will be downloaded, made once and reused
     var secs = +$("len").value, key = JSON.stringify([song.notes, song.inst, song.style, song.scale, song.sa, song.bpm, song.chords, song.mix, song.echo, secs, voice ? voice.length : 0]);
     if (cache.key === key && cache.buf) return Promise.resolve(cache.buf);
@@ -375,7 +375,7 @@
   $("sshare").addEventListener("click", function () {
     if (!song.notes.length) { $("sstatus").textContent = "Make or record a tune first."; return; }
     var url = location.href.split("#")[0] + "#tune=" + pack();
-    var done = function () { $("sstatus").textContent = "Link copied. Send it to a friend: it opens your tune in Ocean Studio, ready to remix."; };
+    var done = function () { $("sstatus").textContent = "Link copied. Send it to a friend: it opens your tune in oceanofwisdom.site Music Lab, ready to remix."; };
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, function () { $("sstatus").textContent = "Copy this link: " + url; });
     else $("sstatus").textContent = "Copy this link: " + url;
   });

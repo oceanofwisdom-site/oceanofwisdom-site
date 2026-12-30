@@ -1,4 +1,4 @@
-/* Ocean Studio music rules: moods and scales, Magic Assist, chords and rhythm styles.
+/* oceanofwisdom.site Music Lab music rules: moods and scales, Magic Assist, chords and rhythm styles.
    Everything here is plain music theory written as rules; no AI is used. */
 (function (G) {
   "use strict";

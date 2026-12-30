@@ -1,4 +1,4 @@
-/* Ocean Studio sampler: plays real recordings of instruments.
+/* oceanofwisdom.site Music Lab sampler: plays real recordings of instruments.
    Most recordings are notes from the MuseScore_General soundfont (MIT licence; see samples/NOTICE.txt and
    samples/CREDITS.txt; bansuri, tabla and dholak are CC0 recordings from Freesound), mostly one recording every four semitones; the notes between are played by speeding up or slowing down the nearest
    recording a little, the way every sampler works. Instruments with no free recording yet fall back to the
