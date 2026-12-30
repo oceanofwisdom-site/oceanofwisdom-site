@@ -25,6 +25,10 @@
 
   /* ---------- controls ---------- */
   /* Instruments are grouped in families; one family's buttons show at a time, so a phone screen stays short. */
+  /* An instrument taken off the keyboard (a repeat, a section, a voice or an imitation) is still used inside the backing styles. */
+  var SWAP = { veena: "sitar", sarangi: "violin", fiddle: "violin", strings: "violin", pizzicato: "violin", jazzguitar: "cleanguitar", overdrive: "cleanguitar", distortion: "cleanguitar", fretless: "bass", acousticbass: "contrabass", mutedtrumpet: "trumpet", brass: "trumpet", rockorgan: "organ", choir: "piano", oohs: "piano", synth: "piano", drone: "piano" };
+  function fixInst(k) { return E.INSTRUMENTS[k] && !E.INSTRUMENTS[k].hide ? k : SWAP[k] || "piano"; }
+  song.inst = fixInst(song.inst);
   var famOf = function (k) { return (E.INSTRUMENTS[k] || {}).fam || "keys"; }, curFam = famOf(song.inst);
   function showFam(f) {
     curFam = f;
@@ -32,12 +36,13 @@
     [].forEach.call($("inst").children, function (x) { x.hidden = famOf(x.dataset.k) !== f; });
   }
   E.FAMILIES.forEach(function (fv) {
-    var n = Object.keys(E.INSTRUMENTS).filter(function (k) { return k !== "bass" && k !== "drone" && famOf(k) === fv[0]; }).length;
+    var n = Object.keys(E.INSTRUMENTS).filter(function (k) { return !E.INSTRUMENTS[k].hide && famOf(k) === fv[0]; }).length;
+    if (!n) return;
     var c = document.createElement("button"); c.type = "button"; c.className = "chip"; c.dataset.f = fv[0]; c.textContent = fv[1] + " (" + n + ")";
     c.addEventListener("click", function () { showFam(fv[0]); }); $("fam").appendChild(c);
   });
   Object.keys(E.INSTRUMENTS).forEach(function (k) {
-    if (k === "bass" || k === "drone") return;
+    if (E.INSTRUMENTS[k].hide) return;
     var b = document.createElement("button"); b.type = "button"; b.textContent = E.INSTRUMENTS[k].name; b.dataset.k = k;
     b.setAttribute("aria-pressed", String(song.inst === k));
     if (E.recorded(k)) b.classList.add("recorded");
@@ -378,7 +383,7 @@
     for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
     var o = JSON.parse(new TextDecoder().decode(bytes));
     if (!M.SCALES[o.s] || !E.INSTRUMENTS[o.i] || !Array.isArray(o.n)) throw new Error("bad link");
-    return { inst: o.i, scale: o.s, sa: +o.k || 60, bpm: Math.min(150, Math.max(60, +o.b || 96)), style: M.STYLES[o.y] ? o.y : "none", length: Math.min(64, +o.L || 16),
+    return { inst: fixInst(o.i), scale: o.s, sa: +o.k || 60, bpm: Math.min(150, Math.max(60, +o.b || 96)), style: M.STYLES[o.y] ? o.y : "none", length: Math.min(64, +o.L || 16),
       lyrics: Array.isArray(o.l) ? o.l.map(String).slice(0, 32) : [], mix: o.x || {}, echo: +o.e || 0, chords: null,
       notes: o.n.slice(0, 400).map(function (a) { return { t: +a[0], d: +a[1], m: Math.min(108, Math.max(24, +a[2])), v: 0.85 }; }) };
   }

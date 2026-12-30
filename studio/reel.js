@@ -12,7 +12,7 @@
   function fresh() {
     var seed = (Date.now() ^ Math.floor(Math.random() * 1e9)) >>> 0, sc = ["happy", "romantic", "folk", "yaman"][seed % 4];
     var p = M.polish(M.compose(sc, 60, seed), 60, sc);
-    return { inst: ["bansuri", "piano", "veena", "strings"][(seed >> 3) % 4], scale: sc, sa: 60, bpm: 96, style: ["film", "lofi", "folk", "dance"][(seed >> 5) % 4], notes: p.notes, length: 32, lyrics: [], chords: M.chords(p.notes, 60, sc, 8) };
+    return { inst: ["bansuri", "piano", "sitar", "violin"][(seed >> 3) % 4], scale: sc, sa: 60, bpm: 96, style: ["film", "lofi", "folk", "dance"][(seed >> 5) % 4], notes: p.notes, length: 32, lyrics: [], chords: M.chords(p.notes, 60, sc, 8) };
   }
   var tunes = [{ name: "A brand-new tune, made for you now", song: fresh(), isNew: true }];
   var mine = null; try { mine = JSON.parse(localStorage.getItem("ocean-studio-song-v1")); } catch (e) {}
