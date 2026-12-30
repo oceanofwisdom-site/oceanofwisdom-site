@@ -5,3 +5,4 @@ test-results/
 playwright-report/
 package-lock.json
 scripts/__pycache__/lily_melody*.pyc
+scripts/__pycache__/kids_games*.pyc
