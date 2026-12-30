@@ -4,6 +4,7 @@ body{margin:0;background:radial-gradient(1200px 600px at 50% -10%,#3a2a66 0,var(
 a{color:var(--gold2)}
 .wrap{max-width:1100px;margin:0 auto;padding:14px 14px 60px}
 header.st{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2em 1em;margin:.4em 0 1em}
+header.st .site{flex-basis:100%;width:100%;margin:0 0 2px;font-size:.85em;letter-spacing:.04em;color:var(--gold2);opacity:.85}
 header.st h1{margin:0;font-size:1.8em;letter-spacing:.02em;background:linear-gradient(90deg,var(--gold2),#ff8ad8,#8fd3ff);-webkit-background-clip:text;background-clip:text;color:transparent}
 header.st p{margin:0;color:var(--mute)}
 .test{border:1px dashed var(--gold);border-radius:10px;padding:.5em .8em;color:var(--gold2);font-size:.9em;margin-bottom:1em}
