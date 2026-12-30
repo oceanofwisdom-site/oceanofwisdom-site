@@ -48,3 +48,13 @@ oceanofwisdom.site Music Lab: where the recorded sounds come from
      https://freesound.org/people/psubhashish/sounds/683487/
    Changes made: single strokes and notes cut out, shortened, faded at the end and evened in loudness; the edakka
    stroke is retuned slightly and played higher or lower to make the notes of the keyboard.
+
+5. Wikimedia Commons recordings under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/).
+   The sounds cut from them are shared under the same licence: you may reuse them if you credit the
+   recorder and share your changes the same way.
+   Kerala chenda strokes and one full melam beat, cut from two chenda melam (Sinkarimelam) recordings by
+   Wikimedia Commons user Alexabraham22da:
+     https://commons.wikimedia.org/wiki/File:Chenda_Melam.ogg
+     https://commons.wikimedia.org/wiki/File:Drishyakala_Chenda_Melam.ogg
+   The files were fetched from the Internet Archive's copy of Wikimedia Commons uploads and checked to be
+   identical to the Commons originals (SHA-1 checksums match).
