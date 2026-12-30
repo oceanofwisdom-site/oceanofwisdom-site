@@ -162,22 +162,43 @@
     dslap: function (c, o, t, v) { hit(c, o, t, 420, 380, 0.03, 0.1, 0.25 * v); noise(c, o, t, "bandpass", 2500, 1.5, 0.05, 0.25 * v); },
     shaker: function (c, o, t, v) { noise(c, o, t, "bandpass", 6000, 1.2, 0.07, 0.12 * v); }
   };
+  /* The instruments offered. "rec" names the real recording used (see sampler.js); "synth" is the page's own imitation,
+     used for instruments with no free recording yet, and for a moment while a recording loads. */
+  var pluckOf = function (k) { return function (c, o, m, t, d, v) { pluck(c, o, k, m, t, d, v); }; };
   var INSTRUMENTS = {
-    piano: { name: "Piano", play: piano },
-    synth: { name: "Synth keys", play: synth },
-    guitar: { name: "Guitar", play: function (c, o, m, t, d, v) { pluck(c, o, "guitar", m, t, d, v); } },
-    strings: { name: "Strings", play: strings },
-    bansuri: { name: "Bansuri flute", play: bansuri },
-    veena: { name: "Veena-like pluck", play: function (c, o, m, t, d, v) { pluck(c, o, "veena", m, t, d, v); } },
-    sitar: { name: "Sitar-like pluck", play: function (c, o, m, t, d, v) { pluck(c, o, "sitar", m, t, d, v); } },
-    sarangi: { name: "Sarangi-like bow", play: sarangi },
-    shehnai: { name: "Shehnai-like reed", play: shehnai },
-    bass: { name: "Bass", play: bass },
-    drone: { name: "Drone", play: drone }
+    piano:       { name: "Piano", rec: "piano", play: piano },
+    epiano:      { name: "Electric piano", rec: "epiano", play: piano },
+    guitar:      { name: "Guitar (nylon)", rec: "guitar", play: pluckOf("guitar") },
+    steelguitar: { name: "Guitar (steel)", rec: "steelguitar", play: pluckOf("guitar") },
+    strings:     { name: "Strings", rec: "strings", play: strings },
+    violin:      { name: "Violin", rec: "violin", play: strings },
+    flute:       { name: "Flute", rec: "flute", play: bansuri },
+    bansuri:     { name: "Bansuri", rec: "bansuri", play: bansuri },
+    sitar:       { name: "Sitar", rec: "sitar", play: pluckOf("sitar") },
+    veena:       { name: "Veena-like (made by this page)", play: pluckOf("veena") },
+    santoor:     { name: "Santoor-like (hammered dulcimer)", rec: "santoor", play: piano },
+    sarangi:     { name: "Sarangi-like (made by this page)", play: sarangi },
+    shehnai:     { name: "Shehnai", rec: "shehnai", play: shehnai },
+    harmonium:   { name: "Harmonium (reed organ)", rec: "harmonium", play: strings },
+    synth:       { name: "Synth keys", play: synth },
+    bass:        { name: "Bass", rec: "bass", play: bass },
+    drone:       { name: "Drone", play: drone }
   };
+  var S = function () { return G.OceanSampler; };
   G.OceanEngine = {
     INSTRUMENTS: INSTRUMENTS, DRUMS: DRUMS,
-    play: function (ctx, out, inst, midi, t, dur, vel) { (INSTRUMENTS[inst] || INSTRUMENTS.piano).play(ctx, out, midi, t, Math.max(0.05, dur), vel == null ? 0.8 : vel); },
-    drum: function (ctx, out, name, t, vel) { if (DRUMS[name]) DRUMS[name](ctx, out, t, vel == null ? 0.8 : vel); }
+    play: function (ctx, out, inst, midi, t, dur, vel) {
+      var I = INSTRUMENTS[inst] || INSTRUMENTS.piano, v = vel == null ? 0.8 : vel, d = Math.max(0.05, dur);
+      if (I.rec && S() && S().has(I.rec) && S().play(ctx, out, I.rec, midi, t, d, v)) return;
+      I.play(ctx, out, midi, t, d, v);
+    },
+    drum: function (ctx, out, name, t, vel) { var v = vel == null ? 0.8 : vel; if (S() && S().drum(ctx, out, name, t, v)) return; if (DRUMS[name]) DRUMS[name](ctx, out, t, v); },
+    /* Load the recordings a song needs before it is played or saved. */
+    ensure: function (insts) {
+      if (!S()) return Promise.resolve();
+      var need = {}; (insts || []).forEach(function (k) { var I = INSTRUMENTS[k]; if (I && I.rec) need[I.rec] = 1; else if (k === "drums") need.drums = 1; });
+      return Promise.all(Object.keys(need).map(function (k) { return S().load(k); }));
+    },
+    recorded: function (inst) { var I = INSTRUMENTS[inst]; return !!(I && I.rec); }
   };
 })(typeof window !== "undefined" ? window : this);

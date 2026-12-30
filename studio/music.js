@@ -81,7 +81,7 @@
                   drums: [[0, "dboom"], [1, "dslap"], [1.5, "dslap"], [2, "dboom"], [2.5, "dboom"], [3, "dslap"]] },
     devotional: { name: "Devotional (tabla, drone)", chordInst: "strings", chord: "pad", bass: null, drone: true,
                   drums: [[0, "dha"], [1, "ge"], [1.5, "na"], [2, "tin"], [3, "na"], [3.5, "ke"]] },
-    lofi:       { name: "Lo-fi (soft beat, piano chords)", chordInst: "piano", chord: "lofi", bass: [0, 2.5],
+    lofi:       { name: "Lo-fi (soft beat, electric piano)", chordInst: "epiano", chord: "lofi", bass: [0, 2.5],
                   drums: [[0, "kick"], [1, "snare"], [1.75, "kick"], [2.5, "kick"], [3, "snare"], [0, "hat"], [0.66, "hat"], [1, "hat"], [1.66, "hat"], [2, "hat"], [2.66, "hat"], [3, "hat"], [3.66, "hat"]] },
     dance:      { name: "Dance (four on the floor)", chordInst: "synth", chord: "stabs", bass: [0.5, 1.5, 2.5, 3.5],
                   drums: [[0, "kick"], [1, "kick"], [2, "kick"], [3, "kick"], [1, "clap"], [3, "clap"], [0.5, "openhat"], [1.5, "openhat"], [2.5, "openhat"], [3.5, "openhat"]] },
@@ -101,7 +101,7 @@
         var tones = c.tones.map(function (pc) { var m = base + pc; while (m < song.sa - 7) m += 12; return m; });
         if (st.chord === "pad") tones.forEach(function (m) { ev.push({ kind: "note", track: "chords", inst: st.chordInst, t: t0, d: 3.9, m: m, v: 0.5 }); });
         if (st.chord === "strum") [0, 1, 2, 3].forEach(function (k) { tones.forEach(function (m, j) { ev.push({ kind: "note", track: "chords", inst: "guitar", t: t0 + k + j * 0.02, d: 0.9, m: m, v: k % 2 ? 0.35 : 0.5 }); }); });
-        if (st.chord === "lofi") [0, 2.5].forEach(function (k) { tones.forEach(function (m) { ev.push({ kind: "note", track: "chords", inst: "piano", t: t0 + k, d: 1.4, m: m, v: 0.35 }); }); });
+        if (st.chord === "lofi") [0, 2.5].forEach(function (k) { tones.forEach(function (m) { ev.push({ kind: "note", track: "chords", inst: "epiano", t: t0 + k, d: 1.4, m: m, v: 0.35 }); }); });
         if (st.chord === "power") [0, 1, 2, 3].forEach(function (k) { [tones[0], tones[0] + 7, tones[0] + 12].forEach(function (mm, j) { ev.push({ kind: "note", track: "chords", inst: "guitar", t: t0 + k + j * 0.015, d: 0.8, m: mm - 12, v: 0.55 }); }); });
         if (st.chord === "stabs") [0.5, 1.5, 2.5, 3.5].forEach(function (k) { tones.forEach(function (m) { ev.push({ kind: "note", track: "chords", inst: "synth", t: t0 + k, d: 0.3, m: m + 12, v: 0.35 }); }); });
         if (st.bass) st.bass.forEach(function (k) { ev.push({ kind: "note", track: "bass", inst: "bass", t: t0 + k, d: st.chord === "stabs" ? 0.4 : 0.9, m: song.sa - 24 + c.root, v: 0.7 }); });
@@ -169,5 +169,7 @@
   }
   function syllables(text) { var m = (text || "").toLowerCase().match(/[aeiouyāīūēō\u0900-\u0dff]+/g); return m ? m.length : 0; }
 
-  G.OceanMusic = { compose: compose, polish: polish, syllables: syllables, SCALES: SCALES, SARGAM: SARGAM, WEST: WEST, KEYS: KEYS, STYLES: STYLES, inScale: inScale, nearest: nearest, tidy: tidy, chords: chords, arrange: arrange };
+  /* Every instrument a song uses, so their recordings can be loaded first. */
+  function instruments(song) { var s = {}; arrange(song).forEach(function (e) { s[e.kind === "drum" ? "drums" : e.inst] = 1; }); s[song.inst] = 1; return Object.keys(s); }
+  G.OceanMusic = { instruments: instruments, compose: compose, polish: polish, syllables: syllables, SCALES: SCALES, SARGAM: SARGAM, WEST: WEST, KEYS: KEYS, STYLES: STYLES, inScale: inScale, nearest: nearest, tidy: tidy, chords: chords, arrange: arrange };
 })(typeof window !== "undefined" ? window : this);

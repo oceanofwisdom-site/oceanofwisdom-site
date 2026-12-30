@@ -65,16 +65,18 @@
   <h2 id="r5">Good to know</h2>
   <ul class="note">
     <li>The video is made on your device as it plays, so a 30-second reel takes about 30 seconds to make. Keep this page open and on screen while it works.</li>
-    <li>MP4 (H.264 video with AAC sound) is the format YouTube, Instagram, Facebook and WhatsApp all accept. Safari on iPhone and recent Chrome make MP4. A browser that cannot record MP4 makes a WebM file instead; the page tells you if that happens, and WhatsApp and Instagram may not accept WebM.</li>
+    <li>MP4 (H.264 video with AAC sound) is the format YouTube, Instagram, Facebook and WhatsApp all accept. Where the browser has built-in H.264 and AAC encoders (Chrome and Edge on most computers and Android phones, and recent Safari), this page encodes the video itself and writes a true MP4 file; otherwise Safari records MP4 directly. A browser that cannot record MP4 makes a WebM file instead; the page tells you if that happens, and WhatsApp and Instagram may not accept WebM.</li>
     <li>Reels can be up to 60 seconds long here. Very large or very long videos may be slow on older phones.</li>
     <li>Nothing is added to your video: no watermark and no logo.</li>
   </ul>
 </section>
 </div>
 <script src="engine.js"></script>
+<script src="sampler.js"></script>
 <script src="music.js"></script>
 <script src="vendor/lame.min.js"></script>
 <script src="export.js"></script>
+<script src="mp4.js"></script>
 <script src="reel.js"></script>
 </body>
 </html>

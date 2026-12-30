@@ -55,3 +55,5 @@ h3.sub{font-size:.95em;color:var(--gold2);margin:1em 0 .4em}
 .saved{list-style:none;padding:0;margin:.5em 0;display:grid;gap:6px}
 .saved li{display:flex;gap:8px;align-items:center;flex-wrap:wrap;background:var(--panel2);border-radius:10px;padding:.4em .6em}
 .saved li span{flex:1;min-width:120px}
+.inst button.recorded::after{content:"recorded";display:block;font-size:.68em;color:var(--gold2);letter-spacing:.03em}
+.inst button[aria-pressed=true].recorded::after{color:#fff}

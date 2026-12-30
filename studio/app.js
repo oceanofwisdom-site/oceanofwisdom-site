@@ -28,7 +28,9 @@
     if (k === "bass" || k === "drone") return;
     var b = document.createElement("button"); b.type = "button"; b.textContent = E.INSTRUMENTS[k].name; b.dataset.k = k;
     b.setAttribute("aria-pressed", String(song.inst === k));
-    b.addEventListener("click", function () { song.inst = k; save(); [].forEach.call($("inst").children, function (x) { x.setAttribute("aria-pressed", String(x.dataset.k === k)); }); preview(); });
+    if (E.recorded(k)) b.classList.add("recorded");
+    b.addEventListener("click", function () { song.inst = k; save(); [].forEach.call($("inst").children, function (x) { x.setAttribute("aria-pressed", String(x.dataset.k === k)); });
+      if (E.recorded(k)) { status("Loading the recorded " + E.INSTRUMENTS[k].name.toLowerCase() + " sound…"); E.ensure([k]).then(function () { status(E.INSTRUMENTS[k].name + " is ready. Play the keys."); preview(); }); } else preview(); });
     $("inst").appendChild(b);
   });
   Object.keys(M.SCALES).forEach(function (k) { var o = new Option(M.SCALES[k].name, k); $("scale").add(o); });
@@ -118,7 +120,11 @@
   $("stop").addEventListener("click", stopAll);
   $("play").addEventListener("click", function () {
     if (!audio()) return; if (!song.notes.length) { status("Make a tune with the ✨ button, or record one first."); return; }
-    stopAll(); playing = true; $("stop").disabled = false; $("play").disabled = true;
+    stopAll(); $("play").disabled = true; status("Getting the instruments ready…");
+    E.ensure(M.instruments(song)).then(startLoop);
+  });
+  function startLoop() {
+    playing = true; $("stop").disabled = false; $("play").disabled = true;
     var ev = M.arrange(song), spb = 60 / song.bpm, loopB = song.length, start = ctx.currentTime + 0.1, sched = 0;
     ev.sort(function (a, b) { return a.t - b.t; });
     var idx = 0, loop = 0, buses = liveBuses = makeBuses(), voiceLoop = -1;
@@ -134,7 +140,7 @@
       }
       var b = ((ctx.currentTime - start) / spb) % loopB; if (b >= 0) { drawRoll(b); lightLyric(Math.floor(b / 8)); }
     }, 40);
-  });
+  }
   $("undo").addEventListener("click", function () { if (song.notes.length) { song.notes.pop(); song.chords = null; save(); drawRoll(); } });
   var armed = 0;
   $("clear").addEventListener("click", function () {                         // two taps, so a tune is never cleared by accident
@@ -343,6 +349,7 @@
   if (/^#tune=/.test(location.hash)) { try { song = unpack(location.hash.slice(6)); shared = true; } catch (e) { status("That share link could not be read."); } }
   chips(); mixer(); drawSaved();
   buildKeys(); buildLyrics(); drawRoll();
+  E.ensure([song.inst, "drums", "bass"]);                      // start loading the recorded sounds straight away
   if (shared) afterLoad("A friend's tune is open. Remix it any way you like.");
   else if (song.notes.length) { status("Your last tune is back (" + song.notes.length + " notes). Press Play loop to hear it."); $("again").disabled = false; }
 })();

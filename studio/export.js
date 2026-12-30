@@ -31,6 +31,9 @@
     s.buffer = b; s.connect(c.destination); s.start(0); return c.startRendering();
   }
   function render(song, seconds, opts) {
+    return E.ensure(M.instruments(song)).then(function () { return renderNow(song, seconds, opts); });
+  }
+  function renderNow(song, seconds, opts) {
     opts = opts || {};
     var spb = 60 / song.bpm, loopSecs = Math.max(4, Math.ceil(song.length / 4) * 4) * spb;
     var total = seconds || loopSecs * (opts.repeats || 1);
@@ -49,8 +52,10 @@
         if (vb) { var vs = vb.getChannelData(Math.min(c, vb.numberOfChannels - 1)), vm = Math.min(vs.length, n - 882); for (i = 0; i < vm; i++) dst[882 + i] += vs[i] * vg; }   // the voice, once, from the start
         var fade = Math.min(n, Math.round((seconds ? 1.5 : 0.4) * SR));   // a gentle fade at the very end
         for (i = 0; i < fade; i++) dst[n - 1 - i] *= i / fade;
-        for (i = 0; i < n; i++) if (dst[i] > 1) dst[i] = 1; else if (dst[i] < -1) dst[i] = -1;
       }
+      var peak = 0;                                                  // keep the loudest moment just below full scale, without harsh clipping
+      for (c = 0; c < 2; c++) { var ch = out.getChannelData(c); for (i = 0; i < n; i++) { var a = ch[i] < 0 ? -ch[i] : ch[i]; if (a > peak) peak = a; } }
+      if (peak > 0.95) { var k = 0.95 / peak; for (c = 0; c < 2; c++) { ch = out.getChannelData(c); for (i = 0; i < n; i++) ch[i] *= k; } }
       return out;
     });
   }
@@ -91,6 +96,24 @@
     if (!G.AudioEncoder || !G.AudioEncoder.isConfigSupported) return Promise.resolve(false);
     return G.AudioEncoder.isConfigSupported({ codec: "mp4a.40.2", sampleRate: SR, numberOfChannels: 2, bitrate: 128000 })
       .then(function (r) { return !!(r && r.supported); }).catch(function () { return false; });
+  }
+  /* Encode an AudioBuffer to AAC frames with the browser's own encoder: {frames, asc}. */
+  function aac(buf) {
+    return new Promise(function (resolve, reject) {
+      var frames = [], desc = null;
+      var enc = new G.AudioEncoder({
+        output: function (chunk, meta) { var b = new Uint8Array(chunk.byteLength); chunk.copyTo(b); frames.push(b);
+          if (meta && meta.decoderConfig && meta.decoderConfig.description && !desc) { var d = meta.decoderConfig.description; desc = new Uint8Array(d.buffer ? d.buffer.slice(d.byteOffset, d.byteOffset + d.byteLength) : d); } },
+        error: reject
+      });
+      enc.configure({ codec: "mp4a.40.2", sampleRate: buf.sampleRate, numberOfChannels: 2, bitrate: 128000 });
+      var L = buf.getChannelData(0), R = buf.getChannelData(buf.numberOfChannels > 1 ? 1 : 0), step = 4096;
+      for (var i = 0; i < L.length; i += step) {
+        var n = Math.min(step, L.length - i), d = new Float32Array(n * 2); d.set(L.subarray(i, i + n), 0); d.set(R.subarray(i, i + n), n);
+        enc.encode(new G.AudioData({ format: "f32-planar", sampleRate: buf.sampleRate, numberOfFrames: n, numberOfChannels: 2, timestamp: Math.round(i / buf.sampleRate * 1e6), data: d }));
+      }
+      enc.flush().then(function () { enc.close(); resolve({ frames: frames, asc: desc || asc(buf.sampleRate, 2) }); }, reject);
+    });
   }
   function m4a(buf) {
     return new Promise(function (resolve, reject) {
@@ -158,5 +181,5 @@
     });
   }
   function preview() { return !!(G.claude && typeof G.claude.use === "function"); }
-  G.OceanExport = { preview: preview, render: render, wav: wav, mp3: mp3, m4a: m4a, aacSupported: aacSupported, save: save, SR: SR };
+  G.OceanExport = { aac: aac, preview: preview, render: render, wav: wav, mp3: mp3, m4a: m4a, aacSupported: aacSupported, save: save, SR: SR };
 })(typeof window !== "undefined" ? window : this);

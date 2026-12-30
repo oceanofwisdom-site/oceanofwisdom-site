@@ -1,0 +1,27 @@
+Ocean Studio: where the recorded sounds come from
+
+1. MuseScore_General soundfont (MIT licence)
+   Piano, electric piano, guitars, strings, violin, flute, sitar, shehnai, reed organ (harmonium),
+   hammered dulcimer (santoor-like), bass and drum kit. Notes rendered from the soundfont; see NOTICE.txt
+   for the authors, acknowledgements and the full licence text.
+
+2. Freesound recordings, each released under CC0 1.0 (public domain dedication).
+   We cut single notes or strokes from them, shortened them, faded their ends and evened their loudness.
+   Bansuri, by PhonosUPF:
+     https://freesound.org/people/PhonosUPF/sounds/490826/  (note B3)
+     https://freesound.org/people/PhonosUPF/sounds/490809/  (note E-flat 4)
+     https://freesound.org/people/PhonosUPF/sounds/490817/  (note G4)
+     https://freesound.org/people/PhonosUPF/sounds/490811/  (note B-flat 4)
+     https://freesound.org/people/PhonosUPF/sounds/490812/  (note D5)
+     https://freesound.org/people/PhonosUPF/sounds/490816/  (note F5)
+     https://freesound.org/people/PhonosUPF/sounds/490824/  (note B-flat 5)
+   Tabla, from the pack "tabla bols" by mmiron:
+     https://freesound.org/people/mmiron/sounds/130421/  (na)
+     https://freesound.org/people/mmiron/sounds/130425/  (tin, from "tas_2")
+     https://freesound.org/people/mmiron/sounds/130419/  (tun, used in dhin)
+     https://freesound.org/people/mmiron/sounds/130423/  (ke)
+   Tabla dha, by subodh3012:   https://freesound.org/people/subodh3012/sounds/345576/
+   Tabla bayan stroke (ge), by Sycopation, cut from "duggi-8":   https://freesound.org/people/Sycopation/sounds/738147/
+   Dholak bass skin, by curesforbrokenhearts:   https://freesound.org/people/curesforbrokenhearts/sounds/536872/
+   Dholak slap, by iyankc, cut from "DHOLAK-085-01":   https://freesound.org/people/iyankc/sounds/479246/
+   Licences checked on each sound's Freesound page on 30 December 2026.
