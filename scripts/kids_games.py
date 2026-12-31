@@ -332,23 +332,41 @@ GAMES = [
          body=panel("sw", chips("len", [("3", "3 letters"), ("4", "4 letters"), ("5", "5 letters")], "3") + '<p id="sw-pic" role="img" style="font-size:4em;margin:.2em 0"></p><p class="kg-big" id="sw-word" style="letter-spacing:.2em"></p><div class="kg-row" id="sw-letters"></div><p><button type="button" class="kids-btn alt" id="sw-skip">Skip this one</button></p>'),
          how=["Say the word for the picture slowly.", "Tap the first letter, then the next, until the word is spelled.", "A wrong letter shakes and you can try again."],
          about="<p>Saying a word slowly and listening for each sound helps children spell. The words are short English words.</p>"),
-    dict(slug="chess", name="Chess", emoji="♟️", cat="board", ages="Ages 6 and up · you and the computer",
-         card="The full game of chess against a friendly computer. Legal moves are shown, and you can take a move back.",
-         title="Chess for Kids: Play Free Against a Friendly Computer", desc="Play chess free against a friendly computer: legal moves are shown as dots, with check, checkmate, castling, en passant and promotion, and take-backs.",
-         h1="Chess", lead="Tap a piece to see where it can go, then tap a dotted square. Can you checkmate the computer's king?",
-         body=panel("ch", chips("level", [("1", "Gentle computer"), ("2", "Clever computer")], "1") + '<p class="kg-row"><button type="button" class="kids-btn alt" id="ch-undo">Take back my move</button> <button type="button" class="kids-btn alt" id="ch-new">New game</button></p>', stage("ch-board", "0 0 600 600", "The chess board")),
-         how=["You are white and you move first. Tap a piece: the dots show the squares it can go to.", "Tap a dot to move there. A ring around a piece means you can take it.",
+    dict(slug="chess", name="Chess", emoji="♟️", cat="board", ages="Ages 6 and up · 2 players, or you and the computer",
+         card="The full game of chess: two players on one device, or you against a clever computer. Legal moves are shown, and you can take a move back.",
+         title="Chess for Kids: Two Players or Against a Clever Computer", desc="Play chess free: two players on one device, or against a clever computer. Legal moves are shown as dots, with check, checkmate, castling, en passant, promotion and take-backs.",
+         h1="Chess", lead="Play with a friend on one device, or try to beat the clever computer. Tap a piece to see where it can go, then tap a dotted square.",
+         body=panel("ch", chips("mode", [("cpu", "Against the clever computer"), ("two", "Two players")], "cpu") + '<p class="kg-row"><button type="button" class="kids-btn alt" id="ch-undo">Take back a move</button> <button type="button" class="kids-btn alt" id="ch-new">New game</button></p>', stage("ch-board", "0 0 600 600", "The chess board")),
+         how=["Pick Two players to play a friend on the same device, taking turns, or play against the clever computer. White moves first. Tap a piece: the dots show the squares it can go to.", "Tap a dot to move there. A ring around a piece means you can take it.",
               "Put the other king in <em>check</em> (under attack) so that it cannot escape: that is <em>checkmate</em>, and you win.", "Castling, taking a pawn <em>en passant</em> and turning a pawn into a queen all work as in real chess.",
-              "Made a mistake? Press “Take back my move”."],
+              "Made a mistake? Press “Take back a move”."],
          about="<p>Chess is believed by most chess historians to come from <em>chaturanga</em>, an Indian board game first known from around the seventh century CE; its name means “having four parts”, the four divisions of an army: elephants, chariots, horses and foot soldiers. From India the game went to Persia as <em>shatranj</em>, and from there to Europe. Not all of chaturanga's old rules are known for certain. This page plays modern chess.</p>",
          sources=WIKI.format("Chaturanga").replace("30 December", "31 December")),
-    dict(slug="cricket", name="Cricket", emoji="🏏", cat="sport", ages="Ages 5 and up · 1 player",
-         card="Face the bowler! Tap Hit at the right moment to score fours and sixes. Two overs, three wickets.",
-         title="Cricket Batting Game for Kids", desc="A cricket batting game: tap Hit when the ball reaches your bat to score ones, twos, fours and sixes. Two overs, three wickets.",
-         h1="Cricket", lead="The bowler is running in. Watch the ball and hit it at just the right moment!",
-         body=panel("cr", '<p class="kg-row"><button type="button" class="kids-btn" id="cr-go">Start</button> <button type="button" class="kids-btn" id="cr-hit" style="background:#c0282d">🏏 Hit!</button></p>', stage("cr-board", "0 0 600 400", "The cricket pitch, seen from above")),
-         how=["Press Start. The bowler bowls one ball at a time.", "Tap “Hit!”, tap the pitch, or press the space bar when the ball reaches your bat.", "Perfect timing scores six, good timing four, and so on.", "If you miss and the ball hits the stumps, you are out. You have two overs (12 balls) and three wickets."],
-         about="<p>A simple timing game inspired by batting in cricket. The scoring is our own simplified version for children.</p>"),
+    dict(slug="cricket", name="Cricket Match", emoji="🏏", cat="sport", ages="Ages 6 and up · 2 players, or you and the computer",
+         card="A six-over match in a big stadium: coin toss, team colours, bowling, batting, running, run-outs and reviews with the third umpire.",
+         title="Cricket Match for Kids: Two Players or Against the Computer", desc="A six-over cricket match for children: pick team names and jersey colours, toss the coin, bowl, bat, run and review with the third umpire. Two players or against the computer.",
+         h1="Cricket Match", lead="Two teams of six, six overs each. Toss the coin, choose to bat or bowl, and chase the target!",
+         body=('<div class="cm" id="cm"><div class="cm-stage"><canvas id="cm-canvas" width="720" height="880" role="img" aria-label="The cricket stadium, with the pitch, the players and the scoreboard"></canvas>'
+               '<div class="cm-quick" id="cm-quick" aria-label="Quick buttons"></div><div class="cm-over" id="cm-over" hidden></div></div>'
+               '<div class="cm-panel">'
+               '<div class="cm-g bowl"><h3>🔴 Bowler and fielders <small id="cm-bowl-who"></small></h3><p class="cm-keys">Keys: A D aim · W S ball · Space bowl · E throw · Q appeal · R review</p>'
+               '<div class="cm-row"><button type="button" class="cm-b" data-act="left" aria-label="Aim the ball more to the leg side">⬅</button><span class="cm-lbl">Line</span><button type="button" class="cm-b" data-act="right" aria-label="Aim the ball more to the off side">➡</button></div>'
+               '<div class="cm-row"><button type="button" class="cm-b t" data-dt="fast" aria-pressed="true">Fast</button><button type="button" class="cm-b t" data-dt="swing" aria-pressed="false">Swing</button><button type="button" class="cm-b t" data-dt="spin" aria-pressed="false">Spin</button></div>'
+               '<div class="cm-row"><button type="button" class="cm-b big green" data-act="bowl">▶ Bowl</button><button type="button" class="cm-b" data-act="throw">🎯 Throw</button><button type="button" class="cm-b" id="cm-howzat" data-act="appeal">🙌 Howzat!</button></div></div>'
+               '<div class="cm-mid"><p class="kg-stars" id="kg-stars" aria-label="0 stars"></p><p class="cm-tick" id="cm-tick" aria-live="polite"></p>'
+               '<p><button type="button" class="cm-b big teal" id="cm-drs" hidden>📺 DRS</button></p><p class="kg-row" id="cm-tools"></p></div>'
+               '<div class="cm-g bat"><h3>🏏 Batter and runners <small id="cm-bat-who"></small></h3><p class="cm-keys">Keys: ⬅ ➡ shot · Enter hit · ⬆ run · ⬇ wait · Shift review</p>'
+               '<div class="cm-row"><button type="button" class="cm-b" data-act="aimL" aria-label="Aim the shot to the left">⬅</button><span class="cm-lbl" id="cm-aim">Off side ➡</span><button type="button" class="cm-b" data-act="aimR" aria-label="Aim the shot to the right">➡</button></div>'
+               '<div class="cm-row"><button type="button" class="cm-b big red" data-act="hit">🏏 Hit!</button></div>'
+               '<div class="cm-row"><button type="button" class="cm-b green" data-act="yes">YES! Run</button><button type="button" class="cm-b" data-act="no">NO! Wait</button></div></div>'
+               '</div></div>'),
+         how=["Type your team names and pick a jersey colour for each team. Each team can be played by a person or by the computer.",
+              "Toss the coin. The winner chooses to bat or bowl first. Each team bats once: six overs, or until five batters are out.",
+              "<b>Bowler:</b> before each over, pick who bowls. One bowler may bowl two overs, the others one each, and nobody bowls two overs in a row. Aim with ⬅ ➡ (or tap the pitch), pick Fast, Swing or Spin, and press Bowl within 10 seconds.",
+              "<b>Batter:</b> choose where to hit with ⬅ ➡, and press Hit! just as the ball reaches the bat. Then press YES! to run, again for a second run, or NO! to wait.",
+              "<b>Fielders:</b> press Throw to rush to the ball, and again to throw it at the stumps for a run-out. Press Howzat! to appeal when the ball hits the pad.",
+              "<b>Reviews:</b> each team has 3 reviews (DRS) in each innings. If you think the umpire is wrong, press DRS and the third umpire checks the replay. A correct review is kept."],
+         about="<p>A cricket game made for this page, with a short six-over match and simplified rules for children. The players, the stadium and the sounds are drawn and made by this page; the team names are made up. Wides, no balls with a free hit, run-outs, stumpings, leg before wicket and reviews by a third umpire follow the ideas of real cricket, made simpler.</p>"),
 
     dict(slug="football", name="Football Penalties", emoji="⚽", cat="sport", ages="Ages 5 and up · you and the computer",
          card="A penalty shoot-out: pick where to shoot, then dive to save the computer's shots.",

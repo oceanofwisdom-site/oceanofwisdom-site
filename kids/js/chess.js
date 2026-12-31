@@ -1,7 +1,7 @@
 /* Chess for children: the full rules (check, checkmate, castling, en passant, promotion to a queen),
    against a friendly computer that looks one or two moves ahead. Legal moves are shown as dots. */
 (function () {
-  var K = Kids, svg = K.$("ch-board"), B, turn, sel = null, legal = [], over = false, busy = false, level = 1, castle, ep, history = [], flip = false;
+  var K = Kids, svg = K.$("ch-board"), B, turn, sel = null, legal = [], over = false, busy = false, mode = "cpu", castle, ep, history = [], flip = false;
   var SOLID = { k: "\u265A", q: "\u265B", r: "\u265C", b: "\u265D", n: "\u265E", p: "\u265F" };   /* the solid shapes for both sides; colour comes from the gradients */
   var VAL = { p: 100, n: 300, b: 310, r: 500, q: 900, k: 0 };
   var NAME = { p: "pawn", n: "knight", b: "bishop", r: "rook", q: "queen", k: "king" };
@@ -9,7 +9,8 @@
   function side(p) { return !p ? null : white(p) ? "w" : "b"; }
   function start() {
     B = ["rnbqkbnr", "pppppppp", "........", "........", "........", "........", "PPPPPPPP", "RNBQKBNR"].map(function (r) { return r.split("").map(function (c) { return c === "." ? "" : c; }); });
-    turn = "w"; sel = null; legal = []; over = false; busy = false; castle = { K: true, Q: true, k: true, q: true }; ep = null; history = []; K.stars(0); draw(); K.msg("You play white. Tap a piece to see where it can go.");
+    turn = "w"; sel = null; legal = []; over = false; busy = false; castle = { K: true, Q: true, k: true, q: true }; ep = null; history = []; K.stars(0); draw();
+    K.msg(mode === "two" ? "Two players: White moves first. Tap a white piece to see where it can go." : "You play white against the clever computer. Tap a piece to see where it can go.");
   }
   function onB(r, c) { return r >= 0 && r < 8 && c >= 0 && c < 8; }
   function attacked(b, r, c, by) { // is square r,c attacked by side 'by'
@@ -58,18 +59,50 @@
   function nextCastle(cs, m) { var n = { K: cs.K, Q: cs.Q, k: cs.k, q: cs.q }; if (m.p === "K") n.K = n.Q = false; if (m.p === "k") n.k = n.q = false;
     [[7, 0, "Q"], [7, 7, "K"], [0, 0, "q"], [0, 7, "k"]].forEach(function (x) { if ((m.fr === x[0] && m.fc === x[1]) || (m.tr === x[0] && m.tc === x[1])) n[x[2]] = false; }); return n; }
   function evalB(b) { var v = 0; for (var r = 0; r < 8; r++) for (var c = 0; c < 8; c++) { var p = b[r][c]; if (!p) continue; var t = p.toLowerCase(), x = VAL[t] + ((t === "n" || t === "b") ? 10 - (Math.abs(3.5 - r) + Math.abs(3.5 - c)) * 3 : 0) + (t === "p" ? (white(p) ? 6 - r : r - 1) * 6 : 0); v += white(p) ? x : -x; } return v; }
-  function search(b, s, cs, epq, depth, alpha, beta) {
+  /* ---- the clever computer: iterative deepening, alpha-beta with captures searched to the end, and best moves tried first ---- */
+  var PST = { n: [-20, -8, 0, 4, 4, 0, -8, -20], b: [-8, 0, 4, 6, 6, 4, 0, -8] };
+  function evalB(b) {
+    var v = 0, bishops = { w: 0, b: 0 };
+    for (var r = 0; r < 8; r++) for (var c = 0; c < 8; c++) { var p = b[r][c]; if (!p) continue; var t = p.toLowerCase(), wh = white(p), x = VAL[t];
+      if (t === "n" || t === "b") { x += PST[t][r] + PST[t][c]; if (t === "b") bishops[wh ? "w" : "b"]++; if ((wh && r === 7) || (!wh && r === 0)) x -= 12; }
+      else if (t === "p") { var adv = wh ? 6 - r : r - 1; x += adv * adv * 2 + ((c === 3 || c === 4) ? 10 : 0); }
+      else if (t === "k") { x += ((wh && r === 7) || (!wh && r === 0)) && (c <= 2 || c >= 6) ? 25 : 0; }
+      else if (t === "r") { var open = true; for (var rr = 0; rr < 8; rr++) if (b[rr][c] && b[rr][c].toLowerCase() === "p") open = false; if (open) x += 15; }
+      else if (t === "q") { x += 6 - Math.abs(3.5 - c) - Math.abs(3.5 - r); }
+      v += wh ? x : -x; }
+    if (bishops.w >= 2) v += 30; if (bishops.b >= 2) v -= 30;
+    return v;
+  }
+  function order(ms) { ms.forEach(function (m) { m.o = (m.cap ? VAL[m.cap.toLowerCase()] * 10 - VAL[m.p.toLowerCase()] : 0) + (m.p.toLowerCase() === "p" && (m.tr === 0 || m.tr === 7) ? 8000 : 0) + (m.castle ? 50 : 0); }); return ms.sort(function (a, b) { return b.o - a.o; }); }
+  var deadline = 0, aborted = false, nodes = 0;
+  function quies(b, s, alpha, beta, d) {
+    var stand = (s === "w" ? 1 : -1) * evalB(b); if (stand >= beta) return beta; if (stand > alpha) alpha = stand; if (d > 5) return alpha;
+    var ms = order(pseudo(b, s, {}, null).filter(function (m) { return m.cap; }));
+    for (var i = 0; i < ms.length; i++) { var nb = apply(b, ms[i]); if (inCheck(nb, s)) continue; var v = -quies(nb, s === "w" ? "b" : "w", -beta, -alpha, d + 1); if (v >= beta) return beta; if (v > alpha) alpha = v; }
+    return alpha;
+  }
+  function negamax(b, s, cs, epq, depth, alpha, beta, ply) {
+    if ((++nodes & 1023) === 0 && Date.now() > deadline) aborted = true; if (aborted) return 0;
     var ms = legalMoves(b, s, cs, epq);
-    if (!ms.length) return inCheck(b, s) ? (s === "b" ? 99999 : -99999) : 0;
-    if (depth === 0) return evalB(b);
-    var best = s === "w" ? -1e9 : 1e9;
-    for (var i = 0; i < ms.length; i++) { var m = ms[i], v = search(apply(b, m), s === "w" ? "b" : "w", nextCastle(cs, m), m.dbl ? [(m.fr + m.tr) / 2, m.fc] : null, depth - 1, alpha, beta);
-      if (s === "w") { if (v > best) best = v; if (v > alpha) alpha = v; } else { if (v < best) best = v; if (v < beta) beta = v; } if (beta <= alpha) break; }
+    if (!ms.length) return inCheck(b, s) ? -99999 + ply : 0;
+    if (depth <= 0) return quies(b, s, alpha, beta, 0);
+    order(ms); var best = -1e9;
+    for (var i = 0; i < ms.length; i++) { var m = ms[i], v = -negamax(apply(b, m), s === "w" ? "b" : "w", nextCastle(cs, m), m.dbl ? [(m.fr + m.tr) / 2, m.fc] : null, depth - 1, -beta, -alpha, ply + 1);
+      if (aborted) return 0; if (v > best) best = v; if (v > alpha) alpha = v; if (alpha >= beta) break; }
     return best;
   }
   function cpu() {
-    var ms = legalMoves(B, "b", castle, ep), best = null, bv = 1e9;
-    ms.forEach(function (m) { var v = search(apply(B, m), "w", nextCastle(castle, m), m.dbl ? [(m.fr + m.tr) / 2, m.fc] : null, level, -1e9, 1e9) + Math.random() * (level === 1 ? 60 : 12); if (v < bv) { bv = v; best = m; } });
+    var ms = order(legalMoves(B, "b", castle, ep)), best = ms[0], prevBest = null; deadline = Date.now() + 1400; aborted = false; nodes = 0;
+    for (var depth = 1; depth <= 6; depth++) {
+      var bestHere = null, bv = -1e9, alpha = -1e9;
+      if (prevBest) { ms.splice(ms.indexOf(prevBest), 1); ms.unshift(prevBest); }
+      for (var i = 0; i < ms.length; i++) { var m = ms[i], v = -negamax(apply(B, m), "w", nextCastle(castle, m), m.dbl ? [(m.fr + m.tr) / 2, m.fc] : null, depth - 1, -1e9, -alpha, 1);
+        if (aborted) break; v += Math.random() * 2; if (v > bv) { bv = v; bestHere = m; } if (v > alpha) alpha = v; }
+      if (aborted && !bestHere) break;
+      if (bestHere && !aborted) { best = bestHere; prevBest = bestHere; if (bv > 90000) break; }
+      else if (bestHere && aborted && bv > -1e8 && prevBest === null) best = bestHere;
+      if (aborted || Date.now() > deadline) break;
+    }
     doMove(best); busy = false;
   }
   function doMove(m) {
@@ -80,11 +113,14 @@
   }
   function status(m) {
     var ms = legalMoves(B, turn, castle, ep), chk = inCheck(B, turn);
-    if (!ms.length) { over = true; if (chk) { var youWon = turn === "b"; K.msg(youWon ? "Checkmate! You win! 🏆" : "Checkmate. The computer wins this time. Try again!"); if (youWon) { K.cheer(); K.stars(3); } } else K.msg("Stalemate: nobody can move, so it is a draw."); return; }
-    var who = turn === "w" ? "Your turn" : "The computer is thinking…";
-    var said = m ? (m.castle ? (turn === "b" ? "You castled. " : "The computer castled. ") : m.cap ? (turn === "b" ? "You took a " + NAME[m.cap.toLowerCase()] + ". " : "The computer took your " + NAME[m.cap.toLowerCase()] + ". ") : "") : "";
-    K.msg(said + (chk ? "Check! " : "") + who + (chk && turn === "w" ? ": protect your king." : "."));
-    if (turn === "b") { busy = true; setTimeout(cpu, 350); }
+    var two = mode === "two", mover = turn === "w" ? "Black" : "White", next = turn === "w" ? "White" : "Black";
+    if (!ms.length) { over = true;
+      if (chk) { if (two) { K.msg("Checkmate! " + mover + " wins! 🏆"); K.cheer(); K.stars(3); } else { var youWon = turn === "b"; K.msg(youWon ? "Checkmate! You beat the clever computer! 🏆" : "Checkmate. The computer wins this time. Try again!"); if (youWon) { K.cheer(); K.stars(3); } } }
+      else K.msg("Stalemate: nobody can move, so it is a draw."); return; }
+    var who = two ? next + " to move" : turn === "w" ? "Your turn" : "The computer is thinking…";
+    var said = !m ? "" : m.castle ? (two ? mover + " castled. " : turn === "b" ? "You castled. " : "The computer castled. ") : m.cap ? (two ? mover + " took a " + NAME[m.cap.toLowerCase()] + ". " : turn === "b" ? "You took a " + NAME[m.cap.toLowerCase()] + ". " : "The computer took your " + NAME[m.cap.toLowerCase()] + ". ") : "";
+    K.msg(said + (chk ? "Check! " : "") + who + (chk && (two || turn === "w") ? ": protect the king." : "."));
+    if (!two && turn === "b") { busy = true; setTimeout(cpu, 350); }
   }
   function sq(r, c) { return flip ? [7 - r, 7 - c] : [r, c]; }
   function draw() {
@@ -109,15 +145,17 @@
     for (var i = 0; i < 8; i++) { K.svg("text", { x: (flip ? 7 - i : i) * s + 4, y: 600 - 4, "font-size": 12, fill: "#5a3a1a" }, svg, "abcdefgh"[i]); K.svg("text", { x: 2, y: (flip ? 7 - i : i) * s + 14, "font-size": 12, fill: "#5a3a1a" }, svg, 8 - i); }
   }
   function tap(r, c) {
-    if (over || busy || turn !== "w") return;
+    if (over || busy || (mode !== "two" && turn !== "w")) return;
     var m = legal.filter(function (x) { return x.tr === r && x.tc === c; })[0];
     if (m) { doMove(m); return; }
-    if (B[r][c] && side(B[r][c]) === "w") { sel = [r, c]; legal = legalMoves(B, "w", castle, ep).filter(function (x) { return x.fr === r && x.fc === c; }); draw(); K.msg(legal.length ? "Your " + NAME[B[r][c].toLowerCase()] + " can go to the dotted squares." : "That " + NAME[B[r][c].toLowerCase()] + " cannot move right now."); return; }
+    if (B[r][c] && side(B[r][c]) === turn) { sel = [r, c]; legal = legalMoves(B, turn, castle, ep).filter(function (x) { return x.fr === r && x.fc === c; }); draw(); K.msg(legal.length ? (mode === "two" ? (turn === "w" ? "White's " : "Black's ") : "Your ") + NAME[B[r][c].toLowerCase()] + " can go to the dotted squares." : "That " + NAME[B[r][c].toLowerCase()] + " cannot move right now."); return; }
     sel = null; legal = []; draw();
   }
   K.$("ch-new").addEventListener("click", start);
-  K.$("ch-undo").addEventListener("click", function () { if (busy || history.length < 2) return; history.pop(); var h = history.pop(); B = h.B; castle = h.castle; ep = h.ep; turn = h.turn; over = false; sel = null; legal = []; draw(); K.msg("Move taken back. Your turn."); });
-  [].forEach.call(document.querySelectorAll("[data-level]"), function (x) { x.addEventListener("click", function () { level = +x.getAttribute("data-level"); [].forEach.call(document.querySelectorAll("[data-level]"), function (y) { y.setAttribute("aria-pressed", String(y === x)); }); start(); }); });
+  K.$("ch-undo").addEventListener("click", function () {
+    if (busy) return; var n = mode === "two" ? 1 : 2; if (history.length < n) return; var h; while (n--) h = history.pop();
+    B = h.B; castle = h.castle; ep = h.ep; turn = h.turn; over = false; sel = null; legal = []; draw(); K.msg("Move taken back. " + (mode === "two" ? (turn === "w" ? "White" : "Black") + " to move." : "Your turn.")); });
+  [].forEach.call(document.querySelectorAll("[data-mode]"), function (x) { x.addEventListener("click", function () { mode = x.getAttribute("data-mode"); [].forEach.call(document.querySelectorAll("[data-mode]"), function (y) { y.setAttribute("aria-pressed", String(y === x)); }); start(); }); });
   K.muteButton(K.$("ch-tools"));
   start();
 })();
