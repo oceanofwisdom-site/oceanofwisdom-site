@@ -31,7 +31,7 @@
     box.style.width = x + "px";
   }
   function flash(m, cls, ms) { var k = keyEl[m]; if (!k) return; k.classList.add(cls); setTimeout(function () { k.classList.remove(cls); }, ms || 220); }
-  function sound(m, dur, vel) { audio(); E.play(ctx, out, inst, m, ctx.currentTime + 0.01, Math.max(0.15, dur), vel == null ? 0.85 : vel); }
+  function sound(m, dur, vel, dest) { audio(); E.play(ctx, dest || out, inst, m, ctx.currentTime + 0.01, Math.max(0.15, dur), vel == null ? 0.85 : vel); }
   function showNext() {
     Object.keys(keyEl).forEach(function (m) { keyEl[m].classList.remove("next"); });
     var s = steps[idx]; if (!s) return; var k = keyEl[s.m]; if (!k) return;
@@ -53,12 +53,24 @@
   }
 
   /* ---- modes ---- */
-  function stop() { timers.forEach(clearTimeout); timers = []; mode = ""; along = null; Object.keys(keyEl).forEach(function (m) { keyEl[m].classList.remove("next", "hit"); }); }
+  /* Every Listen or Play along sends its notes through its own volume control ("bus"). The notes of a tune are booked ahead on the
+     sound clock, so Stop (or starting another tune) turns that bus down at once and unplugs it: nothing booked can still be heard,
+     and two tunes never play on top of each other. Keys the child presses go straight out, so they are never cut off. */
+  var bus = null;
+  function newBus() { audio(); killBus(); bus = ctx.createGain(); bus.connect(out); return bus; }
+  function killBus() {
+    if (!bus) return; var b = bus, t = ctx.currentTime; bus = null;
+    try { b.gain.cancelScheduledValues(t); b.gain.setValueAtTime(b.gain.value, t); b.gain.linearRampToValueAtTime(0, t + 0.03); } catch (e) {}
+    setTimeout(function () { try { b.disconnect(); } catch (e) {} }, 60);
+  }
+  function stop() { killBus(); timers.forEach(clearTimeout); timers = []; mode = ""; along = null; Object.keys(keyEl).forEach(function (m) { keyEl[m].classList.remove("next", "hit"); }); }
   function listen() {
-    if (!cur) return; stop(); audio(); mode = "listen"; var s = spb(), t0 = ctx.currentTime + 0.25;
+    if (!cur) return; stop(); audio(); mode = "listen"; var s = spb(), my = newBus();
     E.ensure([inst]).then(function () {
+      if (bus !== my) return;                              // stopped (or another tune started) while the sounds were loading
+      var t0 = ctx.currentTime + 0.25;
       steps.forEach(function (st, i) {
-        E.play(ctx, out, inst, st.m, t0 + st.t * s, Math.max(0.15, st.d * s * 0.95), 0.85);
+        E.play(ctx, my, inst, st.m, t0 + st.t * s, Math.max(0.15, st.d * s * 0.95), 0.85);
         timers.push(setTimeout(function () { flash(st.m, "hit", Math.max(120, st.d * s * 900)); lcd(cur.name.toUpperCase(), "Listening: " + noteName(st.m), (i + 1) / steps.length); }, (0.25 + st.t * s) * 1000));
       });
       var end = steps.length ? steps[steps.length - 1].t + steps[steps.length - 1].d : 0;
@@ -71,13 +83,14 @@
   }
   function playAlong() {
     if (!cur) return; stop(); audio(); mode = "along"; var s = spb() * 1.25, hits = 0;
-    along = { hits: 0 };
+    along = { hits: 0 }; var my = newBus();
     E.ensure([inst]).then(function () {
+      if (bus !== my) return;
       steps.forEach(function (st, i) {
         timers.push(setTimeout(function () {
           if (along) along.want = { m: st.m, i: i, got: false };
           idx = i; showNext(); lcd(cur.name.toUpperCase(), "Play along: " + noteName(st.m) + "   (" + (along ? along.hits : 0) + " in time)", (i + 1) / steps.length);
-          timers.push(setTimeout(function () { if (along && along.want && along.want.i === i && !along.want.got) sound(st.m, st.d * s * 0.9, 0.35); }, Math.max(140, st.d * s * 450)));
+          timers.push(setTimeout(function () { if (along && along.want && along.want.i === i && !along.want.got) sound(st.m, st.d * s * 0.9, 0.35, my); }, Math.max(140, st.d * s * 450)));
         }, (0.6 + st.t * s) * 1000));
       });
       var end = steps[steps.length - 1].t + steps[steps.length - 1].d;
@@ -172,11 +185,12 @@
   }
   function mark() { [].forEach.call($("patches").children, function (b) { var on = b.dataset.k === inst; b.classList.toggle("on", on); b.setAttribute("aria-pressed", String(on)); if (on && b.scrollIntoView) { var bx = $("patches"); if (bx.scrollWidth > bx.clientWidth) bx.scrollLeft = b.offsetLeft - bx.offsetLeft - bx.clientWidth / 2 + b.offsetWidth / 2; } }); var fb = $("fams").querySelector(".on"); if (fb) { var fx = $("fams"); if (fx.scrollWidth > fx.clientWidth) fx.scrollLeft = fb.offsetLeft - fx.offsetLeft - fx.clientWidth / 2 + fb.offsetWidth / 2; } }
   function pick(k) {
-    if (!E.INSTRUMENTS[k]) return; inst = k; sel.value = k; if (famOf[k][0] !== fam) showFam(famOf[k][0]); else mark();
+    if (!E.INSTRUMENTS[k]) return; var was = mode; if (was === "listen" || was === "along") stop();   // one sound at a time
+    inst = k; sel.value = k; if (famOf[k][0] !== fam) showFam(famOf[k][0]); else mark();
     var n = ORDER.indexOf(k) + 1, nm = E.INSTRUMENTS[k].name.toUpperCase();
     $("lcd-patch").textContent = "PATCH " + ("00" + n).slice(-3) + " / " + ORDER.length; $("lcd-fam").textContent = (SHORT[famOf[k][0]] || "").toUpperCase();
     lcd(nm, "Loading the recorded sound…");
-    E.ensure([k]).then(function () { if (inst === k) lcd(nm, "Ready. " + (E.INSTRUMENTS[k].strokes ? "Each key plays a different stroke. " : "") + (cur ? "Press Learn it." : "Pick a tune.")); });
+    E.ensure([k]).then(function () { if (inst === k && was === "listen" && !mode) return listen(); if (inst === k && was === "along" && !mode) return playAlong(); if (inst === k) lcd(nm, "Ready. " + (E.INSTRUMENTS[k].strokes ? "Each key plays a different stroke. " : "") + (cur ? "Press Learn it." : "Pick a tune.")); });
   }
   function step(d) { var i = ORDER.indexOf(inst); pick(ORDER[(i + d + ORDER.length) % ORDER.length]); }
   $("p-prev").addEventListener("click", function () { step(-1); });
