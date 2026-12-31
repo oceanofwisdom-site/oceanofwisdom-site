@@ -87,6 +87,7 @@
 .cm-b:active{transform:translateY(3px);box-shadow:0 1px 0 #b8892a}
 .cm-b[aria-pressed=true]{background:linear-gradient(#ffe066,#f0b400);box-shadow:0 4px 0 #a07000,0 0 0 3px #3a2a08 inset}
 .cm-b.big{font-size:18px;padding:.45em 1.1em}
+.cm-b.cam{background:linear-gradient(#eef4ff,#bcd3fb);color:#123a7a;box-shadow:0 4px 0 #6d8fc7;font-size:14px}
 .cm-b.green{background:linear-gradient(#7be07b,#2e9c2e);color:#fff;box-shadow:0 4px 0 #1d6b1d}
 .cm-b.red{background:linear-gradient(#ff7a7a,#d0213a);color:#fff;box-shadow:0 4px 0 #8a1020}
 .cm-b.teal{background:linear-gradient(#7ff0e8,#0fa3b1);color:#05302f;box-shadow:0 4px 0 #087078;animation:cm-up .5s ease-in-out infinite alternate}

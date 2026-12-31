@@ -21,19 +21,36 @@
   var FACE = { ump: { r: [0, 0, 348, 276], c: [168, 171], rx: 87, skin: "#eba380" },        // where each face is in the sheet, its centre and half-width
                kp: { r: [358, 0, 156, 138], c: [78, 69], rx: 63, skin: "#ba7250" },
                bat: { r: [524, 0, 180, 174], c: [90, 81], rx: 75, skin: "#d8946a" } };
-  var CAM_BAT = { zc: 80, ch: 4.8, foc: 12000, hy: -160 }, CAM_FIELD = { zc: 38, ch: 7, foc: 960, hy: 300 };
-  var cam = { zc: 80, ch: 4.8, foc: 12000, hy: -160 }, camAt = 0;
-  function P(x, z, h) { var d = cam.zc - z; if (d < 0.6) d = 0.6; var s = cam.foc / d; return { x: CX + x * s, y: cam.hy + (cam.ch - (h || 0)) * s, s: s }; }
-  function ground(sx, sy) { var s = (sy - cam.hy) / cam.ch; if (s <= 0) return null; var d = cam.foc / s; return { x: (sx - CX) / s, z: cam.zc - d }; }
-  function wideView() { return !!shot || !!run || st === "throw"; }
-  function moveCam() {                                   // ease the camera towards the view this moment needs
-    var dt = Math.min(0.1, Math.max(0, now - camAt)); camAt = now;
-    var t = wideView() ? CAM_FIELD : CAM_BAT, k = 1 - Math.exp(-dt * 3.2 * SPEED);
-    // ease the focal length in its logarithm, so the zoom feels even
-    var lf = Math.log(cam.foc) + (Math.log(t.foc) - Math.log(cam.foc)) * k;
-    cam.zc += (t.zc - cam.zc) * k; cam.ch += (t.ch - cam.ch) * k; cam.hy += (t.hy - cam.hy) * k; cam.foc = Math.exp(lf);
+  /* One camera, high up on the off side and a little towards the bowler's end, looking across the pitch: from here you see the
+     striker's face and the keeper on the left, the bowler running in and the umpire behind the stumps on the right, the umpire
+     at square leg, the fielders, and the crowd behind them. x is the off side of a right-handed batter, z runs from the
+     striker's stumps (0) to the bowler's (20), h is height; all in metres. People are drawn a little larger than true scale (PS),
+     as in a picture book, so their faces show. */
+  var CAM = { x: 12, h: 10, z: 39, tx: -2, th: 0, tz: 8, foc: 1400, cy: 380 }, PS = 1.7, showMap = true;
+  var CB = (function () {                                  // the camera's own right, up and forward directions
+    var fx = CAM.tx - CAM.x, fh = CAM.th - CAM.h, fz = CAM.tz - CAM.z, fl = Math.hypot(fx, fh, fz); fx /= fl; fh /= fl; fz /= fl;
+    var rx = fz, rh = 0, rz = -fx, rl = Math.hypot(rx, rz); rx /= rl; rz /= rl;           // right = up x forward
+    var ux = rh * fz - rz * fh, uh = rz * fx - rx * fz, uz = rx * fh - rh * fx;             // up = right x forward, flipped below
+    if (uh < 0) { ux = -ux; uh = -uh; uz = -uz; }
+    return { f: [fx, fh, fz], r: [rx, rh, rz], u: [ux, uh, uz] };
+  })();
+  function depth(x, z, h) { return (x - CAM.x) * CB.f[0] + ((h || 0) - CAM.h) * CB.f[1] + (z - CAM.z) * CB.f[2]; }
+  function P(x, z, h) {
+    var dx = x - CAM.x, dh = (h || 0) - CAM.h, dz = z - CAM.z, Z = dx * CB.f[0] + dh * CB.f[1] + dz * CB.f[2]; if (Z < 0.6) Z = 0.6;
+    var X = dx * CB.r[0] + dh * CB.r[1] + dz * CB.r[2], Y = dx * CB.u[0] + dh * CB.u[1] + dz * CB.u[2], s = CAM.foc / Z;
+    return { x: CX + X * s, y: CAM.cy - Y * s, s: s };
+  }
+  function ground(sx, sy) {                                // where a tap on the screen meets the ground
+    var a = (sx - CX) / CAM.foc, b = -(sy - CAM.cy) / CAM.foc, d = [0, 1, 2].map(function (i) { return CB.f[i] + a * CB.r[i] + b * CB.u[i]; });
+    if (d[1] >= 0) return null; var t = -CAM.h / d[1]; return { x: CAM.x + d[0] * t, z: CAM.z + d[2] * t };
+  }
+  function moveCam() {}
+  var ROPE_TOP = 400;
+  function facing(x, z, lx, lz) {                          // does a person at (x, z) looking along (lx, lz) face the camera?
+    var cx = CAM.x - x, cz = CAM.z - z, n = Math.hypot(cx, cz) * (Math.hypot(lx, lz) || 1); return (cx * lx + cz * lz) / n > -0.25;
   }
   var BC = { x: 0, z: 10 }, BR = 32;                       // the boundary rope: a circle round the middle of the pitch
+  ROPE_TOP = (function () { var m = 1e9; for (var a = 0; a < 360; a += 2) m = Math.min(m, P(BC.x + BR * Math.sin(a * Math.PI / 180), BC.z + BR * Math.cos(a * Math.PI / 180), 0).y); return m; })();
   var END = [0, 20], CREASE = [1.2, 18.8];                  // stumps at each end, and the popping creases
 
   /* ---------- helpers ---------- */
@@ -180,29 +197,44 @@
   function setBowler(k) { inn.bowler = k; inn.ob = 0; overlay(""); say(bowlT().players[k].name + " will bowl to " + batT().players[inn.end[0]].name + "."); readyBall(); }
 
   /* ---------- the field ---------- */
-  var SPOTS = [{ x: 12, z: 2.5, n: "Point" }, { x: 9, z: 17, n: "Cover" }, { x: -12, z: 11, n: "Midwicket" }, { x: -5, z: 31, n: "Long-on" }];
+  // Where the four fielders stand (x > 0 is the off side of a right-handed batter). A fast bowler gets a slip for the edge and a fine leg;
+  // a spinner brings the field in to save singles, with the keeper right up at the stumps.
+  var FIELDS = {
+    fast: [{ x: 2.6, z: -10, n: "Slip" }, { x: 13, z: 1.5, n: "Point" }, { x: -12, z: 9, n: "Midwicket" }, { x: -15, z: -13, n: "Fine leg" }],
+    swing: [{ x: 2.4, z: -6.5, n: "Slip" }, { x: 11, z: 10, n: "Cover" }, { x: -12, z: 9, n: "Midwicket" }, { x: -6, z: 31, n: "Long-on" }],
+    spin: [{ x: 10, z: 1.5, n: "Point" }, { x: 9, z: 9, n: "Cover" }, { x: -10, z: 8, n: "Midwicket" }, { x: -6, z: 31, n: "Long-on" }]
+  };
+  var KEEP = { fast: { x: 0.9, z: -11 }, swing: { x: 0.7, z: -6 }, spin: { x: 0.55, z: -0.9 } };   // standing back, half back, standing up
+  var RUN = { fast: { z: 31, x: 1.1, t: 1.25 }, swing: { z: 28, x: 1.0, t: 1.1 }, spin: { z: 24.5, x: 0.8, t: 0.85 } };  // run-up start and time
+  var SPOTS = FIELDS.fast;
   function placeFielders() {                          // the keeper and five others; their places are set when the bowler is known
-    fielders = [{ id: KEEPER, home: { x: 1.4, z: -2.4 }, x: 1.4, z: -2.4, keeper: true }];
+    fielders = [{ id: KEEPER, home: { x: KEEP.fast.x, z: KEEP.fast.z }, x: KEEP.fast.x, z: KEEP.fast.z, keeper: true }];
     [0, 1, 2, 3, 4].forEach(function (j) { fielders.push({ id: j, home: null, x: 0, z: 0 }); });
   }
+  function fieldNote() {
+    say({ fast: "Fast bowling: the keeper stands well back, a slip waits for an edge, and fine leg guards the boundary behind.",
+          swing: "Swing bowling: the keeper stands half way back, with a slip for the edge.",
+          spin: "Spin bowling: the keeper comes right up to the stumps, ready to stump, and the fielders come in to save singles." }[dtype]);
+  }
   function arrangeField() {
-    var spot = 0;
+    var spot = 0; SPOTS = FIELDS[dtype] || FIELDS.fast; var kp = KEEP[dtype] || KEEP.fast, ru = RUN[dtype] || RUN.fast;
     fielders.forEach(function (f) {
-      if (f.keeper) { f.x = 1.4; f.z = -2.4; f.home = { x: 1.4, z: -2.4 }; return; }
-      if (f.id === inn.bowler) { f.bowler = true; f.home = { x: 0.75, z: 22.5 }; f.x = 0.75; f.z = 27; return; }
-      f.bowler = false; var s = SPOTS[spot++ % SPOTS.length]; f.home = { x: s.x, z: s.z }; f.x = s.x; f.z = s.z;
+      if (f.keeper) { f.home = { x: kp.x, z: kp.z }; f.n = "Keeper"; return; }                   // walks to the new place
+      if (f.id === inn.bowler) { f.bowler = true; f.n = "Bowler"; f.home = { x: ru.x, z: ru.z }; return; }
+      f.bowler = false; var s2 = SPOTS[spot++ % SPOTS.length]; f.n = s2.n; f.home = { x: s2.x, z: s2.z };
     });
+    fielders.forEach(function (f) { if (!f.placed) { f.x = f.home.x; f.z = f.home.z; f.placed = true; } });   // at the start of an innings, everyone is already in place
   }
 
   /* ---------- each ball ---------- */
   function readyBall() {
-    arrangeField(); fielders.forEach(function (f) { f.rush = false; }); ran = 0; ball = null; shot = null; run = null; hold = null; throwB = null; appealWin = null; decided = null; batSwing = -1; stumpsDown = [0, 0]; bails = []; umpSig = null;
+    fielders.forEach(function (f) { f.rush = false; }); ran = 0; ball = null; shot = null; run = null; hold = null; throwB = null; appealWin = null; decided = null; batSwing = -1; stumpsDown = [0, 0]; bails = []; umpSig = null;
     len = null; st = "ready"; stT = now; clock = 10; bowlerAnim = 0;
     if (inn.freeHit) banner = { t: "FREE HIT!", sub: "You can't be out this ball, except run out", at: now, dur: 1.8, col: "#f0a81c" };
     var bt = bowlT();
-    if (!bt.human) { dtype = pick(["fast", "fast", "swing", "spin"]); line = clamp(rnd(-0.35, 0.75) + (Math.random() < 0.08 ? 0.9 : 0), -1.0, 1.6); cpuBowlAt = now + rnd(1.2, 2.4); }
+    if (!bt.human) { dtype = bt.players[inn.bowler].style || (bt.players[inn.bowler].style = pick(["fast", "fast", "swing", "spin"])); line = clamp(rnd(-0.35, 0.75) + (Math.random() < 0.08 ? 0.9 : 0), -1.0, 1.6); cpuBowlAt = now + rnd(1.2, 2.4); }
     if (!batT().human) aim = pick([-1, 0, 1, 1, 2]);
-    drawButtons();
+    arrangeField(); drawButtons();
   }
   var cpuBowlAt = 0;
   function lengthFor(t) { return len != null ? len : t === "fast" ? 7 : t === "swing" ? 6 : 4.2; }
@@ -214,12 +246,12 @@
     var swing = dtype === "swing" ? (line > 0.2 ? -0.5 : 0.5) * rnd(0.6, 1) : 0, turn = dtype === "spin" ? rnd(-0.45, 0.45) : 0;
     var lx = line + rnd(-0.12, 0.12), ha = { fast: 0.62, swing: 0.52, spin: 0.45 }[dtype] + (5.5 - zp) * 0.05 + rnd(-0.08, 0.08);
     ball = { t0: 0, T: T0, zp: zp, line: lx, swing: swing, turn: turn, xp: lx - turn, ha: ha, noBall: noBall, released: false, fp: (19 - zp) / (19 - 0.6), wide: lx > 1.25 || lx < -0.8, bounced: false,
-      x: 0.55, z: 19, h: 2.1, by: b.name };
+      x: 0.27, z: 19, h: 2.15, by: b.name };
     say(b.name + " runs in… " + { fast: "a fast ball", swing: "a swinging ball", spin: "a spinning ball" }[dtype] + "!");
   }
   function ballPos(b, u) {                               // u: 0 at the bowler's hand, 1 at the batsman (z = 0.6)
     var z = 19 + (0.6 - 19) * u, x, h;
-    if (u <= b.fp) { var k = u / b.fp; x = 0.55 + (b.xp - 0.55) * k + b.swing * Math.sin(Math.PI * k) * 0.6; h = 2.1 * (1 - k) + 0.9 * Math.sin(Math.PI * k) * 0.5; if (b.swing && k > 0) x += b.swing * k * 0.15; }
+    if (u <= b.fp) { var k = u / b.fp; x = 0.27 + (b.xp - 0.27) * k + b.swing * Math.sin(Math.PI * k) * 0.6; h = 2.1 * (1 - k) + 0.9 * Math.sin(Math.PI * k) * 0.5; if (b.swing && k > 0) x += b.swing * k * 0.15; }
     else { var k2 = (u - b.fp) / (1 - b.fp); x = b.xp + (b.line - b.xp) * k2; h = b.ha * Math.sin(Math.PI * 0.5 * k2) + (u > 1 ? (u - 1) * 0.6 : 0); }
     return { x: x, z: z, h: Math.max(0, h) };
   }
@@ -464,6 +496,7 @@
       if (st === "inplay" && bw) L.push(["throw", hold ? "🎯 Throw!" : "🏃 Rush!", ""]);
       if (st === "appeal" && bw) L.push(["appeal", "🙌 Howzat!", "red"]);
       if (prompt && T[prompt.who].human) L.push([prompt.who === inn.bat ? "drsBat" : "drsBowl", "📺 DRS", "teal"]);
+      L.push(["map", showMap ? "🗺️ Map: on" : "🗺️ Map: off", "cam"]);
     }
     var sig = L.map(function (x) { return x[0] + x[1]; }).join("|"); if (sig === qSig) return; qSig = sig;
     var q = $("cm-quick"); q.innerHTML = "";
@@ -481,7 +514,7 @@
       if (!bowlT().human && now >= cpuBowlAt) bowl();
       else if (clock <= 0) { say("Time's up! The ball is bowled."); bowl(); }
     }
-    if (st === "runup") { bowlerAnim = (now - stT) / 0.9; if (bowlerAnim >= 1) { st = "delivery"; stT = now; ball.t0 = now; ball.released = true; } }
+    if (st === "runup") { bowlerAnim = (now - stT) / (RUN[dtype] || RUN.fast).t; if (bowlerAnim >= 1) { st = "delivery"; stT = now; ball.t0 = now; ball.released = true; } }
     if (st === "delivery") {
       var u = (now - ball.t0) / ball.T; var p = ballPos(ball, Math.min(u, 1)); ball.x = p.x; ball.z = p.z; ball.h = p.h;
       if (!ball.bounced && u >= ball.fp) { ball.bounced = true; sfx("bounce"); }
@@ -489,7 +522,8 @@
       if (u >= 1) judgeAtBat();
     }
     if (st === "keeper" || st === "appeal" || st === "umpire" || st === "drs" || st === "review") {
-      if (ball && ball.toKeeper && ball.z > -2.2) { ball.z -= dt * 16; ball.h = Math.max(0.5, ball.h); ball.x += (0.9 - ball.x) * dt * 3; }
+      var kf = fielders.filter(function (f) { return f.keeper; })[0] || { x: 0.9, z: -2.2 };
+      if (ball && ball.toKeeper && ball.z > kf.z + 0.4) { ball.z -= dt * 16; ball.h = Math.max(0.5, ball.h - dt * (ball.h > 0.8 ? 0.5 : 0)); ball.x += (kf.x - 0.15 - ball.x) * dt * 3; }
     }
     if (st === "appeal" && appealWin && now > appealWin.until) { appealWin = null; say("No appeal. Play on."); ballDone(true, 0); }
     if (st === "drs" && prompt && now > prompt.until) { var gv = decided.given; prompt = null; say("No review."); finishDecision(gv, false); }
@@ -545,8 +579,11 @@
       var far = dist(shot.plan.p, { x: 0, z: 10 }); if (far > 24 && ran < 1) startRun();
     }
     // fielders walk back between balls
-    if (["ready", "runup", "delivery", "done", "bowler"].indexOf(st) >= 0) fielders.forEach(function (f) { if (f.home && !(f.bowler && st === "runup")) moveTo(f, f.bowler && st !== "done" ? { x: 0.4, z: 27 } : f.home, 4, dt); });
-    if (st === "runup") { var bf = fielders.filter(function (f) { return f.bowler; })[0]; if (bf) { bf.z = 27 - bowlerAnim * 6.5; bf.x = 0.75 - bowlerAnim * 0.15; } }
+    if (["ready", "done", "bowler"].indexOf(st) >= 0) fielders.forEach(function (f) { if (f.home) moveTo(f, f.home, f.bowler ? 7 : 4, dt); });
+    if (["runup", "delivery"].indexOf(st) >= 0) fielders.forEach(function (f) { if (f.home && !f.bowler) moveTo(f, f.home, 4, dt); });
+    var bf = fielders.filter(function (f) { return f.bowler; })[0], ru = RUN[dtype] || RUN.fast;
+    if (bf && st === "runup") { var e2 = Math.min(1, bowlerAnim); bf.z = ru.z + (19.4 - ru.z) * e2; bf.x = ru.x + (0.5 - ru.x) * e2; bf.mv = 1; }
+    if (bf && st === "delivery") { var k3 = Math.min(1, (now - ball.t0) / 0.8); bf.z = 19.4 - k3 * 2.2; bf.x = 0.5 + k3 * 0.9; bf.mv = k3 < 1 ? 1 : 0; }   // the follow-through, off the pitch
   }
   function finishRuns(n) { if (st === "done") return; say(n ? n + (n === 1 ? " run." : " runs.") : "No run."); ballDone(true, n); }
   function moveTo(f, p, v, dt) { var dx = p.x - f.x, dz = p.z - f.z, d = Math.hypot(dx, dz); if (d < 0.05) { f.mv = 0; return; } var s = Math.min(d, v * dt); f.x += dx / d * s; f.z += dz / d * s; f.mv = 1; f.face = dx; }
@@ -569,7 +606,7 @@
     moveCam();
     g.clearRect(0, 0, W, H);
     if (ready.stadium) {
-      g.drawImage(IMG.stadium, 0, 0, W, 412);
+      g.drawImage(IMG.stadium, 0, ROPE_TOP + 14 - 405, W, 405);
       var ex2 = crowdX;                                   // after a four or a six, flags wave in the crowd
       if (ex2 > 0.3) for (var fi = 0; fi < 18; fi++) { var fx = (fi * 97 + 23) % W, fy = 190 + (fi * 53) % 190, wv = Math.sin(now * 9 + fi) * 4;
         g.strokeStyle = "#555"; g.lineWidth = 1.5; g.beginPath(); g.moveTo(fx, fy); g.lineTo(fx, fy - 18 - wv); g.stroke();
@@ -598,23 +635,24 @@
         g.beginPath(); g.moveTo(x, 100); g.quadraticCurveTo(x + 14, 104 + Math.sin(now * 4 + i) * 3, x + 26, 100 + Math.sin(now * 4 + i) * 2); g.lineTo(x + 26, 114); g.quadraticCurveTo(x + 14, 118, x, 114); g.fill(); });
     }
     // advertising-free boards along the bottom of the stands
-    for (var q = 0; q < 12; q++) { g.fillStyle = q % 2 ? "#c0392b" : "#2471a3"; g.fillRect(q * 60, 398, 60, 14); }
-    g.fillStyle = "#3f9a45"; g.fillRect(0, 412, W, H - 412);   // the outfield beyond the rope
-    drawField(); drawObjects(); drawTop(); drawOverlays();
+    for (var q = 0; q < 12; q++) { g.fillStyle = q % 2 ? "#c0392b" : "#2471a3"; g.fillRect(q * 60, ROPE_TOP, 60, 14); }
+    g.fillStyle = "#3f9a45"; g.fillRect(0, ROPE_TOP + 12, W, H - ROPE_TOP);   // the outfield beyond the rope
+    drawField(); drawObjects(); drawMap(); drawTop(); drawOverlays();
   }
   function drawField() {
     // grass inside the rope, with mown stripes
     g.save(); g.beginPath(); var first = true;
-    for (var a = 0; a <= 360; a += 3) { var x = BC.x + BR * Math.sin(a * Math.PI / 180), z = BC.z + BR * Math.cos(a * Math.PI / 180); if (cam.zc - z < 1.5) z = cam.zc - 1.5; var p = P(x, z, 0); if (first) { g.moveTo(p.x, p.y); first = false; } else g.lineTo(p.x, p.y); }
+    for (var a = 0; a <= 360; a += 3) { var x = BC.x + BR * Math.sin(a * Math.PI / 180), z = BC.z + BR * Math.cos(a * Math.PI / 180);  var p = P(x, z, 0); if (first) { g.moveTo(p.x, p.y); first = false; } else g.lineTo(p.x, p.y); }
     g.lineTo(W + 400, H + 400); g.lineTo(-400, H + 400); g.closePath();
     g.fillStyle = "#4caf50"; g.fill(); g.clip();
-    for (var z = -14; z < 44; z += 3) { var a1 = P(-60, z, 0), a2 = P(60, z + 1.5, 0); g.fillStyle = (Math.round(z / 3) % 2) ? "#5cbf60" : "#4aa84e"; g.fillRect(0, a2.y, W, a1.y - a2.y); }
+    for (var z = -26; z < 46; z += 4) { var q1 = P(-40, z, 0), q2 = P(40, z, 0), q3 = P(40, z + 2, 0), q4 = P(-40, z + 2, 0); g.fillStyle = "#58b85c";
+      g.beginPath(); g.moveTo(q1.x, q1.y); g.lineTo(q2.x, q2.y); g.lineTo(q3.x, q3.y); g.lineTo(q4.x, q4.y); g.closePath(); g.fill(); }
     // the inner circle
     g.setLineDash([6, 8]); g.strokeStyle = "rgba(255,255,255,.55)"; g.lineWidth = 2; g.beginPath(); first = true;
-    for (a = 0; a <= 360; a += 4) { x = 18 * Math.sin(a * Math.PI / 180); z = 10 + 18 * Math.cos(a * Math.PI / 180); if (cam.zc - z < 1.5) continue; p = P(x, z, 0); if (first) { g.moveTo(p.x, p.y); first = false; } else g.lineTo(p.x, p.y); } g.stroke(); g.setLineDash([]);
+    for (a = 0; a <= 360; a += 4) { x = 18 * Math.sin(a * Math.PI / 180); z = 10 + 18 * Math.cos(a * Math.PI / 180); p = P(x, z, 0); if (first) { g.moveTo(p.x, p.y); first = false; } else g.lineTo(p.x, p.y); } g.stroke(); g.setLineDash([]);
     g.restore();
     // the rope
-    g.lineWidth = 6; for (a = 90; a <= 270; a += 6) { var b1 = (a) * Math.PI / 180, b2 = (a + 6) * Math.PI / 180, p1 = P(BR * Math.sin(b1), BC.z + BR * Math.cos(b1), 0), p2 = P(BR * Math.sin(b2), BC.z + BR * Math.cos(b2), 0);
+    g.lineWidth = 4; for (a = 0; a < 360; a += 6) { var b1 = (a) * Math.PI / 180, b2 = (a + 6) * Math.PI / 180, p1 = P(BR * Math.sin(b1), BC.z + BR * Math.cos(b1), 0), p2 = P(BR * Math.sin(b2), BC.z + BR * Math.cos(b2), 0);
       g.strokeStyle = (Math.floor(a / 18) % 2) ? "#2471a3" : "#c0392b"; g.beginPath(); g.moveTo(p1.x, p1.y); g.lineTo(p2.x, p2.y); g.stroke(); }
     // pitch
     var c1 = P(-1.5, -1.2, 0), c2 = P(1.5, -1.2, 0), c3 = P(1.5, 21.2, 0), c4 = P(-1.5, 21.2, 0);
@@ -640,32 +678,58 @@
   }
   function drawObjects() {
     var L = [];
-    if (!inn) { L.push({ z: 0, f: function () { stumps(0); } }, { z: 20, f: function () { stumps(1); } }); }
+    if (!inn) { L.push({ x: 0, z: 0, f: function () { stumps(0); } }, { x: 0, z: 20, f: function () { stumps(1); } }); }
     else {
-      L.push({ z: END[0], f: function () { stumps(0); } }, { z: END[1], f: function () { stumps(1); } });
+      L.push({ x: 0, z: END[0], f: function () { stumps(0); } }, { x: 0, z: END[1], f: function () { stumps(1); } });
       var bt = batT(), bw = bowlT();
       // batsmen
       [0, 1].forEach(function (e) {
-        var pid = inn.end[e], pl = bt.players[pid], z = batsmanZ(e), x = e === 0 ? 0.5 : -0.6;
+        var pid = inn.end[e], pl = bt.players[pid], z = batsmanZ(e), x = e === 0 ? 0.34 : -0.95;
         if (run) x = 0.6 * (e ? -1 : 1);
         var swing = e === 0 && batSwing >= 0 ? clamp((now - batSwing) / 0.35, 0, 1) : -1, runningNow = run && !run.freeze;
-        L.push({ z: z, f: function () { person(x, z, { col: bt.color, skin: pl.skin, no: pl.no, helmet: true, pads: true, bat: true, back: e === 1 && !run, swing: swing, run: runningNow, cheer: banner && /SIX|FOUR/.test(banner.t) && now - banner.at < 1.5 && e === 0, bubble: e === 0 && now - wait < 1.2 ? "WAIT!" : e === 0 && run && now - run.at < 0 ? "" : null }); } });
+        var look = run ? [0, e ? -1 : 1] : e === 0 ? [1, 0] : [0, -1];   // the striker stands side-on, facing the off side
+        L.push({ x: x, z: z, f: function () { person(x, z, { col: bt.color, skin: pl.skin, no: pl.no, helmet: true, pads: true, bat: true, back: !facing(x, z, look[0], look[1]), swing: swing, run: runningNow, cheer: banner && /SIX|FOUR/.test(banner.t) && now - banner.at < 1.5 && e === 0, bubble: e === 0 && now - wait < 1.2 ? "WAIT!" : e === 0 && run && now - run.at < 0 ? "" : null }); } });
       });
       fielders.forEach(function (f) { var pl = bw.players[f.id];
-        L.push({ z: f.z, f: function () { person(f.x, f.z, { col: bw.color, skin: pl.skin, cap: !f.bowler, no: pl.no, gloves: f.keeper, pads: f.keeper, back: !f.keeper && f.z > 1, run: f.mv, crouch: f.keeper && st !== "inplay", bowl: f.bowler && st === "runup" ? bowlerAnim : -1, appeal: (st === "appeal" || st === "umpire") && (f.keeper || f.bowler) }); } });
+        var lk = f.keeper ? [0, 1] : f.bowler && (st === "runup" || st === "delivery") ? [0, -1] : [-f.x, 0.9 - f.z];   // fielders watch the striker
+        L.push({ x: f.x, z: f.z, f: function () { person(f.x, f.z, { col: bw.color, skin: pl.skin, cap: !f.bowler, no: pl.no, gloves: f.keeper, pads: f.keeper, back: !facing(f.x, f.z, lk[0], lk[1]), run: f.mv, crouch: f.keeper && st !== "inplay", bowl: f.bowler && st === "runup" ? bowlerAnim : -1, appeal: (st === "appeal" || st === "umpire") && (f.keeper || f.bowler) }); } });
       });
     }
     // umpires: behind the stumps at the bowler's end, and at square leg
-    L.push({ z: 22.3, f: function () { person(-1.15, 22.3, { umpire: true, sig: umpSig }); } });
-    L.push({ z: 1.5, f: function () { person(-15.5, 1.5, { umpire: true, sig: umpSig && umpSig.s === "tv" ? umpSig : null }); } });
-    if (ball && (ball.released || shot || ball.toKeeper)) L.push({ z: ball.z, f: function () { drawBall(); } });
-    bails.forEach(function (b) { L.push({ z: b.z, f: function () { var p = P(b.x, b.z, b.h); g.fillStyle = "#d4a15a"; g.fillRect(p.x - 0.06 * p.s, p.y - 0.02 * p.s, 0.12 * p.s, 0.04 * p.s); } }); });
-    L.sort(function (a, b) { return a.z - b.z; }); L.forEach(function (o) { o.f(); });
+    L.push({ x: -0.38, z: 22.4, f: function () { person(-0.38, 22.4, { umpire: true, sig: umpSig, back: !facing(-0.38, 22.4, 0, -1) }); } });
+    L.push({ x: -15.5, z: 1.5, f: function () { person(-15.5, 1.5, { umpire: true, sig: umpSig && umpSig.s === "tv" ? umpSig : null, back: !facing(-15.5, 1.5, 1, 0) }); } });
+    if (ball && (ball.released || shot || ball.toKeeper)) L.push({ x: ball.x, z: ball.z, f: function () { drawBall(); } });
+    bails.forEach(function (b) { L.push({ x: b.x, z: b.z, f: function () { var p = P(b.x, b.z, b.h); g.fillStyle = "#d4a15a"; g.fillRect(p.x - 0.06 * p.s, p.y - 0.02 * p.s, 0.12 * p.s, 0.04 * p.s); } }); });
+    L.sort(function (a, b) { return depth(b.x || 0, b.z) - depth(a.x || 0, a.z); }); L.forEach(function (o) { o.f(); });
+  }
+  /* A small map of the ground from above, turned the same way as the picture (bowler at the bottom, striker at the top,
+     off side on the left), with every fielder and the batter's aim. It helps the batter find the gaps. */
+  function drawMap() {
+    if (!showMap || !inn || ["ready", "runup", "delivery", "bowler"].indexOf(st) < 0) return;
+    var mx = 128, my = 588, k = 84 / BR, MX = function (x) { return mx - x * k; }, MY = function (z) { return my + (z - BC.z) * k; };
+    g.save(); g.globalAlpha = 0.93;
+    g.fillStyle = "rgba(14,52,22,.88)"; rr(mx - 98, my - 112, 196, 218, 14); g.fill();
+    g.fillStyle = "#fff"; g.font = "800 12px system-ui,sans-serif"; g.textAlign = "center"; g.fillText("FIELD MAP", mx, my - 95);
+    g.fillStyle = "#3f9a45"; g.beginPath(); g.arc(mx, my, 84, 0, 7); g.fill(); g.strokeStyle = "#fff"; g.lineWidth = 2; g.stroke();
+    g.setLineDash([3, 4]); g.strokeStyle = "rgba(255,255,255,.6)"; g.lineWidth = 1; g.beginPath(); g.arc(mx, my - (0 - 0) * k, 18 * k, 0, 7); g.stroke(); g.setLineDash([]);
+    g.fillStyle = "#d9bf8f"; g.fillRect(MX(1.5), MY(-1), 3 * k, 22 * k);
+    // the batter's aim
+    var ang = aim * 40 * Math.PI / 180, ax = Math.sin(ang) * 20, az = Math.cos(ang) * 20;
+    g.strokeStyle = "#ffeb3b"; g.lineWidth = 2.5; g.beginPath(); g.moveTo(MX(0), MY(0.9)); g.lineTo(MX(ax), MY(0.9 + az)); g.stroke();
+    function dot(x, z, col, label, up) {
+      g.fillStyle = col; g.strokeStyle = "#fff"; g.lineWidth = 1.5; g.beginPath(); g.arc(MX(x), MY(z), 4.5, 0, 7); g.fill(); g.stroke();
+      if (label) { g.fillStyle = "#fff"; g.font = "700 9.5px system-ui,sans-serif"; g.fillText(label, MX(x), MY(z) + (up ? -7 : 14)); }
+    }
+    var bt = batT(), bw = bowlT();
+    fielders.forEach(function (f) { var h = f.home || f; dot(h.x, h.z, bw.color, f.n || "", h.z < 0); });
+    dot(0.34, 0.9, bt.color, "", false); dot(-0.95, 19.3, bt.color, "", false);
+    g.fillStyle = "rgba(255,255,255,.85)"; g.font = "600 9px system-ui,sans-serif"; g.fillText("off side", mx - 56, my + 99); g.fillText("leg side", mx + 56, my + 99);
+    g.restore(); g.textAlign = "left";
   }
   function stumps(e) {                                   // three round wooden stumps with two bails on top
     var down = stumpsDown[e];
     [-0.11, 0, 0.11].forEach(function (x, i) {
-      var b = P(x, END[e], 0), t = P(x + (down ? (i - 1) * 0.18 : 0), END[e] + (down ? -0.15 : 0), 0.71 * (down ? 0.85 : 1)), w = Math.max(2.5, 0.042 * b.s);
+      var b = P(x * PS, END[e], 0), t = P((x + (down ? (i - 1) * 0.18 : 0)) * PS, END[e] + (down ? -0.15 : 0), 0.71 * PS * (down ? 0.85 : 1)), w = Math.max(2.5, 0.042 * b.s * PS);
       var dx = t.x - b.x, dy = t.y - b.y, L = Math.hypot(dx, dy) || 1, nx = -dy / L * w / 2, ny = dx / L * w / 2;
       var sg = g.createLinearGradient(b.x - nx * 2, b.y - ny * 2, b.x + nx * 2, b.y + ny * 2); sg.addColorStop(0, "#9c6a33"); sg.addColorStop(0.4, "#f0c98a"); sg.addColorStop(1, "#a8743b");
       g.beginPath(); g.moveTo(b.x - nx, b.y - ny); g.lineTo(t.x - nx, t.y - ny); g.lineTo(t.x + nx, t.y + ny); g.lineTo(b.x + nx, b.y + ny); g.closePath();
@@ -673,14 +737,14 @@
       g.fillStyle = "#c48a4a"; g.beginPath(); g.ellipse(t.x, t.y, w / 2, w / 5, 0, 0, 7); g.fill();
     });
     if (!down) {
-      [[-0.115, -0.005], [0.005, 0.115]].forEach(function (bb) { var l = P(bb[0], END[e], 0.735), r = P(bb[1], END[e], 0.735), hgt = Math.max(2, 0.022 * l.s);
+      [[-0.115, -0.005], [0.005, 0.115]].forEach(function (bb) { var l = P(bb[0] * PS, END[e], 0.735 * PS), r = P(bb[1] * PS, END[e], 0.735 * PS), hgt = Math.max(2, 0.022 * l.s * PS);
         rr(l.x, l.y - hgt / 2, r.x - l.x, hgt, hgt / 2); g.fillStyle = "#f2cf8f"; g.fill(); if (l.s > 30) { g.strokeStyle = OL; g.lineWidth = Math.max(1, 0.007 * l.s); g.stroke(); } });
     }
     g.lineCap = "butt";
   }
   function drawBall() {
-    var p = P(ball.x, ball.z, ball.h), s0 = P(ball.x, ball.z, 0), r = Math.max(3, 0.075 * p.s);
-    if (cam.zc - ball.z < 2.5) { g.fillStyle = "#c0392b"; g.beginPath(); g.arc(clamp(p.x, 14, W - 14), H - 16, 9, 0, 7); g.fill(); return; }   // behind the camera
+    var p = P(ball.x, ball.z, ball.h * PS), s0 = P(ball.x, ball.z, 0), r = Math.max(3.5, 0.075 * p.s * PS);
+    if (depth(ball.x, ball.z, ball.h) < 2.5) { g.fillStyle = "#c0392b"; g.beginPath(); g.arc(clamp(p.x, 14, W - 14), H - 16, 9, 0, 7); g.fill(); return; }   // behind the camera
     g.fillStyle = "rgba(0,0,0,.25)"; g.beginPath(); g.ellipse(s0.x, s0.y, r * 1.1, r * 0.45, 0, 0, 7); g.fill();
     g.fillStyle = "#c0392b"; g.beginPath(); g.arc(p.x, p.y, r, 0, 7); g.fill(); g.strokeStyle = "#fff"; g.lineWidth = 1; g.beginPath(); g.arc(p.x, p.y, r * 0.7, -0.6, 0.9); g.stroke();
     g.fillStyle = "rgba(255,255,255,.6)"; g.beginPath(); g.arc(p.x - r * 0.35, p.y - r * 0.35, r * 0.3, 0, 7); g.fill();
@@ -698,8 +762,8 @@
   }
   function blob(col, ow) { g.fillStyle = col; g.fill(); if (ow) { g.strokeStyle = OL; g.lineWidth = ow; g.stroke(); } }
   function person(x, z, o) {
-    if (cam.zc - z < 1.8) return;                        // right beside the camera: out of the picture
-    var f = P(x, z, 0), s = f.s, X = function (dx) { return f.x + dx * s; }, Y = function (dh) { return f.y - dh * s; };
+    if (depth(x, z) < 1.8) return;
+    var f = P(x, z, 0), s = f.s * PS, X = function (dx) { return f.x + dx * s; }, Y = function (dh) { return f.y - dh * s; };
     var ph = now * 11, legA = o.run ? Math.sin(ph) * 0.16 : 0, crouch = o.crouch ? 0.22 : 0, hip = 0.92 - crouch, sh = 1.38 - crouch * 1.25, hd = 1.57 - crouch * 1.25;
     o.fk = !o.back && ready.faces && s > 12 ? (o.umpire ? "ump" : o.helmet ? "bat" : (o.cap || o.gloves) ? "kp" : null) : null;
     var skin = o.fk ? FACE[o.fk].skin : o.skin || "#e8b48c", body = o.umpire ? "#f7f7f4" : o.col, detail = s > 40, ow = s > 25 ? Math.max(1, 0.013 * s) : 0;
@@ -968,21 +1032,22 @@
     $("cm-drs").textContent = prompt ? "📺 DRS: " + T[prompt.who].name : "📺 DRS";
     $("cm-howzat").classList.toggle("glow", st === "appeal" && bowling);
     document.querySelector(".cm-g.bowl").classList.toggle("off", !bowling); document.querySelector(".cm-g.bat").classList.toggle("off", !batting);
-    $("cm-aim").textContent = ["Leg side ⬅⬅", "Leg side ⬅", "Straight ⬆", "Off side ➡", "Off side ➡➡"][aim + 2];
+    $("cm-aim").textContent = ["Leg side ➡➡", "Leg side ➡", "Straight ⬆", "Off side ⬅", "Off side ⬅⬅"][aim + 2];
   }
   function act(name) {
     if (!inn || ["setup", "toss", "bowler", "break", "result"].indexOf(st) >= 0) return;
     var bowling = bowlT().human, batting = batT().human;
     switch (name) {
-      case "left": if (bowling && st === "ready") line = clamp(line - 0.15, -1.0, 1.6); break;
-      case "right": if (bowling && st === "ready") line = clamp(line + 0.15, -1.0, 1.6); break;
-      case "type+": case "type-": if (bowling && st === "ready") { var ts = ["fast", "swing", "spin"], i = ts.indexOf(dtype); dtype = ts[(i + (name === "type+" ? 1 : 2)) % 3]; len = null; drawButtons(); } break;
+      case "left": if (bowling && st === "ready") line = clamp(line + 0.15, -1.0, 1.6); break;
+      case "right": if (bowling && st === "ready") line = clamp(line - 0.15, -1.0, 1.6); break;
+      case "type+": case "type-": if (bowling && st === "ready") { var ts = ["fast", "swing", "spin"], i = ts.indexOf(dtype); dtype = ts[(i + (name === "type+" ? 1 : 2)) % 3]; len = null; arrangeField(); fieldNote(); drawButtons(); } break;
       case "bowl": if (bowling) bowl(); break;
       case "throw": if (bowling) throwBtn(); break;
       case "appeal": if (bowling) appeal(); break;
-      case "aimL": if (batting && ["ready", "runup", "delivery"].indexOf(st) >= 0) { aim = Math.max(-2, aim - 1); drawButtons(); } break;
-      case "aimR": if (batting && ["ready", "runup", "delivery"].indexOf(st) >= 0) { aim = Math.min(2, aim + 1); drawButtons(); } break;
+      case "aimL": if (batting && ["ready", "runup", "delivery"].indexOf(st) >= 0) { aim = Math.min(2, aim + 1); drawButtons(); } break;
+      case "aimR": if (batting && ["ready", "runup", "delivery"].indexOf(st) >= 0) { aim = Math.max(-2, aim - 1); drawButtons(); } break;
       case "hit": if (batting) hit(); break;
+      case "map": showMap = !showMap; break;
       case "yes": if (batting) startRun(); break;
       case "no": if (batting) stopRun(); break;
       case "drsBat": if (prompt && prompt.who === inn.bat && batting) takeDRS(inn.bat); break;
@@ -990,9 +1055,9 @@
     }
   }
   [].forEach.call(document.querySelectorAll("[data-act]"), function (b) { b.addEventListener("pointerdown", function (e) { e.preventDefault(); act(b.dataset.act); }); b.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); e.stopPropagation(); act(b.dataset.act); } }); });
-  [].forEach.call(document.querySelectorAll("[data-dt]"), function (b) { b.addEventListener("click", function () { if (inn && bowlT().human && st === "ready") { dtype = b.dataset.dt; len = null; drawButtons(); } }); });
+  [].forEach.call(document.querySelectorAll("[data-dt]"), function (b) { b.addEventListener("click", function () { if (inn && bowlT().human && st === "ready") { dtype = b.dataset.dt; len = null; arrangeField(); fieldNote(); drawButtons(); } }); });
   $("cm-drs").addEventListener("click", function () { if (prompt) takeDRS(prompt.who); });
-  var KEYS = { a: "left", d: "right", w: "type+", s: "type-", " ": "bowl", e: "throw", q: "appeal", r: "drsBowl", ArrowLeft: "aimL", ArrowRight: "aimR", Enter: "hit", ArrowUp: "yes", ArrowDown: "no", Shift: "drsBat" };
+  var KEYS = { m: "map", a: "left", d: "right", w: "type+", s: "type-", " ": "bowl", e: "throw", q: "appeal", r: "drsBowl", ArrowLeft: "aimL", ArrowRight: "aimR", Enter: "hit", ArrowUp: "yes", ArrowDown: "no", Shift: "drsBat" };
   document.addEventListener("keydown", function (e) {
     if (/INPUT|SELECT|TEXTAREA/.test((e.target || {}).tagName || "")) return;
     if ((e.key === "Enter" || e.key === " ") && e.target.closest && e.target.closest("button")) return;
