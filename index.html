@@ -55,7 +55,30 @@
 @media(hover:hover) and (pointer:fine){.ow-orbit:hover .ow-ring,.ow-orbit:hover .ow-node{animation-play-state:paused}}.ow-orbit:has(:focus-visible) .ow-ring,.ow-orbit:has(:focus-visible) .ow-node,.ow-orbit.is-paused .ow-ring,.ow-orbit.is-paused .ow-node{animation-play-state:paused}
 @keyframes owSpin{to{transform:rotate(360deg)}}
 .ow-panels{min-width:0}
-.ow-new{margin:14px 0 0}.ow-new a{display:inline-block;padding:10px 18px;border-radius:999px;background:linear-gradient(135deg,#fff3c4,#ffe08a);border:1px solid #d4a017;color:#3a2a08;text-decoration:none;font-size:16px;line-height:1.4;box-shadow:0 4px 14px rgba(212,160,23,.25)}.ow-new a:hover,.ow-new a:focus-visible{background:#ffd75e}
+.ow-whatsnew{margin:22px auto 8px;max-width:1180px;padding:0 4px}
+.ow-whatsnew h2{margin:0 0 14px;text-align:center;font-size:clamp(22px,3vw,30px);color:#8a5a00;letter-spacing:.01em}
+.ow-whatsnew h2 span{display:inline-block;background:#d0213a;color:#fff;font-size:.5em;vertical-align:middle;padding:3px 9px;border-radius:999px;margin-right:8px;letter-spacing:.08em;animation:ow-pulse 1.6s ease-in-out infinite}
+.ow-wn-grid{list-style:none;margin:0;padding:0;display:grid;gap:16px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.ow-wn{position:relative;display:flex;border-radius:22px;box-shadow:0 10px 28px rgba(60,40,0,.18);transition:transform .18s ease,box-shadow .18s ease}
+.ow-wn a{position:relative;overflow:hidden;border-radius:22px;flex:1;display:flex;flex-direction:column;padding:20px 18px 20px;color:#fff;text-decoration:none;min-height:230px;box-sizing:border-box;height:auto;line-height:normal}
+.ow-wn:hover,.ow-wn:focus-within{transform:translateY(-4px);box-shadow:0 16px 36px rgba(60,40,0,.28)}
+.ow-wn .ic{font-size:46px;line-height:1;filter:drop-shadow(0 3px 4px rgba(0,0,0,.25))}
+.ow-wn .badge{position:absolute;top:14px;right:14px;background:#fff;color:#d0213a;font:800 11px/1 'Noto Sans',sans-serif;letter-spacing:.12em;padding:6px 9px;border-radius:999px;box-shadow:0 2px 6px rgba(0,0,0,.2)}
+.ow-wn b{display:block;margin:12px 0 2px;font-size:22px;line-height:1.2}
+.ow-wn .num{display:block;font-size:15px;font-weight:700;opacity:.95;margin-bottom:8px}
+.ow-wn .txt{display:block;font-size:15px;line-height:1.45;opacity:.95;flex:1}
+.ow-wn .go{display:inline-block;margin-top:14px;line-height:1.3;align-self:flex-start;background:#fff;color:#2a1d00;font-weight:800;padding:9px 16px;border-radius:999px;font-size:15px;box-shadow:0 3px 0 rgba(0,0,0,.18)}
+.ow-wn.tune{background:linear-gradient(140deg,#f7b733,#e0761b)}
+.ow-wn.lab{background:linear-gradient(140deg,#8e44ad,#d2457a)}
+.ow-wn.lives{background:linear-gradient(140deg,#0f8f8a,#1f5fa8)}
+.ow-wn.kids{background:linear-gradient(140deg,#3fae2a,#0f9aa8)}
+.ow-wn a::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.28) 45%,transparent 60%);transform:translateX(-120%);animation:ow-shine 5s ease-in-out infinite;pointer-events:none}
+.ow-wn.lab a::after{animation-delay:1.2s}.ow-wn.lives a::after{animation-delay:2.4s}.ow-wn.kids a::after{animation-delay:3.6s}
+@keyframes ow-shine{0%,70%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
+@keyframes ow-pulse{50%{transform:scale(1.08)}}
+@media(prefers-reduced-motion:reduce){.ow-wn a::after,.ow-whatsnew h2 span{animation:none}.ow-wn{transition:none}}
+@media(max-width:1000px){.ow-wn-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.ow-wn-grid{grid-template-columns:1fr;gap:12px}.ow-wn a{min-height:0;padding:16px 16px 16px}.ow-wn .ic{font-size:38px}.ow-wn b{font-size:20px}}
 .ow-panel{background:var(--navy2);border:1px solid rgba(216,165,28,0.3);border-radius:18px;padding:clamp(20px,3vw,30px)}
 .ow-panel+.ow-panel{margin-top:16px}
 .ow-panel h2{margin:0 0 4px;color:var(--gold);font-size:clamp(24px,2.8vw,32px);line-height:1.2}
@@ -206,7 +229,16 @@
     <p class="hk-eyebrow">Free forever · Your reading stays on your device · 25 languages by Google Translate</p>
     <h1 id="ow-title">Eight engines of knowledge, one ocean</h1>
     <p class="hk-sub">Around a single drop of wisdom turn the eight engines of oceanofwisdom.site: the stars, money and power, languages, building, the living world, metals, healing and music. Choose one to see what it holds.</p>
-    <p class="ow-new"><a href="/studio/learn.html"><b>🎹 New: Learn a Tune</b> · pick one of 108 famous copyright-free tunes, follow the keys as they light up, and play it yourself →</a></p>
+  </section>
+
+  <section class="ow-whatsnew" aria-labelledby="wn-title">
+    <h2 id="wn-title"><span>NEW</span>Just added to oceanofwisdom.site</h2>
+    <ul class="ow-wn-grid">
+      <li class="ow-wn tune"><a href="/studio/learn.html"><span class="badge">NEW</span><span class="ic" aria-hidden="true">🎹</span><b>Learn a Tune</b><span class="num">108 famous tunes</span><span class="txt">Pick a tune and an instrument. The keys light up one by one: press them and play it yourself.</span><span class="go">Start learning →</span></a></li>
+      <li class="ow-wn lab"><a href="/studio/"><span class="badge">NEW</span><span class="ic" aria-hidden="true">🎛️</span><b>Music Lab studio</b><span class="num">108 real instruments</span><span class="txt">Play recorded instruments from India and the world, record your own song, and save it or turn it into a video.</span><span class="go">Open the Music Lab →</span></a></li>
+      <li class="ow-wn lives"><a href="/lives/"><span class="badge">NEW</span><span class="ic" aria-hidden="true">🌟</span><b>Lives That Light the Way</b><span class="num">108 true life stories</span><span class="txt">People from every part of the world: a hard time, a turn, and a lasting achievement, each checked against named sources.</span><span class="go">Read the lives →</span></a></li>
+      <li class="ow-wn kids"><a href="/kids/"><span class="badge">NEW</span><span class="ic" aria-hidden="true">🧸</span><b>Kids' Corner</b><span class="num">41 free games</span><span class="txt">Chess, cricket, India's own board games, puzzles, music and counting. No ads, nothing to sign up for.</span><span class="go">Play now →</span></a></li>
+    </ul>
   </section>
 
   <section class="ow-orbit-row" aria-label="The eight engines">
