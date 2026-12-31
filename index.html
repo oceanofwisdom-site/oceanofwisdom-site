@@ -58,7 +58,7 @@
 .ow-whatsnew{margin:22px auto 8px;max-width:1180px;padding:0 4px}
 .ow-whatsnew h2{margin:0 0 14px;text-align:center;font-size:clamp(22px,3vw,30px);color:#8a5a00;letter-spacing:.01em}
 .ow-whatsnew h2 span{display:inline-block;background:#d0213a;color:#fff;font-size:.5em;vertical-align:middle;padding:3px 9px;border-radius:999px;margin-right:8px;letter-spacing:.08em;animation:ow-pulse 1.6s ease-in-out infinite}
-.ow-wn-grid{list-style:none;margin:0;padding:0;display:grid;gap:16px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.ow-wn-grid{list-style:none;margin:0;padding:0;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
 .ow-wn{position:relative;display:flex;border-radius:22px;box-shadow:0 10px 28px rgba(60,40,0,.18);transition:transform .18s ease,box-shadow .18s ease}
 .ow-wn a{position:relative;overflow:hidden;border-radius:22px;flex:1;display:flex;flex-direction:column;padding:20px 18px 20px;color:#fff;text-decoration:none;min-height:230px;box-sizing:border-box;height:auto;line-height:normal}
 .ow-wn:hover,.ow-wn:focus-within{transform:translateY(-4px);box-shadow:0 16px 36px rgba(60,40,0,.28)}
@@ -72,8 +72,9 @@
 .ow-wn.lab{background:linear-gradient(140deg,#8e44ad,#d2457a)}
 .ow-wn.lives{background:linear-gradient(140deg,#0f8f8a,#1f5fa8)}
 .ow-wn.stories{background:linear-gradient(140deg,#c0392b,#6c3483)}
+.ow-wn.kids{background:linear-gradient(140deg,#3fae2a,#0f9aa8)}
 .ow-wn a::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.28) 45%,transparent 60%);transform:translateX(-120%);animation:ow-shine 5s ease-in-out infinite;pointer-events:none}
-.ow-wn.lab a::after{animation-delay:1.2s}.ow-wn.lives a::after{animation-delay:2.4s}.ow-wn.stories a::after{animation-delay:3.6s}
+.ow-wn.lab a::after{animation-delay:1.2s}.ow-wn.lives a::after{animation-delay:2.4s}.ow-wn.stories a::after{animation-delay:3.6s}.ow-wn.kids a::after{animation-delay:4.8s}
 @keyframes ow-shine{0%,70%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
 @keyframes ow-pulse{50%{transform:scale(1.08)}}
 @media(prefers-reduced-motion:reduce){.ow-wn a::after,.ow-whatsnew h2 span{animation:none}.ow-wn{transition:none}}
@@ -238,6 +239,7 @@
       <li class="ow-wn lab"><a href="/studio/"><span class="badge">NEW</span><span class="ic" aria-hidden="true">🎛️</span><b>Music Lab studio</b><span class="num">108 real instruments</span><span class="txt">Make your own tune with recorded instruments from India and the world. Then, all free: make your own ringtone (an MP3 of up to 30 seconds, or one for iPhone), add your music as background music to your own reels, and download them with no watermark.</span><span class="go">Open the Music Lab →</span></a></li>
       <li class="ow-wn stories"><a href="/short-stories/"><span class="badge">NEW</span><span class="ic" aria-hidden="true">📚</span><b>Short Stories Around the Globe</b><span class="num">Classic short stories, free to read</span><span class="txt">World masters in English and Indian masters in their own language and script, each text from a named source.</span><span class="go">Read the stories →</span></a></li>
       <li class="ow-wn lives"><a href="/lives/"><span class="badge">NEW</span><span class="ic" aria-hidden="true">🌟</span><b>Lives That Light the Way</b><span class="num">108 true life stories</span><span class="txt">People from every part of the world: a hard time, a turn, and a lasting achievement, each checked against named sources.</span><span class="go">Read the lives →</span></a></li>
+      <li class="ow-wn kids"><a href="/kids/"><span class="badge">NEW</span><span class="ic" aria-hidden="true">🧸</span><b>Kids' Corner</b><span class="num">108 free games</span><span class="txt">Chess, cricket, kabaddi, carrom, India's own board games, puzzles, music, art and learning games. No ads, nothing to sign up for.</span><span class="go">Play now →</span></a></li>
     </ul>
   </section>
 
