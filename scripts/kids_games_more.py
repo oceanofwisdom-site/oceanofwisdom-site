@@ -2,9 +2,12 @@
 from kids_games import panel
 
 
-def Q(slug, pre, name, emoji, cat, ages, card, title, desc, lead, how, about, inner=None):
-    return dict(slug=slug, name=name, emoji=emoji, cat=cat, ages=ages, card=card, title=title, desc=desc, h1=name, lead=lead,
-                body=panel(pre, inner or f'<div id="{pre}-quiz"></div>'), how=how, about=about)
+def Q(slug, pre, name, emoji, cat, ages, card, title, desc, lead, how, about, inner=None, sources=None):
+    d = dict(slug=slug, name=name, emoji=emoji, cat=cat, ages=ages, card=card, title=title, desc=desc, h1=name, lead=lead,
+             body=panel(pre, inner or f'<div id="{pre}-quiz"></div>'), how=how, about=about)
+    if sources:
+        d["sources"] = sources
+    return d
 
 
 MATHS = "<p>Made for this page to practise early number skills. The numbers change every time you play.</p>"
@@ -72,4 +75,37 @@ MORE = [
     Q("sentence-builder", "sb", "Sentence Builder", "📝", "words", "Ages 6 and up · 1 player", "The words are mixed up. Tap them in order to make a sentence.",
       "Sentence Builder: a Reading Game for Kids", "A reading game for children: tap mixed-up English words in the right order to build a sentence.",
       "Put the words in the right order to make a sentence.", ["Read all the words.", "Tap the first word (it starts with a capital letter), then the next.", "The last word ends with a full stop."], WORDS, AGAIN("sb")),
+]
+
+W31 = "Wikipedia, “{}” (consulted 31 December 2026)"
+MORE += [
+    Q("planets", "pn", "Planet Quiz", "🪐", "world", "Ages 6 and up · 1 player", "Which planet is closest to the Sun? Which is the biggest? Learn the eight planets.",
+      "Planet Quiz: Learn the Eight Planets", "A planet quiz for children: the order of the eight planets from the Sun, the biggest, the hottest and more.",
+      "Our Sun has eight planets. How well do you know them?", ["Read the question.", "Tap the planet you think is right.", "The right answer is shown in green."],
+      "<p>The eight planets, from the Sun outwards, are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune. Jupiter is the biggest; Venus is the hottest because its thick atmosphere traps heat; Uranus spins tipped over on its side.</p>", sources="; ".join(W31.format(t) for t in ["Solar System", "Mercury (planet)", "Venus", "Jupiter", "Rings of Saturn", "Uranus", "Neptune"])),
+    Q("continents-and-oceans", "co", "Continents and Oceans", "🌏", "world", "Ages 7 and up · 1 player", "Asia, Africa, the Pacific… Learn the continents and oceans of the world.",
+      "Continents and Oceans: a World Quiz for Kids", "A world quiz for children: the seven continents and five oceans, the biggest and smallest, and where India is.",
+      "The world's land is split into continents, and its water into oceans. Can you name them?", ["Read the question.", "Tap the continent or ocean."],
+      "<p>Continents are counted by custom, and the number used varies from four to seven. This game uses the seven traditional continents: Asia (the largest), Africa (the second largest), North America, South America, Antarctica, Europe and Australia (the smallest). The five oceans are the Pacific (the largest and deepest), Atlantic, Indian (named after India), Southern (round Antarctica) and Arctic (the smallest).</p>", sources="; ".join(W31.format(t) for t in ["Continent", "Asia", "Africa", "Australia (continent)", "Pacific Ocean", "Indian Ocean", "Southern Ocean", "Arctic Ocean", "Amazon rainforest"])),
+    Q("animal-homes", "ah", "Animal Homes", "🏠", "world", "Ages 4 and up · 1 player", "A bird lives in a nest. Where do other animals live?",
+      "Animal Homes: a Picture Quiz for Kids", "A quiz for young children: match animals to their homes, such as nest, hive, web, burrow and den.",
+      "Every animal needs a home. Can you match each one?", ["Read the question.", "Tap the animal's home."], "<p>Made for this page to learn the English names of animal homes.</p>"),
+    Q("baby-animals", "ba", "Baby Animals", "🐣", "world", "Ages 4 and up · 1 player", "A baby cat is a kitten. What are other baby animals called?",
+      "Baby Animals: What Are Baby Animals Called?", "A quiz for children: the English names of baby animals, such as kitten, puppy, calf, foal, cub and joey.",
+      "Baby animals often have their own special names. Do you know them?", ["Read the question.", "Tap the baby animal's name."], "<p>Made for this page to learn the English names of baby animals.</p>"),
+    Q("wet-or-dry-waste", "ww", "Wet or Dry Waste?", "♻️", "world", "Ages 5 and up · 1 player", "Help keep our town clean: does it go in wet waste or dry waste?",
+      "Wet or Dry Waste? A Sorting Game for Kids", "A waste sorting game for children: put each thing in wet waste (it rots) or dry waste (it does not rot).",
+      "Wet waste rots away; dry waste does not. Sort each thing into the right bin.", ["Look at the thing.", "Does it rot away, like food? It is wet waste.", "Paper, plastic, metal, glass and cloth are dry waste."],
+      "<p>Made for this page. Keeping wet and dry waste apart lets wet waste become compost and makes dry waste easier to recycle. Rules for other kinds of waste, such as batteries, differ from town to town.</p>"),
+    Q("road-safety", "rs", "Road Safety", "🚦", "world", "Ages 5 and up · 1 player", "Red means stop! Learn how to stay safe on the road.",
+      "Road Safety Quiz for Kids", "A road safety quiz for children: traffic lights, zebra crossings, helmets and seat belts.",
+      "Stay safe on the road! Pick the safe answer.", ["Read the question.", "Tap the safest answer."],
+      "<p>Made for this page. Always cross the road with a grown-up and follow your local road rules.</p>"),
+    Q("days-and-months", "dm", "Days and Months", "📅", "world", "Ages 5 and up · 1 player", "Which day comes after Monday? How many days are in April?",
+      "Days and Months: a Calendar Game for Kids", "A calendar game for children: the order of the days of the week and the months, and how many days each month has.",
+      "Learn the days of the week and the months of the year.", ["Read the question.", "Tap the answer."],
+      "<p>The months and their lengths are those of the calendar most of the world uses today (the Gregorian calendar). February has 28 days, or 29 in a leap year.</p>", sources=W31.format("Gregorian calendar")),
+    Q("my-body", "mb", "My Body", "🧍", "world", "Ages 4 and up · 1 player", "Eyes to see, ears to hear… Which part of the body does each job?",
+      "My Body: a Body Parts Quiz for Kids", "A quiz for young children: which part of the body do we use to see, hear, smell, taste, think and breathe?",
+      "Our body has many parts, and each one has a job.", ["Read the question.", "Tap the right part of the body."], "<p>Made for this page to learn the parts of the body and what they do.</p>"),
 ]
