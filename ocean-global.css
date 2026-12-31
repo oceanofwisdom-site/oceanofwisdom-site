@@ -666,3 +666,5 @@ html body #oow-cinematic-hero.oow-hero-slim .oow-star-gap,html body #oow-cinemat
 
 /* the top bar with six items fits narrow laptops (2026-12-31) */
 @media(min-width:861px) and (max-width:1000px){.oow-ico-group{gap:4px}.oow-ico-group .oow-ico{width:40px;height:40px}.oow-brand-home img{width:48px;height:48px}}
+@media(min-width:861px) and (max-width:1320px){#oow-global-brand .oow-brand-word{font-size:clamp(17px,1.9vw,24px)}#oow-global-brand .oow-brand-home img{width:46px;height:46px}#oow-global-brand .oow-nav>a,#oow-global-brand .oow-nav-ddbtn{padding-left:7px;padding-right:7px}}
+@media(min-width:861px) and (max-width:980px){#oow-global-brand .oow-nav>a,#oow-global-brand .oow-nav-ddbtn{padding-left:3px;padding-right:3px}}
