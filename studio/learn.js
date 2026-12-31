@@ -8,7 +8,7 @@
   var ctx = null, out = null, tunes = [], cur = null, steps = [], idx = 0, mode = "", timers = [], inst = "piano", keyEl = {}, along = null;
 
   function audio() {
-    if (!ctx) { ctx = new (window.AudioContext || window.webkitAudioContext)(); out = ctx.createGain(); out.gain.value = 0.9; out.connect(ctx.destination); }
+    if (!ctx) { ctx = new (window.AudioContext || window.webkitAudioContext)(); out = ctx.createGain(); out.gain.value = 1.06 * (typeof vol === "number" ? vol : 85) / 100; out.connect(ctx.destination); }
     if (ctx.state === "suspended") ctx.resume();
     return ctx;
   }
@@ -141,20 +141,59 @@
   $("b-along").addEventListener("click", playAlong);
   $("b-stop").addEventListener("click", function () { stop(); idx = 0; showNext(); lcd(cur ? cur.name.toUpperCase() : "READY", "Stopped.", 0); });
   $("names").addEventListener("change", function () { document.body.classList.toggle("hide-names", !this.checked); });
-  $("inst").addEventListener("change", function () { inst = this.value; lcd((E.INSTRUMENTS[inst] || {}).name.toUpperCase(), "Loading the recorded sound…"); E.ensure([inst]).then(function () { lcd((E.INSTRUMENTS[inst] || {}).name.toUpperCase(), "Ready. " + (cur ? "Press Learn it." : "Pick a tune.")); }); });
+  $("inst").addEventListener("change", function () { pick(this.value); });
   $("tune").addEventListener("change", function () { var t = tunes.filter(function (x) { return x.slug === this.value; }, this)[0]; if (t) load(t); });
   document.addEventListener("keydown", function (e) {
     if (document.activeElement && /INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)) return;
     var map = "awsedftgyhujk"; var i = map.indexOf(e.key); if (i >= 0 && !e.repeat) { var base = steps[idx] ? Math.floor(steps[idx].m / 12) * 12 : 60; press(base + i); }
   });
 
-  // instruments: every pitched instrument on the Music Lab keyboard, by family
-  var sel = $("inst");
+  /* ---- instruments: all 108 of the Music Lab, as family buttons and instrument buttons ---- */
+  var SHORT = { indian: "India", keys: "Keys", guitar: "Guitar", strings: "Strings", wind: "Wind", brass: "Brass", percussion: "Bells", drums: "Drum kit", latin: "Hand drums", voices: "Voices", world: "China · Japan" };
+  var ORDER = [], famOf = {}, fam = "", sel = $("inst");
   E.FAMILIES.forEach(function (f) {
-    var ks = E.offered().filter(function (k) { return E.INSTRUMENTS[k].fam === f[0] && !E.INSTRUMENTS[k].strokes; }); if (!ks.length) return;
-    var g = document.createElement("optgroup"); g.label = f[1]; ks.forEach(function (k) { g.appendChild(new Option(E.INSTRUMENTS[k].name, k)); }); sel.appendChild(g);
+    var ks = E.offered().filter(function (k) { return E.INSTRUMENTS[k].fam === f[0]; }); if (!ks.length) return;
+    var g = document.createElement("optgroup"); g.label = f[1];
+    ks.forEach(function (k) { ORDER.push(k); famOf[k] = f; g.appendChild(new Option(E.INSTRUMENTS[k].name, k)); }); sel.appendChild(g);
+    var b = document.createElement("button"); b.type = "button"; b.className = "fam"; b.dataset.fam = f[0]; b.title = f[1];
+    b.innerHTML = '<span class="cap"></span><span class="sq"><i class="led"></i></span>'; b.firstChild.textContent = SHORT[f[0]] || f[1];
+    b.setAttribute("aria-label", f[1] + " (" + ks.length + ")");
+    b.addEventListener("click", function () { showFam(f[0]); var first = ORDER.filter(function (k) { return famOf[k][0] === f[0]; }); if (first.indexOf(inst) < 0) pick(first[0]); });
+    $("fams").appendChild(b);
   });
-  sel.value = "piano";
+  function showFam(fk) {
+    fam = fk; [].forEach.call($("fams").children, function (b) { var on = b.dataset.fam === fk; b.classList.toggle("on", on); b.setAttribute("aria-pressed", String(on)); });
+    var box = $("patches"); box.innerHTML = "";
+    ORDER.filter(function (k) { return famOf[k][0] === fk; }).forEach(function (k) {
+      var b = document.createElement("button"); b.type = "button"; b.className = "patch"; b.dataset.k = k; b.textContent = E.INSTRUMENTS[k].name;
+      b.addEventListener("click", function () { pick(k); }); box.appendChild(b);
+    });
+    mark();
+  }
+  function mark() { [].forEach.call($("patches").children, function (b) { var on = b.dataset.k === inst; b.classList.toggle("on", on); b.setAttribute("aria-pressed", String(on)); if (on && b.scrollIntoView) { var bx = $("patches"); if (bx.scrollWidth > bx.clientWidth) bx.scrollLeft = b.offsetLeft - bx.offsetLeft - bx.clientWidth / 2 + b.offsetWidth / 2; } }); var fb = $("fams").querySelector(".on"); if (fb) { var fx = $("fams"); if (fx.scrollWidth > fx.clientWidth) fx.scrollLeft = fb.offsetLeft - fx.offsetLeft - fx.clientWidth / 2 + fb.offsetWidth / 2; } }
+  function pick(k) {
+    if (!E.INSTRUMENTS[k]) return; inst = k; sel.value = k; if (famOf[k][0] !== fam) showFam(famOf[k][0]); else mark();
+    var n = ORDER.indexOf(k) + 1, nm = E.INSTRUMENTS[k].name.toUpperCase();
+    $("lcd-patch").textContent = "PATCH " + ("00" + n).slice(-3) + " / " + ORDER.length; $("lcd-fam").textContent = (SHORT[famOf[k][0]] || "").toUpperCase();
+    lcd(nm, "Loading the recorded sound…");
+    E.ensure([k]).then(function () { if (inst === k) lcd(nm, "Ready. " + (E.INSTRUMENTS[k].strokes ? "Each key plays a different stroke. " : "") + (cur ? "Press Learn it." : "Pick a tune.")); });
+  }
+  function step(d) { var i = ORDER.indexOf(inst); pick(ORDER[(i + d + ORDER.length) % ORDER.length]); }
+  $("p-prev").addEventListener("click", function () { step(-1); });
+  $("p-next").addEventListener("click", function () { step(1); });
+
+  /* ---- the volume knob: drag up or down, scroll, or use the arrow keys ---- */
+  var knob = $("knob-vol"), vol = 85;
+  function setVol(v) { vol = Math.max(0, Math.min(100, Math.round(v))); knob.style.setProperty("--a", (-135 + vol * 2.7) + "deg"); knob.setAttribute("aria-valuenow", vol); knob.setAttribute("aria-valuetext", vol + "%"); if (out) out.gain.value = 1.06 * vol / 100; }
+  (function () { var y0 = null, v0 = 0;
+    knob.addEventListener("pointerdown", function (e) { e.preventDefault(); y0 = e.clientY; v0 = vol; knob.setPointerCapture(e.pointerId); });
+    knob.addEventListener("pointermove", function (e) { if (y0 != null) setVol(v0 + (y0 - e.clientY) * 0.6); });
+    knob.addEventListener("pointerup", function () { y0 = null; }); knob.addEventListener("pointercancel", function () { y0 = null; });
+    knob.addEventListener("wheel", function (e) { e.preventDefault(); setVol(vol - Math.sign(e.deltaY) * 5); }, { passive: false });
+    knob.addEventListener("keydown", function (e) { var d = { ArrowUp: 5, ArrowRight: 5, ArrowDown: -5, ArrowLeft: -5, PageUp: 20, PageDown: -20 }[e.key]; if (e.key === "Home") d = -vol; if (e.key === "End") d = 100 - vol; if (d != null) { e.preventDefault(); setVol(vol + d); } });
+  })();
+  setVol(85);
+  pick("piano");
   buildKeys();
   fetch("tunes.json").then(function (r) { return r.json(); }).then(function (list) {
     tunes = list; var ts = $("tune"); ts.appendChild(new Option("Pick a tune (" + list.length + ")", ""));
@@ -162,5 +201,4 @@
     regions.forEach(function (r) { var g = document.createElement("optgroup"); g.label = r; list.filter(function (t) { return t.region === r; }).forEach(function (t) { g.appendChild(new Option(t.name, t.slug)); }); ts.appendChild(g); });
     var tw = list.filter(function (t) { return t.slug === "twinkle-twinkle"; })[0] || list[0]; ts.value = tw.slug; load(tw);
   });
-  E.ensure(["piano"]);
 })();

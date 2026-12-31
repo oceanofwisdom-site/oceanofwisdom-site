@@ -25,16 +25,34 @@
 </section>
 
 <main class="wrap">
-<section class="synth" aria-label="Electronic keyboard">
-  <div class="synth-top">
-    <div class="grille" aria-hidden="true"></div>
-    <div class="lcd" id="lcd" role="status" aria-live="polite">
-      <div class="lcd-1" id="lcd-1">READY</div>
-      <div class="lcd-2" id="lcd-2">Pick a tune or type your notes</div>
-      <div class="lcd-bar"><i id="lcd-bar"></i></div>
+<section class="desk" aria-label="Electronic keyboard">
+<div class="synth">
+  <div class="kpanel">
+    <div class="ctl">
+      <div class="knob" id="knob-vol" role="slider" tabindex="0" aria-label="Volume" aria-valuemin="0" aria-valuemax="100" aria-valuenow="85"><i></i></div>
+      <span class="cap">Volume</span>
     </div>
-    <div class="grille" aria-hidden="true"></div>
+    <div class="lcd-wrap">
+      <div class="lcd" id="lcd" role="status" aria-live="polite">
+        <div class="lcd-0"><span id="lcd-patch">PATCH 001</span><span id="lcd-fam">KEYS</span></div>
+        <div class="lcd-1" id="lcd-1">READY</div>
+        <div class="lcd-2" id="lcd-2">Pick a tune or type your notes</div>
+        <div class="lcd-bar"><i id="lcd-bar"></i></div>
+      </div>
+      <div class="lcd-btns">
+        <button type="button" class="mini" id="p-prev" aria-label="Previous instrument">◀</button>
+        <button type="button" class="mini" id="p-next" aria-label="Next instrument">▶</button>
+        <label class="mini tog"><input type="checkbox" id="names" checked><span>Names</span></label>
+      </div>
+    </div>
+    <div class="ctl">
+      <input id="speed" class="vfader" type="range" min="50" max="140" value="90" aria-label="Speed">
+      <span class="cap">Speed</span>
+    </div>
   </div>
+  <div class="fams" id="fams" role="group" aria-label="Instrument families"></div>
+  <div class="patches" id="patches" role="group" aria-label="Instruments"></div>
+  <label class="sr" for="inst">Instrument</label><select id="inst" class="sr" tabindex="-1" aria-hidden="true"></select>
   <form class="synth-ask" id="ask" autocomplete="off">
     <label class="sr" for="ask-in">Type a tune name, or your own notes</label>
     <input id="ask-in" type="text" inputmode="text" enterkeyhint="go" placeholder="Type a tune, e.g. Ode to Joy, or notes: Sa Re Ga Ma  /  C D E F">
@@ -42,24 +60,22 @@
   </form>
   <div class="synth-controls">
     <label class="sel"><span>Tune</span><select id="tune"></select></label>
-    <label class="sel"><span>Instrument</span><select id="inst"></select></label>
-    <label class="sel"><span>Speed</span><input id="speed" type="range" min="50" max="140" value="90" aria-label="Speed"></label>
   </div>
   <div class="synth-buttons">
     <button type="button" class="pad" id="b-listen">▶ Listen</button>
     <button type="button" class="pad go" id="b-learn">🎹 Learn it</button>
     <button type="button" class="pad" id="b-along">⏱ Play along</button>
     <button type="button" class="pad" id="b-stop">■ Stop</button>
-    <label class="pad tog"><input type="checkbox" id="names" checked> Note names</label>
   </div>
   <div class="keys-scroll" id="keys-scroll"><div class="keys" id="keys" role="group" aria-label="Keyboard keys"></div></div>
+</div>
 </section>
 
 <section class="card how">
   <h2>How it works</h2>
   <ol>
     <li><b>Pick a tune</b> from the list, or type its name in the box and press Enter.</li>
-    <li><b>Pick an instrument.</b> All the Music Lab's real recorded instruments are here.</li>
+    <li><b>Pick an instrument</b> with the square buttons: first a family, then one of its instruments, or step through all of them with ◀ ▶. All 108 of the Music Lab's real recorded instruments are here. With a drum or percussion instrument, each key plays a different stroke.</li>
     <li>Press <b>Listen</b> to hear the tune, then <b>Learn it</b>: the next key lights up, and the tune moves on only when you press it. <b>Play along</b> lights the keys in time.</li>
     <li><b>Your own tune:</b> type notes and press Enter. Sargam: <code>Sa Re Ga Ma Pa Dha Ni Sa'</code> (small letters for komal: <code>re ga dha ni</code>; <code>Ma#</code> for tivra Ma; <code>,</code> after a note for the lower octave and <code>'</code> for the upper). Or letters: <code>C D E F G A B C5</code>, with <code>#</code> or <code>b</code>. A <code>-</code> holds the note one beat longer.</li>
   </ol>
