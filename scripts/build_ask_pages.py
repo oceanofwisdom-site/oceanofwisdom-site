@@ -27,7 +27,7 @@ ENGINES = [
 ]
 ENG = {k: (n, u) for k, n, u in ENGINES}
 
-ADS = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4412677031512976" crossorigin="anonymous"></script>'
+ADS = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1230299395709402" crossorigin="anonymous"></script>'
 APP = """<link rel="manifest" href="/manifest.webmanifest">
 <link rel="apple-touch-icon" href="/icons/drop-apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
