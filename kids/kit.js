@@ -159,5 +159,48 @@
     K.msg("Turn over two cards. Find all " + o.pairs.length + " pairs.");
   };
 
+  /* ---- for every game: a full-screen button, a days-in-a-row count, and a little pop for the stars ----
+     The count of days is kept only in this browser (localStorage); nothing is sent anywhere. */
+  function today(d) { d = d || new Date(); return d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate(); }
+  K.streak = function () {
+    var days = [];
+    try { days = JSON.parse(localStorage.getItem("oow-kids-days") || "[]"); } catch (e) {}
+    var t = today(); if (days.indexOf(t) < 0) { days.push(t); days = days.slice(-60); try { localStorage.setItem("oow-kids-days", JSON.stringify(days)); } catch (e) {} }
+    var n = 0, d = new Date();
+    while (days.indexOf(today(d)) >= 0) { n++; d.setDate(d.getDate() - 1); }
+    return n;
+  };
+  var oldStars = K.stars;
+  K.stars = function (n, of, id) {
+    oldStars(n, of, id); var s = K.$(id || "kg-stars"); if (!s || !n) return;
+    s.classList.remove("pop"); void s.offsetWidth; s.classList.add("pop");
+  };
+  function gameBox() { return document.querySelector(".cm") || document.querySelector(".kg") || document.querySelector(".mp-wrap"); }
+  function fsApi(el) { return el.requestFullscreen || el.webkitRequestFullscreen; }
+  function fsEl() { return document.fullscreenElement || document.webkitFullscreenElement; }
+  K.fullScreen = function () {
+    var w = gameBox(); if (!w || w.querySelector(".kg-fsbar")) return;
+    var bar = K.el("div", { class: "kg-fsbar" }); w.insertBefore(bar, w.firstChild);
+    var n = K.streak();
+    K.el("span", { class: "kg-streak" }, bar, n > 1 ? "🔥 " + n + " days in a row!" : "🌱 Day 1: come back tomorrow!");
+    var btn = K.el("button", { type: "button", class: "kg-fsbtn", "aria-pressed": "false" }, bar, "⛶ Full screen");
+    function on() { return w.classList.contains("kg-full"); }
+    function show(full) {
+      w.classList.toggle("kg-full", full); document.documentElement.classList.toggle("kg-fullmode", full);
+      btn.textContent = full ? "✕ Exit full screen" : "⛶ Full screen"; btn.setAttribute("aria-pressed", String(full));
+      setTimeout(function () { G.dispatchEvent(new Event("resize")); }, 60);
+      if (!full) w.scrollIntoView({ block: "start" });
+    }
+    btn.addEventListener("click", function () {
+      if (on()) { if (fsEl()) { (document.exitFullscreen || document.webkitExitFullscreen).call(document); } show(false); return; }
+      show(true); var f = fsApi(w);
+      if (f) { try { var r = f.call(w); if (r && r.catch) r.catch(function () {}); } catch (e) {} }
+    });
+    function changed() { if (!fsEl() && on() && w.dataset.kgReal) show(false); w.dataset.kgReal = fsEl() ? "1" : ""; }
+    document.addEventListener("fullscreenchange", changed); document.addEventListener("webkitfullscreenchange", changed);
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && on() && !fsEl()) show(false); });
+  };
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", K.fullScreen); else setTimeout(K.fullScreen, 0);
+
   G.Kids = K;
 })(window);

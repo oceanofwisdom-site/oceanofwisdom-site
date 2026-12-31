@@ -42,10 +42,10 @@ MADE = ('<p>This game and its pictures were made in code for this site with the 
 def game_page(g):
     url = f"{BASE}/kids/{g['slug']}.html"
     crumbs = [("Home", BASE + "/"), ("Kids' Corner", BASE + "/kids/"), (g["name"], url)]
-    out = head(g["title"], g["desc"], url, crumbs)
+    out = head(g["title"], g["desc"], url, crumbs).replace('<main id="oow-page-content" class="oow-article">', f'<main id="oow-page-content" class="oow-article" data-kcat="{g["cat"]}">', 1)
     out += (f'<nav class="oow-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">›</span> <a href="/kids/">Kids\' Corner</a> '
             f'<span aria-hidden="true">›</span> <span aria-current="page">{E(g["name"])}</span></nav>\n')
-    out += f'<h1>{g["h1"]}</h1>\n<p class="kids-lead">{g["lead"]}</p>\n'
+    out += f'<h1><span class="kg-emoji" aria-hidden="true">{g["emoji"]}</span> {g["h1"]}</h1>\n<p class="kids-lead">{g["lead"]}</p>\n'
     out += g["body"] + "\n"
     out += '<h2>How to play</h2>\n<ol>' + "".join(f"<li>{x}</li>" for x in g["how"]) + "</ol>\n"
     out += '<section class="kids-note" aria-labelledby="about-h"><h2 id="about-h">For parents and teachers</h2>\n'
@@ -68,7 +68,7 @@ def index_page(games):
     out += '<div class="kids-filter" role="group" aria-label="Show games of one kind"><button type="button" data-c="" aria-pressed="true">All</button>'
     used = [c for c in CATS if any(g["cat"] == c[0] for g in games)]
     out += "".join(f'<button type="button" data-c="{c[0]}" aria-pressed="false">{E(c[1])}</button>' for c in used) + "</div>\n"
-    out += '<ul class="kids-games" id="kids-list">\n'
+    out += '<div class="kids-today" id="kids-today" hidden></div>\n<ul class="kids-games" id="kids-list">\n'
     for g in games:
         out += (f'<li class="kids-game" data-c="{g["cat"]}"><h2>{g["emoji"]} {E(g["name"])}</h2><p>{g["card"]}</p>'
                 f'<p class="kids-age">{E(g["ages"])}</p><p><a class="kids-btn" href="/kids/{g["slug"]}.html">Play →</a></p></li>\n')
@@ -81,7 +81,12 @@ def index_page(games):
             '<li>The instrument sounds are the free, credited recordings of the oceanofwisdom.site Music Lab.</li></ul></section>\n')
     out += ('<script>(function(){var b=document.querySelectorAll(".kids-filter button"),l=document.querySelectorAll("#kids-list li");'
             '[].forEach.call(b,function(x){x.addEventListener("click",function(){[].forEach.call(b,function(y){y.setAttribute("aria-pressed",String(y===x));});'
-            'var c=x.getAttribute("data-c");[].forEach.call(l,function(li){li.hidden=!!c&&li.getAttribute("data-c")!==c;});});});})();</script>\n')
+            'var c=x.getAttribute("data-c");[].forEach.call(l,function(li){li.hidden=!!c&&li.getAttribute("data-c")!==c;});});});'
+            # a game of the day: the same for everyone on a given date, picked from the list on this page
+            'var d=new Date(),n=Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5),li=l[(n*37)%l.length],t=document.getElementById("kids-today");'
+            'if(li&&t){var h=li.querySelector("h2").textContent,a=li.querySelector("a").getAttribute("href"),e=h.split(" ")[0];'
+            't.innerHTML=\'<span class="big" aria-hidden="true"></span><span><b>Game of the day</b><br><span class="nm"></span></span><a class="kids-btn" href="">Play today\\u2019s game \\u2192</a>\';'
+            't.querySelector(".big").textContent=e;t.querySelector(".nm").textContent=h.slice(e.length).trim();t.querySelector("a").setAttribute("href",a);t.hidden=false;}})();</script>\n')
     return out + FOOT
 
 
