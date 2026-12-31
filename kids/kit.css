@@ -104,3 +104,14 @@
 .kg-line{width:100%;max-width:640px;height:auto;display:block;margin:.4em 0}.kg-roti{width:200px;max-width:60%;height:auto;display:block;margin:.4em auto}
 .kg-word{display:flex;gap:.3em;justify-content:center;font:800 2em/1.2 system-ui,sans-serif;letter-spacing:.1em;margin:.3em 0}
 .kg-sentence{font-size:1.5em;font-weight:700;min-height:1.6em;background:#fff;border:2px dashed #b8892a;border-radius:12px;padding:.4em .6em}
+/* art and music games */
+.kg-swatch{width:40px;height:40px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px #b8892a;cursor:pointer}.kg-swatch[aria-pressed=true]{box-shadow:0 0 0 4px #3a2a08;transform:scale(1.1)}
+.kg-canvas{display:block;width:100%;height:auto;aspect-ratio:3/2;background:#fff;border-radius:10px;touch-action:none;cursor:crosshair}.kg-canvas.sq{aspect-ratio:1}
+.kg-pixels{display:grid;gap:1px;background:#d8cfb8;border:2px solid #b8892a;border-radius:8px;overflow:hidden;max-width:560px;margin:0 auto;touch-action:none;aspect-ratio:1}
+.kg-pixels .px{border:0;padding:0;min-width:0;aspect-ratio:1;cursor:pointer}.kg-pixels .px:focus-visible{outline:2px solid #2a7fb0;outline-offset:-2px}
+.kg-xylo{display:flex;align-items:center;gap:2%;height:260px;padding:10px;background:#5a3a1a;border-radius:14px}
+.kg-xylo .xb{flex:1;border:0;border-radius:10px;color:#fff;font:800 1.2em system-ui,sans-serif;cursor:pointer;box-shadow:inset 0 -8px 0 rgba(0,0,0,.18),0 4px 0 #2a1a08;display:flex;align-items:flex-end;justify-content:center;padding-bottom:10px;touch-action:manipulation}
+.kg-xylo .xb.next{outline:5px solid #fff;animation:kg-glow .8s ease-in-out infinite alternate}.kg-xylo .xb.hit{transform:translateY(3px);filter:brightness(1.2)}
+@keyframes kg-glow{to{box-shadow:0 0 22px #fff,inset 0 -8px 0 rgba(0,0,0,.18)}}
+.kg-beat{display:flex;gap:8px;margin:.4em 0}.kg-beat span{width:22px;height:22px;border-radius:50%;background:#e8dcc0}.kg-beat span.on{background:#e0802e;box-shadow:0 0 10px #e0802e}
+@media(prefers-reduced-motion:reduce){.kg-xylo .xb.next{animation:none}}
