@@ -1,0 +1,1 @@
+{ \key g \major \time 4/4 \partial 8 d'8 | g'8 g'16 g' g'8 b' d'' b' g'4 | a'8 a' a'4 fis'8 e' d'8. d'16 | g'8 g'16 g' g'8 b' d'' b' g'4 | a' d'8. d'16 g'4. | \bar "|." } \addlyrics { The wheels on the bus go round and round, round and round, round and round. The wheels on the bus go round and round, All through the town. }

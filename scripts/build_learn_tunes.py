@@ -17,6 +17,8 @@ def main():
     out = []
     files = glob.glob(os.path.join(SRC, "*.json")) + glob.glob(os.path.join(SRC, "withdrawn", "*.json"))
     for f in sorted(files):
+        if os.path.basename(f).startswith("learn-"):
+            continue
         d = json.load(open(f))
         m = d.get("melody") or {}
         if m.get("type") != "western" or not m.get("events"):
