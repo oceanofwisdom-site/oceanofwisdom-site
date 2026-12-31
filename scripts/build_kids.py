@@ -47,9 +47,13 @@ def game_page(g):
             f'<span aria-hidden="true">›</span> <span aria-current="page">{E(g["name"])}</span></nav>\n')
     out += f'<h1><span class="kg-emoji" aria-hidden="true">{g["emoji"]}</span> {g["h1"]}</h1>\n<p class="kids-lead">{g["lead"]}</p>\n'
     out += g["body"] + "\n"
+    if g.get("cover"):
+        src, alt, w, h = g["cover"]
+        out += (f'<figure class="kids-cover"><img src="{src}" alt="{E(alt)}" width="{w}" height="{h}" loading="lazy" decoding="async">'
+                '<figcaption>Picture made with an AI image tool.</figcaption></figure>\n')
     out += '<h2>How to play</h2>\n<ol>' + "".join(f"<li>{x}</li>" for x in g["how"]) + "</ol>\n"
     out += '<section class="kids-note" aria-labelledby="about-h"><h2 id="about-h">For parents and teachers</h2>\n'
-    out += g.get("about", "") + MADE + g.get("credits", "")
+    out += g.get("about", "") + g.get("made", MADE) + g.get("credits", "")
     if g.get("sources"):
         out += f'<p><strong>Sources:</strong> {g["sources"]}</p>'
     out += "</section>\n<p><a href=\"/kids/\">← Back to Kids' Corner</a></p>\n"

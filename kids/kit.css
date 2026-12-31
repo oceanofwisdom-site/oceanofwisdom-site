@@ -211,3 +211,6 @@ html.kg-fullmode #oow-global-brand,html.kg-fullmode .owlg,html.kg-fullmode .owlg
 .kg-full .kg-msg{font-size:1.25em}
 .kg-full>.kg-fsbar{width:min(100%,1400px);margin:0 auto .3em;justify-self:center}
 @media (orientation:landscape) and (min-width:700px){.cm.kg-full{grid-template-columns:minmax(0,auto) minmax(320px,460px)}}
+.kids-cover{margin:.6em auto 1em;max-width:420px;text-align:center}
+.kids-cover img{width:100%;height:auto;border-radius:20px;border:3px solid var(--k1,#3f8a1c);box-shadow:0 10px 24px rgba(0,0,0,.14);display:block}
+.kids-cover figcaption{font-size:.88em;color:#5a5141;margin-top:.35em}
