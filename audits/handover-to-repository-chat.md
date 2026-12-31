@@ -19,7 +19,7 @@ rules still apply. Where the two differ, this note is newer.
 
 ## 2. AdSense (decided 2026-12-13)
 
-- **Publisher ID:** ca-pub-4412677031512976 (ads.txt and the verification meta tag on index.html).
+- **Publisher ID:** ca-pub-1230299395709402 (changed on 31 December 2026 from ca-pub-4412677031512976, at the owner's request) (ads.txt and the verification meta tag on index.html).
 - **Ad code** (the adsbygoogle loader) is in the head of every page except the engine's own pages (prophecy/), the
   offline page and Google's verification file (googlefc697bcb5c73cf72.html).
 - **Owner's settings in AdSense:**
