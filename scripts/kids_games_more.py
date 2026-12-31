@@ -299,3 +299,54 @@ MORE += [
        ["Press Throw: move as many squares as there are shells mouth up (none up counts as 6).", "Tap one of your red pieces to move it.", "Land on a blue piece to send it back home, except on the green safe squares ✿.", "Bring both your pieces all the way round first to win."],
        "<p>A simple race made for this page, inspired by Pachisi, a cross and circle board game that began in ancient India. In Pachisi each player moves four pieces round a cross-shaped board, by throwing six or seven cowrie shells and counting how many land with the opening upwards; the name comes from the Hindi word for twenty-five, the highest throw. This page uses a short square track, two pieces each and a simple counting rule.</p>", W31.format("Pachisi")),
 ]
+
+def SP(slug, pre, name, emoji, ages, card, title, desc, lead, controls, how, about, sources=None, H=420, W=640):
+    d = dict(slug=slug, name=name, emoji=emoji, cat="sport", ages=ages, card=card, title=title, desc=desc, h1=name, lead=lead,
+             body=panel(pre, controls + f'<p><button type="button" class="kids-btn" id="{pre}-go">Start</button></p>', f'<div class="kg-stage"><canvas id="{pre}-c" class="kg-canvas" style="aspect-ratio:{W}/{H}" role="img" aria-label="The {name} game"></canvas></div>'),
+             how=how, about=about, libs=["/kids/js/sport-kit.js"])
+    if sources:
+        d["sources"] = sources
+    return d
+SPORT = "<p>A simple game made for this page, inspired by the real sport. The rules are made easy for children.</p>"
+MORE += [
+    SP("kabaddi", "kb", "Kabaddi Raid", "🤼", "Ages 6 and up · 1 player", "Cross the line, tag the defenders and get back before your breath runs out!",
+       "Kabaddi Raid: a Kabaddi Game for Kids", "A kabaddi raid game for children: cross into the other half, tag defenders and get back over the line before your breath runs out. Five raids.",
+       "You are the raider! Tag as many defenders as you can, and get back over the middle line before your breath runs out.", "",
+       ["Press Start. Tap or drag where you want to run (or use the arrow keys).", "Cross the middle line to start your raid. Your breath bar starts to fall.", "Touch defenders to tag them, then run back over the middle line.", "If two defenders hold you, or your breath runs out, the raid scores nothing."], SPORT),
+    SP("badminton", "bd", "Badminton", "🏸", "Ages 5 and up · you and the computer", "Move under the shuttle to hit it back over the net. First to 7 wins!",
+       "Badminton Game for Kids", "A badminton game for children: move under the shuttle to hit it back over the net. First to seven points wins.",
+       "Move your player under the shuttle to hit it back over the net!", '<p class="kg-row"><button type="button" class="kids-btn alt" id="bd-l" aria-label="Move left">⬅️</button> <button type="button" class="kids-btn alt" id="bd-r" aria-label="Move right">➡️</button></p>',
+       ["Press Start.", "Move left and right with your finger, the mouse, the arrow buttons or the arrow keys.", "Be under the shuttle when it comes down, and it is hit back.", "First to 7 points wins."], SPORT, H=400),
+    SP("archery", "ar", "Archery", "🏹", "Ages 5 and up · 1 player", "Watch the wind and shoot ten arrows at the target. Can you hit the gold?",
+       "Archery Game for Kids", "An archery game for children: the sight swings, the wind blows, and you shoot ten arrows at the target. Aim for the gold!",
+       "The sight moves gently. Watch the wind, and shoot when you are on the gold!", "",
+       ["Press Start.", "The sight moves around the target.", "Tap (or press Space) to shoot. The wind pushes the arrow a little.", "Ten arrows. The gold middle scores 10."], SPORT, H=460, W=600),
+    SP("running-race", "rr", "Running Race", "🏃", "Ages 4 and up · 1 player", "Tap left, right, left, right as fast as you can to win the 100 metres!",
+       "Running Race: a 100 Metre Sprint Game for Kids", "A running race for children: tap the left and right buttons one after the other, as fast as you can, to win the 100 metres.",
+       "Tap LEFT and RIGHT one after the other, as fast as you can, to run!", '<p class="kg-row"><button type="button" class="kids-btn rr-b" id="rr-l">👟 LEFT</button> <button type="button" class="kids-btn rr-b" id="rr-r">👟 RIGHT</button></p>',
+       ["Press Start and wait for GO.", "Tap LEFT, then RIGHT, then LEFT… (or the arrow keys).", "Tapping the same button twice slows you down!", "Beat the three computer runners to the finish."], SPORT, H=360),
+    SP("basketball-hoops", "bh", "Basketball Hoops", "🏀", "Ages 5 and up · 1 player", "Pull back and let go to throw the ball into the hoop. Ten throws!",
+       "Basketball Hoops: a Shooting Game for Kids", "A basketball game for children: pull back from the ball and let go to throw it into the hoop. Ten throws.",
+       "Pull back from the ball, aim, and let go to throw it into the hoop!", "",
+       ["Press Start.", "Touch near the ball and drag back. The dotted line shows where it will go.", "Let go to throw.", "Ten throws. The hoop moves a little each time."], SPORT, H=520, W=600),
+    SP("carrom", "cr2", "Carrom", "⚪", "Ages 6 and up · 1 player", "Slide the striker, aim and flick it to knock the coins into the corner pockets.",
+       "Carrom Game for Kids: Pocket the Coins", "A carrom game for children: place the striker, aim and flick it to knock coins into the four corner pockets. Ten strikes.",
+       "Place your striker, aim, and strike to send the coins into the corner pockets!", "",
+       ["Press Start. Slide the striker along the bottom line.", "Tap the board to choose where to aim.", "Tap again to start the power bar, and once more to strike.", "Pocket as many coins as you can in ten strikes. Do not pocket the striker!"], SPORT, H=560, W=560),
+    SP("gilli-danda", "gd", "Gilli-danda", "🏏", "Ages 5 and up · 1 player", "Flip the little gilli up and hit it as far as you can with the danda!",
+       "Gilli-danda: Play the Traditional Indian Stick Game", "A gilli-danda game for children: flip the gilli up and hit it as far as you can with the danda. Three hits each turn.",
+       "Tap to flip the gilli up, then tap again to hit it while it is high in the air!", '<p class="kg-row"><button type="button" class="kids-btn" id="gd-hit">🏏 Tap!</button></p>',
+       ["Press Start.", "Tap once to flip the gilli (the small stick) into the air.", "Tap again to hit it with the danda (the long stick). Hit it while it is high!", "Three hits: add up how far they go."], SPORT, H=380),
+    SP("lagori", "lg", "Lagori", "🪨", "Ages 5 and up · 1 player", "Knock down the pile of seven stones with the ball, then build it again before time runs out!",
+       "Lagori: Play the Seven Stones Game", "A Lagori (seven stones) game for children: knock down the pile with the ball, then rebuild it, biggest at the bottom, before the time runs out.",
+       "Knock down the pile of seven stones, then build it again, biggest first, before the time runs out!", "",
+       ["Press Start. Pull back from the ball and let go to throw it at the pile.", "When the pile falls, tap the stones from biggest to smallest to build it again.", "You have 12 seconds. The glowing stone is the next one.", "Three rounds: score one point for each stone you put back."], SPORT),
+    SP("kite-flying", "kf", "Kite Flying", "🪁", "Ages 4 and up · 1 player", "Steer your kite through the sky to catch stars and dodge the birds.",
+       "Kite Flying Game for Kids", "A kite flying game for children: steer the kite through the sky to catch stars and keep away from the birds.",
+       "Steer your kite to catch the stars. Keep away from the birds!", "",
+       ["Press Start.", "Move the kite with your finger, the mouse or the arrow keys. The wind pushes it a little.", "Catch stars ⭐. If a bird hits your kite, you lose two stars.", "You have 45 seconds."], "<p>A simple game made for this page.</p>", H=460),
+    SP("mini-golf", "mg", "Mini Golf", "⛳", "Ages 5 and up · 1 player", "Putt the ball round the walls and into the hole. Three holes!",
+       "Mini Golf Game for Kids", "A mini golf game for children: pull back and let go to putt the ball round the walls into the hole. Three holes.",
+       "Pull back from the ball and let go to putt it into the hole!", "",
+       ["Pull back from the ball. The dotted line shows the direction and strength.", "Let go to putt. The ball bounces off walls.", "Get it in the hole in as few putts as you can.", "Three holes."], SPORT, H=460, W=600),
+]
