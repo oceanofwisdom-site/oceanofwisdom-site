@@ -1,0 +1,75 @@
+"""More Kids' Corner games (added 31 December 2026 onwards). Same fields as kids_games.py."""
+from kids_games import panel
+
+
+def Q(slug, pre, name, emoji, cat, ages, card, title, desc, lead, how, about, inner=None):
+    return dict(slug=slug, name=name, emoji=emoji, cat=cat, ages=ages, card=card, title=title, desc=desc, h1=name, lead=lead,
+                body=panel(pre, inner or f'<div id="{pre}-quiz"></div>'), how=how, about=about)
+
+
+MATHS = "<p>Made for this page to practise early number skills. The numbers change every time you play.</p>"
+WORDS = "<p>Made for this page to practise early reading and English words.</p>"
+AGAIN = lambda pre: f'<div id="{pre}-box"></div><p><button type="button" class="kids-btn" id="{pre}-again" hidden>Play again</button></p>'
+
+MORE = [
+    Q("take-away", "ta", "Take Away", "➖", "numbers", "Ages 5 and up · 1 player", "Some sweets go away. How many are left? Practise taking away.",
+      "Take Away: a Subtraction Game for Kids", "A picture subtraction game for children: count what is left when some go away. Ten questions, numbers up to 20.",
+      "Count the pictures, see how many go away, and find how many are left.", ["Read the question and look at the pictures.", "The faded pictures have gone away.", "Tap the number that is left."], MATHS),
+    Q("number-line-hop", "nl", "Number Line Hop", "🐸", "numbers", "Ages 5 and up · 1 player", "Help the frog hop along the number line. Where will it land?",
+      "Number Line Hop: Adding and Taking Away for Kids", "A number line game for children: the frog hops forward or back. Where does it land? Numbers from 0 to 20.",
+      "The frog hops along the number line. Count the hops and find where it lands.", ["See where the frog starts.", "Count the hops forward (adding) or back (taking away).", "Tap the number where it lands."], MATHS),
+    Q("even-or-odd", "eo", "Even or Odd?", "⚖️", "numbers", "Ages 5 and up · 1 player", "Does every dot have a partner? Find out if a number is even or odd.",
+      "Even or Odd? A Number Game for Kids", "Even or odd for children: pair up the dots to see if every one has a partner. Ten questions.",
+      "Even numbers can be shared into pairs with none left over. Odd numbers always have one left.", ["Look at the number, and the dots in pairs.", "If every dot has a partner, the number is even.", "If one dot is left over, it is odd."], MATHS),
+    Q("tens-and-ones", "to", "Tens and Ones", "🪵", "numbers", "Ages 6 and up · 1 player", "Count the bundles of ten sticks and the loose sticks.",
+      "Tens and Ones: a Place Value Game for Kids", "A place value game for children: count bundles of ten and single sticks to make numbers up to 99.",
+      "Each bundle has ten sticks. Count the bundles and the loose sticks to find the number.", ["Count the bundles: each one is ten.", "Count the loose sticks: each one is one.", "Put them together and tap the number."], MATHS),
+    Q("roti-fractions", "rf", "Roti Fractions", "🫓", "numbers", "Ages 7 and up · 1 player", "A roti is cut into equal parts. What part is coloured?",
+      "Roti Fractions: a Fractions Game for Kids", "Learn fractions with a roti cut into equal parts: halves, thirds, quarters, sixths and eighths.",
+      "The roti is cut into equal parts. How many parts are coloured, out of how many?", ["Count all the equal parts: that is the bottom number.", "Count the coloured parts: that is the top number.", "Tap the matching fraction."], MATHS),
+    Q("share-the-laddoos", "sl", "Share the Laddoos", "🟠", "numbers", "Ages 6 and up · 1 player", "Share the laddoos fairly between friends. How many does each one get?",
+      "Share the Laddoos: a Sharing and Division Game for Kids", "A sharing game for children: share laddoos equally between friends to learn division.",
+      "Fair sharing means everyone gets the same. How many laddoos does each friend get?", ["Count the laddoos and the friends.", "Share them out one by one in your head.", "Tap how many each friend gets."], MATHS),
+    Q("skip-counting", "sc", "Skip Counting", "🦘", "numbers", "Ages 6 and up · 1 player", "Count in 2s, 5s and 10s, and find the missing number.",
+      "Skip Counting: a Number Pattern Game for Kids", "A skip counting game for children: count in 2s, 3s, 4s, 5s and 10s and find the missing number.",
+      "Some numbers jump by the same amount each time. Find the one that is missing.", ["Look at how much the numbers go up each time.", "Find the gap.", "Tap the number that fills it."], MATHS),
+    Q("count-the-shapes", "cs", "Count the Shapes", "🔺", "numbers", "Ages 4 and up · 1 player", "Find and count the triangles, squares, circles, stars or hearts.",
+      "Count the Shapes: a Counting Game for Kids", "A counting game for young children: find and count one kind of shape among many.",
+      "Look carefully! How many of one shape can you find?", ["Read which shape to count.", "Count only that shape.", "Tap the number."], MATHS),
+    Q("measure-it", "mi", "Measure It", "📏", "numbers", "Ages 6 and up · 1 player", "Use the ruler to find how long things are in centimetres.",
+      "Measure It: a Ruler and Length Game for Kids", "A measuring game for children: read a ruler to find the length of a pencil, carrot or caterpillar in centimetres.",
+      "Things start at 0 on the ruler. Where do they end?", ["Find where the thing ends on the ruler.", "That number is its length in centimetres.", "Tap the answer."], MATHS),
+    Q("number-words", "nw", "Number Words", "🔤", "numbers", "Ages 6 and up · 1 player", "Match numbers to their names, from one to ninety-nine.",
+      "Number Words: Read and Write Numbers in Words", "A game for children to match numbers with their names in English, from one to ninety-nine.",
+      "Match each number to its name, and each name to its number.", ["Read the number or the words.", "Tap the matching answer."], MATHS),
+    Q("missing-number", "mn", "Missing Number", "❓", "numbers", "Ages 6 and up · 1 player", "Find the number hiding in the sum.",
+      "Missing Number: an Addition and Subtraction Puzzle for Kids", "Find the missing number in simple adding and taking-away sums. Ten questions.",
+      "One number in the sum is hiding. Can you find it?", ["Read the sum.", "Think which number makes it true.", "Tap it."], MATHS),
+    Q("double-and-half", "dh", "Double and Half", "✌️", "numbers", "Ages 6 and up · 1 player", "Double a number, or find half of it.",
+      "Double and Half: a Number Game for Kids", "A doubling and halving game for children, with numbers up to 50.",
+      "Double means two of the same. Half means one of two equal parts.", ["Read the question.", "Double: add the number to itself. Half: share it into two equal parts.", "Tap the answer."], MATHS),
+    Q("alphabet-order", "ao", "Alphabet Order", "🔠", "words", "Ages 4 and up · 1 player", "Which letter comes just before or just after?",
+      "Alphabet Order: an ABC Game for Kids", "An alphabet game for young children: find the letter that comes just before or just after.",
+      "Do you know your ABC? Find the letter that comes next, or the one before.", ["Read the letter.", "Sing the alphabet in your head.", "Tap the letter that comes just before or after."], WORDS),
+    Q("rhyme-time", "rt", "Rhyme Time", "🎶", "words", "Ages 5 and up · 1 player", "Cat, hat, bat! Find the word that rhymes.",
+      "Rhyme Time: a Rhyming Words Game for Kids", "A rhyming game for children: find the English word that rhymes. Ten questions.",
+      "Words that rhyme end with the same sound, like cat and hat.", ["Say the word out loud.", "Say each answer out loud.", "Tap the one that ends with the same sound."], WORDS),
+    Q("first-sound", "fs", "First Letter", "🅰️", "words", "Ages 4 and up · 1 player", "Which picture starts with this letter?",
+      "First Letter: a Phonics Picture Game for Kids", "A first-letter game for young children: find the picture whose English name starts with the letter.",
+      "Say the names of the pictures. Which one starts with the letter?", ["Read the letter.", "Say the name of each picture.", "Tap the one that starts with that letter."], WORDS),
+    Q("plurals", "pl", "One and Many", "👣", "words", "Ages 6 and up · 1 player", "One mouse, two mice! Pick the right word for more than one.",
+      "One and Many: a Plurals Game for Kids", "A plurals game for children: one cat, two cats; one mouse, two mice. Pick the right English word.",
+      "Most words just add an s. Some words change in a special way. Can you pick the right one?", ["Read the word for one.", "Tap the word for more than one."], WORDS),
+    Q("animal-sounds", "as", "Animal Sounds", "🐮", "words", "Ages 3 and up · 1 player", "Moo, baa, quack! Which animal makes this sound?",
+      "Animal Sounds: a Picture Game for Young Kids", "An animal sounds game for young children: which animal says moo, baa or quack? The sounds are written as they usually are in English.",
+      "Which animal makes the sound?", ["Read the sound.", "Tap the animal that makes it."], "<p>Animal sounds are written in different ways in different languages. This game uses the usual English words.</p>"),
+    Q("compound-words", "cw", "Word Builder", "🧩", "words", "Ages 6 and up · 1 player", "Sun + flower = sunflower! Join two words into one.",
+      "Word Builder: a Compound Words Game for Kids", "A compound words game for children: join two small English words to make one new word.",
+      "Two small words can join to make a new word. Which one do they make?", ["Read the two words.", "Put them together.", "Tap the new word."], WORDS),
+    Q("word-scramble", "ws", "Word Scramble", "🔀", "words", "Ages 6 and up · 1 player", "The letters are mixed up! Put them in order to spell the word.",
+      "Word Scramble: a Spelling Game for Kids", "A spelling game for children: tap the mixed-up letters in the right order to spell the picture's name.",
+      "Look at the picture and tap the letters in the right order.", ["Look at the picture and say its name.", "Tap the first letter, then the next, until the word is spelt.", "Eight words in each game."], WORDS, AGAIN("ws")),
+    Q("sentence-builder", "sb", "Sentence Builder", "📝", "words", "Ages 6 and up · 1 player", "The words are mixed up. Tap them in order to make a sentence.",
+      "Sentence Builder: a Reading Game for Kids", "A reading game for children: tap mixed-up English words in the right order to build a sentence.",
+      "Put the words in the right order to make a sentence.", ["Read all the words.", "Tap the first word (it starts with a capital letter), then the next.", "The last word ends with a full stop."], WORDS, AGAIN("sb")),
+]

@@ -97,3 +97,10 @@
 @media(max-width:430px){.cm-panel{padding:8px;gap:8px}.cm-b{font-size:14px;padding:.3em .6em}.cm-b.big{font-size:16px}.cm-lbl{min-width:4.5em;font-size:13px}}
 .cm-quick{position:absolute;left:0;right:0;bottom:2.5%;display:flex;justify-content:center;gap:10px;flex-wrap:wrap;pointer-events:none;padding:0 3%}
 .cm-quick .cm-b{pointer-events:auto;font-size:clamp(15px,3.6vw,22px);min-height:52px;padding:.4em 1.2em;box-shadow:0 5px 0 rgba(0,0,0,.35)}
+/* shared bits for the number and word games */
+.kg-pics{display:flex;flex-wrap:wrap;gap:.25em;font-size:1.8em;margin:.3em 0}.kg-pics.big{font-size:2.2em}.kg-pics .gone{opacity:.25;filter:grayscale(1)}
+.kg-pairs{display:flex;flex-wrap:wrap;gap:.6em;font-size:1.6em;color:#2a7fb0;letter-spacing:.1em}
+.kg-bundles{display:flex;flex-wrap:wrap;gap:.5em;align-items:flex-end;font:700 1.4em/1 monospace;color:#8a5a1a}.kg-bundles .bundle{border:2px solid #b8892a;border-radius:6px;padding:.1em .15em;letter-spacing:-.18em;background:#fff3d6}
+.kg-line{width:100%;max-width:640px;height:auto;display:block;margin:.4em 0}.kg-roti{width:200px;max-width:60%;height:auto;display:block;margin:.4em auto}
+.kg-word{display:flex;gap:.3em;justify-content:center;font:800 2em/1.2 system-ui,sans-serif;letter-spacing:.1em;margin:.3em 0}
+.kg-sentence{font-size:1.5em;font-weight:700;min-height:1.6em;background:#fff;border:2px dashed #b8892a;border-radius:12px;padding:.4em .6em}

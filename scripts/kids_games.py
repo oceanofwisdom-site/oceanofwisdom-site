@@ -392,3 +392,6 @@ GAMES = [
          how=["Press Start.", "Move your blue racket with your finger, the mouse, the arrow buttons or the arrow keys.", "Get under the ball to hit it back. Hit it with the edge of the racket to send it sideways.", "First to 5 points wins."],
          about="<p>A rally game inspired by tennis. The scoring is simplified to points for children.</p>"),
 ]
+
+from kids_games_more import MORE  # noqa: E402  (more games, kept in their own file)
+GAMES += MORE
