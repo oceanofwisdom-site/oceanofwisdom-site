@@ -1,0 +1,43 @@
+/* Learn a Tune: the look of an electronic keyboard. */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.synth{background:linear-gradient(#2b2d33,#17181c);border:1px solid #3a3d45;border-radius:22px;padding:16px;box-shadow:0 18px 50px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.08);margin:10px 0 18px}
+.synth-top{display:grid;grid-template-columns:1fr minmax(0,2.2fr) 1fr;gap:12px;align-items:stretch}
+.grille{border-radius:12px;background:radial-gradient(circle,#0b0c0e 1.6px,transparent 1.8px) 0 0/8px 8px,#22242a;min-height:70px}
+.lcd{background:linear-gradient(#0f2a24,#0a1f1a);border:2px solid #050807;border-radius:10px;padding:10px 12px;font-family:"Share Tech Mono",ui-monospace,monospace;color:#7ff0c8;text-shadow:0 0 6px rgba(127,240,200,.55);min-height:78px}
+.lcd-1{font-size:20px;letter-spacing:.04em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lcd-2{font-size:14px;opacity:.85;margin-top:2px;min-height:1.3em}
+.lcd-bar{height:6px;background:#06140f;border-radius:4px;margin-top:8px;overflow:hidden}
+.lcd-bar i{display:block;height:100%;width:0;background:#7ff0c8;box-shadow:0 0 8px #7ff0c8;transition:width .15s}
+.synth-ask{display:flex;gap:8px;margin:14px 0 10px}
+.synth-ask input{flex:1;min-width:0;font:16px Inter,system-ui,sans-serif;padding:12px 14px;border-radius:12px;border:1px solid #444955;background:#0e0f12;color:#f2efe6}
+.synth-ask input:focus-visible{outline:3px solid #7ff0c8;outline-offset:1px}
+.synth-controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:6px 0}
+.sel{display:flex;flex-direction:column;gap:4px;font:12px Inter,sans-serif;color:#a8acb6;text-transform:none}
+.sel select,.sel input[type=range]{font:15px Inter,sans-serif;min-height:44px;padding:6px 10px;border-radius:10px;border:1px solid #444955;background:#0e0f12;color:#f2efe6}
+.sel input[type=range]{padding:0;accent-color:#7ff0c8}
+.synth-buttons{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
+.pad{font:600 15px Inter,sans-serif;min-height:44px;padding:8px 16px;border-radius:10px;border:1px solid #4a4e59;background:linear-gradient(#3a3d45,#2a2c32);color:#f2efe6;cursor:pointer;box-shadow:0 3px 0 #111}
+.pad:active{transform:translateY(2px);box-shadow:0 1px 0 #111}
+.pad.go{background:linear-gradient(#ffcf5c,#e0a92e);color:#2a1d00;border-color:#b8892a}
+.pad:disabled{opacity:.45}
+.pad.tog{display:inline-flex;align-items:center;gap:6px}
+.pad:focus-visible{outline:3px solid #7ff0c8;outline-offset:2px}
+.keys-scroll{overflow-x:auto;overscroll-behavior-x:contain;border-radius:10px;background:#0b0b0d;padding:10px 8px 8px;scroll-behavior:smooth}
+.keys{position:relative;height:200px;display:flex;user-select:none;-webkit-user-select:none;touch-action:manipulation}
+.wk{position:relative;flex:0 0 auto;width:44px;height:100%;margin-right:2px;background:linear-gradient(#fdfbf6,#e9e4d8);border-radius:0 0 8px 8px;border:1px solid #9a968c;cursor:pointer;display:flex;align-items:flex-end;justify-content:center;padding-bottom:8px;font:600 12px Inter,sans-serif;color:#6a6458}
+.bk{position:absolute;top:0;width:28px;height:62%;background:linear-gradient(#2a2a2e,#0c0c0e);border-radius:0 0 6px 6px;border:1px solid #000;z-index:2;cursor:pointer;display:flex;align-items:flex-end;justify-content:center;padding-bottom:6px;font:600 10px Inter,sans-serif;color:#9aa0aa}
+.wk.down{background:linear-gradient(#e9e4d8,#d8d2c4)}
+.bk.down{background:#333}
+.wk.next,.bk.next{background:linear-gradient(#a8ffe0,#3ee0a8)!important;color:#003322;box-shadow:0 0 22px #3ee0a8,0 0 2px #fff inset;animation:pulse .9s ease-in-out infinite}
+.wk.hit,.bk.hit{background:linear-gradient(#fff0b8,#ffcf5c)!important;box-shadow:0 0 18px #ffcf5c}
+.wk.oops,.bk.oops{background:linear-gradient(#ffd0c8,#ff8a78)!important}
+@keyframes pulse{50%{box-shadow:0 0 34px #3ee0a8,0 0 2px #fff inset}}
+@media(prefers-reduced-motion:reduce){.wk.next,.bk.next{animation:none}}
+.keys .nm{pointer-events:none}
+.hide-names .keys .nm{visibility:hidden}
+.card.how,.card.about{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:14px 18px;margin:14px 0}
+.card.how h2{margin-top:0}
+.card.about summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+code{background:rgba(255,255,255,.08);padding:1px 5px;border-radius:5px}
+@media(max-width:640px){.synth{padding:12px}.synth-top{grid-template-columns:1fr}.grille{display:none}.keys{height:170px}.wk{width:40px}.bk{width:26px}}
+@media(max-width:640px){.synth-controls{grid-template-columns:1fr 1fr}.synth-controls .sel:last-child{grid-column:1/-1}.pad{padding:6px 12px;font-size:14px}.lcd{min-height:64px}.lcd-1{font-size:18px}.synth-buttons{gap:6px}}

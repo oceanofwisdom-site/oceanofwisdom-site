@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Learn a Tune · Music Lab · oceanofwisdom.site</title>
+<meta name="description" content="Learn to play famous copyright-free tunes on an electronic keyboard in your browser: pick a tune and an instrument, and press the keys as they light up. Or type your own notes in sargam or letters.">
+<link rel="canonical" href="https://www.oceanofwisdom.site/studio/learn.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="studio.css">
+<link rel="stylesheet" href="learn.css">
+</head>
+<body class="lab">
+<div class="glow" aria-hidden="true"></div>
+<header class="top wrap">
+  <a class="site" href="/">oceanofwisdom.site</a>
+  <a class="site" href="index.html">← Music Lab</a>
+</header>
+
+<section class="intro wrap">
+  <h1>Learn a Tune</h1>
+  <p class="tag">Pick a tune. Follow the light. Play it yourself.</p>
+</section>
+
+<main class="wrap">
+<section class="synth" aria-label="Electronic keyboard">
+  <div class="synth-top">
+    <div class="grille" aria-hidden="true"></div>
+    <div class="lcd" id="lcd" role="status" aria-live="polite">
+      <div class="lcd-1" id="lcd-1">READY</div>
+      <div class="lcd-2" id="lcd-2">Pick a tune or type your notes</div>
+      <div class="lcd-bar"><i id="lcd-bar"></i></div>
+    </div>
+    <div class="grille" aria-hidden="true"></div>
+  </div>
+  <form class="synth-ask" id="ask" autocomplete="off">
+    <label class="sr" for="ask-in">Type a tune name, or your own notes</label>
+    <input id="ask-in" type="text" inputmode="text" enterkeyhint="go" placeholder="Type a tune, e.g. Ode to Joy, or notes: Sa Re Ga Ma  /  C D E F">
+    <button type="submit" class="pad go">Enter</button>
+  </form>
+  <div class="synth-controls">
+    <label class="sel"><span>Tune</span><select id="tune"></select></label>
+    <label class="sel"><span>Instrument</span><select id="inst"></select></label>
+    <label class="sel"><span>Speed</span><input id="speed" type="range" min="50" max="140" value="90" aria-label="Speed"></label>
+  </div>
+  <div class="synth-buttons">
+    <button type="button" class="pad" id="b-listen">▶ Listen</button>
+    <button type="button" class="pad go" id="b-learn">🎹 Learn it</button>
+    <button type="button" class="pad" id="b-along">⏱ Play along</button>
+    <button type="button" class="pad" id="b-stop">■ Stop</button>
+    <label class="pad tog"><input type="checkbox" id="names" checked> Note names</label>
+  </div>
+  <div class="keys-scroll" id="keys-scroll"><div class="keys" id="keys" role="group" aria-label="Keyboard keys"></div></div>
+</section>
+
+<section class="card how">
+  <h2>How it works</h2>
+  <ol>
+    <li><b>Pick a tune</b> from the list, or type its name in the box and press Enter.</li>
+    <li><b>Pick an instrument.</b> All the Music Lab's real recorded instruments are here.</li>
+    <li>Press <b>Listen</b> to hear the tune, then <b>Learn it</b>: the next key lights up, and the tune moves on only when you press it. <b>Play along</b> lights the keys in time.</li>
+    <li><b>Your own tune:</b> type notes and press Enter. Sargam: <code>Sa Re Ga Ma Pa Dha Ni Sa'</code> (small letters for komal: <code>re ga dha ni</code>; <code>Ma#</code> for tivra Ma; <code>,</code> after a note for the lower octave and <code>'</code> for the upper). Or letters: <code>C D E F G A B C5</code>, with <code>#</code> or <code>b</code>. A <code>-</code> holds the note one beat longer.</li>
+  </ol>
+</section>
+
+<details class="card about">
+  <summary>About the tunes (sources and copyright)</summary>
+  <p>Every tune here is free of copyright: its composer died long ago, or it is a traditional folk melody, printed long enough ago to be free. Each melody was read note by note by this page's builder from a named score: a Mutopia Project edition, typeset from an old printed edition, or the score shown in a Wikipedia article. The source of the chosen tune is named below. Where that score is shared under a Creative Commons licence (CC BY or CC BY-SA), its maker is credited and the melody notes here are shared under the same licence. Only the melody is played, without words, and long pieces are shortened to their best-known part.</p>
+  <p><b>Why no film songs?</b> Film and modern songs, in any language, are still protected by copyright: their melodies belong to their composers, so this page cannot teach them. If you type the name of a song that is not in the list, you can still type its notes yourself, to practise on your own device. National anthems and songs whose origin or ownership is disputed are left out on purpose.</p>
+  <p id="tune-src"></p>
+  <p>The instrument sounds are the free, credited recordings of the Music Lab (<a href="samples/CREDITS.txt">credits</a>). Nothing you type or play leaves your device.</p>
+</details>
+</main>
+
+<script src="engine.js"></script>
+<script src="sampler.js"></script>
+<script src="learn.js"></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+{\clef treble \key c \minor \tempo "Allegro con brio" 2=108 \time 2/4 {r8 g'\ff[ g' g'] | ees'2\fermata | r8 f'[ f' f'] | d'2~ | d'\fermata | } }
