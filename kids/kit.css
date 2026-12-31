@@ -87,6 +87,7 @@
 .cm-b:active{transform:translateY(3px);box-shadow:0 1px 0 #b8892a}
 .cm-b[aria-pressed=true]{background:linear-gradient(#ffe066,#f0b400);box-shadow:0 4px 0 #a07000,0 0 0 3px #3a2a08 inset}
 .cm-b.big{font-size:18px;padding:.45em 1.1em}
+.cm-b.cam{background:linear-gradient(#eef4ff,#bcd3fb);color:#123a7a;box-shadow:0 4px 0 #6d8fc7;font-size:14px}
 .cm-b.green{background:linear-gradient(#7be07b,#2e9c2e);color:#fff;box-shadow:0 4px 0 #1d6b1d}
 .cm-b.red{background:linear-gradient(#ff7a7a,#d0213a);color:#fff;box-shadow:0 4px 0 #8a1020}
 .cm-b.teal{background:linear-gradient(#7ff0e8,#0fa3b1);color:#05302f;box-shadow:0 4px 0 #087078;animation:cm-up .5s ease-in-out infinite alternate}
@@ -130,3 +131,87 @@
 .cc-row{display:flex;gap:8px;align-items:center;margin:6px 0}.cc-peg{width:36px;height:36px;border-radius:50%;border:2px solid #3a2a08;display:inline-block}.cc-peg.empty{background:#fff;border-style:dashed}
 .cc-fb{display:inline-flex;flex-wrap:wrap;gap:3px;width:60px}.cc-fb i{width:12px;height:12px;border-radius:50%;display:inline-block}.cc-fb .dot{background:#222}.cc-fb .ring{border:2px solid #222;box-sizing:border-box}
 .kw-pad{grid-template-columns:repeat(auto-fill,minmax(44px,1fr))}.kw-pad .kg-choice{min-height:44px;padding:.3em}
+
+/* ===== Kids' Corner look, 2027: a colour theme for each kind of game, bigger friendlier controls, full screen ===== */
+[data-kcat],.kids-game{--k1:#3f8a1c;--k1d:#2c6512;--k2:#f4b942;--kbg:linear-gradient(160deg,#f3fbe9,#fff6dc);--kink:#2b2410}
+[data-kcat="board"],.kids-game[data-c="board"]{--k1:#9a4a1e;--k1d:#6e3211;--k2:#f4b942;--kbg:linear-gradient(160deg,#fff4e0,#ffe1b5)}
+[data-kcat="music"],.kids-game[data-c="music"]{--k1:#6d3ad6;--k1d:#4b23a0;--k2:#ff6fb5;--kbg:linear-gradient(160deg,#f3ecff,#ffe4f2)}
+[data-kcat="puzzle"],.kids-game[data-c="puzzle"]{--k1:#137b7b;--k1d:#0b5656;--k2:#ffb020;--kbg:linear-gradient(160deg,#e3faf6,#fff2d4)}
+[data-kcat="numbers"],.kids-game[data-c="numbers"]{--k1:#2563c9;--k1d:#17428f;--k2:#ff8a00;--kbg:linear-gradient(160deg,#e7f0ff,#fff0dc)}
+[data-kcat="art"],.kids-game[data-c="art"]{--k1:#c9346a;--k1d:#912148;--k2:#ffcd38;--kbg:linear-gradient(160deg,#ffeef5,#fffadc)}
+[data-kcat="words"],.kids-game[data-c="words"]{--k1:#22803c;--k1d:#155a29;--k2:#ff6f61;--kbg:linear-gradient(160deg,#eafbee,#ffefea)}
+[data-kcat="sport"],.kids-game[data-c="sport"]{--k1:#1b7d36;--k1d:#115424;--k2:#e63946;--kbg:linear-gradient(160deg,#e6f8e8,#e4f2ff)}
+[data-kcat="world"],.kids-game[data-c="world"]{--k1:#0b6fae;--k1d:#074b78;--k2:#43b649;--kbg:linear-gradient(160deg,#e2f3ff,#e8fbe2)}
+[data-kcat] h1{color:var(--k1);letter-spacing:.01em}
+.kg-emoji{display:inline-block;font-size:1.25em;margin-right:.15em;animation:kgbob 3s ease-in-out infinite}
+@keyframes kgbob{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-4px) rotate(4deg)}}
+[data-kcat] .kg,[data-kcat] .cm,[data-kcat] .mp-wrap{font-family:ui-rounded,"SF Pro Rounded","Segoe UI Rounded","Nunito","Segoe UI",system-ui,sans-serif}
+/* buttons that feel like real buttons */
+[data-kcat] .kids-btn,[data-kcat] a.kids-btn{background:var(--k1);box-shadow:0 4px 0 var(--k1d),0 8px 16px rgba(0,0,0,.14);border-radius:18px;padding:.7em 1.4em;min-height:52px;font-size:1.08em;letter-spacing:.01em;transition:transform .12s ease,box-shadow .12s ease,filter .12s;touch-action:manipulation}
+[data-kcat] .kids-btn:hover{filter:brightness(1.08);transform:translateY(-1px)}
+[data-kcat] .kids-btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--k1d),0 3px 8px rgba(0,0,0,.14)}
+[data-kcat] .kids-btn.alt{background:#fff;color:var(--k1)!important;border:2px solid var(--k1);box-shadow:0 3px 0 var(--k1d)}
+[data-kcat] .kids-chip{border:2px solid var(--k1);color:var(--k1);font-weight:700;min-height:48px;padding:.45em 1em;transition:transform .12s}
+[data-kcat] .kids-chip[aria-pressed="true"]{background:var(--k1);border-color:var(--k1);color:#fff}
+[data-kcat] .kids-chip:active{transform:scale(.95)}
+/* the play area */
+[data-kcat] .kg-stage{background:var(--kbg);border:3px solid var(--k1);border-radius:22px;box-shadow:0 10px 26px rgba(0,0,0,.10),inset 0 0 0 4px rgba(255,255,255,.55);padding:.7em}
+[data-kcat] .kg-panel{background:#fff;border:2px solid rgba(0,0,0,.06);border-top:6px solid var(--k2);border-radius:20px;box-shadow:0 8px 22px rgba(0,0,0,.08)}
+[data-kcat] .kg-msg{background:#fff;border:2px solid var(--k2);border-radius:16px;font-size:1.15em;font-weight:600;color:var(--kink);box-shadow:0 3px 0 rgba(0,0,0,.05);padding:.65em .9em}
+[data-kcat] .kg-stars{font-size:2.1em;letter-spacing:.12em;text-align:center}
+.kg-stars.pop{animation:kgpop .6s cubic-bezier(.2,1.6,.4,1)}
+@keyframes kgpop{0%{transform:scale(.6)}60%{transform:scale(1.2)}100%{transform:scale(1)}}
+[data-kcat] .kg-big{font-size:1.55em;color:var(--kink)}
+[data-kcat] .kg-choices{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.75em}
+[data-kcat] .kg-choice{font-size:1.3em;min-height:76px;border:3px solid var(--k1);border-radius:20px;box-shadow:0 5px 0 var(--k1d);color:var(--kink);background:#fff;transition:transform .12s ease,box-shadow .12s ease,background .2s;touch-action:manipulation}
+[data-kcat] .kg-choice:hover{transform:translateY(-2px)}
+[data-kcat] .kg-choice:active{transform:translateY(4px);box-shadow:0 1px 0 var(--k1d)}
+[data-kcat] .kg-choice.right{background:#d9f5c8;border-color:#2e8b1a;box-shadow:0 5px 0 #1f6610;animation:kgpop .5s cubic-bezier(.2,1.6,.4,1)}
+[data-kcat] .kg-choice.wrong{background:#ffe0da;border-color:#c2412f;box-shadow:0 5px 0 #8f2c1f;animation:kgshake .4s}
+@keyframes kgshake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+[data-kcat] .kg-cell{border-color:var(--k1);border-radius:16px;box-shadow:0 3px 0 rgba(0,0,0,.12);transition:transform .12s ease,background .2s,box-shadow .12s;touch-action:manipulation}
+[data-kcat] .kg-cell:active{transform:scale(.94)}
+[data-kcat] .kg-cell.hidden{background:var(--k1);border-color:var(--k1d)}
+[data-kcat] .kg-cell.done{animation:kgpop .45s cubic-bezier(.2,1.6,.4,1)}
+/* the bar above each game: days in a row, and full screen */
+.kg-fsbar{grid-column:1/-1;flex-basis:100%;width:100%;display:flex;justify-content:space-between;align-items:center;gap:.5em;flex-wrap:wrap;margin:0 0 .2em}
+.kg-streak{font-weight:700;color:var(--k1,#3f8a1c);background:#fff;border:2px dashed var(--k2,#f4b942);border-radius:999px;padding:.35em .9em;font-size:.95em}
+.kg-fsbtn{font:inherit;font-weight:800;font-size:1.02em;border:0;border-radius:999px;padding:.6em 1.2em;min-height:48px;cursor:pointer;color:#fff;background:var(--k2,#f4b942);color:#2b2410;box-shadow:0 4px 0 rgba(0,0,0,.18);transition:transform .12s;margin-left:auto}
+.kg-fsbtn:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(0,0,0,.18)}
+/* full screen: the game fills the screen (with the browser's real full screen where it allows it) */
+html.kg-fullmode,html.kg-fullmode body{overflow:hidden!important}
+html.kg-fullmode #oow-global-brand,html.kg-fullmode .owlg,html.kg-fullmode .owlg-bye{display:none!important}
+.kg-full{position:fixed!important;inset:0;z-index:2147483000;margin:0!important;max-width:none!important;width:100%!important;height:100%;overflow:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;
+  background:var(--kbg,linear-gradient(160deg,#f3fbe9,#fff6dc));box-sizing:border-box;padding:max(10px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));align-content:start}
+.kg-full:fullscreen{width:100vw;height:100vh}
+.kg-full .kg-stage svg{max-height:calc(100dvh - 96px)}
+.kg-full canvas{width:auto!important;height:auto!important;max-width:100%;max-height:calc(100dvh - 96px);margin:0 auto;display:block}
+.kg-full .kg-stage{display:flex;flex-direction:column;align-items:center;justify-content:center}
+.kg-full .kg-stage>*{max-width:100%}
+.kg-full .cm-stage{width:fit-content;max-width:100%;margin:0 auto}
+@media (orientation:landscape) and (min-width:700px){
+  .kg.kg-full{grid-template-columns:minmax(0,1fr) minmax(270px,360px);align-items:start;gap:14px}
+  .kg.kg-full:not(.two){grid-template-columns:minmax(0,1fr);max-width:1100px}
+  .cm.kg-full{display:grid;grid-template-columns:minmax(0,auto) minmax(260px,360px);gap:14px;align-items:start;justify-content:center}
+  .kg-full .kg-panel,.kg-full .cm-panel{max-height:calc(100dvh - 90px);overflow:auto}
+}
+@media(prefers-reduced-motion:reduce){.kg-emoji,.kg-stars.pop,[data-kcat] .kg-choice.right,[data-kcat] .kg-choice.wrong,[data-kcat] .kg-cell.done{animation:none}}
+/* the Kids' Corner index: each card in the colours of its kind of game */
+.kids-game{border:0;border-top:7px solid var(--k1);background:var(--kbg);box-shadow:0 8px 20px rgba(0,0,0,.08);transition:transform .15s ease,box-shadow .15s ease;border-radius:20px}
+.kids-game:hover{transform:translateY(-3px);box-shadow:0 14px 26px rgba(0,0,0,.12)}
+.kids-game h2{color:var(--k1)}
+.kids-game .kids-btn{background:var(--k1);box-shadow:0 4px 0 var(--k1d);border-radius:16px}
+.kids-game .kids-btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--k1d)}
+.kids-today{border:3px solid #f4b942;border-radius:22px;padding:1em 1.2em;background:linear-gradient(135deg,#fff3cf,#ffe0ef);box-shadow:0 10px 24px rgba(0,0,0,.08);margin:1em 0;display:flex;gap:1em;align-items:center;flex-wrap:wrap}
+.kids-today b{font-size:1.25em}
+.kids-today .big{font-size:2.6em;line-height:1}
+.kg.kg-full:not(.two){max-width:none}
+.kg.kg-full:not(.two)>.kg-panel{width:min(100%,980px);margin:0 auto;justify-self:center}
+.kg-full .kg-choice{font-size:1.55em;min-height:96px}
+.kg-full .kg-big{font-size:1.9em}
+.kg-full .kg-msg{font-size:1.25em}
+.kg-full>.kg-fsbar{width:min(100%,1400px);margin:0 auto .3em;justify-self:center}
+@media (orientation:landscape) and (min-width:700px){.cm.kg-full{grid-template-columns:minmax(0,auto) minmax(320px,460px)}}
+.kids-cover{margin:.6em auto 1em;max-width:420px;text-align:center}
+.kids-cover img{width:100%;height:auto;border-radius:20px;border:3px solid var(--k1,#3f8a1c);box-shadow:0 10px 24px rgba(0,0,0,.14);display:block}
+.kids-cover figcaption{font-size:.88em;color:#5a5141;margin-top:.35em}

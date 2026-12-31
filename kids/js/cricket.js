@@ -9,11 +9,48 @@
   function fit() { var d = Math.min(2, window.devicePixelRatio || 1); cv.width = W * d; cv.height = H * d; g.setTransform(d, 0, 0, d, 0, 0); }
   fit();
 
-  /* ---------- the view: a camera behind the striker's stumps ---------- */
-  var CX = 360, HY = 300, FOC = 960, D0 = 18, CH = 7;
-  function P(x, z, h) { var d = z + D0; if (d < 0.6) d = 0.6; var s = FOC / d; return { x: CX + x * s, y: HY + (CH - (h || 0)) * s, s: s }; }
-  function ground(sx, sy) { var s = (sy - HY) / CH; if (s <= 0) return null; var d = FOC / s; return { x: (sx - CX) / s, z: d - D0 }; }
+  /* ---------- the view: a television camera behind the bowler's end, looking at the striker ----------
+     While the ball is bowled the camera is zoomed in on the striker, so you see the batter's face and bat.
+     Once the ball is hit (or the batters run) it widens out to show the field, and zooms back in for the next ball. */
+  var CX = 360;
+  /* The stadium behind the field and the players' and umpires' faces come from one picture made with an AI image tool
+     (see the note on the page). Until it has loaded, everything is drawn in code. */
+  var IMG = { faces: new Image(), stadium: new Image() }, ready = { faces: false, stadium: false };
+  IMG.faces.onload = function () { ready.faces = true; }; IMG.stadium.onload = function () { ready.stadium = true; };
+  IMG.faces.src = "/kids/img/cricket-faces.png"; IMG.stadium.src = "/kids/img/cricket-stadium.webp";
+  var FACE = { ump: { r: [0, 0, 348, 276], c: [168, 171], rx: 87, skin: "#eba380" },        // where each face is in the sheet, its centre and half-width
+               kp: { r: [358, 0, 156, 138], c: [78, 69], rx: 63, skin: "#ba7250" },
+               bat: { r: [524, 0, 180, 174], c: [90, 81], rx: 75, skin: "#d8946a" } };
+  /* One camera, high up on the off side and a little towards the bowler's end, looking across the pitch: from here you see the
+     striker's face and the keeper on the left, the bowler running in and the umpire behind the stumps on the right, the umpire
+     at square leg, the fielders, and the crowd behind them. x is the off side of a right-handed batter, z runs from the
+     striker's stumps (0) to the bowler's (20), h is height; all in metres. People are drawn a little larger than true scale (PS),
+     as in a picture book, so their faces show. */
+  var CAM = { x: 12, h: 10, z: 39, tx: -2, th: 0, tz: 8, foc: 1400, cy: 380 }, PS = 1.7, showMap = true;
+  var CB = (function () {                                  // the camera's own right, up and forward directions
+    var fx = CAM.tx - CAM.x, fh = CAM.th - CAM.h, fz = CAM.tz - CAM.z, fl = Math.hypot(fx, fh, fz); fx /= fl; fh /= fl; fz /= fl;
+    var rx = fz, rh = 0, rz = -fx, rl = Math.hypot(rx, rz); rx /= rl; rz /= rl;           // right = up x forward
+    var ux = rh * fz - rz * fh, uh = rz * fx - rx * fz, uz = rx * fh - rh * fx;             // up = right x forward, flipped below
+    if (uh < 0) { ux = -ux; uh = -uh; uz = -uz; }
+    return { f: [fx, fh, fz], r: [rx, rh, rz], u: [ux, uh, uz] };
+  })();
+  function depth(x, z, h) { return (x - CAM.x) * CB.f[0] + ((h || 0) - CAM.h) * CB.f[1] + (z - CAM.z) * CB.f[2]; }
+  function P(x, z, h) {
+    var dx = x - CAM.x, dh = (h || 0) - CAM.h, dz = z - CAM.z, Z = dx * CB.f[0] + dh * CB.f[1] + dz * CB.f[2]; if (Z < 0.6) Z = 0.6;
+    var X = dx * CB.r[0] + dh * CB.r[1] + dz * CB.r[2], Y = dx * CB.u[0] + dh * CB.u[1] + dz * CB.u[2], s = CAM.foc / Z;
+    return { x: CX + X * s, y: CAM.cy - Y * s, s: s };
+  }
+  function ground(sx, sy) {                                // where a tap on the screen meets the ground
+    var a = (sx - CX) / CAM.foc, b = -(sy - CAM.cy) / CAM.foc, d = [0, 1, 2].map(function (i) { return CB.f[i] + a * CB.r[i] + b * CB.u[i]; });
+    if (d[1] >= 0) return null; var t = -CAM.h / d[1]; return { x: CAM.x + d[0] * t, z: CAM.z + d[2] * t };
+  }
+  function moveCam() {}
+  var ROPE_TOP = 400;
+  function facing(x, z, lx, lz) {                          // does a person at (x, z) looking along (lx, lz) face the camera?
+    var cx = CAM.x - x, cz = CAM.z - z, n = Math.hypot(cx, cz) * (Math.hypot(lx, lz) || 1); return (cx * lx + cz * lz) / n > -0.25;
+  }
   var BC = { x: 0, z: 10 }, BR = 32;                       // the boundary rope: a circle round the middle of the pitch
+  ROPE_TOP = (function () { var m = 1e9; for (var a = 0; a < 360; a += 2) m = Math.min(m, P(BC.x + BR * Math.sin(a * Math.PI / 180), BC.z + BR * Math.cos(a * Math.PI / 180), 0).y); return m; })();
   var END = [0, 20], CREASE = [1.2, 18.8];                  // stumps at each end, and the popping creases
 
   /* ---------- helpers ---------- */
@@ -160,29 +197,44 @@
   function setBowler(k) { inn.bowler = k; inn.ob = 0; overlay(""); say(bowlT().players[k].name + " will bowl to " + batT().players[inn.end[0]].name + "."); readyBall(); }
 
   /* ---------- the field ---------- */
-  var SPOTS = [{ x: 12, z: 2.5, n: "Point" }, { x: 9, z: 17, n: "Cover" }, { x: -12, z: 11, n: "Midwicket" }, { x: -5, z: 31, n: "Long-on" }];
+  // Where the four fielders stand (x > 0 is the off side of a right-handed batter). A fast bowler gets a slip for the edge and a fine leg;
+  // a spinner brings the field in to save singles, with the keeper right up at the stumps.
+  var FIELDS = {
+    fast: [{ x: 2.6, z: -10, n: "Slip" }, { x: 13, z: 1.5, n: "Point" }, { x: -12, z: 9, n: "Midwicket" }, { x: -15, z: -13, n: "Fine leg" }],
+    swing: [{ x: 2.4, z: -6.5, n: "Slip" }, { x: 11, z: 10, n: "Cover" }, { x: -12, z: 9, n: "Midwicket" }, { x: -6, z: 31, n: "Long-on" }],
+    spin: [{ x: 10, z: 1.5, n: "Point" }, { x: 9, z: 9, n: "Cover" }, { x: -10, z: 8, n: "Midwicket" }, { x: -6, z: 31, n: "Long-on" }]
+  };
+  var KEEP = { fast: { x: 0.9, z: -11 }, swing: { x: 0.7, z: -6 }, spin: { x: 0.55, z: -0.9 } };   // standing back, half back, standing up
+  var RUN = { fast: { z: 31, x: 1.1, t: 1.25 }, swing: { z: 28, x: 1.0, t: 1.1 }, spin: { z: 24.5, x: 0.8, t: 0.85 } };  // run-up start and time
+  var SPOTS = FIELDS.fast;
   function placeFielders() {                          // the keeper and five others; their places are set when the bowler is known
-    fielders = [{ id: KEEPER, home: { x: 1.1, z: -2.4 }, x: 1.1, z: -2.4, keeper: true }];
+    fielders = [{ id: KEEPER, home: { x: KEEP.fast.x, z: KEEP.fast.z }, x: KEEP.fast.x, z: KEEP.fast.z, keeper: true }];
     [0, 1, 2, 3, 4].forEach(function (j) { fielders.push({ id: j, home: null, x: 0, z: 0 }); });
   }
+  function fieldNote() {
+    say({ fast: "Fast bowling: the keeper stands well back, a slip waits for an edge, and fine leg guards the boundary behind.",
+          swing: "Swing bowling: the keeper stands half way back, with a slip for the edge.",
+          spin: "Spin bowling: the keeper comes right up to the stumps, ready to stump, and the fielders come in to save singles." }[dtype]);
+  }
   function arrangeField() {
-    var spot = 0;
+    var spot = 0; SPOTS = FIELDS[dtype] || FIELDS.fast; var kp = KEEP[dtype] || KEEP.fast, ru = RUN[dtype] || RUN.fast;
     fielders.forEach(function (f) {
-      if (f.keeper) { f.x = 1.1; f.z = -2.4; f.home = { x: 1.1, z: -2.4 }; return; }
-      if (f.id === inn.bowler) { f.bowler = true; f.home = { x: 0.4, z: 22.5 }; f.x = 0.4; f.z = 27; return; }
-      f.bowler = false; var s = SPOTS[spot++ % SPOTS.length]; f.home = { x: s.x, z: s.z }; f.x = s.x; f.z = s.z;
+      if (f.keeper) { f.home = { x: kp.x, z: kp.z }; f.n = "Keeper"; return; }                   // walks to the new place
+      if (f.id === inn.bowler) { f.bowler = true; f.n = "Bowler"; f.home = { x: ru.x, z: ru.z }; return; }
+      f.bowler = false; var s2 = SPOTS[spot++ % SPOTS.length]; f.n = s2.n; f.home = { x: s2.x, z: s2.z };
     });
+    fielders.forEach(function (f) { if (!f.placed) { f.x = f.home.x; f.z = f.home.z; f.placed = true; } });   // at the start of an innings, everyone is already in place
   }
 
   /* ---------- each ball ---------- */
   function readyBall() {
-    arrangeField(); fielders.forEach(function (f) { f.rush = false; }); ran = 0; ball = null; shot = null; run = null; hold = null; throwB = null; appealWin = null; decided = null; batSwing = -1; stumpsDown = [0, 0]; bails = []; umpSig = null;
+    fielders.forEach(function (f) { f.rush = false; }); ran = 0; ball = null; shot = null; run = null; hold = null; throwB = null; appealWin = null; decided = null; batSwing = -1; stumpsDown = [0, 0]; bails = []; umpSig = null;
     len = null; st = "ready"; stT = now; clock = 10; bowlerAnim = 0;
     if (inn.freeHit) banner = { t: "FREE HIT!", sub: "You can't be out this ball, except run out", at: now, dur: 1.8, col: "#f0a81c" };
     var bt = bowlT();
-    if (!bt.human) { dtype = pick(["fast", "fast", "swing", "spin"]); line = clamp(rnd(-0.35, 0.75) + (Math.random() < 0.08 ? 0.9 : 0), -1.0, 1.6); cpuBowlAt = now + rnd(1.2, 2.4); }
+    if (!bt.human) { dtype = bt.players[inn.bowler].style || (bt.players[inn.bowler].style = pick(["fast", "fast", "swing", "spin"])); line = clamp(rnd(-0.35, 0.75) + (Math.random() < 0.08 ? 0.9 : 0), -1.0, 1.6); cpuBowlAt = now + rnd(1.2, 2.4); }
     if (!batT().human) aim = pick([-1, 0, 1, 1, 2]);
-    drawButtons();
+    arrangeField(); drawButtons();
   }
   var cpuBowlAt = 0;
   function lengthFor(t) { return len != null ? len : t === "fast" ? 7 : t === "swing" ? 6 : 4.2; }
@@ -194,12 +246,12 @@
     var swing = dtype === "swing" ? (line > 0.2 ? -0.5 : 0.5) * rnd(0.6, 1) : 0, turn = dtype === "spin" ? rnd(-0.45, 0.45) : 0;
     var lx = line + rnd(-0.12, 0.12), ha = { fast: 0.62, swing: 0.52, spin: 0.45 }[dtype] + (5.5 - zp) * 0.05 + rnd(-0.08, 0.08);
     ball = { t0: 0, T: T0, zp: zp, line: lx, swing: swing, turn: turn, xp: lx - turn, ha: ha, noBall: noBall, released: false, fp: (19 - zp) / (19 - 0.6), wide: lx > 1.25 || lx < -0.8, bounced: false,
-      x: 0.35, z: 19, h: 2.1, by: b.name };
+      x: 0.27, z: 19, h: 2.15, by: b.name };
     say(b.name + " runs in… " + { fast: "a fast ball", swing: "a swinging ball", spin: "a spinning ball" }[dtype] + "!");
   }
   function ballPos(b, u) {                               // u: 0 at the bowler's hand, 1 at the batsman (z = 0.6)
     var z = 19 + (0.6 - 19) * u, x, h;
-    if (u <= b.fp) { var k = u / b.fp; x = 0.35 + (b.xp - 0.35) * k + b.swing * Math.sin(Math.PI * k) * 0.6; h = 2.1 * (1 - k) + 0.9 * Math.sin(Math.PI * k) * 0.5; if (b.swing && k > 0) x += b.swing * k * 0.15; }
+    if (u <= b.fp) { var k = u / b.fp; x = 0.27 + (b.xp - 0.27) * k + b.swing * Math.sin(Math.PI * k) * 0.6; h = 2.1 * (1 - k) + 0.9 * Math.sin(Math.PI * k) * 0.5; if (b.swing && k > 0) x += b.swing * k * 0.15; }
     else { var k2 = (u - b.fp) / (1 - b.fp); x = b.xp + (b.line - b.xp) * k2; h = b.ha * Math.sin(Math.PI * 0.5 * k2) + (u > 1 ? (u - 1) * 0.6 : 0); }
     return { x: x, z: z, h: Math.max(0, h) };
   }
@@ -444,6 +496,7 @@
       if (st === "inplay" && bw) L.push(["throw", hold ? "🎯 Throw!" : "🏃 Rush!", ""]);
       if (st === "appeal" && bw) L.push(["appeal", "🙌 Howzat!", "red"]);
       if (prompt && T[prompt.who].human) L.push([prompt.who === inn.bat ? "drsBat" : "drsBowl", "📺 DRS", "teal"]);
+      L.push(["map", showMap ? "🗺️ Map: on" : "🗺️ Map: off", "cam"]);
     }
     var sig = L.map(function (x) { return x[0] + x[1]; }).join("|"); if (sig === qSig) return; qSig = sig;
     var q = $("cm-quick"); q.innerHTML = "";
@@ -461,7 +514,7 @@
       if (!bowlT().human && now >= cpuBowlAt) bowl();
       else if (clock <= 0) { say("Time's up! The ball is bowled."); bowl(); }
     }
-    if (st === "runup") { bowlerAnim = (now - stT) / 0.9; if (bowlerAnim >= 1) { st = "delivery"; stT = now; ball.t0 = now; ball.released = true; } }
+    if (st === "runup") { bowlerAnim = (now - stT) / (RUN[dtype] || RUN.fast).t; if (bowlerAnim >= 1) { st = "delivery"; stT = now; ball.t0 = now; ball.released = true; } }
     if (st === "delivery") {
       var u = (now - ball.t0) / ball.T; var p = ballPos(ball, Math.min(u, 1)); ball.x = p.x; ball.z = p.z; ball.h = p.h;
       if (!ball.bounced && u >= ball.fp) { ball.bounced = true; sfx("bounce"); }
@@ -469,7 +522,8 @@
       if (u >= 1) judgeAtBat();
     }
     if (st === "keeper" || st === "appeal" || st === "umpire" || st === "drs" || st === "review") {
-      if (ball && ball.toKeeper && ball.z > -2.2) { ball.z -= dt * 16; ball.h = Math.max(0.5, ball.h); ball.x += (0.9 - ball.x) * dt * 3; }
+      var kf = fielders.filter(function (f) { return f.keeper; })[0] || { x: 0.9, z: -2.2 };
+      if (ball && ball.toKeeper && ball.z > kf.z + 0.4) { ball.z -= dt * 16; ball.h = Math.max(0.5, ball.h - dt * (ball.h > 0.8 ? 0.5 : 0)); ball.x += (kf.x - 0.15 - ball.x) * dt * 3; }
     }
     if (st === "appeal" && appealWin && now > appealWin.until) { appealWin = null; say("No appeal. Play on."); ballDone(true, 0); }
     if (st === "drs" && prompt && now > prompt.until) { var gv = decided.given; prompt = null; say("No review."); finishDecision(gv, false); }
@@ -525,8 +579,11 @@
       var far = dist(shot.plan.p, { x: 0, z: 10 }); if (far > 24 && ran < 1) startRun();
     }
     // fielders walk back between balls
-    if (["ready", "runup", "delivery", "done", "bowler"].indexOf(st) >= 0) fielders.forEach(function (f) { if (f.home && !(f.bowler && st === "runup")) moveTo(f, f.bowler && st !== "done" ? { x: 0.4, z: 27 } : f.home, 4, dt); });
-    if (st === "runup") { var bf = fielders.filter(function (f) { return f.bowler; })[0]; if (bf) { bf.z = 27 - bowlerAnim * 6.5; bf.x = 0.4; } }
+    if (["ready", "done", "bowler"].indexOf(st) >= 0) fielders.forEach(function (f) { if (f.home) moveTo(f, f.home, f.bowler ? 7 : 4, dt); });
+    if (["runup", "delivery"].indexOf(st) >= 0) fielders.forEach(function (f) { if (f.home && !f.bowler) moveTo(f, f.home, 4, dt); });
+    var bf = fielders.filter(function (f) { return f.bowler; })[0], ru = RUN[dtype] || RUN.fast;
+    if (bf && st === "runup") { var e2 = Math.min(1, bowlerAnim); bf.z = ru.z + (19.4 - ru.z) * e2; bf.x = ru.x + (0.5 - ru.x) * e2; bf.mv = 1; }
+    if (bf && st === "delivery") { var k3 = Math.min(1, (now - ball.t0) / 0.8); bf.z = 19.4 - k3 * 2.2; bf.x = 0.5 + k3 * 0.9; bf.mv = k3 < 1 ? 1 : 0; }   // the follow-through, off the pitch
   }
   function finishRuns(n) { if (st === "done") return; say(n ? n + (n === 1 ? " run." : " runs.") : "No run."); ballDone(true, n); }
   function moveTo(f, p, v, dt) { var dx = p.x - f.x, dz = p.z - f.z, d = Math.hypot(dx, dz); if (d < 0.05) { f.mv = 0; return; } var s = Math.min(d, v * dt); f.x += dx / d * s; f.z += dz / d * s; f.mv = 1; f.face = dx; }
@@ -546,41 +603,56 @@
   var fans = [];
   (function () { for (var row = 0; row < 11; row++) { var y = 150 + row * 22; for (var x = 8; x < W; x += 13 + Math.random() * 6) fans.push({ x: x + rnd(-3, 3), y: y + rnd(-3, 3), c: pick(["#e74c3c", "#3498db", "#f1c40f", "#2ecc71", "#9b59b6", "#e67e22", "#ecf0f1", "#1abc9c", "#fd79a8"]), s: pick(SKIN), ph: Math.random() * 6, r: 4.5 + row * 0.25 }); } })();
   function draw() {
+    moveCam();
     g.clearRect(0, 0, W, H);
+    if (ready.stadium) {
+      g.drawImage(IMG.stadium, 0, ROPE_TOP + 14 - 405, W, 405);
+      var ex2 = crowdX;                                   // after a four or a six, flags wave in the crowd
+      if (ex2 > 0.3) for (var fi = 0; fi < 18; fi++) { var fx = (fi * 97 + 23) % W, fy = 190 + (fi * 53) % 190, wv = Math.sin(now * 9 + fi) * 4;
+        g.strokeStyle = "#555"; g.lineWidth = 1.5; g.beginPath(); g.moveTo(fx, fy); g.lineTo(fx, fy - 18 - wv); g.stroke();
+        g.fillStyle = ["#e74c3c", "#f1c40f", "#3498db", "#2ecc71", "#e67e22", "#9b59b6"][fi % 6]; g.beginPath(); g.moveTo(fx, fy - 18 - wv); g.lineTo(fx + 14, fy - 14 - wv * 0.5); g.lineTo(fx, fy - 9 - wv); g.closePath(); g.fill(); }
+    } else {
     var sky = g.createLinearGradient(0, 0, 0, 260); sky.addColorStop(0, "#7cc7f2"); sky.addColorStop(1, "#cfeefe"); g.fillStyle = sky; g.fillRect(0, 0, W, 260);
-    // clouds
-    g.fillStyle = "rgba(255,255,255,.85)"; [[120, 120], [520, 100], [330, 135]].forEach(function (c, i) { var x = (c[0] + now * (6 + i * 2)) % (W + 160) - 80; g.beginPath(); g.arc(x, c[1], 18, 0, 7); g.arc(x + 20, c[1] - 8, 22, 0, 7); g.arc(x + 44, c[1], 16, 0, 7); g.fill(); });
-    // stands
-    g.fillStyle = "#5d6d7e"; g.fillRect(0, 140, W, 270); g.fillStyle = "#34495e"; g.fillRect(250, 210, 220, 90); g.fillStyle = "#2c3e50"; g.fillRect(280, 230, 160, 60);
-    for (var r = 0; r < 12; r++) { g.fillStyle = r % 2 ? "#85929e" : "#aab7b8"; g.fillRect(0, 146 + r * 22, W, 4); }
-    var ex = 0.3 + crowdX;
-    fans.forEach(function (f) { if (f.x > 255 && f.x < 465 && f.y > 205 && f.y < 300) return; var j = Math.abs(Math.sin(now * (4 + ex * 5) + f.ph)) * 4 * ex;
-      g.fillStyle = f.c; g.fillRect(f.x - f.r * 0.8, f.y - j, f.r * 1.6, f.r * 1.4); g.fillStyle = f.s; g.beginPath(); g.arc(f.x, f.y - j - f.r * 0.5, f.r * 0.62, 0, 7); g.fill();
-      if (ex > 0.9 && f.ph > 3) { g.strokeStyle = f.s; g.lineWidth = 1.5; g.beginPath(); g.moveTo(f.x - 3, f.y - j); g.lineTo(f.x - 5, f.y - j - 9); g.moveTo(f.x + 3, f.y - j); g.lineTo(f.x + 5, f.y - j - 9); g.stroke(); } });
-    // roof edge and bunting
-    g.fillStyle = "#2d3436"; g.fillRect(0, 128, W, 14);
-    for (var i = 0; i < 24; i++) { var bx = i * 31 + 4, wob = Math.sin(now * 3 + i) * 2; g.fillStyle = ["#e74c3c", "#f1c40f", "#3498db", "#2ecc71", "#e67e22", "#9b59b6"][i % 6];
-      g.beginPath(); g.moveTo(bx, 142); g.lineTo(bx + 26, 142); g.lineTo(bx + 13 + wob, 160); g.closePath(); g.fill(); }
-    g.strokeStyle = "#555"; g.lineWidth = 1; g.beginPath(); g.moveTo(0, 142); g.lineTo(W, 142); g.stroke();
-    [70, 650].forEach(function (x, i) { g.strokeStyle = "#ddd"; g.lineWidth = 2; g.beginPath(); g.moveTo(x, 128); g.lineTo(x, 100); g.stroke(); g.fillStyle = i ? T[1] && T[1].color || "#d0213a" : T[0] && T[0].color || "#1f5fd1";
-      g.beginPath(); g.moveTo(x, 100); g.quadraticCurveTo(x + 14, 104 + Math.sin(now * 4 + i) * 3, x + 26, 100 + Math.sin(now * 4 + i) * 2); g.lineTo(x + 26, 114); g.quadraticCurveTo(x + 14, 118, x, 114); g.fill(); });
+      // clouds
+      g.fillStyle = "rgba(255,255,255,.85)"; [[120, 120], [520, 100], [330, 135]].forEach(function (c, i) { var x = (c[0] + now * (6 + i * 2)) % (W + 160) - 80; g.beginPath(); g.arc(x, c[1], 18, 0, 7); g.arc(x + 20, c[1] - 8, 22, 0, 7); g.arc(x + 44, c[1], 16, 0, 7); g.fill(); });
+      // floodlight towers
+      [34, 686].forEach(function (x) { g.fillStyle = "#7f8c8d"; g.fillRect(x - 3, 66, 6, 70); g.fillStyle = "#3d4a52"; rr(x - 34, 40, 68, 30, 5); g.fill();
+        for (var a = 0; a < 3; a++) for (var b = 0; b < 2; b++) { g.fillStyle = "#fffbe6"; g.beginPath(); g.arc(x - 22 + a * 22, 49 + b * 12, 4.5, 0, 7); g.fill(); }
+        g.fillStyle = "rgba(255,250,215,.18)"; g.beginPath(); g.arc(x, 55, 34, 0, 7); g.fill(); });
+      // stands
+      g.fillStyle = "#5d6d7e"; g.fillRect(0, 140, W, 270); g.fillStyle = "#34495e"; g.fillRect(250, 210, 220, 90); g.fillStyle = "#2c3e50"; g.fillRect(280, 230, 160, 60);
+      for (var r = 0; r < 12; r++) { g.fillStyle = r % 2 ? "#85929e" : "#aab7b8"; g.fillRect(0, 146 + r * 22, W, 4); }
+      var ex = 0.3 + crowdX;
+      fans.forEach(function (f) { if (f.x > 255 && f.x < 465 && f.y > 205 && f.y < 300) return; var j = Math.abs(Math.sin(now * (4 + ex * 5) + f.ph)) * 4 * ex;
+        g.fillStyle = f.c; g.fillRect(f.x - f.r * 0.8, f.y - j, f.r * 1.6, f.r * 1.4); g.fillStyle = f.s; g.beginPath(); g.arc(f.x, f.y - j - f.r * 0.5, f.r * 0.62, 0, 7); g.fill();
+        if (ex > 0.9 && f.ph > 3) { g.strokeStyle = f.s; g.lineWidth = 1.5; g.beginPath(); g.moveTo(f.x - 3, f.y - j); g.lineTo(f.x - 5, f.y - j - 9); g.moveTo(f.x + 3, f.y - j); g.lineTo(f.x + 5, f.y - j - 9); g.stroke(); } });
+      // roof edge and bunting
+      g.fillStyle = "#2d3436"; g.fillRect(0, 128, W, 14);
+      for (var i = 0; i < 24; i++) { var bx = i * 31 + 4, wob = Math.sin(now * 3 + i) * 2; g.fillStyle = ["#e74c3c", "#f1c40f", "#3498db", "#2ecc71", "#e67e22", "#9b59b6"][i % 6];
+        g.beginPath(); g.moveTo(bx, 142); g.lineTo(bx + 26, 142); g.lineTo(bx + 13 + wob, 160); g.closePath(); g.fill(); }
+      g.strokeStyle = "#555"; g.lineWidth = 1; g.beginPath(); g.moveTo(0, 142); g.lineTo(W, 142); g.stroke();
+      [96, 624].forEach(function (x, i) { g.strokeStyle = "#ddd"; g.lineWidth = 2; g.beginPath(); g.moveTo(x, 128); g.lineTo(x, 100); g.stroke(); g.fillStyle = i ? T[1] && T[1].color || "#d0213a" : T[0] && T[0].color || "#1f5fd1";
+        g.beginPath(); g.moveTo(x, 100); g.quadraticCurveTo(x + 14, 104 + Math.sin(now * 4 + i) * 3, x + 26, 100 + Math.sin(now * 4 + i) * 2); g.lineTo(x + 26, 114); g.quadraticCurveTo(x + 14, 118, x, 114); g.fill(); });
+    }
     // advertising-free boards along the bottom of the stands
-    for (var q = 0; q < 12; q++) { g.fillStyle = q % 2 ? "#c0392b" : "#2471a3"; g.fillRect(q * 60, 398, 60, 14); }
-    drawField(); drawObjects(); drawTop(); drawOverlays();
+    for (var q = 0; q < 12; q++) { g.fillStyle = q % 2 ? "#c0392b" : "#2471a3"; g.fillRect(q * 60, ROPE_TOP, 60, 14); }
+    g.fillStyle = "#3f9a45"; g.fillRect(0, ROPE_TOP + 12, W, H - ROPE_TOP);   // the outfield beyond the rope
+    drawField(); drawObjects(); drawMap(); drawTop(); drawOverlays();
   }
   function drawField() {
     // grass inside the rope, with mown stripes
     g.save(); g.beginPath(); var first = true;
-    for (var a = 0; a <= 360; a += 3) { var x = BC.x + BR * Math.sin(a * Math.PI / 180), z = BC.z + BR * Math.cos(a * Math.PI / 180); if (z + D0 < 1.5) z = 1.5 - D0; var p = P(x, z, 0); if (first) { g.moveTo(p.x, p.y); first = false; } else g.lineTo(p.x, p.y); }
+    for (var a = 0; a <= 360; a += 3) { var x = BC.x + BR * Math.sin(a * Math.PI / 180), z = BC.z + BR * Math.cos(a * Math.PI / 180);  var p = P(x, z, 0); if (first) { g.moveTo(p.x, p.y); first = false; } else g.lineTo(p.x, p.y); }
     g.lineTo(W + 400, H + 400); g.lineTo(-400, H + 400); g.closePath();
     g.fillStyle = "#4caf50"; g.fill(); g.clip();
-    for (var z = -14; z < 44; z += 3) { var a1 = P(-60, z, 0), a2 = P(60, z + 1.5, 0); g.fillStyle = (Math.round(z / 3) % 2) ? "#5cbf60" : "#4aa84e"; g.fillRect(0, a2.y, W, a1.y - a2.y); }
+    for (var z = -26; z < 46; z += 4) { var q1 = P(-40, z, 0), q2 = P(40, z, 0), q3 = P(40, z + 2, 0), q4 = P(-40, z + 2, 0); g.fillStyle = "#58b85c";
+      g.beginPath(); g.moveTo(q1.x, q1.y); g.lineTo(q2.x, q2.y); g.lineTo(q3.x, q3.y); g.lineTo(q4.x, q4.y); g.closePath(); g.fill(); }
     // the inner circle
     g.setLineDash([6, 8]); g.strokeStyle = "rgba(255,255,255,.55)"; g.lineWidth = 2; g.beginPath(); first = true;
-    for (a = 0; a <= 360; a += 4) { x = 18 * Math.sin(a * Math.PI / 180); z = 10 + 18 * Math.cos(a * Math.PI / 180); if (z < -12) continue; p = P(x, z, 0); if (first) { g.moveTo(p.x, p.y); first = false; } else g.lineTo(p.x, p.y); } g.stroke(); g.setLineDash([]);
+    for (a = 0; a <= 360; a += 4) { x = 18 * Math.sin(a * Math.PI / 180); z = 10 + 18 * Math.cos(a * Math.PI / 180); p = P(x, z, 0); if (first) { g.moveTo(p.x, p.y); first = false; } else g.lineTo(p.x, p.y); } g.stroke(); g.setLineDash([]);
     g.restore();
     // the rope
-    g.lineWidth = 6; for (a = -90; a <= 90; a += 6) { var b1 = (a) * Math.PI / 180, b2 = (a + 6) * Math.PI / 180, p1 = P(BR * Math.sin(b1), BC.z + BR * Math.cos(b1), 0), p2 = P(BR * Math.sin(b2), BC.z + BR * Math.cos(b2), 0);
+    g.lineWidth = 4; for (a = 0; a < 360; a += 6) { var b1 = (a) * Math.PI / 180, b2 = (a + 6) * Math.PI / 180, p1 = P(BR * Math.sin(b1), BC.z + BR * Math.cos(b1), 0), p2 = P(BR * Math.sin(b2), BC.z + BR * Math.cos(b2), 0);
       g.strokeStyle = (Math.floor(a / 18) % 2) ? "#2471a3" : "#c0392b"; g.beginPath(); g.moveTo(p1.x, p1.y); g.lineTo(p2.x, p2.y); g.stroke(); }
     // pitch
     var c1 = P(-1.5, -1.2, 0), c2 = P(1.5, -1.2, 0), c3 = P(1.5, 21.2, 0), c4 = P(-1.5, 21.2, 0);
@@ -606,86 +678,259 @@
   }
   function drawObjects() {
     var L = [];
-    if (!inn) { L.push({ z: 0, f: function () { stumps(0); } }, { z: 20, f: function () { stumps(1); } }); }
+    if (!inn) { L.push({ x: 0, z: 0, f: function () { stumps(0); } }, { x: 0, z: 20, f: function () { stumps(1); } }); }
     else {
-      L.push({ z: END[0], f: function () { stumps(0); } }, { z: END[1], f: function () { stumps(1); } });
+      L.push({ x: 0, z: END[0], f: function () { stumps(0); } }, { x: 0, z: END[1], f: function () { stumps(1); } });
       var bt = batT(), bw = bowlT();
       // batsmen
       [0, 1].forEach(function (e) {
-        var pid = inn.end[e], pl = bt.players[pid], z = batsmanZ(e), x = e === 0 ? (run ? 0.5 : 0.05) : -0.6;
+        var pid = inn.end[e], pl = bt.players[pid], z = batsmanZ(e), x = e === 0 ? 0.34 : -0.95;
         if (run) x = 0.6 * (e ? -1 : 1);
         var swing = e === 0 && batSwing >= 0 ? clamp((now - batSwing) / 0.35, 0, 1) : -1, runningNow = run && !run.freeze;
-        L.push({ z: z, f: function () { person(x, z, { col: bt.color, skin: pl.skin, helmet: true, pads: true, bat: true, back: e === 0, swing: swing, run: runningNow, cheer: banner && /SIX|FOUR/.test(banner.t) && now - banner.at < 1.5 && e === 0, bubble: e === 0 && now - wait < 1.2 ? "WAIT!" : e === 0 && run && now - run.at < 0 ? "" : null }); } });
+        var look = run ? [0, e ? -1 : 1] : e === 0 ? [1, 0] : [0, -1];   // the striker stands side-on, facing the off side
+        L.push({ x: x, z: z, f: function () { person(x, z, { col: bt.color, skin: pl.skin, no: pl.no, helmet: true, pads: true, bat: true, back: !facing(x, z, look[0], look[1]), swing: swing, run: runningNow, cheer: banner && /SIX|FOUR/.test(banner.t) && now - banner.at < 1.5 && e === 0, bubble: e === 0 && now - wait < 1.2 ? "WAIT!" : e === 0 && run && now - run.at < 0 ? "" : null }); } });
       });
       fielders.forEach(function (f) { var pl = bw.players[f.id];
-        L.push({ z: f.z, f: function () { person(f.x, f.z, { col: bw.color, skin: pl.skin, cap: true, gloves: f.keeper, pads: f.keeper, back: f.keeper, run: f.mv, crouch: f.keeper && st !== "inplay", bowl: f.bowler && st === "runup" ? bowlerAnim : -1, appeal: (st === "appeal" || st === "umpire") && (f.keeper || f.bowler) }); } });
+        var lk = f.keeper ? [0, 1] : f.bowler && (st === "runup" || st === "delivery") ? [0, -1] : [-f.x, 0.9 - f.z];   // fielders watch the striker
+        L.push({ x: f.x, z: f.z, f: function () { person(f.x, f.z, { col: bw.color, skin: pl.skin, cap: !f.bowler, no: pl.no, gloves: f.keeper, pads: f.keeper, back: !facing(f.x, f.z, lk[0], lk[1]), run: f.mv, crouch: f.keeper && st !== "inplay", bowl: f.bowler && st === "runup" ? bowlerAnim : -1, appeal: (st === "appeal" || st === "umpire") && (f.keeper || f.bowler) }); } });
       });
     }
     // umpires: behind the stumps at the bowler's end, and at square leg
-    L.push({ z: 22.3, f: function () { person(-0.6, 22.3, { umpire: true, sig: umpSig }); } });
-    L.push({ z: 1.5, f: function () { person(-15.5, 1.5, { umpire: true, sig: umpSig && umpSig.s === "tv" ? umpSig : null }); } });
-    if (ball && (ball.released || shot || ball.toKeeper)) L.push({ z: ball.z, f: function () { drawBall(); } });
-    bails.forEach(function (b) { L.push({ z: b.z, f: function () { var p = P(b.x, b.z, b.h); g.fillStyle = "#d4a15a"; g.fillRect(p.x - 0.06 * p.s, p.y - 0.02 * p.s, 0.12 * p.s, 0.04 * p.s); } }); });
-    L.sort(function (a, b) { return b.z - a.z; }); L.forEach(function (o) { o.f(); });
+    L.push({ x: -0.38, z: 22.4, f: function () { person(-0.38, 22.4, { umpire: true, sig: umpSig, back: !facing(-0.38, 22.4, 0, -1) }); } });
+    L.push({ x: -15.5, z: 1.5, f: function () { person(-15.5, 1.5, { umpire: true, sig: umpSig && umpSig.s === "tv" ? umpSig : null, back: !facing(-15.5, 1.5, 1, 0) }); } });
+    if (ball && (ball.released || shot || ball.toKeeper)) L.push({ x: ball.x, z: ball.z, f: function () { drawBall(); } });
+    bails.forEach(function (b) { L.push({ x: b.x, z: b.z, f: function () { var p = P(b.x, b.z, b.h); g.fillStyle = "#d4a15a"; g.fillRect(p.x - 0.06 * p.s, p.y - 0.02 * p.s, 0.12 * p.s, 0.04 * p.s); } }); });
+    L.sort(function (a, b) { return depth(b.x || 0, b.z) - depth(a.x || 0, a.z); }); L.forEach(function (o) { o.f(); });
   }
-  function stumps(e) {
+  /* A small map of the ground from above, turned the same way as the picture (bowler at the bottom, striker at the top,
+     off side on the left), with every fielder and the batter's aim. It helps the batter find the gaps. */
+  function drawMap() {
+    if (!showMap || !inn || ["ready", "runup", "delivery", "bowler"].indexOf(st) < 0) return;
+    var mx = 128, my = 588, k = 84 / BR, MX = function (x) { return mx - x * k; }, MY = function (z) { return my + (z - BC.z) * k; };
+    g.save(); g.globalAlpha = 0.93;
+    g.fillStyle = "rgba(14,52,22,.88)"; rr(mx - 98, my - 112, 196, 218, 14); g.fill();
+    g.fillStyle = "#fff"; g.font = "800 12px system-ui,sans-serif"; g.textAlign = "center"; g.fillText("FIELD MAP", mx, my - 95);
+    g.fillStyle = "#3f9a45"; g.beginPath(); g.arc(mx, my, 84, 0, 7); g.fill(); g.strokeStyle = "#fff"; g.lineWidth = 2; g.stroke();
+    g.setLineDash([3, 4]); g.strokeStyle = "rgba(255,255,255,.6)"; g.lineWidth = 1; g.beginPath(); g.arc(mx, my - (0 - 0) * k, 18 * k, 0, 7); g.stroke(); g.setLineDash([]);
+    g.fillStyle = "#d9bf8f"; g.fillRect(MX(1.5), MY(-1), 3 * k, 22 * k);
+    // the batter's aim
+    var ang = aim * 40 * Math.PI / 180, ax = Math.sin(ang) * 20, az = Math.cos(ang) * 20;
+    g.strokeStyle = "#ffeb3b"; g.lineWidth = 2.5; g.beginPath(); g.moveTo(MX(0), MY(0.9)); g.lineTo(MX(ax), MY(0.9 + az)); g.stroke();
+    function dot(x, z, col, label, up) {
+      g.fillStyle = col; g.strokeStyle = "#fff"; g.lineWidth = 1.5; g.beginPath(); g.arc(MX(x), MY(z), 4.5, 0, 7); g.fill(); g.stroke();
+      if (label) { g.fillStyle = "#fff"; g.font = "700 9.5px system-ui,sans-serif"; g.fillText(label, MX(x), MY(z) + (up ? -7 : 14)); }
+    }
+    var bt = batT(), bw = bowlT();
+    fielders.forEach(function (f) { var h = f.home || f; dot(h.x, h.z, bw.color, f.n || "", h.z < 0); });
+    dot(0.34, 0.9, bt.color, "", false); dot(-0.95, 19.3, bt.color, "", false);
+    g.fillStyle = "rgba(255,255,255,.85)"; g.font = "600 9px system-ui,sans-serif"; g.fillText("off side", mx - 56, my + 99); g.fillText("leg side", mx + 56, my + 99);
+    g.restore(); g.textAlign = "left";
+  }
+  function stumps(e) {                                   // three round wooden stumps with two bails on top
     var down = stumpsDown[e];
-    [-0.11, 0, 0.11].forEach(function (x, i) { var b = P(x, END[e], 0), t = P(x + (down ? (i - 1) * 0.18 : 0), END[e] + (down ? -0.15 : 0), 0.71 * (down ? 0.85 : 1));
-      g.strokeStyle = "#c98f4b"; g.lineWidth = Math.max(2, 0.04 * b.s); g.lineCap = "round"; g.beginPath(); g.moveTo(b.x, b.y); g.lineTo(t.x, t.y); g.stroke(); });
-    if (!down) { var l = P(-0.12, END[e], 0.73), r = P(0.12, END[e], 0.73); g.strokeStyle = "#e0b070"; g.lineWidth = Math.max(1.5, 0.03 * l.s); g.beginPath(); g.moveTo(l.x, l.y); g.lineTo(r.x, r.y); g.stroke(); }
+    [-0.11, 0, 0.11].forEach(function (x, i) {
+      var b = P(x * PS, END[e], 0), t = P((x + (down ? (i - 1) * 0.18 : 0)) * PS, END[e] + (down ? -0.15 : 0), 0.71 * PS * (down ? 0.85 : 1)), w = Math.max(2.5, 0.042 * b.s * PS);
+      var dx = t.x - b.x, dy = t.y - b.y, L = Math.hypot(dx, dy) || 1, nx = -dy / L * w / 2, ny = dx / L * w / 2;
+      var sg = g.createLinearGradient(b.x - nx * 2, b.y - ny * 2, b.x + nx * 2, b.y + ny * 2); sg.addColorStop(0, "#9c6a33"); sg.addColorStop(0.4, "#f0c98a"); sg.addColorStop(1, "#a8743b");
+      g.beginPath(); g.moveTo(b.x - nx, b.y - ny); g.lineTo(t.x - nx, t.y - ny); g.lineTo(t.x + nx, t.y + ny); g.lineTo(b.x + nx, b.y + ny); g.closePath();
+      g.fillStyle = sg; g.fill(); if (b.s > 30) { g.strokeStyle = OL; g.lineWidth = Math.max(1, 0.008 * b.s); g.stroke(); }
+      g.fillStyle = "#c48a4a"; g.beginPath(); g.ellipse(t.x, t.y, w / 2, w / 5, 0, 0, 7); g.fill();
+    });
+    if (!down) {
+      [[-0.115, -0.005], [0.005, 0.115]].forEach(function (bb) { var l = P(bb[0] * PS, END[e], 0.735 * PS), r = P(bb[1] * PS, END[e], 0.735 * PS), hgt = Math.max(2, 0.022 * l.s * PS);
+        rr(l.x, l.y - hgt / 2, r.x - l.x, hgt, hgt / 2); g.fillStyle = "#f2cf8f"; g.fill(); if (l.s > 30) { g.strokeStyle = OL; g.lineWidth = Math.max(1, 0.007 * l.s); g.stroke(); } });
+    }
     g.lineCap = "butt";
   }
   function drawBall() {
-    var p = P(ball.x, ball.z, ball.h), s0 = P(ball.x, ball.z, 0), r = Math.max(3, 0.075 * p.s);
+    var p = P(ball.x, ball.z, ball.h * PS), s0 = P(ball.x, ball.z, 0), r = Math.max(3.5, 0.075 * p.s * PS);
+    if (depth(ball.x, ball.z, ball.h) < 2.5) { g.fillStyle = "#c0392b"; g.beginPath(); g.arc(clamp(p.x, 14, W - 14), H - 16, 9, 0, 7); g.fill(); return; }   // behind the camera
     g.fillStyle = "rgba(0,0,0,.25)"; g.beginPath(); g.ellipse(s0.x, s0.y, r * 1.1, r * 0.45, 0, 0, 7); g.fill();
     g.fillStyle = "#c0392b"; g.beginPath(); g.arc(p.x, p.y, r, 0, 7); g.fill(); g.strokeStyle = "#fff"; g.lineWidth = 1; g.beginPath(); g.arc(p.x, p.y, r * 0.7, -0.6, 0.9); g.stroke();
     g.fillStyle = "rgba(255,255,255,.6)"; g.beginPath(); g.arc(p.x - r * 0.35, p.y - r * 0.35, r * 0.3, 0, 7); g.fill();
     if (p.y > H || p.y < 0 || p.x < 0 || p.x > W) { g.fillStyle = "#c0392b"; var ax = clamp(p.x, 14, W - 14), ay = clamp(p.y, 120, H - 14); g.beginPath(); g.arc(ax, ay, 8, 0, 7); g.fill(); }
   }
+  function shade(hex, k) {                               // lighten (k > 0) or darken (k < 0) a colour
+    var n = parseInt(hex.slice(1), 16), r = n >> 16, gg = (n >> 8) & 255, b = n & 255, t = k > 0 ? 255 : 0, a = Math.abs(k);
+    return "rgb(" + Math.round(r + (t - r) * a) + "," + Math.round(gg + (t - gg) * a) + "," + Math.round(b + (t - b) * a) + ")";
+  }
+  var OL = "rgba(48,30,18,.78)";                       // the ink outline round every shape, as in a picture book
+  function limb(x1, y1, x2, y2, w, col, ow) {            // a rounded limb with an outline
+    g.lineCap = "round"; g.beginPath(); g.moveTo(x1, y1); g.lineTo(x2, y2);
+    if (ow) { g.strokeStyle = OL; g.lineWidth = w + 2 * ow; g.stroke(); }
+    g.strokeStyle = col; g.lineWidth = w; g.stroke();
+  }
+  function blob(col, ow) { g.fillStyle = col; g.fill(); if (ow) { g.strokeStyle = OL; g.lineWidth = ow; g.stroke(); } }
   function person(x, z, o) {
-    var f = P(x, z, 0), s = f.s, X = function (dx) { return f.x + dx * s; }, Y = function (dh) { return f.y - dh * s; };
-    var ph = now * 11, legA = o.run ? Math.sin(ph) * 0.16 : 0, crouch = o.crouch ? 0.25 : 0, hip = 0.92 - crouch, sh = 1.42 - crouch * 1.3, hd = 1.62 - crouch * 1.3;
-    g.fillStyle = "rgba(0,0,0,.22)"; g.beginPath(); g.ellipse(f.x, f.y, 0.32 * s, 0.1 * s, 0, 0, 7); g.fill();
-    g.lineCap = "round";
-    // legs
-    var trou = o.umpire ? "#2d3436" : "#f5f3ea";
-    [[-0.1, legA], [0.1, -legA]].forEach(function (l) { g.strokeStyle = trou; g.lineWidth = 0.13 * s; g.beginPath(); g.moveTo(X(l[0] * 0.8), Y(hip)); g.lineTo(X(l[0] + l[1]), Y(0.05)); g.stroke();
-      if (o.pads) { g.strokeStyle = "#ffffff"; g.lineWidth = 0.16 * s; g.beginPath(); g.moveTo(X(l[0] * 0.9 + l[1] * 0.5), Y(0.5)); g.lineTo(X(l[0] + l[1]), Y(0.08)); g.stroke(); }
-      g.strokeStyle = "#222"; g.lineWidth = 0.12 * s; g.beginPath(); g.moveTo(X(l[0] + l[1] - 0.04), Y(0.03)); g.lineTo(X(l[0] + l[1] + 0.06), Y(0.03)); g.stroke(); });
-    // body
-    var body = o.umpire ? "#fbfbf8" : o.col, tw = 0.24;
-    g.fillStyle = body; g.beginPath(); g.moveTo(X(-tw), Y(sh)); g.lineTo(X(tw), Y(sh)); g.lineTo(X(tw * 0.85), Y(o.umpire ? hip - 0.25 : hip)); g.lineTo(X(-tw * 0.85), Y(o.umpire ? hip - 0.25 : hip)); g.closePath(); g.fill();
-    if (!o.umpire) { g.fillStyle = "rgba(255,255,255,.35)"; g.fillRect(X(-tw), Y(sh - 0.08), 2 * tw * s, 0.05 * s); }
-    // arms
-    var arms = [[-1, 20], [1, 20]];
+    if (depth(x, z) < 1.8) return;
+    var f = P(x, z, 0), s = f.s * PS, X = function (dx) { return f.x + dx * s; }, Y = function (dh) { return f.y - dh * s; };
+    var ph = now * 11, legA = o.run ? Math.sin(ph) * 0.16 : 0, crouch = o.crouch ? 0.22 : 0, hip = 0.92 - crouch, sh = 1.38 - crouch * 1.25, hd = 1.57 - crouch * 1.25;
+    o.fk = !o.back && ready.faces && s > 12 ? (o.umpire ? "ump" : o.helmet ? "bat" : (o.cap || o.gloves) ? "kp" : null) : null;
+    var skin = o.fk ? FACE[o.fk].skin : o.skin || "#e8b48c", body = o.umpire ? "#f7f7f4" : o.col, detail = s > 40, ow = s > 25 ? Math.max(1, 0.013 * s) : 0;
+    var trou = o.umpire ? "#262b30" : "#f4f1e6", trouD = o.umpire ? "#15181b" : "#d9d3c2";
+    g.fillStyle = "rgba(0,0,0,.22)"; g.beginPath(); g.ellipse(f.x, f.y, 0.36 * s, 0.1 * s, 0, 0, 7); g.fill();
+    g.lineJoin = "round";
+    // legs, with pads for the batters and the keeper, knee pads for the umpire, and shoes
+    [[-0.1, legA], [0.1, -legA]].forEach(function (l) {
+      var kx = l[0] * 1.05 + l[1] * 0.5, fx2 = l[0] * 1.1 + l[1];
+      limb(X(l[0] * 0.8), Y(hip - 0.05), X(kx), Y(0.47), 0.15 * s, trou, ow);
+      limb(X(kx), Y(0.47), X(fx2), Y(0.1), 0.12 * s, trou, ow);
+      if (detail) limb(X(kx + 0.035), Y(0.45), X(fx2 + 0.03), Y(0.14), 0.03 * s, trouD, 0);
+      if (o.pads) {
+        var pg = g.createLinearGradient(X(fx2 - 0.09), 0, X(fx2 + 0.09), 0); pg.addColorStop(0, "#d5d5d5"); pg.addColorStop(0.45, "#ffffff"); pg.addColorStop(1, "#c8c8c8");
+        rr(X(fx2 - 0.09), Y(0.66), 0.18 * s, 0.56 * s, 0.06 * s); blob(pg, ow);
+        if (detail) { g.strokeStyle = "rgba(0,0,0,.14)"; g.lineWidth = Math.max(1, 0.01 * s); [-0.045, 0, 0.045].forEach(function (d) { g.beginPath(); g.moveTo(X(fx2 + d), Y(0.6)); g.lineTo(X(fx2 + d), Y(0.16)); g.stroke(); });
+          rr(X(fx2 - 0.08), Y(0.5), 0.16 * s, 0.08 * s, 0.03 * s); blob("#f2f2f2", Math.max(1, 0.008 * s)); }
+      }
+      if (o.umpire && detail) { g.beginPath(); g.ellipse(X(kx), Y(0.48), 0.07 * s, 0.075 * s, 0, 0, 7); blob("#1c1c1c", 0); g.fillStyle = "rgba(255,255,255,.18)"; g.beginPath(); g.ellipse(X(kx - 0.02), Y(0.5), 0.025 * s, 0.03 * s, 0, 0, 7); g.fill(); }
+      // shoe
+      g.beginPath(); g.moveTo(X(fx2 - 0.075), Y(0.02)); g.quadraticCurveTo(X(fx2 - 0.08), Y(0.12), X(fx2 - 0.01), Y(0.12)); g.quadraticCurveTo(X(fx2 + 0.12), Y(0.09), X(fx2 + 0.12), Y(0.02)); g.closePath();
+      blob(o.umpire ? "#1a1a1a" : "#fbfbfb", ow);
+      g.fillStyle = o.umpire ? "#444" : "#9a9a9a"; g.fillRect(X(fx2 - 0.075), Y(0.022), 0.195 * s, 0.022 * s);
+      if (detail && !o.umpire) { g.strokeStyle = o.col; g.lineWidth = Math.max(1, 0.012 * s); g.beginPath(); g.moveTo(X(fx2 - 0.03), Y(0.07)); g.lineTo(X(fx2 + 0.06), Y(0.05)); g.stroke(); }
+    });
+    // hips and belt
+    rr(X(-0.19), Y(hip + 0.07), 0.38 * s, 0.25 * s, 0.07 * s); blob(trou, ow);
+    // the shirt: a polo with a collar and short sleeves (the umpire's is a white shirt with a black tie)
+    var tw = 0.235, wb = o.umpire ? hip - 0.12 : hip + 0.02, base = body.length === 7 ? body : "#888888";
+    var bg = g.createLinearGradient(X(-tw), 0, X(tw), 0); bg.addColorStop(0, shade(base, -0.2)); bg.addColorStop(0.42, shade(base, 0.16)); bg.addColorStop(1, shade(base, -0.3));
+    g.beginPath(); g.moveTo(X(-tw * 0.5), Y(sh + 0.05)); g.quadraticCurveTo(X(-tw * 1.08), Y(sh + 0.04), X(-tw * 1.02), Y(sh - 0.12));
+    g.quadraticCurveTo(X(-tw * 0.78), Y((sh + wb) / 2), X(-tw * 0.84), Y(wb)); g.lineTo(X(tw * 0.84), Y(wb)); g.quadraticCurveTo(X(tw * 0.78), Y((sh + wb) / 2), X(tw * 1.02), Y(sh - 0.12));
+    g.quadraticCurveTo(X(tw * 1.08), Y(sh + 0.04), X(tw * 0.5), Y(sh + 0.05)); g.closePath(); blob(bg, ow);
+    if (detail && !o.back) {
+      if (o.umpire) {
+        g.beginPath(); g.moveTo(X(-0.025), Y(sh + 0.02)); g.lineTo(X(0.025), Y(sh + 0.02)); g.lineTo(X(0.032), Y(wb + 0.2)); g.lineTo(X(0), Y(wb + 0.14)); g.lineTo(X(-0.032), Y(wb + 0.2)); g.closePath(); blob("#1b1b1b", 0);
+        g.fillStyle = "#cfcfcf"; g.fillRect(X(0.1), Y(sh - 0.1), 0.07 * s, 0.012 * s);
+      } else {
+        g.strokeStyle = "rgba(255,255,255,.55)"; g.lineWidth = Math.max(1, 0.02 * s); g.beginPath(); g.moveTo(X(-tw * 0.92), Y(sh - 0.16)); g.lineTo(X(-tw * 0.7), Y(wb + 0.05)); g.moveTo(X(tw * 0.92), Y(sh - 0.16)); g.lineTo(X(tw * 0.7), Y(wb + 0.05)); g.stroke();
+        g.strokeStyle = shade(base, -0.35); g.lineWidth = Math.max(1, 0.012 * s); g.beginPath(); g.moveTo(X(0), Y(sh + 0.02)); g.lineTo(X(0), Y(sh - 0.17)); g.stroke();
+        g.fillStyle = "#fff"; [0.07, 0.13].forEach(function (d) { g.beginPath(); g.arc(X(0.012), Y(sh - d), 0.01 * s, 0, 7); g.fill(); });
+      }
+      // collar flaps
+      var cc = o.umpire ? "#ffffff" : shade(base, 0.08);
+      g.beginPath(); g.moveTo(X(-0.075), Y(sh + 0.06)); g.lineTo(X(-0.005), Y(sh - 0.03)); g.lineTo(X(-0.1), Y(sh - 0.01)); g.closePath(); blob(cc, Math.max(1, ow * 0.8));
+      g.beginPath(); g.moveTo(X(0.075), Y(sh + 0.06)); g.lineTo(X(0.005), Y(sh - 0.03)); g.lineTo(X(0.1), Y(sh - 0.01)); g.closePath(); blob(cc, Math.max(1, ow * 0.8));
+    }
+    if (o.umpire) { g.fillStyle = "#151515"; g.fillRect(X(-tw * 0.84), Y(wb + 0.03), 1.68 * tw * s, 0.045 * s); g.fillStyle = "#b9a46a"; g.fillRect(X(-0.03), Y(wb + 0.035), 0.06 * s, 0.035 * s); }
+    else if (o.back && detail) { g.fillStyle = "rgba(255,255,255,.85)"; g.font = "800 " + Math.round(0.2 * s) + "px system-ui,sans-serif"; g.textAlign = "center"; g.fillText(String(o.no || ""), X(0), Y(sh - 0.32)); }
+    // arms: a short sleeve, then the bare arm, then the hand (both hands on the handle for a batter)
+    var arms = [[-1, 18], [1, 18]];
     if (o.umpire && o.sig && now - o.sig.at < 2.2) {
       var sg = o.sig.s, w = Math.sin(now * 8);
       arms = sg === "out" ? [[-1, 15], [1, 175]] : sg === "six" ? [[-1, 170], [1, 170]] : sg === "wide" ? [[-1, 90], [1, 90]] : sg === "noball" ? [[-1, 15], [1, 90]] : sg === "four" ? [[-1, 15], [1, 90 + w * 35]] : sg === "tv" ? [[-1, 120], [1, 120]] : arms;
-    }
+    } else if (o.umpire) arms = [[-1, 30], [1, 30]];
     if (o.appeal) arms = [[-1, 160], [1, 165]];
     if (o.cheer) arms = [[-1, 150], [1, 160]];
     if (o.bowl >= 0) { var ba = o.bowl < 0.75 ? 30 : 30 + (o.bowl - 0.75) / 0.25 * 300; arms = [[-1, 60], [1, ba]]; }
-    arms.forEach(function (a) { var ang = a[1] * Math.PI / 180, len = 0.55, ex = a[0] * (tw + Math.sin(ang) * len), ey = sh - 0.04 - Math.cos(ang) * len * -1 * -1;
-      ey = sh - 0.04 - Math.cos(ang) * len; g.strokeStyle = body; g.lineWidth = 0.1 * s; g.beginPath(); g.moveTo(X(a[0] * tw * 0.9), Y(sh - 0.04)); g.lineTo(X(ex), Y(ey)); g.stroke();
-      g.fillStyle = o.gloves ? "#f0f0f0" : o.skin || "#e8b48c"; g.beginPath(); g.arc(X(ex), Y(ey), (o.gloves ? 0.085 : 0.05) * s, 0, 7); g.fill();
-      if (o.umpire && o.sig && o.sig.s === "out" && a[0] === 1 && now - o.sig.at < 2.2) { g.strokeStyle = o.skin || "#e8b48c"; g.lineWidth = 0.035 * s; g.beginPath(); g.moveTo(X(ex), Y(ey)); g.lineTo(X(ex), Y(ey + 0.1)); g.stroke(); } });
-    if (o.umpire && o.sig && o.sig.s === "tv" && now - o.sig.at < 2.6) { g.strokeStyle = "#ffeb3b"; g.lineWidth = 0.04 * s; g.strokeRect(X(-0.45), Y(sh + 0.5), 0.9 * s, 0.4 * s); }
-    // bat
+    if (o.gloves && o.crouch) arms = [[-1, 35], [1, 35]];
+    var bang = 0, hx = 0, hy = 0, L2 = 0.86 * s, holding = o.bat && !o.cheer;
+    if (o.bat) { bang = o.run ? 0.6 : o.cheer ? 2.6 : o.swing >= 0 ? (-0.6 + o.swing * 2.6) : -0.35; hx = X(0.1); hy = Y(0.97 - crouch); }
+    var hands = [];
+    arms.forEach(function (a) {
+      var sx = X(a[0] * tw * 0.88), sy = Y(sh - 0.06), ex, ey;
+      if (holding) { ex = hx + a[0] * 0.035 * s; ey = hy - (a[0] > 0 ? 0.07 : 0) * s; }
+      else { var ang = a[1] * Math.PI / 180, len = 0.58; ex = X(a[0] * (tw + Math.sin(ang) * len)); ey = Y(sh - 0.06 - Math.cos(ang) * len); }
+      var mx = (sx + ex) / 2 + a[0] * 0.06 * s, my = (sy + ey) / 2, kx2 = sx + (mx - sx) * 0.62, ky2 = sy + (my - sy) * 0.62;
+      limb(sx, sy, mx, my, 0.095 * s, skin, ow); limb(mx, my, ex, ey, 0.085 * s, skin, ow);
+      if (detail) limb(mx + 0.01 * s, my, ex + 0.01 * s, ey, 0.025 * s, shade(skin, -0.1), 0);
+      limb(sx, sy, kx2, ky2, o.umpire ? 0.13 * s : 0.13 * s, shade(base, -0.05), ow);                // the sleeve
+      hands.push([ex, ey, a]);
+    });
+    // the bat: a willow blade with a light edge and an outline, and a red grip
     if (o.bat) {
-      var bang = o.run ? 0.6 : o.cheer ? 2.6 : o.swing >= 0 ? (-0.6 + o.swing * 2.6) : -0.35, hx = X(0.12), hy = Y(0.95), L2 = 0.85 * s;
-      g.strokeStyle = "#e7c27d"; g.lineWidth = 0.12 * s; g.beginPath(); g.moveTo(hx, hy); g.lineTo(hx + Math.sin(bang) * L2 * (o.back ? 1 : -1), hy + Math.cos(bang) * L2); g.stroke();
-      g.strokeStyle = "#333"; g.lineWidth = 0.05 * s; g.beginPath(); g.moveTo(hx, hy); g.lineTo(hx + Math.sin(bang) * 0.22 * s * (o.back ? 1 : -1), hy + Math.cos(bang) * 0.22 * s); g.stroke();
+      var sd = o.back ? 1 : -1, ux = Math.sin(bang) * sd, uy = Math.cos(bang), nx = -uy, ny = ux, hw = 0.058 * s, b0 = 0.27 * s;
+      var p0x = hx + ux * b0, p0y = hy + uy * b0, p1x = hx + ux * L2, p1y = hy + uy * L2;
+      var blade = g.createLinearGradient(p0x + nx * hw, p0y + ny * hw, p0x - nx * hw, p0y - ny * hw); blade.addColorStop(0, "#fde8b8"); blade.addColorStop(0.55, "#ecc985"); blade.addColorStop(1, "#c4934a");
+      g.beginPath(); g.moveTo(p0x + nx * hw * 0.75, p0y + ny * hw * 0.75); g.lineTo(p1x + nx * hw, p1y + ny * hw); g.quadraticCurveTo(p1x + ux * 0.035 * s, p1y + uy * 0.035 * s, p1x - nx * hw, p1y - ny * hw); g.lineTo(p0x - nx * hw * 0.75, p0y - ny * hw * 0.75); g.closePath();
+      blob(blade, Math.max(1.2, ow));
+      limb(hx - ux * 0.05 * s, hy - uy * 0.05 * s, p0x, p0y, 0.05 * s, "#b5242d", ow);
     }
-    // head
-    g.fillStyle = o.skin || "#e8b48c"; g.beginPath(); g.arc(X(0), Y(hd), 0.13 * s, 0, 7); g.fill();
-    if (o.umpire) { g.fillStyle = "#fff"; g.beginPath(); g.ellipse(X(0), Y(hd + 0.08), 0.26 * s, 0.06 * s, 0, 0, 7); g.fill(); g.beginPath(); g.arc(X(0), Y(hd + 0.1), 0.13 * s, Math.PI, 0); g.fill(); g.strokeStyle = "#bbb"; g.lineWidth = 1; g.stroke(); }
-    else if (o.helmet) { g.fillStyle = o.col; g.beginPath(); g.arc(X(0), Y(hd + 0.02), 0.145 * s, Math.PI * 1.05, Math.PI * 1.95); g.lineTo(X(0.16), Y(hd - 0.02)); g.closePath(); g.fill();
-      if (!o.back) { g.strokeStyle = "#bbb"; g.lineWidth = 0.02 * s; for (var gi = 0; gi < 3; gi++) { g.beginPath(); g.moveTo(X(-0.1), Y(hd - 0.03 - gi * 0.04)); g.lineTo(X(0.1), Y(hd - 0.03 - gi * 0.04)); g.stroke(); } } }
-    else if (o.cap) { g.fillStyle = o.col; g.beginPath(); g.arc(X(0), Y(hd + 0.03), 0.135 * s, Math.PI, 0); g.fill(); g.fillRect(X(-0.02), Y(hd + 0.02), 0.2 * s, 0.035 * s); }
-    if (!o.back && !o.helmet && s > 18) { g.fillStyle = "#222"; g.beginPath(); g.arc(X(-0.045), Y(hd - 0.01), 0.018 * s, 0, 7); g.arc(X(0.045), Y(hd - 0.01), 0.018 * s, 0, 7); g.fill();
-      g.strokeStyle = "#7a3b2e"; g.lineWidth = 0.018 * s; g.beginPath(); g.arc(X(0), Y(hd - 0.04), 0.045 * s, 0.2, Math.PI - 0.2); g.stroke(); }
+    hands.forEach(function (h) {
+      var glove = o.gloves || o.bat, r = (o.gloves ? 0.09 : glove ? 0.075 : 0.052) * s;
+      g.beginPath(); g.arc(h[0], h[1], r, 0, 7); blob(glove ? "#fafafa" : skin, ow);
+      if (glove && detail) { g.strokeStyle = o.bat ? o.col : "#b8b8b8"; g.lineWidth = Math.max(1, 0.013 * s); g.beginPath(); [-0.35, 0, 0.35].forEach(function (k) { g.moveTo(h[0] + r * k, h[1] - r * 0.55); g.lineTo(h[0] + r * k, h[1] + r * 0.1); }); g.stroke();
+        g.fillStyle = o.bat ? o.col : "#d0d0d0"; g.fillRect(h[0] - r * 0.8, h[1] + r * 0.35, r * 1.6, r * 0.28); }
+      if (o.umpire && o.sig && o.sig.s === "out" && h[2][0] === 1 && now - o.sig.at < 2.2) limb(h[0], h[1], h[0], h[1] - 0.13 * s, 0.035 * s, skin, ow);
+    });
+    if (o.umpire && o.sig && o.sig.s === "tv" && now - o.sig.at < 2.6) { g.strokeStyle = "#ffeb3b"; g.lineWidth = 0.04 * s; g.strokeRect(X(-0.45), Y(sh + 0.5), 0.9 * s, 0.4 * s); }
+    head(X, Y, hd, s, o, skin, ow);
     if (o.bubble) { var bx = X(0), by = Y(hd + 0.5); g.fillStyle = "#fff"; g.strokeStyle = "#333"; g.lineWidth = 2; rr(bx - 34, by - 18, 68, 26, 10); g.fill(); g.stroke(); g.fillStyle = "#d0213a"; g.font = "800 15px system-ui,sans-serif"; g.textAlign = "center"; g.fillText(o.bubble, bx, by); }
-    g.lineCap = "butt";
+    g.lineCap = "butt"; g.lineJoin = "miter";
+  }
+  function head(X, Y, hd, s, o, skin, ow) {
+    var cx = X(0), cy = Y(hd), rx = 0.125 * s, ry = 0.148 * s, detail = s > 40, hair = o.hair || "#2b1a10";
+    if (o.fk) {                                          // a face from the picture
+      var F = FACE[o.fk], k = rx * (o.fk === "ump" ? 1.08 : 1.05) / F.rx;
+      rr(cx - rx * 0.42, cy + ry * 0.55, rx * 0.84, ry * 0.75, rx * 0.2); blob(shade(skin, -0.12), ow);
+      if (o.fk === "kp") [-1, 1].forEach(function (q) { g.beginPath(); g.ellipse(cx + q * rx * 0.95, cy, rx * 0.2, ry * 0.26, 0, 0, 7); blob(shade(skin, -0.06), ow); });
+      g.save(); g.translate(cx, cy); if ((o.no || 0) % 2) g.scale(-1, 1);
+      g.drawImage(IMG.faces, F.r[0], F.r[1], F.r[2], F.r[3], -F.c[0] * k, -F.c[1] * k, F.r[2] * k, F.r[3] * k); g.restore();
+      if (o.helmet) {
+        var hg2 = g.createLinearGradient(cx - rx, cy - ry * 1.4, cx + rx, cy); hg2.addColorStop(0, shade(o.col, 0.3)); hg2.addColorStop(1, shade(o.col, -0.25));
+        g.beginPath(); g.moveTo(cx - rx * 1.2, cy + ry * 0.5); g.quadraticCurveTo(cx - rx * 1.38, cy - ry * 1.4, cx, cy - ry * 1.36); g.quadraticCurveTo(cx + rx * 1.38, cy - ry * 1.4, cx + rx * 1.2, cy + ry * 0.5);
+        g.lineTo(cx + rx * 1.0, cy + ry * 0.5); g.quadraticCurveTo(cx + rx * 1.05, cy - ry * 0.4, cx + rx * 0.62, cy - ry * 0.5); g.lineTo(cx - rx * 0.62, cy - ry * 0.5); g.quadraticCurveTo(cx - rx * 1.05, cy - ry * 0.4, cx - rx * 1.0, cy + ry * 0.5); g.closePath(); blob(hg2, ow);
+        g.beginPath(); g.ellipse(cx, cy - ry * 0.47, rx * 1.18, ry * 0.13, 0, 0, 7); blob(shade(o.col, -0.3), ow);
+        g.fillStyle = "rgba(255,255,255,.4)"; g.beginPath(); g.ellipse(cx - rx * 0.45, cy - ry * 1.0, rx * 0.4, ry * 0.15, -0.35, 0, 7); g.fill();
+      } else if (o.cap) {
+        var cg2 = g.createLinearGradient(cx - rx, cy - ry, cx + rx, cy - ry * 0.3); cg2.addColorStop(0, shade(o.col, 0.28)); cg2.addColorStop(1, shade(o.col, -0.2));
+        g.beginPath(); g.moveTo(cx - rx * 1.06, cy - ry * 0.5); g.quadraticCurveTo(cx - rx * 1.1, cy - ry * 1.4, cx, cy - ry * 1.38); g.quadraticCurveTo(cx + rx * 1.1, cy - ry * 1.4, cx + rx * 1.06, cy - ry * 0.5); g.closePath(); blob(cg2, ow);
+        g.beginPath(); g.ellipse(cx + rx * 0.12, cy - ry * 0.5, rx * 1.3, ry * 0.12, 0, 0, 7); blob(shade(o.col, -0.3), ow);
+      }
+      return;
+    }
+    // neck and ears
+    rr(cx - rx * 0.42, cy + ry * 0.55, rx * 0.84, ry * 0.75, rx * 0.2); blob(shade(skin, -0.12), ow);
+    [-1, 1].forEach(function (k) { g.beginPath(); g.ellipse(cx + k * rx * 0.98, cy + ry * 0.05, rx * 0.2, ry * 0.26, 0, 0, 7); blob(shade(skin, -0.06), ow); });
+    // the face, softly shaded
+    var fg = g.createRadialGradient(cx - rx * 0.3, cy - ry * 0.3, rx * 0.1, cx, cy, ry * 1.15); fg.addColorStop(0, shade(skin, 0.2)); fg.addColorStop(1, shade(skin, -0.1));
+    g.beginPath(); g.moveTo(cx, cy - ry); g.bezierCurveTo(cx + rx * 1.12, cy - ry, cx + rx * 1.05, cy + ry * 0.55, cx, cy + ry); g.bezierCurveTo(cx - rx * 1.05, cy + ry * 0.55, cx - rx * 1.12, cy - ry, cx, cy - ry); blob(fg, ow);
+    if (o.back) {                                        // the back of the head: hair
+      g.beginPath(); g.ellipse(cx, cy - ry * 0.1, rx * 1.04, ry * 0.92, 0, 0, 7); blob(hair, ow);
+      if (detail) { g.strokeStyle = shade(hair, 0.18); g.lineWidth = Math.max(1, 0.012 * s); for (var t = -2; t <= 2; t++) { g.beginPath(); g.moveTo(cx + t * rx * 0.3, cy - ry * 0.8); g.quadraticCurveTo(cx + t * rx * 0.38, cy - ry * 0.2, cx + t * rx * 0.3, cy + ry * 0.4); g.stroke(); } }
+    } else if (s > 18) {
+      if (!o.helmet) {                                   // hair on top (under a cap or hat only at the sides)
+        g.beginPath(); g.moveTo(cx - rx * 1.02, cy - ry * 0.05); g.quadraticCurveTo(cx - rx * 1.1, cy - ry * 1.15, cx, cy - ry * 1.08); g.quadraticCurveTo(cx + rx * 1.1, cy - ry * 1.15, cx + rx * 1.02, cy - ry * 0.05);
+        g.quadraticCurveTo(cx + rx * 0.8, cy - ry * 0.55, cx + rx * 0.2, cy - ry * 0.6); g.quadraticCurveTo(cx - rx * 0.4, cy - ry * 0.4, cx - rx * 0.7, cy - ry * 0.62); g.quadraticCurveTo(cx - rx * 0.9, cy - ry * 0.4, cx - rx * 1.02, cy - ry * 0.05); g.closePath();
+        blob(o.umpire ? "#d8d8d8" : hair, ow);
+      } else { g.fillStyle = hair; g.fillRect(cx - rx * 0.98, cy - ry * 0.2, rx * 0.16, ry * 0.4); g.fillRect(cx + rx * 0.82, cy - ry * 0.2, rx * 0.16, ry * 0.4); }
+      var ey2 = cy - ry * 0.02, ex2 = rx * 0.4;
+      if (detail) {
+        g.strokeStyle = o.umpire ? "#9a9a9a" : shade(hair, 0.05); g.lineWidth = Math.max(1.2, 0.02 * s); g.lineCap = "round";
+        [-1, 1].forEach(function (k) { g.beginPath(); g.moveTo(cx + k * (ex2 + rx * 0.22), ey2 - ry * 0.24); g.quadraticCurveTo(cx + k * ex2, ey2 - ry * 0.36, cx + k * (ex2 - rx * 0.22), ey2 - ry * 0.27); g.stroke(); });
+        [-1, 1].forEach(function (k) {
+          g.beginPath(); g.ellipse(cx + k * ex2, ey2, rx * 0.21, ry * 0.13, 0, 0, 7); blob("#ffffff", Math.max(1, ow * 0.7));
+          g.fillStyle = "#6b3f1f"; g.beginPath(); g.arc(cx + k * ex2 + rx * 0.02, ey2 + ry * 0.01, rx * 0.12, 0, 7); g.fill();
+          g.fillStyle = "#1a0f08"; g.beginPath(); g.arc(cx + k * ex2 + rx * 0.02, ey2 + ry * 0.01, rx * 0.065, 0, 7); g.fill();
+          g.fillStyle = "#fff"; g.beginPath(); g.arc(cx + k * ex2 + rx * 0.06, ey2 - ry * 0.04, rx * 0.035, 0, 7); g.fill();
+        });
+        g.strokeStyle = shade(skin, -0.32); g.lineWidth = Math.max(1, 0.014 * s); g.beginPath(); g.moveTo(cx + rx * 0.02, ey2 + ry * 0.12); g.quadraticCurveTo(cx + rx * 0.16, ey2 + ry * 0.33, cx - rx * 0.04, ey2 + ry * 0.38); g.stroke();
+        // a smile showing teeth
+        g.beginPath(); g.moveTo(cx - rx * 0.38, cy + ry * 0.47); g.quadraticCurveTo(cx, cy + ry * 0.58, cx + rx * 0.38, cy + ry * 0.47); g.quadraticCurveTo(cx, cy + ry * 0.86, cx - rx * 0.38, cy + ry * 0.47); g.closePath(); blob("#8f2f2a", Math.max(1, ow * 0.6));
+        g.fillStyle = "#fff"; g.beginPath(); g.moveTo(cx - rx * 0.3, cy + ry * 0.5); g.quadraticCurveTo(cx, cy + ry * 0.6, cx + rx * 0.3, cy + ry * 0.5); g.lineTo(cx + rx * 0.25, cy + ry * 0.58); g.quadraticCurveTo(cx, cy + ry * 0.64, cx - rx * 0.25, cy + ry * 0.58); g.closePath(); g.fill();
+        g.fillStyle = "rgba(235,105,95,.22)"; g.beginPath(); g.arc(cx - rx * 0.6, cy + ry * 0.3, rx * 0.18, 0, 7); g.arc(cx + rx * 0.6, cy + ry * 0.3, rx * 0.18, 0, 7); g.fill();
+      } else {
+        g.fillStyle = "#2b1a10"; g.beginPath(); g.arc(cx - ex2, ey2, rx * 0.13, 0, 7); g.arc(cx + ex2, ey2, rx * 0.13, 0, 7); g.fill();
+        g.strokeStyle = "#8a3b2e"; g.lineWidth = Math.max(1, 0.02 * s); g.beginPath(); g.arc(cx, cy + ry * 0.35, rx * 0.35, 0.3, Math.PI - 0.3); g.stroke();
+      }
+    }
+    if (o.umpire) {                                      // a white hat with a black band
+      g.beginPath(); g.ellipse(cx, cy - ry * 0.68, rx * 2.15, ry * 0.36, 0, 0, 7); blob("#fbfbfb", ow);
+      g.beginPath(); g.moveTo(cx - rx * 1.05, cy - ry * 0.7); g.quadraticCurveTo(cx - rx * 1.0, cy - ry * 1.55, cx, cy - ry * 1.55); g.quadraticCurveTo(cx + rx * 1.0, cy - ry * 1.55, cx + rx * 1.05, cy - ry * 0.7); g.closePath(); blob("#fdfdfd", ow);
+      g.fillStyle = "#1b1b1b"; g.fillRect(cx - rx * 1.04, cy - ry * 0.98, rx * 2.08, ry * 0.2);
+    } else if (o.helmet) {                               // the helmet: a shiny shell, a peak, and a metal grille over the chin
+      var hg = g.createLinearGradient(cx - rx, cy - ry * 1.4, cx + rx, cy); hg.addColorStop(0, shade(o.col, 0.3)); hg.addColorStop(1, shade(o.col, -0.25));
+      g.beginPath(); g.moveTo(cx - rx * 1.22, cy + ry * 0.35); g.quadraticCurveTo(cx - rx * 1.35, cy - ry * 1.35, cx, cy - ry * 1.32); g.quadraticCurveTo(cx + rx * 1.35, cy - ry * 1.35, cx + rx * 1.22, cy + ry * 0.35);
+      g.lineTo(cx + rx * 0.95, cy + ry * 0.35); g.quadraticCurveTo(cx + rx * 1.0, cy - ry * 0.35, cx + rx * 0.6, cy - ry * 0.4); g.lineTo(cx - rx * 0.6, cy - ry * 0.4); g.quadraticCurveTo(cx - rx * 1.0, cy - ry * 0.35, cx - rx * 0.95, cy + ry * 0.35); g.closePath(); blob(hg, ow);
+      g.beginPath(); g.ellipse(cx, cy - ry * 0.36, rx * 1.18, ry * 0.13, 0, 0, 7); blob(shade(o.col, -0.3), ow);
+      g.fillStyle = "rgba(255,255,255,.4)"; g.beginPath(); g.ellipse(cx - rx * 0.45, cy - ry * 0.95, rx * 0.4, ry * 0.15, -0.35, 0, 7); g.fill();
+      if (!o.back) { var gr = "rgba(120,125,130,.95)"; g.lineWidth = Math.max(1.2, 0.017 * s); g.strokeStyle = gr; g.lineCap = "round";
+        [0.3, 0.62].forEach(function (k) { g.beginPath(); g.moveTo(cx - rx * 1.0, cy + ry * k - ry * 0.1); g.quadraticCurveTo(cx, cy + ry * (k + 0.22), cx + rx * 1.0, cy + ry * k - ry * 0.1); g.stroke(); });
+        [-0.42, 0, 0.42].forEach(function (k) { g.beginPath(); g.moveTo(cx + rx * k, cy + ry * 0.24); g.lineTo(cx + rx * k * 0.9, cy + ry * 0.86); g.stroke(); }); }
+    } else if (o.cap) {
+      var cg = g.createLinearGradient(cx - rx, cy - ry, cx + rx, cy - ry * 0.3); cg.addColorStop(0, shade(o.col, 0.28)); cg.addColorStop(1, shade(o.col, -0.2));
+      g.beginPath(); g.moveTo(cx - rx * 1.08, cy - ry * 0.4); g.quadraticCurveTo(cx - rx * 1.1, cy - ry * 1.32, cx, cy - ry * 1.3); g.quadraticCurveTo(cx + rx * 1.1, cy - ry * 1.32, cx + rx * 1.08, cy - ry * 0.4); g.closePath(); blob(cg, ow);
+      g.beginPath(); g.ellipse(cx + (o.back ? 0 : rx * 0.12), cy - ry * 0.4, rx * (o.back ? 1.1 : 1.32), ry * 0.12, 0, 0, 7); blob(shade(o.col, -0.3), ow);
+    }
   }
   function rr(x, y, w, h, r) { g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath(); }
   function drawTop() {
@@ -787,21 +1032,22 @@
     $("cm-drs").textContent = prompt ? "📺 DRS: " + T[prompt.who].name : "📺 DRS";
     $("cm-howzat").classList.toggle("glow", st === "appeal" && bowling);
     document.querySelector(".cm-g.bowl").classList.toggle("off", !bowling); document.querySelector(".cm-g.bat").classList.toggle("off", !batting);
-    $("cm-aim").textContent = ["Leg side ⬅⬅", "Leg side ⬅", "Straight ⬆", "Off side ➡", "Off side ➡➡"][aim + 2];
+    $("cm-aim").textContent = ["Leg side ➡➡", "Leg side ➡", "Straight ⬆", "Off side ⬅", "Off side ⬅⬅"][aim + 2];
   }
   function act(name) {
     if (!inn || ["setup", "toss", "bowler", "break", "result"].indexOf(st) >= 0) return;
     var bowling = bowlT().human, batting = batT().human;
     switch (name) {
-      case "left": if (bowling && st === "ready") line = clamp(line - 0.15, -1.0, 1.6); break;
-      case "right": if (bowling && st === "ready") line = clamp(line + 0.15, -1.0, 1.6); break;
-      case "type+": case "type-": if (bowling && st === "ready") { var ts = ["fast", "swing", "spin"], i = ts.indexOf(dtype); dtype = ts[(i + (name === "type+" ? 1 : 2)) % 3]; len = null; drawButtons(); } break;
+      case "left": if (bowling && st === "ready") line = clamp(line + 0.15, -1.0, 1.6); break;
+      case "right": if (bowling && st === "ready") line = clamp(line - 0.15, -1.0, 1.6); break;
+      case "type+": case "type-": if (bowling && st === "ready") { var ts = ["fast", "swing", "spin"], i = ts.indexOf(dtype); dtype = ts[(i + (name === "type+" ? 1 : 2)) % 3]; len = null; arrangeField(); fieldNote(); drawButtons(); } break;
       case "bowl": if (bowling) bowl(); break;
       case "throw": if (bowling) throwBtn(); break;
       case "appeal": if (bowling) appeal(); break;
-      case "aimL": if (batting && ["ready", "runup", "delivery"].indexOf(st) >= 0) { aim = Math.max(-2, aim - 1); drawButtons(); } break;
-      case "aimR": if (batting && ["ready", "runup", "delivery"].indexOf(st) >= 0) { aim = Math.min(2, aim + 1); drawButtons(); } break;
+      case "aimL": if (batting && ["ready", "runup", "delivery"].indexOf(st) >= 0) { aim = Math.min(2, aim + 1); drawButtons(); } break;
+      case "aimR": if (batting && ["ready", "runup", "delivery"].indexOf(st) >= 0) { aim = Math.max(-2, aim - 1); drawButtons(); } break;
       case "hit": if (batting) hit(); break;
+      case "map": showMap = !showMap; break;
       case "yes": if (batting) startRun(); break;
       case "no": if (batting) stopRun(); break;
       case "drsBat": if (prompt && prompt.who === inn.bat && batting) takeDRS(inn.bat); break;
@@ -809,9 +1055,9 @@
     }
   }
   [].forEach.call(document.querySelectorAll("[data-act]"), function (b) { b.addEventListener("pointerdown", function (e) { e.preventDefault(); act(b.dataset.act); }); b.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); e.stopPropagation(); act(b.dataset.act); } }); });
-  [].forEach.call(document.querySelectorAll("[data-dt]"), function (b) { b.addEventListener("click", function () { if (inn && bowlT().human && st === "ready") { dtype = b.dataset.dt; len = null; drawButtons(); } }); });
+  [].forEach.call(document.querySelectorAll("[data-dt]"), function (b) { b.addEventListener("click", function () { if (inn && bowlT().human && st === "ready") { dtype = b.dataset.dt; len = null; arrangeField(); fieldNote(); drawButtons(); } }); });
   $("cm-drs").addEventListener("click", function () { if (prompt) takeDRS(prompt.who); });
-  var KEYS = { a: "left", d: "right", w: "type+", s: "type-", " ": "bowl", e: "throw", q: "appeal", r: "drsBowl", ArrowLeft: "aimL", ArrowRight: "aimR", Enter: "hit", ArrowUp: "yes", ArrowDown: "no", Shift: "drsBat" };
+  var KEYS = { m: "map", a: "left", d: "right", w: "type+", s: "type-", " ": "bowl", e: "throw", q: "appeal", r: "drsBowl", ArrowLeft: "aimL", ArrowRight: "aimR", Enter: "hit", ArrowUp: "yes", ArrowDown: "no", Shift: "drsBat" };
   document.addEventListener("keydown", function (e) {
     if (/INPUT|SELECT|TEXTAREA/.test((e.target || {}).tagName || "")) return;
     if ((e.key === "Enter" || e.key === " ") && e.target.closest && e.target.closest("button")) return;
