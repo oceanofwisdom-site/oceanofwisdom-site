@@ -19,8 +19,9 @@
   function tap(i) { if (solved()) return; if (sel < 0) { sel = i; K.click(); draw(); return; } if (sel === i) { sel = -1; draw(); return; }
     var t = order[sel]; order[sel] = order[i]; order[i] = t; sel = -1; moves++; K.click(); draw();
     if (solved()) { K.msg("You fixed the picture in " + moves + " swaps! 🎉"); K.stars(moves <= N * N ? 3 : moves <= N * N * 1.6 ? 2 : 1); K.cheer(); K.best("swap-jigsaw-" + N, moves, true); } else K.msg(moves + " swaps so far."); }
-  function start() { pic = scene(); order = []; for (var i = 0; i < N * N; i++) order.push(i); do { order = K.shuffle(order); } while (solved()); sel = -1; moves = 0; K.stars(0); draw(); K.msg("Tap two pieces to swap them."); }
+  function start() { var lb = K.$("sj-lookbox"); if (lb) lb.innerHTML = ""; pic = scene(); order = []; for (var i = 0; i < N * N; i++) order.push(i); do { order = K.shuffle(order); } while (solved()); sel = -1; moves = 0; K.stars(0); draw(); K.msg("Tap two pieces to swap them."); }
   [].forEach.call(document.querySelectorAll("[data-size]"), function (b) { b.addEventListener("click", function () { N = +b.dataset.size; [].forEach.call(document.querySelectorAll("[data-size]"), function (x) { x.setAttribute("aria-pressed", String(x === b)); }); start(); }); });
-  K.$("sj-new").addEventListener("click", start); K.$("sj-peek").addEventListener("click", function () { K.$("sj-look").hidden = !K.$("sj-look").hidden; K.$("sj-look").src = pic; });
+  K.$("sj-new").addEventListener("click", start); K.$("sj-peek").addEventListener("click", function () { var box = K.$("sj-lookbox"), img = box.querySelector("img");
+    if (img) { box.innerHTML = ""; return; } img = K.el("img", { alt: "The whole picture", src: pic }, box); img.style.cssText = "width:160px;border-radius:10px;border:2px solid #b8892a"; });
   K.muteButton(K.$("sj-tools")); start();
 })();

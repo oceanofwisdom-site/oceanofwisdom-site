@@ -173,7 +173,7 @@ MORE += [
     P("swap-jigsaw", "sj", "Swap Jigsaw", "🧩", "Ages 4 and up · 1 player", "The picture is mixed up! Swap the pieces to put it back together.",
       "Swap Jigsaw: a Picture Puzzle for Kids", "A picture puzzle for children: tap two pieces to swap them until the picture is whole. 9 or 16 pieces.",
       "The picture is cut into pieces and mixed up. Tap two pieces to swap them.",
-      panel("sj", chips("size", [("3", "9 pieces"), ("4", "16 pieces")], "3") + '<p class="kg-row"><button type="button" class="kids-btn alt" id="sj-peek">👀 Peek at the picture</button> <button type="button" class="kids-btn alt" id="sj-new">New picture</button></p><p><img id="sj-look" alt="The whole picture" hidden style="width:160px;border-radius:10px;border:2px solid #b8892a"></p>',
+      panel("sj", chips("size", [("3", "9 pieces"), ("4", "16 pieces")], "3") + '<p class="kg-row"><button type="button" class="kids-btn alt" id="sj-peek">👀 Peek at the picture</button> <button type="button" class="kids-btn alt" id="sj-new">New picture</button></p><p id="sj-lookbox"></p>',
             '<div class="kg-stage"><div id="sj-grid" class="sj" role="group" aria-label="Puzzle pieces"></div></div>'),
       ["Tap one piece, then another, to swap them.", "Keep swapping until the picture is whole.", "Press Peek to see the whole picture."], "<p>Made for this page. The pictures are drawn by this page.</p>"),
     P("word-search", "wsr", "Word Search", "🔍", "Ages 6 and up · 1 player", "Find the hidden words in the grid of letters.",
