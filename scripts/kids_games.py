@@ -5,7 +5,7 @@ how (steps), about (for parents and teachers, with its sources). Facts in 'about
 """
 
 CATS = [("board", "Board games"), ("music", "Music"), ("puzzle", "Puzzles"), ("numbers", "Numbers"),
-        ("art", "Art and colours"), ("words", "Letters and words"), ("world", "Our world")]
+        ("art", "Art and colours"), ("words", "Letters and words"), ("sport", "Sports"), ("world", "Our world")]
 
 
 def chips(attr, items, default):
@@ -332,4 +332,45 @@ GAMES = [
          body=panel("sw", chips("len", [("3", "3 letters"), ("4", "4 letters"), ("5", "5 letters")], "3") + '<p id="sw-pic" role="img" style="font-size:4em;margin:.2em 0"></p><p class="kg-big" id="sw-word" style="letter-spacing:.2em"></p><div class="kg-row" id="sw-letters"></div><p><button type="button" class="kids-btn alt" id="sw-skip">Skip this one</button></p>'),
          how=["Say the word for the picture slowly.", "Tap the first letter, then the next, until the word is spelled.", "A wrong letter shakes and you can try again."],
          about="<p>Saying a word slowly and listening for each sound helps children spell. The words are short English words.</p>"),
+    dict(slug="chess", name="Chess", emoji="♟️", cat="board", ages="Ages 6 and up · you and the computer",
+         card="The full game of chess against a friendly computer. Legal moves are shown, and you can take a move back.",
+         title="Chess for Kids: Play Free Against a Friendly Computer", desc="Play chess free against a friendly computer: legal moves are shown as dots, with check, checkmate, castling, en passant and promotion, and take-backs.",
+         h1="Chess", lead="Tap a piece to see where it can go, then tap a dotted square. Can you checkmate the computer's king?",
+         body=panel("ch", chips("level", [("1", "Gentle computer"), ("2", "Clever computer")], "1") + '<p class="kg-row"><button type="button" class="kids-btn alt" id="ch-undo">Take back my move</button> <button type="button" class="kids-btn alt" id="ch-new">New game</button></p>', stage("ch-board", "0 0 600 600", "The chess board")),
+         how=["You are white and you move first. Tap a piece: the dots show the squares it can go to.", "Tap a dot to move there. A ring around a piece means you can take it.",
+              "Put the other king in <em>check</em> (under attack) so that it cannot escape: that is <em>checkmate</em>, and you win.", "Castling, taking a pawn <em>en passant</em> and turning a pawn into a queen all work as in real chess.",
+              "Made a mistake? Press “Take back my move”."],
+         about="<p>Chess is believed by most chess historians to come from <em>chaturanga</em>, an Indian board game first known from around the seventh century CE; its name means “having four parts”, the four divisions of an army: elephants, chariots, horses and foot soldiers. From India the game went to Persia as <em>shatranj</em>, and from there to Europe. Not all of chaturanga's old rules are known for certain. This page plays modern chess.</p>",
+         sources=WIKI.format("Chaturanga").replace("30 December", "31 December")),
+    dict(slug="cricket", name="Cricket", emoji="🏏", cat="sport", ages="Ages 5 and up · 1 player",
+         card="Face the bowler! Tap Hit at the right moment to score fours and sixes. Two overs, three wickets.",
+         title="Cricket Batting Game for Kids", desc="A cricket batting game: tap Hit when the ball reaches your bat to score ones, twos, fours and sixes. Two overs, three wickets.",
+         h1="Cricket", lead="The bowler is running in. Watch the ball and hit it at just the right moment!",
+         body=panel("cr", '<p class="kg-row"><button type="button" class="kids-btn" id="cr-go">Start</button> <button type="button" class="kids-btn" id="cr-hit" style="background:#c0282d">🏏 Hit!</button></p>', stage("cr-board", "0 0 600 400", "The cricket pitch, seen from above")),
+         how=["Press Start. The bowler bowls one ball at a time.", "Tap “Hit!”, tap the pitch, or press the space bar when the ball reaches your bat.", "Perfect timing scores six, good timing four, and so on.", "If you miss and the ball hits the stumps, you are out. You have two overs (12 balls) and three wickets."],
+         about="<p>A simple timing game inspired by batting in cricket. The scoring is our own simplified version for children.</p>"),
+
+    dict(slug="football", name="Football Penalties", emoji="⚽", cat="sport", ages="Ages 5 and up · you and the computer",
+         card="A penalty shoot-out: pick where to shoot, then dive to save the computer's shots.",
+         title="Football Penalty Shoot-out for Kids", desc="A football penalty shoot-out: pick where to shoot, then choose where to dive as the goalkeeper. Five shots each.",
+         h1="Football Penalties", lead="Five shots each. Can you beat the keeper, and then save the computer's shots?",
+         body=panel("fb", '<div id="fb-spots"></div><p><button type="button" class="kids-btn" id="fb-go">Start</button></p>', stage("fb-board", "0 0 600 420", "The goal and the penalty spot")),
+         how=["Pick where to shoot: top or low, left, middle or right.", "If the keeper dives another way, it is a goal!", "Then you are the keeper: pick where to dive.", "After five shots each, the most goals wins."],
+         about="<p>A guessing game based on a football penalty shoot-out.</p>"),
+
+    dict(slug="hockey", name="Hockey Dash", emoji="🏑", cat="sport", ages="Ages 5 and up · 1 player",
+         card="Dribble the ball past the defenders and shoot into the goal.",
+         title="Hockey Dash: a Field Hockey Dribbling Game for Kids", desc="A field hockey game: dribble the ball down the field, dodge the defenders and shoot into the goal. Five runs.",
+         h1="Hockey Dash", lead="Run down the field with the ball. Dodge the defenders and score!",
+         body=panel("hk", '<p class="kg-row"><button type="button" class="kids-btn" id="hk-go">Start</button> <button type="button" class="kids-btn alt" id="hk-left" aria-label="Move left">⬅️</button> <button type="button" class="kids-btn alt" id="hk-right" aria-label="Move right">➡️</button></p>', stage("hk-board", "0 0 600 500", "The hockey field")),
+         how=["Press Start.", "Move left and right with the arrow buttons, the arrow keys, or by tapping a side of the field.", "Do not run into a defender.", "Be in the middle when you reach the goal for the best shot. Five runs in all."],
+         about="<p>A quick dodging game inspired by field hockey.</p>"),
+
+    dict(slug="tennis", name="Tennis Rally", emoji="🎾", cat="sport", ages="Ages 5 and up · you and the computer",
+         card="Move your racket under the ball and keep the rally going. First to 5 points wins.",
+         title="Tennis Rally Game for Kids", desc="A tennis rally game: move your racket under the ball to hit it back past the computer. First to five points wins.",
+         h1="Tennis Rally", lead="Hit the ball back over the net. Can you get it past the computer?",
+         body=panel("tn", '<p class="kg-row"><button type="button" class="kids-btn" id="tn-go">Start</button> <button type="button" class="kids-btn alt" id="tn-left" aria-label="Move left">⬅️</button> <button type="button" class="kids-btn alt" id="tn-right" aria-label="Move right">➡️</button></p>', stage("tn-board", "0 0 600 600", "The tennis court, seen from above")),
+         how=["Press Start.", "Move your blue racket with your finger, the mouse, the arrow buttons or the arrow keys.", "Get under the ball to hit it back. Hit it with the edge of the racket to send it sideways.", "First to 5 points wins."],
+         about="<p>A rally game inspired by tennis. The scoring is simplified to points for children.</p>"),
 ]
