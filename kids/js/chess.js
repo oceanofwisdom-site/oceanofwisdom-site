@@ -2,7 +2,7 @@
    against a friendly computer that looks one or two moves ahead. Legal moves are shown as dots. */
 (function () {
   var K = Kids, svg = K.$("ch-board"), B, turn, sel = null, legal = [], over = false, busy = false, level = 1, castle, ep, history = [], flip = false;
-  var GLYPH = { K: "♔", Q: "♕", R: "♖", B: "♗", N: "♘", P: "♙", k: "♚", q: "♛", r: "♜", b: "♝", n: "♞", p: "♟" };
+  var SOLID = { k: "\u265A", q: "\u265B", r: "\u265C", b: "\u265D", n: "\u265E", p: "\u265F" };   /* the solid shapes for both sides; colour comes from the gradients */
   var VAL = { p: 100, n: 300, b: 310, r: 500, q: 900, k: 0 };
   var NAME = { p: "pawn", n: "knight", b: "bishop", r: "rook", q: "queen", k: "king" };
   function white(p) { return p && p === p.toUpperCase(); }
@@ -89,11 +89,19 @@
   function sq(r, c) { return flip ? [7 - r, 7 - c] : [r, c]; }
   function draw() {
     svg.innerHTML = ""; var s = 75, chk = inCheck(B, turn) ? kingAt(B, turn) : null;
+    svg.innerHTML = '<defs>' +
+      '<linearGradient id="ch-ivory" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.55" stop-color="#f4ead2"/><stop offset="1" stop-color="#d9c49a"/></linearGradient>' +
+      '<linearGradient id="ch-ebony" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#6b5a4a"/><stop offset="0.45" stop-color="#2c2119"/><stop offset="1" stop-color="#0d0805"/></linearGradient>' +
+      '<filter id="ch-shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2.5" stdDeviation="2.2" flood-color="#000" flood-opacity="0.38"/></filter>' +
+      '</defs>';
     for (var r = 0; r < 8; r++) for (var c = 0; c < 8; c++) {
       var p = sq(r, c), x = p[1] * s, y = p[0] * s, g = K.svg("g", { role: "button", tabindex: 0, "data-r": r, "data-c": c, "aria-label": "abcdefgh"[c] + (8 - r) + (B[r][c] ? ", " + (white(B[r][c]) ? "white " : "black ") + NAME[B[r][c].toLowerCase()] : "") }, svg);
       var light = (r + c) % 2 === 0, isSel = sel && sel[0] === r && sel[1] === c, isChk = chk && chk[0] === r && chk[1] === c;
       K.svg("rect", { x: x, y: y, width: s, height: s, fill: isChk ? "#f08070" : isSel ? "#f6d65c" : light ? "#f3e2b8" : "#a8763e" }, g);
-      if (B[r][c]) K.svg("text", { x: x + s / 2, y: y + s * 0.78, "text-anchor": "middle", "font-size": s * 0.78, fill: white(B[r][c]) ? "#fffdf4" : "#1a1208", stroke: white(B[r][c]) ? "#3a2a08" : "#fff3d6", "stroke-width": 1.2, "font-family": "DejaVu Sans, Segoe UI Symbol, Noto Sans Symbols2, sans-serif" }, g, GLYPH[B[r][c].toLowerCase()]);
+      if (B[r][c]) { var w = white(B[r][c]);
+        K.svg("text", { x: x + s / 2, y: y + s * 0.86, "text-anchor": "middle", "font-size": s * 0.94, fill: w ? "url(#ch-ivory)" : "url(#ch-ebony)",
+          stroke: w ? "#5a4320" : "#f1e2bf", "stroke-width": w ? 1.6 : 1.1, "stroke-linejoin": "round", "paint-order": "stroke", filter: "url(#ch-shadow)",
+          "font-family": "Segoe UI Symbol, Noto Sans Symbols 2, Noto Sans Symbols2, Apple Symbols, DejaVu Sans, sans-serif", "pointer-events": "none" }, g, SOLID[B[r][c].toLowerCase()] + "\uFE0E"); }
       if (legal.some(function (m) { return m.tr === r && m.tc === c; })) K.svg("circle", { cx: x + s / 2, cy: y + s / 2, r: B[r][c] ? s * 0.44 : s * 0.15, fill: B[r][c] ? "none" : "rgba(40,90,20,.55)", stroke: B[r][c] ? "rgba(40,90,20,.75)" : "none", "stroke-width": 5 }, g);
       g.style.cursor = "pointer"; g.addEventListener("click", function () { tap(+this.getAttribute("data-r"), +this.getAttribute("data-c")); });
       g.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); tap(+this.getAttribute("data-r"), +this.getAttribute("data-c")); } });
