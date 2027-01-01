@@ -264,3 +264,7 @@ html.kg-fullmode #oow-global-brand,html.kg-fullmode .owlg,html.kg-fullmode .owlg
 /* Number Path */
 .nh-grid{display:grid;gap:5px;max-width:380px;margin:.6em auto}
 .nh-cell{font-weight:800}
+/* Cricket Match in 3D: the 3D picture sits under the score-and-buttons layer */
+.cm-stage canvas.cm-3d{position:absolute;inset:0;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;margin:0!important;display:block;z-index:0;pointer-events:none}
+.cm-stage canvas.cm-over3d{position:relative;z-index:1}
+.cm-stage .cm-over,.cm-stage .cm-quick{z-index:3}

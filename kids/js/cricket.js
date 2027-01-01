@@ -5,6 +5,11 @@
 (function () {
   "use strict";
   var K = Kids, cv = K.$("cm-canvas"), g = cv.getContext("2d"), W = 720, H = 880;
+  /* The game is drawn in 3D by /kids/js/cricket3d.js when this device can (WebGL); otherwise, or with ?flat=1, it is drawn flat as before.
+     The 3D file is loaded here, after the page, so the game can start straight away. */
+  var D3 = null, use3D = !/[?&]flat=1/.test(location.search) && !!window.WebGLRenderingContext, collect = null;
+  try { if (localStorage.getItem("oow-cricket-3d") === "0") use3D = false; } catch (e) {}
+  (function () { if (!window.WebGLRenderingContext) return; var sc = document.createElement("script"); sc.src = "/kids/js/cricket3d.js"; sc.async = true; document.head.appendChild(sc); })();
   var FAST = /[?&]cmfast=(\d+)/.exec(location.search), SPEED = FAST ? Math.min(20, +FAST[1]) : 1;
   function fit() { var d = Math.min(2, window.devicePixelRatio || 1); cv.width = W * d; cv.height = H * d; g.setTransform(d, 0, 0, d, 0, 0); }
   fit();
@@ -35,16 +40,19 @@
     return { f: [fx, fh, fz], r: [rx, rh, rz], u: [ux, uh, uz] };
   })();
   function depth(x, z, h) { return (x - CAM.x) * CB.f[0] + ((h || 0) - CAM.h) * CB.f[1] + (z - CAM.z) * CB.f[2]; }
-  function P(x, z, h) {
+  function P(x, z, h) { return D3 && use3D ? D3.project(x, z, h) : P2(x, z, h); }
+  function P2(x, z, h) {
     var dx = x - CAM.x, dh = (h || 0) - CAM.h, dz = z - CAM.z, Z = dx * CB.f[0] + dh * CB.f[1] + dz * CB.f[2]; if (Z < 0.6) Z = 0.6;
     var X = dx * CB.r[0] + dh * CB.r[1] + dz * CB.r[2], Y = dx * CB.u[0] + dh * CB.u[1] + dz * CB.u[2], s = CAM.foc / Z;
     return { x: CX + X * s, y: CAM.cy - Y * s, s: s };
   }
-  function ground(sx, sy) {                                // where a tap on the screen meets the ground
+  function ground(sx, sy) { return D3 && use3D ? D3.ground(sx, sy) : ground2(sx, sy); }
+  function ground2(sx, sy) {                               // where a tap on the screen meets the ground
     var a = (sx - CX) / CAM.foc, b = -(sy - CAM.cy) / CAM.foc, d = [0, 1, 2].map(function (i) { return CB.f[i] + a * CB.r[i] + b * CB.u[i]; });
     if (d[1] >= 0) return null; var t = -CAM.h / d[1]; return { x: CAM.x + d[0] * t, z: CAM.z + d[2] * t };
   }
   function moveCam() {}
+  function wideView() { return !!shot || !!run || st === "throw"; }   // the ball is in play: the 3D camera follows it
   var ROPE_TOP = 400;
   function facing(x, z, lx, lz) {                          // does a person at (x, z) looking along (lx, lz) face the camera?
     var cx = CAM.x - x, cz = CAM.z - z, n = Math.hypot(cx, cz) * (Math.hypot(lx, lz) || 1); return (cx * lx + cz * lz) / n > -0.25;
@@ -480,6 +488,7 @@
   /* ---------- the main loop ---------- */
   var last = 0;
   function frame(ts) {
+    if (!D3 && use3D && window.Cricket3D && !frame.tried) { frame.tried = true; D3 = window.Cricket3D.init(cv); if (!D3) use3D = false; qSig = ""; }
     var total = Math.min(0.05, (ts - (last || ts)) / 1000) * SPEED, n = Math.max(1, Math.ceil(total / 0.016)); last = ts;
     requestAnimationFrame(frame);
     for (var i = 0; i < n; i++) { now += total / n; update(total / n); }
@@ -497,6 +506,7 @@
       if (st === "appeal" && bw) L.push(["appeal", "🙌 Howzat!", "red"]);
       if (prompt && T[prompt.who].human) L.push([prompt.who === inn.bat ? "drsBat" : "drsBowl", "📺 DRS", "teal"]);
       L.push(["map", showMap ? "🗺️ Map: on" : "🗺️ Map: off", "cam"]);
+      if (window.Cricket3D && D3 !== false) L.push(["view", use3D && D3 ? "🎮 3D: on" : "🎮 3D: off", "cam"]);
     }
     var sig = L.map(function (x) { return x[0] + x[1]; }).join("|"); if (sig === qSig) return; qSig = sig;
     var q = $("cm-quick"); q.innerHTML = "";
@@ -603,6 +613,7 @@
   var fans = [];
   (function () { for (var row = 0; row < 11; row++) { var y = 150 + row * 22; for (var x = 8; x < W; x += 13 + Math.random() * 6) fans.push({ x: x + rnd(-3, 3), y: y + rnd(-3, 3), c: pick(["#e74c3c", "#3498db", "#f1c40f", "#2ecc71", "#9b59b6", "#e67e22", "#ecf0f1", "#1abc9c", "#fd79a8"]), s: pick(SKIN), ph: Math.random() * 6, r: 4.5 + row * 0.25 }); } })();
   function draw() {
+    if (D3 && use3D) { draw3D(); return; }
     moveCam();
     g.clearRect(0, 0, W, H);
     if (ready.stadium) {
@@ -639,6 +650,13 @@
     g.fillStyle = "#3f9a45"; g.fillRect(0, ROPE_TOP + 12, W, H - ROPE_TOP);   // the outfield beyond the rope
     drawField(); drawObjects(); drawMap(); drawTop(); drawOverlays();
   }
+  function draw3D() {
+    g.clearRect(0, 0, W, H); collect = []; drawObjects(); var items = collect; collect = null;
+    D3.render({ items: items, now: now, wide: wideView(), crowd: crowdX, stumpsDown: stumpsDown, bails: bails,
+      ball: ball && (ball.released || shot || ball.toKeeper) ? { x: ball.x, z: ball.z, h: ball.h } : null });
+    drawMarkers(); drawMap(); drawTop(); drawOverlays();
+    items.forEach(function (it) { if (it.k === "p" && it.o.bubble) { var b = P(it.x, it.z, 2.35); g.fillStyle = "#fff"; g.strokeStyle = "#333"; g.lineWidth = 2; rr(b.x - 34, b.y - 18, 68, 26, 10); g.fill(); g.stroke(); g.fillStyle = "#d0213a"; g.font = "800 15px system-ui,sans-serif"; g.textAlign = "center"; g.fillText(it.o.bubble, b.x, b.y); g.textAlign = "left"; } });
+  }
   function drawField() {
     // grass inside the rope, with mown stripes
     g.save(); g.beginPath(); var first = true;
@@ -662,6 +680,9 @@
     [CREASE[0], CREASE[1]].forEach(function (zc) { var l = P(-1.6, zc, 0), r2 = P(1.6, zc, 0); g.beginPath(); g.moveTo(l.x, l.y); g.lineTo(r2.x, r2.y); g.stroke(); });
     [END[0], END[1]].forEach(function (zc) { var l = P(-1.3, zc, 0), r2 = P(1.3, zc, 0); g.lineWidth = 1.5; g.beginPath(); g.moveTo(l.x, l.y); g.lineTo(r2.x, r2.y); g.stroke();
       [-1.3, 1.3].forEach(function (xr) { var a3 = P(xr, zc - (zc ? -1.2 : 1.2) * 0 - 0.6, 0), a4 = P(xr, zc + (zc ? -1.4 : 1.4), 0); g.beginPath(); g.moveTo(a3.x, a3.y); g.lineTo(a4.x, a4.y); g.stroke(); }); });
+    drawMarkers();
+  }
+  function drawMarkers() {
     // where the bowler is aiming
     if ((st === "ready" || st === "runup") && bowlT() ) {
       var zp = lengthFor(dtype), tx = line - (dtype === "spin" ? 0 : 0), m = P(tx, zp, 0);
@@ -688,18 +709,18 @@
         if (run) x = 0.6 * (e ? -1 : 1);
         var swing = e === 0 && batSwing >= 0 ? clamp((now - batSwing) / 0.35, 0, 1) : -1, runningNow = run && !run.freeze;
         var look = run ? [0, e ? -1 : 1] : e === 0 ? [1, 0] : [0, -1];   // the striker stands side-on, facing the off side
-        L.push({ x: x, z: z, f: function () { person(x, z, { col: bt.color, skin: pl.skin, no: pl.no, helmet: true, pads: true, bat: true, back: !facing(x, z, look[0], look[1]), swing: swing, run: runningNow, cheer: banner && /SIX|FOUR/.test(banner.t) && now - banner.at < 1.5 && e === 0, bubble: e === 0 && now - wait < 1.2 ? "WAIT!" : e === 0 && run && now - run.at < 0 ? "" : null }); } });
+        L.push({ x: x, z: z, f: function () { person(x, z, { key: "b" + e, look: look, headTurn: e === 0, col: bt.color, skin: pl.skin, no: pl.no, helmet: true, pads: true, bat: true, back: !facing(x, z, look[0], look[1]), swing: swing, run: runningNow, cheer: banner && /SIX|FOUR/.test(banner.t) && now - banner.at < 1.5 && e === 0, bubble: e === 0 && now - wait < 1.2 ? "WAIT!" : e === 0 && run && now - run.at < 0 ? "" : null }); } });
       });
       fielders.forEach(function (f) { var pl = bw.players[f.id];
-        var lk = f.keeper ? [0, 1] : f.bowler && (st === "runup" || st === "delivery") ? [0, -1] : [-f.x, 0.9 - f.z];   // fielders watch the striker
-        L.push({ x: f.x, z: f.z, f: function () { person(f.x, f.z, { col: bw.color, skin: pl.skin, cap: !f.bowler, no: pl.no, gloves: f.keeper, pads: f.keeper, back: !facing(f.x, f.z, lk[0], lk[1]), run: f.mv, crouch: f.keeper && st !== "inplay", bowl: f.bowler && st === "runup" ? bowlerAnim : -1, appeal: (st === "appeal" || st === "umpire") && (f.keeper || f.bowler) }); } });
+        var lk = f.keeper ? [0, 1] : f.bowler && (st === "runup" || st === "delivery") ? [0, -1] : f.mv && ball && shot ? [ball.x - f.x, ball.z - f.z] : [-f.x, 0.9 - f.z];   // fielders watch the striker, or chase the ball
+        L.push({ x: f.x, z: f.z, f: function () { person(f.x, f.z, { key: "f" + f.id, look: lk, col: bw.color, skin: pl.skin, cap: !f.bowler, no: pl.no, gloves: f.keeper, pads: f.keeper, back: !facing(f.x, f.z, lk[0], lk[1]), run: f.mv, crouch: f.keeper && st !== "inplay", bowl: f.bowler && st === "runup" ? bowlerAnim : -1, appeal: (st === "appeal" || st === "umpire") && (f.keeper || f.bowler) }); } });
       });
     }
     // umpires: behind the stumps at the bowler's end, and at square leg
-    L.push({ x: -0.38, z: 22.4, f: function () { person(-0.38, 22.4, { umpire: true, sig: umpSig, back: !facing(-0.38, 22.4, 0, -1) }); } });
-    L.push({ x: -15.5, z: 1.5, f: function () { person(-15.5, 1.5, { umpire: true, sig: umpSig && umpSig.s === "tv" ? umpSig : null, back: !facing(-15.5, 1.5, 1, 0) }); } });
+    L.push({ x: -0.38, z: 22.4, f: function () { person(-0.38, 22.4, { key: "u0", look: [0, -1], umpire: true, sig: umpSig, back: !facing(-0.38, 22.4, 0, -1) }); } });
+    L.push({ x: -15.5, z: 1.5, f: function () { person(-15.5, 1.5, { key: "u1", look: [1, 0], umpire: true, sig: umpSig && umpSig.s === "tv" ? umpSig : null, back: !facing(-15.5, 1.5, 1, 0) }); } });
     if (ball && (ball.released || shot || ball.toKeeper)) L.push({ x: ball.x, z: ball.z, f: function () { drawBall(); } });
-    bails.forEach(function (b) { L.push({ x: b.x, z: b.z, f: function () { var p = P(b.x, b.z, b.h); g.fillStyle = "#d4a15a"; g.fillRect(p.x - 0.06 * p.s, p.y - 0.02 * p.s, 0.12 * p.s, 0.04 * p.s); } }); });
+    bails.forEach(function (b) { L.push({ x: b.x, z: b.z, f: function () { if (collect) return; var p = P(b.x, b.z, b.h); g.fillStyle = "#d4a15a"; g.fillRect(p.x - 0.06 * p.s, p.y - 0.02 * p.s, 0.12 * p.s, 0.04 * p.s); } }); });
     L.sort(function (a, b) { return depth(b.x || 0, b.z) - depth(a.x || 0, a.z); }); L.forEach(function (o) { o.f(); });
   }
   /* A small map of the ground from above, turned the same way as the picture (bowler at the bottom, striker at the top,
@@ -727,6 +748,7 @@
     g.restore(); g.textAlign = "left";
   }
   function stumps(e) {                                   // three round wooden stumps with two bails on top
+    if (collect) return;
     var down = stumpsDown[e];
     [-0.11, 0, 0.11].forEach(function (x, i) {
       var b = P(x * PS, END[e], 0), t = P((x + (down ? (i - 1) * 0.18 : 0)) * PS, END[e] + (down ? -0.15 : 0), 0.71 * PS * (down ? 0.85 : 1)), w = Math.max(2.5, 0.042 * b.s * PS);
@@ -743,6 +765,7 @@
     g.lineCap = "butt";
   }
   function drawBall() {
+    if (collect) return;
     var p = P(ball.x, ball.z, ball.h * PS), s0 = P(ball.x, ball.z, 0), r = Math.max(3.5, 0.075 * p.s * PS);
     if (depth(ball.x, ball.z, ball.h) < 2.5) { g.fillStyle = "#c0392b"; g.beginPath(); g.arc(clamp(p.x, 14, W - 14), H - 16, 9, 0, 7); g.fill(); return; }   // behind the camera
     g.fillStyle = "rgba(0,0,0,.25)"; g.beginPath(); g.ellipse(s0.x, s0.y, r * 1.1, r * 0.45, 0, 0, 7); g.fill();
@@ -762,6 +785,7 @@
   }
   function blob(col, ow) { g.fillStyle = col; g.fill(); if (ow) { g.strokeStyle = OL; g.lineWidth = ow; g.stroke(); } }
   function person(x, z, o) {
+    if (collect) { collect.push({ k: "p", x: x, z: z, o: o }); return; }
     if (depth(x, z) < 1.8) return;
     var f = P(x, z, 0), s = f.s * PS, X = function (dx) { return f.x + dx * s; }, Y = function (dh) { return f.y - dh * s; };
     var ph = now * 11, legA = o.run ? Math.sin(ph) * 0.16 : 0, crouch = o.crouch ? 0.22 : 0, hip = 0.92 - crouch, sh = 1.38 - crouch * 1.25, hd = 1.57 - crouch * 1.25;
@@ -1048,6 +1072,8 @@
       case "aimR": if (batting && ["ready", "runup", "delivery"].indexOf(st) >= 0) { aim = Math.max(-2, aim - 1); drawButtons(); } break;
       case "hit": if (batting) hit(); break;
       case "map": showMap = !showMap; break;
+      case "view": use3D = !use3D; try { localStorage.setItem("oow-cricket-3d", use3D ? "1" : "0"); } catch (e) {}
+        if (use3D && !D3 && window.Cricket3D) { D3 = window.Cricket3D.init(cv); if (!D3) use3D = false; } else if (D3) { if (use3D) D3.show(); else D3.hide(); } qSig = ""; break;
       case "yes": if (batting) startRun(); break;
       case "no": if (batting) stopRun(); break;
       case "drsBat": if (prompt && prompt.who === inn.bat && batting) takeDRS(inn.bat); break;
