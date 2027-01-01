@@ -225,3 +225,42 @@ html.kg-fullmode #oow-global-brand,html.kg-fullmode .owlg,html.kg-fullmode .owlg
 .np-brick.fixed{background:#f3ead2;cursor:default}
 .np-pad{display:flex;flex-wrap:wrap;gap:.35em;justify-content:center;margin:.6em 0}
 .np-pad .kids-chip{min-width:48px}
+/* Animal Line-Up */
+.al-clues{font-size:1.12em;font-weight:600;line-height:1.5;margin:.4em 0 .8em}
+.al-bench{display:flex;gap:.5em;justify-content:center;background:linear-gradient(#b7793a,#8a5524);padding:.6em;border-radius:14px;box-shadow:0 6px 0 #5e3614}
+.al-seat{font:inherit;font-size:2.4em;width:clamp(64px,19vw,96px);aspect-ratio:1;border-radius:14px;border:3px dashed #f6dcb2;background:#c98b4d;color:#f6dcb2;cursor:pointer}
+.al-seat.full{border-style:solid;background:#fff4de;color:inherit}
+.al-tray{display:flex;gap:.5em;justify-content:center;flex-wrap:wrap;margin:.8em 0}
+.al-animal{font:inherit;font-size:2.4em;width:clamp(64px,19vw,88px);aspect-ratio:1;border-radius:50%;border:3px solid var(--k1,#137b7b);background:#fff;cursor:pointer;transition:transform .12s}
+.al-animal.on{transform:scale(1.12);box-shadow:0 0 0 5px var(--k2,#ffb020)}
+/* Turn It */
+.kg-choice.ti-opt{padding:.3em;min-height:100px}
+/* Mirror Half */
+.mh-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;max-width:420px;margin:.6em auto;position:relative}
+.mh-cell{aspect-ratio:1;border:2px solid rgba(0,0,0,.15);border-radius:8px;background:#fff;cursor:pointer;padding:0}
+.mh-cell.fixed{cursor:default;background:#f4f4f4}
+.mh-cell.edge{margin-left:6px;box-shadow:-5px 0 0 -2px #222}
+/* Colour by Numbers */
+.cn-pal{display:flex;flex-wrap:wrap;gap:.4em;justify-content:center;margin:.4em 0}
+.cn-paint{font:inherit;font-weight:800;font-size:1.2em;width:54px;height:54px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px rgba(0,0,0,.25);cursor:pointer}
+.cn-paint.on{box-shadow:0 0 0 4px #222;transform:scale(1.1)}
+.cn-grid{display:grid;grid-template-columns:repeat(10,1fr);gap:2px;max-width:460px;margin:.5em auto;background:#ccc;padding:2px;border-radius:8px}
+.cn-cell{aspect-ratio:1;border:0;background:#fff;font:inherit;font-size:.85em;font-weight:700;color:#555;cursor:pointer;padding:0;min-width:0}
+.cn-cell.bad{background:#ffd3cc}
+/* Word Ladder */
+.wl-ladder{display:flex;flex-direction:column;align-items:center;gap:6px;margin:.5em 0;padding:.5em;background:linear-gradient(90deg,transparent 18%,#a0662d 18%,#a0662d 21%,transparent 21%,transparent 79%,#a0662d 79%,#a0662d 82%,transparent 82%)}
+.wl-rung{min-width:160px;text-align:center;font-weight:800;font-size:1.5em;letter-spacing:.2em;background:#ffe9bf;border:3px solid #a0662d;border-radius:10px;padding:.15em .6em}
+.wl-rung.gap{background:#fff;border-style:dashed;color:#a0662d}
+/* Maths Sprint */
+.ms-sky{position:relative;height:150px;border-radius:16px;background:linear-gradient(#0b1d4d,#3a6fd8 70%,#9fd0ff);overflow:hidden;margin:.4em 0}
+.ms-rocket{position:absolute;left:46%;font-size:2.6em;transition:bottom .4s ease}
+.ms-info{position:absolute;top:8px;right:12px;color:#fff;font-weight:800;font-size:1.1em}
+.ms-q{text-align:center;font-size:2.2em!important;margin:.3em 0}
+/* Connect the Colours */
+.ct-grid{display:grid;gap:3px;max-width:420px;margin:.6em auto;background:#2b2b2b;padding:3px;border-radius:12px;touch-action:none;user-select:none;-webkit-user-select:none}
+.ct-cell{aspect-ratio:1;background:#1c1c1c;border-radius:6px;display:flex;align-items:center;justify-content:center}
+.ct-dot{width:70%;height:70%;border-radius:50%;box-shadow:0 0 0 3px rgba(255,255,255,.35)}
+.ct-line{width:38%;height:38%;border-radius:30%}
+/* Number Path */
+.nh-grid{display:grid;gap:5px;max-width:380px;margin:.6em auto}
+.nh-cell{font-weight:800}

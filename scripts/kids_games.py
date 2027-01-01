@@ -257,14 +257,6 @@ GAMES = [
          about="<p>The pads play real recordings of drums from India (tabla, mridangam, dhol, Kerala chenda), Nepal (madal), West Africa (djembe), Cuba (conga) and the drum kit.</p>",
          credits='<p>Drum recordings: see the <a href="/studio/samples/CREDITS.txt">Music Lab credits</a>.</p>'),
 
-    dict(slug="catch-the-mangoes", name="Catch the Mangoes", emoji="🧺", cat="puzzle", ages="Ages 4 and up · 1 player",
-         card="Move the basket and catch the falling mangoes. Not the dry leaves!",
-         title="Catch the Mangoes: a Quick Catching Game for Kids", desc="A catching game: move the basket to catch falling mangoes and avoid the dry leaves. Miss three and the round ends.",
-         h1="Catch the Mangoes", lead="Mangoes are falling from the tree! Catch them in your basket.",
-         body=panel("cm", '<p class="kg-row"><button type="button" class="kids-btn" id="cm-go">Start</button> <button type="button" class="kids-btn alt" id="cm-left" aria-label="Move left">⬅️</button> <button type="button" class="kids-btn alt" id="cm-right" aria-label="Move right">➡️</button></p>', stage("cm-board", "0 0 600 600", "The mango tree and the basket")),
-         how=["Press Start.", "Move the basket with your finger, the mouse, the arrow buttons or the arrow keys.", "Catch the mangoes. Do not catch the dry leaves!", "If three mangoes fall or you catch a leaf three times, the round ends."],
-         about="<p>A quick game for hand and eye. It gets a little faster as the score grows. Rounds are short, so it is easy to stop.</p>"),
-
     dict(slug="number-order", name="Pop in Order", emoji="🎈", cat="numbers", ages="Ages 4 to 8 · 1 player",
          card="Pop the number balloons from smallest to biggest, as fast as you can.",
          title="Pop in Order: a Number Order Game for Kids", desc="Pop the number balloons in order: 1 to 10, 1 to 20, counting down, or in tens. Try to beat your best time.",
@@ -356,13 +348,6 @@ GAMES = [
               "<b>Reviews:</b> each team has 3 reviews (DRS) in each innings. If you think the umpire is wrong, press DRS and the third umpire checks the replay. A correct review is kept."],
          about="<p>A cricket game made for this page, with a short six-over match and simplified rules for children. The players, the stadium and the sounds are drawn and made by this page; the team names are made up. Wides, no balls with a free hit, run-outs, stumpings, leg before wicket and reviews by a third umpire follow the ideas of real cricket, made simpler.</p>"),
 
-    dict(slug="tennis", name="Tennis Rally", emoji="🎾", cat="sport", ages="Ages 5 and up · you and the computer",
-         card="Move your racket under the ball and keep the rally going. First to 5 points wins.",
-         title="Tennis Rally Game for Kids", desc="A tennis rally game: move your racket under the ball to hit it back past the computer. First to five points wins.",
-         h1="Tennis Rally", lead="Hit the ball back over the net. Can you get it past the computer?",
-         body=panel("tn", '<p class="kg-row"><button type="button" class="kids-btn" id="tn-go">Start</button> <button type="button" class="kids-btn alt" id="tn-left" aria-label="Move left">⬅️</button> <button type="button" class="kids-btn alt" id="tn-right" aria-label="Move right">➡️</button></p>', stage("tn-board", "0 0 600 600", "The tennis court, seen from above")),
-         how=["Press Start.", "Move your blue racket with your finger, the mouse, the arrow buttons or the arrow keys.", "Get under the ball to hit it back. Hit it with the edge of the racket to send it sideways.", "First to 5 points wins."],
-         about="<p>A rally game inspired by tennis. The scoring is simplified to points for children.</p>"),
 ]
 
 from kids_games_more import MORE  # noqa: E402  (more games, kept in their own file)
