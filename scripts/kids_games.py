@@ -29,18 +29,6 @@ GAMES = [
     dict(slug="mokshapat", page="own", name="Mokshapat", emoji="🐍", cat="board", ages="Ages 4 and up · 1 to 4 players",
          card="The old Indian game that became Snakes and Ladders. Climb the ladders of kindness and truth, and watch out for the snakes of anger and greed!"),
 
-    dict(slug="pallanguzhi", name="Pallanguzhi", emoji="🫘", cat="board", ages="Ages 6 and up · you and the computer",
-         card="Sow the seeds round the 14 pits and win the most. A counting game from South India.",
-         title="Pallanguzhi: Play the South Indian Seed and Pit Game", desc="Play Pallanguzhi free: sow seeds round 14 pits and win the most, a mancala game from South India. Against the computer, no ads.",
-         h1="Pallanguzhi: the game of many pits", lead="Pick up the seeds from one of your pits and drop them one by one round the board. Who will win the most seeds?",
-         body=panel("pg", '<p class="kg-row">You: <strong id="pg-you">0</strong> seeds won · Computer: <strong id="pg-cpu">0</strong></p>' + chips("level", [("easy", "Easy computer"), ("hard", "Clever computer")], "easy") + '<p><button type="button" class="kids-btn alt" id="pg-new">New game</button></p>',
-                    stage("pg-board", "0 0 600 300", "Pallanguzhi board: your seven pits along the bottom, the computer's along the top")),
-         how=["Every pit starts with 5 seeds. Your pits are the bottom row.", "Tap one of your pits. Its seeds are dropped one by one into the next pits, going round to the right along your row and back along the top.",
-              "When the last seed falls, look at the next pit. If it has seeds, they are picked up and dropped in the same way.", "If the next pit is empty, you win all the seeds in the pit just after it, and your turn ends.",
-              "Whenever a pit gets exactly four seeds, they are a <em>pasu</em> and go to the player whose row that pit is in.", "When one player has no seeds left to play, each player keeps the seeds still on their side. The most seeds wins."],
-         about="<p>Pallanguzhi is a board game of the mancala family played in South India; its name comes from the Tamil words for “many” and “pits”. Boards usually have fourteen pits, played with seeds, cowry shells or pebbles, and there are several sets of rules, which differ from place to place. The rules on this page are one simple set, chosen by us for children.</p>",
-         sources=WIKI.format("Pallanguzhi")),
-
     dict(slug="bagh-chal", name="Tigers and Goats (Bagh-chal)", emoji="🐯", cat="board", ages="Ages 7 and up · you and the computer",
          card="Four tigers, twenty goats. Can the goats trap every tiger before five goats are caught?",
          title="Tigers and Goats (Bagh-chal): Play the Hunt Game from Nepal", desc="Play Bagh-chal free: four tigers against twenty goats on a 5 by 5 board, a hunt game from Nepal. Be the tigers or the goats, against the computer.",
@@ -209,14 +197,6 @@ GAMES = [
          how=["Look at the sum and the pictures.", "Count them all, or count what is left.", "Tap the answer."],
          about="<p>Pictures let young children count to find the answer before they know the sums by heart. The “Bigger sums” level has no pictures.</p>"),
 
-    dict(slug="times-tables", name="Times Tables", emoji="✖️", cat="numbers", ages="Ages 7 and up · 1 player",
-         card="Practise one times table, or all of them mixed.",
-         title="Times Tables Practice for Kids: 2 to 10", desc="Practise the times tables from 2 to 10: pick a table or mix them all, ten questions at a time. Free, no ads.",
-         h1="Times Tables", lead="Pick a table and answer ten questions. How many can you get right?",
-         body=panel("tm", '<div class="kg-row" id="tm-pick" role="group" aria-label="Which table"></div><div id="tm-quiz"></div>'),
-         how=["Pick a times table, or “All mixed”.", "Tap the right answer.", "If you get one wrong, the answer is shown so you can learn it."],
-         about="<p>Short, regular practice helps children learn the tables. The wrong answers offered are near misses, such as one table step away.</p>"),
-
     dict(slug="tell-the-time", name="Tell the Time", emoji="🕒", cat="numbers", ages="Ages 5 to 9 · 1 player",
          card="Read the clock and pick the time. O'clock, half past, quarter past and more.",
          title="Tell the Time: a Clock Reading Game for Kids", desc="Learn to read a clock: o'clock, half past, quarter past, quarter to, and five-minute times. Three levels.",
@@ -269,14 +249,6 @@ GAMES = [
          about="<p>The pads play real recordings of drums from India (tabla, mridangam, dhol, Kerala chenda), Nepal (madal), West Africa (djembe), Cuba (conga) and the drum kit.</p>",
          credits='<p>Drum recordings: see the <a href="/studio/samples/CREDITS.txt">Music Lab credits</a>.</p>'),
 
-    dict(slug="catch-the-mangoes", name="Catch the Mangoes", emoji="🧺", cat="puzzle", ages="Ages 4 and up · 1 player",
-         card="Move the basket and catch the falling mangoes. Not the dry leaves!",
-         title="Catch the Mangoes: a Quick Catching Game for Kids", desc="A catching game: move the basket to catch falling mangoes and avoid the dry leaves. Miss three and the round ends.",
-         h1="Catch the Mangoes", lead="Mangoes are falling from the tree! Catch them in your basket.",
-         body=panel("cm", '<p class="kg-row"><button type="button" class="kids-btn" id="cm-go">Start</button> <button type="button" class="kids-btn alt" id="cm-left" aria-label="Move left">⬅️</button> <button type="button" class="kids-btn alt" id="cm-right" aria-label="Move right">➡️</button></p>', stage("cm-board", "0 0 600 600", "The mango tree and the basket")),
-         how=["Press Start.", "Move the basket with your finger, the mouse, the arrow buttons or the arrow keys.", "Catch the mangoes. Do not catch the dry leaves!", "If three mangoes fall or you catch a leaf three times, the round ends."],
-         about="<p>A quick game for hand and eye. It gets a little faster as the score grows. Rounds are short, so it is easy to stop.</p>"),
-
     dict(slug="number-order", name="Pop in Order", emoji="🎈", cat="numbers", ages="Ages 4 to 8 · 1 player",
          card="Pop the number balloons from smallest to biggest, as fast as you can.",
          title="Pop in Order: a Number Order Game for Kids", desc="Pop the number balloons in order: 1 to 10, 1 to 20, counting down, or in tens. Try to beat your best time.",
@@ -292,14 +264,6 @@ GAMES = [
          body=panel("nb", chips("t", [("5", "Make 5"), ("10", "Make 10"), ("20", "Make 20")], "10") + '<div id="nb-quiz"></div>'),
          how=["Count the lamps.", "Count the empty boxes: that is how many more you need.", "Tap the answer."],
          about="<p>Knowing the pairs that make 10 (number bonds) helps with adding and taking away later. The boxes are “ten-frames”, often used in schools.</p>"),
-
-    dict(slug="bigger-or-smaller", name="Bigger or Smaller", emoji="⚖️", cat="numbers", ages="Ages 4 to 9 · 1 player",
-         card="Which number is bigger? Then learn the signs <, > and =.",
-         title="Bigger or Smaller: Compare Numbers", desc="Compare numbers: pick the bigger number, or choose the sign <, > or = between two numbers. Up to 10 or 100.",
-         h1="Bigger or Smaller", lead="Which number is bigger? Later, pick the sign that goes between them.",
-         body=panel("bs", chips("mode", [("bigger,10", "Bigger, up to 10"), ("bigger,100", "Bigger, up to 100"), ("sign,20", "Signs < > ="), ("sign,100", "Signs, up to 100")], "bigger,10") + '<div id="bs-quiz"></div>'),
-         how=["Look at the two numbers.", "Tap the bigger one, or the sign that is true.", "< means “less than” and > means “more than”. The open side faces the bigger number."],
-         about="<p>Comparing numbers, then writing the comparison with signs, is a step in early mathematics.</p>"),
 
     dict(slug="rupee-shop", name="Rupee Shop", emoji="💰", cat="numbers", ages="Ages 5 to 9 · 1 player",
          card="Pay the exact price at the shop with rupee coins and notes.",
@@ -342,7 +306,7 @@ GAMES = [
               "Made a mistake? Press “Take back a move”."],
          about="<p>Chess is believed by most chess historians to come from <em>chaturanga</em>, an Indian board game first known from around the seventh century CE; its name means “having four parts”, the four divisions of an army: elephants, chariots, horses and foot soldiers. From India the game went to Persia as <em>shatranj</em>, and from there to Europe. Not all of chaturanga's old rules are known for certain. This page plays modern chess.</p>",
          sources=WIKI.format("Chaturanga").replace("30 December", "31 December")),
-    dict(slug="cricket", cover=("/kids/img/cricket-cover.webp", "A cartoon cricket match in a full stadium: a batter waits, the bowler runs in, and the umpire smiles", 648, 864), made="<p>The picture below the game was made with an AI image tool. The stadium behind the game and the faces of the players and umpires are cut from that picture. Everything else, the players&#39; bodies, the pitch, the ball and all the movement, is drawn by the game in code for this site with the help of an AI assistant, and checked by the author. Beeps and cheers are made by the page from sound waves.</p>", name="Cricket Match", emoji="🏏", cat="sport", ages="Ages 6 and up · 2 players, or you and the computer",
+    dict(slug="cricket", cover=("/kids/img/cricket-cover.webp", "A cartoon cricket match in a full stadium: a batter waits, the bowler runs in, and the umpire smiles", 648, 864), made="<p>The picture below the game was made with an AI image tool. The stadium behind the game and the faces of the players and umpires are cut from that picture. Everything else, the players&#39; bodies, the stadium, the pitch, the ball and all the movement, is drawn by the game in code for this site with the help of an AI assistant, and checked by the author. The game is drawn in 3D with three.js, a free open-source 3D library (MIT licence), which is kept on this site; on devices that cannot show 3D, or if you press “3D: off”, it is drawn flat instead. Beeps and cheers are made by the page from sound waves.</p>", name="Cricket Match", emoji="🏏", cat="sport", ages="Ages 6 and up · 2 players, or you and the computer",
          card="A six-over match in a big stadium: coin toss, team colours, bowling, batting, running, run-outs and reviews with the third umpire.",
          title="Cricket Match for Kids: Two Players or Against the Computer", desc="A six-over cricket match for children: pick team names and jersey colours, toss the coin, bowl, bat, run and review with the third umpire. Two players or against the computer.",
          h1="Cricket Match", lead="Two teams of six, six overs each. Toss the coin, choose to bat or bowl, and chase the target!",
@@ -368,29 +332,6 @@ GAMES = [
               "<b>Reviews:</b> each team has 3 reviews (DRS) in each innings. If you think the umpire is wrong, press DRS and the third umpire checks the replay. A correct review is kept."],
          about="<p>A cricket game made for this page, with a short six-over match and simplified rules for children. The players, the stadium and the sounds are drawn and made by this page; the team names are made up. Wides, no balls with a free hit, run-outs, stumpings, leg before wicket and reviews by a third umpire follow the ideas of real cricket, made simpler.</p>"),
 
-    dict(slug="football", name="Football Penalties", emoji="⚽", cat="sport", ages="Ages 5 and up · you and the computer",
-         card="A penalty shoot-out: pick where to shoot, then dive to save the computer's shots.",
-         title="Football Penalty Shoot-out for Kids", desc="A football penalty shoot-out: pick where to shoot, then choose where to dive as the goalkeeper. Five shots each.",
-         h1="Football Penalties", lead="Five shots each. Can you beat the keeper, and then save the computer's shots?",
-         body=panel("fb", '<div id="fb-spots"></div><p><button type="button" class="kids-btn" id="fb-go">Start</button></p>', stage("fb-board", "0 0 600 420", "The goal and the penalty spot")),
-         how=["Pick where to shoot: top or low, left, middle or right.", "If the keeper dives another way, it is a goal!", "Then you are the keeper: pick where to dive.", "After five shots each, the most goals wins."],
-         about="<p>A guessing game based on a football penalty shoot-out.</p>"),
-
-    dict(slug="hockey", name="Hockey Dash", emoji="🏑", cat="sport", ages="Ages 5 and up · 1 player",
-         card="Dribble the ball past the defenders and shoot into the goal.",
-         title="Hockey Dash: a Field Hockey Dribbling Game for Kids", desc="A field hockey game: dribble the ball down the field, dodge the defenders and shoot into the goal. Five runs.",
-         h1="Hockey Dash", lead="Run down the field with the ball. Dodge the defenders and score!",
-         body=panel("hk", '<p class="kg-row"><button type="button" class="kids-btn" id="hk-go">Start</button> <button type="button" class="kids-btn alt" id="hk-left" aria-label="Move left">⬅️</button> <button type="button" class="kids-btn alt" id="hk-right" aria-label="Move right">➡️</button></p>', stage("hk-board", "0 0 600 500", "The hockey field")),
-         how=["Press Start.", "Move left and right with the arrow buttons, the arrow keys, or by tapping a side of the field.", "Do not run into a defender.", "Be in the middle when you reach the goal for the best shot. Five runs in all."],
-         about="<p>A quick dodging game inspired by field hockey.</p>"),
-
-    dict(slug="tennis", name="Tennis Rally", emoji="🎾", cat="sport", ages="Ages 5 and up · you and the computer",
-         card="Move your racket under the ball and keep the rally going. First to 5 points wins.",
-         title="Tennis Rally Game for Kids", desc="A tennis rally game: move your racket under the ball to hit it back past the computer. First to five points wins.",
-         h1="Tennis Rally", lead="Hit the ball back over the net. Can you get it past the computer?",
-         body=panel("tn", '<p class="kg-row"><button type="button" class="kids-btn" id="tn-go">Start</button> <button type="button" class="kids-btn alt" id="tn-left" aria-label="Move left">⬅️</button> <button type="button" class="kids-btn alt" id="tn-right" aria-label="Move right">➡️</button></p>', stage("tn-board", "0 0 600 600", "The tennis court, seen from above")),
-         how=["Press Start.", "Move your blue racket with your finger, the mouse, the arrow buttons or the arrow keys.", "Get under the ball to hit it back. Hit it with the edge of the racket to send it sideways.", "First to 5 points wins."],
-         about="<p>A rally game inspired by tennis. The scoring is simplified to points for children.</p>"),
 ]
 
 from kids_games_more import MORE  # noqa: E402  (more games, kept in their own file)
