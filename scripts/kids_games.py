@@ -336,3 +336,9 @@ GAMES = [
 
 from kids_games_more import MORE  # noqa: E402  (more games, kept in their own file)
 GAMES += MORE
+
+# Guess the Instrument shows a drawing of each instrument on its answer buttons
+for _g in GAMES:
+    if _g["slug"] == "guess-the-instrument":
+        _g["libs"] = _g.get("libs", []) + ["/kids/js/instrument-pictures.js"]
+        _g["about"] = _g.get("about", "") + "<p>The pictures of the instruments were drawn for this page, following each instrument’s main shape. They are not to scale.</p>"

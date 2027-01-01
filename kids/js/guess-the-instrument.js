@@ -11,7 +11,7 @@
       var ans = order[r % order.length], others = K.pick(list.filter(function (x) { return x !== ans; }), 3);
       var play = function () { K.playInst(ans[0], ans[1], 0.9, 1.6); };
       setTimeout(play, 250);
-      return { prompt: "Which instrument is this?", answer: ans[2], choices: K.shuffle([ans].concat(others)).map(function (x) { return x[2]; }),
+      return { prompt: "Which instrument is this?", answer: ans[2], choices: K.shuffle([ans].concat(others)).map(function (x) { return { label: x[2], value: x[2], pic: K.instPic(x[0]) }; }),
         extra: function (box) { var b = K.el("button", { type: "button", class: "kids-btn alt" }, box, "🔊 Play the sound again"); b.addEventListener("click", play); } };
     } });
   }
