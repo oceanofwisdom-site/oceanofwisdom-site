@@ -350,3 +350,25 @@ MORE += [
        "Pull back from the ball and let go to putt it into the hole!", "",
        ["Pull back from the ball. The dotted line shows the direction and strength.", "Let go to putt. The ball bounces off walls.", "Get it in the hole in as few putts as you can.", "Three holes."], SPORT, H=460, W=600),
 ]
+
+BRAIN = "<p>Made for this page to exercise memory, reasoning and number sense. The puzzles change every time you play.</p>"
+MORE += [
+    Q("riddle-time", "rt", "Riddle Time", "🤔", "puzzle", "Ages 4 and up · 1 player", "Read the riddle and pick the picture that answers it!",
+      "Riddle Time: Picture Riddles for Kids", "Riddles for children: read the clue and pick the picture that answers it. Animals, fruits, weather, numbers and things at home.",
+      "Read the riddle carefully. Which picture is the answer?", ["Read the riddle (or ask a grown-up to read it aloud).", "Think about each clue.", "Tap the picture that fits every clue."],
+      "<p>The riddles were written for this page. Thinking about several clues at once, and ruling out the answers that do not fit, is a good early reasoning skill.</p>"),
+    dict(slug="whats-missing", name="What's Missing?", emoji="🧺", cat="puzzle", ages="Ages 4 and up · 1 player",
+         card="Remember everything on the tray. Then one thing disappears: which one?",
+         title="What's Missing? A Memory Game for Kids", desc="A memory game for children: look at the tray, remember every picture, then find the one that was taken away. Ten rounds, from 4 to 8 things.",
+         h1="What's Missing?", lead="Look carefully and remember everything on the tray. Then one thing will disappear!",
+         body=panel("wm", '<div id="wm-box"></div><p><button type="button" class="kids-btn" id="wm-go">Start</button></p>'),
+         how=["Press Start and look at the tray.", "Try to remember every picture before the time runs out.", "The pictures are mixed up and one has gone. Tap the one that is missing.", "The tray gets fuller as you go: from 4 things up to 8."],
+         about="<p>Made for this page. Remembering a set of things for a few seconds uses working memory, the same skill children use to follow instructions and do sums in their heads. The pictures are mixed up after they are hidden, so the child remembers the things and not only where they were.</p>"),
+    dict(slug="number-pyramid", name="Number Pyramid", emoji="🔺", cat="numbers", ages="Ages 6 and up · 1 player",
+         card="Each brick is the two bricks under it added together. Fill the empty bricks!",
+         title="Number Pyramid: an Adding Puzzle for Kids", desc="A number pyramid puzzle for children: each brick is the sum of the two bricks under it. Work out the empty bricks, with 3 or 4 rows.",
+         h1="Number Pyramid", lead="Each brick is the two bricks under it added together. Can you fill in the empty ones?",
+         body=panel("np", chips("rows", [("3", "3 rows"), ("4", "4 rows")], "3") + '<div id="np-box"></div><p><button type="button" class="kids-btn" id="np-new">New pyramid</button></p>'),
+         how=["Pick 3 rows or 4 rows.", "Tap an empty brick.", "Tap the number that goes in it. Each brick is the two bricks under it added together.", "Sometimes you must work downwards: if you know a brick and one brick under it, take away to find the other."],
+         about="<p>Made for this page. Number pyramids practise adding, and working backwards by taking away. Every pyramid is checked by the page so that it can be solved step by step.</p>"),
+]
