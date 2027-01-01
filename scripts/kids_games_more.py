@@ -460,3 +460,11 @@ MORE += [
          how=["Pick a grid size.", "Tap 1. The clock starts.", "Tap every number in order.", "Try to beat your best time. It is kept only on this device."],
          about="<p>Made for this page. Searching for the next number trains attention and number order.</p>"),
 ]
+
+# the continents quiz draws its map from Natural Earth data (public domain), kept on this site
+for _g in MORE:
+    if _g["slug"] == "continents-and-oceans":
+        _g["libs"] = ["/kids/js/world-land.js"]
+        _g["credits"] = ("<p>The world map is drawn from Natural Earth map data at 1:110 million scale (public domain), through the world-atlas package, "
+                         "and kept on this site. The pins show roughly the middle of each continent or ocean.</p>")
+        _g["sources"] = (_g.get("sources", "") + "; " if _g.get("sources") else "") + "Wikipedia, “Natural Earth” (consulted 1 January 2027), for the map data being in the public domain"
