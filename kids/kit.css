@@ -342,3 +342,9 @@ html.kg-fullmode #oow-global-brand,html.kg-fullmode .owlg,html.kg-fullmode .owlg
 .du-ladder{flex-wrap:wrap;font-size:clamp(.9em,4.2vw,1.4em)}
 .kg-panel{min-width:0}
 .cm-b.big.cam{font-size:13px;padding:.35em .8em}
+/* answers with a picture above the words */
+.kg-choice.has-pic{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.25em;padding:.5em .4em;min-height:120px}
+.kg-pic{display:flex;align-items:center;justify-content:center;min-height:64px;font-size:2.6em;line-height:1}
+.kg-pic svg{width:72px;height:64px;display:block}
+.kg-lab{font-size:.9em;line-height:1.2}
+.kg-scene{display:block;width:100%;max-width:520px;margin:.2em auto .6em;border-radius:14px}
