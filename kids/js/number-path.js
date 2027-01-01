@@ -12,7 +12,8 @@
       }
       if (path.length === N * N) return path;
     }
-    return null;
+    var snake = []; for (var r = 0; r < N; r++) for (var c = 0; c < N; c++) snake.push(r * N + (r % 2 ? N - 1 - c : c));   // a safe fallback: a snake path
+    return snake;
   }
   function make() {
     var p = hamilton(); sol = []; p.forEach(function (cell, k) { sol[cell] = k + 1; });

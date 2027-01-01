@@ -5,13 +5,13 @@
   function gen() {                                       // make random non-crossing paths that fill the board; their ends become the dots
     for (var tries = 0; tries < 400; tries++) {
       var used = []; for (var i = 0; i < N * N; i++) used.push(-1);
-      var ps = [], want = N === 5 ? K.rint(4, 5) : K.rint(5, 6), ok = true;
-      for (var p = 0; p < want; p++) {
+      var ps = [], want = N === 5 ? K.rint(4, 5) : K.rint(5, 6), ok = true, fails = 0;
+      for (var p = 0; p < want && fails < 30; p++) {
         var free = []; used.forEach(function (u, i) { if (u < 0) free.push(i); }); if (!free.length) { ok = false; break; }
         var cur = K.pick(free, 1)[0], path = [cur]; used[cur] = p;
         var len = K.rint(3, Math.max(3, Math.floor(N * N / want) + 2));
         while (path.length < len) { var nb = nbrs(cur).filter(function (x) { return used[x] < 0; }); if (!nb.length) break; cur = K.pick(nb, 1)[0]; path.push(cur); used[cur] = p; }
-        if (path.length < 3) { path.forEach(function (x) { used[x] = -1; }); p--; if (free.length < 3) break; continue; }
+        if (path.length < 3) { path.forEach(function (x) { used[x] = -1; }); p--; fails++; if (free.length < 3) break; continue; }   // a dead end: try another start (but never for ever)
         ps.push(path);
       }
       if (ok && ps.length >= 4) return ps;
