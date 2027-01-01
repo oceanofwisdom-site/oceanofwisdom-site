@@ -268,3 +268,76 @@ html.kg-fullmode #oow-global-brand,html.kg-fullmode .owlg,html.kg-fullmode .owlg
 .cm-stage canvas.cm-3d{position:absolute;inset:0;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;margin:0!important;display:block;z-index:0;pointer-events:none}
 .cm-stage canvas.cm-over3d{position:relative;z-index:1}
 .cm-stage .cm-over,.cm-stage .cm-quick{z-index:3}
+/* Quiz Show */
+.qs-stage{background:radial-gradient(ellipse at 50% 0%,#5a3fb5,#1e1451 70%);color:#fff;border-radius:22px;padding:1em;box-shadow:inset 0 0 40px rgba(0,0,0,.4)}
+.qs-host{font-size:3em;text-align:center;line-height:1}
+.qs-bubble{background:#fff;color:#2b2410;border-radius:14px;padding:.4em .8em;margin:.3em auto .6em;max-width:420px;text-align:center;font-weight:700}
+.qs-q{font-size:1.45em;font-weight:800;text-align:center;margin:.4em 0 .6em}
+.qs-time{height:10px;background:rgba(255,255,255,.2);border-radius:99px;overflow:hidden;margin:.4em 0 .8em}.qs-time span{display:block;height:100%;background:#4cd137;transition:width 1s linear}.qs-time span.low{background:#e84118}
+.qs-answers{display:grid;grid-template-columns:1fr 1fr;gap:.6em}
+.qs-ans{font:inherit;font-size:1.15em;font-weight:700;color:#fff;background:linear-gradient(#2f3a8f,#1b2466);border:3px solid #f5c542;border-radius:999px;padding:.7em .8em;min-height:60px;cursor:pointer;text-align:left}
+.qs-ans b{color:#f5c542;margin-right:.2em}.qs-ans.right{background:#2e8b1a}.qs-ans.wrong{background:#b33939}.qs-ans.gone{opacity:.2}
+.qs-help{justify-content:center;margin-top:.8em}
+.qs-ladder{list-style:none;display:flex;flex-wrap:wrap;gap:.3em;justify-content:center;padding:0;margin:.6em 0}.qs-ladder li{padding:.15em .5em;border-radius:8px;background:#eee;font-size:.85em;font-weight:700}.qs-ladder li.won{background:#ffd23f}.qs-ladder li.now{background:#5a3fb5;color:#fff}
+.qs-end{font-size:1.6em;font-weight:800;text-align:center;margin:1em 0}
+/* Double Up, Sharp Eyes, Block Fit, Number Hunt: shared score line */
+.du-score{text-align:center;font-weight:800;font-size:1.15em;margin:.3em 0}
+.du-board{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:400px;margin:.4em auto;background:#c9b48f;padding:8px;border-radius:16px;touch-action:none}
+.du-cell{aspect-ratio:1;border-radius:12px;background:#e8dcc4;display:flex;align-items:center;justify-content:center;font-size:2.4em}
+.du-cell.pop{animation:kgpop .3s}
+.du-ladder{display:flex;justify-content:center;gap:.2em;font-size:1.4em;margin:.4em 0}.du-ladder span{opacity:.25}.du-ladder span.got{opacity:1}
+.se-grid{display:grid;gap:5px;max-width:420px;margin:.4em auto}
+.se-tile{aspect-ratio:1;border:0;border-radius:10px;cursor:pointer;padding:0}.se-tile.bad{outline:4px solid #222}
+/* Balloon Pop */
+.bp-rule{font-size:1.2em;font-weight:800;text-align:center}
+.bp-sky{position:relative;height:min(60vh,460px);border-radius:16px;overflow:hidden;background:linear-gradient(#8fd3ff,#e6f7ff);touch-action:manipulation}
+.bp-info{position:absolute;top:8px;left:0;right:0;text-align:center;font-weight:800;z-index:2}
+.bp-balloon{position:absolute;bottom:-12%;width:70px;height:86px;border-radius:50% 50% 48% 48%;border:0;font:inherit;font-size:1.5em;font-weight:800;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.4);cursor:pointer;transition:opacity .2s}
+.bp-balloon::after{content:"";position:absolute;left:50%;top:100%;width:1px;height:40px;background:#666}
+.bp-balloon.popped{opacity:0;transform:scale(1.5)!important}
+/* Treasure Map */
+.tm-clue{font-size:1.2em;font-weight:700;background:#fff7dc;border:2px dashed #c49a45;border-radius:14px;padding:.5em .8em;margin:.3em 0 .6em}
+.tm-map{display:grid;gap:3px;max-width:440px;margin:0 auto;background:#e8c98e;padding:6px;border-radius:14px;border:4px solid #a9793a}
+.tm-sq{aspect-ratio:1;border:0;border-radius:6px;background:#f3dca8;font-size:1.5em;cursor:pointer;padding:0}
+.tm-sq.start{background:#a7e3a1}.tm-sq.found{background:#ffd23f;animation:kgpop .4s}.tm-sq.bad{background:#ffb3a7}
+/* Block Fit */
+.bf-board{display:grid;grid-template-columns:repeat(8,1fr);gap:3px;max-width:400px;margin:.4em auto;background:#2d3436;padding:4px;border-radius:12px}
+.bf-cell{aspect-ratio:1;border:0;border-radius:4px;background:#3d4548;padding:0;cursor:pointer}
+.bf-hand{display:flex;justify-content:center;gap:.6em;margin:.6em 0}
+.bf-piece{border:3px solid #ccc;background:#fff;border-radius:12px;padding:.4em;min-width:84px;min-height:84px;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.bf-piece.on{border-color:var(--k1,#137b7b);box-shadow:0 0 0 3px var(--k2,#ffb020)}.bf-piece.used{visibility:hidden}
+.bf-mini{display:grid;gap:2px}.bf-mini span{width:16px;height:16px;border-radius:3px}
+/* Fruit Sums, Secret Code */
+.fs-sums{display:flex;flex-direction:column;gap:.35em;align-items:center;margin:.4em 0}
+.fs-row{display:flex;gap:.5em;align-items:center;font-size:1.7em;font-weight:800;background:#fff8e6;border-radius:12px;padding:.1em .7em}.fs-row.ask{background:#ffe9b0}
+.sc-code{display:flex;justify-content:center;gap:.3em;margin:.3em 0}
+.sc-key{display:flex;flex-wrap:wrap;gap:.4em;justify-content:center;align-items:center;font-size:1.1em;background:#f4f0ff;border-radius:12px;padding:.5em}
+.sc-pair{background:#fff;border-radius:8px;padding:.15em .45em;font-weight:800}.sc-pair i{font-style:normal;font-size:1.3em}
+/* Box Pusher */
+.bx-grid{display:grid;gap:2px;max-width:440px;margin:.4em auto}
+.bx-sq{aspect-ratio:1;display:flex;align-items:center;justify-content:center;font-size:1.6em;border-radius:5px}
+.bx-sq.wall{background:#6d4c2f;box-shadow:inset 0 -4px 0 rgba(0,0,0,.25)}.bx-sq.floor{background:#f1e3c6}.bx-sq.goal{background:radial-gradient(circle,#ffd23f 0 35%,#f1e3c6 36%)}.bx-sq.ok{filter:drop-shadow(0 0 6px #ffd23f)}
+/* Memory Path */
+.mp2-pond{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;max-width:400px;margin:.4em auto;background:linear-gradient(#5dade2,#2e86c1);padding:10px;border-radius:18px}
+.mp2-stone{aspect-ratio:1;border:0;border-radius:50%;background:#95a5a6;box-shadow:inset 0 -5px 0 rgba(0,0,0,.2);font-size:1.6em;cursor:pointer;padding:0}
+.mp2-stone.lit{background:#7bed9f}.mp2-stone.done{background:#ffeaa7}.mp2-stone.bad{background:#ff7675}
+/* Word Maker */
+.wk-slots{display:flex;flex-wrap:wrap;gap:.4em;justify-content:center;margin:.3em 0}
+.wk-slot{font-family:ui-monospace,monospace;font-weight:800;background:#f1f1f1;border-radius:8px;padding:.15em .5em;letter-spacing:.1em}.wk-slot.got{background:#c9f7c1}
+.wk-cur{text-align:center;font-size:2em;font-weight:800;letter-spacing:.2em;min-height:1.3em;margin:.3em 0}
+.wk-letters{display:flex;flex-wrap:wrap;gap:.4em;justify-content:center}
+.wk-l{font:inherit;font-size:1.6em;font-weight:800;width:56px;height:56px;border-radius:50%;border:3px solid var(--k1,#22803c);background:#fff;cursor:pointer}.wk-l.used{opacity:.3}
+/* Number Hunt */
+.nu-grid{display:grid;gap:6px;max-width:420px;margin:.4em auto}
+.nu-tile{aspect-ratio:1;border:0;border-radius:12px;font:inherit;font-weight:800;cursor:pointer;color:#2b2410;box-shadow:0 3px 0 rgba(0,0,0,.15)}
+.nu-tile.done{opacity:.25;transform:scale(.9)}.nu-tile.bad{outline:4px solid #e74c3c}
+@media(max-width:400px){.qs-answers{grid-template-columns:1fr}}
+/* small phones: grid squares may shrink below the size of their emoji */
+.du-board>*,.bx-grid>*,.tm-map>*,.mp2-pond>*,.nu-grid>*,.se-grid>*,.bf-board>*,.cn-grid>*,.ct-grid>*,.mh-grid>*,.nh-grid>*{min-width:0}
+.du-cell{font-size:clamp(1.3em,7vw,2.4em)}
+.bx-sq{font-size:clamp(.85em,4.5vw,1.6em)}
+.sc-code{flex-wrap:wrap;font-size:clamp(1.6em,8vw,2.6em)}
+.sc-code span{font-size:1em}
+.bf-hand{gap:.4em}.bf-piece{flex:1 1 0;min-width:0;max-width:104px;min-height:76px;padding:.3em}.bf-mini span{width:clamp(10px,3.4vw,16px);height:clamp(10px,3.4vw,16px)}
+.du-ladder{flex-wrap:wrap;font-size:clamp(.9em,4.2vw,1.4em)}
+.kg-panel{min-width:0}

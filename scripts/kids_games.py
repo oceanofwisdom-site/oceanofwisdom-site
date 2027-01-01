@@ -197,14 +197,6 @@ GAMES = [
          how=["Look at the sum and the pictures.", "Count them all, or count what is left.", "Tap the answer."],
          about="<p>Pictures let young children count to find the answer before they know the sums by heart. The “Bigger sums” level has no pictures.</p>"),
 
-    dict(slug="times-tables", name="Times Tables", emoji="✖️", cat="numbers", ages="Ages 7 and up · 1 player",
-         card="Practise one times table, or all of them mixed.",
-         title="Times Tables Practice for Kids: 2 to 10", desc="Practise the times tables from 2 to 10: pick a table or mix them all, ten questions at a time. Free, no ads.",
-         h1="Times Tables", lead="Pick a table and answer ten questions. How many can you get right?",
-         body=panel("tm", '<div class="kg-row" id="tm-pick" role="group" aria-label="Which table"></div><div id="tm-quiz"></div>'),
-         how=["Pick a times table, or “All mixed”.", "Tap the right answer.", "If you get one wrong, the answer is shown so you can learn it."],
-         about="<p>Short, regular practice helps children learn the tables. The wrong answers offered are near misses, such as one table step away.</p>"),
-
     dict(slug="tell-the-time", name="Tell the Time", emoji="🕒", cat="numbers", ages="Ages 5 to 9 · 1 player",
          card="Read the clock and pick the time. O'clock, half past, quarter past and more.",
          title="Tell the Time: a Clock Reading Game for Kids", desc="Learn to read a clock: o'clock, half past, quarter past, quarter to, and five-minute times. Three levels.",
@@ -272,14 +264,6 @@ GAMES = [
          body=panel("nb", chips("t", [("5", "Make 5"), ("10", "Make 10"), ("20", "Make 20")], "10") + '<div id="nb-quiz"></div>'),
          how=["Count the lamps.", "Count the empty boxes: that is how many more you need.", "Tap the answer."],
          about="<p>Knowing the pairs that make 10 (number bonds) helps with adding and taking away later. The boxes are “ten-frames”, often used in schools.</p>"),
-
-    dict(slug="bigger-or-smaller", name="Bigger or Smaller", emoji="⚖️", cat="numbers", ages="Ages 4 to 9 · 1 player",
-         card="Which number is bigger? Then learn the signs <, > and =.",
-         title="Bigger or Smaller: Compare Numbers", desc="Compare numbers: pick the bigger number, or choose the sign <, > or = between two numbers. Up to 10 or 100.",
-         h1="Bigger or Smaller", lead="Which number is bigger? Later, pick the sign that goes between them.",
-         body=panel("bs", chips("mode", [("bigger,10", "Bigger, up to 10"), ("bigger,100", "Bigger, up to 100"), ("sign,20", "Signs < > ="), ("sign,100", "Signs, up to 100")], "bigger,10") + '<div id="bs-quiz"></div>'),
-         how=["Look at the two numbers.", "Tap the bigger one, or the sign that is true.", "< means “less than” and > means “more than”. The open side faces the bigger number."],
-         about="<p>Comparing numbers, then writing the comparison with signs, is a step in early mathematics.</p>"),
 
     dict(slug="rupee-shop", name="Rupee Shop", emoji="💰", cat="numbers", ages="Ages 5 to 9 · 1 player",
          card="Pay the exact price at the shop with rupee coins and notes.",
