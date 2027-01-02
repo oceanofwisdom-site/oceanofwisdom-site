@@ -8,7 +8,7 @@
   cv.addEventListener("pointerdown", function (e) { e.preventDefault(); down = true; cv.setPointerCapture(e.pointerId); last = pos(e); line(last, { x: last.x + 0.1, y: last.y }); });
   cv.addEventListener("pointermove", function (e) { if (!down) return; var p = pos(e); line(last, p); last = p; });
   ["pointerup", "pointercancel"].forEach(function (t) { cv.addEventListener(t, function () { down = false; }); });
-  var COLS = ["#d9443a", "#e0802e", "#f2c12e", "#3f8a1c", "#2a9d8f", "#2a7fb0", "#7a5ab0", "#e86aa8", "#8a5a1a", "#222222"];
+  var COLS = ["#d9443a", "#e0802e", "#f2c12e", "#3c831b", "#2a9d8f", "#2a7fb0", "#7a5ab0", "#e86aa8", "#8a5a1a", "#222222"];
   var pal = K.$("dp-colours");
   COLS.forEach(function (c, i) { var b = K.el("button", { type: "button", class: "kg-swatch", "aria-label": "Colour " + (i + 1), "aria-pressed": String(i === 0) }, pal); b.style.background = c;
     b.addEventListener("click", function () { col = c; erase = false; [].forEach.call(pal.children, function (x) { x.setAttribute("aria-pressed", String(x === b)); }); K.$("dp-erase").setAttribute("aria-pressed", "false"); }); });

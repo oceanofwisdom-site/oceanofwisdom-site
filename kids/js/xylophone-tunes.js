@@ -1,6 +1,6 @@
 /* Xylophone tunes: the bars light up one by one; tap them to play a well-known, copyright-free tune. */
 (function () {
-  var K = Kids, box = K.$("xy-bars"), NOTES = [60, 62, 64, 65, 67, 69, 71, 72], LET = ["C", "D", "E", "F", "G", "A", "B", "C"], COL = ["#d9443a", "#e0802e", "#f2c12e", "#3f8a1c", "#2a9d8f", "#2a7fb0", "#7a5ab0", "#e86aa8"];
+  var K = Kids, box = K.$("xy-bars"), NOTES = [60, 62, 64, 65, 67, 69, 71, 72], LET = ["C", "D", "E", "F", "G", "A", "B", "C"], COL = ["#d9443a", "#e0802e", "#f2c12e", "#3c831b", "#2a9d8f", "#2a7fb0", "#7a5ab0", "#e86aa8"];
   // melodies as bar numbers (0 = C ... 7 = high C), all traditional or long out of copyright
   var TUNES = { "Twinkle, Twinkle, Little Star": [0, 0, 4, 4, 5, 5, 4, 3, 3, 2, 2, 1, 1, 0, 4, 4, 3, 3, 2, 2, 1, 4, 4, 3, 3, 2, 2, 1, 0, 0, 4, 4, 5, 5, 4, 3, 3, 2, 2, 1, 1, 0],
     "Mary Had a Little Lamb": [2, 1, 0, 1, 2, 2, 2, 1, 1, 1, 2, 4, 4, 2, 1, 0, 1, 2, 2, 2, 2, 1, 1, 2, 1, 0],

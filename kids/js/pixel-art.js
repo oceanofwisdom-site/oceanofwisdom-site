@@ -1,7 +1,7 @@
 /* Pixel art: colour the squares of a grid to make a picture, or copy one of the pictures shown. */
 (function () {
   var K = Kids, N = 16, box = K.$("px-grid"), col = "#d9443a", cells = [], down = false;
-  var COLS = ["#d9443a", "#e0802e", "#f2c12e", "#3f8a1c", "#2a9d8f", "#2a7fb0", "#7a5ab0", "#e86aa8", "#8a5a1a", "#222222", "#ffffff"], pal = K.$("px-colours");
+  var COLS = ["#d9443a", "#e0802e", "#f2c12e", "#3c831b", "#2a9d8f", "#2a7fb0", "#7a5ab0", "#e86aa8", "#8a5a1a", "#222222", "#ffffff"], pal = K.$("px-colours");
   box.className = "kg-pixels"; box.style.gridTemplateColumns = "repeat(" + N + ",1fr)";
   for (var i = 0; i < N * N; i++) { var c = K.el("button", { type: "button", class: "px", "aria-label": "Square " + (i + 1) }, box); c.style.background = "#ffffff"; cells.push(c); }
   function paint(c) { if (c && c.classList.contains("px")) c.style.background = col; }

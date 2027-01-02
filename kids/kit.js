@@ -93,6 +93,8 @@
     if (old == null || (lowerIsBetter ? val < old : val > old)) { try { localStorage.setItem(k, JSON.stringify(val)); } catch (e) {} return val; }
     return old;
   };
+  K.ink = function (bg) { var h = bg.replace("#", ""), L = [0, 2, 4].map(function (i) { var c = parseInt(h.substr(i, 2), 16) / 255; return c <= 0.04045 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4); }), y = 0.2126 * L[0] + 0.7152 * L[1] + 0.0722 * L[2];
+    return 1.05 / (y + 0.05) >= 4.5 ? "#fff" : "#1f1a10"; };   // white writing where it is easy to read, dark writing on light colours
   K.stars = function (n, of, id) { var s = K.$(id || "kg-stars"); if (s) { s.textContent = "⭐".repeat(n) + "☆".repeat(Math.max(0, (of || 3) - n)); s.setAttribute("aria-label", n + " of " + (of || 3) + " stars"); } };
 
   /* ---- a sound on/off button for every page ---- */

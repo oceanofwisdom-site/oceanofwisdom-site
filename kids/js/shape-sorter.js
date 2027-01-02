@@ -1,6 +1,6 @@
 /* Shape sorter: tap a shape, then tap the hole it fits in. */
 (function () {
-  var K = Kids, svg = K.$("ss-board"), SH = ["circle", "square", "triangle", "star", "heart", "pentagon", "diamond", "moon"], COL = ["#d9443a", "#e0802e", "#f2c12e", "#3f8a1c", "#2a9d8f", "#2a7fb0", "#7a5ab0", "#e86aa8"], holes, pieces, pick = null, done, level = 4;
+  var K = Kids, svg = K.$("ss-board"), SH = ["circle", "square", "triangle", "star", "heart", "pentagon", "diamond", "moon"], COL = ["#d9443a", "#e0802e", "#f2c12e", "#3c831b", "#2a9d8f", "#2a7fb0", "#7a5ab0", "#e86aa8"], holes, pieces, pick = null, done, level = 4;
   function path(k, x, y, r) { switch (k) {
       case "circle": return ["circle", { cx: x, cy: y, r: r }];
       case "square": return ["rect", { x: x - r * 0.85, y: y - r * 0.85, width: r * 1.7, height: r * 1.7 }];

@@ -1,6 +1,6 @@
 /* Tabla echo: the tabla plays a little pattern of strokes; play it back on the four pads. Each round adds one stroke. */
 (function () {
-  var K = Kids, PADS = [["Na", 2, "#e0802e"], ["Tin", 3, "#2a7fb0"], ["Ge", 0, "#3f8a1c"], ["Dha", 5, "#b0407a"]];
+  var K = Kids, PADS = [["Na", 2, "#e0802e"], ["Tin", 3, "#2a7fb0"], ["Ge", 0, "#3c831b"], ["Dha", 5, "#b0407a"]];
   var seq = [], pos = 0, listening = false, best = K.best("tabla-echo") || 0, box = K.$("te-pads"), btns = [];
   box.className = "kg-grid"; box.style.gridTemplateColumns = "repeat(2,minmax(0,1fr))";
   PADS.forEach(function (p, i) {

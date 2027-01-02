@@ -6,7 +6,7 @@
     g.fillStyle = k === 2 ? "#f6f1c7" : "#ffd23f"; g.beginPath(); g.arc(380, 90, 46, 0, 7); g.fill();
     if (k === 2) { g.fillStyle = "#fff"; for (var s = 0; s < 30; s++) g.fillRect(Math.random() * P, Math.random() * 220, 2, 2); }
     g.fillStyle = "#5cbf60"; g.beginPath(); g.moveTo(0, 330); g.quadraticCurveTo(120, 250, 240, 320); g.quadraticCurveTo(360, 390, 480, 300); g.lineTo(480, 480); g.lineTo(0, 480); g.fill();
-    g.fillStyle = "#3f8a1c"; g.fillRect(0, 400, P, 80);
+    g.fillStyle = "#3c831b"; g.fillRect(0, 400, P, 80);
     g.fillStyle = "#e8d3a0"; g.fillRect(90, 250, 150, 120); g.fillStyle = "#c0392b"; g.beginPath(); g.moveTo(70, 255); g.lineTo(165, 180); g.lineTo(260, 255); g.fill(); g.fillStyle = "#8a5a1a"; g.fillRect(150, 310, 35, 60); g.fillStyle = "#7fd3e8"; g.fillRect(105, 275, 30, 28); g.fillRect(195, 275, 30, 28);
     g.fillStyle = "#6b3f16"; g.fillRect(345, 270, 22, 110); g.fillStyle = "#2e8b3d"; g.beginPath(); g.arc(356, 250, 55, 0, 7); g.fill(); g.fillStyle = "#e74c3c"; [[330, 240], [375, 230], [360, 270]].forEach(function (a) { g.beginPath(); g.arc(a[0], a[1], 7, 0, 7); g.fill(); });
     g.font = "54px serif"; g.fillText(["🐄", "🐘", "🦚"][k], 250, 440); g.fillText(["🪁", "🦜", "🌙"][k], 40, 120);

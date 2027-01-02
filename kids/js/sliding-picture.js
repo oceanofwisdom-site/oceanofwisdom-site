@@ -4,7 +4,7 @@
   function picture(g) {
     K.svg("rect", { x: 0, y: 0, width: 600, height: 600, fill: "#bfe3f2" }, g); K.svg("circle", { cx: 480, cy: 110, r: 60, fill: "#ffd45c" }, g);
     K.svg("rect", { x: 0, y: 420, width: 600, height: 180, fill: "#3f8ab8" }, g);
-    [[110, 480], [230, 520], [420, 500]].forEach(function (p) { K.svg("ellipse", { cx: p[0], cy: p[1], rx: 60, ry: 18, fill: "#3f8a1c" }, g); for (var k = 0; k < 6; k++) K.svg("ellipse", { cx: p[0] + (k - 2.5) * 9, cy: p[1] - 22, rx: 9, ry: 24, fill: "#f08cb4", transform: "rotate(" + ((k - 2.5) * 14) + " " + (p[0] + (k - 2.5) * 9) + " " + (p[1] - 22) + ")" }, g); });
+    [[110, 480], [230, 520], [420, 500]].forEach(function (p) { K.svg("ellipse", { cx: p[0], cy: p[1], rx: 60, ry: 18, fill: "#3c831b" }, g); for (var k = 0; k < 6; k++) K.svg("ellipse", { cx: p[0] + (k - 2.5) * 9, cy: p[1] - 22, rx: 9, ry: 24, fill: "#f08cb4", transform: "rotate(" + ((k - 2.5) * 14) + " " + (p[0] + (k - 2.5) * 9) + " " + (p[1] - 22) + ")" }, g); });
     for (var a = -70; a <= 70; a += 10) { var x = 300 + Math.sin(a * Math.PI / 180) * 230, y = 330 - Math.cos(a * Math.PI / 180) * 230; K.svg("line", { x1: 300, y1: 330, x2: x, y2: y, stroke: "#1f7a5a", "stroke-width": 6 }, g); K.svg("circle", { cx: x, cy: y, r: 22, fill: "#2a9d8f" }, g); K.svg("circle", { cx: x, cy: y, r: 13, fill: "#f2c230" }, g); K.svg("circle", { cx: x, cy: y, r: 7, fill: "#1f3a8a" }, g); }
     K.svg("ellipse", { cx: 300, cy: 340, rx: 46, ry: 70, fill: "#1f4fa8" }, g); K.svg("circle", { cx: 300, cy: 250, r: 30, fill: "#1f4fa8" }, g);
     K.svg("circle", { cx: 310, cy: 244, r: 6, fill: "#fff" }, g); K.svg("circle", { cx: 311, cy: 244, r: 3, fill: "#000" }, g); K.svg("path", { d: "M326 252 L346 258 L326 262 Z", fill: "#e0a92e" }, g);

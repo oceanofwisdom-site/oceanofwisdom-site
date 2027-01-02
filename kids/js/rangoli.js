@@ -1,7 +1,7 @@
 /* Rangoli colouring: designs drawn by this page with mirror symmetry. Pick a colour, tap a shape to fill it.
    "Mirror" fills the matching shapes all the way round, as a rangoli is made. */
 (function () {
-  var K = Kids, svg = K.$("rg-board"), COLS = ["#d9443a", "#e0802e", "#f2c230", "#3f8a1c", "#2a9d8f", "#2a7fb0", "#7a5ab0", "#e05a9c", "#ffffff", "#7a4318"];
+  var K = Kids, svg = K.$("rg-board"), COLS = ["#d9443a", "#e0802e", "#f2c230", "#3c831b", "#2a9d8f", "#2a7fb0", "#7a5ab0", "#e05a9c", "#ffffff", "#7a4318"];
   var colour = COLS[0], mirror = true, design = 0;
   function petal(cx, cy, r1, r2, a, w) { var x1 = cx + Math.cos(a) * r1, y1 = cy + Math.sin(a) * r1, x2 = cx + Math.cos(a) * r2, y2 = cy + Math.sin(a) * r2, nx = Math.cos(a + Math.PI / 2) * w, ny = Math.sin(a + Math.PI / 2) * w, mx = (x1 + x2) / 2, my = (y1 + y2) / 2;
     return "M" + x1 + " " + y1 + " Q " + (mx + nx) + " " + (my + ny) + " " + x2 + " " + y2 + " Q " + (mx - nx) + " " + (my - ny) + " " + x1 + " " + y1 + " Z"; }

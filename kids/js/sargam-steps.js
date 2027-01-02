@@ -1,6 +1,6 @@
 /* Sargam steps: the bansuri plays Sa Re Ga Ma Pa Dha Ni Sa. Tap the notes in order, then play little tunes by following the lit notes. */
 (function () {
-  var K = Kids, NAMES = ["Sa", "Re", "Ga", "Ma", "Pa", "Dha", "Ni", "Sa'"], MIDI = [62, 64, 66, 67, 69, 71, 73, 74], COL = ["#d9443a", "#e0802e", "#e0b52e", "#3f8a1c", "#2a9d8f", "#2a7fb0", "#7a5ab0", "#d9443a"];
+  var K = Kids, NAMES = ["Sa", "Re", "Ga", "Ma", "Pa", "Dha", "Ni", "Sa'"], MIDI = [62, 64, 66, 67, 69, 71, 73, 74], COL = ["#d73b31", "#e0802e", "#e0b52e", "#3c831b", "#2a9d8f", "#2a7fb0", "#7a5ab0", "#d73b31"];
   var TUNES = [["Going up", [0, 1, 2, 3, 4, 5, 6, 7]], ["Coming down", [7, 6, 5, 4, 3, 2, 1, 0]], ["Sa Re Ga, Re Ga Ma", [0, 1, 2, 1, 2, 3, 2, 3, 4]], ["Jumping", [0, 2, 1, 3, 2, 4, 3, 5, 4, 6, 5, 7]], ["Pa Ma Ga", [4, 3, 2, 3, 4, 4, 4, 3, 2, 1, 0]]];
   var box = K.$("sg-keys"), btns = [], tune = 0, pos = 0;
   box.className = "kg-grid"; box.style.gridTemplateColumns = "repeat(4,minmax(0,1fr))";

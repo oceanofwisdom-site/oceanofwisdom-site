@@ -40,10 +40,10 @@ TAIL = """<script>if('serviceWorker' in navigator){window.addEventListener('load
 </html>
 """
 STYLE = """<style>
-.ask-answer{font-size:1.08em;border-left:4px solid #3f8a1c;padding:.2em 0 .2em 1em;margin:1.2em 0}
+.ask-answer{font-size:1.08em;border-left:4px solid #3c831b;padding:.2em 0 .2em 1em;margin:1.2em 0}
 .ask-deeper{border:1px solid rgba(184,140,40,.45);border-radius:14px;padding:1em 1.2em;margin:2em 0;background:#fbf7ec}
 .ask-deeper h2{margin-top:0}
-.ask-deeper a.go{display:inline-block;background:#3f8a1c;color:#fff;text-decoration:none;border-radius:999px;padding:.45em 1.1em;font-weight:600}
+.ask-deeper a.go{display:inline-block;background:#3c831b;color:#fff;text-decoration:none;border-radius:999px;padding:.45em 1.1em;font-weight:600}
 .ask-sources li{margin:.35em 0;overflow-wrap:anywhere}
 .ask-checked{color:#5a5141;font-size:.92em}
 .ask-owl{display:inline-block;margin:.5em 0;background:none;border:1px solid rgba(184,140,40,.55);border-radius:999px;padding:.45em 1em;cursor:pointer;font:inherit;color:#8a6814}

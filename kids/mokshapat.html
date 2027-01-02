@@ -17,9 +17,9 @@
 .kids-lead{font-size:1.12em}
 .kids-note{border:1px solid rgba(184,140,40,.45);border-radius:14px;padding:.9em 1.1em;background:#fbf7ec;margin:1.4em 0}
 .kids-games{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1em;list-style:none;padding:0;margin:1.2em 0}
-.kids-game{border:2px solid #3f8a1c;border-radius:18px;padding:1em 1.1em;background:#fffdf7}
+.kids-game{border:2px solid #3c831b;border-radius:18px;padding:1em 1.1em;background:#fffdf7}
 .kids-game h2{margin:.1em 0 .3em;font-size:1.3em}
-.kids-btn,a.kids-btn,a.kids-btn:visited{display:inline-block;background:#3f8a1c;color:#fff!important;border:0;border-radius:999px;padding:.6em 1.3em;font:inherit;font-weight:700;text-decoration:none;cursor:pointer;min-height:44px}
+.kids-btn,a.kids-btn,a.kids-btn:visited{display:inline-block;background:#3c831b;color:#fff!important;border:0;border-radius:999px;padding:.6em 1.3em;font:inherit;font-weight:700;text-decoration:none;cursor:pointer;min-height:44px}
 .kids-soon{border:2px dashed rgba(184,140,40,.6);border-radius:18px;padding:1em 1.1em;color:#5a5141}
 
 .mp-wrap{display:grid;gap:1em}
@@ -28,7 +28,7 @@
 .mp-panel{border:1px solid rgba(184,140,40,.45);border-radius:14px;padding:1em;background:#fffdf7}
 .mp-players{display:flex;flex-wrap:wrap;gap:.4em;margin:.4em 0}
 .mp-players button{font:inherit;border:1px solid rgba(184,140,40,.6);background:#fff;border-radius:999px;padding:.4em .9em;min-height:44px;cursor:pointer}
-.mp-players button[aria-pressed="true"]{background:#3f8a1c;color:#fff;border-color:#3f8a1c}
+.mp-players button[aria-pressed="true"]{background:#3c831b;color:#fff;border-color:#3c831b}
 .mp-die{font-size:3.2em;line-height:1;margin:.2em 0;min-height:1.1em}
 .mp-turn{font-weight:700;font-size:1.15em}
 .mp-msg{min-height:3.2em;background:#fbf7ec;border-radius:10px;padding:.6em .8em;margin:.6em 0}
@@ -67,7 +67,7 @@
 (function(){
 var LAD={4:[14,"Sharing your snack with a friend"],9:[31,"Telling the truth"],21:[42,"Waiting your turn patiently"],28:[84,"Helping someone who is hurt"],51:[67,"Being brave and trying again"],72:[91,"Learning something new"],80:[99,"Saying thank you"]};
 var SNK={17:[7,"Getting angry"],54:[34,"Telling a lie"],62:[19,"Being greedy"],64:[60,"Showing off"],87:[24,"Being lazy"],93:[73,"Teasing others"],98:[79,"Being jealous"]};
-var COL=["#d9443a","#2a7fb0","#e0a92e","#7a5ab0"],NAMES=["Red","Blue","Yellow","Purple"];
+var COL=["#d9443a","#2a7fb0","#e0a92e","#7a5ab0"],TXT=["#c0392b","#22689a","#8a6a00","#6a4aa0"],NAMES=["Red","Blue","Yellow","Purple"];
 var NS="http://www.w3.org/2000/svg",svg=document.getElementById("mp-board");
 function xy(n){var r=Math.floor((n-1)/10),c=(n-1)%10;if(r%2)c=9-c;return [c*60+30,(9-r)*60+30];}
 function el(t,a,p){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);(p||svg).appendChild(e);return e;}
@@ -89,7 +89,7 @@ var $=function(i){return document.getElementById(i)};
 function who(i){return (N===1&&i===1)?"The computer":NAMES[i];}
 function draw(){tokG.innerHTML="";toks=[];for(var i=0;i<Math.max(N,N===1?2:N);i++){var p=pos[i]?xy(pos[i]):[-20,580],off=[[-12,12],[12,12],[-12,-4],[12,-4]][i];
  var c=el("circle",{cx:pos[i]?p[0]+off[0]:20+i*26,cy:pos[i]?p[1]+off[1]:588-0,r:10,fill:COL[i],stroke:"#fff","stroke-width":3},tokG);}}
-function turnText(){$("mp-turn").textContent=over?"":who(cur)+"'s turn";$("mp-turn").style.color=COL[cur];}
+function turnText(){$("mp-turn").textContent=over?"":who(cur)+"'s turn";$("mp-turn").style.color=TXT[cur];}
 function reset(){var np=N===1?2:N;pos=[];for(var i=0;i<np;i++)pos.push(0);cur=0;over=false;busy=false;draw();turnText();$("mp-msg").textContent="Press “Roll the die” to start.";$("mp-roll").disabled=false;}
 var FACES=["⚀","⚁","⚂","⚃","⚄","⚅"];
 function roll(){if(over||busy)return;busy=true;var r=1+Math.floor(Math.random()*6),k=0;$("mp-roll").disabled=true;

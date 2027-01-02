@@ -32,14 +32,14 @@ STYLE = """<style>
 .tune-chip{display:inline-block;border:1px solid rgba(184,140,40,.5);border-radius:999px;padding:.12em .7em;margin:.15em .3em .15em 0;font-size:.88em;color:#6b5312;background:#fbf7ec}
 .tune-box{border:1px solid rgba(184,140,40,.5);border-radius:14px;padding:1em 1.1em;background:#fffdf7;margin:1em 0}
 .tune-controls{display:flex;flex-wrap:wrap;gap:.5em;align-items:center;margin:.3em 0 .6em}
-.tune-controls button{font:inherit;min-height:44px;padding:.4em 1.1em;border-radius:999px;border:1px solid #3f8a1c;background:#3f8a1c;color:#fff;cursor:pointer}
+.tune-controls button{font:inherit;min-height:44px;padding:.4em 1.1em;border-radius:999px;border:1px solid #3c831b;background:#3c831b;color:#fff;cursor:pointer}
 .tune-controls button.alt{background:#fffdf7;color:#2f6b14}
 .tune-controls button:disabled{opacity:.5;cursor:default}
 .tune-controls label{display:inline-flex;gap:.35em;align-items:center;min-height:44px}
 .tune-status{color:#5a5141;font-size:.95em;min-height:1.4em}
 .tune-phrases{list-style:none;padding:0;margin:.6em 0;display:grid;gap:.45em}
 .tune-phrase{border:1px solid rgba(184,140,40,.3);border-radius:10px;padding:.5em .8em;background:#fff}
-.tune-phrase.on{border-color:#3f8a1c;background:#f1f8ea}
+.tune-phrase.on{border-color:#3c831b;background:#f1f8ea}
 .tune-phrase .ly{font-weight:600;color:#3d3420;overflow-wrap:anywhere}
 .tune-phrase .sg{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.92em;color:#4a4232;overflow-wrap:anywhere}
 .tune-phrase .lb{font-size:.8em;color:#7a6a45;text-transform:uppercase;letter-spacing:.04em}

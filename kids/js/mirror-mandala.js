@@ -11,7 +11,7 @@
   cv.addEventListener("pointerdown", function (e) { e.preventDefault(); down = true; cv.setPointerCapture(e.pointerId); last = pos(e); seg(last, { x: last.x + 0.1, y: last.y }); });
   cv.addEventListener("pointermove", function (e) { if (!down) return; var p = pos(e); seg(last, p); last = p; });
   ["pointerup", "pointercancel"].forEach(function (t) { cv.addEventListener(t, function () { down = false; }); });
-  var COLS = ["#d9443a", "#e0802e", "#f2c12e", "#3f8a1c", "#2a9d8f", "#2a7fb0", "#7a5ab0", "#e86aa8", "#ffffff", "#222222"], pal = K.$("mm-colours");
+  var COLS = ["#d9443a", "#e0802e", "#f2c12e", "#3c831b", "#2a9d8f", "#2a7fb0", "#7a5ab0", "#e86aa8", "#ffffff", "#222222"], pal = K.$("mm-colours");
   COLS.forEach(function (c, i) { var b = K.el("button", { type: "button", class: "kg-swatch", "aria-label": "Colour " + (i + 1), "aria-pressed": String(i === 0) }, pal); b.style.background = c; b.addEventListener("click", function () { col = c; [].forEach.call(pal.children, function (x) { x.setAttribute("aria-pressed", String(x === b)); }); }); });
   [].forEach.call(document.querySelectorAll("[data-n]"), function (b) { b.addEventListener("click", function () { n = +b.dataset.n; [].forEach.call(document.querySelectorAll("[data-n]"), function (x) { x.setAttribute("aria-pressed", String(x === b)); }); bg(); K.msg(n + " slices. Draw again!"); }); });
   K.$("mm-clear").addEventListener("click", bg);

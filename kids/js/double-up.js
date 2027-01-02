@@ -8,7 +8,7 @@
   function draw(newAt) {
     box.innerHTML = ""; K.el("div", { class: "du-score" }, box, "Score " + score + " · Best " + (K.best("double-up", 0) || 0));
     var b = K.el("div", { class: "du-board" }, box);
-    g.forEach(function (v, i) { var t = K.el("div", { class: "du-cell" + (v ? " on" : "") + (newAt && newAt.indexOf(i) >= 0 ? " pop" : "") }, b, v ? FACES[Math.min(v, 12)] : ""); if (v) t.style.background = COL[Math.min(v, 12)]; t.setAttribute("aria-label", v ? "level " + v : "empty"); });
+    g.forEach(function (v, i) { var t = K.el("div", { class: "du-cell" + (v ? " on" : "") + (newAt && newAt.indexOf(i) >= 0 ? " pop" : "") }, b, v ? FACES[Math.min(v, 12)] : ""); if (v) t.style.background = COL[Math.min(v, 12)]; t.setAttribute("role", "img"); t.setAttribute("aria-label", v ? "level " + v : "empty"); });
     var ladderRow = K.el("div", { class: "du-ladder" }, box); FACES.slice(1, 11).forEach(function (f, i) { K.el("span", { class: maxv() > i ? "got" : "" }, ladderRow, f); });
   }
   function maxv() { return Math.max.apply(null, g); }

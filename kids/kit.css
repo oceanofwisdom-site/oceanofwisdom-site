@@ -2,15 +2,15 @@
 .kids-lead{font-size:1.12em}
 .kids-note{border:1px solid rgba(184,140,40,.45);border-radius:14px;padding:.9em 1.1em;background:#fbf7ec;margin:1.4em 0}
 .kids-games{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1em;list-style:none;padding:0;margin:1.2em 0}
-.kids-game{border:2px solid #3f8a1c;border-radius:18px;padding:1em 1.1em;background:#fffdf7;display:flex;flex-direction:column}
+.kids-game{border:2px solid #3c831b;border-radius:18px;padding:1em 1.1em;background:#fffdf7;display:flex;flex-direction:column}
 .kids-game h2,.kids-game h3{margin:.1em 0 .3em;font-size:1.25em}
 .kids-game p{margin:.3em 0}
 .kids-game .kids-btn{margin-top:auto;align-self:flex-start}
 .kids-age{font-size:.88em;color:#5a5141}
 .kids-filter{display:flex;flex-wrap:wrap;gap:.4em;margin:.8em 0}
 .kids-filter button,.kids-chip{font:inherit;border:1px solid rgba(184,140,40,.6);background:#fff;border-radius:999px;padding:.4em .9em;min-height:44px;cursor:pointer}
-.kids-filter button[aria-pressed="true"],.kids-chip[aria-pressed="true"]{background:#3f8a1c;color:#fff;border-color:#3f8a1c}
-.kids-btn,a.kids-btn,a.kids-btn:visited{display:inline-block;background:#3f8a1c;color:#fff!important;border:0;border-radius:999px;padding:.6em 1.3em;font:inherit;font-weight:700;text-decoration:none;cursor:pointer;min-height:44px}
+.kids-filter button[aria-pressed="true"],.kids-chip[aria-pressed="true"]{background:#3c831b;color:#fff;border-color:#3c831b}
+.kids-btn,a.kids-btn,a.kids-btn:visited{display:inline-block;background:#3c831b;color:#fff!important;border:0;border-radius:999px;padding:.6em 1.3em;font:inherit;font-weight:700;text-decoration:none;cursor:pointer;min-height:44px}
 .kids-btn.alt{background:#8a6814}
 .kids-btn:disabled{opacity:.45;cursor:default}
 .kids-soon{border:2px dashed rgba(184,140,40,.6);border-radius:18px;padding:1em 1.1em;color:#5a5141}
@@ -27,16 +27,16 @@
 .kg-choices{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:.6em;margin:.8em 0}
 .kg-choice{font:inherit;font-size:1.15em;font-weight:700;border:2px solid #b8892a;background:#fff;border-radius:16px;padding:.8em .6em;min-height:64px;cursor:pointer;color:#3a2a08}
 .kg-choice:focus-visible,.kg-cell:focus-visible{outline:3px solid #2a7fb0;outline-offset:2px}
-.kg-choice.right{background:#dff3cf;border-color:#3f8a1c}
+.kg-choice.right{background:#dff3cf;border-color:#3c831b}
 .kg-choice.wrong{background:#fde2dc;border-color:#c2412f}
 .kg-grid{display:grid;gap:.5em}
 .kg-cell{font:inherit;font-size:1.6em;border:2px solid #b8892a;background:#fff;border-radius:14px;aspect-ratio:1;min-height:56px;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:.2em;color:#3a2a08;line-height:1.1;text-align:center}
 .kg-cell.small{font-size:1em;font-weight:700}
 .kg-cell.down{background:#fde8b8}
-.kg-cell.done{background:#dff3cf;border-color:#3f8a1c}
+.kg-cell.done{background:#dff3cf;border-color:#3c831b}
 .kg-cell.fixed{background:#f3ead2;cursor:default}
 .kg-cell.bad{background:#fde2dc;border-color:#c2412f}
-.kg-cell.hidden{color:transparent;background:#3f8a1c;border-color:#2f6b14}
+.kg-cell.hidden{color:transparent;background:#3c831b;border-color:#2f6b14}
 .kg-cell.hidden::after{content:"?";color:#fff}
 .kg-fx{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:50}
 .kg-fx span{position:absolute;top:-2em;font-size:2em;animation:kgfall 2.2s ease-in forwards}
@@ -118,7 +118,7 @@
 @media(prefers-reduced-motion:reduce){.kg-xylo .xb.next{animation:none}}
 /* puzzle games */
 .sj{display:grid;gap:3px;max-width:480px;margin:0 auto;aspect-ratio:1}.sj-t{border:0;padding:0;aspect-ratio:1;cursor:pointer;background-repeat:no-repeat;border-radius:4px}.sj-t.sel{outline:4px solid #e0802e;outline-offset:-4px}
-.wsr-list{display:flex;flex-wrap:wrap;gap:.5em}.wsr-w{background:#fff;border:2px solid #b8892a;border-radius:999px;padding:.2em .7em;font-weight:700}.wsr-w.got{background:#dff3cf;border-color:#3f8a1c;text-decoration:line-through}
+.wsr-list{display:flex;flex-wrap:wrap;gap:.5em}.wsr-w{background:#fff;border:2px solid #b8892a;border-radius:999px;padding:.2em .7em;font-weight:700}.wsr-w.got{background:#dff3cf;border-color:#3c831b;text-decoration:line-through}
 #wsr-grid{max-width:460px;margin:0 auto;gap:4px}#wsr-grid .kg-cell{min-height:0;min-width:0;padding:0;font-size:1.1em;border-width:1.5px;border-radius:8px}
 .sd-two{display:grid;gap:10px;grid-template-columns:1fr 1fr}.sd-two svg{width:100%;height:auto}@media(max-width:700px){.sd-two{grid-template-columns:1fr}}
 .kg-shadow{font-size:5em;text-align:center;margin:.1em 0;filter:brightness(0);opacity:.85}
@@ -133,11 +133,11 @@
 .kw-pad{grid-template-columns:repeat(auto-fill,minmax(44px,1fr))}.kw-pad .kg-choice{min-height:44px;padding:.3em}
 
 /* ===== Kids' Corner look, 2027: a colour theme for each kind of game, bigger friendlier controls, full screen ===== */
-[data-kcat],.kids-game{--k1:#3f8a1c;--k1d:#2c6512;--k2:#f4b942;--kbg:linear-gradient(160deg,#f3fbe9,#fff6dc);--kink:#2b2410}
+[data-kcat],.kids-game{--k1:#3c831b;--k1d:#2c6512;--k2:#f4b942;--kbg:linear-gradient(160deg,#f3fbe9,#fff6dc);--kink:#2b2410}
 [data-kcat="board"],.kids-game[data-c="board"]{--k1:#9a4a1e;--k1d:#6e3211;--k2:#f4b942;--kbg:linear-gradient(160deg,#fff4e0,#ffe1b5)}
 [data-kcat="music"],.kids-game[data-c="music"]{--k1:#6d3ad6;--k1d:#4b23a0;--k2:#ff6fb5;--kbg:linear-gradient(160deg,#f3ecff,#ffe4f2)}
 [data-kcat="puzzle"],.kids-game[data-c="puzzle"]{--k1:#137b7b;--k1d:#0b5656;--k2:#ffb020;--kbg:linear-gradient(160deg,#e3faf6,#fff2d4)}
-[data-kcat="numbers"],.kids-game[data-c="numbers"]{--k1:#2563c9;--k1d:#17428f;--k2:#ff8a00;--kbg:linear-gradient(160deg,#e7f0ff,#fff0dc)}
+[data-kcat="numbers"],.kids-game[data-c="numbers"]{--k1:#2056af;--k1d:#17428f;--k2:#ff8a00;--kbg:linear-gradient(160deg,#e7f0ff,#fff0dc)}
 [data-kcat="art"],.kids-game[data-c="art"]{--k1:#c9346a;--k1d:#912148;--k2:#ffcd38;--kbg:linear-gradient(160deg,#ffeef5,#fffadc)}
 [data-kcat="words"],.kids-game[data-c="words"]{--k1:#22803c;--k1d:#155a29;--k2:#ff6f61;--kbg:linear-gradient(160deg,#eafbee,#ffefea)}
 [data-kcat="sport"],.kids-game[data-c="sport"]{--k1:#1b7d36;--k1d:#115424;--k2:#e63946;--kbg:linear-gradient(160deg,#e6f8e8,#e4f2ff)}
@@ -175,7 +175,7 @@
 [data-kcat] .kg-cell.done{animation:kgpop .45s cubic-bezier(.2,1.6,.4,1)}
 /* the bar above each game: days in a row, and full screen */
 .kg-fsbar{grid-column:1/-1;flex-basis:100%;width:100%;display:flex;justify-content:space-between;align-items:center;gap:.5em;flex-wrap:wrap;margin:0 0 .2em}
-.kg-streak{font-weight:700;color:var(--k1,#3f8a1c);background:#fff;border:2px dashed var(--k2,#f4b942);border-radius:999px;padding:.35em .9em;font-size:.95em}
+.kg-streak{font-weight:700;color:var(--k1,#3c831b);background:#fff;border:2px dashed var(--k2,#f4b942);border-radius:999px;padding:.35em .9em;font-size:.95em}
 .kg-fsbtn{font:inherit;font-weight:800;font-size:1.02em;border:0;border-radius:999px;padding:.6em 1.2em;min-height:48px;cursor:pointer;color:#fff;background:var(--k2,#f4b942);color:#2b2410;box-shadow:0 4px 0 rgba(0,0,0,.18);transition:transform .12s;margin-left:auto}
 .kg-fsbtn:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(0,0,0,.18)}
 /* full screen: the game fills the screen (with the browser's real full screen where it allows it) */
@@ -213,7 +213,7 @@ html.kg-fullmode #oow-global-brand,html.kg-fullmode .owlg,html.kg-fullmode .owlg
 .kg-full>.kg-fsbar{width:min(100%,1400px);margin:0 auto .3em;justify-self:center}
 @media (orientation:landscape) and (min-width:700px){.cm.kg-full{grid-template-columns:minmax(0,auto) minmax(320px,460px)}}
 .kids-cover{margin:.6em auto 1em;max-width:420px;text-align:center}
-.kids-cover img{width:100%;height:auto;border-radius:20px;border:3px solid var(--k1,#3f8a1c);box-shadow:0 10px 24px rgba(0,0,0,.14);display:block}
+.kids-cover img{width:100%;height:auto;border-radius:20px;border:3px solid var(--k1,#3c831b);box-shadow:0 10px 24px rgba(0,0,0,.14);display:block}
 .kids-cover figcaption{font-size:.88em;color:#5a5141;margin-top:.35em}
 /* What's Missing? and Number Pyramid */
 .wm-tray{max-width:460px;margin:.4em auto;gap:.5em}
@@ -349,3 +349,4 @@ html.kg-fullmode #oow-global-brand,html.kg-fullmode .owlg,html.kg-fullmode .owlg
 .kg-lab{font-size:.9em;line-height:1.2}
 .kg-scene{display:block;width:100%;max-width:520px;margin:.2em auto .6em;border-radius:14px}
 .kg-pic svg{width:96px;height:76px}
+[data-kcat="sport"] .kg-fsbtn{color:#fff;background:#c81d2b}

@@ -31,8 +31,8 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="
          '&family=Noto+Serif+Bengali:wght@400;600&family=Noto+Serif+Devanagari:wght@400;600&family=Noto+Nastaliq+Urdu:wght@400;700&family=Noto+Serif+Tamil:wght@400;600&family=Noto+Serif+Malayalam:wght@400;600&display=swap" rel="stylesheet">')
 
 # Shared palette (light, dark by system setting, or chosen with the theme button).
-PALETTE = """:root{--paper:#F1EBDD;--surface:#FBF7EE;--surface-2:#F6F0E2;--ink:#232033;--muted:#6C6578;--faint:#857E91;
---line:#DED3BE;--line-strong:#CBBFA6;--indigo:#38408C;--indigo-ink:#2B3170;--indigo-soft:#E4E3F2;--brass:#8A6620;--brass-soft:#F0E4CB;
+PALETTE = """:root{--paper:#F1EBDD;--surface:#FBF7EE;--surface-2:#F6F0E2;--ink:#232033;--muted:#6C6578;--faint:#6b6576;
+--line:#DED3BE;--line-strong:#CBBFA6;--indigo:#38408C;--indigo-ink:#2B3170;--indigo-soft:#E4E3F2;--brass:#805f1e;--brass-soft:#F0E4CB;
 --shadow:0 1px 2px rgba(40,34,20,.05),0 8px 24px rgba(40,34,20,.07);color-scheme:light}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#12121E;--surface:#1B1B2C;--surface-2:#202033;--ink:#ECE6D8;--muted:#A49DB2;--faint:#8F88A0;
 --line:#2E2E45;--line-strong:#3A3A55;--indigo:#9AA3EE;--indigo-ink:#AEB6F2;--indigo-soft:#262A4A;--brass:#D7B16A;--brass-soft:#2A2516;
@@ -89,7 +89,8 @@ def head(title, desc, url, ld, extra_css):
 <link rel="icon" href="/favicon-drop.png">
 <meta property="og:type" content="article"><meta property="og:site_name" content="oceanofwisdom.site">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{url}">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://www.oceanofwisdom.site/images/share/ocean-of-wisdom-share.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://www.oceanofwisdom.site/images/share/ocean-of-wisdom-share.jpg">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False, separators=(',', ':'))}</script>
 <script>{THEME_JS}</script>
 {FONTS}

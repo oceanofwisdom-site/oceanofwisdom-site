@@ -59,3 +59,21 @@
 ## Not checked
 - http://oceanofwisdom.site (without https) could not be reached from the test machine.
 - Real-device speed was not measured.
+
+## Fixes made on the work branch (2 January 2027)
+- **Readability:**
+  - Text colours are darkened slightly wherever they were too faint. The axe-core recheck of all 491 pages now leaves only the Calendar, which is a protected page and was not touched.
+  - In the kids' music and number games, white or dark writing is chosen per colour (K.ink).
+  - Inline links in breadcrumbs and Lives cards are underlined.
+  - ARIA roles were added where labels sat on plain elements.
+- **Headlines (HOW):** each now matches its own page text:
+  - Anne Frank "…to One of the World's Best-Known Books";
+  - Rumi "…to One of the World's Most Widely Read Poets";
+  - Ravi Shankar "…to Bringing Indian Classical Music to the World".
+- **Sharing:**
+  - Share picture on the 95 story pages and the 2 studio pages; share titles and descriptions on the studio pages.
+  - Tab icon on 32 pages, and in the image-credits page builder.
+- **Honesty:**
+  - The Music Lab's second description said "about seventy" instruments; the Lab offers 108, so it now says 108.
+  - Discover's page count was rebuilt from 279 to 388.
+- **Page weight:** 51 photos longer than 1,280 px were resized to 1,280 px (6.6 MB saved in all). The instrument recordings were not re-encoded, because re-encoding shifts the note timing.

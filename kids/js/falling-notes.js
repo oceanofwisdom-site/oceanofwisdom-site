@@ -1,6 +1,6 @@
 /* Falling notes: tap each lane when its note reaches the line, and the tune plays on a real recorded instrument. */
 (function () {
-  var K = Kids, svg = K.$("fn-board"), lanes = 4, NOTE = [60, 62, 64, 67], NAMES = ["Sa", "Re", "Ga", "Pa"], COL = ["#d9443a", "#e0b52e", "#3f8a1c", "#2a7fb0"];
+  var K = Kids, svg = K.$("fn-board"), lanes = 4, NOTE = [60, 62, 64, 67], NAMES = ["Sa", "Re", "Ga", "Pa"], COL = ["#d9443a", "#e0b52e", "#3c831b", "#2a7fb0"];
   var TUNES = [["Easy", [0, 1, 2, 0, 0, 1, 2, 0, 2, 3, 2, 3, 2, 1, 0, 1, 2, 3, 2, 1, 0]], ["Faster", [0, 2, 1, 3, 2, 0, 3, 1, 0, 1, 2, 3, 3, 2, 1, 0, 2, 2, 3, 3, 1, 1, 0, 0, 2, 3, 1, 0]]];
   var notes = [], run = false, raf, t0 = 0, speed = 0.33, hits = 0, misses = 0, level = 0, lastT = 0;
   function start() { var tune = TUNES[level][1], gap = level ? 520 : 700; notes = tune.map(function (l, i) { return { l: l, at: i * gap + 1200, done: false }; }); hits = 0; misses = 0; run = true; t0 = performance.now(); K.stars(0); K.$("fn-go").hidden = true; K.loadInst("marimba"); raf = requestAnimationFrame(frame); K.msg("Tap each lane as its note reaches the line!"); }

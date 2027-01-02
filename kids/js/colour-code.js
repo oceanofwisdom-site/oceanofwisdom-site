@@ -1,6 +1,6 @@
 /* Colour code: the computer hides a code of four colours. Guess it! After each guess, a dot shows each colour in the right place, and a ring each right colour in the wrong place. */
 (function () {
-  var K = Kids, COLS = ["#d9443a", "#f2c12e", "#3f8a1c", "#2a7fb0", "#7a5ab0", "#e86aa8"], NAMES = ["red", "yellow", "green", "blue", "purple", "pink"], code, guess, rows, over, MAX = 8;
+  var K = Kids, COLS = ["#d9443a", "#f2c12e", "#3c831b", "#2a7fb0", "#7a5ab0", "#e86aa8"], NAMES = ["red", "yellow", "green", "blue", "purple", "pink"], code, guess, rows, over, MAX = 8;
   function start() { code = []; for (var i = 0; i < 4; i++) code.push(K.rint(0, 5)); guess = []; rows = []; over = false; K.stars(0); draw(); K.msg("Make a guess: tap four colours, then press Check."); }
   function score(g) { var right = 0, near = 0, a = [], b = []; g.forEach(function (v, i) { if (v === code[i]) right++; else { a.push(v); b.push(code[i]); } }); a.forEach(function (v) { var j = b.indexOf(v); if (j >= 0) { near++; b.splice(j, 1); } }); return [right, near]; }
   function draw() { var box = K.$("cc-rows"); box.innerHTML = "";

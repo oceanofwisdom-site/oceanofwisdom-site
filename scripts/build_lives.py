@@ -32,10 +32,10 @@ STYLE = """<style>
 .life-lesson{border-left:4px solid #b8892a;background:#fbf7ec;padding:.8em 1em;border-radius:0 12px 12px 0;margin:1.2em 0}
 .lives-filters{display:flex;flex-wrap:wrap;gap:.4em;margin:.6em 0}
 .lives-filters button{font:inherit;border:1px solid rgba(184,140,40,.55);background:#fffdf7;color:#6b5312;border-radius:999px;padding:.35em .9em;cursor:pointer;min-height:40px}
-.lives-filters button[aria-pressed="true"]{background:#3f8a1c;border-color:#3f8a1c;color:#fff}
+.lives-filters button[aria-pressed="true"]{background:#3c831b;border-color:#3c831b;color:#fff}
 .lives-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1em;margin:1.2em 0;padding:0;list-style:none}
 .lives-card{border:1px solid rgba(184,140,40,.45);border-radius:14px;padding:1em;background:#fffdf7}
-.lives-card a{text-decoration:none}.lives-card h3{margin:.1em 0 .2em}.lives-card p{margin:.4em 0}
+.lives-card a{text-decoration:none}.lives-card .life-meta a{text-decoration:underline;text-underline-offset:2px}.lives-card h3{margin:.1em 0 .2em}.lives-card p{margin:.4em 0}
 .lives-empty{color:#5a5141}
 </style>"""
 

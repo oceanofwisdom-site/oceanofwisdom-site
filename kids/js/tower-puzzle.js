@@ -1,7 +1,7 @@
 /* Tower puzzle: move the whole stack to the last peg, one disc at a time, never a big disc on a small one. */
 (function () {
   var K = Kids, svg = K.$("tw-board"), n = 3, pegs, held = null, moves = 0, done = false;
-  var COL = ["#d9443a", "#e0802e", "#e0b52e", "#3f8a1c", "#2a7fb0", "#7a5ab0", "#b0407a"];
+  var COL = ["#d9443a", "#e0802e", "#e0b52e", "#3c831b", "#2a7fb0", "#7a5ab0", "#b0407a"];
   function draw() {
     svg.innerHTML = ""; K.svg("rect", { x: 0, y: 0, width: 600, height: 330, rx: 20, fill: "#fff3d6" }, svg);
     K.svg("rect", { x: 20, y: 280, width: 560, height: 18, rx: 8, fill: "#8a5a1a" }, svg);

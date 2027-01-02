@@ -14,7 +14,7 @@
       el.addEventListener("click", fill); el.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); fill(); } }); });
     K.msg(PICS[pic][0] + ": pick a colour, then tap a part of the picture.");
   }
-  var COLS = ["#d9443a", "#e0802e", "#f2c12e", "#9ccc3a", "#3f8a1c", "#7fd3e8", "#2a7fb0", "#7a5ab0", "#e86aa8", "#8a5a1a", "#ffffff", "#222222"], pal = K.$("cb-colours");
+  var COLS = ["#d9443a", "#e0802e", "#f2c12e", "#9ccc3a", "#3c831b", "#7fd3e8", "#2a7fb0", "#7a5ab0", "#e86aa8", "#8a5a1a", "#ffffff", "#222222"], pal = K.$("cb-colours");
   COLS.forEach(function (c, i) { var b = K.el("button", { type: "button", class: "kg-swatch", "aria-label": "Colour " + (i + 1), "aria-pressed": String(i === 0) }, pal); b.style.background = c;
     b.addEventListener("click", function () { col = c; [].forEach.call(pal.children, function (x) { x.setAttribute("aria-pressed", String(x === b)); }); }); });
   var pr = K.$("cb-pics"); PICS.forEach(function (p, i) { var b = K.el("button", { type: "button", class: "kids-chip", "aria-pressed": String(i === 0) }, pr, p[0]); b.addEventListener("click", function () { pic = i; [].forEach.call(pr.children, function (x) { x.setAttribute("aria-pressed", String(x === b)); }); draw(); }); });

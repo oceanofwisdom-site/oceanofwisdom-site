@@ -38,7 +38,7 @@
   color:#2f2716 !important;
 }
 :where(.lang-switcher .lang-btn.active,.langs a.active,.page-language button[aria-pressed="true"],.lang-sw .lb.active){
-  background:#3f9a1c !important;
+  background:#368318 !important;
   border-color:#cb9c2a !important;
   color:#ffffff!important;
 }
@@ -55,7 +55,7 @@
 .langs a.active,.langs a[aria-current="page"],
 .page-language button[aria-pressed="true"],
 .lang-switcher .lang-btn.active,.lang-sw .lb.active{
-  background:#3f9a1c !important;border-color:#cb9c2a !important;color:#ffffff!important;
+  background:#368318 !important;border-color:#cb9c2a !important;color:#ffffff!important;
 }
 @media(max-width:480px){
   .langs a,.page-language button,.lang-switcher .lang-btn,.lang-sw .lb{

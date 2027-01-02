@@ -15,7 +15,7 @@ def chips(attr, items, default):
 
 def panel(prefix, inner, side=""):
     return (f'<div class="kg{" two" if side else ""}">{side}<div class="kg-panel">{inner}'
-            f'<p class="kg-stars" id="kg-stars" aria-label="0 stars"></p><p class="kg-msg" id="kg-msg" aria-live="polite"></p>'
+            f'<p class="kg-stars" id="kg-stars" role="img" aria-label="0 stars"></p><p class="kg-msg" id="kg-msg" aria-live="polite"></p>'
             f'<p class="kg-row" id="{prefix}-tools"></p></div></div>')
 
 
@@ -311,13 +311,13 @@ GAMES = [
          title="Cricket Match for Kids: Two Players or Against the Computer", desc="A six-over cricket match for children: pick team names and jersey colours, toss the coin, bowl, bat, run and review with the third umpire. Two players or against the computer.",
          h1="Cricket Match", lead="Two teams of six, six overs each. Toss the coin, choose to bat or bowl, and chase the target!",
          body=('<div class="cm" id="cm"><div class="cm-stage"><canvas id="cm-canvas" width="720" height="880" role="img" aria-label="The cricket stadium, with the pitch, the players and the scoreboard"></canvas>'
-               '<div class="cm-quick" id="cm-quick" aria-label="Quick buttons"></div><div class="cm-over" id="cm-over" hidden></div></div>'
+               '<div class="cm-quick" id="cm-quick" role="group" aria-label="Quick buttons"></div><div class="cm-over" id="cm-over" hidden></div></div>'
                '<div class="cm-panel">'
                '<div class="cm-g bowl"><h3>🔴 Bowler and fielders <small id="cm-bowl-who"></small></h3><p class="cm-keys">Keys: A D aim · W S ball · Space bowl · E throw · Q appeal · R review</p>'
                '<div class="cm-row"><button type="button" class="cm-b" data-act="left" aria-label="Aim the ball more to the leg side">⬅</button><span class="cm-lbl">Line</span><button type="button" class="cm-b" data-act="right" aria-label="Aim the ball more to the off side">➡</button></div>'
                '<div class="cm-row"><button type="button" class="cm-b t" data-dt="fast" aria-pressed="true">Fast</button><button type="button" class="cm-b t" data-dt="swing" aria-pressed="false">Swing</button><button type="button" class="cm-b t" data-dt="spin" aria-pressed="false">Spin</button></div>'
                '<div class="cm-row"><button type="button" class="cm-b big green" data-act="bowl">▶ Bowl</button><button type="button" class="cm-b" data-act="throw">🎯 Throw</button><button type="button" class="cm-b" id="cm-howzat" data-act="appeal">🙌 Howzat!</button></div></div>'
-               '<div class="cm-mid"><p class="kg-stars" id="kg-stars" aria-label="0 stars"></p><p class="cm-tick" id="cm-tick" aria-live="polite"></p>'
+               '<div class="cm-mid"><p class="kg-stars" id="kg-stars" role="img" aria-label="0 stars"></p><p class="cm-tick" id="cm-tick" aria-live="polite"></p>'
                '<p><button type="button" class="cm-b big teal" id="cm-drs" hidden>📺 DRS</button></p><p class="kg-row" id="cm-tools"></p></div>'
                '<div class="cm-g bat"><h3>🏏 Batter and runners <small id="cm-bat-who"></small></h3><p class="cm-keys">Keys: ⬅ ➡ shot · Enter hit · ⬆ run · ⬇ wait · Shift review</p>'
                '<div class="cm-row"><button type="button" class="cm-b" data-act="aimL" aria-label="Aim the shot to the left">⬅</button><span class="cm-lbl" id="cm-aim">Off side ➡</span><button type="button" class="cm-b" data-act="aimR" aria-label="Aim the shot to the right">➡</button></div>'

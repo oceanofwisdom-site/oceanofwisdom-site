@@ -15,7 +15,7 @@ OUT = ROOT / "states"
 _spec = importlib.util.spec_from_file_location("ask", ROOT / "scripts" / "build_ask_pages.py")
 ask = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(ask)
 SITE, esc, head, crumbs_ld, TAIL = ask.SITE, ask.esc, ask.head, ask.crumbs_ld, ask.TAIL
-COLORS = ["#3f8a1c", "#2a7fb0", "#e0a92e", "#7a5ab0", "#d9443a", "#8a8170"]
+COLORS = ["#3c831b", "#2a7fb0", "#e0a92e", "#7a5ab0", "#d9443a", "#8a8170"]
 SECTIONS = [("festivals", "Festivals"), ("clothing", "Clothing"), ("food", "Food"), ("weddings", "Weddings"), ("arts", "Dance, music and the arts")]
 
 STYLE = """<style>

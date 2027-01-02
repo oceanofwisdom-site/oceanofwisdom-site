@@ -11,7 +11,7 @@ def fix(m):
     if not re.search(r'background(?:-color)?\s*:\s*' + GOLD_BG + r'\s*(?:!important)?\s*(?:;|$)', body, re.I):
         return m.group(0)
     hover = re.search(r':hover|:focus|:active', s)
-    new = re.sub(r'(background(?:-color)?\s*:\s*)' + GOLD_BG, lambda x: x.group(1) + ('#2f7d12' if hover else '#3f9a1c'), body, flags=re.I)
+    new = re.sub(r'(background(?:-color)?\s*:\s*)' + GOLD_BG, lambda x: x.group(1) + ('#2f7d12' if hover else '#368318'), body, flags=re.I)
     if re.search(r'(?<![-\w])color\s*:', new):
         new = re.sub(r'((?<![-\w])color\s*:\s*)[^;!}]+', r'\1#ffffff', new)
     else:
